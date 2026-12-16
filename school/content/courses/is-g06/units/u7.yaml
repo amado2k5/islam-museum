@@ -4,21 +4,21 @@ slug: unit-7
 title: Whose words are these?
 question: Who carries knowledge forward?
 intro: |
-  Knowledge does not travel by itself. People carry it. In this unit you meet Khadijah, who steadied Prophet Muhammad with evidence, and Aishah, who narrated the report about it. You learn to find three roles in any report: whose words, who narrated, and who compiled. Then you read a verse about the worth of people from every nation, and follow the places where pilgrims from far away gather for Hajj.
+  Knowledge does not travel by itself. People carry it. In this unit you meet Khadijah, who steadied Prophet Muhammad with words about Allah and with evidence, and Aishah, who narrated the report about it. You learn to find three roles in any report: whose words, who narrated, and who compiled. Then you read a verse about the worth of people from every nation, and follow the places where pilgrims from far away gather for Hajj.
 lessons: [is-g06.u7.l25, is-g06.u7.l26, is-g06.u7.l27, is-g06.u7.l28]
 likely_error: "Thinking that the person who narrates a report is always the person whose words are in it."
 repair: "A narrator can describe somebody else's words. Ask three questions of any report: whose words or actions are these, who narrated them, and who later gathered the report into a collection?"
 summary_points:
-  - "Khadijah reassured Prophet Muhammad with evidence: his own good character, shown in what he did for relatives, the poor, guests and people in hardship."
+  - "Khadijah said, with an oath, that Allah would never disgrace Prophet Muhammad. Then she gave evidence: his good character, shown in what he did for relatives, people in need, guests and people in hardship."
   - "A report has three roles: the person whose words or actions are reported, the narrator who passes it on, and the compiler who gathers it into a collection."
-  - "A narrator can describe somebody else's words. Aishah narrated the report. The reassurance in it was Khadijah's."
-  - "Qur'an 49:13 says people were made into nations and tribes to know one another, and that the most honoured with Allah is the best in conduct. Allah knows who that is. The verse does not ask people to rank each other."
-  - "The Hajj passages give two purposes of gathering: remembering Allah together, and benefit for people, including feeding the poor. A teaching diagram of the places is not a travel guide."
+  - "A narrator passes a report on. It may hold somebody else's words or actions, or what the narrator saw. Aishah narrated report number 3. The reassurance in it was Khadijah's. Three roles are not the full chain of narrators."
+  - "Qur'an 49:13 says people were made into nations and tribes to know one another. Honour with Allah goes with taqwa, being mindful of Allah: the English shown says the best in conduct. Allah knows who has it. Nobody is asked to rank people."
+  - "The Hajj passages give two purposes of gathering: remembering Allah together, and benefit for people, including feeding the poor. Seeking bounty is called no sin: a permission. A teaching diagram of the places is not a travel guide."
 key_visual: u7-three-links
 handout:
   title: Person, source, claim
   task: |
-    Fold a sheet into three columns and head them "Person", "Source" and "Careful claim". Fill in three rows: Khadijah, Aishah and al-Bukhari. For each person, name the source and write one claim that says no more than the source supports. Under the table, draw three linked rings labelled "Whose words", "Narrator" and "Compiler", and write the three names under them. Finish with one sentence that begins: "A narrator can…"
+    Fold a sheet into three columns and head them "Person", "Source" and "Careful claim". Fill in three rows: Khadijah, Aishah and al-Bukhari. For each person, name the source and write one claim that says no more than the source supports. Under the table, draw three linked rings labelled "Whose words", "Narrator" and "Compiler", and write the three names under them. Beside the rings write: "Three roles, not the full chain." Finish with one sentence that begins: "A narrator can…"
   needs: Paper and a pen.
 investigation:
   id: is-g06.u7.inv
@@ -52,7 +52,7 @@ investigation:
             - { id: a, text: "Aishah.", category: narr, feedback: "Her name follows the words \"narrated by\"." }
             - { id: b, text: "Al-Bukhari.", category: comp, feedback: "The collection carries his name: Sahih al-Bukhari." }
             - { id: n, text: "The person whose name follows \"narrated by\".", category: narr, feedback: "That phrase always points to a narrator." }
-            - { id: c, text: "The person the collection is named after.", category: comp, feedback: "A collection is named after the scholar who gathered it." }
+            - { id: c, text: "The scholar whose name this collection carries.", category: comp, feedback: "This collection is known by the name of the scholar who gathered it, al-Bukhari. Not every collection is named that way, so check each one." }
           after: "Three people, three roles. Keep them apart on your cards."
           hint: "Read the heading of the box for two of the roles, and the description for the third."
     - id: limit
@@ -92,6 +92,10 @@ investigation:
         - type: figure
           asset: u7-three-links
           state: after
+          caption: "Three roles in one report, in order of time. This is not the report's full chain of narrators."
+        - type: text
+          text: |
+            The three rings show three roles. They are not the report's full chain. Other narrators carried the report from Aishah to al-Bukhari, and the rings leave them out. The rings also do not say that Aishah heard the words from Khadijah herself.
         - type: order
           id: path
           evidence: guided
@@ -103,7 +107,7 @@ investigation:
             - { id: narrate, text: "Aishah narrates the report." }
           orders:
             - [speak, narrate, compile, visitor]
-          why: "The words come first, then the narrator who passes them on, then the compiler more than two centuries later, and last of all the reader."
+          why: "The words come first, then the narrator who passes them on, then the compiler more than two centuries later, and last of all the reader. Other narrators, not on this list, carried the report between Aishah and al-Bukhari."
           hint: "Start with the person speaking inside the report."
         - type: choice
           id: mixed
@@ -168,7 +172,7 @@ investigation:
     - "No claim says more than its source."
     - "I can point to the speaker, the narrator and the compiler."
     - "My cards describe what people did or said, never what anyone looked like."
-  paper: "Cut three cards from paper. Write a name at the top of each, the source in the middle and one careful claim at the bottom. Draw the three linked rings on a fourth card. The unit handout sets out the same task for printing."
+  paper: "Cut three cards from paper. Write a name at the top of each, the source in the middle and one careful claim at the bottom. Draw the three linked rings on a fourth card and write beside them: three roles, not the full chain. The unit handout sets out the same task for printing."
 checks:
   a:
     id: is-g06.u7.ca
@@ -177,14 +181,14 @@ checks:
       - id: is-g06.u7.ca.1
         goal: is-g06.u7.o25
         kind: recall
-        rationale: "Recall of the evidence Khadijah pointed to, as taught in lesson 25."
+        rationale: "Recall of the evidence Khadijah pointed to, as summarised in lesson 25."
         type: choice
-        prompt: "In the report about the beginning of revelation, what did Khadijah point to when she reassured Prophet Muhammad?"
+        prompt: "Lesson 25 summarises the report about the beginning of revelation. In that summary, what did Khadijah point to as evidence when she reassured Prophet Muhammad?"
         options:
-          - { id: character, text: "His own good character, shown in how he treated other people.", correct: true, feedback: "Yes. The report says she reminded him of his own good character. That is evidence: it looks at what he had already done for other people." }
-          - { id: wealth, text: "His wealth and his position in the city.", feedback: "She did not point to wealth or rank. Her evidence was about how he treated people." }
-          - { id: promise, text: "A promise that nothing hard would ever happen to him or to his family.", feedback: "That would be a promise about the future, which nobody can check. The evidence she pointed to was his own good character." }
-        unsure: "Reassurance can rest on a wish, on rank or on evidence. Which of these did the report describe?"
+          - { id: character, text: "His own good character, shown in what he did for other people.", correct: true, feedback: "Yes. In the summary she says, with an oath, that Allah would never disgrace him. Then she gives evidence: his good character, shown in things he had already done for other people." }
+          - { id: wealth, text: "His wealth and his position in the city.", feedback: "Wealth and rank are not in the summary. Think of the five things it lists. What do they have in common?" }
+          - { id: promise, text: "A promise that nothing hard would ever happen to him or to his family.", feedback: "The summary does not say that. It says she said that Allah would never disgrace him, which is a different thing. Then she gave her evidence. What kind of thing was it?" }
+        unsure: "Think back to the list of five things in the lesson's summary. Who were they about, and when had they happened?"
         hint: "Think about what kind of thing can be checked."
       - id: is-g06.u7.ca.2
         goal: is-g06.u7.o26
@@ -194,22 +198,23 @@ checks:
         prompt: "A report is marked \"narrated by Aishah\". What does that tell you?"
         options:
           - { id: passed, text: "That Aishah passed the report on.", correct: true, feedback: "Yes. \"Narrated by\" answers one question: who passed it on? The words inside the report may be somebody else's." }
-          - { id: spoke, text: "That every word in the report was first said by Aishah.", feedback: "A narrator can describe somebody else's words. In report number 3 the reassurance is Khadijah's." }
+          - { id: spoke, text: "That the words inside the report are Aishah's own.", feedback: "A narrator can describe somebody else's words. In report number 3 the reassurance is Khadijah's." }
           - { id: wrote, text: "That Aishah put together the collection the report is in.", feedback: "Gathering reports into a collection is the compiler's job. For this collection that was al-Bukhari, much later." }
         unsure: "There are three roles: whose words, narrator, compiler. Which one does \"narrated by\" name?"
         hint: "\"Narrated by\" answers one question only. Which question is it?"
       - id: is-g06.u7.ca.3
         goal: is-g06.u7.o27
         kind: source
+        show: "q:49:13"
         rationale: "Source use from lesson 27: the purpose Qur'an 49:13 gives for human differences."
         type: choice
         prompt: "Qur'an 49:13 says people were made into nations and tribes. What does the verse say this is for?"
         options:
           - { id: know, text: "So that they may know one another.", correct: true, feedback: "Yes. The verse gives differences a purpose, and the purpose is knowing one another." }
-          - { id: rank, text: "So that some nations may be counted as better than others.", feedback: "The verse names no nation or tribe as better. It says the most honoured with Allah is the best in conduct." }
-          - { id: apart, text: "So that people stay apart from one another.", feedback: "The verse points the other way: towards knowing one another, not keeping apart." }
+          - { id: rank, text: "So that some nations may be counted as better than others.", feedback: "The verse names no nation or tribe as better. Where the English says the best in conduct, scholars explain that the Arabic word is about taqwa: being mindful of Allah." }
+          - { id: apart, text: "So that people stay apart from one another.", feedback: "The verse points the other way. Read the words that come straight after \"nations and tribes\"." }
         unsure: "The verse gives a reason straight after the words about nations and tribes."
-        hint: "The purpose is something people do together."
+        hint: "Read the verse in two parts: first what people were made into and why, then who is most honoured. Which part is the question about?"
       - id: is-g06.u7.ca.4
         goal: is-g06.u7.o28
         kind: apply
@@ -219,9 +224,9 @@ checks:
         options:
           - { id: guide, text: "\"The diagram only teaches the names. Your uncle should follow his Hajj group's guidance and ask a scholar he trusts.\"", correct: true, feedback: "Yes. The diagram is not to scale and has no days, distances or instructions. Real guidance comes from people whose job that is." }
           - { id: send, text: "\"Good idea. The boxes are in a row, so he can follow them from left to right, one box for each day of the journey.\"", feedback: "A neat row is not a plan. The diagram shows no days and no distances, and it says so underneath." }
-          - { id: useless, text: "\"Don't bother. The diagram is wrong about everything, so nobody should look at it at all.\"", feedback: "The diagram is not wrong. It does a small job well: names, and one idea. It simply is not a guide." }
+          - { id: useless, text: "\"Wait. First let's write the days and distances we remember under the boxes. Then it will work as a map.\"", feedback: "Days and distances added from memory would make the drawing look more exact than it is. It would still be a teaching diagram. Ask what a traveller needs, and who can give it." }
         unsure: "What does a traveller need that four boxes of the same size cannot give?"
-        hint: "Remember the note under the boxes."
+        hint: "List what the four boxes show. Then list what someone needs to know for a real journey. Which things are on the second list only?"
       - id: is-g06.u7.ca.5
         goal: transfer
         kind: apply
@@ -236,7 +241,7 @@ checks:
           - { id: t1, text: "Grandma Salma.", category: words, feedback: "Her name follows \"said\". The advice about the spices is hers." }
           - { id: t2, text: "Mr Rao.", category: narr, feedback: "He passed on what she said. The words stay hers." }
           - { id: t3, text: "The school.", category: comp, feedback: "The school gathered the recipes into one book, as a compiler does." }
-        hint: "Three verbs: said, told, put together."
+        hint: "Ask of each one: did they say it first, pass it on, or gather it into the book?"
   b:
     id: is-g06.u7.cb
     title: Check B
@@ -244,6 +249,7 @@ checks:
       - id: is-g06.u7.cb.1
         goal: is-g06.u7.o26
         kind: recall
+        show: "h:bukhari-3"
         rationale: "Recall of the three roles in Sahih al-Bukhari number 3, from lesson 26."
         type: choice
         prompt: "In Sahih al-Bukhari, number 3, who is the narrator?"
@@ -252,7 +258,7 @@ checks:
           - { id: khadijah, text: "Khadijah.", feedback: "The reassurance in the report is hers, so she is the one speaking inside it. Whose name follows \"narrated by\"?" }
           - { id: bukhari, text: "Al-Bukhari.", feedback: "He compiled the collection, more than two centuries after the events. The narrator is the person who passed the report on." }
         unsure: "Three names belong to this report. One spoke, one narrated and one compiled."
-        hint: "The narrator's name follows \"narrated by\"."
+        hint: "A narrator passes a report on. Read the source box and ask which of the three people did that."
       - id: is-g06.u7.cb.2
         goal: is-g06.u7.o25
         kind: meaning
@@ -261,23 +267,24 @@ checks:
         prompt: What makes reassurance with evidence different from kind words alone?
         options:
           - { id: done, text: "It points to true things the person has already done.", correct: true, feedback: "Yes. Because those things really happened, the person can check them, and the comfort holds." }
-          - { id: cheer, text: "It is said in a more cheerful voice.", feedback: "A cheerful voice is pleasant, but it is not evidence. Look at what the words point to." }
+          - { id: cheer, text: "It shows the person that the worry is only a small one.", feedback: "Calling a worry small does not answer it, and it can make the person feel foolish. Evidence does something else. Look at what the words point to." }
           - { id: result, text: "It promises a good result.", feedback: "Nobody can promise a result. Evidence looks back at what has been done." }
-        unsure: "Think of what Khadijah reminded Prophet Muhammad of. What kind of thing was it?"
+        unsure: "Both can be kind. Ask what a person can do with evidence that they cannot do with a wish."
         hint: "Evidence can be checked."
       - id: is-g06.u7.cb.3
         goal: is-g06.u7.o28
         kind: source
-        rationale: "Source use from lesson 28: purposes of gathering named in Qur'an 22:27-29."
+        show: "q:22:27-29"
+        rationale: "Source use from lesson 28: purposes of gathering named in Qur'an 22:27-29. The line that is absent comes from the lesson's other passage, so the pupil has to check these verses and not memory."
         type: sort
         prompt: "Which of these does Qur'an 22:27-29 name?"
         categories:
           - { id: named, label: "Named in the passage" }
           - { id: absent, label: "Not in the passage" }
         items:
-          - { id: s1, text: "Mentioning Allah's name on appointed days.", category: named, feedback: "Verse 28 says this." }
-          - { id: s2, text: "Feeding the poor.", category: named, feedback: "Verse 28 tells the pilgrims to eat and to feed the poor." }
-          - { id: s3, text: "Showing which nation has sent the most people.", category: absent, feedback: "Nothing in the passage is about comparing nations." }
+          - { id: s1, text: "Mentioning Allah's name on appointed days.", category: named, feedback: "Verse 28 says this. It adds that the name is mentioned over the cattle Allah has given them." }
+          - { id: s2, text: "Feeding the poor.", category: named, feedback: "Verse 28 tells the pilgrims to eat of those animals and to feed the poor." }
+          - { id: s3, text: "Asking Allah's forgiveness.", category: absent, feedback: "These three verses do not mention it. That line is in the lesson's other passage, at Qur'an 2:199." }
           - { id: s4, text: "Going round the ancient House.", category: named, feedback: "Verse 29 says this." }
         hint: "Ask of each line: could I point to words for this in verses 27 to 29?"
       - id: is-g06.u7.cb.4
@@ -289,7 +296,7 @@ checks:
         options:
           - { id: learn, text: "Ask her to show the band how it is played, and write a part for it.", correct: true, feedback: "Yes. She is given a real place, and the difference becomes a way of knowing one another." }
           - { id: switch, text: "Tell her to learn one of the band's usual instruments first, and then join in.", feedback: "This lets her in only if she sets aside what is different about her. The verse treats difference as something to get to know." }
-          - { id: sit, text: "Let her sit with the band, but give her no part to play.", feedback: "She is in the room and has nothing to do. Being on the list is not the same as belonging." }
+          - { id: sit, text: "Give her a seat with the band and let her listen until she feels at home.", feedback: "It sounds kind, but she is in the room with nothing to do, and nobody has asked her anything. Being on the list is not the same as belonging." }
         unsure: "Which response gets to know her and also gives her something real to do?"
         hint: "The verse gives a purpose for differences."
       - id: is-g06.u7.cb.5
@@ -300,9 +307,9 @@ checks:
         prompt: "A book of village memories prints: \"The river froze in the year I was born,\" said the old ferryman. It was told by his daughter and collected by the village teacher fifty years later. A reader says, \"The daughter said the river froze, so they are her words.\" What is the careful reply?"
         options:
           - { id: roles, text: "\"The words are the ferryman's. His daughter passed them on, and the teacher collected them later.\"", correct: true, feedback: "Yes. Three people, three roles. Passing words on does not make them yours." }
-          - { id: teller, text: "\"Right. Whoever tells a story is the one whose words they are.\"", feedback: "The daughter told it, but look at the name after \"said\". A narrator can describe somebody else's words." }
-          - { id: teacher, text: "\"They are the teacher's words, because the teacher made the book.\"", feedback: "The teacher collected the memories fifty years later. That is a compiler's job, not a speaker's." }
-        unsure: "Find three verbs in the question: said, told, collected. Who did each?"
-        hint: "Ask who first spoke the words, not who repeated them."
+          - { id: teller, text: "\"Right. The ferryman lived it, but his daughter told it, so the words in the book are hers.\"", feedback: "The daughter told it, but look at the name after \"said\". A narrator can describe somebody else's words." }
+          - { id: teacher, text: "\"They are the teacher's words now, because the teacher collected them and made the book.\"", feedback: "The teacher collected the memories fifty years later. That is a compiler's job, not a speaker's." }
+        unsure: "Three people are named. Ask what each one did with the sentence about the river."
+        hint: "Give each person one verb from the question. Then ask: which of those verbs makes words your own?"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }

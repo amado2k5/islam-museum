@@ -9,10 +9,10 @@ outcome:
   can: say what islam, iman and ihsan each cover, and label belief, practice and excellence in one example without judging anyone's heart
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none, note: "For the scholar: sources/hadith.yaml records an open edition question about Muslim 8. The summary of the report, the three glosses and the card called The words in the two lists all need checking against a printed edition before release." }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: islam, term: islam, plain: "in this report, five things: the testimony of faith, prayer, zakat, fasting in Ramadan, and the pilgrimage for those who are able" }
-  - { id: iman, term: iman, plain: "in this report, belief in Allah, His angels, His books, His messengers, the Last Day and the divine decree" }
+  - { id: iman, term: iman, plain: "in this report, belief in Allah, His angels, His books, His messengers, the Last Day and the divine decree, its good and its bad" }
   - { id: ihsan, term: ihsan, plain: "excellence; in this report, to worship Allah as though you see Him, for though you do not see Him, He sees you" }
 sources: ["h:muslim-8"]
 
@@ -53,9 +53,9 @@ steps:
       - type: source
         ref: "h:muslim-8"
         teach: |
-          A report in Sahih Muslim (number 8), narrated by Umar ibn al-Khattab, says that a stranger came and asked Prophet Muhammad about islam, iman and ihsan. Afterwards the Companions, the Muslims who were with him, were told that the questioner was the angel Jibril, and that he had come to teach them their religion.
+          A report in Sahih Muslim (number 8), narrated by Umar ibn al-Khattab, says that a stranger came and asked Prophet Muhammad about islam, iman and ihsan. Umar says that afterwards Prophet Muhammad told him that the questioner was the angel Jibril, who had come to teach the people there their religion.
         applies: |
-          The report is longer than this summary. We use it for one idea: the religion has things to do, things to believe, and a way of doing them well. A teacher or scholar can take you through the rest.
+          The report is longer than this summary. We use it for one idea: how its three answers fit together. A teacher or scholar can take you through the rest.
       - type: gloss
         term: islam
       - type: gloss
@@ -73,19 +73,28 @@ steps:
         text: |
           In this report the word *islam* names the five practices in the first answer. The whole religion is also called Islam.
 
-          The three fit together. In this lesson's own short words: what is done, what is believed, and how well it is done.
+          The three fit together. This lesson's short labels for the three answers are a memory aid, not full definitions: what is done, what is believed, and how well it is done.
       - type: figure
         asset: u2-three-labels
+        caption: "A teaching diagram. One action, looked at from three sides. The short labels are a memory aid for the answers in one report, not full definitions."
       - type: more
         title: The words in the two lists
         text: |
           Some words in the lists may be new to you.
 
-          The *testimony of faith* is the statement that there is no god but Allah and that Prophet Muhammad is His messenger. *Zakat* is a set share of wealth that Muslims who have enough give each year, mainly to people in need. *Fasting in Ramadan* means not eating or drinking from dawn until sunset during the month of Ramadan. The *pilgrimage* is the journey to Makkah called the Hajj, for those who are able to make it.
+          The *testimony of faith* is the statement that there is no god but Allah and that Prophet Muhammad is His messenger. *Prayer* is the salah, prayed five times a day: the next card names the five. *Zakat* is a required share of wealth, given mainly to people in need. It is due only when a person's wealth meets set conditions, which scholars explain. This course introduces the idea: it does not work out who owes zakat. *Fasting in Ramadan* means not eating or drinking from dawn until sunset during the month of Ramadan. The *pilgrimage* is the journey to Makkah called the Hajj, for those who are able to make it.
 
-          The *Last Day* is the day when every person will answer to Allah for what they did. The *divine decree* means that nothing happens outside Allah's knowledge and will.
+          The *Last Day* is the day when every person will answer to Allah for what they did. The report says to believe in the *divine decree*, its good and its bad: nothing happens, pleasant or hard, outside Allah's knowledge and will. Muslim scholars explain that this does not take away a person's choices: people choose what they do and answer for it. Qur'an 67:2 says that Allah created death and life to test who is best in what they do. This is a deep subject. A parent, a teacher or a local imam can help with your questions.
 
           These are short explanations. A teacher can tell you much more about each one.
+      - type: more
+        title: The five daily prayers
+        text: |
+          *Prayer* in the first list means the salah: the prayer that Muslims pray five times every day and night. Each of the five has a name and a time.
+
+          *Fajr* is the dawn prayer. *Dhuhr*, also written Zuhr, is the midday prayer. *Asr* is the afternoon prayer. *Maghrib* is the sunset prayer. *Isha* is the night prayer.
+
+          Noor's card is about Dhuhr. This course does not teach every detail of how each prayer is performed. A parent, a teacher or a local imam can show you.
       - type: example
         title: A worked example
         setup: "Noor's older sister wrote three notes about her own fasting. Noor labels each one."
@@ -110,11 +119,11 @@ steps:
         items:
           - { id: n1, text: "\"I wash, and then I pray the midday prayer.\"", category: islam, feedback: "Prayer is one of the practices named under islam. It is something done." }
           - { id: n2, text: "\"I believe in Allah, and that I will answer to Him on the Last Day.\"", category: iman, feedback: "Belief in Allah and belief in the Last Day are both in the list under iman." }
-          - { id: n3, text: "\"I try not to rush, and to pray the same way whether or not anyone is watching, because Allah sees me.\"", category: ihsan, feedback: "This note is about the quality of the prayer: careful, and aware that Allah sees. That is ihsan." }
+          - { id: n3, text: "\"I try not to rush, and to pray the same way whether or not anyone is watching, because Allah sees me.\"", category: ihsan, feedback: "This note holds a belief too: that Allah sees her. Its main point is the quality of the prayer: unhurried, and the same whether or not anyone is watching. That is ihsan." }
           - { id: n4, text: "\"I stand, I bow, and I put my forehead to the floor.\"", category: islam, feedback: "These are movements of the prayer. They are things done, and others can see them." }
           - { id: n5, text: "\"I believe the Qur'an I recite is one of Allah's books.\"", category: iman, feedback: "Belief in Allah's books is in the list under iman." }
-        after: "Five notes, three labels, one action. Notice who wrote the notes: Noor did, about her own prayer."
-        hint: "Ask of each note: is it something done, something believed, or a way of doing it?"
+        after: "Five notes, three labels, one action. Notice who wrote the notes: Noor did, about her own prayer. One note can touch two labels: the note about not rushing also holds a belief. Choose the label a note is mainly about."
+        hint: "Ask of each note: is it mainly something done, something believed, or a way of doing it?"
 
   - id: repair
     title: Repair a mistake
@@ -154,7 +163,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Noor's aunt is about to pay her zakat, a yearly share of wealth given mainly to people in need. She has written three lines in her planner:
+          Noor's aunt is about to pay her zakat: required giving from wealth that meets set conditions, mainly to people in need. She has written three lines in her planner:
 
           1. "Work out the amount and pay it this week."
 
@@ -164,20 +173,20 @@ steps:
       - type: choice
         id: transfer
         evidence: independent
-        prompt: Which label fits line 3?
+        prompt: Which label fits line 3 best?
         options:
           - id: ihsan
             text: Ihsan
             correct: true
-            feedback: "Yes. Line 3 is about how the zakat is given: quietly, carefully, aware that Allah sees. That is the excellence side."
+            feedback: "Yes. Line 3 is mainly about how the zakat is given: quietly, carefully, aware that Allah sees. That is the excellence side. The line holds a belief as well, and that is fine: one line can touch more than one label."
           - id: islam
             text: Islam
             feedback: "Paying zakat is a practice, and that is line 1. Line 3 does not add a new action. It describes the way the action is done."
           - id: iman
             text: Iman
-            feedback: "Line 3 does mention Allah, so this is a natural choice. But the belief is stated in line 2. Line 3 is about the manner of giving."
+            feedback: "A natural choice, because line 3 does hold a belief: that Allah sees. But ask what the line is mainly about. It is the manner of giving, quietly and with care. Line 2 is the line whose main point is a belief."
         reason:
-          prompt: What makes line 3 a line about ihsan?
+          prompt: What makes ihsan the best label for line 3?
           options:
             - id: how
               text: "It describes how the action is done: with care, knowing that Allah sees."
@@ -189,7 +198,7 @@ steps:
             - id: allah
               text: It mentions Allah, and the other lines do not.
               feedback: "Line 2 mentions Allah too. The difference is that line 3 is about the way of giving."
-        unsure: "Read line 3 again. Is it a new thing to do, a thing to believe, or a way of doing line 1?"
+        unsure: "Read line 3 again. Is it mainly a new thing to do, a thing to believe, or a way of doing line 1?"
         hint: "Two of the three labels are about what. One is about how."
         retry:
           prompt: "Another one. Noor's grandfather is saving for the pilgrimage. His notebook says: \"Book the journey as soon as I am able.\" Which label fits that line?"
@@ -205,13 +214,13 @@ recall:
 explore:
   - title: A question that teaches
     text: |
-      The report says that the Companions were told afterwards who the questioner was, and that he had come to teach them their religion.
+      The report says that Prophet Muhammad told Umar afterwards who the questioner was, and that he had come to teach the people there their religion.
 
       So the questions were asked for the sake of the people listening. When might a teacher ask a question in front of a class, not to find something out, but so that everyone hears the answer?
     source: "h:muslim-8"
-    answer: "A question can be a way of teaching. Everyone who is listening hears the answer too. In the report, the Companions were told that the questioner had come to teach them their religion."
+    answer: "A question can be a way of teaching. Everyone who is listening hears the answer too. In the report, Prophet Muhammad says that the questioner had come to teach the people there their religion."
 
 paper:
   title: Without a screen
   text: |
-    Fold a sheet into three columns. Head them: Islam (what is done), Iman (what is believed), Ihsan (how well it is done). Copy Noor's five notes onto slips of paper and place each slip under a heading. Then, in your head or on paper that you keep to yourself, think of one ordinary good action and what would go in each column. You do not need to show anyone. The answers for Noor's notes are on the answer page for this lesson.
+    Fold a sheet into three columns. Head them with this lesson's short labels, which are a memory aid and not full definitions: Islam (what is done), Iman (what is believed), Ihsan (how well it is done). Copy Noor's five notes onto slips of paper and place each slip under a heading. Then, in your head or on paper that you keep to yourself, think of one ordinary good action and what would go in each column. You do not need to show anyone. The answers for Noor's notes are on the answer page for this lesson.

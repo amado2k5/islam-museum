@@ -1,0 +1,2001 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "is-g06",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026); three of them name the same defect as a medium finding and say so.",
+ "how_it_was_settled": "Findings about one unit were settled in eight passes, one per unit, by AI workers of the same model as the signing AI, each given its unit's findings, its lessons and its sources. An entry whose text begins 'Unit N:' or says 'my part only' is that worker's own record of what it changed, and 'verified' says what that worker opened and read. The signing AI read each report, settled the findings that cut across units itself, and ran the checker and the tests on the result. A source that a reviewer or a worker named was not cited until it had been opened and read; where a page could not be opened, the entry says so.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 448,
+  "committed": false,
+  "supplement": "the 11 branching activities with every branch, exported from the revised records on 16 December 2026 (686 lines of text; an 18-page PDF for Gemini); not committed"
+ },
+ "request": "You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This is its first course: Islamic Studies for Grade 6 (ages 11 to 12), \"Faith in everyday life\". It has 8 units and 32 lessons of about 15 minutes, with an investigation and two check forms per unit, four refreshers, a final exhibition and a podcast script. It is free, self-paced, asks for no account, awards no certificate or school credit, and is in English. It teaches from within mainstream Sunni Islam and says so; where recognised Sunni practices differ, lessons are meant to say so and to give no ruling of their own. The lessons were drafted by an AI model from the sources each lesson cites. No teacher or scholar has reviewed them yet.\n\nThe attached PDF is the whole course as a learner can read it (448 pages). Every hint, model answer and feedback panel is shown open. In a multiple-choice question the right option is marked \"[Correct answer]\" and each option is followed by the feedback a learner gets for choosing it. The grey line above each page gives its address, record id and file.\n\nPlease review the whole PDF and list every issue you find, in particular:\n\n1. Qur'an and hadith: wrong or unverifiable references (surah and verse, collection and number, narrator); verses or reports that do not say what the lesson says they say; plain-English restatements that add to, soften or distort the source; weak or disputed reports presented as sound; misattributions.\n2. Facts: wrong or unverifiable dates, names, places, numbers and historical claims.\n3. Sunni scholarship: positions misrepresented; a recognised difference of opinion (for example between the four schools) presented as the only view; rulings given in the school's own voice; sectarian slant; anything a mainstream Sunni teacher would object to.\n4. Suitability for ages 11 to 12: reading level, clarity and tone; anything frightening, shaming or intrusive; the handling of prayer, purity and maturity, illness, money, family and safety. No task should ask a child for private details.\n5. Teaching and assessment: wrong answer keys; questions with two defensible answers or none; feedback that is wrong or unhelpful; hints that give the answer away; tasks that test something other than the stated goal; repetition; gaps in the sequence.\n6. Internal consistency: a lesson that contradicts another lesson, its unit summary, the model answers or its own sources.\n\nFor each finding give: an ID; a severity (critical, high, medium or low); the location (the page heading and record id from the grey line, and the question or sentence); what is wrong, quoting the words; your evidence (cite the primary source where you can, and say when you are unsure); and a proposed fix.\n\nSeverity: critical = serious harm to a child, or a fundamental misrepresentation of Islam. High = a substantial error of fact, doctrine or safeguarding, or an answer key that is wrong. Medium = a meaningful defect of accuracy, attribution, balance, age-fit or pedagogy. Low = a local precision or presentation improvement.\n\nSeparate confirmed problems from doubts. Do not approve the course, and do not confirm religious accuracy on anyone's behalf. Start with a short table of counts by severity, and say plainly how much of the PDF you read in detail. If you could not read all of it, tell me which pages remain so that I can send them again.",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/is-g06/chatgpt-review-2026-12-16.md",
+   "passes": "Two passes in one chat: the first screened all 448 pages and read 71 in full; the second, asked for in the same chat, read the other 377 (\"448 of 448 pages\"). A third request gave it every branch of the 11 branching activities.",
+   "said_it_did_not": "a pixel-by-pixel visual check, authentication of every source edition, a test of the live interactions; it did not approve the course",
+   "verdict_on_the_draft_it_read": "\"FIX — do not publish the course in its present form\" (before the changes recorded here)",
+   "findings": {
+    "critical": 0,
+    "high": 11,
+    "medium": 125,
+    "low": 22
+   },
+   "decisions": {
+    "fixed": 135,
+    "rejected": 1,
+    "deferred-low": 22
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/is-g06/gemini-review-2026-12-16.md",
+   "passes": "The PDF in three parts in one chat (pages 1 to 213, 214 to 330, 331 to 448), after Gemini said the single file had been cut off; at the end it said it had read all 448 pages. The branching activities were given in a second chat as a PDF, after the text file failed twice.",
+   "said_it_did_not": "approve the course or confirm its religious accuracy",
+   "findings": {
+    "critical": 0,
+    "high": 3,
+    "medium": 19,
+    "low": 25
+   },
+   "decisions": {
+    "fixed": 20,
+    "rejected": 5,
+    "deferred-low": 22
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g06.u4.l13, is-g06.u4.l14",
+   "summary": "The lessons restate \"Whoever is present fasts the month\" for readers aged 11 to 12 without saying that the duty depends on maturity and that children's situations differ.",
+   "decision": "fixed",
+   "change": "l13, step 'why', listen block: a second paragraph in `intro`, right above the verses (it is shown on screen and in print): 'In Islamic teaching the duty to fast comes with growing up, and children's situations differ. Nobody should press a child to fast.' The `note` now sends a question about one's own fasting to a parent, a carer or another adult you trust, and health to them and a doctor. l14, step 'repair', safety block 'A question about you' rewritten with the same statement, the same pointers, and 'If you feel unwell, or anyone presses you, tell an adult you trust straight away.' u4 summary point 2 carries the statement in one sentence. No bodily detail and no hadith citation was written into the lessons. The podcast script was brought into line.",
+   "verified": "Read Qur'an 2:185 in the snapshot: the restatement (l13 gist, l14 teach) matches the verse, so it stays. sunnah.com returned 403, so opened Sunan Abi Dawud 4403 in the open dataset (cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-abudawud/4403.json): Book 40, narrated by Ali ibn Abi Talib, three people whose deeds are not recorded, among them a child until puberty; the dataset shows the grading as sahih (al-Albani) and da'if (Zubair Ali Zai). Neither lesson said anything about children's own duty beyond 'ask a trusted adult'."
+  },
+  {
+   "id": "H02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g06.u4.l14, is-g06.u4.ca, is-g06.u4 summary",
+   "summary": "\"The days are moved, not dropped\" is repeated as if every illness only postpones the fast, which erases what Qur'an 2:184 says about feeding a person in need.",
+   "decision": "fixed",
+   "change": "l14: the `applies` note under 2:185 now says the verse 'does not go through every kind of illness: scholars explain the details. A sick person's own case is for a doctor and someone who knows the religion.' The paragraph 'The days are moved, not thrown away' is removed. A new `more` block, 'When someone cannot fast at all', points to Qur'an 2:184 by number and says scholars explain who the feeding is for. Reworded without the absolute: the case feedback for 'never', 'notours' and sort item s1; repair text ('Ease lightens the load. The fast still matters.'); the repair choice option 'moved' and its feedback; transfer feedback 'free'; retry feedback 'gone'; recall r1 and r2; the last sentence of the paper task. u4: summary point 3; check A item 3 (correct feedback, feedback 'dropped', hint); check B item 1 prompt. What the verse itself says ('the same number of other days') is kept wherever it is given as the verse's words.",
+   "verified": "Read 2:184 and 2:185 in the snapshot: 2:185 speaks of the same number of other days for one who is sick or on a journey; 2:184 adds a 'ransom', the feeding of a person in need. Opened Sahih al-Bukhari 4505 (hadith-api eng-bukhari/4505.json): Ibn Abbas says the verse is for old men and women without the strength to fast, who feed a poor person for each day. Opened Ibn Kathir on 2:184 at quran.com: an old person not expected to recover feeds and does not make the days up. The absolute wording was in l14 (text, three feedback lines, the repair choice, recall r2, the paper task), check A item 3, check B item 1 and the summary."
+  },
+  {
+   "id": "H03",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g06.u3.l10 (and podcast.yaml)",
+   "summary": "Lesson 10 and the podcast read as if wudu must be made afresh before every single prayer, even when an earlier wudu still holds.",
+   "decision": "fixed",
+   "change": "l10.yaml: term wudu now reads 'the washing that makes a Muslim ready for prayer; scholars explain that it lasts until something ends it'; source block 'applies' adds that a parent, carer or teacher can explain 'what ends wudu'; step try, sort 'sides', item j3 is now 'Make wudu for the prayer, as the verse describes.' with feedback that scholars explain someone who still has wudu does not have to make it again for each prayer; step transfer, option 'prepare' is now 'Find where to make wudu if they need to…' and option 'rush' feedback no longer says 'the verse asks for washing first'. u3.yaml: the investigation's route task now says the visitor wants to make wudu, and its explanation says a visitor who already has wudu leaves the washing out (see H06). The podcast line is outside my files and is listed below. The podcast script and the refresher card on the pillars were brought into line.",
+   "verified": "sunnah.com returned 403, so I read the open hadith dataset (fawazahmed0/hadith-api, eng-bukhari and eng-muslim). Bukhari 135 (Abu Hurayrah): the prayer of someone who has had hadath is not accepted until he makes ablution. Bukhari 214 (Anas): the Companions prayed with the same ablution until it was broken. Sahih Muslim 277 (Buraydah): several prayers were prayed with one ablution on the day of the Conquest. The lesson's sort item 'Wash before praying, as the verse describes' and the feedback 'the verse asks for washing first' did give the impression the reviewer describes. Real."
+  },
+  {
+   "id": "H04",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g06.u4.l15, is-g06.u4.ca, is-g06.u4.cb, is-g06.u4 summary",
+   "summary": "\"Sadaqah is different. Nobody has to give it\" defines sadaqah as never obligatory, but the sources use the word for required giving too.",
+   "decision": "fixed",
+   "change": "l15: the sentence 'Nobody has to give it' is gone. The lesson now sets zakat ('obligatory for Muslims whose wealth meets set conditions') against 'voluntary sadaqah: a gift someone chooses to make'. The term is now 'voluntary sadaqah', and its definition ends 'The word sadaqah alone can also name required giving'. A new `more` block, 'More about these words', says the Arabic word in 9:60 is sadaqat. 'Voluntary sadaqah' replaces 'sadaqah' in the outcome, the example, the sort (label, two feedback lines, `after`), the 'replace' choice, the transfer reason, the retry, recall r1, the explore question and answer, and the paper task. 'Sadaqah is never a waste' became 'Giving for Allah's sake is not a waste'. u4: intro, summary point 4, the investigation's label choice (option and feedback), check A item 2 (rationale, prompt, two options, feedback, `unsure`), check B item 4 (category label). The podcast script was brought into line.",
+   "verified": "The Arabic of Qur'an 9:60 in the snapshot begins with al-sadaqat, and Pickthall calls it 'a duty imposed by Allah'. Opened Sahih al-Bukhari 1395 in English and Arabic (hadith-api eng-bukhari and ara-bukhari/1395.json): the Arabic uses the word sadaqah for the charity made obligatory on wealth. Opened Bukhari 1511: Sadaqat al-Fitr made obligatory. Ma'arif al-Qur'an on 9:60 at quran.com reads the verse's sadaqat as the obligatory zakah. The reviewer is right."
+  },
+  {
+   "id": "H05",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g06.u1.inv",
+   "summary": "The ordering key puts 'the hall opens' before the photo, but no clue says when the hall opened, and no clue says a pupil took the photo.",
+   "decision": "fixed",
+   "change": "u1.yaml, investigation step clues, order timeline: a second accepted order [sealed, moved, photo, opened] was added; the item is now 'The photo of the empty table is taken.'; 'why' now says no clue gives the time the hall opened, so no clue shows whether the photo came before or after, and the last two can go either way. The clues themselves were left as they are because lesson 1, the handout, the picture register and the podcast repeat clue B word for word.",
+   "verified": "Read the three clues in u1.yaml: clue B says the box was moved before the hall opened; clue C gives only the place and the time 8:05. The single accepted order and the item 'A pupil photographs the empty table' went beyond the clues. Read the engine (activities.js, blocks.mjs, arrange.mjs): an order block may list several accepted orders, and the page then adds 'Other orders can work too.'"
+  },
+  {
+   "id": "H06",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g06.u3.inv",
+   "summary": "The route-ordering task accepts only 'wash, shoes, path, place', but the room does not settle whether shoes come off before or after washing, and a visitor may already have wudu.",
+   "decision": "fixed",
+   "change": "u3.yaml investigation, order 'route': the prompt now begins 'This visitor wants to make wudu before praying.'; a second accepted order [shoes, wash, path, place] was added beside [wash, shoes, path, place]; 'why' was rewritten to say that washing comes before the path to the mats, that shoes may go on the shelf before or after the wash, that a visitor who already has wudu leaves the washing out, and that another building might need a different order.",
+   "verified": "Read u3.yaml investigation step 'route' and the room's description in assets/register.d/u3.yaml: the washing area is along the corridor, the shoe shelf is just inside the door and the sign is on a wall inside the room. Coming in, leaving shoes and then following the sign is as sensible as washing first. The key was underdetermined. The page already supports several accepted orders (used in unit 2)."
+  },
+  {
+   "id": "H07",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g06.u5.l18",
+   "summary": "The keyed answer says the pupil stayed at the gate until the aunt arrived, which the logbook does not establish, while its feedback claims nothing was added.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l18.yaml, transfer step: the logbook is rewritten (see M69) and the correct option is now word for word its first entry, \"A pupil found a small child alone at the gate and told a teacher at once.\", with feedback \"Every part of that is in the line for 8:10, and nothing has been added.\" The follow-up question (weather unknown; 8:20 and the gate reported), 'unsure' and the two wrong options still match the new logbook; the hint now says 'no quoted words'.",
+   "verified": "Read the logbook in the lesson: 8:10 child found at the gate; 8:12 a pupil stayed with the child; 8:20 the aunt arrived. 'At the gate until the aunt arrived' is not in it. The finding is right."
+  },
+  {
+   "id": "H08",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g06.u6.l24",
+   "summary": "The feedback said 'The agreement stayed as it was', which the lesson's own cited report contradicts.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l24.yaml: option `rewritten` feedback now says the report does not say the agreement was rewritten, but does say that later the leaders of Makkah themselves asked Prophet Muhammad to take in a group of men whom one hard term would have sent back, and that the verse spoke of a clear victory before that; worked example third move ('The agreement stayed the same...') is now 'What to notice: The feeling was real. What the agreement led to showed only later.'; `unsure` no longer asks whether the agreement changed; source h:bukhari-2731 `applies` says what the lesson takes from the report; a new `more` block, 'One hard term, and what happened to it' (source h:bukhari-2731), states the term, the later request, that the report does not say the document was rewritten, and that scholars explain the details. Nothing of the violence in the Abu Basir episode is retold, and 60:10 is not used because it is not in the snapshot.",
+   "verified": "https://sunnah.com/bukhari:2731 returned 403, so I read Sahih al-Bukhari 2731 and 2732 in full in the open dataset (https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/2731.json, 2732.json). The report has Suhail stipulate that whoever comes to the Muslims from Quraysh is returned, and the Muslims object. Later it says that Quraysh sent a message asking him to send for Abu Basir and his companions and promising that any of them who came to him would be safe, and that he sent for them. It also reports believing women emigrants and the revelation of 60:10. It does not say the written agreement was rewritten. So 'stayed as it was' is not supported; the finding is right."
+  },
+  {
+   "id": "H09",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g06.u8 check A, item 5 (pass 2, heading H09)",
+   "summary": "The transfer item is set in a sports changing room and mentions putting photos of it online, without saying that nobody takes or shares pictures in a changing room.",
+   "decision": "fixed",
+   "change": "u8.yaml, check A item 5: the best reply now says 'And no photos: a changing room is private, so nobody takes pictures in it', and uses 'Picking up litter and wiping the benches' in place of 'Hanging up clothes'. The feedback of all three options now states that nobody takes or shares pictures or videos in a changing room; the correct and the 'agree' feedback add 'If someone does, tell a trusted adult straight away', and the correct feedback says the tidying is done 'in the way the coach allows'. The rationale records the safeguarding rule.",
+   "verified": "Read check A item 5 in u8.yaml: a member proposes repainting the room and putting photos online; the answers treated photos only as unnecessary for the act to count. No safeguarding statement was present. The finding is right. I did not open the NSPCC page the reviewer names and do not cite it; the statement added is a plain safeguarding rule in the school's own words."
+  },
+  {
+   "id": "H10",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g06.u3.l9, branching activity, choice 4 (sort)",
+   "summary": "Incorrect sorting answer about the direction of prayer",
+   "decision": "fixed",
+   "change": "The sort now asks about Aya's journey in the lesson's diagram (\"Aya has travelled from River Town to Harbour Town in our diagram. What has changed, and what has stayed the same?\"). The item about the wall of a room was replaced by \"The town she is standing in\", and the feedback on compass direction says that two other towns could share a direction."
+  },
+  {
+   "id": "H11",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "is-g06.u8.l29, branching activity, choice 4 (sort)",
+   "summary": "Incorrect sorting key conflating events with rules",
+   "decision": "fixed",
+   "change": "The two piles are now \"Counts for the call\" and \"Does not count for the call\"; the rule's feedback says the agreed rule is what the call is measured by; the mixed item was cut to \"A point would cheer Mina up\"; the closing line names what a fair call uses (what happened and the agreed rule, not who is involved)."
+  },
+  {
+   "id": "M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "sources (Qur'an 103:2), lesson 4, lesson 32, unit checks",
+   "summary": "Incorrect English text of Qur'an 103:2",
+   "decision": "fixed",
+   "change": "Qur'an 103:2 is now shown as the 1930 printing has it (\"man is in a state of loss\"). All 90 verses shown were compared, word by word, with a scan of the 1930 London printing of Pickthall. Nine differ in words in the digital file and are now shown as the book prints them (1:4, 2:125, 4:135, 5:6, 12:90, 28:26, 49:11, 83:3, 103:2). Each is listed with its page and scan leaf in sources/translation-corrections.yaml and on the Sources page; the correction is applied when the course is loaded, and the museum's records and the snapshot are unchanged. Two differences were left as the file has them, with the reason recorded (2:129: the print itself repeats a word; 28:8: punctuation only). Checked by the AI that maintains the course on the page images of the 1930 London printing (archive.org scan); no person has repeated the check."
+  },
+  {
+   "id": "M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "sources (English meaning of the Qur'an), every lesson that shows a verse",
+   "summary": "Additional apparent Pickthall transcription defects",
+   "decision": "fixed",
+   "change": "All 90 verses shown were compared, word by word, with a scan of the 1930 London printing of Pickthall. Nine differ in words in the digital file and are now shown as the book prints them (1:4, 2:125, 4:135, 5:6, 12:90, 28:26, 49:11, 83:3, 103:2). Each is listed with its page and scan leaf in sources/translation-corrections.yaml and on the Sources page; the correction is applied when the course is loaded, and the museum's records and the snapshot are unchanged. Two differences were left as the file has them, with the reason recorded (2:129: the print itself repeats a word; 28:8: punctuation only). Checked by the AI that maintains the course on the page images of the 1930 London printing (archive.org scan); no person has repeated the check."
+  },
+  {
+   "id": "M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "every source box that shows more than one verse",
+   "summary": "Qur'an verse numbers are visually truncated",
+   "decision": "fixed",
+   "change": "Each verse in a source box now carries its own reference as real text (for example 103:2) and no longer depends on a list marker that a stylesheet can clip; listening phrases with several verses are numbered the same way; the review PDF's stylesheet was changed to match. A test reads the numbers on a built page."
+  },
+  {
+   "id": "M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Sources page; sources/quran.snapshot.json",
+   "summary": "Qur'an source commit missing",
+   "decision": "fixed",
+   "change": "tools/snapshot-quran.mjs now records the commit of the museum's records the verses were copied from (source.commit); the Sources page prints it; the checker refuses a snapshot that lacks it; a test covers both. The snapshot was rewritten and `snapshot-quran --verify` passed (90 verses)."
+  },
+  {
+   "id": "M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u1.l2",
+   "summary": "The definition of backbite does not say that true words can be backbiting, or that an invented accusation is a different wrong; the safety exception for reporting harm must be kept.",
+   "decision": "fixed",
+   "change": "l02.yaml: term backbite now ends 'even if it is true'; a new text block after the backbite gloss says Muslim scholars explain that backbiting is about true things and that making up something untrue is a different wrong; the sort item i3 feedback now says 'Even if it is true'; the safety block keeps 'Telling is not disloyal or unkind' and adds that Muslim scholars explain the warning about backbiting does not cover telling someone who can stop a harm. Sahih Muslim 2589 is not in hadith.yaml, so the lesson does not cite it (see needs_new_source).",
+   "verified": "sunnah.com/muslim:2589 returned 403, so I read the report in the open hadith dataset (cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-muslim.min.json: Arabic number 2589, dataset number 6593, Book 45 report 91, narrated by Abu Hurayrah): speaking of a brother in a way he dislikes is backbiting if what is said is true, and slander if it is not. Also opened the Ma'ariful Qur'an and Ibn Kathir commentaries on Qur'an 49:12 at quran.com: both give the same distinction; Ma'ariful Qur'an adds that the prohibition has exceptions for a real need, the first being a complaint about someone who wrongs you to a person who can stop it. The lesson's gloss said nothing about truth."
+  },
+  {
+   "id": "M06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u1.l1 (podcast not mine)",
+   "summary": "The plain-words restatement of Qur'an 49:6 reduces the verse's word (fasiq) to 'someone who cannot be trusted', which is narrower and weaker than the Qur'anic term.",
+   "decision": "fixed",
+   "change": "My part only (l01.yaml, step read, source block q:49:6, teach): 'someone who cannot be trusted' is now 'a wrongdoer', followed by 'The verse's word for this person is a strong one. Muslim scholars explain it as a sinful or wicked person, which is more than someone who simply gets things wrong.' The Arabic word is not named, so the lesson keeps three terms. The 'applies' note is unchanged: it already says nobody in the case is like the person in the verse and that the lesson borrows one idea. The podcast line is listed under outside_my_files. The podcast script was brought into line.",
+   "verified": "Read 49:6 in sources/quran.snapshot.json (Pickthall: 'evil-liver'); opened quran.com/49/6 ('evildoer'); opened the Ibn Kathir and Ma'ariful Qur'an commentaries on 49:6 at quran.com: both explain the person as a sinner or wicked person, and the command as checking that person's news before acting. The lesson's wording was softer than the verse."
+  },
+  {
+   "id": "M07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u1.l3; is-g06.u1.ca",
+   "summary": "'Each person receives what they intended' could be read as a promise that people get whatever worldly outcome they intend.",
+   "decision": "fixed",
+   "change": "l03.yaml: the teach of the h:bukhari-1 source block now says each person receives according to what they intended, 'That is about how an action counts and is rewarded. It is not a promise that people get whatever they wish for.' Sort item i2 is now 'Each person receives according to what they intended.' and its feedback says the same. Check form A needed no change. The line the page prints as 'In our words' comes from sources/hadith.yaml and still reads 'each person receives what they intended': listed under outside_my_files.",
+   "verified": "Opened Sahih al-Bukhari 1 in the open hadith dataset (cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/1.json and ara-bukhari/1.json; sunnah.com returned 403). The English there reads that the reward of deeds depends on intentions and each person gets the reward according to what he intended; the Arabic says each person has what he intended. So the sentence is about how an action counts and is rewarded. Read check form A in u1.yaml: the phrase does not occur there (item 3 only says the report is about intentions)."
+  },
+  {
+   "id": "M08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u2.l5, is-g06.u2.inv (podcast is outside my files)",
+   "summary": "The three labels (islam: what is done, iman: what is believed, ihsan: how well it is done) are repeated as if they were full definitions of the three words, when they are shorthand for the three answers in one report.",
+   "decision": "fixed",
+   "change": "l05 read step: the text now says the short labels 'are a memory aid, not full definitions'; a caption on the diagram block says the same; the guided sort's 'after' and hint say a note can touch two labels and to choose the one it is mainly about; the paper task names the headings as short labels. u2: a sentence added to the investigation's opening story, the same caption on its diagram block, and the handout task. I did not add the reviewer's sentence about differing theological formulations of iman: I opened no source for it. The podcast script was brought into line.",
+   "verified": "Read the report in full in the open dataset (eng-muslim hadith 93, Arabic number 8.01) and its explanation on hadeethenc.com/en/browse/hadith/4563, which says islam means outward practice and iman inward belief when the two are mentioned together. The lesson said 'In this lesson's own short words' once; the sort headings, the diagram, the paper task, the investigation and the handout carried no such notice."
+  },
+  {
+   "id": "M09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u2.l5",
+   "summary": "The divine decree was explained as 'nothing happens outside Allah's knowledge and will', leaving out the report's 'its good and its bad' and saying nothing about human responsibility.",
+   "decision": "fixed",
+   "change": "l05: the gloss of iman now ends 'the divine decree, its good and its bad'. The card 'The words in the two lists' now says the report includes the good and the bad of the decree, that Muslim scholars explain this does not take away a person's choices (people choose what they do and answer for it), points to Qur'an 67:2 by number without quoting it, calls it a deep subject and sends questions to a parent, a teacher or a local imam.",
+   "verified": "The report (dataset hadith 93; Arabic read in ara-muslim/93.json) says belief in the decree, its good and its bad; hadeethenc 4563 renders it as the pleasant and unpleasant aspects. Qur'an 67:2 in the snapshot says life and death were created to try who is best in conduct. The paper at yaqeeninstitute.ca (predestination-vs-free-will-in-islam-understanding-allahs-qadr), citing al-Tahawi's creed with Ibn Abi al-Izz and Ibn Hajar, says people are not forced and are morally responsible for their actions."
+  },
+  {
+   "id": "M10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u2.inv",
+   "summary": "The note 'Getting up before dawn to eat' was keyed as islam only because it is an action, although the meal before dawn is not one of the five practices in the report.",
+   "decision": "fixed",
+   "change": "u2 investigation: Samir's note 4 now reads that he gets up before dawn to eat 'so that I am ready for the day's fast'; sort item k4 is 'Getting up before dawn to eat, to be ready for the day's fast', and its feedback says it is something done to get ready for the fast, that fasting in Ramadan is one of the five practices, and that the meal on its own is not one of the five. The answer key (islam) is unchanged.",
+   "verified": "The report's islam answer lists the testimony, prayer, zakat, fasting Ramadan and the pilgrimage for those able (dataset hadith 93). The meal before dawn is not in that list; the old feedback said only that it 'is something done'."
+  },
+  {
+   "id": "M11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u2.l7 (and is-g06.u2.cb.3)",
+   "summary": "The sort sentence 'No flaw can be found in what Allah created, however often you look' generalises Qur'an 67:3-4 beyond the heavens, which could confuse a child who knows illness, disability or disaster.",
+   "decision": "fixed",
+   "change": "l07: sort item c4 is now 'However often you look at the heavens, you find no flaw in them', and its feedback says the verses are about the order of the sky and do not say that life is never hard (verse 2 calls life a test); the source note's 'applies' says verses 3 and 4 speak of the heavens and do not say that life is never hard; Rafi's repair option, recall 2 and the explore card now say 'look at the heavens'. u2 check B item 3: the prompt and the correct option say 'the heavens'. To stay inside the word limit I shortened the opening story (the two-column sentence, 'for a sky evening') and removed the lead-in 'Two classmates have muddled their pages' in the repair step; no teaching was removed.",
+   "verified": "Qur'an 67:3-4 in the snapshot (seven heavens in harmony; no fault in the Beneficent One's creation; look again for rifts). Ibn Kathir's commentary on 67:3 at quran.com applies the verses to the heavens and the sky and glosses the word for rifts as cracks."
+  },
+  {
+   "id": "M12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u3.l10",
+   "summary": "'Purify' is glossed as 'to make clean' and wudu is set beside sweeping a floor, so ritual purity is not told apart from ordinary cleanliness; and a card about puberty is published unwritten.",
+   "decision": "fixed",
+   "change": "l10.yaml: term purify now reads 'to make clean; in Qur'an 5:6, to make a person ready for prayer, which scholars explain is more than washing off dirt'; step read, text block now says the verse links wudu (not 'getting ready') with being purified and adds 'Scholars explain that this purifying is more than washing off dirt.'; predict feedback 'being made clean' is now 'being purified'; sort 'sides' closing line now says wudu and tidying a room are two different kinds of getting ready. The reviewer's second request, to complete the fuller puberty card, was not taken: no health educator or scholar will write it and the brief forbids me to write bodily detail, so the placeholder card was removed instead (see G-D02).",
+   "verified": "Read Qur'an 5:6 in the snapshot: it gives a way to be purified with clean earth when there is no water, so the purifying it speaks of is not the removal of dirt. Opened en.wikipedia.org/wiki/Ritual_purity_in_Islam: it treats removing physical impurity and removing ritual impurity (by wudu or ghusl) as separate steps. The gloss and the two-sides paragraph did blur them. The placeholder card existed (step 'cards', 'A fuller explanation')."
+  },
+  {
+   "id": "M13",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u3.l11 (recall answers shown on the unit summary)",
+   "summary": "The lesson says al-Fatihah makes a single request and that nothing is asked before verse 6, although verse 5 already speaks of asking Allah for help.",
+   "decision": "fixed",
+   "change": "l11.yaml: predict feedback ('before the request for guidance'); step read text ('Verses 6 and 7 then say what is asked for: guidance on the straight path.'); sort item v6 feedback ('Here the request for guidance begins.') and the sort's closing line; step repair, option 'shape', its feedback and the 'unsure' prompt (verse 5 says Allah alone is worshipped and asked for help; only then does verse 6 spell out the request); step transfer, option 'needs' feedback; recall r2 now asks 'In which verse of al-Fatihah does the request for guidance begin, and what does verse 5 say just before it?' with a matching answer. u3.yaml summary point 4 and check A item 2 already said this correctly and were left as they were.",
+   "verified": "Read Qur'an 1:5-7 in the snapshot (Pickthall: 'Thee (alone) we ask for help' in verse 5; 'Show us the straight path' in verse 6). Read Sahih Muslim 395 in the open dataset (Abu Hurayrah): the report treats verse 5 as shared between Allah and the servant, and verses 6-7 as the servant's request. The reviewer is right that 'the request is a single one' and 'What one thing does al-Fatihah ask for' were too flat; the lesson's three-part shape itself is sound."
+  },
+  {
+   "id": "M14",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u3.l12",
+   "summary": "'Nobody else needs to be told the reason, and nobody should ask' is too absolute: a carer, a doctor or a responsible teacher may need to know in order to help safely.",
+   "decision": "fixed",
+   "change": "l12.yaml step read, text block: now 'People know their own ability best. It is not for classmates or visitors to ask why. A parent, carer or doctor may need to know.' The scenes with classmates and visitors (worked example, case, sort, unit check A item 4) already concern people with no need to know and were left unchanged.",
+   "verified": "Read the passage in l12.yaml step read. It did say 'nobody', with no exception for the adults who look after a person. Real."
+  },
+  {
+   "id": "M15",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u4.l14",
+   "summary": "Elif lives 'far in the north' with a very long fasting day, but the lesson does not say that dawn and sunset still occur there, and in some places they do not.",
+   "decision": "fixed",
+   "change": "l14 open story: 'the fasting day, from dawn to sunset, is very long'. Compare table, Elif's row: 'Very long: dawn and sunset still come, far apart'. New `more` block 'Where the sun does not set' in step 'read': it says such places exist, that scholars have given more than one answer and communities follow them, and that the lesson does not choose.",
+   "verified": "The story and the text ('A fasting day ... runs from dawn to sunset') did leave this open. Opened en.wikipedia.org/wiki/Ramadan, section 'Ramadan in polar regions': the time from dawn to sunset can exceed 22 hours, and where day or night is continuous some Muslims follow the nearest city with regular sunrise and sunset and others follow Mecca time."
+  },
+  {
+   "id": "M16",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u4.l13",
+   "summary": "\"Neither did\" declares both families right only because their dates differ; a real mistake stays possible.",
+   "decision": "fixed",
+   "change": "l13 step 'repair': 'Neither did.' is now 'A day's difference does not prove a mistake.' The correct option of the choice 'cousins' is now \"Starting a day apart doesn't prove that either of us got it wrong. Communities confirm the new moon in different ways.\" and its feedback says it 'explains how a difference can happen'.",
+   "verified": "Read step 'repair' of l13. The story did go from a one-day difference straight to 'Neither did'. The feedback for the wrong option already used the careful form ('does not show that anyone made a mistake')."
+  },
+  {
+   "id": "M17",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u2.l5 (my part only); is-g06.u4.l15, is-g06.u4 summary",
+   "summary": "Zakat was described as 'a yearly share of wealth' and 'a set share that Muslims who have enough give each year', which leaves out that it is due only under qualifying conditions.",
+   "decision": "fixed",
+   "change": "Unit 2: l05 only: the words card now calls zakat 'a required share of wealth, given mainly to people in need', says it is due only when a person's wealth meets set conditions which scholars explain, and that the course introduces the idea and does not work out who owes it; the transfer story now says 'required giving from wealth that meets set conditions, mainly to people in need'. 'Yearly' and 'each year' are gone. l15 and the unit 4 summary are not mine. Unit 4: My part only (l15 and the unit summary; lesson 5 belongs to unit 2). l15 term zakat: 'a required share of wealth, due from Muslims whose wealth meets set conditions, for the groups the Qur'an names'. The `applies` note under 9:60: 'Who must pay zakat, and how much, depends on conditions that scholars explain, not this lesson.' The same phrase in the text, clue card g5 (with 'Scholars explain the conditions'), recall r1, u4 summary point 4 and the check A item 2 feedback. The refresher card on the pillars was brought into line (zakat as \"a required share of wealth, when it meets set conditions\").",
+   "verified": "Sahih al-Bukhari 1405 and 1447 in the open dataset: no zakat below set amounts of silver, camels and crops, so liability depends on the kind and amount of wealth. Bukhari 1395: zakat is obligatory, taken from the wealthy and given to the poor. Opened Sahih al-Bukhari 1447 (hadith-api): different minimums for camels, silver and grain, so more than one condition is in play. Bukhari 1395: taken from the wealthy and given to the poor. The one-threshold wording was in the l15 term, a clue card, recall r1 and (through the term list) the unit summary page."
+  },
+  {
+   "id": "M18",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u4.l15",
+   "summary": "'The wayfarer (a traveller)' could suggest that travelling alone makes a person a zakat recipient.",
+   "decision": "fixed",
+   "change": "l15 `teach` under 9:60: 'the wayfarer (a traveller left in need)'. The new `more` block adds: 'The wayfarer is a traveller who has run out of what he needs on the way, not anyone who is on a trip', and 'Debtors are people who cannot pay what they owe.' I did not add a bracket for the collectors: the teach text already says 'those who collect the alms', which is the verse's own wording.",
+   "verified": "Opened Ibn Kathir on 9:60 at quran.com: the wayfarer is a needy traveller who lacks what he needs to continue his journey. Ma'arif al-Qur'an on 9:60: a traveller without funds away from home; debtors are those without the means to repay."
+  },
+  {
+   "id": "M19",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u4.l16, is-g06.u4 summary",
+   "summary": "'Quiet giving to people in need is better' is stated for all charity, though scholars treat voluntary charity and required zakat separately on this point.",
+   "decision": "fixed",
+   "change": "l16 `applies` under 2:271: 'We use the verse for voluntary gifts, like a class collection ... it calls hidden giving to the poor better ... Scholars discuss required giving, zakat, separately.' u4 summary point 5: 'Qur'an 2:271 calls giving openly good and hidden giving to the poor better. This unit applies that to voluntary gifts: scholars discuss zakat separately.' Sentences that only report what the verse says are unchanged. The podcast line is listed under outside_my_files. The podcast script was brought into line.",
+   "verified": "Read 2:271 in the snapshot. Opened the Arabic tafsir of Ibn Kathir on 2:271 at quran.com: it reports from Ibn Abbas, through Ibn Jarir, that hidden giving is better for voluntary charity and open giving better for the obligatory kind. Ma'arif al-Qur'an on 2:271 says the verse covers both kinds and prefers secrecy in general, with exceptions. So scholars do discuss it. I did not open Ibn al-Jawzi or al-Qurtubi, which the reviewer names."
+  },
+  {
+   "id": "M20",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u4.l16",
+   "summary": "The plain-words line for 2:262, 'They will have nothing to fear, and they will not grieve', could be read as a promise of a life without fear or sadness.",
+   "decision": "fixed",
+   "change": "l16 listen block, gist of 2:262: the promise is now joined to the reward ('have their reward with their Lord: no fear will come upon them, and they will not grieve') and followed by 'Scholars explain this as part of the reward in the life to come.' The `note` adds that verse 262 does not mean a giver is never sad or afraid in this life, and that sadness is no sign that a gift or a faith is lacking.",
+   "verified": "Read 2:262 in the snapshot: the promise follows 'their reward is with their Lord'. Opened Ibn Kathir on 2:262 at quran.com: the fear is that of the Day of Resurrection, and the grief is over what they leave behind."
+  },
+  {
+   "id": "M21",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u5.l18",
+   "summary": "The lesson calls the basket in the drawing the artist's choice without separating the container that Qur'an 20:39 mentions from the invented woven look.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l18.yaml: sort 'labels' item n2 feedback now says these seven verses do not say, Qur'an 20:39 mentions a chest and does not say what it was made of or how it looked, so the woven basket is how the artist chose to draw it; 'repair' text paragraph 1 rewritten the same way; 'caption' choice, option 'fact' feedback rewritten; the labelled ('after') figure block gets a caption: \"A classmate's drawing, now labelled. Qur'an 20:39 mentions a chest. The label on the basket is about how the artist drew it.\"; recall r2 answer carries the same note. 20:39 is referred to by number only and is not in the sources list. The exercise on the limits of 28:7 to 13 is kept.",
+   "verified": "Opened https://quran.com/20/39 (Khattab: he is put into a chest, then the chest into the river) and https://corpus.quran.com/translation.jsp?chapter=20&verse=39 (four of seven translators write chest, Mohsin Khan keeps the Arabic word and glosses it as a box, a case or a chest, Pickthall and Arberry write ark; none describes its material or look). Qur'an 28:7 to 13 in the snapshot names no container. The finding is right."
+  },
+  {
+   "id": "M22",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u5.l18; is-g06.u5.inv",
+   "summary": "'Allah has kept other nurses from him' can be read as the women being kept away, not the baby being kept from nursing.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l18.yaml and school/content/courses/is-g06/units/u5.yaml (investigation), the same words in both: gist of 28:12-13 now begins \"Before this, Allah had kept him from being nursed by any other woman.\"; the listen intro explains that a foster-mother in verse 12 is a woman who nurses another woman's baby. school/content/courses/is-g06/lessons/l18.yaml: sort item n7 text is now \"He had been kept from being nursed by any other woman.\" and its feedback adds that Muslim scholars explain he would not feed from the nurses who were brought to him.",
+   "verified": "Snapshot 28:12 (Pickthall): foster-mothers were forbidden for him. Opened https://quran.com/28/12 (Khattab: he was caused to refuse all wet-nurses) and Ibn Kathir's tafsir at https://quran.com/28:10/tafsirs/en-tafisr-ibn-kathir (he would not accept any nurse brought to him). The old wording was ambiguous."
+  },
+  {
+   "id": "M23",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u5.l20; is-g06.u5.cb.1; is-g06.u5 summary",
+   "summary": "Verse 12:92 is taught mainly as removing fear, with the meaning 'no blame' left in an optional note.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l20.yaml: the gist under 12:92 keeps Pickthall's sense and adds \"Many other translators give this as: no blame on you today.\"; the core text now reads \"He does not blame them that day, and he asks Allah to forgive them.\"; the 'more' note is rewritten to explain why translations differ and that the lesson follows the meaning of blame; sort item t5 and recall r2 say that he does not blame them. school/content/courses/is-g06/units/u5.yaml: check B item 1, the correct option is now \"He tells them that there is no blame on them that day, and prays that Allah will forgive them.\", its feedback quotes Pickthall's own words and gives the other rendering, and 'unsure' is reworded to match; summary point 5 rewritten (see M73). No Qur'an text was typed beyond Pickthall's own words from the snapshot.",
+   "verified": "Snapshot 12:92 (Pickthall): \"Have no fear this day!\". Opened https://quran.com/12/92 (Khattab: no blame) and https://corpus.quran.com/translation.jsp?chapter=12&verse=92 (Sahih International and Sarwar: blame; Yusuf Ali, Mohsin Khan, Arberry: reproach; Shakir: reproof; only Pickthall: fear). The finding is right."
+  },
+  {
+   "id": "M24",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u5.l17",
+   "summary": "The plain-words line for 2:126 leaves out that those who disbelieve are given enjoyment for a while before the Fire.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l17.yaml: gist of 2:126 now reads \"Ibrahim prays that the land will be safe and that its people who believe in Allah and the Last Day will be given fruits. Allah answers that whoever disbelieves will be left in contentment for a while, and then be driven to the punishment of the Fire.\"",
+   "verified": "Snapshot 2:126 (Pickthall): the one who disbelieves is left in contentment for a while, then compelled to the doom of Fire. The old gist said only that the answer 'also speaks of what awaits those who disbelieve'. The finding is right."
+  },
+  {
+   "id": "M25",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u7.l26; is-g06.u7.inv; podcast",
+   "summary": "The three-links diagram joins Khadijah, Aishah and al-Bukhari like a chain and could be read as the report's real isnad, with direct transmission at each link.",
+   "decision": "fixed",
+   "change": "l26: both figure blocks now carry their own caption (it overrides the asset caption): 'Three roles in one report, in order of time. This is not the report's full chain of narrators.' The read text now says the three links are roles, not the full chain, that five more narrators stand between Aishah and al-Bukhari, and that scholars study how each received the report. New 'Read more' block 'The narrators between' gives the age-appropriate example (the chain runs back from al-Bukhari to Aishah; the narrator next to her is Urwah ibn al-Zubayr). Paper task: write 'Three roles, not the full chain' above the rings. u7.yaml: same caption on the investigation figure; new text block after it (rings are roles, other narrators are left out, and the rings do not say Aishah heard the words from Khadijah herself); the order task's 'why' names the narrators not on the list; handout and investigation paper note add the same line; summary point 3 ends 'Three roles are not the full chain of narrators.' Not done because outside my files: the drawing's own heading and register entry, and the podcast (listed below). The podcast script, the drawing's heading (\"Three roles in a report\") and its register entry were brought into line.",
+   "verified": "Opened the Arabic and English of Sahih al-Bukhari 3 in the open dataset (cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari/3.json and eng-bukhari/3.json; sunnah.com returned 403). The chain reads: Yahya ibn Bukayr, al-Layth, Uqayl, Ibn Shihab, Urwah ibn al-Zubayr, Aishah. So five narrators stand between Aishah and al-Bukhari, and the drawing shows none of them. The reviewer is right."
+  },
+  {
+   "id": "M26",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u6.l21",
+   "summary": "The lesson said only that commentary identifies the companion in the cave as Abu Bakr, although a hadith the lesson itself cites names him.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l21.yaml: (1) source q:9:40 `applies` now gives three levels: the verse names no one, the report below names Abu Bakr, scholars who explain the Qur'an say the verse is about his leaving Makkah; (2) source h:bukhari-3905 `teach` now says the report states that Prophet Muhammad and Abu Bakr stayed three nights in a cave; (3) sort `tools` item q6 feedback names the report (Sahih al-Bukhari 3905) before the commentary; (4) explore title is now 'Verse, report or commentary?' and its answer says the name comes from hadith, with commentary identifying him as the companion in the verse.",
+   "verified": "sunnah.com returned 403, so I read Sahih al-Bukhari 3905 in the open dataset (https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/3905.json): narrated by Aishah; it says the Messenger and Abu Bakr reached a cave on the mountain of Thaur and stayed there three nights. Also opened Bukhari 4663 and 3653 (Abu Bakr's own account of being in the cave) and Ibn Kathir's abridged tafsir on 9:40 (api.quran.com/api/v4/tafsirs/169/by_ayah/9:40), which names Abu Bakr and the cave of Thawr. Qur'an 9:40 in the snapshot names no one. The finding is right."
+  },
+  {
+   "id": "M27",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u6.l24",
+   "summary": "The claim that the peace after al-Hudaybiyyah let many more people hear the message rested on no specific source, in a unit that teaches not to confuse 'after' with 'because'.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l24.yaml: the read text no longer says 'as historians tell it'; the sentence is now 'Scholars who explain Qur'an 48:1 say the peace let people meet and talk openly, so many more heard the message of Islam.' The `more` block (now 'Where the date and the outcome come from') names Ibn Kathir's commentary on 48:1 and the museum's records as the basis. Sort `when` item w3 feedback, the repair choice `only` (correct option `link`, its feedback, the `never` feedback and `unsure`) now attribute the link to those scholars instead of 'the account'. school/content/courses/is-g06/units/u6.yaml: summary point 4 no longer says 'Historians say'; it says 'Scholars who explain Qur'an 48:1 say its peace let many more people hear the message.'",
+   "verified": "Read Sahih al-Bukhari 2731 and 2732 in full in the open dataset (https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/2731.json and 2732.json): the report does not make this claim. Read Ibn Kathir's abridged tafsir on 48:1 (https://api.quran.com/api/v4/tafsirs/169/by_ayah/48:1, the text behind https://quran.com/48:1/tafsirs/en-tafisr-ibn-kathir): it says the treaty brought great good: people could meet one another openly, many embraced Islam, the believers preached, and knowledge and faith spread. The museum record the lesson already cites (data/event/treaty-of-hudaybiyya.yaml, Sunni perspective) says the same. So the claim is supported, but not by the source the lesson pointed to and not by unnamed 'historians'."
+  },
+  {
+   "id": "M28",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u7.l27",
+   "summary": "'Honour with Allah rests on conduct' narrows the verse's word (atqakum, from taqwa) to observable behaviour.",
+   "decision": "fixed",
+   "change": "l27: the source 'applies' now introduces taqwa by name with the course's one gloss ('being mindful of Allah') and attributes it: scholars explain the Arabic word this way where the English says 'the best in conduct'. The same gloss is used in the read text (taqwa is more than the behaviour others can see, and the verse says Allah knows), the compare row, the feedback of the 'rank' repair question (options allah and marks) and recall r2. u7.yaml: summary point 4 and check A item 3 feedback use the same wording. The 'teach' restatement still follows the displayed English. No new term was added to `terms` (the lesson already has three, the limit).",
+   "verified": "Read Qur'an 49:13 in the snapshot: the Arabic has the word from taqwa; Pickthall's English shown on the page says 'the best in conduct'. Opened quran.com/49:13/tafsirs/en-tafisr-ibn-kathir: honour with Allah is earned 'on account of Taqwa, not family lineage'; the page's main translation says 'the most righteous among you'. The course's existing gloss (lesson 13) is 'mindful of Allah'. The reviewer is right."
+  },
+  {
+   "id": "M29",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u8.l32 (pass 1, heading IS-G06-M29)",
+   "summary": "The warning in Surah al-Ma'un to people careless about their prayer, and the gloss of 'heedless' as 'not paying attention', could be read by an anxious child as covering an ordinary wandering thought during prayer.",
+   "decision": "fixed",
+   "change": "l32.yaml: (1) term 'heedless' now reads 'neglecting something important, as if it did not matter'. (2) The note under the listening passage (read step) now ends: 'Muslim scholars explain that its warning about prayer is for neglecting the prayer itself, not for a slip or a thought that wanders for a moment.' (3) New 'more' block 'What scholars explain about two phrases' in the read step explains the same point, says scholars explain the details in more than one way, and sends a worried child to a parent, a teacher or an imam. The plain-words restatement of the verse ('careless about their prayer') is unchanged, so nothing is added to the verse itself.",
+   "verified": "Read Qur'an 107:4-5 in the snapshot (Pickthall: worshippers 'heedless of their prayer'). Opened and read the raw text of Ibn Kathir (Abridged) on Surah al-Ma'un at api.quran.com/api/v4/tafsirs/169/by_ayah/107:4 (also quran.com/107/4/tafsirs/en-tafisr-ibn-kathir): it lists leaving the prayer, praying it outside its time, delaying it, not fulfilling its conditions, and reports Ata ibn Dinar's remark that the verse does not say 'absent minded in their prayer'. Opened and read Ma'arif al-Qur'an at api.quran.com/api/v4/tafsirs/168/by_ayah/107:7 (quran.com/107:7/tafsirs/en-tafsir-maarif-ul-quran): it says the wording points to neglect of the prayer itself and 'does not refer to the unintentional errors, slips and mistakes' made within prayer. The finding is right."
+  },
+  {
+   "id": "M30",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u8.l32; is-g06.u8 check A item 3; unit summary (pass 1, heading IS-G06-M30)",
+   "summary": "The lesson and check form A present 'small kindnesses' as the whole meaning of al-ma'un, although classical tafsir also explains the word in other ways, including zakat.",
+   "decision": "fixed",
+   "change": "l32.yaml: read-step text now says of the small kindness 'That is one way Muslim scholars explain its last word' (replaces 'It ends with little things'); the new 'more' block gives both explanations (zakat, the required share of wealth; the small useful things people lend one another), says the lesson follows the English meaning shown and that it is not the only explanation; recall r1 answer now begins 'In the English meaning, small kindnesses. Muslim scholars also explain the surah's last word in other ways, such as zakat.' u8.yaml: check A item 3 now asks what the last ayah says 'in the English meaning that lesson 32 shows'; its correct feedback names both explanations; the two wrong options' feedback and the 'unsure' prompt and rationale were reworded to match; summary point 5 now reads 'In the English meaning, Surah al-Ma'un ends with a warning about refusing small kindnesses. Scholars explain its last word in other ways too.' No names of commentators and no new source ids were added to the lesson (see needs_new_source).",
+   "verified": "Read Qur'an 107:7 in the snapshot (Pickthall: 'refuse small kindnesses'; the Arabic ends with the word al-ma'un and the snapshot names the surah Al-Ma'un). Read the raw text of Ibn Kathir (Abridged) at api.quran.com/api/v4/tafsirs/169/by_ayah/107:4: Ibn Mas'ud explains it as what people give each other, like an axe, a pot, a bucket; the commentary adds that such people are stingier still with zakat. Read Ma'arif al-Qur'an at api.quran.com/api/v4/tafsirs/168/by_ayah/107:7: it says most commentators (it names Ali, Ibn Umar, Hasan al-Basri, Qatadah, Dahhak) take the word here as zakat, and that idiomatically it means small household articles neighbours borrow. The finding is right."
+  },
+  {
+   "id": "M31",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u8.l30, repair step, choice 'fix' (pass 1, heading IS-G06-M31)",
+   "summary": "Changing the popcorn sign makes later sales honest but does nothing for buyers who already paid for a full cup and got less; the question treated it as putting things right.",
+   "decision": "fixed",
+   "change": "l30.yaml, choice 'fix': the prompt now names both parts ('for the next buyers and for those already served'); the two existing correct options begin 'From now on' and their feedback says they do not reach the earlier buyers; a new correct option 'topup' ('Offer a top-up to anyone who was sold a short cup under the old sign') covers the earlier sales, and sends the seller to the adult who runs the fair if those buyers cannot be found; 'unsure' and 'hint' reworded to match. The 'Without a screen' task gained one sentence asking what the stall could offer the buyers already given a short cup.",
+   "verified": "Read the 'fix' choice in l30.yaml: both correct options (fill the cup; change the sign) look only forward, and nothing mentioned earlier buyers. Checked src/client/activities.js: a multiple_ok choice accepts any one correct option, so a third correct option is safe. The finding is right."
+  },
+  {
+   "id": "M32",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u8.l30, repair step and transfer task (pass 1, heading IS-G06-M32)",
+   "summary": "The popcorn fix lets the price stay while the advertised amount is reduced, but the seed-packet task required relabelling and charging less, with no reason given for the difference.",
+   "decision": "fixed",
+   "change": "l30.yaml: one principle is now stated in both places, that the buyer sees the amount and the price before agreeing. Transfer option 'relabel' now reads 'Cross out \"20\" and write \"12 seeds\" on those three, so that buyers can see it before they pay'; its feedback says the class may well ask fewer tokens, that this is a choice about price, and that the true label is what the buyer cannot do without. The popcorn 'resign' feedback uses the same wording. Earlier sales are handled separately (see M31).",
+   "verified": "Read both tasks in l30.yaml. The popcorn option keeps 2 tokens for three-quarters of a cup; the seed option said 'and charge less for them' and its feedback said 'the price matches'. The lesson elsewhere says a clear price the buyer agreed to is not the problem. The inconsistency is real."
+  },
+  {
+   "id": "M33",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u1.l4 (unit 8 not mine); is-g06.u8 investigation, step 'look', sort 'problems', item p5 (pass 1, heading IS-G06-M33; my part only)",
+   "summary": "The sorting task says two answers are fair for one item but shows one model classification; alternative answers should be supported and should not hurt progress.",
+   "decision": "fixed",
+   "change": "Unit 1: My part only (l04.yaml, step match, sort four-parts): the prompt now asks which part each moment shows 'most clearly'; i3 gained also: [deeds]; the feedback of i3 and i4 now names the closest match and says the good-deeds answer 'is accepted as well'; the 'after' line says the four parts are linked so one moment can show more than one. No engine change was needed. Unit 8: My part only (u8.yaml, investigation item p5): the feedback now opens 'Either answer is right' and names both categories in words ('need looking after' and 'this fits \"An unclear or untrue label\" as well'), so the shown model answer no longer reads as one classification. The also: [label] key is kept. The renderer change that would print both labels is outside my files and is listed under outside_my_files. Lesson 4 is another unit's. The page and the answer sheet now print every accepted place of a sort item that has two (a test covers it).",
+   "verified": "Read the engine: src/lib/render/blocks.mjs writes category plus 'also' into data-answer, and src/client/activities.js counts either as right, including for a first-try 'own' result, so progress is not affected. The answer key (answerOf) prints only the main category with the feedback, so the feedback text has to name the second answer. In l04 only i4 had 'also', and the prompt did not ask for the closest match. Read item p5 in u8.yaml: it has category 'care' and also: [label]. Read src/lib/render/blocks.mjs and src/client/activities.js: the page writes both categories into data-answer and the client accepts either, so a learner who picks the second category is marked right and progress is not harmed. The feedback panel and the answer page, however, print only the first category's label, which is what the reviewer saw. Partly right: the engine already supports two answers; the displayed model answer names one."
+  },
+  {
+   "id": "M34",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u1.l1 (lesson 17 and podcast not mine); is-g06.u5.l17 (my part only)",
+   "summary": "The lesson asks what the picture 'proves' and treats the photo and its time stamp as certain, though a picture can be old, edited or wrongly dated.",
+   "decision": "fixed",
+   "change": "Unit 1: My part only (l01.yaml): the story now says how the learner knows ('the picture is real: your friend took it this morning'); the time clue reads 'The time on the photo says 8:05'; the predict prompt is 'You know the picture is real. What does it actually show?'; a new paragraph in step read says a picture is not proof by itself, can be old, cropped or changed, the time on it can be wrong, and a picture you do not know about needs checking too; the 'limit' option says the note 'says' (not 'confirms') the box was moved; recall r1 answer now begins 'The photo, when you know it is real and when it was taken.' Unit 5: school/content/courses/is-g06/lessons/l17.yaml only (lesson 1 and the podcast belong to others): inspect prompt now says \"This postcard is made up for the lesson. Its photograph is described here in words.\"; the prediction prompt is \"Suppose the card is genuine and the date on its back is right. What can this photograph show?\"; the correct option's feedback and the worked example's 'The photo shows' line are made conditional on the date being right. The podcast script was brought into line.",
+   "verified": "Read l01.yaml: the prompt was 'What does the picture actually prove?', the clue said 'The photo was taken at 8:05', and nothing said a picture can be wrong. The story did state that the learner knows the picture was taken this morning. Read the lesson: the inspect block gave a description of a postcard and the prediction asked \"What can this photograph prove?\" with no condition. The finding is fair for lesson 17."
+  },
+  {
+   "id": "M35",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u8.l32, step 'sort', item j1 (pass 1, heading IS-G06-M35)",
+   "summary": "Stacking chairs is given as a job to do quietly alone and called safe, without conditions such as an adult's permission.",
+   "decision": "fixed",
+   "change": "l32.yaml: j1 is now a low-risk job, 'Push four chairs back under their tables', and its feedback says that stacking or carrying chairs waits until an adult has said yes. The safety block now lists 'stacking furniture' among the things for a trusted adult. The prediction feedback says 'when the chairs are back in place' instead of 'stacked'. The opening story no longer says 'No adult is in the room' (this also kept the lesson inside the 400-word reading limit).",
+   "verified": "Read l32.yaml: j1 was 'Stack four light chairs by the wall', sorted under 'Do it quietly now' with feedback 'Light, safe and quick'; the opening story also said 'No adult is in the room'. The finding is right."
+  },
+  {
+   "id": "M36",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "exhibition",
+   "summary": "The final exhibition rubric does not consistently assess source accuracy",
+   "decision": "fixed",
+   "change": "The prompts of the two source cards on intention and kindness were reworded to ask what the source itself says; the \"Compare and revise\" step now asks the pupil to check each sentence of a label against the source card; and the self-review row for the source reads: \"My label names the source and retells it in my own words without changing what it says. I checked each sentence against the source.\""
+  },
+  {
+   "id": "M37",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "progress page and menus (seven languages); adults' guide",
+   "summary": "Progress labels overstate what self-marked answers demonstrate",
+   "decision": "fixed",
+   "change": "The two progress labels that claimed understanding were renamed in all seven menu languages to say only what the browser can know (English: \"Answered without help\" and \"Used in a new situation\"). The guide for adults names the new labels and adds that a right choice can be a guess and that the school cannot see what a child understands."
+  },
+  {
+   "id": "M38",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u2.l5 (my part only)",
+   "summary": "A course for complete beginners never lists the five daily prayers by number and name.",
+   "decision": "fixed",
+   "change": "l05 only: a new 'more' card, 'The five daily prayers', after the words card. It says prayer in the first list means the salah, prayed five times every day and night, names Fajr (dawn), Dhuhr, also written Zuhr (midday), Asr (afternoon), Maghrib (sunset) and Isha (night), ties Noor's midday prayer to Dhuhr, and says the course does not teach every detail of how each prayer is performed. The words card points to it. The course page and the refreshers are not mine.",
+   "verified": "Searched the course content: no lesson named the five prayers. Sahih al-Bukhari 1395 (dataset): five prayers in every day and night. Sahih Muslim 612 (dataset hadith 1385 to 1389, narrated by Abdullah ibn Amr): names Fajr, Zuhr, Asr, Maghrib and Isha and describes them as the morning, noon, afternoon, evening (after the sun disappears) and night prayers."
+  },
+  {
+   "id": "M39",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u8.l29, term 'justice' and source note; unit summary (pass 1, heading IS-G06-M39)",
+   "summary": "Justice is defined as treating everyone by the same rule, which fits a line call but is too narrow as a general definition, since fairness can also mean meeting a person's needs.",
+   "decision": "fixed",
+   "change": "l29.yaml: term 'justice' now reads 'giving each person what is fair and due to them, whoever they are, whether that is one rule for all in a dispute or help for a person who needs it'; the source note now says 'We take one part of justice from it: say what is true by the same rule for everyone.' u8.yaml summary point 1 now reads 'Everyone is owed fair treatment. In a dispute that means judging by what happened, whoever is involved...'. The swap test and the answer keys are unchanged, because they concern a dispute, where one rule for all is the right part of justice.",
+   "verified": "Read Qur'an 4:135 in the snapshot: it is about standing for justice as witnesses, even against oneself, parents and kin, rich or poor, and not following one's own wishes. The lesson's use (a truthful witness, the same rule whoever is involved) fits the verse, but the glossary line 'treating people fairly, by the same rule for everyone' was a general definition, and lesson 12 of this course does teach making room for a person who cannot stand. The finding is right."
+  },
+  {
+   "id": "M40",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u3.l9, is-g06.u3 (repair and summary)",
+   "summary": "'Every Muslim turns toward it in prayer' states the normal practice as if it had no recognised exceptions.",
+   "decision": "fixed",
+   "change": "u3.yaml: 'repair' now says 'Muslims turn toward it in prayer'; summary point 2 adds 'Scholars explain a few special cases, such as some voluntary prayers on a journey.' l09.yaml: the feedback that said 'every Muslim' was reworded (see M52); step read gains a 'Read more' card, 'Details a teacher can explain', which says the lesson describes what Muslims normally do, that scholars explain a few special cases such as some voluntary prayers made while riding on a journey, and that a teacher or local imam can explain them. No hadith number is cited in the lesson because the report is not in sources/hadith.yaml (see needs_new_source).",
+   "verified": "Read Bukhari 1099 (Jabir ibn Abdullah) in the open dataset: voluntary prayer was prayed on a mount facing its direction of travel, and for the obligatory prayer he dismounted and faced the qiblah. Bukhari 1097, 1098, 1100 and 400 say the same. en.wikipedia.org/wiki/Qibla also lists voluntary prayer while travelling as an exception. The words 'every Muslim' were in u3.yaml 'repair' and in one feedback in l09.yaml. Real."
+  },
+  {
+   "id": "M41",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u1.l2",
+   "summary": "The safety note tells a child to tell an adult only if name-calling happens 'again and again' or someone is afraid to come to class, which could delay asking for help.",
+   "decision": "fixed",
+   "change": "l02.yaml, step repair, safety block: title is now 'If someone is called names'; the text says that if someone calls you or another person names, embarrasses you or makes you feel unsafe, you can tell a trusted adult straight away and do not have to wait for it to happen again; 'Telling is not disloyal or unkind. It is getting help for someone who needs it.' is kept.",
+   "verified": "Read the safety block in l02.yaml, step repair: the threshold was as quoted. docs/authoring.md section 6 asks for 'tell a trusted adult straight away'."
+  },
+  {
+   "id": "M42",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u1.l3",
+   "summary": "The transfer task asks which sentence 'belongs to the author', but the learner only has Idris's account, so can only tell what Idris attributes to the author; the same holds for the pool notice.",
+   "decision": "fixed",
+   "change": "l03.yaml, step transfer: prompt is now 'Which sentence does Idris say comes from the author?' and the correct feedback adds that opening the book is the next step to be sure; the retry prompt is now 'Which part does your friend say is from the notice?', its correct feedback adds that you would read the notice yourself, and the 'month' feedback now says 'Your friend says the notice mentions one Monday.'",
+   "verified": "Read l03.yaml, step transfer: the book and the notice are never shown, so the questions asked for more than the learner can know."
+  },
+  {
+   "id": "M43",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u1.l4; is-g06.u1.ca.1",
+   "summary": "'Two of the four are about yourself, and two are about how people help each other' misdivides Qur'an 103:3: good deeds are not only about oneself.",
+   "decision": "fixed",
+   "change": "l04.yaml: predict prompt now says 'The first two are believing and doing good deeds'; the correct option is 'How people encourage one another.' with matching feedback; unsure and hint reworded (the old hint also miscounted the Saturday moments that involve another person); the text in step read now says the first two are believing and doing good deeds, the last two are people encouraging one another to truth and to patience, and that the four belong together. u1.yaml, check A item 1: feedback and hint reworded the same way.",
+   "verified": "Read 103:3 in the snapshot (Pickthall) and at quran.com/103/3: believe, do good, urge one another to truth, urge one another to patience. The verse makes no self/others split, and a good deed is often done for someone else (the lesson's own item i5 is one)."
+  },
+  {
+   "id": "M44",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u1.l4",
+   "summary": "The 'without a screen' activity swaps faith for 'something you believe matters' and leaves the mutual encouragement out of the truth and patience parts.",
+   "decision": "fixed",
+   "change": "l04.yaml, paper: now asks for four things a person could do in one afternoon: a moment of faith, such as remembering that a promise matters to Allah; a good deed; a way to encourage someone to keep to the truth; and a way to encourage someone to stay steady in a good task. It is about 'a person', not the learner's own beliefs, and the page is still kept private.",
+   "verified": "Read the paper block of l04.yaml against 103:3 in the snapshot: the finding is right on both counts."
+  },
+  {
+   "id": "M45",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u1.inv",
+   "summary": "The feedback 'No clue mentions the seal after Tuesday' is false: clue B, on Wednesday, calls the box sealed.",
+   "decision": "fixed",
+   "change": "u1.yaml, investigation step known, sort item s3 feedback: now 'Clue B calls the box sealed when it was moved on Wednesday morning. No clue says whether the seal is unbroken now. Someone would need to look at it.'",
+   "verified": "Read clue B in u1.yaml: 'Wednesday, 7:40 a.m. Sealed donation box moved to the office'. The finding is right."
+  },
+  {
+   "id": "M46",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u1.inv; is-g06.u1.cb.5",
+   "summary": "'I heard' was said to mean the sender saw nothing, and a friend who 'was not there' was called second-hand; hearing can be first-hand, and the real question is where the information came from.",
+   "decision": "fixed",
+   "change": "u1.yaml, investigation choice second-hand: the correct feedback now says 'I heard' does not say where the claim came from or whether anyone saw anything; the 'known' feedback and the hint now ask where the sender got it from. Check B item 5: the 'pass' feedback now says you do not know yet how the news reached your friend, and 'unsure' asks the same.",
+   "verified": "Read both passages in u1.yaml. The lesson's own definition of evidence includes what a person hears for themselves, so the two feedback lines contradicted it."
+  },
+  {
+   "id": "M47",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u2.l5",
+   "summary": "The feedback for choosing iman said 'the belief is stated in line 2', but line 3 ('Give it quietly and with care. Allah sees.') itself states a belief.",
+   "decision": "fixed",
+   "change": "l05 transfer: the prompt is now 'Which label fits line 3 best?'; the iman feedback says line 3 does hold a belief, that Allah sees, and asks what the line is mainly about; the ihsan feedback adds that one line can touch more than one label; the reason prompt is 'What makes ihsan the best label for line 3?'; 'unsure' asks what the line is mainly. Followed through: guided sort note 3 in l05 and note k3 in the u2 investigation now say the note holds a belief too and is mainly about how; both sort hints say 'mainly'.",
+   "verified": "Read the transfer task: line 3 does contain 'Allah sees', so the old feedback was inaccurate. The report's answer on ihsan itself rests on a belief (He sees you)."
+  },
+  {
+   "id": "M48",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u2.l6, unit summary",
+   "summary": "'All depend on Allah' gives only half of the meaning of al-Samad in Qur'an 112:2: it leaves out that Allah Himself needs nothing.",
+   "decision": "fixed",
+   "change": "l06: the source note now reads 'All depend on Allah, and Muslim scholars explain that the Arabic word in this line also means that He needs no one'; the worked example, the visitor answer, the count answer, the feedback on 'All depend on Allah', recall 1 and the explore answer carry both halves. u2: the summary point on Surah al-Ikhlas reads 'all depend on Him and He needs no one'. Items that say only 'All depend on Allah' stay keyed as affirmed, which is still true. The added half is attributed to scholars because Pickthall's line does not state it in so many words.",
+   "verified": "Qur'an 112:2 in the snapshot (Pickthall: the eternally Besought of all). The Ma'arif al-Qur'an commentary on 112:2 at quran.com: the chief to whom people turn for their needs, who does not depend on anyone while all depend on him. Ibn Kathir on 112:2 at quran.com: from Ibn Abbas, the One all creation depends on for its needs."
+  },
+  {
+   "id": "M49",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u2.l8, is-g06.u2.ca, unit summary",
+   "summary": "Phrases such as 'Trust comes into the verse after some work' and 'Trust is for the part that no preparation can control' could teach that reliance on Allah starts only after the planning, or covers only what is left over.",
+   "decision": "fixed",
+   "change": "l08: the read text now says trust does not wait for the last step and a person can rely on Allah throughout; the worked example's Rely line, the gloss of 'rely', the feedback for Zayd, the order task's rely item and its 'why' (the order of the verse's instructions, not the moment trust begins), two feedback lines in the transfer and recall 2 are reworded to match. u2: the repair line, the last summary point, check A item 4 'why', check A item 5 feedback (both options) and check B item 5 feedback. The order tasks and their keys are unchanged: they ask for the order in which the verse names its instructions. Four small trims kept l08 inside the word limit, with no teaching removed: the opening of the 3:159 source note and of its 'applies' line, 'Zayd leads his group', and 'Until Friday, nobody would know if he left them'. The podcast script was brought into line.",
+   "verified": "Qur'an 3:159 in the snapshot names trust once the decision is made. Ibn Kathir and Ma'arif al-Qur'an on 3:159 at quran.com tie the instruction to the decision (trust Allah over the decision, and in Allah and not in one's own plans); neither says trust begins only then. Qur'an 3:160, read at quran.com, tells believers in general to put their trust in Allah. None of these, nor muslim.sg/articles/what-does-tawakkul-mean, states in so many words that tawakkul accompanies every stage, so I did not put that in scholars' mouths."
+  },
+  {
+   "id": "M50",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u2.inv",
+   "summary": "'Samir does not eat or drink from dawn until sunset' states as fact what the investigation knows only from Samir's own page, while the neighbouring item says 'Samir wrote that…'.",
+   "decision": "fixed",
+   "change": "u2 investigation, sort 'belongs': item b3 is now 'Samir wrote that he does not eat or drink from dawn until sunset', with feedback that his page is the evidence; the 'after' line now says the card holds what a person wrote about what they do and believe.",
+   "verified": "Read the sort: the only evidence is Samir's page, and item b1 already used 'Samir wrote that'."
+  },
+  {
+   "id": "M51",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u2.inv",
+   "summary": "The model answer 'she washes and prays the dawn prayer before she leaves for school' gives leaving for school as the time reference, which is not the time of Fajr.",
+   "decision": "fixed",
+   "change": "u2 investigation: the teach-back prompt is now 'a made-up person who prays the dawn prayer', and the model's islam line reads 'she washes and prays the dawn prayer in its time, after dawn and before sunrise'. The handout's 'a pupil praying before school' is now 'a pupil praying the dawn prayer'.",
+   "verified": "Sahih Muslim 612 in the open dataset (hadith 1388, Arabic number 612.04, narrated by Abdullah ibn Amr): the time of the morning prayer is from the appearance of dawn as long as the sun has not risen."
+  },
+  {
+   "id": "M52",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u3.l9",
+   "summary": "The feedback 'The Ka'bah gives every Muslim the same direction' contradicts the lesson's own point that the place is the same and the compass direction differs.",
+   "decision": "fixed",
+   "change": "l09.yaml: option 'face' feedback now reads 'The Ka'bah gives Muslims one place to turn toward, from wherever they stand.'; step open, option 'none' feedback now reads '…does name a place to turn toward, so the direction matters. The puzzle is how one place can give three compass directions.' The lesson title and slug ('one direction') were not flagged and are fixed fields; left as they are.",
+   "verified": "Read l09.yaml step repair, choice 'accurate', option 'face'. The sentence was there and does confuse destination with direction. A second feedback (step open, option 'none': 'how one direction can look like three') had the same slip."
+  },
+  {
+   "id": "M53",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u3.l9",
+   "summary": "'From this room only one direction leads there' could be read as a ruling that any slight deviation spoils the prayer; the Sunni schools differ on how exact the direction must be far from Makkah.",
+   "decision": "fixed",
+   "change": "l09.yaml: option 'four' feedback now reads 'Arrows that point four different ways cannot all lead there, so they would hide the way. One arrow, placed with the help of an adult who knows, shows it.'; the new 'Read more' card 'Details a teacher can explain' says scholars discuss how exact the direction has to be for someone far from Makkah and that the Sunni schools of law do not all describe it in the same way, with no verdict; case branch 'ask' feedback 'for exactly that spot' is now 'for that town'.",
+   "verified": "Opened seekersguidance.org/answers/shafii-fiqh/can-i-face-the-qiblas-general-direction/ (Shaykh Irshaad Sedick, checked by Shaykh Faraz Rabbani): the main Shafi'i position asks for the exact direction as far as possible, a second Shafi'i opinion and the Hanafi, Maliki and Hanbali schools accept the general direction. Opened seekersguidance.org/answers/hanafi-fiqh/facing-the-general-direction-of-the-qibla-when-the-exact-direction-is-known/ (Hanafi: general direction is enough). Read Tirmidhi 342 and 344 in the open dataset (what is between the east and the west is qiblah). The difference is real and the sentence was in l09.yaml step transfer, option 'four'."
+  },
+  {
+   "id": "M54",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u3.l11",
+   "summary": "The outcome promises every verse of al-Fatihah, but the sorting task has six slips: verse 1 is missing, only the first half of verse 7 is used, and the numbering difference is not explained.",
+   "decision": "fixed",
+   "change": "l11.yaml step try, sort 'themes': added slip v1 ('The surah begins in the name of Allah, the Most Gracious, the Most Merciful.', praise), so there are seven slips; slip v7 now carries the whole verse in the lesson's own summary words ('…not of those who earn anger, nor of those who go astray') with feedback that it names two paths that are not asked for; the closing line now counts four slips of praise, one of worship and help, two of request. Listen block intro now says scholars agree on seven verses and differ on whether the opening line is counted as verse 1, as it is here.",
+   "verified": "Counted the sort items in l11.yaml step try: v2 to v7 only, and v7 stopped at 'those You have favoured'. Opened quran.com/1:1/tafsirs/en-tafisr-ibn-kathir: Ibn Kathir says there is no disagreement that al-Fatihah has seven verses, and reports the difference over whether the Bismillah is counted as its first verse (counted by the Kufan reciters, al-Shafi'i and others; not counted by Malik and Abu Hanifah). The page does not say how those who do not count it reach seven, so the lesson does not say either."
+  },
+  {
+   "id": "M55",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u3.l12",
+   "summary": "The lesson sends a child with an injured knee to 'a parent, a teacher or a scholar' as if any of them could answer both the medical and the religious question.",
+   "decision": "fixed",
+   "change": "l12.yaml: 'applies' now ends 'For your own prayer, ask a teacher of Islam or a scholar you trust.'; choice 'route' now says the cousin has two questions and the correct option is 'Tell a parent or carer about the knee, and ask a teacher of Islam or a scholar he trusts about the prayer.', with feedback that a parent or carer can ask a doctor or nurse and that if a movement hurts he stops and tells them; the other option's feedback, the hint and 'unsure' follow; step transfer option 'room' no longer names the trip teacher as the one to ask ('an adult he trusts'); recall r2 answer split the same way. The safety block already sends pain and illness to a parent, carer or teacher and was left unchanged. To stay inside the 400-word limit I removed one scene-setting sentence ('The rows are already close together.') and tightened five phrases without changing their meaning.",
+   "verified": "Read l12.yaml: source block 'applies', step repair choice 'route' with its feedback, hint and 'unsure', step transfer option 'room', and recall r2 all used one undivided list. Real."
+  },
+  {
+   "id": "M56",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u3.cb.1, is-g06.u3 summary, is-g06.u3.l10",
+   "summary": "Check B item 1 and the summary call all four parts 'washing', although Qur'an 5:6 has the head wiped, not washed.",
+   "decision": "fixed",
+   "change": "u3.yaml: check B item 1 prompt is now 'Which list gives the four parts of the body that Qur'an 5:6 names for wudu?' and the correct option's feedback adds 'The face, the arms and the feet are washed, and the head is wiped.'; summary point 3 now reads 'washing the face, washing the hands and arms to the elbows, wiping the head, and washing the feet to the ankles'. l10.yaml: outcome 'four parts of wudu'; recall r1 question 'Which four parts of the body does Qur'an 5:6 name for wudu…'.",
+   "verified": "Read Qur'an 5:6 in the snapshot (Pickthall: 'wash you faces, and your hands up to the elbows, and lightly rub your heads and (wash) your feet up to the ankles'). The prompt, summary point 3, the lesson 10 outcome and recall r1 question all said 'for washing' or 'parts of washing'. Real."
+  },
+  {
+   "id": "M57",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u3.cb.5",
+   "summary": "The correct answer says a picture of the Ka'bah woven into a prayer mat 'shows the direction they face'; a picture does not fix the direction.",
+   "decision": "fixed",
+   "change": "u3.yaml check B item 5: the correct option is now 'It is a picture of the Ka'bah, the building they turn toward in prayer. They pray to Allah alone, not to a building or a picture.'; its feedback says a picture cannot point the way and that people face the real Ka'bah with or without a picture on the mat; the hint now asks what the picture shows and who is worshipped.",
+   "verified": "Read u3.yaml check B item 5. The correct option and its feedback ('The picture stands for a direction') did say that. Real."
+  },
+  {
+   "id": "M58",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u4.l14",
+   "summary": "The sailor scenario does not say that Mr Tomas is a Muslim adult, and being at sea for work does not settle how the travel verse applies to him.",
+   "decision": "fixed",
+   "change": "l14 transfer story: 'Mr Tomas is a Muslim sailor on a three-week voyage when Ramadan begins.' Correct feedback: 'A voyage is a journey, and the verse names that case. You did not judge him, and how it applies to him is his to settle.' Feedback 'must': 'with a scholar's help if his work at sea raises a question'. The retry now says 'a Muslim nurse called Ines'. Not taken: the reviewer's words 'a journey that qualifies for the travel concession', because that would have the school rule on his case.",
+   "verified": "Read step 'transfer' of l14. The story said only 'a sailor called Mr Tomas is at sea for three weeks'. The feedback already left the decision to him."
+  },
+  {
+   "id": "M59",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u4.l15",
+   "summary": "'The freeing of captives' does not tell the reader that scholars explain this share of 9:60 as freeing enslaved people.",
+   "decision": "fixed",
+   "change": "l15 `teach` under 9:60: 'the freeing of captives (people who were held as slaves)'. The new `more` block: 'In the past, when slavery was found in many lands, scholars explained the freeing of captives as helping enslaved people to gain their freedom.' Past tense throughout.",
+   "verified": "Pickthall in the snapshot: 'to free the captives'. Opened Ibn Kathir and Ma'arif al-Qur'an on 9:60 at quran.com: both explain it as slaves, chiefly those who have agreed to buy their freedom, and the schools differ on buying other slaves free."
+  },
+  {
+   "id": "M60",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u4.l15",
+   "summary": "The retry calls lending a pen 'a free gift', but a loan is not a gift.",
+   "decision": "fixed",
+   "change": "l15 retry: correct option is now \"That was a kind loan, and nobody made you do it. Zakat is a required share that adults work out.\" Its feedback adds 'a loan is help, not a gift to keep'. Option 'small' now reads 'too small to count as any kind of kindness', with feedback 'A small kindness is still a kindness'.",
+   "verified": "Read the retry in l15 step 'transfer': the prompt says 'lends', the correct answer said 'it was a free gift', and one feedback said 'Small gifts are still gifts'."
+  },
+  {
+   "id": "M61",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u4.l16",
+   "summary": "The plain-words line for 2:264 leaves out that the person in the likeness 'believeth not in Allah and the Last Day'.",
+   "decision": "fixed",
+   "change": "l16 listen block, gist of 2:264: 'like one who spends only to be seen by people and does not believe in Allah and the Last Day', with the rock and the rain kept in shorter words to fit the length limit. The `note` now says only Allah knows what a person believes and that the verse is never used to call anyone a disbeliever.",
+   "verified": "Read 2:264 in the snapshot: 'like him who spendeth his wealth only to be seen of men and believeth not in Allah and the Last Day'. The gist said only 'a person who spends only to be seen'."
+  },
+  {
+   "id": "M62",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u4.l16",
+   "summary": "'The accounts are on the club table for anyone to see' could expose names, fees and the family that was helped.",
+   "decision": "fixed",
+   "change": "l16 transfer: the correct option now ends 'A summary of what was collected and spent is on the club table.' Its feedback adds 'A summary shows totals, not names'. Reason feedback 'secret': 'The totals are open, and that is good. Names, and a person's need, stay private.'",
+   "verified": "Read step 'transfer' of l16: the story has one family paying another member's fee, so full accounts would show exactly what the answer is meant to keep private."
+  },
+  {
+   "id": "M63",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u4.inv",
+   "summary": "The feedback says the wall chart 'keeps rule two' and the pocket plan 'keeps rule one'; neither is true.",
+   "decision": "fixed",
+   "change": "u4 investigation, choice 'both-rules': feedback 'wall' now says a list of names does not show that the money was counted together and handed over safely; feedback 'pocket' now says the collector sees who gives and who does not. `unsure` and `hint` no longer say that one plan fails only rule one and the other only rule two.",
+   "verified": "Read the three plans in step 'rules'. A chart of names and amounts shows nothing about counting or handing over. A pupil who collects coins by hand sees who gives."
+  },
+  {
+   "id": "M64",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u4.inv",
+   "summary": "The record sheet that hangs beside the box is to carry the counters' signatures, and two counters are pupils.",
+   "decision": "fixed",
+   "change": "u4 investigation: sort item r3 is now 'Who counted the money, shown by their initials', with feedback ending 'No pupil's signature needs to hang on a wall: the teacher keeps the signed copy.' Order item 'write': 'the counters add their initials'. Self-check line 2 and the handout task ('with made-up initials under Counted by') follow. The drawing's alt text is outside my files: see outside_my_files.",
+   "verified": "Read the sort 'sheet', the order 'steps', the self-check and the handout, and the drawing assets/art/u4-record-sheet.svg (three squiggles under 'Counted by'; its register entry calls them 'three signatures')."
+  },
+  {
+   "id": "M65",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u4.inv",
+   "summary": "The model notice says 'enough for twelve food parcels', which nothing in the investigation supports, and gives no total although the criteria ask for one.",
+   "decision": "fixed",
+   "change": "u4 investigation, teachback 'notice', model answer: 'Class 6B's collection for food parcels came to a total of 83: the record sheet by the door shows counts of 38 and 45. Two pupils and our teacher counted the money, and it was handed to the school office. Thank you ...' No currency is named because the drawing names none.",
+   "verified": "The record-sheet drawing and its text equivalent show two counts, 38 and 45, with no currency and no parcel price. The model's 'twelve food parcels' cannot be worked out from them."
+  },
+  {
+   "id": "M66",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u5.l17",
+   "summary": "The plain-words lines leave out prostration in 2:125 and, in 2:129, teaching the Scripture and wisdom and purifying the people.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l17.yaml: gist of 2:125 now ends \"stay there, bow down and prostrate in worship\". The phrase for 2:128-129 is split into two phrases (q:2:128 and q:2:129, both inside the block's q:2:125-129) so that 2:129 fits the length limit: \"...a messenger of their own, who will recite Allah's revelations to them, teach them the Scripture and wisdom, and make them grow. Many other translators write: purify them.\"",
+   "verified": "Snapshot 2:125 (Pickthall): those who bow down and prostrate themselves. Snapshot 2:129: recite the revelations, instruct in the Scripture and in wisdom, and make them grow. Opened https://corpus.quran.com/translation.jsp?chapter=2&verse=129: four translators write purify, two sanctify, Pickthall alone 'make them grow'. The finding is right."
+  },
+  {
+   "id": "M67",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u5.l18; is-g06.u5.inv",
+   "summary": "'His mother's heart becomes empty' is a literal image that an eleven-year-old is not helped to understand.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l18.yaml and school/content/courses/is-g06/units/u5.yaml (investigation), the same words in both: gist of 28:10-11 keeps \"His mother's heart becomes empty.\" and adds \"Muslim scholars explain: she could think only of her child.\" The line that Allah strengthens her heart stays. Nothing is said about her faith.",
+   "verified": "Snapshot 28:10 (Pickthall): her heart became void, and Allah fortified her heart. Opened Ibn Kathir's tafsir at https://quran.com/28:10/tafsirs/en-tafisr-ibn-kathir: her heart was empty of everything except Musa, a reading it gives from Ibn Abbas, Mujahid, Ikrimah, Sa'id ibn Jubayr and others. The finding is right."
+  },
+  {
+   "id": "M68",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u5.l18; is-g06.u5.inv",
+   "summary": "A detail missing from the chosen passage or logbook is called made up, when its absence shows only that this source does not report it.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l18.yaml: 'repair' text now says a sentence not in verse 12 is not reported by this passage and to ask where it comes from, another source or somebody's imagination; caption option 'speech' feedback says the caption adds both as if the passage reported them; retry option 'shout' feedback says the line may be the film-makers' own or from another record and is not in the log; option 'news' feedback and the explore answer say 'not in the logbook' and 'not reported in this passage'. school/content/courses/is-g06/units/u5.yaml: the investigation brief says some cards 'add things that the passage does not report'; the sort text adds that such a detail may come from another source or be made up and that either way this passage does not report it; feedback for c4 and c5 and the 'after' line are reworded. Followed through in the same unit: check A item 5 (the tree) and check B items 3 and 5 (reeds; rope bridge) no longer state where a detail came from, only that the written record does not mention it. Not changed: the unit's 'repair' field ('Remove invented dialogue'), which comes from the syllabus and tells the learner to remove dialogue that was invented, not that absence proves invention.",
+   "verified": "Read the passages: lesson 18 said 'somebody made it up', 'This caption invents both' and 'The film-makers wrote that line'; the investigation said 'This is invented dialogue' and 'invented geography'. The logic the reviewer objects to was there."
+  },
+  {
+   "id": "M69",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u5.l18",
+   "summary": "A pupil is left with an unattended small child and no adult is shown taking charge or checking who collects the child.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l18.yaml, transfer story: the logbook now reads \"8:10. A pupil found a small child alone at the gate and told a teacher at once. 8:12. The teacher took the child to the office. 8:20. The child's aunt arrived. The office checked who she was, and she took the child home.\"",
+   "verified": "Read the logbook story: no adult appeared in it. The finding is right."
+  },
+  {
+   "id": "M70",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u5.l19",
+   "summary": "The opening case has a young person carrying the club's trip money to a bus station alone.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l19.yaml, opening story: now \"A youth club keeps its games in a big bag. After each meeting, one member is to help the leader check the bag against the list. The leader asks the group, 'Who should we trust with the job?'\" The three reasons and the prediction question are unchanged and still fit.",
+   "verified": "Read the opening story of lesson 19: it said exactly that. The scenario is not needed for the lesson's point."
+  },
+  {
+   "id": "M71",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u5.l19",
+   "summary": "The lesson says a person's own claim 'is not evidence', and says Dewi acted 'when nobody was checking', which the note does not report.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l19.yaml: prediction option 'says' feedback now calls a person's own word 'weak evidence, because nobody else can check it'; transfer option 'acts' is \"Note 3. It records what Dewi did, twice, and the count was right both times.\" with feedback that the result was checked by counting and is stronger evidence than a claim; option 'told' and retry option 'promise' feedback now compare weaker and stronger evidence. The definition of trustworthy ('even when nobody is checking') is a definition, not a claim about Dewi, and stays.",
+   "verified": "Read the lesson: both phrases were there. Note 3 says only that the others had gone and that the count was right both times, so somebody counted. The finding is right."
+  },
+  {
+   "id": "M72",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u5.l19",
+   "summary": "The extension treats 'well' as a reader's unsupported inference, when it is another translator's word for the same verse.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l19.yaml: the explore item is retitled 'Water or well?' and rewritten: both words are translators' choices, the verse reports a place with water where men were watering and does not describe how it was built or looked, and a display names the translation it quotes. The 'stone' branch outcome now reads \"There is no stone. This translation says the water of Midian, and some other translators write the well.\" The stone itself is still not in these verses, as before.",
+   "verified": "Snapshot 28:23 (Pickthall): the water of Midian. Opened https://quran.com/28/23 (Khattab: the well of Midian) and https://corpus.quran.com/translation.jsp?chapter=28&verse=23 (Sahih International and Sarwar: well; Yusuf Ali: watering place; Shakir, Mohsin Khan, Arberry: water or waters). The finding is right."
+  },
+  {
+   "id": "M73",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u5.l20; is-g06.u5 summary",
+   "summary": "Forgiveness is defined as not paying someone back, so a child who holds back from revenge is told she has forgiven.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l20.yaml: the term is now \"choosing, in your own time, to stop holding a wrong against the person who did it; it is more than not hurting back\"; the 'repair' text names three mistakes and adds \"Not hurting back is the same as forgiving. No. A person can refuse revenge, still feel hurt, and not be ready to forgive.\"; the worked example, sort item t3, the 'together' question and its feedback, and the transfer (Selin now says \"I forgive you\"; follow-up option 'letgo') are reworded to match. school/content/courses/is-g06/units/u5.yaml: summary point 5 now says \"Forgiveness is more than not hurting back: it stops holding the wrong against the person.\" To stay inside the 400-word reading target, three phrases were shortened in lesson 20 with no teaching lost ('Now a passage from Surah Yusuf', 'By their own words Allah has preferred him above them', 'Forgiveness is a choice').",
+   "verified": "Read the lesson: the gloss, the worked example, sort item t3, the 'together' question, the transfer and the unit summary all equated forgiveness with not paying back. The reviewer cites Qur'an 42:40 to 43, which is not in the course's snapshot and is not cited in the lesson; the fix does not need it."
+  },
+  {
+   "id": "M74",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u5.l20",
+   "summary": "The feedback says the organiser 'only listens' and that accountability belongs to the wrongdoer alone, which leaves out the adult's duty to check and correct the result.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l20.yaml, transfer follow-up: option 'owns' feedback adds \"The organiser has a part too: to check the facts fairly and correct the result.\"; option 'hears' feedback now reads \"Hearing is only the start of the organiser's part, which is to check the facts fairly and correct the result. In this ending, who names the wrong and gives back the cup?\"",
+   "verified": "Read the follow-up question in the chess case: the wording was as quoted. The finding is right."
+  },
+  {
+   "id": "M75",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u5.inv",
+   "summary": "The keyed inference 'His sister thought quickly' rests on a clue ('just when one is needed') that is itself an interpretation; the verse gives no timing.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/units/u5.yaml, investigation step 'clue', choice 'fair': the correct option is now \"His sister saw a way to help him.\" Clue: in verse 12 she offers to show them a household that will care for him. The reviewer's word 'resourceful' was put into plainer words for the age group.",
+   "verified": "Snapshot 28:12 (Pickthall): she asks whether she shall show them a household who will rear him and take care of him. Nothing about speed. The finding is right."
+  },
+  {
+   "id": "M76",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u6.l21 and is-g06.u6.ca.4",
+   "summary": "The lesson and check A set 'the map' against 'a source' and said a drawing cannot report events, as if a map were never a source.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l21.yaml: outcome `can`; predict feedback (`where`, `how`) and hint; source h:bukhari-3905 `applies` ('Sami's map is a source too, but only for where'); example last move ('Name another source'); step title 'This map, or another source?'; sort `tools` categories ('This map can show it' / 'You need another source'), feedback q1, q2, q5, `after` (adds that some maps carry notes, dates or routes and this one does not) and hint; repair `mixes` feedback; transfer `reason` prompt and `teller` feedback; recall r1; paper activity headings. school/content/courses/is-g06/units/u6.yaml: intro ('a simple map for where and other sources for why'); summary point 1; check A item 4 rationale, categories, all four feedbacks and hint. The matching line in lesson 28 was reworded as well.",
+   "verified": "Read l21.yaml and u6.yaml. The categories were 'The map can show this' / 'You need a source'; the text said 'A drawing cannot report events', 'A map has no narrator', 'Only a source can report words', 'A map answers where. Sources answer why'. The finding is right: a map is a source, and many maps carry routes, dates and notes; it is this diagram that gives no reason."
+  },
+  {
+   "id": "M77",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u6.l21, is-g06.u6.inv, is-g06.u6.cb.1",
+   "summary": "The Hijrah was told as Prophet Muhammad and the early Muslims leaving Makkah together in 622, although the migration happened in stages.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l21.yaml: term `hijrah` ('the migration of Prophet Muhammad from Makkah to Madinah in 622 CE. The early Muslims of Makkah migrated too, in stages'); read text ('In 622 CE Prophet Muhammad migrated from Makkah to Madinah... The early Muslims of Makkah migrated too, in stages.'); the `more` block (now 'Where the date and the stages come from') says the museum's records have the early Muslims leaving in small groups before him and that the report from Aishah mentions Muslims who had migrated earlier still, to Abyssinia. school/content/courses/is-g06/units/u6.yaml: investigation Card A and check B item 1 correct option reworded the same way.",
+   "verified": "Bukhari 3905 (open dataset) says that some people migrated to Madinah first, that most of those who had earlier migrated to Ethiopia went there too, and that Abu Bakr prepared to leave and was asked to wait. Museum record data/event/hijra.yaml: 'his followers had already left in small parties'. Wikipedia Hijrah: the followers left over about three months. The finding is right."
+  },
+  {
+   "id": "M78",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u6.l22, is-g06.u6.cb.2, unit summary",
+   "summary": "The lesson treated a cost to the giver as what makes a welcome real, which Qur'an 59:9 does not say and which could teach a child to measure kindness by sacrifice.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l22.yaml: predict prompt and `real` feedback; source `applies` ('love, no envy, and putting others first even when in need'); example move 'The cost' ('It does not measure how good anyone is'); case `plans`: branch `leftovers` outcome and its follow-up `missing` (the correct option, id `cost`, is now 'A fair share of daylight water for the six new families'; all feedback, `unsure` and hint follow), branch `first` feedback ('The equal plan is a fair welcome too. This one goes further.'), sort `costs` feedback c1, c4, c5 and `after`; repair text now names a third mistake, 'to judge a welcome by its cost', and says 'Sharing what you can spare is good too'; transfer `rotate` feedback, `reason` prompt, correct option and feedback, `words` feedback, `unsure`, hint; retry feedback `pairs` and `card`; paper activity last sentence. school/content/courses/is-g06/units/u6.yaml: intro ('what sharing can cost'); summary point 2 ends 'Kind words and sharing what you can spare are good too.'; check B item 2 rationale, prompt, `turns` and `cheer` feedback, `unsure`, hint.",
+   "verified": "Read 59:9 in the snapshot: it praises people who love those who came to them, find no need in their breasts for what was given, and prefer them above themselves 'though poverty become their lot'. It sets no condition for a welcome. Ibn Kathir's abridged tafsir on 59:9 reads it as praise of the Ansar. The lesson said 'It shows the welcome is real', 'nobody has really been welcomed', 'Sharing it is where the welcome becomes real', 'A welcome that costs nothing leaves the real problem where it was'; the summary said 'A real welcome costs something'. The finding is right."
+  },
+  {
+   "id": "M79",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u6.l22",
+   "summary": "The tap exercise assumed an equal split is fair whatever each household needs, and the plan that sends newcomers to the tap at night was judged only by cost, not by safe access to water.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l22.yaml: example `setup` now says 'Suppose every family needs the same amount of water'; branch `equal` outcome adds 'In this exercise every family needs the same amount. In real life a fair plan also asks who needs more, such as a large family or someone who is ill.'; branch `leftovers` outcome now says the six families must fetch water in the dark, 'which is harder and less safe', and its follow-up is about a fair share of daylight water and fetching it safely. I kept the tap, with the assumption stated, as the reviewer's second option allows.",
+   "verified": "Checked the sums (720/10 = 72, 720/16 = 45, difference 27): correct. The lesson nowhere said that the families' needs are the same, and the feedback on the night plan spoke only of who gives something up. The finding is right."
+  },
+  {
+   "id": "M80",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u6.l23",
+   "summary": "Uhud was presented only as a setback beside a school book stall, with no word that people suffered and died.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l23.yaml: the read text now opens 'Now two real events, far graver than a book stall' and adds 'At Uhud many Muslims were killed, and the community grieved. This lesson does not describe the fighting. It looks at what the community was taught afterwards. The book stall only shows the same ideas at a size you can try.' No number and no battle detail is given. The `listen` intro adds 'those who were killed'; order item `uhud` now ends 'in a setback, with lives lost (year 3)'. school/content/courses/is-g06/units/u6.yaml: investigation Card C says 'a setback with loss and grief'.",
+   "verified": "Read 3:153 to 158 in the snapshot: they speak of grief and of those slain. Museum record data/event/battle-of-uhud.yaml: 'perhaps 65 to 70 Muslims died'. Ibn Kathir's abridged tafsir on 3:152, citing al-Bukhari, gives seventy killed. Wikipedia Battle of Uhud: 62 to 75. The finding is right."
+  },
+  {
+   "id": "M81",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u6.l23",
+   "summary": "The plain-words line for Qur'an 3:152 left out that some desired this world and some the Hereafter, and blurred that Allah turned them back as a test.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l23.yaml, `listen` block, phrase q:3:152 `gist`, rewritten inside the 260-character limit: 'Allah kept His promise: the day began well. Then the believers lost courage, disagreed about the order and disobeyed, once they saw what they longed for. Some wanted this world, some the Hereafter. So He made them flee, to test them. Now He has forgiven them.' The verse's closing words (Allah is a Lord of Kindness to believers) did not fit the limit; the verse itself is shown in full above the line.",
+   "verified": "Read 3:152 in the snapshot: 'Allah verily made good His promise... until when your courage failed you, and ye disagreed about the order and ye disobeyed, after He had shown you that for which ye long. Some of you desired the world, and some of you desired the Hereafter. Therefore He made you flee from them, that He might try you. Yet now He hath forgiven you.' The old line said 'The day turned against them, as a test' and had neither the promise nor the two desires. The finding is right."
+  },
+  {
+   "id": "M82",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u6.l23 and is-g06.u6.cb.4",
+   "summary": "Patience was shown as having no anger ('Patience: no anger', 'I'm not angry'), which tells a child that feeling angry is itself a fault.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l23.yaml: the three-ideas text adds 'Patience does not mean feeling nothing. It means staying gentle in what you say and do, even when you are upset.'; sort `ideas` item s6 feedback; transfer option `three` now reads 'I was upset about it, and I am not going to shout' with feedback 'the leader was upset and still speaks gently'; option `blame` feedback says feeling angry is not the fault, shaming people and ending the asking are; `unsure` and retry feedback say 'gentle' instead of 'calm'. school/content/courses/is-g06/units/u6.yaml: check B item 4, b2 is now 'I'm disappointed too, and I won't shout. Let's take a breath.' with feedback 'It is about how you act, not about feeling nothing.'",
+   "verified": "Read 3:159 in the snapshot: it speaks of being lenient and not 'stern and fierce of heart'; nothing about feeling no anger. Opened Sahih al-Bukhari 6114 in the open dataset (the strong one is the one who controls himself while in anger); it is not in hadith.yaml, so the lesson does not cite it. The finding is right."
+  },
+  {
+   "id": "M83",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u6.l24",
+   "summary": "The lesson implied the agreement was called a victory only later, when its benefits showed, although Surah al-Fath was revealed on the way back from al-Hudaybiyyah.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l24.yaml: source q:48:1 `applies` now says many scholars explain that the verse 'was revealed on the way home, while the terms still felt hard'; the guided choice `both` asks 'The agreement felt hard to some of the Muslims. Scholars explain that Qur'an 48:1 spoke of a clear victory while it still felt hard. How can both be true?', with the correct option 'How an agreement feels and what it leads to are two different things. Its results could not be seen yet.' and feedback 'The verse already spoke of a clear victory. What the agreement made possible could be seen only later.' The report is not cited by number, because Muslim 1786 is not in hadith.yaml (see needs_new_source).",
+   "verified": "sunnah.com returned 403. In the open dataset (https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-muslim.min.json) Sahih Muslim 1786a is the entry with Arabic number 1786.01 (Book 32, hadith 119), narrated by Anas ibn Malik: when the Companions were overwhelmed with grief and distress on his return from Hudaibiya, the verse 'Inna fatahna laka fathan mubinan' to 'fauzan aziman' was revealed. Ibn Kathir's abridged tafsir on 48:1: the surah was revealed after he returned from the area of al-Hudaybiyyah, in Dhul-Qa'dah of the sixth year. Bukhari 4177 and 4833: a surah revealed at night on a journey, beginning with this verse. The reviewer's citation holds."
+  },
+  {
+   "id": "M84",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u6.l24, is-g06.u6.ca.2, unit summary",
+   "summary": "Reaction and outcome were told apart only by timing ('Timing is the test'), and the bus-stop market was called an outcome only because it came later, against the unit's own rule that 'after' does not prove 'because'.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l24.yaml: terms `reaction` and `outcome` redefined (a response to an event; something an event leads to, which may show at once or much later); outcome `can`; predict feedback and hint; worked example gives the link ('The days are settled, so the arguing has stopped'); step title 'Reaction, or outcome?'; sort `when` categories, all five feedbacks, `after` ('it is the link, not the clock, that makes something an outcome') and hint; transfer story now adds 'The stallholders say they came because people wait there', and the options' feedback, the `reason` question (correct option, id `later`, is now the link the story gives; feedback 'The link is the test... Coming later would not be enough by itself'), `unsure`, hint and the retry (the brothers now say the fixed times helped) all follow; recall r2; paper activity headings. school/content/courses/is-g06/units/u6.yaml: summary point 4 ('A reaction is how people respond. An outcome is what an event leads to.'); check A item 2 correct option now carries a link ('and the pupils say the quiet mornings are why'), with feedback, `unsure` and hint to match.",
+   "verified": "Read l24.yaml and u6.yaml: the terms were defined by time ('straight away' / 'later, once time has passed'), the sort was 'Reaction at the time' / 'Outcome later', and the transfer story gave no link between the new stop and the market. The finding is right."
+  },
+  {
+   "id": "M85",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u6.inv",
+   "summary": "The investigation says nothing goes on the wall without a source, then lets a consequence be labelled a 'reference fact' with no source named.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/units/u6.yaml, investigation: item m5 now reads 'The Islamic calendar counts its years from this event (the Islam Museum's records)' and its feedback says the display names the reference work, because 'reference fact' would not tell a visitor where to check; `after` is 'Every consequence on your line now names a source that a visitor could check.'; self-check line 2 is 'Every consequence names a source that someone could check: a verse, a report or a named reference work.'; the opening story adds 'The years on the cards come from the Islam Museum's records.'",
+   "verified": "Read u6.yaml: item m5 feedback said 'a plain reference fact... labelled as that', the `after` line and the self-check allowed 'says that it is a reference fact'. The calendar fact is in the museum record data/event/hijra.yaml ('the event from which the Islamic calendar is counted'). The finding is right."
+  },
+  {
+   "id": "M86",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u6.ca.4",
+   "summary": "Check A question 4 asks which town lies further south and whether both are on the same coast, but the poster was described with no north arrow and no coastline.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/units/u6.yaml, check A item 4: the prompt is now 'A poster shows a simple map: a coastline, two harbour towns on it, a ferry line between them and an arrow for north. It has no other words. Sort the questions.' Feedback a1 points to the markers and the arrow for north, a3 to the drawn coastline. The answer key is unchanged.",
+   "verified": "Read the item: the prompt said only 'two harbour towns and a ferry line between them'. The finding is right."
+  },
+  {
+   "id": "M87",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u6.cb.5",
+   "summary": "The feedback said a visitor survey 'turns after into a supported because', which is more than a survey of some visitors can show.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/units/u6.yaml, check B item 5: the prompt now asks 'Which of these would give the claim some real support?'; the correct option says 'many tourists'; its feedback now reads 'This is evidence that makes a link: these visitors say why they came. It supports the sign for the people who answered. To say the bridge brought all the extra tourists, you would need more: how many were asked, and what else changed that summer.'",
+   "verified": "Read the item. A survey supports what the people who answered say about their own reasons; it does not by itself show that the bridge caused the whole rise. The finding is right."
+  },
+  {
+   "id": "M88",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u7.l25",
+   "summary": "Friend B's model reassurance ends 'You have never let the class down', an absolute the story does not establish and one that can feed a fear of ever disappointing others.",
+   "decision": "fixed",
+   "change": "l25 open story: Friend B's third sentence is now 'Whatever happens tomorrow, you have done the work.' The phrase appeared nowhere else in the five files. The reviewer's wording ('one presentation does not decide your worth') was not used because it is not evidence, and the lesson asks the child to sort this message under 'Evidence'.",
+   "verified": "Read the opening story of l25: the line is there, and nothing in the story supports 'never'. The lesson's own test for evidence ('Is every part true, and already done?') fails on it."
+  },
+  {
+   "id": "M89",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u7.l25; is-g06.u7 check A; is-g06.u7 summary",
+   "summary": "The lesson presents Khadijah's reassurance only as a review of good character and drops her opening words, sworn by Allah, that Allah would never disgrace him.",
+   "decision": "fixed",
+   "change": "l25: the source 'teach' now says he told Khadijah what had happened and that he feared for himself, that she answered with an oath by Allah that Allah would never disgrace him, and then named things he did for others. The text after the list says her answer has two parts (first she spoke of Allah, then came her reasons) and that her words about Allah were said about Prophet Muhammad and are not a pattern for promising a friend a mark or a win; 'None of them is a wish or a promise' is gone. Sort item e4, the repair text and recall r2 follow. u7.yaml: intro, summary point 1, and check A item 1 (prompt, all three feedbacks, unsure) now carry both elements.",
+   "verified": "Opened Sahih al-Bukhari 3 in the open dataset (eng-bukhari/3.json and ara-bukhari/3.json at cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1; sunnah.com/bukhari:3 returned 403), and the museum's own excerpt data/passage/bukhari-api-3.yaml. He says he feared for himself; she answers 'Never', swears by Allah that Allah will never disgrace him, and then lists what he does for others. The reviewer is right."
+  },
+  {
+   "id": "M90",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u1.l3 (unit 7 not mine); is-g06.u7.l26; is-g06.u7 summary",
+   "summary": "The definition of narrator is too narrow: narrators also pass on actions, events and what they saw themselves, and how each link received a report is a matter scholars study.",
+   "decision": "fixed",
+   "change": "Unit 1: My part only (l03.yaml): term narrator is now 'a person who passes on a report of what was said, done or seen'; the explore text now says other narrators passed the report on between Umar and al-Bukhari and that scholars of hadith study each link, says 'this report' (not 'a report') involves the three roles, and adds that other reports pass on what a person did or what a narrator saw. Unit 7: My part only (l26 and the unit summary; lesson 3 belongs to unit 1). l26: term `chain` is now 'the list of a report's narrators, in order, each one naming the person they received it from'; the read text adds 'A report can also tell what someone did, or what its narrator saw' and 'scholars study how each one received the report'; order item `pass`, the transfer hint, the transfer reason feedback and recall r2 are reworded to match. u7.yaml summary point 3 now reads: a narrator passes a report on; it may hold somebody else's words or actions, or what the narrator saw.",
+   "verified": "The two sentences the reviewer quotes are not in l03.yaml (they are in unit 7). l03's gloss was 'a person who passes on what someone else said or did', which still left out a narrator's own account, and the explore text said 'a report involves... the one whose words are reported'. Opened Sahih al-Bukhari 1 in the open hadith dataset (cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/1.json and ara-bukhari/1.json; sunnah.com returned 403). The Arabic gives Umar saying he heard Prophet Muhammad say it, and a chain of further narrators between Umar and al-Bukhari. Read the chain of report 3 in the Arabic dataset: it mixes 'he told us' with 'from' links, so 'heard' at every link is more than the text says. The report itself has Aishah telling events and actions, not only words. l26 already says a narrator sometimes reports their own words. The reviewer is right."
+  },
+  {
+   "id": "M91",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u7.l27",
+   "summary": "The prediction question asks in one breath what should decide how the team treats Yusra and which job she takes, so interests and skills seem to decide respect.",
+   "decision": "fixed",
+   "change": "l27 predict: prompt is now 'Every pupil gets a place in a team, and every teammate is owed respect. What should decide which job Yusra takes?'; correct option 'What she enjoys and would like to do, which the team will only learn by asking her'; its feedback says her place and the respect she is owed are not in question; the `street` feedback now speaks only of which job would suit someone. Follow-through in the compare row 'What does not decide worth': 'Neither changes the respect she is owed' replaces 'Neither says what kind of teammate she is'.",
+   "verified": "Read the predict block of l27: the prompt and the correct option ('What she is like and what she enjoys doing') do join the two decisions."
+  },
+  {
+   "id": "M92",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u7.l27",
+   "summary": "The garden story never says a plot is available, so 'give them a plot like anyone else' teaches that fairness means handing over a scarce thing at once.",
+   "decision": "fixed",
+   "change": "l27 transfer: the story now says 'twelve plots, and one is free' and the family 'asks for it'; the correct option is 'The plot is free, so give it to them as we would to anyone who asked...'; its feedback and the `unsure` prompt say 'by the same rule as every other gardener'.",
+   "verified": "Read the transfer story and options in l27: twelve plots, no word on whether one is free."
+  },
+  {
+   "id": "M93",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u7.l27",
+   "summary": "The retry has pupils choose a helper for younger children on patience and reliability alone, with no adult in charge.",
+   "decision": "fixed",
+   "change": "l27 transfer retry: a teacher now runs the reading club, chooses the helper and stays in the room; the helper's job is to help younger children find books. The correct option has the pupils tell the teacher who is willing, patient and regular, 'then she can choose'; its feedback says the teacher makes the choice and stays in charge; the `family` feedback is reworded to match.",
+   "verified": "Read the retry of the l27 transfer task: no adult appears in it."
+  },
+  {
+   "id": "M94",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u7.l28",
+   "summary": "The Hajj restatements leave out the animals in 22:28, the vows in 22:29 and the warning in 2:200, and the sorting task files the permission to seek bounty (2:198) as a purpose of the gathering.",
+   "decision": "fixed",
+   "change": "l28: 'teach' for 22:27-29 now has the name of Allah mentioned 'over the cattle He has given them', eating 'of these', and 'keep their vows'. 'teach' for 2:198-200 says 'no sin' (the displayed English), adds 'as He has guided them' and the warning about a person who asks his Lord for things of this world and has no share in the Hereafter; 'applies' says scholars explain the warning is about asking for this world alone. A new compare block sets out three kinds of line: worship, benefit for people, a permission. The sort has a third category, 'A permission: called no sin', and item p5 moved into it; prompt, p1, p2, p5 feedback, `after` and hint follow. The retry's correct option and two feedbacks, and recall r1, now call seeking bounty a permission, not a purpose. u7.yaml: summary point 5 and check B item 3 feedback (s1, s2) follow. 'No blame' is now 'no sin' throughout l28. To stay inside the 400-word reading limit some sentences that repeated the same points were cut or shortened (see notes).",
+   "verified": "Read Qur'an 22:27-29 and 2:198-200 in the snapshot (Arabic and Pickthall): all four points are in the text as the reviewer says. Opened Ibn Kathir at quran.com on 2:198 (the verse lifted a habit of avoiding trade in the Hajj season: a permission) and on 2:200 (the criticism is of those who ask only about this life)."
+  },
+  {
+   "id": "M95",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u7.inv",
+   "summary": "'A collection is named after the scholar who gathered it' is stated as a general rule, which it is not.",
+   "decision": "fixed",
+   "change": "u7.yaml investigation, sort `roles`, item c: text is now 'The scholar whose name this collection carries'; feedback is 'This collection is known by the name of the scholar who gathered it, al-Bukhari. Not every collection is named that way, so check each one.' No other collection is named in the text.",
+   "verified": "Museum record data/work/muwatta-malik.yaml: Malik's collection is titled al-Muwatta, not after its compiler. en.wikipedia.org/wiki/Al-Bukhari lists the Sahih itself under the title al-Jami' al-Sahih. The reviewer is right."
+  },
+  {
+   "id": "M96",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u8.l30, step 'sort', item t5 (pass 2, heading M96)",
+   "summary": "The 'Mystery mix: about a handful' label is treated only as an unclear amount; for food, what is in it and whether it is safe for the buyer also matter.",
+   "decision": "fixed",
+   "change": "l30.yaml, sort 'stalls': t5 feedback now adds that 'mystery' hides what is in the mix, which a buyer needs to know before eating it; the always-visible closing line now adds 'With food, a buyer also needs to know what is in it. If you are not sure a food is safe for you, ask a trusted adult before you eat it.' The item stays under 'Unclear label'.",
+   "verified": "Read item t5 and the sort's closing line in l30.yaml: both spoke only of quantity. The finding is right."
+  },
+  {
+   "id": "M97",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u8.l30, read step; unit summary point 2 (pass 2, heading M97)",
+   "summary": "'An exchange is fair when both sides can answer yes' and the summary make an honest label and a full measure sound like the whole of a fair exchange.",
+   "decision": "fixed",
+   "change": "l30.yaml read-step text: 'An exchange cannot be fair unless both sides can answer yes. That is one part of fair trade, not the whole of it.' u8.yaml summary point 2: 'A fair exchange needs an honest label and a true measure, so that the buyer gets what was promised. That is one part of fair trade, not the whole of it. Qur'an 83:1-3 warns...'. The source note already says the lesson gives no rules for shops or trade and points to a teacher or scholar.",
+   "verified": "Read Qur'an 83:1-3 in the snapshot: the verses speak only of taking full measure and giving short measure or weight. They do not define fair trade as a whole, so the lesson's sentence went beyond them. Qur'an 4:29, which the reviewer cites, is not in the snapshot and is not cited. The finding is right."
+  },
+  {
+   "id": "M98",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u8.l30, step 'sort', item t6 (pass 2, heading M98)",
+   "summary": "'The scale already shows a weight before anything is put on it' does not say whether the scale is reset or whether buyers are charged by that reading, so 'short measure' is not established.",
+   "decision": "fixed",
+   "change": "l30.yaml, item t6 now reads 'The empty scale already shows a small weight. The seller does not set it back to zero, and charges each buyer by what it shows.' Category and feedback are unchanged and now follow from the item. No invented figure was added.",
+   "verified": "Read item t6 in l30.yaml: the text gave only the reading on the empty scale, while the key and feedback assumed buyers were charged by it. The finding is right."
+  },
+  {
+   "id": "M99",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u8.l31, step 'plan', order 'fix' (pass 2, heading M99)",
+   "summary": "The bucket-under-the-tap plan asks the caretaker first but says nothing about where the bucket stands, its weight, what the water is for or who empties it.",
+   "decision": "fixed",
+   "change": "l31.yaml, order 'fix': 'tell' now also asks where the bucket can stand safely; 'catch' now reads 'With the caretaker's yes, stand the bucket under the tap, where nobody will trip over it'; 'water' now begins 'While the bucket is still light'; 'why' now says the caretaker decides whether a bucket may stand there, where, and who empties it, and that the water is for the soil, not for drinking. The order and the four steps are the same, so the paper task still matches. Sort item o2 feedback now adds 'once the caretaker agrees where the buckets stand'. A matching wording for the caretaker's note is suggested under outside_my_files.",
+   "verified": "Read the order task in l31.yaml: asking the caretaker came first, but placement, handling and responsibility were not mentioned. The caretaker's note in the picture (assets/register.d/u8.yaml, not my file) allows the bucket and the use of the water. The finding is right."
+  },
+  {
+   "id": "M100",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u8.l31, step 'repair', sort 'origin', closing line (pass 2, heading M100)",
+   "summary": "'It goes wrong only when someone says that the source itself commands it' states that a modern project has just one possible fault; it can also be unsafe, useless or badly planned.",
+   "decision": "fixed",
+   "change": "l31.yaml, sort 'origin' closing line: 'A modern project can be excellent. Like any plan, it still has to be safe, useful and agreed with the adults in charge. The mistake to watch for in this lesson is saying that the source itself commands it.' In the transfer task, 'The leaflet's only mistake' became 'The leaflet's mistake'.",
+   "verified": "Read the closing line of the sort in l31.yaml. The word 'only' makes a general claim the lesson cannot support. The finding is right."
+  },
+  {
+   "id": "M101",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u8.l32, read step, note under the listening passage (pass 2, heading M101)",
+   "summary": "The note says the surah 'does not describe any group of people', but the surah does describe kinds of people by what they do.",
+   "decision": "fixed",
+   "change": "l32.yaml, note under the listening passage: 'The surah describes ways of behaving. It names no person and no group of people, and it is not a tool for deciding what is in another person's heart.' This is true of the text and keeps the earlier safeguard. The sentence 'In this lesson you look only at your own small actions' was dropped for length; the paragraph that follows already says to ask the question only about yourself.",
+   "verified": "Read Qur'an 107:1-7 in the snapshot: it describes the one who denies religion, repels the orphan and does not urge feeding the needy, and worshippers heedless of their prayer who want to be seen. It names no person and no community. The earlier pre-review (docs/reviews/ai-pre-review.md) shows the sentence was meant to stop a child reading the surah as about people of other faiths. The reviewer is right that the wording was untrue to the text."
+  },
+  {
+   "id": "M102",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u8 investigation, step 'choose', sort 'size', item z1 (pass 2, heading M102)",
+   "summary": "The model card 'Take one, leave one' would shut out a pupil who needs a book or pencil and has nothing to leave, and changes how the shelf works.",
+   "decision": "fixed",
+   "change": "u8.yaml, investigation item z1: the card now reads 'Take what you need. Leave what you can. Books and pencils only.' Its feedback adds that a pupil with nothing to leave can still take what they need and that the adult in charge agrees the exact words.",
+   "verified": "Read the investigation in u8.yaml: the story says pupils leave what they have finished with and take what they need, with no rule that a taker must leave something. The model card added that rule. The finding is right."
+  },
+  {
+   "id": "M103",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u8 investigation, steps 'look' and 'choose', items p4 and z6 (pass 2, heading M103)",
+   "summary": "Dry soil does not show why the plant was not watered or whose job it is, and a 'Water me on Mondays' tag may not suit the plant and gives the job to nobody.",
+   "decision": "fixed",
+   "change": "u8.yaml: p4 feedback now says the plant looks as if it needs water, that the clue does not show why it is dry or whose job the plant is, and that the sticker names nobody. z6 is now 'Ask the adult in charge who looks after the plant, and offer to write a tag with the name of whoever waters it', with feedback that the adult who knows the plant can say how often it needs water and that the tag gives the job to someone. Both keep their categories.",
+   "verified": "Read items p4 and z6 in u8.yaml: p4's feedback stated a cause ('so nobody in particular waters it') that the clue does not show; z6 fixed a weekly schedule without knowing the plant. Lesson 31 of the same unit teaches the opposite habit (dry soil does not show why). The finding is right."
+  },
+  {
+   "id": "M104",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "unit checks, forms A and B of every unit",
+   "summary": "Source-reading questions frequently assess recall rather than source reading",
+   "decision": "fixed",
+   "change": "A check question of the kind \"source\" now shows the verse or report it asks about, directly above the question, on the page and in the print pack (new field `show`). Sixteen source questions and one recall question (Unit 7, form B, item 1) were given it. The checker refuses a \"source\" question that shows nothing; a test covers the rule and the page."
+  },
+  {
+   "id": "M105",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "unit checks, forms A and B of every unit",
+   "summary": "Assessment distractors and hints frequently make answers too obvious",
+   "decision": "fixed",
+   "change": "All 80 check questions were re-read against the lessons for this finding. 66 were changed and 14 were judged fair already and left alone: hints that pointed at the answer by a surface feature, or named the lesson's example, now name the question to ask; wrong options that no pupil would choose were replaced by plausible misunderstandings, with feedback that says why the idea does not hold; ids, right answers and what each question tests are unchanged. Lesson practice keeps its easier hints, as the finding itself proposes; the two hints it quotes from outside the checks (unit 5's investigation and lesson 23) were reworded so that they no longer point at the answer. Three of the rewritten lines were then trimmed by the signing AI (u4.ca.3, u4.cb.1, u8.ca.1) so that a wrong option is plainly wrong and no feedback says more than the verse. The checks stay choose-and-sort questions marked by the browser: a question the pupil answers in their own words would need a place to type, which the school does not have (it keeps no answers), so that part of the proposal was not taken up; the exhibition's self-review is where a pupil explains reasoning."
+  },
+  {
+   "id": "M106",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u1.l1, branching activity, choices 1 and 2",
+   "summary": "Assuming intentions and beliefs without evidence",
+   "decision": "fixed",
+   "change": "\"still believe it\" is now \"may still believe it\", and the line about the friend now ends \"Nothing here shows that your friend meant to mislead anyone.\""
+  },
+  {
+   "id": "M107",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u1.l2, branching activity",
+   "summary": "Insufficient guidance for responding to ongoing cyberbullying",
+   "decision": "fixed",
+   "change": "The note shown above every choice now adds: \"If a nickname keeps being used, or someone feels unsafe, tell a trusted adult. You do not have to stop it alone.\""
+  },
+  {
+   "id": "M108",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u2.l6, branching activity, choices 1 and 4",
+   "summary": "Overstating what Surah al-Ikhlas explicitly says",
+   "decision": "fixed",
+   "change": "The three feedback lines now keep to the surah's own words (nothing is comparable to Allah) and say that a picture meant to show Allah would offer a likeness the surah does not give; the sentence about imagining was replaced by one about not inventing a description."
+  },
+  {
+   "id": "M109",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u3.l9, branching activity, choice 3",
+   "summary": "Failure to qualify the general rule about facing the qiblah",
+   "decision": "fixed",
+   "change": "\"The direction applies in every place\" is now \"Being in a new town does not remove the direction\"; the feedback on the wrong option quotes what the verse tells the Muslims and adds that scholars explain special cases, such as when someone cannot find the direction. No ruling is given."
+  },
+  {
+   "id": "M110",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u3.l12, branching activity, choice 3",
+   "summary": "Applying the standing requirement too broadly",
+   "decision": "fixed",
+   "change": "The order standing, sitting, lying on the side is now attributed to the report and to the man who asked (\"The report gives this order to a man who was ill\") and is no longer stated as a rule for all prayer. The existing sentence that Sunni schools describe some details differently is kept."
+  },
+  {
+   "id": "M111",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u4.l14, branching activity, choices 1 and 4",
+   "summary": "Insufficient qualification of the travel exemption from fasting",
+   "decision": "fixed",
+   "change": "The right reply now says \"We don't know all about his journey, so we can't call it cheating\", and the sort feedback adds that scholars explain which journeys count."
+  },
+  {
+   "id": "M112",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u4.l14, branching activity, choice 4 (sort)",
+   "summary": "Incomplete explanation of illness and making up missed fasts",
+   "decision": "fixed",
+   "change": "The feedback now adds that scholars explain the details, \"such as what applies to an old person who no longer has the strength to fast\", and that a family asks a doctor and a scholar. Checked by the AI in Sahih al-Bukhari 4505 (Ibn Abbas on Qur'an 2:184), read in the open dataset's English. No ruling is given."
+  },
+  {
+   "id": "M113",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u4.l16, branching activity, choice 2",
+   "summary": "Incomplete teaching about public charity and showing off",
+   "decision": "fixed",
+   "change": "The right option now says that Qur'an 2:271 calls open giving good \"and quiet giving to the poor better\", and that Draft B names nobody. Its feedback adds that verse 2:264 warns against giving only to be seen, and that Draft B names no giver and nobody who was helped."
+  },
+  {
+   "id": "M114",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u5.l19, branching activity, choice 2 (sort)",
+   "summary": "Encouraging an insufficiently supported inference about Prophet Musa's intentions",
+   "decision": "fixed",
+   "change": "The item \"He did not want a reward\" was replaced by \"He was tired after his journey\", an inference the passage gives a reason for (the journey to Midian and turning aside into the shade, Qur'an 28:22-24); the closing line now says a caption can use an inference \"when the passage gives a reason for it\"."
+  },
+  {
+   "id": "M115",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u6.l22, branching activity, choice 2",
+   "summary": "Insufficient distinction between envy and a legitimate need",
+   "decision": "fixed",
+   "change": "The neighbour now says \"Why should they get new letterboxes? I wish they had not been given them\", so the attitude is resentment and not a need; the feedback adds that asking for a repair you need is a different thing."
+  },
+  {
+   "id": "M116",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u6.l22, branching activity, choice 3",
+   "summary": "Unclear limits on voluntary sacrifice involving essential resources",
+   "decision": "fixed",
+   "change": "The outcome now says that all sixteen families still fetch enough water in daylight and that the ten gave up the easiest hours; the feedback adds that nobody has to put themselves in danger to be generous."
+  },
+  {
+   "id": "M117",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u7.l27, branching activity, choices 2 to 4",
+   "summary": "Risk of making belonging dependent on usefulness",
+   "decision": "fixed",
+   "change": "\"nobody needed her\" was removed: the feedback now says nobody made an effort to get to know her or gave her a real chance to take part; \"a job the team needed\" is now \"a real part in the team's work\"; the closing question asks which choice welcomes Yusra and gives her a real chance to take part."
+  },
+  {
+   "id": "M118",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g06.u8.l29, branching activity, choices 1 and 3",
+   "summary": "Contradictory description of the witnesses",
+   "decision": "fixed",
+   "change": "\"the true call that only you could give\" is now \"the fair call you were asked to give\", and the feedback says that \"I didn't see it\" was not staying out of it but saying something untrue."
+  },
+  {
+   "id": "L01",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "is-g06.u1.l1, p. 13",
+   "summary": "Feedback says the correction repeats a pupil's name \"three more times\"; the displayed option names the pupil once.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L02",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Contents, pp. 1-2",
+   "summary": "Several two-digit list numbers lose their leading digit in the review PDF.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L03",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "is-g06.u4.l13, pp. 164-168",
+   "summary": "\"The lunar calendar\" and \"the solar calendar\" are treated as universal, specific calendars with twelve months.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L04",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "is-g06.u6.l23, p. 289; is-g06.u6.l24, p. 298",
+   "summary": "\"Year 2 after the Hijrah\" and \"year 6 after the Hijrah\" can imply completed elapsed years.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L05",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "several lessons, e.g. is-g06.u3.l10, p. 121",
+   "summary": "Steps are labelled \"Read and listen\" although no recitation recording is available.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L06",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "exhibition, pp. 433-434",
+   "summary": "Source, object and case cards run together in the review PDF.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L07",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "adults' guide, p. 6; lesson 1, p. 16",
+   "summary": "The guide says every question has a hint; some questions have an answer panel but no separate hint.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L08",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "refreshers, p. 430",
+   "summary": "Prostration is defined as \"kneeling with the forehead on the ground\": an incomplete physical description.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L09",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file, line 1387",
+   "summary": "Inaccurate hint",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L10",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file, line 1564",
+   "summary": "Observation examples unnecessarily privilege eyesight",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L11",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file, line 1682",
+   "summary": "Feedback claims an unestablished compass direction",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L12",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file, line 2216",
+   "summary": "Inaccurate description of Qur'an 9:40",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L13",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file, line 2590",
+   "summary": "Gendered sorting label supplies an unintended clue",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L14",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file, line 2675",
+   "summary": "Arithmetic result needs more precise wording",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L15",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file, line 2711",
+   "summary": "Clothing guidance may imply expensive or fashionable dress",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L16",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file, line 2827",
+   "summary": "Compost described inaccurately",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L17",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file, line 3201",
+   "summary": "Unnecessarily deterministic and guilt-inducing feedback",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L18",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file, line 3245",
+   "summary": "Confusing the number of verses with the number of statements",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L19",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file, line 3427",
+   "summary": "Overpromising that transparency prevents rumours",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L20",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file, line 3479",
+   "summary": "Ambiguity between supplication and formal prayer",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "L21",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "see the review file, line 3555",
+   "summary": "Overgeneralising the wording of Qur'an 49:13",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "D01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "kind": "doubt",
+   "location": "is-g06.u2.l5, is-g06.u2.inv, checks A and B, unit summary",
+   "summary": "The register's own record for Muslim 8 mixes wording from Abu Hurayrah's shorter report with a summary of Umar's longer one, so everything the unit says the report contains needed checking against the report itself.",
+   "decision": "fixed",
+   "change": "l05: the source note now says 'Umar says that afterwards Prophet Muhammad told him that the questioner was the angel Jibril, who had come to teach the people there their religion'; the explore card and its answer say the same; the gloss of iman ends 'its good and its bad'. Nothing in the investigation, checks A and B or the summary points says anything the report lacks, so they are unchanged on this count. sources/hadith.yaml was not edited: see notes.",
+   "verified": "sunnah.com/muslim:8a, sunnah.com/muslim:8 and www.sunnah.com/muslim/1 all returned HTTP 403, so I did not read them. I read the report in full, English and Arabic, in the open dataset (https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-muslim/93.json and /ara-muslim/93.json: hadith 93, Arabic number 8.01, Book of Faith, hadith 1, from Yahya ibn Ya'mur, from Abdullah ibn Umar, from his father Umar ibn al-Khattab), and a second copy with explanation at hadeethenc.com/en/browse/hadith/4563 (narrated by Umar, Sahih Muslim no. 8). Checked sentence by sentence: the five things under islam, the six under iman, the answer on ihsan, the unrecognised questioner and the closing are all in it. One thing was not as the lesson said: in this report Prophet Muhammad tells Umar, after some time, who the questioner was; the lesson said 'the Companions were told'. The report also says 'the decree, its good and its bad', which the gloss cut short."
+  },
+  {
+   "id": "D02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "kind": "doubt",
+   "location": "Sources page; sources/quran.snapshot.json",
+   "summary": "Integrity of the Arabic Qur'an text",
+   "decision": "fixed",
+   "change": "No verse was changed. Checked on 16 December 2026: all 90 verses of the snapshot are identical, character by character, to the copy of Tanzil's Uthmani text (v1.1) that the museum keeps, and `snapshot-quran --verify` passed against the museum's records. The Sources page now says who made that check (an AI, not a person) and that Tanzil has not been asked about showing a few verses at a time. Where the first verse of a surah carries the surah's opening line in Tanzil's Arabic and not in the English, the page now says so in a note (seven menu languages); the line is recognised by comparison with verse 1:1 and is never typed."
+  },
+  {
+   "id": "D03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "kind": "doubt",
+   "location": "Sources page; sources/register.yaml",
+   "summary": "Exact Pickthall edition fidelity",
+   "decision": "fixed",
+   "change": "The edition is now named and linked (Marmaduke Pickthall, The Meaning of the Glorious Koran, London: A. A. Knopf, 1930; scan at archive.org), the rights line no longer calls the translation public domain without saying where, and the comparison with the print is recorded. All 90 verses shown were compared, word by word, with a scan of the 1930 London printing of Pickthall. Nine differ in words in the digital file and are now shown as the book prints them (1:4, 2:125, 4:135, 5:6, 12:90, 28:26, 49:11, 83:3, 103:2). Each is listed with its page and scan leaf in sources/translation-corrections.yaml and on the Sources page; the correction is applied when the course is loaded, and the museum's records and the snapshot are unchanged. Two differences were left as the file has them, with the reason recorded (2:129: the print itself repeats a word; 28:8: punctuation only). Checked by the AI that maintains the course on the page images of the 1930 London printing (archive.org scan); no person has repeated the check."
+  },
+  {
+   "id": "D04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "kind": "doubt",
+   "location": "is-g06.u6.l21",
+   "summary": "Commentators differ on whom the calm in Qur'an 9:40 came down upon; the reviewer asked whether the lesson's wording chooses one reading.",
+   "decision": "rejected",
+   "reason": "The wording already does what the reviewer asks for: it does not say upon whom the calm descended, so it chooses neither of the two readings Ibn Kathir reports, and it adds nothing to the verse. The reviewer also says this is not a proven misreading. Adding the difference of interpretation would put a point of tafsir in front of an 11-year-old that the lesson does not need. No text changed.",
+   "verified": "Read 9:40 in the snapshot (Pickthall: 'Then Allah caused His peace of reassurance to descend upon him and supported him with hosts ye cannot see'). Read Ibn Kathir's abridged tafsir on 9:40: the calm was sent to the Messenger, and it adds that some say it refers to Abu Bakr; the forces are the angels. The lesson's sentence is 'Then Allah sent down calm and supported him with forces that people could not see.' It names nobody as the one the calm came upon, and 'supported him' keeps the verse's own pronoun. Recall r2 ('Allah helped him and sent down calm') and Card A in the unit record are the same."
+  },
+  {
+   "id": "D05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "kind": "doubt",
+   "location": "is-g06.u6.l21, l23, l24 and the unit record (my part only); is-g06.u7.l26 (and the dated or named claims in l25, l27, l28, u7)",
+   "summary": "Dates, names and places in the history lessons rest on the museum's own records and need checking against sources.",
+   "decision": "fixed",
+   "change": "Unit 6: Only unit 6 was settled here. Softened or removed: (1) l24 'as historians tell it' and u6 summary 'Historians say' are gone, because no historian was cited; the outcome claim is attributed to scholars who explain 48:1 (see M27). (2) l24 source q:48:1 `teach`: 'The Arabic word for victory here can also mean an opening' is now 'The Arabic verb here can mean to open as well as to give victory', which is what the Quranic Arabic Corpus dictionary supports (it glosses the verb as both to open and to give victory, and the noun 'fath' as victory or decision); the same softening in u6.yaml investigation item m4 ('using a word linked to opening') and in the `applies` line, which now asks how an agreement that felt hard could be a clear victory. (3) l24 'The agreement stayed as it was' removed (H08). (4) l21 and u6: the Hijrah is no longer told as one collective departure (M77). (5) u6 investigation: the years on the cards and the calendar fact now name the Islam Museum's records as their source (M85). No date was changed. Unit 7: No date or name had to be removed. One historical claim was over-stated and is softened in l26: 'each narrator names the person they heard the report from' is now 'received it from' (the chain of report 3 uses forms that do not all say direct hearing), in the term `chain`, the read text, the order item and recall r2. Not taken: adding named references to the lessons' `sources` lists, because the registers are shared and may not be edited here; the references I opened are under needs_new_source.",
+   "verified": "My part only: lessons 21 to 24 and u6.yaml. Opened: the museum records in this repository (data/event/hijra.yaml, battle-of-badr.yaml, battle-of-uhud.yaml, treaty-of-hudaybiyya.yaml; data/group/ansar.yaml, muhajirun.yaml; data/place/mecca.yaml, medina.yaml); Bukhari 3905, 2731-2732, 4834, 4172, 4177, 4833 and Muslim 1786a in the open hadith dataset; Ibn Kathir's abridged tafsir on 9:40, 59:9, 3:152 and 48:1 (api.quran.com tafsir 169); Wikipedia pages Hijrah, Battle of Badr, Battle of Uhud, Treaty of al-Hudaybiya, Medina, Mecca, Ansar (Islam) and Al-Fath; corpus.quran.com dictionary for the root of 'fath'. britannica.com and sunnah.com could not be fetched. Supported and left as they were: Hijrah 622 CE and the calendar counted from it (museum; Wikipedia); Badr year 2 / 624 and Uhud year 3 / 625, named after places (museum: 17 Ramadan 2 AH at the wells of Badr, Shawwal 3 AH at Mount Uhud; Wikipedia: 13 March 624, 23 March 625); al-Hudaybiyyah year 6 / 628 (museum; Wikipedia; Ibn Kathir: Dhul-Qa'dah, sixth year); both cities in the Hejaz in western Arabia, Madinah north of Makkah (museum coordinates 24.47 N against 21.42 N; Wikipedia), once called Yathrib (Wikipedia Medina; museum); Muhajirun 'emigrants' and Ansar 'helpers' (museum; Wikipedia); 59:9 about the Ansar and 3:152-159 about Uhud (Ibn Kathir); Bukhari 3905 narrated by Aishah and 2731-2732 by al-Miswar ibn Makhramah and Marwan; the journey to visit the Ka'bah, the agreement with Quraysh and the Muslims finding its terms hard (Bukhari 2731, where the stated purpose of the journey is the Umrah, not fighting); 48:1 linked to al-Hudaybiyyah (Bukhari 4834, Anas). Not supported as written: see `change`. My part only. Al-Bukhari died 870 CE: museum record data/person/al-bukhari.yaml (256 AH / 870 CE, citing Encyclopaedia of Islam 2 and al-Subki) and en.wikipedia.org/wiki/Al-Bukhari (born 810, died 1 September 870, Sahih compiled in 846). 'More than two centuries after the events': first revelation 610 CE (en.wikipedia.org/wiki/Muhammad%27s_first_revelation), so true. Aishah a wife of Prophet Muhammad who narrated many reports, and not present when revelation began: en.wikipedia.org/wiki/Aisha (born c. 614, footnote from Ibn Sa'd: born in the fourth year of prophethood; credited with over 2,000 hadiths). Khadijah his wife: the report itself and the Wikipedia first-revelation page. Ancient House = the Ka'bah: Ma'ariful Qur'an on 22:29 at quran.com. Sacred monument at Muzdalifah: Ibn Kathir on 2:198 at quran.com. Mina near Makkah and connected to Hajj: en.wikipedia.org/wiki/Mina,_Saudi_Arabia. Britannica could not be fetched. Every dated or named claim in the five files was supported."
+  },
+  {
+   "id": "D06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "kind": "doubt",
+   "location": "adults' guide; school/test",
+   "summary": "Technical safeguarding and privacy claims",
+   "decision": "fixed",
+   "change": "The guide for adults now says what its privacy statements rest on (the build's own tests) and that nobody outside the project has audited the published site. Checked: existing tests fail on a script, link, image or audio address outside the school's own host, on any tracker name, on a form that posts, on a typed-answer field, and on a browser script that sends data or names an outside address; the host's content security policy allows only the school's own origin. A new test covers what was missing: that the stylesheet (fonts) and the drawings fetch nothing from another website."
+  },
+  {
+   "id": "D07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "kind": "doubt",
+   "location": "the 11 branching activities (lessons 1, 2, 6, 9, 12, 14, 16, 19, 22, 27, 29)",
+   "summary": "Interactive branching outcomes not fully represented in the PDF",
+   "decision": "fixed",
+   "change": "Every branching activity was exported from the revised records with every choice, outcome and follow-up question, and both reviewers read it on 16 December 2026 (the supplement at the end of each review file). ChatGPT returned 20 findings (H10, H11, M106 to M118, L17 to L21) and Gemini 6 findings and 2 doubts (G-S01 to G-S06, G-SD01, G-SD02); each is settled below."
+  },
+  {
+   "id": "D08",
+   "by": "ChatGPT",
+   "severity": "low",
+   "kind": "doubt",
+   "location": "see the review file, line 2966",
+   "summary": "Possible time-of-day reference in Qur'an 28:10",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-D01",
+   "by": "Gemini",
+   "severity": "medium",
+   "kind": "doubt",
+   "location": "is-g06.u4.l15",
+   "summary": "A doubt: is it right to list the eight groups of 9:60 with no word about how the Sunni schools differ on some of them?",
+   "decision": "fixed",
+   "change": "l15 keeps the eight groups as the verse gives them. The new `more` block ends: 'The recognised Sunni schools differ on some details, such as whether the share for those whose hearts are to be reconciled still applies. This lesson lists the groups and goes no further.' No school is named and no view is preferred.",
+   "verified": "Opened Ma'arif al-Qur'an on 9:60 at quran.com: on the share for those whose hearts are to be reconciled it reports that it lapsed (Abu Hanifah, Malik) against that it remains (al-Shafi'i, Ahmad), and it reports a difference on which slaves the freeing share covers. The doubt is sound. Listing the eight groups is itself only the verse."
+  },
+  {
+   "id": "G-D02",
+   "by": "Gemini",
+   "severity": "medium",
+   "kind": "doubt",
+   "location": "is-g06.u3.l10",
+   "summary": "Lesson 10 publishes a card, 'A fuller explanation', that says its content on puberty and washing has not been written yet.",
+   "decision": "fixed",
+   "change": "l10.yaml step 'cards': the placeholder card was removed; the step is now 'Two cards you may open' and its text 'Open either card, or neither. Nothing here asks you a question.'; the growing-up card keeps one plain sentence ('If you have a question about growing up or about washing, the right person to ask is a parent, a carer or a teacher you trust.') and takes over the removed card's reassurance that nobody is behind for not having been told yet. No bodily or medical detail was added. The safety block is unchanged. requirements.md, founder-brief.md and facts-to-verify.md now say that the placeholder card was removed.",
+   "verified": "The card was in l10.yaml step 'cards' and read 'This card has not been written yet…'. The step was titled 'Three cards you may open' and its text said 'these three cards'."
+  },
+  {
+   "id": "G-D03",
+   "by": "Gemini",
+   "severity": "medium",
+   "kind": "doubt",
+   "location": "is-g06.u7.l25",
+   "summary": "Lesson 25 turns Khadijah's words into four bullets, merging two clauses, and then asks which of them she pointed to 'according to the report', testing a summary as if it were the source.",
+   "decision": "fixed",
+   "change": "Settled with M89. l25: the list now has five bullets in the school's own words, in indirect speech, one per item of the report; its title is 'What Khadijah pointed to: our summary of the report' and its note says the report lists five things, is not quoted, and that an English version may word them differently or join two. The sort now asks 'Look back at our summary of the report. Which of these does it say Khadijah pointed to?', with categories 'In our summary of the report' / 'Not in our summary', one item for each of the five bullets (new item e7) and reworded feedback. 'Four' became 'five' in the follow-up question, its feedback, recall r2 and the paper task. u7.yaml check A item 1 asks what the lesson's summary says. A translation of her words was not added: the course rule is that no hadith translation is reproduced.",
+   "verified": "Opened the report (see M89). The Arabic lists five things after the oath: keeping ties of kinship, bearing the burden of those who cannot bear their own, giving to the one who has nothing, hosting the guest, helping in real hardship. The English in the open dataset joins the second and third as 'help the poor and the destitute'. The lesson's four bullets had merged the same two. The reviewer is right."
+  },
+  {
+   "id": "G-F01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g06.u3.l12",
+   "summary": "Lesson 12 teaches sitting and lying prayer without the note, promised by the course, that the Sunni schools differ on details.",
+   "decision": "fixed",
+   "change": "l12.yaml: source block 'applies' adds 'Sunni schools of law describe some details of sitting and lying prayer differently.'; the same clause was added to the feedback of the guided choice 'decides' (option 'able') and, shortened, to recall r1's answer. Gemini's wording about how a seated person bows and prostrates was not used because I did not open a source on that particular detail.",
+   "verified": "Opened seekersguidance.org/answers/shafii-fiqh/should-one-stand-or-remain-seated-throughout-the-prayer-if-one-cannot-prostrate-but-can-stand/ (Shaykh Muhammad Carr, checked by Shaykh Faraz Rabbani): in the Shafi'i school a person who can stand but cannot prostrate still stands, and the answer notes that the Hanafi school prefers sitting throughout. So the schools do differ on a detail. Lesson 12 had no such note. Read Bukhari 1117 in the open dataset: it gives only the order standing, sitting, on the side."
+  },
+  {
+   "id": "G-F02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g06.u1.l1",
+   "summary": "The restatement of Qur'an 49:6 softens the verse's word (fasiq) to 'someone who cannot be trusted'.",
+   "decision": "fixed",
+   "change": "Settled with M06 by one edit to l01.yaml (source block q:49:6, teach): 'a wrongdoer', then 'Muslim scholars explain it as a sinful or wicked person, which is more than someone who simply gets things wrong.' Gemini's own wording ('someone who does not care about doing what is right or telling the truth') was not used because neither commentary I opened says that; the 'applies' note already makes the step to an honest friend the lesson's own.",
+   "verified": "Same passage as M06: the snapshot (Pickthall 'evil-liver'), quran.com/49/6 ('evildoer') and the Ibn Kathir and Ma'ariful Qur'an commentaries on 49:6 at quran.com (a sinner or wicked person)."
+  },
+  {
+   "id": "G-F03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g06.u4.l13",
+   "summary": "Pickthall's 'for those who can afford it there is a ransom' in 2:184 is left unexplained, so a child may read it as paying instead of fasting.",
+   "decision": "fixed",
+   "change": "l13 listen block, gist of 2:184: 'The \"ransom\" is feeding a person in need. Scholars explain that it is for people who cannot fast, such as the very old, not a choice for those who can.' Not taken: Gemini's list of further cases (chronic illness, pregnancy, late make-up days), because the schools differ on them and the lesson does not teach the rules.",
+   "verified": "Read 2:184 in the snapshot. Opened Sahih al-Bukhari 4505 (Ibn Abbas: it is for old people without the strength to fast) and 4507 (Salamah: the earlier choice was ended by the next verse) in the open dataset, and Ibn Kathir on 2:184 at quran.com, which reports both views and says a healthy person at home fasts."
+  },
+  {
+   "id": "G-F04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g06.u1.l3",
+   "summary": "The summary of Sahih al-Bukhari 1 does not say that the report continues with the migration example.",
+   "decision": "fixed",
+   "change": "l03.yaml, source block h:bukhari-1, teach: added 'The report is longer than this summary. It goes on to an example: when a person moved to a new land for some gain in this world, or to marry, the move counts as being for that.' Written from the text of number 1 as opened, not from Gemini's sentence.",
+   "verified": "Opened Sahih al-Bukhari 1 in the open hadith dataset (cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/1.json and ara-bukhari/1.json; sunnah.com returned 403). Report number 1 continues with one example only: whoever migrated for worldly gain or to marry a woman, his migration is for what he migrated for. The clause about migrating for Allah and His Messenger, which Gemini's proposed sentence relies on, is not in the text of number 1 in either the English or the Arabic edition I opened."
+  },
+  {
+   "id": "G-F05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g06.u1.l4",
+   "summary": "In 'Match the afternoon' the categories overlap: the truth item is also a good deed, as the patience item already admits, and item 1 is said to be both faith and a good deed.",
+   "decision": "fixed",
+   "change": "Settled with M33 in l04.yaml: prompt asks for the part shown 'most clearly'; i3 now accepts good deeds as well, and i3 and i4 feedback says so; the step-read text and the sort's 'after' line now say the four parts are linked. Not taken: accepting 'Good deeds' for item 1. That item is the act of remembering, and the keeping of the promise is item 2, so accepting deeds there would remove the one distinction between faith and deeds that the task teaches; its feedback now explains this ('This moment is about what you believe... The doing comes next.').",
+   "verified": "Read the sort four-parts in l04.yaml and the engine's handling of 'also' (see M33). The truth item (i3) is an act of encouraging and is fairly a good deed too. Item 1 is 'You remember that a promise matters to Allah': it is the believing moment, and the doing is the next item (i2)."
+  },
+  {
+   "id": "G-F06",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g06.u4.l14",
+   "summary": "'Never keep eating or fasting a secret from them' could put a child in an unsafe or pressuring home at risk.",
+   "decision": "fixed",
+   "change": "l14 safety block: the sentence is removed. The block now says 'Ask a parent, a carer or another adult you trust' and 'If you feel unwell, or anyone presses you, tell an adult you trust straight away.' Not taken: Gemini's word 'stop', because telling a child to stop a fast is a ruling on that child's own case.",
+   "verified": "Read the safety block in l14 step 'repair'. The sentence was an absolute tied to 'a parent, a carer or a teacher'."
+  },
+  {
+   "id": "G-F07",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g06.u5.l18",
+   "summary": "Lesson 18 marks 'what he was placed in' as unknown and its recall answer repeats that with no mention that Qur'an 20:39 names a chest.",
+   "decision": "fixed",
+   "change": "school/content/courses/is-g06/lessons/l18.yaml: settled together with M21. Item n2 stays under 'Unknown: the passage does not say' because that label is about these seven verses, and its feedback now states what 20:39 mentions; recall r2 answer adds \"Another verse, Qur'an 20:39, mentions a chest and does not describe it.\"; the 'repair' text, the caption question and the figure caption say the same. The reeds stay an unknown with no caveat.",
+   "verified": "Same sources as M21: https://quran.com/20/39 and the corpus.quran.com translation page for 20:39. The recall answer did drop the caveat that the sort feedback carried."
+  },
+  {
+   "id": "G-F08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g06.u6.l24",
+   "summary": "In the review PDF the English of Qur'an 48:1 is printed above the Arabic and ends with a comma.",
+   "decision": "rejected",
+   "reason": "The YAML and the renderer are the same for this verse as for every other; the order seen in the PDF is an artefact of how the review PDF laid out one short right-to-left line, not something in the lesson. The comma is how the frozen translation ends this verse; Qur'an text and its translation are never edited. No text changed.",
+   "verified": "Read l24.yaml: the block is `type: source`, `ref: \"q:48:1\"`, `teach`, `applies`, the same shape as the q:9:40 block in l21 and the q:59:9 block in l22. Read the renderer (school/src/lib/render/blocks.mjs and pages.mjs, case \"source\"): for every verse it prints the Arabic paragraph first and the English after it, with no case for a particular verse. Read 48:1 in the snapshot: Pickthall's English is 'Lo! We have given thee (O Muhammad) a signal victory,' and ends with a comma because his sentence runs on into 48:2."
+  },
+  {
+   "id": "G-L01",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 98",
+   "summary": "Table of Contents numbering glitch (missing tens digits)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L02",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 106",
+   "summary": "Numbering typo on Course page lesson list",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L03",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 114",
+   "summary": "Repeated grammatical typo in Pickthall's Qur'an 5:6 translation",
+   "decision": "fixed",
+   "change": "Same defect as ChatGPT's M02 (medium) and settled with it: Qur'an 5:6 now reads \"wash your faces\", as the 1930 printing has it."
+  },
+  {
+   "id": "G-L04",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 124",
+   "summary": "Typo in Pickthall's Qur'an 103:2 translation",
+   "decision": "fixed",
+   "change": "Same defect as ChatGPT's M01 (medium) and settled with it: Qur'an 103:2 now reads \"man is in a state of loss\"."
+  },
+  {
+   "id": "G-L05",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 134",
+   "summary": "Missing space in Qur'an 67:1 Pickthall translation",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L06",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 142",
+   "summary": "Punctuation error in feedback string",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L07",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 150",
+   "summary": "Missing space in Unit 2 Summary heading",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L08",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 211",
+   "summary": "Typo in Pickthall's English translation of Qur'an 28:26 (in instead of is)",
+   "decision": "fixed",
+   "change": "Same defect as ChatGPT's M02 (medium) and settled with it: Qur'an 28:26 now reads \"is the strong\"."
+  },
+  {
+   "id": "G-L09",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 219",
+   "summary": "OCR / extraction typo Linfer instead of I infer in worked example cards",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L10",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 227",
+   "summary": "Punctuation error in Pickthall's English translation of Qur'an 28:8 (comma before Lo!)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L11",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 235",
+   "summary": "Inconsistent punctuation in Lesson 21 title and Qur'an 9:40 verse number misprint",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L12",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 243",
+   "summary": "Record IDs use 1 instead of l (117–124 instead of l17–l24)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L13",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 251",
+   "summary": "Missing space after Prophet Muhammad (honorific ligature spacing in PDF) and replacement glyph in file paths",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L14",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 259",
+   "summary": "Extra space before punctuation in Unit 5 Lesson 20 header and stray Arabic characters ([Arabic text not kept]) in Lesson 19",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-S01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g06.u2.l6",
+   "summary": "Source accuracy / Qur'an paraphrase precision (Activity 3, Lesson 6: \"Four lines, no picture\", p. 4–5)",
+   "decision": "fixed",
+   "change": "The gloss is now marked the same way everywhere in lesson 6: the surah's second line is given as \"all depend on Allah\", and \"He needs no one\" appears only as what scholars explain about that line (worked example, two branching follow-ups, the recall answer and the challenge answer)."
+  },
+  {
+   "id": "G-S02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "is-g06.u3.l12, branching activity, choice 3",
+   "summary": "Source accuracy / Unanchored text reference (Activity 5, Lesson 12: \"A chair if you need it\", p. 8)",
+   "decision": "fixed",
+   "change": "The outcome now names the report: \"the report in this lesson (Sahih al-Bukhari 1117, narrated by Imran ibn Husayn)\"."
+  },
+  {
+   "id": "G-S03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "supplement PDF, activity headings",
+   "summary": "Consistency / Record ID & header typos (Activities 3–11, pp. 4–16)",
+   "decision": "rejected",
+   "reason": "Not a defect of the course. Every record id is written is-g06.u<unit>.l<lesson> with a zero and a lower-case L (the checker requires the pattern); the supplement's typeface made the zero and the L look like the letter o and the digit 1."
+  },
+  {
+   "id": "G-S04",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 464",
+   "summary": "Pedagogy / Leading wording on \"wrong\" options (Activity 6, Lesson 14: \"Three homes, one evening\", p. 9)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-S05",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 472",
+   "summary": "Age-suitability / Tone & nuance (Activity 7, Lesson 16: \"Two notices\", p. 11)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-S06",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 480",
+   "summary": "Formatting / OCR line-wrap artifacts in the supplement export (Multiple pages)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-SD01",
+   "by": "Gemini",
+   "severity": "low",
+   "kind": "doubt",
+   "location": "see the review file, line 490",
+   "summary": "Activity 8, Lesson 19: \"At the water of Midian\", p. 12: In Choice 3, the outcome says \"Search verses 22 to 28... There is no stone.\" That is accurate for Surah Al-Qasas (28:22–28) — the well-known detail of lifting a",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-SD02",
+   "by": "Gemini",
+   "severity": "low",
+   "kind": "doubt",
+   "location": "see the review file, line 492",
+   "summary": "Activity 9, Lesson 22: \"The shared tap\", p. 13: Choice 2's outcome states \"Each of the ten families now has 27 minutes less.\" That assumes the original 10 families split a 12-hour daylight window (720 min / 1",
+   "decision": "deferred-low",
+   "note": "Answer to the doubt, no change made: lesson 22's setup says that the tap is shared during twelve hours of daylight, which is where the 27 minutes come from."
+  },
+  {
+   "id": "G3-F01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Sources page; sources/quran.snapshot.json",
+   "summary": "Missing Commit Hash in Production Source Register",
+   "decision": "fixed",
+   "change": "tools/snapshot-quran.mjs now records the commit of the museum's records the verses were copied from (source.commit); the Sources page prints it; the checker refuses a snapshot that lacks it; a test covers both. The snapshot was rewritten and `snapshot-quran --verify` passed (90 verses)."
+  },
+  {
+   "id": "G3-F02",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "sources/hadith.yaml (Sahih Muslim 8); lesson 5",
+   "summary": "Unresolved Content Conflict in Sahih Muslim 8 (hadith.yaml)",
+   "decision": "fixed",
+   "change": "Settled for the lessons: lesson 5 follows the long report narrated by Umar ibn al-Khattab through his son Abdullah, the first report of the Book of Faith (also numbered 8a), which the AI read in full in an open hadith dataset on 16 December 2026; the register entry now says so, names the narrator and what the report says. What stays open is outside the school: the museum's own record of this report carries the shorter wording of Abu Hurayrah beside a summary of Umar's version. The school does not show that text; the mismatch was reported to the founder and the museum record was not edited."
+  },
+  {
+   "id": "G3-F03",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "sources (Qur'an 103:2)",
+   "summary": "Unverified Typo in Pickthall Translation of Qur'an 103:2",
+   "decision": "fixed",
+   "change": "Qur'an 103:2 is now shown as the 1930 printing has it (\"man is in a state of loss\"), page 667. Checked by the AI that maintains the course on the page images of the 1930 London printing (archive.org scan); no person has repeated the check."
+  },
+  {
+   "id": "G3-F04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Sources page",
+   "summary": "Internal File Path Exposed in Student-Facing Text",
+   "decision": "fixed",
+   "change": "The works register is written for readers: no status or rights line names a file of the repository any more, and a test fails if the Sources page prints a file name."
+  },
+  {
+   "id": "G3-F05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "review PDF, Unit 7 pages",
+   "summary": "Missing [the honorific] Honorific Ligature ([honorific sign]) in PDF Text Layer",
+   "decision": "rejected",
+   "reason": "Not a defect of the course. The honorific is never typed in a record (a rule of the museum, and checked: no record of the course contains the character); the page adds it after \"Prophet Muhammad\" by one rule for every unit, and a test checks that it is added after the full name and nowhere else. What the reviewer saw is how the review PDF's text layer gave the sign on some pages."
+  },
+  {
+   "id": "G3-F06",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "sources (Qur'an 83:3), lesson 30",
+   "summary": "Awkward English Phrasing in Qur'an 83:3 Translation",
+   "decision": "fixed",
+   "change": "Qur'an 83:3 is now shown as the 1930 printing has it (\"or weigh for them\"), page 640. Checked by the AI that maintains the course on the page images of the 1930 London printing (archive.org scan); no person has repeated the check."
+  },
+  {
+   "id": "G3-F07",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "review PDF, exhibition pages",
+   "summary": "Broken/Garbled Punctuation Encoding in Exhibition Page",
+   "decision": "rejected",
+   "reason": "Not a defect of the course. exhibition.yaml holds plain hyphens and apostrophes (checked: no unusual character in any record of the course); the replacement characters come from the PDF's text extraction. The cards running together in the review PDF is ChatGPT's low finding L06 and is deferred with it."
+  },
+  {
+   "id": "G3-F08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "review PDF, refresher 1",
+   "summary": "Unescaped LaTeX Math Delimiters in Quick Refresher 1",
+   "decision": "rejected",
+   "reason": "Not a defect of the course. The refresher card reads: Take \"Qur'an 103:1-3\". There is no dollar sign and no LaTeX anywhere in the course records (checked); the delimiters appeared in the reviewer's reading of the PDF."
+  },
+  {
+   "id": "G3-F09",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 360",
+   "summary": "OCR / Glyph Substitution in AI Draft Disclaimer (Al instead of AI)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G3-F10",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 368",
+   "summary": "Missing Closing Single Quotation Mark",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G3-F11",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 376",
+   "summary": "Duplicated Heading Text in \"Without a screen\" Sections",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G3-F12",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 384",
+   "summary": "Stray Punctuation in Action Links (Printable version. Answers)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G3-F13",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 392",
+   "summary": "Stray 0 and OOOOOOOOOO Artefacts in Diagram Captions",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G3-F14",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file, line 400",
+   "summary": "Clipped Right-Edge Text in Screenshots / Print Capture",
+   "decision": "deferred-low"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Fable 5.2 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

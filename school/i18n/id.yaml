@@ -34,7 +34,7 @@ foot:
   promise: "Gratis untuk semua orang, tanpa mendaftar, tanpa iklan, dan tanpa pelacakan. Setiap pelajaran terbuka untuk semua orang."
   english: "Kursus dalam bahasa Inggris"
   edition: "Edisi {edition}"
-  licence: "Bebas dibagikan dengan menyebutkan sumber (CC BY-SA 4.0)"
+  licence: "Teks dan gambar pelajaran: bebas dibagikan dengan menyebutkan sumber (CC BY-SA 4.0). Teks Al-Qur’an dan makna bahasa Inggrisnya memiliki ketentuan sendiri: lihat Sumber."
 draft:
   band: "Pratinjau draf. Belum ada guru atau ulama yang meninjau pelajaran ini. Bukan untuk mengajar."
   fixture: "Versi uji coba. Data ini fiktif dan hanya ada untuk pengujian."
@@ -184,7 +184,8 @@ fig:
 source:
   surah: "Surah"
   arabicCredit: "Teks Arab: Tanzil Project, teks Utsmani, ditampilkan tanpa perubahan,"
-  translationCredit: "Makna bahasa Inggris: Marmaduke Pickthall, 1930 (domain publik)."
+  translationCredit: "Makna bahasa Inggris: Marmaduke Pickthall, 1930."
+  opening: "Teks Arab diawali dengan basmalah yang membuka surah. Makna bahasa Inggris di bawah ini tidak mengulanginya."
   teach: "Apa yang bisa kita pelajari dari sini"
   applies: "Cara kita memakainya di sini"
   noRecitation: "Bacaan untuk halaman ini belum direkam. Mintalah seseorang yang bacaannya bagus untuk membacakannya untukmu."
@@ -329,8 +330,8 @@ state:
   visited: "Sudah dikunjungi"
   finished: "Selesai"
   practice: "Berlatih dengan bantuan"
-  explain: "Bisa menjelaskan"
-  apply: "Bisa menerapkan"
+  explain: "Dijawab tanpa bantuan"
+  apply: "Dipakai dalam situasi baru"
   later: "Ingat lagi kemudian"
 continue:
   label: "Lanjutkan"

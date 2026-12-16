@@ -9,10 +9,10 @@ outcome:
   can: choose words that help someone without embarrassing them, and explain the choice
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: mock, term: mock, plain: "to make fun of someone in a way that hurts them" }
-  - { id: backbite, term: backbite, plain: "to say something about a person behind their back that they would hate to hear" }
+  - { id: backbite, term: backbite, plain: "to say something about a person behind their back that they would hate to hear, even if it is true" }
   - { id: dignity, term: dignity, plain: "the respect that every person deserves" }
 sources: ["q:49:11-12", "h:bukhari-6018"]
 
@@ -59,6 +59,9 @@ steps:
         term: mock
       - type: gloss
         term: backbite
+      - type: text
+        text: |
+          Muslim scholars explain that backbiting is about true things. Making up something untrue is a different wrong.
       - type: source
         ref: "h:bukhari-6018"
         teach: |
@@ -82,7 +85,7 @@ steps:
         id: case
         evidence: guided
         prompt: The nickname is in the class chat. What do you do?
-        note: You can open every choice and change your mind. Nothing is marked against you.
+        note: "You can open every choice and change your mind. Nothing is marked against you. If a nickname keeps being used, or someone feels unsafe, tell a trusted adult. You do not have to stop it alone."
         branches:
           - id: laugh
             label: Add a laughing face
@@ -157,7 +160,7 @@ steps:
               items:
                 - { id: i1, text: "A quiet word at break: \"It's said eye-land.\"", category: helps, feedback: "True, private, and useful for tomorrow." }
                 - { id: i2, text: "Using the nickname \"just once\".", category: hurts, feedback: "Every use keeps the nickname alive." }
-                - { id: i3, text: "Telling a friend, when Dani is not there, how badly Dani reads.", category: hurts, feedback: "This is speaking about someone behind their back. It helps nobody read better." }
+                - { id: i3, text: "Telling a friend, when Dani is not there, how badly Dani reads.", category: hurts, feedback: "This is speaking about someone behind their back. Even if it is true, it helps nobody read better." }
                 - { id: i4, text: "Asking Dani, \"Want to go through the page together?\"", category: helps, feedback: "An offer, not a judgement. Dani can say yes or no." }
               after: "Now go back to the choices. Which one gives Dani help without an audience?"
               hint: "Ask of each reply: is it true, is it kind, and who hears it?"
@@ -196,9 +199,9 @@ steps:
       - type: gloss
         term: dignity
       - type: safety
-        title: If the name-calling goes on
+        title: If someone is called names
         text: |
-          If someone is called names again and again, or is afraid to come to class, tell a trusted adult. Telling is not disloyal or unkind. It is getting help for someone who needs it.
+          If someone calls you or another person names, embarrasses you or makes you feel unsafe, you can tell a trusted adult straight away. You do not have to wait for it to happen again. Telling is not disloyal or unkind. It is getting help for someone who needs it. Muslim scholars explain that the warning about backbiting does not cover telling someone who can stop a harm.
 
   - id: transfer
     title: Try somewhere new

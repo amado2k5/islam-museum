@@ -9,11 +9,11 @@ outcome:
   can: mark the reported words, the narrator and the collection in a report, and explain that a narrator can describe somebody else's words
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: narrator, term: narrator, plain: "a person who passes a report on to others" }
   - { id: compiler, term: compiler, plain: "a scholar who gathers many reports into one collection" }
-  - { id: chain, term: chain, plain: "the list of a report's narrators, each one naming the person they heard it from" }
+  - { id: chain, term: chain, plain: "the list of a report's narrators, in order, each one naming the person they received it from" }
 sources: ["h:bukhari-3", "w:museum-records"]
 
 steps:
@@ -58,6 +58,7 @@ steps:
       - type: figure
         asset: u7-three-links
         state: before
+        caption: "Three roles in one report, in order of time. This is not the report's full chain of narrators."
       - type: gloss
         term: narrator
       - type: gloss
@@ -70,11 +71,13 @@ steps:
           Here we are not studying the reassurance. We are using this report to practise one skill: finding the three roles.
       - type: text
         text: |
-          *Whose words?* The words of reassurance in the report are Khadijah's. She was the wife of Prophet Muhammad.
+          *Whose words?* The words of reassurance in the report are Khadijah's. She was the wife of Prophet Muhammad. A report can also tell what someone did, or what its narrator saw.
 
           *Who narrated?* Aishah, a wife of Prophet Muhammad, who narrated many reports. She was not present when these events happened. She passed on what she had learned about them.
 
-          *Who compiled?* Al-Bukhari, a scholar who died in 870 CE. He gathered his collection more than two centuries after the events. That is why the *chain* matters: each narrator names the person they heard the report from, link by link.
+          *Who compiled?* Al-Bukhari, a scholar who died in 870 CE. He gathered his collection more than two centuries after the events.
+
+          So the three links in the picture are three roles. They are not the report's full *chain*. Five more narrators stand between Aishah and al-Bukhari. The chain names them all, and scholars study how each one received the report.
       - type: gloss
         term: chain
       - type: example
@@ -85,6 +88,11 @@ steps:
           - { label: The number, text: "3. With it, anyone can find the same report." }
           - { label: The narrator, text: "Aishah. Her name follows the words \"narrated by\"." }
           - { label: The reported words, text: "Khadijah's reassurance. She is the one speaking inside the report." }
+      - type: more
+        title: The narrators between
+        text: |
+          In Sahih al-Bukhari, report number 3 begins with its chain. Al-Bukhari names the narrator he received the report from. That narrator names the one before, and so on, back to Aishah. The narrator next to Aishah in this chain is Urwah ibn al-Zubayr, who passed the report on from her. The picture of three links leaves these five narrators out, to keep the three roles easy to see.
+        source: "h:bukhari-3"
       - type: more
         title: Where the date comes from
         text: |
@@ -104,7 +112,7 @@ steps:
           - { id: speak, text: "Khadijah speaks words of reassurance." }
           - { id: compile, text: "Al-Bukhari gathers the report into his collection." }
           - { id: narrate, text: "Aishah narrates the report." }
-          - { id: pass, text: "Later narrators pass it on, each naming the person they heard it from." }
+          - { id: pass, text: "Later narrators pass it on, each naming the person they received it from." }
         orders:
           - [speak, narrate, pass, compile, read]
         why: "The words come first. Then the narrator passes them on. More narrators carry the report, each naming the one before. More than two centuries later the compiler gathers it into a collection, and that is where a reader finds it today."
@@ -129,6 +137,7 @@ steps:
       - type: figure
         asset: u7-three-links
         state: after
+        caption: "Three roles in one report, in order of time. This is not the report's full chain of narrators."
 
   - id: repair
     title: Repair the note
@@ -189,7 +198,7 @@ steps:
             - id: passed
               text: He passed on words that somebody else had said.
               correct: true
-              feedback: "Right. That is what a narrator does. The words stay the speaker's, however many people pass them on."
+              feedback: "Right. A narrator passes a report on, and here the report is his grandmother's words. They stay hers, however many people pass them on."
             - id: last
               text: His name comes after the weaver's on the label.
               feedback: "Position on the label does not decide it. Dr Lim's name comes later still. Ask what each person did."
@@ -197,7 +206,7 @@ steps:
               text: He is a member of the weaver's family.
               feedback: "Being family is how he came to hear the words. It is not what makes him the narrator. Passing the words on does."
         unsure: "Three people, three verbs: said, told, edited. Which verb belongs to a narrator?"
-        hint: "A narrator is someone who passes another person's words on."
+        hint: "A narrator passes a report on. On this label, the report is somebody else's words."
         retry:
           prompt: "Another one. A radio host reads out a letter: \"Our listener Sara writes that her teacher once told the class, 'Mistakes are how we learn.'\" Whose words are 'Mistakes are how we learn'?"
           options:
@@ -207,9 +216,9 @@ steps:
 
 recall:
   - { id: is-g06.u7.l26.r1, q: "In Sahih al-Bukhari number 3, who is the narrator, whose words of reassurance are reported, and who is the compiler?", a: "Aishah is the narrator. The words of reassurance are Khadijah's. Al-Bukhari is the compiler of the collection." }
-  - { id: is-g06.u7.l26.r2, q: "What is a chain of narrators, and why does it matter for a collection like al-Bukhari's?", a: "It is the list of a report's narrators, each naming the person they heard it from. Al-Bukhari lived more than two centuries after the events, so the chain shows how each report reached him." }
+  - { id: is-g06.u7.l26.r2, q: "What is a chain of narrators, and why does it matter for a collection like al-Bukhari's?", a: "It is the list of a report's narrators, in order, each naming the person they received it from. Al-Bukhari lived more than two centuries after the events, so the chain shows how each report reached him. Scholars study how each narrator received it." }
 
 paper:
   title: Without a screen
   text: |
-    Draw three linked rings in a row. Label them "Whose words", "Narrator" and "Compiler". Under the rings, write the three names for report number 3: Khadijah, Aishah and al-Bukhari. Do the same for the newsletter line: the captain, Noor and Mr Okafor. Then finish this sentence in your own words: "A narrator can…"
+    Draw three linked rings in a row. Label them "Whose words", "Narrator" and "Compiler". Above them write: "Three roles, not the full chain." Under the rings, write the three names for report number 3: Khadijah, Aishah and al-Bukhari. Do the same for the newsletter line: the captain, Noor and Mr Okafor. Then finish this sentence in your own words: "A narrator can…"

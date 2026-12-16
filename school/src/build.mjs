@@ -4,7 +4,7 @@
 //   node src/build.mjs --target release    the public edition: approved by named people (D10), or released on its AI review (D20)
 //   node src/build.mjs --target fixture    preview plus the fictional expansion fixtures (tests)
 // The same inputs always give the same bytes: no clock, no random values, sorted lists.
-import { rmSync, readFileSync, copyFileSync, mkdirSync } from "node:fs";
+import { rmSync, readFileSync, copyFileSync, mkdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { execFileSync } from "node:child_process";
 import { pathToFileURL } from "node:url";
@@ -20,6 +20,9 @@ import { robots, sitemaps, llms, webManifest, podcastFeed } from "./lib/discover
 import { searchIndex, ALIASES } from "./lib/search.mjs";
 import { emblem, LOCALE_NAMES, HOST } from "./lib/render/shell.mjs";
 import * as P from "./lib/render/pages.mjs";
+
+// The font families the stylesheet bundles (src/styles/fonts.css). Each ships with the text of its licence.
+const FONT_FAMILIES = ["atkinson-hyperlegible-next", "noto-naskh-arabic", "noto-nastaliq-urdu", "amiri-quran"];
 
 export const SCHEMA_VERSION = 1;
 const TARGETS = ["preview", "release", "fixture"];
@@ -120,6 +123,13 @@ export async function buildSite(opts = {}) {
   ctx.assets = { css: built["site.css"], ui: built["ui.js"], app: built["app.js"] };
   await esbuild({ absWorkingDir: SCHOOL, entryPoints: ["src/client/sw.js"], outfile: join(out, "sw.js"), bundle: true, minify: true, format: "iife", target: ["es2020"], legalComments: "none", logLevel: "silent", define: { __SCHOOL__: JSON.stringify({ offline: client.offline }) } });
   emitted.set("sw.js", true);
+
+  // The Open Font Licence asks that its text travels with the fonts: one file per family, beside them.
+  for (const family of FONT_FAMILIES) {
+    const licence = join(SCHOOL, "node_modules", "@fontsource", family, "LICENSE");
+    if (!existsSync(licence)) return { ok: false, stage: "fonts", errors: [`the licence text of the font "${family}" is missing (node_modules/@fontsource/${family}/LICENSE): fonts are not shipped without it`] };
+    emit(`assets/fonts/licences/${family}.txt`, readFileSync(licence, "utf8"));
+  }
 
   // 5. Brand files.
   emit("favicon.svg", `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="10" fill="#0b6b63"/><g fill="#fdfaf3">${emblem().replace(/^<svg[^>]*>|<\/svg>$/g, "").replace(/ class="em-book"/g, "").replace(/ class="em-door"/, ' fill="#0b6b63"').replace(/ class="em-path"/, ' stroke="#e9b949" stroke-width="2" stroke-linecap="round" fill="none"')}</g></svg>\n`);

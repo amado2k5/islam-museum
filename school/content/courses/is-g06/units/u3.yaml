@@ -7,11 +7,11 @@ intro: |
   Prayer starts before its first word. In this unit you find out why people in different towns face different ways, how getting a place and yourself ready helps, what the opening surah of the Qur'an says, and how to make room for someone who needs support.
 lessons: [is-g06.u3.l9, is-g06.u3.l10, is-g06.u3.l11, is-g06.u3.l12]
 likely_error: "Thinking that Muslims worship the Ka'bah because they face it when they pray."
-repair: "Keep two things apart. The Ka'bah is the direction: every Muslim turns toward it in prayer. Allah alone is the One worshipped. Nobody prays to the building."
+repair: "Keep two things apart. The Ka'bah is the direction: Muslims turn toward it in prayer. Allah alone is the One worshipped. Nobody prays to the building."
 summary_points:
   - "The qiblah is the direction of the Ka'bah in the Sacred Mosque in Makkah. The place is the same for everyone, so the compass direction depends on where you stand."
-  - "Muslims face the Ka'bah and worship Allah alone. The direction is not the One worshipped."
-  - "Qur'an 5:6 names four parts for washing before prayer: the face, the hands and arms to the elbows, the head, and the feet to the ankles. Schools of law describe some details differently."
+  - "Muslims face the Ka'bah in prayer and worship Allah alone. The direction is not the One worshipped. Scholars explain a few special cases, such as some voluntary prayers on a journey."
+  - "Qur'an 5:6 names four parts for wudu: washing the face, washing the hands and arms to the elbows, wiping the head, and washing the feet to the ankles. Schools of law describe some details differently."
   - "Surah al-Fatihah praises Allah, says that He alone is worshipped and asked for help, and asks for guidance on the straight path."
   - "Prayer is fitted to what a person is able to do. Make space quietly, ask no personal questions, and take questions about your own situation to a trusted adult."
 key_visual: u3-three-towns
@@ -72,7 +72,7 @@ investigation:
         - type: order
           id: route
           evidence: guided
-          prompt: Put the visitor's route in order for this room.
+          prompt: This visitor wants to make wudu before praying. Put the visitor's route in order for this room.
           items:
             - { id: path, text: "Walk along the clear path." }
             - { id: wash, text: "Follow the sign to the washing area in the corridor." }
@@ -80,7 +80,8 @@ investigation:
             - { id: shoes, text: "Come in and leave shoes on the shelf by the door." }
           orders:
             - [wash, shoes, path, place]
-          why: "In this room the washing area is out in the corridor, so a visitor reaches it before coming in. The shoe shelf is just inside the door, the path leads on from it, and the mats and chairs are at the end of the path. Another building might need a different order."
+            - [shoes, wash, path, place]
+          why: "The washing area is out in the corridor, so this visitor washes before taking the path to the mats. Shoes may go on the shelf by the door before the wash or after it: both orders are right. The path leads on from the door, and the mats and chairs are at its end. A visitor who already has wudu leaves out the washing, and another building might need a different order."
           hint: "Which of the four is outside the room?"
         - type: choice
           id: arrow
@@ -174,27 +175,28 @@ checks:
       - id: is-g06.u3.ca.2
         goal: is-g06.u3.o11
         kind: meaning
-        rationale: "Meaning of verse 5 of Surah al-Fatihah from lesson 11: worship and help, before the request."
+        rationale: "Meaning of verse 5 of Surah al-Fatihah from lesson 11: worship and help, set against the praise before it and the request after it."
         type: choice
         prompt: "Verse 5 of Surah al-Fatihah speaks to Allah and says that He alone is worshipped and He alone is asked for help. What is that verse doing?"
         options:
           - { id: devotion, text: "Saying whom the reader worships and relies on, before the request is made.", correct: true, feedback: "Yes. Verse 5 comes after the praise and just before the request for guidance." }
           - { id: request, text: "Making the surah's request: to be guided on the straight path.", feedback: "That request comes next, in verse 6. Verse 5 comes just before it." }
-          - { id: story, text: "Telling the story of people who lived long before us.", feedback: "No story is told in this verse. It is the reader speaking directly to Allah." }
-        unsure: "Is the verse about Allah, spoken to Allah, or a request?"
-        hint: "The verse uses the word \"alone\" twice."
+          - { id: story, text: "Carrying on the praise of the first four verses, which are about Allah.", feedback: "Verses 1 to 4 are praise: they are about Allah. Verse 5 does something new. Ask who is being spoken to now, and what the reader says." }
+        unsure: "Say the three parts of the surah to yourself, in order. Which part does verse 5 belong to?"
+        hint: "Think of the shape of the surah. What do the verses before verse 5 do, and what does the verse after it do?"
       - id: is-g06.u3.ca.3
         goal: is-g06.u3.o10
         kind: source
+        show: "q:5:6"
         rationale: "Source use from lesson 10: what Qur'an 5:6 says the washing is for, without adding to the verse."
         type: choice
         prompt: "Near its end, Qur'an 5:6 says what the washing before prayer is for. Which answer keeps to the verse?"
         options:
-          - { id: purify, text: "Not to burden people, but to purify them and complete Allah's favour to them, so that they give thanks.", correct: true, feedback: "Yes. That is how the verse ends: no burden, purifying, favour and thanks." }
-          - { id: burden, text: "To set people a hard task that they must finish before they are allowed to pray.", feedback: "The verse says the opposite: Allah does not want to place a burden on people." }
-          - { id: visitors, text: "To keep the prayer room looking clean and tidy for the people who visit it.", feedback: "A tidy room is useful, but the verse is speaking about the person: being purified and giving thanks." }
+          - { id: purify, text: "To purify people and complete Allah's favour to them, so that they give thanks, and not to burden them.", correct: true, feedback: "Yes. That is how the verse ends: no burden, purifying, favour and thanks." }
+          - { id: burden, text: "To give people a rule to complete, so that they are allowed to begin the prayer.", feedback: "The verse does ask for the washing. But near its end it gives a reason, and the reason is not a rule to get through. Read what it says Allah wants for people." }
+          - { id: visitors, text: "To wash the day's dirt off people's skin, so that they are clean when they stand to pray.", feedback: "Being clean is part of it, but the verse says more. Scholars explain that the purifying in this verse is more than washing off dirt. Read its last sentence: what else does it name?" }
         unsure: "Does the verse describe the washing as a weight, or as something good for the person?"
-        hint: "Read the last sentence of the verse again. Is it about a room or about people?"
+        hint: "Read the last sentence of the verse shown with this question. List everything it says about why. Then check each answer against your list: is anything added, or left out?"
       - id: is-g06.u3.ca.4
         goal: is-g06.u3.o12
         kind: apply
@@ -203,10 +205,10 @@ checks:
         prompt: "At a school event a prayer space is set up in the gym. A parent arrives using a walking frame. What is the considerate thing for a helper to do?"
         options:
           - { id: chair, text: "Put a chair in a clear spot nearby and say that it is there if it is wanted.", correct: true, feedback: "Yes. The help is offered, the choice stays with the parent, and nobody is asked to explain anything." }
-          - { id: ask, text: "Ask the parent what their medical condition is, to decide whether a chair is allowed.", feedback: "A helper has no need to know, and no right to decide. The report makes ability the deciding factor, and the person knows their own." }
-          - { id: wait, text: "Wait to see whether the parent asks for help in front of everyone.", feedback: "That makes the parent ask in public. A chair placed quietly within reach means nobody has to ask." }
-        unsure: "Which choice helps without making the parent explain anything?"
-        hint: "An offer can be made without a question."
+          - { id: ask, text: "Ask the parent kindly whether standing is hard for them, so that you know if a chair is needed.", feedback: "It is kindly meant, but it is still a question about the parent's body, asked in a busy gym. A helper has no need to know. The person knows their own ability." }
+          - { id: wait, text: "Do nothing unless the parent asks, so that no fuss is made and nobody is embarrassed.", feedback: "Not making a fuss is a good wish. But then the parent has to ask, perhaps with others listening. Think of help that needs no asking." }
+        unsure: "Picture the parent arriving at the gym. What might they need? What might they not want to be asked?"
+        hint: "A helper does not need to know why someone might want a chair. Ask of each choice: who has to speak first, and what do they have to say?"
       - id: is-g06.u3.ca.5
         goal: transfer
         kind: apply
@@ -216,7 +218,7 @@ checks:
         options:
           - { id: face, text: "\"Muslims face the Ka'bah when they pray. They worship Allah alone.\"", correct: true, feedback: "Yes. It keeps the direction and corrects what is worshipped." }
           - { id: holy, text: "\"Muslims pray to the Ka'bah because it is their most honoured building.\"", feedback: "This keeps the mistake and adds a reason for it. The Ka'bah is honoured, but nobody prays to it." }
-          - { id: any, text: "\"Muslims can face any direction, so the Ka'bah is not important.\"", feedback: "The direction does matter: Qur'an 2:144 tells the Muslims to turn toward the Sacred Mosque wherever they are. The correction is about what is worshipped, not about dropping the direction." }
+          - { id: any, text: "\"Muslims worship Allah alone. The Ka'bah has no part in their prayer.\"", feedback: "The first sentence is right. But the Ka'bah does have a part: Qur'an 2:144 tells the Muslims to turn toward the Sacred Mosque wherever they are. The correction is about what is worshipped, not about dropping the direction." }
         unsure: "What is wrong with the label: the direction, or what it says is worshipped?"
         hint: "Keep what the label gets right. Change only what it gets wrong."
   b:
@@ -228,11 +230,11 @@ checks:
         kind: recall
         rationale: "Recall of the four parts named in Qur'an 5:6, with the two limits the verse gives, from lesson 10. It does not test any detail on which schools of law differ."
         type: choice
-        prompt: "Which list gives the four parts that Qur'an 5:6 names for washing before prayer?"
+        prompt: "Which list gives the four parts of the body that Qur'an 5:6 names for wudu?"
         options:
-          - { id: four, text: "The face, the hands and arms up to the elbows, the head, and the feet up to the ankles.", correct: true, feedback: "Yes. Those are the four parts the verse names. Schools of law describe some other details differently." }
-          - { id: hands, text: "The face, the hands up to the wrists, the head, and the feet all the way up to the knees.", feedback: "The four parts are right, but the two limits are not. Read the verse again: where does the washing of the arms stop, and where does the washing of the feet stop?" }
-          - { id: knees, text: "The face, the knees, the shoulders and the feet.", feedback: "Knees and shoulders are not named in the verse. Two of these four are right. Look for the other two." }
+          - { id: four, text: "The face, the hands and arms up to the elbows, the head, and the feet up to the ankles.", correct: true, feedback: "Yes. Those are the four parts the verse names. The face, the arms and the feet are washed, and the head is wiped. Schools of law describe some other details differently." }
+          - { id: hands, text: "The face, the hands up to the wrists, the head, and the feet up to the ankles.", feedback: "The four parts are right, and so is one limit. The other limit is not. Think again: how far up the arm does the verse say the washing goes?" }
+          - { id: knees, text: "The face, the hands and arms up to the elbows, the head, and the legs up to the knees.", feedback: "Three parts are right, and so is one limit. The last part is not. Think again: which part does the verse name last, and where does its washing stop?" }
         unsure: "Which parts does the verse name, and where does it say the washing stops?"
         hint: "The verse gives two limits for the washing: one on the arm and one on the leg."
       - id: is-g06.u3.cb.2
@@ -250,6 +252,7 @@ checks:
       - id: is-g06.u3.cb.3
         goal: is-g06.u3.o12
         kind: source
+        show: "h:bukhari-1117"
         rationale: "Source use from lesson 12: the order of the three positions in the report cited as Bukhari 1117."
         type: order
         prompt: "A report in Sahih al-Bukhari (number 1117) names three positions for prayer. Put them in the order the report gives, beginning with the one asked of a person who is able."
@@ -284,10 +287,10 @@ checks:
         type: choice
         prompt: "A prayer mat in a shop has a small picture of the Ka'bah woven into it. A shopper says, \"That's what they pray to.\" What is the accurate thing to say?"
         options:
-          - { id: face, text: "\"It shows the direction they face. They pray to Allah alone, not to a building or a picture.\"", correct: true, feedback: "Yes. The picture stands for a direction. Worship is for Allah alone." }
+          - { id: face, text: "\"It is a picture of the Ka'bah, the building they turn toward in prayer. They pray to Allah alone.\"", correct: true, feedback: "Yes. The picture shows the building that Muslims turn toward. A picture cannot point the way: people face the real Ka'bah, with or without a picture on the mat. Worship is for Allah alone." }
           - { id: home, text: "\"Yes. The picture lets them pray to the Ka'bah when they are at home and far away from Makkah.\"", feedback: "Nobody prays to the Ka'bah, in a picture or in Makkah. It is the direction that is faced." }
-          - { id: visit, text: "\"Not quite. They pray to the Ka'bah only when they visit Makkah.\"", feedback: "Not there either. In Makkah or anywhere else, the Ka'bah is the direction and Allah alone is worshipped." }
+          - { id: visit, text: "\"Not quite. They pray to the Ka'bah only when they are in Makkah and can see it.\"", feedback: "Not there either. In Makkah or anywhere else, the Ka'bah is the direction and Allah alone is worshipped." }
         unsure: "Is facing something the same as praying to it?"
-        hint: "Think about what the picture on the mat is for."
+        hint: "Think about what the picture shows, and about who is worshipped."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }

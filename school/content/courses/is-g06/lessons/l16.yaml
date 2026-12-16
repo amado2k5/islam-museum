@@ -9,7 +9,7 @@ outcome:
   can: choose and rewrite a donation announcement so that it protects the dignity of the people who gave and the people who received
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: dignity, term: dignity, plain: "a person's worth and self-respect, which nobody should be made to lose" }
   - { id: favour, term: reminder of a favour, plain: "telling someone again what you did for them, so that they feel they owe you" }
@@ -57,10 +57,10 @@ steps:
         ref: "q:2:262-264"
         intro: "These three verses are about what happens after someone gives. The English is from 1930. In it, \"almsgiving\" means giving charity, \"reproach\" means reminding a person of the favour you did them, and \"injury\" means hurting them."
         phrases:
-          - { ref: "q:2:262", gist: "People who give for Allah's sake, and do not follow their gift with reminders of the favour or with hurt, have their reward with their Lord. They will have nothing to fear, and they will not grieve." }
+          - { ref: "q:2:262", gist: "People who give for Allah's sake, and do not follow the gift with reminders or hurt, have their reward with their Lord: no fear will come upon them, and they will not grieve. Scholars explain this as part of the reward in the life to come." }
           - { ref: "q:2:263", gist: "A kind word and forgiveness are better than charity that is followed by hurt." }
-          - { ref: "q:2:264", gist: "Believers are told not to cancel their charity with reminders and hurt. That would be like a person who spends only to be seen. The verse pictures a rock with a little soil on it: heavy rain washes the soil away and leaves the rock bare." }
-        note: "Only Allah knows who spends only to be seen. We never use verse 264 to point at anyone."
+          - { ref: "q:2:264", gist: "Believers are told not to cancel their charity with reminders and hurt, like one who spends only to be seen by people and does not believe in Allah and the Last Day. The picture is a rock with a little soil on it: heavy rain leaves it bare." }
+        note: "Only Allah knows who spends only to be seen, and what a person believes. We never use verse 264 to point at anyone or to call anyone a disbeliever. And verse 262 does not mean that a giver is never sad or afraid in this life: sadness is no sign that a gift or a faith is lacking."
       - type: gloss
         term: favour
       - type: source
@@ -69,7 +69,7 @@ steps:
         teach: |
           This verse says that if you give charity openly, that is good. If you keep it hidden and give it to the poor, that is better for you, and it makes up for some of your wrong deeds. Allah knows what you do.
         applies: |
-          We use the verse for two points. Giving that others can see is not wrong in itself: the verse calls it good. And quiet giving to people in need is better, which also protects their *dignity*. The verse does not ask us to judge why someone else gave openly.
+          We use the verse for voluntary gifts, like a class collection, and for two points. Giving that others can see is not wrong in itself: the verse calls it good. And it calls hidden giving to the poor better, which also protects their *dignity*. Scholars discuss required giving, zakat, separately. The verse does not ask us to judge why someone else gave openly.
       - type: gloss
         term: dignity
       - type: gloss
@@ -126,9 +126,9 @@ steps:
               prompt: "A classmate says, \"Draft B is still public. Isn't public giving showing off?\" What do you answer?"
               options:
                 - id: well
-                  text: "\"Qur'an 2:271 calls open giving good. Draft B tells people what was done, and it embarrasses nobody.\""
+                  text: "\"Qur'an 2:271 calls open giving good, and quiet giving to the poor better. Draft B reports what was done and names nobody.\""
                   correct: true
-                  feedback: "Yes. Being public is not the fault. Hurting or shaming someone is. And nobody can see why another person gave."
+                  feedback: "Yes. Being public is not the fault by itself. Hurting or shaming someone is, and verse 2:264 also warns against giving only to be seen. Draft B names no giver and nobody who was helped. And nobody can see why another person gave."
                 - id: hide
                   text: "\"You're right. We should hide the whole collection and keep no record.\""
                   feedback: "Then nobody could trust what happened to the money. A total and a record protect everyone, and they name no one."
@@ -224,9 +224,9 @@ steps:
         prompt: Which message protects dignity?
         options:
           - id: quiet
-            text: "\"Thanks to members' gifts we have six new boards. The accounts are on the club table for anyone to see.\""
+            text: "\"Thanks to members' gifts we have six new boards. A summary of what was collected and spent is on the club table.\""
             correct: true
-            feedback: "Yes. It is open about the money, and it says nothing about who could not pay. The help with the fee stays private."
+            feedback: "Yes. It is open about the money, and it says nothing about who could not pay. A summary shows totals, not names, so the help with the fee stays private."
           - id: named
             text: "\"Thanks to the Hadi family, who paid Sari's fee because her family could not.\""
             feedback: "It thanks one family by telling everyone about another family's need. Sari is put on show."
@@ -242,7 +242,7 @@ steps:
               feedback: "Right. That test looks at what the words do. It needs no guess about anyone's heart."
             - id: secret
               text: Whether everything is kept secret.
-              feedback: "Not everything should be secret. The accounts are open, and that is good. It is a person's need that stays private."
+              feedback: "Not everything should be secret. The totals are open, and that is good. Names, and a person's need, stay private."
             - id: praise
               text: Whether the givers get enough praise.
               feedback: "Thanks are fine. The test is the effect on the people who were helped and on those who gave little."

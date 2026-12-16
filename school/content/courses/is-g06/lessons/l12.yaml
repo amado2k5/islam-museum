@@ -9,7 +9,7 @@ outcome:
   can: explain that prayer is fitted to what a person is able to do, choose a considerate way to make space, and say who to ask about a personal situation
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none, note: "For the scholar: the lesson says that the man asked Prophet Muhammad. That follows the well-known wording of the report, not the one-line summary in sources/hadith.yaml, which names no one. Check it against a printed edition before release." }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: ability, term: ability, plain: "what a person is able to do at this time" }
   - { id: accommodation, term: accommodation, plain: "a change that lets someone take part who could not do so otherwise" }
@@ -25,7 +25,7 @@ steps:
         text: |
           The community room fills up before the prayer. An older visitor comes in slowly, leaning on a walking stick. "I can't stand for long these days," she says quietly to the woman beside her.
 
-          The rows are already close together. The chairs are stacked in the far corner. Aya is standing nearest to them.
+          The chairs are stacked in the far corner. Aya is nearest to them.
       - type: choice
         id: predict
         evidence: predict
@@ -53,16 +53,16 @@ steps:
         teach: |
           A report in Sahih al-Bukhari (number 1117), narrated by Imran ibn Husayn, says that a man who was ill asked Prophet Muhammad about prayer. He was told to pray standing. If he could not stand, he was to pray sitting. If he could not sit, he was to pray lying on his side.
         applies: |
-          We use the report for one idea: prayer is fitted to what a person is able to do. It answers one man's question and is not medical advice. For your own situation, ask a parent, a teacher or a scholar you trust.
+          We use the report for one idea: prayer is fitted to what a person is able to do. It answers one man's question and is not medical advice. Sunni schools of law describe some details of sitting and lying prayer differently. For your own prayer, ask a teacher of Islam or a scholar you trust.
       - type: gloss
         term: ability
       - type: text
         text: |
           The report gives three positions: standing, sitting, lying on the side. What moves a person from one to the next is *ability*.
 
-          People know their own ability best. Nobody else needs to be told the reason, and nobody should ask.
+          People know their own ability best. It is not for classmates or visitors to ask why. A parent, carer or doctor may need to know.
 
-          What others can do is make it easy: a chair within reach, a clear path, and no fuss.
+          Others can make it easy: a chair within reach, a clear path, and no fuss.
       - type: gloss
         term: accommodation
       - type: gloss
@@ -71,8 +71,8 @@ steps:
         title: A worked example
         setup: "A different room: the school hall before assembly. A pupil arrives on crutches."
         moves:
-          - { label: Notice, text: "The pupil will need a seat and somewhere to rest the crutches." }
-          - { label: Act quietly, text: "A classmate moves a chair to the end of a row. No announcement is made." }
+          - { label: Notice, text: "The pupil needs a seat and somewhere to rest the crutches." }
+          - { label: Act quietly, text: "A classmate moves a chair to the end of a row. Nothing is announced." }
           - { label: Offer, text: "\"There's a seat here if you'd like it.\" The pupil decides." }
           - { label: Do not ask, text: "What happened and how it feels are private, unless the pupil chooses to say." }
 
@@ -128,7 +128,7 @@ steps:
               hint: "An offer is not a question about someone's body."
           - id: same
             label: "Do nothing: everyone should pray in the same way"
-            outcome: "The visitor is left to struggle, or to leave. Yet the report says that a person who cannot stand prays sitting. Looking the same was never the test."
+            outcome: "The visitor is left to struggle, or to leave. Yet the report in this lesson (Sahih al-Bukhari 1117, narrated by Imran ibn Husayn) says that a person who cannot stand prays sitting. Looking the same was never the test."
             follow:
               type: choice
               id: decides
@@ -137,7 +137,7 @@ steps:
                 - id: able
                   text: What the person is able to do.
                   correct: true
-                  feedback: "Yes. Standing comes first. If that is not possible, sitting. If that is not possible, lying on the side."
+                  feedback: "Yes. The report gives this order to a man who was ill: standing first; if that is not possible, sitting; if that is not possible, lying on the side. Sunni schools of law describe some details of sitting and lying prayer differently, so people follow what they are taught."
                 - id: most
                   text: What most people in the room are doing.
                   feedback: "Most people will stand, because most are able to. The report does not ask the same of someone who is not."
@@ -194,24 +194,24 @@ steps:
         hint: "The fair reply makes no guess at all about her health."
       - type: text
         text: |
-          Aya's cousin has hurt his knee and wonders how he should pray this week. The report gives the principle. It cannot examine his knee.
+          Aya's cousin has hurt his knee and wonders how to pray this week. The report gives the principle. It cannot examine his knee.
       - type: choice
         id: route
         evidence: guided
-        prompt: Where should Aya's cousin take his question?
+        prompt: "Aya's cousin really has two questions: one about his knee and one about his prayer. Where should he take them?"
         options:
           - id: adult
-            text: To a parent, a teacher or a scholar he trusts, who can hear about his situation.
+            text: Tell a parent or carer about the knee, and ask a teacher of Islam or a scholar he trusts about the prayer.
             correct: true
-            feedback: "Yes. A question about your own situation goes to someone who knows the religion and can listen to the details. A sore knee is a matter for a parent or carer too."
+            feedback: "Yes. A parent or carer looks after the knee and can ask a doctor or nurse about it. How to pray with it is a question for someone who knows the religion well and can listen to the details. If a movement hurts, he stops and tells them."
           - id: aya
             text: To Aya, who can decide for him from the report.
-            feedback: "Aya knows the principle, and that is worth a lot. She is not the person to apply it to someone's injury. The question should go to an adult who can."
+            feedback: "Aya knows the principle, and that is worth a lot. She is not the person to apply it to someone's injury. Both questions should go to adults who can answer them."
           - id: guess
             text: Nowhere. He should work it out by guessing.
             feedback: "He does not have to guess, and he does not have to manage alone. Trusted adults are there for exactly this kind of question."
-        unsure: "Who can listen to the details of his situation and also knows the religion well?"
-        hint: "The lesson named three kinds of people to ask."
+        unsure: "Who looks after him when he is hurt? And who knows the religion well enough to answer a question about prayer?"
+        hint: "One question is about his body and one is about his prayer. They may need different people."
       - type: safety
         title: If you are in pain or unwell
         text: |
@@ -230,7 +230,7 @@ steps:
         prompt: What is the considerate thing to do?
         options:
           - id: room
-            text: Make room for a chair and leave the choice to Zayd. He can ask the teacher if he has a question.
+            text: Make room for a chair and leave the choice to Zayd. If he has a question, he can take it to an adult he trusts.
             correct: true
             feedback: "Yes. Zayd gets what he needs without being discussed, and any question about his own case goes to an adult he trusts."
           - id: vote
@@ -262,8 +262,8 @@ steps:
             - { id: silent, text: "Say nothing, so that she is not embarrassed.", feedback: "The wish not to embarrass her is a good one. But silence leaves her without a chair. A quiet offer does both jobs." }
 
 recall:
-  - { id: is-g06.u3.l12.r1, q: "A report in Sahih al-Bukhari (number 1117) gives three positions for prayer. What are they, and what decides between them?", a: "Standing; if a person cannot stand, sitting; if they cannot sit, lying on their side. What decides is the person's ability." }
-  - { id: is-g06.u3.l12.r2, q: "Someone you know has a question about how to pray while injured. Who should they ask, and what should you not do?", a: "They should ask a parent, a teacher or a scholar they trust. You should not decide for them, guess at their health, or ask them to explain it in front of others." }
+  - { id: is-g06.u3.l12.r1, q: "A report in Sahih al-Bukhari (number 1117) gives three positions for prayer. What are they, and what decides between them?", a: "Standing; if a person cannot stand, sitting; if they cannot sit, lying on their side. What decides is the person's ability. Sunni schools of law describe some details differently." }
+  - { id: is-g06.u3.l12.r2, q: "Someone you know has a question about how to pray while injured. Who should they ask, and what should you not do?", a: "They should tell a parent or carer about the injury, and ask a teacher of Islam or a scholar they trust about the prayer. You should not decide for them, guess at their health, or ask them to explain it in front of others." }
 
 explore:
   - title: Accommodations around you

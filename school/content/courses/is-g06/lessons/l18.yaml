@@ -9,7 +9,7 @@ outcome:
   can: put the events of Qur'an 28:7 to 13 in order, and label which details the passage reports and which it leaves unknown
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: inspired, term: inspired, plain: "here: guided by Allah to know what to do" }
   - { id: reported, term: reported detail, plain: "something the passage itself tells you" }
@@ -56,13 +56,13 @@ steps:
       - type: listen
         id: verses
         ref: "q:28:7-13"
-        intro: "Here is the passage: seven verses from Surah al-Qasas. The English is from 1930. It writes Moses for Prophet Musa, and \"We\" is how Allah speaks in these verses. Pharaoh is a ruler, and in verse 8 \"hosts\" means armies. Under each part is its idea in plain words."
+        intro: "Here is the passage: seven verses from Surah al-Qasas. The English is from 1930. It writes Moses for Prophet Musa, and \"We\" is how Allah speaks in these verses. Pharaoh is a ruler, and in verse 8 \"hosts\" means armies. In verse 12 a \"foster-mother\" is a woman who nurses another woman's baby. Under each part is its idea in plain words."
         phrases:
           - { ref: "q:28:7", gist: "Allah inspires Musa's mother to nurse him and, when she fears for him, to put him into the river. She is told not to fear or grieve: he will be brought back to her and made a messenger." }
           - { ref: "q:28:8", gist: "Pharaoh's household take him up. The verse says he would become an enemy and a sorrow to them, and that Pharaoh, Haman and their armies kept doing wrong." }
           - { ref: "q:28:9", gist: "Pharaoh's wife says he may be a comfort to her and to Pharaoh. She asks that he should not be killed, and says he may be useful, or they may take him as a son. The verse adds that they did not realise." }
-          - { ref: "q:28:10-11", gist: "His mother's heart becomes empty. She would have revealed who he was, but Allah strengthens her heart. She tells his sister to follow him. The sister watches from a distance, and they do not notice." }
-          - { ref: "q:28:12-13", gist: "Allah has kept other nurses from him. So his sister asks: shall I show you a household that will bring him up and care for him? He is given back to his mother, so that she is comforted and knows that Allah's promise is true." }
+          - { ref: "q:28:10-11", gist: "His mother's heart becomes empty. Muslim scholars explain: she could think only of her child. She would have revealed who he was, but Allah strengthens her heart. She tells his sister to follow him. The sister watches from a distance, and they do not notice." }
+          - { ref: "q:28:12-13", gist: "Before this, Allah had kept him from being nursed by any other woman. So his sister asks: shall I show you a household that will bring him up and care for him? He is given back to his mother, so that she is comforted and knows that Allah's promise is true." }
       - type: gloss
         term: inspired
       - type: text
@@ -110,12 +110,12 @@ steps:
           - { id: unknown, label: "Unknown: the passage does not say" }
         items:
           - { id: n1, text: "His mother was inspired to put him into the river.", category: reported, feedback: "Verse 7." }
-          - { id: n2, text: "What he was placed in.", category: unknown, feedback: "This passage does not say, so the basket in the drawing is the artist's choice. Another passage of the Qur'an (20:39) says more. Ask a teacher about it." }
+          - { id: n2, text: "What he was placed in.", category: unknown, feedback: "These seven verses do not say. Another verse, Qur'an 20:39, mentions a chest. It does not say what the chest was made of or how it looked, so the woven basket is how the artist chose to draw it." }
           - { id: n3, text: "Pharaoh's wife asked that he should not be killed.", category: reported, feedback: "Verse 9." }
           - { id: n4, text: "The names of his mother and his sister.", category: unknown, feedback: "The passage calls them the mother of Musa and his sister. It gives no names." }
           - { id: n5, text: "His sister watched from a distance.", category: reported, feedback: "Verse 11." }
           - { id: n6, text: "What grew on the river bank.", category: unknown, feedback: "No plant is mentioned. The reeds are the artist's choice too." }
-          - { id: n7, text: "Other nurses had been kept from him.", category: reported, feedback: "Verse 12 says that Allah had forbidden foster-mothers for him." }
+          - { id: n7, text: "He had been kept from being nursed by any other woman.", category: reported, feedback: "Verse 12 says that Allah had forbidden foster-mothers for him. Muslim scholars explain that he would not feed from the nurses who were brought to him." }
         after: "Three unknowns, and the drawing filled two of them in."
         hint: "Try to point to a verse number. If you cannot find one, it is an unknown."
 
@@ -126,13 +126,14 @@ steps:
       - type: figure
         asset: u5-river-drawing
         state: after
+        caption: "A classmate's drawing, now labelled. Qur'an 20:39 mentions a chest. The label on the basket is about how the artist drew it."
       - type: text
         text: |
-          Go back to the drawing. The river is reported. The basket and the reeds are not in this passage. The artist needed something to draw, so the artist chose.
+          Go back to the drawing. The river is reported. The reeds are not in this passage. Nor is what he was placed in. Qur'an 20:39 mentions a chest and does not describe it. So the woven basket is how the artist chose to draw it.
 
           That does not make the drawing bad. It makes it a drawing. The mistake is to copy its details onto the display as if the passage had said them.
 
-          A second mistake is quieter: adding speech. The passage reports only a few spoken words. If a retelling gives the sister a sentence that is not in verse 12, somebody made it up.
+          A second mistake is quieter: adding speech. The passage reports only a few spoken words. If a retelling gives the sister a sentence that is not in verse 12, this passage does not report it. Ask where it comes from: another source, or somebody's imagination.
       - type: choice
         id: caption
         evidence: guided
@@ -144,10 +145,10 @@ steps:
             feedback: "Yes. It keeps the drawing, says what the passage reports and tells the viewer that the rest is the artist's."
           - id: fact
             text: "\"The basket among the reeds, as described in the Qur'an.\""
-            feedback: "Neither a basket nor reeds is described in this passage. The caption would teach the class something the passage does not say."
+            feedback: "This passage describes neither a basket nor reeds. Qur'an 20:39 mentions a chest, but not a woven basket among reeds. The caption would pass off the artist's choices as the words of the Qur'an."
           - id: speech
             text: "\"His sister hid in the reeds and whispered, 'I will find you.'\""
-            feedback: "The passage says she watched from a distance. It gives no hiding place and no such words. This caption invents both."
+            feedback: "The passage says she watched from a distance. It gives no hiding place and no such words. This caption adds both as if the passage reported them."
         unsure: "Check each caption against the seven verses. Which of its words can you point to?"
         hint: "An accurate caption can say what the passage leaves out."
 
@@ -157,7 +158,7 @@ steps:
     blocks:
       - type: story
         text: |
-          A school office keeps a logbook. One morning it reads: "8:10. A small child found alone at the gate. 8:12. A pupil stayed with the child. 8:20. The child's aunt arrived and took the child home."
+          A school office keeps a logbook. One morning it reads: "8:10. A pupil found a small child alone at the gate and told a teacher at once. 8:12. The teacher took the child to the office. 8:20. The child's aunt arrived. The office checked who she was, and she took the child home."
 
           For the newsletter, a pupil writes: "A brave girl found a crying toddler in the rain and sang to him until his aunt came running."
       - type: choice
@@ -166,12 +167,12 @@ steps:
         prompt: Which sentence keeps only to what the logbook reports?
         options:
           - id: log
-            text: A pupil stayed with a small child at the gate until the child's aunt arrived.
+            text: A pupil found a small child alone at the gate and told a teacher at once.
             correct: true
-            feedback: "Yes. Every part of that is in the logbook, and nothing has been added."
+            feedback: "Yes. Every part of that is in the line for 8:10, and nothing has been added."
           - id: news
             text: A brave girl sang to a crying toddler in the rain.
-            feedback: "The logbook does not say the pupil was a girl, that anyone sang, that the child cried or that it rained. Those were added."
+            feedback: "The logbook does not say the pupil was a girl, that anyone sang, that the child cried or that it rained. None of those details is in the logbook."
           - id: sister
             text: The pupil was the child's big sister.
             feedback: "The logbook does not say whether they knew each other. That is an unknown."
@@ -189,23 +190,23 @@ steps:
               text: Where the child was found.
               feedback: "That is reported: at the gate."
         unsure: "Read the three logbook lines again. Can you find each word of the sentence in them?"
-        hint: "The logbook has times, places and actions. It has no weather, no feelings and no speech."
+        hint: "The logbook has times, places and actions. It has no weather, no feelings and no quoted words."
         retry:
           prompt: "Another one. A ship's log reads: \"Day 3. Storm. Two sails torn. All crew safe.\" A film of the voyage shows the captain shouting \"Hold fast!\" as lightning strikes the mast. Which detail is reported in the log?"
           options:
             - { id: sails, text: "Two sails were torn.", correct: true, feedback: "Yes. It is written in the log." }
-            - { id: shout, text: "The captain shouted \"Hold fast!\"", feedback: "The log reports no speech. The film-makers wrote that line." }
+            - { id: shout, text: "The captain shouted \"Hold fast!\"", feedback: "The log reports no speech. The line may be the film-makers' own, or it may come from another record. It is not in the log." }
             - { id: lightning, text: "Lightning struck the mast.", feedback: "The log says \"Storm\" and \"Two sails torn\". It does not mention lightning or the mast." }
 
 recall:
   - { id: is-g06.u5.l18.r1, q: "In Qur'an 28:7 to 13, what did Musa's sister do?", a: "Her mother told her to follow him. She watched from a distance without being noticed, and then offered to show them a household that would care for him." }
-  - { id: is-g06.u5.l18.r2, q: "Name two things this passage leaves unknown that pictures often fill in.", a: "What he was placed in, and what grew on the river bank. The passage also gives no names for his mother or his sister. What these verses leave out, a picture should not add as if it were in them." }
+  - { id: is-g06.u5.l18.r2, q: "Name two things this passage leaves unknown that pictures often fill in.", a: "What he was placed in, and what grew on the river bank. Another verse, Qur'an 20:39, mentions a chest and does not describe it. The passage also gives no names for his mother or his sister. What these verses leave out, a picture should not add as if it were in them." }
 
 explore:
   - title: Whose words are reported?
     text: |
       Read the seven verses once more and count the people whose spoken words the passage reports. Then ask the opposite question: who is in the passage but says nothing at all?
-    answer: "Three people speak: Pharaoh's wife (verse 9), Musa's mother (verse 11) and his sister (verse 12). Pharaoh himself says nothing in this passage, and no reply to the sister's offer is reported. Any speech a retelling gives them has been added. (Verse 7 also gives the words with which Allah inspired his mother.)"
+    answer: "Three people speak: Pharaoh's wife (verse 9), Musa's mother (verse 11) and his sister (verse 12). Pharaoh himself says nothing in this passage, and no reply to the sister's offer is reported. Any speech a retelling gives them is not reported in this passage. (Verse 7 also gives the words with which Allah inspired his mother.)"
 
 paper:
   title: Without a screen

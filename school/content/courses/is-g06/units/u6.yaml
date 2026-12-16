@@ -4,15 +4,15 @@ slug: unit-6
 title: Four marks on a line
 question: How did a community take shape?
 intro: |
-  Between 622 and 628 CE a community left one city, was welcomed in another, met success and then a setback, and made an agreement that felt hard. In this unit you place those four events on a line. You use a map for *where* and sources for *why*. You count what a welcome costs. You see how a community was told to treat its own mistake. And you keep two questions apart: what came next, and what caused it?
+  Between 622 and 628 CE a community left one city, was welcomed in another, met success and then a setback, and made an agreement that felt hard. In this unit you place those four events on a line. You use a simple map for *where* and other sources for *why*. You count what sharing can cost. You see how a community was told to treat its own mistake. And you keep two questions apart: what came next, and what caused it?
 lessons: [is-g06.u6.l21, is-g06.u6.l22, is-g06.u6.l23, is-g06.u6.l24]
 likely_error: "Thinking that because one event came after another, the first one must have caused it."
 repair: "Order in time tells you what came first. To say \"because\", you need a source that links the two events. A date alone cannot do that. \"After\" and \"because\" are different claims."
 summary_points:
-  - "A map shows where two cities are. Only a source can say why people moved. Qur'an 9:40 says those who disbelieved drove Prophet Muhammad out, and that Allah helped him."
-  - "Qur'an 59:9 praises those who received the migrants: they loved them, felt no wish for what they were given, and put them first even when in need. A real welcome costs something."
+  - "The map in this unit shows where two cities are. To say why people moved you need a source that gives a reason. Qur'an 9:40 says those who disbelieved drove Prophet Muhammad out, and that Allah helped him."
+  - "Qur'an 59:9 praises those who received the migrants: they loved them, felt no wish for what they were given, and put them first even when in need. Kind words and sharing what you can spare are good too."
   - "Badr (year 2) came before Uhud (year 3). After the setback, Qur'an 3:159 speaks of gentleness, pardon, consultation and then trust in Allah."
-  - "Historians say that at al-Hudaybiyyah (year 6) some found the agreement hard at the time, and that the peace later allowed many more people to hear the message. Reactions belong to the day. Outcomes need time."
+  - "At al-Hudaybiyyah (year 6) some Muslims found the agreement hard. Scholars who explain Qur'an 48:1 say its peace let many more people hear the message. A reaction is how people respond. An outcome is what an event leads to."
   - "\"After\" gives the order of events. \"Because\" needs a source that links them."
 key_visual: u6-four-marks
 handout:
@@ -32,16 +32,16 @@ investigation:
       blocks:
         - type: story
           text: |
-            A school is preparing a small display called "A community takes shape". The teacher in charge hands you four cards. "One line, four marks," she says. "And nothing goes on the wall unless a source supports it."
+            A school is preparing a small display called "A community takes shape". The teacher in charge hands you four cards. "One line, four marks," she says. "And nothing goes on the wall unless a source supports it." The years on the cards come from the Islam Museum's records.
         - type: figure
           asset: u6-four-marks
         - type: inspect
           id: file
           prompt: Open each card and read it slowly.
           clues:
-            - { id: a, label: "Card A · The Hijrah", reveal: "622 CE, year 1. Prophet Muhammad and the early Muslims migrate from Makkah to Madinah. Source: Qur'an 9:40 says those who disbelieved drove him out, and that Allah helped him." }
+            - { id: a, label: "Card A · The Hijrah", reveal: "622 CE, year 1. Prophet Muhammad migrates from Makkah to Madinah. The early Muslims of Makkah migrate too, in stages. Source: Qur'an 9:40 says those who disbelieved drove him out, and that Allah helped him." }
             - { id: b, label: "Card B · Badr", reveal: "624 CE, year 2 after the Hijrah. Source: Qur'an 3:123 says Allah gave the believers victory at Badr when they were weak, and tells them to be mindful of Him so that they may be thankful." }
-            - { id: c, label: "Card C · Uhud", reveal: "625 CE, year 3. Scholars explain that Qur'an 3:152-159 speaks about this day: a good beginning, a setback when an instruction was not kept, and then forgiveness." }
+            - { id: c, label: "Card C · Uhud", reveal: "625 CE, year 3. Scholars explain that Qur'an 3:152-159 speaks about this day: a good beginning, a setback with loss and grief when an instruction was not kept, and then forgiveness." }
             - { id: d, label: "Card D · Al-Hudaybiyyah", reveal: "628 CE, year 6. The Muslims set out to visit the Ka'bah, and an agreement was made instead. Source: Sahih al-Bukhari 2731-2732 gives the long account of the journey and the agreement. Many scholars explain that Qur'an 48:1 is about it." }
         - type: order
           id: timeline
@@ -76,9 +76,9 @@ investigation:
             - { id: m1, text: "Those already settled in the city loved the people who migrated to them and put them first, even when in need (Qur'an 59:9).", category: hijrah, feedback: "The migrants arrived, and this is how the verse describes the people who received them. Scholars explain that the city is Madinah." }
             - { id: m2, text: "The believers are reminded of their victory and told to be mindful of Allah, so that they may be thankful (Qur'an 3:123).", category: badr, feedback: "The verse names Badr itself, and it ties the victory to thankfulness." }
             - { id: m3, text: "Prophet Muhammad is told to pardon the community, to consult them, and then to trust in Allah (Qur'an 3:159).", category: uhud, feedback: "This verse closes the passage about the setback. Pardon and consultation come after a mistake." }
-            - { id: m4, text: "The Qur'an speaks of a clear victory, a word that can also mean an opening (Qur'an 48:1, as many scholars explain it).", category: hudaybiyyah, feedback: "Many scholars connect this verse with the agreement. The card says so honestly: \"as many scholars explain it\"." }
-            - { id: m5, text: "The Islamic calendar counts its years from this event.", category: hijrah, feedback: "This is a plain reference fact, not a line from a verse. On the display it would be labelled as that." }
-          after: "Every consequence on your line now has a source, or a label that says where it comes from."
+            - { id: m4, text: "The Qur'an speaks of a clear victory, using a word linked to opening (Qur'an 48:1, as many scholars explain it).", category: hudaybiyyah, feedback: "Many scholars connect this verse with the agreement. The card says so honestly: \"as many scholars explain it\"." }
+            - { id: m5, text: "The Islamic calendar counts its years from this event (the Islam Museum's records).", category: hijrah, feedback: "This is not a line from a verse. It comes from a reference work, so the display names that work: the Islam Museum's records. Calling it a \"reference fact\" would not tell a visitor where to check." }
+          after: "Every consequence on your line now names a source that a visitor could check."
           hint: "Look for a verse number or a key word that a sentence shares with one of the cards."
     - id: because
       title: After, or because?
@@ -150,7 +150,7 @@ investigation:
   product: "A timeline with four dated events, one consequence and its source under each, and a three-sentence label for one of the marks."
   self_check:
     - "My four marks are in the order of their years."
-    - "Every consequence names a source, or says that it is a reference fact."
+    - "Every consequence names a source that someone could check: a verse, a report or a named reference work."
     - "I used \"because\" only where a source links two things."
     - "My label says one thing the timeline does not prove."
   paper: "Copy the four cards onto slips of paper and lay them along a drawn line. Write one consequence under each, with its source. Then write the three-sentence label for one mark. The unit handout sets out the same task for printing."
@@ -176,42 +176,43 @@ checks:
       - id: is-g06.u6.ca.2
         goal: is-g06.u6.o24
         kind: meaning
-        rationale: "Meaning of reaction and outcome from lesson 24, in an everyday classroom example."
+        rationale: "Meaning of reaction and outcome from lesson 24, in an everyday classroom example. One distractor is a reaction that comes later, to test the link and not the clock."
         type: choice
         prompt: "A class agrees to move its reading hour to the morning. Which sentence is an outcome, not a reaction?"
         options:
-          - { id: later, text: "By the end of term the class has read twice as many books.", correct: true, feedback: "Yes. It could only be seen after weeks had passed. That is what makes it an outcome." }
+          - { id: later, text: "By the end of term the class has read twice as many books, and the pupils say the quiet mornings are why.", correct: true, feedback: "Yes. It is something the change led to, and the pupils themselves make the link. That link is what makes it an outcome." }
           - { id: groan, text: "Half the class groans when the change is announced.", feedback: "A groan on the day is a reaction. It tells you how the change felt, not what it led to." }
-          - { id: unfair, text: "Someone says, \"This is unfair!\" as soon as the vote is counted.", feedback: "Words said straight away are a reaction. Look for the sentence that needed time." }
-        unsure: "Ask of each sentence: could you have seen this on the very first day?"
-        hint: "Outcomes need time before anyone can see them."
+          - { id: unfair, text: "A month later, some pupils still say that they liked the old time better.", feedback: "This comes later, but it is still how pupils feel about the change. Coming later does not make something an outcome. Ask what the change led to." }
+        unsure: "Ask of each sentence: is it how people felt about the change, or something the change led to?"
+        hint: "Look for the words in each sentence that say how someone feels. Which sentence is about something else: what the change led to?"
       - id: is-g06.u6.ca.3
         goal: is-g06.u6.o22
         kind: source
+        show: "q:59:9"
         rationale: "Source use from lesson 22: what Qur'an 59:9 says about those who received the migrants, without adding to it."
         type: choice
         prompt: "Qur'an 59:9 praises those who were settled first and received the people who migrated to them. Which of these does the verse say about them?"
         options:
           - { id: prefer, text: "They put others before themselves, even when they were in need.", correct: true, feedback: "Yes. This is the third thing the verse praises, after love and feeling no wish for what the migrants were given." }
-          - { id: list, text: "They gave exactly half of everything they owned to the people who came.", feedback: "The verse does not list what they gave, or how much. Keep to what the passage says." }
-          - { id: rich, text: "They were rich, so sharing was easy for them.", feedback: "The verse says the opposite: they gave even though they were in need themselves." }
+          - { id: list, text: "They gave half of what they owned to the people who came.", feedback: "The verse does not list what they gave, or how much. Keep to what the passage says." }
+          - { id: rich, text: "They were rich, so sharing was easy for them.", feedback: "The verse does not say that they were rich. Read again what it says about their own need." }
         unsure: "The verse praises three things in these people. Try to recall them before you read the answers again."
         hint: "Keep to what the verse says. Do any of the answers add something to it?"
       - id: is-g06.u6.ca.4
         goal: is-g06.u6.o21
         kind: apply
-        rationale: "Application of lesson 21 to a new display: what a map can show and what needs a source."
+        rationale: "Application of lesson 21 to a new display: what this map can show and what needs another source."
         type: sort
-        prompt: "A poster shows two harbour towns and a ferry line between them. Sort the questions."
+        prompt: "A poster shows a simple map: a coastline, two harbour towns on it, a ferry line between them and an arrow for north. It has no other words. Sort the questions."
         categories:
-          - { id: map, label: "The map can show this" }
-          - { id: source, label: "You need a source" }
+          - { id: map, label: "This map can show it" }
+          - { id: source, label: "You need another source" }
         items:
-          - { id: a1, text: "Which town lies further south?", category: map, feedback: "Direction is what a map is for." }
-          - { id: a2, text: "Why did the first ferry start running?", category: source, feedback: "A line on a map gives no reasons. Someone who knows has to say." }
-          - { id: a3, text: "Are the two towns on the same coast?", category: map, feedback: "You can see this by looking at the map." }
-          - { id: a4, text: "Who decided where the ferry would stop?", category: source, feedback: "A map shows the stops. It cannot show who chose them." }
-        hint: "Could you answer by pointing at the poster? If not, you need a source."
+          - { id: a1, text: "Which town lies further south?", category: map, feedback: "The two markers and the arrow for north show this." }
+          - { id: a2, text: "Why did the first ferry start running?", category: source, feedback: "The line on this map gives no reason. A source that says why is needed." }
+          - { id: a3, text: "Are the two towns on the same coast?", category: map, feedback: "The poster draws the coastline, so you can see this by looking." }
+          - { id: a4, text: "Who decided where the ferry would stop?", category: source, feedback: "This map shows the stops. It does not say who chose them." }
+        hint: "Could you answer by pointing at the poster? If not, you need another source."
       - id: is-g06.u6.ca.5
         goal: transfer
         kind: apply
@@ -221,9 +222,9 @@ checks:
         options:
           - { id: order, text: "\"The marks went up after the clock arrived. That shows the order. It does not show the cause.\"", correct: true, feedback: "Yes. \"After\" is shown by the two months. \"Because\" is a second claim. It would need a reason or a source, and nothing here gives one yet." }
           - { id: clock, text: "\"True. The marks went up straight afterwards, in the very next month, so it must have been the clock.\"", feedback: "Straight afterwards still only tells you the order. Many other things happened in January too." }
-          - { id: never, text: "\"False. A clock on the wall could never help anyone to learn.\"", feedback: "That is another claim with no support. The careful reply is smaller: the order is known, and the cause is not." }
+          - { id: never, text: "\"False. A clock only tells the time, so it cannot be the reason that the marks went up.\"", feedback: "That is also a claim about the cause, and nothing here supports it yet. A clock might have helped in some way, or it might not. Ask what the two months can show." }
         unsure: "What do the two months tell you for certain? What do they leave open?"
-        hint: "Two dates can show an order. Can they show a link?"
+        hint: "Find the word in the pupil's sentence that claims a cause. What would you need, as well as the two months, to support that word?"
   b:
     id: is-g06.u6.cb
     title: Check B
@@ -231,30 +232,31 @@ checks:
       - id: is-g06.u6.cb.1
         goal: is-g06.u6.o21
         kind: recall
-        rationale: "Recall of what the Hijrah was and when, from lesson 21."
+        rationale: "Recall of what the Hijrah was, from lesson 21, told apart from two other marks on the unit's line. The options carry no years, and the year is given in the feedback."
         type: choice
         prompt: What was the Hijrah?
         options:
-          - { id: migration, text: "The migration of Prophet Muhammad and the early Muslims from Makkah to Madinah in 622 CE.", correct: true, feedback: "Yes. The Islamic calendar counts its years from it." }
-          - { id: battle, text: "A battle that the Muslim community fought at a place called Uhud, a year after its victory at Badr.", feedback: "That battle was Uhud, in year 3. The Hijrah was a migration, and the years are counted from it." }
-          - { id: agreement, text: "The journey from Madinah towards Makkah in year 6, which ended in an agreement.", feedback: "That journey ended in the agreement at al-Hudaybiyyah. The Hijrah came first of all, in 622 CE." }
+          - { id: migration, text: "The migration of Prophet Muhammad from Makkah to Madinah. The early Muslims of Makkah migrated too, in stages.", correct: true, feedback: "Yes. It was in 622 CE, and the Islamic calendar counts its years from it." }
+          - { id: battle, text: "A battle that the Muslim community fought in its early years at Madinah, and won when it was weak.", feedback: "That describes Badr. The Hijrah was not a battle, and it came before Badr. Think of the line with four marks and what happened at the first one." }
+          - { id: agreement, text: "The journey of the Muslims from Madinah towards Makkah, which ended in an agreement.", feedback: "That journey came later, in year 6, and ended in the agreement at al-Hudaybiyyah. The Hijrah came first of all. Which city did it start from?" }
         unsure: "Think of the line with four marks. Which mark are the years counted from, and what happened then?"
         hint: "The years in this unit are counted from it."
       - id: is-g06.u6.cb.2
         goal: is-g06.u6.o22
         kind: meaning
-        rationale: "Meaning of a welcome that costs something, from lesson 22, in a new everyday example."
+        rationale: "Meaning of the generous welcome that Qur'an 59:9 praises, from lesson 22, in a new everyday example."
         type: choice
-        prompt: "A football team with one ball gets three new players. Which is a welcome that costs the old players something?"
+        prompt: "A football team with one ball gets three new players. Which plan gives the new players a turn, at a cost the old players accept?"
         options:
-          - { id: turns, text: "The old players take shorter turns so that the new ones play too.", correct: true, feedback: "Yes. They give up playing time they would have liked to keep. That is where a welcome becomes real." }
-          - { id: cheer, text: "The old players cheer and then play as before.", feedback: "Cheering is friendly and nearly free. The three new players still have no turn." }
+          - { id: turns, text: "The old players take shorter turns so that the new ones play too.", correct: true, feedback: "Yes. The new players get to play, and the old players give up time they would have liked to keep. Cheering is a kind welcome too. It just cannot give anyone a turn." }
+          - { id: cheer, text: "The old players cheer and then play as before.", feedback: "Cheering is friendly, and it is worth doing. The three new players still have no turn." }
           - { id: after, text: "The new players may use the ball when everyone else has gone home.", feedback: "The old players lose nothing, and the newcomers get what is left over." }
-        unsure: "For each answer, ask what the old players give up."
-        hint: "Look for the answer in which the people who were there first have less than before."
+        unsure: "For each answer, ask two things: do the new players get a turn, and what do the old players give up?"
+        hint: "For each plan, name what the new players get and what the old players give up. Which plan has an answer to both?"
       - id: is-g06.u6.cb.3
         goal: is-g06.u6.o24
         kind: source
+        show: "q:48:1"
         rationale: "Source use from lesson 24: what Qur'an 48:1 says, kept apart from what scholars explain about it."
         type: sort
         prompt: "Sort these sentences about Qur'an 48:1."
@@ -265,7 +267,7 @@ checks:
           - { id: v1, text: "Allah has given Prophet Muhammad a clear victory.", category: verse, feedback: "This is what the verse itself says." }
           - { id: v2, text: "The verse is about the agreement at al-Hudaybiyyah.", category: explain, feedback: "The verse does not name the place. Many scholars make this connection." }
           - { id: v3, text: "The agreement was made in year 6 after the Hijrah.", category: explain, feedback: "The date is not in the verse. It comes from historical records." }
-        hint: "Ask of each sentence: is a place name or a year written in the verse?"
+        hint: "Read the verse, then take each sentence to it. Can you put your finger on words in the verse that say this?"
       - id: is-g06.u6.cb.4
         goal: is-g06.u6.o23
         kind: apply
@@ -278,7 +280,7 @@ checks:
           - { id: cons, label: "Consultation" }
         items:
           - { id: b1, text: "\"We did not practise the second song enough.\"", category: resp, feedback: "It says plainly what went wrong, and it says \"we\"." }
-          - { id: b2, text: "\"I'm not angry. Let's take a breath.\"", category: pat, feedback: "Staying gentle after a disappointment is patience." }
+          - { id: b2, text: "\"I'm disappointed too, and I won't shout. Let's take a breath.\"", category: pat, feedback: "Staying gentle when you are disappointed is patience. It is about how you act, not about feeling nothing." }
           - { id: b3, text: "\"How do you think we should practise next time?\"", category: cons, feedback: "Asking for the group's views before deciding is consultation." }
           - { id: b4, text: "\"I should have checked the song list with you.\"", category: resp, feedback: "The leader owns a part of the mistake without hiding it." }
         hint: "Is the sentence telling the truth about the mistake, staying gentle, or asking the group?"
@@ -287,12 +289,12 @@ checks:
         kind: apply
         rationale: "Transfer task aimed at the unit's likely error, with a different pair of events."
         type: choice
-        prompt: "A town builds a bridge in spring. In summer more tourists come. A sign claims, \"The bridge brought the tourists.\" What would make that claim fair?"
+        prompt: "A town builds a bridge in spring. In summer more tourists come. A sign claims, \"The bridge brought the tourists.\" Which of these would give the claim some real support?"
         options:
-          - { id: source, text: "A visitor survey in which tourists say they came because of the bridge.", correct: true, feedback: "Yes. A source that makes the link turns \"after\" into a supported \"because\"." }
-          - { id: dates, text: "The two dates. Summer always comes after spring.", feedback: "The dates show the order, and nothing more. Summer comes after spring whether or not a bridge is built." }
+          - { id: source, text: "A visitor survey in which many tourists say they came because of the bridge.", correct: true, feedback: "Yes. This is evidence that makes a link: these visitors say why they came. It supports the sign for the people who answered. To say the bridge brought all the extra tourists, you would need more: how many were asked, and what else changed that summer." }
+          - { id: dates, text: "The two dates. The extra tourists came in the very next season after the bridge was built.", feedback: "The dates show the order, and nothing more. Summer comes after spring whether or not a bridge is built." }
           - { id: big, text: "The size of the bridge. A bridge as big as that one must bring more people to the town.", feedback: "\"Must\" is the sound of a guess. Size is not a link. What would actually connect the bridge to the visitors?" }
         unsure: "The sign says \"brought\". What kind of evidence would connect the bridge to the tourists?"
-        hint: "Order is already known. Look for the answer that adds a link."
+        hint: "For each answer, ask: would this still be true if the tourists had come for some other reason?"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }

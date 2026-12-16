@@ -33,13 +33,24 @@ export function verseList(ref, ctx) {
   return { verses, label, sura: first.sura_name };
 }
 
+/**
+ * In Tanzil's text the first verse of a surah carries the line that opens the surah (the basmalah) in front
+ * of it, and the English meaning does not. The Arabic is shown as it is; this note tells the reader why the
+ * two differ. The line is recognised by comparing with verse 1:1 of the snapshot: it is never typed here.
+ */
+export function openingNote(v, ctx) {
+  const opening = ctx.site.quran.verses?.["1:1"]?.text;
+  return opening && Number(v.sura) !== 1 && Number(v.aya) === 1 && String(v.text).startsWith(opening) ? `<p class="note opening-note">${ctx.U("source.opening")}</p>` : "";
+}
+
 function sourceQuran(b, ctx) {
   const { U } = ctx;
   const { verses, label, sura } = verseList(b.ref, ctx);
   const id = `src-${domId(b.ref)}-${ctx.seq()}`;
-  const rows = verses.map((v) => `<li class="ayah" value="${v.aya}">
+  // The number is real text, not a list marker: a lesson that says "verse 12" must be able to point at it.
+  const rows = verses.map((v) => `<li class="ayah" value="${v.aya}"><p class="ayah-n">${v.sura}:${v.aya}</p>
 <p class="ar quran" lang="ar" dir="rtl">${esc(v.text)}</p>
-<p class="tr">${esc(v.en)}</p></li>`).join("\n");
+${openingNote(v, ctx)}<p class="tr">${esc(v.en)}</p></li>`).join("\n");
   return `<figure class="source source-quran" aria-labelledby="${id}">
 <figcaption id="${id}"><span class="source-ref">${esc(label)}</span> <span class="source-sura">${U("source.surah")} ${esc(sura)}</span></figcaption>
 <ol class="ayat">${rows}</ol>
@@ -62,6 +73,9 @@ ${b.applies ? `<div class="applies"><${H(ctx, 1)}>${U("source.applies")}</${H(ct
 <p class="credit">${U("source.hadithCredit")} <a href="${ctx.url("sources")}#${domId(`h-${r.id}`)}">${U("source.seeRegister")}</a></p>
 </figure>`;
 }
+
+/** The source a check question asks about: the verses or the report, with no teaching note. */
+export function shownSource(ref, ctx) { return ref.startsWith("q:") ? sourceQuran({ ref }, ctx) : sourceHadith({ ref }, ctx); }
 
 // ---- shared pieces of an activity ---------------------------------------------------------------
 function optionRows(options, name, ctx, /** @type {{ unsure?: string }} */ { unsure } = {}) {
@@ -145,10 +159,12 @@ ${retry}
     const { dom, attrs } = actAttrs(b, ctx, "sort");
     const { U } = ctx;
     const label = (id) => b.categories.find((c) => c.id === id).label;
+    // An item with `also` has more than one right place: the model answer names every one of them.
+    const labels = (it) => [it.category, ...(it.also ?? [])].map(label).join(" / ");
     const items = b.items.map((it) => `<fieldset class="sort-item" data-item="${esc(it.id)}" data-answer="${esc([it.category, ...(it.also ?? [])].join(" "))}">
 <legend>${inline(it.text)}</legend>
 <div class="sort-cats">${b.categories.map((c) => `<label><input type="radio" name="${dom}-${esc(it.id)}" value="${esc(c.id)}"> <span>${inline(c.label)}</span></label>`).join("")}</div>
-<details class="fb"><summary>${U("act.whereGoes")}</summary><p class="fb-t"><strong>${inline(label(it.category))}</strong> ${inline(it.feedback)}</p></details>
+<details class="fb"><summary>${U("act.whereGoes")}</summary><p class="fb-t"><strong>${inline(labels(it))}</strong> ${inline(it.feedback)}</p></details>
 <p class="item-out" hidden></p>
 </fieldset>`).join("\n");
     return `<section class="act act-sort" role="group" ${attrs} aria-labelledby="${dom}-q">
@@ -216,7 +232,7 @@ ${b.note ? `<p class="act-how">${inline(b.note)}</p>` : `<p class="act-how">${U(
     const phrases = b.phrases.map((p) => {
       const { verses, label } = verseList(p.ref, ctx);
       return `<li class="phrase"><p class="phrase-ref">${esc(label)}</p>
-${verses.map((v) => `<p class="ar quran" lang="ar" dir="rtl">${esc(v.text)}</p><p class="tr">${esc(v.en)}</p>`).join("\n")}
+${verses.map((v) => `${verses.length > 1 ? `<p class="ayah-n">${v.sura}:${v.aya}</p>` : ""}<p class="ar quran" lang="ar" dir="rtl">${esc(v.text)}</p>${openingNote(v, ctx)}<p class="tr">${esc(v.en)}</p>`).join("\n")}
 <p class="gist"><span class="about-label">${U("listen.gist")}</span> ${inline(p.gist)}</p></li>`;
     }).join("\n");
     return `<section class="act act-listen" role="group" ${attrs} aria-labelledby="${dom}-q">
@@ -264,7 +280,7 @@ export function answerOf(b, ctx) {
   const others = (options) => { const wrong = options.filter((o) => !o.correct); return wrong.length ? `<ul class="why-not">${wrong.map((o) => `<li><em>${inline(o.text)}</em> ${inline(o.feedback)}</li>`).join("")}</ul>` : ""; };
   switch (b.type) {
     case "choice": return `<div class="ans"><p class="ans-q">${inline(b.prompt)}</p>${opts(b.options)}${others(b.options)}${b.reason ? `<p class="ans-q">${inline(b.reason.prompt)}</p>${opts(b.reason.options)}` : ""}${b.retry ? `<p class="ans-q">${inline(b.retry.prompt)}</p>${opts(b.retry.options)}` : ""}</div>`;
-    case "sort": return `<div class="ans"><p class="ans-q">${inline(b.prompt)}</p><ul>${b.items.map((it) => `<li>${inline(it.text)} <strong>${inline(b.categories.find((c) => c.id === it.category).label)}</strong> ${inline(it.feedback)}</li>`).join("")}</ul></div>`;
+    case "sort": return `<div class="ans"><p class="ans-q">${inline(b.prompt)}</p><ul>${b.items.map((it) => `<li>${inline(it.text)} <strong>${inline([it.category, ...(it.also ?? [])].map((id) => b.categories.find((c) => c.id === id).label).join(" / "))}</strong> ${inline(it.feedback)}</li>`).join("")}</ul></div>`;
     case "order": return `<div class="ans"><p class="ans-q">${inline(b.prompt)}</p><ol>${b.orders[0].map((id) => `<li>${inline(b.items.find((i) => i.id === id).text)}</li>`).join("")}</ol><p>${inline(b.why)}</p></div>`;
     case "case": return `<div class="ans"><p class="ans-q">${inline(b.prompt)}</p><ul>${b.branches.map((br) => `<li><strong>${inline(br.label)}</strong> ${inline(br.outcome)}${br.follow ? answerOf(br.follow, ctx) : ""}</li>`).join("")}</ul></div>`;
     case "inspect": return `<div class="ans"><p class="ans-q">${inline(b.prompt)}</p><ul>${b.clues.map((c) => `<li><strong>${inline(c.label)}</strong> ${inline(c.reveal)}</li>`).join("")}</ul></div>`;

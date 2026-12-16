@@ -43,6 +43,21 @@ export function loadSite(opts = {}) {
   }
 
   const quran = exists(join(root, "sources", "quran.snapshot.json")) ? JSON.parse(readText(join(root, "sources", "quran.snapshot.json"))) : { verses: {}, source: {}, translation: {} };
+  // The English meaning as the printed book has it, where the digital file differs in a word
+  // (sources/translation-corrections.yaml). The snapshot itself is never changed: each verse keeps
+  // the file's words as `en_file`, and a correction that does not fit its verse is a problem.
+  const printCheck = exists(join(root, "sources", "translation-corrections.yaml")) ? read(join(root, "sources", "translation-corrections.yaml")) : null;
+  for (const c of printCheck?.corrections ?? []) {
+    const v = quran.verses?.[c?.ref];
+    const where = `sources/translation-corrections.yaml: ${c?.ref}`;
+    if (!v) { problems.push(`${where} is not a verse of the snapshot`); continue; }
+    if (typeof c.file !== "string" || typeof c.print !== "string" || !c.file || !c.print || c.file === c.print) { problems.push(`${where} needs the words of the file and the different words of the printed book`); continue; }
+    if (!Number.isInteger(c.page)) { problems.push(`${where} names no page of the printed book`); continue; }
+    if (String(v.en_file ?? v.en).split(c.file).length !== 2) { problems.push(`${where}: the words "${c.file}" are not found exactly once in the snapshot's English`); continue; }
+    v.en_file = v.en_file ?? v.en;
+    v.en = v.en.replace(c.file, () => c.print);
+  }
+  quran.print_check = printCheck;
   const hadith = read(join(root, "sources", "hadith.yaml")) ?? { reports: [] };
   const register = read(join(root, "sources", "register.yaml")) ?? { works: [] };
   // One register, kept in parts: register.yaml plus one file per unit under register.d/.

@@ -9,11 +9,11 @@ outcome:
   can: tell revenge, accountability and forgiveness apart, and show where accountability and forgiveness appear in Prophet Yusuf's response
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: revenge, term: revenge, plain: "hurting someone back because they hurt you" }
   - { id: accountability, term: accountability, plain: "naming a wrong honestly, with the person who did it admitting it (owning up) and putting right what can be put right" }
-  - { id: forgiveness, term: forgiveness, plain: "choosing to let go of paying someone back for a wrong" }
+  - { id: forgiveness, term: forgiveness, plain: "choosing, in your own time, to stop holding a wrong against the person who did it; it is more than not hurting back" }
 sources: ["q:12:89-92"]
 
 steps:
@@ -50,7 +50,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Now a passage from Surah Yusuf. Earlier in the same surah, the Qur'an tells how the brothers of Prophet Yusuf wronged him. In this passage they meet him again.
+          Earlier in Surah Yusuf, the Qur'an tells how the brothers of Prophet Yusuf wronged him. In this passage they meet him again.
       - type: listen
         id: verses
         ref: "q:12:89-92"
@@ -59,7 +59,7 @@ steps:
           - { ref: "q:12:89", gist: "Yusuf asks his brothers whether they know what they did to Yusuf and his brother, in their ignorance." }
           - { ref: "q:12:90", gist: "They ask whether he is truly Yusuf. He says that he is, that this is his brother, and that Allah has shown the two of them favour. Whoever guards against wrong and is patient: Allah does not lose the reward of those who do good." }
           - { ref: "q:12:91", gist: "The brothers say that Allah has preferred him above them, and they admit that they were in the wrong." }
-          - { ref: "q:12:92", gist: "Yusuf tells them to have no fear that day. He prays that Allah will forgive them, and calls Allah the Most Merciful of those who show mercy." }
+          - { ref: "q:12:92", gist: "Yusuf tells them to have no fear that day. Many other translators give this as: no blame on you today. He prays that Allah will forgive them, and calls Allah the Most Merciful of those who show mercy." }
       - type: gloss
         term: revenge
       - type: gloss
@@ -72,20 +72,20 @@ steps:
 
           *Accountability* is there twice. Yusuf does not pretend that nothing happened: he asks them about what they did (verse 89). And the brothers admit that they were in the wrong (verse 91).
 
-          *Forgiveness* is in verse 92. He tells them not to fear, and he asks Allah to forgive them.
+          *Forgiveness* is in verse 92. He does not blame them that day, and he asks Allah to forgive them.
 
-          *Revenge* is not there. By their own words Allah has preferred him above them, and the passage reports no harm done to them in return.
+          *Revenge* is not there. The passage reports no harm done to the brothers in return.
       - type: more
         title: A note on one phrase
         text: |
-          In verse 92 this translation says "Have no fear this day!" Many other translators give the meaning as: there is no blame on you today. Both point the same way. He does not keep blaming them for the wrong.
+          A translator chooses English words for the Arabic, and two translators do not always choose the same ones. At the start of verse 92 this translation, from 1930, has words about fear. Many others have words about blame or reproach: no blame on you today. That is the meaning this lesson follows. He does not hold the wrong against his brothers.
       - type: example
         title: A worked example
         setup: "Go back to Bao and Rayan, and name three different answers to the wrong."
         moves:
           - { label: Revenge, text: "Bao breaks Rayan's project. Now there are two wrongs and two broken projects." }
           - { label: Accountability, text: "Rayan tells the teacher the truth and helps to rebuild the bridge. The wrong is named and partly put right." }
-          - { label: Forgiveness, text: "Bao decides not to pay Rayan back. That is Bao's own choice. Nobody can order it." }
+          - { label: Forgiveness, text: "Bao chooses to stop holding the wrong against Rayan, in his own time. Nobody can order it." }
 
   - id: try
     title: Sort the three ideas
@@ -102,9 +102,9 @@ steps:
         items:
           - { id: t1, text: "\"You tripped me, so I will trip you.\"", category: revenge, feedback: "Hurting back. It adds a second wrong." }
           - { id: t2, text: "\"I took your pen without asking and lost it. I'm sorry. Here is a new one.\"", category: account, feedback: "The person who did wrong says so, and puts right what can be put right." }
-          - { id: t3, text: "\"I won't pay you back for it, and I won't keep reminding you of it.\"", category: forgive, feedback: "Letting go of paying back. It is the wronged person's own choice." }
+          - { id: t3, text: "\"I have let it go. I won't hold it against you or keep reminding you of it.\"", category: forgive, feedback: "This is more than not hurting back. The wronged person stops holding the wrong against the other. It is their own choice." }
           - { id: t4, text: "The brothers say that they were in the wrong (verse 91).", category: account, feedback: "They admit what they did. That is owning up." }
-          - { id: t5, text: "Yusuf tells them not to fear, and asks Allah to forgive them (verse 92).", category: forgive, feedback: "He does not keep blaming them for the wrong." }
+          - { id: t5, text: "Yusuf does not blame his brothers that day, and asks Allah to forgive them (verse 92).", category: forgive, feedback: "He does not hold the wrong against them." }
           - { id: t6, text: "Spreading a rumour about someone who once spread one about you.", category: revenge, feedback: "The same harm, sent back. Nothing is mended." }
         after: "One of the three ideas has no verse beside it. Which one is missing from the passage?"
         hint: "Ask of each one: does it hurt back, own up or let go?"
@@ -114,12 +114,12 @@ steps:
         prompt: "Bao says, \"I forgive you, Rayan. You still need to tell the teacher the truth.\" Do his two sentences go against each other?"
         options:
           - id: fits
-            text: No. He lets go of paying Rayan back, and the wrong is still put right.
+            text: No. He stops holding the wrong against Rayan, and the wrong is still put right.
             correct: true
             feedback: "Yes. Forgiveness and accountability can stand together, as they do in the passage."
           - id: off
             text: Yes. If he had really forgiven Rayan, he would ask for nothing more at all.
-            feedback: "Forgiveness is about not paying back. The teacher still needs the truth, and the bridge still needs mending. Those belong to accountability."
+            feedback: "Forgiveness is about no longer holding the wrong against Rayan. The teacher still needs the truth, and the bridge still needs mending. Those belong to accountability."
           - id: hidden
             text: Yes. Asking him to tell the teacher is a kind of revenge.
             feedback: "Revenge aims at hurting. Telling the truth aims at mending. Look at what Bao's request is for."
@@ -132,11 +132,13 @@ steps:
     blocks:
       - type: text
         text: |
-          Two likely mistakes, and how to mend them.
+          Three likely mistakes, and how to mend them.
 
           *Forgiving means saying it was fine.* No. In the passage the wrong is named first.
 
-          *A good person must forgive at once and be close friends again.* No. Forgiveness is a choice. It cannot be ordered, and it is not the same as going back to how things were.
+          *Not hurting back is the same as forgiving.* No. A person can refuse revenge, still feel hurt, and not be ready to forgive.
+
+          *A good person must forgive at once and be close friends again.* No. Forgiveness cannot be ordered, and it is not the same as going back to how things were.
       - type: safety
         title: Forgiving is not the same as staying
         text: |
@@ -172,9 +174,9 @@ steps:
         prompt: Which ending has accountability and forgiveness together, with no revenge?
         options:
           - id: both
-            text: "Hugo tells the organiser and gives back the cup. Selin says, \"Thank you for telling the truth. I won't pay you back for it.\""
+            text: "Hugo tells the organiser and gives back the cup. Selin says, \"Thank you for telling the truth. I forgive you.\""
             correct: true
-            feedback: "Yes. Hugo owns up and puts it right. Selin chooses not to pay him back. Nobody is hurt in return."
+            feedback: "Yes. Hugo owns up and puts it right. Selin chooses to forgive him. Nobody is hurt in return."
           - id: clock
             text: Selin finds out from a friend, and she hides Hugo's chess clock before his next match.
             feedback: "That is paying him back with a new wrong. Nothing about the cup is mended by it."
@@ -187,13 +189,13 @@ steps:
             - id: owns
               text: Hugo tells the organiser and returns the cup.
               correct: true
-              feedback: "Right. The person who did the wrong names it and puts right what he can."
+              feedback: "Right. The person who did the wrong names it and puts right what he can. The organiser has a part too: to check the facts fairly and correct the result."
             - id: letgo
-              text: Selin tells Hugo that she won't pay him back for it.
-              feedback: "That part is forgiveness: Selin's own choice to let go of paying back."
+              text: Selin tells Hugo that she forgives him.
+              feedback: "That part is forgiveness: Selin's own choice not to hold the wrong against him."
             - id: hears
               text: The organiser hears about it.
-              feedback: "The organiser only listens. Accountability belongs to the one who did the wrong. What does Hugo do?"
+              feedback: "Hearing is only the start of the organiser's part, which is to check the facts fairly and correct the result. In this ending, who names the wrong and gives back the cup?"
         unsure: "Look for an ending where the truth comes out and nobody is hurt back."
         hint: "In the best ending, two people each do something good."
         retry:
@@ -205,7 +207,7 @@ steps:
 
 recall:
   - { id: is-g06.u5.l20.r1, q: "What is the difference between revenge and accountability?", a: "Revenge hurts someone back and adds a second wrong. Accountability names the wrong honestly, and the person who did it owns up and puts right what can be put right." }
-  - { id: is-g06.u5.l20.r2, q: "In Qur'an 12:89 to 92, where is the accountability and where is the forgiveness?", a: "Accountability: Yusuf asks them about what they did (verse 89), and the brothers admit they were in the wrong (verse 91). Forgiveness: he tells them not to fear and asks Allah to forgive them (verse 92)." }
+  - { id: is-g06.u5.l20.r2, q: "In Qur'an 12:89 to 92, where is the accountability and where is the forgiveness?", a: "Accountability: Yusuf asks them about what they did (verse 89), and the brothers admit they were in the wrong (verse 91). Forgiveness: he does not blame them that day, and he asks Allah to forgive them (verse 92)." }
 
 paper:
   title: Without a screen

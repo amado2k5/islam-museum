@@ -6,6 +6,14 @@ prove that a lesson's own sentences are right. This file lists every statement t
 that is **not word for word in a cited source**, so that the reviewing scholar and teacher can
 confirm, correct or remove each one. Nothing here has been confirmed by a person.
 
+**State on 16 December 2026.** ChatGPT and Gemini each read the whole course as a PDF, and the
+course was revised from their findings (`reviews/is-g06/review-log.json`). The AI that maintains
+the course (Claude Fable 5.2) then read, for itself, each hadith the lessons lean on in an open
+hadith dataset (English, and the Arabic of Bukhari 3), the commentary pages named in the Sources
+register, and the page images of the 1930 printing of Pickthall. That is an AI's reading of
+online copies. It is not a scholar's check in a printed edition, and the course was released
+without one (decision D20). This list stays open for the people who will do that work.
+
 How to use it: work through one unit at a time with the lesson open. When a statement is
 confirmed, strike it through and add your initials and the edition you checked. When it is
 wrong, correct the lesson; the lesson's hash changes and its approval reopens by itself.
@@ -16,15 +24,21 @@ confirmation.
 
 ## Sources and snapshot
 
-- **Qur'an 28:26, English.** The frozen record of Pickthall's wording reads "the best (man) that
-  thou canst hire **in** the strong, the trustworthy". Printed editions read "**is** the strong".
-  This looks like a slip in the museum's record. The school shows the record unchanged, as its
-  rule requires. Fix it in the museum's record first, then refresh the snapshot.
-- **Qur'an 103:2, English.** The record reads "man is a state of loss" (printed editions: "man is
-  **in** a state of loss"). Recorded as an open question in `sources/register.yaml`.
-- **Sahih Muslim 8.** The museum's record mixes wording from the shorter version (Abu Hurayrah)
-  with a summary of the longer one (Umar). A scholar must fix which version and numbering
-  Lesson 5 follows. Recorded as an open question in `sources/hadith.yaml`.
+- **Pickthall's English, nine verses.** The digital file the museum's records were copied from
+  differs from the 1930 London printing in nine of the 90 verses shown (1:4, 2:125, 4:135, 5:6,
+  12:90, 28:26, 49:11, 83:3, 103:2). The school now shows the printed wording for those nine and
+  lists each one, with its page, in `sources/translation-corrections.yaml` and on the Sources
+  page. The museum's own records and the snapshot are unchanged. The comparison was made by an AI
+  against a scan (archive.org item `MN40248ucmf_9`); a person should repeat it. In 2:129 the print
+  itself repeats a word ("the the"); the school shows the file's wording there.
+- **Sahih Muslim 8.** Settled for the lessons on 16 December 2026: Lesson 5 follows the long
+  report narrated by Umar ibn al-Khattab through his son Abdullah (the first report of the Book of
+  Faith, also numbered 8a), read in full in the open dataset. Still open: the museum's own record
+  of this report (`passage/muslim-0008`) carries the shorter wording of Abu Hurayrah beside a
+  summary of Umar's version. That is for the museum's editors; the school does not show that text.
+- **The first verse of a surah.** In Tanzil's text, verse 1 of a surah other than al-Fatihah
+  begins with the basmalah, and Pickthall's English does not. Seven such verses are shown (48:1,
+  67:1, 83:1, 103:1, 107:1, 112:1 and 1:1 itself). The Arabic is shown unchanged, with a note.
 - **Hadith numbering.** Each Sahih al-Bukhari number was checked against an open dataset for
   number, narrator and subject only. Wording and attribution need a printed scholarly edition.
 
@@ -40,11 +54,11 @@ confirmation.
 
 **L21**
 - Makkah and Madinah are cities in the west of the Arabian Peninsula; Madinah lies to the north, several days' journey by camel (removed after the AI pre-review; the lesson now says only that Madinah lies to the north of Makkah); it was once called Yathrib.
-- The Hijrah was in 622 CE (museum); the early Muslims left Makkah and settled in Madinah; the Islamic calendar counts from it.
+- The Hijrah was in 622 CE (museum); the early Muslims of Makkah migrated in stages, many before Prophet Muhammad (museum record `event/hijra`; Bukhari 3905); the Islamic calendar counts from it.
 - Qur'an 9:40 is read as being about Prophet Muhammad leaving Makkah at the Hijrah. The verse names neither.
-- The companion in the cave was Abu Bakr (marked in the lesson as commentary).
+- The companion in the cave was Abu Bakr. The lesson gives Sahih al-Bukhari 3905 for the name and marks the link to Qur'an 9:40 as commentary (Ibn Kathir on 9:40, read in English).
 - The diagram draws Madinah almost due north of Makkah.
-- Bukhari 3905 is described only at the level of the register's one-line summary, so the "sourced overview" is thin. A scholar may want a fuller, checked paraphrase.
+- From Bukhari 3905 the lesson states two things: Prophet Muhammad and Abu Bakr stayed three nights in a cave, and (behind "Read more") Muslims had migrated earlier to Abyssinia. Read in the open dataset's English on 16 December 2026, which says "Ethiopia"; the lesson uses the museum's name, Abyssinia.
 
 **L22**
 - Muhajirun means "emigrants" (Muslims who migrated from Makkah); Ansar means "helpers" (Muslims of Madinah who received them).
@@ -53,6 +67,7 @@ confirmation.
 
 **L23**
 - Badr and Uhud were battles fought by the Muslim community in its early years at Madinah, named after places.
+- "At Uhud many Muslims were killed" (museum record `event/battle-of-uhud`: perhaps 65 to 70; Ibn Kathir on 3:152 says seventy; the lesson gives no number).
 - Badr was in year 2 (624 CE, museum); Uhud in year 3 (625 CE, museum).
 - Qur'an 3:152–159 is about the day of Uhud (marked "scholars explain"); the ordering task places 3:159 after Uhud.
 - "Patience" is taught as the gentleness of 3:159. The passage does not use that word.
@@ -63,21 +78,21 @@ confirmation.
 - The Muslims set out from Madinah intending to visit the Ka'bah in Makkah.
 - The agreement was made "with the leaders of Makkah".
 - Some Muslims found its terms hard at the time.
-- The peace that followed allowed many more people to hear the message.
-- The Arabic word for victory in 48:1 can also mean an opening.
-- Many scholars connect 48:1 with al-Hudaybiyyah (stated as such). No terms of the agreement are given.
+- Scholars who explain Qur'an 48:1 say the peace let people meet openly, so many more heard the message. The lesson attributes this to them and names Ibn Kathir behind "Read more" (read in the abridged English on quran.com).
+- "The Arabic verb here can mean to open as well as to give victory" (48:1; from the Quranic Arabic Corpus dictionary, root f-t-h, as reported by the AI that revised the unit; a scholar should confirm).
+- Many scholars connect 48:1 with al-Hudaybiyyah and say it was revealed on the way back (Sahih Muslim 1786, narrated by Anas; Bukhari 4834; Ibn Kathir). One term is now given behind "Read more": anyone who left Makkah to join the Muslims would be sent back, and Bukhari 2731 and 2732 say that the leaders of Makkah later asked that a group of such men be taken in. A scholar should confirm that wording.
 
 ## Unit 7 · Who carries knowledge forward? (lessons 25 to 28)
 
 **L25**
 - Khadijah was the wife of Prophet Muhammad.
-- The four things she pointed to when she reassured him (keeping ties with relatives, helping the weak and poor, generosity to guests, helping those struck by hardship). These follow the well-known wording of Bukhari 3 but were not copied from a checked edition.
+- Five things she pointed to, in the school's own words, after her oath that Allah would never disgrace him: keeping ties with relatives, carrying the burdens of people who could not manage alone, giving to people who had nothing, generosity to guests, and helping those struck by hardship. Read on 16 December 2026 in the open dataset's Arabic and English of Bukhari 3, not in a printed edition.
 - The sorting task says she did not point to wealth, power or a promise about the future.
 
 **L26**
 - Aishah was a wife of Prophet Muhammad and narrated many reports.
 - Al-Bukhari died in 870 CE (museum) and compiled his collection more than two centuries after the events.
-- Scholars who gathered reports recorded who had passed each one on; each narrator names the person they heard it from; later narrators stand between Aishah and al-Bukhari.
+- Scholars who gathered reports recorded who had passed each one on; each narrator names the person they received it from; five narrators stand between Aishah and al-Bukhari in the chain of report 3, the one next to Aishah being Urwah ibn al-Zubayr (read in the open dataset's Arabic).
 
 **L27**
 - Qur'an 49:13: the Arabic reads "from a male and a female"; Pickthall's displayed English reads "male and female". After the AI pre-review the lesson follows the displayed English.
@@ -103,7 +118,7 @@ confirmation.
 
 **L30**
 - Pickthall's "defrauders" (83:1) is restated as "people who cheat when they measure".
-- "An exchange is fair when both sides can answer yes" is the course's own definition.
+- "An exchange cannot be fair unless both sides can answer yes. That is one part of fair trade, not the whole of it" is the course's own statement.
 - Arithmetic: four quarter-short cups make one whole cup; a quarter of 40 is 10.
 
 **L31**
@@ -118,6 +133,7 @@ confirmation.
 - "An oath by time" stands for Pickthall's "By the declining day".
 - The framing that the surah "is not a tool for deciding what is in another person's heart", and that "being seen is not the problem by itself".
 - "Time passes in small pieces" is marked in the lesson as the course's own link.
+- The lesson says Muslim scholars explain the warning about prayer (107:4-5) as neglect of the prayer itself, not a slip or a wandering thought; that they explain *al-ma'un* in more than one way (zakat; small useful things people lend one another); that the surah is named after its last word; and that it names no person and no group. The first two rest on Ibn Kathir and Ma'arif al-Qur'an, read in English on quran.com.
 
 **Unit 8 record**
 - One-sentence summaries of the five sources in the investigation.
@@ -183,7 +199,7 @@ confirmation.
 - The word wudu; "schools of law describe some details differently: follow what your family or teacher teaches". No specific difference is listed or tested.
 - That a clean, clear place is part of getting ready is not in 5:6.
 - **The source block displays the whole of 5:6**, including clauses the lesson does not teach (illness, travel, "cometh from the closet", "contact with women"). Reviewers must decide whether showing the whole verse is right at this age, or whether the lesson should show a shorter passage. The school's rule is that a verse is shown unchanged and whole.
-- The private growing-up card: the short version and the neutral "clean space" version are written. **The fuller version is a deliberate placeholder** and says so; it must be written and reviewed by qualified people, not by an AI.
+- The private growing-up card: the short version and the neutral "clean space" version are written. The placeholder for a fuller version was removed on 16 December 2026; the lesson keeps a short note that sends a child to a parent, a carer or a trusted teacher. A fuller explanation, if one is wanted, must be written and reviewed by qualified people, not by an AI.
 
 **L11**
 - All seven one-line gists of al-Fatihah are paraphrases: for example "the Most Gracious, the Most Merciful" for Pickthall's "the Beneficent, the Merciful", and "guide us" for "Show us".

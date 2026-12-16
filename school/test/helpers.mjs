@@ -30,11 +30,22 @@ export function makeRoot({ menus = false, extras = false } = {}) {
   for (const n of ["l01", "l02", "l03", "l04"]) copy(`${COURSE}/lessons/${n}.yaml`);
   const course = YAML.parse(readFileSync(join(SCHOOL, COURSE, "course.yaml"), "utf8"));
   course.units = ["is-g06.u1"];
+  // The temporary school starts as a draft, whatever the real records say today (since 16 December
+  // 2026 they say `released`, with their review log). Each test then takes the route it is about:
+  // `aiRelease` or `approveEverything`. The real course's own release is tested in release.stest.mjs.
+  const asDraft = (review) => ({ status: "draft", authored_by: review.authored_by, human_review: "none" });
+  course.review = asDraft(course.review);
+  for (const name of ["units/u1.yaml", ...["l01", "l02", "l03", "l04"].map((n) => `lessons/${n}.yaml`)]) {
+    const file = join(root, COURSE, name), text = readFileSync(file, "utf8");
+    const line = text.split("\n").find((l) => l.startsWith("review:"));
+    writeFileSync(file, text.replace(line, `review: ${JSON.stringify(asDraft(YAML.parse(line).review))}`));
+  }
   writeYaml(root, `${COURSE}/course.yaml`, course);
   // With `menus`, the real translated dictionaries come along (for right-to-left and language tests).
   for (const loc of ["ar", "ur", "fr", "es", "tr", "id"]) { if (menus) copy(`i18n/${loc}.yaml`); else writeFileSync(join(root, "i18n", `${loc}.yaml`), "{}\n"); }
   // With `extras`, the course-wide records that do not depend on other units come along too.
   if (extras) for (const name of ["podcast.yaml", "adults.yaml"]) if (existsSync(join(SCHOOL, COURSE, name))) copy(`${COURSE}/${name}`);
+  if (extras && existsSync(join(root, COURSE, "podcast.yaml"))) editYaml(root, `${COURSE}/podcast.yaml`, (p) => { p.review = asDraft(p.review); });
   writeYaml(root, "reviews/approvals.yaml", { approvals: [] });
   return root;
 }

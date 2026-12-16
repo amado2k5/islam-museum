@@ -9,7 +9,7 @@ outcome:
   can: explain what Qur'an 59:9 praises in those who welcomed the migrants, and share out a resource fairly while naming what it costs
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: muhajirun, term: Muhajirun, plain: "\"emigrants\": the Muslims who left Makkah and migrated to Madinah" }
   - { id: ansar, term: Ansar, plain: "\"helpers\": the Muslims of Madinah who received those who migrated" }
@@ -25,18 +25,18 @@ steps:
         text: |
           Lime Court is a small block of flats. Ten families share one water tap in the yard, one tool shed and one common room.
 
-          On Monday a notice goes up. Six more families will move in on Friday, because their old building is closed for repairs.
+          On Monday a notice goes up. Six more families, whose old building is being repaired, will move in on Friday.
 
           Someone hangs a banner: "WELCOME!" Someone else mutters, "The queue for the tap is long enough already."
       - type: choice
         id: predict
         evidence: predict
-        prompt: What will a real welcome cost the ten families who already live in Lime Court?
+        prompt: What will sharing Lime Court with six more families cost the ten families who already live there?
         options:
           - id: real
             text: "Something they could have used themselves: time at the tap, space, a turn with the tools."
             correct: true
-            feedback: "Yes. A banner costs almost nothing. One tap shared by sixteen families means every family waits longer. That is the real price, and it helps to see it clearly."
+            feedback: "Yes. The banner is kind, and kindness counts. Still, one tap shared by sixteen families means every family waits longer. That is what sharing will cost, and it helps to see it clearly."
           - id: nothing
             text: Nothing. A friendly banner is enough.
             feedback: "The banner is kind, and it is a start. On Friday there will still be one tap and sixteen families. Something will have to be shared. What is it?"
@@ -62,17 +62,17 @@ steps:
         teach: |
           This verse praises people who were settled in the city, and in faith, before the others came. It says three things about them. They love those who migrated to them. They feel no wish in their hearts for what the migrants were given. And they put others before themselves, even when they are in need. The verse ends by saying that whoever is saved from their own greed is successful.
         applies: |
-          Scholars explain that these people are the Ansar. We are using the verse to see what their *hospitality* was made of: love, no envy, and giving that cost them something. The verse does not list what they shared, so this lesson does not either.
+          Scholars explain that these people are the Ansar. We use the verse to see what their *hospitality* was made of: love, no envy, and putting others first even when in need. The verse does not list what they shared, so neither does this lesson.
       - type: gloss
         term: hospitality
       - type: example
         title: A worked example
-        setup: "Back in Lime Court, the tap is shared during twelve hours of daylight. Work out the cost of sharing it."
+        setup: "The Lime Court tap is shared during twelve hours of daylight. Suppose every family needs the same amount of water. Work out what sharing costs."
         moves:
           - { label: What is shared, text: "Twelve hours of tap time: 720 minutes." }
           - { label: Before Friday, text: "Ten families. 720 divided by 10 is 72 minutes each." }
           - { label: After Friday, text: "Sixteen families. 720 divided by 16 is 45 minutes each." }
-          - { label: The cost, text: "Each of the ten families gives up 27 minutes a day. Saying the number is honest. It shows the welcome is real." }
+          - { label: The cost, text: "Each of the ten families gives up 27 minutes a day. Saying the number is honest. It does not measure how good anyone is." }
 
   - id: try
     title: Vote on a plan
@@ -86,47 +86,47 @@ steps:
         branches:
           - id: leftovers
             label: Newcomers use the tap after ten at night, when nobody else wants it
-            outcome: "The ten families lose nothing. Six families queue in the dark. Nobody has said an unkind word, and nobody has really been welcomed."
+            outcome: "The ten families lose nothing. Six families must fetch their water in the dark, which is harder and less safe. Nobody has said an unkind word, and the newcomers still do not have what they need."
             follow:
               type: choice
               id: missing
               prompt: What is missing from this plan?
               options:
                 - id: cost
-                  text: Any cost to the families who were there first.
+                  text: A fair share of daylight water for the six new families.
                   correct: true
-                  feedback: "Right. Giving only what you do not want is tidy, but it puts nobody before yourself. Compare it with the third thing the verse praises."
+                  feedback: "Right. Every family needs water, and needs to fetch it safely. This plan gives the newcomers only the hours nobody else wanted. Making room for them would ask something of the ten families. Compare that with the third thing the verse praises."
                 - id: banner
                   text: A bigger welcome banner.
-                  feedback: "A bigger banner still leaves six families at the tap at night. Ask who gives something up in this plan. Does anyone?"
+                  feedback: "A bigger banner still leaves six families at the tap at night. Ask what the newcomers need, and whether this plan gives it to them."
                 - id: rules
                   text: More rules for the six new families to follow at the tap.
-                  feedback: "More rules would push the newcomers further out. The plan already asks nothing of the ten families. That is where the gap is."
-              unsure: "Who is giving something up in this plan? Look at each group in turn."
-              hint: "Read what happens in this plan again. Which group has lost nothing?"
+                  feedback: "More rules would push the newcomers further out. They already have the worst hours. Ask what they need that this plan does not give them."
+              unsure: "What does each group get in this plan? Look at the six new families first."
+              hint: "Read what happens in this plan again. Which group is left without something it needs?"
           - id: equal
             label: "Share the tap equally: 45 minutes for every family"
-            outcome: "Each of the ten families now has 27 minutes less. Two neighbours grumble. By the weekend all sixteen families fetch water in daylight."
+            outcome: "Each of the ten families now has 27 minutes less. Two neighbours grumble. By the weekend all sixteen families fetch water in daylight. In this exercise every family needs the same amount. In real life a fair plan also asks who needs more, such as a large family or someone who is ill."
             follow:
               type: choice
               id: mailbox
-              prompt: "A neighbour grumbles, \"They got new letterboxes and ours are rusty.\" Which part of the verse speaks to this?"
+              prompt: "A neighbour grumbles, \"Why should they get new letterboxes? I wish they had not been given them.\" Which part of the verse speaks to this?"
               options:
                 - id: no-envy
                   text: Feeling no wish for what the newcomers were given.
                   correct: true
-                  feedback: "Yes. The verse praises people who do not carry that bitterness, even when the newcomers receive something they did not."
+                  feedback: "Yes. The verse praises people who do not carry that bitterness, even when the newcomers receive something they did not. Asking for a repair you need is a different thing: you can ask without minding what someone else was given."
                 - id: love
                   text: Loving those who migrated to them.
-                  feedback: "Love is in the verse too. The neighbour's trouble is narrower: wanting what someone else was given. One line of the verse is about exactly that."
+                  feedback: "Love is in the verse too. The neighbour's trouble is narrower: minding what someone else was given. One line of the verse is about exactly that."
                 - id: need
                   text: Being in need.
                   feedback: "The verse mentions need when it praises people who give anyway. The neighbour is not giving here. The neighbour is comparing. Look for the line about what the migrants were given."
               unsure: "The neighbour is looking at what somebody else received. Which of the three things in the verse is about that?"
-              hint: "Read the three things the verse says about these people, one at a time. Keep the rusty letterboxes in mind."
+              hint: "Read the three things the verse says about these people, one at a time. Keep the neighbour's words in mind."
           - id: first
             label: Newcomers go first at the tap for a week, while they unpack
-            outcome: "For one week the ten families wait until the newcomers have filled their buckets. Nobody ordered them to. They chose it, and it cost them the best hours of the day."
+            outcome: "For one week the ten families let the newcomers fill their buckets first. All sixteen families still fetch enough water in daylight. Nobody ordered the ten to wait. They chose it, and it cost them the easiest hours of the day."
             follow:
               type: choice
               id: closest
@@ -135,7 +135,7 @@ steps:
                 - id: prefer
                   text: Putting others before themselves, even when they are in need.
                   correct: true
-                  feedback: "Yes. The ten families need the water too, and they still let others go first. Notice that they chose it freely. Nobody can order another family to do this."
+                  feedback: "Yes. The ten families need the water too, and they still let others go first. Notice that they chose it freely. Nobody can order another family to do this, and nobody has to put themselves in danger to be generous. The equal plan is a fair welcome too. This one goes further."
                 - id: before
                   text: Being settled in the city before the others came.
                   feedback: "That part says who the verse is about. It is not what they did. Look for the part that describes giving."
@@ -155,12 +155,12 @@ steps:
                 - { id: costs, label: "Costs the giver something" }
                 - { id: free, label: "Costs almost nothing" }
               items:
-                - { id: c1, text: "Hanging a welcome banner.", category: free, feedback: "It is friendly and it matters. It is also nearly free, which is why a welcome needs more than a banner." }
+                - { id: c1, text: "Hanging a welcome banner.", category: free, feedback: "It is friendly and it matters. It is also nearly free. The newcomers will still need water, so here a banner cannot be the whole welcome." }
                 - { id: c2, text: "Giving up 27 minutes at the tap every day.", category: costs, feedback: "Those are minutes the family could have used. This is a real cost." }
                 - { id: c3, text: "Lending your only ladder for the afternoon.", category: costs, feedback: "While it is lent, you cannot use it yourself. That is a cost." }
-                - { id: c4, text: "Saying hello on the stairs.", category: free, feedback: "A greeting is good, and it is a friendly start. It takes nothing away from you." }
-                - { id: c5, text: "Clearing half of your shelf in the common room.", category: costs, feedback: "You now have half the space. Making room is one of the plainest costs of a welcome." }
-              after: "Now go back to the plans. Which of them ask something of the ten families?"
+                - { id: c4, text: "Saying hello on the stairs.", category: free, feedback: "A greeting is good, and it is a true part of a welcome. It takes nothing away from you." }
+                - { id: c5, text: "Clearing half of your shelf in the common room.", category: costs, feedback: "You now have half the space. Making room is one of the plainest costs of sharing." }
+              after: "Kind acts that cost little still count. Now go back to the plans. Which of them give the newcomers what they need, and what does that ask of the ten families?"
               hint: "After doing it, does the giver have less of something: time, space or the use of a thing?"
 
   - id: repair
@@ -169,7 +169,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Two mistakes are easy to make. One is to think a welcome is made of words alone. The other is to think the verse orders people to give away everything.
+          Three mistakes are easy to make. One is to think words are enough when people need a share. Another is to think the verse orders people to give everything away. A third is to judge a welcome by its cost. Sharing what you can spare is good too.
       - type: choice
         id: limit
         evidence: guided
@@ -189,7 +189,7 @@ steps:
         hint: "Count the things the verse praises. Is \"own nothing\" one of them?"
       - type: text
         text: |
-          Keep the made-up part and the real part separate. The tap and the minutes are an exercise. The verse is about the people of Madinah. It tells us what kind of people they were.
+          Keep the made-up and the real parts separate. The tap and the minutes are an exercise. The verse is about the people of Madinah.
 
   - id: transfer
     title: Try somewhere new
@@ -197,7 +197,7 @@ steps:
     blocks:
       - type: story
         text: |
-          The chess club has eight members and four boards, so everyone plays all the time. This week five new pupils ask to join. The teacher asks the eight members to plan the first meeting.
+          The chess club has eight members and four boards, so everyone always plays. This week five new pupils ask to join. The teacher asks the eight members to plan the first meeting.
       - type: choice
         id: transfer
         evidence: independent
@@ -206,7 +206,7 @@ steps:
           - id: rotate
             text: Everyone plays shorter games so that all thirteen get a turn, and the old members offer to sit out first.
             correct: true
-            feedback: "Yes. The old members give up playing time they would have enjoyed, and they offer it without being told. That is a welcome with a cost."
+            feedback: "Yes. Everyone gets a game. The old members give up playing time they would have enjoyed, and they offer it without being told. That is close to what the verse praises."
           - id: watch
             text: The new pupils watch for a month before they may play.
             feedback: "The old members lose nothing and the newcomers get nothing. It is the chess club's version of the tap after ten at night."
@@ -214,26 +214,26 @@ steps:
             text: The old members clap for the new pupils and then play as usual.
             feedback: "Clapping is friendly. When it stops, there are still four boards and five pupils without a game. What would have to be shared?"
         reason:
-          prompt: What makes the plan you chose a real welcome?
+          prompt: What makes the plan you chose close to what the verse praises?
           options:
             - id: cost
-              text: The old members give up something they would have liked to keep.
+              text: The new pupils get to play, because the old members freely put them first.
               correct: true
-              feedback: "Right. Playing time is the club's shared resource. Sharing it is where the welcome becomes real."
+              feedback: "Right. Playing time is what the club has to share, and the old members offer theirs freely. Clapping is kind too. It just cannot give anyone a game."
             - id: words
               text: It uses the friendliest and most welcoming words of the three plans.
-              feedback: "Friendly words help. But a plan can sound warm and still leave the newcomers watching. Look at who gives something up."
+              feedback: "Friendly words help. But a plan can sound warm and still leave the newcomers watching. Look at who gets to play, and who made room."
             - id: teacher
               text: The teacher asked the members to make a plan.
               feedback: "The teacher asked for a plan, not for this one. Any of the three would have been a plan. What sets this one apart?"
-        unsure: "For each plan, ask what the eight old members give up."
-        hint: "Find the plan in which the people who were there first have less than before."
+        unsure: "For each plan, ask what the five new pupils get, and who made room for them."
+        hint: "Find the plan in which the newcomers play and the people who were there first choose to make room."
         retry:
           prompt: "Another one. A class of twelve has always had twelve paintbrushes. Three new pupils join. Which plan is closest to what the verse praises?"
           options:
-            - { id: pairs, text: "Some pupils share a brush in pairs, and those who were there first offer to pair up.", correct: true, feedback: "Yes. Everyone paints, and the pupils who had a brush to themselves are the ones who give something up." }
+            - { id: pairs, text: "Some pupils share a brush in pairs, and those who were there first offer to pair up.", correct: true, feedback: "Yes. Everyone paints, and the pupils who had a brush to themselves are the ones who offer to make room." }
             - { id: wait, text: "The new pupils paint when someone else has finished.", feedback: "The twelve lose nothing, and the three get what is left over. Nobody has been put first." }
-            - { id: card, text: "The class makes a welcome card and keeps the brushes as they are.", feedback: "The card is kind. Three pupils still have no brush. A welcome that costs nothing leaves the real problem where it was." }
+            - { id: card, text: "The class makes a welcome card and keeps the brushes as they are.", feedback: "The card is kind, and worth making. Three pupils still have no brush, so something still has to be shared." }
 
 recall:
   - { id: is-g06.u6.l22.r1, q: "Who were the Muhajirun, and who were the Ansar?", a: "The Muhajirun were the Muslims who migrated from Makkah to Madinah. The Ansar were the Muslims of Madinah who received them." }
@@ -249,4 +249,4 @@ explore:
 paper:
   title: Without a screen
   text: |
-    Draw Lime Court: a tap, a shed and a common room. Write the numbers: 720 minutes of tap time, ten families, then sixteen. Work out each family's share before and after, and circle the difference. Under the drawing, write the three things the verse praises in your own short words. Then make one plan for the shed or the common room, and name what it costs the ten families.
+    Draw Lime Court: a tap, a shed and a common room. Write the numbers: 720 minutes of tap time, ten families, then sixteen. Work out each family's share before and after, and circle the difference. Under the drawing, write the three things the verse praises in your own short words. Then make one plan for the shed or the common room. Say what it gives the six new families and what it asks of the ten.

@@ -1,5 +1,6 @@
 # Works and rights the course rests on. One record per work. Verse and report records are in
-# quran.snapshot.json and hadith.yaml.
+# quran.snapshot.json and hadith.yaml. Everything here is printed on the public Sources page, so it
+# is written for a reader: no file names, and nothing that is not true today.
 works:
   - id: tanzil-quran
     title: "Tanzil Quran Text (Uthmani, version 1.1)"
@@ -7,30 +8,78 @@ works:
     link: "https://tanzil.net"
     use: "The Arabic text of every verse shown, copied unchanged from the museum's frozen records."
     rights: "Creative Commons Attribution 3.0 with Tanzil's terms: verbatim copies only, the source named, a link to tanzil.net, and the notice kept. The notice is reproduced on the Sources page."
-    status: "In use. Whether showing one verse of a passage at a time is within the terms was left open in the university lane's rights notes; this course shows whole verses only and never slices a verse."
+    status: "In use. The course shows whole verses only and never part of a verse. In Tanzil's text the first verse of a surah begins with the line that opens the surah, \"In the name of Allah\"; it is shown as it is, with a note, because the English meaning does not repeat it. On 16 December 2026 all 90 verses were compared, character by character, with the copy of Tanzil's file that the museum keeps, and found identical. That check was made by the AI that maintains the course, not by a person. Tanzil has not been asked whether its terms allow showing a few verses at a time, as lessons do."
   - id: pickthall-1930
     title: "The Meaning of the Glorious Koran"
     holder: "Marmaduke Pickthall (1875-1936)"
     use: "The English translation shown beside each verse, credited on every passage."
-    rights: "First published 1930. Public domain in the United States since 1 January 2026 and in life-plus-70 countries."
-    status: "In use, taken from the museum's passage records."
-    open_question: "At 103:2 the museum's record reads \"man is a state of loss\". The printed text is expected to read \"man is in a state of loss\". The record is shown unchanged and the difference is reported to the museum's editors; a reviewer should confirm against a printed copy."
+    link: "https://archive.org/details/MN40248ucmf_9"
+    rights: "First published in 1930 (London: A. A. Knopf). The author died in 1936. In the public domain in the United States since 1 January 2026, and in countries where copyright lasts for the author's life plus 80 years or less. In a country with a longer term, check before you copy it."
+    status: "In use. The words come from a digital copy made by the Tanzil Project (tanzil.net/trans, file en.pickthall), through the museum's records. On 16 December 2026 the AI that maintains the course compared all 90 verses shown here, word by word, with a scan of the 1930 London printing (the link above). In nine verses a word of the digital copy differed from the printed page. Each was read on the page image, and the course shows the printed word: 1:4 \"Owner\" for \"Master\" (page 21); 2:125 \"at Mecca\" for \"at Makka\" and \"a sanctuary\" for \"sanctuary\" (page 39); 4:135 \"than ye are\" for \"them ye are\" (page 111); 5:6 \"wash your faces\" for \"wash you faces\" (page 119); 12:90 \"for verily\" for \"for lo!\" (page 245); 28:26 \"hire is the strong\" for \"hire in the strong\" (page 397); 49:11 \"nor let women\" for \"not let women\" (page 534); 83:3 \"weigh\" for \"weight\" (page 640); 103:2 \"is in a state of loss\" for \"is a state of loss\" (page 667). Capital letters and punctuation were not compared. No person has repeated this check."
   - id: sahih-al-bukhari
     title: "Sahih al-Bukhari"
     holder: "Muhammad ibn Ismail al-Bukhari (d. 256 AH / 870 CE)"
     use: "Reports cited by number and described in the school's own words."
     rights: "The Arabic collection is in the public domain. No modern translation is reproduced."
-    status: "Numbering follows the widely used continuous numbering. A scholar is to confirm each report in a named printed edition before release."
+    status: "Numbering follows the widely used continuous numbering. The AI that wrote the course checked each report's number, narrator and subject in an open hadith dataset. No scholar has confirmed them in a printed edition."
   - id: sahih-muslim
     title: "Sahih Muslim"
     holder: "Muslim ibn al-Hajjaj (d. 261 AH / 875 CE)"
     use: "One report cited by number and described in the school's own words."
     rights: "The Arabic collection is in the public domain. No modern translation is reproduced."
-    status: "See the open question on report 8 in hadith.yaml."
+    status: "Numbered as in the edition of Muhammad Fuad Abd al-Baqi. The AI that maintains the course read report 8 in full in an open hadith dataset on 16 December 2026. No scholar has confirmed it in a printed edition. An open question about the museum's own record of this report is listed under Sahih Muslim 8 on this page."
   - id: museum-records
     title: "Islam Museum knowledge graph"
     holder: "Islam Museum"
     link: "https://islam.museum"
     use: "Dates and places of events named in the history lessons, where a lesson says so."
     rights: "Data released by the museum under CC0."
-    status: "Every date taken from it is listed in docs/facts-to-verify.md for a historian to confirm before release."
+    status: "Every date taken from it is on the school's list of facts for a historian to check. No historian has checked them yet."
+  - id: hadith-open-dataset
+    title: "Open hadith dataset (hadith-api)"
+    holder: "Published on GitHub by fawazahmed0. The English translations it gathers are by their translators"
+    link: "https://github.com/fawazahmed0/hadith-api"
+    use: "Used to check the number, the narrator and the content of each report a lesson cites. Nothing is copied from it."
+    rights: "Its publisher releases the dataset into the public domain (the Unlicense). The modern English translations inside it may still be in copyright. The school reproduces none of their wording: each report is described in the school's own words."
+    status: "Each report cited in a lesson was read there in English on 16 December 2026 by the AI that revised the course, and Sahih al-Bukhari 3 in Arabic as well. No scholar has confirmed the reports in a printed edition."
+  - id: tafsir-ibn-kathir-abridged
+    title: "Tafsir Ibn Kathir, abridged, in English"
+    holder: "Ibn Kathir (d. 774 AH / 1373 CE). The English abridgement is a modern publication, shown on quran.com as \"Ibn Kathir (Abridged)\""
+    link: "https://quran.com"
+    use: "Read to check what a lesson says that scholars explain about a verse. Nothing is quoted from it."
+    rights: "The English abridgement is in copyright. The school reproduces none of it: where a lesson reports an explanation, it does so in its own words and says that scholars explain it."
+    status: "Read on quran.com on 16 December 2026 by the AI that revised the course, for Qur'an 1:1, 2:198, 2:200, 3:152, 9:40, 28:10, 48:1, 49:6, 49:12, 49:13, 59:9, 107:4-7 and 112:2. No scholar has checked these readings."
+  - id: maarif-al-quran
+    title: "Ma'arif al-Qur'an, in English"
+    holder: "Muhammad Shafi (d. 1976). The English translation is a modern publication, shown on quran.com as \"Ma'arif al-Qur'an\""
+    link: "https://quran.com"
+    use: "Read beside Ibn Kathir, to check what a lesson says that scholars explain about a verse. Nothing is quoted from it."
+    rights: "The English translation is in copyright. The school reproduces none of it."
+    status: "Read on quran.com on 16 December 2026 by the AI that revised the course, for Qur'an 22:29, 49:6, 49:12, 107:4-7 and 112:2. No scholar has checked these readings."
+  - id: quranic-arabic-corpus
+    title: "Quranic Arabic Corpus: dictionary"
+    holder: "Kais Dukes, Language Research Group, University of Leeds; maintained by the quran.com team"
+    link: "https://corpus.quran.com"
+    use: "One point in lesson 24: that the Arabic verb in Qur'an 48:1 can mean to open as well as to give victory."
+    rights: "The site says the corpus is available under the GNU public licence with terms of use. The school copies nothing from it and restates one short dictionary gloss in its own words."
+    status: "Read on 16 December 2026 by the AI that revised the course. No scholar of Arabic has confirmed the sentence in lesson 24."
+  - id: school-course
+    title: "Islam Museum School: the lessons and their pictures"
+    holder: "Islam Museum"
+    link: "https://school.islam.museum"
+    use: "Everything on these pages that is not listed above or below: the lessons, questions, answers, summaries, the podcast script and the pictures."
+    rights: "Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). You may copy, change and share it, also in a classroom or a book, if you credit \"Islam Museum School, school.islam.museum\" and share your version under the same licence. The Qur'an text and its English meaning are not part of this: they keep the terms given above."
+    status: "The lessons were written with an AI system and the pictures were drawn by one. In some countries the law gives no copyright in work made by an AI alone. So the licence covers whatever rights the museum holds, and the museum asks for the same credit either way."
+  - id: school-software
+    title: "The school's software"
+    holder: "Islam Museum"
+    link: "https://github.com/amado2k5/islam-museum"
+    use: "The program that builds these pages and the scripts that run in your browser."
+    rights: "MIT licence. The source is public at the link above."
+    status: "The pages load no code from anyone else. Two tools are used only while the pages are built and are not sent to your browser: yaml (ISC licence) and esbuild (MIT licence)."
+  - id: fonts
+    title: "The letter shapes (fonts)"
+    holder: "Atkinson Hyperlegible Next: the Atkinson Hyperlegible Next Project Authors. Noto Naskh Arabic and Noto Nastaliq Urdu: the Noto Project Authors. Amiri Quran: the Amiri Project Authors"
+    use: "The text of the lessons, the Arabic and Urdu menus, and the Qur'an verses. Headings use a serif font that is already on your device."
+    rights: "SIL Open Font Licence 1.1. The full licence text of each family is published beside the font files, at /assets/fonts/licences/ on this site."
+    status: "The files are the unchanged ones published by the Fontsource project. None of these four families reserves its name."

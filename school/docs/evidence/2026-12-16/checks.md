@@ -86,6 +86,47 @@ Taken with `node tools/screens.mjs` from the preview build and from a stand-alon
 - The brief asks for unpublished examples for Grade 1, Grade 12, Arabic, Qur'an and an elective. One example
   (Grade 4 Qur'an) existed. Five now build side by side in the test, and none reaches a preview or a release.
 
+## Run again after the AI review and the sign-off (later on 16 December 2026)
+
+On the same Mac, on the corrected course with all 43 records marked released, before the pull request was opened.
+Nothing here ran on GitHub or Cloudflare, and no log is in git.
+
+| Command | Result |
+| --- | --- |
+| `node tools/check.mjs` | 1 course, 8 units, 32 lessons, 8 investigations, 80 check prompts, 64 recall prompts, 4 refresher cards. No errors, 0 warnings. |
+| `node --test "test/*.stest.mjs"` | 132 tests, 132 pass, 0 fail (16 of them new: `sources.stest.mjs`, `release.stest.mjs`) |
+| `npx tsc -p jsconfig.json` | no errors |
+| `npm run snapshot:verify` | 90 verses match the museum's records |
+| `node src/build.mjs --target preview` | builds (run inside the tests and the browser tests) |
+| `node src/build.mjs --target release` | **Builds**: 90 pages, 128 files, about 5 MB. "Released on the AI review of is-g06 (decision D20), not on review by a person: 144 human approvals or conditions are unmet and the pages say so." `build.json`: `releasable: true`, `approved: false`, `release_basis: "ai-review"`. |
+| `node tools/coverage.mjs` | 32 of 32 lessons, all released; 169 lesson activities; core reading 12,350 words (291 to 400 a lesson); 41 sources cited; 15 drawings, 0 with rights pending; podcast script 1,842 words, not recorded; menus 353 of 353 keys in each of seven languages, six unread by a native speaker; release gate open; approvals by people: 0 for 74 records. |
+| `node tools/measure.mjs` | 91 pages weighed; every page inside both budgets. Heaviest first view 326.4 KB with Arabic menus, 379.0 KB with Urdu menus. Bytes only, not speed. |
+| `node --test workers/school/test/*.test.mjs` (repository root) | 195 tests, 194 pass, 0 fail, 1 skipped |
+| `SCHOOL_E2E_CHANNEL=chrome npx playwright test -c test/e2e/playwright.config.mjs` | 122 tests, desktop and phone: **112 passed, 9 skipped, 1 failed**. The one that failed ("pictures have words", desktop) ran out of its 30 seconds while other checks were running on the same machine; run by itself straight afterwards it passed on both desktop and phone (2 of 2, about 11 seconds each). The whole run was not repeated. |
+
+Not run for this change: the museum's own `validate`, tests and build (the change touches only `school/` and one
+entry in the root `CANARY.md`; this partial checkout cannot run them), and anything on GitHub or Cloudflare. The
+founder's instruction is that the pull request is merged without waiting for its checks.
+
+A comparison made by hand and not by a command: the 90 Arabic verses against the museum's copy of Tanzil's file
+(identical), and the 90 English verses against a scan of the 1930 printing (nine corrected). Both were made by the
+AI that revised the course; `../../rights.md` says how.
+
+### The first release build on GitHub, and the fix
+
+After the sign-off was merged (pull request #11651), "Build School" was started on `main` with the target `release`
+(run 49852176131). It **failed** at `npm run snapshot:verify`: "The snapshot differs from the records at HEAD". The
+push-triggered preview build of the same commit (run 49852136240) failed at the same step. Cause: the snapshot now
+names the commit its verses were copied from, the workflow's checkout holds one commit, and `git log` there names
+that one commit. The verses themselves matched. This had passed locally because the local checkout has the full
+history; the local run was therefore not evidence for the workflow.
+
+The fix (`src/lib/snapshot-check.mjs`, `tools/snapshot-quran.mjs`) was checked in a local clone made the way the
+workflow makes its checkout (one commit, sparse): the old tool failed there with the same message; with the fix,
+`npm run check`, `npm run snapshot:verify`, `npx tsc`, the unit tests (133 of 133), the release build and the host's
+tests (194 pass, 1 skipped) all passed in that clone. Packing was not repeated there (the clone had uncommitted
+copies of the fix, which the packer rightly refuses).
+
 ## Not tested by anyone
 
 A real screen reader, switch or voice control, braille, 200% and 400% zoom, print on paper, a cold load on a

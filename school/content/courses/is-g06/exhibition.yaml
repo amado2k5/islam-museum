@@ -15,7 +15,7 @@ steps:
   - title: Join them with one question.
     text: "Write a single question that all three labels help to answer, like the one in the worked example. If a label does not help to answer it, change the label or change the question. About 5 minutes."
   - title: Compare and revise.
-    text: "Read the two model labels and the four lines of the checklist. Find one claim in your own work that says more than you know, or more than the source says, and rewrite it. About 10 minutes."
+    text: "Read the two model labels and the four lines of the checklist. Then open your source card again and check each sentence of your source label against it. Find one claim in your own work that says more than you know, or more or less than the source says, and rewrite it. About 10 minutes."
   - title: Keep it.
     text: "Put your sheet in a notebook or a folder of your own. You do not have to show it to anyone. About 5 minutes."
 cards:
@@ -23,7 +23,7 @@ cards:
     - { id: src-verify, label: "Check a report first", ref: "q:49:6", prompt: "What does this verse tell believers to do with a report before acting on it, and what could happen if they do not?" }
     - { id: src-suspicion, label: "Suspicion, spying and backbiting", ref: "q:49:12", prompt: "Which three things does this verse tell believers to keep away from?" }
     - { id: src-good-word, label: "The neighbour, the guest and good words", ref: "h:bukhari-6018", prompt: "This report links belief to three everyday behaviours. What are they?" }
-    - { id: src-intention, label: "Actions and intentions", ref: "h:bukhari-1", prompt: "According to this report, what are actions judged by, and what does each person receive?" }
+    - { id: src-intention, label: "Actions and intentions", ref: "h:bukhari-1", prompt: "According to this report, what are actions judged by? And what does it say each person receives?" }
     - { id: src-quiet-giving, label: "Giving openly or quietly", ref: "q:2:271", prompt: "What does this verse say about giving that people can see, and about giving that is hidden?" }
     - { id: src-newcomers, label: "Putting newcomers first", ref: "q:59:9", prompt: "This verse praises people who loved those who came to them for refuge. What did they do, even when they had little themselves?" }
     - { id: src-ease, label: "Prayer when someone is ill", ref: "h:bukhari-1117", prompt: "Which three ways of praying does this report give for a person who is ill?" }
@@ -31,7 +31,7 @@ cards:
     - { id: src-measure, label: "Full measure", ref: "q:83:1-3", prompt: "What two-sided pattern do these verses warn against?" }
     - { id: src-waste, label: "Do not be wasteful", ref: "q:7:31", prompt: "What limit does this verse set on eating and drinking?" }
     - { id: src-planting, label: "Planting as charity", ref: "h:bukhari-2320", prompt: "According to this report, who may eat from what was planted for it to count as charity?" }
-    - { id: src-kindness, label: "Small kindnesses", ref: "q:107:1-7", prompt: "What does the last ayah of this surah say is being held back?" }
+    - { id: src-kindness, label: "Small kindnesses", ref: "q:107:1-7", prompt: "In the English meaning shown, what does the last ayah of this surah say is being refused?" }
   places:
     - { id: place-reception, label: "A reception room", prompt: "A room where a guest is welcomed, seated and listened to.", caution: "The room is only a place. The principle is the care shown to the guest and to the guest's good name. It is the same in any room." }
     - { id: place-well, label: "A well", prompt: "A place where people and animals come for water.", caution: "The well is an object, and no particular well is meant. The principle is sharing water and not wasting it." }
@@ -67,7 +67,7 @@ models:
 rubric:
   - criterion: The source
     look: "My label says \"Islam says\" or gives no reference."
-    clear: "My label names the source and retells it in my own words."
+    clear: "My label names the source and retells it in my own words without changing what it says. I checked each sentence against the source."
     strong: "My label also shows where the source stops and where my own idea begins."
   - criterion: Object and principle
     look: "My label treats the place or object as if it were the teaching."
@@ -83,4 +83,4 @@ rubric:
     strong: "I revised one claim after comparing with a model, and I can say why."
 paper: "Print this page, or copy one card from each list by hand. Fold a sheet into three columns headed Source, Place or object, and Case. Write your label in each column. Across the bottom, write your linking question. On the back, copy the four lines of the checklist, mark where each label stands, rewrite one claim, and keep the sheet somewhere of your own."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }

@@ -9,7 +9,7 @@ outcome:
   can: place Badr and Uhud in order, and explain what Qur'an 3:152-159 teaches about responsibility, patience and consultation after a setback
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: setback, term: setback, plain: "something that goes wrong and holds a group back for a while" }
   - { id: responsibility, term: responsibility, plain: "saying honestly what went wrong and what your own part was, without hiding it" }
@@ -55,7 +55,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Now two real events. In its early years at Madinah the Muslim community fought battles. Two of them are named Badr and Uhud, after the places where they happened. Badr was in year 2 after the Hijrah (624 CE). Uhud was in year 3 (625 CE). This lesson is about what the community learned, not about the fighting.
+          Now two real events, far graver than a book stall. In its early years at Madinah the Muslim community fought battles. Two of them are named Badr and Uhud, after the places where they happened. Badr was in year 2 after the Hijrah (624 CE). Uhud was in year 3 (625 CE). At Uhud many Muslims were killed, and the community grieved. This lesson does not describe the fighting. It looks at what the community was taught afterwards. The book stall only shows the same ideas at a size you can try.
       - type: figure
         asset: u6-four-marks
       - type: source
@@ -70,9 +70,9 @@ steps:
         id: passage
         ref: "q:3:152-159"
         intro: |
-          The next passage is longer. Scholars explain that it speaks about the day of Uhud. Read two of its verses slowly. The verses between them speak about the grief of that day, the calm that followed, and forgiveness.
+          The next passage is longer. Scholars explain that it speaks about the day of Uhud. Read two of its verses slowly. The verses between them speak about the grief of that day, those who were killed, the calm that followed, and forgiveness.
         phrases:
-          - { ref: "q:3:152", gist: "The day began well. Then some people lost courage, disagreed about an instruction and did not keep to it, once they saw what they longed for. The day turned against them, as a test. Then the verse says Allah has forgiven them." }
+          - { ref: "q:3:152", gist: "Allah kept His promise: the day began well. Then the believers lost courage, disagreed about the order and disobeyed, once they saw what they longed for. Some wanted this world, some the Hereafter. So He made them flee, to test them. Now He has forgiven them." }
           - { ref: "q:3:159", gist: "By Allah's mercy Prophet Muhammad was gentle with them. Harshness would have driven them away. He is told to pardon them, to ask forgiveness for them and to consult them. Once he has decided, he is to put his trust in Allah." }
         note: "The passage does not name anyone who made the mistake. It says what went wrong, and then it turns to forgiveness."
       - type: gloss
@@ -81,7 +81,7 @@ steps:
         term: consultation
       - type: text
         text: |
-          Three ideas stand out. *Responsibility*: verse 152 says plainly what went wrong. *Patience*: the answer to the setback is gentleness, not harshness. *Consultation*: even after the setback, the instruction is to keep asking the community for its views.
+          Three ideas stand out. *Responsibility*: verse 152 says plainly what went wrong. *Patience*: the answer to the setback is gentleness, not harshness. Patience does not mean feeling nothing. It means staying gentle in what you say and do, even when you are upset. *Consultation*: even after the setback, the instruction is to keep asking the community for its views.
       - type: example
         title: A worked example
         setup: "Verse 159 speaks to Prophet Muhammad. Read it as four steps that any leader can learn from after a setback."
@@ -105,7 +105,7 @@ steps:
         evidence: guided
         prompt: Put these in the order they happened.
         items:
-          - { id: uhud, text: "Uhud: a day that began well and ended in a setback (year 3)." }
+          - { id: uhud, text: "Uhud: a day that began well and ended in a setback, with lives lost (year 3)." }
           - { id: hijrah, text: "The Hijrah from Makkah to Madinah (622 CE)." }
           - { id: counsel, text: "The instruction to pardon the community and consult them (Qur'an 3:159)." }
           - { id: badr, text: "Badr: a victory when the community was weak (year 2)." }
@@ -127,7 +127,7 @@ steps:
           - { id: s3, text: "Prophet Muhammad is told to consult the community.", category: cons, feedback: "That is consultation. It is asked for after the setback, not only before it." }
           - { id: s4, text: "The class captain says, \"We left the cash box. Next time two of us stay to the end.\"", category: resp, feedback: "The captain says \"we\", names the mistake and says what will change." }
           - { id: s5, text: "The captain asks the class, \"What would make the stall work better?\"", category: cons, feedback: "The captain is asking for views before deciding. That is consultation." }
-          - { id: s6, text: "The captain waits until everyone is calm before talking about it.", category: pat, feedback: "Waiting for calm and speaking without anger is patience." }
+          - { id: s6, text: "The captain waits until everyone is calm before talking about it.", category: pat, feedback: "Waiting, and then speaking gently about an upsetting day, is patience. It is about what you do with a feeling, not about having none." }
         after: "Honest about the mistake, gentle with the people, and still asking for their views."
         hint: "Ask of each sentence: is it about telling the truth, staying gentle, or asking others?"
 
@@ -169,12 +169,12 @@ steps:
         prompt: Which opening from the club leader follows the three ideas best?
         options:
           - id: three
-            text: "\"We did not keep to the rota and we lost the plants. I'm not angry. Let's hear ideas for a holiday rota, and then we'll decide.\""
+            text: "\"We did not keep to the rota and we lost the plants. I was upset about it, and I am not going to shout. Let's hear ideas for a holiday rota, and then we'll decide.\""
             correct: true
-            feedback: "All three are here. Responsibility: it says what went wrong, and says \"we\". Patience: no anger. Consultation: ideas first, then a decision."
+            feedback: "All three are here. Responsibility: it says what went wrong, and says \"we\". Patience: the leader was upset and still speaks gently. Consultation: ideas first, then a decision."
           - id: blame
             text: "\"Three of you stopped coming and ruined it for everyone. I am angry. From now on I write the rota myself.\""
-            feedback: "It is honest that something went wrong. But it shames people and ends the asking. Two of the three ideas are missing."
+            feedback: "It is honest that something went wrong, and feeling angry is not the fault. Shaming people and ending the asking are. Two of the three ideas are missing."
           - id: hide
             text: "\"Never mind. Plants die sometimes, and it is nobody's fault. Let's not talk about it. We can just start again.\""
             feedback: "It is gentle. But nobody says what went wrong, and nobody is asked how to do better. The next plants are in the same danger."
@@ -191,12 +191,12 @@ steps:
             - id: strict
               text: It punishes the members who stopped coming.
               feedback: "It punishes nobody and names nobody. It still tells the truth about the rota. That balance is the point."
-        unsure: "Check each opening for three things: the truth about what happened, a calm voice, and a question to the group."
-        hint: "Only one opening has all three."
+        unsure: "Check each opening for three things: the truth about what happened, a gentle voice, and a question to the group."
+        hint: "Take the openings one at a time. Tick each of the three things that it has."
         retry:
           prompt: "Another one. In the class play the lights came on late, because the pupil at the switch had gone to watch from the front. What should the director say at the next rehearsal?"
           options:
-            - { id: three, text: "\"The lights were late because the switch was left. It happens. How can we make sure someone is always there?\"", correct: true, feedback: "Yes. It names what went wrong without naming a person, stays calm and asks the group." }
+            - { id: three, text: "\"The lights were late because the switch was left. It happens. How can we make sure someone is always there?\"", correct: true, feedback: "Yes. It names what went wrong without naming a person, stays gentle and asks the group." }
             - { id: alone, text: "\"The lights were late, so from now on I'm doing them myself. Nobody else can be trusted with the switch again.\"", feedback: "One mistake has become a reason to trust nobody and to ask nobody. The passage points the other way." }
             - { id: perfect, text: "\"The play was perfect. Well done, everyone. There is nothing we need to change for next time.\"", feedback: "It is kind, and it is not true. If nobody says the lights were late, they may be late again." }
 

@@ -9,7 +9,7 @@ outcome:
   can: separate what was observed in the sky from the message of Surah al-Mulk, verses 1 to 5, and say which kind of question each one answers
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: observe, term: observe, plain: "to notice something carefully with your senses or with an instrument" }
   - { id: revelation, term: revelation, plain: "what Allah has made known to people through His messengers; the Qur'an is revelation" }
@@ -23,7 +23,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Mina's class meets on the school field after sunset for a sky evening. Each pupil has a notebook page ruled into two columns. One is headed *I observed*. The other is headed *The passage tells me*.
+          Mina's class meets on the school field after sunset. Each pupil has a notebook page with two columns: *I observed* and *The passage tells me*.
 
           "Fill the first column with your eyes," says the teacher. "We will read the passage indoors."
       - type: figure
@@ -63,7 +63,7 @@ steps:
         teach: |
           These verses open Surah al-Mulk. They say that all rule belongs to Allah and that He is able to do all things. He created death and life to test which people are best in what they do. He created seven heavens in harmony. The reader is told to look for any flaw, and then to look again and again: the eyes will come back tired, having found none.
         applies: |
-          We use the passage for its message: who made what we see, and that what we do matters. It is not a star chart. Verse 5 speaks of lamps that beautify the nearest heaven, and also of the devils and a punishment. *Missiles* is an old word for things thrown. Scholars explain this verse with care: ask a teacher.
+          We use the passage for its message: who made what we see, and that what we do matters. It is not a star chart. Verses 3 and 4 speak of the heavens: they do not say that life is never hard. Verse 5 speaks of lamps that beautify the nearest heaven, and also of the devils and a punishment. *Missiles* is an old word for things thrown. Scholars explain this verse with care: ask a teacher.
       - type: gloss
         term: observe
       - type: gloss
@@ -102,7 +102,7 @@ steps:
           - { id: c1, text: "Five bright stars made a zigzag.", category: observed, feedback: "Mina counted them herself. Anyone on the field could check." }
           - { id: c2, text: "Allah created death and life to test who is best in what they do.", category: passage, feedback: "This is the message of verse 2. No telescope shows it." }
           - { id: c3, text: "By 9:00 the zigzag had moved to the right.", category: observed, feedback: "She watched it for an hour. That is observation over time." }
-          - { id: c4, text: "No flaw can be found in what Allah created, however often you look.", category: passage, feedback: "This is what verses 3 and 4 say. They invite the looking, but the sentence itself comes from the passage." }
+          - { id: c4, text: "However often you look at the heavens, you find no flaw in them.", category: passage, feedback: "This is what verses 3 and 4 say about the heavens. They invite the looking, but the sentence itself comes from the passage. The verses are about the order of the sky. They do not say that life is never hard: verse 2 calls life a test." }
           - { id: c5, text: "I stopped counting faint stars at twenty.", category: observed, feedback: "A count is an observation, even an unfinished one." }
           - { id: c6, text: "He created seven heavens in harmony.", category: passage, feedback: "This is in verse 3. Mina counted stars tonight. She did not count heavens." }
         after: "Mina keeps both columns. One records what she saw. The other records what she read. Neither column does the other's job."
@@ -114,8 +114,6 @@ steps:
     blocks:
       - type: text
         text: |
-          Two classmates have muddled their pages.
-
           > Rafi wrote: "The passage says the zigzag has five stars."
 
           > Dana wrote: "We have telescopes now, so the second column can stay empty."
@@ -127,7 +125,7 @@ steps:
         prompt: How should Rafi repair his sentence?
         options:
           - id: split
-            text: "\"I counted five stars in the zigzag. The passage tells me to look again and find no flaw.\""
+            text: "\"I counted five stars in the zigzag. The passage tells me to look at the heavens again and find no flaw.\""
             correct: true
             feedback: "Yes. Now each half is in its own column. The count belongs to Rafi's eyes, and the invitation to look belongs to the passage."
           - id: swap
@@ -208,14 +206,14 @@ steps:
 
 recall:
   - { id: is-g06.u2.l7.r1, q: "What kind of question does observing the sky answer, and what kind does the opening of Surah al-Mulk answer?", a: "Observing answers what is there, how many, and how it moves. The passage answers who made it and what our lives are for: Allah created death and life to test who is best in what they do." }
-  - { id: is-g06.u2.l7.r2, q: "A pupil writes, \"The passage says the zigzag has five stars.\" What went wrong?", a: "The pupil counted the stars and then put the count into the passage. The count is an observation. The passage tells the reader to look again and find no flaw. It does not count the stars." }
+  - { id: is-g06.u2.l7.r2, q: "A pupil writes, \"The passage says the zigzag has five stars.\" What went wrong?", a: "The pupil counted the stars and then put the count into the passage. The count is an observation. The passage tells the reader to look at the heavens again and find no flaw. It does not count the stars." }
 
 explore:
   - title: Look again
     text: |
-      Verses 3 and 4 tell the reader to look, then to look again, and then again.
+      Verses 3 and 4 tell the reader to look at the heavens, then to look again, and then again.
 
-      Try it with something small: a leaf, a shell, or a feather you have found. Look once and write one thing you notice. Look a second and a third time. What did you see on the third look that you missed on the first?
+      Careful looking can be practised on something small too: a leaf, a shell, or a feather you have found. Look once and write one thing you notice. Look a second and a third time. What did you see on the third look that you missed on the first?
     source: "q:67:1-5"
 
 paper:

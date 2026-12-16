@@ -48,10 +48,11 @@ investigation:
             - { id: sealed, text: "Two helpers count the money and seal the box." }
             - { id: moved, text: "The organiser moves the sealed box to the office." }
             - { id: opened, text: "The hall opens for the day." }
-            - { id: photo, text: "A pupil photographs the empty table." }
+            - { id: photo, text: "The photo of the empty table is taken." }
           orders:
             - [sealed, moved, opened, photo]
-          why: "Tuesday 4:10 p.m. comes first. On Wednesday the box was moved at 7:40, and the note says that was before the hall opened. The photo was taken inside the hall at 8:05, so the hall was open by then. It comes last."
+            - [sealed, moved, photo, opened]
+          why: "Tuesday 4:10 p.m. comes first. On Wednesday the box was moved at 7:40, and the note says that was before the hall opened. The time on the photo is 8:05. No clue says when the hall opened, so no clue shows whether the photo came before or after that. The last two can go either way."
           hint: "Start with the only clue from Tuesday."
     - id: known
       title: Known, or not shown yet?
@@ -70,7 +71,7 @@ investigation:
           items:
             - { id: s1, text: "The box was sealed on Tuesday afternoon.", category: clue, feedback: "Clue A says so, and two people signed it." }
             - { id: s2, text: "The table was empty at 8:05 on Wednesday.", category: clue, feedback: "That is exactly what the photo shows." }
-            - { id: s3, text: "The seal on the box is still unbroken.", category: open, feedback: "No clue mentions the seal after Tuesday. Someone would need to look at it." }
+            - { id: s3, text: "The seal on the box is still unbroken.", category: open, feedback: "Clue B calls the box sealed when it was moved on Wednesday morning. No clue says whether the seal is unbroken now. Someone would need to look at it." }
             - { id: s4, text: "A pupil took the money.", category: open, feedback: "No clue shows this at all. It is a guess, and a harmful one." }
             - { id: s5, text: "The box was in the office before the hall opened.", category: clue, feedback: "Clue B says this, with a time and a signature." }
           after: "Two things are still open. One of them could hurt someone if it were passed on."
@@ -120,15 +121,15 @@ investigation:
             - id: nowhere
               text: Nowhere. No clue points to any person, so the name stays out.
               correct: true
-              feedback: "Right. \"I heard\" means the sender did not see anything. A fair report keeps to the clues and repeats no name. If the name keeps being passed on, tell the organiser or another trusted adult."
+              feedback: "Right. \"I heard\" does not say where the claim came from, or whether anyone saw anything. A fair report keeps to the clues and repeats no name. If the name keeps being passed on, tell the organiser or another trusted adult."
             - id: unknown
               text: "Under \"not known\", written as \"It might have been Sam.\""
               feedback: "Writing the name, even with \"might\", passes the accusation on. What is unknown is whether the seal is intact, not who to blame."
             - id: known
               text: "Under \"known\", because somebody said it and even gave a name."
-              feedback: "Someone saying a thing does not make it known. Ask what they saw. Here the answer is nothing."
+              feedback: "Someone saying a thing does not make it known. The message does not say who saw what, or where the sender heard it. Until someone checks that, it is not a clue."
           unsure: "Does any of the three clues mention a person who did something wrong?"
-          hint: "\"I heard\" is not the same as \"I saw\"."
+          hint: "Ask where the sender got this from. Does the message say?"
           retry:
             prompt: "Another one. A classmate says, \"Everybody knows the helpers counted it wrong.\" Where does that belong in the report?"
             options:
@@ -154,11 +155,11 @@ checks:
         type: choice
         prompt: "Surah al-Asr says people are in loss, except those who do four things. Which list matches the surah?"
         options:
-          - { id: four, text: "Believe, do good deeds, encourage one another to truth, and encourage one another to patience.", correct: true, feedback: "Yes. Two of the four are about yourself, and two are about how people help each other." }
-          - { id: speed, text: "Believe, work quickly, race one another to finish first, and rest when the work is done.", feedback: "The surah does not measure time by speed or by finishing first. Look again at what it says people do for one another." }
-          - { id: alone, text: "Believe, do good deeds, keep away from other people, and wait quietly for problems to pass.", feedback: "The first two are in the surah. The rest is not. The surah speaks of people encouraging *one another*, and its patience is more than waiting." }
+          - { id: four, text: "Believe, do good deeds, encourage one another to truth, and encourage one another to patience.", correct: true, feedback: "Yes. The first two are believing and doing good deeds. The last two are people encouraging one another: to truth, and to patience." }
+          - { id: speed, text: "Believe, do good deeds, keep busy all day, and remind one another not to waste time.", feedback: "The first two are in the surah. The rest is not. The surah does not say that busy people are safe from loss. Think again about its last two parts." }
+          - { id: alone, text: "Believe, do good deeds, keep to the truth yourself, and wait patiently for hard times to pass.", feedback: "The first two are in the surah. The last two are close, but in the surah they are not things a person does alone, and its patience is more than waiting." }
         unsure: "Try to say the surah's last verse in your own words before you read the lists again. What does it say people do?"
-        hint: "Two of the four are about yourself. The other two need other people."
+        hint: "The first two are believing and doing good deeds. For the last two, ask: does a person do them alone, or do people do them for one another?"
       - id: is-g06.u1.ca.2
         goal: is-g06.u1.o2
         kind: meaning
@@ -174,13 +175,14 @@ checks:
       - id: is-g06.u1.ca.3
         goal: is-g06.u1.o3
         kind: source
+        show: "h:bukhari-1"
         rationale: "Source use from lesson 3: separating the reported teaching from the reteller's addition."
         type: choice
         prompt: "A speaker says: \"A report in Sahih al-Bukhari teaches that actions are judged by intentions. So anyone who helps for a prize gets no reward at all.\" Which part belongs to the report?"
         options:
           - { id: first, text: "Only the first sentence. The second is the speaker's own conclusion.", correct: true, feedback: "Yes. The report is about intentions. The sentence about prizes is something the speaker added, and it claims more than the report says." }
           - { id: both, text: "Both sentences, because the speaker named the book before saying them.", feedback: "Naming a book covers only the words that come from it. The word \"So\" is a sign that the speaker has started drawing a conclusion." }
-          - { id: neither, text: "Neither sentence. Once a speaker adds something, none of their words can be trusted.", feedback: "The first sentence is a fair summary of the report. Checking does not mean doubting everything. It means asking which words come from where." }
+          - { id: neither, text: "Neither sentence. The speaker added an idea of their own, so we cannot be sure of either.", feedback: "The first sentence can be checked: it matches the report shown with this question. Checking does not mean doubting everything. It means asking which words come from where." }
         unsure: "Look for the word that shows the speaker is starting to draw a conclusion of their own."
         hint: "Ask which words you would find if you opened the book."
       - id: is-g06.u1.ca.4
@@ -192,9 +194,9 @@ checks:
         options:
           - { id: office, text: "Look at the school's own notice, or ask a parent or teacher to check.", correct: true, feedback: "Yes. The photo shows a locked gate at one moment. Only the school can say how long it is closed." }
           - { id: share, text: "Share it quickly with everyone, so that nobody travels in to school for nothing.", feedback: "If it is wrong, you have told everyone to stay at home on a school day. One check first takes a minute." }
-          - { id: zoom, text: "Zoom in on the photo to work out how long the gate will stay locked.", feedback: "A photo cannot show the future. The length of the closure is not in the picture at all." }
+          - { id: zoom, text: "Check that the photo is real and was taken today. If it is, pass the message on.", feedback: "A real photo shows that the gate was locked at one moment. It cannot show how long the school is closed. That part of the message still needs checking." }
         unsure: "What does the photo show, and what did the sender add?"
-        hint: "\"All week\" is not something a camera can see."
+        hint: "Which part of the message could no photo show? Ask who would know about that part."
       - id: is-g06.u1.ca.5
         goal: transfer
         kind: apply
@@ -204,9 +206,9 @@ checks:
         options:
           - { id: stop, text: "Do not pass it on. Your cousin is honest, but is only repeating someone else's message.", correct: true, feedback: "Right. Trusting your cousin tells you your cousin believes it. It does not tell you the claim is true, and it could harm someone who has only just arrived. If the message keeps spreading, tell a teacher or another trusted adult." }
           - { id: trust, text: "Pass it on to your friends, because your cousin never lies and must have checked.", feedback: "Your cousin is not lying. Your cousin is repeating. An honest person can carry a false message without knowing." }
-          - { id: ask-her, text: "Ask the new pupil in front of the class whether the message about her is true.", feedback: "That makes her answer for a rumour in front of everyone. If anything needs asking, it is for a teacher, in private." }
-        unsure: "Who actually saw or knows the thing in the message? Is it your cousin?"
-        hint: "An honest sender and a true message are two different things."
+          - { id: ask-her, text: "Ask the new pupil quietly whether it is true, so that you know before you share it.", feedback: "It sounds careful, but it makes a new pupil answer for a rumour about herself. And even if it were true, passing on something she would hate to hear is backbiting." }
+        unsure: "Your cousin is honest. But did your cousin see this, or check it, before passing it on?"
+        hint: "Ask two things. Does an honest sender make a message true? And who could be hurt if this message travels further, true or not?"
   b:
     id: is-g06.u1.cb
     title: Check B
@@ -222,7 +224,7 @@ checks:
           - { id: must, text: "\"The teacher must have gone home early today. I am sure of it.\"", feedback: "\"Must have\" marks a guess. The lights being off is evidence. The reason for it is not." }
           - { id: heard, text: "\"Everyone in my class says that the lesson is cancelled.\"", feedback: "\"Everyone says\" tells you a message is popular. It does not tell you anyone checked." }
         unsure: "Which sentence could another person have seen for themselves?"
-        hint: "Evidence is what someone saw, heard or read for themselves."
+        hint: "Look at how each speaker came to know what they say. Then ask which way of knowing the lesson calls evidence."
       - id: is-g06.u1.cb.2
         goal: is-g06.u1.o4
         kind: meaning
@@ -231,22 +233,23 @@ checks:
         prompt: "In Surah al-Asr, people encourage one another to patience. Which example fits that best?"
         options:
           - { id: stay, text: "Telling a friend who wants to give up a hard but fair task: \"Keep going. I'll stay with you.\"", correct: true, feedback: "Yes. Patience here means staying steady in doing what is right, and helping someone else to stay steady too." }
-          - { id: wait, text: "Telling a friend who is being treated badly to wait quietly and never ask for help.", feedback: "Patience is not the same as silence. Someone who is being hurt should tell a trusted adult, not simply wait." }
-          - { id: slow, text: "Telling a friend that the slowest worker is always the most patient one.", feedback: "Patience is about staying steady, not about being slow." }
+          - { id: wait, text: "Telling a friend who is teased every day: \"Be patient. Say nothing, and it will stop.\"", feedback: "It uses the word, but this is not the surah's patience. Patience is not silence about harm. Someone who is being hurt should tell a trusted adult, not simply wait." }
+          - { id: slow, text: "Telling a friend whose group is stuck on a hard task: \"Leave it. If we wait, it will sort itself out.\"", feedback: "Waiting for a problem to go away is not the surah's patience. The surah links patience with doing good deeds, not with doing nothing." }
         unsure: "Patience in the surah goes with truth and good deeds. Which example keeps someone doing good?"
-        hint: "Rule out the example that leaves someone without help."
+        hint: "Remember the lesson's meaning of patience, and try to say it in your own words. Then ask of each example: is that what the friend is being helped to do?"
       - id: is-g06.u1.cb.3
         goal: is-g06.u1.o2
         kind: source
-        rationale: "Source use from lesson 2: what Qur'an 49:11 names, without adding to it."
+        show: "q:49:11"
+        rationale: "Source use from lesson 2: what Qur'an 49:11 names, without adding to it or borrowing from the verse that follows it."
         type: choice
         prompt: "Qur'an 49:11 speaks to believers about how they treat one another. Which of these behaviours does that verse name directly?"
         options:
           - { id: nickname, text: "Calling a classmate by a nickname they hate.", correct: true, feedback: "Yes. Insulting nicknames are named in the verse itself." }
-          - { id: disagree, text: "Disagreeing politely with a classmate's answer.", feedback: "The verse is about mocking and insulting. Polite disagreement is not mockery." }
+          - { id: disagree, text: "Spying on a classmate to find out their secrets.", feedback: "The second verse in lesson 2 says not to spy. The verse shown here is the first one. Read it again and look for what it names." }
           - { id: late, text: "Leaving a classmate out of a game.", feedback: "That can be unkind, but this verse does not name it. Keep to what the passage says." }
         unsure: "Think back to the two verses in lesson 2. What did the first one tell believers not to do?"
-        hint: "The verse is about mocking and insulting. It is not about every kind of disagreement."
+        hint: "Read the verse shown with this question, one part at a time. Can you find each behaviour in it? Something can be unkind and still not be named in this verse."
       - id: is-g06.u1.cb.4
         goal: is-g06.u1.o3
         kind: apply
@@ -261,7 +264,7 @@ checks:
           - { id: p2, text: "\"So anyone who uses the wrong bin doesn't care about the school.\"", category: added, feedback: "The poster says where paper goes. It makes no judgement about people. The pupil added that." }
           - { id: p3, text: "\"Bins are emptied on Fridays.\"", category: poster, feedback: "This is information printed on the poster." }
           - { id: p4, text: "\"I think the bins should be bigger.\"", category: added, feedback: "\"I think\" shows this is the pupil's opinion." }
-        hint: "Words like \"So\" and \"I think\" usually belong to the person retelling."
+        hint: "Read the poster's two sentences again. Then ask of each of the pupil's sentences: could I point to this on the poster?"
       - id: is-g06.u1.cb.5
         goal: transfer
         kind: apply
@@ -270,9 +273,9 @@ checks:
         prompt: "Your best friend sends a voice message: \"The coach says the match is off.\" Your friend was not at practice. What is the safest reply?"
         options:
           - { id: who, text: "\"Thanks. Did you hear the coach say it? I'll check the team notice before I tell anyone.\"", correct: true, feedback: "Yes. It is friendly, it asks where the claim came from, and it checks the official source before passing anything on." }
-          - { id: pass, text: "\"OK, thanks for telling me. I'll let the whole team know straight away.\"", feedback: "Your friend was not there, so this is second-hand. If it is wrong, the whole team stays at home." }
-          - { id: accuse, text: "\"You weren't even at practice. I think you're making that up.\"", feedback: "Your friend is probably repeating honestly what they heard. Checking the claim does not need an accusation." }
-        unsure: "Was your friend there when the coach spoke? Where would the real answer be written?"
-        hint: "Being a good friend and checking a claim can happen in the same message."
+          - { id: pass, text: "\"OK, thanks for telling me. I'll let the whole team know straight away.\"", feedback: "Your friend was not at practice, so you do not know yet how the news reached them. If it is wrong, the whole team stays at home." }
+          - { id: accuse, text: "\"Thanks. I'll ask a few of the others whether they have heard the same thing.\"", feedback: "It feels like checking, but it passes the claim to more people, and they may all have heard it from one another. Many people can share one mistake. Ask who could really say." }
+        unsure: "Do you know how the news reached your friend? Where would the real answer be written?"
+        hint: "Think about what happens next with each reply. Who hears the claim, and does anyone find out whether it is true?"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }

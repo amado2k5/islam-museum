@@ -7,7 +7,7 @@
   --teal: #0b6b63; --teal-ink: #084f49; --teal-tint: #e3f1ee; --gold: #b8862b; --gold-tint: #fbf1d8;
   --focus: #1a4fd6; --ok: #17603a; --ok-tint: #e4f3ea; --try: #8a4b00; --try-tint: #fdf0dc; --info-tint: #e8eefb; --warn: #9b1c1c;
   --body: "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --head: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --head: Georgia, "Times New Roman", serif;
   --arabic: "Noto Naskh Arabic", "Geeza Pro", "Segoe UI", Tahoma, sans-serif;
   --urdu: "Noto Nastaliq Urdu", "Noto Naskh Arabic", "Geeza Pro", Tahoma, sans-serif;
   --quran: "Amiri Quran", "Noto Naskh Arabic", "Geeza Pro", "Traditional Arabic", serif;
@@ -216,6 +216,8 @@ blockquote p { margin: 0; }
 .source-sura { color: var(--ink-2); font-size: 0.92rem; }
 .ayat { list-style: none; padding: 0; }
 .ayah .tr { border-inline-start: 3px solid var(--teal); padding-inline-start: 0.75rem; }
+.ayah-n { font: 700 0.85rem var(--body); color: var(--teal-ink); margin: 0.6rem 0 0; }
+.ayah:first-child .ayah-n { margin-block-start: 0; }
 .teach, .applies { margin-block-start: 0.9rem; }
 .teach h3, .teach h4, .applies h3, .applies h4, .teach h5, .applies h5 { font: 700 0.95rem var(--body); margin: 0 0 0.25rem; color: var(--teal-ink); }
 .gloss { border-inline-start: 4px solid var(--teal); background: var(--teal-tint); border-radius: 0 var(--r) var(--r) 0; padding: 0.7rem 1rem; margin-block-end: 1em; }

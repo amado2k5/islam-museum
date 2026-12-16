@@ -72,6 +72,9 @@ function contentOf(address) {
   if (!main) throw new Error(`${address}: no <main>`);
   main = main
     .replace(/<script\b[\s\S]*?<\/script>/g, "")
+    // The choices of a branching activity share a `name`, so a browser keeps only one of them open. On paper
+    // a reviewer must see what is behind every choice (the first review of is-g06 could not: doubt D07).
+    .replace(/(<details\b[^>]*?)\sname="[^"]*"/g, "$1")
     .replace(/<details\b(?![^>]*\bopen\b)/g, "<details open")
     // Buttons and other controls that only work with the page's script say nothing a reviewer needs.
     .replace(/<p class="act-btns[^"]*">[\s\S]*?<\/p>/g, "")
@@ -115,6 +118,7 @@ details{border-left:2px solid #999;margin:.3em 0 .5em;padding-left:.6em}summary{
 .opt{margin:.35em 0 .35em 1em}.opt .fb{margin-left:1em}fieldset{border:0;padding:0;margin:0}
 table{border-collapse:collapse;margin:.4em 0}td,th{border:1px solid #bbb;padding:2px 5px;font-size:9.5pt;vertical-align:top;text-align:left}
 blockquote{border-left:3px solid #999;margin:.4em 0;padding-left:.8em}
+ol.ayat{list-style:none;padding:0;margin:.3em 0}.ayah-n{font-weight:bold;font-size:9pt;margin:.5em 0 0}
 [lang=ar]{font-family:"Geeza Pro","Al Bayan","Traditional Arabic",serif;font-size:13pt;line-height:1.9}
 img,svg{max-width:11cm;max-height:8cm;height:auto}figure{margin:.5em 0}figcaption{font-size:9pt;color:#333}
 .vh,.js-only,[hidden],nav,.pager,.next-choices,.step-go,.lesson-steps{display:none}a{color:inherit;text-decoration:none}
