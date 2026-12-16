@@ -9,10 +9,10 @@ lessons: [is-g09.u2.l5, is-g09.u2.l6, is-g09.u2.l7, is-g09.u2.l8]
 likely_error: "If scholars differ, then anything goes."
 repair: "A difference among scholars grows from evidence and method, not from wishes. A guess or a preference does not become equal to a reasoned view."
 summary_points:
-  - "In the report about Banu Qurayzah, some prayed on the road and others waited, and Prophet Muhammad blamed neither group."
-  - "The report in Sahih al-Bukhari (7352) gives a striving judge two rewards when right and one when wrong. It does not make a wrong ruling right."
+  - "In the report about Banu Qurayzah, one group decided to pray on the way and the other not to pray until they arrived, and Prophet Muhammad blamed neither."
+  - "The report in Sahih al-Bukhari (7352) gives a striving judge two rewards when right and one when wrong. It does not make a wrong ruling right, and it does not qualify an untrained person to give rulings."
   - "Working out rulings needs training. The museum record lists knowledge of texts, consensus, Arabic, legal principles and which texts replace earlier ones."
-  - "When your own question is unclear, gather the facts, say what you do not know and ask a parent, teacher or qualified scholar."
+  - "When your own question is unclear, gather the facts and say what you do not know. A parent or teacher can help; a religious ruling needs a qualified scholar, and health or safety needs someone trained in that."
 key_visual: is-g09-u2-two-readings
 handout:
   title: The question I would take
@@ -56,7 +56,7 @@ investigation:
             - { id: s1, text: "The money was collected for a gift.", category: fact, feedback: "The note says so. What the money was for may matter to the answer." }
             - { id: s2, text: "Members paid different amounts.", category: fact, feedback: "The list shows this." }
             - { id: s3, text: "Whether the members would agree to another use.", category: gap, feedback: "No card says what they would agree to. Say so." }
-            - { id: s4, text: "How to reach one of the members who moved.", category: gap, feedback: "Hana has no way to write to that member. An adviser needs to know." }
+            - { id: s4, text: "How to contact the member for whom Hana has no contact details.", category: gap, feedback: "Hana has no way to write to that member. An adviser needs to know." }
             - { id: s5, text: "One member thinks nobody will care.", category: skip, feedback: "This is a guess about other people. It does not tell us what they agreed or want." }
           hint: "Ask what is written on a card, what is missing, and what is only somebody's guess."
     - id: write
@@ -119,7 +119,7 @@ checks:
         kind: recall
         rationale: "Recall of the two actions and the response in the report, lesson 5."
         type: choice
-        prompt: "In the report about Banu Qurayzah, what happened after the companions acted differently?"
+        prompt: "In the report about Banu Qurayzah, what happened after the companions decided differently?"
         options:
           - { id: none, text: "Prophet Muhammad was told and blamed neither group.", correct: true, feedback: "Yes. That is what the report says about his response." }
           - { id: first, text: "Prophet Muhammad said the first group was the better one.", feedback: "The report names no better group." }
@@ -131,7 +131,7 @@ checks:
         kind: meaning
         rationale: "Meaning of the judge report's two halves, lesson 6."
         type: choice
-        prompt: "A judge strives and reaches a wrong ruling. What does the report about him mean for this case?"
+        prompt: "A judge qualified to reason from the sources strives and reaches a wrong ruling. What does the report about a judge mean for this case?"
         options:
           - { id: one, text: "His effort is rewarded, though the ruling stays wrong.", correct: true, feedback: "Yes. One reward for striving, and the ruling is not turned into a right one." }
           - { id: right, text: "The reward shows that his ruling should be treated as right.", feedback: "The report calls this the wrong case. A reward does not change that." }
@@ -146,7 +146,7 @@ checks:
         type: choice
         prompt: "According to the report shown, what follows once scholars are gone and people take ignorant leaders?"
         options:
-          - { id: mislead, text: "Those leaders answer without knowledge and mislead.", correct: true, feedback: "Yes. That is the outcome the report gives." }
+          - { id: mislead, text: "Those leaders answer without knowledge and mislead.", correct: true, feedback: "Yes. That is the outcome the report gives: they go astray and lead others astray." }
           - { id: stop, text: "People stop asking any questions about religion.", feedback: "The report says people still go to leaders who answer." }
           - { id: hearts, text: "Knowledge is pulled out of the hearts of the living.", feedback: "The report says knowledge is not taken that way." }
         unsure: "Read the end of the report again."
@@ -215,7 +215,7 @@ checks:
           - { id: all, text: "Every one of them is clearly forbidden.", feedback: "They are described as between the clear cases, not as forbidden." }
           - { id: none, text: "There is no such thing as a doubtful matter.", feedback: "The report names doubtful matters." }
         unsure: "Find the word 'doubtful' and read around it."
-        hint: "Ask what the report says about who knows them."
+        hint: "Find where the report describes these matters, and test each sentence against those words."
       - id: is-g09.u2.cb.4
         goal: is-g09.u2.o7
         kind: apply
@@ -238,10 +238,10 @@ checks:
         type: choice
         prompt: "Two qualified teachers give different answers on an invented matter. A pupil says, \"Then I can do whatever I want.\" What is the best reply?"
         options:
-          - { id: reasons, text: "Each answer rests on reasons, so ask a trusted adult how to proceed.", correct: true, feedback: "Yes. The difference is between reasoned views. It does not license any wish." }
+          - { id: reasons, text: "Each answer rests on reasons, so ask a qualified scholar how to proceed.", correct: true, feedback: "Yes. The difference is between reasoned views. It does not license any wish. A trusted adult can help you find someone to ask." }
           - { id: free, text: "Correct, because two answers cancel each other out.", feedback: "Two reasoned answers do not remove the question. Neither is turned into a free choice." }
           - { id: third, text: "Keep asking more teachers until one of them gives the answer you had hoped to hear.", feedback: "Then the wish decides, not the evidence." }
         unsure: "Do the two teachers' answers come from wishes?"
-        hint: "Ask where the difference between the teachers comes from."
+        hint: "Ask what two different answers do, and do not, allow the pupil to conclude."
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

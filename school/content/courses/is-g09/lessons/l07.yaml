@@ -55,13 +55,15 @@ steps:
       - type: source
         ref: "q:9:122"
         teach: |
-          This verse says that not all believers should go out to fight. Only a party from each troop goes, so that those who stay may gain sound knowledge of religion and warn their people when they return.
+          In the rendering shown here, not all believers should go out to fight: a party from each troop goes, so that those left behind may gain sound knowledge of religion and warn the others on their return. Translators differ: another translation the museum holds gives that knowledge to those who go out. Either way, the verse sets some people to learn and share.
         applies: |
-          Our own use: a community needs some who study religion deeply and share it.
+          Our own use of either reading: a community needs some who study religion deeply and share it.
       - type: source
         ref: "h:bukhari-100"
         teach: |
-          A report in Sahih al-Bukhari (number 100), narrated by Abd Allah ibn Amr, says knowledge is not taken by being pulled from hearts but by the deaths of scholars, until people take ignorant leaders who answer without knowledge and mislead.
+          A report in Sahih al-Bukhari (number 100), narrated by Abd Allah ibn Amr, says Allah does not take knowledge away by pulling it from people, but through the deaths of scholars. When none remains, people take ignorant leaders who, when asked, answer without knowledge, go astray and lead others astray.
+        applies: |
+          This concerns religious knowledge, not safety. If a post could hurt someone, tell a trusted adult.
       - type: gloss
         term: qualified
       - type: gloss
@@ -110,7 +112,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Scholars may differ, but that does not make every opinion equal. A difference between trained people comes from evidence and method. A person who says "my view is as good" has given neither. You may still pass on what a named scholar said, if you say whose view it is.
+          Scholars may differ, but that does not make every opinion equal. A difference between trained people comes from evidence and method. A person who says "my view is as good" has given neither.
       - type: choice
         id: equal
         evidence: guided
@@ -151,8 +153,8 @@ steps:
           - id: polite
             text: It sounds modest, and modest people are always correct.
             feedback: "A polite manner is welcome, but it is not evidence. Do not judge the person from tone."
-        unsure: "Which reply lets you check something?"
-        hint: "Ask which reply gives you something to verify."
+        unsure: "If you doubted each reply, what could you do next?"
+        hint: "Picture Tariq an hour later. What has each reply given him to work with?"
         retry:
           prompt: "Another. One voice says, \"Just do it, it's fine.\" A second says, \"I am not trained in this; let us ask someone who is, and bring the details.\" Which is more reliable as a guide?"
           options:
@@ -162,7 +164,7 @@ steps:
 
 recall:
   - { id: is-g09.u2.l7.r1, q: "Name three things the museum record lists for a mujtahid.", a: "Any three of: the relevant Qur'an and Sunnah texts, where there is consensus, Arabic, the principles of jurisprudence, and which texts replace earlier ones." }
-  - { id: is-g09.u2.l7.r2, q: "What does the report in Sahih al-Bukhari (100) warn about?", a: "That knowledge goes with the deaths of scholars, and people then take ignorant leaders who answer without knowledge and mislead." }
+  - { id: is-g09.u2.l7.r2, q: "What does the report in Sahih al-Bukhari (100) warn about?", a: "That Allah takes knowledge away through the deaths of scholars, and people then take ignorant leaders who answer without knowledge, go astray and lead others astray." }
 
 paper:
   title: A checklist

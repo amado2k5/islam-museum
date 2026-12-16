@@ -50,9 +50,9 @@ steps:
         ref: "h:bukhari-2442"
         teach_heading: What the report says
         teach: |
-          A report in Sahih al-Bukhari (number 2442), narrated by Abd Allah ibn Umar, says that a Muslim is a brother to a Muslim: he does not wrong or abandon him. Whoever helps another in need is helped by Allah, and whoever covers a Muslim's fault is covered on the Day of Resurrection.
+          A report in Sahih al-Bukhari (number 2442), narrated by Abd Allah ibn Umar, says that a Muslim is a Muslim's brother: he does not wrong him or hand him to an oppressor. Allah meets the need of whoever meets a brother's need. Whoever relieves a Muslim's distress, Allah relieves of a distress on the Day of Resurrection, and whoever covers a Muslim is covered that Day.
         applies: |
-          The report joins covering a fault with not abandoning people and helping them. Our own reading is that covering should never leave someone to be harmed. The report does not set out rules for every case.
+          The report speaks of fellow Muslims. Helping anyone in need is our own wider step, and so is this: covering should never leave someone to be harmed.
       - type: gloss
         term: fault
       - type: gloss
@@ -61,16 +61,16 @@ steps:
         term: danger
       - type: text
         text: |
-          So ask two questions, which are our own tool. First, would telling others only shame the person? If so, keep it to yourself. Second, is someone being hurt, or likely to be? If so, take it to a trusted adult who can act, and tell only what they need.
+          Ask two questions, our own tool. First, would telling others only shame the person? If so, keep it to yourself. Second, is someone being hurt, or likely to be? If so, take it to a trusted adult who can act, and tell only what they need.
 
-          Hard cases exist. When you are unsure whether something is dangerous, ask a trusted adult.
+          When unsure whether something is dangerous, ask a trusted adult.
       - type: example
         title: A worked example
         setup: "Hana sees that a member handed in work late and also hears the member say they are too frightened to go home."
         moves:
           - { label: The late work, text: "A fault that harms nobody else here. Hana does not spread it." }
           - { label: The fear, text: "A sign of possible danger. Hana tells a trusted adult." }
-          - { label: How she tells, text: "She says what she heard, to one adult who can help, and no one else." }
+          - { label: How she tells, text: "Privately, only what is needed. If that adult does not help, she tells another." }
 
   - id: try
     title: Choose a path
@@ -84,7 +84,7 @@ steps:
         branches:
           - id: adult
             label: Tell a trusted adult
-            outcome: "An adult can stop the harm. You can tell your friend you are doing it and why."
+            outcome: "An adult can help stop the harm. If it is safe, tell your friend what you are doing. If nothing changes, tell another adult."
           - id: quiet
             label: Keep the secret as asked
             outcome: "The taking goes on. Silence has not covered a fault of your friend's. It has left your friend being harmed."
@@ -105,7 +105,7 @@ steps:
             feedback: "True words can still be carried to stir trouble. Ask who hears it and why."
           - id: secret
             text: It is different because you do not tell your friend you are doing it.
-            feedback: "Hiding it from your friend is not what makes it right. You can often tell them."
+            feedback: "Hiding it from your friend is not what makes it right. You can tell them if it is safe."
         unsure: "Who receives the news, and what can they do with it?"
         hint: "Ask what the telling is for."
 
@@ -116,7 +116,7 @@ steps:
       - type: safety
         title: Danger is not a fault to cover
         text: |
-          If you or someone else may be unsafe, being hurt, threatened or asked to keep a frightening secret, tell a trusted adult at once. You do not need proof. A promise to keep quiet does not come before safety. If the first adult does not listen, tell another.
+          If you or someone else may be unsafe, being hurt, threatened or asked to keep a frightening secret, tell a trusted adult at once. You do not need proof. A promise to keep quiet does not come before safety. If the first adult does not listen, tell another. If someone is in immediate danger, call your local emergency number. Do not try to handle it alone.
 
   - id: transfer
     title: Try somewhere new
@@ -133,7 +133,7 @@ steps:
           - id: now
             text: Tell a trusted adult straight away, even though they asked you not to.
             correct: true
-            feedback: "Yes. This is danger. Getting help is not exposing a fault."
+            feedback: "Yes. This is danger, and getting help is not exposing a fault. If it is immediate and no adult is there, call your local emergency number."
           - id: talk
             text: Promise to keep it secret and chat with them until they feel better.
             feedback: "Kindness matters, but you cannot keep them safe alone. An adult who can act is needed now."
@@ -156,7 +156,7 @@ steps:
             - { id: joke, text: "Mention it in the chat as a friendly joke.", feedback: "Even a joke puts their mistake before others." }
 
 recall:
-  - { id: is-g09.u6.l24.r1, q: "What does the report in Bukhari 2442 say about covering a fault and helping others?", a: "That a Muslim does not wrong or abandon a fellow Muslim, that Allah helps whoever helps another in need, and that whoever covers a Muslim's fault is covered on the Day of Resurrection." }
+  - { id: is-g09.u6.l24.r1, q: "What does the report in Bukhari 2442 say about covering a fault and helping others?", a: "That a Muslim does not wrong a fellow Muslim or hand him to an oppressor; that Allah meets the need of one who meets a brother's need, relieves one who relieves a Muslim's distress, and covers one who covers a Muslim." }
   - { id: is-g09.u6.l24.r2, q: "What should you do when a secret involves danger?", a: "Tell a trusted adult at once, even if asked to keep quiet. Say what you saw or heard." }
 
 paper:

@@ -9,7 +9,7 @@ lessons: [is-g09.u5.l17, is-g09.u5.l18, is-g09.u5.l19, is-g09.u5.l20]
 likely_error: "Thinking that a fair summary means saying that both sides are equally right."
 repair: "Fairness is accuracy about what each side holds and why. You can report a view so that its holder would sign it, without saying whether you agree."
 summary_points:
-  - "The Ibadi, Ja'fari and Zaydi traditions are legal traditions outside the four Sunni schools. Describe each in terms its followers would recognise."
+  - "The Ibadi, Ja'fari and Zaydi traditions are outside the four Sunni schools. Aim to describe each in terms its followers would recognise; this unit relies on the museum's records, not their own books."
   - "Test a summary: is the claim theirs, is their reason there, and are there loaded words?"
   - "Qur'an 16:125 names wisdom, good exhortation and reasoning in the better way."
   - "When points only repeat, turn personal or need knowledge nobody has, write a shared question and consult."
@@ -84,7 +84,7 @@ investigation:
           hint: "Ask whether the line decides something that neither has settled."
         - type: selfcheck
           id: sign
-          prompt: "Read each summary as if you were that person. Would you sign it?"
+          prompt: "A fairness check, not proof: read each summary as if you were that person. Would you sign it?"
           criteria:
             - "The claim is mine."
             - "My reason is there."
@@ -209,11 +209,12 @@ checks:
         kind: apply
         rationale: "Application of the better way from lesson 19."
         type: choice
-        prompt: "A teammate says your plan for the stall will never work. Which reply argues in a better way?"
+        show: "q:16:125"
+        prompt: "A teammate says your plan for the stall will never work. Which reply and reason best follow the verse shown?"
         options:
-          - { id: ask, text: "\"We both want it to go well. Which part worries you?\"", correct: true, feedback: "Yes. It names a shared aim and asks for the reason." }
-          - { id: jab, text: "\"Yours did not exactly work last time, did it?\"", feedback: "It turns to the past and the person, and answers nothing about this plan." }
-          - { id: drop, text: "\"Do whatever you want, then. I am finished.\"", feedback: "It ends the talk with anger and leaves the plan unexamined." }
+          - { id: ask, text: "\"Which part worries you?\", because the verse says to reason in the better way.", correct: true, feedback: "Yes. It asks for a reason to answer, and does so without attack." }
+          - { id: jab, text: "\"Yours failed last time.\", because the verse says to reason with them.", feedback: "The verse says in the better way. This turns to the person and answers nothing about this plan." }
+          - { id: drop, text: "\"Do as you like.\", because the verse says your Lord knows best.", feedback: "Those words do not tell anyone to stop reasoning. This ends the talk in anger." }
         unsure: "Which reply could lead to a reason you can answer?"
         hint: "Ask what each reply invites the other person to do next."
       - id: is-g09.u5.cb.5

@@ -11,8 +11,8 @@ minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: analogy, term: "analogy (qiyas)", plain: "giving a new case the ruling of an old one because they share the reason for it" }
-  - { id: cause, term: shared reason, plain: "what the old ruling is based on, and what the new case also has" }
+  - { id: analogy, term: "analogy (qiyas)", plain: "giving a new case the ruling of an old one because both have the cause that the ruling rests on" }
+  - { id: cause, term: shared reason, plain: "the cause ('illah) that the old ruling rests on, and that the new case also has" }
   - { id: root, term: root case, plain: "the old case whose ruling is already established" }
 sources: ["w:museum-records"]
 
@@ -61,6 +61,8 @@ steps:
         term: cause
       - type: text
         text: |
+          The shared cause is called the *'illah*. It is narrower than any reason or benefit that someone can think of. Al-Ghazali ranks analogies partly by how the cause is known: from a text, from consensus or by thorough examination. Finding it in religious law takes a scholar's methods.
+
           Not every likeness will do. Al-Ghazali, a well-known scholar, set conditions. Among them, the root's ruling must be established through revelation, and the root must not itself be only the new case of another analogy.
       - type: figure
         asset: is-g09-u1-analogy

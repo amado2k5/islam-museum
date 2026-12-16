@@ -56,6 +56,8 @@ steps:
         text: |
           Here is a test of our own. Before you pass on a *summary*, ask: *would they sign this?* Imagine the holder of the view reading your words. Would they say, "Yes, that is what I hold, and that is why"?
 
+          This is a fairness check, not proof. Imagining cannot show what a real person or community would accept: ask them, or read their own writings. Check the facts separately.
+
           The test has three checks. Is the *claim* theirs, not a bigger or smaller one? Is their *reason* there? Are there any *loaded words* that they would never use about themselves?
 
           Signing does not mean you agree. You can report a view accurately and still think it is mistaken. A fair summary also need not call both sides equally right.
@@ -81,14 +83,14 @@ steps:
       - type: sort
         id: drafts
         evidence: guided
-        prompt: "A pupil, Sara, said: \"Start the club at four, because some members finish lessons late.\" Which drafts would she sign?"
+        prompt: "A pupil, Sara, said: \"Start the club at four, because some members finish lessons late.\" Which drafts are complete and fair?"
         categories:
-          - { id: sign, label: She would sign it }
-          - { id: not, label: She would not }
+          - { id: sign, label: Complete and fair }
+          - { id: not, label: Incomplete or distorted }
         items:
           - { id: d1, text: "Sara wants a four o'clock start so that late finishers can come.", category: sign, feedback: "The claim and the reason are both hers." }
           - { id: d2, text: "Sara insists on a late start to suit her own friends.", category: not, feedback: "\"Insists\" is loaded, and the reason about friends is invented." }
-          - { id: d3, text: "Sara wants a four o'clock start.", category: not, feedback: "The claim is right, but her reason has been left out. She would ask for it to be added." }
+          - { id: d3, text: "Sara wants a four o'clock start.", category: not, feedback: "The claim is right, but her reason has been left out. A complete summary would include it." }
           - { id: d4, text: "Because some members finish late, Sara proposes starting at four.", category: sign, feedback: "Different word order, same claim and same reason." }
           - { id: d5, text: "Sara thinks an earlier start is unfair and wrong.", category: not, feedback: "She gave a reason for four o'clock. She did not call anything unfair or wrong." }
         hint: "Run the three checks on each: claim, reason, words."

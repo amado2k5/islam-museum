@@ -41,15 +41,15 @@ steps:
       - type: source
         ref: "h:bukhari-946"
         teach: |
-          A report in Sahih al-Bukhari (number 946), narrated by Ibn Umar, says that Prophet Muhammad told the companions not to pray the afternoon prayer until they reached Banu Qurayzah. Some prayed on the road, saying delay was not what he had wanted of them. Others waited. He did not blame any of them.
+          A report in Sahih al-Bukhari (number 946), narrated by Ibn Umar, says that Prophet Muhammad told the companions not to pray the afternoon prayer until they reached Banu Qurayzah. Some decided to pray on the road, saying delay was not what he had wanted of them. Others decided to wait until they arrived. He did not blame any of them.
         applies: |
-          The first group's reason is in the report. That the second group kept to the wording is our reading of what they did.
+          The first group's reason is in the report. That the second group kept to the wording is our reading of their decision.
       - type: source
         ref: "h:bukhari-1947"
         teach: |
           A report in Sahih al-Bukhari (number 1947), narrated by Anas ibn Malik, says that on journeys with Prophet Muhammad, those who fasted did not find fault with those who did not, and the other way round.
         applies: |
-          It shows that neither group blamed the other. It does not give each person's reason. It is not advice about your own fasting: ask a parent, teacher or qualified scholar.
+          It shows that neither group blamed the other. It does not give each person's reason. It is not advice about your own fasting: ask a qualified scholar, with a parent or teacher's help.
       - type: gloss
         term: rests-on
       - type: gloss
@@ -58,8 +58,8 @@ steps:
         title: A worked example
         setup: "A table for the report about the afternoon prayer."
         moves:
-          - { label: Prayed on the road, text: "Rests on: their understanding that Prophet Muhammad had not wanted them to delay the prayer. In the report." }
-          - { label: Waited, text: "Rests on: the wording of the instruction. Our reading, so we label it." }
+          - { label: Chose to pray on the road, text: "Rests on: their understanding that Prophet Muhammad had not wanted them to delay the prayer. In the report." }
+          - { label: Chose to wait, text: "Rests on: the wording of the instruction. Our reading, so we label it." }
 
   - id: try
     title: Check the table
@@ -74,7 +74,7 @@ steps:
           - { id: added, label: "The writer would be adding it" }
         items:
           - { id: meant, text: "Those who prayed on the road said delay was not what he had wanted of them.", category: said, feedback: "Report 946 says this." }
-          - { id: fear, text: "Those who waited were afraid of being blamed.", category: added, feedback: "Report 946 says they waited. It says nothing about fear." }
+          - { id: fear, text: "Those who decided to wait were afraid of being blamed.", category: added, feedback: "Report 946 says what they decided. It says nothing about fear." }
           - { id: fault, text: "Travellers who fasted did not find fault with those who did not.", category: said, feedback: "Report 1947 says this." }
           - { id: tired, text: "Those who did not fast were the more tired travellers.", category: added, feedback: "Report 1947 gives no one's condition or reason." }
         hint: "Ask of each entry: can I point to where a report says this?"
@@ -128,4 +128,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Make a table with two rows, one for each group in Sahih al-Bukhari 946. Columns: what they did, what it rests on, and whether the report says so or it is your reading.
+    Make a table with two rows, one for each group in Sahih al-Bukhari 946. Columns: what they decided, what it rests on, and whether the report says so or it is your reading.

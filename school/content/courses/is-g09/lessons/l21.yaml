@@ -127,28 +127,28 @@ steps:
     blocks:
       - type: story
         text: |
-          An invented club app shows a public list of events. Tariq finds that by changing the numbers in the address he can also open other members' draft stories, which they have not shared.
+          An invented club app shows a public list of events. One day it mistakenly displays another member's private draft story to Tariq. The writer has not shared it.
       - type: choice
         id: transfer
         evidence: independent
         prompt: What should Tariq do?
         options:
           - id: leave
-            text: Close them and tell the person who runs the club that drafts can be opened.
+            text: Close it without copying or testing anything, and report it through a trusted adult or the person who runs the app.
             correct: true
-            feedback: "Yes. The drafts were not opened to him, and the person in charge can fix the gap."
+            feedback: "Yes. The draft was not opened to him, and the person in charge can fix the fault."
           - id: read
-            text: Read them, since the app allowed the pages to open.
-            feedback: "A weak lock is not an invitation. Ask what the writers chose to share."
+            text: Read it, since the app itself put it on his screen.
+            feedback: "A mistake by an app is not an invitation. Ask what the writer chose to share."
           - id: show
-            text: Show the drafts to two members so they learn how easy it is.
-            feedback: "That spreads the private work further. The gap can be reported without showing anyone's writing."
+            text: Show the draft to two members so they know the app has a fault.
+            feedback: "That spreads the private work further. The fault can be reported without showing anyone's writing."
         reason:
-          prompt: Why are the drafts private?
+          prompt: Why is the draft private?
           options:
-            - { id: notshared, text: "Their writers have not opened them to him.", correct: true, feedback: "Yes. That is what makes them private here." }
+            - { id: notshared, text: "Its writer has not opened it to him.", correct: true, feedback: "Yes. That is what makes them private here." }
             - { id: unfinished, text: "Unfinished work is private only because it may be poor.", feedback: "Its quality is not the point. The writer's choice is." }
-            - { id: hard, text: "They were hard to find, so they must be secret.", feedback: "Difficulty of finding something is not what decides. Ask who it was meant for." }
+            - { id: hard, text: "It appeared by mistake, and mistakes are always secret.", feedback: "The mistake is not what decides. Ask who the writing was meant for." }
         unsure: "Who decided who may read a draft?"
         hint: "Ask whose choice it was to share."
         retry:

@@ -178,7 +178,7 @@ steps:
         text: All old dates are equally unknown.
         feedback: Here one of the two dates is agreed.
     retry:
-      prompt: 'Another one. A card for an invented scholar has this note: "The birth year is agreed. Two death years are reported, 802 and 805." Which card is best?'
+      prompt: 'Another one. A card for an invented scholar has this note: "Sources agree that the scholar was born in 740. Two death years are reported, 802 and 805." Which card is best?'
       options:
       - id: both
         text: Born 740. Died 802 or 805 (reports differ).

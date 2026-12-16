@@ -74,9 +74,11 @@ steps:
       - type: text
         text: |
           Jurists also use *sunnah* for a grade of action: something asked for, but not as a binding duty. That use answers "how strongly is this asked?" The first answers "where does this come from?"
+
+          You also meet the word in "Sunni Islam", the name of a broad tradition. The museum's record says that calling someone one of the people of the sunnah means that he follows the upright way. This lesson tests only the first two uses.
       - type: more
         title: How reports are sorted
-        text: "The museum's record describes three kinds by how widely a report was passed on: mass-transmitted, widely transmitted and single-report. It says a mass-transmitted report gives certain knowledge, and that most scholars hold a single report calls for action without that certainty."
+        text: "The museum's record describes three kinds by how widely a report was passed on: mass-transmitted, widely transmitted and single-report. It comes from an encyclopedia of Islamic law, and it notes that scholars did not all place the middle kind the same way. These are technical names, so do not read \"single-report\" as a simple count of narrators. It says a mass-transmitted report gives certain knowledge. For most scholars, it says, a single report calls for action without that certainty. That does not mean every account anyone passes on is accepted as evidence."
         source: "w:museum-records"
       - type: example
         title: "A worked example: which use?"
@@ -112,7 +114,7 @@ steps:
         text: |
           It is a mistake to hear "sunnah" and think every part of the source is optional. The grade "sunnah" describes particular acts. The Sunnah as a source can also carry prohibitions, as 59:7 speaks of what he forbids.
 
-          For a question about your own practice, ask a parent, a teacher or a qualified scholar.
+          A question about your own practice needs a suitably qualified scholar. A parent or teacher can help you find one.
       - type: choice
         id: repair-bilal
         evidence: guided
@@ -165,7 +167,7 @@ steps:
           prompt: "An invented card reads: \"Sunnah means a nice extra, so no scholar builds a ruling on it.\" Which reply fits?"
           options:
             - { id: fix, text: "That mixes two uses. As a source, scholars do derive rulings from it.", correct: true, feedback: "Yes. The grade of an act and the source of a ruling are different uses." }
-            - { id: agree, text: "Correct, since anything called sunnah is never used as evidence.", feedback: "The record counts the Sunnah among the agreed sources of rulings." }
+            - { id: agree, text: "Correct, since anything called sunnah is never used as evidence.", feedback: "The record counts the Sunnah among the sources of rulings." }
             - { id: drop, text: "The word has no settled meaning, so it is best to ignore the card.", feedback: "Each use has a clear definition. Say which one is meant." }
 
 recall:

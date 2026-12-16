@@ -122,7 +122,7 @@ checks:
         kind: apply
         rationale: "Lesson 32: match certainty to what was checked."
         type: choice
-        prompt: An invented draft says "All members agree the hall is best." The writer asked two of ten members. Which revision is best?
+        prompt: An invented draft says "All members agree the hall is best." The writer asked two of ten members, and both said they preferred the hall. Which revision is best?
         options:
           - { id: two, text: "Two of the ten members, the two I asked, prefer the hall.", correct: true, feedback: "Yes. It says exactly what was checked." }
           - { id: most, text: "Most members would probably agree the hall is best.", feedback: "Probably does not turn two answers into most of ten." }
@@ -178,7 +178,7 @@ checks:
         prompt: Which sentence states something both groups in this report share?
         options:
           - { id: same, text: "Both faced the same instruction when the time came.", correct: true, feedback: "Yes. One instruction was given, and both had to act on it." }
-          - { id: road, text: "Both decided that praying on the road was best.", feedback: "Only some prayed on the road. Others waited." }
+          - { id: road, text: "Both decided that praying on the road was best.", feedback: "Only one group decided that. The other decided to wait until they arrived." }
           - { id: agree, text: "Both later agreed that one reading was right.", feedback: "The report records no later agreement. It says neither was blamed." }
         unsure: "What had happened to both groups before they acted differently?"
         hint: "Ask whether the report says it of one group or of both."

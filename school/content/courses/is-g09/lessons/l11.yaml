@@ -43,9 +43,9 @@ steps:
         ref: "q:2:185"
         teach_heading: What the verse says
         teach: |
-          The verse tells whoever is present in the month of Ramadan to fast it. Someone who is sick or on a journey is to fast the same number of other days. It says that God wishes ease for people, not hardship, and that they should complete the number.
+          The verse tells whoever is present in the month of Ramadan to fast it. Someone who is sick or on a journey, and so does not fast, is to fast the same number of other days. It says that God wishes ease for people, not hardship, and that they should complete the number.
         applies: |
-          This part of the verse speaks to the sick and to travellers. It names other days to be made up. It does not tell us here which choice is better for a particular person.
+          In our own words, the other days make up days that were not fasted. This is not a full account of illness or travel. It does not tell us here which choice is better for a particular person.
       - type: source
         ref: "h:bukhari-1947"
         teach_heading: What the report tells
@@ -114,7 +114,7 @@ steps:
       - type: safety
         title: Health comes first
         text: |
-          This lesson decides nobody's fasting. If fasting or going without water makes you or someone else feel unwell, tell a trusted adult straight away. For questions about your own fast, ask a parent, teacher or qualified scholar.
+          This lesson decides nobody's fasting. If fasting or going without water makes you or someone else feel unwell, tell a trusted adult straight away. A trusted parent or teacher can help you ask about your own fast. The religious ruling is for a qualified scholar, and a health question for a doctor.
 
   - id: transfer
     title: Try somewhere new
@@ -128,7 +128,7 @@ steps:
         evidence: independent
         prompt: Which sentence describes both without judging either?
         options:
-          - { id: plain, text: "Karim fasted on the road, and Huda did not; travellers may make up days later.", correct: true, feedback: "Yes. It tells what each did and what the source allows, with no ranking." }
+          - { id: plain, text: "Karim fasted on the road, and Huda did not; travellers may make up missed days later.", correct: true, feedback: "Yes. It tells what each did and what the source allows, with no ranking." }
           - { id: praise, text: "Karim kept his fast bravely, while Huda chose the easier way for herself.", feedback: "Words like \"bravely\" and \"easier way\" make Karim the better one." }
           - { id: wise, text: "Huda used her good sense, though Karim made the day harder than it needed to be.", feedback: "This judges Karim. Both choices are to be described fairly." }
         unsure: "Cover the names. Can a reader tell which person the sentence admires?"
@@ -141,7 +141,7 @@ steps:
             - { id: easy, text: "\"The sensible one skipped; the other one struggled for nothing.\"", feedback: "This judges the first traveller, and \"for nothing\" goes far beyond the sources." }
 
 recall:
-  - { id: is-g09.u3.l11.r1, q: "What does Qur'an 2:185 give a person who is sick or on a journey?", a: "They are to fast the same number of other days." }
+  - { id: is-g09.u3.l11.r1, q: "What does Qur'an 2:185 give a person who is sick or on a journey?", a: "For days they do not fast, they are to fast the same number of other days." }
   - { id: is-g09.u3.l11.r2, q: "How did those who fasted and those who did not treat each other on journeys with Prophet Muhammad?", a: "Neither group found fault with the other." }
 
 paper:

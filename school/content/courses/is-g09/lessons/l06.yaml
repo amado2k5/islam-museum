@@ -22,7 +22,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Yusra judges an invented poetry contest. She reads every entry twice, checks the rules and picks a winner. A week later, someone shows her that the winning poem arrived one day after the closing date. Her decision was careful. It was also mistaken.
+          Here is our own everyday comparison. Yusra judges an invented poetry contest. She reads every entry twice, checks the rules and picks a winner. A week later, someone shows her that the winning poem arrived one day after the closing date. Her decision was careful. It was also mistaken.
       - type: choice
         id: predict
         evidence: predict
@@ -51,7 +51,7 @@ steps:
         teach: |
           A report in Sahih al-Bukhari (number 7352), narrated by Amr ibn al-As, says that when a judge strives to reach a ruling and is right, he has two rewards. When he strives and is wrong, he has one reward.
         applies: |
-          The report speaks of a judge who strives. It does not speak of someone who simply guesses.
+          The report speaks of a judge who strives. The museum's record describes such effort, ijtihad, as the work of a qualified jurist. Sincerity alone does not make an untrained person's opinion into this effort.
       - type: gloss
         term: judge
       - type: gloss
@@ -143,14 +143,14 @@ steps:
         unsure: "Does effort decide whether an answer is right?"
         hint: "Ask what changed and why."
         retry:
-          prompt: "Another. A judge weighs the evidence he has. Later, new evidence shows he was mistaken. Which fits the report?"
+          prompt: "Another. A judge trained to reason from the sources weighs the evidence he has. Later, new evidence shows he was mistaken. Which fits the report?"
           options:
             - { id: s, text: "His striving is still named as rewarded, though his result was wrong.", correct: true, feedback: "Yes. That is the second case the report gives." }
             - { id: r, text: "His result now counts as right, because at the time he could not have known any better.", feedback: "The report calls this case wrong. It does not turn it into right." }
             - { id: n, text: "His striving counts for nothing once the mistake is found.", feedback: "The report gives one reward to the judge who strives and is wrong." }
 
 recall:
-  - { id: is-g09.u2.l6.r1, q: "What does the report in Sahih al-Bukhari (7352) say about a judge who strives?", a: "If he is right, he has two rewards; if he is wrong, he has one." }
+  - { id: is-g09.u2.l6.r1, q: "What does the report in Sahih al-Bukhari (7352) say about a judge who strives?", a: "If he is right, he has two rewards; if he is wrong, he has one. It is about a judge doing qualified legal reasoning, not about anyone's opinion." }
   - { id: is-g09.u2.l6.r2, q: "Name one thing the report does not promise.", a: "It does not promise that the ruling is correct, that a mistake harms nobody, or that any guess by anyone is rewarded." }
 
 paper:

@@ -74,7 +74,7 @@ steps:
           - { label: Who says, text: "No name is given." }
           - { label: On what, text: "No text or reasoning is shown." }
           - { label: For whom, text: "It cannot know each reader's situation." }
-          - { label: Do, text: "Do not forward it. Ask a parent, teacher or qualified scholar." }
+          - { label: Do, text: "Do not forward it. A parent or teacher can help you reach a qualified scholar." }
 
   - id: try
     title: What to do
@@ -93,11 +93,11 @@ steps:
             outcome: "Now there are two sure answers with nothing to test either. Disagreeing loudly does not supply knowledge."
           - id: ask
             label: Say you cannot tell, and suggest whom to ask
-            outcome: "Your friend has a route to a real answer: a parent, a teacher or a qualified scholar who can hear the details."
+            outcome: "Your friend has a route to a real answer: a qualified scholar who can hear the details, perhaps found with help from a parent or teacher."
       - type: safety
-        title: When it could cause harm
+        title: Online safety is a separate matter
         text: |
-          If a post tells someone to do something that could hurt them, or to keep it secret from the adults who care for them, do not follow it. Tell a trusted adult straight away.
+          This is not about who is qualified to answer, or about the report above. If a message tells someone to hurt themselves, or to keep secrets from the adults who care for them, do not follow it. Tell a trusted adult straight away. If someone is in immediate danger, call your local emergency number.
 
   - id: transfer
     title: Somewhere new
@@ -132,7 +132,7 @@ steps:
 
 recall:
   - { id: is-g09.u7.l28.r1, q: "What does the report in Bukhari 100 say happens as scholars die?", a: "Knowledge is lost, until people take ignorant leaders who answer without knowledge and mislead." }
-  - { id: is-g09.u7.l28.r2, q: "Name two questions to ask of a confident unsourced ruling.", a: "Who says this, and what text or reasoning does it rest on? For a question about your own practice, ask a parent, teacher or qualified scholar." }
+  - { id: is-g09.u7.l28.r2, q: "Name two questions to ask of a confident unsourced ruling.", a: "Who says this, and what text or reasoning does it rest on? A question about your own practice goes to a qualified scholar; a parent or teacher can help you find one." }
 
 paper:
   title: Without a screen

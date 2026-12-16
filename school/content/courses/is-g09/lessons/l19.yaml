@@ -70,6 +70,7 @@ steps:
           - { label: Common ground, text: "\"We both want to get this date right.\"" }
           - { label: The claim and a reason, text: "\"I have a book that gives a different year, on page 12.\"" }
           - { label: An invitation, text: "\"Where did yours come from? Shall we compare?\"" }
+          - { label: The verse behind it, text: "Qur'an 16:125 asks for reasoning in the better way, so she gives a reason and no insult." }
       - type: safety
         title: When it is not an argument
         text: |
@@ -117,6 +118,12 @@ steps:
           - id: force
             text: "\"It was water. I am certain, and I am not going to discuss it any further.\""
             feedback: "Certainty is not a reason. It closes the conversation and leaves Sami nothing to test."
+        reason:
+          prompt: "Which words of the verses most directly support your choice?"
+          options:
+            - { id: better, text: "In 16:125, the call to reason in the better way.", correct: true, feedback: "Yes. The reply gives a reason, and gives it without attack." }
+            - { id: best, text: "In 16:125, that your Lord knows best who goes aright.", feedback: "These words are a reason for care about judging people. They do not describe how to reply." }
+            - { id: wrong, text: "In 29:46, the exception for those who do wrong.", feedback: "That exception does not describe a manner of reasoning, and nobody here is shown to do wrong." }
         unsure: "Which reply gives Sami something he can answer or check?"
         hint: "Ask of each reply: is there a reason in it, and does it leave room for one back?"
         retry:

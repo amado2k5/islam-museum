@@ -22,7 +22,7 @@ steps:
     blocks:
       - type: story
         text: |
-          In an invented study club, the rule says: "Leave the room ready for the next group." Lina thinks this means stacking the chairs. Yazan thinks it means leaving them in a circle, because the next group sits in a circle.
+          In an invented study club, the rule says: "Leave the room ready for the next group." Both say they want to follow it. Lina thinks this means stacking the chairs. Yazan thinks it means leaving them in a circle, because the next group sits in a circle.
       - type: choice
         id: predict
         evidence: predict
@@ -49,7 +49,7 @@ steps:
       - type: source
         ref: "h:bukhari-946"
         teach: |
-          A report in Sahih al-Bukhari (number 946), narrated by Ibn Umar, says that after a campaign Prophet Muhammad told the companions not to pray the afternoon prayer until they reached Banu Qurayzah. The time came on the road. Some prayed there, saying that delaying it was not what he had wanted of them. Others waited. When he was told, he did not blame any of them.
+          A report in Sahih al-Bukhari (number 946), narrated by Ibn Umar, says that, returning from the Battle of al-Ahzab, Prophet Muhammad told the companions not to pray the afternoon prayer until they reached Banu Qurayzah. The time came on the road. Some decided to pray there, saying that delaying it was not what he had wanted of them. Others decided to wait until they arrived. When he was told, he did not blame any of them.
         applies: |
           We use it to practise finding what two groups shared before saying how they differed.
       - type: gloss
@@ -59,8 +59,8 @@ steps:
         setup: "Explaining the report so that the shared ground comes first."
         moves:
           - { label: Shared, text: "Both groups heard the same instruction from Prophet Muhammad and had to decide what to do when the time came on the road." }
-          - { label: One side, text: "Some prayed on the road, saying delay was not what he had wanted of them." }
-          - { label: The other, text: "Others waited. Saying that they kept to the wording is our own reading." }
+          - { label: One side, text: "Some decided to pray on the road, saying delay was not what he had wanted of them." }
+          - { label: The other, text: "Others decided to wait. Saying that they kept to the wording is our own reading." }
       - type: figure
         asset: is-g09-u8-four-boxes
         caption: A teaching diagram. It is a way to lay out an explanation, not a ruling.
@@ -78,9 +78,9 @@ steps:
           - { id: one, label: "True of only one group" }
         items:
           - { id: heard, text: "They had been given the same instruction.", category: both, feedback: "The report gives one instruction to the companions on the way." }
-          - { id: road, text: "They prayed before reaching Banu Qurayzah.", category: one, feedback: "Only some did this. The others waited." }
+          - { id: road, text: "They decided to pray before reaching Banu Qurayzah.", category: one, feedback: "Only some decided this. The others decided to wait." }
           - { id: blame, text: "Prophet Muhammad did not blame them.", category: both, feedback: "The report says he did not blame any of them." }
-          - { id: waited, text: "They delayed the prayer on the road.", category: one, feedback: "This is what the second group did, not the first." }
+          - { id: waited, text: "They decided not to pray until they arrived.", category: one, feedback: "This is what the second group decided, not the first." }
         after: "Common ground is not a soft way of hiding a difference. The two groups really did different things."
         hint: "Ask of each sentence: could the report say this about the first group and also about the second?"
 
@@ -108,7 +108,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Two invented volunteers look after a shared bookshelf. A note says: "Keep the shelf in order." Sami sorts by author. Noor sorts by subject.
+          Two invented volunteers look after a shared bookshelf. A note says: "Keep the shelf in order." Both say they want to follow it. Sami sorts by author. Noor sorts by subject.
       - type: choice
         id: transfer
         evidence: independent
@@ -120,7 +120,7 @@ steps:
         unsure: "What does the note ask, and does each volunteer accept it?"
         hint: "Ask whether both people would sign the sentence."
         retry:
-          prompt: "Another one. A note says, \"Water the plants often.\" Ali waters them daily. Hana waters them every other day. Which opening is fair?"
+          prompt: "Another one. A note says, \"Water the plants often.\" Both say they are following it. Ali waters them daily. Hana waters them every other day. Which opening is fair?"
           options:
             - { id: often, text: "Both mean to water often; they differ about how often that is.", correct: true, feedback: "Yes. It states the shared aim and the open word." }
             - { id: daily, text: "Both know that daily is best, but Hana does not always manage it.", feedback: "Nothing shows that Hana thinks daily is best." }
@@ -128,7 +128,7 @@ steps:
 
 recall:
   - { id: is-g09.u8.l29.r1, q: "Why state common ground before the difference?", a: "It shows what both sides accept, so the reader can see exactly where they part." }
-  - { id: is-g09.u8.l29.r2, q: "In the report of Sahih al-Bukhari 946, what did the two groups share?", a: "They had the same instruction, and Prophet Muhammad did not blame either group. They differed about praying on the road or waiting." }
+  - { id: is-g09.u8.l29.r2, q: "In the report of Sahih al-Bukhari 946, what did the two groups share?", a: "They had the same instruction, and Prophet Muhammad did not blame either group. They differed over whether to pray on the road or wait until they arrived." }
 
 paper:
   title: Without a screen

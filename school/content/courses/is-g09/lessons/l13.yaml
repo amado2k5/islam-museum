@@ -6,7 +6,7 @@ title: Three kinds of name
 question: What is a legal school?
 outcome:
   id: is-g09.u4.o13
-  can: tell a legal school apart from a sect and from one person's opinion
+  can: tell a legal school apart from a theological tradition and from one person's opinion
 minutes: 20
 updated: '2026-12-16'
 review:
@@ -20,9 +20,9 @@ terms:
 - id: jurist
   term: jurist
   plain: a scholar trained to study questions of religious law
-- id: sect
-  term: sect
-  plain: a group set apart mainly by what it believes (a working meaning for this lesson)
+- id: theology
+  term: theological tradition
+  plain: a continuing way of understanding what Muslims believe
 sources:
 - w:museum-records
 steps:
@@ -68,9 +68,9 @@ steps:
   - type: text
     text: The Hanafi school is named after Abu Hanifa. According to an encyclopaedia article quoted in the Islam Museum's records, it grew out of an older circle of jurists in the city of Kufa. His pupils Abu Yusuf and al-Shaybani wrote its standard texts. The three often disagreed with one another. So a school can hold several views inside it.
   - type: gloss
-    term: sect
+    term: theology
   - type: text
-    text: A school is not the same thing as a *sect*. The same kind of article says that scholars who followed the Shafi'i school in law did not all hold the same views in theology, the study of belief. Sharing a school did not mean agreeing on everything.
+    text: A legal school is not the same thing as a *theological tradition*. Some writers say sect, a word that can sound like a put-down. Legal school, theological tradition and religious community can overlap. An encyclopaedia article says that scholars who followed the Shafi'i school in law did not all hold the same views in theology, the study of belief. Sharing a school did not mean agreeing on everything.
   - type: example
     title: A worked example
     setup: 'Our own example. Take the sentence: "Teacher Karim thinks this contract is fine."'
@@ -83,7 +83,7 @@ steps:
       text: Is he reporting his school, choosing among views inside it, or giving his own opinion?
   - type: more
     title: How a follower fits in
-    text: 'The Islam Museum''s records report that a person without legal training is expected to take a question to a recognised jurist and act on the answer. The same account says that membership was not necessarily fixed: a person could change school. For your own practice, ask a parent, a teacher or a qualified scholar.'
+    text: 'The Islam Museum''s records report that a person without legal training is expected to take a question to a recognised jurist and act on the answer. The same account says that membership was not necessarily fixed: a person could change school. For your own practice, a parent or teacher can help you ask, and a qualified scholar answers the religious question.'
     source: w:museum-records
 - id: try
   title: Sort three kinds of name
@@ -99,7 +99,7 @@ steps:
     - id: person
       label: One person's opinion
     - id: belief
-      label: A group set apart by belief
+      label: A theological tradition
     items:
     - id: s1
       text: Generations of jurists study one method of reaching rulings, add books to it and debate inside it.
@@ -110,9 +110,9 @@ steps:
       category: person
       feedback: It may be a thoughtful view, but it is hers. Nothing here shows a shared method or a line of pupils.
     - id: s3
-      text: People are identified mainly by a teaching about belief that others reject.
+      text: Teachers pass on a way of explaining what is to be believed about God.
       category: belief
-      feedback: The dividing line described here is belief, not a method for practical rulings.
+      feedback: The subject here is belief, not a method for practical rulings.
     - id: s4
       text: Two pupils of a founder disagree about a rule of sale, and later jurists keep studying both views.
       category: school
@@ -176,7 +176,7 @@ steps:
         text: Weekend classes are less serious than older books.
         feedback: Where something is said does not decide whose view it is.
       - id: belief
-        text: Legal schools are really groups divided by belief.
+        text: Legal schools are really theological traditions under another name.
         feedback: The lesson showed that a school is mainly about law.
     retry:
       prompt: 'Another one. A post by an invented writer says: "I follow the Hanbali school, and I think this new game token is allowed." What is the post?'
@@ -189,7 +189,7 @@ steps:
         text: The Hanbali school's settled position, since the writer names the school.
         feedback: Naming a school does not show what its jurists have said.
       - id: newsect
-        text: The start of a new sect, because the question is new.
+        text: The start of a new theological tradition, because the question is new.
         feedback: A new practical question is not a new teaching of belief.
 recall:
 - id: is-g09.u4.l13.r1
@@ -200,4 +200,4 @@ recall:
   a: A school has a shared tradition with many jurists, and it can hold several views. One opinion is one person's view.
 paper:
   title: Without a screen
-  text: 'Draw three boxes labelled School, One opinion and Group set apart by belief. Put these in the right box and say why: jurists over many generations developing one method; a columnist''s own view on a ticket; people identified mainly by a disputed teaching about belief.'
+  text: 'Draw three boxes labelled Legal school, One opinion and Theological tradition. Put these in the right box and say why: jurists over many generations developing one method; a columnist''s own view on a ticket; teachers passing on a way of explaining belief.'

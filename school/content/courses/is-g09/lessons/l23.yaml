@@ -11,10 +11,10 @@ minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: backbiting, term: backbiting, plain: "speaking harmfully about someone who is not there to answer" }
+  - { id: backbiting, term: backbiting, plain: "mentioning something true about another person that they would dislike" }
   - { id: talebearing, term: talebearing, plain: "carrying what one person said to another in a way that stirs trouble" }
   - { id: absent, term: absent person, plain: "the one being talked about, who cannot reply in this conversation" }
-sources: ["q:49:12", "h:bukhari-6056"]
+sources: ["q:49:12", "h:muslim-2589", "h:bukhari-6056"]
 
 steps:
   - id: open
@@ -52,15 +52,22 @@ steps:
         teach: |
           This verse tells believers to avoid much suspicion, not to spy, and not to backbite one another. It asks whether anyone would love to eat the flesh of a dead brother, and says that they would hate it.
         applies: |
-          The picture is strong: the one spoken about cannot answer. We read this as a reason to think of the absent person first. The verse does not describe phones or screenshots.
+          We read this as a reason to think of the absent person first. The verse does not mention screenshots.
+      - type: source
+        ref: "h:muslim-2589"
+        teach_heading: What backbiting is
+        teach: |
+          A report in Sahih Muslim (number 2589), narrated by Abu Hurayrah, says that backbiting is mentioning your brother in a way he dislikes. If what is said is true, it is backbiting. If it is not true, it is slander.
+        applies: |
+          Asking a trusted adult for help against bullying or danger is, in our reading, not what this warns against.
       - type: source
         ref: "h:bukhari-6056"
         teach_heading: What the report says
         teach: |
-          A report in Sahih al-Bukhari (number 6056), narrated by Hudhayfah, says that a person who carries tales will not enter Paradise. It is a severe warning about the act. It is not ours to apply to a named person, or to guess where anyone ends.
+          A report in Sahih al-Bukhari (number 6056), narrated by Hudhayfah, says that a person who carries tales will not enter Paradise. It is a severe warning about the act. It is not ours to judge anyone's final fate. The verse above calls Allah relenting and merciful, so we should not think a past mistake shuts the door: stop, put right what you can and ask forgiveness.
       - type: text
         text: |
-          In plain words, *backbiting* harms someone behind their back. *Talebearing* moves words from one person to another and stirs trouble between them. A forwarded message can do either, or both. These short definitions are our own wording, not a scholar's full account.
+          *Talebearing*, in our own wording, carries words between people and stirs trouble. A forwarded message can spread *backbiting*, *slander* or tales.
       - type: gloss
         term: backbiting
       - type: gloss
@@ -82,7 +89,7 @@ steps:
       - type: sort
         id: effects
         evidence: guided
-        prompt: In each case, what is the main thing the message would do? Use the lesson's plain meanings.
+        prompt: "What may each message do to people? This sorts likely harm. It is not a religious judgement, which would need facts not given."
         categories:
           - { id: back, label: "Harms someone behind their back" }
           - { id: tale, label: "Carries words back and stirs trouble" }
@@ -104,9 +111,9 @@ steps:
         prompt: A friend sends you an unkind remark that someone made about you. Which reply does least to feed the trouble?
         options:
           - id: stop
-            text: "Please don't bring me these. If something is wrong, I'll talk to them."
+            text: "Please don't bring me these. If something is wrong, I'll get help."
             correct: true
-            feedback: "Yes. It stops the carrying and leaves a way to speak directly."
+            feedback: "Yes. It stops the carrying and leaves a way to get help. Speak to the person directly only if that is safe."
           - id: more
             text: "Really? What else did they say about me?"
             feedback: "Asking for more invites more carrying. Think what the next message would bring."
@@ -118,7 +125,7 @@ steps:
       - type: safety
         title: Cruelty that keeps going
         text: |
-          If messages mock, threaten or gang up on someone, do not add to them or reply to the group. Tell a trusted adult. Keeping a record for that adult is different from passing it around.
+          If messages mock, threaten or gang up on someone, tell a trusted adult straight away. Block or report if you can. Keep a record only to show an adult. If something is sexual, frightening or inappropriate, do not save or forward it: just tell the adult.
 
   - id: transfer
     title: Try somewhere new

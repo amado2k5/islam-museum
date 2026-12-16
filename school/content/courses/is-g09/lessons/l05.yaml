@@ -6,7 +6,7 @@ title: Two readings, one instruction
 question: How could two groups of companions both be following one instruction?
 outcome:
   id: is-g09.u2.o5
-  can: retell the report about Banu Qurayzah and state what each group did and how each read the instruction
+  can: retell the report about Banu Qurayzah and state what each group decided and how each read the instruction
 minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
@@ -52,7 +52,7 @@ steps:
         ref: "h:bukhari-946"
         teach_heading: What the report says
         teach: |
-          A report in Sahih al-Bukhari (number 946), narrated by Ibn Umar, says that after a campaign Prophet Muhammad told his companions not to pray the afternoon prayer until they reached Banu Qurayzah. The time came while some were still on the road. Some prayed there, saying that delaying it was not what he had wanted of them. Others waited. When he was told, he did not blame any of them.
+          A report in Sahih al-Bukhari (number 946), narrated by Ibn Umar, says that on returning from the battle of al-Ahzab, Prophet Muhammad told his companions not to pray the afternoon prayer except at Banu Qurayzah. The time came while some were on the way. Some decided not to pray until they arrived. Others decided to pray there, saying that this was not what he had meant. When he was told, he did not blame any of them.
         applies: |
           This was a particular instruction to particular people. It is not a rule for when you may pray today.
       - type: gloss
@@ -63,7 +63,7 @@ steps:
         term: reading
       - type: text
         text: |
-          We can describe two readings. The group that waited held to the wording: not until we arrive. The group that prayed on the road looked to the intended meaning, as they understood it. The report gives their reason in a few words: putting the prayer off was not what he had wanted of them.
+          We can describe two readings. One group held to the wording: not until we arrive. The other looked to the intended meaning, as they understood it. The report gives their reason in a few words: the first group's understanding was not what he had intended.
 
           The report records that he blamed neither group. It does not say that he called one reading better. It does not say that both were equally correct either. Sunni scholars have discussed this report when explaining how honest reasoners can differ.
       - type: figure
@@ -79,7 +79,7 @@ steps:
         setup: "Here is a careful retelling in three parts."
         moves:
           - { label: The instruction, text: "Do not pray the afternoon prayer until Banu Qurayzah." }
-          - { label: The two actions, text: "Some prayed on the road. Others waited until later." }
+          - { label: The two decisions, text: "Some decided to pray on the way. Others decided not to pray until they arrived." }
           - { label: The response, text: "Prophet Muhammad was told and did not blame anyone." }
 
   - id: try
@@ -95,10 +95,10 @@ steps:
           - { id: out, label: "Not in the report" }
         items:
           - { id: i1, text: "The instruction was about the afternoon prayer.", category: in, feedback: "Yes. The report names the afternoon prayer and Banu Qurayzah." }
-          - { id: i2, text: "Some prayed while they were still on the road.", category: in, feedback: "This is one of the two actions the report gives." }
+          - { id: i2, text: "Some decided to pray while they were still on the way.", category: in, feedback: "This is one of the two decisions the report gives." }
           - { id: i3, text: "Prophet Muhammad praised one group as wiser.", category: out, feedback: "The report only says he did not blame any of them. No group is praised above the other." }
           - { id: i4, text: "The two groups quarrelled about it for a long time.", category: out, feedback: "The report says nothing about a quarrel." }
-          - { id: i5, text: "Others waited before praying.", category: in, feedback: "This is the second action." }
+          - { id: i5, text: "Others decided not to pray until they arrived.", category: in, feedback: "This is the second decision." }
           - { id: i6, text: "Anyone with a good reason may delay any prayer.", category: out, feedback: "This would turn one event into a general rule. The report does not say that." }
         after: "The last sentence shows a common slip: stretching one report into a rule."
         hint: "Ask of each sentence whether you could point to it in the report."
@@ -160,10 +160,10 @@ steps:
             - { id: w, text: "The one who asked is certainly right about what was meant.", feedback: "Asking is sensible, but it does not show what the note meant." }
 
 recall:
-  - { id: is-g09.u2.l5.r1, q: "In the report about Banu Qurayzah, what did each group do?", a: "Some prayed the afternoon prayer on the road; others waited. Prophet Muhammad, when told, did not blame any of them." }
+  - { id: is-g09.u2.l5.r1, q: "In the report about Banu Qurayzah, what did each group decide?", a: "Some decided to pray the afternoon prayer on the way; others not to pray it until they arrived. Prophet Muhammad, when told, did not blame any of them." }
   - { id: is-g09.u2.l5.r2, q: "What does the report not tell us?", a: "It does not name a better group or say that both readings were equally correct. It does not make a general rule for delaying prayer." }
 
 paper:
   title: Two columns
   text: |
-    Draw a sheet with two columns headed "prayed on the road" and "waited". Above both, write the instruction. In each column, write what the group did and how you would describe its reading. Below both, write the response. Mark any sentence that is your own explanation with a star.
+    Draw a sheet with two columns headed "pray on the way" and "wait until there". Above both, write the instruction. In each column, write what the group decided and how you would describe its reading. Below both, write the response. Mark any sentence that is your own explanation with a star.

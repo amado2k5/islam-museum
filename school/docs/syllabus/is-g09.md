@@ -75,7 +75,7 @@ opinion as a source. **Repair:** ask what text, which scholars and what reasonin
 
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
-| 13 | What is a legal school? | Tell a school from a sect and from one person's opinion | museum records |
+| 13 | What is a legal school? | Tell a legal school from a theological tradition and from one person's opinion | museum records |
 | 14 | Who were Abu Hanifa and Malik, and where did they teach? | Place two founders in time and city | museum records |
 | 15 | Who were al-Shafi'i and Ahmad ibn Hanbal? | Add two more to the timeline and say what each is known for | museum records |
 | 16 | How do you describe four schools without ranking them? | Rewrite a ranking sentence as a description | B7352 |

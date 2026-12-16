@@ -10,7 +10,7 @@ likely_error: "Thinking that when two people differ, one side must be disobeying
 repair: "Ask what each side believes the source asks, and what it rests on. A difference in reading is not by itself disobedience, and it does not make every view sound."
 summary_points:
   - "A point of difference is the exact word or idea two readers take differently, once you set aside what they share."
-  - "Differences in how a verse is recited and differences about what to do are different kinds of question."
+  - "Differences in how a verse is recited and differences about what to do are two kinds of question. This unit does not show that they never meet."
   - "On journeys with Prophet Muhammad, those who fasted and those who did not found no fault with each other."
   - "Between the clearly lawful and clearly unlawful are doubtful matters; not knowing is a reason to ask, not to rule."
 key_visual: is-g09-u3-difference-card
@@ -32,7 +32,7 @@ investigation:
         - type: source
           ref: "h:bukhari-946"
           teach: |
-            Told not to pray the afternoon prayer until reaching Banu Qurayzah, some companions prayed on the road when its time came and others waited. When Prophet Muhammad was told, he blamed none of them.
+            Returning from the battle of al-Ahzab, the companions were told not to pray the afternoon prayer until Banu Qurayzah. When its time came on the road, some decided to pray there and others decided to pray only on arriving. When Prophet Muhammad was told, he blamed none of them.
         - type: sort
           id: card
           evidence: guided
@@ -43,10 +43,10 @@ investigation:
             - { id: courtesy, label: Courtesy }
           items:
             - { id: told, text: "An instruction about where to pray the afternoon prayer.", category: shared, feedback: "Both groups started from it." }
-            - { id: road, text: "Praying on the road when the time came.", category: reading, feedback: "This was what one group did." }
-            - { id: wait, text: "Waiting until arrival to pray.", category: reading, feedback: "This was what the other group did." }
+            - { id: road, text: "Deciding to pray on the road when the time came.", category: reading, feedback: "This was one group's decision." }
+            - { id: wait, text: "Deciding to pray only on arriving.", category: reading, feedback: "This was the other group's decision." }
             - { id: blame, text: "Prophet Muhammad blamed none of them.", category: courtesy, feedback: "This is how the report ends." }
-          hint: "Ask whether a sentence is what both heard, what one group did, or how it was received."
+          hint: "Ask whether a sentence is what both heard, what one group decided, or how it was received."
     - id: plan
       title: Plan your own case
       minutes: 7
@@ -118,7 +118,7 @@ checks:
         prompt: "In the report about Banu Qurayzah, what happened when Prophet Muhammad was told?"
         options:
           - { id: none, text: "He did not blame any of them.", correct: true, feedback: "Yes. The report ends there." }
-          - { id: waited, text: "He said only those who waited were right.", feedback: "The report records no such ruling in favour of one group." }
+          - { id: waited, text: "He said only those who chose to wait were right.", feedback: "The report records no such ruling in favour of one group." }
           - { id: again, text: "He told both groups to repeat the prayer.", feedback: "The report records no instruction to pray again." }
         unsure: "Picture the end of the report. What was said about the two groups?"
         hint: "Ask what the report tells us he did, and add nothing to it."
@@ -180,11 +180,11 @@ checks:
         kind: recall
         rationale: "Recall of the verse's allowance for the sick and travellers, from lesson 11."
         type: choice
-        prompt: "What does Qur'an 2:185 say for a person who is sick or on a journey?"
+        prompt: "What does Qur'an 2:185 say about the days a sick person or traveller does not fast?"
         options:
-          - { id: days, text: "To fast the same number of other days.", correct: true, feedback: "Yes. The days are made up." }
+          - { id: days, text: "To fast that number of other days.", correct: true, feedback: "Yes. The days are made up." }
           - { id: none, text: "Nothing is to be made up later.", feedback: "The verse names other days to be fasted." }
-          - { id: half, text: "To fast half as many days later.", feedback: "The verse speaks of the same number." }
+          - { id: half, text: "To fast half that number later.", feedback: "The verse speaks of the same number." }
         unsure: "What does the verse say about days?"
         hint: "Recall the number the verse names for later."
       - id: is-g09.u3.cb.2

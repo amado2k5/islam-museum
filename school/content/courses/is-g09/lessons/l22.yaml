@@ -60,7 +60,7 @@ steps:
           A report in Sahih al-Bukhari (number 6245), narrated by Abu Said al-Khudri, tells of Abu Musa. He asked three times to enter, got no answer and left. He said Prophet Muhammad had taught that someone who asks three times and is not given leave should go back. Umar asked for a witness to this, and one was found.
       - type: text
         text: |
-          So the report shows two things: silence was not treated as a yes, and a claim about what was taught was checked.
+          So silence was not treated as a yes, and a claim was checked.
       - type: gloss
         term: permission
       - type: gloss
@@ -73,7 +73,7 @@ steps:
         moves:
           - { label: What the source says, text: "Verses about entering houses ask for notice and permission." }
           - { label: Our own step, text: "A person's picture is also something others have a say over." }
-          - { label: What Tariq does, text: "He asks each person in the photo. No reply is not a yes." }
+          - { label: What Tariq does, text: "He asks a trusted adult whether posting is safe, and each person in the photo. He adds no names or identifying details. Without a clear yes, he does not post, and he does not pressure anyone." }
 
   - id: try
     title: Put it in order
@@ -98,7 +98,7 @@ steps:
         prompt: Lina asks the group about the new member. One person says nothing. Which reading takes our step from the report carefully?
         options:
           - id: notyes
-            text: Silence is not a yes. Lina asks again, and does not add him yet.
+            text: Silence is not a yes. Lina does not add him, and does not pressure the member to answer.
             correct: true
             feedback: "Yes. In the report, no answer did not open the door. Carrying that into a chat is our own step."
           - id: yes

@@ -172,8 +172,8 @@ checks:
       prompt: Which best explains what a legal school is?
       options:
       - id: a
-        text: A group set apart by its own teaching about belief
-        feedback: That is closer to the working meaning of a sect.
+        text: A continuing way of explaining what Muslims believe
+        feedback: That is closer to a theological tradition.
       - id: b
         text: One scholar's personal answer to one question
         feedback: That is an opinion, not a school.
@@ -273,7 +273,7 @@ checks:
         feedback: Yes. It sets out and ranks the sources.
         correct: true
       unsure: Say each title with its author.
-      hint: Which title belongs to the man who settled in Fustat?
+      hint: For each title, ask what kind of book it is, a study of method or something else.
     - id: is-g09.u4.cb.2
       goal: is-g09.u4.o14
       kind: meaning

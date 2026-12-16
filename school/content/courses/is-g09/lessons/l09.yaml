@@ -43,7 +43,7 @@ steps:
         ref: "h:bukhari-946"
         teach_heading: What the report tells
         teach: |
-          After a campaign, Prophet Muhammad told the companions not to pray the afternoon prayer until they reached Banu Qurayzah. The time for it came while they were on the road. Some prayed there, holding that he had not meant them to delay it. Others waited until they arrived. When he was told, he did not blame any of them.
+          Returning from the battle of al-Ahzab, Prophet Muhammad told the companions not to pray the afternoon prayer until they reached Banu Qurayzah. The time for it came while some were on the road. Some decided to pray there, saying he had not meant them to delay it. Others decided to pray only at Banu Qurayzah. When he was told, he did not blame any of them.
         applies: |
           Both groups had the same wording. The report shows that he blamed neither. It does not tell us that every reading of every text is equally sound.
       - type: gloss
@@ -54,14 +54,14 @@ steps:
         term: point
       - type: text
         text: |
-          In our own words, the point of difference is what "until you reached" was meant to do. Was it to fix the place of the prayer, so that it had to wait until they arrived? Or was it something else, so that the prayer's usual time still counted? The report gives the second group's reason in only a few words: putting it off was not what he had wanted of them.
+          In our own words, the point of difference is what "until you reached" was meant to do. Was it to fix the place of the prayer, so that it had to wait until they arrived? Or was it something else, so that the prayer's usual time still counted? The report gives the reason of those who prayed on the road in only a few words: putting it off was not what he had wanted of them.
       - type: example
         title: A worked example, using our own steps
         setup: "Use three steps on the report."
         moves:
           - { label: What is shared, text: "One instruction, and the fact that the time came on the road." }
           - { label: Where they part, text: "Whether the instruction meant the prayer must wait for arrival." }
-          - { label: What each did, text: "One group prayed on the road. The other prayed after arriving." }
+          - { label: What each decided, text: "One group decided to pray on the road. The other decided to pray only on arriving." }
       - type: figure
         asset: is-g09-u3-difference-card
         state: before
@@ -78,15 +78,15 @@ steps:
       - type: sort
         id: parts
         evidence: guided
-        prompt: "Invented case. A label says, \"Keep cold after opening.\" Ali stores the opened jar in the fridge. Hana leaves it in a cool cupboard. Both say they kept it cold. Sort each sentence."
+        prompt: "Invented case. A label on a box of crayons says, \"Keep out of the sun.\" Ali puts the box in a drawer. Hana puts it on a shelf behind a closed curtain. Both say they kept it out of the sun. Sort each sentence."
         categories:
           - { id: shared, label: Shared by both }
           - { id: differ, label: Point of difference }
         items:
           - { id: words, text: "The words on the label.", category: shared, feedback: "Both read the same words." }
-          - { id: cold, text: "How cool a place has to be to count as \"cold\".", category: differ, feedback: "A fridge and a cool cupboard are two different answers to this." }
-          - { id: aim, text: "The wish to look after the food as the label asks.", category: shared, feedback: "Each says they kept it cold, so both mean to follow the label." }
-          - { id: fridge, text: "Whether the fridge is needed to obey the label.", category: differ, feedback: "Ali's choice and Hana's choice part here." }
+          - { id: cold, text: "What counts as \"out of the sun\".", category: differ, feedback: "A drawer and a curtained shelf are two different answers to this." }
+          - { id: aim, text: "The wish to look after the crayons as the label asks.", category: shared, feedback: "Each says they kept it out of the sun, so both mean to follow the label." }
+          - { id: fridge, text: "Whether the box must be shut away to obey the label.", category: differ, feedback: "Ali's choice and Hana's choice part here." }
         after: "Naming the point of difference is not the same as deciding who is right."
         hint: "Ask of each sentence: would Ali and Hana both say yes to it?"
 
@@ -102,9 +102,9 @@ steps:
         evidence: guided
         prompt: Which sentence repairs the quick answer while staying close to the report?
         options:
-          - { id: close, text: "Each group acted on a reading of the instruction, and neither was blamed.", correct: true, feedback: "Yes. This keeps to the report and adds no verdict of our own." }
+          - { id: close, text: "Each group took a reading of the instruction, and neither was blamed.", correct: true, feedback: "Yes. This keeps to the report and adds no verdict of our own." }
           - { id: both, text: "Each group was right, so any reading of any instruction is fine.", feedback: "The report speaks of this one case. It gives no permission to read any words any way." }
-          - { id: place, text: "Only the group that waited took the words seriously enough to follow them.", feedback: "The report shows no such judgement. Those who prayed had a view about what he meant." }
+          - { id: place, text: "Only the group that chose to wait took the words seriously enough to follow them.", feedback: "The report shows no such judgement. Those who prayed had a view about what he meant." }
         unsure: "What does the report say Prophet Muhammad did when he was told?"
         hint: "Which sentence claims only what the report shows?"
 
@@ -138,10 +138,10 @@ steps:
             - { id: who, text: "Whether members may bring anyone.", feedback: "Both accept that a guest may come." }
 
 recall:
-  - { id: is-g09.u3.l9.r1, q: "In the report about Banu Qurayzah, what did the two groups do, and what did Prophet Muhammad say about it?", a: "Some prayed the afternoon prayer on the road and others waited until they arrived. When he was told, he did not blame any of them." }
+  - { id: is-g09.u3.l9.r1, q: "In the report about Banu Qurayzah, what did the two groups decide, and what did Prophet Muhammad do when told?", a: "Some decided to pray the afternoon prayer on the road and others decided to pray only on arriving. When he was told, he did not blame any of them." }
   - { id: is-g09.u3.l9.r2, q: "What is a point of difference?", a: "The exact word or idea that two readers take differently, after what they share has been set aside." }
 
 paper:
   title: Without a screen
   text: |
-    Fold a sheet into two columns, "shared" and "differs". Copy these from the label case: the words on the label; how cool "cold" must be; the wish to look after the food; whether a fridge is needed. Place each one, then write one sentence naming the point of difference. Check it against the answer page.
+    Fold a sheet into two columns, "shared" and "differs". Copy these from the label case: the words on the label; what counts as "out of the sun"; the wish to look after the crayons; whether the box must be shut away. Place each one, then write one sentence naming the point of difference. Check it against the answer page.

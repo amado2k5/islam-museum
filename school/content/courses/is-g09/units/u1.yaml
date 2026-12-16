@@ -12,12 +12,14 @@ summary_points:
   - "A source is what a teaching is taken from. An opinion is what someone thinks, including about what the source means."
   - "Sunni Muslims turn to the Qur'an and the Sunnah. The Sunnah here means what came from Prophet Muhammad in words, actions or tacit approval."
   - "Consensus is the agreement of all the qualified scholars of a time on a religious matter. A survey of opinion is something else."
-  - "Analogy carries the ruling of an old case to a new one through a shared reason. Most scholars accepted it; the Zahiri school did not."
+  - "Analogy carries the ruling of an old case to a new one through a shared cause, called the 'illah, which qualified scholars identify. Most scholars accepted analogy; the Zahiri school did not."
 key_visual: is-g09-u1-four-sources
 handout:
   title: My source map
   task: |
-    Write an invented everyday question in the middle of a sheet. Around it, place four cards: a verse reference, a report reference, a scholar's reasoning and a popular opinion. Draw an arrow from each card to the question and label it "text", "report", "reasoning" or "opinion only". Under the map, write one sentence on what a popular opinion cannot show.
+    An invented club asks: "Should we pass on a piece of news before checking it?" Write the question in the middle of a sheet and copy these four cards round it. Card 1: Qur'an 49:6 tells believers that if a wrongdoer brings them news, they should check it, so that they do not harm people in ignorance. Card 2: part of a report (Sahih al-Bukhari 6018, Abu Hurayrah): whoever believes in Allah and the Last Day should say what is good or stay silent. Card 3, our own note, not a scholar's: the verse speaks of news from a wrongdoer, so using it for all news is a further step. Card 4: "Everyone forwards first and checks later."
+
+    Draw an arrow from each card to the question and label it "verse", "report", "our note" or "opinion only". Do not give a ruling. Under the map, write one sentence on what Card 4 cannot show, and one on what the cards leave open.
   needs: Paper and a pen.
 investigation:
   id: is-g09.u1.inv
@@ -74,7 +76,7 @@ investigation:
           id: explain
           prompt: "Draw your map. Then write three or four sentences: what the report says, what it does not say about gifts, and what you would ask before believing Card D."
           model: |
-            Card B reports that a believer should not harm a neighbour. It does not say a gift is required or forbidden. Cards C and D give an opinion and a count of who agrees. Before believing them I would ask what text they rest on, which scholars hold the view and what reasoning links them. For my own situation I would ask a parent or teacher.
+            Card B reports that a believer should not harm a neighbour. It does not say a gift is required or forbidden. Cards C and D give an opinion and a count of who agrees. Before believing them I would ask what text they rest on, which scholars hold the view and what reasoning links them. For a religious ruling on my own situation I would ask a qualified scholar, and a parent or teacher could help me find one.
           criteria:
             - "It reports only what Card B says."
             - "It says plainly that no card shows a gift is required."
@@ -137,7 +139,7 @@ checks:
           - { id: look, text: "A similar outward appearance.", feedback: "Two things can look alike while the reason is missing from one of them." }
           - { id: time, text: "That both cases happen at the same time of day.", feedback: "Timing matters only if it is part of the reason for the rule." }
         unsure: "Why was the old ruling given at all?"
-        hint: "Think about what carries the ruling across."
+        hint: "Go back to the worked example and ask which step, if it failed, would stop the whole argument."
       - id: is-g09.u1.ca.3
         goal: is-g09.u1.o2
         kind: source
@@ -172,7 +174,7 @@ checks:
         type: choice
         prompt: "An invented app shows a counter: \"50,000 people agree with this view of fasting.\" What should you do with the counter when asking what the religion teaches?"
         options:
-          - { id: set, text: "Set it aside and look for the text, scholars and reasoning behind the view.", correct: true, feedback: "Yes. The counter shows agreement, not support. For your own practice, ask a parent, teacher or scholar." }
+          - { id: set, text: "Set it aside and look for the text, scholars and reasoning behind the view.", correct: true, feedback: "Yes. The counter shows agreement, not support. For a ruling on your own practice, ask a qualified scholar; a parent or teacher can help you." }
           - { id: count, text: "Treat it as consensus because the number is very large.", feedback: "Consensus is about all the qualified scholars, not about how many users clicked." }
           - { id: flip, text: "Assume the view is false because popular views are unreliable.", feedback: "Popularity decides neither truth nor falsehood." }
         unsure: "What could the number tell you, and what could it not?"

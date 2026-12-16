@@ -55,7 +55,7 @@ steps:
         text: |
           The *Ja'fari* school is the law school of Twelver Shi'a Muslims. It is named for Ja'far al-Sadiq, whom they count as their sixth *Imam*. They understand it as the school of the Imams from the family of Prophet Muhammad, passed on from al-Baqir and Ja'far al-Sadiq. It has its own principles for working out law.
 
-          *Zaydi* Muslims are Shi'a who take their name from Zayd ibn Ali, a grandson of Husayn. They hold that leadership as Imam may belong to any descendant of Fatimah who meets its conditions. They have their own school of law. Zaydis have a long history in northern Yemen.
+          *Zaydi* Muslims are Shi'a who take their name from Zayd ibn Ali, a grandson of Husayn. They hold that leadership as Imam may belong to a descendant of Ali and Fatimah who meets its conditions. One reference work names personal piety and sound health among them. They have their own school of law. Zaydis have a long history in northern Yemen.
       - type: gloss
         term: tradition
       - type: gloss
@@ -66,7 +66,7 @@ steps:
       - type: more
         title: Where this comes from
         text: |
-          These short descriptions come from the Islam Museum's records, which are drafts. They give only a few points about each tradition. To learn more, read what its own scholars say about it, and ask a teacher.
+          These short descriptions come from the Islam Museum's records, which are drafts. They are not taken from these traditions' own books, so followers might word them differently or disagree. Read what their own scholars say, and ask a teacher.
         source: "w:museum-records"
       - type: example
         title: A worked example
@@ -122,7 +122,7 @@ steps:
         reason:
           prompt: What makes a card like this fair?
           options:
-            - { id: own, text: "It describes people in terms they would recognise.", correct: true, feedback: "Right. That is the aim." }
+            - { id: own, text: "It tries to describe people in terms they would recognise.", correct: true, feedback: "Right. That is the aim, to be checked against their own writings." }
             - { id: agree, text: "It says that every tradition is equally right.", feedback: "Fairness here is accuracy. A card can describe well without deciding who is right." }
             - { id: short, text: "It is short enough that nobody can object to it.", feedback: "A short card can still carry a verdict. Check what the words say." }
         unsure: "Imagine a Zaydi visitor reading each card. Which words would they question?"
@@ -136,7 +136,7 @@ steps:
 
 recall:
   - { id: is-g09.u5.l17.r1, q: "Name three legal traditions outside the four Sunni schools that the lesson describes.", a: "The Ibadi, Ja'fari and Zaydi traditions." }
-  - { id: is-g09.u5.l17.r2, q: "What is one test of a fair description of a tradition?", a: "Whether its own followers would recognise themselves in it. It states what they hold without passing a verdict." }
+  - { id: is-g09.u5.l17.r2, q: "What is one test of a fair description of a tradition?", a: "Whether its own followers would recognise themselves in it, which you check in their own writings or with them. It passes no verdict." }
 
 paper:
   title: Without a screen

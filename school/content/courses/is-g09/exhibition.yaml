@@ -11,7 +11,7 @@ steps:
   - title: Write the common ground.
     text: "Two or three sentences on what both sides would agree on. About 10 minutes."
   - title: Write each side.
-    text: "One short paragraph for each side, with its reason and what it rests on. Write it so that a person who holds it would agree. About 20 minutes."
+    text: "One short paragraph for each side, with its reason and what it rests on. If the card or source gives no reason, write that it is not given. Write so that a person who holds the view would agree. About 20 minutes."
   - title: Say what is not settled.
     text: "One sentence on what the sources shown do not decide, and whom someone could ask. About 5 minutes."
   - title: Test your words.
@@ -20,7 +20,7 @@ steps:
     text: "Put your sheet in a notebook or folder of your own. You do not have to show it to anyone. About 5 minutes."
 cards:
   sources:
-    - { id: src-banu, label: "Two readings of one instruction", ref: "h:bukhari-946", prompt: "What did the two groups do, and what was said about them?" }
+    - { id: src-banu, label: "Two readings of one instruction", ref: "h:bukhari-946", prompt: "What did each group decide, and what was said about them?" }
     - { id: src-judge, label: "A judge who strives", ref: "h:bukhari-7352", prompt: "What does the report say about effort and about being right?" }
     - { id: src-disputes, label: "Where to take a dispute", ref: "q:4:59", prompt: "Whom does the verse tell believers to obey, and where should a dispute go?" }
     - { id: src-speak, label: "Speaking with wisdom", ref: "q:16:125", prompt: "What manner of calling and arguing does the verse ask for?" }
@@ -29,19 +29,19 @@ cards:
     - { id: place-map, label: "A map of cities", prompt: "A simple map that marks where teachers taught.", caution: "A map shows places, not which view is better." }
     - { id: place-table, label: "A study table", prompt: "A table where two people read one page.", caution: "The table is a setting. The disagreement is in the reading, not in the furniture." }
   cases:
-    - { id: case-garden, label: "The garden gate", prompt: "Two neighbours read a note that says to lock the garden gate at dusk. One locks it when the sun sets; the other when it is fully dark." }
+    - { id: case-garden, label: "The garden gate", prompt: "Two neighbours read a note that says to lock the garden gate at dusk. The first says: 'I want to follow the note and keep the garden safe. Dusk is sunset, when the light starts to fail.' The second says: 'I want to follow the note and keep the garden safe. Dusk is full dark, when you can no longer see the garden.'" }
     - { id: case-meeting, label: "The meeting notice", prompt: "A notice says the club meets after school on Friday. Some members come straight from class; others go home first and return." }
     - { id: case-library, label: "The loan rule", prompt: "A rule says books must be back within a week. One helper counts seven days from the loan; another counts five school days." }
     - { id: case-water, label: "Saving water", prompt: "A sign says to use only what you need. Two helpers disagree on whether rinsing twice is needed for the paint tray." }
 example:
   theme: "How can two careful people read one note differently?"
-  source: "Sahih al-Bukhari 946, narrated by Ibn Umar. Label: some companions prayed on the road and some waited until they arrived, and Prophet Muhammad did not blame either group."
+  source: "Sahih al-Bukhari 946, narrated by Ibn Umar. Label: returning from the Battle of al-Ahzab, some companions decided to pray on the way and some decided to wait until they arrived, and Prophet Muhammad did not blame either group."
   place: "A study table. Label: two readers, one page. The table is only the setting."
-  case: "The garden gate. Label: a note says to lock the gate at dusk. One neighbour reads dusk as sunset and the other as full dark."
+  case: "The garden gate. Label: a note says to lock the gate at dusk. Both neighbours say they want to follow it and keep the garden safe. One reads dusk as sunset and the other as full dark."
   link: "Both neighbours mean to follow the note. The report shows that two readings of one instruction can each be sincere. It does not say that any reading of any instruction is fine."
 models:
   - level: clear
-    label: "Both neighbours want the garden kept safe and both accept the note. One reads dusk as sunset, the other as full dark. Each rests on an ordinary meaning of the word. The note does not say which. Someone could ask the person who wrote it."
+    label: "Both neighbours want the garden kept safe and both accept the note. One reads dusk as sunset, the other as full dark. Each rests on what that neighbour takes the word to mean. The note does not say which. Someone could ask the person who wrote it."
     comment: "Clear. Common ground, both readings, what each rests on and what is open are all there. To make it strong, say what your comparison with the report does and does not show."
   - level: strong
     label: "Common ground: both want the gate locked at the time the note asks. First reading: dusk means sunset, because that is when the light starts to fail. Second reading: dusk means dark, because that is when the garden can no longer be seen. The note does not settle it. In the report of Bukhari 946 two groups also read an instruction differently and neither was blamed; using it here is my own step, and it does not say every reading is right. I first wrote that the first neighbour was careless. I changed it to: the first neighbour reads the word as sunset."

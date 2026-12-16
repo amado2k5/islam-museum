@@ -61,7 +61,7 @@ steps:
         term: fact
       - type: text
         text: |
-          Who can Karim ask? A parent, a teacher or a qualified scholar. He should give them the facts that could change the answer, and say what he does not know. He should not shape the story to get the answer he hopes for. The museum's record on disagreement reports al-Shatibi's view that following one of two answers out of whim is following one's desire.
+          Who can Karim ask? A parent or teacher can help him gather the facts and find the right person. The religious question belongs with a suitably qualified scholar. If it also touches health or safety, he needs someone trained in that too. He should give them the facts that could change the answer, and say what he does not know. He should not shape the story to get the answer he hopes for. The museum's record on disagreement reports al-Shatibi's view that following one of two answers out of whim is following one's desire.
       - type: figure
         asset: is-g09-u2-question-path
         state: before
@@ -103,7 +103,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Suppose Karim hears one answer, dislikes it and keeps asking until someone says what he wants. Scholars may differ, but that difference is meant to rest on evidence, not on the listener's wishes. If two qualified people answer differently, he can ask a parent or teacher how to proceed.
+          Suppose Karim hears one answer, dislikes it and keeps asking until someone says what he wants. Scholars may differ, but that difference is meant to rest on evidence, not on the listener's wishes. If two qualified people answer differently, he can ask one of them how to proceed, and a parent or teacher can help him do it.
       - type: choice
         id: shop
         evidence: guided
@@ -158,7 +158,7 @@ steps:
             - { id: poll, text: "Let the group vote on what is in it.", feedback: "A vote cannot tell what ingredients are there." }
 
 recall:
-  - { id: is-g09.u2.l8.r1, q: "Whom can a person ask about an unclear religious question?", a: "A parent, a teacher or a qualified scholar." }
+  - { id: is-g09.u2.l8.r1, q: "Whom can a person ask about an unclear religious question?", a: "A suitably qualified scholar. A parent or teacher can help gather the facts and find one." }
   - { id: is-g09.u2.l8.r2, q: "What does the report in Sahih al-Bukhari (52) say about doubtful matters?", a: "Between the clearly lawful and unlawful are doubtful matters that many do not know; keeping away from them protects a person's religion and honour." }
 
 paper:

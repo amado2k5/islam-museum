@@ -9,10 +9,10 @@ lessons: [is-g09.u6.l21, is-g09.u6.l22, is-g09.u6.l23, is-g09.u6.l24]
 likely_error: "Thinking it is only forwarding, so it is not something you did."
 repair: "Passing on is an act. Before sending, ask who it was meant for, who is absent, what sending would do, and whether someone is in danger."
 summary_points:
-  - "Qur'an 49:12 tells believers to avoid much suspicion, not to spy and not to backbite. Applying it to screens is our own step."
+  - "Qur'an 49:12 says not to spy or backbite; using it for screens is our own step. In Muslim 2589, backbiting is mentioning your brother as he dislikes, even truly; if untrue, it is slander."
   - "Qur'an 24:27 and 24:28 ask for notice and permission at another's house. Using this for shared digital spaces is our own step."
   - "Forwarding is an act. Ask what it does to the person who is absent and between people."
-  - "A report in Bukhari 2442 speaks of covering a fault. In this course's reading, that never means leaving someone in danger."
+  - "A report in Bukhari 2442 speaks of covering a fault. In this course's reading, that never means leaving someone in danger: tell a trusted adult straight away, and in immediate danger call your local emergency number."
 key_visual: is-g09-u6-gates
 handout:
   title: Before I look, keep or send
@@ -66,14 +66,14 @@ investigation:
           title: A worked example
           setup: "A rule with its reason, for a problem about photos."
           moves:
-            - { label: Rule, text: "Ask each person before sharing a picture of them outside the chat." }
+            - { label: Rule, text: "Ask each person before sharing a picture of them outside the chat, and ask a trusted adult before any public posting." }
             - { label: Reason, text: "They have a say over where their picture goes." }
             - { label: Source, text: "Qur'an 24:27 asks for permission at another's house. Applying it here is our own step." }
         - type: teachback
           id: rules
           prompt: "On paper, write four rules for the group, one for looking, one for adding or sharing, one for passing on and one for danger. Give each a reason."
           model: |
-            1. Read only what is meant for you, because Qur'an 49:12 says not to spy. 2. Ask before adding anyone or sharing anything, our own step from 24:27. 3. Do not carry remarks about absent people, since passing on is an act. 4. Take any threat to a trusted adult at once, even if asked to keep it quiet.
+            1. Read only what is meant for you; Qur'an 49:12 says not to spy, and using this for a chat is our own step. 2. Ask before adding anyone or sharing what someone else made; this is our own step from 24:27. 3. Do not carry remarks about absent people; applying 49:12 on backbiting to forwarding is our own step. 4. Take any threat to a trusted adult at once, even if asked to keep it quiet. This is our own rule, and in our reading asking for help is not backbiting.
           criteria:
             - "Each rule has a reason a reader could check."
             - "Where a rule comes from our own step, it says so."
@@ -167,7 +167,7 @@ checks:
         type: choice
         prompt: "In an invented choir chat, someone shares a recording of a member singing off key, for a laugh. The member is away. What do you do?"
         options:
-          - { id: stop, text: "Do not send it on, and say you would rather it was removed.", correct: true, feedback: "Yes. This stops the spread and stands up for the absent member. A trusted adult can help if it goes on." }
+          - { id: stop, text: "Do not send it on, and say you would rather it was removed.", correct: true, feedback: "Yes. This stops the spread and stands up for the absent member. A trusted adult can help straight away." }
           - { id: one, text: "Send it to one friend only, since that is not really spreading.", feedback: "One more reader is still one more. Ask what the absent member would have chosen." }
           - { id: tell, text: "Send it to the member so they know what is happening.", feedback: "It delivers the mockery to them. Help from someone who can act is kinder." }
         unsure: "Who is absent, and what would a send do to them?"
@@ -218,7 +218,7 @@ checks:
         kind: apply
         rationale: "Spotting the effect on the absent person, from lesson 23."
         type: sort
-        prompt: "Sort each message by what it mainly does."
+        prompt: "Each message is posted in a chat that the person spoken about is not in. Sort by what it may do. This is not a religious judgement, which would need more facts."
         categories:
           - { id: absent, label: "Runs down someone who is not there" }
           - { id: need, label: "Passes on what the group needs, harming nobody shown" }

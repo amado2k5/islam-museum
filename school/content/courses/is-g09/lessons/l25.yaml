@@ -73,7 +73,7 @@ steps:
         title: A worked example
         setup: "A post says: \"The sports hall floor is being repaired all next week.\""
         moves:
-          - { label: Name the claim, text: "The hall will be closed for repairs next week." }
+          - { label: Name the claim, text: "The hall floor is reported to be under repair next week. Closure is a separate question." }
           - { label: Who would know, text: "The hall office, which decides about repairs." }
           - { label: Fitting check, text: "Read the office's dated notice, or ask the office." }
           - { label: Until then, text: "Do not pass it on as a fact." }

@@ -12,7 +12,7 @@ summary_points:
   - "Choose a check that can answer the claim: the person or dated record able to know. Some private matters are not yours to pass on."
   - "A named source is a claim to check. Follow the trail back, and say honestly where it stops."
   - "A paraphrase can drop a limit, add a judgement or sound surer than the original. Keep the shape of what was said."
-  - "A confident ruling with no source can mislead others. Take the question to a parent, teacher or qualified scholar."
+  - "A confident ruling with no source can mislead others. A parent or teacher can help you take the question to a qualified scholar."
 key_visual: is-g09-u7-trail
 handout:
   title: Provenance file
@@ -47,7 +47,7 @@ investigation:
         - type: order
           id: trail
           evidence: guided
-          prompt: Put the pieces in order, earliest first.
+          prompt: Put the pieces in date order, earliest first. Date order does not show who got the news from whom.
           items:
             - { id: minutes, text: "The meeting note." }
             - { id: message, text: "Idris's message." }
@@ -55,20 +55,21 @@ investigation:
             - { id: post, text: "The board post." }
           orders:
             - [minutes, message, chat, post]
-          why: "Monday's meeting comes first, then Idris that evening, the friend on Tuesday and the post on Wednesday. On the way the condition went, then the \"might\"."
+          why: "Monday's meeting comes first, then Idris that evening, the friend on Tuesday and the post on Wednesday. Compared in this order, the later versions drop the condition and then the \"might\". No piece shows that the friend or the post got the news from Idris."
           hint: "Use the day and time on each piece."
         - type: sort
           id: known
           evidence: guided
-          prompt: What do these pieces show?
+          prompt: What do these pieces establish?
           categories:
-            - { id: shown, label: "A piece shows this" }
-            - { id: open, label: "No piece shows this" }
+            - { id: shown, label: "Established by a piece" }
+            - { id: claimed, label: "Claimed but not established" }
+            - { id: open, label: "No piece answers this" }
           items:
             - { id: s1, text: "Ms Rahma spoke of a possible move on Monday.", category: shown, feedback: "The meeting note records it." }
-            - { id: s2, text: "The hall is free on Saturday.", category: open, feedback: "The move depended on this, and no piece answers it." }
+            - { id: s2, text: "The hall is free on Saturday.", category: open, feedback: "The note names this as a condition, but no piece says whether it is met." }
             - { id: s3, text: "The post has no writer's name.", category: shown, feedback: "You can see that on the post." }
-            - { id: s4, text: "The swap has definitely moved.", category: open, feedback: "The post says so, but the earliest record only says \"might\". The 200 shares add nothing." }
+            - { id: s4, text: "The swap has definitely moved.", category: claimed, feedback: "The post says so, but the earliest record only says \"might\". The 200 shares add nothing." }
           hint: "Ask which piece you could point to."
     - id: file
       title: Build the file
@@ -79,16 +80,16 @@ investigation:
           setup: "A file for a different post: \"The pool is shut all summer.\""
           moves:
             - { label: Claim, text: "The pool is closed for the whole summer." }
-            - { label: Trail, text: "A dated pool notice says closed for one week; a later message dropped the length." }
+            - { label: Versions, text: "A dated pool notice says closed for one week; a later message has no length." }
             - { label: Known, text: "The notice says one week." }
             - { label: Fair to say, text: "\"The pool notice says it is closed for one week.\"" }
         - type: teachback
           id: provenance
-          prompt: "Write the file for the seed swap post: the claim, the trail with days, what changed, what is still open, and how to check it."
+          prompt: "Write the file for the seed swap post: the claim, the versions with days, which links are shown, what changed, what is still open, and how to check it."
           model: |
-            Claim: the seed swap has moved to Saturday. Trail: Monday's meeting note, Idris that evening, a friend on Tuesday, an unsigned post on Wednesday. Changed: first the hall condition was dropped, then "might" became "has". Open: whether the hall is free and whether the swap has moved. Check: ask Ms Rahma or read a later dated note. The 200 shares do not settle it.
+            Claim: the seed swap has moved to Saturday. By date: Monday's meeting note, Idris that evening, a friend on Tuesday, an unsigned post on Wednesday. Shown link: Idris was at the meeting and names Ms Rahma. No piece shows where the friend or the post got the news. Changed: compared with the note, the later versions drop the hall condition, then "might". Open: whether the hall is free and whether the swap has moved. Check: ask Ms Rahma or read a later dated note. The 200 shares do not settle it.
           criteria:
-            - "It gives the trail with days and names Ms Rahma as the earliest voice recorded."
+            - "It gives the versions with days, names Ms Rahma as the earliest voice recorded and draws no link that no piece shows."
             - "It shows what was lost: the condition and the uncertainty."
             - "It names a check and does not treat shares as proof."
         - type: choice
@@ -116,7 +117,7 @@ investigation:
               - { id: discard, text: "A reason to mark the post as false straight away.", feedback: "A popular sharer does not make it false either. It needs a check." }
   product: "A one-page provenance file with the claim, the trail, what changed, what is open and how to check."
   self_check:
-    - "My trail has days and starts with the earliest record."
+    - "My list has days, starts with the earliest record and claims no link that no piece shows."
     - "I showed what changed between versions."
     - "I said what is still open."
     - "I did not use the share count as proof."
@@ -238,7 +239,7 @@ checks:
         type: choice
         prompt: "A coach says, \"A few players could try a new position next term.\" Which retelling is faithful?"
         options:
-          - { id: few, text: "Some players might try a different position next term.", correct: true, feedback: "Yes. The number and the uncertainty survive." }
+          - { id: few, text: "A small number of players might try a different position next term.", correct: true, feedback: "Yes. \"A few\" stays a small number, and \"could\" stays uncertain." }
           - { id: all, text: "Everyone is changing position next term.", feedback: "\"A few\" and \"could\" have both gone." }
           - { id: you, text: "A few players have to change position next term.", feedback: "\"Could try\" has become \"have to\"." }
         unsure: "How many, and how sure?"
