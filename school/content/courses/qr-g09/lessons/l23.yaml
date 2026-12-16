@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: As the brothers leave, their father speaks of the gates. What do you expect him to say?
+        prompt: As the brothers leave, their father speaks of the gates. Make a first guess about his words, then check verse 67.
         options:
-          - { id: both, text: "A practical step, and words of trust in Allah.", correct: true, feedback: "Verse 67 holds both. Look for each half." }
+          - { id: both, text: "A practical step, and words of trust in Allah.", correct: true, feedback: "A first guess to check. Look for each half in verse 67." }
           - { id: plan, text: "Careful instructions about how to travel and enter, and nothing at all about Allah.", feedback: "Plans matter to him. Read how the verse goes on after the gates." }
           - { id: none, text: "No instructions, only that Allah decides.", feedback: "He does say Allah decides. Look at how the verse begins." }
         unsure: "Guess, then look for two things in one verse."

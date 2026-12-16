@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: How do you think they will find out who he is?
+        prompt: "Make a first guess, to check against the verses: how will they find out who he is?"
         options:
-          - { id: question, text: "He asks them about what they did to Joseph.", correct: true, feedback: "A good guess. Read verses 88 to 90 to see." }
+          - { id: question, text: "He asks them about what they did to Joseph.", correct: true, feedback: "A fair first guess. Check it against verses 88 to 90." }
           - { id: stranger, text: "A stranger in the market tells them his name.", feedback: "Read on. The verses show the two sides speaking to each other." }
           - { id: dream, text: "They learn it from a dream on the way home.", feedback: "Read on. It happens while they are with him." }
         unsure: "Who knows the secret at this moment, and who does not?"
@@ -41,7 +41,9 @@ steps:
       - type: source
         ref: "q:12:88-90"
         teach: |
-          The brothers say that hardship has touched them and their people. Their goods are poor, yet they ask for full measure and for charity. He asks if they know what they did to Joseph and his brother in their ignorance. They ask: are you Joseph? He says yes, and this is my brother; Allah has shown us favour. Then he gives a reason: whoever guards against evil and endures finds favour, because Allah does not let the reward of the kindly be lost.
+          The brothers say that hardship has touched them and their people. Their goods are poor, yet they ask for full measure and for charity. He asks if they know what they did to Joseph and his brother in their ignorance. They ask: are you Joseph? He says yes, and this is my brother; Allah has shown us favour. Then he says that whoever guards against evil and endures is not forgotten: Allah does not let the reward of those who do good be lost.
+      - type: text
+        text: "Pickthall adds \"findeth favour\" in brackets. They are the translator's words, so this restatement leaves them out."
       - type: gloss
         term: charitable
       - type: gloss

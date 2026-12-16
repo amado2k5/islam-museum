@@ -12,7 +12,7 @@ summary_points:
   - "Yusuf's shirt, the good news and the sons' request for forgiveness come before the family meets in Egypt."
   - "Verse 100 has Yusuf say that his old dream has come true. Verse 101 is his closing prayer."
   - "A theme map entry has a verse number, a true line about the verse and your own link, kept apart."
-  - "Verse 111 names a lesson, confirmation, detailed explanation, guidance and mercy. Claims beyond it are not the verse's."
+  - "Verse 111 names a lesson, confirmation of earlier Scripture, detailed explanation, guidance and mercy. Claims beyond it are not the verse's."
 key_visual: qr-g09-u8-two-ends
 handout:
   title: My theme map
@@ -32,7 +32,7 @@ investigation:
         - type: source
           ref: "q:12:92"
           teach: |
-            Yusuf tells his brothers to have no fear that day and prays that Allah forgive them.
+            Yusuf tells his brothers there is no blame on them that day and prays that Allah forgive them.
         - type: source
           ref: "q:12:97-98"
           teach: |
@@ -124,8 +124,8 @@ checks:
         prompt: "What does it mean that the meeting answers the dream?"
         options:
           - { id: true, text: "Yusuf says the meeting is his old dream made true.", correct: true, feedback: "Yes. Verse 100 has him say so." }
-          - { id: new, text: "Yusuf has a new dream that replaces the first one.", feedback: "No new dream is reported at the meeting." }
-          - { id: forgot, text: "Yusuf says he has forgotten what the dream was.", feedback: "He speaks of the dream plainly." }
+          - { id: new, text: "The meeting shows the dream is still to happen.", feedback: "Yusuf says his Lord has already made it true." }
+          - { id: forgot, text: "The meeting is a second dream of the first one.", feedback: "Verse 100 reports a meeting, not a dream." }
         unsure: "Recall what Yusuf says when he speaks to his father."
         hint: "Does the later verse point back to the earlier one?"
       - id: qr-g09.u8.ca.3
@@ -179,9 +179,9 @@ checks:
         type: choice
         prompt: "What does Yusuf ask in the prayer of verse 101?"
         options:
-          - { id: die, text: "To die submissive to Allah and to be joined with the righteous.", correct: true, feedback: "Yes. Both requests close the prayer." }
-          - { id: rule, text: "To rule Egypt for a longer time than any king.", feedback: "He mentions power already given; he does not ask for more." }
-          - { id: punish, text: "To have his brothers punished for what they did.", feedback: "He has prayed for their forgiveness, not punishment." }
+          - { id: die, text: "To die, when his time comes, submissive to Allah, among the righteous.", correct: true, feedback: "Yes. Both requests close the prayer." }
+          - { id: rule, text: "To be given still more power and knowledge in Egypt.", feedback: "He mentions power already given; he does not ask for more." }
+          - { id: punish, text: "To see all his family settled safely in the land.", feedback: "They are welcomed earlier; the prayer asks something else." }
         unsure: "The prayer looks toward the end of life."
         hint: "What does he ask about how his life ends?"
       - id: qr-g09.u8.cb.2

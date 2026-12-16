@@ -4,7 +4,7 @@ slug: unit-3
 title: From the well to Egypt
 question: How does the surah move quickly through time and place?
 intro: |
-  Four verses, 12:19-22, take the Prophet Yusuf from a pit to a house in Egypt and on to his prime. You put the events in order, separate a man's words from what the verse adds, and mark what the passage does not tell.
+  Four verses, 12:19-22, take the Prophet Yusuf from a pit to Egypt and on to his prime. You put the events in order, separate a man's words from what the verse adds, and mark what the passage does not tell.
 lessons: [qr-g09.u3.l9, qr-g09.u3.l10, qr-g09.u3.l11, qr-g09.u3.l12]
 likely_error: "I can fill in ages, days and places so that the story is complete."
 repair: "Write only what the verses give. Where they give nothing, write that the passage does not say."
@@ -32,7 +32,7 @@ investigation:
         - type: source
           ref: "q:12:19-21"
           teach: |
-            A restatement in the school's words: a caravan finds a youth, he is hidden and sold, and the man from Egypt who bought him asks his wife to receive him well. The verse then speaks of Allah's purpose.
+            A restatement in the school's words: a caravan finds a youth, he is hidden as goods to be sold and then sold, and the man from Egypt who bought him asks his wife to receive him well. The verse then speaks of Allah's purpose.
         - type: order
           id: first
           evidence: guided
@@ -115,7 +115,7 @@ checks:
         options:
           - { id: silent, text: "The passage being studied gives no detail for that part.", correct: true, feedback: "Yes. It is a statement about the passage." }
           - { id: empty, text: "Nothing at all took place during that part of the life.", feedback: "Silence about a time is not the same as an empty time." }
-          - { id: secret, text: "The detail is being kept from readers until the last verse.", feedback: "Nothing shown says it will be told later." }
+          - { id: secret, text: "The passage shows that this part of the life did not matter.", feedback: "The passage passes over it and makes no comment on its importance." }
         unsure: "Is it a note about the life or about the passage?"
         hint: "Ask what the words describe: what happened, or what was said."
       - id: qr-g09.u3.ca.3
@@ -138,7 +138,7 @@ checks:
         type: order
         prompt: "Order these events from 12:19-20."
         items:
-          - { id: hid, text: "He is hidden as a treasure." }
+          - { id: hid, text: "He is hidden, as goods to be sold." }
           - { id: sent, text: "The waterdrawer is sent." }
           - { id: sold, text: "He is sold." }
           - { id: said, text: "A youth is announced." }
@@ -169,7 +169,7 @@ checks:
         prompt: "How do the verses describe the price for which he is sold?"
         options:
           - { id: low, text: "Low, a number of silver coins.", correct: true, feedback: "Yes. Verse 20 says this and gives no exact count." }
-          - { id: gold, text: "High, a weight of gold.", feedback: "The verse speaks of a low price and of silver." }
+          - { id: gold, text: "Fair, a usual sum in silver.", feedback: "The verse speaks of silver, but it calls the price low." }
           - { id: ten, text: "Exactly ten silver coins.", feedback: "The verse gives no exact number." }
         unsure: "Think about how much they valued him."
         hint: "Recall whether the verse counts the coins."

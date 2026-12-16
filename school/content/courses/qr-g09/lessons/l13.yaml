@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: Two people bring dreams to someone they trust to explain them. What do you expect they will ask for?
+        prompt: A first guess, to check against the verse. Two people bring dreams to someone they trust to explain them. What do you expect they will ask for?
         options:
-          - { id: meaning, text: "To be told what their dreams mean.", correct: true, feedback: "That is a likely request. Now check it against the verse, word by word." }
+          - { id: meaning, text: "To be told what their dreams mean.", correct: true, feedback: "A likely first guess. Check it against the verse, word by word." }
           - { id: money, text: "To be given food or money for their dreams.", feedback: "Possible in some story, but think about why someone would tell a dream at all. Then check the verse." }
           - { id: silence, text: "To have the dreams kept secret and never spoken of.", feedback: "They would hardly tell a dream only to hide it. Read on and see what they say." }
         unsure: "Think about why a person describes a dream to someone they see as able to help."
@@ -89,7 +89,7 @@ steps:
       - type: safety
         title: If prison or fear is close to you
         text: |
-          Some people have a relative in prison, or have felt afraid of being locked in or blamed. If this story brings up something heavy, you do not have to share it here. Tell a trusted adult.
+          Some people have a relative in prison, or have felt afraid of being locked in or blamed. If this story brings up something heavy, you do not have to share it here. Tell a trusted adult. If that person cannot help or does not take you seriously, tell another.
 
   - id: transfer
     title: Somewhere new

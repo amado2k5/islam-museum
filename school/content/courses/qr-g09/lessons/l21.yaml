@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: The brothers of the Prophet Yusuf come before him after many events. What do you expect the verses to say?
+        prompt: The brothers of the Prophet Yusuf come before him after many events. Make a first guess about who knows whom, then check it.
         options:
-          - { id: one, text: "He knows them, but they do not know him.", correct: true, feedback: "Verse 58 says so. Keep your guess, then read the words." }
+          - { id: one, text: "He knows them, but they do not know him.", correct: true, feedback: "Keep your first guess and check it against verse 58." }
           - { id: both, text: "Each side knows the other at once.", feedback: "That is a fair guess about family. Read verse 58 and see what it says about each side." }
           - { id: none, text: "Neither side knows the other yet.", feedback: "A reasonable guess, since time has passed. Read verse 58 to check each side." }
         unsure: "Guess, then watch for two separate statements: one about him and one about them."
@@ -49,7 +49,7 @@ steps:
           Read verses 58 to 61 and ask two questions at each line: who is speaking, and what does that person know?
       - type: text
         text: |
-          Some words will help. *Recognise* means to know who someone is when you see them. A *brother from your father* means a brother the visitors share with their father, whom Yusuf asks them to bring.
+          Some words will help. *Recognise* means to know who someone is when you see them. Yusuf asks them to bring *a brother of yours from your father*. That is a brother with the same father as them. These words alone do not say whether he has the same mother.
       - type: figure
         asset: qr-g09-u6-four-scenes
       - type: source
@@ -111,10 +111,10 @@ steps:
         unsure: "Keep each side apart: what is shown about her, and what about the pupil?"
         hint: "Ask which words report knowledge and which report only a look."
         retry:
-          prompt: "Another one: \"Omar asked the baker for his brother.\" The account says nothing else. Which note fits?"
+          prompt: "Another one: \"Omar asked the baker where Omar's brother was.\" The account says nothing else. Which note fits?"
           options:
-            - { id: a, text: "Omar asked; we are not told how the baker knows him.", correct: true, feedback: "Yes. You report the request and name the gap." }
-            - { id: b, text: "The baker has known Omar's brother for years and sees him often.", feedback: "Nothing about the past is reported." }
+            - { id: a, text: "Omar asked; we are not told whether the baker knows either of them.", correct: true, feedback: "Yes. You report the question and name the gap." }
+            - { id: b, text: "The baker has known Omar's brother for years and sees him very often.", feedback: "Nothing about the past is reported." }
             - { id: c, text: "Omar is angry that his brother is not there.", feedback: "No feeling is reported." }
 
 recall:

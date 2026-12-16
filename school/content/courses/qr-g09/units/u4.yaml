@@ -33,9 +33,9 @@ investigation:
         - type: verse
           ref: "q:12:36"
           marks:
-            - { words: [8, 9, 10, 11], label: "The first dream." }
-            - { words: [15, 16, 17, 18, 19, 20, 21, 22, 23], label: "The second dream." }
-            - { words: [25, 26], label: "The request." }
+            - { words: [7, 8, 9, 10], label: "The first dream." }
+            - { words: [13, 14, 15, 16, 17, 18, 19, 20, 21], label: "The second dream." }
+            - { words: [22, 23], label: "The request." }
         - type: teachback
           id: ask
           prompt: "Draw two columns. In the left, restate the two dreams and the request, with the reference."
@@ -52,7 +52,7 @@ investigation:
         - type: source
           ref: "q:12:37"
           teach: |
-            In our words: he will tell them the interpretation before their food comes; his Lord taught him; he has left the way of people who do not believe in Allah and reject the Hereafter.
+            In our words: he will tell them the interpretation (Pickthall: before their food comes); his Lord taught him; he has shunned the religion of people who do not believe in Allah and reject the Hereafter.
         - type: choice
           id: first
           evidence: guided
@@ -192,7 +192,7 @@ checks:
         options:
           - { id: means, text: "An account of what it means.", correct: true, feedback: "Yes. They want to be told its meaning." }
           - { id: again, text: "A second telling of the same dream.", feedback: "Retelling is not explaining." }
-          - { id: cause, text: "A story of why a person fell asleep.", feedback: "They ask about what they saw, not about sleep." }
+          - { id: cause, text: "A judgment on whether the dream was pleasant.", feedback: "They ask what it means, not whether it was pleasant." }
         unsure: "What would help after telling a dream?"
         hint: "Ask what someone wants to know after describing a dream."
       - id: qr-g09.u4.cb.3

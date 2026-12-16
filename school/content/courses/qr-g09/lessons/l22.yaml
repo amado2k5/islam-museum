@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: The brothers want to take their brother to Egypt. What do you expect their father to do first?
+        prompt: "The brothers want to take their brother to Egypt. First guess, to check: what might their father do first?"
         options:
-          - { id: ask, text: "Remind them of the past and ask for a solemn promise.", correct: true, feedback: "You will find both in verses 64 and 66." }
+          - { id: ask, text: "Remind them of the past and ask for a solemn promise.", correct: true, feedback: "A first guess to check against verses 64 and 66." }
           - { id: yes, text: "Agree at once, since they need food.", feedback: "Food is a real need. Read verse 64 to see what he says first." }
           - { id: no, text: "Refuse, and end the matter for good.", feedback: "He is cautious, but read verse 66 to the end before deciding." }
         unsure: "Guess, then watch for a condition."
@@ -94,7 +94,7 @@ steps:
         hint: "Look for what happens before the bags are opened."
       - type: text
         text: |
-          A condition and an exception are different things. A condition must happen first. An exception says when a promise no longer binds. Verse 66 has both, so keep both when you retell it.
+          Verse 66 has a condition and an exception. The father will not send the brother until they give the undertaking. The undertaking leaves out one case: being surrounded. Keep both when you retell it.
 
   - id: apply
     title: Somewhere new

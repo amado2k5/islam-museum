@@ -29,9 +29,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: After hearing of seven hard years ahead, what might Yusuf ask the king for?
+        prompt: "First guess, to check in verse 55: what might Yusuf ask the king for?"
         options:
-          - { id: stores, text: "A charge over the food stores.", correct: true, feedback: "Yes. Read verse 55 and notice the reason he gives." }
+          - { id: stores, text: "A charge over the food stores.", correct: true, feedback: "A first guess to check. Read verse 55 and notice the reason he gives." }
           - { id: gold, text: "Gold and a large house.", feedback: "Verse 55 names something else. Read it." }
           - { id: home, text: "A safe journey back to his family.", feedback: "Read verse 55: he asks about a task in the land." }
         unsure: "Think about what needs care when hard years are expected."

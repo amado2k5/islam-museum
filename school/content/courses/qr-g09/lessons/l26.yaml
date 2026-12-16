@@ -25,9 +25,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What might the father say when his sons warn him about his grief?
+        prompt: "Make a first guess, to check against the verses: what might the father say when his sons warn him about his grief?"
         options:
-          - { id: allah, text: "That he takes his distress to Allah.", correct: true, feedback: "A good guess. Read verses 85 to 87 to see his words." }
+          - { id: allah, text: "That he takes his distress to Allah.", correct: true, feedback: "A fair first guess. Check it against verses 85 to 87." }
           - { id: stop, text: "That he will now forget Joseph and stop grieving.", feedback: "Read on. His next words do not speak of forgetting." }
           - { id: none, text: "That nothing can be done, so no one should look.", feedback: "Read on. He gives his sons something to do." }
         unsure: "Think of verse 83, where he hopes Allah will bring them all to him."
@@ -40,7 +40,7 @@ steps:
       - type: source
         ref: "q:12:85-87"
         teach: |
-          The sons say he will not stop remembering Joseph until his health is ruined or he dies. He answers that he shows his distress and pain only to Allah, and that he knows from Allah what they do not. Then he tells them to go and find out about Joseph and his brother, and not to despair of the Spirit of Allah. Only disbelieving people despair of it.
+          The sons say he will not stop remembering Joseph until his health is ruined or he dies. He answers that he shows his distress and pain only to Allah, and that he knows from Allah what they do not. Then he tells them to go and find out about Joseph and his brother, and not to despair of the Spirit of Allah. He adds that only disbelieving people despair of it.
       - type: gloss
         term: despair
       - type: text
@@ -48,7 +48,7 @@ steps:
           Notice three moves. He takes his sorrow to Allah. He asks his sons to act: go and find out. He tells them not to give up hope.
       - type: text
         text: |
-          The abridged English Ibn Kathir explains that the sons spoke out of pity, fearing for their father. It reads his words about knowing from Allah as expecting every kind of good from Him. It says he told his sons never to give up hope in Allah or stop trusting Him as they seek what they want.
+          The abridged English Ibn Kathir explains that the sons spoke out of pity, fearing for their father. It reads his words about knowing from Allah as expecting every kind of good from Him. It explains Pickthall's "Spirit of Allah" here as Allah's mercy, and says he told his sons never to give up hope in Allah.
       - type: more
         title: An early view Ibn Kathir reports
         text: "Ibn Kathir also reports a view from Ibn Abbas: the father's words about what he knows mean that Joseph's dream was true and Allah would make it come about. The verse itself does not mention the dream."
@@ -89,8 +89,8 @@ steps:
         text: |
           Do not turn verse 86 into a rule that nobody may ever tell another person that they hurt. It tells what one prophet said about his own sorrow.
       - type: safety
-        title: Tell someone
-        text: "If something is hurting or frightening you, tell a trusted adult. You can pray and also ask a person for help."
+        title: If you feel without hope
+        text: "Feeling sad, overwhelmed or unable to see a way forward is not something this lesson uses to decide whether anyone believes. You can ask Allah for help and also ask people. Tell a trusted adult. If that person cannot help or does not take you seriously, tell another. If someone is in immediate danger, call your local emergency number."
 
   - id: transfer
     title: Somewhere new

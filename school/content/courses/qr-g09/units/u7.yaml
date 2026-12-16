@@ -7,12 +7,12 @@ intro: |
   In these verses the Prophet Yaqub grieves and hopes, the Prophet Yusuf makes himself known to his brothers, and he answers their admission of fault. Pickthall's English calls them Jacob and Joseph. You follow who speaks and what is said, and keep commentary apart from the verse.
 lessons: [qr-g09.u7.l25, qr-g09.u7.l26, qr-g09.u7.l27, qr-g09.u7.l28]
 likely_error: "Patience means not crying or asking for help."
-repair: "Verse 84 shows deep sorrow beside the patience of verse 83. If something is heavy for you, tell a trusted adult."
+repair: "Verse 84 shows deep sorrow beside the patience of verse 83. If something is heavy for you: Tell a trusted adult. If that person cannot help or does not take you seriously, tell another."
 summary_points:
   - "At the second loss the father repeats \"comely patience\" and adds a hope that Allah will bring them all to him (12:83)."
   - "He turns away grieving (12:84), shows his distress only to Allah and tells his sons not to despair (12:86-87)."
   - "Yusuf asks what they did, then says who he is and speaks of Allah's favour (12:89-90)."
-  - "When they admit they were sinful, he tells them to have no fear that day and asks Allah to forgive them (12:91-92)."
+  - "When they admit they were sinful, he tells them there is no blame on them that day and asks Allah to forgive them (12:91-92)."
 key_visual: qr-g09-u7-sorrow-and-hope
 handout:
   title: A sorrow and hope map
@@ -70,7 +70,7 @@ investigation:
           id: map
           prompt: "Add two boxes for verses 90 and 92. Join all your boxes and write two sentences on how sorrow and hope or mercy sit together, then one thing your map leaves out."
           model: |
-            12:90: Yusuf speaks of Allah's favour and of guarding against evil and enduring. 12:92: no fear this day, and a prayer for forgiveness. The sorrow of 12:84 and the hope of 12:87 stand before these. My map leaves out what each person thought.
+            12:90: Yusuf speaks of Allah's favour and of guarding against evil and enduring. 12:92: no blame this day, and a prayer for forgiveness. The sorrow of 12:84 and the hope of 12:87 stand before these. My map leaves out what each person thought.
           criteria:
             - "Every box has a verse number."
             - "My own words are not put in quotation marks."
@@ -111,7 +111,7 @@ checks:
         prompt: "In verse 83, what does the father say may happen?"
         options:
           - { id: all, text: "Allah may bring them all to him.", correct: true, feedback: "Yes. It is a hope, stated as something that may be." }
-          - { id: ruler, text: "A ruler may send the food to their home.", feedback: "Food is not what the verse speaks of." }
+          - { id: ruler, text: "The ruler may send their brother home.", feedback: "The verse speaks of Allah bringing them, not of a ruler." }
           - { id: forget, text: "He may soon be able to forget Joseph.", feedback: "He does not speak of forgetting." }
         unsure: "Think of the words after comely patience."
         hint: "Recall what comes after the patience in verse 83."
@@ -122,7 +122,7 @@ checks:
         type: choice
         prompt: "In verse 87 the father says not to despair of the Spirit of Allah. What does \"despair\" mean?"
         options:
-          - { id: hope, text: "To give up hope.", correct: true, feedback: "Yes. He tells them to keep hope." }
+          - { id: hope, text: "To give up hope.", correct: true, feedback: "Yes. He tells them to keep hope. This question is about the word, not a test of anyone's faith." }
           - { id: cry, text: "To feel sad or to weep.", feedback: "Sorrow is not the same as giving up hope." }
           - { id: search, text: "To go out looking for someone.", feedback: "He tells them to go and find out; that is not despair." }
         unsure: "What would the opposite of hope be?"
@@ -133,13 +133,13 @@ checks:
         show: "q:12:90"
         rationale: "Reading the reason given, lesson 27."
         type: choice
-        prompt: "Read verse 90. What reason does it give for finding favour?"
+        prompt: "Read verse 90. What does it say about those who ward off evil and endure?"
         options:
-          - { id: two, text: "Warding off evil and enduring, for Allah keeps the reward of the kindly.", correct: true, feedback: "Yes. It keeps both parts of the reason." }
-          - { id: wealth, text: "Holding high office, for Allah keeps the reward of rulers.", feedback: "The verse does not speak of office or rulers." }
-          - { id: family, text: "Being the younger brother, for Allah keeps the reward of the young.", feedback: "Age is not mentioned." }
-        unsure: "Find the word \"for\" and read what follows."
-        hint: "What follows \"Lo!\" in the verse?"
+          - { id: two, text: "Allah does not lose the wages of those who do good.", correct: true, feedback: "Yes. It keeps to the verse and leaves out the translator's bracketed words." }
+          - { id: wealth, text: "Allah gives each of them high office in the land.", feedback: "The verse does not speak of office or rulers." }
+          - { id: family, text: "Allah lets them have whatever they ask for at once.", feedback: "The verse promises no such thing." }
+        unsure: "Read what follows the word \"endureth\"."
+        hint: "Which words are in brackets, and which are not?"
       - id: qr-g09.u7.ca.4
         goal: qr-g09.u7.o28
         kind: apply
@@ -176,8 +176,8 @@ checks:
         prompt: "What does the father tell his sons to do in verse 87?"
         options:
           - { id: find, text: "Go and find out about Joseph and his brother.", correct: true, feedback: "Yes. It is an errand joined to a word of hope." }
-          - { id: stay, text: "Stay at home and wait for a letter.", feedback: "He sends them out." }
-          - { id: ruler, text: "Ask a ruler to pray for the family.", feedback: "Verse 87 does not say that." }
+          - { id: stay, text: "Wait at home and hope for news of them.", feedback: "He sends them out." }
+          - { id: ruler, text: "Go back and ask only for more food.", feedback: "Verse 87 does not say that." }
         unsure: "Recall the first word of the errand."
         hint: "Think of the action he asks for before he speaks of hope."
       - id: qr-g09.u7.cb.2
@@ -210,7 +210,7 @@ checks:
         kind: apply
         rationale: "Order of the recognition, lesson 27."
         type: order
-        prompt: "An invented comic strip must show verses 88 to 90 in order. Arrange the panels."
+        prompt: "An invented text-only storyboard, with no drawn people, has written captions for verses 88 to 90. Put the captions in order."
         items:
           - { id: ask, text: "The brothers speak of hardship and ask for food." }
           - { id: did, text: "Yusuf asks what they did to Joseph and his brother." }
@@ -226,7 +226,7 @@ checks:
         type: choice
         prompt: "In an invented story, Adam is very worried but says: \"Patient people never tell anyone.\" Which reply is safest and fair to the lessons?"
         options:
-          - { id: tell, text: "Tell a trusted adult; a heavy worry need not be carried alone.", correct: true, feedback: "Yes. A trusted adult can help with a heavy worry." }
+          - { id: tell, text: "Tell a trusted adult; a heavy worry need not be carried alone.", correct: true, feedback: "Yes. If that adult cannot help or does not take it seriously, tell another." }
           - { id: hide, text: "He is right, so he should hide the worry from everyone.", feedback: "A verse about one prophet's words is not a rule to hide harm or worry." }
           - { id: wait, text: "He should be patient and wait a long time on his own before he asks anyone for any help.", feedback: "Nothing shown says to wait before getting help." }
         unsure: "What did the lessons say to do when something is heavy?"

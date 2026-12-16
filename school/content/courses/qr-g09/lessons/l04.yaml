@@ -27,9 +27,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What should sit beside each entry on a theme map?
+        prompt: "First guess, to check as you go: What should sit beside each entry on a theme map?"
         options:
-          - { id: ref, text: "A verse number.", correct: true, feedback: "Yes. Anyone can then check the entry." }
+          - { id: ref, text: "A verse number.", correct: true, feedback: "A good first guess. Check it in the lesson: anyone can then test the entry." }
           - { id: opinion, text: "Whether you like the idea.", feedback: "That is not something a reader can check in the passage." }
           - { id: colour, text: "A bright colour.", feedback: "Colour can help, but it cannot show where the idea is." }
         unsure: "Think about Yara's classmate. What would answer the question?"

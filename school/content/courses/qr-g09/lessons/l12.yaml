@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: When a story moves from a sale to a grown man, what do you expect about the years between?
+        prompt: A first guess, to check against the verses. When a story moves from a sale to a grown man, what do you expect about the years between?
         options:
-          - { id: skip, text: "The story may pass over them.", correct: true, feedback: "That is a sensible expectation. Now look for exactly where it happens." }
+          - { id: skip, text: "The story may pass over them.", correct: true, feedback: "A sensible first guess. Check the verses to see where it happens." }
           - { id: all, text: "Each year will be told in turn.", feedback: "Some stories do that. Count how few verses there are here." }
           - { id: end, text: "The story stops until he is old.", feedback: "Read on: the next point in time is named in verse 22." }
         unsure: "Think of a film that moves from a child to an adult."
@@ -51,7 +51,7 @@ steps:
         entries: [wakadhalika, walamma-22]
       - type: text
         text: |
-          Look between verse 20 and verse 21. A sale is told, and then the man who bought him is at home speaking. These verses do not describe the journey to Egypt.
+          Look between verse 20 and verse 21. A sale is told, and then the man who bought him speaks to his wife. These verses do not describe the journey to Egypt.
       - type: text
         text: |
           Now look between verse 21 and verse 22. The order to receive him is followed by "when he reached his prime". This is a time jump. No year, age or event is given to fill it.

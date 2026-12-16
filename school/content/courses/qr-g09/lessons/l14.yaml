@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What do you expect the Prophet Yusuf to do first?
+        prompt: A first guess, to check against the verses. What do you expect the Prophet Yusuf to do first?
         options:
-          - { id: speak, text: "Say something about himself and his faith before the meanings.", correct: true, feedback: "Read on to check. The next verses show what he says before giving the meanings." }
+          - { id: speak, text: "Say something about himself and his faith before the meanings.", correct: true, feedback: "A sound first guess. Check it: what does he say before any meaning?" }
           - { id: straight, text: "Give both meanings at once.", feedback: "A fair guess after a direct question. Read on and see whether the meanings come yet." }
           - { id: refuse, text: "Refuse to answer at all.", feedback: "He does not turn them away. Read verse 37 to see what he says about answering." }
         unsure: "Think of the question they asked, then read and see what comes first."
@@ -46,12 +46,14 @@ steps:
         ref: "q:12:37-38"
         teach_heading: Our restatement
         teach: |
-          He says that he will tell them the interpretation before their food reaches them. This is part of what his Lord has taught him. He has left the way of people who do not believe in Allah and reject the Hereafter. He has followed the way of his forefathers Ibrahim, Ishaq and Yaqub. It was never for them to set any partner beside Allah. This is Allah's favour to them and to people, but most people do not give thanks.
+          In Pickthall's English, he will tell them the interpretation before their food comes to them. This is part of what his Lord has taught him. He has shunned (kept away from) the religion of people who do not believe in Allah and reject the Hereafter. He has followed the way of his forefathers Ibrahim, Ishaq and Yaqub. It was never for them to set any partner beside Allah. This is Allah's favour to them and to people, but most people do not give thanks.
       - type: text
         text: |
           Pickthall writes Abraham, Isaac and Jacob for these three prophets. Jacob is the Prophet Yaqub, the father of the Prophet Yusuf.
 
-          Ibn Kathir explains that Yusuf calls the two men to the oneness of God before he interprets their dreams. That is the commentary's description; the verses themselves show what he says.
+          Ibn Kathir explains that Yusuf calls the two men to the oneness of God before he interprets their dreams. It reads the promise as telling them before the dreams come true: another reading than before the food comes.
+
+          Pickthall's "forsaken" may sound as if he once held that religion. Ibn Kathir explains it as shunning it.
       - type: example
         title: A worked example
         setup: "Where does the knowledge to interpret come from, according to the verses?"
@@ -62,7 +64,7 @@ steps:
 
       - type: text
         text: |
-          Notice the two verses move from one thing to the next. First comes the promise about the food. Then comes what his Lord taught him. Then comes what he left and what he followed. The verses end with Allah's favour and with thanks. When you retell them, you can say "first" and "then" without adding any reason that the verses do not give.
+          Notice the two verses move from one thing to the next. First comes the promise about the food. Then comes what his Lord taught him. Then comes what he shunned and what he followed. The verses end with Allah's favour and with thanks. When you retell them, you can say "first" and "then" without adding any reason that the verses do not give.
 
   - id: try
     title: Put it in order
@@ -73,13 +75,13 @@ steps:
         evidence: guided
         prompt: Put what the Prophet Yusuf says in the order of verses 37 and 38.
         items:
-          - { id: promise, text: "He will tell them the meaning before their food comes." }
+          - { id: promise, text: "He promises to tell them the interpretation." }
           - { id: taught, text: "This is part of what his Lord taught him." }
-          - { id: left, text: "He has left the way of those who do not believe in Allah." }
+          - { id: left, text: "He has shunned the religion of those who do not believe in Allah." }
           - { id: followed, text: "He has followed the way of his forefathers." }
           - { id: thanks, text: "Most people do not give thanks for Allah's favour." }
         orders: [[promise, taught, left, followed, thanks]]
-        why: "Verse 37 gives the promise, its source and what he left. Verse 38 gives what he followed and ends with thanks."
+        why: "Verse 37 gives the promise, its source and what he shunned. Verse 38 gives what he followed and ends with thanks."
         hint: "Start with what concerns their question, then follow the verses to the end."
         unsure: "Look again for which verse speaks of food and which speaks of forefathers."
 
@@ -130,7 +132,7 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Make two lists headed "What he left" and "What he followed". Fill each from verses 37 and 38 in your own words. Under them write: "When will he tell them the meaning?" and answer from the verse.
+    Make two lists headed "What he shunned" and "What he followed". Fill each from verses 37 and 38 in your own words. Under them write: "When will he tell them the meaning?" Answer in Pickthall's words, then add how Ibn Kathir explains it.
 
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

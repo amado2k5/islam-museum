@@ -59,7 +59,7 @@ investigation:
         - type: safety
           title: Hard moments
           text: |
-            This verse comes from a painful family event. If it brings up something hurting you, talk to a trusted adult.
+            This verse comes from a painful family event. If it brings up something hurting you, tell a trusted adult. If that person cannot help or does not take you seriously, tell another. If someone is in immediate danger, call your local emergency number.
     - id: draw
       title: Draw the map
       minutes: 10
@@ -68,7 +68,7 @@ investigation:
           id: map
           prompt: "Draw your map with the four branches. Give each entry a verse number. Put the word translation, restatement or commentary beside each sentence."
           model: |
-            Dream, 12:4, restatement: Yusuf tells his father he saw planets, sun and moon bowing to him. Family, 12:5, restatement: the father warns him not to tell his brothers. Patience, 12:18, translation: "comely patience". Trust, 12:18, restatement: the father turns to Allah for help; I chose to file this under trust. Dream, 12:4, commentary: Ibn Kathir reports the sun and moon as his parents.
+            Dream, 12:4, restatement: Yusuf tells his father he saw planets, sun and moon prostrating themselves before him. Family, 12:5, restatement: the father warns him not to tell his brothers. Patience, 12:18, translation: "comely patience". Trust, 12:18, restatement: the father turns to Allah for help; I chose to file this under trust. Dream, 12:4, commentary: Ibn Kathir reports the sun and moon as his parents.
           criteria:
             - "Every entry has a verse number."
             - "Each sentence is labelled with its layer."
@@ -113,8 +113,8 @@ checks:
         prompt: According to verse 12:2, why was the revelation sent in Arabic?
         options:
           - { id: under, text: "So that you may understand.", correct: true, feedback: "Yes. Verse 2 gives this aim." }
-          - { id: easy, text: "So that the story would be short.", feedback: "Length is not mentioned in verse 2." }
-          - { id: keep, text: "So that no translation could be made.", feedback: "Verse 2 says nothing about translating." }
+          - { id: easy, text: "So that you may learn it by heart.", feedback: "Learning by heart is not the aim that verse 2 names." }
+          - { id: keep, text: "So that you may be warned.", feedback: "A warning is not named in verse 2. Read its last words." }
         unsure: "Think of the last words of verse 2."
         hint: "Ask what aim verse 2 names."
       - id: qr-g09.u1.ca.2
@@ -124,9 +124,9 @@ checks:
         type: choice
         prompt: In verse 12:5, what is the reason given for not telling the brothers?
         options:
-          - { id: plot, text: "They might plot against him.", correct: true, feedback: "Yes. The verse gives this danger." }
-          - { id: forget, text: "They might forget the dream.", feedback: "Forgetting is not the worry named." }
-          - { id: false, text: "They might say the dream was invented.", feedback: "The verse does not say this." }
+          - { id: plot, text: "They might plot against him.", correct: true, feedback: "Yes. This is the danger the verse gives after the advice." }
+          - { id: forget, text: "They might envy his dream.", feedback: "Ibn Kathir speaks of envy. The reason worded in verse 5 is a plot." }
+          - { id: false, text: "Satan might change his dream.", feedback: "Verse 5 calls Satan an open enemy to people. It says nothing about changing a dream." }
         unsure: "Recall the words after the advice."
         hint: "Ask what the word lest introduces."
       - id: qr-g09.u1.ca.3
@@ -149,9 +149,9 @@ checks:
         type: choice
         prompt: Which theme-map entry is ready to keep?
         options:
-          - { id: good, text: "Signs, 12:7: the verse speaks of signs for those who ask.", correct: true, feedback: "Yes. Theme, number and claim agree." }
-          - { id: nonum, text: "Signs: the story of Yusuf and his brothers has many signs in it for readers.", feedback: "There is no verse number." }
-          - { id: wrong, text: "Signs, 12:7: the brothers asked for a sign.", feedback: "Verse 7 does not say the brothers asked." }
+          - { id: good, text: "Signs, 12:7: there are signs for those who ask.", correct: true, feedback: "Yes. Theme, number and claim agree." }
+          - { id: nonum, text: "Signs: there are signs in Yusuf and his brothers.", feedback: "The point is near the text, but there is no verse number." }
+          - { id: wrong, text: "Signs, 12:7: the verse lists each sign to look for.", feedback: "Verse 7 says there are signs. It does not list them." }
         unsure: "Check the number and the claim."
         hint: "Ask whether the verse says it."
       - id: qr-g09.u1.ca.5
@@ -178,8 +178,8 @@ checks:
         prompt: What does verse 12:3 call what is told to Prophet Muhammad?
         options:
           - { id: best, text: "The best of narratives.", correct: true, feedback: "Yes. These are Pickthall's words." }
-          - { id: long, text: "The longest of narratives.", feedback: "Length is not what the verse names." }
-          - { id: first, text: "The first of narratives.", feedback: "The verse does not say it was first." }
+          - { id: long, text: "A Lecture in Arabic.", feedback: "Verse 2 uses these words for what was revealed. Verse 3 names the narratives differently." }
+          - { id: first, text: "The truest of narratives.", feedback: "It sounds close, but it is not the word verse 3 uses." }
         unsure: "Recall how verse 3 describes it."
         hint: "Ask which word describes the narratives."
       - id: qr-g09.u1.cb.2
@@ -189,9 +189,9 @@ checks:
         type: choice
         prompt: Which things does verse 12:6 say the Lord will do for Yusuf?
         options:
-          - { id: three, text: "Choose him, teach him to interpret events and complete His grace on him.", correct: true, feedback: "Yes. Pickthall writes prefer for choose here." }
-          - { id: king, text: "Make him a king and give him great riches.", feedback: "Verse 6 names neither a throne nor riches." }
-          - { id: brothers, text: "Remove his brothers and keep him safe from all harm.", feedback: "The verse says nothing of this." }
+          - { id: three, text: "Choose him, teach him about events, and grace him and Jacob's family.", correct: true, feedback: "Yes. Pickthall writes prefer for choose here." }
+          - { id: king, text: "Choose him, teach him about events, and grace him but not Jacob's family.", feedback: "Read verse 6 again: the family of Jacob is included." }
+          - { id: brothers, text: "Choose him, teach him about events, and set him over his brothers.", feedback: "Rule over his brothers is raised in commentary, not named in verse 6." }
         unsure: "Think of the verbs in verse 6."
         hint: "Ask what is promised about teaching."
       - id: qr-g09.u1.cb.3
@@ -231,7 +231,7 @@ checks:
         options:
           - { id: apart, text: "The explanation is the historian's, so name the historian.", correct: true, feedback: "Yes. The note and the letter are separate layers." }
           - { id: same, text: "A note printed on the same museum card counts as part of the letter, so the letter explains itself.", feedback: "Being placed together does not make them one text." }
-          - { id: ignore, text: "The note must be wrong, so it should be ignored.", feedback: "A note can help. It only needs to be labelled." }
+          - { id: ignore, text: "The note must be wrong, so it should be ignored.", feedback: "A note can help. Say who wrote it, and check it where you can: a name alone proves nothing." }
         unsure: "Who wrote which words?"
         hint: "Ask where the explanation comes from."
 updated: "2026-12-16"

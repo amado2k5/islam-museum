@@ -27,9 +27,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: Why might it matter who says a sentence about a verse?
+        prompt: "First guess, to check as you go: Why might it matter who says a sentence about a verse?"
         options:
-          - { id: source, text: "A reader can check it in the right place.", correct: true, feedback: "Yes. A label tells a reader where to look." }
+          - { id: source, text: "A reader can check it in the right place.", correct: true, feedback: "A good first guess: a label tells a reader where to look. Test it with verse 12:4." }
           - { id: longer, text: "A longer sentence is always more correct.", feedback: "Length does not show where an idea comes from. Think about checking." }
           - { id: none, text: "It does not matter if the idea sounds right.", feedback: "An idea can sound right and still not be in the verse." }
         unsure: "Imagine a friend asks you to show where you found it."
@@ -42,7 +42,7 @@ steps:
       - type: source
         ref: "q:12:4"
         teach: |
-          Yusuf speaks to his father. He says he saw in a dream eleven planets, the sun and the moon, and saw them bowing down to him.
+          Yusuf speaks to his father. He says he saw in a dream eleven planets, the sun and the moon, and saw them prostrating themselves before him, which means bowing right down to the ground.
         applies: |
           This one verse is used to practise three kinds of sentence. It tells what Yusuf said to his father. It does not say in this place what the planets, the sun or the moon stand for.
       - type: gloss
@@ -68,7 +68,7 @@ steps:
         setup: "Label three sentences about verse 12:4."
         moves:
           - { label: Translation, text: "Pickthall's own words: \"Lo! I saw in a dream eleven planets\"." }
-          - { label: Restatement, text: "Yusuf told his father that in a dream the planets, sun and moon bowed to him." }
+          - { label: Restatement, text: "Yusuf told his father that in a dream the planets, sun and moon prostrated before him." }
           - { label: Commentary, text: "Ibn Kathir reports that the sun and moon stand for his parents." }
 
   - id: try
@@ -85,8 +85,8 @@ steps:
           - { id: co, label: Commentary }
         items:
           - { id: a, text: "Pickthall's words: \"I saw them prostrating themselves unto me.\"", category: tr, feedback: "These are the translator's words, as shown." }
-          - { id: b, text: "In my words: Yusuf saw them bow to him in a dream.", category: re, feedback: "It puts the verse in new words and adds no explanation." }
-          - { id: c, text: "Scholars explain that the eleven stars stand for his brothers.", category: co, feedback: "It says what something stands for, and names who explains." }
+          - { id: b, text: "In my words: Yusuf saw them prostrate before him in a dream.", category: re, feedback: "It puts the verse in new words and adds no explanation." }
+          - { id: c, text: "Ibn Kathir reports that the eleven stars stand for his brothers.", category: co, feedback: "It says what something stands for, and names a work you can check." }
           - { id: d, text: "In my words: Yusuf spoke to his father about a dream.", category: re, feedback: "It is your own wording of what the verse says." }
         hint: "Ask: whose words are these, and do they explain something the verse does not state?"
 
@@ -96,7 +96,7 @@ steps:
     blocks:
       - type: text
         text: |
-          The likely mistake is: *my restatement is what the verse says*. A restatement can drop a detail or add one. Say *in my words* before it, give the number, and keep the translation beside it. A commentary point needs its source named. It is not the verse.
+          The likely mistake is: *my restatement is what the verse says*. A restatement can drop a detail or add one. Say *in my words* before it, give the number, and keep the translation beside it. A commentary point needs its scholar or work named. It is not the verse, and a name alone does not prove it: check what that work says.
 
           Test a restatement by reading it beside the translation. Has something gone, such as the sun or the moon? Has something arrived, such as a feeling, a reason or a place? Is *some* now *all*, or *may* now *must*? Fix the sentence before you use it.
 
@@ -107,7 +107,7 @@ steps:
       - type: choice
         id: transfer
         evidence: independent
-        prompt: "A poster reads: 12:4 says Yusuf's brothers will bow to him. What is the best repair?"
+        prompt: "A poster reads: 12:4 says Yusuf's brothers will prostrate before him. What is the best repair?"
         options:
           - { id: split, text: "Give the dream as the verse says it, then name the commentary for the brothers.", correct: true, feedback: "Yes. Each layer is kept apart and can be checked." }
           - { id: drop, text: "Remove the verse number and keep the sentence, so that it no longer seems to claim that the verse itself says this.", feedback: "Without a number nobody can check it, and the mix stays." }
@@ -123,7 +123,7 @@ steps:
 
 recall:
   - { id: qr-g09.u1.l3.r1, q: "What is a restatement?", a: "Your own words for what a passage says. It is not the passage itself." }
-  - { id: qr-g09.u1.l3.r2, q: "What must a commentary point always carry?", a: "The name of the commentary that says it, kept apart from the verse." }
+  - { id: qr-g09.u1.l3.r2, q: "What must a commentary point always carry?", a: "A scholar or work that a reader can trace and check, kept apart from the verse." }
 
 paper:
   title: Without a screen

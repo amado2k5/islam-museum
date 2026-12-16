@@ -12,6 +12,7 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: vision, term: vision, plain: "Pickthall's word for what is seen in the dream" }
+  - { id: prostrate, term: prostrate, plain: "to bow right down to the ground" }
   - { id: interpretation, term: interpretation, plain: "explaining what something means" }
 sources: ["q:12:4-6", "w:tafsir-ibn-kathir-abridged"]
 
@@ -26,9 +27,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: A boy tells his father about a surprising dream. What could a careful father do first?
+        prompt: "First guess, to check as you go: A boy tells his father about a surprising dream. What could a careful father do first?"
         options:
-          - { id: advise, text: "Listen, then advise him about who to tell.", correct: true, feedback: "You will find advice about who to tell in verse 5." }
+          - { id: advise, text: "Listen, then advise him about who to tell.", correct: true, feedback: "A good first guess. Check it against verse 5." }
           - { id: spread, text: "Call the whole family together so that everyone can hear it.", feedback: "Possible in another story. Read verse 5 to see what this father says." }
           - { id: ignore, text: "Say that dreams never matter.", feedback: "This father does not say that. Read verses 5 and 6." }
         unsure: "Think about what a caring parent might weigh."
@@ -41,7 +42,7 @@ steps:
       - type: source
         ref: "q:12:4-6"
         teach: |
-          Yusuf tells his father that in a dream he saw eleven planets, the sun and the moon bowing down to him. His father tells him not to tell his brothers, or they may plot against him, and says that Satan is an open enemy to people. Verse 6 speaks of the Lord choosing him, teaching him the interpretation of events and completing His grace on him and on the family of Jacob.
+          Yusuf tells his father that in a dream he saw eleven planets, the sun and the moon prostrating themselves before him. His father tells him not to tell his brothers, or they may plot against him, and says that Satan is an open enemy to people. Verse 6 speaks of the Lord choosing him, teaching him the interpretation of events and completing His grace on him and on the family of Jacob.
       - type: text
         text: |
           Pickthall writes Joseph and Jacob. These are the Prophet Yusuf and his father, the Prophet Yaqub. Ibn Kathir takes verse 6 as the father's words to his son.
@@ -49,6 +50,8 @@ steps:
         entries: [ya-abati, ruyaka, tawil-6]
       - type: gloss
         term: vision
+      - type: gloss
+        term: prostrate
       - type: gloss
         term: interpretation
       - type: text
@@ -90,7 +93,7 @@ steps:
       - type: safety
         title: This is not a rule to hide hurt
         text: |
-          In these verses a father protects his son. The advice is not a reason to hide being hurt or frightened. If anyone asks you to keep a secret that makes you feel unsafe, tell a trusted adult.
+          In these verses a father protects his son. The advice is not a reason to hide being hurt or frightened. If anyone asks you to keep a secret that makes you feel unsafe, tell a trusted adult. If that person cannot help or does not take you seriously, tell another. If someone is in immediate danger, call your local emergency number.
       - type: text
         text: |
           The verses are about the Prophet Yusuf. Do not use them to decide what your own dreams mean. They also report only what was said. Verse 4 gives no reply from the father before the advice in verse 5, and it does not describe how either of them felt.
@@ -117,10 +120,10 @@ steps:
             - { id: dream, text: "It lists what each of the eleven planets, the sun and the moon means.", feedback: "Verse 6 gives no such list." }
 
 recall:
-  - { id: qr-g09.u1.l2.r1, q: "What did Yusuf see in his dream, according to 12:4?", a: "Eleven planets, the sun and the moon, bowing down to him." }
+  - { id: qr-g09.u1.l2.r1, q: "What did Yusuf see in his dream, according to 12:4?", a: "Eleven planets, the sun and the moon, prostrating themselves before him." }
   - { id: qr-g09.u1.l2.r2, q: "What advice does the father give in 12:5?", a: "Not to tell his brothers about the vision, or they may plot against him." }
 
 paper:
   title: Without a screen
   text: |
-    Draw two boxes. In the first write what Yusuf tells, with 12:4. In the second write the advice and its reason, with 12:5. Underline any word you cannot find in the verse, then remove it.
+    Draw two boxes. In the first write what Yusuf tells, with 12:4. In the second write the advice and its reason, with 12:5. Your words may differ from Pickthall's. Underline any claim the verse does not support, then remove it.

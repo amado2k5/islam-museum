@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: In surah Yusuf, the brothers talk about Yusuf. What do you expect the verses to give?
+        prompt: "First guess, to check as you go: In surah Yusuf, the brothers talk about Yusuf. What do you expect the verses to give?"
         options:
-          - { id: words, text: "Their words, some from the group and some from one of them.", correct: true, feedback: "Yes. Read on and notice where the speaker changes." }
+          - { id: words, text: "Their words, some from the group and some from one of them.", correct: true, feedback: "A good first guess. Check it against verses 8 to 10 and notice where the speaker changes." }
           - { id: names, text: "Each brother's name beside each sentence.", feedback: "Verses 8 to 10 give no brother's name apart from Yusuf. Look at how they mark speakers." }
           - { id: feel, text: "A long account of what each brother felt.", feedback: "Verses 8 to 10 report mostly what was said. Watch for that as you read." }
         unsure: "Look for the word \"said\" in the verses, and ask who it belongs to."
@@ -96,7 +96,7 @@ steps:
           A careless note says "Every brother hated Yusuf." The verses report a complaint about their father's love, and a plan. They do not describe each brother's heart. A careful note says who spoke, what was said, and what is left open.
       - type: safety
         title: If someone is being hurt or left out
-        text: "Planning to hurt or shut out a brother, a sister or anyone else is serious. If you hear such talk, or it happens to you, tell a trusted adult straight away. You do not need proof."
+        text: "Planning to hurt or shut out a brother, a sister or anyone else is serious. If you hear such talk, or it happens to you, tell a trusted adult straight away. You do not need proof. If that person cannot help or does not take you seriously, tell another. If someone is in immediate danger, call your local emergency number."
 
   - id: transfer
     title: Somewhere new

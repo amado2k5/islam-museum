@@ -27,9 +27,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What might the first verses of a surah that tells a story do?
+        prompt: "First guess, to check as you go: What might the first verses of a surah that tells a story do?"
         options:
-          - { id: frame, text: "Say something about the Book and the telling.", correct: true, feedback: "That is what you will find here. Check each part against the verses." }
+          - { id: frame, text: "Say something about the Book and the telling.", correct: true, feedback: "A good first guess. Now check each part against the verses." }
           - { id: end, text: "Give the ending of the story first.", feedback: "A reasonable guess, but these three verses do not tell how the story ends. Read and see." }
           - { id: names, text: "List every person who will appear.", feedback: "No list of people is given here. Read the verses to see what is there." }
         unsure: "Think about how a speaker might prepare listeners before telling something long."
@@ -106,8 +106,8 @@ steps:
           - { id: keep, text: "Verse 3 says the narrative is told through this revelation.", correct: true, feedback: "Yes. It stays close to verse 3 and gives the number." }
           - { id: add, text: "Verse 3 says the Prophet Muhammad had already heard the story.", feedback: "Verse 3 says the opposite: before this he was among those who did not know." }
           - { id: narrow, text: "Verse 2 says the Book is only for people who speak Arabic.", feedback: "Verse 2 names Arabic and understanding. It does not say only." }
-        unsure: "Test each sentence against its verse, word by word."
-        hint: "Ask whether any word in the sentence is missing from the verse."
+        unsure: "Test each claim in the sentence against its verse."
+        hint: "Ask whether the sentence claims anything the verse does not say."
         retry:
           prompt: "A second talk. Which sentence keeps to the verses?"
           options:
@@ -122,4 +122,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Write 12:1, 12:2 and 12:3 down the side of a page. Beside each, write one sentence of restatement from memory. Then check each sentence against the verse and cross out any word you added.
+    Write 12:1, 12:2 and 12:3 down the side of a page. Beside each, write one sentence of restatement from memory. Then check each sentence against its verse. Your words may differ. Cross out any claim the verse does not make.

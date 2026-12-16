@@ -29,9 +29,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: The king asks his notables to explain his dream. What do you expect them to say?
+        prompt: The king asks his notables to explain his dream. Make a first guess about their answer, then check it.
         options:
-          - { id: unable, text: "That they cannot explain it.", correct: true, feedback: "Yes. Read verse 44 and see how they put it." }
+          - { id: unable, text: "That they cannot explain it.", correct: true, feedback: "Keep this as your first guess. Check it against verse 44." }
           - { id: meaning, text: "A full meaning, with a plan.", feedback: "That comes later in the surah, and from someone else. Read verse 44 first." }
           - { id: silent, text: "Nothing at all.", feedback: "They do give an answer. Read verse 44 to see what it is." }
         unsure: "Guess what advisers might say about something very strange. Then read."

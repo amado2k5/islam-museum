@@ -11,7 +11,7 @@ minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: prostrate, term: prostrate, plain: "to bow down with the face to the ground" }
+  - { id: prostrate, term: prostrate, plain: "to go down with the face to the ground in reverence" }
   - { id: interpretation, term: interpretation, plain: "what something means or how it turns out" }
 sources: ["q:12:4", "q:12:99", "q:12:100", "q:12:101", "w:tafsir-ibn-kathir-abridged"]
 
@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: "Early in the surah Yusuf sees eleven planets, the sun and the moon bowing to him. What would show that the story has come round to the dream?"
+        prompt: "Make a first guess. Early in the surah Yusuf sees eleven planets, the sun and the moon prostrating to him. What would show the story has come round to the dream?"
         options:
-          - { id: named, text: "Someone in the story says this is what the dream meant.", correct: true, feedback: "Yes. Look for that in verse 100." }
+          - { id: named, text: "Someone in the story says this is what the dream meant.", correct: true, feedback: "A fair first guess. Check it against verse 100." }
           - { id: sky, text: "The eleven planets, the sun and the moon are seen again in the night sky.", feedback: "Read verse 100. It speaks of people, and of what Yusuf says." }
           - { id: guess, text: "A reader decides for themselves what it meant.", feedback: "A verse can say it plainly. Look for that first." }
         unsure: "Think about how a story shows that something promised has happened."
@@ -49,7 +49,7 @@ steps:
       - type: source
         ref: "q:12:100"
         teach: |
-          He places his parents on the dais, a raised seat, and they fall down before him prostrate. He says this is the interpretation of his old dream, which his Lord has made true. He also thanks his Lord for bringing him out of prison and bringing his family from the desert.
+          He places his parents on the dais, a raised seat. In Pickthall's words, "they fell down before him prostrate". He says this is the interpretation of his old dream, which his Lord has made true. He also thanks his Lord for bringing him out of prison and bringing his family from the desert.
       - type: gloss
         term: interpretation
       - type: gloss
@@ -59,11 +59,16 @@ steps:
         setup: "Use a commentary without mixing it into the verse."
         moves:
           - { label: Verse 100, text: "They fall down before him prostrate." }
-          - { label: Commentary, text: "Ibn Kathir explains that this was allowed for people in authority in earlier laws, but that in Islam prostration is for Allah alone." }
+          - { label: Commentary, text: "Ibn Kathir explains that his parents and eleven brothers prostrated. He says earlier laws allowed this before people in authority, but Islam keeps prostration for Allah alone." }
       - type: source
         ref: "q:12:101"
         teach: |
-          Yusuf prays. He says his Lord gave him some power and some knowledge of the interpretation of events. He asks to die submissive to Allah and to be joined with the righteous.
+          Yusuf prays. He says his Lord gave him some power and some knowledge of the interpretation of events. He asks that, when he dies, he should die submissive to Allah, and be joined with the righteous.
+      - type: text
+        text: "This prays to stay faithful to the end of life. It is not advice to wish for death. Ibn Kathir says Yusuf may have prayed it while dying, or long before."
+      - type: safety
+        title: If you do not want to live
+        text: "If you feel you do not want to live, or might hurt yourself, say so now. Tell a trusted adult. If that person cannot help or does not take you seriously, tell another. If someone is in immediate danger, call your local emergency number."
       - type: more
         title: The planets
         source: "w:tafsir-ibn-kathir-abridged"
@@ -87,7 +92,7 @@ steps:
         items:
           - { id: a, text: "Eleven planets, the sun and the moon are seen in a dream.", category: four, feedback: "This is the dream as first told." }
           - { id: b, text: "My Lord has made my old dream true.", category: hundred, feedback: "This restates what Yusuf says at the meeting." }
-          - { id: c, text: "He asks to die submissive to Allah.", category: last, feedback: "This is part of the closing prayer." }
+          - { id: c, text: "He asks that, when he dies, it is as one submissive to Allah.", category: last, feedback: "This is part of the closing prayer." }
           - { id: d, text: "He speaks of being taken out of prison.", category: hundred, feedback: "Yusuf names this in verse 100." }
           - { id: e, text: "He asks to be joined with the righteous.", category: last, feedback: "This ends the prayer." }
         hint: "Is the line a dream, a meeting or a prayer?"
@@ -128,7 +133,7 @@ steps:
 
 recall:
   - { id: qr-g09.u8.l30.r1, q: "What does Yusuf say about his old dream in verse 100?", a: "That this is its interpretation and that his Lord has made it true." }
-  - { id: qr-g09.u8.l30.r2, q: "Name two things Yusuf asks in his closing prayer.", a: "To die submissive to Allah, and to be joined with the righteous." }
+  - { id: qr-g09.u8.l30.r2, q: "Name two things Yusuf asks in his closing prayer.", a: "That when he dies he dies submissive to Allah, and that he is joined with the righteous." }
 
 paper:
   title: Without a screen

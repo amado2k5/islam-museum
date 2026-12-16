@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: The brothers bring Yusuf's shirt with blood on it. What might their father's answer do?
+        prompt: "First guess, to check as you go: The brothers bring Yusuf's shirt with blood on it. What might their father's answer do?"
         options:
-          - { id: doubt, text: "Question their story and speak of patience and Allah's help.", correct: true, feedback: "That is worth testing. Read verse 18." }
+          - { id: doubt, text: "Question their story and speak of patience and Allah's help.", correct: true, feedback: "A good first guess. Check it against verse 18." }
           - { id: accept, text: "Accept their story as they tell it, comfort them and ask them nothing more.", feedback: "Look for the word \"Nay\" in verse 18." }
           - { id: punish, text: "Announce at once a punishment for all of them.", feedback: "Verse 18 reports no punishment. Read what he does say." }
         unsure: "Read verse 18 and listen for his first word."
@@ -94,7 +94,7 @@ steps:
           A careful reader does not turn "patience" into "say nothing". In verse 18 the father speaks, and he says what he thinks of their account.
       - type: safety
         title: If something is hurting you
-        text: "A verse about patience is never a reason to stay silent when someone is being hurt, is unsafe or is frightened. Tell a trusted adult. If grief or worry feels heavy, asking for help is a good step."
+        text: "A verse about patience is never a reason to stay silent when someone is being hurt, is unsafe or is frightened. Tell a trusted adult. If that person cannot help or does not take you seriously, tell another. If grief or worry feels heavy, asking for help is a good step. If someone is in immediate danger, call your local emergency number."
 
   - id: transfer
     title: Somewhere new

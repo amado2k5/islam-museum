@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: "What would make Rami's map better first?"
+        prompt: "Make a first guess: what would make Rami's map better first?"
         options:
-          - { id: refs, text: "A verse number and a short, true line for each entry.", correct: true, feedback: "Yes. Then anyone can check each entry." }
+          - { id: refs, text: "A verse number and a short, true line for each entry.", correct: true, feedback: "A fair first guess. Then anyone could check each entry." }
           - { id: colour, text: "A colour for every box and a larger title.", feedback: "Colour can help, but it cannot show where an idea comes from." }
           - { id: more, text: "A longer sentence about how patient people are and why that matters to everyone.", feedback: "A longer claim is still a claim without a place." }
         unsure: "How would a friend check the line in the big box?"
@@ -61,11 +61,11 @@ steps:
       - type: source
         ref: "q:12:90"
         teach: |
-          Yusuf says that whoever wards off evil and endures finds favour, for Allah does not lose the wages of the kindly.
+          Yusuf speaks of whoever wards off evil and endures, and says that Allah does not lose the wages of the kindly. "Findeth favour" is Pickthall's bracketed addition.
       - type: source
         ref: "q:12:92"
         teach: |
-          Yusuf tells his brothers to have no fear that day and prays that Allah forgive them.
+          Yusuf tells his brothers there is no blame on them that day and prays that Allah forgive them.
 
   - id: try
     title: Keep verse and link apart
@@ -101,7 +101,7 @@ steps:
       - type: safety
         title: If forgiving or grief feels hard
         text: |
-          These verses hold grief, wrongs and forgiveness. Forgiving does not mean staying somewhere you are not safe. If someone is hurting you, or a loss weighs on you, tell a trusted adult. You do not need proof first.
+          These verses hold grief, wrongs and forgiveness. Forgiving does not mean staying somewhere unsafe. Feeling without hope is not used here to judge anyone's faith. If you are being hurt, or a loss weighs on you: Tell a trusted adult. If that person cannot help or does not take you seriously, tell another. If someone is in immediate danger, call your local emergency number.
       - type: text
         text: |
           A theme is larger than one verse. A map shows which verses you used and leaves room for others.

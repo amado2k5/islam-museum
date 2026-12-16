@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What do you expect Yusuf to answer?
+        prompt: "Make a first guess, to check against the verses: what might Yusuf answer?"
         options:
-          - { id: mercy, text: "No blame today, and a prayer for their forgiveness.", correct: true, feedback: "A good guess. Now check the exact words." }
+          - { id: mercy, text: "No blame today, and a prayer for their forgiveness.", correct: true, feedback: "A fair first guess. Now check it against the exact words." }
           - { id: price, text: "Forgiveness only after they pay him back.", feedback: "Read verse 92 and see whether any price is named." }
           - { id: anger, text: "That they must now leave Egypt at once.", feedback: "Read verse 93: he asks them to come back with their family." }
         unsure: "Look back at what he said about Allah's favour."
@@ -41,7 +41,7 @@ steps:
       - type: source
         ref: "q:12:91-93"
         teach: |
-          The brothers swear that Allah has preferred him above them and that they were sinful. He tells them to have no fear this day, asks Allah to forgive them, and says that Allah is the Most Merciful of those who show mercy. Then he sends them with his shirt to lay on their father's face, so that he will see again, and asks them to come with all their family.
+          The brothers swear that Allah has preferred him above them and that they were sinful. He tells them there is no blame on them this day, asks Allah to forgive them, and says that Allah is the Most Merciful of those who show mercy. Then he sends them with his shirt to lay on their father's face, so that he will see again, and asks them to come with all their family.
       - type: gloss
         term: reproach
       - type: words
@@ -65,7 +65,7 @@ steps:
         moves:
           - { label: Added, text: "The words \"if you are truly sorry\" are not in the verse." }
           - { label: Changed, text: "He asks Allah to forgive them; the learner turned it into his own act only." }
-          - { label: My restatement, text: "Have no fear this day. May Allah forgive you; He is the Most Merciful of those who show mercy." }
+          - { label: My restatement, text: "There is no blame on you this day. May Allah forgive you; He is the Most Merciful of those who show mercy." }
 
   - id: try
     title: Check the restatements
@@ -95,7 +95,7 @@ steps:
           This answer is what Yusuf said to his brothers. A lesson cannot decide what you must forgive, or when.
       - type: safety
         title: If someone is harming you
-        text: "Being kind never means staying silent about harm. If someone is hurting you, or a brother, sister or friend, tell a trusted adult."
+        text: "Being kind never means staying silent about harm. If someone is hurting you, or a brother, sister or friend: Tell a trusted adult. If that person cannot help or does not take you seriously, tell another. If someone is in immediate danger, call your local emergency number."
 
   - id: transfer
     title: Somewhere new
@@ -106,9 +106,9 @@ steps:
         evidence: independent
         prompt: "An invented wall display needs one line that restates verse 92. Which line adds no condition?"
         options:
-          - { id: keep, text: "No fear today; may Allah forgive you, the Most Merciful.", correct: true, feedback: "Yes. It adds no demand and keeps the prayer." }
-          - { id: after, text: "No fear today, once you have made up for what you did.", feedback: "The verse names nothing they must do first." }
-          - { id: self, text: "No fear today, because I have decided your wrong was small.", feedback: "The verse does not call the wrong small." }
+          - { id: keep, text: "No blame on you today. May Allah forgive you; He is Most Merciful.", correct: true, feedback: "Yes. It adds no demand and keeps the prayer." }
+          - { id: after, text: "No blame on you today, once you have made up for what you did.", feedback: "The verse names nothing they must do first." }
+          - { id: self, text: "No blame on you today, because I have decided your wrong was small.", feedback: "The verse does not call the wrong small." }
         unsure: "Which line has a word such as \"once\" or \"because\" that the verse lacks?"
         hint: "Look for any \"if\", \"once\" or \"because\"."
         retry:
@@ -119,7 +119,7 @@ steps:
             - { id: half, text: "They say he was lucky and they were not.", feedback: "They speak of Allah preferring him, and of their sin." }
 
 recall:
-  - { id: qr-g09.u7.l28.r1, q: "What does Yusuf say in verse 92?", a: "Have no fear this day; may Allah forgive you; He is the Most Merciful of those who show mercy." }
+  - { id: qr-g09.u7.l28.r1, q: "What does Yusuf say in verse 92?", a: "That there is no blame on them that day (Pickthall: \"Have no fear this day\"); may Allah forgive them; He is the Most Merciful of those who show mercy." }
   - { id: qr-g09.u7.l28.r2, q: "What does verse 93 ask the brothers to do?", a: "Take his shirt and lay it on their father's face, and come to him with all their family." }
 
 paper:

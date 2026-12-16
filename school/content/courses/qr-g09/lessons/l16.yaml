@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: After the answer, what might the Prophet Yusuf ask of the man he knows will be freed?
+        prompt: A first guess, to check against the verses. After the answer, what might the Prophet Yusuf ask of the man he knows will be freed?
         options:
-          - { id: mention, text: "To mention him to the man's master.", correct: true, feedback: "Read verse 42 to check." }
+          - { id: mention, text: "To mention him to the man's master.", correct: true, feedback: "A sound first guess. Check it against verse 42." }
           - { id: pay, text: "To pay him for the answer.", feedback: "Nothing before this suggests payment. Read verse 42." }
           - { id: stay, text: "To stay in prison with him.", feedback: "A man who is to be freed would leave. Read verse 42 for the request." }
         unsure: "Think of what someone in prison could ask of someone about to leave."
@@ -58,7 +58,7 @@ steps:
       - type: safety
         title: Hard words
         text: |
-          Verse 41 speaks of a death. If this upsets you, or reminds you of something you or someone near you is going through, tell a trusted adult.
+          Verse 41 speaks of a death. If this upsets you, or reminds you of something you or someone near you is going through, tell a trusted adult. If that person cannot help or does not take you seriously, tell another.
 
   - id: try
     title: Order the events
@@ -108,7 +108,7 @@ steps:
         options:
           - { id: forgot, text: "The man forgot to mention it, and Yusuf stayed some years.", correct: true, feedback: "Yes. That is what verse 42 reports." }
           - { id: refuse, text: "The man refused to mention it, and Yusuf stayed some years.", feedback: "Verse 42 speaks of forgetting, not refusing." }
-          - { id: ask, text: "Yusuf never asked the man to mention him to anyone.", feedback: "Verse 42 does report the request." }
+          - { id: ask, text: "The man mentioned it, but his master did not listen.", feedback: "Verse 42 says he was caused to forget to mention it." }
         unsure: "Look at what follows the request in verse 42."
         hint: "Ask which verb the verse uses for what happened to the request."
         retry:

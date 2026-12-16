@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: The father asked for a promise to bring the boy back. What might test it?
+        prompt: "The father asked for a promise to bring the boy back. First guess, to check as you read: what might test it?"
         options:
-          - { id: cup, text: "Something that keeps the boy back in Egypt.", correct: true, feedback: "You will see a cup in his saddlebag, and then a search." }
+          - { id: cup, text: "Something that keeps the boy back in Egypt.", correct: true, feedback: "A first guess to check. Watch for a saddlebag and a search." }
           - { id: road, text: "A robbery on the road home.", feedback: "A fair idea for a journey. Read verse 70 to find where the trouble starts." }
           - { id: food, text: "A refusal to give them any food.", feedback: "He warned of that earlier. This time verse 70 says he provides them." }
         unsure: "Guess, then watch the saddlebags."
@@ -44,7 +44,7 @@ steps:
         term: confer
       - type: text
         text: |
-          This is the longest episode in the unit, so take it in four parts. In each, ask two things: what happens, and who knows why. The younger brother is told something at the start that the others are not told.
+          Take this episode in four parts. In each, ask what happens and who knows why.
       - type: source
         ref: "q:12:69-72"
         teach: |
@@ -52,7 +52,7 @@ steps:
       - type: source
         ref: "q:12:73-76"
         teach: |
-          They swear they are not thieves. Asked the penalty, they say the one in whose bag it is found is the penalty. The cup is taken from the brother's bag.
+          They swear they are not thieves. Asked the penalty, they say the one in whose bag it is found is the penalty. The cup is taken from the brother's bag. The verse then explains: "Thus did We contrive for Joseph." He could not have taken his brother under the king's law unless Allah willed. The Qur'an says this, not the brothers.
       - type: source
         ref: "q:12:77-79"
         teach: |
@@ -63,7 +63,10 @@ steps:
           They confer apart. The eldest recalls their father's undertaking and will not leave until his father allows it or Allah judges for him.
       - type: text
         text: |
-          At the end, the eldest tells the others to go back and report to their father that his son has stolen. They are to say they testify only to what they know and cannot guard against the unseen. They should ask the town and the caravan, and they say they speak the truth.
+          At the end, the eldest tells the others to go back and report to their father that his son has stolen. They are to say they testify only to what they know. Their message also invites their father to ask the town where they were and the caravan they travelled with, and says that they speak the truth.
+      - type: text
+        text: |
+          "Thy son hath stolen" is the brothers' account. The reader knows from verse 70 that Yusuf put the cup in the bag. A thing found in a bag does not by itself show who put it there.
       - type: example
         title: A worked example
         setup: "Question: why did the eldest stay? Answer only from verse 80."
@@ -96,7 +99,7 @@ steps:
       - type: safety
         title: If you are accused or frightened
         text: |
-          This story includes an accusation of theft and a brother kept from going home. If someone accuses you of something you did not do, or you are told to keep a secret that frightens you, tell a trusted adult. You do not need proof first. The verses report these events; this lesson gives no method for anyone to copy.
+          This story includes an accusation of theft and a brother kept from going home. If someone accuses you of something you did not do, or you are told to keep a secret that frightens you, tell a trusted adult. If that person cannot help or does not take you seriously, tell another. You do not need proof first. If someone is in immediate danger, call your local emergency number. This lesson gives no method to copy.
 
   - id: apply
     title: Somewhere new
@@ -107,7 +110,7 @@ steps:
         evidence: independent
         prompt: "An invented report says, \"Nadia's key was found in Sami's coat.\" Sami's friend saw nothing else. What may the friend truthfully report?"
         options:
-          - { id: a, text: "The key was found in the coat; I saw nothing more.", correct: true, feedback: "Yes. You report what you know, as the eldest's advice in verse 81 puts it: only what is known." }
+          - { id: a, text: "The key was found in the coat; I saw nothing more.", correct: true, feedback: "Yes. You report what was seen and stop. It does not show who put the key there." }
           - { id: b, text: "Sami must have taken the key, since it was found inside his own coat.", feedback: "Finding it does not show who put it there." }
           - { id: c, text: "Sami did not take it, and someone else did.", feedback: "Nothing seen shows that either." }
         unsure: "What did the friend actually see?"

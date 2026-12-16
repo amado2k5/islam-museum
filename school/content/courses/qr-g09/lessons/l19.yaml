@@ -29,9 +29,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What do you expect Yusuf's answer to contain?
+        prompt: Make a first guess about what Yusuf's answer holds, then check it.
         options:
-          - { id: plan, text: "What is coming and also what to do.", correct: true, feedback: "Yes. Watch for both as you read." }
+          - { id: plan, text: "What is coming and also what to do.", correct: true, feedback: "Keep this first guess and check it: watch for both as you read." }
           - { id: meaning, text: "Only the meaning of each picture in turn.", feedback: "Read on: his words include instructions." }
           - { id: request, text: "A request to be freed before he says anything.", feedback: "Verse 47 begins with the answer itself." }
         unsure: "Read verse 47 and see how he begins."
@@ -80,7 +80,7 @@ steps:
       - type: safety
         title: If food is a worry
         text: |
-          Stories of hard years can feel close if food is short at home or a friend goes hungry. You do not have to manage that alone. Tell a trusted adult.
+          Stories of hard years can feel close if food is short at home or a friend goes hungry. You do not have to manage that alone. Tell a trusted adult. If that person cannot help or does not take you seriously, tell another.
 
   - id: try
     title: Put the years in order
@@ -108,7 +108,7 @@ steps:
         evidence: independent
         prompt: A poster retells the plan. Which line matches verses 47 and 48?
         options:
-          - { id: match, text: "Keep most of the harvest in the ear while eating a little, then live through seven hard years on what was set aside.", correct: true, feedback: "Yes. It keeps both the small eating now and the stored food later." }
+          - { id: match, text: "Keep most in the ear and eat a little; the hard years use the store, but a little is left.", correct: true, feedback: "Yes. It keeps both exceptions: a little eaten now and a little of the store left at the end." }
           - { id: none, text: "Eat nothing at all from the harvest for seven years, so that every single grain is stored and ready for the seven hard years to come.", feedback: "Verse 47 allows a little to be eaten." }
           - { id: allgone, text: "Store the harvest, and by the end of the hard years every last grain that was stored will be gone.", feedback: "Verse 48 says that a little of what was stored is left." }
         unsure: "Find the words \"save a little\" in each of verses 47 and 48."

@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: "The brothers wronged Yusuf long ago. When the good news reaches their father, what would you expect them to say to him first?"
+        prompt: "Make a first guess, to check against the verses: the brothers wronged Yusuf long ago. After the good news, what might they say to their father?"
         options:
-          - { id: admit, text: "Something that admits they did wrong.", correct: true, feedback: "Yes. Read verse 97 to see exactly what they ask." }
+          - { id: admit, text: "Something that admits they did wrong.", correct: true, feedback: "A fair first guess. Check it against verse 97 to see what they ask." }
           - { id: blame, text: "Something that puts the fault on someone else.", feedback: "That is a way people sometimes speak. Read verse 97 and see what these sons say." }
           - { id: silent, text: "Nothing about the past, only about the journey.", feedback: "Read on. The verses do return to what happened." }
         unsure: "Think about what a person might say after a wrong comes to light."
@@ -45,7 +45,9 @@ steps:
       - type: source
         ref: "q:12:94-95"
         teach: |
-          As the caravan leaves, the father says he is aware of the breath of Yusuf, though they call him a dotard. Those around him answer that he is in his old mistake.
+          As the caravan leaves, the father says he perceives the scent of Yusuf, if only they would not think him confused. Those around him answer that he is in his old mistake.
+      - type: text
+        text: "Pickthall writes \"breath\" and \"though ye call me dotard\". The abridged English Ibn Kathir explains this as Yusuf's smell, and as: if only you do not think me senile."
       - type: gloss
         term: dotard
       - type: source
@@ -82,7 +84,7 @@ steps:
         prompt: "Put these events from verses 93 to 98 in order."
         items:
           - { id: send, text: "Yusuf sends his shirt with the instruction to lay it on his father's face." }
-          - { id: breath, text: "As the caravan leaves, the father speaks of the breath of Yusuf." }
+          - { id: breath, text: "As the caravan leaves, the father speaks of the scent of Yusuf." }
           - { id: news, text: "The bearer of good news arrives and the father sees again." }
           - { id: ask, text: "The sons ask him to seek forgiveness for their sins." }
           - { id: answer, text: "The father says he will ask his Lord to forgive them." }

@@ -36,7 +36,7 @@ investigation:
         - type: source
           ref: "q:12:11-14"
           teach: |
-            They ask their father to send Yusuf with them to play, and promise care. He speaks of sadness and of his fear of a wolf. They answer that they are a strong band.
+            They ask their father to send Yusuf with them to play, and promise care. He speaks of sadness and of his fear of a wolf. They answer that if a wolf ate him although they are a strong band, they would have perished.
         - type: sort
           id: rows
           evidence: guided
@@ -60,7 +60,7 @@ investigation:
             They lead him off and agree about the pit, and Allah inspires him. They come weeping in the evening with their story and a shirt with false blood, and their father answers.
         - type: safety
           title: If someone is being hurt
-          text: "This story includes a brother being harmed by his own brothers. If anyone is hurting you or someone you know, or leaving someone out to hurt them, tell a trusted adult. You do not need proof."
+          text: "This story includes a brother being harmed by his own brothers. If anyone is hurting you or someone you know, or leaving someone out to hurt them, tell a trusted adult. You do not need proof. If that person cannot help or does not take you seriously, tell another. If someone is in immediate danger, call your local emergency number."
     - id: chart
       title: Fill the chart
       minutes: 13
@@ -93,9 +93,9 @@ checks:
         type: choice
         prompt: Among the brothers, what does one of them say about killing Yusuf?
         options:
-          - { id: not, text: "Do not kill him.", correct: true, feedback: "Yes. He proposes the pit instead." }
-          - { id: wait, text: "Kill him only after asking their father.", feedback: "The reply does not wait for their father. It rejects killing." }
-          - { id: agree, text: "Kill him before a caravan comes.", feedback: "The caravan is mentioned as one that will find him, after he is put in the pit." }
+          - { id: not, text: "Do not kill him; put him in the pit if you must act.", correct: true, feedback: "Yes. This is the reply in verse 10." }
+          - { id: wait, text: "Do not kill him; cast him out to another land instead.", feedback: "Another land is the second choice in verse 9, not the reply." }
+          - { id: agree, text: "Do not kill him; leave him at home with our father.", feedback: "The reply does not propose leaving him at home." }
         unsure: "Think about the reply that follows the proposal."
         hint: "Recall how the answer to the first plan begins."
       - id: qr-g09.u2.ca.2
@@ -119,8 +119,8 @@ checks:
         prompt: According to these verses, why do the brothers say Yusuf should come with them?
         options:
           - { id: play, text: "So that he may enjoy himself and play.", correct: true, feedback: "Yes. Verse 12 gives this reason." }
-          - { id: work, text: "So that he may help them look after animals.", feedback: "These two verses say nothing about animals or work." }
-          - { id: learn, text: "So that he may learn from them how to travel.", feedback: "Learning is not mentioned here." }
+          - { id: work, text: "So that they may take good care of him.", feedback: "That is their promise. Verse 12 gives a different reason for sending him." }
+          - { id: learn, text: "So that he may see they are his friends.", feedback: "They call themselves good friends, but do not give this as the reason." }
         unsure: "Look at what comes after \"to-morrow\"."
         hint: "Find the words after the request to send him."
       - id: qr-g09.u2.ca.4
@@ -159,9 +159,9 @@ checks:
         type: choice
         prompt: What danger does the father say he fears for Yusuf?
         options:
-          - { id: wolf, text: "That a wolf may eat him while they are not paying attention.", correct: true, feedback: "Yes. This is verse 13." }
-          - { id: road, text: "That he may wander off from his brothers and lose his way on the long road home.", feedback: "The fear he names is of an animal, not a road." }
-          - { id: pit, text: "That he may fall into a pit while playing.", feedback: "The pit is in the brothers' talk. The father does not mention it." }
+          - { id: wolf, text: "That a wolf may eat him while they are heedless.", correct: true, feedback: "Yes. This is verse 13." }
+          - { id: road, text: "That a wolf may overpower them, as they are too few.", feedback: "He speaks of their being heedless. Their number comes up in their reply." }
+          - { id: pit, text: "That his brothers may plot against him on the way.", feedback: "A plot is the warning to Yusuf in verse 5, not the fear named in verse 13." }
         unsure: "Think of the story they tell that evening."
         hint: "Recall what the father is worried about in his answer to the request."
       - id: qr-g09.u2.cb.2
@@ -185,8 +185,8 @@ checks:
         prompt: According to these verses, what result do the brothers hope the plan will bring?
         options:
           - { id: favour, text: "Their father's favour would be all for them.", correct: true, feedback: "Yes. Verse 9 states this aim, along with being righteous afterwards." }
-          - { id: land, text: "They would own more land and more goods.", feedback: "Another land is where Yusuf might be cast, not something they would gain." }
-          - { id: leader, text: "One of them would become the leader of the others.", feedback: "Nothing about leading is said here." }
+          - { id: land, text: "Their father would admit that he was mistaken.", feedback: "Verse 8 calls him mistaken. It is not the result named for the plan." }
+          - { id: leader, text: "They would stay righteous by sparing Yusuf.", feedback: "Verse 9 speaks of being righteous afterwards, not of sparing him." }
         unsure: "Look at the words after \"so that\"."
         hint: "Find the purpose clause in verse 9."
       - id: qr-g09.u2.cb.4

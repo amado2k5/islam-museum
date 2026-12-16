@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What do you expect a question about worship, put by the Prophet Yusuf, to compare?
+        prompt: A first guess, to check against the verse. What do you expect a question about worship, put by the Prophet Yusuf, to compare?
         options:
-          - { id: one, text: "Many different lords, or Allah, the One.", correct: true, feedback: "Read verse 39 to see the two sides of his question." }
+          - { id: one, text: "Many different lords, or Allah, the One.", correct: true, feedback: "A sound first guess. Check it against the two sides in verse 39." }
           - { id: dreams, text: "Which of the two dreams is better for the man who saw it.", feedback: "His question is about worship, not the dreams. Read verse 39." }
           - { id: prison, text: "Life in prison, or life outside it.", feedback: "That could be on their minds, but think about what worship is directed to. Read verse 39." }
         unsure: "Think about what worship is given to."
@@ -72,8 +72,8 @@ steps:
       - type: verse
         ref: "q:12:40"
         marks:
-          - { words: [17, 18, 19, 20], label: "Decision rests with Allah only." }
-          - { words: [22, 23, 24, 25, 26], label: "He commanded that you worship none but Him." }
+          - { words: [16, 17, 18, 19], label: "Decision rests with Allah only." }
+          - { words: [20, 21, 22, 23, 24], label: "He commanded that you worship none but Him." }
       - type: sort
         id: parts
         evidence: guided
@@ -107,7 +107,7 @@ steps:
         options:
           - { id: proof, text: "What proof is there, apart from the name being passed down?", correct: true, feedback: "Yes. The verse sets a handed-down name against the lack of sanction." }
           - { id: age, text: "How many generations have used it?", feedback: "Verse 40 speaks of names from their fathers, and still says there is no sanction. Age is not the test." }
-          - { id: popular, text: "How many people in your family and your town still use this title today, and is it a large number of them?", feedback: "The verse says most men know not, so numbers do not settle it." }
+          - { id: popular, text: "How many people still use this title today?", feedback: "The verse says most men know not, so numbers do not settle it." }
         unsure: "What was missing from the names in verse 40?"
         hint: "Ask what the verse says Allah did not reveal."
         retry:

@@ -74,11 +74,11 @@ investigation:
           evidence: independent
           prompt: "A classmate's plan says, \"Store one fifth each year (verse 47).\" What do you say?"
           options:
-            - { id: mine, text: "Verse 47 gives no fraction, so it should be marked as an example.", correct: true, feedback: "Yes. The verse says to keep all but a little that is eaten." }
+            - { id: mine, text: "Verse 47 gives no fraction and keeps most of the harvest, so one fifth does not fit.", correct: true, feedback: "Yes. All but a little that is eaten stays in the ear. Drop the fifth, or label your own figure that keeps most." }
             - { id: right, text: "It is fine, since a fifth is a sensible amount to set aside, so verse 47 can be taken to mean it.", feedback: "A sensible figure may still not be in the verse, and verse 47 keeps far more than that." }
-            - { id: remove, text: "Numbers may never appear in a plan, so the line must go.", feedback: "An example figure is allowed if you say it is yours. The problem is the reference." }
+            - { id: remove, text: "Numbers may never appear in a plan, so the line must go.", feedback: "An example figure is allowed if you say it is yours and it keeps most of the harvest, as verse 47 asks." }
           unsure: "Does verse 47 contain that figure?"
-          hint: "Ask where the number comes from."
+          hint: "Ask how much verse 47 keeps and how much it leaves to eat."
           retry:
             prompt: "Another plan says, \"Seven good years after the drought (verse 49).\" What do you say?"
             options:

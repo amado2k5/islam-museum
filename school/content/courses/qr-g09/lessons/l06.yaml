@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: The brothers go to their father, the Prophet Yaqub. How might their request compare with their plan?
+        prompt: "First guess, to check as you go: The brothers go to their father, the Prophet Yaqub. How might their request compare with their plan?"
         options:
-          - { id: differ, text: "It may speak of care and play, not of the plan.", correct: true, feedback: "That is worth testing. Read verses 11 and 12 and compare." }
+          - { id: differ, text: "It may speak of care and play, not of the plan.", correct: true, feedback: "A good first guess. Check it against verses 11 and 12." }
           - { id: same, text: "It may repeat their plan to their father word for word, without changing anything.", feedback: "Check verses 11 and 12: do they mention a pit or killing?" }
           - { id: none, text: "They may take Yusuf without asking.", feedback: "Verses 11 to 14 show them speaking with their father. Read on." }
         unsure: "Think about what someone with a secret plan is likely to say aloud."
@@ -41,7 +41,7 @@ steps:
       - type: source
         ref: "q:12:11-14"
         teach: |
-          The brothers ask why their father will not trust them with Yusuf (Pickthall writes Joseph), since they are good friends to him. They ask him to send Yusuf with them tomorrow to enjoy himself and play, and they promise to take good care of him. Their father answers that it saddens him for them to take him, and that he fears the wolf may eat him while they are not paying attention.
+          The brothers ask why their father will not trust them with Yusuf (Pickthall writes Joseph), claiming that they wish him well. They ask him to send Yusuf with them tomorrow to enjoy himself and play, and they promise to take good care of him. Their father answers that it saddens him for them to take him, and that he fears the wolf may eat him while they are not paying attention.
       - type: gloss
         term: heedless
       - type: gloss
@@ -86,7 +86,7 @@ steps:
           - { id: i1, text: "Let him come and play.", category: ask, feedback: "Verse 12 is part of the request." }
           - { id: i2, text: "I am afraid a wolf may eat him.", category: father, feedback: "Verse 13 gives this fear." }
           - { id: i3, text: "Drop him into the pit.", category: private, feedback: "Verse 10, spoken among themselves." }
-          - { id: i4, text: "We are a strong group, so that will not happen to him.", category: ask, feedback: "This restates their reply in verse 14, said to their father." }
+          - { id: i4, text: "If a wolf ate him despite our strength, we would have perished.", category: ask, feedback: "This restates their reply in verse 14. It is an argument, not a promise that it cannot happen." }
         after: "Laying the scenes side by side shows what was said to whom."
         hint: "Ask who is listening to each line."
 

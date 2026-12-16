@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: "What should you do before you accept the poster's line?"
+        prompt: "Make a first guess: what should you do before you accept the poster's line?"
         options:
-          - { id: read, text: "Read the verse and see whether it says that.", correct: true, feedback: "Yes. The verse itself settles what it says." }
+          - { id: read, text: "Read the verse and see whether it says that.", correct: true, feedback: "A fair first guess. The verse itself shows what it says." }
           - { id: trust, text: "Accept it, because it sounds hopeful and kind.", feedback: "A kind idea still needs to be in the verse before it is called the verse's." }
           - { id: vote, text: "Ask classmates how many of them like the line.", feedback: "Liking a line does not show what a verse says." }
         unsure: "Where would you find out what the verse says?"
@@ -45,7 +45,7 @@ steps:
       - type: source
         ref: "q:12:111"
         teach: |
-          The last verse says their history holds a lesson for people of understanding. It is no made-up story. It confirms what came before it, explains everything in detail, and is a guidance and a mercy for people who believe.
+          The last verse says their history holds a lesson for people of understanding. It is no made-up story. It confirms the earlier Scripture (Pickthall puts that word in brackets). It is also, in Pickthall's words, "a detailed explanation of everything", and a guidance and a mercy for people who believe.
       - type: gloss
         term: invented
       - type: gloss
@@ -66,7 +66,7 @@ steps:
       - type: more
         title: Everything, as the commentary reads it
         source: "w:tafsir-ibn-kathir-abridged"
-        text: "Ibn Kathir explains \"a detailed explanation of everything\" as reaching matters such as what is allowed and forbidden, and acts of worship."
+        text: "Ibn Kathir reads this of the Qur'an: it explains such matters as what is allowed and forbidden, acts of worship, and Allah's names. Do not read it as saying this one story answers every question."
       - type: more
         title: A word in the verse
         text: "The word {w:ibrah} means something to think about and learn from."

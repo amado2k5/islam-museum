@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: A story verse begins "Then, when". What is it likely to do?
+        prompt: 'First guess, to check as you go: A story verse begins "Then, when". What is it likely to do?'
         options:
-          - { id: link, text: "Set a moment, then tell what happened at it.", correct: true, feedback: "That is worth testing on verse 15." }
+          - { id: link, text: "Set a moment, then tell what happened at it.", correct: true, feedback: "A good first guess. Check it against verse 15." }
           - { id: end, text: "Close the whole story.", feedback: "Think of how you use \"when\": something usually follows." }
           - { id: list, text: "Give a list of people's names.", feedback: "\"When\" is about time. Look at verse 15 to see what it joins." }
         unsure: "Say a sentence of your own that begins with \"when\". What comes next?"

@@ -22,13 +22,13 @@ steps:
     blocks:
       - type: story
         text: |
-          Surah Yusuf has told how the Prophet Yusuf was sold and came to a house in Egypt. The next verse is short. It looks ahead to the time when he has grown up.
+          Surah Yusuf has told how the Prophet Yusuf was sold and was bought by a man from Egypt. The next verse is short. It looks ahead to the time when he has grown up.
       - type: choice
         id: predict
         evidence: predict
-        prompt: What do you expect the verse to say was given to him when he grew up?
+        prompt: A first guess, to check against the verse. What do you expect the verse to say was given to him when he grew up?
         options:
-          - { id: mind, text: "Something for understanding.", correct: true, feedback: "Yes. The verse names wisdom and knowledge. Read it closely." }
+          - { id: mind, text: "Something for understanding.", correct: true, feedback: "A sound first guess. Check which gifts the verse names." }
           - { id: wealth, text: "Money and land.", feedback: "A common idea of growing up well. See which gifts the verse names." }
           - { id: family, text: "A way back to his family.", feedback: "A hope a reader may have. Check what this verse itself mentions." }
         unsure: "Think about what a grown person might need to judge well."

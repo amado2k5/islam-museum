@@ -26,9 +26,9 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What do you expect the man to tell his wife about the newcomer?
+        prompt: A first guess, to check against the verse. What do you expect the man to tell his wife about the newcomer?
         options:
-          - { id: well, text: "To treat him well.", correct: true, feedback: "Yes. Verse 21 reports an order to receive him honourably. Read what comes after it too." }
+          - { id: well, text: "To treat him well.", correct: true, feedback: "A sound first guess. Check it against verse 21, and read what follows." }
           - { id: hide, text: "To keep him out of sight.", feedback: "Verse 19 spoke of hiding him, but that was earlier. See what this man says." }
           - { id: ask, text: "To ask him where his family is.", feedback: "A natural question to imagine. Check whether the verse reports it." }
         unsure: "Guess, then check the verse."
@@ -43,8 +43,8 @@ steps:
         marks:
           - { words: [7, 8], label: "The man's order about how to receive him." }
           - { words: [9, 10, 11, 12, 13, 14], label: "The man's hope." }
-          - { words: [16, 17, 18, 19, 20], label: "Where the comment begins: in this way Joseph is established in the land." }
-          - { words: [26, 27, 28, 29], label: "A statement about Allah." }
+          - { words: [15, 16, 17, 18, 19], label: "Where the comment begins: in this way Joseph is established in the land." }
+          - { words: [24, 25, 26, 27], label: "A statement about Allah." }
         teach: |
           Restated in the school's words: the man from Egypt who bought him told his wife to receive him honourably, since he might be useful to them, or they might adopt him as a son. In this way, the verse goes on, "We" gave Joseph a place in the land, to teach him how to interpret events. Allah's will prevailed, though most people do not know.
       - type: gloss
@@ -56,7 +56,7 @@ steps:
         entries: [wakadhalika]
       - type: text
         text: |
-          The man's speech ends with his hope of a son. Then the word for "thus" turns from the house to a wider view. The man says "us" about himself and his wife. After the turn, "We" is Allah speaking. Two different speakers use words that look alike in English.
+          The man's speech ends with his hope of a son. Then the word for "thus" turns from the man and his wife to a wider view. The man says "us" about himself and his wife. After the turn, "We" is Allah speaking. Two different speakers use words that look alike in English.
       - type: text
         text: |
           Keep a commentary apart again. The abridged English Ibn Kathir reports early scholars who understood "the interpretation of events" as the interpretation of dreams. It also explains that when Allah wills something, nothing can stop it.

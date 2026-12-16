@@ -23,17 +23,17 @@ steps:
     blocks:
       - type: story
         text: |
-          Earlier in the surah, two men in the prison told the Prophet Yusuf their dreams. Yusuf asked the one he knew would be released to mention him to his lord. Then, for a long time, nothing happened. Later the king's dream could not be explained.
+          Earlier in the surah, two men in the prison told the Prophet Yusuf their dreams. Yusuf asked the one he knew would be released to mention him to his lord. The man forgot, and Yusuf stayed in prison for some years. The surah then moves to the king's dream without describing those years.
 
           This lesson follows one thread: a request that seemed to be lost, and the moment it comes back. Watch the verse numbers, because they show the order.
       - type: choice
         id: predict
         evidence: predict
-        prompt: Who might now be able to help the king find someone to explain it?
+        prompt: "First guess, to check as you read: who might now help find an explanation?"
         options:
-          - { id: released, text: "The man who had been in prison with Yusuf.", correct: true, feedback: "Yes. Read how verses 45 and 46 bring him back." }
+          - { id: released, text: "The man who had been in prison with Yusuf.", correct: true, feedback: "A first guess to check. Read how verses 45 and 46 bring him back." }
           - { id: chiefs, text: "The notables who have just answered.", feedback: "They have said that they do not know the interpretation of dreams." }
-          - { id: brothers, text: "Yusuf's brothers.", feedback: "They are not in Egypt at this point in the surah." }
+          - { id: brothers, text: "Yusuf's brothers.", feedback: "The account has not yet returned to Yusuf's brothers." }
         unsure: "Think who has seen Yusuf explain a dream before."
         hint: "Ask who knows what Yusuf was able to say about dreams."
 
