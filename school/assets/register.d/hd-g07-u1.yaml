@@ -1,0 +1,37 @@
+# Unit 1 pictures of hd-g07. Same fields as assets/register.yaml. Both were drawn for this course.
+assets:
+  - id: hd-g07-u1-turns
+    kind: diagram
+    file: hd-g07-u1-turns.svg
+    status: original
+    title: Taking turns to learn
+    concept: "Two neighbours go on different days, and the one who went brings the news to the other."
+    alt_before: "A diagram headed: Taking turns. The first row, A day Umar goes: a box reading Umar goes, an arrow, and a box reading News to his neighbour. The second row, A day the neighbour goes: a box reading Neighbour goes, an arrow, and a box reading News to Umar."
+    text_equivalent:
+      - "The heading says: Taking turns."
+      - "On a day Umar goes, the news then passes to his neighbour."
+      - "On a day the neighbour goes, the news then passes to Umar."
+      - "A line at the bottom says that which day came first is not told here."
+    caption: "A teaching sketch of the taking of turns in Sahih al-Bukhari, number 89. It does not show which turn came first."
+    misconception: "That the diagram shows which of the two went first, or that only one of them brought news."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by an AI system (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a subject scholar to check the sketch against the report; a teacher to check it can be read at phone width."
+    used_in: [hd-g07.u1, hd-g07.u1.l1]
+  - id: hd-g07-u1-shifting-message
+    kind: diagram
+    file: hd-g07-u1-shifting-message.svg
+    status: original
+    title: One message, three tellings
+    concept: "A made-up message can lose a part on one telling and gain a new part on the next."
+    alt_before: "A diagram of three cards joined by arrows. Card 1, Sent: Chess, Tuesday, bring a pencil. Card 2, A loss: Chess, Tuesday, with an empty dashed box where the last part was. Card 3, An addition: Chess, Tuesday, with a shaded box reading Bring money."
+    text_equivalent:
+      - "The first card, marked Sent, says: Chess, Tuesday. Bring a pencil."
+      - "The second card, marked A loss, says: Chess, Tuesday. An empty dashed box shows that Bring a pencil has gone."
+      - "The third card, marked An addition, says: Chess, Tuesday. Bring money, which the first card never said."
+    caption: "A teaching sketch with a made-up message. It is not a real chain of any report."
+    misconception: "That this is a chain of a report, or that every message changes like this."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by an AI system (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher to check that the loss and addition are clear in black and white and at phone width."
+    used_in: [hd-g07.u1.l4]

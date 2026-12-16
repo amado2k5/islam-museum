@@ -1,0 +1,75 @@
+id: is-g08.exhibition
+title: Review the Lantern Lane Market
+minutes: 45
+intro: |
+  This is the last piece of the course, and it is yours. You review a market that does not exist. You pick a stall, write down what was observed and what was inferred, use one source honestly, choose a safe check for each open claim and suggest one fair change.
+
+  You can work on paper or with the cards on this page. Nobody collects your work. There is nothing to upload and no adult has to mark it.
+steps:
+  - title: Choose.
+    text: "Pick one stall card, one source card and one case card. About 5 minutes."
+  - title: Seen or inferred.
+    text: "For your stall, write two lists: what was seen, heard or read, and what someone might work out from it. About 10 minutes."
+  - title: Use one source honestly.
+    text: "Retell your source in your own words, with its reference. Then write one sentence that begins \"My use of it here is\". The source did not speak about your stall. About 10 minutes."
+  - title: Plan a check for each open claim.
+    text: "For every line you inferred, name a safe check that could come out either way, and who would agree to it. About 10 minutes."
+  - title: Recommend one fair change.
+    text: "Suggest one change that fits your findings. Say who is affected and who decides. Name no one as a cheat. About 5 minutes."
+  - title: Compare and keep.
+    text: "Read the two models and the checklist, rewrite one claim that says more than you know, and keep your sheet somewhere of your own. About 5 minutes."
+cards:
+  sources:
+    - { id: src-measure, label: "Full measure", ref: "q:83:1-3", prompt: "What two-sided pattern do these verses warn against?" }
+    - { id: src-balance, label: "The measure strictly", ref: "q:55:7-9", prompt: "What do these verses say about the measure?" }
+    - { id: src-consent, label: "Trade by mutual consent", ref: "q:4:29", prompt: "What kind of exchange does this verse except?" }
+    - { id: src-news, label: "Verify a report", ref: "q:49:6", prompt: "What should be done with a report before acting on it, and why?" }
+    - { id: src-knowledge, label: "What you do not know", ref: "q:17:36", prompt: "What does this verse warn a person against?" }
+    - { id: src-speech, label: "Suspicion and backbiting", ref: "q:49:12", prompt: "Which three things does this verse tell believers to keep away from?" }
+    - { id: src-grain, label: "Wet underneath", ref: "h:muslim-102", prompt: "What was hidden, and what should have been done with it?" }
+    - { id: src-truth, label: "Truthful buyer and seller", ref: "h:bukhari-2079", prompt: "What does this report say about being truthful and clear in a sale?" }
+    - { id: src-oath, label: "Selling by oath", ref: "h:bukhari-2087", prompt: "What does this report say swearing does in a sale?" }
+    - { id: src-counsel, label: "Counsel together", ref: "q:42:38", prompt: "How are these believers' affairs described?" }
+  places:
+    - { id: place-dates, label: "The date stall", prompt: "Sign: \"Dates, 1 kg bag, 6 coins\". One bag you watched read 900 g on the stall's scale. The seller says they are all one kilogram.", caution: "One reading on one scale shows that much and no more. You did not see the scale itself tested." }
+    - { id: place-lamps, label: "The lamp stall", prompt: "Sign: \"Every lamp tested. The best in the lane!\" One box has a cracked corner. The seller tells a buyer, \"I promise it works.\" No lamp is switched on.", caution: "A cracked box does not show a broken lamp, and a promise does not show a working one. First ask a responsible adult whether it has been checked and is safe to switch on. Never plug in damaged goods yourself." }
+    - { id: place-books, label: "The book stall", prompt: "A card says \"2 coins\" in large letters, then small \"each when you buy three. One book: 3 coins\". A buyer pays 3 coins and says, \"I thought it was 2.\"", caution: "One confused buyer does not show what others understand, or what the owner meant." }
+  cases:
+    - { id: case-weigh, label: "The second weighing", prompt: "The organiser weighs the same bag on the check scale and it reads 1,000 g. What can you now say, and what can you not say?" }
+    - { id: case-switch, label: "The lamp that lights", prompt: "A responsible adult says the boxed lamp has been checked and is safe to switch on, and it lights. What does that show? Does it show that it is safe later, or that every lamp was tested?" }
+    - { id: case-sign, label: "A new price card", prompt: "Rewrite the book stall's card so that a first-time reader knows the price of one book." }
+    - { id: case-gossip, label: "Talk in the lane", prompt: "Someone says, \"The date seller cheats everyone.\" What would you say, and to whom?" }
+    - { id: case-rule, label: "A rule for the lane", prompt: "Stallholders want a rule that every price card gives the price of one item. Who should be heard before it is decided?" }
+example:
+  theme: "What can I honestly say about a price card?"
+  source: "Muslim 102. Label: Prophet Muhammad found a heap of food that was wet underneath, and asked why the wet part was not placed where people could see it."
+  place: "The book stall. Seen: the card says 2 coins in large letters and the single price in small letters; a buyer said they expected 2. Inferred: the large number may mislead. Check: ask a few new readers what one book costs."
+  case: "A new price card. I would write \"One book: 3 coins. Three books: 6 coins\" in letters of the same size."
+  link: "The report is about hidden faults in goods, and my use of it here, for small print, is my own step. It helps me ask what a buyer needs to see."
+models:
+  - level: clear
+    label: "Qur'an 83:1-3 warns people who demand a full measure but give less. Seen: one date bag read 900 g on the stall's scale, and the sign says 1 kg. Not known: whether the scale is right or other bags weigh the same. Check: with the seller's agreement, weigh that same bag on the organiser's check scale. Change: a clear way for a buyer to ask for a second weighing of a disputed bag, noting which bag was weighed."
+    comment: "Clear. It keeps what was seen apart from what is not known and names a safe check. To make it strong, say where the source stops and who must agree to the change."
+  - level: strong
+    label: "Source: Qur'an 83:1-3 warns those who take full measure and give less. Using it for dates is my step. Seen: one bag read 900 g on the stall's scale. Inferred: the bag may be short, or the scale wrong. Check: if the seller agrees, weigh that same bag on the check scale. Change, for the organiser to decide after the stallholders' meeting: a clear way for a buyer to ask for a second weighing of a disputed bag, noting which bag was weighed. I changed \"the seller is cheating\" to \"one bag read short\": I saw a reading, not a reason."
+    comment: "Strong. It admits its own step, names two explanations, gives a check that could go either way, says who decides and shows a revised claim."
+rubric:
+  - criterion: Observation
+    look: "My lists mix what I saw with what I guessed."
+    clear: "I keep seen and inferred apart."
+    strong: "I also name another explanation for one inference."
+  - criterion: The source
+    look: "My label says \"Islam says\" or gives no reference."
+    clear: "I retell the source without changing it and give its reference."
+    strong: "I also show where the source stops and my use begins."
+  - criterion: The check
+    look: "My check only looks for what I already believe."
+    clear: "My check is safe, asks permission and could come out either way."
+    strong: "I also say what the check would not settle."
+  - criterion: The recommendation
+    look: "My advice blames a person."
+    clear: "My change answers a finding and names who decides."
+    strong: "I also say who is affected and how they are heard."
+paper: "Print this page, or copy one card from each list. Fold a sheet into four columns headed Seen, Inferred, Check and Change. On the back, write your source with its reference and your use of it, then mark each line of the checklist and rewrite one claim."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }

@@ -1,0 +1,119 @@
+id: is-g08.u7.l25
+unit: is-g08.u7
+number: 25
+slug: wet-underneath
+title: Wet underneath
+question: What did the report about the wet food show?
+outcome:
+  id: is-g08.u7.o25
+  can: find what is hidden from a buyer and say what should be shown, keeping to what the report says
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: deceive, term: deceive, plain: "to lead someone to believe something that is not so" }
+  - { id: conceal, term: conceal, plain: "to keep something where others cannot see it or find out about it" }
+sources: ["h:muslim-102"]
+
+steps:
+  - id: open
+    title: Look at the stall
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a made-up market, a seller has a box of peaches. Each peach is turned so that its bruised side faces down. The seller stands beside the box and says nothing at all. A buyer looks from above and sees only smooth skin.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The seller has said no words. What can you fairly say so far?
+        options:
+          - { id: mislead, text: "A buyer could get a wrong idea about the fruit.", correct: true, feedback: "Yes. The buyer sees only the good sides and may think the whole fruit is like that. No words were needed." }
+          - { id: words, text: "Nobody is misled, because nothing false was said.", feedback: "Words are one way to give an idea. The way goods are laid out can give an idea too. What would the buyer believe about these peaches?" }
+          - { id: heart, text: "The seller is a cheat and planned to trick people.", feedback: "That goes further than the story. You can describe how the fruit is laid out. You cannot see what the seller planned." }
+        unsure: "Picture yourself as the buyer. What would you believe about the undersides?"
+        hint: "Ask what the buyer believes after looking, and whether it is so."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:muslim-102"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih Muslim (number 102), narrated by Abu Hurayrah, says that Prophet Muhammad put his hand into a heap of food and his fingers found it wet. He asked the seller about it. The seller answered that rain had reached it. Prophet Muhammad asked why he had not put the wet part on top, where people could see it. He said that whoever deceives is not of him. These words are a strong warning against deceit. They are not a reason to call anyone outside Islam.
+        applies: |
+          The report gives a remedy: put the fault where people can see it. It does not tell us what the seller had planned, so we do not guess. We look at the act.
+      - type: gloss
+        term: deceive
+      - type: gloss
+        term: conceal
+      - type: figure
+        asset: is-g08-u7-heap
+        state: before
+      - type: text
+        text: |
+          Rain is nobody's fault. The question was about what a buyer could see. A heap that is dry on top can look dry all through. In this case the truth was there to be found, but only by someone who reached inside.
+      - type: example
+        title: A worked example
+        setup: "A basket of nuts has large ones on top and small, broken ones below. The sign says only: Nuts."
+        moves:
+          - { label: What a buyer sees, text: "Large, whole nuts." }
+          - { label: What is hidden, text: "Small and broken nuts lower down." }
+          - { label: What to show, text: "Mix them openly, or set out the two kinds side by side and label each." }
+
+  - id: try
+    title: Show what is hidden
+    minutes: 4
+    blocks:
+      - type: sort
+        id: seen
+        evidence: guided
+        prompt: "Keep to the report. Which sentences does it tell, and which does it not tell?"
+        categories:
+          - { id: told, label: "The report tells this" }
+          - { id: not, label: "The report does not tell this" }
+        items:
+          - { id: wet, text: "His fingers found wetness inside the heap.", category: told, feedback: "This is in the report." }
+          - { id: rain, text: "The seller said that rain had reached the food.", category: told, feedback: "This is the answer the report gives." }
+          - { id: price, text: "The seller had raised the price of the heap that morning.", category: not, feedback: "The report gives no price at all." }
+          - { id: top, text: "The wet part should have been where people could see it.", category: told, feedback: "Prophet Muhammad asked why it was not placed on top." }
+          - { id: before, text: "The seller had tricked buyers many times before.", category: not, feedback: "Nothing in the report speaks of earlier sales." }
+        hint: "For each sentence, ask: which words of the report would I point to?"
+      - type: text
+        text: |
+          Some faults can be seen at once. Others are under, behind or inside. A fair seller thinks about what the buyer cannot find out by looking.
+
+  - id: elsewhere
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A pupil wants to sell an old school bag. The zip of the front pocket is broken. In the photo for the notice board, the bag is turned so that the front pocket faces the wall.
+      - type: choice
+        id: bag
+        evidence: independent
+        prompt: Which change deals with the problem?
+        options:
+          - { id: show, text: "Show the front pocket and write that its zip is broken.", correct: true, feedback: "Yes. The buyer can now see the fault and read about it before deciding." }
+          - { id: price, text: "Keep the photo and ask a much lower price for the bag.", feedback: "A lower price does not tell the buyer that there is a fault. They still do not know what they are buying." }
+          - { id: asked, text: "Keep the photo and explain the zip if a buyer asks.", feedback: "The buyer has no reason to ask about a fault they cannot see and have not heard of." }
+        unsure: "What does the buyer not know after seeing the photo?"
+        hint: "Ask of each change: what does the buyer know before paying?"
+        retry:
+          prompt: "Another one. A jigsaw puzzle is for sale in its closed box. The seller knows that three pieces are missing. What deals with the problem?"
+          options:
+            - { id: label, text: "Write on the box that three pieces are missing.", correct: true, feedback: "Yes. The buyer cannot count the pieces through a closed box, so the seller says it." }
+            - { id: box, text: "Wipe the box clean so that the puzzle looks cared for.", feedback: "A clean box may give an even better idea of what is inside. It says nothing about the missing pieces." }
+            - { id: count, text: "Leave the buyer to count the pieces after getting home.", feedback: "Then the buyer learns the fact only after paying. The seller already knows it." }
+
+recall:
+  - { id: is-g08.u7.l25.r1, q: "In the report about the heap of food, what did Prophet Muhammad ask the seller?", a: "Why he had not put the wet part on top, where people could see it." }
+  - { id: is-g08.u7.l25.r2, q: "How can a buyer be misled when the seller says nothing?", a: "The way the goods are arranged can hide a fault, so the buyer believes something that is not so." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a box of fruit from above, then from the side with one side cut away. In the second drawing, place some bruised fruit underneath. Write one sentence for what a buyer sees from above, one for what is hidden and one for what the seller should show.

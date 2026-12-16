@@ -1,5 +1,7 @@
 # ChatGPT review of is-g09, 16 December 2026
 
+An AI review, not a review by a person. The reviewer was asked not to approve the course.
+
 The reviewer's findings as given. Model as shown in the chat window: "6.2 Sol High". One review PDF of 344 pages in one new chat; it states 344 of 344 pages read. Private chat addresses are removed; typed honorific signs and Arabic script in the answer are replaced by a marker. This is an AI review, not a human, scholarly or official approval.
 
 ---

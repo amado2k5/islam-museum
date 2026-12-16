@@ -1,0 +1,233 @@
+id: is-g08.u1
+number: 1
+slug: unit-1
+title: How guidance reaches people
+question: How do Muslims understand that Allah guides people?
+intro: |
+  A request for the straight path, a report about a cave, a verse that names three ways, and three verses about what has been revealed. Read each one closely and mark what it says and what you only infer.
+lessons: [is-g08.u1.l1, is-g08.u1.l2, is-g08.u1.l3, is-g08.u1.l4]
+likely_error: "Adding details to a short verse or report and then treating them as part of it."
+repair: "Mark every line as \"the source says\" or \"Added: not in the source\"."
+summary_points:
+  - "Verse 1:6 is a request to be shown the straight path. Knowing about something is different from being guided in it."
+  - "Report 3 in Sahih al-Bukhari, narrated by Aishah, tells of good dreams, time alone in Hira and then the angel asking Prophet Muhammad to read."
+  - "Verse 42:51 names revelation, speech from behind a veil and a sent messenger. It does not describe them further."
+  - "Verses 2:185, 17:9 and 10:57 speak of guidance, the Criterion, good news, healing for hearts and mercy."
+key_visual: is-g08-u1-guidance-map
+handout:
+  title: A guidance map
+  task: |
+    Draw a box in the middle marked "How guidance reaches people". Draw four lines out to boxes for verse 1:6, report 3 in Sahih al-Bukhari, verse 42:51 and one of verses 2:185, 17:9 or 10:57. On each line write one short sentence that starts "The source says". In a different colour, add one question or idea of your own, starting "I infer" or "I wonder".
+  needs: Paper and two pens of different colours.
+investigation:
+  id: is-g08.u1.inv
+  title: The guidance map
+  minutes: 20
+  brief: "Build a map of how guidance reaches people, with a source for every line, and mark what is your own idea."
+  steps:
+    - id: cards
+      title: Read two source cards
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:1:5-6"
+          teach: |
+            These verses include a request to be shown the straight path.
+        - type: source
+          ref: "h:bukhari-3-g08"
+          teach: |
+            A report in Sahih al-Bukhari (number 3), narrated by Aishah, says that revelation to Prophet Muhammad began with good dreams. Later, in the cave of Hira, the angel asked him to read.
+    - id: sort
+      title: Says, or added?
+      minutes: 10
+      blocks:
+        - type: sort
+          id: lines
+          evidence: guided
+          prompt: Which lines can go on the map as what a source says?
+          categories:
+            - { id: says, label: "The source says" }
+            - { id: added, label: "Added: not in the source" }
+          items:
+            - { id: s1, text: "Verse 1:6 asks to be shown the straight path.", category: says, feedback: "These are the words of the request." }
+            - { id: s2, text: "Report 3 says the angel asked Prophet Muhammad to read.", category: says, feedback: "The card on report 3 says this." }
+            - { id: s3, text: "Report 3 names the cave of Hira.", category: says, feedback: "The card gives the name." }
+            - { id: s4, text: "The people who ask in verse 1:6 are standing in a crowd.", category: added, feedback: "Nothing in verse 1:5 or 1:6 says where they stand." }
+            - { id: s5, text: "The cave was dark when the angel came.", category: added, feedback: "The card says nothing about light or dark." }
+          after: "A source says these: the request for the straight path, the angel asking Prophet Muhammad to read, and the name of the cave, Hira. The crowd and the darkness are added."
+          hint: "For each line, ask which card you could point to for every part of it."
+        - type: choice
+          id: fix
+          evidence: guided
+          prompt: "A draft line reads: Report 3 says the angel came on a cold night. What is the fair repair?"
+          options:
+            - { id: remove, text: "Say only that the angel came to the cave and asked him to read.", correct: true, feedback: "Yes. This keeps to the card and drops the weather." }
+            - { id: keep, text: "Keep the cold night, and add that most people would agree.", feedback: "Agreement does not put a detail into the report." }
+            - { id: verse, text: "Move the line under verse 1:6, so that it has a source.", feedback: "Verse 1:6 says nothing about a cold night either." }
+          unsure: "Which words in the line can you find on a card?"
+          hint: "Ask where each part of the line came from."
+    - id: map
+      title: Draw the map
+      minutes: 5
+      blocks:
+        - type: example
+          title: A worked line
+          setup: "A line on the map can read like this."
+          moves:
+            - { label: Source, text: "Verse 1:6" }
+            - { label: The source says, text: "A request to be shown the straight path." }
+            - { label: I wonder, text: "How would a person notice that they need to ask?" }
+        - type: teachback
+          id: map
+          prompt: "Draw or describe your map with at least two sourced lines, and one idea of your own clearly marked."
+          model: |
+            Line 1, verse 1:6: the source says a request is made to be shown the straight path. Line 2, report 3 in Sahih al-Bukhari: the source says the angel asked Prophet Muhammad to read in the cave of Hira. My idea, marked "I wonder": what did it mean to him to be asked to read?
+          criteria:
+            - "Every source line names a verse or report."
+            - "Nothing is added inside a \"the source says\" line."
+            - "My own idea starts with \"I infer\" or \"I wonder\"."
+  product: "A one-page guidance map with a source for every line."
+  self_check:
+    - "Each line shows where it comes from."
+    - "I can point to the words behind every \"the source says\"."
+    - "My own ideas are marked."
+  paper: |
+    Write the five lines from the sorting task on slips. Put them in two piles, "The source says" and "Added: not in the source". Then draw the map by hand with the first pile and one marked idea.
+checks:
+  a:
+    id: is-g08.u1.ca
+    title: Check A
+    items:
+      - id: is-g08.u1.ca.1
+        goal: is-g08.u1.o1
+        kind: recall
+        rationale: "Shows the learner remembers what the request in verse 1:6 asks, taught in lesson 1."
+        type: choice
+        prompt: What is asked for in verse 1:6?
+        options:
+          - { id: path, text: "To be shown the straight path.", correct: true, feedback: "Yes. This is the request." }
+          - { id: rich, text: "To be given more to spend on others.", feedback: "Spending is mentioned in verse 2:3, not asked for in verse 1:6." }
+          - { id: names, text: "To learn the names of many paths.", feedback: "The request is to be shown one path, the straight one." }
+        unsure: "What did the speakers want to happen?"
+        hint: "Ask what kind of help the words request."
+      - id: is-g08.u1.ca.2
+        goal: is-g08.u1.o3
+        kind: meaning
+        rationale: "Shows the learner can say what verse 42:51 does and does not tell, taught in lesson 3."
+        type: choice
+        prompt: "Verse 42:51 mentions a veil. What can you honestly say from the verse alone?"
+        options:
+          - { id: named, text: "It names speaking from behind a veil, without describing the veil.", correct: true, feedback: "Yes. The verse names it and says no more about it." }
+          - { id: cloth, text: "It tells us the veil is a cloth that hangs in a room.", feedback: "No material or room is mentioned." }
+          - { id: only, text: "It says this is the only way Allah speaks to people.", feedback: "The verse also names revelation and a sent messenger." }
+        unsure: "Which words of the verse are about the veil?"
+        hint: "Ask what the verse says about the veil and what it leaves unsaid."
+      - id: is-g08.u1.ca.3
+        goal: is-g08.u1.o2
+        kind: source
+        show: "h:bukhari-3-g08"
+        rationale: "Shows the learner can order events from the account in lesson 2."
+        type: order
+        prompt: "Report 3 includes these events. Put them in order."
+        items:
+          - { id: dreams, text: "Good dreams come true." }
+          - { id: angel, text: "In the cave, the angel asks Prophet Muhammad to read." }
+          - { id: home, text: "He goes home to Khadijah." }
+        orders:
+          - [dreams, angel, home]
+        why: "The report begins with the dreams, then tells of the cave, then of the return home."
+        hint: "Ask what the report calls the beginning, then where he went after the cave."
+      - id: is-g08.u1.ca.4
+        goal: is-g08.u1.o4
+        kind: apply
+        rationale: "Shows the learner can match a claim to the verse that says it, taught in lesson 4."
+        type: choice
+        prompt: "A pupil wants a verse that speaks of good news for believers who do good works. Which should the pupil use?"
+        options:
+          - { id: s17, text: "Verse 17:9", correct: true, feedback: "Yes. Verse 17:9 speaks of good news and a great reward." }
+          - { id: s2, text: "Verse 2:185", feedback: "It speaks of guidance, proofs and the Criterion, not of this good news." }
+          - { id: s10, text: "Verse 10:57", feedback: "It speaks of exhortation, healing, guidance and mercy." }
+        unsure: "Recall what each verse says it does."
+        hint: "Ask which verse you read spoke about a reward."
+      - id: is-g08.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Shows the learner can apply the unit's repair, not adding details, in a new setting."
+        type: choice
+        prompt: "A notice says: The hall is open on Tuesdays. A pupil writes: The hall is open on Tuesdays, with free drinks. What is the best response?"
+        options:
+          - { id: split, text: "Report the opening day, and mark the drinks as not in the notice.", correct: true, feedback: "Yes. It keeps what the notice says apart from what was added." }
+          - { id: accept, text: "Accept both, since a friendly place would likely offer drinks.", feedback: "Likely is a guess. The notice says nothing about drinks." }
+          - { id: deny, text: "Say there are certainly no drinks, since the notice omits them.", feedback: "Silence in a notice does not prove there are none. You do not know." }
+        unsure: "Which parts can you find in the notice itself?"
+        hint: "Ask what you know from the notice and what you do not."
+  b:
+    id: is-g08.u1.cb
+    title: Check B
+    items:
+      - id: is-g08.u1.cb.1
+        goal: is-g08.u1.o2
+        kind: recall
+        rationale: "Shows the learner recalls where the angel came in report 3, taught in lesson 2."
+        type: choice
+        prompt: "According to report 3, where was Prophet Muhammad when the angel came?"
+        options:
+          - { id: hira, text: "In the cave of Hira.", correct: true, feedback: "Yes. The report names it." }
+          - { id: home, text: "At home with Khadijah.", feedback: "He went home after the meeting." }
+          - { id: market, text: "In the market of the town.", feedback: "No market appears in the report." }
+        unsure: "Follow the report from the start. Where was he before he went home?"
+        hint: "Ask where the report places him before he goes home."
+      - id: is-g08.u1.cb.2
+        goal: is-g08.u1.o1
+        kind: meaning
+        rationale: "Shows the learner can tell knowing about from being guided, taught in lesson 1."
+        type: choice
+        prompt: Which is an example of being guided, rather than only knowing about?
+        options:
+          - { id: walk, text: "A ranger shows you the next turn and you take it.", correct: true, feedback: "Yes. You are shown the way and follow it." }
+          - { id: list, text: "You can name each tree in the park from a poster.", feedback: "This is knowing about the park." }
+          - { id: map, text: "You have read how long the park trail is.", feedback: "That is a fact about the trail. Is anyone showing you the way?" }
+        unsure: "In which case does someone go along a way with help?"
+        hint: "Ask which person is shown where to go."
+      - id: is-g08.u1.cb.3
+        goal: is-g08.u1.o4
+        kind: source
+        show: "q:10:57"
+        rationale: "Shows the learner can read a verse and report its contents, taught in lesson 4."
+        type: choice
+        prompt: "Which statement keeps to verse 10:57?"
+        options:
+          - { id: heal, text: "It speaks of a healing for what is in hearts.", correct: true, feedback: "Yes. The verse uses these words, as a balm for what is in the breasts." }
+          - { id: cure, text: "It says no believer will ever fall ill.", feedback: "The verse says nothing of the kind." }
+          - { id: few, text: "It addresses only people who are already scholars.", feedback: "It opens by addressing all people." }
+        unsure: "Read the translation again and find each idea."
+        hint: "Ask which statement you can support with a phrase from the verse."
+      - id: is-g08.u1.cb.4
+        goal: is-g08.u1.o3
+        kind: apply
+        rationale: "Shows the learner can check a summary of verse 42:51, taught in lesson 3."
+        type: sort
+        prompt: "A summary of verse 42:51 has these lines. Which belong to the verse?"
+        categories:
+          - { id: in, label: "In the verse" }
+          - { id: added, label: "Added by the writer" }
+        items:
+          - { id: a1, text: "Revelation is one way.", category: in, feedback: "The verse names it." }
+          - { id: a2, text: "A sent messenger is one way.", category: in, feedback: "The verse names it too." }
+          - { id: a3, text: "The messenger speaks in a soft voice.", category: added, feedback: "No voice is described." }
+          - { id: a4, text: "The veil is as wide as the sea.", category: added, feedback: "The verse gives no size." }
+        hint: "Ask whether the verse says each part, or whether someone supplied it."
+      - id: is-g08.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Shows the learner can mark an inference, applying the unit's repair in a new case."
+        type: choice
+        prompt: "A museum label reads: A clay lamp was found in a house. Which sentence is honest as an addition?"
+        options:
+          - { id: mark, text: "I infer that someone may have used it to light the house.", correct: true, feedback: "Yes. It is marked as your own idea and it does not pretend to be on the label." }
+          - { id: fact, text: "The label says a child lit it every evening.", feedback: "The label says nothing about a child or evenings." }
+          - { id: hidden, text: "The lamp lit the house every night for years.", feedback: "This sounds like a fact, but the label gives no such information." }
+        unsure: "Which sentence shows the reader where the idea came from?"
+        hint: "Ask whether the reader can tell what came from the label."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }

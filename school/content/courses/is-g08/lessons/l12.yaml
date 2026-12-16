@@ -1,0 +1,141 @@
+id: is-g08.u3.l12
+unit: is-g08.u3
+number: 12
+slug: the-best-of-what-you-hear
+title: Two pieces of advice
+question: How can you listen and choose the best of what you hear?
+outcome:
+  id: is-g08.u3.o12
+  can: compare two pieces of advice by their reasons and sources
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: advice, term: advice, plain: "what someone suggests that you do or think" }
+  - { id: reason, term: reason, plain: "what someone gives to show why their advice makes sense" }
+sources: ["q:39:17-18"]
+
+steps:
+  - id: open
+    title: Two voices
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Maryam is preparing a short talk about a verse. Huda says, "Read the whole passage first, so you know what your line is about." Nasir says, "Just use the line. It sounds lovely."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Maryam compare?
+        options:
+          - { id: reasons, text: "The reasons given for each piece of advice.", correct: true, feedback: "Yes. A reason can be looked at and checked." }
+          - { id: voice, text: "Which friend spoke with more warmth.", feedback: "Warmth is welcome, but it does not show which advice will serve the talk." }
+          - { id: easy, text: "Which advice takes less time to follow.", feedback: "Time matters in planning. It does not show which advice is sound." }
+        unsure: "If both friends are kind, what else is there to look at?"
+        hint: "Ask each speaker: why?"
+
+  - id: read
+    title: Listen, then choose
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:39:17-18"
+        teach_heading: What these verses say
+        teach: |
+          These verses speak of people who turned away from worshipping false gods and turned to Allah, and give them good news. They describe those who hear what is said and follow the best of it. They say that Allah guides such people and that they have understanding.
+        applies: |
+          Pickthall's English says "advice". We use one idea: listen, then choose what is best. The verses give no list of steps for judging advice, so the steps below are ours.
+      - type: gloss
+        term: advice
+      - type: gloss
+        term: reason
+      - type: text
+        text: |
+          Listening comes first: let each person finish. Then ask three things. What is the reason? Where can it be checked? Is it about *this* case? Ibn Kathir's commentary says the people who follow the best are those who understand what they hear and act on it. The three questions are this course's own.
+      - type: example
+        title: A worked example
+        setup: "Two people advise Idris about mending a shared tool. One says, \"Glue it, I always do.\" One says, \"Check the label first; it says which glue holds metal.\""
+        moves:
+          - { label: Reasons, text: "A habit on one side. The label on the other." }
+          - { label: Can it be checked, text: "The label can be read by anyone." }
+          - { label: Is it about this case, text: "The label is for the glue, and the tool is metal." }
+          - { label: Choice, text: "Read the label first. Thank the first person for helping." }
+
+  - id: compare
+    title: Weigh the advice
+    minutes: 3
+    blocks:
+      - type: compare
+        title: Advice for Maryam's talk
+        columns: [Huda, Nasir]
+        rows:
+          - { label: The advice, cells: ["Read the whole passage first.", "Just use the line."] }
+          - { label: The reason, cells: ["So you know what the line is about.", "It sounds lovely."] }
+      - type: choice
+        id: weigh
+        evidence: guided
+        prompt: Which advice is stronger for a talk about what the verse means, and why?
+        options:
+          - { id: huda, text: "Huda's, because her reason is about what the line means.", correct: true, feedback: "Yes. The talk is about meaning, and her reason answers that need." }
+          - { id: nasir, text: "Nasir's, because a lovely line will keep people listening.", feedback: "A lovely line can hold attention. It does not tell Maryam what the line is about." }
+          - { id: both, text: "Both equally, because every piece of advice is a kindness.", feedback: "Both may be kindly meant. The passage speaks of following the best of what is heard." }
+        unsure: "What is Maryam's talk meant to explain?"
+        hint: "Ask which reason helps with the job Maryam has."
+
+  - id: repair
+    title: Keep what is good
+    minutes: 2
+    blocks:
+      - type: choice
+        id: keep
+        evidence: guided
+        prompt: Nasir's advice was not chosen for the meaning. What is a fair thing to do with it?
+        options:
+          - { id: use, text: "Keep his idea that the talk should be pleasant to hear, after checking the meaning.", correct: true, feedback: "Yes. One part of advice can be good even when another part is weak." }
+          - { id: drop, text: "Say that Nasir does not understand, and ignore anything else he suggests.", feedback: "That judges the person. One weak reason says nothing about everything he will ever say." }
+          - { id: hide, text: "Pretend to follow it, so that he does not feel his idea was left out.", feedback: "Pretending is not honest. You can thank him and explain your choice." }
+        unsure: "Is there anything useful in what Nasir said?"
+        hint: "Weigh the advice, not the person."
+      - type: safety
+        title: Advice that can hurt
+        text: |
+          Some advice can harm you: to hide an injury, to meet someone in secret, to do something unsafe. Do not weigh it alone. Tell a trusted adult straight away.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Bilal has a new bean plant. His uncle says, "Water it every morning. My plants are very green." The seed packet for this plant says, "Water when the top of the soil is dry."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which advice should Bilal follow, and why?
+        options:
+          - { id: packet, text: "The packet's, since it is written for this plant and he can check the soil.", correct: true, feedback: "Yes. The reason fits this case and can be checked each day." }
+          - { id: uncle, text: "His uncle's, since green plants show that the method suits any plant.", feedback: "The uncle's plants may be a different kind, in different soil. Green there does not settle it here." }
+          - { id: more, text: "His uncle's, since doing more for a plant shows that he cares for it.", feedback: "Caring is good, but too much water can harm a plant. Look at what the reason is about." }
+        reason:
+          prompt: What should Bilal say to his uncle?
+          options:
+            - { id: thank, text: "Thank him, and say what the packet says for this plant.", correct: true, feedback: "Yes. It is honest and respectful." }
+            - { id: wrong, text: "Tell him that his plants are green only by luck.", feedback: "Bilal does not know that. His uncle may water plants that need it." }
+            - { id: quiet, text: "Agree with him, and then forget about the plant.", feedback: "Agreeing without meaning it helps neither of them, nor the plant." }
+        unsure: "Which reason is about Bilal's own plant?"
+        hint: "Ask of each: what is this advice based on, and does it fit this case?"
+        retry:
+          prompt: "Another one. For a cake sale, a friend says, \"No need for an ingredient card; nobody reads them.\" The organiser's sheet says, \"Every food needs a card listing what is in it.\""
+          options:
+            - { id: card, text: "Write the card, since the sheet is the rule for this sale.", correct: true, feedback: "Yes. It comes from those running the sale, and people with allergies may need it." }
+            - { id: skip, text: "Skip the card, since your friend has been to many sales.", feedback: "Past sales do not change what this sheet asks for." }
+            - { id: later, text: "Write a card only if a buyer complains about the food.", feedback: "By then someone may already have eaten something that harms them." }
+
+recall:
+  - { id: is-g08.u3.l12.r1, q: "How does 39:18 describe the people it praises for listening?", a: "They hear what is said and follow the best of it. The verse says Allah guides them and that they have understanding." }
+  - { id: is-g08.u3.l12.r2, q: "What three things can you ask about a piece of advice?", a: "What is the reason? Where can it be checked? Is it about this case? These steps are this course's, not the verse's." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns. Invent two pieces of advice about a shared job, each with a reason. Under each column answer: What is the reason? Where can it be checked? Is it about this case? Circle the one you would follow and write one kind sentence to the other adviser.

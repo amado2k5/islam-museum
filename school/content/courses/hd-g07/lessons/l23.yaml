@@ -1,0 +1,163 @@
+id: hd-g07.u6.l23
+unit: hd-g07.u6
+number: 23
+slug: the-nearer-door
+title: The nearer door
+question: Whom do you start with?
+outcome:
+  id: hd-g07.u6.o3
+  can: retell the report about two neighbours and the nearer door
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
+terms:
+  - { id: nearer, term: nearer, plain: "closer than the other one" }
+  - { id: retell, term: retell, plain: "say again in your own words, keeping what was said" }
+sources: ["h:bukhari-6020"]
+
+steps:
+  - id: open
+    title: One plate, two doors
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hana and her father have baked flat bread. There is one spare plate of it. Two families live close by: one across the landing and one up two flights of stairs. Hana asks, "We like them both. Which do we take it to?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: With only one plate, how might they choose?
+        options:
+          - id: near
+            text: Start with the family whose door is nearer to their own door.
+            correct: true
+            feedback: "Yes. A report answers a question very like Hana's, and you will read it now."
+          - id: liked
+            text: Start with the family they have known for the longer time.
+            feedback: "Knowing someone long is a fine thing. The story gives no such fact, and the report you will read points to something else."
+          - id: large
+            text: Start with the family that has more people living at home.
+            feedback: "That could matter in real life, but the story does not say which home has more. Read what the report picks."
+        unsure: "Think about what is different between the two families in this story."
+        hint: "Ask which fact the story gives that separates the two."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-6020"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6020), narrated by Aishah, says that she asked which of two neighbours she should send a gift to. She was told: the one whose door is nearer to you.
+        applies: |
+          The report answers one question about a gift and two neighbours. It is not a rule for emergencies or for every need: someone in trouble farther away may need help first. It does not say that a neighbour farther off has no claim on your kindness.
+      - type: gloss
+        term: nearer
+      - type: gloss
+        term: retell
+      - type: figure
+        asset: hd-g07-u6-two-doors
+      - type: text
+        text: |
+          Notice what the answer measures: the *door*. A door is where you meet, where you hear a knock and where a plate is handed over.
+
+          Hana likes both families, and that need not change. The question is only where one plate goes first. When there is enough for both, you do not need to choose at all.
+
+          To retell a report, keep its three parts: who had the question, what was asked and what was answered. Then add nothing of your own.
+      - type: example
+        title: A worked example
+        setup: "A family has one spare jar. One neighbour's door is beside theirs. Another's is at the end of the road."
+        moves:
+          - { label: The choice, text: "One gift, two neighbours." }
+          - { label: The clue, text: "Which door is nearer to the family's door?" }
+          - { label: The answer, text: "The door beside theirs, so the jar starts there." }
+      - type: safety
+        title: At the door
+        text: |
+          Take nothing to any door, and visit no home, unless a parent or carer agrees. A near door does not make a stranger safe.
+
+  - id: try
+    title: Retell it
+    minutes: 4
+    blocks:
+      - type: order
+        id: retell
+        evidence: guided
+        prompt: Put the parts of the report in order to retell it.
+        items:
+          - { id: two, text: "Aishah had two neighbours and a gift to send." }
+          - { id: ask, text: "She asked which of the two to send it to." }
+          - { id: answer, text: "She was told to choose the one whose door was nearer to her." }
+        orders:
+          - [two, ask, answer]
+        why: "First comes the situation, then the question about it, then the answer to the question."
+        hint: "Ask which part must happen before a question can be asked."
+      - type: choice
+        id: faithful
+        evidence: guided
+        prompt: Which retelling keeps to the report?
+        options:
+          - id: keep
+            text: "For a gift and two neighbours, start with the one whose door is nearer."
+            correct: true
+            feedback: "Yes. It keeps the gift, the two neighbours and the door."
+          - id: only
+            text: "Give gifts to your nearest neighbour and not to any of the others."
+            feedback: "This adds a ban that the report does not contain. It answers which of two, for a gift."
+          - id: poor
+            text: "For a gift and two neighbours, start with the one who has less."
+            feedback: "Caring about need is good, but this report names the nearer door."
+        unsure: "Which words of the report tell you how to choose?"
+        hint: "Ask whether each sentence adds something or swaps something."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "The far neighbour is not really my neighbour" is a mistake. The report helps you decide where to start. It does not tell you to stop there.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Tariq and his mother have one gift. The Rahman family's garden touches theirs, but the Rahmans' door is far round the corner. The Silva family's door is a few steps across the path. Following the report, where do they start?"
+        options:
+          - id: silva
+            text: With the Silvas, whose door is a few steps away from Tariq's door.
+            correct: true
+            feedback: "Yes. The report measures by the door."
+          - id: rahman
+            text: With the Rahmans, whose garden runs right alongside Tariq's garden.
+            feedback: "Their land is close, but the report speaks of the nearer door."
+          - id: neither
+            text: With neither family, until there are two gifts so that both get one.
+            feedback: "Two gifts would be kind, but with one the report already answers where to start."
+        reason:
+          prompt: Why is that where they start?
+          options:
+            - { id: door, text: "The report's answer goes by which door is nearer.", correct: true, feedback: "Yes. That is the measure it gives." }
+            - { id: land, text: "The report's answer goes by whose land touches yours.", feedback: "Land is not mentioned. Look for the word door." }
+            - { id: more, text: "The report's answer goes by who gave you a gift last.", feedback: "Nothing about earlier gifts appears in it." }
+        unsure: "Compare the two doors, and leave the gardens aside for a moment."
+        hint: "Ask what the report measures."
+        retry:
+          prompt: "Another one. Maya and her uncle have one spare bowl of fruit. A friend's family lives three streets away. A family they hardly know has the door next to theirs. Going by the report, where does the bowl start?"
+          options:
+            - { id: next, text: "At the door next to theirs.", correct: true, feedback: "Yes. It is the nearer door, even though they know that family less." }
+            - { id: friend, text: "At the friend's family.", feedback: "Friendship is good, but this report picks the nearer door." }
+            - { id: wait, text: "At no door until they know both.", feedback: "The report does not set that condition. An adult goes with her." }
+
+recall:
+  - { id: hd-g07.u6.l23.r1, q: "What did Aishah ask, according to Sahih al-Bukhari (number 6020)?", a: "Which of two neighbours she should send a gift to." }
+  - { id: hd-g07.u6.l23.r2, q: "What answer was she given?", a: "To the one whose door was nearer to her." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw your own made-up path with three doors. Mark one as "our door". Count the steps to the other two and circle the nearer one. Then retell the report to yourself in two sentences without looking.

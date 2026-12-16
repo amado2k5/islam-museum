@@ -1,0 +1,116 @@
+id: is-g08.u7.l27
+unit: is-g08.u7
+number: 27
+slug: big-words
+title: Big words
+question: Why is a promise or an oath no proof of quality?
+outcome:
+  id: is-g08.u7.o27
+  can: ask for evidence in place of big words, and say what the report on swearing adds
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: oath, term: oath, plain: "a solemn statement in which a person swears, for example by Allah, that something is so" }
+  - { id: evidence, term: evidence, plain: "information that helps show whether a claim is true, such as what you observe, measure, a reliable record or what a trustworthy person reports" }
+sources: ["h:bukhari-2087"]
+
+steps:
+  - id: open
+    title: A very sure seller
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a made-up stall, a seller holds up a water bottle. "It never leaks," the seller says. "I swear it! I promise you!" The bottle is empty, and its lid is in the seller's other hand.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do the seller's strong words show about the bottle?
+        options:
+          - { id: sure, text: "The seller says it never leaks, but no test is shown here.", correct: true, feedback: "Yes. You know what was said. The story does not tell you what the seller intends, or whether the bottle was tested before." }
+          - { id: dry, text: "That it will not leak, since the seller has sworn to it.", feedback: "An oath is words. The story shows no water in the bottle and no closed lid, so you have not seen it hold." }
+          - { id: leak, text: "That it surely leaks, since honest sellers never swear.", feedback: "Strong words do not show a fault either. The bottle may be fine. No test is shown here, so you cannot tell." }
+        unsure: "What did you hear, and what did you watch happen to the bottle?"
+        hint: "Keep what was said apart from what was shown."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-2087"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 2087), narrated by Abu Hurayrah, says that swearing may get goods sold, but it takes away the blessing.
+        applies: |
+          The report warns sellers about using oaths to sell. From it we also take one point of our own: a sale that happens after an oath has shown that the buyer was persuaded, not that the goods are good.
+      - type: gloss
+        term: oath
+      - type: gloss
+        term: evidence
+      - type: text
+        text: |
+          A promise is about what someone will do. A claim says that something is so. Either can be sincere and still be mistaken. A seller may truly believe a bottle never leaks and never have carried it upside down.
+
+          So ask for something you can check. Can we fill it and turn it over? Can I see the part that wears out? What happens if it fails, and is that written down?
+
+          Asking is not calling anyone a liar. It is a polite way to find out what both people can see. If the thing cannot be checked, it is fair to say that you still do not know.
+      - type: example
+        title: A worked example
+        setup: "A seller says: \"These pens are the best. I promise they all write.\""
+        moves:
+          - { label: The claim, text: "All the pens write." }
+          - { label: The evidence needed, text: "A mark on paper from each pen." }
+          - { label: A polite request, text: "May I try the ones I am buying on a scrap of paper?" }
+
+  - id: try
+    title: Words or evidence
+    minutes: 4
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: A buyer wants to know whether a clock keeps good time. Which of these lets the buyer check, and which is only a strong statement?
+        categories:
+          - { id: check, label: "Something to check" }
+          - { id: words, label: "Strong words only" }
+        items:
+          - { id: c1, text: "\"Set it beside your watch and come back in an hour.\"", category: check, feedback: "The buyer can compare the two and see." }
+          - { id: c2, text: "\"I give you my word, it is never wrong.\"", category: words, feedback: "This gives nothing to look at or compare." }
+          - { id: c3, text: "\"Trust me, I have sold hundreds of good clocks.\"", category: words, feedback: "The buyer cannot check the number, and other clocks are not this one." }
+          - { id: c4, text: "\"Turn it over. You can see the battery and watch the hand move.\"", category: check, feedback: "The buyer can look. It shows that the clock is running, though not yet that it keeps time." }
+        hint: "Ask of each: after hearing this, what can the buyer do or see?"
+
+  - id: elsewhere
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A stallholder offers a padlock with a key and says, "I swear this is the strongest lock here. It works every time."
+      - type: choice
+        id: lock
+        evidence: independent
+        prompt: You want to know whether the key opens and closes this lock. What is the best reply?
+        options:
+          - { id: try, text: "\"May I close it and open it with that key?\"", correct: true, feedback: "Yes. It politely asks to check the very thing you want to know, on the very item." }
+          - { id: swear, text: "\"Will you swear it again, so that I can be certain?\"", feedback: "A second oath adds more words and no evidence. The report also warns about swearing to sell." }
+          - { id: others, text: "\"Have other people bought these locks from you?\"", feedback: "Sales show that people paid. They do not show how this lock and key work together." }
+        unsure: "Which reply ends with you seeing something happen?"
+        hint: "Name what you want to know. Then ask which reply would show it."
+        retry:
+          prompt: "Another one. A seller promises that a jacket is warm and that its zip runs smoothly. You want to know about the zip. What is the best reply?"
+          options:
+            - { id: zip, text: "\"May I run the zip up and down?\"", correct: true, feedback: "Yes. You test the part in question yourself." }
+            - { id: promise, text: "\"Do you promise that the zip is good?\"", feedback: "The seller has already promised. Another promise lets you see nothing new." }
+            - { id: label, text: "\"Is this a popular jacket this winter?\"", feedback: "Being popular says nothing about the zip on this jacket." }
+
+recall:
+  - { id: is-g08.u7.l27.r1, q: "What does the report in Bukhari 2087 say about swearing to sell goods?", a: "It may get the goods sold, but it takes away the blessing." }
+  - { id: is-g08.u7.l27.r2, q: "What can you ask for when a seller uses big words?", a: "Evidence about the thing itself: a chance to see it, test it safely or read what is written about it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three big claims a seller might make about a made-up object, such as a bag or a ruler. Beside each, write one safe way to check it. Put a star beside any claim that you cannot check on the spot.

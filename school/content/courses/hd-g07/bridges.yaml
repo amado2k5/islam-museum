@@ -1,0 +1,90 @@
+intro: "Four short cards for anyone who would like a quick reminder. Each takes about two minutes and asks one question. You can skip a card or come back to it. Nothing is marked."
+cards:
+  - id: hd-g07.bridge.hadith
+    title: "What a hadith is"
+    minutes: 2
+    idea: "A **hadith** is a report of what Prophet Muhammad said, did or approved. It was passed on by people, called narrators, and written into books called collections. It is not the same as the Qur'an."
+    question:
+      id: hadith
+      prompt: "Which of these is a hadith?"
+      options:
+        - id: report
+          text: "A report of something Prophet Muhammad said, passed on by narrators."
+          correct: true
+          feedback: "Yes. A report, passed on by people, about what he said, did or approved."
+        - id: verse
+          text: "A verse of the Qur'an, cited by chapter and verse."
+          feedback: "That is the Qur'an. A hadith is a report about Prophet Muhammad."
+        - id: saying
+          text: "Any wise saying that people often repeat."
+          feedback: "A wise saying may not be a report about him at all. Ask who said it and where it is recorded."
+      unsure: "Is it about Prophet Muhammad, and did someone pass it on?"
+      hint: "Look for who the words are about."
+    example: "A lesson may say \"A report in Sahih al-Bukhari, number 6019\". That is a hadith in a collection."
+    used_in: "Every unit."
+  - id: hd-g07.bridge.reference
+    title: "Reading a reference"
+    minutes: 2
+    idea: "A report is cited by its **collection**, its **number** and often its **narrator**. For example: Sahih Muslim 2625, narrated by Abu Dharr."
+    question:
+      id: reference
+      prompt: "In \"Sahih al-Bukhari 6014, narrated by Aishah\", what is Aishah?"
+      options:
+        - id: narrator
+          text: "The narrator: the person who passed the report on."
+          correct: true
+          feedback: "Yes. The collection is al-Bukhari's book and the number finds the report in it."
+        - id: book
+          text: "The name of the collection."
+          feedback: "The collection is Sahih al-Bukhari. Aishah is a person."
+        - id: page
+          text: "The number of the page."
+          feedback: "6014 is the report's number. Aishah is a person who passed it on."
+      unsure: "Which part names a book, which a number, which a person?"
+      hint: "One of them is a person."
+    example: "\"Sahih al-Bukhari 89, narrated by Umar\": al-Bukhari collected it and Umar narrated it."
+    used_in: "Units 2 to 4 and 8."
+  - id: hd-g07.bridge.people
+    title: "Narrator and compiler"
+    minutes: 2
+    idea: "A **narrator** passed a report on. A **compiler** gathered reports into a book. Al-Bukhari and Muslim were compilers, who lived long after the first narrators."
+    question:
+      id: people
+      prompt: "Who was a compiler?"
+      options:
+        - id: bukhari
+          text: "Al-Bukhari, who gathered reports into a book."
+          correct: true
+          feedback: "Yes. He collected reports that others had narrated."
+        - id: umar
+          text: "Umar, who took turns with a neighbour to learn."
+          feedback: "In that report Umar is a narrator: he tells what happened."
+        - id: neighbour
+          text: "The neighbour who brought Umar the news."
+          feedback: "The neighbour shared news. That report does not say he made a book."
+      unsure: "Who made a book, and who told what happened?"
+      hint: "A compiler gathers."
+    example: "Sahih Muslim 2625 is narrated by Abu Dharr and collected by Muslim."
+    used_in: "Units 3 and 4."
+  - id: hd-g07.bridge.check
+    title: "Check before you pass it on"
+    minutes: 2
+    idea: "If you are not sure something is true, or where it came from, check before you pass it on. The Qur'an tells believers to check news brought by a wrongdoer (49:6)."
+    question:
+      id: check
+      prompt: "A friend shows you a saying with no source. What fits?"
+      options:
+        - id: ask
+          text: "Ask where it is from, and check or ask someone who knows before passing it on."
+          correct: true
+          feedback: "Yes. That is careful, and it accuses nobody."
+        - id: share
+          text: "Pass it on, since it sounds good."
+          feedback: "Sounding good does not show where it came from."
+        - id: false
+          text: "Tell everyone it is definitely false."
+          feedback: "Having no source does not show that it is false. It shows that you do not know yet."
+      unsure: "Do you know where it came from?"
+      hint: "Think about what you know and what you do not."
+    example: "A poster says \"Prophet Muhammad said...\" with no collection or number. You ask for them."
+    used_in: "Units 1, 4 and 8."

@@ -1,0 +1,362 @@
+id: is-g08.u4
+number: 4
+slug: unit-4
+title: What people owe one another
+question: What does a community need from each person?
+intro: 'A community is made of small actions: a reply, a visit, a fair turn, an honest word, a job that somebody really does. In this unit you read what some reports and verses say, keep that apart from your own ideas, and plan a shared task. The unit describes these duties; it does not decide what any one person must do.'
+lessons:
+- is-g08.u4.l13
+- is-g08.u4.l14
+- is-g08.u4.l15
+- is-g08.u4.l16
+likely_error: Thinking that "someone else will do it" when a job belongs to everyone.
+repair: A shared job needs named people, a time and a check. Naming turns is not blaming anyone, and nobody should take on a job that is unsafe.
+summary_points:
+- A report in Sahih al-Bukhari (1240) names five rights of one Muslim over another. It does not say these are the only good acts.
+- A report (Bukhari 13) speaks of loving for your brother what you love for yourself. Ask what the other person needs before you act.
+- A report in Sahih Muslim (55) calls religion sincere good will. Honest advice avoids both flattery and public shaming.
+- 'Qur''an 5:2 tells believers to help one another in good, not in wrong. Our planning idea for a shared job: names, a time and a check.'
+key_visual: is-g08-u4-shared-job
+handout:
+  title: Shared job card
+  task: Choose a made-up shared job. Write what needs doing, who does each part, by when, and who checks. Then write what happens if one person is away. Add one sentence saying which part of your card is your own idea and not from a source.
+  needs: Paper and a pen.
+investigation:
+  id: is-g08.u4.inv
+  title: The ramp with no name on it
+  minutes: 20
+  brief: Dry leaves and paper cover the ramp into a made-up community hall. People walk past. No one has been asked to clear it. Build a plan that does not rely on "someone else".
+  steps:
+  - id: look
+    title: Who is affected?
+    minutes: 5
+    blocks:
+    - type: story
+      text: The ramp is used by a man in a wheelchair, a parent with a pushchair and pupils on their way to a class. A caretaker is in charge of the hall. Wet leaves can be slippery.
+    - type: sort
+      id: seen
+      evidence: guided
+      prompt: Which lines does the story tell you, and which are guesses?
+      categories:
+      - id: told
+        label: The story tells this
+      - id: guess
+        label: A guess
+      items:
+      - id: a
+        text: A caretaker is in charge of the hall.
+        category: told
+        feedback: The story says so.
+      - id: b
+        text: The caretaker does not care about the ramp.
+        category: guess
+        feedback: Nothing tells you what the caretaker knows or feels.
+      - id: c
+        text: Leaves and paper cover the ramp.
+        category: told
+        feedback: It is in the brief.
+      - id: d
+        text: The pupils dropped the paper.
+        category: guess
+        feedback: The story does not say who dropped it.
+      hint: Point to the words that say it. If there are none, it is a guess.
+  - id: wish
+    title: From wish to action
+    minutes: 5
+    blocks:
+    - type: choice
+      id: first
+      evidence: guided
+      prompt: You wish everyone a safe way in. What is a good first action?
+      options:
+      - id: tell
+        text: Tell the caretaker what you saw and ask how you may help.
+        correct: true
+        feedback: It informs the person in charge and offers help without taking over.
+      - id: sweep
+        text: Start sweeping at once with any tools you find in a back room.
+        feedback: You may use unsafe tools or go where you should not. Ask first.
+      - id: post
+        text: Write that the hall does not look after its visitors.
+        feedback: It blames before asking and clears nothing.
+      unsure: Who is in charge, and what do they need to know?
+      hint: Pick the action that reaches the person responsible and keeps you safe.
+    - type: safety
+      title: Safety first
+      text: Do not touch glass, sharp objects or chemicals, and do not work near a road. Work only with an adult's agreement.
+  - id: plan
+    title: Name, time and check
+    minutes: 10
+    blocks:
+    - type: example
+      title: A worked example
+      setup: 'A plan for a different job: refilling a shared water jug.'
+      moves:
+      - label: Who
+        text: Huda fills it; Omar takes over if Huda is away.
+      - label: When
+        text: Before the class at five.
+      - label: Check
+        text: The teacher looks as the class begins.
+    - type: teachback
+      id: plan
+      prompt: Write your plan for the ramp. Name made-up people or roles, a time, a check and what happens if someone is away.
+      model: I tell the caretaker today. If the caretaker agrees, two volunteers with an adult sweep the leaves and pick up the paper with suitable tools before the four o'clock class. The caretaker checks the ramp at ten to four. If a volunteer is away, the adult asks another.
+      criteria:
+      - It names who does each part and by when.
+      - It names who checks and what happens if someone is away.
+      - It includes an adult and accuses nobody.
+    - type: choice
+      id: missed
+      evidence: independent
+      prompt: At ten to four the ramp is still covered. What does a fair check lead to?
+      options:
+      - id: fix
+        text: Tell the caretaker, ask what got in the way and agree who does it now.
+        correct: true
+        feedback: The check serves the job and the people who use the ramp.
+      - id: name
+        text: Tell everyone which volunteer failed, so that it will not happen again.
+        feedback: This shames before anyone knows why, and the ramp is still covered.
+      - id: leave
+        text: Say nothing, because the plan was already agreed and written down.
+        feedback: A written plan does not clear a ramp. The check is for acting on a gap.
+      unsure: What is the check for?
+      hint: Choose what gets the ramp safe without judging anyone.
+      retry:
+        prompt: The person meant to water a shared plant was away and nobody did it. What next?
+        options:
+        - id: cover
+          text: Tell the person in charge and agree a stand-in for next time.
+          correct: true
+          feedback: You repair the gap without blame.
+        - id: angry
+          text: Tell others that the person cannot be trusted with any job.
+          feedback: One absence does not show that, and it shames them.
+        - id: same
+          text: Keep the same list and expect it to work next time.
+          feedback: The same gap can happen again without a stand-in.
+  product: A one-page plan for the ramp with names or roles, a time, a check and a stand-in.
+  self_check:
+  - My plan separates what the story tells from what I guessed.
+  - Every part has a named person or role and a time.
+  - Someone checks, and there is a stand-in.
+  - An adult is involved and nobody is blamed.
+  paper: 'Draw the ramp. On the back make three columns: who, by when, who checks. Fill them in, add a stand-in and write one thing you still do not know.'
+checks:
+  a:
+    id: is-g08.u4.ca
+    title: Check A
+    items:
+    - id: is-g08.u4.ca.1
+      goal: is-g08.u4.o1
+      kind: recall
+      rationale: Recall of the five in the report, lesson 13.
+      type: choice
+      prompt: Which list matches the five rights in the report in Sahih al-Bukhari, number 1240?
+      options:
+      - id: a
+        text: Return the greeting, visit the sick, follow funerals, accept invitations, reply to sneezes.
+        correct: true
+        feedback: These are the five the report names.
+      - id: b
+        text: Return the greeting, visit the sick, lend money, accept invitations, reply to sneezes.
+        feedback: Lending money can help someone, but it is not one of the five here.
+      - id: c
+        text: Return the greeting, visit the sick, follow funerals, give gifts, reply to sneezes.
+        feedback: A gift can be kind. The report does not name it.
+      unsure: Picture the five fingers you listed them on.
+      hint: Say the list from memory before reading the choices.
+    - id: is-g08.u4.ca.2
+      goal: is-g08.u4.o2
+      kind: meaning
+      rationale: Meaning of wishing for others what you wish for yourself, lesson 14.
+      type: choice
+      prompt: You like being told clearly when a meeting moves. What does wishing the same for others look like?
+      options:
+      - id: tell
+        text: Make sure a member who missed the change hears it too.
+        correct: true
+        feedback: You give them what you would want in their place.
+      - id: keep
+        text: Hope that somebody has told them and get ready yourself.
+        feedback: The wish has not turned into any action.
+      - id: same
+        text: Give them your own seat, because you like that seat.
+        feedback: What you would want here is to be informed, not their having your seat.
+      unsure: Which need is the story about?
+      hint: 'Stand where the other person is: what would you want?'
+    - id: is-g08.u4.ca.3
+      goal: is-g08.u4.o3
+      kind: source
+      rationale: Reading the report on sincere good will, lesson 15.
+      show: h:muslim-55
+      type: choice
+      prompt: Which sentence says only what this report says?
+      options:
+      - id: to
+        text: Sincere good will is owed to several, including Muslims in general.
+        correct: true
+        feedback: The report names Allah, His Book, His Messenger, leaders and people in general.
+      - id: lead
+        text: Sincere good will is owed to leaders, and ordinary people are not included.
+        feedback: The report also names the people in general.
+      - id: speak
+        text: Every mistake must be pointed out as soon as you see it.
+        feedback: The report does not say this. It names to whom good will is owed.
+      unsure: Read the report's answer to the question 'To whom?'.
+      hint: Compare each sentence with the list of those named.
+    - id: is-g08.u4.ca.4
+      goal: is-g08.u4.o4
+      kind: apply
+      rationale: Planning a shared job, lesson 16.
+      type: choice
+      prompt: Four pupils share the job of putting out water cups on Sunday. Which plan is complete?
+      options:
+      - id: full
+        text: Lina and Adam set cups at ten; Zaid looks at five past.
+        correct: true
+        feedback: People, a time and a check are all there.
+      - id: time
+        text: The cups will be set out at ten by whoever arrives first.
+        feedback: There is a time, but no named person and no check.
+      - id: name
+        text: Lina and Adam will look after the cups on some Sunday.
+        feedback: There are names, but no clear time and no check.
+      unsure: Look for who, when and who checks.
+      hint: A plan that survives a forgetful morning has all three.
+    - id: is-g08.u4.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: the unit''s likely error, someone else will do it.'
+      type: choice
+      prompt: A shared garden gate is left unlatched and several members notice. There is an adult in charge. What is the best response?
+      options:
+      - id: tell
+        text: Tell the adult in charge yourself, without assuming another has.
+        correct: true
+        feedback: One definite message costs little and closes the gap.
+      - id: many
+        text: Do nothing, since so many people saw it that one will surely report it.
+        feedback: Each of them may think the same, so nobody reports it.
+      - id: accuse
+        text: Ask members one by one who left it open before telling anyone.
+        feedback: The gate still needs attention, and this looks for someone to blame.
+      unsure: What if each member thinks as you do?
+      hint: Ask which action does not depend on anyone else.
+  b:
+    id: is-g08.u4.cb
+    title: Check B
+    items:
+    - id: is-g08.u4.cb.1
+      goal: is-g08.u4.o1
+      kind: recall
+      rationale: Recall of the five, lesson 13.
+      type: sort
+      prompt: Which of these does the report in Sahih al-Bukhari, number 1240, name?
+      categories:
+      - id: named
+        label: Named in the report
+      - id: not
+        label: Not named there
+      items:
+      - id: g
+        text: Returning a greeting of peace
+        category: named
+        feedback: The report names it.
+      - id: m
+        text: Helping with homework
+        category: not
+        feedback: It can be kind, but the report does not name it.
+      - id: i
+        text: Accepting an invitation
+        category: named
+        feedback: The report names it.
+      - id: f
+        text: Following a funeral
+        category: named
+        feedback: The report names it.
+      - id: d
+        text: Holding a door open
+        category: not
+        feedback: A kindness outside this list.
+      hint: Say the five from memory first.
+    - id: is-g08.u4.cb.2
+      goal: is-g08.u4.o2
+      kind: meaning
+      rationale: Meaning of a fair action for another, lesson 14.
+      type: choice
+      prompt: You would want a fair chance to speak. A quiet member has not spoken. What fits that wish?
+      options:
+      - id: invite
+        text: Invite them to speak and accept it if they pass.
+        correct: true
+        feedback: It opens the chance and leaves the choice with them.
+      - id: force
+        text: Call on them and wait until they give a long answer.
+        feedback: A chance is not the same as being made to speak.
+      - id: guess
+        text: Speak for them, saying what you think they would say.
+        feedback: Their chance is now used by you.
+      unsure: Would you want to be offered, or made, to speak?
+      hint: A chance includes the choice to use it.
+    - id: is-g08.u4.cb.3
+      goal: is-g08.u4.o4
+      kind: source
+      rationale: Reading the helping sentence of 5:2 for a shared job, lesson 16.
+      show: q:5:2
+      type: choice
+      prompt: Friends ask you to help hide someone's bag as a joke that upsets them. Which use of this verse fits?
+      options:
+      - id: 'no'
+        text: It tells believers not to help one another in wrong, so weigh that before joining.
+        correct: true
+        feedback: The verse limits shared helping to what is good.
+      - id: 'yes'
+        text: It tells believers to help one another, so you should join any plan your friends make.
+        feedback: The same verse says not to help in sin and aggression.
+      - id: bag
+        text: It gives a rule about bags and jokes among school pupils.
+        feedback: The verse does not mention bags or jokes. We apply its general words with care.
+      unsure: 'Find both halves: help, and do not help.'
+      hint: Ask what limit the verse puts on joining in.
+    - id: is-g08.u4.cb.4
+      goal: is-g08.u4.o3
+      kind: apply
+      rationale: Choosing honest advice, lesson 15.
+      type: choice
+      prompt: A friend's recipe card leaves out an ingredient. They will copy it for the group tonight. What do you do?
+      options:
+      - id: tell
+        text: Tell them privately before tonight which ingredient is missing.
+        correct: true
+        feedback: True, useful and in time to fix it.
+      - id: nice
+        text: Say the card looks great and let the group find the gap later.
+        feedback: The friend loses the chance to mend it.
+      - id: post
+        text: Write in the group chat that your friend forgot an ingredient.
+        feedback: It informs people, but may shame the person who can simply fix it.
+      unsure: Who can fix the card, and by when?
+      hint: 'Check: true, useful, and heard by the right person.'
+    - id: is-g08.u4.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: a shared job in a new setting.'
+      type: choice
+      prompt: A team's shared online calendar has no one adding practice dates. Each member thinks another does. What should the team do?
+      options:
+      - id: turn
+        text: Agree who adds the dates, by which day, and who looks afterwards.
+        correct: true
+        feedback: This gives the job a person, a time and a check.
+      - id: more
+        text: Ask every member to add dates whenever they happen to think of it.
+        feedback: Nobody is in particular charge, and dates may be missed or doubled.
+      - id: wait
+        text: Wait for the member who uses the calendar most to notice.
+        feedback: Using it often does not mean they have agreed to fill it.
+      unsure: What has no one been asked to do?
+      hint: Look for a turn that somebody has actually accepted.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }

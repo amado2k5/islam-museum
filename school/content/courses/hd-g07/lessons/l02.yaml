@@ -1,0 +1,172 @@
+id: hd-g07.u1.l2
+unit: hd-g07.u1
+number: 2
+slug: carry-it-home
+title: Take it home
+question: What does passing on ask of a listener?
+outcome:
+  id: hd-g07.u1.o2
+  can: name what a listener does to pass something on, and which parts the report itself names
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
+terms:
+  - { id: delegation, term: delegation, plain: "a group sent to speak or ask on behalf of others" }
+  - { id: attend, term: attend, plain: "to give your full mind to what is being said" }
+  - { id: pass-on, term: pass on, plain: "to give to another person what you received" }
+sources: ["h:bukhari-87"]
+
+steps:
+  - id: open
+    title: A visit for others
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your class sends two pupils to the library to learn the rules for borrowing. The others wait in the classroom and will hear the rules only from these two.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do the two pupils need to do so that the class learns the rules?
+        options:
+          - id: keep
+            text: Take in the rules, keep hold of them, and tell the class what they heard.
+            correct: true
+            feedback: "Yes. Each step depends on the one before it."
+          - id: hear
+            text: Hear the rules once, and trust that the class will somehow find them out.
+            feedback: "The class hears only from these two. If they say nothing, nothing arrives."
+          - id: guess
+            text: Tell the class what they expect library rules usually say about borrowing.
+            feedback: "A guess may sound right, but it is not what was said in the library."
+        unsure: "Think about the class in the room. What do they receive if one step is left out?"
+        hint: "Ask what must happen between the library and the classroom."
+
+  - id: read
+    title: The visitors from far away
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-87"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 87), from Ibn Abbas and narrated by Abu Jamrah, says that a delegation from a distant tribe asked for something to do and to tell those at home. Prophet Muhammad told them what to do and what to avoid, and told them to remember it and tell those they had left behind.
+        applies: |
+          The report names two tasks: remember, and tell. This lesson adds a first step of its own, to attend, because it is hard to remember what you never took in.
+      - type: gloss
+        term: delegation
+      - type: gloss
+        term: attend
+      - type: gloss
+        term: pass-on
+      - type: text
+        text: |
+          Those at home were not there. What they learned from this visit would come through the people who were. So listening was not only for the visitors. Other people were waiting on what they would take home.
+
+          Notice that the two tasks in the report go together. A message that is remembered but never told stays with one person. A message that is told but not remembered well may arrive with parts missing.
+      - type: example
+        title: A worked example
+        setup: "A pupil hears the teacher say: \"Return the art boxes on Friday, lids on.\""
+        moves:
+          - { label: Attend, text: "She stops drawing and listens to the whole sentence." }
+          - { label: Remember, text: "She holds two details: Friday, and lids on." }
+          - { label: Tell, text: "She gives an absent classmate both details, and nothing she made up." }
+
+  - id: try
+    title: Where did it break?
+    minutes: 3
+    blocks:
+      - type: case
+        id: where
+        evidence: guided
+        prompt: "Three pupils were asked to tell others that the trip form is due on Wednesday. Choose a pupil and see what broke."
+        branches:
+          - id: a
+            label: Omar chatted while it was said
+            outcome: "Omar tells others that something is due soon. He did not take in which day."
+            follow:
+              type: choice
+              id: fix-a
+              prompt: Which step went wrong first for Omar?
+              options:
+                - { id: attend, text: "Attending, since the day never reached him.", correct: true, feedback: "Yes. He cannot keep or tell what he did not take in." }
+                - { id: tell, text: "Telling, since he spoke to the others.", feedback: "He did speak. The gap was already there before he spoke." }
+              unsure: "Did the day ever reach him?"
+              hint: "Ask what he took in while he was chatting."
+          - id: b
+            label: Lila listened but the day slipped away
+            outcome: "Lila heard Wednesday clearly. By lunch she could not say which day it was."
+            follow:
+              type: choice
+              id: fix-b
+              prompt: What would help Lila most?
+              options:
+                - { id: hold, text: "Saying it over or noting the day at once.", correct: true, feedback: "Yes. The day reached her; it now needs to be kept." }
+                - { id: louder, text: "Telling the others in a louder voice.", feedback: "A loud voice does not bring back a day she has lost." }
+              unsure: "Which step came after listening?"
+              hint: "Ask what she lost between hearing and telling."
+          - id: c
+            label: Jon remembered it and told nobody
+            outcome: "Jon can say Wednesday perfectly. The others never heard it from him."
+            follow:
+              type: choice
+              id: fix-c
+              prompt: What is still missing?
+              options:
+                - { id: say, text: "Telling those who need to hear it.", correct: true, feedback: "Yes. Remembering keeps it with him; telling moves it on." }
+                - { id: repeat, text: "Saying the day to himself again.", feedback: "He already knows it. The others still do not." }
+              unsure: "Who knows the day now?"
+              hint: "Ask who has it and who does not."
+
+  - id: repair
+    title: Keep the report apart
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A careful reply keeps two things apart. "The report says to remember and tell" is about the source. "Listen well first" is our own sensible advice. Both can be good, but only one is what the report says.
+
+          When you retell, you can say, "The report says" for the first kind and "I would add" for the second.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Sara is shown how to feed the class fish and asked to show the next pupil. What does passing this on ask of her?"
+        options:
+          - id: three
+            text: Watch closely, keep the steps in mind, and then show the next pupil.
+            correct: true
+            feedback: "Yes. She takes it in, keeps it and gives it on."
+          - id: own
+            text: Watch closely, then show the next pupil a method she likes better.
+            feedback: "That changes what she was asked to pass on. She could suggest her idea, and say it is hers."
+          - id: keep
+            text: Watch closely and keep the steps in mind until someone asks her.
+            feedback: "She was asked to show the next pupil. Keeping it to herself stops it there."
+        reason:
+          prompt: Why is all of that needed?
+          options:
+            - { id: chain, text: "The next pupil can only receive what Sara took in, kept and gave.", correct: true, feedback: "Yes. A gap at any step leaves a gap for the next person." }
+            - { id: loud, text: "The next pupil learns mostly from how sure Sara sounds when showing.", feedback: "Sounding sure does not make the steps right." }
+            - { id: first, text: "The next pupil could work it out alone if Sara gave only the first step.", feedback: "Some could guess, but then they are not receiving what Sara was shown." }
+        unsure: "Follow the steps from the teacher to the next pupil."
+        hint: "Ask what the next pupil would receive if one step were skipped."
+        retry:
+          prompt: "Another one. Ben is asked to take home a note about the new club time and tell his family. He heard it and kept it, but has not mentioned it. What is left?"
+          options:
+            - { id: tell, text: "Tell his family the time as he heard it.", correct: true, feedback: "Yes. Telling is the step that is missing." }
+            - { id: again, text: "Go over the time in his head once more.", feedback: "That helps him keep it, but his family still do not know." }
+            - { id: change, text: "Tell them an easier time to make it simple.", feedback: "A changed time is no longer what he was asked to pass on." }
+
+recall:
+  - { id: hd-g07.u1.l2.r1, q: "In the report of Sahih al-Bukhari (number 87), what did Prophet Muhammad tell the delegation to do with what they were given?", a: "To remember it and tell those they had left behind." }
+  - { id: hd-g07.u1.l2.r2, q: "What first step does this lesson add, and why?", a: "To attend, because it is hard to remember what you never took in. The report itself names remembering and telling." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three boxes labelled Attend, Remember and Tell. Invent a short notice about a class event. In each box, write what a pupil does at that step, and one way the step could fail. Put a star on the two boxes that the report itself names.

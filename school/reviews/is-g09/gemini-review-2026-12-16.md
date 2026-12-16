@@ -1,5 +1,7 @@
 # Gemini review of is-g09, 16 December 2026
 
+An AI review, not a review by a person. The reviewer was asked not to approve the course.
+
 The reviewer's findings as given. Model as shown in the chat window: "Hydrogen". The course PDF in three parts in one chat; after it reported part 3 cut off after 81 of 109 pages, the remaining 28 pages were sent and it states 346 of 346 pages read (the split copy has two extra part pages). Private chat addresses are removed; typed honorific signs and Arabic script in the answer are replaced by a marker. This is an AI review, not a human, scholarly or official approval.
 
 ---

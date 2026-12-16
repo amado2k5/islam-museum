@@ -1,0 +1,145 @@
+id: hd-g07.u4.l14
+unit: hd-g07.u4
+number: 14
+slug: two-narrators-of-the-neighbour-urging
+title: Two names, one teaching
+question: How can two companions report the same teaching?
+outcome:
+  id: hd-g07.u4.o2
+  can: compare two references for one teaching and say what is the same and what differs
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
+terms:
+  - { id: companion, term: Companion, plain: "a person who met Prophet Muhammad, believed in him and died a Muslim" }
+  - { id: compare, term: compare, plain: "set two things side by side and see what is the same and what differs" }
+sources: ["h:bukhari-6014", "h:bukhari-6015"]
+
+steps:
+  - id: open
+    title: A second name
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sana has noted a report about neighbours, narrated by Aishah. Then Bilal shows her a note with the same teaching and a different name: Abdullah ibn Umar. "One of us must have it wrong," says Sana.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Do two different narrators' names show that one note is wrong?
+        options:
+          - id: both
+            text: No. More than one person can pass on the same teaching.
+            correct: true
+            feedback: "Yes. A second name is not a clash. The next step is to look at each reference."
+          - id: one
+            text: Yes. A teaching can be passed on by only one narrator.
+            feedback: "Think of news in a class. Can two people each pass on the same news?"
+          - id: first
+            text: Yes, unless one narrator got it by copying the other.
+            feedback: "Nothing in the story says that anyone copied. Two people can pass on a teaching without that being the reason."
+        unsure: "Think of two classmates who each tell you the same announcement. Is one of them wrong?"
+        hint: "Ask whether passing something on stops another person from passing it on."
+
+  - id: read
+    title: Two reports side by side
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-6014"
+        teach_heading: The first report
+        teach: |
+          Sahih al-Bukhari, number 6014, narrated by Aishah, says that Jibril kept urging Prophet Muhammad to treat the neighbour well, until he thought that Jibril would make the neighbour an heir, someone with a share in what a person leaves at death.
+      - type: source
+        ref: "h:bukhari-6015"
+        teach_heading: The second report
+        teach: |
+          Sahih al-Bukhari, number 6015, narrated by Abdullah ibn Umar, gives the same teaching about Jibril urging good treatment of the neighbour.
+        applies: |
+          We compare only the references and the shared teaching. We do not guess how or when each narrator came to know it.
+      - type: gloss
+        term: companion
+      - type: gloss
+        term: compare
+      - type: text
+        text: |
+          Aishah and Abdullah ibn Umar are both Companions. Each is named as a narrator of this teaching. The collection gives each telling its own number, so a reader can find either one.
+
+          This matters when you trace a saying. If you know one reference and someone shows you another name, do not throw either away. Write both down, each with its number, and read what each report says before you decide that they give the same teaching. Two reports on one theme are not always the same report, so reading comes before matching.
+      - type: example
+        title: A worked example
+        setup: "Compare the two references one part at a time."
+        moves:
+          - { label: Collection, text: "Both are in Sahih al-Bukhari. Same." }
+          - { label: Number, text: "6014 and 6015. Different." }
+          - { label: Narrator, text: "Aishah and Abdullah ibn Umar. Different." }
+          - { label: Teaching, text: "Jibril's urging about the neighbour. Shared." }
+
+  - id: try
+    title: Same or different?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: same-different
+        evidence: guided
+        prompt: Compare reports 6014 and 6015. Which of these are the same for both, and which differ?
+        categories:
+          - { id: same, label: Same for both }
+          - { id: differ, label: Differs }
+        items:
+          - { id: who, text: "The narrator", category: differ, feedback: "One is Aishah and the other is Abdullah ibn Umar." }
+          - { id: work, text: "The collection", category: same, feedback: "Both are in Sahih al-Bukhari." }
+          - { id: digits, text: "The number", category: differ, feedback: "6014 and 6015 point to two places." }
+          - { id: core, text: "The teaching about Jibril and the neighbour", category: same, feedback: "Both give this teaching." }
+        hint: "Take one part at a time and read it from each reference."
+
+  - id: repair
+    title: Keep both references
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Two references are not two rival answers. Do not mix them into "6014, narrated by Ibn Umar": that joins the number of one to the narrator of the other. Keep each number with its own narrator.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A club file has Note 4, from Hana: \"Practice moved to Monday.\" Note 5, from Omar, says the same. What can you fairly say from the file?"
+        options:
+          - id: both
+            text: Two people each passed on this message; the file does not show how each learned it.
+            correct: true
+            feedback: "Yes. It keeps both names and claims no more than the two notes show."
+          - id: early
+            text: Hana learned the news before Omar, because her note has the lower number in the file.
+            feedback: "A note's number shows its place in the file. It does not show when its writer heard the news."
+          - id: copy
+            text: Omar took the message from Hana's note, because the two notes say exactly the same.
+            feedback: "Matching words can have other explanations, such as both hearing one announcement. The file does not say."
+        reason:
+          prompt: What lets you say that?
+          options:
+            - { id: shown, text: "The file shows two names and one message, and nothing about how they heard it.", correct: true, feedback: "Yes. What is not shown stays open." }
+            - { id: order, text: "Notes in a file are always placed in the order in which people heard the news.", feedback: "The case gives no such rule. Do not add one." }
+            - { id: trust, text: "Two notes that agree must have come from a single person in the first place.", feedback: "They may or may not. The file does not tell you." }
+        unsure: "List what each note contains. Does either say where the writer heard it?"
+        hint: "Ask which parts of each answer the file actually states."
+        retry:
+          prompt: "Another one. A recipe folder has Card 8 from Zara and Card 9 from Musa, both saying to add the lemon last. What is fair to say?"
+          options:
+            - { id: two, text: "Zara and Musa each give this tip; the cards do not say where either got it.", correct: true, feedback: "Yes. Both names stay, and nothing is added." }
+            - { id: teach, text: "Zara taught the tip to Musa, since her card is numbered just before his.", feedback: "Numbering cards does not show who taught whom." }
+            - { id: drop, text: "One card should be thrown out, since a tip needs only a single name.", feedback: "Each card records a person who gives the tip. Removing one loses information." }
+
+recall:
+  - { id: hd-g07.u4.l14.r1, q: "Which two narrators give the teaching about Jibril and the neighbour in Sahih al-Bukhari 6014 and 6015?", a: "Aishah in 6014 and Abdullah ibn Umar in 6015." }
+  - { id: hd-g07.u4.l14.r2, q: "What is the same in those two references, and what differs?", a: "The collection is the same. The number and the narrator differ. Both give the same teaching." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a table with two columns, one for report 6014 and one for report 6015 of Sahih al-Bukhari. Add rows for collection, number, narrator and teaching. Fill it from memory, check it against the answers, then mark each row "same" or "differs".
