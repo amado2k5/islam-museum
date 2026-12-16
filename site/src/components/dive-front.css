@@ -6,7 +6,14 @@
 /* Two pictures, one over the other: the sea drawn here, and over it a real view of DIVE from DIVE's own host. The
    drawn one is what shows until the real one is on the host, and whenever it cannot be loaded. */
 .dvf-sea, .dvf-pic { position: absolute; inset: 0; z-index: -2; display: block; width: 100%; height: 100%; }
-.dvf-pic { background-position: right center; background-size: cover; background-repeat: no-repeat; }
+.dvf-pic { background-image: var(--dvf-small); background-position: right center; background-size: cover; background-repeat: no-repeat; }
+@supports (background-image: image-set(url("x") 1x)) {
+  .dvf-pic { background-image: image-set(var(--dvf-small) 1x, var(--dvf-large) 2x); }
+}
+/* The mobile crop is normally 235px tall. Match the early request in Landing.astro. */
+@media (max-width: 720px) and (max-resolution: 2dppx) {
+  .dvf-pic { background-image: var(--dvf-small); }
+}
 .dvf-sea, .dvf-pic { transition: transform 1.6s cubic-bezier(.2, .6, .2, 1); }
 [dir="rtl"] .dvf-sea, [dir="rtl"] .dvf-pic { transform: scaleX(-1); }
 /* The words stand on dark water, whatever the picture does behind them. */

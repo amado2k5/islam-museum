@@ -50,6 +50,9 @@ open a new block on top with the new version and today's date.
 - The books register now records Google submissions and the actual Apple account-access blocker, separating submitted titles from live listings without retaining private tax or bank details.
 - A books production register records the Amazon publishing scope, source checks and review progress without storing manuscripts or book assets in the repository.
 
+### Performance
+- On phones, the page stays in place as the menu loads. The homepage starts loading a smaller DIVE banner earlier on screens up to twice standard pixel density.
+
 ### Data
 - Traffic rankings, 13–15 December 2026: the museum stands at rank 303,586 in the Tranco top million (list XNGGN of 15 December, verified in the published list file), up from 319,427 on 12 December through 313,233 (13 December) and 308,114 (14 December). Cisco Umbrella's top-million file lists the domain again at 736,089 on 13 December after three consecutive days absent, then 642,694 on 14 December and 534,716 on 15 December. Readings and sources are in `site/src/data/traffic.json` (E59–E64) and `docs/status.md`.
 

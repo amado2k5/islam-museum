@@ -92,7 +92,12 @@ const featJson = JSON.stringify(Object.fromEntries(Object.entries(featured).map(
 const stats = fmt(T.landing.stats, { items: N.records, pages: N.pages, pathways: N.learnPaths });
 ---
 <BaseLayout lang={lang} title={T.tagline} path={path} jsonld={[website, publisher]}>
-  <DoorTransition slot="head" />
+  <Fragment slot="head">
+    {DIVE_IS_LIVE && <link rel="preload" as="image" fetchpriority="high"
+      media="(max-width: 720px) and (max-resolution: 2dppx)"
+      href="https://dive.islam.museum/media/front/banner-1600.webp" />}
+    <DoorTransition />
+  </Fragment>
   <FestivityFront lang={lang} />
   <section class="lhero" aria-labelledby="hero-title">
     <Logo size={300} class="lhero-star" variant="mono" alt={T.name} />
