@@ -370,3 +370,13 @@ No person has checked any of these.
 - **Definitions:** Companion, weak report, the chain of al-Bukhari 1.
 - **Safeguarding:** visits, gifts, food and emergencies in Units 6 and 7.
 
+
+## Hadith 8 (`hd-g08`), 16 December 2026: for a scholar or teacher
+
+No person has checked any of these.
+
+- **Readings the course makes itself:** "or he said" as a narrator's doubt; matching the five and six rights by subject; "do not rank" as method; ease gives no permission to drop duties; a warning used on oneself; quotation only for words in front of you.
+- **Arabic:** that al-Bukhari 13 and the first wording of Muslim 45 match apart from the added words (read in the open dataset only); "best" and "good" in al-Bukhari 11 and 12.
+- **Ibn Kathir** (abridged English on quran.com) for hypocrisy of belief and deeds (2:8) and "straight speech" (33:70). That hypocrisy in deeds does not take a Muslim outside Islam is the course's plain reading of that distinction.
+- **Numbering:** the variant numbers come from the open dataset.
+- **Safeguarding lines** (secrets, emergency services, unsafe invitations) are general care, not from a source.

@@ -25,6 +25,13 @@ it. A person should look first at Unit 2 (becoming answerable), Unit 3 (the cond
 (fasting in illness, the ransom in 2:184, shortening the prayer), the grading of Abu Dawud 4398 and the safeguarding
 wording in lessons 24 and 27. It goes live only at your next school deploy.
 
+## Hadith 8, 16 December 2026
+
+`hd-g08` ("One teaching, told in more than one way", 32 lessons) is released in the repository on the AI-review
+route: ChatGPT and Gemini reviewed all of it, every medium or worse finding is fixed or rejected with a reason.
+No teacher or scholar has reviewed it. A scholar should look first at the unit on traits of hypocrisy and at the
+claims about Arabic wording. Going live is your deploy.
+
 ## Islamic Studies 8, 16 December 2026
 
 The third course in the repository, Islamic Studies for Grade 8 (`is-g08`, 32 lessons on divine guidance,
