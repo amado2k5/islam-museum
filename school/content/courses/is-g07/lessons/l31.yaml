@@ -1,0 +1,130 @@
+id: is-g07.u8.l31
+unit: is-g07.u8
+number: 31
+slug: a-neighbour-who-believes-differently
+title: A neighbour who believes differently
+question: How do you treat people who believe differently?
+outcome:
+  id: is-g07.u8.o3
+  can: keep their own belief clear while being kind and just to people who believe differently
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: worship, term: worship, plain: "acts done in devotion, such as prayer" }
+  - { id: just, term: just, plain: "fair: giving people what is rightly theirs" }
+  - { id: respect, term: respect, plain: "treating a person with care; it is not the same as agreeing" }
+sources: ["q:60:8", "q:109:1-6", "q:5:8"]
+
+steps:
+  - id: open
+    title: A question over the fence
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A neighbour who is not a Muslim asks your family for help lifting a heavy box. Later the neighbour's child asks you, "You don't believe what we believe, do you?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which do you think a Muslim can do here?
+        options:
+          - { id: both, text: "Say honestly that they believe differently, and still be a kind neighbour.", correct: true, feedback: "Yes. Now see how two passages speak to honesty and to kindness." }
+          - { id: hide, text: "Say that the two beliefs are really the same, so that the neighbour stays pleased.", feedback: "That would not be honest. Kindness does not need you to claim what you do not believe." }
+          - { id: cold, text: "Refuse to help from now on, since helping would mean agreeing with the neighbour.", feedback: "Lifting a box says nothing about what you believe. Helping and agreeing are two different things." }
+        unsure: "Can you help someone and still disagree with them?"
+        hint: "Ask: what does helping show, and what does it not show?"
+
+  - id: read
+    title: Read two passages
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:109:1-6"
+        teach_heading: What the surah says
+        teach: |
+          Prophet Muhammad is told to say to the disbelievers that he does not worship what they worship, and they do not worship what he worships. It ends by saying that they have their religion and he has his.
+      - type: source
+        ref: "q:60:8"
+        teach_heading: What the verse says
+        teach: |
+          Allah does not forbid believers from showing kindness and dealing justly with those who did not fight them because of religion and did not drive them out of their homes. Allah loves those who deal justly.
+        applies: |
+          Muslims believe in one God, Allah, and that Prophet Muhammad is His messenger. The surah keeps worship clear. The verse leaves room for kindness and fairness. This lesson applies both to a peaceful neighbour or classmate. You can say what you believe without insulting what someone else believes.
+      - type: source
+        ref: "q:5:8"
+        teach: "This verse tells believers to be witnesses for Allah in fairness, and not to let hatred of any people lead them away from justice. So justice is owed to everyone, also in a serious disagreement."
+      - type: gloss
+        term: worship
+      - type: gloss
+        term: just
+      - type: gloss
+        term: respect
+      - type: example
+        title: A worked example
+        setup: "A classmate of another belief invites you to join in their worship."
+        moves:
+          - { label: Keep clear, text: "I say politely that I will not join the worship, because I am a Muslim." }
+          - { label: Be kind, text: "I thank them for thinking of me and stay friendly." }
+          - { label: Get help, text: "If I am unsure about a visit, I ask a parent first." }
+      - type: safety
+        title: If someone pressures or hurts you
+        text: |
+          If anyone threatens, hurts or keeps pressuring you or another child about belief, tell a trusted adult straight away. You do not need proof.
+
+  - id: try
+    title: Clear, kind or both
+    minutes: 4
+    blocks:
+      - type: sort
+        id: replies
+        evidence: guided
+        prompt: Sort each reply to a classmate who believes differently.
+        categories:
+          - { id: both, label: "Clear and kind" }
+          - { id: unclear, label: "Kind-sounding, not honest" }
+          - { id: unkind, label: "Unkind" }
+        items:
+          - { id: i1, text: "\"I believe something different. Do you still want to work on our project together?\"", category: both, feedback: "It is honest about the difference and keeps the friendship open." }
+          - { id: i2, text: "\"I believe whatever you believe, so there is nothing for us to talk about.\"", category: unclear, feedback: "It avoids an awkward moment by saying something that is not so." }
+          - { id: i3, text: "\"You believe the wrong thing, so I don't want you in my group.\"", category: unkind, feedback: "It shuts a peaceful classmate out. Disagreeing does not require this." }
+          - { id: i4, text: "\"No, thank you, I won't join that worship. I'd still like to see you at lunch.\"", category: both, feedback: "The answer about worship is clear, and the warmth remains." }
+        hint: "Ask two questions of each reply: is it true about me, and does it treat the other person well?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Your team is sharing out prizes after a quiz. One member believes differently from most of the team and answered many questions. Someone suggests that this member should get a smaller share.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What fits being just?
+        options:
+          - { id: fair, text: "Give that member the same fair share, by the rule used for everyone else.", correct: true, feedback: "Yes. A peaceful teammate's belief does not reduce what is rightly theirs." }
+          - { id: less, text: "Give a smaller share, as a way of showing that the team does not agree.", feedback: "Disagreement about belief is not a reason to take away someone's share. That is unfair." }
+          - { id: more, text: "Give a larger share only if that member says that they now agree with you.", feedback: "That uses the prize to push someone's belief. A fair share does not depend on agreeing." }
+        reason:
+          prompt: Why?
+          options:
+            - { id: verse, text: "Qur'an 60:8 leaves room for dealing justly with such people, and says Allah loves the just.", correct: true, feedback: "Yes. It speaks of those who have not fought you over religion or driven you out." }
+            - { id: agree, text: "Being just means that in the end the team should agree with every member.", feedback: "Justice is about fair treatment. It does not require the same beliefs." }
+        unsure: "What rule would you want used if you were the one who was different?"
+        hint: "Ask: has anything changed about what this person earned?"
+        retry:
+          prompt: "Another one. A new pupil who believes differently has lost their way to class. A friend says, \"Not our problem.\" What fits?"
+          options:
+            - { id: show, text: "Show the way, or walk with them to the office if you are not sure.", correct: true, feedback: "Yes. It is a simple kindness, and it changes nothing about what you believe." }
+            - { id: test, text: "Ask what they believe first, and then decide whether to show the way.", feedback: "Directions do not depend on belief. Asking first makes kindness conditional." }
+            - { id: leave, text: "Leave them, because helping would look like accepting their religion.", feedback: "Showing a corridor does not say you accept anyone's religion." }
+
+recall:
+  - { id: is-g07.u8.l31.r1, q: "How does Surah 109 end?", a: "By saying: they have their religion, and I have mine." }
+  - { id: is-g07.u8.l31.r2, q: "Toward whom does Qur'an 60:8 say Allah does not forbid kindness and justice?", a: "Those who did not fight the believers because of religion and did not drive them out of their homes." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into two halves: "What I keep clear" and "How I treat people". Write two lines in each half about a made-up classmate who believes differently. Check that no line says something you do not believe and no line is unkind.

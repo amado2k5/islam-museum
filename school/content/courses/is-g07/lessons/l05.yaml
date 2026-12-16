@@ -1,0 +1,180 @@
+id: is-g07.u2.l5
+unit: is-g07.u2
+number: 5
+slug: the-three-in-the-report
+title: The three in the report
+question: When does a person become answerable for their worship?
+outcome:
+  id: is-g07.u2.o1
+  can: retell the report about the three people from whom the pen is lifted, and say that growing up differs from person to person
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: answerable, term: answerable, plain: "having to answer for what you did or left undone" }
+  - { id: report, term: report, plain: "an account of what Prophet Muhammad said or did, passed on by people" }
+  - { id: graded, term: graded, plain: "judged by scholars for how reliably a report was passed on" }
+sources: ["h:abudawud-4398"]
+
+steps:
+  - id: open
+    title: A question on the stairs
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Idris and Huda, two pupils in a story, are talking about worship. Idris says, "Everyone starts to be answerable on the same birthday." Huda is not sure. She wants to know what a report says before she agrees.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect a report about this to say about a child?
+        options:
+          - id: grows
+            text: That something changes for a child when the child grows up.
+            correct: true
+            feedback: "That is what the report you are about to read says. It speaks of a child until they grow up."
+          - id: birthday
+            text: That something changes for a child on one birthday that it names.
+            feedback: "Many people expect a number. The report you are about to read names no birthday. Look at the words it does use."
+          - id: chooses
+            text: That something changes for a child when the child says they are ready.
+            feedback: "Being willing is good, but the report you are about to read does not wait for a child to announce anything. Look for what it names."
+        unsure: "Make your best guess, then check it against the report. Does it point to a number, a choice or a change in the person?"
+        hint: "Ask what a report would need to name in order to say when something changes for a person."
+
+  - id: read
+    title: The report about three
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:abudawud-4398"
+        teach_heading: What the report says
+        teach: |
+          A report in Sunan Abi Dawud (number 4398), narrated by Aishah, says that the pen is lifted from three, meaning that nothing is written against them. They are a sleeper until they wake, a person who has lost the use of their reason until they recover, and a child until they grow up.
+        applies: |
+          Al-Albani and others graded this report sound. Zubayr Ali Zai graded it weak. This lesson uses it to ask when a person becomes answerable for worship. The report itself does not list duties, and it names no age. Scholars call the stage at which a person becomes answerable religious maturity. It is not the same as feeling grown up or being given more jobs at home, and a parent or a scholar you trust can explain it. The report speaks of reason too: it is not about every illness of body or mind.
+      - type: gloss
+        term: report
+      - type: gloss
+        term: graded
+      - type: gloss
+        term: answerable
+      - type: figure
+        asset: is-g07-u2-pen-lifted
+      - type: text
+        text: |
+          Notice the word *until*. Each of the three is described together with a change that ends it: waking, recovering, growing up.
+      - type: example
+        title: A worked example
+        setup: "A pupil hears: \"The report says children never have to think about what they do.\" She checks it."
+        moves:
+          - { label: What the report says, text: "Nothing is written against a child until the child grows up." }
+          - { label: What it does not say, text: "That a child's actions do not matter, or that a child should not learn." }
+          - { label: A fair sentence, text: "A child is not yet counted as answerable in the way a grown person is, and can still learn and do good." }
+
+  - id: try
+    title: Answer Idris
+    minutes: 4
+    blocks:
+      - type: case
+        id: idris
+        evidence: guided
+        prompt: Idris repeats, "It is the same birthday for everyone." How does Huda answer?
+        note: You can open each choice and compare them.
+        branches:
+          - id: report
+            label: She goes back to the words of the report
+            outcome: "Huda reads the three again. Idris listens, and asks which words are about a child."
+            follow:
+              type: choice
+              id: words
+              prompt: Which answer keeps to the report?
+              options:
+                - id: until
+                  text: It says a child until they grow up, and it gives no birthday.
+                  correct: true
+                  feedback: "Yes. This says what is there and notices what is not there."
+                - id: school
+                  text: It says a child until they finish their first school, whatever their age.
+                  feedback: "The report says nothing about school. Keep to the change it names."
+                - id: never
+                  text: It says a child is never answerable, so the question does not arise.
+                  feedback: "Look at the word \"until\". It shows that the description of the child comes to an end."
+              unsure: "Which answer could you point to, word by word, in the report?"
+              hint: "Ask of each answer: does the report say this, or has something been added?"
+          - id: friends
+            label: She asks which of their friends has grown up
+            outcome: "Idris starts naming people. Huda stops. Deciding this about other pupils is not their task, and it could embarrass someone."
+            follow:
+              type: choice
+              id: better
+              prompt: What is a better next step?
+              options:
+                - id: adult
+                  text: Leave friends out of it, and take a question about oneself to a parent or trusted adult.
+                  correct: true
+                  feedback: "Yes. It protects others, and it sends the question to someone who can talk it through privately."
+                - id: vote
+                  text: Ask a larger group of friends, so that the answer is fairer than one person's guess.
+                  feedback: "More guesses do not make an answer, and the friends being discussed may be hurt."
+                - id: quietly
+                  text: Keep a private list of who seems grown up, and tell nobody else about it.
+                  feedback: "A private list is still judging other people. Nothing in the report asks a pupil to do that."
+              unsure: "Who would be affected by each step?"
+              hint: "Ask: does this step decide something about somebody else?"
+
+  - id: repair
+    title: Not one birthday
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common mistake is to think that everyone becomes answerable on the same birthday. The report speaks of growing up, and people do not all grow up at the same time.
+
+          This lesson does not decide when any real person has a duty. For a question about yourself, ask a parent or a trusted adult.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a family meal in a story, an uncle says, "The two cousins were born in the same week, so they must have become answerable on the same day."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reply is fair?
+        options:
+          - id: differs
+            text: "\"Not necessarily. The report speaks of growing up, and that can differ.\""
+            correct: true
+            feedback: "Yes. Being born close together does not show that two people grow up at the same time."
+          - id: same
+            text: "\"That must be right, because the same age always means the same stage.\""
+            feedback: "Two people of one age can still grow up at different times. The report names growing up, not a week of birth."
+          - id: none
+            text: "\"Neither of them can ever be answerable, since no date is written down.\""
+            feedback: "No written date does not mean no change. The report says \"until they grow up\"."
+        reason:
+          prompt: Which word or idea in the report supports your reply?
+          options:
+            - { id: growth, text: "The child is described until they grow up.", correct: true, feedback: "Yes. The turning point is growing up." }
+            - { id: sleeper, text: "The sleeper is described until they wake.", feedback: "That line is in the report, but it is about sleep. Look for the line about a child." }
+            - { id: count, text: "The report counts three kinds of people.", feedback: "The number three says how many are listed. It says nothing about when a child grows up." }
+        unsure: "What does the report name as the change for a child?"
+        hint: "Ask whether being born in the same week is something the report mentions."
+        retry:
+          prompt: "Another one. A pupil says, \"Our class moves up a year together, so we all become answerable that day.\" Which reply is fair?"
+          options:
+            - { id: own, text: "\"A school year is not in the report. It speaks of each child growing up.\"", correct: true, feedback: "Yes. A class moves together on a calendar. Growing up does not." }
+            - { id: class, text: "\"Yes, a class is one group, so its members change together.\"", feedback: "Sharing a class does not make people grow up on one day." }
+            - { id: teacher, text: "\"Yes, if the teacher announces that the whole class is now grown up.\"", feedback: "The report does not give this to an announcement. It names growing up." }
+
+recall:
+  - { id: is-g07.u2.l5.r1, q: "Who are the three in the report, and until when?", a: "A sleeper until they wake, a person who has lost the use of their reason until they recover, and a child until they grow up." }
+  - { id: is-g07.u2.l5.r2, q: "Does the report give a birthday for growing up?", a: "No. It speaks of growing up. That differs from person to person, and questions about yourself go to a parent or trusted adult." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into three columns. In each, write one of the three from the report and, under it, what comes after the word "until". Below the columns, write one sentence that the report says and one sentence it does not say. Then answer Idris in one line. Say your answer aloud to see whether it adds anything.

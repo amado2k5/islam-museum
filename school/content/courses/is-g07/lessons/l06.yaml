@@ -1,0 +1,186 @@
+id: is-g07.u2.l6
+unit: is-g07.u2
+number: 6
+slug: practise-before-it-is-due
+title: Learning before it is a duty
+question: Why learn a duty before it is yours?
+outcome:
+  id: is-g07.u2.o2
+  can: plan a step-by-step way of learning something, with a small step, a check and a next try
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: duty, term: duty, plain: "something a person is required to do" }
+  - { id: scope, term: scope, plain: "what someone is able to manage" }
+  - { id: step, term: next step, plain: "one small thing to try now, before the larger whole" }
+sources: ["h:abudawud-4398", "q:2:286", "q:99:7"]
+
+steps:
+  - id: open
+    title: Why now?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami, a child in a story, is learning how to make wudu, the washing before prayer. His older brother asks, "Why practise now? Nothing is written against you until you grow up."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is a good reason for Sami to practise now?
+        options:
+          - id: ready
+            text: He can learn calmly now, so that he knows how when the duty is his.
+            correct: true
+            feedback: "That is this lesson's reason. Learning takes tries, and there is time to make them calmly."
+          - id: blame
+            text: He will be blamed today for each mistake, so he should stop making any.
+            feedback: "The brother's point about a child is in the report you are about to read. Practice is not a time of blame."
+          - id: finish
+            text: He can finish the duty early, so that it will not be asked of him later.
+            feedback: "Practising does not use a duty up. Think about what practice gives a learner."
+        unsure: "Think of anything you practise before it is needed. What is the practice for?"
+        hint: "Ask what Sami will have later if he starts learning now."
+
+  - id: read
+    title: Two sources
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:abudawud-4398"
+        teach_heading: About a child
+        teach: |
+          A report in Sunan Abi Dawud (number 4398), narrated by Aishah, says that nothing is written against three: a sleeper until they wake, a person who has lost the use of their reason until they recover, and a child until they grow up. Al-Albani and others graded it sound, and Zubayr Ali Zai graded it weak.
+        applies: |
+          This lesson adds its own advice: the time before growing up can be used for learning. The report does not mention practice.
+      - type: source
+        ref: "q:2:286"
+        teach_heading: About what a soul can manage
+        teach: |
+          The verse opens by saying that Allah does not task a soul beyond its scope. It also says that a soul has what it has earned, and it goes on as a prayer, asking Allah for pardon and mercy.
+        applies: |
+          Planning small steps is this lesson's idea. The verse does not set out a way of learning.
+      - type: gloss
+        term: duty
+      - type: gloss
+        term: scope
+      - type: gloss
+        term: step
+      - type: text
+        text: |
+          A useful plan has three parts: a **small step**, someone who can **check** it, and a **next try**.
+      - type: example
+        title: A worked example
+        setup: "Mina wants to learn to recite a short surah. Her plan has three parts."
+        moves:
+          - { label: Small step, text: "Listen to the first verse and repeat it." }
+          - { label: Check, text: "Recite it to her mother or her teacher, who can hear a slip." }
+          - { label: Next try, text: "Tomorrow, say it again, then add the second verse." }
+
+  - id: try
+    title: Mend the plan
+    minutes: 4
+    blocks:
+      - type: case
+        id: plan
+        evidence: guided
+        prompt: Sami wrote, "Tonight I will learn all of wudu and never make a mistake again." What would you change first?
+        note: Open any choice. You can come back and try another.
+        branches:
+          - id: smaller
+            label: Make the step smaller
+            outcome: "Sami crosses out \"all of\". Now he needs to choose what to do tonight."
+            follow:
+              type: choice
+              id: tonight
+              prompt: Which is a small step he can try and have checked?
+              options:
+                - id: watch
+                  text: Watch his father make wudu, then try the first two actions while his father watches.
+                  correct: true
+                  feedback: "Yes. It is small, and someone who knows can see it and help."
+                - id: read
+                  text: Read everything about wudu in one evening, and remember it all by himself.
+                  feedback: "This is still the whole thing at once, and nobody is checking."
+                - id: wait
+                  text: Think about wudu tonight, and decide on another day whether to try it.
+                  feedback: "Thinking is a start, but there is nothing to try or to check yet."
+              unsure: "Which choice gives someone something to see?"
+              hint: "Ask two things: is it small, and can somebody check it?"
+          - id: mistake
+            label: Change what he expects about mistakes
+            outcome: "Sami reads \"never make a mistake again\" and wonders whether that is possible for a learner."
+            follow:
+              type: choice
+              id: instead
+              prompt: What can he write instead?
+              options:
+                - id: notice
+                  text: "\"If I slip, I will ask to be shown, and try that part again.\""
+                  correct: true
+                  feedback: "Yes. It expects learning to have slips, and it says what to do next."
+                - id: hide
+                  text: "\"If I slip, I will carry on quietly, so that nobody notices it.\""
+                  feedback: "Then the slip is practised again. A check only helps when it can see."
+                - id: stop
+                  text: "\"If I slip, I will stop learning until I am much older.\""
+                  feedback: "Stopping removes the practice that would help him. A slip can be the next small step."
+              unsure: "What would a kind teacher hope he does after a slip?"
+              hint: "Ask: after the slip, does the plan still lead to another try?"
+
+  - id: repair
+    title: Practice is not a verdict
+    minutes: 2
+    blocks:
+      - type: source
+        ref: "q:99:7"
+        teach: "This verse says that whoever does even an atom's weight of good will see it."
+      - type: text
+        text: |
+          A child's good deeds are not wasted: the Qur'an says that whoever does even an atom's weight of good will see it (99:7). Practising early does not show that a duty has already begun. Nor does a slip in practice show that someone is bad. Growing up differs from person to person. For a question about your own duties, ask a parent or a trusted adult.
+
+  - id: transfer
+    title: A new skill
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Lina, in a story, will soon be trusted to water the class plants on her own. She has never done it.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which plan has a small step, a check and a next try?
+        options:
+          - id: full
+            text: This week she waters one pot while the teacher watches, and next week she adds two more.
+            correct: true
+            feedback: "Yes. One pot is small, the teacher checks, and two more pots are the next try."
+          - id: all
+            text: This week she waters every pot alone, and next week she does them all alone again.
+            feedback: "There is a next time, but the step is the whole task and nobody checks it."
+          - id: book
+            text: This week she reads about plants, and next week she reads a longer book about them.
+            feedback: "Reading can help, but she never tries the watering, so there is nothing to check."
+        reason:
+          prompt: What does the teacher's watching add to the plan?
+          options:
+            - { id: check, text: "Someone who knows can see a slip and help early.", correct: true, feedback: "Yes. That is the job of the check." }
+            - { id: blame, text: "Someone can record each slip and count it against her.", feedback: "A check in this plan is there to help her learn, not to count against her." }
+            - { id: do, text: "Someone can do the watering so that she need not try.", feedback: "Then Lina does not practise. Watching leaves the trying to her." }
+        unsure: "Look for the three parts one at a time."
+        hint: "Ask of each plan: what does she try, who checks it, and what comes next?"
+        retry:
+          prompt: "Another one. Yusuf wants to learn to fold the prayer mats in a story classroom. Which plan has all three parts?"
+          options:
+            - { id: one, text: "Fold one mat beside a helper, have it looked at, then fold two tomorrow.", correct: true, feedback: "Yes. A small step, a check and a next try." }
+            - { id: stack, text: "Fold the whole stack alone today, and hope that it turns out well.", feedback: "The step is large, and nobody checks it." }
+            - { id: look, text: "Watch a helper fold today, and watch the same helper again tomorrow.", feedback: "Watching helps at first, but he also needs to try and be checked." }
+
+recall:
+  - { id: is-g07.u2.l6.r1, q: "What are the three parts of this lesson's learning plan?", a: "A small step, someone who can check it, and a next try." }
+  - { id: is-g07.u2.l6.r2, q: "What does Qur'an 2:286 say at its start about a soul?", a: "That Allah does not task a soul beyond its scope, which means beyond what it can manage. The step-by-step plan is the lesson's idea, not the verse's words." }
+
+paper:
+  title: Without a screen
+  text: |
+    Choose a skill for a made-up pupil, such as tying a parcel or saying a greeting in a new language. Draw three boxes joined by arrows. Write the small step in the first, who checks it in the second and the next try in the third. Then change one thing: the check shows a slip. Write what the pupil does next.

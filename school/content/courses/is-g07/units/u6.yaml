@@ -1,0 +1,258 @@
+id: is-g07.u6
+number: 6
+slug: unit-6
+title: The friend beside you
+question: What makes a good friend?
+intro: |
+  Friends can change how you speak and what you do. In this unit you study a comparison about companions, a verse about believers caring for one another, a report about wanting good for others, and how to respond when someone seems to be hurting.
+lessons: [is-g07.u6.l21, is-g07.u6.l22, is-g07.u6.l23, is-g07.u6.l24]
+likely_error: "Thinking a good friend agrees with whatever you do."
+repair: "A good friend helps you towards right and away from wrong, gently. Caring about someone can mean saying, \"Please don't,\" and then offering something better."
+summary_points:
+  - "A companion's ways can rub off on you, like a pleasant scent or like damage from a fire. You can notice this and choose."
+  - "Qur'an 9:71 calls believing men and women protecting friends of one another, who urge right and forbid wrong, and names worship, the poor-due and obedience."
+  - "A report says that none of you truly has faith until they love for their brother what they love for themselves."
+  - "Notice signs without inventing reasons. Ask quietly, and tell a trusted adult straight away if someone may be hurt or in danger."
+key_visual: is-g07-u6-musk-bellows
+handout:
+  title: Our friendship charter
+  task: |
+    Write a charter for an invented club with four promises: about the habits we pass on, about helping one another do right, about wishing one another well, and about someone who seems to be hurting. For each, add one thing a member would actually do. Under the last, write when a member must tell a trusted adult.
+  needs: Paper and a pen.
+investigation:
+  id: is-g07.u6.inv
+  title: A charter for the makers' club
+  minutes: 20
+  brief: "An invented after-school club wants a friendship charter. Look at what has been happening, test some suggested lines, and write four promises that members could keep."
+  steps:
+    - id: notes
+      title: Read the club notes
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The leader of an invented makers' club has written down three things from last week, without names.
+        - type: inspect
+          id: notes
+          prompt: Open each note.
+          clues:
+            - { id: words, label: Note A, reveal: "\"One member began saying 'rubbish' about others' models. By Friday three members were saying it.\"" }
+            - { id: glue, label: Note B, reveal: "\"A member saw a friend about to hide another's glue, and said, 'Don't, they need it.' The friend put it back.\"" }
+            - { id: praise, label: Note C, reveal: "\"When one model was picked for display, another member asked its maker how she built it.\"" }
+        - type: choice
+          id: infer
+          evidence: guided
+          prompt: What can you fairly say from Note A?
+          options:
+            - id: spread
+              text: The word spread during the week. Members may have picked it up from one another.
+              correct: true
+              feedback: "Yes. The spread is in the note. How it spread is a likely explanation that can still be checked."
+            - id: first
+              text: The first member who said it is a bad person and made the others become unkind.
+              feedback: "The note records words. It does not show what kind of person anyone is, or that others had no choice."
+            - id: nothing
+              text: The word has no effect, since the members were only talking about models, not people.
+              feedback: "Someone made each model. Words about their work can hurt them, and the habit was spreading."
+          unsure: "What did the leader write down, and what would you be adding?"
+          hint: "Ask which statement stays within the note while allowing that it may need checking."
+    - id: lines
+      title: Test the lines
+      minutes: 10
+      blocks:
+        - type: sort
+          id: lines
+          evidence: guided
+          prompt: The charter should help members towards right and away from wrong. Which suggested lines do that?
+          categories:
+            - { id: helps, label: "Keep this line" }
+            - { id: rewrite, label: "Rewrite this line" }
+          items:
+            - { id: s1, text: "We say kindly when a friend is about to do something unfair.", category: helps, feedback: "It speaks against the wrong without attacking the friend." }
+            - { id: s2, text: "We always take our friends' side, whatever they are doing.", category: rewrite, feedback: "This would mean supporting a friend who is being unfair." }
+            - { id: s3, text: "We notice the words we pass on to each other.", category: helps, feedback: "Habits travel, so noticing them is useful." }
+            - { id: s4, text: "We announce each other's mistakes so that everyone learns.", category: rewrite, feedback: "Shaming someone is not gentle help. A quiet word can come first." }
+            - { id: s5, text: "We keep every secret a friend asks us to keep.", category: rewrite, feedback: "A secret about someone's safety must go to a trusted adult." }
+          hint: "For each line, imagine a day when a member is doing something wrong or is unsafe. What would the line make others do?"
+        - type: teachback
+          id: charter
+          prompt: "Write or say two charter promises: one about habits we pass on, and one about helping each other do right."
+          model: |
+            We notice our words, and if we hear an unkind one spreading, we stop using it. If a friend is about to be unfair, we say so quietly and offer a better thing to do.
+          criteria:
+            - "Each promise names something a member can do."
+            - "The second promise does not mean agreeing with everything."
+            - "No invented or real person is called good or bad."
+    - id: more
+      title: Finish the charter
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Add two more promises. One is about wishing for others what you would want yourself. The other is about a member who seems to be hurting.
+        - type: choice
+          id: last
+          evidence: independent
+          prompt: Which last line should the club use?
+          options:
+            - id: full
+              text: We ask kindly, do not push, and tell a trusted adult straight away if someone may be unsafe.
+              correct: true
+              feedback: "Yes. It is kind, it respects a person's space, and it does not leave safety to the members."
+            - id: solve
+              text: We ask until we learn the whole story, and then we solve the problem among ourselves.
+              feedback: "Pushing can upset someone, and some problems are too big or unsafe for members to solve."
+            - id: space
+              text: We wait until someone asks for help, because what they are feeling is private to them.
+              feedback: "Privacy matters, but waiting can leave someone alone. A quiet question is possible, and safety cannot wait."
+          unsure: "Think of a day when a member is too worried to speak first. What does each line do then?"
+          hint: "Test each line twice: with a member who only wants space, and with one who is in danger."
+          retry:
+            prompt: "Another one. Which line fits best for a member whose model was not chosen for display?"
+            options:
+              - { id: well, text: "We can be honest about hoping to be chosen, and still congratulate the one who was.", correct: true, feedback: "Yes. It asks for no pretending and still wishes the other person well." }
+              - { id: hide, text: "We must say we never wanted to be chosen, so that nobody feels awkward about it.", feedback: "This asks members to say something that may be untrue." }
+              - { id: fault, text: "We may point out faults in the chosen model, so that the others feel equally good.", feedback: "It takes from one maker to comfort another. You would not want it done to your own work." }
+  product: "A friendship charter with four promises and a note about when to tell a trusted adult."
+  self_check:
+    - "Each of my four promises is something a person can do."
+    - "My charter does not say that friends must always agree."
+    - "It says when to tell a trusted adult, and keeps no secret about safety."
+    - "It names no real person."
+  paper: "Copy notes A, B and C onto cards. Under each, write what was seen. Then write the four promises on one sheet, leaving room for each member to suggest an act."
+checks:
+  a:
+    id: is-g07.u6.ca
+    title: Check A
+    items:
+      - id: is-g07.u6.ca.1
+        goal: is-g07.u6.o1
+        kind: recall
+        rationale: "Recall of the comparison in lesson 21."
+        type: choice
+        prompt: "In the report about companions, what may happen to you near the person working the bellows?"
+        options:
+          - { id: harm, text: "Your clothes may be burnt, or you may come away with a bad smell.", correct: true, feedback: "Yes. These are the two harms the report mentions." }
+          - { id: heat, text: "You may be asked to do the hard work, or you may come away tired.", feedback: "The report does not speak of being given work. Think about what a fire and its smoke can do." }
+          - { id: noise, text: "Your hearing may be harmed, or you may come away unable to think.", feedback: "Noise is not part of the comparison. Think about what a fire can do to someone standing near it." }
+        unsure: "Picture a fire being blown hotter. What could reach someone nearby?"
+        hint: "Recall the two things that the report says can happen, and compare them with what you gain from the musk carrier."
+      - id: is-g07.u6.ca.2
+        goal: is-g07.u6.o2
+        kind: meaning
+        rationale: "Meaning of urging right and forbidding wrong, from lesson 22."
+        type: choice
+        prompt: "Qur'an 9:71 says believers forbid what is wrong. Which of these is an example of doing that?"
+        options:
+          - { id: speak, text: "Telling a friend who plans to cheat that it is not right, and offering to help.", correct: true, feedback: "Yes. It speaks against the wrong and helps the friend away from it." }
+          - { id: avoid, text: "Deciding never to cheat yourself, and keeping quiet about a friend's plan.", feedback: "Not cheating is right, but keeping quiet does not forbid anything to anyone." }
+          - { id: list, text: "Writing down which pupils cheat, so that others know who they really are.", feedback: "This collects judgements about people. It does not help anyone turn away from the wrong." }
+        unsure: "Which one does something to turn the wrong aside?"
+        hint: "Ask whether the wrong act is now less likely, and whether the person is being helped."
+      - id: is-g07.u6.ca.3
+        goal: is-g07.u6.o3
+        kind: source
+        show: "h:bukhari-13"
+        rationale: "Source use from lesson 23: keeping the report apart from an added conclusion."
+        type: choice
+        prompt: "A speaker says, \"The report says none of us truly has faith until we love for our brother what we love for ourselves. So friends must like all the same things.\" What is right?"
+        options:
+          - { id: first, text: "The first sentence follows the report. The second is the speaker's addition.", correct: true, feedback: "Yes. Wanting good for someone does not require the same hobbies or tastes." }
+          - { id: both, text: "Both sentences follow the report, because loving alike means liking alike.", feedback: "The report speaks of wanting for another what you want for yourself. It says nothing about shared tastes." }
+          - { id: none, text: "Neither sentence follows the report, because it speaks only about giving money.", feedback: "The report shown does not mention money. Compare its words with the first sentence." }
+        unsure: "Read the report once, then read each of the speaker's sentences beside it."
+        hint: "Ask of each sentence: can I find this in the report shown, or has something been added?"
+      - id: is-g07.u6.ca.4
+        goal: is-g07.u6.o4
+        kind: apply
+        rationale: "Application of lesson 24: a sign, a guess and a safe first step."
+        type: choice
+        prompt: "A teammate who usually laughs a lot has been silent at two practices. You see no other sign of trouble. What is a good first step?"
+        options:
+          - { id: quiet, text: "Greet them warmly and ask quietly whether they are all right.", correct: true, feedback: "Yes. It notices them without deciding why. If you stay worried, or learn they may be unsafe, tell a trusted adult." }
+          - { id: guess, text: "Tell the team they must be upset about losing, so go easy.", feedback: "The reason is not known, and the guess is now being passed to others." }
+          - { id: ignore, text: "Say nothing at all until they explain what has happened.", feedback: "They may find it hard to start. A small, quiet question can help." }
+        unsure: "What do you know, and what do you not know yet?"
+        hint: "Ask which step notices the person without inventing a reason or drawing a crowd."
+      - id: is-g07.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: friendship is not agreeing with everything."
+        type: choice
+        prompt: "A friend says, \"If you were really my friend, you would help me spread this joke about him.\" What is the best reply?"
+        options:
+          - { id: no, text: "\"I am your friend, and that is why I won't. It could hurt him. Please leave it.\"", correct: true, feedback: "Yes. It keeps the friendship and still helps your friend away from a wrong." }
+          - { id: yes, text: "\"All right, friends back each other up, but I'll only send it to one person.\"", feedback: "One person is still passing it on. Backing a friend does not mean helping them hurt someone." }
+          - { id: end, text: "\"A person who asks that is no friend of mine, and I will tell people why.\"", feedback: "It refuses the joke, but attacks your friend and spreads talk about them." }
+        unsure: "Which reply protects the person in the joke and still cares about your friend?"
+        hint: "Ask what each reply does for the person being joked about, and for the friend who asked."
+  b:
+    id: is-g07.u6.cb
+    title: Check B
+    items:
+      - id: is-g07.u6.cb.1
+        goal: is-g07.u6.o2
+        kind: recall
+        rationale: "Recall of the actions in Qur'an 9:71 from lesson 22."
+        type: choice
+        prompt: "Which pair of actions is named in Qur'an 9:71?"
+        options:
+          - { id: pair, text: "Establishing worship and paying the poor-due.", correct: true, feedback: "Yes. Both are named, along with urging right, forbidding wrong and obeying Allah and His messenger." }
+          - { id: visit, text: "Visiting the ill and feeding the hungry.", feedback: "These are good deeds, but this verse does not name them." }
+          - { id: gift, text: "Exchanging gifts and sharing meals.", feedback: "These may be kind, but this verse does not name them." }
+        unsure: "The verse names things believers do together with urging what is right. Which were they?"
+        hint: "Recall the list in the verse. Ask of each pair whether it was on that list, not only whether it is good."
+      - id: is-g07.u6.cb.2
+        goal: is-g07.u6.o3
+        kind: meaning
+        rationale: "Meaning of wanting for others what you want for yourself, from lesson 23."
+        type: choice
+        prompt: "Rafi likes being picked for a team. His friend prefers to be picked to design the team's banner. What does wishing his friend the same kind of good look like?"
+        options:
+          - { id: fit, text: "Hoping his friend is picked for the banner, and helping them try for it.", correct: true, feedback: "Yes. The matching good is being chosen for something one cares about." }
+          - { id: same, text: "Hoping his friend is picked for the team, and signing them up to play.", feedback: "That gives Rafi's own taste to someone who wants something else." }
+          - { id: none, text: "Hoping for nothing, since what his friend likes is not what Rafi likes.", feedback: "Tastes differ, but Rafi can still want something good for his friend." }
+        unsure: "What good is inside Rafi's own wish?"
+        hint: "Look behind the activity to the good being wished for, and ask how the friend would receive it."
+      - id: is-g07.u6.cb.3
+        goal: is-g07.u6.o4
+        kind: source
+        show: "h:bukhari-6011"
+        rationale: "Source use from lesson 24: what the picture of one body says and does not say."
+        type: choice
+        prompt: "Which statement keeps to the report shown?"
+        options:
+          - { id: share, text: "It pictures believers' care as one body, where all share when one part hurts.", correct: true, feedback: "Yes. That is the comparison the report makes, about mercy, love and care." }
+          - { id: cure, text: "It says that a believer's kindness will take away another person's fever.", feedback: "The fever is part of the picture of one body. The report promises no cure." }
+          - { id: same, text: "It says that believers who care will always know what others are feeling.", feedback: "The report speaks of care. It does not say anyone can know another's feelings without being told." }
+        unsure: "Which part of the report is a picture, and what is the picture about?"
+        hint: "Find the thing being compared and what it is compared to. Does the statement add a promise?"
+      - id: is-g07.u6.cb.4
+        goal: is-g07.u6.o1
+        kind: apply
+        rationale: "Application of lesson 21 to a habit that may be spreading."
+        type: choice
+        prompt: "Since sharing a desk with Omar, Tariq has started tidying up before he leaves, as Omar does. What is the most careful thing to say?"
+        options:
+          - { id: may, text: "Tariq may have picked up a good habit from being near Omar.", correct: true, feedback: "Yes. It is likely, it is a gain like the pleasant scent, and it is said without claiming proof." }
+          - { id: proof, text: "Omar has certainly caused this, since nothing else could have.", feedback: "Sitting together makes it likely, but it does not rule out other causes." }
+          - { id: harm, text: "Being near others changes only bad habits, so this is chance.", feedback: "The comparison has a good side as well as a harmful one." }
+        unsure: "What has been seen, and what is an explanation?"
+        hint: "Ask how sure the clues let you be, and whether companions can pass on good things."
+      - id: is-g07.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, in a new setting."
+        type: sort
+        prompt: "Your friend in a cycling club plans to ride without stopping at a crossing to win a race. Sort the replies."
+        categories:
+          - { id: helps, label: "Helps the friend away from danger" }
+          - { id: not, label: "Does not help" }
+        items:
+          - { id: stop, text: "\"Please don't. Someone could be badly hurt. Stop at the crossing.\"", category: helps, feedback: "It is clear and gives a reason. Tell the leader or another trusted adult straight away too." }
+          - { id: cheer, text: "\"You're my friend, so I'm cheering for whatever you decide.\"", category: not, feedback: "Cheering on a dangerous plan is not care." }
+          - { id: adult, text: "Telling the club leader straight away, even if the friend asks you not to.", category: helps, feedback: "Danger is not a secret to keep." }
+          - { id: quiet, text: "Saying nothing, so that the friend does not think you are bossy.", category: not, feedback: "The friend and others stay at risk." }
+        hint: "For each reply, ask what happens at the crossing afterwards."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }

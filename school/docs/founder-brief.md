@@ -3,6 +3,15 @@
 Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
 uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 
+## Islamic Studies 7, 16 December 2026
+
+The first Grade 7 course (`is-g07`, "Growing into responsibility", 32 lessons) is released in the repository on the
+same route: ChatGPT ("6.2 Sol High") and Gemini ("Hydrogen") reviewed all of it, every medium or worse finding is
+fixed or rejected with a reason, and Claude Sonnet 5.5 signed it off as an AI. No teacher or scholar has reviewed
+it. A person should look first at Unit 2 (becoming answerable), Unit 3 (the conditions of repentance), Unit 4
+(fasting in illness, the ransom in 2:184, shortening the prayer), the grading of Abu Dawud 4398 and the safeguarding
+wording in lessons 24 and 27. It goes live only at your next school deploy.
+
 ## Hadith 6, 16 December 2026
 
 The second course, Hadith for Grade 6 (`hd-g06`, 32 lessons), is released in the repository on the same route:

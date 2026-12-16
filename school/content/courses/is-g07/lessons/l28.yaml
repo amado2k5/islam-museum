@@ -1,0 +1,220 @@
+id: is-g07.u7.l28
+unit: is-g07.u7
+number: 28
+slug: kit-for-the-hill-walk
+title: Kit for the hill walk
+question: How can help keep someone's dignity?
+outcome:
+  id: is-g07.u7.o4
+  can: redesign a way of giving help so that nobody is put on show or reminded of a favour
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: reproach, term: reproach, plain: "here, bringing up your help in a way that makes someone feel small or in debt" }
+  - { id: discreet, term: discreet, plain: "done with care, so that nobody is put on show" }
+sources: ["q:2:262-264", "h:muslim-2626"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class is planning a hill walk. The school has spare waterproof jackets to lend. The first plan says: "In assembly, anyone who cannot get a jacket should stand up. The class will then clap for the pupils who donated the spares."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The jackets are a real help. What is the weakness in this plan?
+        options:
+          - id: show
+            text: It makes borrowers show their need in front of everyone in order to be helped.
+            correct: true
+            feedback: "That is the weakness to repair. Keep it in mind as you read."
+          - id: clap
+            text: It spends assembly time on clapping when pupils could be hearing about the walk.
+            feedback: "Time matters, but a shorter version would still ask borrowers to stand. Look at who is seen."
+          - id: lend
+            text: It lends jackets to pupils instead of asking each family to bring its own.
+            feedback: "Lending is the help itself, and it is good that it is there. Look at how a person has to get it."
+        unsure: "Picture the moment the plan describes. Who is looked at, and why?"
+        hint: "Ask what a person has to let others know before receiving the help."
+
+  - id: read
+    title: Read the sources
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:2:262-264"
+        teach_heading: What these verses say
+        teach: |
+          The first verse promises a reward with their Lord to those who spend for the cause of Allah and do not follow it with reproach and injury. The second says a kind word with forgiveness is better than charity followed by injury. The third tells believers not to cancel their charity by reproach and injury, like someone who spends only to be seen by people and does not believe in Allah and the Last Day.
+        applies: |
+          The verses speak of spending and charity. Using their care for the receiver when lending a jacket is this lesson's step. We do not use them to judge why another person helped.
+      - type: gloss
+        term: reproach
+      - type: text
+        text: |
+          A report in Sahih Muslim (number 2626), narrated by Abu Dharr, says not to think little of any good deed, even meeting your brother with a cheerful face. So the way you hand something over can be a good deed too.
+      - type: gloss
+        term: discreet
+      - type: example
+        title: A worked example
+        setup: "A helper says, while handing over a jacket, \"Look after it. Not everyone gets one for free.\""
+        moves:
+          - { label: What helps, text: "The jacket, and the wish that it be looked after." }
+          - { label: What hurts, text: "The reminder that it was free, which can make the borrower feel small." }
+          - { label: Redesigned, text: "With a friendly face: \"Here you are. Please bring it back on Friday. Enjoy the walk.\"" }
+
+  - id: try
+    title: Redesign the plan
+    minutes: 4
+    blocks:
+      - type: figure
+        asset: is-g07-u7-kit-bags
+      - type: case
+        id: plan
+        evidence: guided
+        prompt: The teacher asks your group for a better plan. Which do you test first?
+        note: You can open every plan and change your mind. Nothing is marked against you.
+        branches:
+          - id: slip
+            label: Every pupil returns the same slip and collects a named bag
+            outcome: "Each family ticks what it wants to borrow, or nothing. The office fills the bags. On the day everyone collects a closed bag."
+            follow:
+              type: choice
+              id: check
+              prompt: What must still be checked to keep this plan discreet?
+              options:
+                - id: see
+                  text: That only the staff who fill the bags can see the ticks on the slips.
+                  correct: true
+                  feedback: "Yes. A private slip stops being private if it is passed along a row or pinned up."
+                - id: colour
+                  text: That bags holding borrowed jackets get a bright label for easy return.
+                  feedback: "A bright label shows everyone who borrowed. Returns can be recorded on a list that staff keep."
+                - id: thank
+                  text: That each borrower writes a thank-you to be read aloud after the walk.
+                  feedback: "That puts borrowers on show afterwards and keeps reminding them of the favour."
+              unsure: "Where could someone still learn who borrowed?"
+              hint: "Follow the slip and the bag from start to end."
+          - id: table
+            label: Put the jackets on a table in the hall with a sign saying "Free for those in need"
+            outcome: "The jackets stay on the table. Nobody wants to be seen picking one up under that sign."
+            follow:
+              type: choice
+              id: sign
+              prompt: Which change helps most?
+              options:
+                - id: all
+                  text: Offer kit to everyone as part of the trip, and take requests in private.
+                  correct: true
+                  feedback: "Yes. Borrowing becomes an ordinary part of the trip that says nothing about anyone."
+                - id: move
+                  text: Keep the sign, and move the table to a corner that fewer pupils pass.
+                  feedback: "Fewer eyes, but the sign still tells anyone who looks what borrowing means."
+                - id: watch
+                  text: Ask a pupil to stand by the table and encourage people to take one.
+                  feedback: "Now someone is watching who takes a jacket. That adds to the show."
+              unsure: "What does taking a jacket seem to announce?"
+              hint: "Read the sign as someone who needs a jacket."
+          - id: unsure
+            label: I am unsure
+            outcome: "Test one part of a plan at a time."
+            follow:
+              type: sort
+              id: parts
+              prompt: Does this part keep help private, or put someone on show?
+              categories:
+                - { id: private, label: Keeps it private }
+                - { id: show, label: Puts someone on show }
+              items:
+                - { id: i1, text: "A list of borrowers is pinned to the classroom door.", category: show, feedback: "Anyone passing can read who borrowed." }
+                - { id: i2, text: "Every pupil gets the same reply slip.", category: private, feedback: "Receiving a slip says nothing about anyone." }
+                - { id: i3, text: "Borrowers line up separately from the others.", category: show, feedback: "The line itself shows who is borrowing." }
+                - { id: i4, text: "Returns go into one shared box for all trip equipment.", category: private, feedback: "Returning looks the same for everyone." }
+              after: "Now go back and open the other plans."
+              hint: "Ask: could another pupil now tell who needed help?"
+
+  - id: repair
+    title: Repair the idea
+    minutes: 2
+    blocks:
+      - type: choice
+        id: unlike
+        evidence: guided
+        prompt: "A pupil says, \"I'll be gentle with friends. With someone I hardly know, it doesn't matter.\" What do you answer?"
+        options:
+          - id: anyone
+            text: Anyone receiving help can be made to feel small, so the same care is for all.
+            correct: true
+            feedback: "Yes. Allah has honoured the children of Adam (17:70), which includes people you hardly know."
+          - id: friends
+            text: That is fair, since only a friend will remember how the help was given to them.
+            feedback: "A person you hardly know can remember it just as well, and is owed the same respect."
+          - id: skip
+            text: Better to help only friends, so that there is no risk of embarrassing strangers.
+            feedback: "That leaves people without help. The task is to help with care, not to stop helping."
+        unsure: "Does a person's dignity depend on how well you know them?"
+        hint: "Ask who can feel embarrassed."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Your school wants to offer extra maths help. The draft says that the teacher will read out, in class, the names of pupils who need it.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which redesign keeps dignity and still gets help to people?
+        options:
+          - id: open
+            text: An open session anyone may join, with no names read out and no reason asked.
+            correct: true
+            feedback: "Yes. The help is there, and nobody has to give a mark or a reason to join."
+          - id: list
+            text: A printed list of the same names on the door, so that nothing is said aloud.
+            feedback: "Silent or spoken, the names are still on show."
+          - id: cancel
+            text: No extra sessions at all, so that no pupil can ever feel singled out by them.
+            feedback: "Nobody is named, and nobody is helped either."
+        reason:
+          prompt: What test does your redesign pass?
+          options:
+            - id: tell
+              text: It does not mark anyone out as finding the work hard.
+              correct: true
+              feedback: "Right. A person can receive help without announcing a need."
+            - id: secret
+              text: Nobody in the school knows that extra help is being offered.
+              feedback: "The offer should be well known, or people cannot use it. It is each person's need that stays private."
+            - id: praise
+              text: The teacher who gives up time is thanked in front of the class.
+              feedback: "Thanking a teacher may be fine, but it does not tell you whether learners are protected."
+        unsure: "Read each plan as the pupil who needs the help."
+        hint: "Ask what other people learn about a person who accepts."
+        retry:
+          prompt: "Another one. A club lends costumes for a play. Which way of lending keeps dignity?"
+          options:
+            - { id: rack, text: "Everyone picks from one shared rack, whether they brought pieces or not.", correct: true, feedback: "Yes. Choosing from the rack is what the whole cast does, so borrowing is not marked." }
+            - { id: tag, text: "Borrowed costumes carry a tag naming the family that kindly gave them.", feedback: "Each tag shows who is wearing a borrowed costume and reminds them of a favour." }
+            - { id: call, text: "Those without a costume are called up first so that they get the best.", feedback: "The kind aim does not hide the call, which shows everyone who had none." }
+
+recall:
+  - { id: is-g07.u7.l28.r1, q: "According to Qur'an 2:263, what is better than charity followed by injury?", a: "A kind word with forgiveness." }
+  - { id: is-g07.u7.l28.r2, q: "Name one question that tests whether a way of helping keeps dignity.", a: "For example: could other people tell who needed help? Or: will the receiver be reminded of the favour?" }
+
+explore:
+  - title: A cheerful face
+    text: |
+      The report in Sahih Muslim counts even a cheerful face as a good deed not to be thought little of. Write what a helper could say and do in the last ten seconds, when the jacket changes hands.
+    source: "h:muslim-2626"
+    answer: "For example: smile, hand it over as you would hand anyone anything, say when to bring it back, and wish them a good walk. No mention of who needed it or who gave it."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes joined by arrows: Ask, Receive, Return. Under each, write how a pupil borrows a jacket so that nobody else can tell. Then look at each box and ask: who can see? who is told? Change any step that puts someone on show.

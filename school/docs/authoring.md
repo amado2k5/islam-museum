@@ -95,6 +95,13 @@ that needs no screen, and optionally one to three `explore` extensions.
   Ansar, Hajj, Jibril, Ibrahim, Isma'il, Musa, Yusuf, Khadijah, Aishah.
 - **No typed honorifics.** Write exactly "Prophet Muhammad" and the page adds the honorific.
   Never write "the Prophet" on its own: name the prophet ("Prophet Musa", "Prophet Ibrahim").
+- **No blocked organisation is named, anywhere** (the hard block of `AGENTS.md`; read
+  `docs/agents/content-safety.md` before writing about any modern conflict, movement or person). The
+  checker reads every written file of the school, a draft course and a saved review included, against
+  the museum's own list and stops on a mention. Plan the lesson so that it does not need one; where a
+  fact cannot be told otherwise write "an armed group"; in a reviewer's saved answer put
+  "[a blocked organisation]" in place of the name. The check finds names only: framing and sympathy
+  are yours and the reviewers' to judge.
 - YAML: put any value that contains a colon followed by a space, a `#`, or quotation marks
   inside double quotes, and escape inner quotes as `\"`. An unquoted value keeps backslashes.
 
