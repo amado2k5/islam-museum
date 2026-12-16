@@ -7095,35 +7095,30 @@ figure:
     resmi açın.
 licenses:
   title: Lisanslar
-  lede: Müzenin her katı ve sahip olduğu lisans.
+  lede: "Neleri yeniden kullanabilirsiniz ve nasıl kaynak gösterebilirsiniz?"
   layers: Müzenin kendi çalışmaları
   col_layer: Katman
   col_license: Lisans
   col_note: Açıklama
-  col_records: Rekorlar
+  col_records: Kayıtlar
   layer_code: Site kodu
-  layer_code_note: MIT kapsamında ücretsiz; depodaki LICENSE bölümüne bakınız.
-  layer_data: Bilişsel Grafik Kayıtları
+  layer_code_note: "Kodun kopyalarında veya önemli bölümlerinde telif hakkı ve izin bildirimlerini koruyun."
+  layer_data: "Yapılandırılmış veriler"
   layer_data_note: CC0 altında kamu malı olarak ayrılmıştır.
-  layer_prose: Sayfalar, makaleler ve açıklama
-  layer_prose_note: CC BY-SA 4.0 altında benzer şekilde paylaşılıyor; islam.museum'ye
-    sığıyor ve ona bağlanıyor.
+  layer_prose: "Müzenin özgün metinleri"
+  layer_prose_note: "islam.museum katkı sahiplerini belirtin, sayfaya ve lisansa bağlantı verin, değişiklikleri açıklayın. Uyarlamaları aynı lisansla paylaşın. Alıntılar kaynağın koşullarına tabidir."
   quran_title: Kur'an metni
-  quran_body: Kur'an metni, alındığı gibi vahy 1.1'in kaynağıdır, ne değiştirilir
-    ne de düzeltilir; <a href="{url}">Tanzil</a> iletim zinciri zorunludur ve nerede
-    göründüğü her yerde belirtilir.
+  quran_body: "Müze, <a href=\"{url}\">Tanzil</a> metnini (v1.1) aynen aktarır. Kopyalarken metni değiştirmeyin, telif hakkı bildirimini koruyun, Tanzil’i kaynak gösterin ve tanzil.net adresine bağlantı verin."
   media_title: Medya ve Görseller
-  media_body: Her medya kaydı bu kabul edilebilir lisanslardan birini taşır; diğerleri
-    reddedilir. Müze bağlantı verir ve mümkün olduğunca kopyalamaz.
-  records: '{n} Rekorlar'
+  media_status: "Lisans veya durum"
+  media_body: "Her görselin kullanım koşullarını ve künyesini kontrol edin. VAM-NC ticari kullanımı kısıtlar. AI-GENERATED, yapay zekâyla üretilen bir çizimi belirtir ve yeniden kullanım lisansı vermez."
+  records: '{n} kayıt'
   ext_title: Müze Katalogları ve IIIF
-  ext_body: Parça kartları, kurum sahiplerinin kataloglarına bağlıdır; ve {n} parça
-    veri bağlantısı taşır. Bu görseller ve veriler kuruluşun mülkiyetindedir.
+  ext_body: "{n} kayıtta IIIF manifestolarına bağlantı bulunur. Yeniden kullanmadan önce her görsel ve manifesto için kurumun koşullarını inceleyin."
   versions_title: Sürüm Günlüğü
-  versions_body: 'Müze, git''ten yayınlar: her taahhüt sorunu ve her kayıt kaynağını
-    taşır. Lisans durumu her zaman <a href="{url}">taahhüt günlüğü</a>''dır.'
+  versions_body: "Önceki bir sürümün lisans ve kaynak bilgileri için <a href=\"{url}\">değişiklik geçmişine</a> bakın."
   layer_vendor: Kodla birlikte gelen kütüphaneler
-  layer_vendor_note: Deep Zoom IIIF için OpenSeadragon 5.0.1, BSD-3-Clause lisanslı.
+  layer_vendor_note: "Her kütüphanenin kendi lisansı vardır. Bağlantılar sitede kullanılan sürümlere gider."
   data_title: Verilere erişim
   data_body: Veriler kamu malı (CC0) olarak ayrılmıştır ve herkes yeniden kullanabilir.
     Açık Veri Kılavuzu <a href="{doc}">burada</a> mevcuttur.

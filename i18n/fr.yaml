@@ -1603,37 +1603,30 @@ figure:
     l''image entière.
 licenses:
   title: Licences
-  lede: Chaque couche du musée et la licence qu''elle porte.
+  lede: "Que pouvez-vous réutiliser et comment citer la source ?"
   layers: Le travail propre au musée
   col_layer: Couche
   col_license: Licence
   col_note: Note
   col_records: Notices
   layer_code: Code du site
-  layer_code_note: Libre sous MIT ; voir LICENSE dans le dépôt.
-  layer_data: Notices du graphe de connaissances
+  layer_code_note: "Conservez les mentions de droit d’auteur et d’autorisation dans les copies ou parties substantielles du code."
+  layer_data: "Données structurées"
   layer_data_note: Dédiées au domaine public sous CC0.
-  layer_prose: Pages, essais et descriptions
-  layer_prose_note: Partage dans les mêmes conditions sous CC BY-SA 4.0 ; attribuez
-    islam.museum et liez en retour.
+  layer_prose: "Textes originaux du musée"
+  layer_prose_note: "Créditez les contributeurs d’islam.museum, ajoutez les liens vers la page et la licence et indiquez les modifications. Diffusez les adaptations sous la même licence. Les citations restent soumises aux conditions de leur source."
   quran_title: Le texte coranique
-  quran_body: Le texte coranique est la transmission Tanzil v1.1, gardée verbatim
-    et jamais modifiée ; l''attribution à <a href="{url}">Tanzil</a> est requise et
-    donnée partout où il apparaît.
+  quran_body: "Le musée reproduit fidèlement le texte de <a href=\"{url}\">Tanzil</a> (v1.1). Conservez le texte intégralement inchangé et la mention de droit d’auteur, citez Tanzil et ajoutez un lien vers tanzil.net."
   media_title: Médias et images
-  media_body: Chaque notice de média porte l''une de ces licences approuvées ; toute
-    autre est refusée. Le musée lie plutôt qu''il ne copie partout où il peut.
+  media_status: "Licence ou statut"
+  media_body: "Vérifiez les conditions et les crédits de chaque image. VAM-NC limite les usages commerciaux. AI-GENERATED désigne une illustration générée par IA et ne confère aucune licence de réutilisation."
   records: '{n} notices'
   ext_title: Catalogues de musées et IIIF
-  ext_body: Les pages d''objets lient aux catalogues des institutions détentrices
-    ; {n} objets portent aussi des liens de manifeste IIIF. Ces images et manifestes
-    restent la propriété de l''institution.
+  ext_body: "{n} notices renvoient à des manifestes IIIF. Avant toute réutilisation, consultez les conditions de l’institution pour chaque image et manifeste."
   versions_title: Registre par version
-  versions_body: 'Le musée publie depuis git : chaque version est un commit et chaque
-    notice porte sa propre provenance. L''état des licences à chaque instant est le
-    <a href="{url}">journal des commits</a>.'
+  versions_body: "Consultez l’<a href=\"{url}\">historique des modifications</a> pour retrouver les licences et crédits d’une version antérieure."
   layer_vendor: Bibliothèques intégrées
-  layer_vendor_note: OpenSeadragon 5.0.1 pour le zoom profond IIIF, sous BSD-3-Clause.
+  layer_vendor_note: "Chaque bibliothèque a sa propre licence. Les liens renvoient aux versions utilisées sur le site."
   data_title: Accéder aux données
   data_body: Les données sont dédiées au domaine public (CC0), chacun peut donc les
     réutiliser. Le guide des données ouvertes est <a href="{doc}">ici</a>.

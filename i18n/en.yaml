@@ -1506,37 +1506,30 @@ figure:
   deepzoom_nojs: Deep zoom needs JavaScript; open the IIIF manifest or the full image.
 licenses:
   title: Licences
-  lede: Every layer of the museum and the licence it carries.
+  lede: "What you can reuse and how to credit the source."
   layers: The museum's own work
   col_layer: Layer
   col_license: Licence
   col_note: Note
   col_records: Records
   layer_code: Site code
-  layer_code_note: Free under MIT; see LICENSE in the repository.
-  layer_data: Knowledge-graph records
+  layer_code_note: "Keep the copyright and permission notices in copies or substantial portions of the code."
+  layer_data: "Structured data"
   layer_data_note: Dedicated to the public domain under CC0.
-  layer_prose: Pages, essays and descriptions
-  layer_prose_note: Share-alike under CC BY-SA 4.0; attribute islam.museum and link
-    back.
+  layer_prose: "Original museum writing"
+  layer_prose_note: "Credit islam.museum contributors, link to the page and licence, and indicate any changes. Share adaptations under the same licence. Quotations retain their source terms."
   quran_title: The Quran text
-  quran_body: The Quran text is the Tanzil v1.1 transmission, kept verbatim and never
-    edited; attribution to <a href="{url}">Tanzil</a> is required and given wherever
-    it appears.
+  quran_body: "The museum reproduces the <a href=\"{url}\">Tanzil text</a> (v1.1) verbatim. When copying it, preserve the text and copyright notice, credit Tanzil and link to tanzil.net."
   media_title: Media and images
-  media_body: Every media record carries one of these approved licences; anything
-    else is refused. The museum links rather than copies wherever it can.
+  media_status: "Licence or status"
+  media_body: "Check each image’s terms and credits. VAM-NC restricts commercial use. AI-GENERATED identifies an AI illustration and grants no reuse licence."
   records: '{n} records'
   ext_title: Museum catalogues and IIIF
-  ext_body: Object pages link to the holding institutions' catalogues; {n} objects
-    also carry IIIF manifest links. Those images and manifests remain the institution's
-    own.
+  ext_body: "{n} records link to IIIF manifests. Check the holding institution’s terms for each image and manifest before reuse."
   versions_title: Per-version registry
-  versions_body: 'The museum publishes from git: every release is a commit and every
-    record carries its own provenance. The licence state at each point in time is
-    the <a href="{url}">commit log</a>.'
+  versions_body: "Use the <a href=\"{url}\">commit history</a> to check licence and credit information at an earlier revision."
   layer_vendor: Vendored libraries
-  layer_vendor_note: OpenSeadragon 5.0.1 for IIIF deep zoom, under BSD-3-Clause.
+  layer_vendor_note: "Each library has its own licence. Links lead to the package versions used on the site."
   data_title: Accessing the data
   data_body: The data is dedicated to the public domain (CC0), so anyone may reuse
     it. The guide to the open data is <a href="{doc}">here</a>.
