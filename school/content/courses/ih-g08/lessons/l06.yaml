@@ -1,0 +1,150 @@
+id: ih-g08.u2.l6
+unit: ih-g08.u2
+number: 6
+slug: ibn-battuta-crosses-the-desert
+title: A crossing, stop by stop
+question: What did Ibn Battuta meet on the way?
+outcome:
+  id: ih-g08.u2.o2
+  can: put the places of Ibn Battuta's crossing in order, using clues from his account
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
+terms:
+  - { id: account, term: account, plain: "someone's telling of what happened or what they saw" }
+  - { id: guide, term: guide, plain: "a person who knows the way and leads others along it" }
+  - { id: deputy, term: deputy, plain: "a person who acts for a ruler in a place" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils plan a short play about a desert crossing. One wants a great sandstorm in the middle. The other says, "Wait. What does the traveller actually tell us?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Before reading: what should the pupils do about the sandstorm?"
+        options:
+          - id: check
+            text: Look for it in the account, and leave it out or label it made up if it is not there.
+            correct: true
+            feedback: "Yes. A play may invent, but it should not pass invention off as history."
+          - id: keep
+            text: Keep it, because deserts have storms, so he must have met one.
+            feedback: "Deserts can have storms. That does not show that this traveller met one on this journey."
+          - id: drop
+            text: Drop the whole play, because nobody today saw the journey.
+            feedback: "We have his account. It lets us say some things, with care."
+        unsure: "Is there a difference between what could have happened and what someone says happened?"
+        hint: "Think about which parts of the play an audience would believe."
+
+  - id: read
+    title: Read his journey
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: account
+      - type: gloss
+        term: guide
+      - type: gloss
+        term: deputy
+      - type: text
+        text: |
+          Ibn Battuta says he left Sijilmasa on the first day of the month of Muharram, 753 AH (about 1352 CE). His caravan included merchants of Sijilmasa. Its leader was Abu Muhammad Yandakan of the Massufa.
+
+          After twenty-five days they reached Taghaza, a village where salt was dug. Then came ten days of desert with almost no water. Those ten days were one part of the way, not the whole crossing. He reached Walata two full months after leaving Sijilmasa. He calls it the first district of the Sudan, the lands south of the desert. The ruler's *deputy* there was called the farba.
+
+          He stayed at Walata about fifty days. Then he hired a Massufa *guide* and set out for Mali with three companions. Ten days from Walata he reached a village called Zaghari, where merchants lived. Later he came to a great river, and then to the city of Mali.
+      - type: text
+        text: |
+          Some parts of the account are things he saw or did, such as hiring a guide. Times such as twenty-five days or about fifty days help us place the stops in order. He does not give us a diary entry for each day, so we should not fill in the days between with events of our own.
+      - type: more
+        title: About this account
+        source: "w:museum-records"
+        text: |
+          Ibn Battuta told of his travels after he came home, and a writer named Ibn Juzayy wrote them down. The museum's records cite the Arabic book. The school did not open it.
+      - type: example
+        title: A worked example
+        setup: "Which came first: Taghaza or Walata?"
+        moves:
+          - { label: Find the clues, text: "Taghaza was reached after twenty-five days. Walata was reached after two full months." }
+          - { label: Compare, text: "Twenty-five days is less than two months. Both are counted from Sijilmasa." }
+          - { label: Decide, text: "Taghaza came first." }
+      - type: figure
+        asset: ih-g08-map-desert
+        caption: "The solid line from Sijilmasa to Walata joins two places on this journey. It is not the road taken. The place of Ghana's dot is uncertain."
+
+  - id: try
+    title: Put the stops in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: stops
+        evidence: guided
+        prompt: Put these stages of the journey in the order he tells them.
+        items:
+          - { id: leave, text: "He leaves Sijilmasa with a caravan." }
+          - { id: taghaza, text: "He reaches the salt village of Taghaza." }
+          - { id: walata, text: "He reaches Walata." }
+          - { id: guide, text: "He hires a guide and leaves for Mali." }
+          - { id: zaghari, text: "He reaches the village of Zaghari." }
+        orders:
+          - [leave, taghaza, walata, guide, zaghari]
+        why: "Taghaza came after twenty-five days, and Walata after two months. He hired the guide after staying at Walata. Zaghari was ten days from Walata on the way to Mali."
+        hint: "Start at the town he left. Then use the numbers of days."
+
+  - id: repair
+    title: Stick to what he tells
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair-add
+        evidence: guided
+        prompt: "A pupil writes: \"In the ten-day desert the camels grew weak and many travellers gave up.\" What is wrong?"
+        options:
+          - id: added
+            text: The account as given here says there was almost no water, not who grew weak or gave up.
+            correct: true
+            feedback: "Yes. The sentence adds events to a real detail. Keep the detail and drop the additions."
+          - id: water
+            text: There was plenty of water in that desert, so nobody would grow weak.
+            feedback: "Read the second paragraph again. It says almost no water."
+          - id: days
+            text: The desert took two months to cross, not ten days.
+            feedback: "Two months is the whole time from Sijilmasa to Walata. The ten days with little water were only one part of the way."
+        unsure: "Which words in the pupil's sentence can you find in the reading?"
+        hint: "Check the sentence one part at a time."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: new-journey
+        evidence: independent
+        prompt: "A made-up walker writes: \"I reached the bridge after two days. I reached the mill after five days. At the mill I hired a guide, and with him I came to the lake.\" Which order is right?"
+        options:
+          - { id: bml, text: "Bridge, mill, lake", correct: true, feedback: "Yes. Two days comes before five, and the lake comes after the mill, where the guide was hired." }
+          - { id: mbl, text: "Mill, bridge, lake", feedback: "Both times count from the start. Two days comes before five." }
+          - { id: blm, text: "Bridge, lake, mill", feedback: "The guide was hired at the mill, and they reached the lake with him." }
+        unsure: "Put the two numbers in order first. Then see where the guide joins."
+        hint: "Which places have numbers? Which one is tied to another place?"
+        retry:
+          prompt: "Another one. \"I left the farm. I came to the ford on the third day. I rested there, then went on to the tower. I had seen the oak on the first day.\" Which order is right?"
+          options:
+            - { id: oft, text: "Oak, ford, tower", correct: true, feedback: "Yes. Day one is before day three, and the tower comes after the rest at the ford." }
+            - { id: fot, text: "Ford, oak, tower", feedback: "The order of telling is not the order of the walk. The oak was on day one." }
+            - { id: oft2, text: "Oak, tower, ford", feedback: "The walker rested at the ford and then went on to the tower." }
+
+recall:
+  - { id: ih-g08.u2.l6.r1, q: "Name, in order, three places on Ibn Battuta's way from Sijilmasa.", a: "Taghaza, then Walata, then Zaghari on the way to the city of Mali." }
+  - { id: ih-g08.u2.l6.r2, q: "How long was the journey from Sijilmasa to Walata?", a: "Two full months, according to his account." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write five cards: leave Sijilmasa, reach Taghaza, reach Walata, hire a guide, reach Zaghari. Mix them, then lay them in order. Under Taghaza write "after 25 days", and under Walata write "after 2 months". Turn one card over and say which clue told you its place.

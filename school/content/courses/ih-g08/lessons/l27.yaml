@@ -1,0 +1,130 @@
+id: ih-g08.u7.l27
+unit: ih-g08.u7
+number: 27
+slug: two-short-descriptions
+title: Two short notes
+question: What did he say about Mombasa and Kilwa?
+outcome:
+  id: ih-g08.u7.o3
+  can: compare two short descriptions, keeping what was seen apart from what was judged and what is not said
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
+terms:
+  - { id: observe, term: observation, plain: "something a person could see or find out, such as what a house is made of" }
+  - { id: judge, term: judgement, plain: "what someone thinks of a thing or a person, such as good or honest" }
+  - { id: compare, term: compare, plain: "to set two things side by side and look for what is alike and what differs" }
+sources: ["w:lee-ibn-battuta-1829", "w:museum-records"]
+
+steps:
+  - id: open
+    title: After one night
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Ibn Battuta says he spent one night on the island of Mombasa and then sailed on to Kilwa. A pupil asks, "How much can anyone learn about a place in one night?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A visitor stays one night and then writes about a town's people. What would you expect?
+        options:
+          - { id: part, text: "Some things he noticed or was told, but not the whole life of the town.", correct: true, feedback: "Yes. A short stay can give real information and still leave much out." }
+          - { id: nothing, text: "Nothing of any use, because one night is too short to learn from.", feedback: "A short visit can still record facts, such as what grew there. Use it with care." }
+          - { id: all, text: "A complete account, since he was there and saw it for himself.", feedback: "Being there helps, but one night does not show a whole town through a whole year." }
+        unsure: "What can you notice in one night, and what would take longer?"
+        hint: "Think about a first visit to a new place."
+
+  - id: read
+    title: Read the two notes
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          These notes come from Samuel Lee's translation of Ibn Battuta.
+
+          **Mombasa.** He says it is a large island with bananas, lemons and citrons, and a sweet fruit with a stone, which Lee spells jammoon. No grain grows there, so it is brought from other places. He says most people are religious and honest, and follow the Shafi'i school of Islamic law. He stayed one night.
+
+          **Kilwa.** He calls it a large city with wooden houses. He says most of its people follow the Shafi'i school and are religious and peaceful. Its king, Abu al-Muzaffar Hasan, gave much in alms. He also reports that this king won great victories over neighbouring peoples, whose side is not told. He says that in those lands the greatest gift was ivory, and that gold was seldom given. He does not say how long he stayed.
+      - type: gloss
+        term: compare
+      - type: gloss
+        term: observe
+      - type: gloss
+        term: judge
+      - type: example
+        title: A worked example
+        setup: "Take two sentences about Mombasa."
+        moves:
+          - { label: Observation, text: "No grain grows on the island; it is brought from elsewhere. This is something a person could check." }
+          - { label: Judgement, text: "The people are honest. This is Ibn Battuta's view of them, after one night." }
+          - { label: Say it fairly, text: "Ibn Battuta judged them honest. A visitor cannot show what every person was like." }
+      - type: more
+        title: Where the notes come from
+        source: "w:lee-ibn-battuta-1829"
+        text: |
+          Lee's translation of 1829 was made from a shortened Arabic text, so it may leave things out. The school read these pages in the scanned book. Alms are gifts given to people in need.
+      - type: more
+        title: A later record
+        source: "w:museum-records"
+        text: |
+          The museum's records call Mombasa a port city and Kilwa an island city. Lee's translation calls Mombasa an island and Kilwa a city. Words can differ between sources, so note which one you use.
+
+  - id: try
+    title: Sort the statements
+    minutes: 4
+    blocks:
+      - type: sort
+        id: seen-judged
+        evidence: guided
+        prompt: Sort each statement from the notes.
+        categories:
+          - { id: obs, label: Something he could observe or find out }
+          - { id: jud, label: His judgement of people }
+          - { id: not, label: The notes do not say }
+        items:
+          - { id: wood, text: "The houses of Kilwa were wooden.", category: obs, feedback: "This is about what buildings were made of." }
+          - { id: honest, text: "The people of Mombasa were honest.", category: jud, feedback: "This is how he judged them." }
+          - { id: lemons, text: "Lemons grew on Mombasa island.", category: obs, feedback: "This is about what grew there." }
+          - { id: peace, text: "The people of Kilwa had peaceful habits.", category: jud, feedback: "This is his view of how they behaved." }
+          - { id: stay, text: "How many nights he spent at Kilwa.", category: not, feedback: "The note gives one night for Mombasa, and no length for Kilwa." }
+        hint: "Ask whether the statement is about a thing, about people's character, or about something missing."
+        unsure: "Could someone else check it by looking? If not, is it an opinion or is it absent?"
+
+  - id: repair
+    title: Short does not mean the same
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might say, "Both places were the same, because he called people in both religious." The two notes share some words but also differ: fruit and no grain in one, wooden houses and a king in the other. Likeness in one point does not make two places alike in all.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up traveller writes: \"In Bay Town I stayed two days. It has a stone bridge. The people there are cheerful.\" Which comparison with a note on another town is careful?"
+        options:
+          - { id: careful, text: "The bridge is something observed; cheerful is his view after two days.", correct: true, feedback: "Yes. It separates the thing seen from the judgement and notes the short stay." }
+          - { id: both, text: "Both the bridge and the cheerfulness are facts, since he was there.", feedback: "Being there helps with the bridge. Cheerful is how he judged people." }
+          - { id: neither, text: "Neither can be used, because two days is too short to see anything.", feedback: "A short visit can still report a bridge. The limit is on how much it shows." }
+        unsure: "Which part could another visitor check by looking? Which is an opinion?"
+        hint: "Sort the two statements about Bay Town, then think about the length of the stay."
+        retry:
+          prompt: "Another one. A made-up note says, \"Stayed one evening at Cedar Fort. Its gate is painted red. Its guards are lazy.\" What is careful?"
+          options:
+            - { id: careful, text: "The red gate is observed; lazy is one visitor's view from one evening.", correct: true, feedback: "Yes. It keeps the two apart and names the short visit." }
+            - { id: lazy, text: "The guards of Cedar Fort are lazy, as this note shows.", feedback: "This turns one visitor's view into a fact about the guards." }
+            - { id: skip, text: "The whole note is false, because its view of the guards is unkind.", feedback: "An unkind view does not make the gate colour false. Judge each statement by itself." }
+
+recall:
+  - { id: ih-g08.u7.l27.r1, q: "Name one thing Ibn Battuta says about Mombasa and one about Kilwa.", a: "For example: Mombasa had no grain of its own; Kilwa had wooden houses." }
+  - { id: ih-g08.u7.l27.r2, q: "Why should the length of his stay be noted?", a: "A one-night visit cannot show a whole town. Knowing how long he stayed helps judge how much weight a description can bear." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into two columns, "Mombasa" and "Kilwa". Under each, write three statements from the notes. Put a circle beside anything he could observe and a square beside his judgement of people. At the bottom of each column write how long he stayed, or "not said".

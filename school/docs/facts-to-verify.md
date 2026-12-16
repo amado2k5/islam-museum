@@ -440,3 +440,15 @@ No person has checked any of these.
 4. Pickthall's "Him who is in the heaven" (67:16 and 17) may need a note so that a child does not picture Allah as
    inside a created place (ChatGPT's doubt).
 5. The restatements of 67:15 to 30, and what is attributed to Ibn Kathir (read in the English abridgement).
+
+## Islamic History 8 (`ih-g08`), 16 December 2026: for a historian
+
+No person has checked any of these. Arabic works are cited only through the museum's records.
+
+- **Maps:** each solid link (Fez-Sijilmasa, Sijilmasa-Walata, Sijilmasa-Ghana, Timbuktu-Gao, Aden-Zayla-Mogadishu-Mombasa-Kilwa) and the place of the old city of Ghana.
+- **Mansa Musa:** the reading of the Arabic record's word for the women of the procession as enslaved women; the two Hajj years.
+- **Buildings:** the Djinguereber attribution and the Sankore date.
+- **Songhay:** that Umar was the city's chief; 1468 and 1469.
+- **Lee's translation:** old and made from an abridgement; the Mogadishu welcome, Mombasa, Kilwa.
+- **Museum records that look wrong** (not edited by the school): `polity/ghana-empire` gives Ghana a first Muslim king, Barmandana, whom reviewers place with Mali; `place/gao` identifies Ibn Battuta's city of Mali with Gao; the English of `event/mansa-musa-hajj-724` says "attendants" where the Arabic says concubines; the giraffe embassy's sender differs between `person/mansa-musa` and `event/mali-giraffe-embassy-762`.
+

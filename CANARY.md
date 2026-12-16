@@ -17,6 +17,7 @@ open a new block on top with the new version and today's date.
 
 ### Added
 - Four event pages from the records' own sides and dates: أخذ بغداد سنة 1508م بين الدولة الصفوية وآق قويونلو; الحرب البرتغالية العثمانية سنة 1509م بين الدولة العثمانية والإمبراطورية البرتغالية; معركة طورناداغ سنة 1515م بين ذو القدر والدولة العثمانية; حصار بودا سنة 1529م بين قوات سليمان القانوني وحامية بودا. Record regions for geographic spread: levant-iraq, global, anatolia-balkans. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
+- Islam Museum School has a third Grade 8 course in the repository: Islamic History 8, on routes and evidence in West Africa, the Swahili coast and the Indian Ocean (32 lessons, two sketch maps). It was written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no teacher, historian or scholar has reviewed it. It is not live until the founder deploys the school.
 - Four event pages from the records' own sides and dates: معركة مغنيسية سنة 1416م بين الدولة العثمانية وتورلاك كمال; معركة بوزازين سنة 1460م بين مملكة المجر (1301-1526) والدولة العثمانية; معركة جاباني سنة 1500م بين مملكة شروان والطريقة الصفوية; وقعة ديار بكر سنة 1511م بين الجيش العثماني والجيش الصفوي. Record regions for geographic spread: anatolia-balkans. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
 - Islam Museum School has a fourth Grade 7 course in the repository: Qur'an 7 (32 lessons reading al-Mulk 15 to 30, tagging the four rules of nun sakinah and tanwin and explaining the passage; no recording). It was written by an AI and reviewed by two other AI systems; no teacher or reciter has reviewed it. It goes live at the founder's next school deploy.
 - CANARY
@@ -120,6 +121,7 @@ open a new block on top with the new version and today's date.
 
 ### Data
 - Traffic rankings, 13–15 December 2026: the museum stands at rank 303,586 in the Tranco top million (list XNGGN of 15 December, verified in the published list file), up from 319,427 on 12 December through 313,233 (13 December) and 308,114 (14 December). Cisco Umbrella's top-million file lists the domain again at 736,089 on 13 December after three consecutive days absent, then 642,694 on 14 December and 534,716 on 15 December. Readings and sources are in `site/src/data/traffic.json` (E59–E64) and `docs/status.md`.
+- Traffic rankings, 16 December 2026: the museum stands at rank 296,362 in the Tranco top million (list 5QVVN of 16 December, verified in the published list file), up 7,224 places from 303,586 on 15 December. Cisco Umbrella's top-million file lists the domain at 386,309 on 16 December, up from 534,716 on 15 December. Readings and sources are in `site/src/data/traffic.json` (E65, E66) and `docs/status.md`.
 
 ## v3.9.0 — 2026-12-14
 
