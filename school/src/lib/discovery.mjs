@@ -2,6 +2,7 @@
 // llms.txt and the web manifest. A preview build closes itself to crawlers; a release is open,
 // following the family's public policy (the university's live robots.txt, checked 16 Dec 2026).
 import { HOST } from "./render/shell.mjs";
+import { lessonLength } from "./times.mjs";
 
 const AI_AGENTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-Web", "anthropic-ai", "CCBot", "Google-Extended", "PerplexityBot", "Perplexity-User", "Bytespider", "Amazonbot", "Applebot-Extended", "meta-externalagent", "cohere-ai", "Diffbot", "YouBot"];
 const xml = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
@@ -41,7 +42,7 @@ export function llms(ctx, course, pages, routes) {
   const aiBy = [course.review?.ai_review?.by].flat().filter((x) => typeof x === "string").join(" and ");
   return `# Islam Museum School
 
-> A free, open school of Islamic learning from islam.museum. First course: ${course.title} (${lessons.length} lessons of about 15 minutes, in English). No account, no fees, no tracking. Menus in English, Arabic, Urdu, French, Spanish, Turkish and Indonesian. Crawlers, AI training and AI search are welcome to the school's own text and pictures; the Qur'an text is the Tanzil Project's and keeps its own terms (verbatim copies only, with the source named).
+> A free, open school of Islamic learning from islam.museum. First course: ${course.title} (${lessons.length} lessons of about ${lessonLength([course])} minutes, in English). No account, no fees, no tracking. Menus in English, Arabic, Urdu, French, Spanish, Turkish and Indonesian. Crawlers, AI training and AI search are welcome to the school's own text and pictures; the Qur'an text is the Tanzil Project's and keeps its own terms (verbatim copies only, with the source named).
 
 Editorial status: ${reviewed ? "every lesson in this edition was approved by the named reviewers recorded in the release." : aiReviewed ? `AI-REVIEWED, NOT REVIEWED BY A PERSON. These lessons were written with AI help, reviewed by ${aiBy} (AI systems), corrected by the authoring AI and then released. No teacher or scholar has reviewed them.` : "DRAFT. These lessons were written with AI help and have not yet been reviewed by a teacher or a scholar."}
 Edition: ${course.edition}. Licence: the school's own text and pictures, CC BY-SA 4.0 (the pictures were drawn by an AI system; the licence covers whatever rights the museum holds in them). Qur'an text: Tanzil Project, shown unchanged, under Tanzil's own terms. English meanings: Marmaduke Pickthall, 1930 (public domain in the United States and in countries with a term of life plus 80 years or less). Reports are described in the school's own words and cited by collection and number.
@@ -79,7 +80,7 @@ function llmsSeveral(ctx, routes) {
   const aiBy = [...new Set(courses.flatMap((c) => [c.review?.ai_review?.by].flat().filter((x) => typeof x === "string")))].join(" and ");
   return `# Islam Museum School
 
-> A free, open school of Islamic learning from islam.museum. ${courses.length} courses: ${courses.map((c) => `${c.title} (${c.lessonRecords.length} lessons)`).join("; ")}. Lessons of about 15 minutes, in English. No account, no fees, no tracking. Menus in English, Arabic, Urdu, French, Spanish, Turkish and Indonesian. Crawlers, AI training and AI search are welcome to the school's own text and pictures; the Qur'an text is the Tanzil Project's and keeps its own terms (verbatim copies only, with the source named).
+> A free, open school of Islamic learning from islam.museum. ${courses.length} courses: ${courses.map((c) => `${c.title} (${c.lessonRecords.length} lessons)`).join("; ")}. Lessons of about ${lessonLength(courses)} minutes, in English. No account, no fees, no tracking. Menus in English, Arabic, Urdu, French, Spanish, Turkish and Indonesian. Crawlers, AI training and AI search are welcome to the school's own text and pictures; the Qur'an text is the Tanzil Project's and keeps its own terms (verbatim copies only, with the source named).
 
 Editorial status: ${reviewed ? "every lesson in this edition was approved by the named reviewers recorded in the release." : aiReviewed ? `AI-REVIEWED, NOT REVIEWED BY A PERSON. These lessons were written with AI help, reviewed by ${aiBy} (AI systems), corrected by the authoring AI and then released. No teacher or scholar has reviewed them.` : "DRAFT. These lessons were written with AI help and have not yet been reviewed by a teacher or a scholar."}
 Editions: ${courses.map((c) => `${c.short} ${c.edition}`).join("; ")}. ${LICENCE_LINES}

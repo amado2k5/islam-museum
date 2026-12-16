@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.9.2 — 2026-12-16
 
 ### Added
+- Islam Museum School now works out each unit's and course's length from its lessons instead of saying "about 15 minutes" and "90 minutes" everywhere, so courses with longer lessons (Grade 9 upwards) are described truthfully. The two existing courses read as before. Nothing is deployed.
 - Islam Museum School can now teach Arabic words and point at words of a Qur'an verse, ready for its Qur'an and Arabic courses. Arabic is typed only in a course's checked vocabulary file, which may not repeat three words in a row of any verse; verses are always shown whole from the frozen text, with words numbered, lettered and underlined, and everything reads without scripts and in print. No course uses it yet, the pages of the two existing courses are unchanged, and nothing is deployed.
 - A browser test of the school's search was corrected: it looked for a lesson only one course has. No page changed.
 - Four event pages from the records' own sides and dates: معركة فيغا غرناطة سنة 1319م بين مملكة غرناطة وتاج قشتالة; معركة قره دره سنة 1336م بين الدولة الآق قويونلو والدولة القره قويونلو; معركة إهتمان سنة 1355م بين الدولة العثمانية والإمبراطورية البلغارية الثانية; معركة ساوران سنة 1376م بين خانية القبيلة الذهبية والدولة التيمورية. Record regions for geographic spread: andalus-europe, anatolia-balkans, persia-central-asia. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.

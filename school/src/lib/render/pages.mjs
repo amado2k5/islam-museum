@@ -5,6 +5,7 @@ import { inline, prose, plain } from "../text.mjs";
 import { shell, icon, emblem, HOST, MUSEUM } from "./shell.mjs";
 import { renderBlocks, renderBlock, answerOf, sourceLabel, verseList, domId, shownSource } from "./blocks.mjs";
 import { ACTIVITY_TYPES } from "../schema.mjs";
+import { unitMinutes } from "../times.mjs";
 
 // ---- model helpers ---------------------------------------------------------------------------
 export const unitsOf = (c) => c.units.map((id) => c.unitRecords.find((u) => u.id === id)).filter(Boolean);
@@ -189,9 +190,9 @@ ${reviewNote(ctx, c)}`;
   };
 }
 
-/** An ISO 8601 duration: about 90 minutes a unit, and the final exhibition. */
+/** An ISO 8601 duration: every unit (lessons, investigation, one check) and the final exhibition. */
 function workload(c) {
-  const n = c.units.length * 90 + (c.exhibition?.minutes ?? 0);
+  const n = c.unitRecords.reduce((sum, u) => sum + unitMinutes(c, u), 0) + (c.exhibition?.minutes ?? 0);
   return `PT${Math.floor(n / 60) ? `${Math.floor(n / 60)}H` : ""}${n % 60 ? `${n % 60}M` : ""}`;
 }
 
@@ -203,7 +204,7 @@ export function unitPage(ctx, c, u) {
 <p class="eyebrow">${esc(c.short)} · ${U("unit.n", { n: u.number })}${draftTag(ctx, u)}</p>
 <h1>${inline(u.title)}</h1>
 <p class="lede">${inline(u.intro)}</p>
-<p class="meta">${U("unit.time")}</p>
+<p class="meta">${U("unit.time", { n: unitMinutes(c, u) })}</p>
 </header>
 ${ctx.svg(u.key_visual, { optional: true }) ? renderBlock({ type: "figure", asset: u.key_visual }, ctx).replace('class="fig"', 'class="fig unit-art"') : ""}
 <section aria-labelledby="ls-h"><h2 id="ls-h">${U("unit.lessonsHead")}</h2>
