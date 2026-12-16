@@ -5,7 +5,7 @@ An AI review, not a review by a person. ChatGPT was asked not to approve the cou
 - Reviewer: ChatGPT (OpenAI), in the founder's own Chrome; the model shown was "6.2 Sol High".
 - One chat in the founder's account, 16 December 2026 (its address is private and is not recorded here).
 - Review copy: the whole course as one PDF of 333 pages (`school/tools/review-pdf.mjs`; never committed), with the
-  request in `review-log.json` attached as a file. It said it had read "304 of 333 pages" and visually inspected
+  request in `review-log.json` attached as a file. It said it had read "333 of 333 pages" and visually inspected
   selected pages.
 - The text below is the chat page's own text of the answer, saved as a Markdown file from that tab (tables lose
   their lines; bare lines such as "Wikisource" are link labels). Honorific signs and Arabic script are replaced by
