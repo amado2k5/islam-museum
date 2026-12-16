@@ -87,7 +87,11 @@ investigation:
           id: board-lines
           prompt: "Write five board lines: one about a he, one about a she, one a member says as I, one as we, and one said straight to a girl."
           model: |
-            {w:huwa} {w:write-he}. {w:hiya} {w:she-sits}. {w:ana} {w:i-go}. {w:nahnu} {w:we-write}. {w:anti} {w:you-f-go}.
+            {w:huwa} {w:write-he}: he writes (about one boy).
+            {w:hiya} {w:she-sits}: she sits (about one girl).
+            {w:ana} {w:i-go}: I go (the speaker).
+            {w:nahnu} {w:we-write}: we write (the speaker with others).
+            {w:anti} {w:you-f-go}: you go (said to a girl).
           criteria:
             - "Each of the five lines has a verb with the right beginning."
             - "The line said to a girl ends in -īna."

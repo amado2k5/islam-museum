@@ -27,7 +27,7 @@ steps:
         evidence: predict
         prompt: Where do you guess the bench should go?
         options:
-          - { id: door, text: "Outside the wall that has the door in it.", correct: true, feedback: "Yes. In these sketches the front of a building is its door side." }
+          - { id: door, text: "Outside the wall that has the door in it.", correct: true, feedback: "Yes. In these sketches the front of a building is its door side. Real speakers can also speak of front and back from where they stand." }
           - { id: far, text: "Outside the wall that is opposite the door.", feedback: "That side is the back in these sketches. Think about which side people walk up to." }
           - { id: left, text: "Outside the wall on the left of the door.", feedback: "That is a side of the building. A front is usually where you go in." }
         unsure: "Picture arriving at a building. Which side do you see first as you go to the door?"

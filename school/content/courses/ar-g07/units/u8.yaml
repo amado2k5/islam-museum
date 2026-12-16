@@ -65,13 +65,13 @@ investigation:
           id: draft
           prompt: "Write six or more lines: greeting, answer, his question to her, her steps, thanks and the answer."
           model: |
-            {w:salam}. {w:u8-wa-alaykum}.
+            Boy: {w:salam}. Guide: {w:u8-wa-alaykum}.
 
-            {w:law-samahti}, {w:ayna-masjid}
+            Boy: {w:law-samahti}, {w:ayna-masjid}
 
-            {w:go-forward}. {w:thumma} {w:turn-left}.
+            Guide: {w:go-forward}. {w:thumma} {w:turn-left}.
 
-            {w:shukran}. {w:afwan}.
+            Boy: {w:shukran}. Guide: {w:afwan}.
           criteria:
             - "The dialogue has a greeting with its answer and thanks with their answer."
             - "His words to her use the woman form; her commands to him have no ending."

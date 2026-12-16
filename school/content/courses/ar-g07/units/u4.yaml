@@ -87,7 +87,7 @@ investigation:
         - type: choice
           id: endings
           evidence: independent
-          prompt: "A new label puts {w:min} before the word for school, but the noun is written as {w:al-madrasa}. What do you fix?"
+          prompt: "A new label puts {w:min} before the word for school, but the noun is written as {w:al-madrasa}. What do you fix? (Before al-, min is also read mina.)"
           options:
             - { id: ok, text: "Change the last sound of the noun from -u to -i.", correct: true, feedback: "Yes. A noun after a preposition takes -i." }
             - { id: prep, text: "Change the preposition and keep the noun's ending.", feedback: "From is the right idea for a starting point. The ending is the problem." }

@@ -70,9 +70,9 @@ investigation:
           id: lines
           prompt: "Write one line that speaks to a mixed group with go, and one that talks about a group of boys going."
           model: |
-            {w:you-p-go}
+            {w:you-p-go}: you go (said to a mixed group).
 
-            {w:they-go}
+            {w:they-go}: they go (about a group of boys).
           criteria:
             - "The line that speaks to them begins with ta- and ends with -ūna."
             - "The line about them begins with ya- and ends with -ūna."
