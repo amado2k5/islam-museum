@@ -1,0 +1,126 @@
+id: hd-g11.u7.l28
+unit: hd-g11.u7
+number: 28
+slug: an-honest-limit
+title: An honest limit
+question: How do you write a caveat?
+outcome:
+  id: hd-g11.u7.o28
+  can: add a caveat that says what was read, what it does not settle and whom to ask
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
+terms:
+  - { id: caveat, term: caveat, plain: "a short honest limit added to a claim" }
+  - { id: suspend, term: suspend judgement, plain: "to say that you do not decide the matter for now" }
+sources: ["h:bukhari-1472", "h:bukhari-1473", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A confident post
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up post reads: "Never ask anyone for anything. It is proven. Bukhari 1472." The writer has read one report once.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which problem stands out most?
+        options:
+          - { id: over, text: "It turns a report into a rule and says nothing about its limits.", correct: true, feedback: "Yes. A reader cannot see where the report ends and the writer's claim begins." }
+          - { id: short, text: "It is too short to be noticed.", feedback: "A short post can still be fair. The issue is what it claims." }
+          - { id: number, text: "It gives a number, which makes it hard to follow.", feedback: "Giving the number helps a reader check. Keep it." }
+        unsure: "What would a reader need to know before believing the word \"proven\"?"
+        hint: "Compare the post's words with what a report about one man could show."
+
+  - id: read
+    title: The report and a way to hold back
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-1472"
+        teach: |
+          A report in Sahih al-Bukhari (number 1472), narrated by Hakim ibn Hizam, says that Hakim asked Prophet Muhammad more than once and was given. Prophet Muhammad told him that whoever takes wealth without greed is blessed in it, and that the upper hand is better than the lower. Hakim then vowed to take nothing from anyone after Prophet Muhammad, and later declined even his own share of public funds when Abu Bakr and Umar offered it.
+        applies: |
+          The report does not say "never ask anyone for anything."
+      - type: gloss
+        term: caveat
+      - type: gloss
+        term: suspend
+      - type: text
+        text: |
+          The museum's record on reports that seem to clash gives the order Ibn Hajar describes: first try to reconcile them, then consider abrogation (a later one replacing an earlier one), then prefer one, and last suspend judgement. It adds that Ibn Hajar liked the word *suspension*, because not finding a reason to prefer one is true only for the person looking now.
+
+          That is a useful habit for anyone who compares. You can say that you have not found a way to fit two things together, without saying that nobody could.
+
+          A good caveat says what you read, what it does not settle and whom to ask.
+      - type: more
+        title: Read more about the record
+        text: "The record summarises a work on the sciences of hadith by Ibn Hajar. It is a draft record in the museum, and it has not been checked by a scholar for this course."
+        source: "w:museum-records"
+      - type: more
+        title: The report used in the example
+        text: "A report in Sahih al-Bukhari (number 1473), narrated by Umar, tells of Umar being told to take what comes without asking or craving, and not to chase what does not come."
+        source: "h:bukhari-1473"
+      - type: example
+        title: A worked example
+        setup: "Rewriting a claim about gifts."
+        moves:
+          - { label: Claim, text: "\"Always accept. It is proven.\"" }
+          - { label: What was read, text: "\"I read Bukhari 1473, where Umar is told to take what comes without asking or craving.\"" }
+          - { label: Limit and whom to ask, text: "\"It does not settle every case. Ask a qualified scholar about your own.\"" }
+
+  - id: try
+    title: Build the caveat
+    minutes: 5
+    blocks:
+      - type: choice
+        id: build
+        evidence: guided
+        prompt: "Which rewrite of the post about asking says what was read, the limit and whom to ask?"
+        options:
+          - { id: full, text: "\"Bukhari 1472 tells of Hakim, who later accepted nothing. It does not give everyone a rule about asking. For your own case, ask a qualified scholar.\"", correct: true, feedback: "Yes. It has all three parts." }
+          - { id: soft, text: "\"Maybe never ask anyone for anything, though who really knows.\"", feedback: "Vague doubt is not a caveat. The same claim is still there and no one can check it." }
+          - { id: cite, text: "\"Never ask anyone for anything (Bukhari 1472, a true report).\"", feedback: "Adding the number again does not add a limit. The claim still goes beyond the report." }
+        unsure: "Which one tells the reader what the report does not say?"
+        hint: "Count the three parts in each option."
+
+  - id: repair
+    title: Honest doubt
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A caveat is not an apology and not a shrug. It is exact, so that a reader can see where your work stops. "I have not found an answer" is different from "there is no answer".
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up pupil finds two club notes that seem to disagree about lending tools and cannot see how to fit them. Which line is the most honest?"
+        options:
+          - { id: hold, text: "\"I cannot see how these fit yet, so I will not decide. Someone who knows the club's rules may see more.\"", correct: true, feedback: "Yes. It holds the judgement back and says so, without claiming nobody could solve it." }
+          - { id: never, text: "\"These notes can never be fitted together by anyone.\"", feedback: "Not finding a way is a fact about your own search so far. It does not show that none exists." }
+          - { id: pick, text: "\"The second note is surely right, since I read it last.\"", feedback: "The order of your reading is no reason to prefer one." }
+        unsure: "Does your lack of an answer prove there is none?"
+        hint: "Think about who else might look."
+        retry:
+          prompt: "Another one. A made-up post says, \"Here is one line about praise. Never praise anyone.\" Which reply adds an honest limit?"
+          options:
+            - { id: fair, text: "\"One line is all you have shown. It does not settle every case; ask a qualified scholar.\"", correct: true, feedback: "Yes. It names how little was shown and whom to ask." }
+            - { id: flip, text: "\"Always praise everyone, then.\"", feedback: "That replaces one overclaim with another." }
+            - { id: none, text: "\"Say nothing about it, since it can never be understood.\"", feedback: "Scholars do explain such reports. Holding back one's own verdict is not the same as giving up." }
+
+recall:
+  - { id: hd-g11.u7.l28.r1, q: "What three things does a good caveat say?", a: "What was read, what it does not settle, and whom to ask." }
+  - { id: hd-g11.u7.l28.r2, q: "What does it mean to suspend judgement?", a: "To say you do not decide for now. It does not claim that no one could ever decide." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a confident line about sharing food in a made-up club. Under it, add one sentence each for what was read, what stays open and whom to ask.

@@ -408,3 +408,10 @@ No person has checked any of these.
 - **Numbering:** the variant numbers come from the open dataset.
 - **Safeguarding lines** (secrets, emergency services, unsafe invitations) are general care, not from a source.
 
+## Hadith 11 (`hd-g11`), 16 December 2026
+
+- **Commentary:** al-Nawawi and Ibn Hajar are restated from online editions read by an AI; page numbers and
+  attributions on fasting, drinking standing, writing, praise and accepting wealth want a scholar's check first.
+- **Method:** the order "reconcile, abrogation, preference, suspend" is given as Ibn Hajar's, from the museum's
+  record of mukhtalif al-hadith. The plain definition of a Companion was not checked against a source.
+- **Course framing:** the definitions of study, advice, ruling and caveat; all fictional cases and safety advice.

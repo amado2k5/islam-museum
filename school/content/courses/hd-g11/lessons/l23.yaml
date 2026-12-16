@@ -1,0 +1,163 @@
+id: hd-g11.u6.l23
+unit: hd-g11.u6
+number: 23
+slug: how-commentators-fit-praise
+title: How commentators fit them together
+question: How do the commentators fit them together?
+outcome:
+  id: hd-g11.u6.o3
+  can: state al-Nawawi's condition and say which other writers Ibn Hajar reports
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
+terms:
+  - { id: condition, term: condition, plain: "something that has to be so for a statement to apply" }
+  - { id: conceit, term: conceit, plain: "thinking too highly of yourself" }
+sources: ["h:muslim-3000", "w:al-minhaj-nawawi", "w:fath-al-bari"]
+
+steps:
+  - id: open
+    title: When does the warning bite?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Huda asks, "If praise was said to someone, and there is also a warning, what decides which kind of praise the warning is about?" The class turns to two commentators.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which idea would be a condition on the warning?
+        options:
+          - id: excess
+            text: The warning is about praise that goes too far or risks harm to the person praised.
+            correct: true
+            feedback: "A sensible guess. See what al-Nawawi says."
+          - id: time
+            text: The warning applies only in the morning.
+            feedback: "Nothing in the reports says anything about the time of day."
+          - id: none
+            text: The warning needs no condition and covers every word of kindness.
+            feedback: "That is possible to ask, but it is not what the lesson's commentator says. Read on."
+        unsure: "Think about what could make praise harmful."
+        hint: "A condition tells you when a statement applies."
+
+  - id: read
+    title: Two commentators
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:muslim-3000"
+        teach: |
+          A report in Sahih Muslim (number 3000), narrated by Abu Bakrah, says a man praised another before Prophet Muhammad, who said he had broken his friend's neck, and that one who must praise should say he thinks him so, for Allah knows him well.
+      - type: text
+        text: |
+          Al-Nawawi explains that the warning concerns exaggeration, or a risk of *conceit* or similar harm in the person praised. He adds a *condition* in the other direction: without those, praise can even be recommended if it encourages good.
+
+          Ibn Hajar, in his commentary on Sahih al-Bukhari, reports that Ibn Battal and al-Ghazali say similar things about when praise is harmful.
+
+          So al-Nawawi does not treat every good word alike. He asks what the praise does and how far it goes.
+      - type: gloss
+        term: condition
+      - type: gloss
+        term: conceit
+      - type: text
+        text: |
+          Notice how each statement is labelled. The warning comes from the report. The condition comes from al-Nawawi. The mention of Ibn Battal and al-Ghazali comes from Ibn Hajar. A careful summary keeps these three labels, so that a listener can tell which words are a report and which are an explanation of it.
+      - type: text
+        text: |
+          This lesson reports the two commentators. It does not add a test of its own, and it does not decide what any particular person should be told.
+      - type: example
+        title: A worked example
+        setup: "A claim: \"Al-Nawawi says praise is forbidden.\""
+        moves:
+          - { label: Compare, text: "He ties the warning to excess or a risk of conceit." }
+          - { label: Add the other half, text: "Otherwise praise can even be recommended if it encourages good." }
+          - { label: Correct it, text: "Al-Nawawi does not treat all praise as harmful." }
+      - type: more
+        title: Where this comes from
+        source: "w:al-minhaj-nawawi"
+        text: |
+          Al-Nawawi's passage is in volume 18, page 126 of the edition the course used. Ibn Hajar's is in Fath al-Bari, volume 10, pages 477 to 479. An AI helper read them, and no scholar has checked those readings.
+      - type: more
+        title: The second commentary
+        source: "w:fath-al-bari"
+        text: |
+          Fath al-Bari is Ibn Hajar's commentary on Sahih al-Bukhari. It is where he reports the remarks of Ibn Battal and al-Ghazali.
+
+  - id: try
+    title: Where does it fall?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: cases
+        evidence: guided
+        prompt: On al-Nawawi's account, which of these touches the warning's concern?
+        categories:
+          - { id: concern, label: "Raises the concern (excess or conceit)" }
+          - { id: not, label: "May encourage good" }
+        items:
+          - { id: i1, text: "Telling a new swimmer, each day, that she is the greatest athlete ever.", category: concern, feedback: "This goes far beyond what is true, so it raises the concern of excess." }
+          - { id: i2, text: "Telling a teammate that his careful note-taking helped the group.", category: not, feedback: "It is specific and may encourage him to keep helping." }
+          - { id: i3, text: "Repeating to a proud speaker that nobody else can compare with him.", category: concern, feedback: "It is exaggerated and could feed conceit." }
+          - { id: i4, text: "Saying, \"I think your patience with the beginners helped them.\"", category: not, feedback: "It names a good act and may encourage it." }
+        hint: "Ask two things: does it go further than the facts, and could it make the person think too highly of himself?"
+
+  - id: repair
+    title: Keep the whole condition
+    minutes: 3
+    blocks:
+      - type: choice
+        id: half
+        evidence: guided
+        prompt: Which sentence states al-Nawawi's view fairly?
+        options:
+          - id: full
+            text: "The warning concerns exaggeration or a risk of conceit or similar harm; otherwise praise can even be recommended if it encourages good."
+            correct: true
+            feedback: "Yes. It keeps both halves, including the words \"if it encourages good\"."
+          - id: short
+            text: "Praise is always recommended."
+            feedback: "It drops the concern and the condition. It is much wider than his view."
+          - id: ban
+            text: "Praise is forbidden whenever a person is present."
+            feedback: "He ties the warning to excess or conceit, not to the person being present."
+        unsure: "Look for the sentence with both the concern and the condition."
+        hint: "A fair version keeps the word \"if\"."
+
+  - id: transfer
+    title: A new report of a view
+    minutes: 3
+    blocks:
+      - type: choice
+        id: hajar
+        evidence: independent
+        prompt: A friend says, "Ibn Hajar invented the whole idea that praise can harm." What fits the lesson?
+        options:
+          - id: reports
+            text: He reports that Ibn Battal and al-Ghazali say similar things, so it was not presented as his own invention.
+            correct: true
+            feedback: "Yes. He records others saying similar things."
+          - id: only
+            text: Yes, no one else is mentioned.
+            feedback: "The lesson names two others whom he reports."
+          - id: deny
+            text: He says praise never harms.
+            feedback: "He reports remarks about when praise is harmful."
+        unsure: "Whose names did Ibn Hajar mention?"
+        hint: "Look for the writers he reports."
+        retry:
+          prompt: "Another friend says, \"Al-Nawawi and Ibn Hajar say praise is always harmful.\" What fits?"
+          options:
+            - { id: when, text: "They speak about when it is harmful, not about all praise.", correct: true, feedback: "Yes. The concern has limits." }
+            - { id: yes, text: "That is right, because there is a warning.", feedback: "A warning with conditions is not a warning about everything." }
+            - { id: never, text: "They say it is never harmful.", feedback: "They take the harm seriously. They ask when it happens." }
+
+recall:
+  - { id: hd-g11.u6.l23.r1, q: "What does al-Nawawi say the warning concerns?", a: "Exaggeration or a risk of conceit or similar harm; otherwise praise can even be recommended if it encourages good." }
+  - { id: hd-g11.u6.l23.r2, q: "Whom does Ibn Hajar report on this?", a: "Ibn Battal and al-Ghazali, who say similar things about when praise is harmful." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes: "raises the concern" and "may encourage good". Write two made-up sentences in each. Under the boxes, write al-Nawawi's condition with his name in front of it.

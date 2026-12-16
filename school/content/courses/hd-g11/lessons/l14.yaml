@@ -1,0 +1,137 @@
+id: hd-g11.u4.l14
+unit: hd-g11.u4
+number: 14
+slug: what-mild-dislike-means
+title: How strong is the warning?
+question: "What does mild dislike mean?"
+outcome:
+  id: hd-g11.u4.o2
+  can: explain al-Nawawi's reading of the reports in his name, without giving a ruling
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
+terms:
+  - { id: mild-dislike, term: mild dislike, plain: "something advised against, though not forbidden" }
+  - { id: forbidden, term: forbidden, plain: "not allowed" }
+sources: ["w:al-minhaj-nawawi", "h:muslim-2024", "h:bukhari-1637"]
+
+steps:
+  - id: open
+    title: A strong word
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          In a fictional classroom, a pupil reads that drinking while standing was warned against and says, "So it is forbidden, and anyone who does it has done something serious." Another pupil says, "Are we sure that is what the word means?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should the class check?
+        options:
+          - id: how
+            text: How a commentator reads the warning, and who that commentator is.
+            correct: true
+            feedback: "Yes. The same words can be read with more than one strength."
+          - id: guess
+            text: How serious it sounds to the loudest person.
+            feedback: "A feeling about a word is not an explanation of it."
+          - id: nothing
+            text: Nothing, since a warning always means forbidden.
+            feedback: "They need not. Check what a commentator says."
+        unsure: "Is every piece of advice against something a ban?"
+        hint: "Think about who could tell you how strong the wording is."
+
+  - id: read
+    title: Al-Nawawi's reading
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:muslim-2024"
+        teach: |
+          A report in Sahih Muslim (number 2024), narrated by Anas ibn Malik, says that Prophet Muhammad sternly warned against drinking while standing.
+      - type: source
+        ref: "h:bukhari-1637"
+        teach: |
+          A report in Sahih al-Bukhari (number 1637), narrated by Ibn Abbas, says that Prophet Muhammad drank Zamzam water standing.
+      - type: text
+        text: |
+          **What the commentary says**
+
+          Al-Nawawi (al-Minhaj, volume 13, pages 195 and 196) reads the prohibition as mild dislike. He says that Prophet Muhammad's drinking while standing shows that it is permitted. He rejects the claim that one instruction replaced the other, and rejects the claim that the reports are weak.
+
+          This is al-Nawawi's reading. It joins both kinds of report: a warning, and an act showing permission. It is not a ruling given to you by this lesson.
+      - type: more
+        title: "Where this comes from"
+        source: "w:al-minhaj-nawawi"
+        text: "This is restated in the school's words from al-Nawawi, in al-Minhaj. No scholar has checked the reading."
+      - type: gloss
+        term: mild-dislike
+      - type: gloss
+        term: forbidden
+      - type: text
+        text: |
+          Say "al-Nawawi reads it as mild dislike" rather than "it is mildly disliked". The first tells readers who holds the view. The next lesson shows that other approaches were offered too.
+
+          Look at how his reading works. There is a report that warns and a report of the act being done. Al-Nawawi does not throw either one away. He reads the act as showing that drinking standing is allowed, and the warning as a mild dislike. That is why his reading can keep both.
+      - type: example
+        title: A worked example
+        setup: "A fictional sentence says: \"Drinking standing is banned.\""
+        moves:
+          - { label: Name the reader, text: "Al-Nawawi reads the prohibition as mild dislike." }
+          - { label: Give his reason, text: "He points to reports that Prophet Muhammad drank standing." }
+          - { label: Keep it open, text: "Say that other approaches exist." }
+
+  - id: try
+    title: Which sentences are his
+    minutes: 5
+    blocks:
+      - type: sort
+        id: his
+        evidence: guided
+        prompt: Which statements does al-Nawawi's reading support, and which go against it?
+        categories:
+          - { id: yes, label: Fits his reading }
+          - { id: no, label: He does not say this }
+        items:
+          - { id: a, text: "The warning is a mild dislike.", category: yes, feedback: "This is how he reads the prohibition." }
+          - { id: b, text: "The warning reports are weak and can be ignored.", category: no, feedback: "He rejects the claim that they are weak." }
+          - { id: c, text: "The act of drinking standing shows permission.", category: yes, feedback: "He says this shows it is permitted." }
+          - { id: d, text: "One instruction cancelled the other.", category: no, feedback: "He rejects the claim of abrogation, which means one replacing the other." }
+        hint: "Read his four points again and match each sentence to one."
+
+  - id: use
+    title: Explain it to someone new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A new fictional pupil asks why al-Nawawi does not call it forbidden. Which answer is best?
+        options:
+          - id: act
+            text: He reads the warning together with reports that Prophet Muhammad drank standing, which show permission.
+            correct: true
+            feedback: "Yes. You gave his reason in his name."
+          - id: weak
+            text: He thought the warning reports were not sound.
+            feedback: "He rejects the claim that they are weak."
+          - id: habit
+            text: He thought that customs matter more than reports.
+            feedback: "Nothing you read says this. His reason rests on the reports themselves."
+        unsure: "Which of the reports you read shows the act?"
+        hint: "Ask which two things he holds together."
+        retry:
+          prompt: "A new example. A fictional poster says, \"It is mildly disliked, and all scholars agree.\" What should change?"
+          options:
+            - { id: name, text: "Name al-Nawawi as holding this reading and drop the claim that all agree.", correct: true, feedback: "Yes. You have not shown that everyone agrees." }
+            - { id: keep, text: "Keep it, because al-Nawawi was a great commentator.", feedback: "One commentator's reading does not show that all scholars hold it." }
+            - { id: ban, text: "Change mildly disliked to forbidden to be safe.", feedback: "That would change al-Nawawi's reading into the opposite strength." }
+
+recall:
+  - { id: hd-g11.u4.l14.r1, q: "What does al-Nawawi read the prohibition as?", a: "Mild dislike: advised against, but permitted." }
+  - { id: hd-g11.u4.l14.r2, q: "Which two claims about the reports does al-Nawawi reject?", a: "That one instruction replaced the other, and that the reports are weak." }
+paper:
+  title: Without a screen
+  text: |
+    Draw a line with "allowed without comment" at one end and "forbidden" at the other. Mark where al-Nawawi's reading sits and write his name beside the mark. Under it, write his reason in one sentence. Check: the mark is between the ends, and it is labelled as his.

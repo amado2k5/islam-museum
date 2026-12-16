@@ -1,0 +1,470 @@
+{
+  "format": "im.school.ai-review/1",
+  "course": "hd-g11",
+  "scope": "en",
+  "human_review": "none",
+  "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026).",
+  "how_it_was_settled": "ChatGPT and Gemini reviewed the whole course. A helper of the same model as the signing AI checked every medium, high and critical finding against the records, sources and commentary passages and fixed or rejected it; the signing AI checked the changes, ran the checker and told both reviewers what had changed. ChatGPT asked that both of al-Nawawi's conditions on accepting wealth be explicit; they are, in lessons 25 to 28 and unit 7, and nothing further was changed. 'verified' says what was opened.",
+  "pdf": {
+    "built": "2026-12-16",
+    "tool": "school/tools/review-pdf.mjs",
+    "pages": 317,
+    "committed": false
+  },
+  "request": "Course id hd-g11. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Hadith for Grade 11 (ages 16 to 17), \"Two reports, one careful reading\": commentary, seemingly conflicting reports and responsible application, ending with a comparison of two reports with caveats. It has 8 units and 32 lessons of about 20 minutes, a project and two check forms per unit, four refreshers, a final demonstration and a podcast script. It is free, asks for no account, awards no certificate, and is in English. It teaches from within mainstream Sunni Islam and says so. It gives no rulings, never says in its own voice which of two reports prevails, and no learner grades a report. Commentary is restated (never quoted) from al-Nawawi's al-Minhaj and Ibn Hajar's Fath al-Bari, read by an AI in online editions. The lessons were drafted by an AI model. No teacher or scholar has reviewed them.\n\nThe school also has a hard rule: no course may mention, quote, link or allude to any terrorist organisation or its media. Flag any mention you see.\n\nThe PDF is the whole course as a learner can read it. Every hint, model answer and feedback panel is shown open. In a multiple-choice question the right option is marked \"[Correct answer]\" and each option is followed by the feedback a learner gets for choosing it. The grey line above each page gives its address, record id and file.\n\nPlease review the whole PDF and list every issue you find, in particular:\n1. Qur'an and hadith: wrong or unverifiable references; reports that do not say what the lesson says; restatements that add to, soften or distort; misattributions.\n2. Commentary: any view given to al-Nawawi, Ibn Hajar or another scholar that they do not hold; page claims you can check; any verdict in the course's own voice.\n3. Sunni scholarship: positions misrepresented; a difference of opinion presented as the only view; sectarian slant.\n4. Suitability for ages 16 to 17, safety handling, and anything a reader could turn into a ruling about other people.\n5. Teaching and assessment: wrong answer keys; two defensible answers or none; unhelpful feedback; hints that give the answer away; repetition; gaps.\n6. Internal consistency.\n\nFor each finding give: an ID; a severity (critical, high, medium or low); the location (page heading and record id); what is wrong, quoting the words; your evidence (say when unsure); and a proposed fix.\nSeverity: critical = serious harm or a fundamental misrepresentation of Islam. High = a substantial error of fact, doctrine or safeguarding, or a wrong answer key. Medium = a meaningful defect of accuracy, attribution, balance, age-fit or pedagogy. Low = a local improvement.\nDo not approve the course. Start with a table of counts by severity, and say plainly how many pages you read in full, as \"N of N pages\".",
+  "reviews": [
+    {
+      "by": "ChatGPT",
+      "model": "as shown in the chat window: \"6.2 Sol High\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/hd-g11/chatgpt-review-2026-12-16.md",
+      "passes": "One pass of 317 pages (\"317 of 317 pages\"), and one short follow-up on the changes in the same chat.",
+      "said_it_did_not": "make a full visual-layout audit; authenticate every printed-edition page number; it did not approve the course",
+      "findings": {
+        "critical": 0,
+        "high": 7,
+        "medium": 25,
+        "low": 5
+      },
+      "decisions": {
+        "fixed": 31,
+        "rejected": 1,
+        "deferred-low": 5
+      }
+    },
+    {
+      "by": "Gemini",
+      "model": "as shown in the chat window: \"Hydrogen\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/hd-g11/gemini-review-2026-12-16.md",
+      "passes": "Three PDFs of 109, 108 and 100 pages; on the first try it had not received the request or pages 305 to 317, which were sent again. Then it said it had read \"317 of 317 pages\". One short follow-up: no remaining medium-or-higher problem.",
+      "said_it_did_not": "approve the course",
+      "findings": {
+        "critical": 0,
+        "high": 1,
+        "medium": 2,
+        "low": 2
+      },
+      "decisions": {
+        "fixed": 1,
+        "rejected": 2,
+        "deferred-low": 2
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "H01",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u2, l06, l28, l32",
+      "summary": "One scholarly order of resolving conflicts presented as universal.",
+      "decision": "fixed",
+      "change": "The order is now attributed to Ibn Hajar in lessons, checks, summary and diagram caption; lesson 6 says the course has not checked how other traditions arrange the steps.",
+      "verified": "Museum record concept/mukhtalif-al-hadith on origin/main: it gives only Ibn Hajar's order."
+    },
+    {
+      "id": "H02",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "l11, u3, l30",
+      "summary": "Free choice and whichever-is-easier positions merged and misattributed.",
+      "decision": "fixed",
+      "change": "Separated: unrestricted choice (others, not named) and whichever is easier (Umar ibn Abd al-Aziz, chosen by Ibn al-Mundhir); tables, sorts and recall answers updated.",
+      "verified": "Read Fath al-Bari 4/183 on shamela.ws (saved copy)."
+    },
+    {
+      "id": "H03",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "l11, u3, l30",
+      "summary": "Zahiri view broadened to every fast on a journey.",
+      "decision": "fixed",
+      "change": "Now says some Zahiri scholars held that a fast on a journey does not fulfil the Ramadan duty, so those days are made up later.",
+      "verified": "Read Fath al-Bari 4/183 and al-Minhaj 7/229."
+    },
+    {
+      "id": "H04",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "l15, u4, diagram",
+      "summary": "Walking interpretation wrongly attributed to al-Tahawi.",
+      "decision": "fixed",
+      "change": "Walking is now attributed to Abu al-Faraj al-Thaqafi and the omission of God's name to al-Tahawi, in the table, sorts, diagram, its text equivalent and the unit record.",
+      "verified": "Read Fath al-Bari 10/84."
+    },
+    {
+      "id": "H05",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "l26, u7",
+      "summary": "Ruling on receiving money broadened to gifts generally.",
+      "decision": "fixed",
+      "change": "Restored money neither asked for nor eagerly hoped for and not from a ruler; the safety box now says a learner may decline an unwanted gift and leave an unsafe situation without permission.",
+      "verified": "Read al-Minhaj 7/134-135."
+    },
+    {
+      "id": "H06",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u6 check B",
+      "summary": "Incomplete condition attributed to al-Nawawi in an assessment.",
+      "decision": "fixed",
+      "change": "The marked answer now says the report does not state the condition and that al-Nawawi names exaggeration, or a risk of conceit or similar harm.",
+      "verified": "Read al-Minhaj 18/126."
+    },
+    {
+      "id": "H07",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "u1 check A q3",
+      "summary": "Marked answer included advice absent from the leaflet.",
+      "decision": "fixed",
+      "change": "The correct option is now only the warning about the man's praise, stating that the report shown does not say good praise is recommended.",
+      "verified": "Compared with the question text and the Arabic of Bukhari 2662."
+    },
+    {
+      "id": "M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l01, l21, l22, l24, l31, u1, u6, register",
+      "summary": "Praise advice omits that the speaker must know the quality.",
+      "decision": "fixed",
+      "change": "Added the condition (if he knows that of the person) to retellings of Bukhari 2662 and 6061, the hadith register entries, the unit 6 summary and the podcast.",
+      "verified": "Arabic of Bukhari 2662 and 6061 in the open dataset."
+    },
+    {
+      "id": "M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l01, u1, u6, l23, l24, podcast",
+      "summary": "Al-Nawawi's conditions on beneficial praise dropped in places.",
+      "decision": "fixed",
+      "change": "Standalone statements now carry the conditions of no exaggeration and no risk of conceit; the podcast now corrects the learner's claim that honesty alone suffices.",
+      "verified": "Read al-Minhaj 18/126."
+    },
+    {
+      "id": "M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l22",
+      "summary": "Approved reply claimed to know another person's intention.",
+      "decision": "fixed",
+      "change": "Replaced 'I know you did not mean to be rude' with 'It did not seem to me that you meant to be rude', and the retry line in the same way.",
+      "verified": "Checked lesson text."
+    },
+    {
+      "id": "M04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l05",
+      "summary": "Daily travel added to Bukhari 1947.",
+      "decision": "fixed",
+      "change": "Removed daily travel: it now says travellers together, with no one person's circumstances given, in both the explanation and the sorting item.",
+      "verified": "Arabic of Bukhari 1947 as recorded in the register."
+    },
+    {
+      "id": "M05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "podcast",
+      "summary": "Inferred difficulty stated as fact.",
+      "decision": "fixed",
+      "change": "The learner now says the man was being shaded; the guide says Ibn Hajar understands the setting as one of hardship.",
+      "verified": "Arabic of Bukhari 1946; Fath al-Bari 4/183."
+    },
+    {
+      "id": "M06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l11, u3, u8, l30, l32, podcast, exhibition",
+      "summary": "Ibn Hajar's own preference on fasting omitted.",
+      "decision": "fixed",
+      "change": "Ibn Hajar's preference for the majority view is now stated as his, with his exception for one who finds fasting very hard or is harmed; no verdict in the course's voice.",
+      "verified": "Read Fath al-Bari 4/183: he says the majority view is the weightier."
+    },
+    {
+      "id": "M07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l13, l14, l29, u4, register",
+      "summary": "Strong hadith wording softened to discouragement.",
+      "decision": "fixed",
+      "change": "Reports now say warned against (sternly for Muslim 2024); mild dislike appears only as al-Nawawi's and Ibn Hajar's reading, and lesson 14 was retitled.",
+      "verified": "Fath al-Bari 10/82 quotes the Muslim wordings zajara and naha."
+    },
+    {
+      "id": "M08",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l13, u4, register",
+      "summary": "Ikrimah's oath not related to Ibn Abbas's account.",
+      "decision": "fixed",
+      "change": "Named Asim as transmitting the oath that Prophet Muhammad was on a camel, and said it raises a question about the word standing that the lesson does not settle.",
+      "verified": "Read the Arabic of Bukhari 1637."
+    },
+    {
+      "id": "M09",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l13, l15, u4",
+      "summary": "Four drinking reports presented as the whole discussion.",
+      "decision": "fixed",
+      "change": "Lessons 13 and 15 and the unit 4 summary now say these are a selection and that commentators discuss further reports; the health-related report is not taught.",
+      "verified": "Fath al-Bari 10/82-84 discusses more reports."
+    },
+    {
+      "id": "M10",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u4, l16",
+      "summary": "Manners classification stated in the school's own voice.",
+      "decision": "fixed",
+      "change": "Now attributed: al-Nawawi and Ibn Hajar read the warning as guidance on manners, others read differently, and nobody's faith is judged.",
+      "verified": "Read Fath al-Bari 10/83-84."
+    },
+    {
+      "id": "M11",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l17-l20, u5, register",
+      "summary": "Permission to narrate worded as an instruction.",
+      "decision": "fixed",
+      "change": "Now says there is no harm in narrating from him and that lying about him is gravely warned against, in lessons, checks and the register.",
+      "verified": "Checked against the register entry for Muslim 3004 and the reviewer's cited wording."
+    },
+    {
+      "id": "M12",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l17",
+      "summary": "Incomplete definition of a Companion.",
+      "decision": "fixed",
+      "change": "Definition is now someone who met Prophet Muhammad while believing in him and died as a Muslim.",
+      "verified": "Standard definition; not checked against a source read for this course."
+    },
+    {
+      "id": "M13",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l19",
+      "summary": "Al-Nawawi's and Ibn Hajar's lists treated as identical.",
+      "decision": "fixed",
+      "change": "Lesson 19 now lists Ibn Hajar's own readings (time of revelation, same surface, abrogation judged nearest, reliance on writing) as overlapping, not identical.",
+      "verified": "Read Fath al-Bari 1/208."
+    },
+    {
+      "id": "M14",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l17, u5 investigation",
+      "summary": "Timeline omits the dating of the Abu Shah request.",
+      "decision": "rejected",
+      "reason": "The syllabus excludes the opening of Bukhari 2434, which is what dates the request. A date for it would still not order it against Muslim 3004, so the timeline's statement that the order is not given stays accurate.",
+      "verified": "Checked docs/syllabus/hd-g11.md."
+    },
+    {
+      "id": "M15",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l08, l25, l28, register",
+      "summary": "Hakim's own vow and the financial context omitted.",
+      "decision": "fixed",
+      "change": "The report is now told with Hakim's vow to take nothing from anyone and his declining his share of public funds offered by Abu Bakr and Umar.",
+      "verified": "Read the Arabic of Bukhari 1472."
+    },
+    {
+      "id": "M16",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l08, podcast",
+      "summary": "Tension between Hakim refusing and Umar told to accept unexplained.",
+      "decision": "fixed",
+      "change": "Lesson 8 now compares Hakim's own vow with money that came unasked to Umar, gives Ibn Hajar's explanation with page, and says nothing tells others to copy Hakim.",
+      "verified": "Read Fath al-Bari 3/336."
+    },
+    {
+      "id": "M17",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l27",
+      "summary": "Report on charity applied to ordinary requests for help.",
+      "decision": "fixed",
+      "change": "Restored the subject of charity and money, and stated that asking for ordinary help, medical care or protection is never discouraged, including in the bag scenario.",
+      "verified": "Read the Arabic and English of Bukhari 1427."
+    },
+    {
+      "id": "M18",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l12, l27, u7",
+      "summary": "Religious rulings confused with ordinary rules.",
+      "decision": "fixed",
+      "change": "Ruling is now defined as a scholar's religious judgement; school or family rules are not rulings, reporting a ruling with its source is allowed, and the examples say Religion requires or forbids.",
+      "verified": "Checked lesson and unit text."
+    },
+    {
+      "id": "M19",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "u6 and u7 investigations",
+      "summary": "Sorting tasks included lines absent from the stated text.",
+      "decision": "fixed",
+      "change": "Both prompts now say which lines are suggested additions or test statements and which come from the draft or post.",
+      "verified": "Checked unit text."
+    },
+    {
+      "id": "M20",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l31, u8, l32, diagram",
+      "summary": "Access to the text confused with hadith strength.",
+      "decision": "fixed",
+      "change": "The caveat is renamed source and checking, and lesson 31 says reading a paraphrase limits what you checked but does not change how scholars class the report.",
+      "verified": "Checked lesson, unit and diagram text."
+    },
+    {
+      "id": "M21",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l32, u8, exhibition",
+      "summary": "Model comparisons fail their own requirements.",
+      "decision": "fixed",
+      "change": "Models now give collection, number and narrator, say the course's words were read, and the clear exhibition model has two readings and three limits.",
+      "verified": "Compared each model with its criteria; checker passes."
+    },
+    {
+      "id": "M22",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "exhibition",
+      "summary": "Source choices did not offer report pairs.",
+      "decision": "fixed",
+      "change": "The six source cards are now explicit report pairs, each naming both reports and the commentary pages, including 1946 with 1947 to match the worked example.",
+      "verified": "Checker passes; commentary pages are those in the register."
+    },
+    {
+      "id": "M23",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l26, registers",
+      "summary": "Commentary attributions lack page references.",
+      "decision": "fixed",
+      "change": "Lesson 26 now gives al-Minhaj volume 7, pages 134-135, and Fath al-Bari volume 3, pages 336-338; lesson 8 gives volume 3, page 336. The generated usage list is renderer output and was not changed.",
+      "verified": "Read the cited pages."
+    },
+    {
+      "id": "M24",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "unit checks",
+      "summary": "Distractors implausible for Grade 11.",
+      "decision": "fixed",
+      "change": "Replaced clearly implausible distractors (spelling, length, popularity, shelf, printer) in units 1, 2, 4, 5, 6, 7 and 8 with errors of attribution, identification and omitted parts. No new reasoning tasks added.",
+      "verified": "Checker passes."
+    },
+    {
+      "id": "M25",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "l18",
+      "summary": "Imprecise definition of consensus.",
+      "decision": "fixed",
+      "change": "Consensus is now defined in the standard Sunni sense as agreement of all the qualified scholars of an age on a religious question.",
+      "verified": "Museum record concept/ijma on origin/main."
+    },
+    {
+      "id": "L01",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "PDF contents",
+      "summary": "Contents numbering loses digits.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "L02",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "u1 check A",
+      "summary": "Attribution alone does not justify copying.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "L03",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "l01, u1, l21",
+      "summary": "Neck metaphor explained late.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "L04",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "l02",
+      "summary": "Commentary follows one collection is too universal.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "L05",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "rendering template",
+      "summary": "Duplicated Without a screen heading.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "R-01",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "shared Sources page",
+      "summary": "Sources page discloses unverified records; asks to hold or remove entries.",
+      "decision": "rejected",
+      "reason": "The statements are true disclosures on the school's shared Sources page, visible to every course. Removing them would hide limits, and a historian or scholar check is not part of the AI-review route.",
+      "verified": "Read the register entries."
+    },
+    {
+      "id": "R-02",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "sources/hadith.yaml, bukhari-1427",
+      "summary": "Bukhari 1427 was read in English only.",
+      "decision": "fixed",
+      "change": "Read in Arabic in the open dataset and updated the verified line to say who read it in which language; the scholar's edition check remains pending.",
+      "verified": "Arabic of Bukhari 1427 in the open dataset agrees with the summary."
+    },
+    {
+      "id": "R-03",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Sources page, commentaries",
+      "summary": "Commentary readings have no human scholarly verification.",
+      "decision": "rejected",
+      "reason": "This is disclosed accurately in the register. A human scholar check is not part of the AI-review route and cannot be claimed; contested passages were reread while settling these reviews.",
+      "verified": "Reread the fasting, drinking, writing, praise and wealth passages."
+    },
+    {
+      "id": "R-04",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "podcast sources",
+      "summary": "Inconsistent source formatting on podcast page.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "R-05",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "picture credits",
+      "summary": "Duplicated no third-party material sentence.",
+      "decision": "deferred-low"
+    }
+  ],
+  "sign_off": {
+    "date": "2026-12-16",
+    "signed_off_by": "Claude Sonnet 5.5 (AI)",
+    "status": "released",
+    "human_review": "none",
+    "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+  }
+}

@@ -179,3 +179,7 @@ route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, r
 No teacher or scholar has reviewed it. It gives no ruling on any family, financial or legal matter. A scholar
 should look first at the lessons on parents and marriage, the debt, riba and waqf lessons, the school differences
 and the lessons on other faiths. Going live is your deploy.
+
+## Hadith 11, 16 December 2026
+
+The second Grade 11 course (32 lessons on commentaries, reports that seem to disagree and applying study with care, ending in a comparison with caveats) is released on the AI-review route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI. No teacher or scholar has reviewed it. It gives no ruling and never says which report prevails. A scholar should look first at the restatements of al-Nawawi and Ibn Hajar. Going live is your deploy.

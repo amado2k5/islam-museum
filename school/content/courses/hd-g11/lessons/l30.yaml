@@ -1,0 +1,131 @@
+id: hd-g11.u8.l30
+unit: hd-g11.u8
+number: 30
+slug: context-and-readings
+title: Context and readings
+question: What context and readings belong?
+outcome:
+  id: hd-g11.u8.o30
+  can: add the setting of a report and two readings, each with its holder, and give no verdict
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
+terms:
+  - { id: context, term: context, plain: "the setting around words, such as who was there and what was happening" }
+  - { id: reading, term: reading, plain: "a way of understanding a text" }
+sources: ["h:bukhari-1946", "h:bukhari-1947", "w:fath-al-bari", "w:al-minhaj-nawawi"]
+
+steps:
+  - id: open
+    title: A bare saying
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil, Mina, copies only one line: it is not part of goodness to fast on a journey. She leaves out the crowd and the shaded man.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is missing from Mina's copy?
+        options:
+          - { id: setting, text: "The setting in which the saying was made.", correct: true, feedback: "Yes. Without it a reader cannot see what the saying was answering." }
+          - { id: title, text: "A title for the page.", feedback: "A title would not tell the reader what was happening." }
+          - { id: opinion, text: "Mina's own opinion about fasting.", feedback: "Her opinion is not part of the report's setting." }
+        unsure: "Who was Prophet Muhammad looking at when he spoke?"
+        hint: "Think about what happened just before the saying."
+
+  - id: read
+    title: Setting and readings
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "h:bukhari-1946"
+        teach: |
+          A report in Sahih al-Bukhari (number 1946), narrated by Jabir ibn Abdullah: on a journey Prophet Muhammad saw a crowd around a shaded man, was told he was fasting, and said it is not part of goodness to fast on a journey.
+      - type: source
+        ref: "h:bukhari-1947"
+        teach: |
+          A report in Sahih al-Bukhari (number 1947), narrated by Anas ibn Malik: travellers with Prophet Muhammad who fasted and those who did not found no fault with one another.
+      - type: gloss
+        term: context
+      - type: gloss
+        term: reading
+      - type: text
+        text: |
+          A commentary explains reports. It can add the setting and show how scholars have understood a saying.
+
+          Al-Nawawi, on Sahih Muslim, and Ibn Hajar, on Sahih al-Bukhari, both tie the saying in the shaded man's case to hardship.
+
+          Ibn Hajar also lists views. Malik, al-Shafii, Abu Hanifah and most scholars hold that fasting is better if it is easy. Al-Awzai, Ahmad and Ishaq hold that breaking the fast is better. Others, not named, hold a free choice. Umar ibn Abd al-Aziz holds that whichever is easier is better, and Ibn al-Mundhir chose that view. Ibn Hajar judges the first view stronger, though breaking the fast may be better for one who finds it very hard. Al-Nawawi favours the first view too.
+      - type: example
+        title: A worked example
+        setup: "A comparison line that reports without judging."
+        moves:
+          - { label: Context, text: "The saying came when a shaded man was surrounded by a crowd." }
+          - { label: Reading, text: "Al-Nawawi and Ibn Hajar tie it to hardship." }
+          - { label: Stop, text: "The line does not say which view is right." }
+      - type: more
+        title: Read more about the views
+        text: "Ibn Hajar also records that some Zahiri scholars held that a fast on a journey does not fulfil the Ramadan duty, so those days are made up later. He is reporting, and a list of views is not a choice between them by you."
+        source: "w:fath-al-bari"
+      - type: more
+        title: Read more about al-Nawawi
+        text: "Al-Nawawi says there is a spread of views on fasting while travelling."
+        source: "w:al-minhaj-nawawi"
+
+  - id: try
+    title: Who holds it?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: holders
+        evidence: guided
+        prompt: Match each view to its holders.
+        categories:
+          - { id: fast, label: "Malik, al-Shafii, Abu Hanifah, majority" }
+          - { id: break, label: "Al-Awzai, Ahmad, Ishaq" }
+          - { id: choice, label: "Umar ibn Abd al-Aziz; chosen by Ibn al-Mundhir" }
+        items:
+          - { id: s1, text: "Fasting is better for one who finds it easy.", category: fast, feedback: "Ibn Hajar gives this to Malik, al-Shafii, Abu Hanifah and the majority." }
+          - { id: s2, text: "Breaking the fast is better.", category: break, feedback: "Ibn Hajar gives this to al-Awzai, Ahmad and Ishaq." }
+          - { id: s3, text: "Whichever is easier is better.", category: choice, feedback: "Ibn Hajar gives this to Umar ibn Abd al-Aziz and says Ibn al-Mundhir chose it." }
+        hint: "Go back to the list of views and find the names next to each."
+
+  - id: repair
+    title: Report, then stop
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Keep the report, the setting and the readings in separate lines, so a reader can tell which is which. Two readings in a comparison are enough if each has a named holder. Do not add "and this one is right". For your own case, ask a qualified scholar.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up page about two commentators' views of a pair of reports ends: \"So the first view is correct.\" Which ending fits a comparison better?"
+        options:
+          - { id: stop, text: "\"Scholar A holds the first view and Scholar B the second. I report them and do not choose.\"", correct: true, feedback: "Yes. It names each holder and stops." }
+          - { id: mine, text: "\"I find the first view more sensible, so it is correct.\"", feedback: "Your sense of it is not a ruling, and this page is a comparison." }
+          - { id: blur, text: "\"Some say this and some say that, so nothing can be said.\"", feedback: "The holders and their views can be said plainly. That is useful even without a verdict." }
+        unsure: "Which ending still lets a reader know who holds what?"
+        hint: "Look for names and for a verdict."
+        retry:
+          prompt: "Another one. A made-up page says, \"Some scholars think this.\" What would make it better?"
+          options:
+            - { id: named, text: "Name the holder of the view, where your source gives the name.", correct: true, feedback: "Yes. A named view can be checked." }
+            - { id: cut, text: "Delete the view so that no one can disagree.", feedback: "A comparison needs the readings. Deleting one hides it." }
+            - { id: number, text: "Say that it is surely most scholars.", feedback: "Do not add a count that your source does not give." }
+
+recall:
+  - { id: hd-g11.u8.l30.r1, q: "What context surrounds the saying in report 1946?", a: "Prophet Muhammad, on a journey, saw a crowd around a shaded man and was told he was fasting." }
+  - { id: hd-g11.u8.l30.r2, q: "Who, according to Ibn Hajar, holds that breaking the fast is better?", a: "Al-Awzai, Ahmad and Ishaq." }
+
+paper:
+  title: Without a screen
+  text: |
+    Add to your two boxes one line of context and two readings, each with the name of its holder. Draw a line under them and write no verdict below it.
