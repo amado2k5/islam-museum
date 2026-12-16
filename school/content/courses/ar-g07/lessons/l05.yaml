@@ -47,7 +47,7 @@ steps:
         term: prefix
       - type: text
         text: |
-          {w:antum} is the word for *you* when you speak to a group. A present verb for that group begins with **ta-** and ends with **-una**.
+          {w:antum} is the word for *you* when you speak to a group. A present verb for that group begins with **ta-** and ends with **-ūna**.
 
           The beginning alone is not enough, because a verb to one boy also begins with ta-. Check the ending too. In this course, the group form speaks to a group with boys or men in it. A group made only of women or girls has another form, which this course does not teach.
 
@@ -62,13 +62,13 @@ steps:
         setup: "Salma wants to tell the four children: you are writing."
         moves:
           - { label: Who hears it, text: "A group, and Salma speaks to them, not about them." }
-          - { label: Build the verb, text: "Begin with ta-, keep the middle, end with -una." }
+          - { label: Build the verb, text: "Begin with ta-, keep the middle, end with -ūna." }
           - { label: Say it, text: "{w:you-p-write}" }
       - type: verse
         ref: "q:67:15"
         marks:
-          - { words: [7], label: "famshu: so walk! A command to a group." }
-          - { words: [10], label: "wa-kulu: and eat! A command to a group." }
+          - { words: [7], label: "fa-mshū: so walk! A command to a group." }
+          - { words: [10], label: "wa-kulū: and eat! A command to a group." }
         teach: "In the Qur'an: the marked words speak to more than one. Both are commands, and a command to a group ends in -u. This is a different kind of verb from the present one above."
       - type: more
         title: Where this comes from
@@ -87,10 +87,10 @@ steps:
           - { id: one, label: To one person }
           - { id: many, label: To a group }
         items:
-          - { id: a, text: "{w:you-m-write}", category: one, feedback: "It begins with ta- and has no -una ending." }
-          - { id: b, text: "{w:you-p-go}", category: many, feedback: "It begins with ta- and ends with -una." }
-          - { id: c, text: "{w:you-f-write}", category: one, feedback: "It ends with -ina, which speaks to one girl or woman." }
-          - { id: d, text: "{w:you-p-write}", category: many, feedback: "The ending -una shows a group." }
+          - { id: a, text: "{w:you-m-write}", category: one, feedback: "It begins with ta- and has no -ūna ending." }
+          - { id: b, text: "{w:you-p-go}", category: many, feedback: "It begins with ta- and ends with -ūna." }
+          - { id: c, text: "{w:you-f-write}", category: one, feedback: "It ends with -īna, which speaks to one girl or woman." }
+          - { id: d, text: "{w:you-p-write}", category: many, feedback: "The ending -ūna shows a group." }
         after: "All four begin with ta-. The ending tells you who is meant."
         hint: "Read each word to its last letters and compare endings."
 
@@ -106,7 +106,7 @@ steps:
         evidence: independent
         prompt: "Which verb does the librarian use?"
         options:
-          - { id: p, text: "{w:you-p-go}", correct: true, feedback: "Yes. The librarian speaks to a mixed group, so it takes ta- and -una." }
+          - { id: p, text: "{w:you-p-go}", correct: true, feedback: "Yes. The librarian speaks to a mixed group, so it takes ta- and -ūna." }
           - { id: t, text: "{w:they-go}", feedback: "This begins with ya-, which talks about a group. The librarian is speaking to them." }
           - { id: f, text: "{w:you-f-go}", feedback: "This speaks to one girl. The librarian speaks to four children." }
         reason:
@@ -120,12 +120,12 @@ steps:
         retry:
           prompt: "Another one. A teacher stands before a whole class, boys among them, and says: you are writing."
           options:
-            - { id: p, text: "{w:you-p-write}", correct: true, feedback: "Yes. It begins with ta- and ends with -una." }
+            - { id: p, text: "{w:you-p-write}", correct: true, feedback: "Yes. It begins with ta- and ends with -ūna." }
             - { id: m, text: "{w:you-m-write}", feedback: "This speaks to one boy. There is a whole class." }
             - { id: we, text: "{w:we-write}", feedback: "This begins with na- and includes the speaker as one of the writers." }
 
 recall:
-  - { id: ar-g07.u2.l5.r1, q: "How does a present verb begin and end when you speak to a group?", a: "It begins with ta- and ends with -una." }
+  - { id: ar-g07.u2.l5.r1, q: "How does a present verb begin and end when you speak to a group?", a: "It begins with ta- and ends with -ūna." }
   - { id: ar-g07.u2.l5.r2, q: "Say: you (a group) are going.", a: "{w:you-p-go}" }
 
 paper:

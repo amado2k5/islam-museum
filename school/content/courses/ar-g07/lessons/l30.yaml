@@ -23,7 +23,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Two guides in a made-up town tell a visitor the way to the mosque. The first says to turn left somewhere, and that there is a mosque. The second says: go straight ahead, then turn left, and it is beside the library.
+          Two guides in a made-up town tell a visitor the way to the mosque. The first says to turn left somewhere, and that there is a mosque. The second says: go straight ahead to the corner, turn left there, go on, and it is beside the library.
       - type: choice
         id: predict
         evidence: predict
@@ -71,7 +71,7 @@ steps:
         ref: "q:1:6"
         marks:
           - words: [1]
-            label: "In the Qur'an: ihdina, show us, guide us. It is a request."
+            label: "In the Qur'an: ihdinā, show us, guide us. It is a request."
         teach: "In the Qur'an. The marked word asks for something: show us. The verse says what is to be shown: the straight path. It is not about street directions."
 
   - id: try

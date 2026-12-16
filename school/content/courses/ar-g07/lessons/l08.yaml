@@ -45,7 +45,7 @@ steps:
         text: |
           Ask two questions. **First:** am I speaking to the group, or about it? Speaking to it, the present verb starts with **ta-**. Talking about it, it starts with **ya-**.
 
-          **Second:** who is in the group? With males in it, the ending is **-una**. Females only, talked about, the ending is **-na**. In this course the female form is only for talking about them.
+          **Second:** who is in the group? With males in it, the ending is **-ūna**. Females only, talked about, the ending is **-na**. In this course the female form is only for talking about them.
 
           In the past, a group with males takes the ending **-u**.
       - type: text
@@ -64,7 +64,7 @@ steps:
         setup: "The guide's note says: the boys are sitting. She will read it to a colleague."
         moves:
           - { label: To or about, text: "About them, so the verb begins with ya-." }
-          - { label: Who, text: "Boys, so a group with males: it ends in -una." }
+          - { label: Who, text: "Boys, so a group with males: it ends in -ūna." }
           - { label: Verb, text: "{w:they-sit}" }
       - type: more
         title: Where this comes from
@@ -84,11 +84,11 @@ steps:
           - { id: males, label: About a group with males }
           - { id: females, label: About females only }
         items:
-          - { id: a, text: "{w:you-p-go}", category: to, feedback: "ta- and -una: spoken to a group." }
+          - { id: a, text: "{w:you-p-go}", category: to, feedback: "ta- and -ūna: spoken to a group." }
           - { id: b, text: "{w:theyf-sit}", category: females, feedback: "ya- and -na." }
           - { id: c, text: "{w:dakhalu}", category: males, feedback: "Past with -u: they entered, a group with males." }
-          - { id: d, text: "{w:they-go}", category: males, feedback: "ya- and -una." }
-          - { id: e, text: "{w:you-p-write}", category: to, feedback: "ta- and -una." }
+          - { id: d, text: "{w:they-go}", category: males, feedback: "ya- and -ūna." }
+          - { id: e, text: "{w:you-p-write}", category: to, feedback: "ta- and -ūna." }
           - { id: f, text: "{w:theyf-enter}", category: females, feedback: "ya- and -na." }
         hint: "Check the beginning first, then the ending."
 
@@ -118,7 +118,7 @@ steps:
         retry:
           prompt: "Another one. The librarian turns to a group of boys and says to them: you are going."
           options:
-            - { id: ok, text: "{w:you-p-go}", correct: true, feedback: "Yes. Speaking to a group: ta- and -una." }
+            - { id: ok, text: "{w:you-p-go}", correct: true, feedback: "Yes. Speaking to a group: ta- and -ūna." }
             - { id: t, text: "{w:they-go}", feedback: "ya- talks about them. Here the librarian speaks to them." }
             - { id: f, text: "{w:theyf-go}", feedback: "This is about females only." }
 

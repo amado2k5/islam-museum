@@ -54,9 +54,9 @@ steps:
         term: endpoint
       - type: text
         text: |
-          Name the end with {w:ila}, to. The noun after it ends in -i: {w:ila-maktaba}. This course has no separate word for stop, so the place you name with ila is where the walk ends. Between two lines of directions you can say {w:thumma}, then.
+          Name the end with {w:ila}, to. The noun after it ends in -i: {w:ila-maktaba}. This course has no separate word for stop, so the place you name with ilā is where the walk ends. Between two lines of directions you can say {w:thumma}, then.
 
-          Two places you may want are {w:ila-maktaba} and {w:ila-suq}. Each begins with ila, and each noun ends in -i.
+          Two places you may want are {w:ila-maktaba} and {w:ila-suq}. Each begins with ilā, and each noun ends in -i.
 
           Check your end point before you say the lines. If it is not named, the walker cannot know when to finish.
       - type: example
@@ -98,8 +98,8 @@ steps:
           - { id: group, label: A group }
         items:
           - { id: m, text: "{w:go-forward}", category: boy, feedback: "idhhab has no ending, so it speaks to one boy." }
-          - { id: f, text: "{w:go-forward-f}", category: girl, feedback: "idhhabi ends in -i, the girl form." }
-          - { id: g, text: "{w:idhhabu}", category: group, feedback: "idhhabu ends in -u, the group form." }
+          - { id: f, text: "{w:go-forward-f}", category: girl, feedback: "idhhabī ends in -i, the girl form." }
+          - { id: g, text: "{w:idhhabu}", category: group, feedback: "idhhabū ends in -u, the group form." }
         hint: "No ending, -i or -u."
 
   - id: transfer
@@ -115,11 +115,11 @@ steps:
           - { id: boy, text: "First {w:go-forward}, then {w:ila-maktaba}.", feedback: "The end point is right, but this command speaks to a boy." }
           - { id: suq, text: "First {w:go-forward-f}, then {w:ila-suq}.", feedback: "The form fits a girl, but this ends at the market, not the library." }
         reason:
-          prompt: What does ila do here?
+          prompt: What does ilā do here?
           options:
-            - { id: end, text: "It names the place where the walk ends.", correct: true, feedback: "Yes. ila means to, and the noun after it ends in -i." }
-            - { id: stop, text: "It is the word that tells her to stop walking.", feedback: "ila means to. This course has no separate word for stop." }
-            - { id: side, text: "It tells her which side of the path to take.", feedback: "The side comes from yaminan or shimalan. ila names a place." }
+            - { id: end, text: "It names the place where the walk ends.", correct: true, feedback: "Yes. ilā means to, and the noun after it ends in -i." }
+            - { id: stop, text: "It is the word that tells her to stop walking.", feedback: "ilā means to. This course has no separate word for stop." }
+            - { id: side, text: "It tells her which side of the path to take.", feedback: "The side comes from yamīnan or shimālan. ilā names a place." }
         unsure: "Check two things: who is told, and which place ends the walk."
         hint: "Look at the command's ending and then at the last word."
         retry:
@@ -131,7 +131,7 @@ steps:
 
 recall:
   - { id: ar-g07.u7.l27.r1, q: "How do you tell one boy to go straight on?", a: "{w:go-forward}" }
-  - { id: ar-g07.u7.l27.r2, q: "How do you name the place where the walk ends?", a: "With ila, to, and the noun ending in -i, as in {w:ila-maktaba}." }
+  - { id: ar-g07.u7.l27.r2, q: "How do you name the place where the walk ends?", a: "With ilā, to, and the noun ending in -i, as in {w:ila-maktaba}." }
 
 paper:
   title: Without a screen

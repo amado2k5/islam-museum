@@ -6,7 +6,7 @@ title: From here to there
 question: How do I say to and from?
 outcome:
   id: ar-g07.u4.o2
-  can: use min for where a journey starts and ila for where it goes
+  can: use min for where a journey starts and ilā for where it goes
 minutes: 15
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
@@ -125,7 +125,7 @@ steps:
             - { id: other, text: "{w:ila-maktaba}", feedback: "It does say to, but the guide walks to the market." }
 
 recall:
-  - { id: ar-g07.u4.l14.r1, q: "Which word means from, and which means to?", a: "min means from, and ila means to." }
+  - { id: ar-g07.u4.l14.r1, q: "Which word means from, and which means to?", a: "min means from, and ilā means to." }
   - { id: ar-g07.u4.l14.r2, q: "How is min read before a noun with al-?", a: "It is read mina." }
 
 paper:

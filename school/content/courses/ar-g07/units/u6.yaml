@@ -10,9 +10,9 @@ likely_error: "Using the boy form to a girl or a group."
 repair: "Before you speak, ask who is being asked. One boy or man: no added ending. One girl or woman: -i. A group of boys or men, or a mixed group: -u."
 summary_points:
   - "A command asks someone to do something. To one boy or man it has no added ending: udkhul."
-  - "To one girl or woman it adds -i: udkhuli. To a group of boys or a mixed group it adds -u: udkhulu."
-  - "Please changes with the person asked: min fadlika to a boy or man, min fadliki to a girl or woman."
-  - "Do not uses la with the verb: la tadkhul to a boy, la tadkhuli to a girl."
+  - "To one girl or woman it adds -i: udkhulī. To a group of boys or a mixed group it adds -u: udkhulū."
+  - "Please changes with the person asked: min faḍlika to a boy or man, min faḍliki to a girl or woman."
+  - "Do not uses la with the verb: lā tadkhul to a boy, lā tadkhulī to a girl."
 key_visual: ar-g07-u6-three-cards
 handout:
   title: A request card
@@ -135,7 +135,7 @@ checks:
         options:
           - { id: ok, text: "A request to a girl or woman not to enter.", correct: true, feedback: "Yes. La says do not, and -i fits a girl or woman." }
           - { id: m, text: "A request to a boy or man not to enter.", feedback: "The form for a boy has no -i at the end." }
-          - { id: in, text: "A request to a girl or woman to come in.", feedback: "That is udkhuli. The word la makes it a do not." }
+          - { id: in, text: "A request to a girl or woman to come in.", feedback: "That is udkhulī. The word la makes it a do not." }
         unsure: "Read the first word and then the end of the second."
         hint: "Two parts matter: la and the ending."
       - id: ar-g07.u6.ca.3
@@ -144,7 +144,7 @@ checks:
         show: "q:67:15"
         rationale: "Uses the English shown with a verse and the group ending, from lesson 23."
         type: choice
-        prompt: "The English shown has the commands Walk and eat. The Arabic words for them are famshu and wa-kulu. What does their shared ending show?"
+        prompt: "The English shown has the commands Walk and eat. The Arabic words for them are fa-mshū and wa-kulū. What does their shared ending show?"
         options:
           - { id: many, text: "That each command is given to a group.", correct: true, feedback: "Yes. A command to a group ends in -u." }
           - { id: one, text: "That each command is given to one man.", feedback: "A command to one man has no added ending." }
@@ -186,7 +186,7 @@ checks:
         type: choice
         prompt: "What ending does a command to a mixed group take?"
         options:
-          - { id: u, text: "It takes the ending -u.", correct: true, feedback: "Yes. For example, idhhabu." }
+          - { id: u, text: "It takes the ending -u.", correct: true, feedback: "Yes. For example, idhhabū." }
           - { id: i, text: "It takes the ending -i.", feedback: "-i is for one girl or woman." }
           - { id: none, text: "It takes no added ending.", feedback: "That is the form for one boy or man." }
         unsure: "Think of the word that asks many people to go."
@@ -199,7 +199,7 @@ checks:
         prompt: "When would you say {w:law-samahta}?"
         options:
           - { id: m, text: "When asking a boy or man politely.", correct: true, feedback: "Yes. It means if you would, to a boy or man." }
-          - { id: f, text: "When asking a girl or woman politely.", feedback: "That is law samahti, ending in -i." }
+          - { id: f, text: "When asking a girl or woman politely.", feedback: "That is law samaḥti, ending in -i." }
           - { id: thanks, text: "When thanking someone who helped.", feedback: "Thank you is shukran. This phrase softens a request." }
         unsure: "Look at the very end of the second word."
         hint: "The ending points to the listener."

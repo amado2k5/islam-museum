@@ -46,14 +46,14 @@ steps:
         text: |
           When a present verb tells about a group of females, it begins with **ya-** and ends with **-na**.
 
-          Compare the two endings. The group with males ends in **-una**, and the group of females ends in **-na**. The difference is one vowel sound, the *u*. Read to the last letters each time.
+          Compare the two endings. The group with males ends in **-ūna**, and the group of females ends in **-na**. The difference is one vowel sound, the *u*. Read to the last letters each time.
 
           {w:hunna} means *they*, for females only. {w:hum} is used for a group with males, including a mixed group.
 
           This course teaches the female group form only for the present tense, and only for talking about them.
       - type: text
         text: |
-          Before you choose, ask who is in the group. If even one man or boy is there, use the form ending in -una. If every member is a woman or girl, and you are telling someone else about them, use -na.
+          Before you choose, ask who is in the group. If even one man or boy is there, use the form ending in -ūna. If every member is a woman or girl, and you are telling someone else about them, use -na.
 
           Do not guess from the way the group looks in a picture or from its size. Use what the story tells you about who is in it.
       - type: words
@@ -87,9 +87,9 @@ steps:
           - { id: m, label: A group with males }
         items:
           - { id: a, text: "{w:theyf-go}", category: f, feedback: "It ends in -na, with no u before it." }
-          - { id: b, text: "{w:they-enter}", category: m, feedback: "It ends in -una." }
+          - { id: b, text: "{w:they-enter}", category: m, feedback: "It ends in -ūna." }
           - { id: c, text: "{w:theyf-write}", category: f, feedback: "The ending is -na." }
-          - { id: d, text: "{w:they-sit}", category: m, feedback: "The ending is -una." }
+          - { id: d, text: "{w:they-sit}", category: m, feedback: "The ending is -ūna." }
         hint: "Look for the u before the n."
 
   - id: repair
@@ -127,12 +127,12 @@ steps:
           prompt: "Another one. A man tells his friend about some girls who are writing now."
           options:
             - { id: ok, text: "{w:theyf-write}", correct: true, feedback: "Yes. ya- and -na." }
-            - { id: mixed, text: "{w:they-write}", feedback: "This ends in -una, for a group with males." }
+            - { id: mixed, text: "{w:they-write}", feedback: "This ends in -ūna, for a group with males." }
             - { id: one, text: "{w:she-writes}", feedback: "This is about one female, not a group." }
 
 recall:
   - { id: ar-g07.u2.l7.r1, q: "What beginning and ending does a present verb take for a group of females?", a: "It begins with ya- and ends with -na." }
-  - { id: ar-g07.u2.l7.r2, q: "Which verb ending shows that a group has males, -una or -na?", a: "-una." }
+  - { id: ar-g07.u2.l7.r2, q: "Which verb ending shows that a group has males, -ūna or -na?", a: "-ūna." }
 
 paper:
   title: Without a screen

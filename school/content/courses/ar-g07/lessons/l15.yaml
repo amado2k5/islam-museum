@@ -30,9 +30,9 @@ steps:
         evidence: predict
         prompt: "Compare the Latin letters of the two cards. Guess: what changed in the word for museum?"
         options:
-          - { id: end, text: "Its last vowel: it was -u on its own and is -i after fi.", correct: true, feedback: "Yes. Only the ending of the noun differs." }
+          - { id: end, text: "Its last vowel: it was -u on its own and is -i after fī.", correct: true, feedback: "Yes. Only the ending of the noun differs." }
           - { id: start, text: "Its first letters: the al- at the front was taken away.", feedback: "Both cards still have al-. Look at the other end of the word." }
-          - { id: word, text: "The whole word: Arabic uses another noun after fi.", feedback: "The letters m, t, h and f stay the same. It is the same noun with one change." }
+          - { id: word, text: "The whole word: Arabic uses another noun after fī.", feedback: "The letters m, t, h and f stay the same. It is the same noun with one change." }
         unsure: "Write the two spellings one above the other and compare them letter by letter."
         hint: "Look at the very end of each noun."
 
@@ -66,7 +66,7 @@ steps:
           - { label: Change the ending, text: "The -u becomes -i, so you say {w:ila-suq}." }
       - type: more
         title: Where this comes from
-        text: "The rule that a preposition is followed by the kasra case is restated from Thatcher's grammar. This course practises it on nouns with al-."
+        text: "The rule that a preposition is followed by the genitive case, which these nouns show with -i, is restated from Thatcher's grammar. This course practises it on nouns with al-."
         source: "w:thatcher-arabic-grammar"
 
   - id: try
@@ -113,7 +113,7 @@ steps:
         reason:
           prompt: "Why does the noun need that change?"
           options:
-            - { id: rule, text: "A preposition stands before it, so it takes the kasra case.", correct: true, feedback: "Yes. This is the rule for a noun after a preposition." }
+            - { id: rule, text: "A preposition stands before it, so it takes the genitive case.", correct: true, feedback: "Yes. This is the rule for a noun after a preposition." }
             - { id: place, text: "The noun is the name of a place people can walk to.", feedback: "The kind of noun does not matter. The preposition before it does." }
             - { id: long, text: "The phrase is longer, so the noun needs a lighter end.", feedback: "Length does not choose the ending. The preposition does." }
         unsure: "Which word comes in front of the noun?"
@@ -126,7 +126,7 @@ steps:
             - { id: alone, text: "{w:al-ghurfa}", feedback: "This is only the room. It has no preposition." }
 
 recall:
-  - { id: ar-g07.u4.l15.r1, q: "What ending does a noun take after a preposition?", a: "The ending -i, the kasra case." }
+  - { id: ar-g07.u4.l15.r1, q: "What ending does a noun take after a preposition?", a: "The ending -i on these nouns, which shows the genitive case." }
   - { id: ar-g07.u4.l15.r2, q: "What happens to {w:al-mathaf} after the word for in?", a: "Its last -u becomes -i: {w:fi-mathaf}." }
 
 paper:

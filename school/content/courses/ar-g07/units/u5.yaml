@@ -7,11 +7,11 @@ intro: |
   A lamp, a bench, a stall: each has a place. In this unit you learn words for in front of, behind, above, under, beside and between, and you use them to place things on a made-up plan.
 lessons: [ar-g07.u5.l17, ar-g07.u5.l18, ar-g07.u5.l19, ar-g07.u5.l20]
 likely_error: "Confusing in front of with behind."
-repair: "Say the place word in English, then find the door. In these sketches the door side is in front, amama. The opposite side is behind, khalfa."
+repair: "Say the place word in English, then find the door. In these sketches the door side is in front, amāma. The opposite side is behind, khalfa."
 summary_points:
-  - "amama is in front of and khalfa is behind. In this course's sketches, the door side is the front."
-  - "fawqa is above, tahta is under and bi-janibi is beside."
-  - "bayna is between, and it needs two places joined by wa."
+  - "amāma is in front of and khalfa is behind. In this course's sketches, the door side is the front."
+  - "fawqa is above, taḥta is under and bijānibi is beside."
+  - "bayna is between; in this course it names two places joined by wa."
   - "A name after these place words ends in -i."
   - "Read the place word, then the name. If a plan leaves something open, ask before guessing."
 key_visual: ar-g07-u5-where-words
@@ -57,7 +57,7 @@ investigation:
           evidence: guided
           prompt: "On the plan, the mosque and school doors face the bottom. Where is the bench, {w:amama-masjid}?"
           options:
-            - { id: s3, text: "Spot 3, on the door side of the mosque.", correct: true, feedback: "Yes. amama is in front, the door side." }
+            - { id: s3, text: "Spot 3, on the door side of the mosque.", correct: true, feedback: "Yes. amāma is in front, the door side." }
             - { id: s2, text: "Spot 2, on the far side of the mosque.", feedback: "The far side from the door is behind, not in front." }
             - { id: s5, text: "Spot 5, on the door side of the school.", feedback: "The side is right, but the note names the mosque." }
           unsure: "Which building, and which side of it?"
@@ -122,13 +122,13 @@ checks:
       - id: ar-g07.u5.ca.2
         goal: ar-g07.u5.o2
         kind: meaning
-        rationale: "Meaning of a phrase with tahta, from lesson 18."
+        rationale: "Meaning of a phrase with taḥta, from lesson 18."
         type: choice
         prompt: "What does {w:tahta-shubbak} mean?"
         options:
-          - { id: under, text: "Under the window.", correct: true, feedback: "Yes. tahta is under and the name is window." }
+          - { id: under, text: "Under the window.", correct: true, feedback: "Yes. taḥta is under and the name is window." }
           - { id: above, text: "Above the window.", feedback: "Above is fawqa. Look at the first word." }
-          - { id: beside, text: "Beside the window.", feedback: "Beside is bi-janibi. Look at the first word." }
+          - { id: beside, text: "Beside the window.", feedback: "Beside is bijānibi. Look at the first word." }
         unsure: "The first word gives the direction."
         hint: "Which direction does the first word give?"
       - id: ar-g07.u5.ca.3
@@ -175,7 +175,7 @@ checks:
       - id: ar-g07.u5.cb.1
         goal: ar-g07.u5.o3
         kind: recall
-        rationale: "Recall that bayna needs two places joined by wa, from lesson 19."
+        rationale: "Recall of how this course names two places with bayna, from lesson 19."
         type: choice
         prompt: "What follows bayna when you say between?"
         options:
@@ -192,8 +192,8 @@ checks:
         prompt: "What does {w:khalfa-madrasa} mean?"
         options:
           - { id: behind, text: "Behind the school.", correct: true, feedback: "Yes. khalfa is behind." }
-          - { id: front, text: "In front of the school.", feedback: "That is amama. Look at the first word." }
-          - { id: beside, text: "Beside the school.", feedback: "That is bi-janibi." }
+          - { id: front, text: "In front of the school.", feedback: "That is amāma. Look at the first word." }
+          - { id: beside, text: "Beside the school.", feedback: "That is bijānibi." }
         unsure: "The first word gives the place."
         hint: "Which English word matches the first word?"
       - id: ar-g07.u5.cb.3

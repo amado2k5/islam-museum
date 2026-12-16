@@ -32,7 +32,7 @@ steps:
         evidence: predict
         prompt: Which spot do you guess the bench goes on?
         options:
-          - { id: s3, text: "Spot 3, below the mosque.", correct: true, feedback: "Yes. amama is in front, and the mosque door faces the bottom." }
+          - { id: s3, text: "Spot 3, below the mosque.", correct: true, feedback: "Yes. amāma is in front, and the mosque door faces the bottom." }
           - { id: s2, text: "Spot 2, above the mosque.", feedback: "Spot 2 is opposite the door, so it is behind the mosque." }
           - { id: s5, text: "Spot 5, below the school.", feedback: "Spot 5 is in front of a building, but it is the school, not the mosque." }
         unsure: "Find the named building first, then its door."
@@ -102,7 +102,7 @@ steps:
     blocks:
       - type: text
         text: |
-          The most common slip in this unit is swapping amama and khalfa. A spot can look right because it is near the building. Check the door before you settle it.
+          The most common slip in this unit is swapping amāma and khalfa. A spot can look right because it is near the building. Check the door before you settle it.
 
           Then say the sentence back in English: it is behind the mosque. If the spot you chose does not match those words, move it.
       - type: choice

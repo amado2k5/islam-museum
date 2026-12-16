@@ -3,10 +3,10 @@ unit: ar-g07.u4
 number: 16
 slug: pen-student-and-guide
 title: A pen, a student and a guide
-question: How do bi, li and ma'a work?
+question: How do bi, li and maʿa work?
 outcome:
   id: ar-g07.u4.o4
-  can: choose bi, li or ma'a for with a tool, for someone or together with someone
+  can: choose bi, li or maʿa for with a tool, for someone or together with someone
 minutes: 15
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
@@ -48,7 +48,7 @@ steps:
 
           {w:bi} means **in, by or with**. In this lesson it points to the thing you use. {w:li} means **to or for**. In this lesson it says who something is for. Both are written joined to the next word.
 
-          All three are prepositions, so the noun after them takes the -i ending.
+          All three put the noun after them in the genitive case, shown here by -i. bi and li are prepositions written joined; maʿa works the same way here. Notice the writing: bi keeps the a-shaped letter of al- (bil-qalami), while li drops it (liṭ-ṭālibi).
       - type: text
         text: |
           English often says *with* for two different ideas. You can write with a pen, and you can walk with a friend. Arabic does not treat these two as the same here. Ask what the second thing is doing. If it is a thing in your hand that you use, choose {w:bi}. If it is a person who goes along beside you, choose {w:maa}.
@@ -77,7 +77,7 @@ steps:
         text: |
           In each sentence, decide one thing at a time. First find the two things that the sentence connects. Then ask which of the three ideas joins them: a tool, a receiver, or a companion.
 
-          Look at the joined words too. In *bil-qalami* and *lit-talibi* you will not find a space after the small word. In *ma'a al-murshidi* you will.
+          Look at the joined words too. In *bil-qalami* and *liṭ-ṭālibi* you will not find a space after the small word. In *maʿa l-murshidi* you will.
       - type: sort
         id: kinds
         evidence: guided
@@ -122,7 +122,7 @@ steps:
             - { id: bi, text: "{w:bil-qalam}", feedback: "This says with the pen. A guide is a person, and the phrase should name the guide." }
 
 recall:
-  - { id: ar-g07.u4.l16.r1, q: "Which two of bi, li and ma'a are written joined to the next word?", a: "bi and li." }
+  - { id: ar-g07.u4.l16.r1, q: "Which two of bi, li and maʿa are written joined to the next word?", a: "bi and li." }
   - { id: ar-g07.u4.l16.r2, q: "How do you say: with the guide?", a: "{w:maa-murshid}" }
 
 paper:

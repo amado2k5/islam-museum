@@ -46,11 +46,11 @@ steps:
         text: |
           {w:fawqa} means above, {w:tahta} means under and {w:bijanibi} means beside.
 
-          Like amama and khalfa, these take a name ending in **-i**: {w:tahta-shubbak}, {w:bijanib-maktaba}.
+          Like amāma and khalfa, these take a name ending in **-i**: {w:tahta-shubbak}, {w:bijanib-maktaba}.
 
           In a side view you look at things from the front, the way you would see a shelf or a wall. Higher things are higher on the page, and lower things are lower.
 
-          So ask one question about the thing you are placing. Is it higher than the other thing? Then use fawqa. Is it lower? Then use tahta. Is it at the side, on about the same level? Then use bi-janibi.
+          So ask one question about the thing you are placing. Is it higher than the other thing? Then use fawqa. Is it lower? Then use taḥta. Is it at the side, on about the same level? Then use bijānibi.
 
           The thing you are placing comes first in your mind, and the thing you compare it with is named after the place word. In {w:tahta-shubbak}, the window is what you compare with. Whatever sits there is lower than the window.
       - type: figure
@@ -140,8 +140,8 @@ steps:
             - { id: f, text: "{w:fawqa}", feedback: "This would put the basket higher than the desk." }
 
 recall:
-  - { id: ar-g07.u5.l18.r1, q: "What do fawqa, tahta and bi-janibi mean?", a: "fawqa is above, tahta is under and bi-janibi is beside." }
-  - { id: ar-g07.u5.l18.r2, q: "What ending does a name take after these place words?", a: "It ends in -i, as in tahta ash-shubbaki." }
+  - { id: ar-g07.u5.l18.r1, q: "What do fawqa, taḥta and bijānibi mean?", a: "fawqa is above, taḥta is under and bijānibi is beside." }
+  - { id: ar-g07.u5.l18.r2, q: "What ending does a name take after these place words?", a: "It ends in -i, as in taḥta sh-shubbāki." }
 
 paper:
   title: Without a screen

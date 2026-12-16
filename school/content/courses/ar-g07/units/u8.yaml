@@ -179,7 +179,7 @@ checks:
         type: choice
         prompt: "Which word in this course means to the left?"
         options:
-          - { id: left, text: "{w:shimal}", correct: true, feedback: "Yes. shimalan is to the left." }
+          - { id: left, text: "{w:shimal}", correct: true, feedback: "Yes. shimālan is to the left." }
           - { id: right, text: "{w:yamin}", feedback: "This is to the right." }
           - { id: then, text: "{w:thumma}", feedback: "This means then." }
         unsure: "Think of the two side words together."

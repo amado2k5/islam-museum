@@ -32,7 +32,7 @@ steps:
         evidence: predict
         prompt: "Look at {w:v-went-talib} and {w:s-talib-sat}. Make a guess: in which one does the word for the person come first?"
         options:
-          - { id: sat, text: "In {w:s-talib-sat}, the second card.", correct: true, feedback: "Yes. It starts with at-talibu, the student. The action word comes after." }
+          - { id: sat, text: "In {w:s-talib-sat}, the second card.", correct: true, feedback: "Yes. It starts with aṭ-ṭālibu, the student. The action word comes after." }
           - { id: went, text: "In {w:v-went-talib}, the first card.", feedback: "Read its first word. It is the word for went, and the student comes second." }
           - { id: both, text: "In both of them, the first card and the second.", feedback: "Compare the first word of each card. They are not the same kind of word." }
         unsure: "Find the word that means the student in each card. Is it the first word or the second?"
@@ -66,7 +66,7 @@ steps:
         title: A worked example
         setup: "The helper picks up a card that reads {w:s-tullab-went}."
         moves:
-          - { label: Find the person, text: "at-tullabu means the students. That is the subject." }
+          - { label: Find the person, text: "aṭ-ṭullābu means the students. That is the subject." }
           - { label: Find the action, text: "The other word tells that they went. That is the verb." }
           - { label: Check the order, text: "The subject stands first, so the card goes in the subject-first tray." }
       - type: more
@@ -74,6 +74,10 @@ steps:
         text: "The two orders and the way the verb behaves in each are set out in Thatcher's grammar. The sentences here were built for this course."
         source: "w:thatcher-arabic-grammar"
 
+      - type: more
+        title: Why the Latin letters run together
+        text: "The Latin letters show how the words are read one after the other. The a of al- drops after a word that ends in a vowel, so you see ṭ-ṭālibu or l-matḥafi."
+        source: "w:thatcher-arabic-grammar"
   - id: try
     title: Fill the two trays
     minutes: 4
@@ -87,9 +91,9 @@ steps:
           - { id: subject, label: Subject first }
         items:
           - { id: a, text: "{w:v-went-tullab}", category: verb, feedback: "The first word is the action, dhahaba. The students come second." }
-          - { id: b, text: "{w:s-tullab-writes}", category: subject, feedback: "at-tullabu comes first. The action follows it." }
+          - { id: b, text: "{w:s-tullab-writes}", category: subject, feedback: "aṭ-ṭullābu comes first. The action follows it." }
           - { id: c, text: "{w:v-enters-talibat}", category: verb, feedback: "tadkhulu is the action and it stands first." }
-          - { id: d, text: "{w:s-talibat-enter}", category: subject, feedback: "at-talibatu, the female students, comes first." }
+          - { id: d, text: "{w:s-talibat-enter}", category: subject, feedback: "aṭ-ṭālibātu, the female students, comes first." }
           - { id: e, text: "{w:v-went-taliba}", category: verb, feedback: "The action comes first, then the female student." }
         hint: "Ask: is the first word a person or an action?"
 
@@ -110,7 +114,7 @@ steps:
         evidence: independent
         prompt: "A card at the library door reads {w:v-enters-taliba}. Which tray does it go in?"
         options:
-          - { id: verb, text: "Verb first, because the action word stands before the person.", correct: true, feedback: "Yes. tadkhulu, enters, comes before at-talibatu." }
+          - { id: verb, text: "Verb first, because the action word stands before the person.", correct: true, feedback: "Yes. tadkhulu, enters, comes before aṭ-ṭālibatu." }
           - { id: subject, text: "Subject first, because English names the person before the action.", feedback: "The tray follows the Arabic order, not the English one. Read the first Arabic word." }
           - { id: neither, text: "Neither tray, because this sentence is about a girl and not a boy.", feedback: "Whether it is a boy or a girl does not change the order. Look at which word is first." }
         reason:
@@ -124,13 +128,13 @@ steps:
         retry:
           prompt: "Another one. A card reads {w:s-tullab-went}. Which tray?"
           options:
-            - { id: subject, text: "Subject first, because the students are named before the action.", correct: true, feedback: "Yes. at-tullabu leads and dhahabu follows." }
+            - { id: subject, text: "Subject first, because the students are named before the action.", correct: true, feedback: "Yes. aṭ-ṭullābu leads and dhahabū follows." }
             - { id: verb, text: "Verb first, because the sentence is about going somewhere.", feedback: "The meaning is about going, but the first word is the students." }
             - { id: plural, text: "Verb first, because more than one person is doing the action.", feedback: "The number of people does not set the order. Look at the first word." }
 
 recall:
   - { id: ar-g07.u3.l9.r1, q: "What are the verb and the subject in a sentence?", a: "The verb is the word for the action. The subject is the word for who does it." }
-  - { id: ar-g07.u3.l9.r2, q: "Is {w:v-went-talib} verb first or subject first?", a: "Verb first: dhahaba, went, stands before at-talibu, the student." }
+  - { id: ar-g07.u3.l9.r2, q: "Is {w:v-went-talib} verb first or subject first?", a: "Verb first: dhahaba, went, stands before aṭ-ṭālibu, the student." }
 
 paper:
   title: Without a screen

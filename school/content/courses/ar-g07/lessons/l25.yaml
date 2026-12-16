@@ -26,7 +26,7 @@ steps:
       - type: choice
         id: predict-ayna
         evidence: predict
-        prompt: "The second word, al-mathafu, means the museum. What do you think the first word, ayna, asks?"
+        prompt: "The second word, al-matḥafu, means the museum. What do you think the first word, ayna, asks?"
         options:
           - { id: where, text: "Where something is, so he wants to know the place.", correct: true, feedback: "Yes. A person holding a map and naming a place is asking where it is." }
           - { id: when, text: "When something opens, so he wants to know the time.", feedback: "He could want that too, but he holds a map and looks for the place. Read on to check ayna." }
@@ -45,7 +45,7 @@ steps:
         term: qword
       - type: text
         text: |
-          {w:ayna} is the question word. Put it first, then name the place. The place ends in -u: al-mathafu, al-masjidu. You can tell a question apart from an answer by this first word.
+          {w:ayna} is the question word. Put it first, then name the place. The place ends in -u: al-matḥafu, al-masjidu. You can tell a question apart from an answer by this first word.
 
           An answer can begin with {w:huwa} for a masculine thing or {w:hiya} for a feminine thing. In this course the mosque and the museum take huwa, and the school takes hiya.
 
@@ -98,7 +98,7 @@ steps:
       - type: safety
         title: Asking for the way safely
         text: |
-          If you need the way, ask a staff member or go with a trusted adult. Never follow a stranger somewhere. If anyone makes you feel unsafe or afraid, tell a trusted adult straight away.
+          If you need the way, ask a staff member or go with a trusted adult. Never follow a stranger somewhere. If anyone makes you feel unsafe or afraid, tell a trusted adult straight away. If that person does not help, ask another; in immediate danger, contact emergency services.
 
   - id: transfer
     title: Try somewhere new

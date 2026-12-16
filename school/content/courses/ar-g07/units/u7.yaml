@@ -7,11 +7,11 @@ intro: |
   A visitor wants the mosque, and a helper gives the way. In this unit you ask where a place is, tell someone to turn right or left or go straight on, and follow a short route on a made-up map.
 lessons: [ar-g07.u7.l25, ar-g07.u7.l26, ar-g07.u7.l27, ar-g07.u7.l28]
 likely_error: "Mixing right and left."
-repair: "Right and left belong to the walker. Find which way the walker faces, or turn the paper until the walker heads up, and then choose yaminan or shimalan."
+repair: "Right and left belong to the walker. Find which way the walker faces, or turn the paper until the walker heads up, and then choose yamīnan or shimālan."
 summary_points:
   - "Ask where with ayna first, then the place. An answer can use huwa or hiya and a place word."
-  - "Turn right is in'atif yaminan and turn left is in'atif shimalan. A girl hears in'atifi."
-  - "Go straight on with idhhab ila al-amami, and name the end of the walk with ila."
+  - "Turn right is inʿaṭif yamīnan and turn left is inʿaṭif shimālan. A girl hears inʿaṭifī."
+  - "Go straight on with idhhab ilā l-amāmi, and name the end of the walk with ilā."
   - "After every turn, find the walker's new facing before the next line."
 key_visual: ar-g07-u7-route-map
 handout:
@@ -132,8 +132,8 @@ checks:
         type: choice
         prompt: "What does {w:turn-right-f} ask of the person who hears it?"
         options:
-          - { id: girl, text: "A girl is asked to turn to her own right.", correct: true, feedback: "Yes. The -i shows a girl, and yaminan is to her right." }
-          - { id: boy, text: "A boy is asked to turn to his own right.", feedback: "The boy form has no -i on in'atif." }
+          - { id: girl, text: "A girl is asked to turn to her own right.", correct: true, feedback: "Yes. The -i shows a girl, and yamīnan is to her right." }
+          - { id: boy, text: "A boy is asked to turn to his own right.", feedback: "The boy form has no -i on inʿaṭif." }
           - { id: page, text: "A girl is asked to move to the page's right.", feedback: "The side is the walker's own, not the page's." }
         unsure: "Look at the end of the first word, then at the last word."
         hint: "Two clues: the ending and the side word."
@@ -185,7 +185,7 @@ checks:
         type: choice
         prompt: "Which word means to the left?"
         options:
-          - { id: shimal, text: "{w:shimal}", correct: true, feedback: "Yes. shimalan is to the left." }
+          - { id: shimal, text: "{w:shimal}", correct: true, feedback: "Yes. shimālan is to the left." }
           - { id: yamin, text: "{w:yamin}", feedback: "This is to the right." }
           - { id: amam, text: "{w:amama}", feedback: "This means in front of, not a side." }
         unsure: "Think of the two turn commands and their last words."
@@ -197,9 +197,9 @@ checks:
         type: choice
         prompt: "A helper says {w:it-is-beside}. What does the answer tell you?"
         options:
-          - { id: beside, text: "A masculine thing is next to the library.", correct: true, feedback: "Yes. huwa is masculine and bi-janibi is beside." }
+          - { id: beside, text: "A masculine thing is next to the library.", correct: true, feedback: "Yes. huwa is masculine and bijānibi is beside." }
           - { id: behind, text: "A feminine thing is behind the mosque.", feedback: "That is the other answer, with hiya and khalfa." }
-          - { id: front, text: "A masculine thing is in front of the library.", feedback: "bi-janibi means beside, not in front of." }
+          - { id: front, text: "A masculine thing is in front of the library.", feedback: "bijānibi means beside, not in front of." }
         unsure: "Look at the first word, then at the place word."
         hint: "Read the parts one at a time."
       - id: ar-g07.u7.cb.3

@@ -30,7 +30,7 @@ steps:
         evidence: predict
         prompt: "The second word is for a girl. What has changed from the first?"
         options:
-          - { id: i, text: "An -i is added at the end of the same word.", correct: true, feedback: "Yes. udkhul becomes udkhuli. The rest stays." }
+          - { id: i, text: "An -i is added at the end of the same word.", correct: true, feedback: "Yes. udkhul becomes udkhulī. The rest stays." }
           - { id: front, text: "The first sound changes from u- to ta-.", feedback: "Look at the start of both words. They begin the same way." }
           - { id: mid, text: "A sound in the middle is changed to -i.", feedback: "Read both slowly. The middle is the same; look at the very end." }
         unsure: "Cover the first word with your finger and read the second, letter by letter."
@@ -44,11 +44,11 @@ steps:
         term: ending
       - type: text
         text: |
-          To one girl or woman, the command takes the **ending** -i. Take the boy form and add -i: {w:ijlis} becomes {w:ijlisi}, and {w:unzur} becomes {w:unzuri}.
+          To one girl or woman, the command takes the **ending** -ī. For the regular verbs practised here, take the boy form and add -ī: {w:ijlis} becomes {w:ijlisi}, and {w:unzur} becomes {w:unzuri}.
 
           The ending follows the person who is asked. A boy speaking to a girl uses -i. A girl speaking to a boy does not.
 
-          Notice what you can see and what you work out. You can see the two spellings, udkhul and udkhuli. That the -i goes with a girl or woman is something you learn from the pattern, then check by the meaning beside each word.
+          Notice what you can see and what you work out. You can see the two spellings, udkhul and udkhulī. That the -i goes with a girl or woman is something you learn from the pattern, then check by the meaning beside each word.
       - type: words
         title: Commands to one girl or woman
         entries: [udkhuli, ijlisi, unzuri, uktubi, iftahi, iqrai, idhhabi]
@@ -85,7 +85,7 @@ steps:
         text: |
           Noor says {w:udkhul} to every visitor. When a girl or woman is asked, that is the wrong form. Before speaking, Noor can check one thing: who is being asked? For a girl or woman, the word ends in -i.
 
-          Do not mix this up with {w:you-f-write}, which ends in -ina. That word says what a girl does. It is not a command. It tells her, or tells about her action, but it does not ask her to write.
+          Do not mix this up with {w:you-f-write}, which ends in -īna. That word means you write, said to one girl or woman. It is not a command. It tells her, or tells about her action, but it does not ask her to write.
 
           When you are unsure, look at the whole word, not only its last letter.
 
@@ -103,7 +103,7 @@ steps:
         options:
           - { id: f, text: "{w:uktubi}", correct: true, feedback: "Yes. It is the command with -i, for a girl." }
           - { id: m, text: "{w:uktub}", feedback: "This is the command to one boy or man. The person asked is a girl." }
-          - { id: tell, text: "{w:you-f-write}", feedback: "This ends in -ina and says that she writes. It does not ask." }
+          - { id: tell, text: "{w:you-f-write}", feedback: "This ends in -īna and means you write, to a girl. It does not ask." }
         reason:
           prompt: Why does that word fit?
           options:
@@ -115,7 +115,7 @@ steps:
         retry:
           prompt: "Another one. A woman at a market stall is asked to look at a map. Which word?"
           options:
-            - { id: f, text: "{w:unzuri}", correct: true, feedback: "Yes. unzur with -i added." }
+            - { id: f, text: "{w:unzuri}", correct: true, feedback: "Yes. unẓur with -i added." }
             - { id: m, text: "{w:unzur}", feedback: "This asks one boy or man to look." }
             - { id: other, text: "{w:iqrai}", feedback: "This is for a woman, but it means read, not look." }
 
@@ -126,4 +126,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Draw two columns, "boy or man" and "girl or woman". In the first write udkhul, ijlis and unzur. In the second write the same words with the ending added. Circle each -i. Then say which column you would use to ask a woman to sit.
+    Draw two columns, "boy or man" and "girl or woman". In the first write udkhul, ijlis and unẓur. In the second write the same words with the ending added. Circle each -i. Then say which column you would use to ask a woman to sit.

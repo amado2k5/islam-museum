@@ -41,7 +41,7 @@ steps:
         text: |
           Ask three questions, in this order. These **clue** questions work for the forms in this unit. A clue is what helps you decide: who speaks, who hears, and who is doing it.
 
-          One: is the speaker in the action? Alone, use **a-**; with others, **na-**. Two: if not, is the listener the one doing it? Then **ta-** for a boy, or **ta-** with **-ina** for a girl. Three: otherwise it is about someone: **ya-** for he, **ta-** for she.
+          One: is the speaker in the action? Alone, use **a-**; with others, **na-**. Two: if not, is the listener the one doing it? Then **ta-** for a boy, or **ta-** with **-īna** for a girl. Three: otherwise it is about someone: **ya-** for he, **ta-** for she.
       - type: gloss
         term: clue
       - type: figure
@@ -82,9 +82,9 @@ steps:
           - { id: about, label: Told about someone else }
         items:
           - { id: a, text: "Noor says of herself and Adam: {w:we-go}", category: speaker, feedback: "na- includes the speaker." }
-          - { id: b, text: "A guide says to Huda: {w:you-f-go}", category: listener, feedback: "It is said to her, and ta- with -ina fits a girl." }
+          - { id: b, text: "A guide tells Huda what Huda herself is doing: {w:you-f-go}", category: listener, feedback: "It is said to her, and ta- with -īna fits a girl." }
           - { id: c, text: "Omar tells a guide about Karim: {w:write-he}", category: about, feedback: "ya- tells about a he." }
-          - { id: d, text: "A guide says to Adam: {w:you-m-go}", category: listener, feedback: "It is said to him. The same spelling could mean she in another situation." }
+          - { id: d, text: "A guide tells Adam what Adam himself is doing: {w:you-m-go}", category: listener, feedback: "The action is his own and is said to him. The same spelling could mean she if the guide were telling about a girl." }
           - { id: e, text: "Layla says of herself only: {w:i-write}", category: speaker, feedback: "a- is the speaker alone." }
           - { id: f, text: "Karim tells a guide about Noor: {w:she-goes}", category: about, feedback: "Noor is not the listener, so this is she goes." }
         after: "Lines d and f show why the situation matters as much as the spelling."
@@ -124,7 +124,7 @@ steps:
           prompt: Why does that verb fit?
           options:
             - { id: me, text: "She speaks of herself, so the front is a-.", correct: true, feedback: "Yes. The roles change when the reply comes." }
-            - { id: girl, text: "She is a girl, so the word needs -ina.", feedback: "-ina belongs to a girl being spoken to, not to a girl speaking of herself." }
+            - { id: girl, text: "She is a girl, so the word needs -īna.", feedback: "-īna belongs to a girl being spoken to, not to a girl speaking of herself." }
             - { id: copy, text: "She copies the person and form the teacher used.", feedback: "A reply often changes the person. Ask who is speaking now." }
         unsure: "Who is speaking in the reply?"
         hint: "Look at who says the second sentence."

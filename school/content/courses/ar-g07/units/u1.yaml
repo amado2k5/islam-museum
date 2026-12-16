@@ -11,13 +11,13 @@ repair: "Ask who is acting before you choose. Check whether the speaker is in it
 summary_points:
   - "In a present verb, the beginning (and sometimes the ending) shows the person."
   - "a- is I and na- is we. For one person talked about, ya- is he."
-  - "ta- can be she, or you said to a boy or man. ta- with -ina is you said to a girl or woman."
+  - "ta- can be she, or you said to a boy or man. ta- with -īna is you said to a girl or woman."
   - "A word alone may not say whether ta- means she or you. Ask who is speaking and who is listening."
 key_visual: ar-g07-u1-person-chart
 handout:
   title: A six-person chart
   task: |
-    Draw a chart with six rows: I, we, you (boy), you (girl), he, she. Fill in the writing verbs: {w:i-write}, {w:we-write}, {w:you-m-write}, {w:you-f-write}, {w:write-he}, {w:she-writes}. Circle each front, underline the ending -ina. Mark the two rows that look alike and note how to tell them apart.
+    Draw a chart with six rows: I, we, you (boy), you (girl), he, she. Fill in the writing verbs: {w:i-write}, {w:we-write}, {w:you-m-write}, {w:you-f-write}, {w:write-he}, {w:she-writes}. Circle each front, underline the ending -īna. Mark the two rows that look alike and note how to tell them apart.
   needs: Paper and a pen.
 investigation:
   id: ar-g07.u1.inv
@@ -82,7 +82,7 @@ investigation:
       blocks:
         - type: text
           text: |
-            A leader can also speak straight to a member: ta- for a boy, ta- with -ina for a girl.
+            A leader can also speak straight to a member: ta- for a boy, ta- with -īna for a girl.
         - type: teachback
           id: board-lines
           prompt: "Write five board lines: one about a he, one about a she, one a member says as I, one as we, and one said straight to a girl."
@@ -90,13 +90,13 @@ investigation:
             {w:huwa} {w:write-he}. {w:hiya} {w:she-sits}. {w:ana} {w:i-go}. {w:nahnu} {w:we-write}. {w:anti} {w:you-f-go}.
           criteria:
             - "Each of the five lines has a verb with the right beginning."
-            - "The line said to a girl ends in -ina."
+            - "The line said to a girl ends in -īna."
             - "Beside each line, the English says who is meant."
   product: "A duty board of five short lines, each with its English meaning and the person meant."
   self_check:
     - "My he line begins with ya-."
     - "My I line begins with a- and my we line with na-."
-    - "My line to a girl has -ina."
+    - "My line to a girl has -īna."
     - "I wrote who is meant beside each line."
   paper: "Write each of the five lines on its own strip with the English meaning. Arrange the strips as a board and mark the fronts."
 checks:
@@ -119,13 +119,13 @@ checks:
       - id: ar-g07.u1.ca.2
         goal: ar-g07.u1.o3
         kind: meaning
-        rationale: "Meaning of the -ina ending, from lesson 3."
+        rationale: "Meaning of the -īna ending, from lesson 3."
         type: choice
         prompt: "A librarian says {w:you-f-go} to a listener. What does it mean?"
         options:
-          - { id: girl, text: "You are going, said to one girl.", correct: true, feedback: "Yes. ta- with -ina speaks to one girl or woman." }
-          - { id: boy, text: "You are going, said to one boy.", feedback: "A form for a boy has no -ina ending." }
-          - { id: she, text: "She is going, said to someone else.", feedback: "The form for she has no -ina." }
+          - { id: girl, text: "You are going, said to one girl.", correct: true, feedback: "Yes. ta- with -īna speaks to one girl or woman." }
+          - { id: boy, text: "You are going, said to one boy.", feedback: "A form for a boy has no -īna ending." }
+          - { id: she, text: "She is going, said to someone else.", feedback: "The form for she has no -īna." }
         unsure: "Which ending does the word carry?"
         hint: "Read the last letters."
       - id: ar-g07.u1.ca.3
@@ -134,7 +134,7 @@ checks:
         show: "q:1:5"
         rationale: "Uses the word we in the English meaning shown to choose a front, from lesson 2. It does not ask what the verse means."
         type: choice
-        prompt: "The English meaning uses the word we. Which front does this course use for we in a present verb?"
+        prompt: "The English meaning uses we. In a sentence of your own, which front would a present verb take for we?"
         options:
           - { id: na, text: "na-", correct: true, feedback: "Yes. na- takes in the speaker with others." }
           - { id: a, text: "a-", feedback: "a- is for I, the speaker alone." }
@@ -180,7 +180,7 @@ checks:
         type: choice
         prompt: "You speak straight to one person. How does the present verb change for a girl compared with a boy?"
         options:
-          - { id: ina, text: "Both start with ta-; the girl form ends in -ina.", correct: true, feedback: "Yes. The ending marks the girl or woman." }
+          - { id: ina, text: "Both start with ta-; the girl form ends in -īna.", correct: true, feedback: "Yes. The ending marks the girl or woman." }
           - { id: front, text: "The boy form starts ta-; the girl form starts na-.", feedback: "na- means we. Both forms for you start the same way." }
           - { id: same, text: "Both use exactly one and the same form of the verb.", feedback: "The girl form has an ending that the boy form lacks." }
         unsure: "Think of the two ways of saying you write."
@@ -203,7 +203,7 @@ checks:
         show: "q:2:285"
         rationale: "Uses the words we hear in the English meaning to pick a word for we, from lesson 2. It does not ask what the verse means."
         type: choice
-        prompt: "In the English meaning, people speak of themselves with we. Which Arabic word of this course names the speakers like that?"
+        prompt: "The English meaning uses we. This course has its own word for we. Which is it? (It is not a word in the verse.)"
         options:
           - { id: nahnu, text: "{w:nahnu}", correct: true, feedback: "Yes. It means we, the speaker with others." }
           - { id: ana, text: "{w:ana}", feedback: "This means I, the speaker alone." }
@@ -232,7 +232,7 @@ checks:
           - { id: both, text: "It could be said to a boy or about a girl; more is needed.", correct: true, feedback: "Yes. The form is the same for both, so find out the situation." }
           - { id: boy, text: "It must be said to a boy, as that is how it is used.", feedback: "The same spelling can also tell about a she." }
           - { id: she, text: "It must be about a girl, as the front is the one for she.", feedback: "The same front also speaks to one boy." }
-        unsure: "Which two meanings share a ta- front with no -ina?"
+        unsure: "Which two meanings share a ta- front with no -īna?"
         hint: "Think about what a word alone can and cannot show."
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

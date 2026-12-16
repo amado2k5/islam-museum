@@ -138,7 +138,7 @@ steps:
             - { id: theym, text: "{w:they-enter}", feedback: "This is the they form for a group with males. It does not fit here." }
 
 recall:
-  - { id: ar-g07.u3.l10.r1, q: "What happens to a verb that stands before a plural subject?", a: "It stays singular. The subject after it tells you there are many." }
+  - { id: ar-g07.u3.l10.r1, q: "What happens to a verb that stands before a named group of people?", a: "It stays singular. The subject after it tells you there are many." }
   - { id: ar-g07.u3.l10.r2, q: "Which verb form stands before female students?", a: "The she form, the feminine singular." }
 
 paper:

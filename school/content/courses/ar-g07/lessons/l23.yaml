@@ -30,7 +30,7 @@ steps:
         evidence: predict
         prompt: "Guess: how will the word for enter end when the guide asks the whole group?"
         options:
-          - { id: u, text: "With a new ending of its own, added to the same word.", correct: true, feedback: "Good guess. The group form adds -u: udkhulu." }
+          - { id: u, text: "With a new ending of its own, added to the same word.", correct: true, feedback: "Good guess. The group form adds -u: udkhulū." }
           - { id: m, text: "With no ending, as when one boy is asked to enter.", feedback: "That form speaks to one person. Several people take their own ending." }
           - { id: f, text: "With -i, as when one girl is asked to enter.", feedback: "-i is for one girl or woman. A group has its own ending." }
         unsure: "The two forms you see differ only at the end. What might a third form do there?"
@@ -62,8 +62,8 @@ steps:
       - type: verse
         ref: "q:67:15"
         marks:
-          - { words: [7], label: "famshu, \"so walk!\", to a group" }
-          - { words: [10], label: "wa-kulu, \"and eat!\", to a group" }
+          - { words: [7], label: "fa-mshū, \"so walk!\", to a group" }
+          - { words: [10], label: "wa-kulū, \"and eat!\", to a group" }
         teach: "In the English shown, these are Walk and eat. Both words end in -u, the sign of a command to a group. The fa- at the front of the first means so, and the wa- of the second means and."
       - type: more
         title: Where this comes from
@@ -96,7 +96,7 @@ steps:
     blocks:
       - type: text
         text: |
-          An ending alone can mislead. {w:write-he} also ends in -u, but it begins with ya-: it says that he writes. A command to a group does not begin with ya- or ta-.
+          An ending alone can mislead. {w:write-he} also ends in -u, but it begins with ya-: it says that he writes. The commands practised here do not begin with ya- or ta-.
 
           If the guide says {w:udkhul} to the whole group, one person might think it is only for him. Say {w:udkhulu}.
 
@@ -137,4 +137,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Draw three circles: one dot in the first (a boy), one dot with a small square in the second (a girl), and four dots in the third (a mixed group). Under each write the word for enter: udkhul, udkhuli, udkhulu. Underline what is added.
+    Draw three circles: one dot in the first (a boy), one dot with a small square in the second (a girl), and four dots in the third (a mixed group). Under each write the word for enter: udkhul, udkhulī, udkhulū. Underline what is added.

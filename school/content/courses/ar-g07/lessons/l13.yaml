@@ -3,10 +3,10 @@ unit: ar-g07.u4
 number: 13
 slug: the-pen-on-the-table
 title: The pen on the table
-question: What do fi and ala tell us?
+question: What do fī and ala tell us?
 outcome:
   id: ar-g07.u4.o1
-  can: choose between fi and 'ala to say that something is in or on something
+  can: choose between fī and ʿalā to say that something is in or on something
 minutes: 15
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
@@ -129,7 +129,7 @@ steps:
             - { id: min, text: "{w:min}", feedback: "This means from. It shows where someone comes from." }
 
 recall:
-  - { id: ar-g07.u4.l13.r1, q: "What do fi and 'ala mean?", a: "fi means in, and 'ala means on." }
+  - { id: ar-g07.u4.l13.r1, q: "What do fī and ʿalā mean?", a: "fī means in, and ʿalā means on." }
   - { id: ar-g07.u4.l13.r2, q: "How do you say: on the table?", a: "{w:ala-tawila}" }
 
 paper:

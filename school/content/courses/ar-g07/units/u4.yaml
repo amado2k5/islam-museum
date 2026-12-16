@@ -7,12 +7,12 @@ intro: |
   A few small words say where something is, where a walk starts and ends, what you use and who comes with you. In this unit you choose among them, and you learn the ending the next noun takes.
 lessons: [ar-g07.u4.l13, ar-g07.u4.l14, ar-g07.u4.l15, ar-g07.u4.l16]
 likely_error: "Keeping the noun ending in -u after a preposition."
-repair: "After any preposition, look at the last sound of the noun and make it -i."
+repair: "After a preposition, look at the last sound of a noun like those in this unit and make it -i."
 summary_points:
   - "{w:fi} means in and {w:ala} means on."
   - "{w:min} marks where a journey starts and {w:ila} where it goes. Before a noun with al-, min is read mina."
   - "A noun after a preposition takes the ending -i."
-  - "In this course, bi points to the thing used, li to who it is for, and ma'a to who goes along. bi and li are joined to the next word."
+  - "In this course, bi points to the thing used, li to who it is for, and maʿa to who goes along. bi and li are joined to the next word."
 key_visual: ar-g07-u4-noun-ending
 handout:
   title: A card for a paper museum
@@ -118,7 +118,7 @@ checks:
         type: choice
         prompt: "What happens to the last sound of a noun with al- when a preposition comes before it?"
         options:
-          - { id: i, text: "It is read with -i, the kasra case.", correct: true, feedback: "Yes. This is the rule for a noun after a preposition." }
+          - { id: i, text: "It is read with -i, showing the genitive case.", correct: true, feedback: "Yes. This is the rule for a noun after a preposition." }
           - { id: u, text: "It keeps -u, as when it stands alone.", feedback: "This is the form on its own. A preposition changes it." }
           - { id: none, text: "It loses its last sound and stops short.", feedback: "The noun keeps an ending. Think which vowel it takes." }
         unsure: "Compare the word for museum on its own and after in."
@@ -131,7 +131,7 @@ checks:
         prompt: "What does {w:lit-talib} mean?"
         options:
           - { id: for, text: "For the student.", correct: true, feedback: "Yes. li means to or for, joined to the next word." }
-          - { id: with, text: "With the student.", feedback: "Going together is ma'a. This word begins with li." }
+          - { id: with, text: "With the student.", feedback: "Going together is maʿa. This word begins with li." }
           - { id: from, text: "From the student.", feedback: "From is a different word, min. This phrase begins with li." }
         unsure: "Look at the small word joined to the front."
         hint: "Which idea does li carry?"
@@ -191,13 +191,13 @@ checks:
       - id: ar-g07.u4.cb.2
         goal: ar-g07.u4.o1
         kind: meaning
-        rationale: "Meaning of 'ala, from lesson 13."
+        rationale: "Meaning of ʿalā, from lesson 13."
         type: choice
         prompt: "What does {w:ala-tawila} mean?"
         options:
-          - { id: on, text: "On the table.", correct: true, feedback: "Yes. 'ala means on." }
-          - { id: in, text: "In the table.", feedback: "In is fi. This phrase begins with 'ala." }
-          - { id: to, text: "To the table.", feedback: "To is ila. Look at the first word of the phrase." }
+          - { id: on, text: "On the table.", correct: true, feedback: "Yes. ʿalā means on." }
+          - { id: in, text: "In the table.", feedback: "In is fī. This phrase begins with ʿalā." }
+          - { id: to, text: "To the table.", feedback: "To is ilā. Look at the first word of the phrase." }
         unsure: "Look at the first word."
         hint: "Which idea does that word carry?"
       - id: ar-g07.u4.cb.3
@@ -232,9 +232,9 @@ checks:
         type: choice
         prompt: "A pupil puts {w:maa} before the word for guide but copies the noun as it looked alone, ending -u. What should they do?"
         options:
-          - { id: ok, text: "End the noun with -i, because it follows ma'a.", correct: true, feedback: "Yes. ma'a is a preposition here, so the noun takes -i." }
+          - { id: ok, text: "End the noun with -i, because it follows maʿa.", correct: true, feedback: "Yes. maʿa is a preposition here, so the noun takes -i." }
           - { id: keep, text: "Keep -u, because a guide is a person, not a place.", feedback: "Whether it is a person or a place does not matter. The preposition decides." }
-          - { id: swap, text: "Swap ma'a for bi, and then keep the -u ending.", feedback: "bi would also need -i after it, and it would change the meaning." }
+          - { id: swap, text: "Swap maʿa for bi, and then keep the -u ending.", feedback: "bi would also need -i after it, and it would change the meaning." }
         unsure: "Is there a preposition before the noun?"
         hint: "Prepositions all treat the noun the same way."
 updated: "2026-12-16"

@@ -47,13 +47,13 @@ steps:
         entries: [turn-right, turn-left, turn-right-f, turn-left-f]
       - type: text
         text: |
-          The command to a boy has no ending: in'atif. The command to a girl ends in -i: in'atifi. This course gives no group form of this verb.
+          The command to a boy has no ending: inʿaṭif. The command to a girl ends in -i: inʿaṭifī. This course gives no group form of this verb.
 
           A command is heard by one person, so first find who is being told. The ending on the first word answers that question.
 
           The last word gives the side: {w:yamin} or {w:shimal}. Listen for yamin (right) and shimal (left) at the end.
 
-          The words name the walker's own side. A map does not have a right or left until you know which way the walker is looking.
+          The words name the walker's own side. A page has its own left and right, but the walker's right and left depend on which way the walker is looking.
       - type: gloss
         term: facing
       - type: figure
@@ -82,12 +82,12 @@ steps:
           - { id: right, label: To the right }
           - { id: left, label: To the left }
         items:
-          - { id: a, text: "{w:turn-right}", category: right, feedback: "It ends in yaminan, to the right." }
-          - { id: b, text: "{w:turn-left}", category: left, feedback: "It ends in shimalan, to the left." }
-          - { id: c, text: "{w:turn-right-f}", category: right, feedback: "yaminan again. The -i on the first word only shows a girl." }
-          - { id: d, text: "{w:turn-left-f}", category: left, feedback: "shimalan, to the left." }
+          - { id: a, text: "{w:turn-right}", category: right, feedback: "It ends in yamīnan, to the right." }
+          - { id: b, text: "{w:turn-left}", category: left, feedback: "It ends in shimālan, to the left." }
+          - { id: c, text: "{w:turn-right-f}", category: right, feedback: "yamīnan again. The -i on the first word only shows a girl." }
+          - { id: d, text: "{w:turn-left-f}", category: left, feedback: "shimālan, to the left." }
         after: "The ending on the first word shows who is told. The last word shows the side."
-        hint: "Compare the last words: yaminan or shimalan."
+        hint: "Compare the last words: yamīnan or shimālan."
 
   - id: repair
     title: Fix a mix-up

@@ -31,7 +31,7 @@ steps:
         evidence: predict
         prompt: "Yusuf says of one boy {w:write-he}. Guess: what would he say for several boys writing?"
         options:
-          - { id: they, text: "{w:they-write}", correct: true, feedback: "Yes. It keeps ya- and adds -una at the end." }
+          - { id: they, text: "{w:they-write}", correct: true, feedback: "Yes. It keeps ya- and adds -ūna at the end." }
           - { id: you, text: "{w:you-p-write}", feedback: "This begins with ta-, which speaks to a group. Yusuf is telling Huda about them." }
           - { id: females, text: "{w:theyf-write}", feedback: "This ends in -na without the u. That is the form for females only." }
         unsure: "Think about who hears the sentence. Is it the boys, or Huda?"
@@ -47,14 +47,14 @@ steps:
         term: ending
       - type: text
         text: |
-          {w:hum} means *they*. For a group with males, a present verb about them begins with **ya-** and ends with **-una**. A group of boys and girls together also has males in it.
+          {w:hum} means *they*. For a group with males, a present verb about them begins with **ya-** and ends with **-ūna**. A group of boys and girls together also has males in it.
 
           For the past, look only at the ending. A past verb for him has no added ending. The same verb for them ends in **-u**.
       - type: text
         text: |
           Yusuf talks about the boys, not to them. That is why he chooses ya-. If he turned and spoke to the boys, he would need the form that begins with ta- instead.
 
-          Read the Latin spelling from both ends. At the front, find ya-. At the back, find -una. If a word has both, it tells about a group with males, and it is about the present.
+          Read the Latin spelling from both ends. At the front, find ya-. At the back, find -ūna. If a word has both, it tells about a group with males, and it is about the present.
       - type: words
         title: Before now
         entries: [dhahaba, dhahabu, kataba, katabu]
@@ -63,13 +63,13 @@ steps:
           So a present form has two signs: the beginning and the ending. A past form for this group has one sign, the ending. Both point to the same group.
       - type: text
         text: |
-          Past verbs do not take the beginning ya-. To find who did it, look at the last letters only. Compare the word for he with the word for they, one after the other. Only the ending changes.
+          Past verbs do not take the beginning ya-. In the verbs practised here, look at the last letters and vowel marks to find who did it. Compare the word for he with the word for they, one after the other. Only the ending changes.
       - type: example
         title: A worked example
         setup: "Huda asks what the boys did yesterday, and what they are doing now."
         moves:
           - { label: Yesterday, text: "A past verb, ending in -u: {w:dakhalu}" }
-          - { label: Now, text: "A present verb, ya- and -una: {w:they-sit}" }
+          - { label: Now, text: "A present verb, ya- and -ūna: {w:they-sit}" }
           - { label: Check, text: "Yusuf tells Huda about the boys, so the beginning is ya-, not ta-." }
       - type: more
         title: Where this comes from
@@ -88,9 +88,9 @@ steps:
           - { id: now, label: Now (present) }
           - { id: then, label: Before (past) }
         items:
-          - { id: a, text: "{w:they-enter}", category: now, feedback: "It begins with ya- and ends with -una." }
+          - { id: a, text: "{w:they-enter}", category: now, feedback: "It begins with ya- and ends with -ūna." }
           - { id: b, text: "{w:dhahabu}", category: then, feedback: "It ends in -u and has no ya- at the front." }
-          - { id: c, text: "{w:they-go}", category: now, feedback: "ya- and -una mark the present for them." }
+          - { id: c, text: "{w:they-go}", category: now, feedback: "ya- and -ūna mark the present for them." }
           - { id: d, text: "{w:katabu}", category: then, feedback: "It ends in -u and has no ya-." }
         hint: "Check both ends of each word."
 
@@ -120,12 +120,12 @@ steps:
         retry:
           prompt: "Another one. A man tells his friend about some boys who are sitting now."
           options:
-            - { id: ok, text: "{w:they-sit}", correct: true, feedback: "Yes. Present, about a group with males: ya- and -una." }
+            - { id: ok, text: "{w:they-sit}", correct: true, feedback: "Yes. Present, about a group with males: ya- and -ūna." }
             - { id: past, text: "{w:jalasa}", feedback: "This is he sat: one person, in the past." }
             - { id: f, text: "{w:theyf-sit}", feedback: "This ends in -na and is for females only." }
 
 recall:
-  - { id: ar-g07.u2.l6.r1, q: "What beginning and ending does a present verb take to tell about a group with males?", a: "It begins with ya- and ends with -una." }
+  - { id: ar-g07.u2.l6.r1, q: "What beginning and ending does a present verb take to tell about a group with males?", a: "It begins with ya- and ends with -ūna." }
   - { id: ar-g07.u2.l6.r2, q: "What ending does a past verb take for a group with males?", a: "It ends in -u, as in {w:katabu}." }
 
 paper:

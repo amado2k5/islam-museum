@@ -101,7 +101,7 @@ steps:
         prompt: "A friend put a lamp on the door side of the school for {w:khalfa-madrasa}. What needs to change?"
         options:
           - { id: move, text: "Move the lamp to the side opposite the door.", correct: true, feedback: "Yes. khalfa means behind, and behind is opposite the door." }
-          - { id: keep, text: "Keep it there, since khalfa is the door side.", feedback: "The door side is in front, which is amama. Check what khalfa means." }
+          - { id: keep, text: "Keep it there, since khalfa is the door side.", feedback: "The door side is in front, which is amāma. Check what khalfa means." }
           - { id: side, text: "Move the lamp to a side wall beside the door.", feedback: "A side wall is beside the school, not behind it." }
         unsure: "What does khalfa mean in English?"
         hint: "Translate the place word before you look at the sketch."
@@ -134,7 +134,7 @@ steps:
             - { id: kt, text: "{w:khalfa}, above the museum.", feedback: "The side is the door side, but this word means behind." }
 
 recall:
-  - { id: ar-g07.u5.l17.r1, q: "What do amama and khalfa mean?", a: "amama means in front of. khalfa means behind." }
+  - { id: ar-g07.u5.l17.r1, q: "What do amāma and khalfa mean?", a: "amāma means in front of. khalfa means behind." }
   - { id: ar-g07.u5.l17.r2, q: "In this course's sketches, how do you find the front of a building?", a: "Find the door. The door side is the front, and behind is opposite." }
 
 paper:

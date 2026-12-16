@@ -9,7 +9,7 @@ steps:
   - title: Choose your places.
     text: "Draw a made-up street with a museum, a library and a market. About 5 minutes."
   - title: Choose your people.
-    text: "Decide who asks and who answers: a boy, a girl or a group. About 5 minutes."
+    text: "Decide who asks and who answers. Choose one boy or one girl as the listener, since the course has few forms for a group. About 5 minutes."
   - title: Write the question.
     text: "Greet, then ask where one place is. About 10 minutes."
   - title: Write the answer.
@@ -29,7 +29,7 @@ cards:
     - { id: place-school, label: "The school", prompt: "Between which two places is it?", caution: "Name both places." }
   cases:
     - { id: case-girl, label: "A girl asks", prompt: "Which command forms and please form fit?" }
-    - { id: case-group, label: "A group asks", prompt: "Which command form fits several people?" }
+    - { id: case-boy, label: "A boy asks", prompt: "Which command and please forms fit one boy?" }
     - { id: case-mistake, label: "A wrong turn", prompt: "Your listener says left when you meant right. What do you change?" }
     - { id: case-short, label: "Too short", prompt: "Your answer has one direction. What would help the listener?" }
 example:
@@ -40,11 +40,11 @@ example:
   link: "The dialogue is useful when each line fits the person and the map."
 models:
   - level: clear
-    label: "{w:ayna-mathaf} / {w:turn-right}. / {w:shukran}."
-    comment: "Clear. A question, one direction and thanks. To make it strong, greet first, check the form for your listener and add a place word."
+    label: "{w:ayna-mathaf} / {w:go-forward}. / {w:turn-right}. / {w:it-is-beside}. / {w:shukran}."
+    comment: "Clear. A question, two directions, one place word and thanks. To make it strong, greet first and add a second place word that matches your map."
   - level: strong
-    label: "{w:salam} / {w:u8-wa-alaykum} / {w:ayna-mathaf} / {w:go-forward} / {w:turn-right} / {w:it-is-beside} / {w:shukran}"
-    comment: "Strong. A greeting and reply, the question, two directions in the boy form, a place word for a masculine place and thanks. The map shows the library beside the museum."
+    label: "{w:salam} / {w:u8-wa-alaykum} / {w:ayna-mathaf} / {w:go-forward} / {w:turn-right} / {w:it-is-beside} / {w:it-f-behind} / {w:shukran}"
+    comment: "Strong. A greeting and reply, the question, two directions in the boy form, two place words and thanks. The speakers are a visitor and a guide who speaks to a boy. The map shows the library beside the museum, and the last line tells of a feminine place behind the mosque."
 rubric:
   - criterion: Question
     look: "No clear question yet."
