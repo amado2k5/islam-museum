@@ -1,0 +1,238 @@
+id: hd-g08.u1
+number: 1
+slug: unit-1
+title: The same teaching, told again
+question: What can two tellings of one teaching show?
+intro: |
+  You read two reports side by side, from two collections. You give each its reference, keep the doubt one of them keeps, mark what is shared and what differs, and write down what the two do not tell you.
+lessons: [hd-g08.u1.l1, hd-g08.u1.l2, hd-g08.u1.l3, hd-g08.u1.l4]
+likely_error: "Merging two tellings into one sentence."
+repair: "Keep each wording beside its own reference. A reader can then check both, and nothing is added or lost."
+summary_points:
+  - "In this course, parallel reports carry largely the same teaching. The wording may differ."
+  - "Sahih al-Bukhari 13 and Sahih Muslim 45, both narrated by Anas ibn Malik, link faith with loving for another what one loves for oneself. The course reads this as wanting good things, not as a test of who is a Muslim."
+  - "Muslim 45 keeps brother and neighbour joined by or he said. Do not pick one for it."
+  - "Some differences come only from the English of a summary. Check before you mark them."
+  - "A comparison names reference, narrator, what is shared, what differs and what is not known."
+key_visual: hd-g08-u1-two-columns
+handout:
+  title: A two-column card
+  task: |
+    Fold a sheet into two columns. Head them Sahih al-Bukhari 13 and Sahih Muslim 45. In each column write the narrator, Anas ibn Malik, and your own short summary. Keep or he said where the report has it. Underline the shared idea. Under both columns, write one thing that differs and one thing that is not known.
+  needs: Paper and two pens of different colours.
+investigation:
+  id: hd-g08.u1.inv
+  title: Rebuild the display card
+  minutes: 20
+  brief: "A display card has mixed two reports into one sentence. Take it apart, give each wording its own reference and write a card that a reader can check."
+  steps:
+    - id: look
+      title: Read the mixed card
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The card reads: by Him in whose hand is my soul, none of you truly believes until he loves for his neighbour what he loves for himself. The only reference under it is Sahih al-Bukhari 13.
+        - type: inspect
+          id: file
+          prompt: Open the three records and compare them with the card.
+          clues:
+            - { id: b, label: "Sahih al-Bukhari 13", reveal: "None of you truly has faith until they love for their brother what they love for themselves. Narrated by Anas ibn Malik." }
+            - { id: m1, label: "Sahih Muslim 45, first wording", reveal: "None of you truly believes until he loves for his brother, or he said for his neighbour, what he loves for himself. Narrated by Anas ibn Malik." }
+            - { id: m2, label: "Sahih Muslim 45, second wording", reveal: "It starts with an oath, speaks of a servant rather than one of you and names the neighbour first, then says or he said, his brother." }
+    - id: trace
+      title: Trace each part
+      minutes: 5
+      blocks:
+        - type: sort
+          id: traced
+          evidence: guided
+          prompt: Where can each feature of the card be found?
+          categories:
+            - { id: b13, label: "In Bukhari 13" }
+            - { id: not, label: "Not in Bukhari 13" }
+          items:
+            - { id: oath, text: "The oath at the start.", category: not, feedback: "The oath is in Muslim 45's second wording." }
+            - { id: neigh, text: "The word neighbour.", category: not, feedback: "Bukhari 13 says brother." }
+            - { id: love, text: "Loving for another what one loves for oneself.", category: b13, feedback: "This shared idea is in Bukhari 13 and in Muslim 45." }
+          hint: "Read the Bukhari record again and look for each feature."
+    - id: write
+      title: Write the new card
+      minutes: 10
+      blocks:
+        - type: teachback
+          id: card
+          prompt: "Write or say a new card with two parts, one for each collection, each with its own reference. Add one line on what differs and one on what is not known."
+          model: |
+            Sahih al-Bukhari 13, from Anas ibn Malik: none of you truly has faith until they love for their brother what they love for themselves. Sahih Muslim 45, from Anas ibn Malik: the same, with brother, or he said neighbour; a second wording begins with an oath, speaks of a servant and puts neighbour first. Not known from these: why the wordings differ.
+          criteria:
+            - "Each wording stands beside its own reference."
+            - "It keeps or he said where the report does."
+            - "It names something that is not known and gives no invented reason."
+        - type: choice
+          id: check
+          evidence: independent
+          prompt: "A classmate says: put the oath on the card, it makes it stronger, and keep Bukhari 13 under it. What do you answer?"
+          options:
+            - id: place
+              text: The oath goes under Muslim 45, where it is found.
+              correct: true
+              feedback: "Yes. A reference has to lead to the words above it."
+            - id: both
+              text: Keep the oath and add Muslim 45 beside Bukhari 13, under the whole sentence.
+              feedback: "A reader still could not tell which words come from which report, and might think Bukhari 13 has the oath."
+            - id: shared
+              text: Keep it under Bukhari 13, because the two reports share the same central teaching.
+              feedback: "Sharing a teaching does not mean sharing every word. Check which record has the oath."
+          unsure: "Which record has the oath?"
+          hint: "Find the oath in the three records first."
+          retry:
+            prompt: "Another classmate says: add neighbour to the Bukhari line so both cards match. What do you answer?"
+            options:
+              - { id: no, text: "Keep the Bukhari line as its report has it.", correct: true, feedback: "Yes. Matching the cards would invent a word for one of them." }
+              - { id: yes, text: "Add it, since parallel reports should read the same.", feedback: "Parallel reports need not read the same." }
+              - { id: swap, text: "Replace brother with neighbour in both.", feedback: "That changes both records." }
+  product: "A two-column card with a reference for each wording, one difference and one thing not known."
+  self_check:
+    - "Each wording is beside its own collection and number."
+    - "I kept or he said where the report does."
+    - "I marked what is shared and what differs."
+    - "I gave no reason that the reports do not give."
+  paper: "Copy the three records onto cards. Lay them beside the mixed card, then write the new card underneath. The unit handout sets the same task for printing."
+checks:
+  a:
+    id: hd-g08.u1.ca
+    title: Check A
+    items:
+      - id: hd-g08.u1.ca.1
+        goal: hd-g08.u1.o1
+        kind: recall
+        rationale: "Recall of the meaning of parallel reports, lesson 1."
+        type: choice
+        prompt: "What are parallel reports, as this course uses the words?"
+        options:
+          - { id: same, text: "Reports that carry largely the same teaching.", correct: true, feedback: "Yes. The wording can differ." }
+          - { id: book, text: "Reports found in the same collection.", feedback: "A collection holds many teachings. Think about what two reports have to share." }
+          - { id: word, text: "Reports that match word for word.", feedback: "Parallel reports may word the teaching differently." }
+        unsure: "Think of Bukhari 13 and Muslim 45. What do they have in common?"
+        hint: "Ask what has to be alike: the book, the words or the teaching."
+      - id: hd-g08.u1.ca.2
+        goal: hd-g08.u1.o2
+        kind: meaning
+        rationale: "Meaning of or he said, lesson 2."
+        type: choice
+        prompt: "In a report, what do we take the words or he said to show?"
+        options:
+          - { id: unsure, text: "Someone passing it on was not sure which word was used, and kept both.", correct: true, feedback: "Yes. This is the course's reading; the report does not say who or why." }
+          - { id: two, text: "Both words were certainly said one after the other.", feedback: "Or offers a choice, not a list." }
+          - { id: error, text: "One of the words is a mistake that should be removed.", feedback: "Nothing in the report calls either word a mistake." }
+        unsure: "Think about how you would pass on a message when you are not certain of a word."
+        hint: "Look closely at the little word or."
+      - id: hd-g08.u1.ca.3
+        goal: hd-g08.u1.o3
+        kind: source
+        show: "h:muslim-45"
+        rationale: "Reading a report for what differs, lesson 3."
+        type: choice
+        prompt: "Read this report. Which statement about it is correct?"
+        options:
+          - { id: order, text: "In the second wording, neighbour comes before brother.", correct: true, feedback: "Yes. The second wording puts the neighbour first." }
+          - { id: oath, text: "Both wordings begin with an oath.", feedback: "Read again: only the second starts with an oath." }
+          - { id: one, text: "It settles that the word is brother.", feedback: "It keeps or he said in both wordings, so it does not settle it." }
+        unsure: "Take the two wordings one at a time."
+        hint: "Compare how each wording begins and which word comes first."
+      - id: hd-g08.u1.ca.4
+        goal: hd-g08.u1.o4
+        kind: apply
+        rationale: "Placing a claim in the comparison table, lesson 4."
+        type: choice
+        prompt: "In your table of Bukhari 13 and Muslim 45, where does the reason for the different wording belong?"
+        options:
+          - { id: unknown, text: "Under not known.", correct: true, feedback: "Yes. Neither report gives a reason." }
+          - { id: differs, text: "Under differs, with your best guess.", feedback: "A guess is not a difference you can point to." }
+          - { id: shared, text: "Under shared.", feedback: "Shared holds what both reports say. Neither gives a reason." }
+        unsure: "Does either report give a reason?"
+        hint: "Search the two summaries for a because."
+      - id: hd-g08.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "New setting aimed at merging two tellings."
+        type: choice
+        prompt: "A poster merges two sports rules: rule card A says wear shoes, card B says wear shoes and a helmet. The poster says: wear shoes and a helmet (card A). What is wrong?"
+        options:
+          - { id: ref, text: "Words from card B are placed under card A's name.", correct: true, feedback: "Yes. A reader checking card A will not find the helmet." }
+          - { id: shoes, text: "Shoes should not be mentioned twice.", feedback: "The poster mentions them once. Look at the reference." }
+          - { id: helmet, text: "Card B must be wrong to mention a helmet.", feedback: "A card saying more is not thereby wrong. Look at where the words are credited." }
+        unsure: "Open card A in your head. Which words are on it?"
+        hint: "Match each word on the poster to a card."
+  b:
+    id: hd-g08.u1.cb
+    title: Check B
+    items:
+      - id: hd-g08.u1.cb.1
+        goal: hd-g08.u1.o1
+        kind: recall
+        rationale: "Recall of references, lesson 1."
+        type: choice
+        prompt: "Which gives a reference that lets someone find the report?"
+        options:
+          - { id: full, text: "Sahih Muslim, number 45.", correct: true, feedback: "Yes. It names the collection and the number." }
+          - { id: narr, text: "Narrated by Anas ibn Malik.", feedback: "A narrator may have passed on many reports, so this alone does not find one." }
+          - { id: book, text: "A well-known book of reports.", feedback: "That does not say which book or which report." }
+        unsure: "What two things do you need to find a report?"
+        hint: "Think about what you would type or look up."
+      - id: hd-g08.u1.cb.2
+        goal: hd-g08.u1.o2
+        kind: meaning
+        rationale: "Keeping the doubt, lesson 2."
+        type: choice
+        prompt: "Which sentence keeps the doubt?"
+        options:
+          - { id: keep, text: "The word was brother, or he said neighbour.", correct: true, feedback: "Yes. Both words stay, joined by or." }
+          - { id: and, text: "The words were brother and neighbour.", feedback: "And makes both certain." }
+          - { id: pick, text: "The word was brother, as most people remember.", feedback: "Nothing in the report says what most people remember." }
+        unsure: "Which sentence leaves the reader unsure in the same way the report does?"
+        hint: "Compare each with the report's joining word."
+      - id: hd-g08.u1.cb.3
+        goal: hd-g08.u1.o3
+        kind: source
+        show: "h:bukhari-13"
+        rationale: "Reading what a report does and does not contain, lesson 3."
+        type: choice
+        prompt: "Read this report. A classmate wrote four things about it. Which one can you not find in it?"
+        options:
+          - { id: neigh, text: "A mention of the neighbour.", correct: true, feedback: "Yes. It speaks of the brother. The neighbour is in Muslim 45." }
+          - { id: faith, text: "A link with faith.", feedback: "The report speaks of truly having faith." }
+          - { id: brother, text: "A mention of the brother.", feedback: "It is there." }
+          - { id: self, text: "What a person loves for themselves.", feedback: "It is there." }
+        unsure: "Check each against the line, one at a time."
+        hint: "Point to each phrase in the report."
+      - id: hd-g08.u1.cb.4
+        goal: hd-g08.u1.o4
+        kind: apply
+        rationale: "Completing the comparison, lesson 4."
+        type: sort
+        prompt: "Two notices say: A, practice is on Monday. B, practice is on Monday in the hall. Sort each statement."
+        categories:
+          - { id: shared, label: "Shared" }
+          - { id: differs, label: "Differs" }
+          - { id: unknown, label: "Not known" }
+        items:
+          - { id: day, text: "Practice is on Monday.", category: shared, feedback: "Both notices say this." }
+          - { id: hall, text: "Only B names a place.", category: differs, feedback: "A names no place." }
+          - { id: why, text: "Why A names no place.", category: unknown, feedback: "Neither notice says why." }
+        hint: "Ask whether both, one or neither notice says it."
+      - id: hd-g08.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "New setting aimed at merging two tellings."
+        type: choice
+        prompt: "Two messages about a meeting: one says Tuesday, one says Tuesday after lunch. How should you report them?"
+        options:
+          - { id: apart, text: "Say what each one says, and who sent it.", correct: true, feedback: "Yes. Each stays with its source and can be checked." }
+          - { id: merge, text: "Say that both messages say Tuesday after lunch.", feedback: "One of them does not mention lunch." }
+          - { id: short, text: "Say that both messages say Tuesday, and drop the rest.", feedback: "That is true of the shared part but silently drops what one message adds." }
+        unsure: "What would a reader lose with each choice?"
+        hint: "Check that nothing is added to or taken from either message."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }

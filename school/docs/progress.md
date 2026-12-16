@@ -82,7 +82,8 @@ One branch and pull request per course, in the order Hadith, Islamic History, Qu
 - Engine for several courses: merged (amado2k5/islam-museum#11658).
 - Hadith (`hd-g06`): **released in the repository** on its AI review; `reviews/hd-g06/`, `docs/evidence/2026-12-16/checks-hd-g06.md`.
 - Islamic History (`ih-g06`): **released in the repository** on its AI review; `reviews/ih-g06/`, `docs/evidence/2026-12-16/checks-ih-g06.md`.
-- Next: Qur'an (`qr-g06`), then Arabic (`ar-g06`).
+- Qur'an (`qr-g06`): **released in the repository** on its AI review; `reviews/qr-g06/`, `docs/evidence/2026-12-16/checks-qr-g06.md`.
+- Next: Arabic (`ar-g06`).
 
 ## Grade 7 (second session of 16 December 2026, Claude Sonnet 5.5)
 
@@ -92,6 +93,7 @@ Five courses in the order `is-g07`, `hd-g07`, `ih-g07`, `qr-g07`, `ar-g07`, one 
 - `is-g07`: **released in the repository** on its AI review; `reviews/is-g07/`, `docs/evidence/2026-12-16/checks-is-g07.md`.
 - `hd-g07`: **released in the repository** on its AI review; `reviews/hd-g07/`, `docs/evidence/2026-12-16/checks-hd-g07.md`.
 - `ih-g07`: **released in the repository** on its AI review; `reviews/ih-g07/`, `docs/evidence/2026-12-16/checks-ih-g07.md`.
+- `qr-g07`: **released in the repository** on its AI review; `reviews/qr-g07/`, `docs/evidence/2026-12-16/checks-qr-g07.md`.
 - Next: `ih-g07`, then `qr-g07` and `ar-g07` (the Arabic and verse-word mechanism is now on `main`, D28).
 
 ## Grade 8 (session of 16 December 2026, Claude Sonnet 5.5)
@@ -100,7 +102,12 @@ Order: `is-g08`, `hd-g08`, `ih-g08`, `qr-g08`, `ar-g08`, one branch and pull req
 for the Grade 6 session's mechanisms on `main`.
 
 - Islamic Studies 8 (`is-g08`): **released in the repository** on its AI review; `reviews/is-g08/`,
-  `docs/evidence/2026-12-16/checks-is-g08.md`. Next: Hadith (`hd-g08`).
+  `docs/evidence/2026-12-16/checks-is-g08.md`. Merged as amado2k5/islam-museum#11674.
+- Hadith 8 (`hd-g08`): **released in the repository** on its AI review; `reviews/hd-g08/`,
+  `docs/evidence/2026-12-16/checks-hd-g08.md`. Merged as amado2k5/islam-museum#11689.
+- Islamic History 8 (`ih-g08`): **released in the repository** on its AI review; `reviews/ih-g08/`,
+  `docs/evidence/2026-12-16/checks-ih-g08.md`. Next: Qur'an (`qr-g08`), then Arabic (`ar-g08`), with the
+  vocabulary and verse-words mechanism now on `main` (D28).
 
 
 ## Next action
@@ -114,7 +121,8 @@ reviews are still wanted (`reviews/how-to-approve.md`); none is recorded.
 - 16 Dec: the teaching band 9 to 12 needs no engine or checker change beyond amado2k5/islam-museum#11666 (lesson and unit lengths from the records), which is merged. See decision D29. Grade 10 can write with `main` as it is, apart from two-digit grades.
 - 16 Dec: **`is-g09` released** in the repository on its AI review (`reviews/is-g09/`, `docs/evidence/2026-12-16/checks-is-g09.md`). ChatGPT 6.2 Sol High and Gemini Hydrogen read all of it; 94 log entries, none medium or worse left open. No teacher or scholar reviewed it.
 - 16 Dec: **`hd-g09` released** in the repository on its AI review (`reviews/hd-g09/`). ChatGPT and Gemini read all of it; no medium or worse finding left open.
-- Next: `ih-g09`, `qr-g09` and `ar-g09` (the Arabic and verse-word mechanisms, D28, are on `main`).
+- 16 Dec: **`ih-g09` released** in the repository on its AI review (`reviews/ih-g09/`).
+- Next: `qr-g09` and `ar-g09` (the Arabic and verse-word mechanisms, D28, are on `main`).
 
 
 ## The blocked-names rule (session of 16 December 2026, Claude Fable 5.2)
@@ -145,6 +153,9 @@ Order: `is-g12`, `hd-g12`, `ih-g12`, `qr-g12`, `ar-g12`, one branch and pull req
 - Readiness map: `docs/syllabus/g12-readiness.md`.
 - Grade 12: `is-g12` **released in the repository** on its AI review; `reviews/is-g12/`,
   `docs/evidence/2026-12-16/checks-is-g12.md`. Next: `hd-g12` (syllabus drafted).
+
+- Grade 11, 16 December 2026: Hadith 11 (`hd-g11`) **released in the repository** on its AI review; `reviews/hd-g11/`,
+  `docs/evidence/2026-12-16/checks-hd-g11.md`. Next: Islamic History (`ih-g11`).
 
 
 - Hadith 10 (`hd-g10`): **released in the repository** on its AI review; `reviews/hd-g10/`,

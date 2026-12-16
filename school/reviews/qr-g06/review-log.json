@@ -1,0 +1,870 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "qr-g06",
+ "scope": "en",
+ "human_review": "none",
+ "note": "Two AI systems reviewed the whole course from a PDF. No teacher, scholar or reciter has reviewed it. ChatGPT's doubts (C-D01 to C-D08) are not counted as findings; they are listed in the review file and passed to the founder as points for a qualified person.",
+ "how_it_was_settled": "Claude Sonnet 5.5 and a helper agent made the changes. Findings about garbled Arabic were checked on rendered pages before being rejected. Findings Gemini rated minor or low are logged as low and deferred.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 349,
+  "committed": false
+ },
+ "request": "Course qr-g06 review. You are reviewing a draft school course before it is published. Please be strict. Background: Islam Museum School (school.islam.museum) is the free school of islam.museum. This course is Qur'an for Grade 6 (ages 11 to 12), \"Listen, follow, understand\": 8 units and 32 lessons of about 15 minutes, with an investigation and two check forms per unit, four refreshers, a final exhibition (a reading and meaning guide), a podcast script and a guide for adults. It covers how to follow a recitation, surah al-Asr, surah al-Humazah, surah al-Mulk 1 to 14, and three tajwid patterns: the lam of al- before moon and sun letters, the hum (ghunnah) on a nun or mim with a shaddah inside a word, and the echo (qalqalah). The reading is Hafs from Asim as in the Tanzil text. There is no recording. Verses are shown whole, with words referred to by number (counting words at spaces, without pause marks or the opening basmalah). English is Pickthall 1930. It teaches from within mainstream Sunni Islam. The lessons were drafted by an AI model from cited sources; no teacher, scholar or reciter has reviewed them. The attached PDF is the whole course as a learner can read it (349 pages); hints, answers and feedback are shown open and the right option is marked [Correct answer]. Arabic may look scrambled in the PDF's extracted text: judge it from the rendered page. Read every page in full and list every issue: (1) Qur'an: every tajwid statement and every word number (check each against the verse), pause-mark statements, verse boundaries, meanings that add to, narrow or soften a verse, and commentary attributed wrongly; (2) facts; (3) Sunni scholarship, recognised differences presented as one view, rulings in the school's voice; (4) suitability for ages 11 to 12, especially the verses about punishment; safeguarding; no task may ask a child for private details; (5) teaching and assessment: wrong or unsettled answer keys, two defensible answers or none, questions that need hearing which the page cannot provide, wrong feedback, give-away options; (6) internal consistency. For each finding give an ID (C-H01, C-M01, C-L01), severity (critical = serious harm to a child or fundamental misrepresentation; high = substantial error of fact, doctrine, tajwid or safeguarding, or a wrong key; medium = meaningful defect of accuracy, attribution, age-fit or pedagogy; low), location (page and record id), words at fault, evidence (say when unsure) and a proposed fix. Separate confirmed problems from doubts. Do not approve the course or certify its accuracy. Start with a table of counts by severity and state plainly \"N of 349 pages read in full\".",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/qr-g06/chatgpt-review-2026-12-16.md",
+   "passes": "Two passes over the first copy (349 pages): 102 pages in full and a search of the rest, then the other 247 pages; it said 349 of 349 were read in full. Then a check of the revised copy in the same chat.",
+   "said_it_did_not": "check the Arabic character by character against an independent copy, approve the course or certify its accuracy",
+   "verdict_on_the_draft_it_read": "It did not approve the draft.",
+   "findings": {
+    "critical": 0,
+    "high": 8,
+    "medium": 33,
+    "low": 7
+   },
+   "decisions": {
+    "fixed": 41,
+    "rejected": 0,
+    "deferred-low": 7
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/qr-g06/gemini-review-2026-12-16.md",
+   "passes": "The PDF in three parts in one chat (pages 1 to 116, 117 to 232, 233 to 349); it said it had read each part in full, and that the first part's table was no longer in its context at the end. Then a check of the revised copy in the same chat.",
+   "said_it_did_not": "approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 6,
+    "medium": 6,
+    "low": 34
+   },
+   "decisions": {
+    "fixed": 6,
+    "rejected": 6,
+    "deferred-low": 34
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "C-H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 10–12, qr-g06.u1.l1; p. 174, qr-g06.u5.l17; p. 337, qr-g06 podcast.",
+   "summary": "Incorrect instruction for locating the first word",
+   "decision": "fixed",
+   "change": "The page now puts the surah's opening line on a line of its own (engine change with a test; the text is unchanged), and lessons, checks and the podcast say to start at the right-hand end of the verse itself and to skip that line."
+  },
+  {
+   "id": "C-H02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "p. 58, qr-g06.u2.l7.",
+   "summary": "Shaddah incorrectly explained as increased strength",
+   "decision": "fixed",
+   "change": "A shaddah is now described as doubling the letter, not as saying it harder; a teacher shows the sound."
+  },
+  {
+   "id": "C-H03",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 103–107, qr-g06.u3.l12; p. 339, qr-g06 podcast.",
+   "summary": "Qalqalah rule fails to account for stopping",
+   "decision": "fixed",
+   "change": "Qalqalah is now limited to a letter with a written no-vowel sign while reading on, with a note that stopping changes how a final letter is said, in the lessons, diagram, refresher and podcast."
+  },
+  {
+   "id": "C-H04",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 85, 89, qr-g06.u3.l9; p. 115, qr-g06.u3 check A; pp. 133–139, qr-g06.u4.l14; p. 164, qr-g06.u4 check B.",
+   "summary": "Religious definition of backbiting is incomplete and misleading",
+   "decision": "fixed",
+   "change": "Backbiting is now defined as saying something true about an absent person that they would dislike, and saying something untrue as slander; definitions, feedback and answers follow."
+  },
+  {
+   "id": "C-H05",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "p. 7, qr-g06 adults' guide; p. 53, qr-g06.u2.l6; p. 74, qr-g06.u2 check A; pp. 134–139, qr-g06.u4.l14; pp. 338, 340, qr-g06 podcast.",
+   "summary": "Safeguarding instructions lack an escalation route",
+   "decision": "fixed",
+   "change": "One safeguarding wording is used: a safe adult you trust, another if they do not help or are the one hurting you, emergency services if someone is in danger, and no proof needed."
+  },
+  {
+   "id": "C-H06",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "p. 192, qr-g06.u5.l20.",
+   "summary": "Marked correct answer omits a substantial part of 67:5",
+   "decision": "fixed",
+   "change": "The whole-verse answer for 67:5 now keeps all three things the verse says: the lamps, the missiles against the devils and the punishment prepared for them."
+  },
+  {
+   "id": "C-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 53–54, qr-g06.u2.l6.",
+   "summary": "Overlapping categories in the al-Asr assessment",
+   "decision": "fixed",
+   "change": "The sorting activity now asks which description of 103:3 each action shows most directly, and says that urging truth and endurance are also good works."
+  },
+  {
+   "id": "C-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 65, qr-g06.u2.l8; p. 339, qr-g06 podcast.",
+   "summary": "Ghunnah instruction omits its usual duration",
+   "decision": "fixed",
+   "change": "The words about how strong the hum is were removed. No count of beats was added, because no source this course opened states one; a teacher or recitation shows the length."
+  },
+  {
+   "id": "C-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 91–93, qr-g06.u3.l10; p. 118, qr-g06.u3 check B.",
+   "summary": "Meaning of 104:2 loses the counting of wealth",
+   "decision": "fixed",
+   "change": "Pickthall is kept, and Ibn Kathir's explanation that the wealth is gathered and counted is added, with a note that saving responsibly is not what is warned against."
+  },
+  {
+   "id": "C-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 128, qr-g06.u4.l13.",
+   "summary": "Explanation of 104:7 may obscure its meaning",
+   "decision": "fixed",
+   "change": "The lesson now says plainly that the verse describes the fire reaching the hearts, with no graphic detail."
+  },
+  {
+   "id": "C-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 185, qr-g06.u5.l19; p. 335, qr-g06 exhibition.",
+   "summary": "Explanation of 67:3 omits the layered heavens",
+   "decision": "fixed",
+   "change": "An attributed note that Ibn Kathir explains the seven heavens as layers one above another was added."
+  },
+  {
+   "id": "C-M06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 250, qr-g06.u7.l25; p. 335, qr-g06 exhibition; p. 340, qr-g06 podcast.",
+   "summary": "Meaning of 67:12 is narrowed to private behaviour",
+   "decision": "fixed",
+   "change": "Both explanations of 'in secret' are now given: Ibn Kathir's (when no one else sees) and al-Tabari's (without having seen Him), with al-Tabari registered as a source."
+  },
+  {
+   "id": "C-M07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 335–336, qr-g06 exhibition.",
+   "summary": "Final exhibition models contradict the meaning rubric",
+   "decision": "fixed",
+   "change": "The exhibition's strong models now keep every part of 67:3 to 4 and 67:13 to 14."
+  },
+  {
+   "id": "C-M08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 340, qr-g06 podcast.",
+   "summary": "Podcast model softens the answer in 104:4",
+   "decision": "fixed",
+   "change": "The podcast model answer now keeps the consequence that 104:4 states."
+  },
+  {
+   "id": "C-M09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 134, qr-g06.u4.l14.",
+   "summary": "Safeguarding disclosure may be unnecessarily restricted",
+   "decision": "fixed",
+   "change": "The instruction now says to tell what happened, what you noticed or what worries you, and what you are unsure of; there is nothing to prove."
+  },
+  {
+   "id": "C-M10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 136, qr-g06.u4.l14.",
+   "summary": "Inadequate correction of an invented harmful story",
+   "decision": "fixed",
+   "change": "The pupil now says their added part was not true to those who heard it, apologises and asks for help if it goes on; the feedback promises nothing."
+  },
+  {
+   "id": "C-M11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 142, qr-g06.u4.l15.",
+   "summary": "Food-sharing assessment lacks safety conditions",
+   "decision": "fixed",
+   "change": "The sharing example is now about lending an object, not sharing food."
+  },
+  {
+   "id": "C-M12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 3, 6, qr-g06; qr-g06 adults' guide; pp. 58, 65, 103, lessons 7, 8 and 12.",
+   "summary": "Arabic reading prerequisites are insufficiently stated",
+   "decision": "fixed",
+   "change": "The course and the adults' guide now say that the learner needs to know the Arabic letters and vowel marks already."
+  },
+  {
+   "id": "C-M13",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 11–12, qr-g06.u1.l1; other numbered displays, including pp. 173, 190 and 218.",
+   "summary": "Word-number placement contradicts the instructions",
+   "decision": "fixed",
+   "change": "The wording now says the number sits just after the word, which is where the page puts it."
+  },
+  {
+   "id": "C-M14",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 257, qr-g06.u7.l26.",
+   "summary": "Knowledge and moral accountability are conflated",
+   "decision": "fixed",
+   "change": "The true or false statement is now about what Allah knows, and its feedback no longer suggests anything about how thoughts are judged."
+  },
+  {
+   "id": "C-M15",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 53, qr-g06.u2.l6; p. 338, qr-g06 podcast.",
+   "summary": "Commentary differences are unnecessarily presented as conflicting meanings",
+   "decision": "fixed",
+   "change": "The two commentaries on patience are now presented as complementary emphases."
+  },
+  {
+   "id": "C-M16",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 19, qr-g06.u1.l2; pp. 35–36, qr-g06.u1 check A.",
+   "summary": "Pause-sign questions contain defensible alternative answers",
+   "decision": "fixed",
+   "change": "The questions now ask for the complete rule of the sign, including which choice is better."
+  },
+  {
+   "id": "C-M17",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 174, qr-g06.u5.l17.",
+   "summary": "Important qualification omitted from the explanation of the divine attribute in 67:1",
+   "decision": "fixed",
+   "change": "The Ma'arif note now says that Allah is beyond having a body, limbs or organs."
+  },
+  {
+   "id": "C-L01",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "pp. 53–54, qr-g06.u2.l6.",
+   "summary": "Belief incorrectly described as the fourth item",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L02",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "p. 47, qr-g06.u2.l5.",
+   "summary": "Slight overstatement of Ibn Kathir's preference",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L03",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "p. 160, qr-g06.u4 check A; p. 164, qr-g06.u4 check B, among other reviewed questions.",
+   "summary": "Excessively obvious assessment distractors",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-H07",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 195–198, qr-g06.u5 investigation.",
+   "summary": "Unit 5 investigation accepts substantially incomplete verse summaries",
+   "decision": "fixed",
+   "change": "The unit 5 investigation answers and captions now keep every main element of 67:1 and 67:3 to 5."
+  },
+  {
+   "id": "C-H08",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "pp. 320–321, qr-g06.u8 check A, question 3.",
+   "summary": "Final unit assessment accepts a restatement missing part of 104:2",
+   "decision": "fixed",
+   "change": "The unit 8 check answer now keeps the counting and arranging of wealth from 104:2."
+  },
+  {
+   "id": "C-M18",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 111, qr-g06.u3 investigation.",
+   "summary": "Unit 3 investigation model removes the consequence in 104:4",
+   "decision": "fixed",
+   "change": "The unit 3 investigation model for 104:4 now keeps the consequence."
+  },
+  {
+   "id": "C-M19",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 157, qr-g06.u4 investigation.",
+   "summary": "Unit 4 investigation model omits the question in 104:5",
+   "decision": "fixed",
+   "change": "The unit 4 investigation model now begins with the question of 104:5 before its answer."
+  },
+  {
+   "id": "C-M20",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 235–236, qr-g06.u6 investigation.",
+   "summary": "Unit 6 investigation omits several important clauses",
+   "decision": "fixed",
+   "change": "The unit 6 investigation models now keep all the clauses of 67:9, 10 and 11, with the speakers clear."
+  },
+  {
+   "id": "C-M21",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 186–188, qr-g06.u5.l19; p. 210, qr-g06.u5 summary.",
+   "summary": "Meaning of 67:4 is insufficiently explained",
+   "decision": "fixed",
+   "change": "The lesson now explains, from Ibn Kathir, that the sight returns without finding a flaw and weary from searching."
+  },
+  {
+   "id": "C-M22",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 151, 154, qr-g06.u4.l16; p. 169, qr-g06.u4 summary.",
+   "summary": "Later definition of ghunnah improperly restricts its scope",
+   "decision": "fixed",
+   "change": "Ghunnah is now defined as the nasal sound of nun and mim, which the course practises when either has a shaddah."
+  },
+  {
+   "id": "C-M23",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 109, qr-g06.u3 investigation; p. 122, qr-g06.u3 summary; p. 147, qr-g06.u4.l16.",
+   "summary": "Paraphrase of 104:1 is both too broad and too narrow",
+   "decision": "fixed",
+   "change": "The paraphrase of 104:1 now speaks of putting others down and mocking them, as the commentaries describe, and keeps telling a safe adult apart."
+  },
+  {
+   "id": "C-M24",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 213, 216, qr-g06.u6.l21; p. 246, qr-g06.u6 summary.",
+   "summary": "Disbelief is defined too narrowly as deliberate refusal",
+   "decision": "fixed",
+   "change": "Disbelieve is now defined as not believing or rejecting belief, with what the people of 67:9 say."
+  },
+  {
+   "id": "C-M25",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 276, qr-g06.u7 investigation.",
+   "summary": "Unit 7 worked example loses the central meaning of 67:13",
+   "decision": "fixed",
+   "change": "The worked example now says that Allah knows what is within people whether their words are secret or open."
+  },
+  {
+   "id": "C-M26",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 291, 295, qr-g06.u8.l29.",
+   "summary": "A course-specific writing precaution is presented as a universal rule",
+   "decision": "fixed",
+   "change": "The writing rule is now stated as this course's rule for reading guides."
+  },
+  {
+   "id": "C-M27",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 294, qr-g06.u8.l29.",
+   "summary": "Guide-checking exercise overlooks a second missing component",
+   "decision": "fixed",
+   "change": "The checking scenario now accounts for every part of a guide."
+  },
+  {
+   "id": "C-M28",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 308, qr-g06.u8.l31.",
+   "summary": "Restatement instructions confuse new wording with new meaning",
+   "decision": "fixed",
+   "change": "The instruction now asks the learner to underline claims the verse does not support, not new words."
+  },
+  {
+   "id": "C-M29",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 312, qr-g06.u8.l32.",
+   "summary": "Incomplete al-Asr meaning marked ready",
+   "decision": "fixed",
+   "change": "A partial meaning of surah al-Asr is no longer marked ready."
+  },
+  {
+   "id": "C-M30",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 316, qr-g06.u8 investigation; pp. 327–328, qr-g06.u8 summary.",
+   "summary": "Guide model insufficiently distinguishes demonstration from assessment",
+   "decision": "fixed",
+   "change": "A recording is now said to show how it sounds, and a qualified teacher or reciter to check the learner."
+  },
+  {
+   "id": "C-M31",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "pp. 315–318, qr-g06.u8 investigation.",
+   "summary": "Unit 8 investigation does not consistently require the meaning component",
+   "decision": "fixed",
+   "change": "The unit 8 investigation's task, model and checklist now include the meaning part."
+  },
+  {
+   "id": "C-M32",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 306, qr-g06.u8.l31.",
+   "summary": "Restatement of 67:2 omits the act of creation",
+   "decision": "fixed",
+   "change": "The restatement of 67:2 now keeps the act of creating death and life."
+  },
+  {
+   "id": "C-M33",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "p. 52, qr-g06.u2.l6.",
+   "summary": "Annotation for 103:3 assigns a phrase to an incomplete word range",
+   "decision": "fixed",
+   "change": "The mark for 'those who believe' now covers words 2 and 3 of 103:3."
+  },
+  {
+   "id": "C-L04",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "p. 247, qr-g06.u6 summary.",
+   "summary": "Duplicate refresher question in Unit 6 summary",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L05",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "p. 252, qr-g06.u7.l25.",
+   "summary": "Unclear instruction in the sports-cupboard scenario",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L06",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "pp. 94–95, qr-g06.u3.l10.",
+   "summary": "Feedback changes the object of the mistaken belief",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L07",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "p. 281, qr-g06.u7 check A.",
+   "summary": "Imprecise description of divine knowledge",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-H01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Page 7 (qr-g06 adults' guide)",
+   "summary": "Safeguarding & Editorial Integrity / AI Review Policy",
+   "decision": "rejected",
+   "reason": "The founder decided on 16 December 2026 (decision D20) that a course is released on its AI review with no human approver. Every page says that no teacher or scholar has reviewed the lessons. A reviewer cannot change that decision; the finding is reported to the founder."
+  },
+  {
+   "id": "G-H02",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Pages 10, 12, 16, 17, 18, 20, 33, 40, 59, 60, 70, 85, 97, 104, 109, 110, 115 (Multiple lessons and checks)",
+   "summary": "Internal Consistency / Metadata Error (Missing basmalah & Pause Marks Claim)",
+   "decision": "fixed",
+   "change": "The opening line now stands on its own line above verse 1, and the pause marks are the snapshot's own, which the lessons teach."
+  },
+  {
+   "id": "G-H03",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Pages 17, 18, 19, 33, 97, 104, 105, 106, 107 (and throughout)",
+   "summary": "Tajwid / Orthography Defect (Word Rendering & Visual Clarity)",
+   "decision": "rejected",
+   "reason": "The verses on the pages named were rendered and looked at: they show the snapshot's text with its own pause marks. The faults are in the PDF's hidden text layer. The signs are the ones the lessons point to on the page."
+  },
+  {
+   "id": "G-H04",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Pages 103–104 (qr-g06.u3.12, Step 2)",
+   "summary": "Tajwid Statement / Oversimplification & Potential Misconception",
+   "decision": "fixed",
+   "change": "Qalqalah is limited to a written no-vowel sign while reading on, and stopping is noted."
+  },
+  {
+   "id": "G-H05",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Page 18 (qr-g06.u1.12, Step 4, 67:13)",
+   "summary": "Tajwid / Text Error in 103:3 & 67:13 Corrupted Text",
+   "decision": "rejected",
+   "reason": "Page 18 was rendered and looked at: 67:13 reads as in the snapshot, followed by its pause mark. The dual form came from the PDF's hidden text layer. The build compares every verse with the museum's frozen records."
+  },
+  {
+   "id": "G-H06",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "Pages 16, 33 (qr-g06.u1.12 and qr-g06.u1 investigation, 67:2)",
+   "summary": "Tajwid / Text Error in 67:2 Translation vs. Arabic Order",
+   "decision": "fixed",
+   "change": "A note says that the Arabic names death before life and that Pickthall's English reverses them."
+  },
+  {
+   "id": "G-M01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Pages 58–69 (qr-g06.u2.17, qr-g06.u2.18), Pages 103–108 (qr-g06.u3.12)",
+   "summary": "Tajwid Terminology / Unnecessary Avoidance of Standard Terms",
+   "decision": "fixed",
+   "change": "The terms shaddah, sukun and harakah are given beside the plain words."
+  },
+  {
+   "id": "G-M02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Pages 85 (104:1), 91 (104:2)",
+   "summary": "Word-Number Verification Ambiguity (104:1 and 104:2)",
+   "decision": "rejected",
+   "reason": "The pages were rendered and looked at: the word numbers are separate from the Arabic. The digits reported came from the PDF's hidden text layer."
+  },
+  {
+   "id": "G-M03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 85 (qr-g06.u3.19, Step 2)",
+   "summary": "Unexplained Typo in Lesson 9 (104:1)",
+   "decision": "rejected",
+   "reason": "Page 85 was rendered and looked at: the word is the snapshot's, with the letter lam. The other letter came from the PDF's hidden text layer."
+  },
+  {
+   "id": "G-M04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Pages 45, 57–63, 74–75, 78–79, 81",
+   "summary": "Typography / Ambiguous Letter I vs l in Tajwid Lessons",
+   "decision": "fixed",
+   "change": "Sentences now write 'the lam' instead of a bare letter l."
+  },
+  {
+   "id": "G-M05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Multiple checks and lessons, e.g.:",
+   "summary": "Give-Away Multiple-Choice Options",
+   "decision": "fixed",
+   "change": "Implausible options were replaced with likely mistakes about the same verses, with matching feedback."
+  },
+  {
+   "id": "G-M06",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Page 11 (qr-g06.u1.11, Step 3)",
+   "summary": "Missing Numbered-Word Overlay in Lesson 1 Step 3",
+   "decision": "rejected",
+   "reason": "Page 11 was rendered and looked at: each word of 103:2 carries its number."
+  },
+  {
+   "id": "G-L01",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Pages 1–2 (Contents)",
+   "summary": "PDF Extraction / Rendering Errors in Table of Contents & Navigation",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L02",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Pages 3–4 (Course page)",
+   "summary": "Typo in Lesson Link Slugs / Course File References",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L03",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Page 85 (qr-g06.u3.19, Step 2)",
+   "summary": "Duplicate Verse Block in Lesson 9",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L04",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Pages 1, 5, 7, 8, 14, 20, etc.",
+   "summary": "Spelling Consistency (\"AI\" vs \"Al\")",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-L05",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Pages 14, 20, 25, 30, 56, 68, 89, 95, 101, 108",
+   "summary": "Unnecessary Trailing Punctuation in Without a screen",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-101",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 118–119, 120 qr-g06.u3 Check B (Q2, Q5) Formatting / PDF Export Page-split screenshots/images overlap duplicated extracted text on p. 119. Confirm the web layout displays cleanly without duplicated blocks.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-102",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 122–123 qr-g06.u3 summary Minor UI / Typography In “Words from this unit,” backbite and wealth definitions are visually run together in extraction, and qalqalah / vowel definitions cross a page break. Verify spacing/table rendering in the print vi",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-103",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 125 qr-g06.u4 overview Copy / Typo Footer reads Draft written with Al help. (capital I rendered/OCR’d as lowercase l — appears throughout the PDF on pp. 125, 131, 139, 145, 154, 171, 177, 183, 188, 194, 211, 216, 221, 227, 232). Check that the sou",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-104",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 127 qr-g06.u4.l13 (Step 2) Arabic / PDF Check In the Arabic for 104:6 ([Arabic script removed] ), the vowel on [Arabic script removed] looks wrong in the extracted text (shows damma [Arabic script removed] instead of kasra [Arabic script removed] ",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-105",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 133 qr-g06.u4.l14 (Step 2) Arabic / PDF Check In 104:1, the second-to-last word looks wrong in extraction ([Arabic script removed] instead of [Arabic script removed] ). Same artifact appears on pp. 146 ([Arabic script removed] ) and 148 ([Arabic s",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-106",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 136–138 qr-g06.u4.l14 (Steps 3–5) Layout / Print Embedded screenshots of the question cards are slightly clipped on the right edge (e.g., “keep her s…” on p. 137, “Which choi…” on p. 138).",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-107",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 141, 161 qr-g06.u4.l15 (Step 2), Check A (Q3) Arabic / PDF Check In 2:262, [Arabic script removed] looks wrong in extraction (expected [Arabic script removed] ). Verify the actual rendered PDF page on pp. 141 and 161.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-108",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 143 qr-g06.u4.l15 (Step 4) Layout / Print Embedded image is clipped on the right margin (“What is a…”, “pride in we…”).",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-109",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 149 qr-g06.u4.l16 (Step 2) Arabic / PDF Check In 104:3, extraction shows [Arabic script removed] instead of [Arabic script removed] ; in 104:5, [Arabic script removed] appears in extraction; in 104:8 (p. 150), [Arabic script removed] appears in ex",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-110",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 149–150 qr-g06.u4.l16 (Step 2) Pedagogical / Consistency In the Step 2 notes, 104:4–7 say the I is heard (capital I instead of lowercase l for the letter lam — occurs across pp. 149–154, 162–163, 166–170, 174, 191–193). Use lowercase l, italic l, ",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-111",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 150–151 qr-g06.u4.l16 (Step 3) Clarity / Rule Scope In 104:3 ([Arabic script removed] ), word 2 is marked as a doubled nun (hum). In 104:4 ([Arabic script removed] ), word 2 is also marked as a doubled nun (hum), which is fine, though learners mig",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-112",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 154 qr-g06.u4.l16 (Without a screen) Formatting / Typo Contains stray LaTeX/math delimiters: \"Verses 1 to $3$\". Change to \"Verses 1 to 3\".",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-113",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 158 qr-g06.u4 investigation (Step 3) Layout / Print Screenshot is slightly clipped on the right edge (“What do you do?”).",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-114",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 173 qr-g06.u5.l17 (Step 2) Content Duplication Qur'an 67:1 Surah Al-Mulk is rendered twice back-to-back in Step 2 (once before and once after the “A recitation has not been recorded…” notice). Remove the duplicate block if unintentional (the same ",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-115",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 183 qr-g06.u5.l18 (Footer) Typo / Artifact Stray word in appears at the very bottom of the page after Last changed 2026-12-16.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-116",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 185 qr-g06.u5.l19 (Step 2) Arabic / PDF Check In 67:3, extraction shows [Arabic script removed] (missing superscript alif/dagger alif rendering in text layer) and 10 at the end of 67:4 ([Arabic script removed] 10). Verify the actual PDF visual ren",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-117",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 191 qr-g06.u5.l20 (Step 3) Content / Word Numbering The worked example says: A pupil looks at word 12 of verse 5. The word begins with al-, followed by the letter sin. In 67:5 ([Arabic script removed] ), that matches [Arabic script removed] (word ",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-118",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 214 qr-g06.u6.l21 (Step 2) Content / Pedagogical Step 3 says: It is as if it would burst with rage. → Answer: Verse 8. That is correct (it begins verse 8 in Pickthall/Tanzil), and the lesson handles it well. No change needed.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-119",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 218–219, 223, 229 qr-g06.u6.l22–l24 Arabic / PDF Check The extracted text layer for the Arabic verses in Lessons 22–24 is heavily scrambled/reversed in extraction (e.g., [Arabic script removed] , [Arabic script removed] , [Arabic script removed] ,",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-120",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 219 qr-g06.u6.l22 (Step 2) Minor Clarity The lesson correctly notes that word 3 of 67:9 ends in dal with no vowel ([Arabic script removed] ) and word 6 contains ba with no vowel ([Arabic script removed] ). Verify in the rendered PDF that the word ",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-121",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 223 qr-g06.u6.l23 (Step 2) Minor Clarity The note says: in word 3 and again in word 8 there is a nun with a doubling sign ([Arabic script removed] ). Verify on the rendered page that the word numbers match the displayed Arabic.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-122",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: 229 qr-g06.u6.l24 (Step 2) Minor Clarity The note says: it has five words. In word 5, al- comes before sin ([Arabic script removed] ). Check that [Arabic script removed] is counted as words 4 and 5 in the rendered PDF diagram.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-201",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: Minor 239, 242–244, 249, 253, 255, 258–259, 261, 273, 277, 279–281, 283–286, 292, 294–295, 297, 305, 309, 313, 317, 319–321, 324–325, 331 Multiple lessons & checks Layout / Print Embedded question-card screenshots duplicate extracted text and are ",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-202",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: Minor 247 qr-g06.u6 summary (Questions to come back to) Content Duplication Two back-to-back questions ask the same thing with the same answer: \"What do the wardens ask in verse 8?\" and \"What question do the wardens ask in verse 8?\" Remove one.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-203",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: Minor 248, 254, 260, 266, 274, 289, 296, 302, 308, 314 Unit 7 & Unit 8 footers Copy / Typo Footer reads Draft written with Al help. (lowercase l instead of capital I in AI). Note that p. 336 (Exhibition) and p. 341 (Podcast) render AI correctly.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-204",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: Minor 250, 256, 299–300, 310, 315 qr-g06.u7.125–126, u8.130, u8.132, u8 investigation Arabic / PDF Check Stray trailing marks/OCR artifacts appear in the text layer for several verses: [Arabic script removed] (67:12, p. 250), [Arabic script remove",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-205",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: Minor 263–264, 298–299, 323, 331 u7.127, u8.130, u8 check B, refreshers Pedagogical / Consistency Uses capital I instead of lowercase l (or lam) in Two kinds of I and the I of al- (same pattern flagged in Part 2 as R-110). By contrast, the Exhibit",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-206",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: Low 292 qr-g06.u8.129 (Step 2) Typography / Extraction In the text extract of Five parts of a reading guide, item 1 drops its leading number (Reference: surah and verse followed by 2 Verses...), though the embedded graphic shows 1.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-207",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Gemini's parts 2 and 3, which it rated minor or low: Low 343–347 /en/sources/ Editorial / Scope The shared Sources page includes entries for other courses (Islamic Studies 6–8, Hadith 6–7, Islamic History 6). Confirm whether you want the qr-g06 review export filtered to Qur’an 6 sources only or left",
+   "decision": "deferred-low"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

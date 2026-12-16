@@ -1,0 +1,166 @@
+id: qr-g06.u5.l18
+unit: qr-g06.u5
+number: 18
+slug: best-in-conduct
+title: Best, not most
+question: Why were death and life created, according to verse 2?
+outcome:
+  id: qr-g06.u5.o18
+  can: say what verse 2 gives as the reason for death and life, keeping the words best in conduct
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
+terms:
+  - { id: conduct, term: conduct, plain: "the way a person behaves and acts" }
+  - { id: test, term: test, plain: "something that shows how a person acts" }
+  - { id: forgiving, term: Forgiving, plain: "one of the ways Allah is described: He pardons" }
+sources: ["q:67:2", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran", "w:tanzil-pause-marks"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils help tidy the library. One puts back thirty books in a hurry, many on the wrong shelf. The other puts back ten, each in its right place, and helps a younger child find one.
+
+          Sami asks, "Which of them did better?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Verse 2 speaks of a test. What do you expect it to look for?
+        options:
+          - id: best
+            text: Who is best in the way they act.
+            correct: true
+            feedback: "Yes. The verse uses the word best. Read it below."
+          - id: most
+            text: Who does the largest number of things.
+            feedback: "A large number is easy to count. Read the verse and see which word it uses."
+          - id: long
+            text: Who lives for the longest time.
+            feedback: "The verse speaks of life and death, but look for what the test is about."
+        unsure: "Think about the two pupils. Is counting the books enough to answer Sami?"
+        hint: "There is more than one way to compare two pieces of work."
+
+  - id: read
+    title: Read and follow
+    minutes: 5
+    blocks:
+      - type: verse
+        ref: "q:67:2"
+        numbered: true
+      - type: source
+        ref: "q:67:2"
+        teach: |
+          The verse says that Allah created death and life so that He may try you, showing which of you is best in *conduct*. It ends by calling Him the Mighty and the *Forgiving*.
+        applies: |
+          The reason the verse gives is a *test*. The test is about who is best in conduct. The verse does not tell anyone to rank other people, and no pupil can give this mark to another.
+      - type: text
+        text: |
+          A note on the order: the Arabic names death before life, and Pickthall's English says "life and death".
+      - type: gloss
+        term: conduct
+      - type: gloss
+        term: test
+      - type: gloss
+        term: forgiving
+      - type: text
+        text: |
+          A small sign that looks like a tiny letter jim stands after word 8. It means you may stop there or carry on; both are equally fine.
+      - type: more
+        title: Where the meaning of the sign comes from
+        source: "w:tanzil-pause-marks"
+        text: |
+          Tanzil, which provides the Qur'an text used here, lists its pause signs and what each one means.
+      - type: more
+        title: What two commentaries explain
+        source: "w:maarif-al-quran"
+        text: |
+          Both commentaries this course reads, Ibn Kathir and Ma'arif al-Qur'an, point out that the verse says best, not most. Ma'arif al-Qur'an reports that the best in deeds is the one most careful to keep away from what is forbidden and most ready to obey Allah.
+      - type: more
+        title: The two names at the end
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          Ibn Kathir explains that Allah is mighty, and yet forgiving to those who turn back to Him in repentance.
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: \"Verse 2 says the winner is whoever does the most good deeds.\""
+        moves:
+          - { label: Find the word, text: "The meaning says best in conduct." }
+          - { label: Spot the change, text: "Most is about a number. Best is about how good the deed is." }
+          - { label: Repair, text: "\"Verse 2 says death and life are there to test who is best in conduct.\"" }
+
+  - id: try
+    title: Build the sentence
+    minutes: 3
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Which lines keep to verse 2, and which change it?
+        categories:
+          - { id: keeps, label: "Keeps to the verse" }
+          - { id: changes, label: "Changes the verse" }
+        items:
+          - { id: a, text: "Allah created death and life.", category: keeps, feedback: "The verse says who created both." }
+          - { id: b, text: "The test is which of you is best in conduct.", category: keeps, feedback: "These are the words of the English meaning." }
+          - { id: c, text: "The test is which of you does the most.", category: changes, feedback: "The verse says best. Most is a different measure." }
+          - { id: d, text: "Allah is the Mighty, the Forgiving.", category: keeps, feedback: "This is how the verse ends." }
+          - { id: e, text: "Only people who never make mistakes pass.", category: changes, feedback: "The verse says nothing of this, and it calls Allah the Forgiving." }
+        hint: "Compare each line with the English meaning, word by word."
+
+  - id: repair
+    title: If a test sounds worrying
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The word test can make a person think of one bad mark that cannot be changed. The verse itself ends by calling Allah the Forgiving. If something you have done is worrying you, you can talk to a parent or another safe adult you trust.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Noor is planning how to help at home this week. She has a long list and very little time.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which plan fits the idea of best in conduct?
+        options:
+          - id: care
+            text: "Choose one or two jobs, and do them honestly and with care."
+            correct: true
+            feedback: "Yes. It aims at doing well, which is what the word best points to."
+          - id: count
+            text: "Start every job on the list, so that the number of jobs is large."
+            feedback: "This aims at the number. A job left half done may help no one."
+          - id: show
+            text: "Choose the jobs that other people will see, and leave the rest."
+            feedback: "This aims at being noticed. The verse says Allah is the One who tests, and asks about how good the conduct is."
+        reason:
+          prompt: Which word of the English meaning helped you?
+          options:
+            - { id: best, text: "Best.", correct: true, feedback: "Right. It asks how good, not how many." }
+            - { id: death, text: "Death.", feedback: "It is part of the verse, but it does not say how to compare two plans." }
+            - { id: mighty, text: "Mighty.", feedback: "This describes Allah. The word about conduct is another one." }
+        unsure: "Ask of each plan: what is it trying to make bigger or better?"
+        hint: "Think about what Noor is aiming at in each plan."
+        retry:
+          prompt: "Another one. A pupil can read a whole page fast with many slips, or four lines slowly and with care. Which choice aims at doing it well?"
+          options:
+            - { id: four, text: "The four lines with care, adding more when those are steady.", correct: true, feedback: "Yes. It puts how well first. This is our use of the idea, not a ruling about reading." }
+            - { id: page, text: "The whole page fast, because more lines must always be better.", feedback: "More is not the same as better. Look at the slips." }
+            - { id: none, text: "Neither, until the pupil can read a whole page without any slip.", feedback: "Waiting to be perfect leaves nothing done. Careful practice is how reading grows." }
+
+recall:
+  - { id: qr-g06.u5.l18.r1, q: "According to verse 2, why were death and life created?", a: "So that Allah may try you, showing which of you is best in conduct." }
+  - { id: qr-g06.u5.l18.r2, q: "How does verse 2 end?", a: "By calling Allah the Mighty, the Forgiving." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write this sentence and fill the gaps from memory: "Allah created death and life to test which of you is ___ in ___." Underneath, write one line on why most would change the meaning. Check against the meaning of verse 2 in the print pack.

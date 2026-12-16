@@ -1,0 +1,145 @@
+id: ih-g09.u8.l29
+unit: ih-g09.u8
+number: 29
+slug: choosing-timeline-events
+title: What earns a place
+question: Which events belong on your timeline?
+outcome:
+  id: ih-g09.u8.o29
+  can: choose events for a layered timeline and give a source and a reason for each
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
+terms:
+  - { id: layer, term: layer, plain: "one row of a timeline, kept for one region or one theme" }
+  - { id: criterion, term: criterion, plain: "a test you use to decide whether something belongs" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Too much to fit
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented pupil, Dina, has thirty dates and room for six. She says, "I will pick the most famous ones."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Dina decide first?
+        options:
+          - { id: question, text: "What question her timeline is meant to answer.", correct: true, feedback: "Yes. Once she has a question, she can say why one event helps and another does not." }
+          - { id: famous, text: "Which events most people have already heard about.", feedback: "Fame depends on who is asked. It does not show that an event helps to answer anything." }
+          - { id: spread, text: "How to space the six dates evenly along the line.", feedback: "Spacing should follow the years. It cannot tell her which events to keep." }
+        unsure: "Think about what would let Dina say no to a date."
+        hint: "Ask what she wants a reader to find out."
+
+  - id: read
+    title: Three tests
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          A *layered* timeline has one row for each region. Every row shares the same years, so a reader can look down and compare.
+
+          This course suggests three tests, our own, for each event. Does it help answer your question? Can you name a source for its date? Can you give its region? A test like this is a *criterion*.
+      - type: gloss
+        term: layer
+      - type: gloss
+        term: criterion
+      - type: example
+        title: A worked example
+        setup: "Our own question: how did the holders of power change between 1000 and 1300 CE?"
+        moves:
+          - { label: West Asia, text: "447 AH, about 1055 CE (converted): Tughril Beg entered Baghdad. The museum's record says this ended Buyid rule." }
+          - { label: South Asia, text: "588 AH, about 1192 CE (converted): Shihab al-Din of the Ghurids won a battle at Tarain." }
+          - { label: Sea, text: "1297 CE: death of Malik al-Salih, a Muslim ruler on the coast of Sumatra." }
+          - { label: Reason, text: "Each concerns a ruler or a change of rule, has a region and can be traced to a record." }
+      - type: figure
+        asset: ih-g09-u8-layers
+      - type: text
+        text: |
+          Another event fits the same question. In 656 AH, about 1258 CE (converted), a Mongol army under Hulagu took Baghdad, and the caliph al-Musta'sim was killed. Many people died. A timeline can state this plainly, without adding figures it cannot check.
+      - type: safety
+        title: Hard history
+        text: "Some events here involve killing. You may stop and come back later. If something you read upsets you, tell an adult you trust."
+      - type: more
+        title: Where these dates come from
+        source: "w:museum-records"
+        text: |
+          These dates are from the Islam Museum's records of Tughril Beg's entry into Baghdad, the battle of Tarain, Samudra Pasai and the sack of Baghdad. The records are drafts or summaries of older books. The school did not open those books.
+
+  - id: try
+    title: Keep or leave
+    minutes: 4
+    blocks:
+      - type: sort
+        id: keep-leave
+        evidence: guided
+        prompt: "The question is: when did rule change hands in West Asia? Keep each entry, or set it aside for now?"
+        categories:
+          - { id: keep, label: "Keep: all three tests pass" }
+          - { id: aside, label: "Set aside: a test fails" }
+        items:
+          - { id: a, text: "About 1055: Tughril Beg enters Baghdad and Buyid rule ends. Source: museum record.", category: keep, feedback: "It is about a change of rule, has a region and names a source." }
+          - { id: b, text: "About 1258: a Mongol army takes Baghdad. Source: museum record.", category: keep, feedback: "It is about a change of rule in West Asia and names a source." }
+          - { id: c, text: "A great change happened in Baghdad. No year and no source.", category: aside, feedback: "A reader cannot place it or check it." }
+          - { id: d, text: "1297: Malik al-Salih dies in Sumatra. Source: museum record.", category: aside, feedback: "It is sourced, but Sumatra is not West Asia. It may belong under a different question." }
+        hint: "Put each entry through the three tests: question, source, region."
+
+  - id: repair
+    title: Leaving out is not denying
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Someone might think that an event left off a timeline did not matter. A timeline is a choice made for one question. Say what your question is, so readers know why some things are missing.
+      - type: choice
+        id: note
+        evidence: guided
+        prompt: Which note best explains why these events were chosen and admits the limits of the choice?
+        options:
+          - { id: chosen, text: "Chosen to show changes of rule. Many other events are not shown.", correct: true, feedback: "Yes. It gives the question and admits that there is more." }
+          - { id: all, text: "All the important events of these three centuries, in order.", feedback: "Six or ten entries cannot hold that. This promises more than the choice gives." }
+          - { id: none, text: "Events from several regions, listed in the order of their years.", feedback: "This describes the layout but not why these events were picked." }
+        unsure: "What would a reader wrongly assume without your note?"
+        hint: "Look for the note that tells why, and what is missing."
+
+  - id: transfer
+    title: A new question
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented pupil, Sami, asks: "What do we know about schools for scholars in eleventh-century Baghdad?"
+      - type: choice
+        id: schools
+        evidence: independent
+        prompt: Which entry earns a place on Sami's row for West Asia?
+        options:
+          - { id: nizamiyya, text: "About 1067 (459 AH): the Nizamiyya school is finished. Source: museum record.", correct: true, feedback: "Yes. It is about a school, is in Baghdad in that century, and names its source and calendar." }
+          - { id: manzikert, text: "About 1071 (463 AH): the battle of Manzikert is fought. Source: museum record.", feedback: "It is sourced and close in time, but it does not tell Sami about schools." }
+          - { id: many, text: "Many schools were surely founded in Baghdad around that time.", feedback: "This gives no year and no source, so nobody can check it." }
+        reason:
+          prompt: Why is closeness in time not enough?
+          options:
+            - { id: fit, text: "An entry must also help answer the question.", correct: true, feedback: "Yes. The same decade does not make two events about the same thing." }
+            - { id: old, text: "Older events should always come before newer ones.", feedback: "Order matters on the line, but it does not decide what belongs." }
+            - { id: one, text: "Each row may hold only one event in a decade.", feedback: "No such rule was given. A row can hold several entries." }
+        unsure: "Run the three tests on each entry."
+        hint: "Ask which entry tells Sami something about his question."
+        retry:
+          prompt: "Another one. The question is: which journeys can we date? Which entry earns a place?"
+          options:
+            - { id: battuta, text: "1325: Ibn Battuta leaves Tangier for the pilgrimage. Source: museum record.", correct: true, feedback: "Yes. It is a journey, with a year, a starting place and a source." }
+            - { id: death, text: "1297: Malik al-Salih, a ruler, dies in Sumatra. Source: museum record.", feedback: "It is dated and sourced, but it is not a journey." }
+            - { id: trips, text: "Travellers often crossed the sea in those centuries.", feedback: "No journey, year or source is named." }
+
+recall:
+  - { id: ih-g09.u8.l29.r1, q: "What three tests did this lesson suggest for an event?", a: "It helps answer your question, you can name a source for its date, and you can give its region. These are the course's own tests." }
+  - { id: ih-g09.u8.l29.r2, q: "Why write your question under a timeline?", a: "So readers know why these events were chosen and do not think nothing else happened." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write one question at the top of a page. Copy four entries from any lesson. Beside each, tick three boxes: helps the question, source named, region named. Cross out any entry with an empty box. Under the list, write one sentence saying what you left out and why.

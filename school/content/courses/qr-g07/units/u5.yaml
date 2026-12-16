@@ -1,0 +1,246 @@
+id: qr-g07.u5
+number: 5
+slug: unit-5
+title: Hearing, sight and hearts
+question: What do verses 23 and 24 remind people of, and when is the nun clear?
+intro: |
+  A science club lists its tools and a class map fills with pins. In this unit you read what verses 23 and 24 say people were given and to whom they will be gathered. Then you learn when the n sound of a nun sakinah or tanwin is said clearly, and tag it in verses 20 to 22.
+lessons: [qr-g07.u5.l17, qr-g07.u5.l18, qr-g07.u5.l19, qr-g07.u5.l20]
+likely_error: "Thinking the clear rule is the one to use when unsure."
+repair: "Izhar has its own six throat letters. Find the next letter and check its group. If you still cannot tell, mark the place to check and ask a teacher."
+summary_points:
+  - "Verse 23 says Allah gave people their being, ears, eyes and hearts, and that their thanks are small."
+  - "Verse 24 says Allah made people many in the earth and that they will be gathered to Him."
+  - "Izhar, the clear rule, applies before hamza, soft h, ayn, strong h, ghayn and kha."
+  - "Verses 20 to 22 hold five izhar cases. The next letter is the reason for each tag."
+  - "When unsure, check the next letter. Do not choose izhar by default."
+key_visual: qr-g07-u5-clear-path
+handout:
+  title: Two verses and one rule
+  task: |
+    Draw a line down a page. On the left, write what verses 23 and 24 say, in your own plain words, and mark anything that comes from Ibn Kathir. On the right, write the six throat letters by name, and one tagged example from verses 20 to 22 with its reason.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g07.u5.inv
+  title: Build a study card
+  minutes: 20
+  brief: "A fictional study group wants one card for a new member. It must say what verses 23 and 24 say without adding to them, and show how to tag a clear nun. Check their draft lines, then make the card."
+  steps:
+    - id: check
+      title: Check the draft lines
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "q:67:23-24"
+          teach_heading: The two verses
+          teach: |
+            Prophet Muhammad is told to say these things about Allah: He gave people their being, ears, eyes and hearts, though their thanks are small; He made them many in the earth, and to Him they will be gathered.
+        - type: sort
+          id: draft-lines
+          evidence: guided
+          prompt: "The group wrote these lines. Which can go on the card as what the verses say?"
+          categories:
+            - { id: in, label: The verses say this }
+            - { id: out, label: The verses do not say this }
+          items:
+            - { id: gave, text: "Allah gave people ears, eyes and hearts.", category: in, feedback: "Verse 23 says this." }
+            - { id: small, text: "The thanks people give are small.", category: in, feedback: "Verse 23 ends this way." }
+            - { id: to, text: "People will be gathered to Allah.", category: in, feedback: "Verse 24 says this." }
+            - { id: none, text: "Nobody gives any thanks at all.", category: out, feedback: "Small thanks is not the same as no thanks." }
+            - { id: hall, text: "People will be gathered in one named city.", category: out, feedback: "Verse 24 names no city. It says to whom." }
+          hint: "Find the words in the verses that each line rests on."
+    - id: card
+      title: Write the meaning side
+      minutes: 7
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "The group first makes a card line for verse 24."
+          moves:
+            - { label: From the verse, text: "Allah made people many in the earth, and to Him they will be gathered." }
+            - { label: Ibn Kathir explains, text: "People were spread over the earth with different languages and colours." }
+        - type: teachback
+          id: meaning-side
+          prompt: "Write the meaning side of the card: two sentences on verse 23 and two on verse 24. Label anything that comes from Ibn Kathir."
+          model: |
+            Verse 23: Allah gave people their being, ears, eyes and hearts. Their thanks are small. Ibn Kathir explains the hearts as powers of understanding. Verse 24: Allah made people many in the earth. To Him they will be gathered.
+          criteria:
+            - "All three gifts are named and the thanks are called small."
+            - "Verse 24 keeps both parts: made many, and gathered to Him."
+            - "Anything from Ibn Kathir is labelled as his."
+    - id: rule
+      title: Add the rule side
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Izhar means the n sound of a nun sakinah or tanwin is said clearly. It applies before six letters: hamza, soft h, ayn, strong h, ghayn and kha.
+        - type: verse
+          ref: "q:67:21"
+          numbered: true
+          marks:
+            - { words: [5, 6], label: "A nun sakinah, then the next word." }
+          teach: |
+            Put this pair on the other side of the card with its tag and reason.
+        - type: choice
+          id: card-tag
+          evidence: independent
+          prompt: "Word 6 begins with hamza. Which line should go on the card for words 5 and 6?"
+          options:
+            - { id: why, text: "Izhar: a nun sakinah comes before hamza, a throat letter.", correct: true, feedback: "Yes. It gives the case, the next letter and the tag." }
+            - { id: unsure, text: "Izhar: it is the usual choice when a nun has no vowel.", feedback: "The tag happens to match, but the reason does not. A nun sakinah has four possible rules." }
+            - { id: merge, text: "Merging: a nun sakinah comes before hamza, a soft start.", feedback: "Hamza is not in the merging group. It is a throat letter." }
+          unsure: "Which group is hamza in?"
+          hint: "Check both the tag and the reason."
+          retry:
+            prompt: "Another one. For verse 22, words 9 and 10, a tanwin is followed by ayn. Which line should go on the card?"
+            options:
+              - { id: why, text: "Izhar: a tanwin comes before ayn, a throat letter.", correct: true, feedback: "Yes. The next letter gives the reason." }
+              - { id: tan, text: "No rule: a tanwin is a mark, so only a nun can be clear.", feedback: "Tanwin carries an n sound, and the same rules apply to it." }
+              - { id: hide, text: "Hidden: a tanwin before ayn keeps its n half covered.", feedback: "Ayn is one of the six throat letters, so this is izhar." }
+  product: "A two-sided study card: the meaning of verses 23 and 24 with its source labelled, and one tagged izhar case with its reason."
+  self_check:
+    - "My meaning side adds no place, date or scene."
+    - "I labelled what comes from Ibn Kathir."
+    - "My tag gives the next letter as its reason."
+  paper: "Fold a sheet in half. Write the meaning of verses 23 and 24 on one half and the tagged case from verse 21, words 5 and 6, on the other. Read both to yourself and check the three points above."
+checks:
+  a:
+    id: qr-g07.u5.ca
+    title: Check A
+    items:
+      - id: qr-g07.u5.ca.1
+        goal: qr-g07.u5.o3
+        kind: recall
+        rationale: "Recall of the six letters of izhar, from lesson 19."
+        type: choice
+        prompt: "Which set of letters is the set for izhar?"
+        options:
+          - { id: throat, text: "Hamza, soft h, ayn, strong h, ghayn and kha.", correct: true, feedback: "Yes. These are the six throat letters." }
+          - { id: merge, text: "Ya, ra, mim, lam, waw and nun.", feedback: "These six belong to merging, not to izhar." }
+          - { id: mixed, text: "Hamza, ba, ayn, mim, ghayn and nun.", feedback: "Three of these are throat letters. Ba, mim and nun belong to other rules." }
+        unsure: "Think of where the izhar letters are made."
+        hint: "Ask which group is named after the throat."
+      - id: qr-g07.u5.ca.2
+        goal: qr-g07.u5.o1
+        kind: meaning
+        rationale: "Meaning of hearts in verse 23 as explained by Ibn Kathir, from lesson 17."
+        type: choice
+        show: "q:67:23"
+        prompt: "In Ibn Kathir's explanation, what do the hearts named in this verse stand for?"
+        options:
+          - { id: mind, text: "The powers by which people understand.", correct: true, feedback: "Yes. They are named with hearing and sight." }
+          - { id: kind, text: "The kindness people show to each other.", feedback: "Kindness is good, but the explanation reported is about understanding." }
+          - { id: life, text: "The strength that keeps a body moving.", feedback: "The explanation reported is about understanding, not bodily strength." }
+        unsure: "Think about what goes with hearing and sight when you find something out."
+        hint: "Ask what you do with what you hear and see."
+      - id: qr-g07.u5.ca.3
+        goal: qr-g07.u5.o2
+        kind: source
+        show: "q:67:24"
+        rationale: "Reading verse 24 for what it says, from lesson 18."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: both, text: "Allah made people many in the earth, and to Him they will be gathered.", correct: true, feedback: "Yes. It keeps both parts and adds nothing." }
+          - { id: land, text: "Allah made people many, and they will be gathered in one chosen land.", feedback: "The verse names no land." }
+          - { id: choose, text: "Allah made people many, and only some of them will be gathered to Him.", feedback: "The verse addresses people and says they will be gathered. It does not say only some." }
+        unsure: "Read the last part of the verse again."
+        hint: "Check for any word that names a place or limits who."
+      - id: qr-g07.u5.ca.4
+        goal: qr-g07.u5.o4
+        kind: apply
+        rationale: "Picking the izhar case among nearby cases in verses 20 to 22, from lesson 20."
+        type: choice
+        show: "q:67:22"
+        prompt: "Which of these pairs from this verse takes izhar when read straight on?"
+        options:
+          - { id: ayn, text: "A tanwin followed by ayn (words 3 and 4).", correct: true, feedback: "Yes. Ayn is a throat letter." }
+          - { id: ya, text: "A nun sakinah followed by ya (words 1 and 2).", feedback: "Ya is in the merging group." }
+          - { id: mim, text: "A tanwin followed by mim (words 11 and 12).", feedback: "Mim is in the merging group." }
+        unsure: "Which of ayn, ya and mim is a throat letter?"
+        hint: "Test each next letter against the six."
+      - id: qr-g07.u5.ca.5
+        goal: transfer
+        kind: apply
+        show: "q:67:15"
+        rationale: "Aimed at the unit's likely error: choosing izhar when unsure."
+        type: choice
+        prompt: "In this verse, a tanwin ends word 6 and word 7 begins with fa. Sami is not sure of the rule and says, \"I will put izhar to be safe.\" What is the best reply?"
+        options:
+          - { id: check, text: "Check fa: it is not a throat letter, so this is not izhar.", correct: true, feedback: "Yes. The letter settles it. Fa is in the hidden group." }
+          - { id: safe, text: "That is wise: a clear n keeps every letter, so it fits here.", feedback: "Izhar has its own six letters. Being careful means checking the next letter." }
+          - { id: skip, text: "Leave it as izhar and change it later if somebody objects.", feedback: "A tag should rest on the next letter now. If unsure, mark it to check." }
+        unsure: "Is fa one of the six letters?"
+        hint: "Ask what izhar needs before it can be used."
+  b:
+    id: qr-g07.u5.cb
+    title: Check B
+    items:
+      - id: qr-g07.u5.cb.1
+        goal: qr-g07.u5.o2
+        kind: recall
+        rationale: "Recall of the two things verse 24 says, from lesson 18."
+        type: choice
+        prompt: "According to verse 24, to whom will people be gathered?"
+        options:
+          - { id: him, text: "To Allah, who made them many in the earth.", correct: true, feedback: "Yes. The verse says it is to Him." }
+          - { id: msg, text: "To the messenger who is told to speak to them.", feedback: "He is told to say it. The gathering is to Allah." }
+          - { id: kin, text: "To the families and peoples they came from.", feedback: "The verse does not say people are gathered to one another." }
+        unsure: "Who is the verse describing?"
+        hint: "Ask who \"He\" is in the verse."
+      - id: qr-g07.u5.cb.2
+        goal: qr-g07.u5.o3
+        kind: meaning
+        rationale: "Meaning of izhar, from lesson 19."
+        type: choice
+        prompt: "What does it mean to apply izhar to a nun sakinah or tanwin?"
+        options:
+          - { id: clear, text: "The n sound is said clearly before a throat letter.", correct: true, feedback: "Yes. It says both what happens and when." }
+          - { id: merge, text: "The n sound joins into the letter that comes after it.", feedback: "That describes merging." }
+          - { id: turn, text: "The n sound turns into a mim sound before the next letter.", feedback: "That describes the change before ba." }
+        unsure: "Think about what the word clear describes."
+        hint: "Ask what stays unchanged under this rule."
+      - id: qr-g07.u5.cb.3
+        goal: qr-g07.u5.o1
+        kind: source
+        show: "q:67:23"
+        rationale: "Reading verse 23 for what it says, from lesson 17."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: keep, text: "Allah gave people their being and these gifts, and their thanks are small.", correct: true, feedback: "Yes. It keeps the gifts and the words about thanks." }
+          - { id: all, text: "Allah gave people their being and these gifts, and all of them are thankful.", feedback: "The verse says the thanks are small." }
+          - { id: some, text: "Allah gave these gifts only to the people who were already thankful to Him.", feedback: "The verse addresses people and gives no such condition." }
+        unsure: "What are the last words of the English about?"
+        hint: "Compare each statement with the whole verse, not only its first part."
+      - id: qr-g07.u5.cb.4
+        goal: qr-g07.u5.o4
+        kind: apply
+        show: "q:67:21"
+        rationale: "Tagging cases in verse 21 by the next letter, from lesson 20."
+        type: sort
+        prompt: "Read straight on. Sort these pairs from this verse by rule."
+        categories:
+          - { id: clear, label: Izhar }
+          - { id: other, label: Not izhar }
+        items:
+          - { id: a, text: "Words 1 and 2: nun sakinah, then soft h", category: clear, feedback: "The soft h is a throat letter." }
+          - { id: b, text: "Words 5 and 6: nun sakinah, then hamza", category: clear, feedback: "Hamza is a throat letter." }
+          - { id: c, text: "Words 11 and 12: tanwin, then waw", category: other, feedback: "Waw is in the merging group." }
+        hint: "Is the next letter one of the six?"
+      - id: qr-g07.u5.cb.5
+        goal: transfer
+        kind: apply
+        show: "q:67:18"
+        rationale: "Aimed at the unit's likely error, with a next letter not practised in this unit."
+        type: choice
+        prompt: "In this verse, a nun sakinah ends word 4 and word 5 begins with qaf. Noor has forgotten which group qaf is in, but knows the six throat letters. What can she rightly say?"
+        options:
+          - { id: not, text: "It is not izhar; she still needs to check which other rule fits.", correct: true, feedback: "Yes. Qaf is not among the six, and she can mark the rest to check." }
+          - { id: default, text: "It is izhar, because that is the rule to use until she finds out.", feedback: "Izhar applies only before its six letters. Qaf is not one of them." }
+          - { id: norule, text: "It takes no rule at all, because she cannot yet name its group.", feedback: "Not remembering a rule does not remove it. The text is read on to qaf." }
+        unsure: "What does she know for certain from the list of six?"
+        hint: "Ask what the list can rule out."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g07/review-log.json" }

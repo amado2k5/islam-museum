@@ -1,0 +1,254 @@
+id: qr-g07.u3
+number: 3
+slug: unit-3
+title: Birds, help and provision
+question: What do verses 19 to 21 point to?
+intro: |
+  Verses 67:19 to 67:21 point to birds held in the air, and ask who could help or provide in place of Allah. In this unit you read them calmly and keep your restating close to the words. You also tag two more rules: the turn before ba, and merging without a nasal sound before ra and lam.
+lessons: [qr-g07.u3.l9, qr-g07.u3.l10, qr-g07.u3.l11, qr-g07.u3.l12]
+likely_error: "Using the nasal sound before ra and lam."
+repair: "Look at the next letter first. Ya, nun, mim and waw merge with a nasal sound. Ra and lam merge without it."
+summary_points:
+  - "Verse 67:19 speaks of birds spreading and closing their wings, upheld by none except the Beneficent, who sees all things."
+  - "Verses 67:20 and 67:21 ask who could help instead of the Beneficent, or provide if He withheld His providence."
+  - "Iqlab: before ba, a nun sakinah or tanwin turns into a hidden mim sound with a nasal sound. See 67:19, words 14 and 15."
+  - "Merging before ra and lam has no nasal sound. See 67:15, words 11 and 12, and 67:20, words 5 and 6."
+key_visual: qr-g07-u3-three-questions
+handout:
+  title: Three verses, two tags
+  task: |
+    Fold a sheet into three parts headed 19, 20 and 21. In each, write one sentence that says what the verse says or asks, and add nothing. Below, make two tags: 67:19 words 14 and 15, and 67:20 words 5 and 6. For each, give nun or tanwin, the next letter and the rule.
+  needs: Paper, a pen and a printed copy of the Qur'an or the verses on screen.
+investigation:
+  id: qr-g07.u3.inv
+  title: A card for three verses
+  minutes: 20
+  brief: "A reading corner needs one card for verses 67:19 to 67:21. It says what the verses say, then tags two cases."
+  steps:
+    - id: birds
+      title: The birds
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:67:19"
+          teach: |
+            The verse speaks of birds above, spreading and closing their wings. It says that none upholds them except the Beneficent, who is Seer of all things.
+        - type: sort
+          id: birds-sort
+          evidence: guided
+          prompt: Which sentences belong on the card about verse 67:19?
+          categories:
+            - { id: yes, label: "Says what the verse says" }
+            - { id: no, label: "Adds something" }
+          items:
+            - { id: a, text: "Birds spread out their wings and close them.", category: yes, feedback: "The verse says this." }
+            - { id: b, text: "Nothing upholds the birds except the Beneficent.", category: yes, feedback: "The verse says this too." }
+            - { id: c, text: "The birds in the verse are flying to a warm country.", category: no, feedback: "The verse says nothing about where they go." }
+          hint: "Ask: which words of the verse give each sentence?"
+    - id: questions
+      title: The two questions
+      minutes: 6
+      blocks:
+        - type: source
+          ref: "q:67:20"
+          teach: |
+            The verse asks who could be an army to help you instead of the Beneficent, and says the disbelievers are in nothing but illusion.
+        - type: source
+          ref: "q:67:21"
+          teach: |
+            The verse asks who could provide for you if He withheld His providence.
+        - type: order
+          id: card-order
+          evidence: guided
+          prompt: Put the card's lines in the order of the verses.
+          items:
+            - { id: provide, text: "Who could provide if He withheld His providence?" }
+            - { id: birds, text: "Birds are upheld by none except the Beneficent." }
+            - { id: help, text: "Who could help you instead of the Beneficent?" }
+          orders:
+            - [birds, help, provide]
+          why: "The birds are in verse 19, the question of help is in verse 20 and the question of provision is in verse 21."
+          hint: "Which verse does each line come from?"
+    - id: card
+      title: Write your card
+      minutes: 4
+      blocks:
+        - type: teachback
+          id: card-say
+          prompt: "Write one calm sentence for each of verses 19, 20 and 21."
+          model: |
+            19: Birds spread and close their wings, upheld only by the Beneficent, who sees all things. 20: Who could help you in His place? The disbelievers are only deluded. 21: Who could provide if He withheld His providence? Yet they stay set in pride and stubbornness.
+          criteria:
+            - "Each sentence keeps to its verse."
+            - "No real person or group of today is named or judged."
+            - "Nothing about what the birds felt or where they went is added."
+    - id: tags
+      title: Add the two tags
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            When a nun sakinah or tanwin is read straight on, the next letter decides the rule. Before ba it turns into a mim sound with a nasal sound (iqlab). Before lam it merges with no nasal sound.
+        - type: choice
+          id: tag-check
+          evidence: independent
+          prompt: "In 67:19, words 14 and 15, a tanwin meets ba. In 67:20, words 5 and 6, a tanwin meets lam. Which pair of tags is right?"
+          options:
+            - { id: right, text: "Iqlab, then merging without a nasal sound.", correct: true, feedback: "Yes. Ba brings iqlab, and lam merges with no nasal sound." }
+            - { id: swap, text: "Merging without a nasal sound, then iqlab.", feedback: "Iqlab is brought by ba, which is in the first case." }
+            - { id: nasal, text: "Iqlab, then merging with a nasal sound.", feedback: "Lam is one of the two letters with no nasal sound." }
+          unsure: "Take one case at a time and name its next letter."
+          hint: "Ask: what is the next letter in each case?"
+          retry:
+            prompt: "Now tag 67:15, words 11 and 12, a nun sakinah before ra, and 67:19, words 6 and 7, a tanwin before waw."
+            options:
+              - { id: right, text: "Merging without a nasal sound, then merging with one.", correct: true, feedback: "Yes. Ra takes no nasal sound; waw keeps it." }
+              - { id: both, text: "Merging with a nasal sound in both of the cases.", feedback: "Ra is one of the two letters without it." }
+              - { id: none, text: "Merging without a nasal sound in both of the cases.", feedback: "Waw is one of the four that keep it." }
+  product: "A card with three short sentences and two tags."
+  self_check:
+    - "Each sentence keeps to its verse."
+    - "Each tag gives verse, words, next letter and rule."
+    - "I judged no real person."
+  paper: "Fold a sheet into three for verses 19, 20 and 21. Write one sentence in each, then the two tags underneath. Listen with a teacher or a recitation your family uses."
+checks:
+  a:
+    id: qr-g07.u3.ca
+    title: Check A
+    items:
+      - id: qr-g07.u3.ca.1
+        goal: qr-g07.u3.o4
+        kind: recall
+        rationale: "Recall of the two letters that merge without a nasal sound, from lesson 12."
+        type: choice
+        prompt: "Which pair of letters takes merging without a nasal sound?"
+        options:
+          - { id: rl, text: "Ra and lam.", correct: true, feedback: "Yes. These two leave out the nasal sound." }
+          - { id: mw, text: "Mim and waw.", feedback: "These two merge and keep the nasal sound." }
+          - { id: yn, text: "Ya and nun.", feedback: "These two merge and keep the nasal sound." }
+        unsure: "Think of the pair that is different from the other four."
+        hint: "Which two of the six merging letters stand apart?"
+      - id: qr-g07.u3.ca.2
+        goal: qr-g07.u3.o1
+        kind: meaning
+        rationale: "Meaning of the word upholdeth and what a watcher can observe, from lesson 9."
+        show: "q:67:19"
+        type: choice
+        prompt: "Read verse 67:19. It speaks of who upholds the birds. What does uphold mean here?"
+        options:
+          - { id: hold, text: "To hold them up, so that they do not fall.", correct: true, feedback: "Yes. It is about being held in the air." }
+          - { id: count, text: "To count them, so that none goes missing.", feedback: "The verse speaks of being held, not counted." }
+          - { id: feed, text: "To feed them, so that they do not go hungry.", feedback: "Food is the subject of a later question, not of this word." }
+        unsure: "Think about birds that are up in the air."
+        hint: "Ask: what is happening to a bird that is held up?"
+      - id: qr-g07.u3.ca.3
+        goal: qr-g07.u3.o2
+        kind: source
+        show: "q:67:21"
+        rationale: "Using the verse to see what it asks, from lesson 10."
+        type: choice
+        prompt: "Read verse 67:21. What does its question ask about?"
+        options:
+          - { id: provide, text: "Who could provide for you if He withheld His providence.", correct: true, feedback: "Yes. It keeps to what the verse asks." }
+          - { id: share, text: "Who among you should share food with a neighbour who has none.", feedback: "Sharing is good, but the verse asks about the case where He withholds." }
+          - { id: earn, text: "Which kind of work earns a family the largest share of food.", feedback: "The verse does not compare kinds of work." }
+        unsure: "Look for the words about withholding."
+        hint: "Ask: what would have to stop for this question to arise?"
+      - id: qr-g07.u3.ca.4
+        goal: qr-g07.u3.o3
+        kind: apply
+        show: "q:67:19"
+        rationale: "Finding iqlab among cases by the next letter, from lesson 11."
+        type: sort
+        prompt: "In verse 67:19 and in two made-up cards, which cases are iqlab?"
+        categories:
+          - { id: yes, label: "Iqlab" }
+          - { id: no, label: "Not iqlab" }
+        items:
+          - { id: a, text: "Words 14 and 15 of the verse: a tanwin, then ba.", category: yes, feedback: "Ba brings iqlab." }
+          - { id: b, text: "Words 6 and 7 of the verse: a tanwin, then waw.", category: no, feedback: "Waw brings merging with a nasal sound." }
+          - { id: c, text: "A card: a nun with no vowel, then ba.", category: yes, feedback: "The rule is the same for a nun sakinah." }
+          - { id: d, text: "A card: a tanwin, then mim.", category: no, feedback: "Mim is a merging letter. Iqlab is brought by ba." }
+        hint: "Ask: what is the next letter in each case?"
+      - id: qr-g07.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error of adding a nasal sound before ra and lam."
+        type: choice
+        prompt: "A classmate teaching a younger pupil says, \"Whenever the n merges, let the sound go through your nose.\" What is the best correction?"
+        options:
+          - { id: two, text: "\"Before ra and lam the merging has no nasal sound.\"", correct: true, feedback: "Yes. The rule holds for ya, nun, mim and waw, not for every merging letter." }
+          - { id: never, text: "\"Merging in fact has no nasal sound for any letter.\"", feedback: "Four of the merging letters keep it." }
+          - { id: ba, text: "\"Before ba it merges with no nasal sound at all.\"", feedback: "Before ba the n turns into a mim sound, with a nasal sound. That is iqlab, not merging." }
+        unsure: "Think of the two letters that stand apart."
+        hint: "Ask: is the sentence true for every one of the six letters?"
+  b:
+    id: qr-g07.u3.cb
+    title: Check B
+    items:
+      - id: qr-g07.u3.cb.1
+        goal: qr-g07.u3.o3
+        kind: recall
+        rationale: "Recall of what happens in iqlab, from lesson 11."
+        type: choice
+        prompt: "In iqlab, what does the n sound turn into?"
+        options:
+          - { id: mim, text: "A mim sound, hidden, with a nasal sound.", correct: true, feedback: "Yes. That is the turn before ba." }
+          - { id: lam, text: "A lam sound, merged, with no nasal sound.", feedback: "That describes merging before lam." }
+          - { id: same, text: "A clear nun sound, with nothing added to it.", feedback: "In iqlab the n does not stay as it was." }
+        unsure: "Think of the small letter printed in verse 67:19."
+        hint: "Which letter is printed small above the word?"
+      - id: qr-g07.u3.cb.2
+        goal: qr-g07.u3.o2
+        kind: meaning
+        rationale: "Meaning of withhold from lesson 10."
+        type: choice
+        prompt: "What does it mean to withhold providence?"
+        options:
+          - { id: back, text: "To keep back what is needed for living and not give it.", correct: true, feedback: "Yes. It is about not giving." }
+          - { id: more, text: "To give more of what is needed for living than usual.", feedback: "Withholding goes the other way: something is kept back." }
+          - { id: share, text: "To divide what is needed for living equally among all.", feedback: "Dividing is still giving. Withholding is keeping back." }
+        unsure: "Think of the word hold inside withhold."
+        hint: "Ask: is something being given or kept back?"
+      - id: qr-g07.u3.cb.3
+        goal: qr-g07.u3.o1
+        kind: source
+        show: "q:67:19"
+        rationale: "Telling what can be observed apart from what the verse teaches, from lesson 9."
+        type: choice
+        prompt: "Read verse 67:19. Which part could a person observe by watching birds?"
+        options:
+          - { id: wings, text: "The wings spreading out and closing again.", correct: true, feedback: "Yes. These are movements eyes can follow." }
+          - { id: held, text: "That none but the Beneficent upholds them.", feedback: "This is what the verse teaches about the birds." }
+          - { id: seer, text: "That He is the Seer of all things that are.", feedback: "This is taught by the verse; it is not a thing that eyes watch." }
+        unsure: "Which of these could you report without having read the verse?"
+        hint: "Ask: can eyes alone check this?"
+      - id: qr-g07.u3.cb.4
+        goal: qr-g07.u3.o4
+        kind: apply
+        rationale: "Sorting merging cases with and without a nasal sound, from lesson 12."
+        type: sort
+        prompt: "Sort these cases from the surah."
+        categories:
+          - { id: with, label: "With a nasal sound" }
+          - { id: without, label: "Without a nasal sound" }
+        items:
+          - { id: a, text: "67:15: a nun sakinah, then ra.", category: without, feedback: "Ra takes no nasal sound." }
+          - { id: b, text: "67:20: a tanwin, then lam.", category: without, feedback: "Lam takes no nasal sound." }
+          - { id: c, text: "67:19: a tanwin, then waw.", category: with, feedback: "Waw keeps the nasal sound." }
+          - { id: d, text: "67:16: a nun sakinah, then ya.", category: with, feedback: "Ya keeps the nasal sound." }
+        hint: "Ask: is the next letter ra or lam?"
+      - id: qr-g07.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, on a study chart."
+        type: choice
+        prompt: "A study chart lists ya, nun, mim, waw, lam and ra under one heading, \"merge with a nasal sound\". How should it be fixed?"
+        options:
+          - { id: split, text: "Move lam and ra to a second heading, without the nasal sound.", correct: true, feedback: "Yes. All six merge, but only four keep the nasal sound." }
+          - { id: drop, text: "Remove lam and ra, because the n does not merge into them.", feedback: "The n does merge into lam and ra. Only the nasal sound is left out." }
+          - { id: moveba, text: "Move mim and waw to a second heading, without the nasal sound.", feedback: "Mim and waw keep the nasal sound. Check which pair is different." }
+        unsure: "Which two letters are different from the other four?"
+        hint: "Ask: do all six letters on the chart share the same sound?"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g07/review-log.json" }

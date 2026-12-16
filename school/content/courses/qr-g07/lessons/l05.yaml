@@ -1,0 +1,135 @@
+id: qr-g07.u2.l5
+unit: qr-g07.u2
+number: 5
+slug: the-earth-and-its-paths
+title: The earth and its paths
+question: What does verse 15 say about the earth?
+outcome:
+  id: qr-g07.u2.o1
+  can: restate verse 67:15 and keep it apart from what a commentary adds
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g07/review-log.json" }
+terms:
+  - { id: providence, term: providence, plain: "what Allah provides for people to live on" }
+  - { id: resurrection, term: resurrection, plain: "the raising of the dead to life" }
+  - { id: commentary, term: commentary, plain: "a scholar's book that explains the Qur'an, kept apart from the Qur'an itself" }
+sources: ["q:67:15", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils look at a path across a school garden. One says, "We walk on the ground every day and never think about it." Surah al-Mulk has a verse about this ground. Verses 1 to 14 speak of Allah's power over creation and of His knowledge. Verse 15 turns to the earth under our feet.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect a verse about the earth might ask people to do?
+        options:
+          - { id: use, text: "Move about on it and eat from what is provided.", correct: true, feedback: "Yes. The verse says to walk in its paths and eat of His providence. Now read it." }
+          - { id: stay, text: "Stay in one place and wait for food to reach them.", feedback: "Waiting can seem like trust. Read the verse and look for the action words." }
+          - { id: own, text: "Count the land as their own and keep others away.", feedback: "People do speak of owning land. Read the verse and check whether it says anything about owning." }
+        unsure: "Make a guess. You will check it in a moment."
+        hint: "Ask what a person does on a path."
+
+  - id: read
+    title: Read the verse
+    minutes: 5
+    blocks:
+      - type: verse
+        ref: "q:67:15"
+        numbered: true
+        marks:
+          - { words: [5, 6], label: "The words about the earth and how it serves people." }
+          - { words: [7], label: "The first thing people are told to do." }
+          - { words: [10, 11, 12], label: "The second thing people are told to do." }
+        teach: |
+          Listen with a teacher, or with a recitation your family uses, and follow the numbers.
+      - type: source
+        ref: "q:67:15"
+        teach_heading: What this verse says
+        teach: |
+          Allah is the One Who made the earth serve people. So they are to walk in its paths and eat from what He provides. The verse ends by saying that the raising of the dead is to Him.
+        applies: |
+          The verse does not name a job, a shop or a kind of food. A lesson that adds one has gone past the text.
+      - type: gloss
+        term: providence
+      - type: gloss
+        term: resurrection
+      - type: gloss
+        term: commentary
+      - type: text
+        text: |
+          Ibn Kathir explains that people may travel through the earth's regions for their living, and that making an effort goes with relying on Allah. That is his explanation. It helps us understand the verse, but it is not the wording of the verse.
+      - type: text
+        text: |
+          When you explain a verse, keep two voices apart. First say what the verse says. Then, if it helps, say who explains more. A reader can then check each part.
+      - type: more
+        title: Where the explanation comes from
+        text: "Ibn Kathir's commentary, read in its shortened English form, is the source of the explanation above. The school restates it in its own words."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: the verse says to travel to other towns to find work."
+        moves:
+          - { label: Check the verse, text: "It says to walk in the paths of the earth and eat from what Allah provides." }
+          - { label: Find the addition, text: "Towns and work are not named in the verse." }
+          - { label: Repair, text: "Write what the verse says first. Then add: Ibn Kathir explains that people may travel for their living." }
+
+  - id: try
+    title: Verse or commentary?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: who-says
+        evidence: guided
+        prompt: "Where does each idea come from, as you have read it in this lesson?"
+        categories:
+          - { id: verse, label: The verse says it }
+          - { id: comm, label: Ibn Kathir explains it }
+          - { id: none, label: Neither of them }
+        items:
+          - { id: walk, text: "People are told to walk in the paths of the earth.", category: verse, feedback: "This is one of the two actions in the verse." }
+          - { id: effort, text: "Making an effort goes together with relying on Allah.", category: comm, feedback: "This is Ibn Kathir's explanation, not the verse's wording." }
+          - { id: raise, text: "The raising of the dead is to Allah.", category: verse, feedback: "The verse ends with this." }
+          - { id: easy, text: "Every person will find work that is easy.", category: none, feedback: "Nothing you read promises ease." }
+        hint: "Ask which text you could point to for each sentence."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A display card about verse 15 reads: Allah made the earth serve us, so we may sit and wait for food. Which change is best?"
+        options:
+          - { id: walk, text: "Say that people are told to walk in its paths and eat from what Allah provides.", correct: true, feedback: "Yes. It restores both actions the verse names." }
+          - { id: farm, text: "Say that people are told to farm the land and sell what grows upon it each year.", feedback: "Farming and selling are not named. The verse speaks of walking and eating from His providence." }
+          - { id: cut, text: "Say only that Allah made the earth and leave out anything people are asked to do.", feedback: "That is true in part, but it drops the two actions that the verse gives." }
+        reason:
+          prompt: Why is that change better?
+          options:
+            - { id: both, text: "It gives the actions the verse names and adds nothing to them.", correct: true, feedback: "Yes. A restatement should neither add nor drop." }
+            - { id: nice, text: "It sounds more hopeful for the pupils who will read the card.", feedback: "How it sounds is not the test. Compare the card with the verse." }
+            - { id: short, text: "It is shorter, and a shorter card is always closer to the text.", feedback: "A short sentence can still leave something out or add something." }
+        unsure: "Read the verse again and list the things people are asked to do."
+        hint: "Ask what the card says that the verse does not."
+        retry:
+          prompt: "Another card says: Verse 15 tells us that the earth belongs to whoever walks on it first. What is the best change?"
+          options:
+            - { id: serve, text: "Say Allah made the earth serve people, to walk its paths and eat from His providence, and the dead are raised to Him.", correct: true, feedback: "Yes. This keeps to the verse and drops the claim about owning." }
+            - { id: share, text: "Say Allah made the earth so that each family gets an equal piece of land.", feedback: "Shares of land are not in the verse." }
+            - { id: keep, text: "Keep the card, because walking somewhere first shows that you may own it.", feedback: "The verse says nothing about who owns land." }
+
+recall:
+  - { id: qr-g07.u2.l5.r1, q: "What two things are people told to do in verse 67:15?", a: "To walk in the paths of the earth and to eat from what Allah provides." }
+  - { id: qr-g07.u2.l5.r2, q: "What does Ibn Kathir explain about effort?", a: "That making an effort for a living goes with relying on Allah." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes headed "The verse says" and "A commentary explains". In the first, write the two actions of verse 67:15 and how it ends. In the second, write one point from Ibn Kathir. Then cross out any word you added that is in neither.

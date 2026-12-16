@@ -1,0 +1,240 @@
+id: qr-g06.u8
+number: 8
+slug: unit-8
+title: A guide that helps
+question: How can you help someone follow and understand?
+intro: |
+  In this unit you make a reading and meaning guide. You plan its parts, mark a pattern of sound so another person can find it, and restate a meaning without adding to it. Then you make a guide for surah al-Asr and check it. Your guide can help a friend follow. A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation.
+lessons: [qr-g06.u8.l29, qr-g06.u8.l30, qr-g06.u8.l31, qr-g06.u8.l32]
+likely_error: "Thinking that a helpful guide should add extra ideas or promise that following it will make the reading correct."
+repair: "A helpful guide keeps to the verses, names a commentary when it adds what one explains, marks patterns by word number and says what it cannot check."
+summary_points:
+  - "A reading guide has a reference, verses from a trusted text with word numbers, patterns, a meaning and a limit."
+  - "A clear mark gives the verse, the word number, the letter and what to do."
+  - "A fair meaning restates the verse. An added point needs its commentary named."
+  - "A page cannot hear a reader, so it says so. A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation."
+key_visual: qr-u8-guide-parts
+handout:
+  title: My one-page guide
+  task: |
+    On one page, make a guide for surah al-Asr, verses 103:1 to 103:3. Write the reference at the top. Keep a printed copy of the verses beside you and do not write them from memory. Add two marks with verse, word number, letter and action. Restate the meaning in three short sentences. End with one line saying what the page cannot check.
+  needs: Paper, a pen and a printed copy of the surah.
+investigation:
+  id: qr-g06.u8.inv
+  title: Try the guide on a reader
+  minutes: 20
+  brief: "A pretend pupil is new to following a recitation. Plan a guide for verses 103:2 and 103:3 and test it on paper for anything that would confuse the pupil."
+  steps:
+    - id: plan
+      title: Plan and number
+      minutes: 8
+      blocks:
+        - type: verse
+          ref: "q:103:2"
+          numbered: true
+        - type: verse
+          ref: "q:103:3"
+          numbered: true
+        - type: order
+          id: order
+          evidence: guided
+          prompt: A guide for a reader usually goes from finding the place to understanding it. Put these in that order.
+          items:
+            - { id: ref, text: "Give the surah and verse numbers." }
+            - { id: show, text: "Show the verses with a small number just after each word." }
+            - { id: mark, text: "Mark a pattern by word number." }
+            - { id: mean, text: "Restate the meaning." }
+            - { id: limit, text: "Say what the page cannot check." }
+          orders:
+            - [ref, show, mark, mean, limit]
+            - [ref, show, mean, mark, limit]
+          why: "The reader needs the place and the words before a mark or a meaning. The limit closes the page."
+          hint: "What must the reader have in front of them before a mark makes sense?"
+    - id: mark
+      title: Make two marks
+      minutes: 7
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Mark the echo in verse 103:3."
+          moves:
+            - { label: Verse, text: "103:3, word 9." }
+            - { label: Letter, text: "Ba with no vowel." }
+            - { label: Action, text: "Give it a small echo." }
+        - type: teachback
+          id: marks
+          prompt: "Write or say your mark for the hum in verse 103:2, word 1, your meaning of verses 103:2 and 103:3, and your limit line."
+          model: |
+            103:2, word 1: doubled nun. Hold it with a hum.
+
+            Meaning: man is in a state of loss, except those who believe, do good works, and urge one another to truth and to endurance.
+
+            This page cannot hear you. A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation.
+          criteria:
+            - "The mark has verse, word, letter and action."
+            - "The limit says what the page cannot check."
+            - "The meaning keeps every part of both verses, and nothing promises a correct sound."
+    - id: test
+      title: Test it
+      minutes: 5
+      blocks:
+        - type: choice
+          id: test-line
+          evidence: independent
+          prompt: "Your pretend reader reads this line on the page: \"There is an echo in verse 3.\" What do you change?"
+          options:
+            - { id: num, text: "Add the word number, the letter and what to do.", correct: true, feedback: "Yes. Then the reader can find the place." }
+            - { id: bold, text: "Write it in larger letters so it is easy to see.", feedback: "Larger letters do not tell the reader which word." }
+            - { id: more, text: "Add a long story about how the surah is loved.", feedback: "The reader needs the place. A story does not give it." }
+          unsure: "Where would the reader put a finger?"
+          hint: "Ask what the reader still cannot find."
+          retry:
+            prompt: "A line says, \"Read this verse well.\" What does the reader need instead?"
+            options:
+              - { id: act, text: "One clear action at a numbered word.", correct: true, feedback: "Yes. A clear action helps more than a wish." }
+              - { id: again, text: "The same wish written twice for strength.", feedback: "Repeating it adds no information." }
+              - { id: skip, text: "A promise that reading it is easy.", feedback: "A page should not promise what it cannot know." }
+  product: "A one-page draft guide for verses 103:2 and 103:3 with two marks, the meaning and a limit line."
+  self_check:
+    - "My reference shows surah and verse numbers."
+    - "Each mark has a word number."
+    - "My meaning keeps every part of both verses."
+    - "My page says what it cannot check."
+    - "I did not write Qur'an words from memory."
+  paper: "Fold a sheet into strips for reference, pattern, meaning and limit, and fill them in pencil."
+checks:
+  a:
+    id: qr-g06.u8.ca
+    title: Check A
+    items:
+      - id: qr-g06.u8.ca.1
+        goal: qr-g06.u8.o29
+        kind: recall
+        rationale: "Recall of the five parts from lesson 29."
+        type: choice
+        prompt: "Which list holds the five parts of a reading guide?"
+        options:
+          - { id: five, text: "Reference, numbered verses, patterns, meaning and limit.", correct: true, feedback: "Yes. These help a reader find, follow and understand, and they stay honest." }
+          - { id: looks, text: "Reference, numbered verses, patterns and meaning.", feedback: "One part is missing: the limit, which says what the page cannot check." }
+          - { id: judge, text: "Reference, patterns, meaning and a promise of correct reading.", feedback: "The verses are missing, and a page cannot promise a correct reading." }
+        unsure: "One part tells where, and one says what the page cannot do."
+        hint: "Think of what a lost reader needs, step by step."
+      - id: qr-g06.u8.ca.2
+        goal: qr-g06.u8.o30
+        kind: meaning
+        rationale: "Meaning of a clear mark from lesson 30."
+        type: choice
+        prompt: "What does it mean to mark a pattern clearly?"
+        options:
+          - { id: four, text: "To say the verse, word number, letter and what to do.", correct: true, feedback: "Yes. A reader can then find and follow it." }
+          - { id: colour, text: "To colour the letter in a bright shade and leave it at that.", feedback: "Colour alone can be lost on a black and white copy and does not say what to do." }
+          - { id: note, text: "To say that somewhere the passage has a pattern of sound.", feedback: "The reader still has to hunt." }
+        unsure: "Ask what a reader needs to find the letter."
+        hint: "A clear mark answers where, what and how."
+      - id: qr-g06.u8.ca.3
+        goal: qr-g06.u8.o31
+        kind: source
+        show: "q:104:2-3"
+        rationale: "Source use from lesson 31: restate without adding."
+        type: choice
+        prompt: "Read the verses. Which restatement is fair?"
+        options:
+          - { id: fair, text: "A person gathered wealth and counted it, and thought the wealth would make them live for ever.", correct: true, feedback: "Yes. It keeps to the two verses." }
+          - { id: all, text: "Everyone who owns any money is doing wrong.", feedback: "The verses speak of one kind of person, not of everyone with money." }
+          - { id: end, text: "A person loses all his wealth and learns a lesson.", feedback: "Neither verse says this." }
+        unsure: "Check each part of the line against the verses."
+        hint: "Which line has nothing extra?"
+      - id: qr-g06.u8.ca.4
+        goal: qr-g06.u8.o32
+        kind: apply
+        rationale: "Application of lesson 32: checking a draft."
+        type: sort
+        prompt: "A draft guide to surah 103 has these lines. Which are ready and which need mending?"
+        categories:
+          - { id: ready, label: "Ready" }
+          - { id: mend, label: "Needs mending" }
+        items:
+          - { id: a, text: "103:2, word 1: doubled nun. Hold it with a hum.", category: ready, feedback: "Verse, word, letter and action are there." }
+          - { id: b, text: "There is a pattern somewhere in verse 3.", category: mend, feedback: "Add the word number, letter and action." }
+          - { id: c, text: "This page cannot hear you. A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation.", category: ready, feedback: "An honest limit." }
+          - { id: d, text: "Follow this page and your recitation will be correct.", category: mend, feedback: "A page cannot promise that." }
+        hint: "Run the five checks on each line."
+      - id: qr-g06.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "A guide to a recipe card says, \"Add two eggs.\" A pupil adds, \"and a great secret that will make it perfect.\" Which idea from making guides applies?"
+        options:
+          - { id: keep, text: "A guide keeps to its source and promises nothing it cannot check.", correct: true, feedback: "Yes. The extra line has no source and makes a promise." }
+          - { id: longer, text: "A guide is better when it adds surprising extra lines.", feedback: "Extra lines with no source can mislead." }
+          - { id: hush, text: "A guide should never explain what its steps mean.", feedback: "Explaining is fine when it keeps to the source." }
+        unsure: "Look at what the added words promise."
+        hint: "Ask where the added idea came from."
+  b:
+    id: qr-g06.u8.cb
+    title: Check B
+    items:
+      - id: qr-g06.u8.cb.1
+        goal: qr-g06.u8.o30
+        kind: recall
+        rationale: "Recall of the echo mark from lesson 30."
+        type: choice
+        prompt: "In this course, what does a ba with the no-vowel sign get as you read on?"
+        options:
+          - { id: echo, text: "A small echo.", correct: true, feedback: "Yes. It is one of the echo letters." }
+          - { id: hum, text: "A long hum through the nose.", feedback: "The hum is for a doubled nun or mim." }
+          - { id: silent, text: "No sound at all.", feedback: "The ba is heard, with a small echo." }
+        unsure: "There are three patterns: echo, hum and the lam of al-."
+        hint: "Which pattern is for letters with no vowel?"
+      - id: qr-g06.u8.cb.2
+        goal: qr-g06.u8.o31
+        kind: meaning
+        rationale: "Meaning of restate and commentary from lesson 31."
+        type: choice
+        prompt: "A guide adds a point that a commentary explains. What should it do?"
+        options:
+          - { id: name, text: "Name the commentary beside the added point.", correct: true, feedback: "Yes. The reader can see it is an explanation, not the verse's own words." }
+          - { id: hide, text: "Mix it into the verse's meaning without saying anything.", feedback: "Then the reader cannot tell the verse from the explanation." }
+          - { id: bigger, text: "Put it in larger letters than the verse's meaning.", feedback: "Size does not tell the reader where it came from." }
+        unsure: "What helps a reader tell the verse from the explanation?"
+        hint: "Think about where the added point came from."
+      - id: qr-g06.u8.cb.3
+        goal: qr-g06.u8.o32
+        kind: source
+        show: "q:103:3"
+        rationale: "Source use from lesson 32: checking a meaning against the verse."
+        type: choice
+        prompt: "Read the verse. A guide says, \"The verse names four things.\" Which list matches?"
+        options:
+          - { id: four, text: "Belief, good works, urging to truth and urging to endurance.", correct: true, feedback: "Yes. All four are in the verse." }
+          - { id: other, text: "Belief, riches, strength and urging to truth.", feedback: "Riches and strength are not in the verse." }
+          - { id: two, text: "Good works, fame, praise and urging to endurance.", feedback: "Fame and praise are not in the verse." }
+        unsure: "Find each thing in the English of the verse."
+        hint: "Check every item of the list against the verse."
+      - id: qr-g06.u8.cb.4
+        goal: qr-g06.u8.o29
+        kind: apply
+        rationale: "Application of lesson 29 to a new example."
+        type: choice
+        prompt: "A guide for verses 104:1 to 104:3 has a meaning and marks but does not say where the verses are. Which part is missing?"
+        options:
+          - { id: ref, text: "The reference, with surah and verse numbers.", correct: true, feedback: "Yes. Without it the reader cannot find the passage." }
+          - { id: lim, text: "A second copy of the same meaning.", feedback: "Repeating the meaning does not say where to look." }
+          - { id: pic, text: "A drawing of the person in the verses.", feedback: "A drawing does not tell where the verses are, and this course draws no one." }
+        unsure: "Which part answers where?"
+        hint: "Think about what the reader cannot do without it."
+      - id: qr-g06.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, with a different source."
+        type: choice
+        prompt: "A museum label says, \"This jar is old.\" A pupil's card says, \"This jar is the oldest jar in the world.\" What would a careful guide maker do?"
+        options:
+          - { id: cut, text: "Trim the card to what the label says.", correct: true, feedback: "Yes. A guide keeps to its source." }
+          - { id: keep, text: "Keep it, because it sounds more exciting.", feedback: "Exciting is not the same as supported." }
+          - { id: add, text: "Add that everyone agrees it is the oldest.", feedback: "That adds another claim the label does not make." }
+        unsure: "Compare the card with the label, word by word."
+        hint: "Which words on the card have nothing under them?"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }

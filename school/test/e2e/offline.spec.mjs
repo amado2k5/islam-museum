@@ -55,6 +55,8 @@ test("the saved copy can be removed again", async ({ page }, info) => {
 test("the list of files to save is exact: every size and checksum matches", async ({ request }) => {
   const manifest = await (await request.get("/offline/manifest.json")).json();
   expect(manifest.format).toBe("im.school.offline/1");
+  // The pack grows with every course, so the time allowed grows with it.
+  test.setTimeout(Math.max(90_000, manifest.files.length * 200));
   const { createHash } = await import("node:crypto");
   for (const f of manifest.files) {
     const res = await request.get(f.path);

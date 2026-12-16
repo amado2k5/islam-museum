@@ -1,0 +1,250 @@
+id: ih-g08.u1
+number: 1
+slug: unit-1
+title: Evidence for a route
+question: How do we know that people travelled from one place to another?
+intro: |
+  A journey long ago leaves different traces: a traveller's account, a geography book, a later history, a building. In this unit you tell them apart, ask what each writer could know, and draw links on a map so that a reader can see which ones a report names.
+lessons: [ih-g08.u1.l1, ih-g08.u1.l2, ih-g08.u1.l3, ih-g08.u1.l4]
+likely_error: "Thinking that an old book saw everything it says."
+repair: "Ask who saw what, and when. A writer may tell what he saw, what he heard, what he gathered from others, or what he thought."
+summary_points:
+  - "A traveller's account, a geography book, a later history and a building each answer different questions."
+  - "An eyewitness can say what they saw or did, though that does not prove every statement; things heard and opinions are different."
+  - "A book written far away can gather much, but it is not the writer's own sight."
+  - "On a map, mark reported journeys and possible links differently, and remember a line is not the road."
+key_visual: ih-g08-u1-four-kinds
+handout:
+  title: Who saw what, and when?
+  task: |
+    Fold a sheet into four boxes: traveller's account, geography book, later history, building. In each, write one example from this unit, who made it or about whom, and one thing it cannot show about a journey. Underline the box that reports someone's own journey.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g08.u1.inv
+  title: One journey, several traces
+  minutes: 20
+  brief: "A file about one journey, from Sijilmasa to Walata in 753 AH (1352 CE). Sort what speaks about it, and write a fair note that says how you know."
+  steps:
+    - id: clues
+      title: Open the file
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The file holds four items. Read each and ask who saw what, and when.
+        - type: inspect
+          id: file
+          prompt: Open each item and read it slowly.
+          clues:
+            - { id: traveller, label: "Item A · a traveller", reveal: "Ibn Battuta says he left Sijilmasa in 753 AH with a caravan, passed through Taghaza and reached Walata two months later." }
+            - { id: geography, label: "Item B · a geography book", reveal: "Al-Idrisi describes Sijilmasa as a large town with many gardens and orchards. This says nothing about the journey of 753 AH." }
+            - { id: tomb, label: "Item C · a building", reveal: "A stepped tomb of mud brick stands at Gao, linked with a ruler of around 1500 CE. It is not on this journey." }
+            - { id: sketch, label: "Item D · a modern sketch", reveal: "This course's sketch draws a solid line from Sijilmasa to Walata. It was drawn in 2026, using the traveller's report." }
+    - id: sortclues
+      title: Which item speaks about this journey?
+      minutes: 10
+      blocks:
+        - type: sort
+          id: speak
+          evidence: guided
+          prompt: What can each item do for the journey of 753 AH?
+          categories:
+            - { id: direct, label: "Reports the journey itself" }
+            - { id: place, label: "Tells about a place or time, not this journey" }
+            - { id: drawn, label: "Repeats a report in a new form" }
+          items:
+            - { id: a, text: "Item A, the traveller.", category: direct, feedback: "He says he made this journey." }
+            - { id: b, text: "Item B, the geography book.", category: place, feedback: "It describes Sijilmasa, not this caravan." }
+            - { id: c, text: "Item C, the tomb at Gao.", category: place, feedback: "It is a building at another place, from a later time." }
+            - { id: d, text: "Item D, the modern sketch.", category: drawn, feedback: "It shows the report; it adds no new evidence." }
+          hint: "Ask whether the item says it saw or made this journey."
+        - type: choice
+          id: map-trap
+          evidence: guided
+          prompt: "A pupil says: \"The sketch and the traveller agree, so there are two proofs.\" What is the best reply?"
+          options:
+            - { id: one, text: "There is one report here; the sketch repeats it.", correct: true, feedback: "Yes. A copy of a claim is not a second witness." }
+            - { id: two, text: "Yes, two proofs, because one is in words and one is a picture.", feedback: "The picture was made from the words. It cannot confirm them." }
+            - { id: none, text: "Neither counts, because a sketch is modern.", feedback: "The traveller's report still counts. The sketch is only a way of showing it." }
+          unsure: "Where did the sketch get its solid line from?"
+          hint: "Trace each item back to where it came from."
+    - id: note
+      title: Write a fair note
+      minutes: 5
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A fair note about a made-up journey."
+          moves:
+            - { label: What is reported, text: "A carter says he drove from Ash to Elm." }
+            - { label: Who saw, text: "The carter himself." }
+            - { label: Not known, text: "Which road he took, and what others did." }
+        - type: teachback
+          id: say
+          prompt: "Write or say a three-sentence note about the journey of 753 AH: what is reported, who saw it, and what is not known."
+          model: |
+            Ibn Battuta says he went with a caravan from Sijilmasa to Walata in 753 AH. This is his own account, later written down by Ibn Juzayy, who says he did not test the reports. The account does not give the exact path, and it tells of one journey only.
+          criteria:
+            - "It names who reports the journey."
+            - "It says the line or words are not the exact road."
+            - "It says one thing that is not known."
+        - type: choice
+          id: more
+          evidence: independent
+          prompt: "Someone adds: \"So caravans took that road every year.\" Where does that belong in your note?"
+          options:
+            - { id: notknown, text: "Under not known: one report of one journey cannot show every year.", correct: true, feedback: "Yes. A single journey does not give a count of years." }
+            - { id: known, text: "Under reported, because the traveller mentions a caravan.", feedback: "He mentions one caravan he travelled with, not every year." }
+            - { id: cut, text: "Under reported, because the sketch shows a solid line.", feedback: "A solid line repeats one report. It says nothing about how often." }
+          unsure: "How many journeys does the account describe in this file?"
+          hint: "Count what the report describes."
+          retry:
+            prompt: "Another claim: \"Everyone in Walata saw the caravan arrive.\" Where does it belong?"
+            options:
+              - { id: nk, text: "Under not known, since no item says so.", correct: true, feedback: "Yes. It is not in any of the four items." }
+              - { id: kn, text: "Under reported, because an arrival is something people watch.", feedback: "It may seem likely, but no item says it." }
+              - { id: mp, text: "Under reported, because Walata is on the sketch.", feedback: "A place on a sketch does not say who saw anything." }
+  product: "A sorted file and a three-sentence note about one journey."
+  self_check:
+    - "I said which item reports the journey."
+    - "I did not count a copy as a second witness."
+    - "My note says what is not known."
+  paper: "Copy the four items on to cards. Sort them into three piles, then write the three-sentence note below them."
+checks:
+  a:
+    id: ih-g08.u1.ca
+    title: Check A
+    items:
+      - id: ih-g08.u1.ca.1
+        goal: ih-g08.u1.o1
+        kind: recall
+        rationale: "Recall from lesson 1 of the four kinds of evidence."
+        type: choice
+        prompt: "Which of these is a later history?"
+        options:
+          - { id: later, text: "A historian's telling of a change that came long before he wrote.", correct: true, feedback: "Yes. It is written after the events it tells." }
+          - { id: travel, text: "A traveller's telling of a road he crossed himself.", feedback: "That is an eyewitness account of his journey." }
+          - { id: geo, text: "A book that describes towns and the ways between them.", feedback: "That is a geography book." }
+        unsure: "Which one is about something the writer could not watch?"
+        hint: "Set the time of writing against the time of the events."
+      - id: ih-g08.u1.ca.2
+        goal: ih-g08.u1.o2
+        kind: meaning
+        rationale: "Meaning of hearsay, from lesson 2."
+        type: choice
+        prompt: "What does hearsay mean in this unit?"
+        options:
+          - { id: told, text: "Something a writer was told by others and did not see.", correct: true, feedback: "Yes. It may be true, but it rests on others." }
+          - { id: seen, text: "Something a writer saw during a visit.", feedback: "That is eyewitness, not hearsay." }
+          - { id: false, text: "Something that has been shown to be false.", feedback: "Hearsay is about how it came, not whether it is false." }
+        unsure: "Think of the word heard."
+        hint: "Ask how the information reached the writer."
+      - id: ih-g08.u1.ca.3
+        goal: ih-g08.u1.o3
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says; linked to lesson 3's habit of saying how a writer knew. It is not about historians."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives both the instruction and what will be asked about." }
+          - { id: sight, text: "Only what you have seen is knowledge, so do not follow what you heard.", feedback: "The verse names hearing beside sight. It does not say hearing gives no knowledge." }
+          - { id: books, text: "Do not follow books written by people who have not travelled.", feedback: "The verse says nothing about books or travel." }
+        unsure: "Read the first sentence, then what it names afterwards."
+        hint: "Match each part of a statement to words shown in the verse."
+      - id: ih-g08.u1.ca.4
+        goal: ih-g08.u1.o4
+        kind: apply
+        rationale: "Marking links, from lesson 4."
+        type: sort
+        prompt: "A made-up file: a sailor writes that he went from Dune Port to Coral Isle. Nothing is found about going from Coral Isle to Sand Cape. Sort the lines."
+        categories:
+          - { id: solid, label: Reported }
+          - { id: dashed, label: Possible only }
+        items:
+          - { id: a, text: "Dune Port to Coral Isle", category: solid, feedback: "The sailor writes of this journey." }
+          - { id: b, text: "Coral Isle to Sand Cape", category: dashed, feedback: "No report is given for it." }
+          - { id: c, text: "Sand Cape to Dune Port", category: dashed, feedback: "The file says nothing about this either." }
+        hint: "Which pair does the file say someone travelled?"
+      - id: ih-g08.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "A made-up old book says a lighthouse stood on a cape \"long ago\". A pupil says the writer saw it. What should you do first?"
+        options:
+          - { id: ask, text: "Find out when the writer lived and how he learned of it.", correct: true, feedback: "Yes. Who saw what, and when, comes first." }
+          - { id: trust, text: "Accept it, since the book is very old.", feedback: "Old age does not show that the writer saw it." }
+          - { id: drop, text: "Drop it, since old books are usually wrong.", feedback: "Old books can pass on true things. Ask how this one knew." }
+        unsure: "What would you want to know about the writer?"
+        hint: "Ask two questions about time and sight."
+  b:
+    id: ih-g08.u1.cb
+    title: Check B
+    items:
+      - id: ih-g08.u1.cb.1
+        goal: ih-g08.u1.o2
+        kind: recall
+        rationale: "Recall of lesson 2: what Ibn Juzayy says about testing."
+        type: choice
+        prompt: "What does Ibn Juzayy, who wrote down Ibn Battuta's account, say about the reports?"
+        options:
+          - { id: nottest, text: "He did not test whether they were true.", correct: true, feedback: "Yes. So readers must still weigh them." }
+          - { id: checked, text: "He checked every report against other books.", feedback: "He says the opposite: he did not test them." }
+          - { id: saw, text: "He saw every place that the account names.", feedback: "He wrote from what Ibn Battuta told him." }
+        unsure: "Recall what the writer says about checking."
+        hint: "Think about the difference between writing something down and testing it."
+      - id: ih-g08.u1.cb.2
+        goal: ih-g08.u1.o4
+        kind: meaning
+        rationale: "Meaning of a possible link, from lesson 4."
+        type: choice
+        prompt: "On the course's sketch, what does a dashed line mean?"
+        options:
+          - { id: possible, text: "A possible link for which the sketch shows no report.", correct: true, feedback: "Yes. It leaves the question open." }
+          - { id: false, text: "A link that has been shown never to have been used.", feedback: "The sketch does not show that. It only lacks a report here." }
+          - { id: river, text: "A journey made by water instead of land.", feedback: "Water is not what the style means; the legend speaks of reports." }
+        unsure: "Think about what the legend says."
+        hint: "Ask what the sketch does not have for that line."
+      - id: ih-g08.u1.cb.3
+        goal: ih-g08.u1.o3
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says; linked to lesson 3's care about what a writer who stayed at home could know. It is not about geographers."
+        type: choice
+        prompt: "Which statement keeps to what this verse says? A pupil has not found whether a writer ever visited a town, but wants to write that he did."
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives the instruction and names what will be asked about." }
+          - { id: guess, text: "A guess may be stated as known if it seems likely.", feedback: "The verse says not to follow what you have no knowledge of." }
+          - { id: travel, text: "Only travellers have knowledge, so books from far away must be left unread.", feedback: "The verse says nothing about travellers or books." }
+        unsure: "What does the pupil know, and what is still a guess?"
+        hint: "Match each statement to words shown in the verse."
+      - id: ih-g08.u1.cb.4
+        goal: ih-g08.u1.o1
+        kind: apply
+        rationale: "Telling kinds apart in a new setting, from lesson 1."
+        type: sort
+        prompt: "A made-up museum drawer about a ferry town. Sort the items."
+        categories:
+          - { id: eye, label: Eyewitness }
+          - { id: geo, label: Geography }
+          - { id: build, label: Building }
+        items:
+          - { id: a, text: "A ferryman's note about a crossing he rowed.", category: eye, feedback: "He made the crossing." }
+          - { id: b, text: "A booklet listing towns on both banks.", category: geo, feedback: "It describes places." }
+          - { id: c, text: "A stone landing still beside the water.", category: build, feedback: "It is a made thing." }
+        hint: "Ask: did someone do it, describe places, or build something?"
+      - id: ih-g08.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, with a new claim."
+        type: choice
+        prompt: "A made-up later history says a town's harbour was busy in the writer's great-grandfather's time. Which sentence is fair?"
+        options:
+          - { id: says, text: "A later writer says the harbour was busy then.", correct: true, feedback: "Yes. It reports who says it and when the claim is about." }
+          - { id: watched, text: "The writer watched the busy harbour as a child.", feedback: "His great-grandfather's time was before him. He could not have watched it." }
+          - { id: proven, text: "The harbour was certainly busy, because it is in a history.", feedback: "A history is one telling. It still needs a source." }
+        unsure: "Could the writer have been there?"
+        hint: "Compare when he lived with the time he tells."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }

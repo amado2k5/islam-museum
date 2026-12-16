@@ -1,0 +1,148 @@
+id: hd-g08.u2.l5
+unit: hd-g08.u2
+number: 5
+slug: what-both-lists-hold
+title: What both lists hold
+question: What do the two reports share?
+outcome:
+  id: hd-g08.u2.o5
+  can: name what two reports both hold, and say which reference each wording comes from
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
+terms:
+  - { id: report, term: report, plain: "an account of what was said or done, passed on by narrators" }
+  - { id: narrator, term: narrator, plain: "a person who passes a report on" }
+  - { id: shared, term: shared, plain: "found in both of the things you are comparing" }
+sources: ["h:bukhari-6136", "h:bukhari-6138"]
+
+steps:
+  - id: open
+    title: Two openings
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil is making a card for a display. She has two reports, each with three points, and each point begins with the same words: whoever believes in Allah and the Last Day.
+
+          "They start the same way," she says, "so they must be the same list."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: You know only how the points begin. What can you say about the two lists so far?
+        options:
+          - id: wait
+            text: Only that they begin alike. I need to read every point of both.
+            correct: true
+            feedback: "Yes. A shared opening is something you can see. What follows it still has to be read."
+          - id: same
+            text: They hold the same three points, only copied in two places.
+            feedback: "Matching openings do not show that the points match. Read what comes after the opening in each."
+          - id: opposite
+            text: They must disagree, because otherwise one list would be enough.
+            feedback: "Two lists can differ without disagreeing, and you have not read either yet."
+        unsure: "Think about two letters that both begin \"Dear all\". What do you know about the rest?"
+        hint: "Ask which words you have actually seen."
+
+  - id: read
+    title: Read both reports
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-6136"
+        teach_heading: What Bukhari 6136 says
+        teach: |
+          Abu Hurayrah narrates from Prophet Muhammad. Whoever believes in Allah and the Last Day should not harm a neighbour, should honour a guest, and should say what is good or stay silent.
+      - type: source
+        ref: "h:bukhari-6138"
+        teach_heading: What Bukhari 6138 says
+        teach: |
+          Abu Hurayrah narrates from Prophet Muhammad. Whoever believes in Allah and the Last Day should honour a guest, should keep ties with relatives, and should say what is good or stay silent.
+      - type: gloss
+        term: report
+      - type: gloss
+        term: narrator
+      - type: gloss
+        term: shared
+      - type: figure
+        asset: hd-g08-u2-two-lists
+      - type: text
+        text: |
+          Both reports are in Sahih al-Bukhari and both are narrated by Abu Hurayrah. Each has three points. To find what is *shared*, take one point from the first report and look for it in the second. Then take the next.
+
+          Keep the reference beside each point. A shared point has two references, and a point found in one report has one. Compare the meaning of a point, not its place in the list, because the two reports do not put their points in the same places.
+      - type: example
+        title: A worked example
+        setup: "Take the first point of Bukhari 6136: do not harm a neighbour."
+        moves:
+          - { label: Look in 6138, text: "Read its three points: guest, relatives, words." }
+          - { label: Result, text: "No point about a neighbour is there, so this one is not shared." }
+          - { label: Write it, text: "Neighbour: Bukhari 6136 only." }
+
+  - id: try
+    title: Sort the points
+    minutes: 4
+    blocks:
+      - type: sort
+        id: points
+        evidence: guided
+        prompt: Put each point where it belongs.
+        categories:
+          - { id: both, label: In both reports }
+          - { id: first, label: Only in 6136 }
+          - { id: second, label: Only in 6138 }
+        items:
+          - { id: i1, text: "Honour a guest.", category: both, feedback: "It is in 6136 and in 6138." }
+          - { id: i2, text: "Do not harm a neighbour.", category: first, feedback: "6136 has it. 6138 does not." }
+          - { id: i3, text: "Say what is good or stay silent.", category: both, feedback: "Both reports end with this point." }
+          - { id: i4, text: "Keep ties with relatives.", category: second, feedback: "6138 has it. 6136 does not." }
+        after: "Two points are shared. Each report also has one point that the other does not."
+        hint: "Check one report at a time, and then the other."
+
+  - id: repair
+    title: Fix the card
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          The pupil writes a new card: "Both reports, Bukhari 6136 and 6138: honour a guest; say what is good or stay silent." She writes each report's other point under its own number.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two notes are on a library desk. Note A says: return books, speak softly, push in your chair. Note B says: push in your chair, return books, keep food outside.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence names exactly what the two notes share?
+        options:
+          - id: two
+            text: Both ask you to return books and to push in your chair.
+            correct: true
+            feedback: "Yes. These two are in both notes, although they come in a different order."
+          - id: four
+            text: Both ask you to return books, speak softly, push in your chair and keep food outside.
+            feedback: "That gathers every point from the two notes. Speaking softly is only in A, and food is only in B."
+          - id: order
+            text: They share nothing, because the points are not in the same order.
+            feedback: "A point can be shared even when it stands in another place. Compare what each point says."
+        unsure: "Take each point of note A and look for it anywhere in note B."
+        hint: "Does the place of a point in a list change what it asks?"
+        retry:
+          prompt: "Another one. Note C says: water the plant, close the window. Note D says: close the window, feed the fish. What do they share?"
+          options:
+            - { id: window, text: "Closing the window.", correct: true, feedback: "Yes. It is the one point found in both." }
+            - { id: all, text: "Watering, closing the window and feeding.", feedback: "That is everything from both notes, not only what is in each." }
+            - { id: none, text: "Nothing, since each note has a job of its own.", feedback: "Each does have its own job, but one job appears in both." }
+
+recall:
+  - { id: hd-g08.u2.l5.r1, q: "Which two points are in both Bukhari 6136 and Bukhari 6138?", a: "Honour a guest, and say what is good or stay silent." }
+  - { id: hd-g08.u2.l5.r2, q: "How can you find what two lists share?", a: "Take each point of one list and look for it anywhere in the other, keeping the reference beside it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed 6136 and 6138. Copy the three points of each from this lesson. Draw a line between points that say the same thing. Circle any point with no line. Say aloud which points have two references and which have one.

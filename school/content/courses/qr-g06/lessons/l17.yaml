@@ -1,0 +1,154 @@
+id: qr-g06.u5.l17
+unit: qr-g06.u5
+number: 17
+slug: whose-is-the-rule
+title: Whose is the rule?
+question: Whose is the dominion?
+outcome:
+  id: qr-g06.u5.o17
+  can: follow verse 1 of Surah al-Mulk by word number and explain what it says without adding to it
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
+terms:
+  - { id: dominion, term: dominion, plain: "rule over something; the power to govern it" }
+  - { id: blessed, term: blessed, plain: "an old word of praise; here it praises Allah" }
+sources: ["q:67:1", "w:maarif-al-quran", "w:tafsir-ibn-kathir-abridged", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class is making a wall chart. At the top is a question: who rules? Pupils suggest answers: a head teacher rules a school, a captain leads a team.
+
+          Lina says, "Those are small kinds of rule. The first verse of Surah al-Mulk speaks about all of it."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, what do you expect the verse to say about rule?
+        options:
+          - id: allah
+            text: All rule is in the hand of Allah.
+            correct: true
+            feedback: "Yes. Read the verse below and check each part of it."
+          - id: shared
+            text: Rule is shared out between many strong people.
+            feedback: "People do lead schools and teams. Read the verse and see whether it divides the rule it speaks of."
+          - id: part
+            text: Allah rules the sky, and people rule the earth.
+            feedback: "That divides the rule into two halves. Look in the verse for any such division."
+        unsure: "That is fine. Read the verse, then come back and ask: how much rule does it speak of?"
+        hint: "Think about the word all, and where it might fit."
+
+  - id: read
+    title: Read and follow
+    minutes: 5
+    blocks:
+      - type: verse
+        ref: "q:67:1"
+        numbered: true
+      - type: source
+        ref: "q:67:1"
+        teach: |
+          The verse praises the One in whose hand is the *dominion*, which Pickthall calls the Sovereignty. It also says that He is able to do all things. It is about Allah.
+        applies: |
+          The verse says two things: who holds the rule, and what He is able to do. It does not give a list of the things He rules or does.
+      - type: gloss
+        term: dominion
+      - type: gloss
+        term: blessed
+      - type: more
+        title: What two commentaries explain
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          Ibn Kathir explains that Allah disposes of things as He wills.
+      - type: more
+        title: A question about the word hand
+        source: "w:maarif-al-quran"
+        text: |
+          Ma'arif al-Qur'an explains that the word for blessed speaks of how exalted Allah is. It treats the hand as a matter that is believed in without asking how, and says that Allah is beyond having a body, limbs or organs.
+      - type: text
+        text: |
+          Follow with a finger. Arabic runs from right to left, so word 1 is on the right. Word 4 gives the surah its name, al-Mulk. It begins with "al-" before the letter mim. Mim is a moon letter, so the lam (l) is heard. In the text, that lam carries a small mark.
+      - type: more
+        title: Where the moon letter rule comes from
+        source: "w:tuhfat-al-atfal"
+        text: |
+          A short poem on recitation, Tuhfat al-Atfal, sorts the letters that follow "al-" into two groups. Before a moon letter the lam is said clearly.
+      - type: example
+        title: A worked example
+        setup: "A pupil wants to write one line about verse 1 on the chart."
+        moves:
+          - { label: First try, text: "Allah rules the sky." }
+          - { label: Check, text: "The verse does not mention the sky. It speaks of the dominion, with no limit added." }
+          - { label: Better line, text: "All rule is in Allah's hand, and He is able to do all things." }
+
+  - id: try
+    title: Sort the lines
+    minutes: 3
+    blocks:
+      - type: sort
+        id: lines
+        evidence: guided
+        prompt: Does verse 1 say it, or has someone added it?
+        categories:
+          - { id: says, label: "Verse 1 says this" }
+          - { id: added, label: "Verse 1 does not say this" }
+        items:
+          - { id: a, text: "Allah is able to do all things.", category: says, feedback: "This is the last part of the verse." }
+          - { id: b, text: "The dominion is in His hand.", category: says, feedback: "This is the first part of the verse, after the word of praise." }
+          - { id: c, text: "He made the sky in one day.", category: added, feedback: "Verse 1 does not speak of the sky or of any day." }
+          - { id: d, text: "The verse opens with praise.", category: says, feedback: "It begins with Blessed, a word of praise." }
+          - { id: e, text: "Every ruler on earth is a good ruler.", category: added, feedback: "The verse speaks of Allah. It says nothing about how people rule." }
+        hint: "For each line, try to point to the part of the English meaning that carries it."
+
+  - id: repair
+    title: Keep it as wide as the verse
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Two mistakes are easy to make. One is to shrink the verse: "He is able to do some things." The other is to stretch it: adding stories or reasons the verse does not give. Say what is there, with the same width.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Your younger cousin sees the chart and asks, "What does the first verse of al-Mulk tell us?"
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which answer keeps to the verse?
+        options:
+          - id: fair
+            text: "It praises Allah. All rule is in His hand, and He is able to do all things."
+            correct: true
+            feedback: "Yes. It has the praise, the dominion and the power, and nothing more."
+          - id: less
+            text: "It praises Allah. He rules the important things, and He can do a great many things."
+            feedback: "The verse says all things. A great many is smaller than all."
+          - id: more
+            text: "It praises Allah. He rules all things, and so nothing hard will happen to good people."
+            feedback: "The last part is added. The verse gives no promise about what will or will not happen to people."
+        unsure: "Compare each answer with the English meaning, part by part."
+        hint: "Look for a part that is smaller than the verse, or bigger."
+        retry:
+          prompt: "Another one. A card says: verse 1 teaches that Allah is able to do all things that happen at night. What needs to change?"
+          options:
+            - { id: cut, text: "Remove the words about night, because the verse sets no such limit.", correct: true, feedback: "Yes. The verse says all things. Night is a limit the card added." }
+            - { id: day, text: "Add the day as well, so that the card covers both night and day.", feedback: "That still lists times the verse does not name. The verse says all things." }
+            - { id: keep, text: "Keep it, because the things that happen at night are part of all things.", feedback: "They are part of all things, but the card says only that part. A reader would think the verse stops there." }
+
+recall:
+  - { id: qr-g06.u5.l17.r1, q: "What two things does verse 1 of Surah al-Mulk say about Allah, after praising Him?", a: "The dominion is in His hand, and He is able to do all things." }
+  - { id: qr-g06.u5.l17.r2, q: "What does dominion mean?", a: "Rule over something; the power to govern it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "Verse 1 says" and "Verse 1 does not say". Sort these: "He is able to do all things." "He made the sky in one day." "The dominion is in His hand." Then cover the columns and say the meaning of verse 1 in one sentence of your own.

@@ -1,0 +1,232 @@
+id: ih-g08.u7
+number: 7
+slug: unit-7
+title: The Swahili coast
+question: What did a visitor see on the East African coast?
+intro: |
+  A traveller arrives by sea, is met at the shore and moves on after a few days, or a single night. In this unit you place three ports, read what Ibn Battuta says about them, and ask what a building could add.
+lessons: [ih-g08.u7.l25, ih-g08.u7.l26, ih-g08.u7.l27, ih-g08.u7.l28]
+likely_error: "Reading a one-night visit as full knowledge of a place."
+repair: "Note how long the visitor stayed. A short stay can report real things and still leave much out."
+summary_points:
+  - "Mogadishu is north of the equator. Mombasa and Kilwa are south of it, on the coast the museum's record calls Swahili."
+  - "Ibn Battuta says young men met ships at Mogadishu and became merchants' hosts, and that he, as a scholar, was taken by the judge to the sultan."
+  - "He describes Mombasa after one night, and Kilwa as a large city with wooden houses. Keep what he observed apart from how he judged people."
+  - "Ruins can add local evidence, but do not join them to a writer's words until you know what they are and when they were built."
+key_visual: ih-g08-u7-two-notes
+handout:
+  title: Two port notes
+  task: |
+    Draw two cards, one for Mombasa and one for Kilwa. On each write: who tells it, how long he stayed, two things he observed, one judgement he made, and one thing the note does not say. Under the cards, write one sentence comparing them fairly.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g08.u7.inv
+  title: Two ports, two notes
+  minutes: 20
+  brief: "A made-up class display needs a fair note on two ports, Mogadishu and Mombasa. Use the cards, mark how long the visitor stayed, and say what is not known."
+  steps:
+    - id: cards
+      title: Read the cards
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            These cards restate what Ibn Battuta says, in Samuel Lee's translation of 1829.
+
+            Card A, Mogadishu: a very large city. Young men meet arriving ships. The judge takes him to the sultan, and he stays some days as the king's guest.
+
+            Card B, Mombasa: a large island with bananas and lemons. No grain grows there. He calls the people religious and honest. He stays one night.
+        - type: sort
+          id: card-source
+          evidence: guided
+          prompt: Which statements do the cards give?
+          categories:
+            - { id: yes, label: A card says it }
+            - { id: no, label: No card says it }
+          items:
+            - { id: young, text: "Young men meet arriving ships at Mogadishu.", category: yes, feedback: "Card A says this." }
+            - { id: grain, text: "No grain grows on Mombasa.", category: yes, feedback: "Card B says this." }
+            - { id: night, text: "He stayed one night at Mombasa.", category: yes, feedback: "Card B says this." }
+            - { id: young2, text: "Young men meet arriving ships at Mombasa.", category: no, feedback: "Card A says it about Mogadishu only. Keep each custom with its own place." }
+            - { id: size, text: "Mogadishu had more people than any other city.", category: no, feedback: "Very large is what he calls it. No card compares it with every other city." }
+          hint: "Point to the words on one card for each line."
+    - id: stay
+      title: Weigh the stay
+      minutes: 5
+      blocks:
+        - type: choice
+          id: weigh
+          evidence: guided
+          prompt: "A draft display says: \"He knew the people of Mombasa well.\" What is the best change?"
+          options:
+            - { id: night, text: "Say that he stayed one night, and that calling them honest is his view.", correct: true, feedback: "Yes. It shows the reader how long he had and whose judgement it is." }
+            - { id: keep, text: "Keep it, because he was there in person and saw the people.", feedback: "Being there does not make one night long enough to know a whole town." }
+            - { id: cut, text: "Remove Mombasa, because nothing from one night can be used.", feedback: "He still reports real things, such as what grew there. State the limit instead." }
+          unsure: "How long was the visit? What can one night show?"
+          hint: "Ask what the reader should know about the visit before trusting the view."
+    - id: notes
+      title: Write the two notes
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A note for a different port, Zayla, where Ibn Battuta stopped before Mogadishu."
+          moves:
+            - { label: Who tells it, text: "Ibn Battuta, in Lee's translation." }
+            - { label: What he says, text: "He reached it by sea from Aden in four days." }
+            - { label: Not said, text: "These words do not tell how long he stayed." }
+        - type: teachback
+          id: two-notes
+          prompt: "Now write or say two short notes, one for Mogadishu and one for Mombasa. In each, give one thing he says, how long he stayed, and one thing the note does not tell."
+          model: |
+            Mogadishu: Ibn Battuta says young men met arriving ships; he stayed some days; the card does not say how many. Mombasa: he says no grain grew on the island; he stayed one night; the card does not say what life was like through a whole year.
+          criteria:
+            - "Each note says that the account is Ibn Battuta's."
+            - "Each note gives the length of stay as the cards give it."
+            - "Each note names one thing that is not told."
+  product: "Two port notes with the length of each stay and one unknown."
+  self_check:
+    - "Each note names Ibn Battuta as the source."
+    - "I wrote how long he stayed at each place."
+    - "I kept what he observed apart from what he judged."
+    - "I added nothing that the cards do not say."
+  paper: "Copy the two cards on paper, sort the five statements into two piles, then write the two notes underneath."
+checks:
+  a:
+    id: ih-g08.u7.ca
+    title: Check A
+    items:
+      - id: ih-g08.u7.ca.1
+        goal: ih-g08.u7.o1
+        kind: recall
+        rationale: "Recall of the north to south order from lesson 25."
+        type: order
+        prompt: Put these East African cities from north to south.
+        items:
+          - { id: kilwa, text: "Kilwa" }
+          - { id: mog, text: "Mogadishu" }
+          - { id: mom, text: "Mombasa" }
+        orders:
+          - [mog, mom, kilwa]
+        why: "Mogadishu is north of the equator; Mombasa and then Kilwa lie to the south."
+        hint: "Start with the one that is north of the equator."
+        unsure: "Picture the sketch map with north at the top."
+      - id: ih-g08.u7.ca.2
+        goal: ih-g08.u7.o2
+        kind: meaning
+        rationale: "Meaning of being a merchant's host, as Ibn Battuta describes it in lesson 26."
+        type: choice
+        prompt: "In Ibn Battuta's account of Mogadishu, what does it mean that a young man became a merchant's host?"
+        options:
+          - { id: guest, text: "He received the merchant as his own guest.", correct: true, feedback: "Yes. A host receives a guest and looks after them." }
+          - { id: owner, text: "He took ownership of the merchant's ship.", feedback: "Being a host is about receiving a guest. It gives no right over a ship." }
+          - { id: ruler, text: "He became the city's new ruler for that day.", feedback: "The ruler was the sultan. A host receives a guest." }
+        unsure: "Think of the word host: what does a host do for a guest?"
+        hint: "Think about what a host does."
+      - id: ih-g08.u7.ca.3
+        goal: ih-g08.u7.o3
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 and linking it to stating only what a short visit shows, from lesson 27."
+        type: choice
+        prompt: "A label says, \"Everyone in Mombasa was honest.\" The traveller stayed one night. Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives both the instruction and what will be asked." }
+          - { id: sight, text: "Follow only what someone saw with their own eyes, since hearing will not be asked about.", feedback: "The verse names hearing together with sight and heart." }
+          - { id: many, text: "Follow whatever a traveller writes, because he will be asked about it and you will not.", feedback: "The verse tells the listener not to follow what they have no knowledge of." }
+        unsure: "Read the verse again. What does it say not to follow, and what will be asked about?"
+        hint: "Match each statement with both halves of the verse."
+      - id: ih-g08.u7.ca.4
+        goal: ih-g08.u7.o4
+        kind: apply
+        rationale: "Applying lesson 28 to a new pairing of ruins and writing."
+        type: choice
+        prompt: "A made-up chronicle names a bath house in a town. Old pipes are found there but are not dated. What is fair?"
+        options:
+          - { id: check, text: "The pipes are worth studying; nothing yet shows they belong to that bath house.", correct: true, feedback: "Yes. It keeps both clues and waits for a link between them." }
+          - { id: proof, text: "The pipes prove the chronicle's bath house stood on that exact spot.", feedback: "Pipes could serve other things, and no date ties them to the writing." }
+          - { id: wrong, text: "The chronicle was wrong, since only pipes were found and not a bath house.", feedback: "Finding only pipes does not show that no bath house stood there." }
+        unsure: "What links the pipes to the writing, apart from the town?"
+        hint: "Ask what is known about the date of the pipes."
+      - id: ih-g08.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "The unit's likely error in a new setting: reading a brief visit as full knowledge."
+        type: choice
+        prompt: "A made-up visitor spent one afternoon in Reed Village and wrote, \"Its people are never in a hurry.\" What should a reader do?"
+        options:
+          - { id: note, text: "Treat it as one view from one afternoon.", correct: true, feedback: "Yes. It may be what the visitor saw then. It does not show how people live on other days." }
+          - { id: believe, text: "Take it as true of the village, since the visitor was there in person.", feedback: "One afternoon cannot show every day or every person." }
+          - { id: reject, text: "Call the visitor a liar, since no one can know people so fast.", feedback: "The limit of a short visit is not a lie. State how long the visit was." }
+        unsure: "How long was the visit, and how big is the claim?"
+        hint: "Compare the size of the claim with the length of the visit."
+  b:
+    id: ih-g08.u7.cb
+    title: Check B
+    items:
+      - id: ih-g08.u7.cb.1
+        goal: ih-g08.u7.o1
+        kind: recall
+        rationale: "Recall of where the Swahili coast lies, from lesson 25."
+        type: choice
+        prompt: "Which best describes the Swahili coast in the museum's record?"
+        options:
+          - { id: east, text: "The coast of Kenya, Tanzania and northern Mozambique.", correct: true, feedback: "Yes. That is how the record describes it." }
+          - { id: west, text: "The Atlantic coast of West Africa, near the desert.", feedback: "The Swahili coast is on the Indian Ocean side of Africa." }
+          - { id: north, text: "The northern coast of Africa along the Mediterranean Sea.", feedback: "The record places it in southeastern Africa, not on the Mediterranean." }
+        unsure: "Which ocean did Ibn Battuta sail on when he went to these ports?"
+        hint: "Think of which side of Africa the three ports are on."
+      - id: ih-g08.u7.cb.2
+        goal: ih-g08.u7.o3
+        kind: meaning
+        rationale: "Meaning of 'judgement' from lesson 27."
+        type: choice
+        prompt: "Which sentence about Kilwa, from Ibn Battuta's account, is a judgement about people?"
+        options:
+          - { id: peace, text: "The people had peaceful habits.", correct: true, feedback: "Yes. It says what he thought of how people behaved." }
+          - { id: wood, text: "The city had wooden houses.", feedback: "This is about what buildings were made of, which could be observed." }
+          - { id: ivory, text: "Ivory was the greatest gift in those lands.", feedback: "This is about which gift was given, not about what people were like." }
+        unsure: "Which sentence says something about how people are, rather than about things?"
+        hint: "Ask which sentence is about people's character."
+      - id: ih-g08.u7.cb.3
+        goal: ih-g08.u7.o2
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 and linking it to not adding to what Ibn Battuta reports, after lesson 26."
+        type: choice
+        prompt: "A made-up card says that Mogadishu gave every visitor a horse. Nobody can say where this comes from. Which statement keeps to what this verse says?"
+        options:
+          - { id: hold, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives both the instruction and what will be asked." }
+          - { id: heard, text: "Follow whatever you have heard, since only what you have seen will be asked about.", feedback: "The verse names hearing together with sight and heart." }
+          - { id: pass, text: "Pass the card on, because whoever wrote it will be the only one asked.", feedback: "The verse speaks to the person who might follow it without knowledge." }
+        unsure: "Read the verse again. What does it say not to follow, and what will be asked about?"
+        hint: "Match each statement with both halves of the verse."
+      - id: ih-g08.u7.cb.4
+        goal: ih-g08.u7.o4
+        kind: apply
+        rationale: "Applying lesson 28 to sort what a building can help with."
+        type: sort
+        prompt: "An old, studied wall is found in a made-up town. A diary also describes the town. Sort each question."
+        categories:
+          - { id: wall, label: The wall could help }
+          - { id: diary, label: Needs the diary or another source }
+        items:
+          - { id: stone, text: "What the wall is built of", category: wall, feedback: "It can be looked at directly." }
+          - { id: where, text: "Where in the town it stands", category: wall, feedback: "Its spot can be seen and measured." }
+          - { id: feast, text: "What was served at a feast for a guest", category: diary, feedback: "A meal would be in a description, not in a wall." }
+          - { id: opinion, text: "What a visitor thought of the townspeople", category: diary, feedback: "A visitor's opinion is in words." }
+        hint: "Ask what can still be seen, and what needed someone to tell it."
+      - id: ih-g08.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "The unit's likely error with a different short visit and a comparison."
+        type: choice
+        prompt: "A made-up traveller spent one night in Ash Town and a month in Pine Town, and wrote one line on each. Which comparison is careful?"
+        options:
+          - { id: stay, text: "Note the different chances to observe, then look at each statement and its evidence.", correct: true, feedback: "Yes. A month gives more chance to observe than one night, but each statement still needs its own check." }
+          - { id: equal, text: "Treat both lines as equally full, because each is one line long.", feedback: "The length of a line does not tell you how much the writer had seen." }
+          - { id: pine, text: "Accept everything about Pine Town as certain, since a month is long.", feedback: "A longer stay helps, but it still gives one person's view." }
+        unsure: "How long was each visit, and what follows from the difference?"
+        hint: "Ask what each line rests on."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }

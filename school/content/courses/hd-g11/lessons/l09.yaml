@@ -1,0 +1,129 @@
+id: hd-g11.u3.l9
+unit: hd-g11.u3
+number: 9
+slug: three-reports-on-fasting
+title: Three reports on a journey
+question: "What did the three reports say?"
+outcome:
+  id: hd-g11.u3.o1
+  can: retell three reports about fasting on a journey without adding to them
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
+terms:
+  - { id: narrator, term: narrator, plain: "the person who passed a report on" }
+  - { id: retell, term: retell, plain: "to say in your own words what a report says, adding nothing" }
+sources: ["h:bukhari-1943", "h:bukhari-1946", "h:bukhari-1947"]
+
+steps:
+  - id: open
+    title: A message before a trip
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          In the fictional town of Larkfield, Sami is preparing a short talk. He has one line in his notes: "Fasting on a journey is not goodness." He plans to say that this is all the reports say. His friend Noor asks him whether he has read any others.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading, what would you expect about other reports on this subject?
+        options:
+          - id: more
+            text: Other reports may show different situations, so each one needs reading.
+            correct: true
+            feedback: "That is a careful expectation. Now read the three reports and see what each one actually says."
+          - id: same
+            text: Every report on the subject will repeat the same single sentence.
+            feedback: "Reports about one subject can describe different moments. Read all three before you decide."
+          - id: enough
+            text: One report is enough, since it is short and clear.
+            feedback: "A short sentence can still come from a particular moment. Look for where and why it was said."
+        unsure: "Ask whether one sentence tells you who was there and what was happening."
+        hint: "What would you want to know about the moment before using a sentence from it?"
+
+  - id: read
+    title: Read the three reports
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-1943"
+        teach: |
+          A report in Sahih al-Bukhari (number 1943), narrated by Aishah, says that Hamzah ibn Amr, who fasted often, asked whether to fast while travelling. Prophet Muhammad told him to fast if he wished and not to fast if he wished.
+      - type: source
+        ref: "h:bukhari-1946"
+        teach: |
+          A report in Sahih al-Bukhari (number 1946), narrated by Jabir ibn Abdullah, says that on a journey Prophet Muhammad saw a crowd around a man who was being shaded. He was told that the man was fasting. He said that it is not part of goodness to fast on a journey.
+      - type: source
+        ref: "h:bukhari-1947"
+        teach: |
+          A report in Sahih al-Bukhari (number 1947), narrated by Anas ibn Malik, says that when they travelled with Prophet Muhammad, those who fasted did not find fault with those who did not, and those who did not fast did not find fault with those who did.
+      - type: gloss
+        term: narrator
+      - type: gloss
+        term: retell
+      - type: text
+        text: |
+          The three reports come from the same collection and speak about one subject. They describe different things: a man who asked a question, a man in a crowd, and travellers who did not blame one another. A careful retelling keeps each report's own moment. It does not mix one report's words into another's scene.
+      - type: example
+        title: A worked example
+        setup: "A fictional note says: \"Hamzah was told that travellers must stop fasting.\""
+        moves:
+          - { label: Find the report, text: "The report about Hamzah is number 1943." }
+          - { label: Compare, text: "It says he could fast if he wished, or not." }
+          - { label: Correct, text: "Write: he was given a choice. Do not write must." }
+
+  - id: try
+    title: Match the sentence to its report
+    minutes: 5
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Which report does each retelling come from?
+        categories:
+          - { id: r43, label: "Bukhari 1943" }
+          - { id: r46, label: "Bukhari 1946" }
+          - { id: r47, label: "Bukhari 1947" }
+        items:
+          - { id: a, text: "A man who fasted often asked, and was given a choice.", category: r43, feedback: "This is the question from Hamzah ibn Amr." }
+          - { id: b, text: "A man who was being shaded had a crowd around him.", category: r46, feedback: "The crowd and the shade belong to the report from Jabir ibn Abdullah." }
+          - { id: c, text: "Travellers who fasted and travellers who did not found no fault with each other.", category: r47, feedback: "This is the report from Anas ibn Malik." }
+          - { id: d, text: "It was said that fasting on a journey is not part of goodness.", category: r46, feedback: "These words belong to the scene with the shaded man." }
+        hint: "For each sentence, ask who is in the scene: one asker, one man in a crowd, or a group of travellers."
+
+  - id: use
+    title: Fix the talk
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Sami writes a new opening. Which one retells the reports faithfully?
+        options:
+          - id: faithful
+            text: One report gives an asker a choice, one is said at a crowded scene, and one shows travellers not blaming each other.
+            correct: true
+            feedback: "Yes. It keeps each report with its own scene and adds no rule."
+          - id: ban
+            text: The reports say that nobody may fast on a journey.
+            feedback: "The report about Hamzah gives a choice, and the travellers' report shows some who fasted. A ban goes further than these three."
+          - id: better
+            text: The reports say that fasting on a journey is always better than not.
+            feedback: "None of the three says this. Retelling must not add a preference."
+        unsure: "Check each option against all three reports, one at a time."
+        hint: "Which option would still be true if you read all three side by side?"
+        retry:
+          prompt: "A new example. A classmate writes: \"The travellers in 1947 argued about who was right.\" What should you say?"
+          options:
+            - { id: nofault, text: "The report says neither group found fault with the other. It does not report an argument.", correct: true, feedback: "Yes. You keep to what the report says." }
+            - { id: agree, text: "The report says everyone agreed that fasting was wrong.", feedback: "The report says no such thing. Some of the travellers fasted." }
+            - { id: one, text: "The report says only one traveller fasted.", feedback: "It speaks of those who fasted and those who did not. It gives no number." }
+
+recall:
+  - { id: hd-g11.u3.l9.r1, q: "What did Prophet Muhammad tell Hamzah ibn Amr about fasting on a journey?", a: "To fast if he wished and not to fast if he wished (Sahih al-Bukhari 1943)." }
+  - { id: hd-g11.u3.l9.r2, q: "What do travellers in Bukhari 1947 do about one another?", a: "Those who fasted and those who did not found no fault with each other." }
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes and number them 1943, 1946 and 1947. In each, write who is in the scene and what is said, in your own words. Then circle any word you added that is not in the report. Check: 1943 has a choice, 1946 has a crowd and a shaded man, 1947 has no fault found on either side.
