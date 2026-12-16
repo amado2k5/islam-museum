@@ -15,6 +15,9 @@ open a new block on top with the new version and today's date.
 
 ## v3.9.2 — 2026-12-16
 
+### Added
+- A factual record for Jamia Baitul Ateeq, the Karachi Islamic educational and student-welfare institution founded in 2004, sourced from its official website with a clickable source link.
+
 ### Changed
 - The Open Islamic Education podcast feed now carries 55 published course episodes, up from 48, adding the Year 4 specialization electives CSP410 through QSP410 and linking each episode to its free course page.
 

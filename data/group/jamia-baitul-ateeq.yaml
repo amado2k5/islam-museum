@@ -1,0 +1,26 @@
+id: group/jamia-baitul-ateeq
+class: group
+kind: institution
+label: { ar: "جامعہ بیت العتیق", en: "Jamia Baitul Ateeq", ur: "جامعہ بیت العتیق", es: "Jamia Baitul Ateeq", fr: "Jamia Baitul Ateeq", tr: "Jamia Baitul Ateeq", id: "Jamia Baitul Ateeq" }
+summary:
+  ar: "مؤسسة تعليمية ورفاهية إسلامية في كراتشي بباكستان، تأسست سنة 2004 بإرشاد الشيخ مولانا حسن رباني. تقدم تعليماً مجانياً في القرآن والحفظ ودرس نظامي والتعليم المدرسي للبنين والبنات، مع دعم سكني ورفاهي للطلاب المحتاجين؛ ويذكر موقعها الرسمي أن شبكتها تخدم أكثر من 2500 طالب وطالبة (أكتوبر 2026)."
+  en: "An Islamic educational and student-welfare institution in Karachi, Pakistan, founded in 2004 under the guidance of Shaykh al-Hadith Maulana Hasan Rabbani. It provides free Qur'an, Hifz, Dars-e-Nizami and school education for boys and girls, with residential and welfare support for eligible students; its official website reports a network serving more than 2,500 students (October 2026). Official website: https://jamiabaitulateeq.org/"
+  ur: "کراچی، پاکستان میں ایک اسلامی تعلیمی و طلبہ فلاحی ادارہ، جو 2004 میں شیخ الحدیث مولانا حسن ربانی کی رہنمائی میں قائم ہوا۔ یہ لڑکوں اور لڑکیوں کے لیے قرآن، حفظ، درس نظامی اور اسکول کی مفت تعلیم فراہم کرتا ہے، اہل طلبہ کے لیے رہائشی و فلاحی سہولتوں کے ساتھ؛ اس کی سرکاری ویب سائٹ کے مطابق اس کا نیٹ ورک 2,500 سے زائد طلبہ کی خدمت کرتا ہے (اکتوبر 2026)۔"
+  es: "Institución islámica educativa y de bienestar estudiantil en Karachi, Pakistán, fundada en 2004 bajo la guía de Shaykh al-Hadith Maulana Hasan Rabbani. Ofrece educación gratuita del Corán, Hifz, Dars-e-Nizami y educación escolar para niños y niñas, con apoyo residencial y asistencial; su sitio oficial informa de una red de más de 2.500 estudiantes (octubre de 2026)."
+  fr: "Institution islamique d'éducation et de soutien aux étudiants à Karachi, au Pakistan, fondée en 2004 sous la direction de Shaykh al-Hadith Maulana Hasan Rabbani. Elle offre gratuitement l'enseignement du Coran, le Hifz, le Dars-e-Nizami et l'enseignement scolaire aux garçons et aux filles, avec un soutien résidentiel; son site officiel fait état d'un réseau de plus de 2 500 élèves (octobre 2026)."
+  tr: "Pakistan'ın Karaçi kentinde, 2004 yılında Şeyhülhadis Mevlana Hasan Rabbani'nin rehberliğinde kurulan İslami eğitim ve öğrenci refahı kurumu. Erkek ve kız öğrencilere ücretsiz Kur'an, Hıfz, Dars-e-Nizami ve okul eğitimi ile yatılı ve refah desteği sunar; resmi sitesi 2.500'den fazla öğrenciye hizmet veren bir ağ bildirir (Ekim 2026)."
+  id: "Lembaga pendidikan Islam dan kesejahteraan siswa di Karachi, Pakistan, didirikan pada 2004 di bawah bimbingan Shaykh al-Hadith Maulana Hasan Rabbani. Lembaga ini menyediakan pendidikan Al-Qur'an, Hifz, Dars-e-Nizami, dan sekolah secara gratis bagi putra dan putri, dengan dukungan asrama dan kesejahteraan; situs resminya melaporkan jaringan yang melayani lebih dari 2.500 siswa (Oktober 2026)."
+founded: { edtf: "2004", calendar: gregorian, precision: year, status: historical, note: "Established in Karachi in 2004 by Shaykh al-Hadith Maulana Hasan Rabbani, per the institution's official website (read 16 December 2026).", sources: [source/jamia-baitul-ateeq-website-about] }
+made: { by_muslims: true, basis: self-identified, sources: [source/jamia-baitul-ateeq-website-about] }
+wings: [living]
+regions: [south-asia]
+periods: [period/modern-era]
+relations:
+  - { type: located_in, target: place/karachi, sources: [source/jamia-baitul-ateeq-website-about] }
+sources: [source/jamia-baitul-ateeq-website-about]
+provenance:
+  layer: own-research
+  source: "Checked islam.museum live and repo 16 December 2026: no existing record; no Wikidata or Wikipedia entry found. Researched from the institution's official website https://jamiabaitulateeq.org/about-us/ (read 16 December 2026), a primary source for its identity, founding, programmes and reported figures; figures are the institution's own, dated October 2026. Added as a factual reference entry at the institution's editorial suggestion; no affiliation, promotion or ranking."
+  generated_by: "Muse"
+  run: "jamia-baitul-ateeq-2026-12-16"
+status: { review: published, completeness: 1 }
