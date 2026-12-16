@@ -1,0 +1,148 @@
+id: is-g09.u5.l17
+unit: is-g09.u5
+number: 17
+slug: other-traditions
+title: Three other names
+question: What other legal traditions do Muslims follow?
+outcome:
+  id: is-g09.u5.o17
+  can: name the Ja'fari, Zaydi and Ibadi traditions and describe each in fair terms
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }
+terms:
+  - { id: tradition, term: legal tradition, plain: "a continuing way of studying and applying Islamic law, passed from teachers to students" }
+  - { id: imam, term: Imam, plain: "a title with several uses; here, a leader whom a tradition follows" }
+sources: ["w:museum-records", "w:saet-zaydi-shiism"]
+
+steps:
+  - id: open
+    title: A list with a gap
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A pupil is making a wall chart called "How Muslims study law". It has four boxes: Hanafi, Maliki, Shafi'i and Hanbali. A classmate asks, "Is that everyone?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would make the chart more accurate?
+        options:
+          - id: title
+            text: Say that these are four Sunni schools, and name other traditions too.
+            correct: true
+            feedback: "Yes. The four boxes are Sunni schools. Other Muslims follow other legal traditions, and this lesson names three."
+          - id: other
+            text: Add one box labelled "Others" for all the remaining Muslims.
+            feedback: "That leaves the gap nameless. People in one box marked Others may share very little. Each tradition has its own name."
+          - id: keep
+            text: Keep it as it is, since these four schools cover how Muslims study law.
+            feedback: "The four are the best known Sunni schools. They do not cover every Muslim. Read on to meet three more names."
+        unsure: "Ask who is inside the four boxes, and whether the chart's title says so."
+        hint: "Compare what the title promises with what the boxes hold."
+
+  - id: read
+    title: Three traditions
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          This course teaches from within mainstream Sunni Islam. It describes four Sunni schools of law. Other Muslims follow other *legal traditions*. Here are three, in alphabetical order. The order ranks nothing.
+      - type: text
+        text: |
+          *Ibadi* Muslims take their usual name from Abdallah ibn Ibad. Their tradition has its own books of law. It has a long history in Oman, North Africa, Hadramawt and Zanzibar, and it continues today.
+      - type: text
+        text: |
+          The *Ja'fari* school is the law school of Twelver Shi'a Muslims. It is named for Ja'far al-Sadiq, whom they count as their sixth *Imam*. They understand it as the school of the Imams from the family of Prophet Muhammad, passed on from al-Baqir and Ja'far al-Sadiq. It has its own principles for working out law.
+
+          *Zaydi* Muslims are Shi'a who take their name from Zayd ibn Ali, a grandson of Husayn. They hold that leadership as Imam may belong to a descendant of al-Hasan or al-Husayn, the two sons of Ali and Fatimah, who meets its conditions, among them sound religious knowledge. They have their own school of law. Zaydis have a long history in northern Yemen.
+      - type: gloss
+        term: tradition
+      - type: gloss
+        term: imam
+      - type: figure
+        asset: is-g09-u5-three-names
+        state: before
+      - type: more
+        title: Where this comes from
+        text: |
+          These short descriptions come from the Islam Museum's records, which are drafts. They are not taken from these traditions' own books, so followers might word them differently or disagree. Read what their own scholars say, and ask a teacher.
+        source: "w:museum-records"
+      - type: more
+        title: A second reference for one point
+        text: "The point about who may be Imam among Zaydi Muslims was also checked against the article on Zaydi Shi'ism in the St Andrews Encyclopaedia of Theology."
+        source: "w:saet-zaydi-shiism"
+      - type: example
+        title: A worked example
+        setup: "A first draft says: \"The Ja'faris are a group that split away and made up their own rules.\" Here is how to repair it."
+        moves:
+          - { label: Find the judgement, text: "\"Split away\" and \"made up\" are verdicts. Followers would not describe themselves that way." }
+          - { label: Use their name and account, text: "The Ja'fari school is the law school of Twelver Shi'a Muslims, named for Ja'far al-Sadiq." }
+          - { label: Say whose view it is, text: "They understand it as the school of the Imams from the family of Prophet Muhammad." }
+
+  - id: try
+    title: Match and check
+    minutes: 4
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Put each statement with the tradition it describes.
+        categories:
+          - { id: ibadi, label: Ibadi }
+          - { id: jafari, label: Ja'fari }
+          - { id: zaydi, label: Zaydi }
+        items:
+          - { id: s1, text: "Its usual name comes from Abdallah ibn Ibad.", category: ibadi, feedback: "Yes, this is the Ibadi tradition." }
+          - { id: s2, text: "It is the law school of Twelver Shi'a Muslims.", category: jafari, feedback: "This is the Ja'fari school." }
+          - { id: s3, text: "Its name comes from Zayd ibn Ali.", category: zaydi, feedback: "This is the Zaydi tradition." }
+          - { id: s4, text: "It has a long history in Oman.", category: ibadi, feedback: "The lesson gives Oman as one home of the Ibadi tradition." }
+          - { id: s5, text: "Its followers have a long history in northern Yemen.", category: zaydi, feedback: "The lesson says this of Zaydi Muslims." }
+          - { id: s6, text: "Its followers count Ja'far al-Sadiq as their sixth Imam.", category: jafari, feedback: "This is said of Twelver Shi'a Muslims, who follow the Ja'fari school." }
+        hint: "Ask which paragraph of the reading each statement came from."
+
+  - id: fresh
+    title: A new chart
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          For an invented museum corner, a pupil writes a card about Zaydi Muslims. The card must be short, and a Zaydi visitor should be able to read it without feeling judged.
+      - type: choice
+        id: card
+        evidence: independent
+        prompt: Which card does this best?
+        options:
+          - id: plain
+            text: "Zaydi Muslims are Shi'a, named for Zayd ibn Ali, with their own school of law."
+            correct: true
+            feedback: "Yes. It gives their name, where it comes from and something they have. It passes no verdict."
+          - id: near
+            text: "Zaydi Muslims are the acceptable kind of Shi'a, since they are nearly like Sunnis."
+            feedback: "Calling one group acceptable ranks the others, and it measures Zaydis only by likeness to someone else."
+          - id: merged
+            text: "Zaydi Muslims are Shi'a, so what is true of Twelver Shi'a is true of them."
+            feedback: "Both are Shi'a, but the lesson shows they differ, for example in who may be Imam."
+        reason:
+          prompt: What makes a card like this fair?
+          options:
+            - { id: own, text: "It tries to describe people in terms they would recognise.", correct: true, feedback: "Right. That is the aim, to be checked against their own writings." }
+            - { id: agree, text: "It says that each of these traditions is equally right.", feedback: "Fairness here is accuracy. A card can describe well without deciding who is right." }
+            - { id: short, text: "It is short enough that no reader could object to it.", feedback: "A short card can still carry a verdict. Check what the words say." }
+        unsure: "Imagine a Zaydi visitor reading each card. Which words would they question?"
+        hint: "Look for words that judge or compare, and for claims the lesson never made."
+        retry:
+          prompt: "Another card, about Ibadi Muslims. Which is fair?"
+          options:
+            - { id: ibadi, text: "Ibadi Muslims have their own books of law and a long history in Oman.", correct: true, feedback: "Yes. Both points are in the lesson, and neither judges." }
+            - { id: small, text: "Ibadi Muslims are a small leftover group that hardly matters today.", feedback: "Leftover and hardly matters are verdicts. A living tradition deserves its own name and facts." }
+            - { id: sunni, text: "Ibadi Muslims are really a fifth Sunni school under another name.", feedback: "The lesson places the Ibadi tradition outside the four Sunni schools. Renaming it would not be accurate." }
+
+recall:
+  - { id: is-g09.u5.l17.r1, q: "Name three legal traditions outside the four Sunni schools that the lesson describes.", a: "The Ibadi, Ja'fari and Zaydi traditions." }
+  - { id: is-g09.u5.l17.r2, q: "What is one test of a fair description of a tradition?", a: "Whether its own followers would recognise themselves in it, which you check in their own writings or with them. It passes no verdict." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three cards headed Ibadi, Ja'fari and Zaydi, and lay them in alphabetical order. On each, write where the name comes from and one more point from the reading. Then read each card as if you belonged to that tradition. Cross out any word that judges. Under the three cards, write one sentence saying that this course teaches from a Sunni point of view.

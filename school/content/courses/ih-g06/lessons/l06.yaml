@@ -1,0 +1,150 @@
+id: ih-g06.u2.l6
+unit: ih-g06.u2
+number: 6
+slug: two-great-powers
+title: Two great powers
+question: Who were the great powers to the north?
+outcome:
+  id: ih-g06.u2.o6
+  can: name the Byzantine and Persian empires, and tell what Qur'an 30:2-5 names apart from what commentators add
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
+terms:
+  - { id: empire, term: empire, plain: "a large state in which one ruler has power over many lands and peoples" }
+  - { id: byzantine, term: Byzantine, plain: "a name for the Eastern Roman Empire, ruled from Constantinople" }
+  - { id: sasanian, term: Sasanian, plain: "a name for the Persian Empire that began with a ruler called Ardashir" }
+sources: ["q:30:2-5", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A name in an old book
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend is reading about old Arabia and finds a name: al-Rum. "Is that a person, a city or a people?" your friend asks. It is the name Arabs used for one of the two great powers to the north.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who do you think al-Rum were?
+        options:
+          - { id: romans, text: "The Romans of the east, who ruled al-Sham.", correct: true, feedback: "Yes. You will meet them again under another name, the Byzantines." }
+          - { id: persians, text: "The Persians who ruled in Iraq.", feedback: "The Persians were the other great power. Say the word Rum aloud: which people does it sound like?" }
+          - { id: aksum, text: "The people of Aksum across the Red Sea.", feedback: "Aksum was across the sea to the south-west, not one of the two great powers to the north." }
+        unsure: "Say the word aloud. Does it sound like the name of a people you have heard of?"
+        hint: "Listen to the sound of the word."
+
+  - id: read
+    title: Meet the two empires
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: empire
+      - type: gloss
+        term: byzantine
+      - type: text
+        text: |
+          The *Byzantine* Empire was the Roman power in the east. Arabs called its people al-Rum. For much of the time before the wars of the early 600s, it ruled Egypt and al-Sham (wider Syria). Its capital, Constantinople, became the Eastern Roman capital in 330 CE.
+      - type: gloss
+        term: sasanian
+      - type: text
+        text: |
+          The *Sasanian* Empire was the Persian power. It began in 226 CE. It ruled Iraq and the Gulf. Its kings had a city on the river Tigris called al-Mada'in.
+
+          Both empires had Arab kings as partners near the edge of the desert.
+      - type: source
+        ref: "q:30:2-5"
+        teach_heading: What these verses say
+        teach: |
+          These verses say the Romans have been defeated in the nearer land. After their defeat they will be victorious within ten years. The Arabic phrase there means a few years, understood as three to nine. The command is Allah's, before and after. On that day believers will rejoice in Allah's help to victory. He helps to victory whom He will. He is the Mighty, the Merciful. ("Helpeth" is an old form of "helps".)
+        applies: |
+          The verses name the Romans. They do not name who defeated them. Muslim commentators, such as al-Tabari and al-Wahidi, explain that it was the Persians.
+      - type: example
+        title: A worked example
+        setup: "A card says: \"The Qur'an speaks of a defeat of the Romans.\""
+        moves:
+          - { label: Check the verse, text: "Verse 2 names the Romans and says they have been defeated." }
+          - { label: Verdict, text: "The card says no more than the verse." }
+          - { label: Next step, text: "To add who defeated them, name who explains it." }
+      - type: more
+        title: A war between the two
+        text: "The explanations by al-Tabari and al-Wahidi are taken from the museum's records of these verses. The record of the last great war between these empires, still a draft, dates it to about 602 to 628 CE. The dates for the empires also come from museum records."
+        source: "w:museum-records"
+
+  - id: try
+    title: Which empire?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: Put each clue with its empire.
+        categories:
+          - { id: byz, label: "Byzantine" }
+          - { id: sas, label: "Sasanian" }
+        items:
+          - { id: a, text: "Its capital was Constantinople.", category: byz, feedback: "Constantinople was the Eastern Roman capital." }
+          - { id: b, text: "Its kings had the city of al-Mada'in on the Tigris.", category: sas, feedback: "Al-Mada'in was the city of the Persian kings." }
+          - { id: c, text: "It ruled Egypt and al-Sham for much of the time before the wars of the early 600s.", category: byz, feedback: "These lands were under the Romans of the east for much of that time." }
+          - { id: d, text: "It began with Ardashir in 226 CE.", category: sas, feedback: "Ardashir founded the Persian state of the Sasanians." }
+          - { id: e, text: "Arabs called its people al-Rum.", category: byz, feedback: "Al-Rum means these Romans." }
+        hint: "Ask whether each clue is about the Romans or about the Persians."
+
+  - id: repair
+    title: Verse or explanation?
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is easy to mix up what a verse says with what people say to explain it. Both can matter. A careful writer keeps a label on each.
+      - type: sort
+        id: labels
+        evidence: guided
+        prompt: Where does each idea come from, in this lesson?
+        categories:
+          - { id: verse, label: "Named in the verses" }
+          - { id: comm, label: "Added by commentators" }
+        items:
+          - { id: a, text: "The Romans were defeated.", category: verse, feedback: "Verse 2 says this." }
+          - { id: b, text: "The defeat was by the Persians.", category: comm, feedback: "The verses do not name the Persians. Commentators explain it." }
+          - { id: c, text: "The defeat was in the nearer land.", category: verse, feedback: "Verse 3 says this." }
+          - { id: d, text: "Believers will rejoice on that day.", category: verse, feedback: "Verse 4 says this." }
+        hint: "Read the English again and look for the words of each idea."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A poster says: \"Qur'an 30:2 says that the Persians defeated the Romans.\" Which change makes it careful?"
+        options:
+          - id: split
+            text: "\"Qur'an 30:2 says the Romans were defeated. Commentators explain that the Persians defeated them.\""
+            correct: true
+            feedback: "Yes. Each claim now stands with the one who says it."
+          - id: keep
+            text: "\"Keep it, because commentators say the Persians, so the verse says it as well.\""
+            feedback: "An explanation can be trusted and still not be the words of the verse. Verse 2 names only the Romans."
+          - id: remove
+            text: "\"Take out the Persians everywhere, because nothing outside the verse may be written.\""
+            feedback: "You may write what commentators explain. You only need to say that it is their explanation."
+        unsure: "Find the word Persians in the English of verse 2. If it is not there, who is saying it?"
+        hint: "Ask who says each part of the sentence."
+        retry:
+          prompt: "Another one. A poster says: \"Qur'an 30:4 says the Romans will win in exactly ten years.\" Which is careful?"
+          options:
+            - { id: within, text: "\"The English meaning shown says within ten years.\"", correct: true, feedback: "Yes. It does not fix one year. The Arabic phrase means a few years, understood as three to nine." }
+            - { id: after, text: "\"The English meaning shown says after ten years.\"", feedback: "After ten years means later than ten. The English shown says within." }
+            - { id: one, text: "\"The English meaning shown says in the tenth year.\"", feedback: "That fixes one year. The word within does not." }
+
+recall:
+  - { id: ih-g06.u2.l6.r1, q: "Name the two great powers north of Arabia and one city of each.", a: "The Byzantine or Eastern Roman Empire, with its capital Constantinople. The Sasanian Persian Empire, with al-Mada'in." }
+  - { id: ih-g06.u2.l6.r2, q: "What do the verses 30:2-5 name, and what do they not name?", a: "They name the Romans and their defeat and later victory. They do not name the Persians: commentators explain that." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed Byzantine and Sasanian. Under each, copy these clues in the right place: Constantinople; al-Mada'in; ruled Egypt and al-Sham for much of the time before the wars of the early 600s; began in 226 CE; called al-Rum. Under the columns write one sentence that starts "The verse says" and one that starts "Commentators explain".

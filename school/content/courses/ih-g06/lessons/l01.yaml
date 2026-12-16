@@ -1,0 +1,153 @@
+id: ih-g06.u1.l1
+unit: ih-g06.u1
+number: 1
+slug: kinds-of-evidence
+title: Clues from the past
+question: What kinds of things tell us about the past?
+outcome:
+  id: ih-g06.u1.o1
+  can: sort pieces of evidence into kinds and say something each kind can and cannot show
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
+terms:
+  - { id: evidence, term: evidence, plain: "something left or passed on that helps us find out what happened" }
+  - { id: inscription, term: inscription, plain: "words written or cut on something hard, such as stone or a wall" }
+  - { id: narrator, term: narrator, plain: "a person who passes on a report" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A question about long ago
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil asks, "How can anyone know what happened long ago? Nobody alive today saw it."
+
+          Her friend says, "Some things from long ago are still here. Others have been passed on."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: An old coin turns up in a field. What do you think it can tell someone who studies the past?
+        options:
+          - { id: some, text: "Some things, such as what marks or words were put on it.", correct: true, feedback: "Yes. A coin can show what is on it and what it is made of. It cannot tell the whole story." }
+          - { id: nothing, text: "Exactly when it was lost, because it has lain in one spot.", feedback: "A coin may carry a year or a ruler's name, but that is not the day it was lost." }
+          - { id: all, text: "That the people of that field made it, as it was found there.", feedback: "Coins travel from place to place, so a coin may come from far away." }
+        unsure: "Picture holding the coin. What could you see for yourself?"
+        hint: "Think about what you could see on the object, and what you could not."
+
+  - id: read
+    title: Four kinds of clue
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Something that helps us find out what happened is called *evidence*. This lesson looks at four kinds.
+
+          First, writing on stone or on buildings. This is called an *inscription*. Second, coins. Third, books of history, where writers gathered what they had learned.
+
+          Fourth, memory and reports passed on. One person tells another, who tells another. A person who passes on a report is a *narrator*. Hadith reports about Prophet Muhammad were passed on by mouth and in writing, by named people, and scholars check them.
+
+          No single kind tells us everything. An inscription gives the words someone chose to put there. A coin can show a mark or a few words. A book gathers more, but its writer had to learn it from somewhere. A memory can carry details that nobody wrote down, yet details can change. So it helps to set one kind beside another.
+      - type: gloss
+        term: evidence
+      - type: gloss
+        term: inscription
+      - type: gloss
+        term: narrator
+      - type: figure
+        asset: ih-u1-four-kinds
+      - type: more
+        title: Three real examples
+        source: "w:museum-records"
+        text: |
+          An inscription found at al-Namara, in southern Syria, is dated 328 CE (a converted date). It is now in the Louvre museum in Paris.
+
+          Before Islam, gold coins from the Byzantine empire and silver coins from Persia reached Makkah, where people traded them by weight.
+
+          A group of 409 silver coins, found near the village of Umm Hajara in Syria, was handed to Syria's antiquities office in 1970. A group of coins found together is called a hoard.
+      - type: example
+        title: A worked example
+        setup: "You see a stone with a date and a few words cut into it."
+        moves:
+          - { label: What kind, text: "Writing on stone: an inscription." }
+          - { label: What it can show, text: "The words that are on the stone, and the date it gives." }
+          - { label: What it cannot show alone, text: "Whether every word is true, or what people thought when they read it." }
+
+  - id: try
+    title: Sort the clues
+    minutes: 4
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Which kind of evidence is each one?
+        categories:
+          - { id: stone, label: "Writing on stone or a building" }
+          - { id: coin, label: "Coins" }
+          - { id: book, label: "A book of history" }
+          - { id: memory, label: "Memory passed on" }
+        items:
+          - { id: i1, text: "Words on a stone beam, found at al-Namara.", category: stone, feedback: "The words are on stone, so this is an inscription." }
+          - { id: i2, text: "A group of silver dirhams found near a village.", category: coin, feedback: "Dirhams are silver coins." }
+          - { id: i3, text: "Ibn Ishaq's writing about the life of Prophet Muhammad.", category: book, feedback: "Ibn Ishaq gathered accounts about the past into a written work." }
+          - { id: i4, text: "A great-aunt tells a story that her mother told her.", category: memory, feedback: "The story has passed from one person to the next by telling." }
+          - { id: i5, text: "A band of writing on the inside wall of a building.", category: stone, feedback: "Writing on a building is an inscription too." }
+        hint: "Ask of each one: is it cut or set on a surface, struck as money, gathered in pages, or told aloud?"
+  - id: repair
+    title: Written is not the same as certain
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might say, "It is written down, so it must be certain." Writing is useful evidence. But a person wrote it, at some time, for some reason. So we ask: who wrote it, when, and what for?
+      - type: choice
+        id: written
+        evidence: guided
+        prompt: A friend says a sign must be right because it is written in large letters. What would you ask first?
+        options:
+          - { id: who, text: "Who wrote it, when, and what was it for?", correct: true, feedback: "Yes. These questions help you judge how much to trust it." }
+          - { id: size, text: "Is the same sentence written on a second sign too?", feedback: "A second sign may copy the same mistake. First ask who made the words." }
+          - { id: many, text: "Does the sign look old and worn, as true signs do?", feedback: "Age does not make words right. Ask who made them, when and why." }
+        unsure: "Think about what would make you trust a note more, or less."
+        hint: "Think about the person behind the writing."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A neighbour says, "My grandfather told me he planted the big tree on our street." The neighbour was not there to see it.
+      - type: choice
+        id: tree
+        evidence: independent
+        prompt: Which sentence about this story is best?
+        options:
+          - { id: memory, text: "It is evidence from passed-on memory, and it can be checked further.", correct: true, feedback: "Yes. It is a real clue. A dated note or photo from that time could support it or raise a question." }
+          - { id: none, text: "It is not evidence at all, because nobody wrote it down at the time.", feedback: "Spoken memory is one of the four kinds. It needs care, not throwing away." }
+          - { id: sure, text: "It is certain, because people always remember family matters well.", feedback: "People can mix up details, even about family. Memory is a clue to check." }
+        reason:
+          prompt: What would help most to check the story?
+          options:
+            - { id: dated, text: "A dated note or photo from the time of the planting.", correct: true, feedback: "Yes. Something made at that time does not depend on remembering years later." }
+            - { id: again, text: "Hearing the neighbour tell the same story again.", feedback: "Telling it again adds no new evidence. It is still the same memory." }
+            - { id: loud, text: "Asking the neighbour whether he feels very sure.", feedback: "Feeling sure is not the same as being right. Look for something separate." }
+        unsure: "Which of the four kinds is a story told aloud? Is it then sure?"
+        hint: "Decide two things: what kind it is, and how far it can be trusted."
+        retry:
+          prompt: "Another one. An old coin in a museum case has a ruler's name on it. Which sentence is best?"
+          options:
+            - { id: name, text: "It is a coin, and it shows that this name was put on it.", correct: true, feedback: "Yes. It shows what is on the coin. More evidence is needed to say what the ruler did." }
+            - { id: good, text: "It is a coin, and it shows the ruler was fair to people.", feedback: "A name on a coin says nothing about how fair the ruler was." }
+            - { id: here, text: "It is a coin, and it shows that the ruler made it himself.", feedback: "A ruler's name on a coin does not show that he made it with his own hands." }
+
+recall:
+  - { id: ih-g06.u1.l1.r1, q: "Name the four kinds of evidence in this lesson.", a: "Writing on stone or buildings (inscriptions), coins, books of history, and memory passed on." }
+  - { id: ih-g06.u1.l1.r2, q: "What three questions help with anything written?", a: "Who wrote it, when was it written, and what was it for?" }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw four boxes and write at the top of each: Writing on stone, Coins, History books, Passed-on memory. Write these in the right box: words on a stone beam; a group of silver dirhams; Ibn Ishaq's writing about Prophet Muhammad; a story a great-aunt tells. Under each box, write one thing that kind can show and one thing it cannot show on its own.

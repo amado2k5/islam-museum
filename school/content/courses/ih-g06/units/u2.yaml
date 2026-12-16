@@ -1,0 +1,262 @@
+id: ih-g06.u2
+number: 2
+slug: unit-2
+title: Arabia and its neighbours before Islam
+question: Who lived around Arabia before Islam?
+intro: |
+  Before Islam, Arabia did not stand alone. It had strong neighbours. In this unit you place cities on a sketch, meet the Byzantine and Persian empires to the north, find Himyar in Yemen and Aksum across the Red Sea, and see how two Arab families became allies of the empires. You learn to draw what records give, and no more.
+lessons: [ih-g06.u2.l5, ih-g06.u2.l6, ih-g06.u2.l7, ih-g06.u2.l8]
+likely_error: "Drawing today's borders, or other lines no record gives, on a sketch of the old lands."
+repair: "Label places at the points the records give. Do not draw lines no record gives, and write that the sketch shows no borders."
+summary_points:
+  - "Arabia is a peninsula. The Red Sea is to its west, al-Sham (a region wider than today's Syria) to its north, Iraq to its north-east and Yemen is its south-west corner."
+  - "North of Arabia were two great powers: the Byzantine Empire, called al-Rum by Arabs, and the Sasanian Persian Empire. Qur'an 30:2-5 names the Romans. Commentators explain that the Persians defeated them."
+  - "To the south was Himyar, in Yemen. Across the Red Sea was Aksum, a Christian kingdom that The Sealed Nectar, a modern book, says occupied Yemen twice."
+  - "Arab families served as allies: the Ghassanids for the Byzantines and Lakhm for the Persians. The Sealed Nectar says they were not fully independent."
+  - "A sketch from place records shows points. It shows no borders unless a record gives them."
+key_visual: ih-u2-points
+handout:
+  title: A labelled sketch of the powers
+  task: |
+    On one sheet, write North at the top. Mark these places with dots, higher for further north: Constantinople, Damascus, al-Mada'in, al-Hira, Makkah, Aksum and Zafar. Beside them label Byzantine, Sasanian, Ghassan, Lakhm, Himyar and Aksum. Write Red Sea and Gulf. Draw no borders. At the bottom write: "A sketch from the museum's place records. Not to scale. It shows no borders." Add one thing your sketch cannot show.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g06.u2.inv
+  title: A sketch of the powers
+  minutes: 20
+  brief: "A class wall needs a sketch of the powers around Arabia before Islam. Your job is to make it honest: put places where the records put them, label each power, and draw no line that no record gives."
+  steps:
+    - id: place
+      title: Place the cities
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            The museum's records give these positions, rounded. Constantinople: 41 north, 29 east. Al-Mada'in: 33 north, 45 east. Makkah: 21 north, 40 east. A bigger north number is further north. A bigger east number is further east.
+        - type: order
+          id: east
+          evidence: guided
+          prompt: Put these three cities in order from west to east.
+          items:
+            - { id: mada, text: "Al-Mada'in, 45 east" }
+            - { id: const, text: "Constantinople, 29 east" }
+            - { id: makkah, text: "Makkah, 40 east" }
+          orders:
+            - [const, makkah, mada]
+          why: "A smaller east number is further west: 29, then 40, then 45."
+          hint: "Look at the second kind of number, the east one."
+    - id: label
+      title: Label the north
+      minutes: 6
+      blocks:
+        - type: text
+          text: |
+            Constantinople was the capital of the Byzantine Empire. For much of the time before the wars of the early 600s, it ruled Egypt and al-Sham (wider Syria). Al-Mada'in was a city of the Sasanian Persian kings, who ruled Iraq. Arabs called the Byzantine Romans al-Rum.
+        - type: sort
+          id: labels
+          evidence: guided
+          prompt: Which label goes with which power?
+          categories:
+            - { id: byz, label: "Byzantine" }
+            - { id: sas, label: "Sasanian" }
+          items:
+            - { id: a, text: "Constantinople", category: byz, feedback: "It was the Byzantine capital." }
+            - { id: b, text: "Al-Mada'in", category: sas, feedback: "It was a city of the Persian kings." }
+            - { id: c, text: "Al-Rum", category: byz, feedback: "This was the Arabs' name for the Romans." }
+            - { id: d, text: "Ruled Iraq", category: sas, feedback: "Iraq was under the Persians." }
+          hint: "Read the short text again: each power has its own city and lands."
+    - id: lines
+      title: Which lines may I draw?
+      minutes: 4
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A record gives the point for al-Mada'in. It gives no edge of Persian power."
+          moves:
+            - { label: Draw, text: "A dot and the name al-Mada'in." }
+            - { label: Write, text: "Sasanian, beside the dot." }
+            - { label: Do not draw, text: "A line round the lands, since no edge was given." }
+        - type: choice
+          id: border
+          evidence: guided
+          prompt: "A helper wants to copy the border lines from a modern atlas onto the sketch. What do you say?"
+          options:
+            - { id: no, text: "\"Those lines are from today. Let us keep dots and names only.\"", correct: true, feedback: "Yes. Lines from today would claim something about the past that no record here gives." }
+            - { id: yes, text: "\"Good. Today's lines will make the old lands clearer to see.\"", feedback: "They would look clear and be misleading. The old lands need not match today's lines." }
+            - { id: faint, text: "\"Draw them faintly, so that nobody will think they are certain.\"", feedback: "A faint line is still a line. A reader may take it as the edge of an empire." }
+          unsure: "Which record gave the helper's lines? Was it a record about that time?"
+          hint: "Ask what time the lines belong to."
+    - id: finish
+      title: Finish and check
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Add the south and the allies. Zafar, in Yemen, was the capital of Himyar. Aksum, across the Red Sea, was the capital of the Aksumite kingdom. The Ghassanids in al-Sham were allies of the Byzantines. The Lakhmid kings at al-Hira were allies of the Persians.
+        - type: teachback
+          id: sketch
+          prompt: "Make your sketch on paper. Then say in three sentences what it shows and what it does not show."
+          model: |
+            My sketch shows cities at the positions the museum's records give, with the names of the powers. It shows that Aksum was across the Red Sea and that each empire had an Arab ally. It does not show borders, coasts or how far any ruler's power reached.
+          criteria:
+            - "Dots are placed with north at the top."
+            - "Each power is labelled by name."
+            - "No border is drawn, and one limit of the sketch is stated."
+        - type: choice
+          id: final-note
+          evidence: independent
+          prompt: "Which note belongs at the bottom of your sketch?"
+          options:
+            - { id: honest, text: "\"A sketch from place records. Not to scale. It shows no borders.\"", correct: true, feedback: "Yes. It tells the reader what the sketch is and what it is not." }
+            - { id: exact, text: "\"An exact map of the old empires and all the lands that each one ruled.\"", feedback: "Your sketch has no edges of lands and is not measured exactly. This note promises more than it shows." }
+            - { id: today, text: "\"A map showing where each ruler's power ended, from place records.\"", feedback: "Your records give places, not where anyone's power ended. The note claims too much." }
+          unsure: "Read each note and ask whether your sketch keeps its promise."
+          hint: "A note should promise only what the drawing shows."
+  product: "One paper sketch with places, labels for the powers, no borders and a note saying what it cannot show."
+  self_check:
+    - "Each dot stands for a place the records give."
+    - "Each power has a label."
+    - "I drew no borders and no coasts."
+    - "My note says what the sketch cannot show."
+  paper: "Draw north at the top. Place Constantinople high on the left, al-Mada'in and al-Hira in the north-east, Makkah in the middle, and Aksum and Zafar at the bottom. Label each power and write the note underneath."
+checks:
+  a:
+    id: ih-g06.u2.ca
+    title: Check A
+    items:
+      - id: ih-g06.u2.ca.1
+        goal: ih-g06.u2.o5
+        kind: recall
+        rationale: "Recall of the seas and lands around Arabia from lesson 5."
+        type: choice
+        prompt: Which sea lies to the west of Arabia?
+        options:
+          - { id: red, text: "The Red Sea.", correct: true, feedback: "Yes. Jeddah is a port on it, west of Makkah." }
+          - { id: gulf, text: "The Gulf.", feedback: "The Gulf is on the eastern side." }
+          - { id: none, text: "The Mediterranean Sea.", feedback: "That sea is further north-west, beyond al-Sham and Egypt." }
+        unsure: "Think of the port of Jeddah. Which sea is it on?"
+        hint: "Think about which side the port near Makkah faces."
+      - id: ih-g06.u2.ca.2
+        goal: ih-g06.u2.o8
+        kind: meaning
+        rationale: "Meaning of ally kingdom from lesson 8."
+        type: choice
+        prompt: What does it mean to say Ghassan was an ally kingdom of the Byzantines?
+        options:
+          - { id: partner, text: "It was an Arab kingdom that helped the Byzantines and had their support.", correct: true, feedback: "Yes. An ally is a partner who helps and gets support." }
+          - { id: same, text: "It was a part of the Byzantine army that had been sent from Constantinople.", feedback: "Ghassan was an Arab family's kingdom in al-Sham, not troops sent from the capital." }
+          - { id: enemy, text: "It was a kingdom that fought the Byzantines and kept all its choices to itself.", feedback: "Ghassan served the Romans, who had made its family kings over Arabs in al-Sham." }
+        unsure: "What does a partner do, and what does a partner get?"
+        hint: "Think about what the two sides did for each other."
+      - id: ih-g06.u2.ca.3
+        goal: ih-g06.u2.o6
+        kind: source
+        show: "q:30:2-5"
+        rationale: "Source reading from lesson 6: what the verses say will happen."
+        type: choice
+        prompt: What do these verses say will happen after the Romans' defeat?
+        options:
+          - { id: win, text: "They will be victorious within ten years.", correct: true, feedback: "Yes. Verses 3 and 4 say this." }
+          - { id: end, text: "They will never be victorious again.", feedback: "Verse 3 says the opposite. Read the words after \"after their defeat\"." }
+          - { id: exact, text: "They will be victorious after exactly ten years.", feedback: "The English says within ten years. The Arabic phrase means a few years, understood as three to nine." }
+        unsure: "Read verses 3 and 4 slowly, one line at a time."
+        hint: "Look for what comes after the word defeat."
+      - id: ih-g06.u2.ca.4
+        goal: ih-g06.u2.o7
+        kind: apply
+        rationale: "Locating Himyar and Aksum from lesson 7."
+        type: sort
+        prompt: "A museum guide writes two cards. Put each sentence on the right card."
+        categories:
+          - { id: him, label: "Himyar card" }
+          - { id: aks, label: "Aksum card" }
+        items:
+          - { id: a, text: "Ruled in Yemen from Zafar.", category: him, feedback: "Zafar was Himyar's capital." }
+          - { id: b, text: "Lay across the Red Sea in Africa.", category: aks, feedback: "Aksum was on the other side of the sea." }
+          - { id: c, text: "Later took the older kingdom of Saba.", category: him, feedback: "Himyar grew strong over later centuries and then took Saba." }
+          - { id: d, text: "Known to Arabs as the land of Abyssinia.", category: aks, feedback: "This is the Arabs' name for the land of Aksum." }
+        hint: "Decide first which side of the sea each kingdom was on."
+      - id: ih-g06.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at drawing lines no record gives."
+        type: choice
+        prompt: "A group has a record giving the place of an old island town. It says nothing about the sea around it that the town ruled. What should they draw?"
+        options:
+          - { id: dot, text: "The town as a dot with its name, and a note that the edge of its rule is not given.", correct: true, feedback: "Yes. They draw what the record gives and name the gap." }
+          - { id: ring, text: "A ring around the island to show the sea that the town most likely ruled.", feedback: "A ring is a border. The record says nothing about where the town's rule ended." }
+          - { id: now, text: "The sea lines that countries use there today, so that the drawing looks complete.", feedback: "Lines from today say nothing about that old town." }
+        unsure: "What does the record tell you, and what does it not?"
+        hint: "Compare each mark with what the record says."
+  b:
+    id: ih-g06.u2.cb
+    title: Check B
+    items:
+      - id: ih-g06.u2.cb.1
+        goal: ih-g06.u2.o5
+        kind: recall
+        rationale: "Recall of neighbours from lesson 5."
+        type: choice
+        prompt: Which land lay to the north-east of Arabia?
+        options:
+          - { id: iraq, text: "Iraq.", correct: true, feedback: "Yes. The Persians ruled it." }
+          - { id: yemen, text: "Yemen.", feedback: "Yemen is the south-west corner of Arabia." }
+          - { id: aksum, text: "Aksum.", feedback: "Aksum was across the Red Sea, in Africa." }
+        unsure: "Think about the direction from Makkah to each land."
+        hint: "Start at Makkah and face the direction between north and east."
+      - id: ih-g06.u2.cb.2
+        goal: ih-g06.u2.o8
+        kind: meaning
+        rationale: "Meaning of buffer from lesson 8."
+        type: choice
+        prompt: "Lakhm was a buffer for the Persians. What does buffer mean here?"
+        options:
+          - { id: between, text: "Something between the Persians and the tribes of the desert.", correct: true, feedback: "Yes. The Lakhmid kings stood between, guarding the frontier." }
+          - { id: capital, text: "The city where the Persian kings lived and made their laws.", feedback: "That would be a capital. A buffer stands in between." }
+          - { id: map, text: "A line on a map showing where Persian land came to an end.", feedback: "A buffer here is a kingdom with people in it, not a drawn line." }
+        unsure: "Think of a cushion between two hard things. What does it do?"
+        hint: "Ask where the buffer stands and what is on each side of it."
+      - id: ih-g06.u2.cb.3
+        goal: ih-g06.u2.o6
+        kind: source
+        show: "q:30:2-5"
+        rationale: "Source limits from lesson 6: what the verses name and do not name."
+        type: sort
+        prompt: Does each idea appear in these verses?
+        categories:
+          - { id: in, label: "In the verses" }
+          - { id: out, label: "Not in the verses" }
+        items:
+          - { id: a, text: "The Romans.", category: in, feedback: "Verse 2 names them." }
+          - { id: b, text: "The Persians.", category: out, feedback: "They are not named. Commentators explain that they defeated the Romans." }
+          - { id: c, text: "Believers rejoicing.", category: in, feedback: "Verse 4 says believers will rejoice." }
+          - { id: d, text: "The city of Constantinople.", category: out, feedback: "No city is named in these verses." }
+        hint: "Point to the words for each idea in the English."
+      - id: ih-g06.u2.cb.4
+        goal: ih-g06.u2.o7
+        kind: apply
+        rationale: "Order of dated southern events from lesson 7."
+        type: order
+        prompt: Put these events in order, oldest first.
+        items:
+          - { id: muslims, text: "About 615 CE, early Muslims go to the land of Aksum." }
+          - { id: rise, text: "About 115 BCE, Himyar arises." }
+          - { id: second, text: "In 525 CE, Aksum takes control of Yemen." }
+        orders:
+          - [rise, second, muslims]
+        why: "BCE comes before CE. After that the numbers go up: 525, then about 615."
+        hint: "Sort the BCE date from the CE dates first."
+      - id: ih-g06.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at drawing lines no record gives, on a new kind of sketch."
+        type: choice
+        prompt: "A record says an old market was in a certain village. A pupil shades a large area and writes, \"everyone here traded at this market\". What is the best advice?"
+        options:
+          - { id: mark, text: "Mark the village and write that the record does not say how far traders came from.", correct: true, feedback: "Yes. The record gives one place. The shaded area claimed something more." }
+          - { id: small, text: "Make the shaded area much smaller, so that the claim is more likely to be true.", feedback: "A smaller area is still a guess drawn as a fact." }
+          - { id: colour, text: "Keep the area but use a pale colour, so the drawing looks less crowded.", feedback: "The colour changes the look, not the claim." }
+        unsure: "Which part of the drawing does the record support?"
+        hint: "Ask what the record says, word for word."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }

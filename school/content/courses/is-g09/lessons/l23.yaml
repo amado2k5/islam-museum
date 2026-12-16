@@ -1,0 +1,174 @@
+id: is-g09.u6.l23
+unit: is-g09.u6
+number: 23
+slug: the-one-who-is-not-there
+title: The one who is not there
+question: What makes a forwarded message talebearing or backbiting?
+outcome:
+  id: is-g09.u6.o23
+  can: spot what a message does to the person who is absent, and decide not to carry it on
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }
+terms:
+  - { id: backbiting, term: backbiting, plain: "mentioning something true about another person that they would dislike" }
+  - { id: talebearing, term: talebearing, plain: "carrying what one person said to another in a way that stirs trouble" }
+  - { id: absent, term: absent person, plain: "the one being talked about, who cannot reply in this conversation" }
+sources: ["q:49:12", "h:muslim-2589", "h:bukhari-6056"]
+
+steps:
+  - id: open
+    title: Just forwarding
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented chat, Tariq forwards a screenshot to Sami. It shows that Lina said Sami's presentation was weak. Tariq writes: "I'm only forwarding. I didn't say it." Lina is not in this chat.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Is Tariq's part in this empty, because the words are Lina's?
+        options:
+          - id: no
+            text: No. Sending it on is something he did, with its own effect.
+            correct: true
+            feedback: "Yes. The words are Lina's, but the delivery is Tariq's."
+          - id: yes
+            text: Yes. Responsibility stays with the person who wrote the words.
+            feedback: "Lina chose her words, but Tariq chose to bring them to Sami. Ask what would have happened if he had not."
+          - id: true
+            text: Yes, so long as the screenshot is real and unchanged.
+            feedback: "Real does not mean harmless. Think about what happens between Sami and Lina now."
+        unsure: "What changes for Sami once the message arrives?"
+        hint: "Ask what would be different if nothing had been sent."
+
+  - id: read
+    title: Read the sources
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:49:12"
+        teach_heading: What the verse says
+        teach: |
+          This verse tells believers to avoid much suspicion, not to spy, and not to backbite one another. It asks whether anyone would love to eat the flesh of a dead brother, and says that they would hate it.
+        applies: |
+          We read this as a reason to think of the absent person first. The verse does not mention screenshots.
+      - type: source
+        ref: "h:muslim-2589"
+        teach_heading: What backbiting is
+        teach: |
+          A report in Sahih Muslim (number 2589), narrated by Abu Hurayrah, says that backbiting is mentioning your brother in a way he dislikes. If what is said is true, it is backbiting. If it is not true, it is slander.
+        applies: |
+          Asking a trusted adult for help against bullying or danger is, in our reading, not what this warns against.
+      - type: source
+        ref: "h:bukhari-6056"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6056), narrated by Hudhayfah, says that a person who carries tales will not enter Paradise. It is a severe warning about the act. It is not ours to judge anyone's final fate. The verse above calls Allah relenting and merciful, so we should not think a past mistake shuts the door: stop, put right what you can and ask forgiveness.
+      - type: text
+        text: |
+          *Talebearing*, in our own wording, carries words between people and stirs trouble. A forwarded message can spread *backbiting*, *slander* or tales.
+      - type: gloss
+        term: backbiting
+      - type: gloss
+        term: talebearing
+      - type: gloss
+        term: absent
+      - type: example
+        title: A worked example
+        setup: "Hana receives a message saying that a classmate, who is not in the chat, copied homework."
+        moves:
+          - { label: Who is absent, text: "The classmate, who cannot answer." }
+          - { label: What forwarding would do, text: "Put a charge in front of more people, without the classmate's side." }
+          - { label: What Hana can do, text: "Not forward it, and tell the sender she will not pass it on." }
+
+  - id: try
+    title: What does it do?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: effects
+        evidence: guided
+        prompt: "What may each message do to people? This sorts likely harm. It is not a religious judgement, which would need facts not given."
+        categories:
+          - { id: back, label: "Harms someone behind their back" }
+          - { id: tale, label: "Carries words back and stirs trouble" }
+          - { id: neither, label: "Neither, on what is shown" }
+        items:
+          - { id: laugh, text: "A comment to three others that a member who is away is always slow.", category: back, feedback: "It runs the person down while they cannot answer." }
+          - { id: carry, text: "Telling Sami that Lina called his work weak, when no one asked and nothing needs fixing.", category: tale, feedback: "It takes her words to the one they were about, and can set them against each other." }
+          - { id: time, text: "Passing on that a member asked for the meeting to start at five.", category: neither, feedback: "It carries a request to those who need it and harms nobody on what is shown." }
+          - { id: mock, text: "Sharing a mocking drawing of a member who has left the chat.", category: back, feedback: "The member is mocked while absent." }
+        hint: "Ask who is being spoken about, who receives it, and what may follow."
+
+  - id: repair
+    title: Repair a mistake
+    minutes: 3
+    blocks:
+      - type: choice
+        id: reply
+        evidence: guided
+        prompt: A friend sends you an unkind remark that someone made about you. Which reply does least to feed the trouble?
+        options:
+          - id: stop
+            text: "Please don't bring me these. If something is wrong, I'll get help."
+            correct: true
+            feedback: "Yes. It stops the carrying and leaves a way to get help. Speak to the person directly only if that is safe."
+          - id: more
+            text: "Really? What else did they say about me?"
+            feedback: "Asking for more invites more carrying. Think what the next message would bring."
+          - id: pass
+            text: "I'll send this to our other friends so they can tell me if it's true."
+            feedback: "That widens it. Each new reader hears it without the speaker's side."
+        unsure: "Which reply brings more people or more words into it?"
+        hint: "Ask where the words would go next."
+      - type: safety
+        title: Cruelty that keeps going
+        text: |
+          If messages mock, threaten or gang up on someone, tell a trusted adult straight away. Block or report if you can. Keep a record only to show an adult. If something is sexual, frightening or inappropriate, do not save or forward it: just tell the adult.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          On an invented school-project board, a student sees a post mocking how another group's leader spoke at a presentation. The leader has not seen it.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What should the student do with it?
+        options:
+          - id: nopass
+            text: Not share it, and report it to whoever looks after the board.
+            correct: true
+            feedback: "Yes. This stops the spread and tells someone who can act, without adding readers."
+          - id: show
+            text: Send it on to the leader, so that they know what is being said.
+            feedback: "That carries the mockery to them. If they need protecting, someone who can act is a better first stop."
+          - id: react
+            text: Add a laughing reaction but no words of their own.
+            feedback: "A reaction still joins in and can show others the post."
+        reason:
+          prompt: Who is the absent person here?
+          options:
+            - { id: leader, text: "The mocked leader, who cannot answer.", correct: true, feedback: "Yes. Think of them first." }
+            - { id: poster, text: "The person who made the post and may be seen.", feedback: "The poster spoke. The one spoken about is the person to look for." }
+            - { id: owner, text: "The person who looks after the board it is on.", feedback: "That person can help, but is not the one being talked about." }
+        unsure: "Whom is the post about?"
+        hint: "Ask who is being talked about and cannot reply."
+        retry:
+          prompt: "Another one. A message says a teammate was crying after practice, and asks you to pass it round with a joke. What do you do?"
+          options:
+            - { id: nojoke, text: "Do not pass it on; check on the teammate or tell a trusted adult.", correct: true, feedback: "Yes. It protects the person who is absent and notices they may need help." }
+            - { id: kind, text: "Pass it on without the joke, so that other people can be kind to them too.", feedback: "The teammate did not choose to have this known. Kindness can be shown without telling others." }
+            - { id: ignore, text: "Delete it from your phone and then think no more about the teammate.", feedback: "Not spreading it is good, but someone may be upset. A quiet check or a trusted adult can help." }
+
+recall:
+  - { id: is-g09.u6.l23.r1, q: "What two questions help you with a forwarded message about someone?", a: "Who is absent and cannot answer? What would sending it on do to them or between people? These questions are our own tool." }
+  - { id: is-g09.u6.l23.r2, q: "Why is 'I am only forwarding' not enough?", a: "Passing a message on is an act. It chooses a new reader and can harm the absent person or stir trouble." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three small circles for a sender, a receiver and an absent person. Choose one invented message about the absent person and draw an arrow for each time it is passed on. At each arrow, write what changes for the absent person. Cross out the arrow you would not draw.

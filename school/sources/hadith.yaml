@@ -11,6 +11,7 @@
 # after ChatGPT and Gemini reviewed the course, and their descriptions below were corrected to
 # say no more and no less than the report does. No scholar has checked any of them.
 reports:
+
   - id: bukhari-1
     collection: Sahih al-Bukhari
     number: "1"
@@ -145,6 +146,97 @@ reports:
     narrator: "Abu Hurayrah"
     about: "Iman has more than seventy, or more than sixty, branches; the highest is saying that there is no god but Allah, the lowest is removing something harmful from the road, and modesty is a branch of iman."
     verified: "The longer wording was read in Arabic in the open dataset on 16 Dec 2026, where it carries the number 35.02, and on sunnah.com, where it is 35 b. Edition check by a scholar: pending."
+  - id: bukhari-946
+    collection: Sahih al-Bukhari
+    number: "946"
+    narrator: "Ibn Umar"
+    about: "On the return from the battle of al-Ahzab, Prophet Muhammad told the companions not to pray the afternoon prayer until they reached Banu Qurayzah. When the time came on the road, some said they would not pray until they arrived; others said they would pray, because delaying it was not what he had wanted of them. When he was told, he did not blame any of them."
+    verified: "Number, narrator and content read in the open dataset (fawazahmed0/hadith-api, English and Arabic) on 16 Dec 2026 by the AI writing Islamic Studies 9. Edition check by a scholar: pending."
+  - id: bukhari-7352
+    collection: Sahih al-Bukhari
+    number: "7352"
+    narrator: "Amr ibn al-As"
+    about: "When a judge strives to reach a ruling and is right, he has two rewards; when he strives and is wrong, he has one reward."
+    verified: "Number, narrator and content read in the open dataset (fawazahmed0/hadith-api, English) on 16 Dec 2026 by the AI writing Islamic Studies 9. Edition check by a scholar: pending."
+  - id: bukhari-71
+    collection: Sahih al-Bukhari
+    number: "71"
+    narrator: "Muawiyah"
+    about: "If Allah wants good for a person, He gives that person understanding of the religion."
+    verified: "Number, narrator and content read in the open dataset (fawazahmed0/hadith-api, English) on 16 Dec 2026 by the AI writing Islamic Studies 9. Edition check by a scholar: pending."
+  - id: bukhari-6064
+    collection: Sahih al-Bukhari
+    number: "6064"
+    narrator: "Abu Hurayrah"
+    about: "Beware of suspicion, the most false of talk; do not search for faults, spy, envy, turn away from one another or hate one another, and be, servants of Allah, brothers."
+    verified: "Number, narrator and content read in the open dataset (fawazahmed0/hadith-api, English) on 16 Dec 2026 by the AI writing Islamic Studies 9. Edition check by a scholar: pending."
+  - id: bukhari-6056
+    collection: Sahih al-Bukhari
+    number: "6056"
+    narrator: "Hudhayfah"
+    about: "A person who carries tales will not enter Paradise."
+    verified: "Number, narrator and content read in the open dataset (fawazahmed0/hadith-api, English) on 16 Dec 2026 by the AI writing Islamic Studies 9. Edition check by a scholar: pending."
+  - id: bukhari-6245
+    collection: Sahih al-Bukhari
+    number: "6245"
+    narrator: "Abu Said al-Khudri"
+    about: "Abu Musa left after asking three times to enter without an answer, citing that Prophet Muhammad said a person who has asked permission three times and not been given it should go back; Umar asked for a witness, and one was found."
+    verified: "Number, narrator and content read in the open dataset (fawazahmed0/hadith-api, English) on 16 Dec 2026 by the AI writing Islamic Studies 9. Edition check by a scholar: pending."
+  - id: bukhari-100
+    collection: Sahih al-Bukhari
+    number: "100"
+    narrator: "Abd Allah ibn Amr"
+    about: "Allah does not take knowledge away by pulling it from people, but takes it through the death of scholars, until people take ignorant leaders who, when asked, answer without knowledge, go astray and lead others astray."
+    verified: "Number, narrator and content read in the open dataset (fawazahmed0/hadith-api, English) on 16 Dec 2026 by the AI writing Islamic Studies 9. Edition check by a scholar: pending."
+  - id: bukhari-3667
+    collection: Sahih al-Bukhari
+    number: "3667-3668"
+    in_book: "Book 62 (Merits of the Companions)"
+    narrator: "Aishah"
+    about: "In short, from a long report: when Prophet Muhammad died, Abu Bakr told the people that Muhammad had died and that Allah is alive and does not die. The Ansar had gathered at the shelter of Banu Saidah; after discussion and disagreement, Umar pledged allegiance to Abu Bakr, and others there pledged too."
+    verified: "Read in English in the open dataset on 16 Dec 2026; the Arabic of number 3667 was opened the same day. Edition check by a scholar: pending."
+  - id: bukhari-3934
+    collection: Sahih al-Bukhari
+    number: "3934"
+    in_book: "Book 63 (Merits of the Helpers in Madinah)"
+    narrator: "Sahl ibn Sad"
+    about: "The Companions did not start the calendar from the day Prophet Muhammad was sent, or from his death, but from his arrival in Madinah."
+    verified: "Read in full, in English, in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-7207
+    collection: Sahih al-Bukhari
+    number: "7207"
+    in_book: "Book 93 (Judgments)"
+    narrator: "al-Miswar ibn Makhramah"
+    about: "In short, from a long report: the group Umar had named to choose a caliph asked Abd al-Rahman ibn Awf, who had left the running, to decide. He consulted people for several nights, and then pledged allegiance to Uthman, and others did too."
+    verified: "Read in English in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-3932
+    collection: Sahih al-Bukhari
+    number: "3932"
+    in_book: "Book 63 (Merits of the Helpers in Madinah)"
+    narrator: "Anas ibn Malik"
+    about: "In short, from a longer report: on reaching Madinah, Prophet Muhammad stayed fourteen nights among Banu Amr ibn Awf, then moved on; the mosque was built on land the owners offered."
+    verified: "Read in English in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-4180
+    collection: Sahih al-Bukhari
+    number: "4180-4181"
+    in_book: "Book 64 (Military Expeditions)"
+    narrator: "al-Miswar ibn Makhramah and Marwan"
+    about: "In short, from a longer report: a condition at al-Hudaybiyyah was that whoever came from Makkah to the Muslims be sent back, even if Muslim. Men were sent back. When believing women came, verses were revealed about them and they were not handed back."
+    verified: "Read in English in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-4240
+    collection: Sahih al-Bukhari
+    number: "4240-4241"
+    in_book: "Book 64 (Military Expeditions)"
+    narrator: "Aishah"
+    about: "In short, from a long report about a disagreement over property: Ali did not give his pledge to Abu Bakr for about six months; after Fatimah died, he and Abu Bakr were reconciled and he gave it."
+    verified: "Read in English in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: tirmidhi-3713
+    collection: Jami al-Tirmidhi
+    number: "3713"
+    in_book: "Book of Merits"
+    narrator: "Zayd ibn Arqam or Abu Sarihah"
+    about: "Prophet Muhammad said that whoever had him as mawla had Ali as mawla."
+    verified: "Read in English in the open dataset on 16 Dec 2026, which records it graded sahih by the later scholars Ahmad Shakir and al-Albani; al-Tirmidhi himself, as his book prints it, called it hasan gharib (good, with something uncommon about its chain). Edition check by a scholar: pending."
   - id: bukhari-13
     collection: Sahih al-Bukhari
     number: "13"
@@ -370,6 +462,97 @@ reports:
     narrator: "Abu Hurayrah"
     about: "When one of you sneezes, let him say that praise belongs to Allah, and let his brother or companion answer by asking Allah to have mercy on him; the one who sneezed then asks Allah to guide them and set their affairs right."
     verified: "Read in full, in Arabic and English, in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-67
+    collection: Sahih al-Bukhari
+    number: "67"
+    in_book: "Book 3 (Knowledge)"
+    narrator: "Abu Bakrah"
+    about: "In a speech, Prophet Muhammad asked those present to pass on what he said to those absent, because an absent person may understand it better than one who heard it."
+    verified: "Read in Arabic and English in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-87
+    collection: Sahih al-Bukhari
+    number: "87"
+    in_book: "Book 3 (Knowledge)"
+    narrator: "Abu Jamrah, from Ibn Abbas"
+    about: "A delegation from a distant tribe asked for something to do and to tell those at home. Prophet Muhammad told them what to do and to avoid, and told them to remember it and tell those they had left behind."
+    verified: "Read in Arabic and English in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-89
+    collection: Sahih al-Bukhari
+    number: "89"
+    in_book: "Book 3 (Knowledge)"
+    narrator: "Umar ibn al-Khattab"
+    about: "Umar and a neighbour from the Ansar took turns to go to Prophet Muhammad, one day each, and each brought the other the news of that day. The report goes on to another matter."
+    verified: "Read in Arabic and English in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-103
+    collection: Sahih al-Bukhari
+    number: "103"
+    in_book: "Book 3 (Knowledge)"
+    narrator: "Ibn Abi Mulaykah, about Aishah"
+    about: "Whenever Aishah heard something she did not understand, she asked again until she understood it, as she did about how people will be called to account before Allah, which she compared with a verse of the Qur'an."
+    verified: "Read in Arabic and English in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-113
+    collection: Sahih al-Bukhari
+    number: "113"
+    in_book: "Book 3 (Knowledge)"
+    narrator: "Abu Hurayrah"
+    about: "Abu Hurayrah said that no Companion narrated more reports than he did, except Abdullah ibn Amr, who used to write them down while Abu Hurayrah did not."
+    verified: "Read in Arabic and English in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-2463
+    collection: Sahih al-Bukhari
+    number: "2463"
+    in_book: "Book 46 (Oppressions)"
+    narrator: "Abu Hurayrah"
+    about: "A person should not stop a neighbour from fixing a piece of wood, such as a timber (Arabic khashab), in their wall."
+    verified: "Read in Arabic and English in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-6014
+    collection: Sahih al-Bukhari
+    number: "6014"
+    in_book: "Book 78 (Good Manners)"
+    narrator: "Aishah"
+    about: "Jibril kept urging Prophet Muhammad to treat the neighbour well, until he thought that Jibril would make the neighbour an heir."
+    verified: "Read in Arabic and English in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-6015
+    collection: Sahih al-Bukhari
+    number: "6015"
+    in_book: "Book 78 (Good Manners)"
+    narrator: "Abdullah ibn Umar"
+    about: "The same teaching about Jibril urging good treatment of the neighbour, narrated by Ibn Umar."
+    verified: "Read in Arabic and English in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-6016
+    collection: Sahih al-Bukhari
+    number: "6016"
+    in_book: "Book 78 (Good Manners)"
+    narrator: "Abu Shurayh"
+    about: "Prophet Muhammad swore three times that a person does not truly believe, and when asked who, said: one whose neighbour is not safe from their harm."
+    verified: "Read in Arabic and English in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-6017
+    collection: Sahih al-Bukhari
+    number: "6017"
+    in_book: "Book 78 (Good Manners)"
+    narrator: "Abu Hurayrah"
+    about: "Prophet Muhammad told Muslim women that no neighbour should think little of a gift between neighbours, even if it is only a sheep's trotter."
+    verified: "Read in Arabic and English in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-6019
+    collection: Sahih al-Bukhari
+    number: "6019"
+    in_book: "Book 78 (Good Manners)"
+    narrator: "Abu Shurayh"
+    about: "Prophet Muhammad said that whoever believes in Allah and the Last Day should treat the neighbour generously, honour the guest, and say what is good or stay silent."
+    verified: "Read in Arabic and English in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-6020
+    collection: Sahih al-Bukhari
+    number: "6020"
+    in_book: "Book 78 (Good Manners)"
+    narrator: "Aishah"
+    about: "Aishah asked which of two neighbours to send a gift to, and was told: the one whose door is nearer to you."
+    verified: "Read in Arabic and English in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: muslim-2625
+    collection: Sahih Muslim
+    number: "2625"
+    in_book: "Book of Good Manners and Family Ties"
+    narrator: "Abu Dharr"
+    about: "Prophet Muhammad told Abu Dharr: when you make a broth, add water to it and give some of it to your neighbours, with kindness."
+    verified: "Read in Arabic and English in the open dataset on 16 Dec 2026, under this Abd al-Baqi number (the narrations 2625 b and c; 2625 a is the report of Jibril and the neighbour). Edition check by a scholar: pending."
   - id: bukhari-1427
     collection: Sahih al-Bukhari
     number: "1427"
@@ -405,18 +588,6 @@ reports:
     number: "6005"
     narrator: "Sahl ibn Sad"
     about: "The one who looks after an orphan will be with Prophet Muhammad in Paradise, shown with two fingers together."
-    verified: "Read in English in the open dataset on 16 Dec 2026 by the AI writing Islamic Studies 11. Edition check by a scholar: pending."
-  - id: bukhari-6014
-    collection: Sahih al-Bukhari
-    number: "6014"
-    narrator: "Aishah"
-    about: "Jibril kept urging Prophet Muhammad to treat neighbours well, until he thought neighbours would be given a share of inheritance."
-    verified: "Read in English in the open dataset on 16 Dec 2026 by the AI writing Islamic Studies 11. Edition check by a scholar: pending."
-  - id: bukhari-6016
-    collection: Sahih al-Bukhari
-    number: "6016"
-    narrator: "Abu Shurayh"
-    about: "Prophet Muhammad swore three times that a person does not truly believe if their neighbour is not safe from their harm."
     verified: "Read in English in the open dataset on 16 Dec 2026 by the AI writing Islamic Studies 11. Edition check by a scholar: pending."
   - id: muslim-45
     collection: Sahih Muslim

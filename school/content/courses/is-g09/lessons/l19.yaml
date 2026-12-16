@@ -1,0 +1,143 @@
+id: is-g09.u5.l19
+unit: is-g09.u5
+number: 19
+slug: the-better-way
+title: The better way to answer
+question: What does the Qur'an ask of the way an argument is made?
+outcome:
+  id: is-g09.u5.o19
+  can: choose a wiser and kinder reply in a disagreement and say which words of a verse support the choice
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }
+terms:
+  - { id: exhortation, term: exhortation, plain: "advice that urges someone towards what is good" }
+  - { id: scripture, term: People of the Scripture, plain: "a Qur'anic expression used for communities given earlier scripture, such as Jews and Christians" }
+sources: ["q:16:125", "q:29:46"]
+
+steps:
+  - id: open
+    title: A sharp reply
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On an invented study board, Adam writes a claim about when a library was founded. Noor knows a book that says otherwise. She types, "Did you even read anything?" Her finger is over the send button.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Noor may be right about the date. What is still wrong with her reply?
+        options:
+          - id: person
+            text: It attacks Adam and gives him no reason to look again.
+            correct: true
+            feedback: "Yes. It says something about Adam and nothing about the date. He has nothing to check."
+          - id: disagree
+            text: It disagrees with him, and staying silent would be better.
+            feedback: "Disagreeing can be useful, since a wrong date should be corrected. Look at how she does it."
+          - id: length
+            text: It is too short, and a longer message would be kinder.
+            feedback: "A long message can be unkind too. A short one can be excellent."
+        unsure: "Ask what Adam learns about the date from those words."
+        hint: "What is the sentence about: the claim or the man?"
+
+  - id: read
+    title: Two verses
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:16:125"
+        teach_heading: The way to call
+        teach: |
+          This verse gives a command: call to the way of your Lord with wisdom and good exhortation, and reason with people in the better way. It adds that your Lord knows best who strays from His way and who goes aright.
+        applies: |
+          The verse is about calling people to God's way. Taking its manner into other disagreements is our own step. Its closing words are also a reason for care: judging who is astray is not our task.
+      - type: source
+        ref: "q:29:46"
+        teach_heading: With the People of the Scripture
+        teach: |
+          This verse tells believers not to argue with the People of the Scripture except in a better way, apart from those among them who do wrong. It tells them to say that they believe in what was revealed to them and to the others, that their God and the others' God is One, and that they surrender to Him.
+        applies: |
+          Here the better way includes stating shared belief. Looking for common ground in other arguments is our own step.
+      - type: gloss
+        term: exhortation
+      - type: gloss
+        term: scripture
+      - type: example
+        title: A worked example
+        setup: "Noor rewrites her reply before sending it."
+        moves:
+          - { label: Common ground, text: "\"We both want to get this date right.\"" }
+          - { label: The claim and a reason, text: "\"I have a book that gives a different year, on page 12.\"" }
+          - { label: An invitation, text: "\"Where did yours come from? Shall we compare?\"" }
+          - { label: The verse behind it, text: "Qur'an 16:125 asks for reasoning in the better way, so she gives a reason and no insult." }
+      - type: safety
+        title: When it is not an argument
+        text: |
+          A better way of replying does not mean you must put up with threats or repeated insults. Do not answer them. Tell a parent, a teacher or another trusted adult.
+
+  - id: try
+    title: Put a reply together
+    minutes: 4
+    blocks:
+      - type: order
+        id: build
+        evidence: guided
+        prompt: "Using the steps in the worked example, order this reply about a different claim."
+        items:
+          - { id: ground, text: "\"We both want the poster to be accurate.\"" }
+          - { id: reason, text: "\"The museum label I copied gives another century.\"" }
+          - { id: invite, text: "\"Can we check the label and your source together?\"" }
+        orders:
+          - [ground, reason, invite]
+        why: "The example starts with what is shared, then gives the different claim with its source, and ends with an invitation. This is one helpful pattern, not a rule from the verses."
+        hint: "Go back to the three labels in the example."
+
+  - id: fresh
+    title: A new argument
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          In an invented science club, Sami says a plant in the window will grow faster than one on the shelf. Mariam thinks water, not light, made the difference last time. The voices are rising.
+      - type: choice
+        id: reply
+        evidence: independent
+        prompt: Which reply from Mariam argues in a better way?
+        options:
+          - id: test
+            text: "\"We both want to know why. Could it be the water? Let's give both the same amount and look.\""
+            correct: true
+            feedback: "Yes. It names a shared aim, states her point and offers a way to check it."
+          - id: give
+            text: "\"Fine, you are probably right. Let's not talk about it, as I don't want any trouble at all.\""
+            feedback: "It sounds gentle, but it hides what she thinks. A better way still allows an honest reason."
+          - id: mock
+            text: "\"You keep saying light. It's clear that you don't think about anything else.\""
+            feedback: "This is about Sami, and it speaks for everyone. It gives no reason about plants."
+          - id: force
+            text: "\"It was water. I am sure of it, so there is nothing more to discuss.\""
+            feedback: "Certainty is not a reason. It closes the conversation and leaves Sami nothing to test."
+        reason:
+          prompt: "Which words of the verses most directly support your choice?"
+          options:
+            - { id: better, text: "In 16:125, the call to reason in the better way.", correct: true, feedback: "Yes. The reply gives a reason, and gives it without attack." }
+            - { id: best, text: "In 16:125, that your Lord knows best who goes aright.", feedback: "These words are a reason for care about judging people. They do not describe how to reply." }
+            - { id: wrong, text: "In 29:46, the exception for those who do wrong.", feedback: "That exception does not describe a manner of reasoning, and nobody here is shown to do wrong." }
+        unsure: "Which reply gives Sami something he can answer or check?"
+        hint: "Ask of each reply: is there a reason in it, and does it leave room for one back?"
+        retry:
+          prompt: "Sami answers, \"You only disagree to annoy me.\" What is a better way for Mariam to reply?"
+          options:
+            - { id: calm, text: "\"I'm not trying to. I want to find out too. Which part of my idea seems weak?\"", correct: true, feedback: "Yes. She answers without attacking and returns to the question." }
+            - { id: back, text: "\"And you only argue because you won't admit that you might be wrong.\"", feedback: "Returning the accusation makes two personal quarrels and no answer about the plant." }
+            - { id: proud, text: "\"I will explain it again more slowly, since you clearly did not follow it.\"", feedback: "The words sound patient but they look down on him." }
+
+recall:
+  - { id: is-g09.u5.l19.r1, q: "Qur'an 16:125 gives a manner for calling to God's way. What does it name?", a: "Wisdom, good exhortation, and reasoning in the better way." }
+  - { id: is-g09.u5.l19.r2, q: "What does Qur'an 29:46 tell believers to say when speaking with the People of the Scripture?", a: "That they believe in what was revealed to them and to the others, that their God is One, and that they surrender to Him." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a disagreement about something small, such as which route to a park is shorter. Write one sharp reply. Then fold the paper and write a better one in three lines: what both people want, your claim with a reason, and a question that invites an answer. Underline the reason. If there is none, add it.

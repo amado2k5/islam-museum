@@ -1,0 +1,140 @@
+id: hd-g07.u5.l17
+unit: hd-g07.u5
+number: 17
+slug: urged-again-and-again
+title: Urged again and again
+question: Why so much care for neighbours?
+outcome:
+  id: hd-g07.u5.o1
+  can: retell the report of Jibril's urging about neighbours and keep to what it says
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
+terms:
+  - { id: urge, term: urge, plain: "to press someone strongly to do something" }
+  - { id: heir, term: heir, plain: "a person who has a share in what someone leaves when they die" }
+sources: ["h:bukhari-6014"]
+
+steps:
+  - id: open
+    title: A reminder that keeps coming
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil, Nadia, hears her coach mention the water bottles once. At the next practice the coach mentions them again, and then again, more and more firmly. Nadia tells a friend, "I don't know why, but this must matter a lot to the coach."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: When someone is urged about one thing again and again, what can the repeating show?
+        options:
+          - id: weight
+            text: That the matter is being treated as a serious one.
+            correct: true
+            feedback: "Yes. Repeating shows weight. It may not tell you every reason."
+          - id: reasons
+            text: That every reason for it has now been explained.
+            feedback: "Saying something often is not the same as explaining it. Nadia heard it many times and still did not know why."
+          - id: done
+            text: That the listener has already done what was asked.
+            feedback: "Being reminded tells us about the one reminding. It does not show what the listener has done."
+        unsure: "Think about Nadia. What did she learn from hearing it many times, and what did she not learn?"
+        hint: "Ask what you can tell from the repeating alone."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-6014"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6014), narrated by Aishah, says that Jibril kept urging Prophet Muhammad to treat the neighbour well. It went on until Prophet Muhammad thought that Jibril would make the neighbour an heir.
+        applies: |
+          The report speaks of what he thought would come. It does not say that a neighbour was made an heir.
+      - type: gloss
+        term: urge
+      - type: gloss
+        term: heir
+      - type: text
+        text: |
+          An heir is usually someone very close, such as a member of the family. So the thought of a neighbour as an heir shows how strong the urging was. It puts the neighbour very near.
+
+          The report does not give a list of reasons. To retell it, keep three things: *who* urged whom, *what* he urged, and *how far* it went. A reference also helps: the collection, the number and the narrator.
+      - type: example
+        title: A worked example
+        setup: "A pupil says, \"Jibril told people to like their neighbours.\" Check it against the report."
+        moves:
+          - { label: Who urged whom, text: "The report says Jibril urged Prophet Muhammad, not people in general." }
+          - { label: What he urged, text: "To treat the neighbour well. That is about actions, more than liking." }
+          - { label: How far it went, text: "Until Prophet Muhammad thought the neighbour would be made an heir." }
+
+  - id: try
+    title: In the report or added?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: in-or-added
+        evidence: guided
+        prompt: "A pupil retold the report and mixed in some ideas. Which sentences does the report in Sahih al-Bukhari (number 6014) say?"
+        categories:
+          - { id: in, label: The report says it }
+          - { id: added, label: Added by the retelling }
+        items:
+          - { id: kept, text: Jibril kept urging Prophet Muhammad about the neighbour., category: in, feedback: "Yes. The report says the urging went on." }
+          - { id: well, text: The urging was to treat the neighbour well., category: in, feedback: "Yes. This is what was urged." }
+          - { id: heir, text: Prophet Muhammad thought Jibril would make the neighbour an heir., category: in, feedback: "Yes. This shows how far it went." }
+          - { id: food, text: Jibril told him to take food next door every day., category: added, feedback: "Sharing food can be kind, but this report names no food and no day." }
+          - { id: given, text: Neighbours were then given a share as heirs., category: added, feedback: "The report speaks of what he thought would come. It does not say this happened." }
+        hint: "For each sentence, ask: can I find this in what the report says?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is easy to think, "The report is about neighbours, so anything kind I say about neighbours is part of it." Your idea may be good, but it is still yours. Say first what the report says. Then say, "My own example is..." Listeners can now tell the two apart.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In a made-up class, Bilal must retell the report for younger pupils in two sentences. Which retelling keeps to it?"
+        options:
+          - id: keep
+            text: Jibril kept urging Prophet Muhammad to treat neighbours well. He urged it so much that Prophet Muhammad thought a neighbour would be made an heir.
+            correct: true
+            feedback: "Yes. It keeps who urged whom, what was urged and how far it went."
+          - id: heir
+            text: Jibril kept urging Prophet Muhammad to treat neighbours well. In the end he announced that every neighbour is now one of a person's heirs.
+            feedback: "The first sentence holds. The second turns a thought about what might come into an announcement."
+          - id: once
+            text: Jibril once mentioned to Prophet Muhammad that neighbours matter. Prophet Muhammad then thought it would be polite to greet them.
+            feedback: "This loses the repeated urging and how far it went, and it brings in greeting."
+        reason:
+          prompt: Why is that the careful retelling?
+          options:
+            - { id: matches, text: "Its parts can each be found in the report, and nothing is turned into more than it says.", correct: true, feedback: "Yes. You checked for both loss and addition." }
+            - { id: short, text: "It is short enough for younger pupils, and a short retelling is the one that stays true.", feedback: "A short retelling can still add or lose something. Length does not settle it." }
+            - { id: kind, text: "It encourages kindness to neighbours, so its small details do not need to be checked.", feedback: "A good aim does not make a changed detail part of the report." }
+        unsure: "Compare each retelling with the three things: who, what and how far."
+        hint: "Ask what has been lost and what has been added."
+        retry:
+          prompt: "Another one. A made-up poster says: Aishah narrated that Jibril urged good treatment of neighbours only until they became friends. What is wrong?"
+          options:
+            - { id: end, text: "The report ends the urging with the thought of an heir, and says nothing about friendship.", correct: true, feedback: "Yes. The poster has swapped how far it went for something else." }
+            - { id: name, text: "The report was narrated by someone else, so Aishah should not be named on the poster.", feedback: "Sahih al-Bukhari (number 6014) is narrated by Aishah. Look at the ending instead." }
+            - { id: urge, text: "The report says Jibril spoke of neighbours a single time, so urged is too strong a word.", feedback: "The report says he kept urging." }
+  
+recall:
+  - { id: hd-g07.u5.l17.r1, q: "What does the report in Sahih al-Bukhari (number 6014) say Jibril did, and how far did it go?", a: "He kept urging Prophet Muhammad to treat the neighbour well, until Prophet Muhammad thought Jibril would make the neighbour an heir." }
+  - { id: hd-g07.u5.l17.r2, q: "Who narrated that report?", a: "Aishah." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into three columns: Who urged whom, What was urged, How far it went. Fill them in from memory. Then write one example of your own under the columns and put the words My example in front of it.

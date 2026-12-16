@@ -1,0 +1,248 @@
+id: is-g09.u1
+number: 1
+slug: unit-1
+title: Where guidance comes from
+question: Where do Muslims look for guidance, and in what order?
+intro: |
+  From within mainstream Sunni Islam, you look at what counts as a source of guidance and how it differs from someone's view about it. You meet the Qur'an, the Sunnah, consensus and analogy, and draw a map that shows where a claim comes from.
+lessons: [is-g09.u1.l1, is-g09.u1.l2, is-g09.u1.l3, is-g09.u1.l4]
+likely_error: "Treating a popular opinion as a source of guidance."
+repair: "Ask what text it rests on, which scholars hold it and what reasoning connects them. How many people agree does not answer any of the three."
+summary_points:
+  - "A source is what a teaching is taken from. An opinion is what someone thinks, including about what the source means."
+  - "Sunni Muslims turn to the Qur'an and the Sunnah. The Sunnah here means what came from Prophet Muhammad in words, actions or tacit approval."
+  - "Consensus is the agreement of all the qualified scholars of a time on a religious matter. A survey of opinion is something else."
+  - "Analogy carries the ruling of an old case to a new one through a shared cause, called the 'illah, which qualified scholars identify. Most scholars accepted analogy; the Zahiri school did not."
+key_visual: is-g09-u1-four-sources
+handout:
+  title: My source map
+  task: |
+    An invented club asks: "Should we pass on a piece of news before checking it?" Write the question in the middle of a sheet and copy these four cards round it. Card 1: Qur'an 49:6 tells believers that if a wrongdoer brings them news, they should check it, so that they do not harm people in ignorance. Card 2: part of a report (Sahih al-Bukhari 6018, Abu Hurayrah): whoever believes in Allah and the Last Day should say what is good or stay silent. Card 3, our own note, not a scholar's: the verse speaks of news from a wrongdoer, so using it for all news is a further step. Card 4: "Everyone forwards first and checks later."
+
+    Draw an arrow from each card to the question and label it "verse", "report", "our note" or "opinion only". Do not give a ruling. Under the map, write one sentence on what Card 4 cannot show, and one on what the cards leave open.
+  needs: Paper and a pen.
+investigation:
+  id: is-g09.u1.inv
+  title: The source map
+  minutes: 30
+  brief: "An invented study group asks how to treat a new neighbour. Draw a map that shows what each answer rests on, then label every arrow."
+  steps:
+    - id: cards
+      title: Read the four cards
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Four answers have been pinned to an invented noticeboard. The question in the middle reads: "How should we treat a new neighbour?" Work alone, on paper. Nothing is collected or marked.
+        - type: inspect
+          id: file
+          prompt: Open each card and note what it offers as support.
+          clues:
+            - { id: verse, label: Card A, reveal: "Card A cites Qur'an 4:59: believers are to refer their disputes to Allah and the messenger." }
+            - { id: report, label: Card B, reveal: "Card B cites Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah: whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent." }
+            - { id: view, label: Card C, reveal: "\"I think a good neighbour always brings a gift on the first day.\"" }
+            - { id: poll, label: Card D, reveal: "\"Nearly everyone on our invented noticeboard agrees: no gift, no welcome.\"" }
+    - id: map
+      title: Label the arrows
+      minutes: 10
+      blocks:
+        - type: sort
+          id: labels
+          evidence: guided
+          prompt: What kind of support does each card give for the question about a neighbour?
+          categories:
+            - { id: direct, label: A source that speaks to neighbours }
+            - { id: other, label: A source on another point }
+            - { id: view, label: Opinion or popularity only }
+          items:
+            - { id: a, text: "Card A, the verse about disputes", category: other, feedback: "It is a source, but it speaks of disputes. It does not mention neighbours." }
+            - { id: b, text: "Card B, the report about a neighbour", category: direct, feedback: "The report speaks of not harming a neighbour." }
+            - { id: c, text: "Card C, \"I think a gift is expected\"", category: view, feedback: "This is one person's view. It offers no text or reasoning." }
+            - { id: d, text: "Card D, nearly everyone agrees", category: view, feedback: "Agreement is counted, but no text, scholars or reasoning are given." }
+          after: "Your arrows can now say which cards reach the question, and how."
+          hint: "Ask what each card is about, and what it points to for support."
+    - id: write
+      title: Draw and explain
+      minutes: 12
+      blocks:
+        - type: example
+          title: A worked example for another question
+          setup: "Question: \"Should I check news before passing it on?\""
+          moves:
+            - { label: Arrow one, text: "Text: Qur'an 49:6, which tells believers to check news brought by a wrongdoer." }
+            - { label: Arrow two, text: "Opinion only: the group says checking is boring." }
+            - { label: Note, text: "The verse is about a particular kind of bearer of news. Applying it more widely is a further step." }
+        - type: teachback
+          id: explain
+          prompt: "Draw your map. Then write three or four sentences: what the report says, what it does not say about gifts, and what you would ask before believing Card D."
+          model: |
+            Card B reports that a believer should not harm a neighbour. It does not say a gift is required or forbidden. Cards C and D give an opinion and a count of who agrees. Before believing them I would ask what text they rest on, which scholars hold the view and what reasoning links them. For a religious ruling on my own situation I would ask a qualified scholar, and a parent or teacher could help me find one.
+          criteria:
+            - "It reports only what Card B says."
+            - "It says plainly that no card shows a gift is required."
+            - "It asks for a text, scholars or reasoning, not a number of supporters."
+        - type: choice
+          id: popular
+          evidence: independent
+          prompt: "A new card arrives: \"This has been shared everywhere, so put it in the source box.\" What do you do?"
+          options:
+            - id: ask
+              text: Ask what it rests on before giving it any place on the map.
+              correct: true
+              feedback: "Yes. Sharing shows that an idea travels. It does not show which box it belongs in."
+            - id: add
+              text: Add it as a source, since so many have seen it.
+              feedback: "Being seen by many does not make a claim a source."
+            - id: bin
+              text: Throw it out as false, since shared claims are not to be trusted.
+              feedback: "It may be true. Its support still needs to be found."
+          unsure: "What would a card have to show to earn the label \"text\"?"
+          hint: "Look for what the card points to, not how far it has travelled."
+          retry:
+            prompt: "Another card says: \"A well-liked person said it, so it is a source.\" What do you do?"
+            options:
+              - { id: ask, text: "Ask what text, scholars or reasoning the person is relying on.", correct: true, feedback: "Yes. A liked person can still be passing on a bare opinion." }
+              - { id: add, text: "Put it in the source box, because that person is widely trusted.", feedback: "Trust in a person does not show where the idea comes from." }
+              - { id: bin, text: "Refuse to read it, because liking a person tends to mislead.", feedback: "Read it, then check what supports it." }
+  product: "A one-page source map with a labelled arrow from each card and three or four sentences of explanation."
+  self_check:
+    - "Each arrow is labelled with the kind of support it gives."
+    - "I did not let a count of supporters stand in for a source."
+    - "I reported the neighbour report without adding to it."
+    - "I did not decide a question about anyone's own practice."
+  paper: "Copy the four cards onto slips. Arrange them round the question, label each arrow and write your sentences underneath."
+checks:
+  a:
+    id: is-g09.u1.ca
+    title: Check A
+    items:
+      - id: is-g09.u1.ca.1
+        goal: is-g09.u1.o3
+        kind: recall
+        rationale: "Recall of the definition of consensus from lesson 3."
+        type: choice
+        prompt: "In Sunni legal theory, which of these describes consensus?"
+        options:
+          - { id: all, text: "Agreement of all the qualified scholars of a time on a religious matter.", correct: true, feedback: "Yes. It is about the mujtahids, all of them, after the time of Prophet Muhammad." }
+          - { id: most, text: "Agreement of most people in the community on any sort of question.", feedback: "The definition speaks of qualified scholars, of all of them and of a religious matter." }
+          - { id: known, text: "A view that several well-known scholars have each defended well.", feedback: "Several is not all, and fame is not part of the definition." }
+        unsure: "Who must agree, and on what kind of matter?"
+        hint: "Recall who is counted in lesson 3 and how many of them."
+      - id: is-g09.u1.ca.2
+        goal: is-g09.u1.o4
+        kind: meaning
+        rationale: "Meaning of analogy from lesson 4: the shared reason."
+        type: choice
+        prompt: "What has to link the old case and the new one for an analogy to work?"
+        options:
+          - { id: reason, text: "The reason the old ruling rests on.", correct: true, feedback: "Yes. The ruling moves across because the reason for it is present in the new case." }
+          - { id: look, text: "A similar outward appearance.", feedback: "Two things can look alike while the reason is missing from one of them." }
+          - { id: time, text: "That both cases happen at the same time of day.", feedback: "Timing matters only if it is part of the reason for the rule." }
+        unsure: "Why was the old ruling given at all?"
+        hint: "Go back to the worked example and ask which step, if it failed, would stop the whole argument."
+      - id: is-g09.u1.ca.3
+        goal: is-g09.u1.o2
+        kind: source
+        show: "q:59:7"
+        rationale: "Source use from lesson 2: keeping the verse's setting."
+        type: choice
+        prompt: "Read the verse. A speaker says it is only about wealth and says nothing about following the messenger. What is the best reply?"
+        options:
+          - { id: both, text: "It begins with sharing wealth, and also says to take what he gives.", correct: true, feedback: "Yes. Both belong to the verse, and the setting is kept." }
+          - { id: none, text: "Agreed, since the words about taking are not part of this verse.", feedback: "Read the verse again: it includes that instruction." }
+          - { id: all, text: "It does not speak of wealth, and concerns following him instead.", feedback: "Its opening speaks about wealth and who it is for." }
+        unsure: "Read the verse in two halves. What does each half speak about?"
+        hint: "Ask what the opening of the verse is about, then what comes after."
+      - id: is-g09.u1.ca.4
+        goal: is-g09.u1.o1
+        kind: apply
+        rationale: "Application of lesson 1: separating source from comment."
+        type: sort
+        prompt: "An invented card cites Qur'an 2:285 and then draws a lesson about a choir. Sort each of its three points."
+        categories:
+          - { id: src, label: Reports the source }
+          - { id: add, label: Added by the writer }
+        items:
+          - { id: p1, text: "In this verse the believers say they hear and obey.", category: src, feedback: "This stays with the words of the verse." }
+          - { id: p2, text: "So a choir should never change its songs.", category: add, feedback: "The verse mentions no choir or songs." }
+          - { id: p3, text: "Anyone who disagrees with the writer did not listen.", category: add, feedback: "This is the writer's judgement, not the verse." }
+        hint: "Which point could you find in the verse?"
+      - id: is-g09.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: popularity is not a source."
+        type: choice
+        prompt: "An invented app shows a counter: \"50,000 people agree with this view of fasting.\" What should you do with the counter when asking what the religion teaches?"
+        options:
+          - { id: set, text: "Set it aside and look for the text, scholars and reasoning behind the view.", correct: true, feedback: "Yes. The counter shows agreement, not support. For a ruling on your own practice, ask a qualified scholar; a parent or teacher can help you." }
+          - { id: count, text: "Treat it as a consensus, because the number counted is very large.", feedback: "Consensus is about all the qualified scholars, not about how many users clicked." }
+          - { id: flip, text: "Assume the view is false, because popular views tend to be unreliable.", feedback: "Popularity decides neither truth nor falsehood." }
+        unsure: "What could the number tell you, and what could it not?"
+        hint: "Ask what kind of thing can support a teaching."
+  b:
+    id: is-g09.u1.cb
+    title: Check B
+    items:
+      - id: is-g09.u1.cb.1
+        goal: is-g09.u1.o4
+        kind: recall
+        rationale: "Recall of the four parts from lesson 4."
+        type: choice
+        prompt: "Which list gives the four parts of an analogy?"
+        options:
+          - { id: parts, text: "Old case, new case, shared reason, ruling.", correct: true, feedback: "Yes. These are the root, the branch, the cause and the ruling." }
+          - { id: vote, text: "Text, vote, speaker, ruling.", feedback: "A vote and a speaker are not parts of an analogy." }
+          - { id: story, text: "Question, popular answer, new question, result.", feedback: "A popular answer is not one of the parts. What links the two cases?" }
+        unsure: "Think of the library sign and the syrup."
+        hint: "Which four things did you need in the worked example?"
+      - id: is-g09.u1.cb.2
+        goal: is-g09.u1.o3
+        kind: meaning
+        rationale: "Meaning of consensus against a survey, from lesson 3."
+        type: choice
+        prompt: "Why is a survey not the same as consensus?"
+        options:
+          - { id: who, text: "It counts whoever answered, not all the qualified scholars.", correct: true, feedback: "Yes. The question of who is counted comes first." }
+          - { id: small, text: "It simply needs many more people to answer before it becomes one.", feedback: "Adding people who are not mujtahids does not change what is counted." }
+          - { id: digital, text: "Answers that are collected on a screen cannot be counted.", feedback: "The screen is not the problem. Who is asked and what the agreement rests on are." }
+        unsure: "Who does the definition count?"
+        hint: "Look at who takes part in each."
+      - id: is-g09.u1.cb.3
+        goal: is-g09.u1.o1
+        kind: source
+        show: "q:4:59"
+        rationale: "Source use from lesson 1: what the verse says and what is added."
+        type: choice
+        prompt: "Read the verse. Which sentence stays with what it says?"
+        options:
+          - { id: refer, text: "Believers who dispute are to refer the matter to Allah and the messenger.", correct: true, feedback: "Yes. This follows the words of the verse." }
+          - { id: majority, text: "Believers who dispute are to follow whatever most of them would prefer.", feedback: "The verse does not mention counting preferences." }
+          - { id: silent, text: "Believers should not get into disputes about anything.", feedback: "The verse speaks of what to do if a dispute happens." }
+        unsure: "Find the word \"dispute\" in the verse and read what follows."
+        hint: "Which sentence could you point to line by line?"
+      - id: is-g09.u1.cb.4
+        goal: is-g09.u1.o2
+        kind: apply
+        rationale: "Application of lesson 2: two uses of one word."
+        type: choice
+        prompt: "An invented flyer says: \"Scholars derive rulings from the Sunnah.\" How is the word used?"
+        options:
+          - { id: source, text: "For what came from Prophet Muhammad, as a source.", correct: true, feedback: "Yes. Rulings are being taken from it." }
+          - { id: grade, text: "For an act that is asked for but not binding.", feedback: "That is the grade use. Here the word names what rulings come from." }
+          - { id: custom, text: "For whatever the people of one town usually do.", feedback: "Local custom is not either of the two uses in the lesson." }
+        unsure: "Is the sentence about where rulings come from, or how strongly an act is asked?"
+        hint: "Look at what the scholars are doing with it."
+      - id: is-g09.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "In an invented club, a member says: \"Our most popular member believes it, and everyone agrees, so it is what our religion teaches.\" What is missing?"
+        options:
+          - { id: support, text: "The text, scholars and reasoning the view rests on.", correct: true, feedback: "Yes. Popularity tells you about the club, not about the basis." }
+          - { id: more, text: "A few more members who agree with him.", feedback: "More of the same kind of agreement adds nothing to the basis." }
+          - { id: senior, text: "A vote taken by the oldest members of the club.", feedback: "Age in a club does not supply a text or a qualified argument." }
+        unsure: "If the popular member changed their mind, what would the claim rest on?"
+        hint: "Ask what would still be there without the popularity."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }

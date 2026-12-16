@@ -350,6 +350,26 @@ any of it.
   consent; the witness rules of 2:282.
 - **Safety and practical advice** (lamps, weighing, secrets, money threats) is general care, not from a source.
 
+## Islamic History 6 (`ih-g06`), 16 December 2026: for a historian
+
+Every date, place and event rests on the museum's records (`w:museum-records`), which no historian has checked.
+Look first at: the succession lessons (25 to 28) and the statement of the Shi'i view; Abraha and the Elephant year;
+the pledges of al-Aqaba and the stages of the Hijrah; the terms of al-Hudaybiyyah; the Ayla and Najran payments;
+the early kingdoms' dates. Records found wrong or doubtful while writing, to be corrected in the museum's own data:
+the coordinates of `place/majanna` (they fall in Tunisia) and of `place/al-aqaba` (the Jordanian city); Hijrah
+arrival dates that disagree; Umar's month of death; the calendar decision's year; Himyar's capital; the Ghassanid
+seat; the wording of the Ghadir Khumm record's sources and its machine-translated English.
+## Hadith 7 (`hd-g07`), 16 December 2026: for a scholar or teacher
+
+No person has checked any of these.
+
+- **Al-Bukhari 2463:** reading the Arabic word as timber, and no ruling given on whether allowing it is a duty.
+- **6016 and 6017:** how the course reads "does not believe" and the direction of the small gift.
+- **Collections (Unit 3):** dates, arrangement and the Six Books, taken from the museum's records.
+- **4:36, 60:8, 41:34, 24:27-28:** the applications to neighbours, and the line on enslavement citing 90:13.
+- **Definitions:** Companion, weak report, the chain of al-Bukhari 1.
+- **Safeguarding:** visits, gifts, food and emergencies in Units 6 and 7.
+
 ## Islamic Studies 11 (`is-g11`), 16 December 2026
 
 Written by AI workers (Claude Sonnet 5.5). Nothing below is word for word in a cited source; no person has checked
