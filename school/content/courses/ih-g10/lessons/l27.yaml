@@ -1,0 +1,153 @@
+id: ih-g10.u7.l27
+unit: ih-g10.u7
+number: 27
+slug: women-as-patrons-and-the-evidence
+title: Built by her, or for her?
+question: Which women appear as patrons?
+outcome:
+  id: ih-g10.u7.o3
+  can: state the evidence that a woman was a patron, and tell a work she caused from one made for her
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: patron, term: patron, plain: "the person who causes a work to be made, by ordering it or paying for it" }
+  - { id: commission, term: commission, plain: "to order a work and have others make it" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Two small words
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two invented labels stand side by side. One says, "Built by a queen." The other says, "Built for a queen." Omar thinks they mean the same. His classmate Ines thinks one small word changes the claim.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which label says that the queen was the patron?
+        options:
+          - id: by
+            text: "\"By\" says she caused it; \"for\" may not."
+            correct: true
+            feedback: "That is the difference to watch. \"For\" can mean she asked for it, or that someone else gave it to her."
+          - id: forword
+            text: "\"For\" says she caused it; \"by\" may not."
+            feedback: "Try it with a present. A thing made for you need not be your own order."
+          - id: both
+            text: Both say equally that she caused the work to be made.
+            feedback: "A husband can build for his wife. Then she receives the work but did not order it."
+        unsure: "Think of a cake made for someone. Did that person have to order it?"
+        hint: "Ask who decided that the work should exist."
+
+  - id: read
+    title: Read the evidence
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Each statement here comes from the museum's records, which rest on other works. Read each one for three things: the woman, the work, and who says so. Notice the verb too. Commissioned, built and built for do not say the same.
+
+          Nur Jahan, wife of the Mughal ruler Jahangir: John Brookes writes that she built the tomb of I'timad al-Dawla at Agra for her parents.
+
+          Mihrimah Sultan, daughter of Süleyman: Freely writes that Sinan built her two mosques, and speaks of the second as one she commissioned from him.
+
+          Nurbanu, mother of an Ottoman sultan: Sinan built the Atik Valide mosque complex for her, and its dedicatory inscription dates it.
+
+          Humayun's tomb at Delhi: the Encyclopaedia of Islam says his widow *commissioned* it. Which widow? Brookes says Hamida Banu Begum supervised the building. Another historian, R. Nath, says Bega Begum built it.
+      - type: gloss
+        term: patron
+      - type: gloss
+        term: commission
+      - type: more
+        title: How strong is each case?
+        source: "w:museum-records"
+        text: |
+          The same records say Sinan built a mosque complex for Hürrem, wife of Süleyman. What is read here does not say whether she ordered or paid for it, so this lesson does not count it as proof that she was the patron. The inscription of the Atik Valide is reported for its dates; its wording is not given here.
+      - type: example
+        title: A worked example
+        setup: "Claim: \"Nur Jahan was a patron of building.\""
+        moves:
+          - { label: Name the work, text: "The tomb of I'timad al-Dawla at Agra, for her parents." }
+          - { label: Name the evidence, text: "Brookes writes that she built it, as reported in the museum's record." }
+          - { label: Keep the limit, text: "A ruler's wife did not lay the stones. \"Built\" here means she caused it to be built." }
+
+  - id: try
+    title: Check three claims
+    minutes: 4
+    blocks:
+      - type: case
+        id: claims
+        evidence: guided
+        prompt: You must choose one claim for a display. Open each and test it.
+        note: Every branch leads to a way of writing it better.
+        branches:
+          - id: hurrem
+            label: "\"Hürrem paid for a mosque complex.\""
+            outcome: "The reading says the complex was built for her. It does not say who paid."
+          - id: humayun
+            label: "\"A widow of Humayun commissioned his tomb.\""
+            outcome: "The Encyclopaedia of Islam says this. The name of the widow differs between accounts, so name the difference if you name her."
+          - id: mihrimah
+            label: "\"Mihrimah commissioned a mosque from Sinan.\""
+            outcome: "Freely speaks of the mosque she commissioned from him. You can write this and say that Freely is your source."
+
+  - id: repair
+    title: Disagreement is a finding
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          When accounts name different women, do not pick the one you like and hide the other. "Commissioned by Humayun's widow; accounts differ on which widow had the main part" is a stronger sentence than a confident single name.
+
+  - id: somewhere
+    title: A bridge and a bathhouse
+    minutes: 4
+    blocks:
+      - type: choice
+        id: evidence
+        evidence: independent
+        prompt: You want to show that an invented woman, Safiya, was the patron of a bridge. Which evidence helps most?
+        options:
+          - id: order
+            text: A dated account book showing she ordered it and paid the builders.
+            correct: true
+            feedback: "Yes. It speaks of her order and her money, which is what patronage is."
+          - id: name
+            text: A later custom of calling the bridge by her name when people cross.
+            feedback: "A name can honour someone who did not cause the work."
+          - id: poem
+            text: A poem written for her that praises how fine the new bridge looks.
+            feedback: "It links her to the bridge, but does not say who ordered or paid."
+        reason:
+          prompt: What is that evidence about?
+          options:
+            - id: cause
+              text: Who caused the work to be made.
+              correct: true
+              feedback: "That is the question patronage asks."
+            - id: fame
+              text: Who became well known afterwards.
+              feedback: "Fame can grow for many reasons."
+        retry:
+          prompt: For an invented bathhouse linked to a woman called Mariam, which would best show she was its patron?
+          options:
+            - { id: deed, text: "A foundation record saying she ordered it and gave the money.", correct: true, feedback: "Yes. It names her decision and her payment." }
+            - { id: gift, text: "A letter saying her brother built the bathhouse as a gift for her.", feedback: "That makes her the receiver. It points to her brother as patron." }
+            - { id: street, text: "A street beside the bathhouse that people later called after her.", feedback: "A street name does not show who ordered the building." }
+        unsure: "Which item tells you about a decision or a payment?"
+        hint: "For each item, finish the sentence: this shows that she..."
+
+recall:
+  - id: ih-g10.u7.l27.r1
+    q: "What does Brookes, as the museum's record reports him, say Nur Jahan built?"
+    a: "The tomb of I'timad al-Dawla at Agra, for her parents."
+  - id: ih-g10.u7.l27.r2
+    q: "What do accounts agree on, and differ on, about Humayun's tomb?"
+    a: "The Encyclopaedia of Islam says his widow commissioned it. Accounts differ on which widow: Brookes names Hamida Banu Begum as supervising, Nath says Bega Begum built it."
+
+paper:
+  title: Evidence for one patron
+  text: |
+    Choose Nur Jahan, Mihrimah or Nurbanu. Write three lines: the work, the evidence, and one thing the evidence does not show. Check: does your second line name a source, and does your first say whether the work was by her or for her?

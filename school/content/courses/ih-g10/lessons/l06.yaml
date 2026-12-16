@@ -1,0 +1,153 @@
+id: ih-g10.u2.l6
+unit: ih-g10.u2
+number: 6
+slug: safavids-and-ardabil
+title: From a Sufi order to a state
+question: Who were the Safavids?
+outcome:
+  id: ih-g10.u2.o2
+  can: describe how the Safavid state was founded and name its Twelver Shi'i identity respectfully
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: sufiorder
+  term: Sufi order
+  plain: a group of Muslims who follow a teacher in a shared path of devotion
+- id: twelver
+  term: Twelver Shi'i
+  plain: Shi'i Muslims who follow a line of twelve Imams, beginning with Ali ibn Abi Talib
+- id: imam
+  term: Imam
+  plain: for Shi'i Muslims, a leader of the community in the line that followed Prophet Muhammad
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: A name in a title
+  minutes: 3
+  blocks:
+  - type: story
+    text: The Safavids take their name from a teacher, Shaykh Safi al-Din of Ardabil. About two hundred years after he took the leadership of his order, his family ruled a state.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which way of starting a state does this suggest?
+    options:
+    - id: follow
+      text: A religious following grew, and later its leaders gained rule.
+      correct: true
+      feedback: Yes. That is the outline the lesson will test.
+    - id: vote
+      text: The people of one city held a vote and chose a shaykh.
+      feedback: Nothing in the story mentions a vote or a single city's choice.
+    - id: gift
+      text: An older empire handed a ready-made state to the family.
+      feedback: The story speaks of an order and later rule, not of a gift.
+    unsure: What did Safi al-Din lead at first?
+    hint: 'Notice what came first: a teacher or a crown.'
+- id: read
+  title: Ardabil, Tabriz, Isfahan
+  minutes: 9
+  blocks:
+  - type: text
+    text: In 1301 Safi al-Din took the leadership of a local *Sufi order* at Ardabil. It grew into a religious movement. In the fifteenth century later heads of the order also sought worldly power.
+  - type: gloss
+    term: sufiorder
+  - type: text
+    text: In 1501 the young Isma'il, barely fourteen, entered Tabriz. The Encyclopaedia of Islam says the Friday sermon was read there in the name of the Twelve Imams. He declared *Twelver Shi'i* Islam the official religion of the state.
+  - type: gloss
+    term: twelver
+  - type: gloss
+    term: imam
+  - type: text
+    text: Twelver Shi'i Muslims hold that the line of Imams runs from Ali ibn Abi Talib to Muhammad ibn al-Hasan, the Mahdi, and that the twelfth Imam is hidden from sight. Sunni Muslims do not share this belief about the Imamate. This lesson reports it as its followers hold it, and gives no verdict.
+  - type: example
+    title: Say it respectfully
+    setup: A pupil first wrote a sentence with a judging word in it.
+    moves:
+    - label: Draft
+      text: '"The Safavids pushed a strange faith on everyone."'
+    - label: Problem
+      text: '"Strange" is a verdict, and "everyone" claims more than we know.'
+    - label: Revision
+      text: '"In 1501 Isma''il declared Twelver Shi''i Islam the official religion of his state."'
+  - type: text
+    text: Later, in 1598, Shah Abbas I moved the capital to Isfahan and laid out a new city round a great square. The Safavids ruled as sovereigns until 1722, and in name only until 1736.
+  - type: text
+    text: Describe a tradition as its followers would recognise it. Name it, say what they hold, and keep your own judgement out. You can still say plainly that other Muslims believe otherwise.
+  - type: more
+    title: Where this comes from
+    text: The museum's record of the Safavid state follows the Encyclopaedia of Islam. Its notes on the twelve Imams rest on al-Sallabi and Ahmad Amin, Sunni writers who report Shi'i belief and answer it. Those records are drafts.
+    source: w:museum-records
+- id: try
+  title: Founding steps
+  minutes: 5
+  blocks:
+  - type: order
+    id: steps
+    evidence: guided
+    prompt: Put these steps in order, earliest first.
+    items:
+    - id: o
+      text: Safi al-Din takes the leadership of an order at Ardabil (1301).
+    - id: p
+      text: Later heads of the order seek worldly power (fifteenth century).
+    - id: t
+      text: Isma'il enters Tabriz (1501).
+    - id: i
+      text: Abbas I moves the capital to Isfahan (1598).
+    orders:
+    - - o
+      - p
+      - t
+      - i
+    why: 1301, then the 1400s, then 1501, then 1598.
+    hint: The fifteenth century means the years 1401 to 1500.
+- id: new
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A made-up museum card must name the Safavid state's religion. Which wording is best?
+    options:
+    - id: official
+      text: Twelver Shi'i Islam was its official religion.
+      correct: true
+      feedback: Yes. It names the tradition plainly and judges nothing.
+    - id: other
+      text: It held a different religion from Islam.
+      feedback: Twelver Shi'i Muslims are Muslims. The sentence is untrue.
+    - id: error
+      text: It officially followed the mistaken form of Islam.
+      feedback: This gives a verdict, which a museum card here should not do.
+    unsure: Would a follower of the tradition recognise the wording?
+    hint: Name the tradition and leave out judging words.
+    retry:
+      prompt: A second card must say how the state began. Which is safest?
+      options:
+      - id: order
+        text: A family that led a Sufi order later founded a state.
+        correct: true
+        feedback: Yes. It matches the outline without adding motives.
+      - id: money
+        text: A family wanted only riches and so founded a state.
+        feedback: This states a motive that the lesson gives no evidence for.
+      - id: day
+        text: The whole state was made complete on a single day.
+        feedback: A state grows over time. 1501 is a starting point, not the whole work.
+recall:
+- id: ih-g10.u2.l6.r1
+  q: How did the Safavid family come to rule?
+  a: It led a Sufi order at Ardabil, whose later heads sought power. Isma'il entered Tabriz in 1501 and founded the state.
+- id: ih-g10.u2.l6.r2
+  q: What did Isma'il declare?
+  a: That Twelver Shi'i Islam was the official religion of the state.
+paper:
+  title: Without a screen
+  text: 'Draw four boxes joined by arrows: Ardabil order (1301), heads seek power (1400s), Tabriz (1501), Isfahan (1598). Write one plain sentence about the state''s religion that a Twelver Shi''i Muslim could accept as a fair description.'

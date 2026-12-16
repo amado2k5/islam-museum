@@ -1,0 +1,132 @@
+id: ih-g10.u4.l16
+unit: ih-g10.u4
+number: 16
+slug: what-we-know-of-lutfallah
+title: A small mosque and large gaps
+question: What makes the Shaykh Lutfallah mosque different?
+outcome:
+  id: ih-g10.u4.o16
+  can: say what the record reports about the Shaykh Lutfallah Mosque and what it does not settle
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: congregational, term: congregational mosque, plain: "a mosque where a town's people gather together, especially for the Friday prayer" }
+  - { id: gap, term: gap, plain: "something a set of records does not tell us" }
+sources: ["q:17:36", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Something is missing
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yusuf, an invented student, hears that one mosque on Isfahan's great square has a dome but no minaret. "Then someone forgot to finish it," he says.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What else could explain a mosque without a minaret?
+        options:
+          - { id: use, text: "It may have been meant for a different use from a town mosque.", correct: true, feedback: "Keep this guess and compare it with what the record says about its use." }
+          - { id: fell, text: "Its minaret must certainly have fallen down at a later time.", feedback: "It is possible for towers to fall, but certainly is too strong without evidence." }
+          - { id: money, text: "The money must certainly have run out before the tower was made.", feedback: "That is a story with no evidence yet. Read on." }
+        unsure: "Do all mosques need to serve the same crowd in the same way?"
+        hint: "Think about who a building was for."
+
+  - id: read
+    title: Read what is reported
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          The museum's short record of the Shaykh Lutfallah Mosque says Shah Abbas had it built in Isfahan and gives the year 1619. It is small, has a dome and no minaret, and the colours of the dome change with the daylight. A tunnel-like entrance leads the visitor from the square to the space under the dome.
+
+          The record says it was a private royal prayer hall and not a *congregational mosque*. It also says historians regard it as the most delicate Safavid architecture, but it does not name those historians. The record is a draft, and its only source is Wikidata, an open database that anyone can edit.
+      - type: gloss
+        term: congregational
+      - type: gloss
+        term: gap
+      - type: text
+        text: |
+          A second record gives a different date. The museum's page on Isfahan, citing the Encyclopaedia of Islam, says this mosque was begun in 1603. The two need not clash: 1619 may mark a later point, such as completion. But the short record does not say what its year marks, so that is a guess.
+
+          The records used here name no architect and no craftworker for it. That is a *gap*, not proof that nobody signed the work.
+      - type: source
+        ref: "q:17:36"
+        teach_heading: A habit for claims
+        teach: |
+          This verse tells a person not to follow what they have no knowledge of. It adds that hearing, sight and the heart will each be asked about.
+        applies: |
+          This course takes a habit from it: check before claiming, and say when you do not know. The verse is not about dating buildings.
+      - type: more
+        title: Where this comes from
+        text: "The description is from the museum's record of the Shaykh Lutfallah Mosque, which cites Wikidata. The date 1603 is from its record of Isfahan, which cites the Encyclopaedia of Islam. The school did not open either source."
+        source: "w:museum-records"
+      - type: example
+        title: A worked example
+        setup: "Handle the two dates."
+        moves:
+          - { label: What one record says, text: "Begun in 1603." }
+          - { label: What the other says, text: "1619, with no word on what happened then." }
+          - { label: My note, text: "Begun 1603 according to one record; the other dates it 1619 without saying what the year marks." }
+
+  - id: try
+    title: Known or not
+    minutes: 5
+    blocks:
+      - type: sort
+        id: known
+        evidence: guided
+        prompt: Sort each sentence by what the records in this lesson give you.
+        categories:
+          - { id: said, label: "A record reports it" }
+          - { id: not, label: "Not settled by these records" }
+        items:
+          - { id: minaret, text: "The mosque has no minaret.", category: said, feedback: "The short record says so." }
+          - { id: private, text: "It was a private royal prayer hall.", category: said, feedback: "The short record says so. It is a report from a weak source, and you can say that." }
+          - { id: why, text: "The exact reason no minaret was built.", category: not, feedback: "The private use may be related, but no record used here states the reason." }
+          - { id: arch, text: "The name of its architect.", category: not, feedback: "These records name none." }
+          - { id: begun, text: "One record says it was begun in 1603.", category: said, feedback: "This is reported, with its source." }
+          - { id: side, text: "Which side of the square it stands on.", category: not, feedback: "The records used here do not say." }
+        hint: "Look for the sentence in the reading that says it. If you find none, it is not settled here."
+      - type: choice
+        id: strong
+        evidence: guided
+        prompt: Which is the fairest sentence about its quality?
+        options:
+          - { id: held, text: "A museum record says historians call it very delicate, but names none.", correct: true, feedback: "Yes. It reports the judgement and shows how weak its holder is." }
+          - { id: fact, text: "It is the most delicate building that the Safavids ever made.", feedback: "That states a judgement as a fact, with no holder." }
+          - { id: deny, text: "No historian has ever praised this building for its delicacy.", feedback: "Not naming them is different from there being none." }
+        unsure: "Who is said to hold the opinion, and can you name them?"
+        hint: "A judgement needs a holder, even if the holder is vague."
+
+  - id: transfer
+    title: A new puzzle
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented list says a small chapel was \"begun 1402\". A short note elsewhere gives it only \"1415\". What should your card say?"
+        options:
+          - { id: both, text: "Begun 1402; a note also gives 1415 without saying what it marks.", correct: true, feedback: "Yes. It keeps both and says what is not known." }
+          - { id: done, text: "Begun 1402 and completed 1415, as the two records clearly show.", feedback: "Completion is one possible meaning of 1415, but the note does not say it." }
+          - { id: pick, text: "Built in 1415, since the later year is the one that must be correct.", feedback: "A later year is not automatically right, and it may mark something else." }
+        unsure: "Does the note say what happened in 1415?"
+        hint: "Ask what each year is attached to."
+        retry:
+          prompt: "Another one. An invented database says a well was \"1700\". A carved stone on the well says it was repaired in 1700. What should your card say?"
+          options:
+            - { id: repair, text: "The stone records a repair in 1700, so the well is older than that repair.", correct: true, feedback: "Yes. A thing must exist before it can be repaired." }
+            - { id: made, text: "The well was first made in 1700, as the database and the stone agree.", feedback: "The stone speaks of repair, which is not first building." }
+            - { id: none, text: "Nothing at all is known, since a database can be edited by anyone.", feedback: "The stone is separate evidence and tells you about a repair." }
+
+recall:
+  - { id: ih-g10.u4.l16.r1, q: "What does the short record report that makes this mosque different?", a: "It is small, has no minaret, and was a private royal prayer hall rather than a congregational mosque." }
+  - { id: ih-g10.u4.l16.r2, q: "Which two years do the records give, and what do they mark?", a: "1603, when one record says it was begun, and 1619, which the other gives without saying what it marks." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a page into two columns, "reported" and "not settled here". Under the first write: no minaret; private royal prayer hall; begun 1603 (one record); year 1619 (another record). Under the second write three things you would like to know. Beside each reported point, mark whether it comes from the short record or the Isfahan record.

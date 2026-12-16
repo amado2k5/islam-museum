@@ -1,0 +1,238 @@
+id: ih-g10.u5
+number: 5
+slug: unit-5
+title: Buildings that remember and rule
+question: How did Mughal patrons remember and rule through buildings?
+intro: |
+  A tomb keeps a person in memory. A fort and a capital house a ruler's power. In this unit you look at Humayun's tomb, Fatehpur Sikri, Agra Fort, Akbar's tomb and the Taj Mahal, and keep apart what is reported, what writers dispute and what the records do not say.
+lessons: [ih-g10.u5.l17, ih-g10.u5.l18, ih-g10.u5.l19, ih-g10.u5.l20]
+likely_error: "Thinking every famous building has one patron and one date that all sources agree on."
+repair: "Keep each date with what it describes and who says it. Where writers differ, show both; where a source is silent, say so."
+summary_points:
+  - "Humayun's tomb was commissioned by his widow; writers differ on which widow and on the dates."
+  - "Akbar moved his capital to Sikri after his son's birth and left it by 1585; the reasons for leaving are only offered."
+  - "Shah Jahan replaced many of Akbar's red buildings at Agra Fort with marble ones; these records name no change by him at Akbar's tomb."
+  - "The Taj Mahal's inscriptions and histories give different dates for different stages, and the architect is not fully settled."
+key_visual: ih-g10-u5-mughal-dates
+handout:
+  title: A dated fact file
+  task: |
+    Choose one of the four works. Write four entries, each with a date or "date not given", a claim, who says it, and how sure you are: stated on stone, reported, disputed or not said. End with one sentence on what your sources cannot tell you.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g10.u5.inv
+  title: The Humayun tomb fact file
+  minutes: 30
+  brief: "Turn a set of clues about Humayun's tomb into a short dated fact file that keeps disputes and gaps visible."
+  steps:
+    - id: clues
+      title: Read the clue cards
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            These cards come from the museum's record of Humayun's Tomb, which names works including the Encyclopaedia of Islam, John Brookes and R. Nath. The school did not open them.
+        - type: inspect
+          id: cards
+          prompt: Open each card and read it slowly.
+          clues:
+            - { id: brookes, label: "Card A · Brookes", reveal: "Hamida Banu Begum, a widow of Humayun, supervised the work, begun around 1560 and completed in 1573. Elsewhere in the same book: 1564." }
+            - { id: nath, label: "Card B · Nath", reveal: "Haji Begum, Humayun's chief queen, built it, beginning about 1558. Nath dates it about 1558 to 1570." }
+            - { id: eoi, label: "Card C · Encyclopaedia", reveal: "Humayun's widow commissioned it and employed the Persian architect Ghiyath. Foundations: 1568 to 1569 by one account, 1565 by another." }
+            - { id: plan, label: "Card D · the building", reveal: "A square garden enclosure 340 metres on a side; a double dome; red sandstone with white and coloured marble." }
+            - { id: graves, label: "Card E · the graves", reveal: "Nath says neither of Humayun's tombstones is dated." }
+    - id: sort
+      title: Shared, disputed or missing
+      minutes: 7
+      blocks:
+        - type: sort
+          id: status
+          evidence: guided
+          prompt: Sort each question using only the cards.
+          categories:
+            - { id: shared, label: "The cards agree" }
+            - { id: differ, label: "The cards differ" }
+            - { id: none, label: "The cards give nothing" }
+          items:
+            - { id: s1, text: "Was a widow or queen of Humayun behind the tomb?", category: shared, feedback: "Cards A, B and C all name a woman of his household." }
+            - { id: s2, text: "In what year did work begin?", category: differ, feedback: "About 1558, around 1560, 1565 and 1568 to 1569 all appear." }
+            - { id: s3, text: "What did the work cost?", category: none, feedback: "No card gives a cost." }
+            - { id: s4, text: "What stone is it built of?", category: shared, feedback: "Card D says red sandstone with marble, and no card disagrees." }
+            - { id: s5, text: "Who exactly was the patron?", category: differ, feedback: "Card A names Hamida Banu Begum and card B names Haji Begum." }
+          hint: "Compare the cards one question at a time."
+    - id: write
+      title: Write the file
+      minutes: 16
+      blocks:
+        - type: example
+          title: A worked entry
+          setup: "An entry for the garden:"
+          moves:
+            - { label: Claim, text: "The tomb stands in a square garden 340 metres on a side." }
+            - { label: Who says, text: "The Encyclopaedia of Islam, as the museum reports it (card D)." }
+            - { label: How sure, text: "Stated, with no disagreement on the cards." }
+        - type: teachback
+          id: file
+          prompt: "Now write four entries: patron, start date, design and one gap. For each, give who says it and how sure you are."
+          model: |
+            Patron: a widow or queen of Humayun; Brookes names Hamida Banu Begum, Nath Haji Begum (disputed). Start: between about 1558 and 1569 (disputed). Design: chaharbagh garden, double dome, red sandstone and marble (stated). Gap: the cards give no cost.
+          criteria:
+            - "Each entry names who says it."
+            - "Disagreements are shown, not averaged."
+            - "At least one gap is written down."
+        - type: choice
+          id: card-check
+          evidence: independent
+          prompt: "A new card arrives, with no source named: \"The tomb was finished in 1600.\" What do you do with it?"
+          options:
+            - { id: hold, text: "Note it as an unsupported claim, kept apart from the dated entries.", correct: true, feedback: "Yes. A claim without a source cannot replace dated accounts." }
+            - { id: add, text: "Add 1600 as a fifth finishing date with equal weight.", feedback: "It has no source, so it cannot sit beside the others as equal." }
+            - { id: swap, text: "Replace the earlier years, since it is the newest card.", feedback: "Arriving later does not make a claim stronger." }
+          unsure: "Who says it, and how would they know?"
+          hint: "Ask what stands behind the card."
+          retry:
+            prompt: "Another one. A sign with no source says the tomb cost a million coins. Where does it go?"
+            options:
+              - { id: apart, text: "Among unsupported claims, outside the file's facts.", correct: true, feedback: "Yes. No source, no entry as fact." }
+              - { id: fact, text: "Under cost, since no other card gives one.", feedback: "A gap is not filled by an unsupported number." }
+              - { id: round, text: "Under cost, written as about a million.", feedback: "Writing \"about\" does not add a source." }
+  product: "A dated fact file with four entries, each with a speaker and a level of certainty."
+  self_check:
+    - "Every entry says who states it."
+    - "Where cards differ, I show the difference."
+    - "I wrote at least one gap."
+    - "I did not use a claim with no source as a fact."
+  paper: "Copy the five cards onto paper slips, sort them, and write the four entries underneath."
+checks:
+  a:
+    id: ih-g10.u5.ca
+    title: Check A
+    items:
+      - id: ih-g10.u5.ca.1
+        goal: ih-g10.u5.o17
+        kind: recall
+        rationale: "Recall of the patron of Humayun's tomb and the dispute, from lesson 17."
+        type: choice
+        prompt: "Who had Humayun's tomb built?"
+        options:
+          - { id: widow, text: "His widow; writers differ on which woman.", correct: true, feedback: "Yes. Brookes and Nath name different women." }
+          - { id: self, text: "Humayun himself, before he died.", feedback: "The record says it was built after him, by his widow." }
+          - { id: taj, text: "Shah Jahan, for his wife Mumtaz Mahal.", feedback: "That is the Taj Mahal." }
+        unsure: "Was the man remembered also the one who ordered the work?"
+        hint: "Ask who lived on to order it."
+      - id: ih-g10.u5.ca.2
+        goal: ih-g10.u5.o18
+        kind: meaning
+        rationale: "Meaning of a reported reason, from lesson 18."
+        type: choice
+        prompt: "A record says \"it is said that the dam gave way\". What does that phrase tell you?"
+        options:
+          - { id: report, text: "The writer passes on a report and does not confirm it.", correct: true, feedback: "Yes. It marks what people have said." }
+          - { id: proof, text: "The writer has checked the dam and is sure of it.", feedback: "Checking would be stated plainly." }
+          - { id: untrue, text: "The writer knows the dam story is not true.", feedback: "A report can be true or false; the phrase settles neither." }
+        unsure: "Who is doing the saying?"
+        hint: "Ask whether the writer takes the claim on as their own."
+      - id: ih-g10.u5.ca.3
+        goal: ih-g10.u5.o20
+        kind: source
+        show: "q:17:36"
+        rationale: "The course's habit of claiming only what evidence supports, applied to the Taj dates of lesson 20."
+        type: choice
+        prompt: "This course takes from the verse a habit: claim only what you have grounds for. Inscriptions give 1638 to 1639 for the main mausoleum. Which sentence fits?"
+        options:
+          - { id: main, text: "Inscriptions date the main mausoleum to 1638 to 1639.", correct: true, feedback: "Yes. It says what is supported, about the part it covers." }
+          - { id: all, text: "Every part of the complex was done by 1638 to 1639.", feedback: "The inscriptions speak of the main mausoleum, not every part." }
+          - { id: none, text: "No date at all can be known for this building.", feedback: "There are dates on the stone. Saying nothing is known goes too far the other way." }
+        unsure: "Which part of the building do the inscriptions describe?"
+        hint: "Match the claim to the thing the source speaks of."
+      - id: ih-g10.u5.ca.4
+        goal: ih-g10.u5.o19
+        kind: apply
+        rationale: "Applying lesson 19's rule about silent records to a new case."
+        type: choice
+        prompt: "A fictional note says a later ruler added a gate to a market. It says nothing about the palace nearby. What can you say?"
+        options:
+          - { id: gate, text: "He added a gate to the market; the note is silent on the palace.", correct: true, feedback: "Yes. One claim and one gap." }
+          - { id: both, text: "He added a gate to the market and improved the palace too.", feedback: "The note says nothing about the palace." }
+          - { id: left, text: "He added a gate to the market and left the palace untouched.", feedback: "Silence does not show that nothing was done." }
+        unsure: "What does the note say about each building?"
+        hint: "Handle the two places one at a time."
+      - id: ih-g10.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error of one agreed patron and date."
+        type: choice
+        prompt: "Two fictional books name different builders for a bridge: one the governor's mother, the other his aunt. What should your note say?"
+        options:
+          - { id: both, text: "A woman of the governor's family; the books differ on which.", correct: true, feedback: "Yes. It keeps what is shared and shows the difference." }
+          - { id: first, text: "The governor's mother, since that book was found first.", feedback: "The order you found the books is not evidence." }
+          - { id: nobody, text: "Nobody knows anything about who paid for the bridge.", feedback: "Both books point to a woman of the family." }
+        unsure: "What do the two books agree on?"
+        hint: "Find the overlap before the disagreement."
+  b:
+    id: ih-g10.u5.cb
+    title: Check B
+    items:
+      - id: ih-g10.u5.cb.1
+        goal: ih-g10.u5.o18
+        kind: recall
+        rationale: "Recall of why Akbar moved to Sikri, from lesson 18."
+        type: choice
+        prompt: "According to Brookes, why did Akbar move his capital to Sikri?"
+        options:
+          - { id: birth, text: "To celebrate the birth of his son Salim.", correct: true, feedback: "Yes. Salim was born in 1569." }
+          - { id: water, text: "To find a better water supply for the court.", feedback: "Water appears among reasons given for leaving, not for going." }
+          - { id: war, text: "To have a stronger fort in a time of war.", feedback: "The record names no war as the reason." }
+        unsure: "Think of the visit to Shaykh Salim."
+        hint: "Ask what happened in Akbar's family before work began."
+      - id: ih-g10.u5.cb.2
+        goal: ih-g10.u5.o19
+        kind: meaning
+        rationale: "Meaning of a gap in the record, from lesson 19."
+        type: choice
+        prompt: "The records used here name no change by Shah Jahan to Akbar's tomb. What does that mean?"
+        options:
+          - { id: gap, text: "These records do not report one; they cannot prove there was none.", correct: true, feedback: "Yes. It is a statement about the records." }
+          - { id: none, text: "It is now proven that he changed nothing there at all.", feedback: "Silence is not proof." }
+          - { id: hid, text: "He must have changed it and then had the fact hidden.", feedback: "Nothing suggests hiding. That invents a story." }
+        unsure: "Is it a statement about the building or about the records?"
+        hint: "Ask what silence can show."
+      - id: ih-g10.u5.cb.3
+        goal: ih-g10.u5.o20
+        kind: source
+        show: "q:17:36"
+        rationale: "The course's habit of claiming only what evidence supports, applied to the architect question of lesson 20."
+        type: choice
+        prompt: "This course takes from the verse a habit: claim only what you have grounds for. Several names are linked to the Taj, and the question is not fully settled. Which fits?"
+        options:
+          - { id: open, text: "Several people are linked to it; the architect is not fully settled.", correct: true, feedback: "Yes. It says as much as is known." }
+          - { id: one, text: "One named man designed it alone, and this is certain.", feedback: "That is more certain than the evidence." }
+          - { id: nobody, text: "No architect or other designer worked on it at all.", feedback: "Names are linked to the work." }
+        unsure: "How firm is the source itself?"
+        hint: "Do not be surer than your source."
+      - id: ih-g10.u5.cb.4
+        goal: ih-g10.u5.o17
+        kind: apply
+        rationale: "Applying the patron and design idea of lesson 17 to a new case."
+        type: choice
+        prompt: "A fictional record says a widow ordered a tomb, and an architect planned a square garden round it. Which card is right?"
+        options:
+          - { id: roles, text: "Patron: the widow. Planner: the architect. Setting: a square garden.", correct: true, feedback: "Yes. Each role goes to the right person." }
+          - { id: swap, text: "Patron: the architect. Planner: the widow. Setting: a square garden.", feedback: "The widow ordered; the architect planned." }
+          - { id: dead, text: "Patron: the dead man. Planner: the architect. Setting: a square garden.", feedback: "The record gives the order to the widow." }
+        unsure: "Who ordered it, and who drew it?"
+        hint: "Separate asking for a work from planning it."
+      - id: ih-g10.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error of one agreed date."
+        type: choice
+        prompt: "A fictional stone says a well was dug in 1650. A chronicle says its stone cover was added in 1655. A card says the well was \"built in 1650\". What is the fair correction?"
+        options:
+          - { id: stages, text: "Dug in 1650; cover added in 1655.", correct: true, feedback: "Yes. Each stage keeps its own date." }
+          - { id: late, text: "Built in 1655, the later year being right.", feedback: "The digging date still stands." }
+          - { id: mid, text: "Built in about 1652, between the two.", feedback: "No source gives 1652." }
+        unsure: "Which date belongs to which part?"
+        hint: "Do not fold stages into one year."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

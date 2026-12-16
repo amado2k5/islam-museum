@@ -1,0 +1,131 @@
+id: ih-g10.u6.l22
+unit: ih-g10.u6
+number: 22
+slug: how-a-market-paid-a-mosque
+title: Shops that paid the bills
+question: How did a market pay for a mosque?
+outcome:
+  id: ih-g10.u6.o22
+  can: trace money from a market to a building, using only the links a source gives
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: bedesten, term: bedesten, plain: "a strong, domed Ottoman market hall for valuable goods" }
+  - { id: arasta, term: arasta, plain: "a covered row of shops" }
+  - { id: rent, term: rent, plain: "money paid regularly for the use of a place" }
+sources: ["w:museum-records", "q:17:36"]
+
+steps:
+  - id: open
+    title: A mosque and a market next door
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional map shows a mosque with a row of shops beside it. A pupil called Yusra says: "The shops pay for the mosque." Her friend asks how she knows, when the map only shows that they are close.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would best show that a market paid for a mosque?
+        options:
+          - { id: record, text: "A record saying the market's income was set aside for it.", correct: true, feedback: "Yes. Money is a link that needs to be stated or recorded, not just assumed." }
+          - { id: near, text: "The market standing right beside the walls of the mosque.", feedback: "Being neighbours does not show where the money went." }
+          - { id: style, text: "The market and the mosque being built in the same style.", feedback: "Shared style may point to one builder or time, not to a flow of money." }
+        unsure: "Which choice says anything about money?"
+        hint: "Closeness and payment are different things."
+
+  - id: read
+    title: Two markets at Edirne, one at Agra
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: bedesten
+      - type: gloss
+        term: arasta
+      - type: gloss
+        term: rent
+      - type: text
+        text: |
+          At Edirne, Mehmet I built a bedesten beside the Eski Cami mosque right after finishing the mosque. It has 36 strongrooms under 14 domes, for dealers such as goldsmiths and jewellers. The museum's record, which follows Freely, says it was part of the mosque's waqf: its profits paid for the mosque's upkeep and staff.
+
+          The Selimiye Mosque, also at Edirne, had an arasta. The Encyclopaedia of Islam says Sinan built this covered market, with 73 arches and 124 shops, under Murad III, to provide revenue for the mosque.
+      - type: text
+        text: |
+          Markets could support other buildings too. For the Taj Mahal at Agra, the encyclopaedia says the income of bazaars and caravanserais (lodgings for travellers) in the complex, with that of thirty villages, was assigned by imperial order to the mausoleum's upkeep.
+      - type: source
+        ref: "q:17:36"
+        teach_heading: A habit for this course
+        teach: |
+          This verse tells a person not to follow what they have no knowledge of, and says that the hearing, the sight and the heart will each be asked about.
+        applies: |
+          This course borrows it as a habit: draw a money arrow only where a source gives the link. The verse is not about markets; the use is ours.
+      - type: example
+        title: A worked example
+        setup: "Trace the Edirne bedesten."
+        moves:
+          - { label: Start, text: "Traders use the strongrooms in the market hall." }
+          - { label: Middle, text: "The hall makes profits, which belong to the mosque's waqf." }
+          - { label: End, text: "The profits pay the mosque's upkeep and staff." }
+      - type: more
+        title: Where this comes from
+        source: "w:museum-records"
+        text: |
+          The museum's records of the Edirne Bedesten and the Selimiye Mosque are drafts. They rest on Freely, A History of Ottoman Architecture (2011), and for Selimiye also on the Encyclopaedia of Islam, which the record of the Taj Mahal cites too. The school did not open these works.
+
+  - id: try
+    title: Build the chain
+    minutes: 4
+    blocks:
+      - type: order
+        id: chain
+        evidence: guided
+        prompt: Put the money's path at the Edirne bedesten in order, from the market to the mosque.
+        items:
+          - { id: pay, text: "Profits pay the staff and repairs of the mosque." }
+          - { id: traders, text: "Dealers use the market hall for their trade." }
+          - { id: profit, text: "The hall brings in profits." }
+          - { id: waqf, text: "Those profits count as part of the mosque's waqf." }
+        orders:
+          - [traders, profit, waqf, pay]
+        why: "Trade comes first, then profit; the profit belongs to the waqf, and from there it is spent on the mosque."
+        hint: "Money must be earned before it can be set aside and spent."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          Notes on a fictional town say: "The bathhouse rents go to the library by the founder's deed." They also say: "A bakery stands next to the library."
+      - type: choice
+        id: independent
+        evidence: independent
+        prompt: Which money arrows may you draw?
+        options:
+          - { id: bath, text: "One arrow, from the bathhouse to the library.", correct: true, feedback: "Yes. The deed states that link. Nothing states one for the bakery." }
+          - { id: both, text: "Two arrows, from the bathhouse and the bakery.", feedback: "The bakery is only said to be next door." }
+          - { id: none, text: "No arrow, since no coins were seen moving.", feedback: "A founder's deed is good evidence that the rent was meant to go there." }
+        reason:
+          prompt: What does a deed show, and not show?
+          options:
+            - { id: plan, text: "What was set up; not that every year it was paid.", correct: true, feedback: "A deed records the arrangement. Later practice needs other evidence." }
+            - { id: all, text: "Every payment that was ever actually made.", feedback: "A deed is written before the payments happen." }
+            - { id: naught, text: "Nothing, since it is only words on paper.", feedback: "Written arrangements are real evidence." }
+        retry:
+          prompt: "Another one. A record says mill income was assigned to a tomb. A shop sits by the tomb gate. What may you draw?"
+          options:
+            - { id: mill, text: "One arrow, from the mill to the tomb.", correct: true, feedback: "Yes. Only the mill's link is stated." }
+            - { id: shop, text: "One arrow, from the shop to the tomb.", feedback: "Nothing says the shop's income went there." }
+            - { id: two, text: "Two arrows, from the mill and the shop.", feedback: "The shop is only nearby." }
+        unsure: "Which link is written down?"
+        hint: "An arrow needs a sentence behind it."
+
+recall:
+  - { id: ih-g10.u6.l22.r1, q: "What did the profits of the Edirne bedesten pay for?", a: "The upkeep and staff of the Eski Cami mosque, as part of its waqf." }
+  - { id: ih-g10.u6.l22.r2, q: "Why did Sinan build the arasta at Selimiye, according to the Encyclopaedia of Islam?", a: "To provide revenue for the mosque." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a shop, an arrow, a box marked "waqf", another arrow and a mosque. Write one word on each arrow. Then add a bakery beside the mosque with no arrow, and write why. Check: no source states that the bakery pays.

@@ -1,0 +1,226 @@
+id: ih-g10.u4
+number: 4
+slug: unit-4
+title: Safavid Isfahan
+question: How did a shah shape a city?
+intro: |
+  Shah Abbas I made Isfahan his capital and planned a great square. You walk round it on paper, read who the inscriptions of its largest mosque name, see how one gate grew in stages and weigh what a short record can tell about a small mosque. The Safavids followed Twelver Shi'i Islam.
+lessons: [ih-g10.u4.l13, ih-g10.u4.l14, ih-g10.u4.l15, ih-g10.u4.l16]
+likely_error: "Thinking that one year dates the whole of a building, or that the shah made it with his own hands."
+repair: "A patron orders and provides; named and unnamed people do the work. Parts can be added at different times, so date each stage and keep words such as probably."
+summary_points:
+  - "Shah Abbas I planned a square 510 by 165 metres, with the Shah Mosque on the south and Ali Qapu on the west."
+  - "Inscriptions on the Shah Mosque name makers for its plans, its engineering and its contracting."
+  - "Ali Qapu grew in stages: a central block, probably under Abbas I, then a talar added in 1643-44 under Abbas II."
+  - "For the Shaykh Lutfallah Mosque, the records give two years and name no maker, so some things stay open."
+key_visual: ih-g10-u4-square
+handout:
+  title: A walk round the square, on paper
+  task: |
+    Draw the square with north at the top. Mark the portal to the bazaar, the Shah Mosque and Ali Qapu on their sides, and write the Shaykh Lutfallah Mosque in a note, since its side is not given here. At each stop write one dated fact and where it comes from, then one thing still unknown.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g10.u4.inv
+  title: A walk round the square
+  minutes: 30
+  brief: "Plan a four-stop walk round Isfahan's great square for a reader who cannot be there. At each stop give a fact with its source, and say what is not known."
+  steps:
+    - id: map
+      title: Draw the square
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Shah Abbas I planned the square, 510 metres by 165. The Shah Mosque stands on its south side and faces the northern portal that links the square to the old bazaar. Ali Qapu overlooks it from the west. The Shaykh Lutfallah Mosque is also on the square, but these records do not say on which side.
+        - type: figure
+          asset: ih-g10-u4-square
+        - type: choice
+          id: west
+          evidence: guided
+          prompt: Your walk goes from the bazaar portal to the Shah Mosque. In which direction do you head?
+          options:
+            - { id: south, text: "Towards the south.", correct: true, feedback: "Yes. The portal is on the north and the mosque on the south." }
+            - { id: north, text: "Towards the north.", feedback: "The portal is already on the north side." }
+            - { id: east, text: "Towards the east.", feedback: "The lesson places neither end of this walk in the east." }
+          unsure: "Where is the portal, and where is the mosque?"
+          hint: "Find both ends on the plan."
+    - id: stops
+      title: Collect a fact for each stop
+      minutes: 10
+      blocks:
+        - type: sort
+          id: facts
+          evidence: guided
+          prompt: Put each fact at its stop.
+          categories:
+            - { id: shah, label: "Shah Mosque" }
+            - { id: ali, label: "Ali Qapu" }
+            - { id: lutf, label: "Shaykh Lutfallah" }
+          items:
+            - { id: f1, text: "An inscription names Ali Akbar Isfahani as engineer.", category: shah, feedback: "This is one of the three named makers." }
+            - { id: f2, text: "The talar was added in 1643-44.", category: ali, feedback: "This is a later stage of the gate building." }
+            - { id: f3, text: "No minaret; a private royal prayer hall, says a short record.", category: lutf, feedback: "That is the short record of this mosque." }
+            - { id: f4, text: "Work began in 1611 and ended around 1630.", category: shah, feedback: "This is the record citing Archnet." }
+            - { id: f5, text: "Chardin watched an entertainment from its porch in 1672.", category: ali, feedback: "He sat on the talar." }
+          hint: "Ask which building has makers' names, which has a porch and which has no tower."
+    - id: write
+      title: Write the walk
+      minutes: 12
+      blocks:
+        - type: text
+          text: |
+            For each of four stops (the bazaar portal, the Shah Mosque, Ali Qapu, the Shaykh Lutfallah Mosque) write two sentences: one dated or located fact with its source, and one thing you do not know from these lessons. For the portal, the fact is that it links the square to the old bazaar, according to the Shah Mosque record.
+        - type: teachback
+          id: stop
+          prompt: Write or say your stop at Ali Qapu.
+          model: |
+            According to the museum's record citing Encyclopaedia Iranica, the talar was added in 1643-44 under Abbas II, and the central block is probably from the reign of Abbas I. These lessons do not tell me the exact year the central block was begun.
+          criteria:
+            - "It gives a fact and names where it comes from."
+            - "It keeps any careful word, such as probably."
+            - "It names one thing that is not known."
+  product: "A plan of the square and four short stops, each with a sourced fact and an open question."
+  self_check:
+    - "My plan has north, south and west in the right places."
+    - "I did not place the Shaykh Lutfallah Mosque on a side."
+    - "Each stop names where its fact comes from."
+    - "Each stop says one thing that is not known."
+  paper: "Do the whole walk on paper: draw the square, number four stops and write two sentences for each."
+checks:
+  a:
+    id: ih-g10.u4.ca
+    title: Check A
+    items:
+      - id: ih-g10.u4.ca.1
+        goal: ih-g10.u4.o13
+        kind: recall
+        rationale: "Recall of the sides of the square from lesson 13."
+        type: choice
+        prompt: "Where do the Shah Mosque and Ali Qapu stand on the great square?"
+        options:
+          - { id: right, text: "The mosque on the south, Ali Qapu on the west.", correct: true, feedback: "Yes. That is what the two building records say." }
+          - { id: swap, text: "The mosque on the west, Ali Qapu on the south.", feedback: "The two have been swapped." }
+          - { id: north, text: "The mosque on the north, Ali Qapu on the west.", feedback: "The north side has the portal to the bazaar. The mosque faces it." }
+        unsure: "Picture the walk from the bazaar portal."
+        hint: "Start from the portal to the bazaar and work out what faces it."
+      - id: ih-g10.u4.ca.2
+        goal: ih-g10.u4.o14
+        kind: meaning
+        rationale: "Meaning of an inscription as evidence of makers."
+        type: choice
+        prompt: "What does it mean that inscriptions on the Shah Mosque name its makers?"
+        options:
+          - { id: writing, text: "Writing on the building itself gives their names.", correct: true, feedback: "Yes. The names are part of the building's own writing." }
+          - { id: later, text: "A modern guidebook has guessed their names.", feedback: "An inscription is writing on the object, not a later guess about it." }
+          - { id: style, text: "Their style of work shows who they must be.", feedback: "Judging by style is another kind of evidence. An inscription is written words." }
+        unsure: "Where is an inscription found?"
+        hint: "Ask where the words are."
+      - id: ih-g10.u4.ca.3
+        goal: ih-g10.u4.o16
+        kind: source
+        show: "q:17:36"
+        rationale: "The course's habit of checking before claiming, applied to a gap in the record."
+        type: choice
+        prompt: "This course takes from the verse a habit of checking before claiming. You have read no architect's name for the Shaykh Lutfallah Mosque. What follows that habit?"
+        options:
+          - { id: open, text: "Say that the records you used name none.", correct: true, feedback: "Yes. That is exactly what you know." }
+          - { id: famous, text: "Give the name of a maker from the mosque next door.", feedback: "A name from another building is not knowledge about this one." }
+          - { id: never, text: "Say that its architect can never be known.", feedback: "Other sources might name one. You do not know that they cannot." }
+        unsure: "What do you know, and what would you only be guessing?"
+        hint: "Ask how you would know each of these sentences."
+      - id: ih-g10.u4.ca.4
+        goal: ih-g10.u4.o15
+        kind: apply
+        rationale: "Ordering the stages of Ali Qapu with evidence."
+        type: order
+        prompt: "Put these in order, earliest first."
+        items:
+          - { id: a, text: "Work on the central block, probably under Abbas I, who died in 1629." }
+          - { id: b, text: "The talar is added (1643-44)." }
+          - { id: c, text: "Chardin watches from the talar (1672)." }
+        orders:
+          - [a, b, c]
+        why: "Abbas I's reign ended in 1629, before the talar of 1643-44, and Chardin's visit to the talar came after it was there."
+        hint: "Use the years, and ask what had to exist before someone could sit there."
+      - id: ih-g10.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at one year standing for a whole building."
+        type: choice
+        prompt: "An invented school has a hall of 1550 and a wing added in 1620. A sign says \"Built 1620\". What is wrong with it?"
+        options:
+          - { id: stages, text: "It gives the hall the date of the later wing.", correct: true, feedback: "Yes. A label should date each stage." }
+          - { id: none, text: "Nothing is wrong, as the last work sets the date.", feedback: "The last work dates only what was built then." }
+          - { id: first, text: "It should say 1550, as only first work counts.", feedback: "That would drop the wing's date. Both stages matter." }
+        unsure: "Which part was built in which year?"
+        hint: "Ask whether every part shares one age."
+  b:
+    id: ih-g10.u4.cb
+    title: Check B
+    items:
+      - id: ih-g10.u4.cb.1
+        goal: ih-g10.u4.o14
+        kind: recall
+        rationale: "Recall of the named makers."
+        type: choice
+        prompt: "Who is named on the Shah Mosque as general contractor?"
+        options:
+          - { id: muhibb, text: "Muhibb Ali Beg.", correct: true, feedback: "Yes. The other two are named for plans and engineering." }
+          - { id: tuni, text: "Badi' al-Zaman Tuni.", feedback: "He is named for the plans and site arrangement." }
+          - { id: akbar, text: "Ali Akbar Isfahani.", feedback: "He is named as engineer." }
+        unsure: "Three names, three roles. Which role is left for each?"
+        hint: "Recall the plans person and the engineer first."
+      - id: ih-g10.u4.cb.2
+        goal: ih-g10.u4.o15
+        kind: meaning
+        rationale: "Meaning of the certainty word probably."
+        type: choice
+        prompt: "The record says the central block of Ali Qapu probably dates from the reign of Abbas I. What does probably tell you?"
+        options:
+          - { id: likely, text: "It is the likely date, but not firmly proved.", correct: true, feedback: "Yes. Keep the word when you repeat the claim." }
+          - { id: proved, text: "It is proved, and the word is only politeness.", feedback: "The word marks doubt. Removing it says more than the source does." }
+          - { id: unknown, text: "Nothing is known about when it was built.", feedback: "Something is known: it is the earliest part, and a likely reign is given." }
+        unsure: "Compare probably with certainly and with unknown."
+        hint: "Where does the word sit between sure and unsure?"
+      - id: ih-g10.u4.cb.3
+        goal: ih-g10.u4.o16
+        kind: source
+        show: "q:17:36"
+        rationale: "Checking before claiming, applied to two dates."
+        type: choice
+        prompt: "This course takes from the verse a habit of checking before claiming. One record says the Shaykh Lutfallah Mosque was begun in 1603; another gives 1619 with no explanation. What do you write?"
+        options:
+          - { id: both, text: "Both years, saying what each record does and does not state.", correct: true, feedback: "Yes. You report what you know, including its limit." }
+          - { id: finish, text: "That it was surely begun in 1603 and finished in 1619.", feedback: "Finishing in 1619 is a possible reading, not something stated." }
+          - { id: drop, text: "Neither year, since two different years cannot both help.", feedback: "The two may mark different moments. Dropping both loses what is reported." }
+        unsure: "Does either record say the other is wrong?"
+        hint: "Ask what each year is said to mark."
+      - id: ih-g10.u4.cb.4
+        goal: ih-g10.u4.o13
+        kind: apply
+        rationale: "Placing works on the square without inventing positions."
+        type: sort
+        prompt: "A friend draws the square. Which of these lines do the records support?"
+        categories:
+          - { id: yes, label: "Supported" }
+          - { id: no, label: "Not supported" }
+        items:
+          - { id: s1, text: "The square is longer than it is wide.", category: yes, feedback: "510 metres by 165 metres." }
+          - { id: s2, text: "The bazaar portal is on the north.", category: yes, feedback: "The Shah Mosque record calls it the northern portal." }
+          - { id: s3, text: "The Shaykh Lutfallah Mosque is on the east.", category: no, feedback: "The records used here do not give its side." }
+          - { id: s4, text: "Ali Qapu is in the middle of the square.", category: no, feedback: "It overlooks the square from the west." }
+        hint: "For each line, find the words that say it."
+      - id: ih-g10.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the patron doing all the making."
+        type: choice
+        prompt: "An invented record: \"The queen had the hall built. Carpenter Idris made the roof.\" A pupil writes: \"The queen made the roof.\" What is the best rewrite?"
+        options:
+          - { id: right, text: "Idris made the roof of a hall the queen had built.", correct: true, feedback: "Yes. The patron and the maker keep their own parts." }
+          - { id: alone, text: "Idris built the whole hall, and the queen only visited.", feedback: "The record gives the queen the order for the hall and Idris the roof." }
+          - { id: same, text: "The queen and Idris made the roof together by hand.", feedback: "Nothing shows she worked on it herself." }
+        unsure: "Who is said to have made the roof?"
+        hint: "Match each person with the action given."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

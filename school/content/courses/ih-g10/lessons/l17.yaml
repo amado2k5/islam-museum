@@ -1,0 +1,139 @@
+id: ih-g10.u5.l17
+unit: ih-g10.u5
+number: 17
+slug: humayun-tomb-patron-and-design
+title: A widow's tomb for an emperor
+question: Who had Humayun's tomb built, and how?
+outcome:
+  id: ih-g10.u5.o17
+  can: say who had Humayun's tomb built and describe its design, showing where writers differ
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: patron, term: patron, plain: "the person who orders a work and pays for it or arranges the payment" }
+  - { id: chaharbagh, term: chaharbagh, plain: "a garden divided into four parts" }
+  - { id: cenotaph, term: cenotaph, plain: "a tomb-shaped marker that does not hold the body itself" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A tomb with no builder's signature
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A guide card in a fictional model room says: "Humayun built this great tomb for himself." A pupil named Sami reads it and frowns. The man buried there was an emperor. Could he have ordered his own tomb, or did someone else do it for him?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, which is the most careful thing to say about who ordered a ruler's tomb?
+        options:
+          - { id: check, text: "It might be the ruler or someone after him. A source has to tell us.", correct: true, feedback: "Yes. Some rulers planned their own tombs and others were buried by relatives. Only evidence about this tomb can settle it." }
+          - { id: self, text: "It must be the ruler, because the tomb carries his name and holds his grave.", feedback: "A name tells you who is remembered. It does not tell you who ordered the work." }
+          - { id: son, text: "It must be his son, because sons always build the tombs of their fathers.", feedback: "Some sons did, but that is not a rule. A source about this tomb could name someone else." }
+        unsure: "What could tell you who ordered a building, apart from whose name it carries?"
+        hint: "Ask who is remembered and who paid. Are they always the same person?"
+
+  - id: read
+    title: Patron, architect and plan
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: patron
+      - type: gloss
+        term: chaharbagh
+      - type: gloss
+        term: cenotaph
+      - type: text
+        text: |
+          Humayun was the second Mughal emperor. His tomb stands at Delhi. The Encyclopaedia of Islam calls it the first major Mughal building in the city. It says his widow commissioned it and employed a Persian architect, Ghiyath. So the patron was not the man it remembers.
+
+          Writers differ on which widow. John Brookes names Hamida Banu Begum and says she supervised the work. R. Nath says Haji Begum, also called Bega Begum, built it. They also differ on dates. Brookes has it begun around 1560 and completed in 1573. Nath dates it from about 1558 to about 1570. The encyclopaedia gives two dates for the foundations, 1565 and 1568 to 1569.
+      - type: text
+        text: |
+          The design is easier to agree on. The tomb stands in a square chaharbagh garden, 340 metres on each side. The building is square, 47.5 metres on a side, on a platform 95 metres square. It is red sandstone with much white and coloured marble, under a double dome: an inner dome with a taller outer one above it. The cenotaph is inside; the true grave is directly below, in the platform.
+      - type: example
+        title: A worked example
+        setup: "A fictional card says: \"Built by the queen in 1570.\""
+        moves:
+          - { label: What is claimed, text: "One patron, the queen, and one date, 1570." }
+          - { label: What to ask, text: "Which queen? Is 1570 the start or the finish? Who says so?" }
+          - { label: A better card, text: "Ordered by the emperor's widow; writers differ on her name and on the years." }
+      - type: more
+        title: Where this comes from
+        source: "w:museum-records"
+        text: |
+          The museum's record of Humayun's Tomb rests on works that include the Encyclopaedia of Islam, John Brookes on gardens (1987), R. Nath on Mughal architecture and S. A. A. Rezavi. The school did not open those works. No historian has checked this lesson.
+
+  - id: try
+    title: Sure, or disputed?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sure
+        evidence: guided
+        prompt: Using what you just read, sort each statement.
+        categories:
+          - { id: agree, label: "The reading gives this without a dispute" }
+          - { id: differ, label: "The reading says writers differ" }
+        items:
+          - { id: s1, text: "The tomb is at Delhi.", category: agree, feedback: "No writer in the reading says otherwise." }
+          - { id: s2, text: "Which widow built it.", category: differ, feedback: "Brookes names Hamida Banu Begum; Nath names Haji Begum." }
+          - { id: s3, text: "The year the work began.", category: differ, feedback: "The reading gives about 1558, around 1560, 1565 and 1568 to 1569." }
+          - { id: s4, text: "The tomb is red sandstone with marble.", category: agree, feedback: "This is described without any disagreement." }
+          - { id: s5, text: "The year the work was finished.", category: differ, feedback: "Brookes gives 1573 and Nath about 1570." }
+          - { id: s6, text: "The garden is a square divided into four.", category: agree, feedback: "The reading calls it a square chaharbagh and reports no dispute." }
+        after: "A dispute about one fact does not make every fact doubtful."
+        hint: "Look for two names or two numbers for the same thing."
+
+  - id: repair
+    title: Repair a claim
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Sami's first fix was: "Nobody knows anything about who built the tomb, because the writers disagree." That goes too far. The encyclopaedia and Brookes both say a widow of Humayun was behind it, and Nath also names a queen of his. What they dispute is which one, and when.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: Which rewrite of Sami's sentence is fair?
+        options:
+          - { id: fair, text: "A widow of Humayun had it built; writers differ on which one and on the dates.", correct: true, feedback: "Yes. It keeps what is shared and names what is disputed." }
+          - { id: pick, text: "Hamida Banu Begum had it built, and that settles the matter for good.", feedback: "That is Brookes's account. Nath names a different woman, so it is not settled." }
+          - { id: none, text: "No source says anything useful about who had the tomb built.", feedback: "The sources agree on a widow of the emperor. That is useful." }
+        unsure: "Which part do the writers share, and which part do they argue about?"
+        hint: "A fair sentence keeps the shared part and flags the rest."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A fictional fountain has two notes about it. One says a merchant's daughter paid for it. The other says a merchant's sister paid for it. Both say it was built beside the east gate.
+      - type: choice
+        id: independent
+        evidence: independent
+        prompt: What should your fact file say about the fountain?
+        options:
+          - { id: split, text: "A woman of the merchant's family paid; the notes differ on who. It stood by the east gate.", correct: true, feedback: "Yes. The shared parts stay, and the difference is shown." }
+          - { id: first, text: "The merchant's daughter paid for it, since her name comes first. It stood by the east gate.", feedback: "Being first in your list is not evidence. The two notes still disagree." }
+          - { id: drop, text: "Nothing can be said about the fountain at all, since its two notes do not agree.", feedback: "They agree on the family and on the place. Those can still be reported." }
+        retry:
+          prompt: "Another one. Two fictional lists date a bridge to 1600 and to 1604. Both say a governor ordered it. What do you write?"
+          options:
+            - { id: both, text: "A governor ordered it; the lists give 1600 and 1604.", correct: true, feedback: "Yes. You keep the shared patron and show both dates." }
+            - { id: middle, text: "A governor ordered it in 1602, halfway between them.", feedback: "No list gives 1602. Averaging makes up a date." }
+            - { id: older, text: "A governor ordered it in 1600, the older date being better.", feedback: "An earlier year is not a reason to trust a list more." }
+        unsure: "What do the two notes agree on?"
+        hint: "Separate the shared facts from the disputed one."
+
+recall:
+  - { id: ih-g10.u5.l17.r1, q: "Who had Humayun's tomb built?", a: "A widow of Humayun. Brookes names Hamida Banu Begum and Nath names Haji (Bega) Begum." }
+  - { id: ih-g10.u5.l17.r2, q: "Name two features of its design.", a: "For example: a square chaharbagh garden, a high platform, red sandstone with marble, a double dome, or a cenotaph above the true grave." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "Shared" and "Disputed". Put these in: a widow had it built; which widow; the start year; the end year; it is at Delhi; red sandstone with marble. Then write two sentences that use one item from each column. Check: the widow, the city and the stone are shared; the name and the years are disputed.

@@ -1,0 +1,151 @@
+id: ih-g10.u7.l26
+unit: ih-g10.u7
+number: 26
+slug: names-behind-the-wall-inscriptions
+title: Writing on the walls
+question: Who wrote on the walls?
+outcome:
+  id: ih-g10.u7.o2
+  can: name a calligrapher from the museum's record and tell the writer of an inscription from a person it names
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: calligrapher, term: calligrapher, plain: "a person trained to write lettering with great skill, for books or for buildings" }
+  - { id: inscription, term: inscription, plain: "writing set on an object or building, for example in tile or stone" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Whose hand?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented museum drawing of a doorway, a line of lettering ends with a name. Ravi says, "So that is the person who wrote it." Lina says, "Read the whole line first. A name can be there for another reason."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why might a name appear in writing on a building?
+        options:
+          - id: several
+            text: It may name the writer, the patron or another maker.
+            correct: true
+            feedback: "Good. The words around the name are what tell you which it is."
+          - id: writer
+            text: It is there to name the person who wrote the lettering.
+            feedback: "Sometimes. But writing on a building can also say who ordered it or who planned it."
+          - id: owner
+            text: It is there to name the person who now uses the building.
+            feedback: "Writing set into a building usually comes from the time it was made or repaired, not from each later user."
+        unsure: "Think of the sentences you have seen on buildings. Do they all say the same kind of thing?"
+        hint: "Ask how many different jobs go into one building."
+
+  - id: read
+    title: Names from the record
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          The Taj Mahal carries Qur'anic *inscriptions*. The museum's record, resting on the Encyclopaedia of Islam, says they were designed by the *calligrapher* Amanat Khan al-Shirazi, and that they dwell on the Day of Resurrection, the Last Judgement and the reward of the faithful.
+      - type: gloss
+        term: inscription
+      - type: gloss
+        term: calligrapher
+      - type: text
+        text: |
+          For the Süleymaniye mosque in Istanbul, the museum's record rests on the architectural historian Freely. It says the inscriptions at the mihrab and pulpit are by the calligrapher Ahmed Karahisari and his student Hasan Çelebi.
+
+          The Shah Mosque in Isfahan is different. Its record, resting on Archnet, says the inscriptions name the person responsible for the plans, the engineer and the contractor. Those are people named *in* the writing. The record does not say that any of them wrote it.
+
+          At the Selimiye in Edirne, the record praises fine tile inscriptions and names no writer for them.
+      - type: more
+        title: Two men with one name
+        source: "w:museum-records"
+        text: |
+          The museum also has a record of a calligrapher called Hasan Çelebi who was born in 1937. He is not the student of Ahmed Karahisari, who worked centuries earlier. Check dates before you join two records by a name. Several of the records used in this lesson are drafts.
+      - type: example
+        title: A worked example
+        setup: "Sentence to test: \"Badi al-Zaman Tuni wrote the inscriptions of the Shah Mosque.\""
+        moves:
+          - { label: What the record says, text: "Inscriptions name him for the plans and site arrangement." }
+          - { label: What it does not say, text: "Nothing says that his hand designed the lettering." }
+          - { label: Rewrite, text: "Inscriptions on the Shah Mosque name Badi al-Zaman Tuni for its plans." }
+
+  - id: try
+    title: Writer, named, or unnamed
+    minutes: 4
+    blocks:
+      - type: sort
+        id: roles
+        evidence: guided
+        prompt: What does the reading support for each case?
+        categories:
+          - { id: wrote, label: Recorded as writer or designer of lettering }
+          - { id: named, label: Named in the writing for other work }
+          - { id: none, label: No writer named in the record }
+        items:
+          - { id: amanat, text: "Amanat Khan and the Taj Mahal.", category: wrote, feedback: "The record says he designed the Qur'anic inscriptions." }
+          - { id: karahisari, text: "Ahmed Karahisari and the Süleymaniye.", category: wrote, feedback: "The record names inscriptions by him and his student." }
+          - { id: isfahani, text: "Ali Akbar Isfahani and the Shah Mosque.", category: named, feedback: "Inscriptions name him as engineer." }
+          - { id: selimiye, text: "The tile inscriptions of the Selimiye.", category: none, feedback: "The record praises them but names nobody for them." }
+        hint: "For each name, ask: what job does the record give this person?"
+
+  - id: repair
+    title: Silence is not proof
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "No calligrapher worked on the Selimiye" would be wrong. Someone made those letters. The record simply does not name a writer. Write "the record used here names none", which says where your knowledge stops.
+
+  - id: somewhere
+    title: A fountain panel
+    minutes: 4
+    blocks:
+      - type: choice
+        id: panel
+        evidence: independent
+        prompt: "An invented fountain panel reads: \"Built at the order of Salma. The lettering is by Idris.\" Which statement does it support?"
+        options:
+          - id: idris
+            text: Idris is named for the lettering and Salma for the order.
+            correct: true
+            feedback: "Yes. Each name keeps the job that the panel gives it."
+          - id: salma
+            text: Salma is named for the lettering and Idris for the order.
+            feedback: "The two jobs have changed places. Read each sentence of the panel again."
+          - id: built
+            text: Idris and Salma built the fountain with their own hands.
+            feedback: "Ordering a work and lettering its panel are not the same as laying its stones."
+        reason:
+          prompt: What tells you which job belongs to which name?
+          options:
+            - id: words
+              text: The words that stand beside each name.
+              correct: true
+              feedback: "Right. The job comes from the wording."
+            - id: first
+              text: The name that comes first is the writer.
+              feedback: "Order alone tells you nothing about a job."
+        retry:
+          prompt: "Another invented panel reads: \"Planned by Yunus. Paid for by Huda.\" Who is named for the lettering?"
+          options:
+            - { id: none, text: "Nobody; the panel names no writer.", correct: true, feedback: "Yes. It names a planner and a payer only." }
+            - { id: yunus, text: "Yunus, since he planned it.", feedback: "Planning is one job, lettering another. The panel does not join them." }
+            - { id: huda, text: "Huda, since she paid for it.", feedback: "Paying for a panel is not writing it." }
+        unsure: "Underline each job word in the panel, then match the names to the jobs."
+        hint: "Which words in the panel describe work, and whose name sits beside each?"
+
+recall:
+  - id: ih-g10.u7.l26.r1
+    q: "Who does the museum's record name as designer of the Taj Mahal's Qur'anic inscriptions?"
+    a: "The calligrapher Amanat Khan al-Shirazi."
+  - id: ih-g10.u7.l26.r2
+    q: "Why is a name inside an inscription not always the writer's name?"
+    a: "An inscription can name people for other jobs, as the Shah Mosque inscriptions name a planner, an engineer and a contractor."
+
+paper:
+  title: A caption with jobs
+  text: |
+    Write three names: Amanat Khan, Ahmed Karahisari, Ali Akbar Isfahani. Beside each, write the building and the job the lesson gives. Then write one caption for the Selimiye inscriptions that says honestly that no writer is named. Check: did you give anyone a job the lesson did not give?

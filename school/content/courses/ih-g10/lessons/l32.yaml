@@ -1,0 +1,152 @@
+id: ih-g10.u8.l32
+unit: ih-g10.u8
+number: 32
+slug: revising-an-overclaim
+title: Say only as much as you can show
+question: How do you revise an overclaim?
+outcome:
+  id: ih-g10.u8.o4
+  can: find the words in a claim that go past the evidence and rewrite the claim to fit it
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: overclaim, term: overclaim, plain: "a statement that says more, or says it more surely, than the evidence allows" }
+  - { id: qualify, term: qualify, plain: "to add the words that show how far a claim holds and how sure you are" }
+sources: ["q:17:36", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A bold first draft
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Bilal's draft begins, "Every ruler built only to show off, and the Taj Mahal proves it." He likes how strong it sounds. Then he tries to find the source for "every", "only" and "proves".
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the main trouble with his sentence?
+        options:
+          - id: reach
+            text: It reaches far past one building.
+            correct: true
+            feedback: "Yes. One tomb cannot show what every ruler wanted."
+          - id: short
+            text: It is too short to be a claim.
+            feedback: "Length is not the problem. A short claim can be well supported."
+          - id: topic
+            text: It is about a tomb, not a mosque.
+            feedback: "A claim may be about any work. Ask how much this one can show."
+        unsure: "Count how many buildings and rulers the sentence speaks about."
+        hint: "Look at the small words before and after ruler."
+
+  - id: read
+    title: Find the stretch
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          An *overclaim* often hides in a few words. Watch for words of amount (every, only, never), words of certainty (proves, clearly, must) and words about inner life (wanted, loved, showed off).
+
+          To revise, keep what the evidence supports, name whose statement it is, and *qualify* the rest. Here the museum's record says that Shah Jahan built the Taj Mahal for his wife Mumtaz Mahal. The Encyclopaedia of Islam calls it the grandest of the Mughal dynastic mausoleums. Neither statement says that showing off was his aim, or says anything about every ruler.
+      - type: gloss
+        term: overclaim
+      - type: gloss
+        term: qualify
+      - type: source
+        ref: "q:17:36"
+        teach_heading: Hold to what you know
+        teach: |
+          This verse says not to follow what you have no knowledge of. Hearing, sight and the heart will each be asked about.
+        applies: |
+          The verse is wider than history homework. This course draws from it a habit for claims too: say what you have reason to say, and be ready to answer for it.
+      - type: more
+        title: A claim that can stand
+        source: "w:museum-records"
+        text: |
+          "A grand tomb can display a dynasty's standing" is an interpretation you could argue with evidence. It uses "can", and it does not say what one man felt. The history records used here are drafts in places and no historian has checked this course.
+      - type: example
+        title: A worked example
+        setup: "Overclaim: \"Süleyman built the Süleymaniye himself, and it was clearly the best mosque of its time.\""
+        moves:
+          - { label: Find the stretch, text: "\"Himself\", \"clearly\" and \"best\"." }
+          - { label: Check, text: "The record says Sinan built it for Süleyman. Freely calls it the most important Ottoman building in Istanbul." }
+          - { label: Rewrite, text: "Sinan built it for Süleyman. Freely calls it the most important Ottoman building in Istanbul." }
+
+  - id: try
+    title: Order the revision
+    minutes: 4
+    blocks:
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: "Put the four steps of revising in order: you mark words, then test them, then rewrite, then check."
+        items:
+          - { id: test, text: "Look for evidence for each marked word." }
+          - { id: mark, text: "Mark the words of amount, certainty and inner life." }
+          - { id: check, text: "Reread the new sentence against the sources." }
+          - { id: rewrite, text: "Rewrite, keeping only what has support." }
+        orders:
+          - [mark, test, rewrite, check]
+        why: "You must know which words to test before you test them, test them before you decide what stays, and have a new sentence before you can check it."
+        hint: "The prompt names the four moves in the order you need them."
+
+  - id: repair
+    title: Do not weaken everything
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The cure is not to put "maybe" in front of every sentence. "Maybe Sinan was perhaps an architect" helps no one. Be firm where the record is firm, careful where an author supposes, and open where writers differ.
+
+  - id: somewhere
+    title: A new overclaim
+    minutes: 4
+    blocks:
+      - type: choice
+        id: revise
+        evidence: independent
+        prompt: "An invented record says a ruler paid for one hospital. A draft says: \"He cared about the sick more than any ruler.\" Which revision fits?"
+        options:
+          - id: fit
+            text: He paid for a hospital, the record says.
+            correct: true
+            feedback: "Yes. It keeps the act that is reported and drops the ranking and the feeling."
+          - id: soft
+            text: He probably cared about the sick more than most.
+            feedback: "Softer words still rank him against rulers the record says nothing about."
+          - id: deny
+            text: He did not care about the sick at all, it seems.
+            feedback: "The record gives no support for that either."
+        reason:
+          prompt: What did you remove?
+          options:
+            - id: rank
+              text: A ranking and a feeling that had no support.
+              correct: true
+              feedback: "Those were the stretch."
+            - id: fact
+              text: The payment, to be safe.
+              feedback: "The payment is the part that is supported."
+        retry:
+          prompt: "An invented record says a woman paid for a well. A draft says: \"She proved that all patrons were generous.\" Which revision fits?"
+          options:
+            - { id: fit, text: "She paid for a well, the record says.", correct: true, feedback: "Yes. One act by one person, with its source." }
+            - { id: most, text: "She suggests that most patrons were generous.", feedback: "One well still says nothing about most patrons." }
+            - { id: none, text: "Nothing can be said about her or the well.", feedback: "The payment is recorded and can be stated." }
+        unsure: "Which part of the draft is in the record?"
+        hint: "Keep the act, then ask of every other word: who reported it?"
+
+recall:
+  - id: ih-g10.u8.l32.r1
+    q: "Name three kinds of words that can hide an overclaim."
+    a: "Words of amount such as every, words of certainty such as proves, and words about inner life such as wanted."
+  - id: ih-g10.u8.l32.r2
+    q: "What should a revision keep?"
+    a: "What the evidence supports, with its source, and no more certainty than it has."
+
+paper:
+  title: Mark and rewrite
+  text: |
+    Write one bold sentence about one of your two works. Circle every word of amount, certainty or inner life. Beside each circle write the source that supports it, or "none". Then rewrite the sentence. Check: does any circled word without a source remain?

@@ -1,0 +1,122 @@
+id: ih-g10.u5.l19
+unit: ih-g10.u5
+number: 19
+slug: agra-fort-and-sikandra-compared
+title: Red stone and white marble
+question: What changed at Agra Fort, and what do the records say about Akbar's tomb?
+outcome:
+  id: ih-g10.u5.o19
+  can: compare what the records say about change at Agra Fort and at Akbar's tomb, without adding changes they do not name
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: fort, term: fort, plain: "a walled, defended place" }
+  - { id: demolish, term: demolish, plain: "to pull a building down on purpose" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A question that may expect too much
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          The lesson question asks what Shah Jahan changed at two places. A pupil called Idris starts a list with two headings and plans to fill both. What if the evidence fills only one?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A question asks about two places. What if your sources say nothing about change at one of them?
+        options:
+          - { id: say, text: "Say that they name no change there, and stop at that.", correct: true, feedback: "Yes. An honest gap is a finding. It may be filled by other sources later." }
+          - { id: fill, text: "Assume he changed it in the same way as the other place.", feedback: "What happened at one place is not evidence about another." }
+          - { id: never, text: "Say that he certainly changed nothing there at all.", feedback: "Silence in a few sources cannot prove that nothing happened." }
+        unsure: "Is \"my sources do not say\" the same as \"it did not happen\"?"
+        hint: "Think about what silence can and cannot show."
+
+  - id: read
+    title: The two works
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: fort
+      - type: gloss
+        term: demolish
+      - type: text
+        text: |
+          At Agra, Akbar built the fort's great red sandstone wall, twenty metres high, shaped like a bow with its straight side facing the river Yamuna. His palace ran along the top. Shah Jahan pulled down buildings there and put up white marble ones. The Encyclopaedia of Islam names among them the Khass Mahal, the Shish Mahal, the Diwan-i Amm, the Diwan-i Khass and the Moti Masjid, a mosque.
+
+          The writers do not quite agree on what survived. Brookes says that of Akbar's palace only the Jahangiri Mahal remains. The encyclopaedia says the Akbari and Bangali Mahals survive as well as the Jahangiri Mahal.
+      - type: text
+        text: |
+          Akbar's tomb is at Sikandra, near Agra. It was begun in his lifetime, on a site he chose, and finished by his son Jahangir. It is a massive red sandstone building inlaid with marble, in a garden divided into four. The museum's records used here name no change made to it by Shah Jahan.
+      - type: example
+        title: A worked example
+        setup: "A draft sentence: \"Shah Jahan rebuilt Akbar's tomb in white marble.\""
+        moves:
+          - { label: Check the source, text: "The records say the tomb is red sandstone inlaid with marble, finished by Akbar's son." }
+          - { label: The fault, text: "The draft carries the marble rebuilding at the fort over to the tomb." }
+          - { label: Better, text: "Shah Jahan rebuilt parts of the fort in marble; these records name no change by him at the tomb." }
+      - type: more
+        title: Where this comes from
+        source: "w:museum-records"
+        text: |
+          The museum's records of Agra Fort and of Akbar's Tomb rest on John Brookes (1987). Its record of the city of Agra gives an account from the Encyclopaedia of Islam. The school did not open either work, and no historian has checked this lesson.
+
+  - id: try
+    title: Which place?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: place
+        evidence: guided
+        prompt: Which place does each statement belong to, according to the reading?
+        categories:
+          - { id: fort, label: "Agra Fort" }
+          - { id: tomb, label: "Akbar's tomb at Sikandra" }
+        items:
+          - { id: s1, text: "Shah Jahan pulled down older buildings and raised marble ones.", category: fort, feedback: "This is said about the fort." }
+          - { id: s2, text: "It was finished by Akbar's son.", category: tomb, feedback: "The tomb was begun in Akbar's lifetime and finished by Jahangir." }
+          - { id: s3, text: "Its great wall is shaped like a bow.", category: fort, feedback: "This is the wall Akbar built by the river." }
+          - { id: s4, text: "It stands in a garden divided into four.", category: tomb, feedback: "This describes the tomb's setting." }
+          - { id: s5, text: "Writers differ on which of Akbar's palace buildings survive.", category: fort, feedback: "Brookes and the encyclopaedia differ about the palace in the fort." }
+        hint: "Picture which one is a defended wall and which holds a grave."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 7
+    blocks:
+      - type: story
+        text: |
+          Two fictional buildings, a library and a bathhouse, both date from one ruler. A note says a later ruler rebuilt the library's hall in brick. Nothing is written about the bathhouse.
+      - type: choice
+        id: independent
+        evidence: independent
+        prompt: Which comparison is fair?
+        options:
+          - { id: gap, text: "The library hall was rebuilt; for the bathhouse, the note reports no change.", correct: true, feedback: "Yes. It states what is known for one and the gap for the other." }
+          - { id: same, text: "The library hall was rebuilt, so the bathhouse was likely rebuilt too.", feedback: "One change is not evidence for another building." }
+          - { id: nil, text: "The library hall was rebuilt, but the bathhouse was surely left alone.", feedback: "No mention is not proof that nothing happened." }
+        reason:
+          prompt: Why is the fair sentence fair?
+          options:
+            - { id: limits, text: "It says no more about either building than the note does.", correct: true, feedback: "That is the test to apply." }
+            - { id: equal, text: "It gives both buildings the same number of words.", feedback: "Balance of length is not the test." }
+            - { id: kind, text: "It is kind to the later ruler and to the first one.", feedback: "Fairness here is about evidence, not praise." }
+        retry:
+          prompt: "Another one. A list says a tower got a new top. It does not mention the wall beside it. What can you say?"
+          options:
+            - { id: ok, text: "The tower got a new top; the list says nothing on the wall.", correct: true, feedback: "Yes. Both parts are within the list." }
+            - { id: both, text: "The tower and its wall were both renewed at that time.", feedback: "The wall is not in the list." }
+            - { id: old, text: "The tower got a new top, and the wall stayed as it was.", feedback: "The list does not say the wall stayed unchanged." }
+        unsure: "What does the note say about each building, one at a time?"
+        hint: "Treat the two buildings separately."
+
+recall:
+  - { id: ih-g10.u5.l19.r1, q: "What did Shah Jahan change at Agra Fort?", a: "He pulled down many of Akbar's red sandstone buildings and put up white marble ones, such as the Khass Mahal and the Moti Masjid." }
+  - { id: ih-g10.u5.l19.r2, q: "What do the records used here say he changed at Akbar's tomb?", a: "They name no change by him. Akbar began it and his son Jahangir finished it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two boxes: "Fort" and "Tomb". In each, write the stone, who built or finished it, and what changed later. Write "no change named" where the reading names none. Check: the fort has Shah Jahan's marble; the tomb box has no change named.

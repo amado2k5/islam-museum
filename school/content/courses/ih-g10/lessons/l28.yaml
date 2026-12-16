@@ -1,0 +1,156 @@
+id: ih-g10.u7.l28
+unit: ih-g10.u7
+number: 28
+slug: unnamed-workers-and-mason-marks
+title: The missing names
+question: Why are so many workers unnamed?
+outcome:
+  id: ih-g10.u7.o4
+  can: say what mason marks can and cannot show, and why a missing name is not a missing worker
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: mason-mark, term: mason mark, plain: "a small sign that a stoneworker left on a piece of stone" }
+  - { id: contemporary, term: contemporary source, plain: "writing from the same time as the events it describes" }
+sources: ["q:17:36", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A short list
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented plaque for a great building lists one ruler and one architect. Tariq counts two names. Then he looks at the carved stone, the lettering and the walls, and asks how many people it took.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: If a worker's name is not on the plaque, what follows?
+        options:
+          - id: unrecorded
+            text: Only that this plaque does not give the name.
+            correct: true
+            feedback: "Yes. The person may be recorded elsewhere, or nowhere that survives."
+          - id: unimportant
+            text: That the worker's part in the building was small.
+            feedback: "A plaque shows what its writer chose to mention. That is not a measure of anyone's skill or effort."
+          - id: absent
+            text: That the ruler and architect did the work.
+            feedback: "Two people could not carve and raise a great building. Others did the work, named or not."
+        unsure: "Ask what a plaque is for. Is it meant to be a full list?"
+        hint: "Separate the question who worked from the question who was written down."
+
+  - id: read
+    title: What one record says
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          The museum's record of the Taj Mahal rests here on the Encyclopaedia of Islam. It says the identity of the architect is not fully settled, because *contemporary sources* play down the architects and stress the part of the patron. Several people are named in connection with the work.
+
+          It adds that the craftsmen made their contribution known in many *mason marks*, and that these still await systematic study.
+      - type: gloss
+        term: contemporary
+      - type: gloss
+        term: mason-mark
+      - type: text
+        text: |
+          Here is what you may reason from that. A mark is a trace left by someone who worked. It is not the same as a written name. Until the marks have been studied, this record cannot tell you how many workers there were, or who they were. And the reason it gives, about sources stressing the patron, is a reason about architects. Do not stretch it into a full account of every worker.
+      - type: source
+        ref: "q:17:36"
+        teach_heading: A habit for this course
+        teach: |
+          This verse says not to follow what you have no knowledge of, because hearing, sight and heart will each be asked about.
+        applies: |
+          Here the course borrows it as a habit of care: where the record stops, say that it stops, and do not fill the gap with a story.
+      - type: more
+        title: About this record
+        source: "w:museum-records"
+        text: |
+          The record says the marks await study as of the article it uses. This course has not checked whether anyone has studied them since.
+      - type: example
+        title: A worked example
+        setup: "Claim: \"Mason marks tell us the names of the workers who built the Taj Mahal.\""
+        moves:
+          - { label: What the record says, text: "Craftsmen made their contribution known in mason marks that await study." }
+          - { label: What is added, text: "Names. The record does not say the marks give any." }
+          - { label: Rewrite, text: "The marks are traces of craftsmen's work that have yet to be studied." }
+
+  - id: try
+    title: What the marks allow
+    minutes: 4
+    blocks:
+      - type: sort
+        id: marks
+        evidence: guided
+        prompt: Sort each sentence by what the record used here allows.
+        categories:
+          - { id: ok, label: The record allows it }
+          - { id: not, label: The record does not show it }
+        items:
+          - { id: left, text: "Craftsmen left many marks.", category: ok, feedback: "The record says the marks are numerous." }
+          - { id: study, text: "The marks still await systematic study.", category: ok, feedback: "This is stated in the article the record uses." }
+          - { id: count, text: "Each mark stands for one different worker.", category: not, feedback: "Nothing says how marks and people match." }
+          - { id: wage, text: "The marks show what each worker was paid.", category: not, feedback: "Nothing about pay is reported for them." }
+          - { id: proud, text: "The craftsmen were angry that their names were left out.", category: not, feedback: "No feeling is reported. This would be invented." }
+        hint: "Reread the one sentence about mason marks. What does it say, word by word?"
+
+  - id: repair
+    title: Gaps without drama
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A missing name can tempt you to write a story: forgotten heroes, or unimportant helpers. Both go past the evidence. You can respect the workers most honestly by saying that many people built it, that this record names few of them, and that they left marks.
+
+  - id: somewhere
+    title: A wall in another town
+    minutes: 4
+    blocks:
+      - type: choice
+        id: wall
+        evidence: independent
+        prompt: "An invented wall has 40 stones marked with three different signs. No document explains them. Which statement is justified?"
+        options:
+          - id: signs
+            text: Three different signs appear on 40 of its stones.
+            correct: true
+            feedback: "Yes. That is what can be seen and counted."
+          - id: three
+            text: Three workers built the whole of this wall.
+            feedback: "A sign might stand for one person or a group, and some workers may have left none."
+          - id: forty
+            text: Forty workers built it, one for each stone.
+            feedback: "One person can mark many stones. The stones are not a count of people."
+        reason:
+          prompt: What would help you learn what the signs stand for?
+          options:
+            - id: doc
+              text: A record from the time that links a sign to a person or team.
+              correct: true
+              feedback: "Such a record would connect the trace to someone."
+            - id: guess
+              text: A visitor's idea about which sign looks the most skilful.
+              feedback: "An impression does not connect a sign to anyone."
+        retry:
+          prompt: "An invented archway shows 12 stones with one sign, and nothing else is known. Which statement is justified?"
+          options:
+            - { id: seen, text: "One sign appears on 12 of the stones.", correct: true, feedback: "Yes. It reports only what is there." }
+            - { id: one, text: "One worker made the whole archway alone.", feedback: "Unmarked stones had makers too, and a sign may stand for a group." }
+            - { id: team, text: "A team of 12 worked under this sign.", feedback: "The number of stones is not the number of people." }
+        unsure: "What could you check with your own eyes, without any story?"
+        hint: "Which statement would still be true whatever the sign turned out to mean?"
+
+recall:
+  - id: ih-g10.u7.l28.r1
+    q: "Why does the record say the identity of the Taj Mahal's architect is not fully settled?"
+    a: "Because contemporary sources play down the architects and stress the part of the patron."
+  - id: ih-g10.u7.l28.r2
+    q: "What can mason marks show, going by the record used here?"
+    a: "That craftsmen left traces of their contribution. The marks await study, so they do not yet give a count or names here."
+
+paper:
+  title: Trace and name
+  text: |
+    Draw a stone with a simple sign of your own on it. Under it write two lists: what someone finding it could say, and what they could not say. Put at least three items in each. Check: is any guess hiding in your first list?

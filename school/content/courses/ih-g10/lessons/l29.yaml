@@ -1,0 +1,147 @@
+id: ih-g10.u8.l29
+unit: ih-g10.u8
+number: 29
+slug: choosing-two-works-to-compare
+title: Choose your pair
+question: Which two works will you compare?
+outcome:
+  id: ih-g10.u8.o1
+  can: choose two works from two of the three worlds and justify the choice with a shared question
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: criterion, term: criterion, plain: "a test you decide on before choosing, so that the choice is not just liking" }
+  - { id: shared-question, term: shared question, plain: "one question that you can ask of both works" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Favourites
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yara must compare the patronage of two works. She starts with the two that look best to her. Her cousin asks, "What question can you put to both of them?" Yara has to think.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should decide which two works to compare?
+        options:
+          - id: question
+            text: Whether one question can be answered for both.
+            correct: true
+            feedback: "Yes. A comparison needs something to compare them on, and evidence for each."
+          - id: beauty
+            text: Which two you find the most beautiful to think about.
+            feedback: "Liking can start your interest. It does not give you evidence about who paid or why."
+          - id: size
+            text: Which two have the largest numbers in their records.
+            feedback: "A big number is only useful if the other work has a number for the same thing."
+        unsure: "Imagine writing the first sentence of your comparison. What would it be about?"
+        hint: "Think about what you will need for both sides, not for one."
+
+  - id: read
+    title: Three tests
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Set three tests before you choose. First, the two works come from two of the three worlds: Ottoman, Safavid and Mughal. Second, you have one *shared question* about patronage. Third, the record gives evidence for that question on both sides.
+      - type: gloss
+        term: criterion
+      - type: gloss
+        term: shared-question
+      - type: text
+        text: |
+          Here are four possible works, as the museum's records describe them. Sinan built the Süleymaniye in Istanbul for the Ottoman sultan Süleyman, from 1550 to 1557. The Shah Mosque in Isfahan was the largest monument of the Safavid ruler Shah Abbas I, begun in 1611 and completed around 1630. The Taj Mahal at Agra is a tomb built by the Mughal ruler Shah Jahan for his wife Mumtaz Mahal. The tomb of I'timad al-Dawla, also at Agra, was built by Nur Jahan for her parents.
+      - type: more
+        title: Where these come from
+        source: "w:museum-records"
+        text: |
+          The records name Freely for the Süleymaniye, Archnet for the Shah Mosque, and Brookes among others for the two tombs. Several of these records are drafts or say that sources are not fully checked. You may pick any two works from this course that pass the three tests.
+      - type: example
+        title: A worked example
+        setup: "Pair: the Süleymaniye and the Shah Mosque."
+        moves:
+          - { label: Two worlds, text: "One is Ottoman and one is Safavid." }
+          - { label: Shared question, text: "What did a ruler's mosque provide besides a place of prayer?" }
+          - { label: Evidence, text: "The records list schools and services at one, and two courts that served as schools at the other." }
+          - { label: Verdict on the pair, text: "All three tests pass, so this pair can be used." }
+
+  - id: try
+    title: Test some pairs
+    minutes: 4
+    blocks:
+      - type: sort
+        id: pairs
+        evidence: guided
+        prompt: Does each plan pass the three tests?
+        categories:
+          - { id: pass, label: Passes }
+          - { id: fail, label: Fails a test }
+        items:
+          - { id: tombs, text: "Nur Jahan's tomb for her parents and the Süleymaniye, asking who each was built by and for.", category: pass, feedback: "Two worlds, one question, and the records answer it for both." }
+          - { id: mosques, text: "The Süleymaniye and the Shah Mosque, asking what each provided for study.", category: pass, feedback: "Both records say something about places of study." }
+          - { id: same, text: "The Taj Mahal and Nur Jahan's tomb, asking who each was built for.", category: fail, feedback: "Both are Mughal, so the two-worlds test fails." }
+          - { id: feel, text: "The Shah Mosque and the Taj Mahal, asking which patron loved his building more.", category: fail, feedback: "The records used here give no measure of that, so no evidence can answer it." }
+        hint: "Run the three tests in order for each plan and stop at the first failure."
+
+  - id: repair
+    title: A pair can differ
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The two works need not be the same kind of building. A tomb and a mosque can be compared if your question fits both, such as who ordered it. But say that they are different kinds, because that difference may explain other differences.
+
+  - id: somewhere
+    title: Two fountains
+    minutes: 4
+    blocks:
+      - type: choice
+        id: fountains
+        evidence: independent
+        prompt: "For two invented fountains, the records give: A, the name of who paid; B, the date and the carver. Which shared question works?"
+        options:
+          - id: need
+            text: "None yet: find who paid for B, or find a fact both records give."
+            correct: true
+            feedback: "Yes. The two records do not answer any one question yet, so a fair move is to look for more."
+          - id: payer
+            text: Who paid, taking it that B's carver paid for his own work.
+            feedback: "This invents an answer for B. A carver is not shown to be a payer."
+          - id: date
+            text: Which is older, taking it that A was made before B.
+            feedback: "A has no date in this case. Its age cannot be assumed."
+        reason:
+          prompt: What does a shared question need?
+          options:
+            - id: both
+              text: Evidence on both sides.
+              correct: true
+              feedback: "Without it, one half of the comparison is empty."
+            - id: one
+              text: Strong evidence on one side.
+              feedback: "One strong side cannot stand in for the other."
+        retry:
+          prompt: "For two invented schools, the records give: C, its founder and its date; D, its founder only. Which shared question works?"
+          options:
+            - { id: founder, text: "Who founded each school?", correct: true, feedback: "Yes. Both records answer it." }
+            - { id: date, text: "Which school was founded first?", feedback: "D has no date, so this cannot be answered." }
+            - { id: best, text: "Which founder cared more?", feedback: "Neither record gives a way to measure care." }
+        unsure: "List the facts for each side. Which fact appears in both lists?"
+        hint: "A question works only if you could fill in both columns."
+
+recall:
+  - id: ih-g10.u8.l29.r1
+    q: "What are the three tests for choosing a pair?"
+    a: "Two of the three worlds, one shared question, and evidence for that question on both sides."
+  - id: ih-g10.u8.l29.r2
+    q: "Why is liking a building not enough to choose it?"
+    a: "Liking gives no evidence about patronage, and does not show that both works can answer the same question."
+
+paper:
+  title: Choose and justify
+  text: |
+    Write your two works, your shared question and one sentence on why the pair passes each of the three tests. Then write which pair you turned down and which test it failed. Keep this page for the next three lessons.

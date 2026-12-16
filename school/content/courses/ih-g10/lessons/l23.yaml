@@ -1,0 +1,126 @@
+id: ih-g10.u6.l23
+unit: ih-g10.u6
+number: 23
+slug: beside-an-ottoman-mosque
+title: Next door to the mosque
+question: What sat beside an Ottoman mosque?
+outcome:
+  id: ih-g10.u6.o23
+  can: sort the services beside an Ottoman mosque by the need each one met
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: complex, term: mosque complex, plain: "a mosque together with the buildings planned around it (in Turkish, kulliye)" }
+  - { id: imaret, term: imaret, plain: "a kitchen that gave out food" }
+  - { id: medrese, term: medrese, plain: "a college, chiefly for religious learning" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: More than a place of prayer
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional visitor's plan of an old mosque shows many small buildings around it, with no labels. A pupil called Bilal says they must all be storerooms. His aunt suggests he ask what people near a mosque needed.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the best first move for labelling unknown buildings around a mosque?
+        options:
+          - { id: list, text: "Find a record that lists what the founder had built there.", correct: true, feedback: "Yes. A list from a good record beats guessing from shapes." }
+          - { id: shape, text: "Decide each use from how large or small each roof looks.", feedback: "Size alone rarely tells a building's use." }
+          - { id: today, text: "Copy the uses of the buildings around a mosque you know.", feedback: "Another place at another time may be arranged very differently." }
+        unsure: "Which choice uses evidence about this very place?"
+        hint: "Shapes can mislead; lists can name."
+
+  - id: read
+    title: A complex at Edirne
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: complex
+      - type: gloss
+        term: imaret
+      - type: gloss
+        term: medrese
+      - type: text
+        text: |
+          Ottoman sultans often built a mosque as part of a complex. At Edirne, on the west bank of the river Tunca, a large one was built for Bayezid II from 1484 to 1488 by the architect Hayrettin. Besides the great mosque it had a hospital, a place for people with illnesses of the mind, a medical school, a hospice for guests, an imaret, a bakery and food stores.
+
+          The record follows Freely. It reports that Bayezid's endowment document names a staff of 167. Of these, 21 served the hospital, including a chief physician, two surgeons, two oculists and a pharmacist. There were also 18 medical students.
+      - type: text
+        text: |
+          Other complexes had their own mix. Around the Süleymaniye in Istanbul the record lists colleges, a medical school, a hospital, a kitchen for the poor and a bathhouse. The Selimiye at Edirne stood with a medrese, a house for Qur'an reciters, a library and a market that supported it.
+      - type: example
+        title: A worked example
+        setup: "Sort the medical school by the need it met."
+        moves:
+          - { label: What it is, text: "A school where people studied medicine." }
+          - { label: Need it met, text: "Learning." }
+          - { label: A second link, text: "It also served health, beside the hospital. One building can touch two needs." }
+      - type: more
+        title: Where this comes from
+        source: "w:museum-records"
+        text: |
+          The museum's records of the Bayezid II Complex, the Süleymaniye and the Selimiye are drafts. They rest on Freely, A History of Ottoman Architecture (2011), and for Selimiye also on the Encyclopaedia of Islam. The school did not open those works.
+
+  - id: try
+    title: Sort by need
+    minutes: 4
+    blocks:
+      - type: sort
+        id: needs
+        evidence: guided
+        prompt: Sort these parts of the Bayezid II complex by the main need each met.
+        categories:
+          - { id: health, label: "Care for the sick" }
+          - { id: food, label: "Food" }
+          - { id: pray, label: "Prayer" }
+        items:
+          - { id: s1, text: "The hospital.", category: health, feedback: "Its work was treating the sick." }
+          - { id: s2, text: "The imaret.", category: food, feedback: "An imaret gave out food." }
+          - { id: s3, text: "The bakery.", category: food, feedback: "Bread is food." }
+          - { id: s4, text: "The mosque.", category: pray, feedback: "A mosque is a place of prayer." }
+          - { id: s5, text: "The place for people with illnesses of the mind.", category: health, feedback: "It was a place of care." }
+        hint: "Ask what a person would go there to get."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          A fictional founder's list names: a prayer hall, a school, a guest house and a soup kitchen. A traveller arrives at dusk, hungry and with nowhere to sleep.
+      - type: choice
+        id: independent
+        evidence: independent
+        prompt: Which parts of the list meet the traveller's two needs?
+        options:
+          - { id: right, text: "The soup kitchen and the guest house.", correct: true, feedback: "Yes. One gives food and the other a place to stay." }
+          - { id: school, text: "The school and the guest house.", feedback: "The guest house helps with sleep, but a school does not feed him." }
+          - { id: hall, text: "The prayer hall and the soup kitchen.", feedback: "He is fed, but the list gives the hall for prayer, not lodging." }
+        reason:
+          prompt: What made these two the answer?
+          options:
+            - { id: need, text: "Each matches one stated need.", correct: true, feedback: "Food and lodging were the two needs." }
+            - { id: size, text: "They are the largest buildings.", feedback: "The list gives no sizes." }
+            - { id: order, text: "They come last in the list.", feedback: "Order in a list does not show use." }
+        retry:
+          prompt: "Another one. A fictional complex has a clinic, a bakery and a library. A student wants to read about herbs. Where does she go?"
+          options:
+            - { id: lib, text: "The library.", correct: true, feedback: "Yes. It meets the need to read and learn." }
+            - { id: bake, text: "The bakery.", feedback: "The bakery meets a need for food." }
+            - { id: clinic, text: "The clinic.", feedback: "A clinic treats the sick; her need is to read." }
+        unsure: "Name the two needs first."
+        hint: "Match each need to one building."
+
+recall:
+  - { id: ih-g10.u6.l23.r1, q: "Name four parts of the Bayezid II complex besides the mosque.", a: "Any four of: hospital, place for people with illnesses of the mind, medical school, hospice, imaret, bakery, food stores." }
+  - { id: ih-g10.u6.l23.r2, q: "What is an imaret?", a: "A kitchen that gave out food." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns: care for the sick, food, learning. Place hospital, imaret, bakery, medical school and medrese. Then star any part you could put in two columns and say why. Check: the medical school fits learning and can also link to health.

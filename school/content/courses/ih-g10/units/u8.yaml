@@ -1,0 +1,372 @@
+id: ih-g10.u8
+number: 8
+slug: unit-8
+title: Comparing patrons fairly
+question: How do you compare two patrons fairly?
+intro: This unit puts your reading to work. You choose two works from two of the three worlds, set out what each
+  shows with its source, say what the comparison cannot tell, and then trim any claim that reaches too far.
+lessons:
+- ih-g10.u8.l29
+- ih-g10.u8.l30
+- ih-g10.u8.l31
+- ih-g10.u8.l32
+likely_error: Thinking that two measured facts, or two famous buildings, are enough to say which patron was greater.
+repair: Compare one shared question, check that both figures measure the same thing, and state what your sources
+  do not give. Leave ranking out unless you can show the measure.
+summary_points:
+- 'Choose a pair by three tests: two of the three worlds, one shared question, and evidence on both sides.'
+- Keep observations, with their sources, apart from interpretations marked with words such as may.
+- A good limit names what is missing and which claim the gap stops.
+- To revise an overclaim, find the words of amount, certainty and inner life, and keep what has support.
+key_visual: ih-g10-u8-two-columns
+handout:
+  title: Comparison planner
+  task: Write your pair and shared question. Make two columns of observations, each with a source. Add a row of
+    limits under both, then one claim that the evidence allows.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g10.u8.inv
+  title: The comparison draft
+  minutes: 30
+  brief: Write a first draft comparing the patronage of two works from two of the three worlds. The example uses
+    the Süleymaniye and the Shah Mosque; you may use your own pair.
+  steps:
+  - id: pair
+    title: Pair and question
+    minutes: 7
+    blocks:
+    - type: text
+      text: 'From the museum''s records: Sinan built the Süleymaniye for Sultan Süleyman, from 1550 to 1557, with
+        schools, a hospital and a kitchen for the poor around it. The Shah Mosque was a work of Shah Abbas I, begun
+        in 1611 and completed around 1630 under his successor, with two arcaded courts that served as madrasas.'
+    - type: choice
+      id: question
+      evidence: guided
+      prompt: Which shared question can both of these answer?
+      options:
+      - id: study
+        text: What places for study did the ruler's mosque include?
+        correct: true
+        feedback: Yes. Both sets of facts say something.
+      - id: money
+        text: Which ruler spent more money on his mosque?
+        feedback: Neither set of facts gives a cost.
+      - id: sick
+        text: Which mosque cared better for the sick?
+        feedback: Only one set mentions a hospital, and neither measures care.
+      unsure: Look for a fact that appears on both sides.
+      hint: Which question could you answer from each set?
+  - id: draft
+    title: Draft it
+    minutes: 15
+    blocks:
+    - type: example
+      title: A worked paragraph opening
+      setup: 'Question: what places for study did each include?'
+      moves:
+      - label: Observe
+        text: The Süleymaniye complex includes several schools (Freely). The Shah Mosque has two arcaded courts
+          that served as madrasas (Archnet).
+      - label: Compare
+        text: Both rulers' works included places for study.
+      - label: Limit
+        text: These sources do not say how many students either had.
+    - type: teachback
+      id: draftit
+      prompt: 'Write your draft in four parts: your pair and question, observations with sources, one interpretation
+        marked as such, and two limits.'
+      model: 'I compare the Süleymaniye and the Shah Mosque: what places for study did each include? The Süleymaniye
+        complex includes several schools (Freely, in the museum''s record). The Shah Mosque has two arcaded courts
+        that served as madrasas (Archnet, in the museum''s record). This may suggest that study had a planned place
+        in rulers'' mosques of both kinds. My sources give no student numbers and no total cost, so I do not compare
+        size of teaching or spending.'
+      criteria:
+      - Each observation names its source.
+      - The interpretation is marked with may or a similar word.
+      - At least two exact limits are stated.
+  - id: revise
+    title: Trim one claim
+    minutes: 8
+    blocks:
+    - type: choice
+      id: trim
+      evidence: independent
+      prompt: 'A draft ends: "So the Ottomans valued learning more than the Safavids." What should you do?'
+      options:
+      - id: cut
+        text: Cut it, since two works cannot rank two states.
+        correct: true
+        feedback: Yes. Two mosques do not measure what two states valued.
+      - id: soft
+        text: Keep it, but write probably in front of valued.
+        feedback: The measure is still missing.
+      - id: count
+        text: Keep it, since one list of schools is longer.
+        feedback: The two sources differ in what they set out to list, and two works are not two states.
+      reason:
+        prompt: Why can it not stand?
+        options:
+        - id: two
+          text: Two works are too little to rank two states.
+          correct: true
+          feedback: Right.
+        - id: old
+          text: The works are too old to teach us anything.
+          feedback: They do teach us something about what was built.
+      retry:
+        prompt: 'Another draft ends: "So Safavid patrons never built hospitals." What should you do?'
+        options:
+        - id: cut
+          text: Cut it, since silence in one source shows no such thing.
+          correct: true
+          feedback: Yes. One building's description cannot show what was never built.
+        - id: keep
+          text: Keep it, since no hospital is named in the record used.
+          feedback: A missing mention is not proof of absence.
+        - id: some
+          text: Change never to rarely and keep the rest.
+          feedback: Rarely is also a claim with no evidence here.
+      unsure: How many works does your evidence cover, and how many does the claim cover?
+      hint: Compare the size of the claim with the size of the evidence.
+  product: A four-part comparison draft with sources and limits.
+  self_check:
+  - My pair is from two of the three worlds.
+  - Every observation has a source.
+  - My interpretation is marked as an idea.
+  - My limits name real gaps.
+  - No sentence ranks a patron or a state without a measure.
+  paper: 'Divide a sheet into four boxes: pair and question, observations, interpretation, limits. Fill them in
+    order, then strike out any word you cannot support.'
+checks:
+  a:
+    id: ih-g10.u8.ca
+    title: Check A
+    items:
+    - id: ih-g10.u8.ca.1
+      goal: ih-g10.u8.o1
+      kind: recall
+      rationale: Recall of the three tests for a pair, from lesson 29.
+      type: choice
+      prompt: Which set gives the three tests for choosing a pair?
+      options:
+      - id: right
+        text: Two worlds, one shared question, evidence on both sides.
+        correct: true
+        feedback: Yes. All three must hold.
+      - id: size
+        text: Two worlds, two large buildings, figures on one side.
+        feedback: Size is not a test, and evidence is needed on both sides.
+      - id: like
+        text: Two favourites, one period, a picture of each work.
+        feedback: Liking and pictures do not give evidence about patronage.
+      unsure: What would you need to compare the two fairly?
+      hint: Ask what both works must have for one comparison to be made.
+    - id: ih-g10.u8.ca.2
+      goal: ih-g10.u8.o2
+      kind: meaning
+      rationale: Observation against interpretation, from lesson 30.
+      type: choice
+      prompt: Which of these sentences is an observation?
+      options:
+      - id: obs
+        text: The court of the building has four iwans, says Archnet.
+        correct: true
+        feedback: Yes. It can be checked and names its source.
+      - id: interp
+        text: The four iwans show that the patron loved order.
+        feedback: That gives a meaning to what is there.
+      - id: rank
+        text: The court is more graceful than any other court.
+        feedback: That is a ranking, not a report of what is there.
+      unsure: Which one could someone check without agreeing with you?
+      hint: Ask which sentence reports and which explains or ranks.
+    - id: ih-g10.u8.ca.3
+      goal: ih-g10.u8.o3
+      kind: source
+      rationale: Using the course's habit of not claiming beyond knowledge to set a limit (lessons 31 and 32).
+      show: q:17:36
+      type: choice
+      prompt: This course borrows from the verse shown a habit of care. Your sources give no number of users for
+        either mosque. What fits?
+      options:
+      - id: limit
+        text: Say that the sources give no number, so you do not compare use.
+        correct: true
+        feedback: Yes. It states the gap and keeps your claim inside it.
+      - id: guess
+        text: Say the larger one had more users, since it has more space.
+        feedback: Space is not a count of users.
+      - id: silent
+        text: Leave use out without a word, so no reader notices the gap.
+        feedback: A reader may assume you compared it. Naming the limit is better.
+      unsure: What do you actually know about the users?
+      hint: Ask what the verse says about following what you have no knowledge of.
+    - id: ih-g10.u8.ca.4
+      goal: ih-g10.u8.o4
+      kind: apply
+      rationale: Finding the stretch in an overclaim, from lesson 32.
+      type: choice
+      prompt: 'An invented record says a queen paid for one school. A draft says: "Queens always built schools."
+        Which revision fits?'
+      options:
+      - id: one
+        text: A queen paid for a school, the record says.
+        correct: true
+        feedback: Yes. One act, one source.
+      - id: most
+        text: Queens usually built schools, it seems.
+        feedback: One case does not show what is usual.
+      - id: never
+        text: Queens never built schools alone.
+        feedback: Nothing in the record says this.
+      unsure: How many queens and schools does the record speak of?
+      hint: Ask which words reach past what the record reports.
+    - id: ih-g10.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: comparing two records of different depth, aimed at treating missing information as a
+        fact.'
+      type: choice
+      prompt: Two invented records describe two parks. One lists trees; the other gives only the date it was opened.
+        Which conclusion is safe?
+      options:
+      - id: cannot
+        text: The records do not let you compare the number of trees.
+        correct: true
+        feedback: Yes. One record says nothing about trees.
+      - id: fewer
+        text: The second park had fewer trees than the first.
+        feedback: Silence about trees is not a small number.
+      - id: older
+        text: The second park is older than the first one.
+        feedback: The first record gives no date in this case.
+      unsure: What does each record say, fact by fact?
+      hint: Ask whether both sides give the thing you want to compare.
+  b:
+    id: ih-g10.u8.cb
+    title: Check B
+    items:
+    - id: ih-g10.u8.cb.1
+      goal: ih-g10.u8.o1
+      kind: recall
+      rationale: Recall of what a shared question needs, from lesson 29.
+      type: choice
+      prompt: Why must a shared question have evidence on both sides?
+      options:
+      - id: half
+        text: Otherwise one half of the comparison has nothing to stand on.
+        correct: true
+        feedback: Yes. You would be comparing a fact with a blank.
+      - id: long
+        text: Otherwise the written comparison would end up too short.
+        feedback: Length is not the point.
+      - id: same
+        text: Otherwise the two works would not look alike enough.
+        feedback: Works may look very different and still be compared.
+      unsure: What happens to the empty side?
+      hint: Ask what you would write for the side with no evidence.
+    - id: ih-g10.u8.cb.2
+      goal: ih-g10.u8.o2
+      kind: meaning
+      rationale: Sorting observations and interpretations with a new case, from lesson 30.
+      type: sort
+      prompt: An invented survey of a hall gives its width and lists a fountain. Sort each sentence.
+      categories:
+      - id: obs
+        label: Observation
+      - id: interp
+        label: Interpretation
+      items:
+      - id: width
+        text: The survey gives the hall's width as 18 metres.
+        category: obs
+        feedback: A figure from a named source.
+      - id: fount
+        text: The survey lists a fountain in the hall.
+        category: obs
+        feedback: It reports what is there.
+      - id: calm
+        text: The fountain was placed to make people calm.
+        category: interp
+        feedback: It gives a purpose.
+      - id: rich
+        text: The width shows that the owner was wealthy.
+        category: interp
+        feedback: It draws a meaning from a figure.
+      hint: Could the sentence be checked, or does it give a reason or meaning?
+    - id: ih-g10.u8.cb.3
+      goal: ih-g10.u8.o3
+      kind: source
+      rationale: Using the course's habit of care to write an exact limit (lessons 31 and 32).
+      show: q:17:36
+      type: choice
+      prompt: This course borrows from the verse shown a habit of care. One record names a patron's workers and
+        the other does not. Which limit fits?
+      options:
+      - id: exact
+        text: The second record names no workers, so I cannot compare who worked.
+        correct: true
+        feedback: Yes. It names the gap and its effect.
+      - id: few
+        text: The second patron had few workers, as no one is named there.
+        feedback: Silence is not a count.
+      - id: all
+        text: Nobody can know anything at all about either building's workers.
+        feedback: One record does name workers. Say what it gives.
+      unsure: What does each record give, and what does it leave out?
+      hint: Ask which sentence claims only what you have knowledge of.
+    - id: ih-g10.u8.cb.4
+      goal: ih-g10.u8.o4
+      kind: apply
+      rationale: Revising a claim with a word of certainty, from lesson 32.
+      type: choice
+      prompt: 'A draft says: "The tomb proves the ruler wanted to be remembered forever." No source reports his
+        wishes. Which revision fits?'
+      options:
+      - id: may
+        text: The tomb may have helped to keep his name remembered.
+        correct: true
+        feedback: Yes. It drops the claim about his inner wish and marks the idea as possible.
+      - id: clear
+        text: The tomb clearly shows he wished to be remembered.
+        feedback: Clearly keeps the same stretch in another word.
+      - id: fear
+        text: The tomb shows he feared being quickly forgotten.
+        feedback: This adds a feeling that no source reports.
+      unsure: Who has reported what he wanted?
+      hint: Ask which words claim to know what was in his mind.
+    - id: ih-g10.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: choosing and testing a pair in a new setting.'
+      type: sort
+      prompt: Invented plans for comparing two libraries. Does each pass the tests of lesson 29, setting aside the
+        two-worlds test?
+      categories:
+      - id: pass
+        label: Passes
+      - id: fail
+        label: Fails
+      items:
+      - id: found
+        text: Who founded each? Both records name a founder.
+        category: pass
+        feedback: One question with evidence on both sides.
+      - id: date
+        text: Which is older? Only one record gives a date.
+        category: fail
+        feedback: One side has no evidence.
+      - id: love
+        text: Which founder loved books more? Neither record says.
+        category: fail
+        feedback: No evidence can answer it.
+      - id: rooms
+        text: What rooms did each have? Both records list rooms.
+        category: pass
+        feedback: Both sides can be filled.
+      hint: Can both columns be filled from the records?
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

@@ -1,0 +1,185 @@
+id: ih-g10.u1.l3
+unit: ih-g10.u1
+number: 3
+slug: what-a-plan-shows
+title: Reading a plan
+question: What can a plan or a measurement show?
+outcome:
+  id: ih-g10.u1.o3
+  can: read a simple plan and say what it cannot show
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: plan
+  term: plan
+  plain: a drawing of a building as if seen from straight above, showing where its parts are
+- id: plinth
+  term: plinth
+  plain: a raised platform that a building stands on
+- id: scale
+  term: to scale
+  plain: drawn so that every length keeps the same proportion to the real one
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: A drawing from above
+  minutes: 3
+  blocks:
+  - type: story
+    text: You find a drawing of squares and lines, with no colours and no people. Someone says, "This plan shows the building was beautiful and very expensive."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What can a plan alone show?
+    options:
+    - id: where
+      text: Where the parts are and how they connect.
+      correct: true
+      feedback: Yes. That is the main job of a plan.
+    - id: cost
+      text: How much money the whole work cost.
+      feedback: A plan has no price on it. A large plan may suggest a large effort, but it gives no sum.
+    - id: beauty
+      text: How beautiful people thought it was.
+      feedback: What people felt needs their words. Lines do not record it.
+    unsure: Picture a plan of a room you know. What is on it, and what is missing?
+    hint: Ask what lines on paper can record.
+- id: read
+  title: The nine-part plan
+  minutes: 9
+  blocks:
+  - type: text
+    text: A *plan* shows a building from above. Many Mughal buildings use a nine-part plan. The Encyclopaedia of Islam describes it as a domed room in the middle, open halls in the middle of the sides, and vaulted rooms of two storeys at the corners.
+  - type: gloss
+    term: plan
+  - type: figure
+    asset: ih-g10-u1-nine-parts
+  - type: text
+    text: Humayun's tomb joins four units of this kind into one larger figure. Under Akbar, the article says, the nine-part plan became the ground plan used above all others.
+  - type: example
+    title: Measurements of Humayun's tomb
+    setup: The museum's record gives these from the Encyclopaedia of Islam. A *plinth* is a raised platform.
+    moves:
+    - label: The mausoleum
+      text: 47.5 metres square.
+    - label: The plinth
+      text: 95 metres square and 6.7 metres high.
+    - label: The garden
+      text: A square enclosure 340 metres on each side.
+    - label: What follows
+      text: The plinth is twice as wide as the mausoleum, and the garden is far wider than both.
+  - type: gloss
+    term: plinth
+  - type: gloss
+    term: scale
+  - type: text
+    text: A drawing that is not *to scale* can still show which part is next to which. Do not measure it with a ruler. Use the written numbers, and say where they come from.
+  - type: text
+    text: Read a plan slowly. First find the outside walls. Next find the doors and openings, and trace how a person could walk from one part to another. Then look for numbers. A number beside a line is a measurement someone took; say what it measures and who reports it.
+  - type: text
+    text: Finally, separate layout from purpose. A room marked as a hall on a drawing has a shape and a place. What happened in it needs words from somewhere else.
+  - type: more
+    title: What a plan leaves out
+    text: A plan of the walls does not record colour, sound, cost, the names of workers, or why the work was made. Those need other evidence.
+    source: w:museum-records
+- id: try
+  title: Show or not shown?
+  minutes: 4
+  blocks:
+  - type: sort
+    id: shows
+    evidence: guided
+    prompt: A plan drawn to scale has a square hall, four doors and a basin. Sort each statement.
+    categories:
+    - id: 'yes'
+      label: The plan can show this
+    - id: 'no'
+      label: The plan cannot show this
+    items:
+    - id: a
+      text: The hall has four doors.
+      category: 'yes'
+      feedback: Doors are drawn on a plan.
+    - id: b
+      text: The basin stands in the middle of the hall.
+      category: 'yes'
+      feedback: Position is what a plan records.
+    - id: c
+      text: The hall is wider than each door.
+      category: 'yes'
+      feedback: On a drawing to scale, sizes can be compared.
+    - id: d
+      text: The patron ordered it to honour a parent.
+      category: 'no'
+      feedback: A reason is not a line on a plan. It needs words.
+    - id: e
+      text: The walls were painted blue.
+      category: 'no'
+      feedback: A plain plan does not record colour.
+    - id: f
+      text: The builders were well paid.
+      category: 'no'
+      feedback: Wages need accounts or other records.
+    hint: 'Ask: could this be drawn as a line or a shape seen from above?'
+- id: new
+  title: Try somewhere new
+  minutes: 4
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A made-up plan shows a courtyard 30 metres square with 12 small rooms of equal size around it. Which claim does it support best?
+    options:
+    - id: rooms
+      text: It had a set of similar rooms facing an open space.
+      correct: true
+      feedback: Yes. The claim stays with layout, which is what the drawing gives.
+    - id: students
+      text: Twelve students lived there and studied every day.
+      feedback: Rooms might be for students, stores or guests. The plan does not say who used them.
+    - id: poor
+      text: Its patron had little money and built small rooms.
+      feedback: Small rooms can have many reasons. A plan shows no money.
+    unsure: Which claim would still be true if the rooms were used for storage?
+    hint: Find the claim that needs nothing beyond shapes and sizes.
+    reason:
+      prompt: What would help you learn what the rooms were for?
+      options:
+      - id: text
+        text: A written record or an inscription naming their use.
+        correct: true
+        feedback: Right. Words about use can answer what shapes cannot.
+      - id: copy
+        text: A second, neater copy of the very same plan.
+        feedback: A copy holds the same information.
+      - id: bigger
+        text: A much larger print of the plan on a wall.
+        feedback: A larger print adds no new evidence.
+    retry:
+      prompt: A made-up drawing marked "not to scale" shows a dome room between two long halls. What can you safely say?
+      options:
+      - id: between
+        text: The dome room sits between the two halls.
+        correct: true
+        feedback: Yes. Position is what an unscaled drawing can still give.
+      - id: twice
+        text: Each hall is exactly twice as long as the room.
+        feedback: Lengths cannot be measured from a drawing that is not to scale.
+      - id: gold
+        text: The dome room was covered with gold inside.
+        feedback: Nothing in a plain drawing records a material.
+recall:
+- id: ih-g10.u1.l3.r1
+  q: Describe the nine-part plan.
+  a: A domed room in the middle, open halls in the middle of the sides, and two-storey vaulted rooms at the corners.
+- id: ih-g10.u1.l3.r2
+  q: Name two things a plan cannot show.
+  a: For example why it was built and what it cost. Colour, users and workers' names are others.
+paper:
+  title: Without a screen
+  text: Draw a square and divide it into nine smaller squares. Mark the middle one as the dome room, the four side ones as halls and the four corners as rooms. Write "not to scale" under it. Then list two things your drawing shows and two it cannot show.

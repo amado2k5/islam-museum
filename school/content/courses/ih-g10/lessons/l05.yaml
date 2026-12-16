@@ -1,0 +1,155 @@
+id: ih-g10.u2.l5
+unit: ih-g10.u2
+number: 5
+slug: ottomans-and-constantinople
+title: A small state on a frontier
+question: Who were the Ottomans, and what did they take in 1453?
+outcome:
+  id: ih-g10.u2.o1
+  can: place early Ottoman events in order on a line
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: dynasty
+  term: dynasty
+  plain: a line of rulers from one family
+- id: capital
+  term: capital
+  plain: the chief city from which a state is ruled
+- id: principality
+  term: principality
+  plain: a small state ruled by a prince or local lord
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: One among several
+  minutes: 3
+  blocks:
+  - type: story
+    text: Around the year 1299, several small states stood along a frontier in north-western Anatolia. One belonged to a ruler named Osman.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Looking only at that moment, what could someone have known about the future of Osman's state?
+    options:
+    - id: little
+      text: Little for certain; it was one small state among several.
+      correct: true
+      feedback: Yes. We know what came later, but people then did not.
+    - id: great
+      text: That it would surely grow into a very large empire.
+      feedback: That is knowledge from hindsight. Nothing at that moment made it certain.
+    - id: fail
+      text: That it would surely disappear within a few years.
+      feedback: Small size does not decide a state's future. It is another guess.
+    unsure: Put yourself at that date. What had already happened, and what had not?
+    hint: Keep what we know now apart from what could be seen then.
+- id: read
+  title: From Bursa to Constantinople
+  minutes: 9
+  blocks:
+  - type: text
+    text: The Encyclopaedia of Islam, as the museum reports it, says the Ottoman state arose presumably around 1299, as one of several small *principalities*. Its *dynasty* takes its name from Osman. His son Orkhan took Bursa, which became the *capital* in 1326.
+  - type: gloss
+    term: dynasty
+  - type: gloss
+    term: capital
+  - type: gloss
+    term: principality
+  - type: text
+    text: In 1453 the young sultan Mehmed II set out to end the Byzantine empire, by then much reduced. The city of Constantinople fell by storm on 29 May 1453. Mehmed declared it his capital.
+  - type: text
+    text: The state grew further. It took Syria and Egypt in 1516 and 1517. The dynasty's rule ended in 1922. This course mostly stays between the fourteenth and the eighteenth centuries.
+  - type: figure
+    asset: ih-g10-u2-three-rows
+  - type: example
+    title: Put events on a line
+    setup: 'Three events: Constantinople taken (1453), Bursa made capital (1326), Syria and Egypt taken (1516 and 1517).'
+    moves:
+    - label: Compare the years
+      text: 1326 is smallest, then 1453, then 1516.
+    - label: Place them
+      text: Bursa at the left, Constantinople in the middle, Syria and Egypt at the right.
+    - label: Measure gaps
+      text: From 1326 to 1453 is 127 years.
+  - type: text
+    text: A line of events shows order and gaps. It does not show causes. Two events that sit close together need not have caused each other, and a long gap does not mean that nothing happened. Your line holds only what you chose to put on it, so say where each year came from.
+  - type: text
+    text: 'The year 1453 is often used as a marker. Say what happened then: an Ottoman sultan took a city and made it his capital. Keep wider claims for evidence that supports them.'
+  - type: more
+    title: About the sources
+    text: The museum's record of the Ottoman state rests in part on the Encyclopaedia of Islam. Some dates in its data file come from a single open database and are marked there as needing a second source.
+    source: w:museum-records
+- id: try
+  title: Order the events
+  minutes: 5
+  blocks:
+  - type: order
+    id: line
+    evidence: guided
+    prompt: Put these events in order, earliest first.
+    items:
+    - id: s
+      text: The Ottoman state arises, presumably around 1299.
+    - id: b
+      text: Bursa becomes the capital (1326).
+    - id: c
+      text: Constantinople is taken (1453).
+    - id: m
+      text: Syria and Egypt are taken (1516 and 1517).
+    orders:
+    - - s
+      - b
+      - c
+      - m
+    why: 1299, 1326, 1453, then 1516 and 1517.
+    hint: Read the year on each card.
+- id: new
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A made-up town was founded in 1100, made a capital in 1210 and lost that role in 1300. Which is in correct order on a line from left to right?
+    options:
+    - id: right
+      text: Founded, then made capital, then lost the role.
+      correct: true
+      feedback: 'Yes. The years rise: 1100, 1210, 1300.'
+    - id: swap
+      text: Made capital, then founded, then lost the role.
+      feedback: 'A town cannot be made a capital before it exists here: 1210 comes after 1100.'
+    - id: back
+      text: Lost the role, then made capital, then founded.
+      feedback: This runs from latest to earliest. A line read left to right goes from early to late.
+    unsure: Which year is smallest?
+    hint: Order the numbers first, then match the events.
+    retry:
+      prompt: A made-up school opened in 900, gained a library in 960 and closed in 1050. Which gap is longest?
+      options:
+      - id: late
+        text: From the library to the closing.
+        correct: true
+        feedback: Yes. That is 90 years, against 60 years before it.
+      - id: early
+        text: From the opening to the library.
+        feedback: That is 60 years, which is shorter than 90.
+      - id: same
+        text: The two gaps are of equal length.
+        feedback: 'Subtract: 960 minus 900 is 60, and 1050 minus 960 is 90.'
+recall:
+- id: ih-g10.u2.l5.r1
+  q: How did the Ottoman state begin, according to the account used here?
+  a: As one of several small frontier principalities in north-western Anatolia, presumably around 1299.
+- id: ih-g10.u2.l5.r2
+  q: What happened in 1453?
+  a: Mehmed II took Constantinople on 29 May and declared it his capital.
+paper:
+  title: Without a screen
+  text: Draw a line across a page from 1250 to 1550. Mark 1299, 1326, 1453 and 1516 and write a few words at each. Then work out the number of years between 1299 and 1453.

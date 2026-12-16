@@ -1,0 +1,130 @@
+id: ih-g10.u4.l13
+unit: ih-g10.u4
+number: 13
+slug: around-the-great-square-of-isfahan
+title: One square, four doors
+question: What surrounds the great square?
+outcome:
+  id: ih-g10.u4.o13
+  can: place the Shah Mosque, the Ali Qapu gate and the bazaar around the square, and say what the records leave open
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: maydan, term: maydan, plain: "a large open square" }
+  - { id: iwan, term: iwan, plain: "a tall arched space, closed on three sides and open on the fourth, often used as an entrance" }
+  - { id: replan, term: replan, plain: "to lay out a town or part of it in a new way" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A square and a ruler
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sara, an invented student, is told that Shah Abbas I reshaped Isfahan around one great square. She wants to know what a ruler would put on its edges, and why.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which mix of buildings would you expect around a ruler's main square?
+        options:
+          - { id: mix, text: "A place of prayer, a way to the ruler's palace and a market.", correct: true, feedback: "Hold this guess and compare it with the record." }
+          - { id: homes, text: "Ordinary family houses on every side, facing inwards.", feedback: "Possible in some towns. Read on to see what this record names." }
+          - { id: walls, text: "Defensive walls and towers, with no buildings for public use.", feedback: "Keep the guess and check it against the list." }
+        unsure: "Think about what would bring many people to one open space."
+        hint: "Think of worship, rule and trade."
+
+  - id: read
+    title: Read the record
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: maydan
+      - type: gloss
+        term: replan
+      - type: text
+        text: |
+          Shah Abbas I ruled the Safavid state from 1587 or 1588 to 1629. He made Isfahan his capital in the 1590s: the museum's record of the city, resting on the Encyclopaedia of Islam, gives 1596-7, and its record of Abbas says 1598. He *replanned* and largely rebuilt the city. He planned the *Maydan*-i Shah, a square 510 metres long and 165 metres wide.
+
+          The record also says a great avenue, the Chahar Bagh, was begun in 1598. This unit asks how a ruler shaped a city. Planning a large open space, and deciding what stands on its edges, is one way to do it.
+      - type: gloss
+        term: iwan
+      - type: text
+        text: |
+          Around it stand works the records name. The Shah Mosque is on the south side. It faces the square's northern portal *iwan*, which links the square to the old bazaar. The Ali Qapu building overlooks the square from the west, and its lower passage was a gateway to the Safavid palaces behind it. The Shaykh Lutfallah Mosque is also on the square. The records used here do not say which side it is on, so this course does not place it.
+
+          Notice that worship, the way to the palace and the way to the market meet at one space. That is a reading of the plan. These records do not report why the shah chose it.
+      - type: figure
+        asset: ih-g10-u4-square
+      - type: more
+        title: Where this comes from
+        text: "The square's size and the list of works come from the museum's record of Isfahan, which cites the Encyclopaedia of Islam. The sides come from its records of the Shah Mosque (citing Archnet) and of Ali Qapu (citing Encyclopaedia Iranica). The school did not open these works. The building records are drafts."
+        source: "w:museum-records"
+      - type: example
+        title: A worked example
+        setup: "Place one building on a sketch of the square."
+        moves:
+          - { label: Building, text: "Ali Qapu." }
+          - { label: Evidence for the place, text: "The record says it overlooks the square from the west." }
+          - { label: What I draw, text: "On the west edge, noting that the exact spot along it is not given." }
+
+  - id: try
+    title: Place and compare
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sides
+        evidence: guided
+        prompt: Where does the lesson place each thing?
+        categories:
+          - { id: south, label: "South side" }
+          - { id: west, label: "West side" }
+          - { id: north, label: "North side" }
+          - { id: none, label: "Side not given" }
+        items:
+          - { id: shah, text: "The Shah Mosque.", category: south, feedback: "The record says it stands on the south side." }
+          - { id: ali, text: "Ali Qapu.", category: west, feedback: "It overlooks the square from the west." }
+          - { id: portal, text: "The portal iwan to the old bazaar.", category: north, feedback: "The record calls it the square's northern portal iwan." }
+          - { id: lutf, text: "The Shaykh Lutfallah Mosque.", category: none, feedback: "It is on the square, but the records used here do not say which side. Leaving it unplaced is the honest answer." }
+        hint: "Sort by what the lesson says, not by what you would guess from a neat plan."
+      - type: choice
+        id: why
+        evidence: guided
+        prompt: Which sentence about the square keeps to the record?
+        options:
+          - { id: plan, text: "Abbas I planned a square with worship, a palace gate and trade on its edges.", correct: true, feedback: "Yes. Each part is in the records, and the patron is named for the plan." }
+          - { id: built, text: "Abbas I built every building on the square with his own hands.", feedback: "A patron orders and provides. Builders do the work." }
+          - { id: only, text: "Abbas I planned the square for prayer and for nothing else.", feedback: "The record also names a palace gate and a link to the bazaar." }
+        unsure: "Which sentence names only uses that the lesson gave?"
+        hint: "Check each sentence against the list of works."
+
+  - id: transfer
+    title: A new plan
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented text says: \"A library stands east of the court, and a fountain is in the court.\" It does not say where the school is. Where should the school go on your plan?"
+        options:
+          - { id: list, text: "In a note beside the plan, marked as place not given.", correct: true, feedback: "Yes. You keep the school without inventing its position." }
+          - { id: west, text: "On the west side, to balance the library on the east.", feedback: "Balance is a guess. The text gives no side for the school." }
+          - { id: omit, text: "Nowhere at all, so it can be left out of the plan completely.", feedback: "If the school belongs to the place, leaving it out loses a fact. Note it without placing it." }
+        unsure: "What do you know about the school, and what do you not?"
+        hint: "A plan can carry a note as well as a shape."
+        retry:
+          prompt: "Another one. An invented letter says a market lies north of a square and that a bath is \"near the square\". How should the bath appear on your sketch?"
+          options:
+            - { id: note, text: "As a note saying it is near the square, with no side chosen.", correct: true, feedback: "Yes. That is exactly as much as the letter says." }
+            - { id: north, text: "Next to the market, since baths are usually close to trade.", feedback: "A usual pattern is not what this letter says." }
+            - { id: centre, text: "In the middle of the square, since it is near the square.", feedback: "Near the square does not mean inside it." }
+
+recall:
+  - { id: ih-g10.u4.l13.r1, q: "Which side of the great square holds the Shah Mosque, and which building overlooks it from the west?", a: "The Shah Mosque is on the south side. Ali Qapu overlooks the square from the west." }
+  - { id: ih-g10.u4.l13.r2, q: "How large was the square, and who planned it?", a: "510 metres long and 165 metres wide. Shah Abbas I planned it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a long rectangle and mark north, south and west. Write "Shah Mosque" on the south edge, "portal to the bazaar" on the north edge and "Ali Qapu" on the west edge. Beside the drawing write "Shaykh Lutfallah Mosque: on the square, side not given here". Add: "Not to scale. The shape and the direction of the long side are choices of the drawing."

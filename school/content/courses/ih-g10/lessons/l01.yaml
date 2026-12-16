@@ -1,0 +1,185 @@
+id: ih-g10.u1.l1
+unit: ih-g10.u1
+number: 1
+slug: patron-architect-craftworker-user
+title: Who is behind a building?
+question: What is patronage?
+outcome:
+  id: ih-g10.u1.o1
+  can: tell a building's patron, architect, craftworkers and users apart
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: patronage
+  term: patronage
+  plain: 'support that gets a work made: ordering it, paying for it or arranging the money'
+- id: patron
+  term: patron
+  plain: the person who orders or pays for a building or other work
+- id: architect
+  term: architect
+  plain: the person who designs a building and often directs the work
+sources:
+- w:museum-records
+steps:
+- id: open
+  title: One sentence, many people
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'A label in a made-up museum says: "Queen Darya built the Well House." A visitor pictures the queen on a ladder with a trowel in her hand.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What does a label like this most likely mean?
+    options:
+    - id: ordered
+      text: She ordered the work or paid for it, and others built it.
+      correct: true
+      feedback: This is the usual meaning. A label often names the person who caused a work to be made. Evidence is still needed to say exactly what that person did.
+    - id: hands
+      text: She laid the stones herself, with a few helpers beside her.
+      feedback: A ruler could take an interest in the work, but this sentence alone does not show manual work. Ask who usually has the skill to cut and set stone.
+    - id: lived
+      text: She lived in it, so later people gave her name to it.
+      feedback: A user can give a building its name, but the label says "built". Living somewhere is a different role from causing it to be made.
+    unsure: Think of a sentence such as "the head teacher built a new library". Who did which jobs?
+    hint: Ask what a ruler has that lets a building happen.
+- id: read
+  title: Four roles
+  minutes: 8
+  blocks:
+  - type: text
+    text: 'A building has many people behind it. The *patron* starts it: they order it, pay for it or arrange the money. This support is called *patronage*. The *architect* plans the shape and often directs the work. *Craftworkers* cut stone, lay brick, paint, carve and fit glass. *Users* are the people the building serves after it is finished.'
+  - type: gloss
+    term: patronage
+  - type: gloss
+    term: patron
+  - type: gloss
+    term: architect
+  - type: text
+    text: One person can hold two roles. A patron may also use the building. An architect may also design the market that pays for its upkeep. So ask about each role separately, and ask what the evidence says.
+  - type: example
+    title: The Selimiye at Edirne
+    setup: The museum's record of the Selimiye mosque rests partly on the Encyclopaedia of Islam.
+    moves:
+    - label: Patron
+      text: The mosque was built for Sultan Selim II.
+    - label: Architect
+      text: Sinan, an architect, built it.
+    - label: Users
+      text: Among them were Qur'an reciters, who had a house in the complex, and the first preacher, Walihi.
+    - label: Money
+      text: A covered market was built under a later sultan, Murad III, to bring in income for the mosque.
+  - type: text
+    text: Notice what is missing. The record names a patron, an architect and some users, but it does not name most of the people who cut and lifted the stone. A missing name does not mean that nobody did the work. It means this account does not tell us who did.
+  - type: text
+    text: When you read about a building, try four questions. Who wanted it? Who designed it? Who did the hand work? Who was it for? Write "not named" where your source does not say. That is an honest answer, and it shows you what to look for next.
+  - type: more
+    title: Where these facts come from
+    text: The museum's record of the Selimiye names the Encyclopaedia of Islam and John Freely's history of Ottoman architecture. The record is marked as a draft, and the school has not opened the works behind it.
+    source: w:museum-records
+- id: try
+  title: Sort the roles
+  minutes: 5
+  blocks:
+  - type: sort
+    id: roles
+    evidence: guided
+    prompt: A made-up fountain house. Sort each person into one role.
+    categories:
+    - id: patron
+      label: Patron
+    - id: architect
+      label: Architect
+    - id: craft
+      label: Craftworker
+    - id: user
+      label: User
+    items:
+    - id: p
+      text: A merchant who paid for the whole fountain house.
+      category: patron
+      feedback: Paying for the work is patronage.
+    - id: a
+      text: A designer who drew the plan and directed the builders.
+      category: architect
+      feedback: Planning and directing is the architect's part.
+    - id: c
+      text: A mason who cut the stone basin.
+      category: craft
+      feedback: Cutting stone is skilled hand work.
+    - id: u
+      text: A traveller who stops each week to drink there.
+      category: user
+      feedback: The building serves this person.
+    - id: c2
+      text: A tiler who set the coloured tiles on the wall.
+      category: craft
+      feedback: Setting tiles is a craft.
+    - id: u2
+      text: A neighbour who fills a jar there every morning.
+      category: user
+      feedback: Using the water makes the neighbour a user.
+    hint: 'For each person, ask: did they cause it, plan it, make it with their hands, or use it?'
+- id: new
+  title: Try somewhere new
+  minutes: 4
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: 'A made-up stone says: "Lady Nur gave the money for this school. Master Ilyas drew its plan." Which statement follows from the stone?'
+    options:
+    - id: nur
+      text: Nur was its patron and Ilyas planned it.
+      correct: true
+      feedback: Yes. Each sentence on the stone gives one role, and no more.
+    - id: both
+      text: Nur and Ilyas built the walls together.
+      feedback: The stone gives money to one and a plan to the other. It says nothing about who laid the walls.
+    - id: teach
+      text: Nur taught in the school after it opened.
+      feedback: Giving money does not show that a person later used the building. Nothing on the stone says so.
+    unsure: Read the stone one sentence at a time. What does each person do in it?
+    hint: Match each verb on the stone to one of the four roles.
+    reason:
+      prompt: Which role does the stone leave unnamed?
+      options:
+      - id: craft
+        text: The craftworkers who made it.
+        correct: true
+        feedback: Right. Money and a plan are named, but no mason or carpenter is.
+      - id: patron
+        text: The patron who paid for it.
+        feedback: The first sentence names who gave the money.
+      - id: plan
+        text: The person who planned it.
+        feedback: The second sentence names who drew the plan.
+    retry:
+      prompt: Another made-up case. "The ferry station was ordered by the governor Selma and used by pilgrims." What follows?
+      options:
+      - id: roles
+        text: Selma acted as patron and pilgrims were users.
+        correct: true
+        feedback: Yes. Ordering is a patron's act, and the pilgrims were served by the building.
+      - id: draw
+        text: Selma drew the plan and pilgrims laid the stone.
+        feedback: Ordering is not drawing, and using is not building.
+      - id: pay
+        text: Pilgrims paid for it and Selma used it each day.
+        feedback: The sentence gives no payment by pilgrims and no daily use by Selma.
+recall:
+- id: ih-g10.u1.l1.r1
+  q: Name four roles behind a building.
+  a: Patron, architect, craftworker and user. The patron causes or pays for it, the architect plans it, craftworkers make it and users are served by it.
+- id: ih-g10.u1.l1.r2
+  q: Why does "the sultan built it" not mean he did the manual work?
+  a: It usually names the patron, the person who ordered or paid. Craftworkers did the hand work, even when their names are not recorded.
+paper:
+  title: Without a screen
+  text: 'Draw four boxes: patron, architect, craftworker, user. Under each, write one person from the fountain house story: the merchant who paid, the designer who drew the plan, the mason who cut the basin and the traveller who drinks there. Then write one sentence that says what patronage means. Check it against the lesson.'

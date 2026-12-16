@@ -1,0 +1,129 @@
+id: ih-g10.u5.l20
+unit: ih-g10.u5
+number: 20
+slug: taj-mahal-stated-and-unsettled
+title: What the Taj Mahal states
+question: What does the Taj Mahal state about its makers and dates?
+outcome:
+  id: ih-g10.u5.o20
+  can: separate what inscriptions and histories report about the Taj Mahal from what is not settled
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: inscription, term: inscription, plain: "words cut or set into a building" }
+  - { id: history, term: history, plain: "here, a written account of events made by a historian of the time" }
+sources: ["w:museum-records", "q:17:36"]
+
+steps:
+  - id: open
+    title: One building, many numbers
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional quiz card asks: "In what year was the Taj Mahal finished, and who designed it?" It expects one year and one name. A pupil called Hana has read two books that do not match.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might make two honest accounts give two finishing years for one large building?
+        options:
+          - { id: parts, text: "They may be counting different parts or stages as \"finished\".", correct: true, feedback: "Yes. A main building, a whole complex and later decoration can end at different times." }
+          - { id: lie, text: "One of the writers must be inventing a year on purpose.", feedback: "Difference does not show dishonesty. Ask what each one counted." }
+          - { id: luck, text: "Old dates are guesses, so no year can be trusted at all.", feedback: "Some dates are cut into the building itself. They are not all guesses." }
+        unsure: "Does a building with a garden and many side buildings finish all at once?"
+        hint: "Ask what exactly was finished."
+
+  - id: read
+    title: Stated, reported, not settled
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: inscription
+      - type: gloss
+        term: history
+      - type: text
+        text: |
+          Shah Jahan built the Taj Mahal at Agra for his wife Mumtaz Mahal, who died in 1631. Construction began in January 1632. The following comes from the Encyclopaedia of Islam as the museum reports it.
+
+          Two inscriptions inside the tomb and one on the west portal give the year 1638 to 1639 for finishing the main mausoleum. Histories report the whole complex finished in 1643. Yet an inscription on the main gateway shows that decoration went on until at least 1647. John Brookes gives 1654 as the completion.
+      - type: text
+        text: |
+          On makers: Amanat Khan al-Shirazi designed the Qur'anic inscriptions. The architect is not fully settled, the encyclopaedia says, because writers of the time stressed the patron. Mir Abd al-Karim and Makramat are named with the work, and Ustad Ahmad Lahori is reported to have been connected with it. Craftsmen left many mason marks that have not yet been studied in an orderly way.
+      - type: source
+        ref: "q:17:36"
+        teach_heading: A habit for this course
+        teach: |
+          This verse tells a person not to follow what they have no knowledge of, and says that the hearing, the sight and the heart will each be asked about.
+        applies: |
+          This course takes it as a habit for its own work: say only as much as your evidence supports. The verse is not about buildings or dates; that use of it is ours.
+      - type: example
+        title: A worked example
+        setup: "A claim: \"The Taj was finished in 1639.\""
+        moves:
+          - { label: What supports it, text: "Inscriptions give 1638 to 1639 for the main mausoleum." }
+          - { label: What it blurs, text: "The complex was reported finished in 1643, and decoration went on." }
+          - { label: Better, text: "Inscriptions date the main mausoleum's completion to 1638 to 1639." }
+      - type: more
+        title: Where this comes from
+        source: "w:museum-records"
+        text: |
+          The museum's record of the Taj Mahal rests on works including the Encyclopaedia of Islam, John Brookes (1987), S. A. A. Rezavi and Wikidata. The school did not open those works. No historian has checked this lesson.
+
+  - id: try
+    title: Sort the statements
+    minutes: 4
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Sort each statement by how the reading gives it.
+        categories:
+          - { id: stone, label: "Given by inscriptions on the building" }
+          - { id: writ, label: "Reported by histories" }
+          - { id: open, label: "Not fully settled" }
+        items:
+          - { id: s1, text: "The main mausoleum was completed in 1638 to 1639.", category: stone, feedback: "Three inscriptions give this year." }
+          - { id: s2, text: "The whole complex was finished in 1643.", category: writ, feedback: "The reading gives this as the histories' report." }
+          - { id: s3, text: "Who the architect was.", category: open, feedback: "Several names appear, and the encyclopaedia says it is not fully settled." }
+          - { id: s4, text: "Decoration was still going on in 1647.", category: stone, feedback: "An inscription on the main gateway shows this." }
+        hint: "Ask where each one is read: on stone, in a history, or nowhere firm."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          A fictional hall has a stone by its door: "Roof completed in 1700." A chronicle says the hall was "finished" in 1705. A guidebook names a designer but gives no source.
+      - type: choice
+        id: independent
+        evidence: independent
+        prompt: Which entry keeps to the evidence?
+        options:
+          - { id: layered, text: "Stone: roof done in 1700. Chronicle: hall finished 1705. Designer unconfirmed.", correct: true, feedback: "Yes. Each date stays with what it covers, and the unsupported name is flagged." }
+          - { id: stone, text: "Hall completed in 1700, since stone beats a chronicle; designer as the guidebook says.", feedback: "The stone speaks of the roof only, and the guidebook gives no source." }
+          - { id: late, text: "Hall completed in 1705; the stone must be wrong; designer as the guidebook says.", feedback: "The two dates can both be right. Nothing shows the stone is wrong." }
+        reason:
+          prompt: Why can the two dates both stand?
+          options:
+            - { id: scope, text: "One is about the roof and one about the hall.", correct: true, feedback: "They describe different things." }
+            - { id: close, text: "Five years is too small to matter.", feedback: "Small gaps still need explaining." }
+            - { id: old, text: "Old sources are allowed to differ freely.", feedback: "A difference still asks for a reason." }
+        retry:
+          prompt: "Another one. A gate's stone says \"doors hung 1610\". A diary says the gate was done in 1612. What do you write?"
+          options:
+            - { id: two, text: "Doors hung in 1610 (stone); gate done in 1612 (diary).", correct: true, feedback: "Yes. Each date keeps its subject and its source." }
+            - { id: one, text: "Gate done in 1610, as the stone is the older record.", feedback: "The stone mentions the doors only." }
+            - { id: mid, text: "Gate done in 1611, between the stone and the diary.", feedback: "Neither source gives 1611." }
+        unsure: "What exactly does each date describe?"
+        hint: "Read the noun beside each date."
+
+recall:
+  - { id: ih-g10.u5.l20.r1, q: "Give two finishing dates for the Taj Mahal and what each covers.", a: "1638 to 1639 for the main mausoleum (inscriptions); 1643 for the whole complex (histories)." }
+  - { id: ih-g10.u5.l20.r2, q: "What is not fully settled about its makers?", a: "The identity of the architect. Several names are connected with the work." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line from 1630 to 1660. Mark 1632 (work begins), 1638 to 1639 (main mausoleum), 1643 (complex, histories), 1647 (decoration still going) and 1654 (Brookes's completion). Beside each, write who says it. Check: no two marks are merged into one "finished" date.

@@ -1,0 +1,158 @@
+id: ih-g10.u8.l31
+unit: ih-g10.u8
+number: 31
+slug: limits-of-a-comparison
+title: What it cannot tell
+question: What can the comparison not tell?
+outcome:
+  id: ih-g10.u8.o3
+  can: write the limits of a comparison, saying what is missing and why it matters for the claim
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: limit, term: limit, plain: "something your evidence cannot show, stated so a reader knows where to stop" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: The empty box
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Aisha's table has a row called "cost". One side holds a figure; the other is empty. Her friend suggests writing "cheap" in the empty box.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should go in the empty box?
+        options:
+          - id: unknown
+            text: A note that her sources give no figure.
+            correct: true
+            feedback: "Yes. It is honest, and it warns the reader not to compare the costs."
+          - id: cheap
+            text: The word cheap, since no large sum is mentioned.
+            feedback: "No figure is not a low figure."
+          - id: same
+            text: The same figure as the other side, as a fair guess.
+            feedback: "A borrowed figure would be invented evidence."
+        unsure: "What do you actually know about the second cost?"
+        hint: "Ask what the empty box is evidence of."
+
+  - id: read
+    title: Kinds of limit
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Take the Süleymaniye and the Shah Mosque. The museum's records used in this course give neither a total cost. So you cannot say which patron spent more.
+
+          The sources also differ. One record draws on Freely's book, the other on an Archnet entry, and they describe different things in different detail. If one lists a hospital and the other does not mention one, that alone does not prove there was nothing of the kind.
+
+          Some limits come from the question itself. A list of rooms and services shows what was provided. It does not show how many people used them, how well they worked, or what the patron felt. It gives no way to say which patron was better.
+      - type: gloss
+        term: limit
+      - type: text
+        text: |
+          A good limit is exact. "We cannot know everything" helps nobody. "These sources give no total cost for either mosque, so I do not compare spending" tells a reader what to leave open and why.
+      - type: more
+        title: Figures elsewhere in the records
+        source: "w:museum-records"
+        text: |
+          Some museum records do report costs, for example for the Selimiye and the Taj Mahal, in different money and from different kinds of writing. Even then, two figures can only be compared by someone who can show that they measure the same thing.
+      - type: example
+        title: A worked example
+        setup: "Draft line: \"The Shah Mosque had no hospital, so Abbas did less for the sick.\""
+        moves:
+          - { label: Check the source, text: "The Archnet summary used here describes the building. It does not report on care of the sick in the city." }
+          - { label: Name the limit, text: "Silence about a hospital is not evidence that none was provided." }
+          - { label: Rewrite, text: "The sources I used do not let me compare the two patrons' care for the sick." }
+
+  - id: try
+    title: Match limit to claim
+    minutes: 4
+    blocks:
+      - type: case
+        id: claims
+        evidence: guided
+        prompt: Open each claim to see which limit stops it.
+        note: Nothing is marked against you. Read more than one.
+        branches:
+          - id: cost
+            label: "\"The sultan spent more than the shah.\""
+            outcome: "Limit: no total cost is given for either mosque in the records used."
+          - id: use
+            label: "\"More people used the Süleymaniye.\""
+            outcome: "Limit: a list of services is not a count of users."
+          - id: care
+            label: "\"Only one patron cared about learning.\""
+            outcome: "Limit: both records mention places of study, and neither measures a patron's care."
+            follow:
+              type: choice
+              id: fix
+              prompt: Which rewrite stays inside the evidence?
+              options:
+                - { id: both, text: "Both mosques had places for study.", correct: true, feedback: "Yes. It states what both records report." }
+                - { id: more, text: "Both cared, but one patron cared more.", feedback: "No record used here measures care." }
+              unsure: "What do both records report?"
+              hint: "Drop any word about feelings."
+
+  - id: repair
+    title: Limits help your claim
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Writing limits is not giving up. After the limits, something usually remains: both mosques were ruler's works, and both had places for study. Say what remains plainly, then say what you leave open.
+
+  - id: somewhere
+    title: Two libraries
+    minutes: 4
+    blocks:
+      - type: choice
+        id: libraries
+        evidence: independent
+        prompt: "Invented records: library E has a list of 300 books; library F has a description of its reading room. Which limit is exact?"
+        options:
+          - id: exact
+            text: I have no book count for F, so I cannot compare their size in books.
+            correct: true
+            feedback: "Yes. It names what is missing and what that stops you saying."
+          - id: vague
+            text: The past is long ago, so nothing about libraries can be known.
+            feedback: "You do know things: a book list and a room description."
+          - id: claim
+            text: F has no list, so it held fewer books than the 300 in E.
+            feedback: "A missing list is not a small collection."
+        reason:
+          prompt: What makes a limit useful?
+          options:
+            - id: tie
+              text: It ties a gap to a claim you will not make.
+              correct: true
+              feedback: "The reader learns exactly where to stop."
+            - id: long
+              text: It lists every doubt that anyone could raise.
+              feedback: "A long list of doubts can hide the one that matters."
+        retry:
+          prompt: "Invented records: school G reports 50 pupils; school H reports only its founder. Which limit is exact?"
+          options:
+            - { id: exact, text: "No pupil number is given for H, so I cannot say which taught more.", correct: true, feedback: "Yes. The gap and its effect are both named." }
+            - { id: small, text: "H names no pupils, so it was surely the smaller of the two.", feedback: "Nothing about the size of H is reported." }
+            - { id: none, text: "Schools differ, so no comparison of any kind could be made.", feedback: "You may still report what each record gives." }
+        unsure: "Which sentence names a gap and says what the gap prevents?"
+        hint: "Look for a sentence with two halves: what is missing, and so what."
+
+recall:
+  - id: ih-g10.u8.l31.r1
+    q: "Why is a missing mention not proof that something did not exist?"
+    a: "A source may not have set out to report it, and other sources may be fuller."
+  - id: ih-g10.u8.l31.r2
+    q: "What makes a limit exact?"
+    a: "It names what is missing and which claim that gap stops."
+
+paper:
+  title: Three limits
+  text: |
+    For your pair, write three limits, each in the form: "My sources do not give..., so I do not claim...". Then write one sentence that still stands. Check: does each limit name a real gap in your own notes?

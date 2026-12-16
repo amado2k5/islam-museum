@@ -1,0 +1,310 @@
+id: ih-g10.u1
+number: 1
+slug: unit-1
+title: Reading a building as evidence
+question: What can a building tell us about who paid for it and why?
+intro: A building can look as if it speaks for itself. It does not. In this unit you separate the people behind a work, weigh four kinds of evidence, read a plan and handle dates with care.
+lessons:
+- ih-g10.u1.l1
+- ih-g10.u1.l2
+- ih-g10.u1.l3
+- ih-g10.u1.l4
+likely_error: Thinking that "the patron built it" means the patron made it with their own hands.
+repair: A patron causes or pays for a work. Architects and craftworkers usually make it. Ask what a source says each person did, and leave the rest open.
+summary_points:
+- Patron, architect, craftworker and user are different roles, even when one person holds two.
+- Inscriptions, chronicles, travel accounts and later judgements support different claims.
+- A plan shows where parts are. It does not show reasons, costs or names by itself.
+- 'A date needs its stage and its holder: begun, completed or reported, and by whom.'
+key_visual: ih-g10-u1-nine-parts
+handout:
+  title: My evidence card
+  task: 'Choose a made-up building. Write four clues of four kinds. Then fill in: who paid (and which clue says so), why (and who says it), what is still unknown.'
+  needs: Paper and a pen.
+investigation:
+  id: ih-g10.u1.inv
+  title: The evidence card
+  minutes: 30
+  brief: Invent a building, give it four pieces of evidence, and make one card that says who paid and why, only as far as the evidence goes.
+  steps:
+  - id: study
+    title: Study a model case
+    minutes: 8
+    blocks:
+    - type: story
+      text: 'A made-up bathhouse called the Cypress Bath has four clues. A stone over the door: "Lady Sahar paid for this bath. Year 220." A plan: one warm room, one cool room, a basin. A visitor''s note: "The water was hot and the floor was wet." A later writer: "Sahar surely built it to honour her mother."'
+    - type: sort
+      id: clues
+      evidence: guided
+      prompt: Sort what the clues say about the Cypress Bath.
+      categories:
+      - id: fact
+        label: A clue states this
+      - id: guess
+        label: This is a guess
+      items:
+      - id: a
+        text: A stone says Sahar paid for the bath.
+        category: fact
+        feedback: The words are on the stone.
+      - id: b
+        text: The plan has a warm room and a cool room.
+        category: fact
+        feedback: The plan shows both.
+      - id: c
+        text: Sahar built it to honour her mother.
+        category: guess
+        feedback: Only a later writer says this, and no reason for the word "surely" is given.
+      - id: d
+        text: Sahar heated the water herself.
+        category: guess
+        feedback: No clue says this. Paying is a different role from working there.
+      hint: Look for the clue that says it. A later writer saying "surely" is not proof.
+  - id: invent
+    title: Invent your building
+    minutes: 10
+    blocks:
+    - type: text
+      text: 'Now make up your own building. Give it a name and a use. Write four clues: one inscription, one plan or measurement, one visitor''s note and one later judgement. Make at least one clue disagree with, or go further than, another.'
+    - type: selfcheck
+      id: clues-made
+      prompt: Check your four clues before writing the card.
+      criteria:
+      - The four clues are of four different kinds.
+      - The patron is named as a payer or orderer, not as a worker with their own hands.
+      - At least one thing about the building stays unknown.
+  - id: card
+    title: Write the card
+    minutes: 12
+    blocks:
+    - type: example
+      title: A model card
+      setup: For the Cypress Bath.
+      moves:
+      - label: Who paid
+        text: An inscription says Lady Sahar paid, and gives year 220.
+      - label: Why
+        text: A later writer says it honoured her mother. No earlier clue confirms this.
+      - label: Unknown
+        text: Who designed and built it.
+    - type: teachback
+      id: card
+      prompt: 'Write your own card in three parts: who paid, why, and what is still unknown. Name the clue behind each claim.'
+      model: An inscription says Lady Sahar paid for the Cypress Bath and gives year 220. A later writer says she built it to honour her mother, but no earlier clue confirms that reason. The clues do not say who designed or built it.
+      criteria:
+      - Each claim names its clue.
+      - A reason for building is given only with its holder, or marked unknown.
+      - Something unknown is stated plainly.
+  product: 'One evidence card for an invented building, with four clues and three short parts: who paid, why, and what is unknown.'
+  self_check:
+  - My card names the clue behind every claim.
+  - My patron is not described as doing the building work by hand unless a clue says so.
+  - I kept a later judgement apart from what is written on the building.
+  - I stated at least one unknown.
+  paper: 'Fold a sheet into four and write one clue in each part. Turn the sheet over and write the card: who paid, why, unknown. Keep it for the final comparison if you wish.'
+checks:
+  a:
+    id: ih-g10.u1.ca
+    title: Check A
+    items:
+    - id: ih-g10.u1.ca.1
+      goal: ih-g10.u1.o1
+      kind: recall
+      rationale: Recall of the four roles from lesson 1.
+      type: choice
+      prompt: In the word's usual sense, who is the patron of a building?
+      options:
+      - id: pay
+        text: The one who orders it or arranges its cost.
+        correct: true
+        feedback: Yes. That is what patronage means here.
+      - id: plan
+        text: The one who draws its shape and directs work.
+        feedback: That describes the architect.
+      - id: serve
+        text: The one whom the building serves when open.
+        feedback: That describes a user.
+      unsure: 'Four roles: who causes, who plans, who makes, who uses.'
+      hint: Think about which role starts the whole work.
+    - id: ih-g10.u1.ca.2
+      goal: ih-g10.u1.o3
+      kind: meaning
+      rationale: Meaning of a plan's limits from lesson 3.
+      type: choice
+      prompt: What does it mean that a drawing is "not to scale"?
+      options:
+      - id: prop
+        text: Its lengths should not be measured and compared.
+        correct: true
+        feedback: Yes. Position may be right while lengths are not in proportion.
+      - id: 'false'
+        text: Its parts are shown in places where they never were.
+        feedback: A sketch can put parts in the right places while ignoring lengths.
+      - id: old
+        text: It was drawn long after the building was finished.
+        feedback: When it was drawn is a separate question from its proportions.
+      unsure: Scale is about lengths keeping the same proportion.
+      hint: Ask what you could no longer do with a ruler.
+    - id: ih-g10.u1.ca.3
+      goal: ih-g10.u1.o2
+      kind: source
+      show: q:17:36
+      rationale: 'Source use: the course''s habit of checking before claiming, from Qur''an 17:36 as used in lesson 2.'
+      type: choice
+      prompt: Read the verse. A pupil wants to write that a gate is "certainly" ancient after one rumour. Which habit does the course draw from this verse here?
+      options:
+      - id: check
+        text: Do not state what you have no knowledge of; check first.
+        correct: true
+        feedback: Yes. The verse says not to follow what one has no knowledge of.
+      - id: rumour
+        text: Repeat the rumour, since others have heard it too.
+        feedback: Hearing something is not the same as knowing it, and the verse says hearing will be asked about.
+      - id: never
+        text: Say nothing about any old building, ever, to anyone.
+        feedback: The verse is against following what one does not know. It does not forbid stating what one has checked.
+      unsure: What does the verse say about what a person has no knowledge of?
+      hint: Ask what the pupil actually knows.
+    - id: ih-g10.u1.ca.4
+      goal: ih-g10.u1.o4
+      kind: apply
+      rationale: 'Application of lesson 4: keeping a date tied to its stage.'
+      type: choice
+      prompt: A made-up record says a hall was begun in year 300 and its roof finished in year 306. Which sentence is correct?
+      options:
+      - id: roof
+        text: The roof was finished in year 306.
+        correct: true
+        feedback: Yes. The date stays with the part it marks.
+      - id: all
+        text: The whole hall was finished in year 306.
+        feedback: The record speaks of the roof. Other parts may have taken longer.
+      - id: six
+        text: The hall was built entirely during year 300.
+        feedback: Year 300 is when work began.
+      unsure: Which part does each year belong to?
+      hint: Look for the noun that follows each date.
+    - id: ih-g10.u1.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at the likely error that a patron did the manual work.
+      type: choice
+      prompt: 'A made-up notice says: "Captain Rafi built twenty wells." What is the fair reading?'
+      options:
+      - id: cause
+        text: Rafi is named as the one behind the wells; who dug is not said.
+        correct: true
+        feedback: Yes. It may be patronage. The digging is left open.
+      - id: dug
+        text: Rafi dug each of the twenty wells with his own hands.
+        feedback: One person naming a work does not show they did the digging.
+      - id: none
+        text: Rafi had nothing to do with the wells at all.
+        feedback: The notice links him with them. It just does not say how.
+      unsure: What would a payer and a digger each do?
+      hint: Ask what the word "built" can leave out.
+  b:
+    id: ih-g10.u1.cb
+    title: Check B
+    items:
+    - id: ih-g10.u1.cb.1
+      goal: ih-g10.u1.o2
+      kind: recall
+      rationale: Recall of the kinds of evidence from lesson 2.
+      type: choice
+      prompt: Which of these is an inscription?
+      options:
+      - id: cut
+        text: Words set into the wall of a tomb.
+        correct: true
+        feedback: Yes. It is part of the building itself.
+      - id: year
+        text: A yearly history kept at a court.
+        feedback: That records events in order, so it is a chronicle.
+      - id: diary
+        text: A visitor's notes about the tomb.
+        feedback: That is a travel account.
+      unsure: Where are the words?
+      hint: One of the four kinds is defined by where it is.
+    - id: ih-g10.u1.cb.2
+      goal: ih-g10.u1.o1
+      kind: meaning
+      rationale: Meaning of the user's role from lesson 1.
+      type: choice
+      prompt: In a made-up hospital, what makes someone a user of the building?
+      options:
+      - id: served
+        text: The building serves them after it is made.
+        correct: true
+        feedback: Yes. Patients, visitors and staff are served or work in it.
+      - id: paid
+        text: They gave money so that it could be made.
+        feedback: That is patronage, a different role.
+      - id: drew
+        text: They worked out its shape before building.
+        feedback: That is the architect's role.
+      unsure: Think about what happens after the doors open.
+      hint: Which role begins when the building is finished?
+    - id: ih-g10.u1.cb.3
+      goal: ih-g10.u1.o4
+      kind: source
+      show: q:17:36
+      rationale: 'Source use: checking before claiming, applied to a date.'
+      type: choice
+      prompt: Read the verse. You have not seen any source for a tower's date, but a friend states one. What fits the course's habit drawn from this verse?
+      options:
+      - id: find
+        text: Say you have not checked it, and look for a source.
+        correct: true
+        feedback: Yes. You keep what you know apart from what you do not yet know.
+      - id: pass
+        text: Pass the date on as fact, since your friend is kind.
+        feedback: A kind friend can still be mistaken. You would be following what you do not know.
+      - id: guess
+        text: Change it a little so that it sounds more exact.
+        feedback: That makes a claim you know even less about.
+      unsure: Do you have knowledge of this date yet?
+      hint: Separate what you heard from what you have checked.
+    - id: ih-g10.u1.cb.4
+      goal: ih-g10.u1.o3
+      kind: apply
+      rationale: 'Application of lesson 3: what a plan supports.'
+      type: choice
+      prompt: A made-up plan shows two equal courtyards joined by one passage. Which claim does it support?
+      options:
+      - id: way
+        text: One can go from one courtyard to the other.
+        correct: true
+        feedback: Yes. A passage joining them is a matter of layout.
+      - id: men
+        text: One courtyard was for men and one for women.
+        feedback: The plan does not say who used either space.
+      - id: same
+        text: Both courtyards were built in the very same year.
+        feedback: A plan records no dates of building.
+      unsure: Which claim needs only the shapes?
+      hint: Ask what a line between two spaces can show.
+    - id: ih-g10.u1.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at the likely error, in a new case.
+      type: choice
+      prompt: A made-up bridge is called "the Vizier's Bridge". What should you ask before writing that the vizier built it by hand?
+      options:
+      - id: role
+        text: 'What a source says the vizier did: paid, ordered or worked.'
+        correct: true
+        feedback: Yes. The name alone gives no role.
+      - id: long
+        text: How long the bridge is and how many arches it has.
+        feedback: Those facts describe the bridge, not the vizier's role.
+      - id: name
+        text: Whether many people still use that name for it today.
+        feedback: A popular name can last without showing what a person did.
+      unsure: What is missing from the name itself?
+      hint: Ask about the vizier's role, not the bridge's size.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

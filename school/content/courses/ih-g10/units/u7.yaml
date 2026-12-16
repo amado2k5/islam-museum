@@ -1,0 +1,380 @@
+id: ih-g10.u7
+number: 7
+slug: unit-7
+title: Many hands, many patrons
+question: Who made these works, and who is left out?
+intro: A great building carries a few names and hides many. In this unit you follow one builder, Sinan, find who
+  wrote on walls, weigh the evidence for women who caused works to be made, and ask what a worker's mark can and
+  cannot say.
+lessons:
+- ih-g10.u7.l25
+- ih-g10.u7.l26
+- ih-g10.u7.l27
+- ih-g10.u7.l28
+likely_error: Thinking that the person a building is named for, or built for, is the one who made it or paid for
+  it.
+repair: Ask for the verb. Did this person order it, pay for it, plan it, letter it or receive it? Each needs its
+  own evidence, and many who worked have no name in the record.
+summary_points:
+- The record says Sinan was taken in the devshirme levy and became chief court architect; the levy itself is disputed
+  by writers.
+- An inscription can name a planner or an engineer. That is not the same as naming who wrote the letters.
+- Built by and built for are different claims. Accounts can differ on which widow of Humayun built his tomb.
+- Mason marks are traces of craftsmen's work. In the record used here they still await study and give no names.
+key_visual: ih-g10-u7-credit-board
+handout:
+  title: A credits sheet
+  task: 'Draw four boxes: who caused it, who planned it, who lettered it, who else worked. Fill them for the Taj
+    Mahal from the lessons. Write ''not named in my sources'' where you must. Under the boxes, write one sentence
+    on what mason marks can and cannot show.'
+  needs: Paper and a pen.
+investigation:
+  id: ih-g10.u7.inv
+  title: A credits page for the Taj Mahal
+  minutes: 30
+  brief: Make a credits page that gives each person the job the sources give and leaves honest gaps. All the facts
+    you need are on these pages.
+  steps:
+  - id: facts
+    title: Gather the roles
+    minutes: 8
+    blocks:
+    - type: text
+      text: 'From the museum''s record of the Taj Mahal: Shah Jahan built it for Mumtaz Mahal. The identity of the
+        architect is not fully settled; Mir Abd al-Karim, Makramat and Ustad Ahmad Lahori are named in connection
+        with the work. Amanat Khan designed the Qur''anic inscriptions. Craftsmen left many mason marks that await
+        study.'
+    - type: sort
+      id: roles
+      evidence: guided
+      prompt: Which box does each entry belong in?
+      categories:
+      - id: patron
+        label: Caused it
+      - id: connected
+        label: Connected with the design
+      - id: letters
+        label: Designed the writing
+      - id: trace
+        label: Left a trace, no name
+      items:
+      - id: sj
+        text: Shah Jahan
+        category: patron
+        feedback: He is the one who had it built.
+      - id: lahori
+        text: Ustad Ahmad Lahori
+        category: connected
+        feedback: He is reported to have been connected with the work. That is weaker than saying he was the architect.
+      - id: ak
+        text: Amanat Khan
+        category: letters
+        feedback: The inscriptions are his design.
+      - id: marks
+        text: The craftsmen behind the mason marks
+        category: trace
+        feedback: They worked and left signs, and the record used gives no names from them.
+      hint: Read the four sentences above again and match each name to its own sentence.
+  - id: draft
+    title: Write the page
+    minutes: 15
+    blocks:
+    - type: example
+      title: A worked line
+      setup: 'Raw note: "Lahori was the architect."'
+      moves:
+      - label: Check
+        text: The record says he is reported to have been connected with the work.
+      - label: Write
+        text: 'Ustad Ahmad Lahori: reported to have been connected with the work.'
+    - type: teachback
+      id: page
+      prompt: 'Write your credits page: a line for each role, with its source, and a closing note about who is missing.'
+      model: 'Caused it: Shah Jahan, for Mumtaz Mahal (Encyclopaedia of Islam, in the museum''s record). Design:
+        identity of the architect not fully settled; Mir Abd al-Karim, Makramat and Ustad Ahmad Lahori are named
+        in connection. Inscriptions: Amanat Khan. Also: many craftsmen, who left mason marks still to be studied;
+        their names are not given here.'
+      criteria:
+      - Each name has a job that the source gives.
+      - The doubt about the architect is kept.
+      - The page says that many workers are not named.
+  - id: check
+    title: Test a line
+    minutes: 7
+    blocks:
+    - type: choice
+      id: line
+      evidence: independent
+      prompt: 'A visitor wants the page to begin: "Designed and built by Shah Jahan." What do you do?'
+      options:
+      - id: change
+        text: Change it, since causing a work is not designing or building it.
+        correct: true
+        feedback: Yes. He is the patron; others designed and built.
+      - id: keep
+        text: Keep it, since a patron's name may stand for all who worked for him.
+        feedback: That would hide exactly the people this page is meant to show.
+      - id: add
+        text: Keep it, and add the word probably in front to be careful.
+        feedback: A softer word does not fix a wrong job.
+      reason:
+        prompt: Which job does the record give him?
+        options:
+        - id: caused
+          text: Causing the work to be made.
+          correct: true
+          feedback: Right.
+        - id: laid
+          text: Laying its stones.
+          feedback: No source says this.
+      retry:
+        prompt: 'Another visitor wants: "Every letter cut by Amanat Khan." What do you do?'
+        options:
+        - id: change
+          text: Change it, since the record says he designed the inscriptions.
+          correct: true
+          feedback: Yes. Designing is not the same as cutting each letter.
+        - id: keep
+          text: Keep it, since a calligrapher cuts all the letters he designs.
+          feedback: Nothing says who cut them.
+        - id: drop
+          text: Remove his name, since we cannot know anything about him.
+          feedback: The record names him for the design.
+      unsure: Find the verb for him in the four sentences of the first step.
+      hint: Which verb does the source use?
+  product: A credits page with roles, names, sources and honest gaps.
+  self_check:
+  - Every name has a job that the sources give.
+  - I kept the doubt about the architect.
+  - I wrote that many workers are not named.
+  - I did not turn a patron into a builder.
+  paper: Write the four facts from the first step on slips, sort them under four headings, then copy your sorted
+    headings into a page with a closing note.
+checks:
+  a:
+    id: ih-g10.u7.ca
+    title: Check A
+    items:
+    - id: ih-g10.u7.ca.1
+      goal: ih-g10.u7.o1
+      kind: recall
+      rationale: Recall of Sinan's office and how the record says he began, from lesson 25.
+      type: choice
+      prompt: Which statement about Sinan matches the museum's record?
+      options:
+      - id: levy
+        text: He was taken in a levy and later became chief court architect.
+        correct: true
+        feedback: Yes. The record gives both, and the levy itself is a matter historians dispute.
+      - id: school
+        text: He was trained at a court school and then became chief architect.
+        feedback: The record does not mention a school. It speaks of campaigns, military works and mosques.
+      - id: born
+        text: He was born to a family of court architects and took over their office.
+        feedback: Nothing in the record says so. It says he was of Christian Greek origin and was taken in the levy.
+      unsure: Think about how the record says he came into the sultan's service.
+      hint: Ask what the record says happened to him before he held the office.
+    - id: ih-g10.u7.ca.2
+      goal: ih-g10.u7.o2
+      kind: meaning
+      rationale: Telling a writer from a person named in an inscription, from lesson 26.
+      type: choice
+      prompt: An inscription on a building says who engineered it. What does that tell you about the person named?
+      options:
+      - id: job
+        text: The writing credits that person with the engineering.
+        correct: true
+        feedback: Yes. It gives a job, and only that job.
+      - id: wrote
+        text: That person designed the lettering of the inscription.
+        feedback: A name in writing can be there for any job. The writer of the letters is a separate question.
+      - id: paid
+        text: That person paid for the building to be put up.
+        feedback: Engineering and paying are different jobs. The words given do not speak of money.
+      unsure: Which job do the words give?
+      hint: Ask which job is stated, and whether writing or paying is stated too.
+    - id: ih-g10.u7.ca.3
+      goal: ih-g10.u7.o4
+      kind: source
+      rationale: The course's habit of checking before claiming, applied to what mason marks can show (lessons 25
+        and 28).
+      show: q:49:6
+      type: choice
+      prompt: This course borrows from the verse shown a habit of checking. A post says mason marks on a famous
+        tomb reveal every worker's name. What follows the habit?
+      options:
+      - id: check
+        text: Find out what the source says about the marks before repeating it.
+        correct: true
+        feedback: Yes. The record used in the course says the marks await study and reports no names from them.
+      - id: trust
+        text: Repeat it, since marks on stone must surely record who worked there.
+        feedback: A mark is a sign. It is not shown to give a name.
+      - id: drop
+        text: Say that no worker left any trace, so the post is wholly wrong.
+        feedback: The record says craftsmen left many marks. Checking keeps what is supported.
+      unsure: What would you want to see before repeating it?
+      hint: Ask what step the verse shown asks for before acting on news.
+    - id: ih-g10.u7.ca.4
+      goal: ih-g10.u7.o3
+      kind: apply
+      rationale: Applying the difference between made by and made for, from lesson 27.
+      type: choice
+      prompt: An invented plaque says, "This hall was built for Lady Hana by her son." Who does it show as patron?
+      options:
+      - id: son
+        text: Her son, who had it built for her.
+        correct: true
+        feedback: Yes. The plaque gives him the action and her the gift.
+      - id: hana
+        text: Lady Hana, whose name it carries.
+        feedback: Her name shows who it honours. The plaque does not say she ordered it.
+      - id: both
+        text: Both equally, since both are named.
+        feedback: Being named is not the same as causing a work.
+      unsure: Who does the sentence say did the building?
+      hint: Ask which person the plaque shows acting.
+    - id: ih-g10.u7.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: limits of marks and silence, aimed at reading fame as making.'
+      type: choice
+      prompt: An invented ship carries a king's name in large letters and has no other writing. What can you say
+        about who built it?
+      options:
+      - id: unknown
+        text: The writing does not tell who built it.
+        correct: true
+        feedback: Yes. A name can honour, own or order, and many hands may be left out.
+      - id: king
+        text: The king built it, since his name is the only one.
+        feedback: A large name may show for whom it was made. It does not show who made it.
+      - id: none
+        text: No shipwrights took much part in building it.
+        feedback: Silence about workers is not evidence that there were few.
+      unsure: What might a large name be there to say?
+      hint: Ask what the writing states and what it leaves unsaid.
+  b:
+    id: ih-g10.u7.cb
+    title: Check B
+    items:
+    - id: ih-g10.u7.cb.1
+      goal: ih-g10.u7.o1
+      kind: recall
+      rationale: Recall of the disputed levy, from lesson 25.
+      type: choice
+      prompt: What does the course say about the devshirme levy?
+      options:
+      - id: disp
+        text: Writers disagree about it, and the museum gives no ruling.
+        correct: true
+        feedback: Yes. One writer rejects the accounts; others describe a levy.
+      - id: agreed
+        text: All writers accept it and agree on how it worked.
+        feedback: The museum's record reports a writer who rejects the accounts.
+      - id: 'false'
+        text: The museum has shown that it never happened at all.
+        feedback: The museum does not rule. It reports the disagreement.
+      unsure: Was one view declared the winner?
+      hint: Ask whether the course reports one account or more than one.
+    - id: ih-g10.u7.cb.2
+      goal: ih-g10.u7.o2
+      kind: meaning
+      rationale: Naming a calligrapher from the record and the job given, from lesson 26.
+      type: choice
+      prompt: What did the museum's record say Amanat Khan did for the Taj Mahal?
+      options:
+      - id: letters
+        text: Designed its Qur'anic inscriptions.
+        correct: true
+        feedback: Yes. He is named as the calligrapher who designed them.
+      - id: plan
+        text: Planned its garden and buildings.
+        feedback: Other people are named in connection with the work of design; his part is the writing.
+      - id: pay
+        text: Paid for its white marble facing.
+        feedback: The patron was Shah Jahan. A calligrapher is a writer, not the payer.
+      unsure: What work does a calligrapher do?
+      hint: Ask which job the word calligrapher names.
+    - id: ih-g10.u7.cb.3
+      goal: ih-g10.u7.o3
+      kind: source
+      rationale: Using the course's habit of not claiming beyond knowledge, on a patron claim (lessons 27 and 28).
+      show: q:17:36
+      type: choice
+      prompt: This course borrows from the verse shown a habit of care. A record says a mosque was built for a sultan's
+        wife and says nothing about who paid. Which sentence follows the habit?
+      options:
+      - id: for
+        text: It was built for her; the record does not say who paid.
+        correct: true
+        feedback: Yes. It states what is known and marks where knowledge stops.
+      - id: paid
+        text: She paid for it, since it was built for a person of her rank.
+        feedback: That fills a gap with a guess.
+      - id: him
+        text: The sultan paid for it, since wives had no money of their own.
+        feedback: This adds two claims that nothing here supports.
+      unsure: Which sentence says only what the record says?
+      hint: Ask what the verse says about following what you do not know.
+    - id: ih-g10.u7.cb.4
+      goal: ih-g10.u7.o4
+      kind: apply
+      rationale: Reading marks without turning them into a count, from lesson 28.
+      type: sort
+      prompt: An invented gate has stones with five different signs and no written key. Sort each sentence.
+      categories:
+      - id: seen
+        label: Can be said
+      - id: not
+        label: Cannot be said from this
+      items:
+      - id: five
+        text: Five different signs appear on the stones.
+        category: seen
+        feedback: This can be counted.
+      - id: men
+        text: Exactly five masons built the gate.
+        category: not
+        feedback: Signs are not shown to match single people, and some workers may have used none.
+      - id: names
+        text: The signs give the masons' names.
+        category: not
+        feedback: No key links a sign to a name.
+      - id: some
+        text: Someone marked at least some of the stones.
+        category: seen
+        feedback: Marks on stones show that a person put them there.
+      hint: Could you check it just by looking, with no key?
+    - id: ih-g10.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: telling who caused, who made and who is named, aimed at treating one name as the whole
+        story.'
+      type: sort
+      prompt: 'An invented programme says: "Play requested by the mayor. Written by Noor. Stage built by the town."
+        Sort each person or group.'
+      categories:
+      - id: asked
+        label: Asked for the work
+      - id: made
+        label: Made part of the work
+      items:
+      - id: mayor
+        text: The mayor
+        category: asked
+        feedback: The programme says the play was requested by the mayor.
+      - id: noor
+        text: Noor
+        category: made
+        feedback: Noor wrote it.
+      - id: town
+        text: The town
+        category: made
+        feedback: The town built the stage, even though no single builder is named.
+      hint: Which verb goes with each name?
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

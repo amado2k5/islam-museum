@@ -1,0 +1,300 @@
+id: ih-g10.u2
+number: 2
+slug: unit-2
+title: Three worlds on one timeline
+question: When and where were the Ottoman, Safavid and Mughal states?
+intro: Three states stood in the same centuries, but each had its own beginning, rulers and faith setting. In this unit you give each its own row and learn to tell a meeting between two of them without taking a side.
+lessons:
+- ih-g10.u2.l5
+- ih-g10.u2.l6
+- ih-g10.u2.l7
+- ih-g10.u2.l8
+likely_error: Treating the three states as if they had one shared history.
+repair: Give each state its own row, start, capital and sources. Join rows only where the evidence shows a meeting, such as Chaldiran.
+summary_points:
+- The Ottoman state arose around 1299 and took Constantinople in 1453.
+- The Safavid state began in 1501 and made Twelver Shi'i Islam its official religion.
+- Babur's victory at Panipat in 1526 began Mughal rule; Akbar and Shah Jahan came later.
+- A neutral account of Chaldiran names who, when and what happened, and whose judgement any judgement is.
+key_visual: ih-g10-u2-three-rows
+handout:
+  title: Three rows
+  task: Draw a scale from 1250 to 1750 with three rows, one for each state. Mark two dated events in each row and join the two states at 1514. Under the drawing write one thing the timeline does not show.
+  needs: Paper, a ruler and a pen.
+investigation:
+  id: ih-g10.u2.inv
+  title: Three rows, one page
+  minutes: 30
+  brief: Build a timeline with a separate row for the Ottoman, Safavid and Mughal states, so that you can see when they overlap and where they differ.
+  steps:
+  - id: model
+    title: Study a model row
+    minutes: 7
+    blocks:
+    - type: example
+      title: A model row
+      setup: A made-up state called Lumen, drawn on its own line.
+      moves:
+      - label: Label
+        text: Lumen, capital Port Ash.
+      - label: Start and end
+        text: Begins 1320, ends 1600.
+      - label: One event
+        text: '1400: moves its capital.'
+      - label: Source note
+        text: The made-up Chronicle of Lumen.
+    - type: choice
+      id: why-rows
+      evidence: guided
+      prompt: Why give each state its own row?
+      options:
+      - id: own
+        text: So each state keeps its own start, end and events.
+        correct: true
+        feedback: Yes. Separate rows stop one history from being mixed into another.
+      - id: rank
+        text: So the state at the top is shown to be the greatest.
+        feedback: Row order here is not a ranking.
+      - id: join
+        text: So that the three can be read as a single state.
+        feedback: Separate rows do the opposite. They keep the states apart.
+      unsure: What would happen if all events sat on one line?
+      hint: Think about which events belong to which state.
+  - id: build
+    title: Draw your three rows
+    minutes: 15
+    blocks:
+    - type: text
+      text: 'Draw a scale from 1250 to 1750. Make three rows. Ottoman: around 1299 begins; 1453 Constantinople; 1516 and 1517 Syria and Egypt; rule continues past 1750. Safavid: 1501 Tabriz; 1598 capital to Isfahan; 1722 end of sovereign rule. Mughal: 1526 Panipat; 1556 Akbar; 1627 Shah Jahan; rule continues past 1750. Draw a dashed line at 1514 joining the Ottoman and Safavid rows.'
+    - type: selfcheck
+      id: rows
+      prompt: Check your timeline.
+      criteria:
+      - Each state has its own row.
+      - Years are spaced in proportion, so 100 years is the same length everywhere.
+      - The 1514 line joins only the two states that met there.
+  - id: say
+    title: Write what it shows
+    minutes: 8
+    blocks:
+    - type: teachback
+      id: overlap
+      prompt: 'Write three sentences: one about a time when all three states existed, one about a way they differ, one about something your timeline does not show.'
+      model: From 1526 to 1722 all three states existed. The Safavid state made Twelver Shi'i Islam its official religion, while the Ottomans are linked in the record with Sunni scholars. The timeline does not show how large each state was or how people lived.
+      criteria:
+      - The years of overlap are correct.
+      - The difference is stated without ranking the states.
+      - A limit of the timeline is named.
+  product: A three-row timeline with dated events and three sentences about it.
+  self_check:
+  - My timeline has three separate rows.
+  - Every mark has a year.
+  - My overlap sentence matches the dates.
+  - I wrote what the timeline cannot show.
+  paper: Use lined paper turned sideways. Each square or line width is 50 years. Draw the three rows and copy the events from the steps, then write your three sentences underneath.
+checks:
+  a:
+    id: ih-g10.u2.ca
+    title: Check A
+    items:
+    - id: ih-g10.u2.ca.1
+      goal: ih-g10.u2.o1
+      kind: recall
+      rationale: Recall of 1453 from lesson 5.
+      type: choice
+      prompt: Which city did Mehmed II take in 1453?
+      options:
+      - id: con
+        text: Constantinople
+        correct: true
+        feedback: Yes. It became his capital.
+      - id: tab
+        text: Tabriz
+        feedback: Tabriz is the city Isma'il entered in 1501.
+      - id: isf
+        text: Isfahan
+        feedback: Isfahan became a Safavid capital in 1598.
+      unsure: Think about which state each city belongs to in these lessons.
+      hint: Which city became Mehmed's capital?
+    - id: ih-g10.u2.ca.2
+      goal: ih-g10.u2.o2
+      kind: meaning
+      rationale: Meaning of Twelver Shi'i from lesson 6.
+      type: choice
+      prompt: What does "Twelver" refer to in "Twelver Shi'i"?
+      options:
+      - id: imams
+        text: A line of twelve Imams that its followers hold to.
+        correct: true
+        feedback: Yes. The name comes from the twelve Imams.
+      - id: kings
+        text: A list of twelve shahs who ruled the Safavid state.
+        feedback: The name is about Imams, not the state's rulers.
+      - id: towns
+        text: A group of twelve towns where the movement started.
+        feedback: The movement in this lesson began with an order at Ardabil, not twelve towns.
+      unsure: The word names a number of what?
+      hint: Think about who is counted.
+    - id: ih-g10.u2.ca.3
+      goal: ih-g10.u2.o4
+      kind: source
+      show: q:17:36
+      rationale: 'Source use: the habit of claiming only what is known, applied to an account of a battle.'
+      type: choice
+      prompt: Read the verse. You want to say how Isma'il felt after Chaldiran, but your notes hold nothing on it. What fits the habit drawn from this verse?
+      options:
+      - id: leave
+        text: Leave it out, or find a source that reports it.
+        correct: true
+        feedback: Yes. State what you know, and check before adding more.
+      - id: imagine
+        text: Describe the feeling vividly to make the account lively.
+        feedback: That states as known something you have no knowledge of.
+      - id: assume
+        text: Assume he was angry, as most people would be.
+        feedback: An assumption about another person is not knowledge of what happened.
+      unsure: Do your notes give you this knowledge?
+      hint: Separate what you know from what you imagine.
+    - id: ih-g10.u2.ca.4
+      goal: ih-g10.u2.o3
+      kind: apply
+      rationale: Application of lesson 7's dates.
+      type: choice
+      prompt: A card lists "Akbar reigned from 1556". Which event from the lesson came before that?
+      options:
+      - id: panipat
+        text: Babur's victory at Panipat.
+        correct: true
+        feedback: Yes. It was in 1526.
+      - id: taj
+        text: The building of the Taj Mahal.
+        feedback: It was built by Shah Jahan, who came later.
+      - id: shah
+        text: The start of Shah Jahan's reign.
+        feedback: That was 1627, after 1556.
+      unsure: Which of these carries an earlier year?
+      hint: Recall each year and compare with 1556.
+    - id: ih-g10.u2.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer aimed at the likely error: three states, three histories.'
+      type: choice
+      prompt: 'A pupil writes: "In 1453 the three states took Constantinople together." What is wrong?'
+      options:
+      - id: one
+        text: Only the Ottomans did; the other two had not yet begun.
+        correct: true
+        feedback: Yes. Safavid rule began in 1501 and Mughal rule in 1526.
+      - id: year
+        text: The year is wrong, since the city was taken in 1299.
+        feedback: 1299 is about when the Ottoman state arose.
+      - id: city
+        text: The city is wrong, since the states took Isfahan.
+        feedback: Isfahan became a Safavid capital later. It is not what the sentence is about.
+      unsure: Which of the three existed in 1453?
+      hint: Compare the year with each founding.
+  b:
+    id: ih-g10.u2.cb
+    title: Check B
+    items:
+    - id: ih-g10.u2.cb.1
+      goal: ih-g10.u2.o3
+      kind: recall
+      rationale: Recall of lesson 7.
+      type: choice
+      prompt: Who won at Panipat in 1526?
+      options:
+      - id: babur
+        text: Babur
+        correct: true
+        feedback: Yes. He then took Delhi and Agra.
+      - id: akbar
+        text: Akbar
+        feedback: Akbar was born in 1542, after this battle.
+      - id: selim
+        text: Selim I
+        feedback: Selim I was the Ottoman sultan at Chaldiran in 1514.
+      unsure: Which ruler starts the Mughal line?
+      hint: Think about the first of the three Mughal names.
+    - id: ih-g10.u2.cb.2
+      goal: ih-g10.u2.o4
+      kind: meaning
+      rationale: Meaning of a neutral account from lesson 8.
+      type: choice
+      prompt: What makes an account of a battle neutral?
+      options:
+      - id: report
+        text: It reports events without praising or blaming a side.
+        correct: true
+        feedback: Yes. Judgements, if given, are named with their holders.
+      - id: short
+        text: It is as short as it possibly can be made.
+        feedback: A short sentence can still take a side.
+      - id: half
+        text: It gives each side exactly the same number of words.
+        feedback: Equal length does not remove praise or blame.
+      unsure: Where does a side get taken, in length or in words?
+      hint: Ask what a loaded word does.
+    - id: ih-g10.u2.cb.3
+      goal: ih-g10.u2.o1
+      kind: source
+      show: q:17:36
+      rationale: 'Source use: keeping claims to what is known, applied to a date.'
+      type: choice
+      prompt: Read the verse. A friend says Bursa became the Ottoman capital in a year you cannot find in your notes. What fits the course's habit?
+      options:
+      - id: check
+        text: Check a source before writing that year down.
+        correct: true
+        feedback: Yes. You do not yet know it.
+      - id: copy
+        text: Write it down, because your friend sounds sure.
+        feedback: Sounding sure is not knowing.
+      - id: round
+        text: Round it to the nearest hundred and write that.
+        feedback: A rounded guess is still a claim you have not checked.
+      unsure: Do you have knowledge of the year?
+      hint: Ask what you would need before stating it.
+    - id: ih-g10.u2.cb.4
+      goal: ih-g10.u2.o2
+      kind: apply
+      rationale: Application of lesson 6.
+      type: choice
+      prompt: A made-up caption says "The Safavid state was founded by a Sufi order in one day in 1301." What is the best correction?
+      options:
+      - id: steps
+        text: An order was led from 1301; the state began about 1501.
+        correct: true
+        feedback: Yes. The leadership of an order and the founding of a state are different events.
+      - id: swap
+        text: The state began in 1301, and the order began in 1501.
+        feedback: The order's leadership came first.
+      - id: none
+        text: No correction is needed, as the caption is accurate.
+        feedback: The caption runs two events two hundred years apart into one.
+      unsure: Which year goes with the order and which with the state?
+      hint: Check what Safi al-Din led and what Isma'il entered.
+    - id: ih-g10.u2.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at the likely error that the three states share one history.
+      type: choice
+      prompt: A timeline puts Isfahan's great square in the Mughal row. What should you check first?
+      options:
+      - id: state
+        text: Which state's ruler moved the capital to Isfahan.
+        correct: true
+        feedback: Yes. Abbas I was a Safavid ruler, so it belongs in the Safavid row.
+      - id: size
+        text: How large the square at Isfahan is in metres.
+        feedback: Size does not say which state it belongs to.
+      - id: row
+        text: Whether the Mughal row still has room on the page.
+        feedback: Room on the page is not a reason for placing an event.
+      unsure: Who ruled the city when the square was laid out?
+      hint: Think about the lesson on the Safavids.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
