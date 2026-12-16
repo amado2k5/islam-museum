@@ -1,0 +1,148 @@
+id: is-g07.u6.l23
+unit: is-g07.u6
+number: 23
+slug: wishing-a-friend-well
+title: A wish for two
+question: What would you want for yourself?
+outcome:
+  id: is-g07.u6.o3
+  can: turn a wish for oneself into a matching wish and a helpful act for someone else
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g07/review-log.json" }
+terms:
+  - { id: wish, term: wish, plain: "something good that you hope will happen" }
+  - { id: envy, term: envy, plain: "being upset that someone else has a good thing, and wanting them not to have it" }
+sources: ["h:bukhari-13"]
+
+steps:
+  - id: open
+    title: One good idea
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Samir has found a clear way to remember a hard topic. His friend Idris is still stuck. There will be a quiz, and Samir likes getting the top mark.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Samir would love someone to help him if he were stuck. What fits that?
+        options:
+          - id: share
+            text: He offers to show Idris the way he remembers it, so Idris can learn it too.
+            correct: true
+            feedback: "This gives Idris the kind of help Samir would welcome. The report you are about to read speaks to this."
+          - id: keep
+            text: He keeps it to himself, and hopes that Idris finds a good way of his own.
+            feedback: "Hoping is something, but Samir would want more than hope if he were the one stuck."
+          - id: answers
+            text: He lets Idris copy his answers in the quiz, so that both of them do well.
+            feedback: "It may look generous, but it is not honest, and Idris still would not understand the topic."
+        unsure: "Put Samir in Idris's place. What would really help him?"
+        hint: "Ask what Samir would hope for if he were the stuck one, and whether it would truly be good for him."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-13"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 13), narrated by Anas ibn Malik, says that none of you truly has faith until they love for their brother what they love for themselves.
+        applies: |
+          The lesson practises this with friends and classmates: think of a good you would love to have, then want it for the other person too. This is a standard to aim at yourself. It is not a test for judging anyone else's faith. This course reads it as a high aim to grow towards: feeling a pang of envy does not mean that a person has stopped being a Muslim.
+      - type: gloss
+        term: wish
+      - type: gloss
+        term: envy
+      - type: text
+        text: |
+          Wanting the same good does not always mean giving the same thing. You might enjoy being asked to play football, while your friend would rather be asked to draw. The matching good is being included.
+      - type: example
+        title: A worked example
+        setup: "Lina likes it when people let her finish speaking. Her classmate Ada speaks slowly."
+        moves:
+          - { label: The wish for herself, text: "\"I want people to hear all of what I say.\"" }
+          - { label: The same wish for Ada, text: "\"I want Ada to be heard all the way to the end.\"" }
+          - { label: An act, text: "Lina waits, and does not finish Ada's sentences for her." }
+          - { label: A check, text: "If Lina is not sure what Ada wants, she asks her." }
+
+  - id: try
+    title: Turn the wish round
+    minutes: 4
+    blocks:
+      - type: choice
+        id: turn
+        evidence: guided
+        prompt: "Ben's wish is, \"When I am new somewhere, I want someone to show me where things are.\" A new pupil arrives. Which plan turns the wish round?"
+        options:
+          - id: show
+            text: Offer to show the new pupil where things are, and ask what else they would like to know.
+            correct: true
+            feedback: "Yes. It gives the good Ben wants for himself, and it leaves the new pupil a say."
+          - id: wait
+            text: Wait until the new pupil asks for help, and then point towards the right part of the building.
+            feedback: "Answering is good. But Ben hoped someone would show him, and a new pupil may not know whom to ask."
+          - id: mine
+            text: Take the new pupil to every place Ben enjoys, whether or not they need to know about them.
+            feedback: "This shares Ben's likes. The matching good is being helped to find one's way."
+        unsure: "Name the good inside Ben's wish in two or three words."
+        hint: "Ask what good Ben hopes to receive, and how the other person could receive that same good."
+      - type: teachback
+        id: write
+        prompt: "Invent a pupil. Say or write their wish for themselves, the same wish for a friend, and one act that helps it happen."
+        model: |
+          "I want someone to tell me kindly if I have made a mistake." For my friend: "I want her to be told kindly too." Act: when I notice a wrong date on her poster, I tell her quietly so that she can change it.
+        criteria:
+          - "The two wishes are about the same kind of good."
+          - "The act is something a person can really do."
+          - "The friend's own choice is respected."
+      - type: text
+        text: |
+          Envy can turn up when a friend gets something good. The lesson looks at what a person does next: they can still congratulate the friend, and avoid spoiling the good thing. If they hope for the same good too, they can work for it without taking it from anyone.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          Maryam and Zainab both made posters. Only Zainab's is chosen for the hall. Maryam had hoped that hers would be picked.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What could Maryam do that wishes Zainab well and is also honest?
+        options:
+          - id: honest
+            text: Congratulate Zainab on something good in the poster, and ask later for advice on her own.
+            correct: true
+            feedback: "Yes. She lets Zainab enjoy the good news, says something true, and still cares about her own work."
+          - id: pretend
+            text: Tell Zainab that she never wanted hers chosen, and that the hall does not matter at all.
+            feedback: "It sounds friendly, but it is not true. She can wish Zainab well without pretending."
+          - id: fault
+            text: Point out a weak part of Zainab's poster to others, so that both posters seem equal.
+            feedback: "This takes something away from Zainab. Maryam would not want it done to her own work."
+        reason:
+          prompt: Which question helps to test a response like this?
+          options:
+            - { id: mine, text: "Would I welcome this if the good news were mine?", correct: true, feedback: "Yes. It puts you in the other person's place, as the report's idea asks." }
+            - { id: win, text: "Does this make me look as good as the other person?", feedback: "That question is about keeping score, not about wanting good for someone." }
+        unsure: "Imagine the posters the other way round. What would Maryam hope Zainab would say?"
+        hint: "Ask two things of each: is it true, and would the person with the good news welcome it?"
+        retry:
+          prompt: "Another one. A friend is given the part in a play that you had practised for. Which is honest and wishes them well?"
+          options:
+            - { id: cheer, text: "Say, \"Well done. Would you like help learning the lines?\"", correct: true, feedback: "Yes. It is kind, it claims nothing false, and it helps the good thing go well." }
+            - { id: hope, text: "Say, \"Well done,\" and then secretly hope they forget every line.", feedback: "The words are kind, but the hope is for their harm. The report is about wanting good." }
+            - { id: unfair, text: "Say to others that the choice was unfair, without knowing why it was made.", feedback: "That is a guess, and it spoils your friend's good news. A question to the organiser is a fair way to learn why." }
+
+recall:
+  - { id: is-g07.u6.l23.r1, q: "What does the report in Bukhari 13 say about loving for others?", a: "None of you truly has faith until they love for their brother what they love for themselves." }
+  - { id: is-g07.u6.l23.r2, q: "How do you turn a wish for yourself into one for a friend?", a: "Name the good in your wish, want that same good for your friend, ask what would help them, and do one thing towards it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into three parts. For an invented pupil, write a wish for themselves in the first part, the same wish for a friend in the second, and one act that helps in the third. Fold it again and try a second wish, this time one where the friend likes something different.
