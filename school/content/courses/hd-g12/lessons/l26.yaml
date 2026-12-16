@@ -1,0 +1,137 @@
+id: hd-g12.u7.l26
+unit: hd-g12.u7
+number: 26
+slug: when-to-keep-quiet
+title: When to keep a report back
+question: When is silence the better use of a report?
+outcome:
+  id: hd-g12.u7.o2
+  can: decide whether citing a report in a given moment helps or wounds, and give a reason
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: wound, term: to wound, plain: "here, to hurt someone with words, even true ones" }
+  - { id: timing, term: timing, plain: "choosing the moment at which something is said" }
+  - { id: disputed, term: disputed, plain: "judged differently by different named scholars" }
+sources: ["h:bukhari-6018", "h:tirmidhi-2317"]
+
+steps:
+  - id: open
+    title: A hard evening
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Rayan has just failed a driving test and says he feels foolish. His cousin Zara knows a report about leaving what does not concern you. She has also heard Rayan giving opinions on other people's driving all month. She has the report ready to say.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The report is real. Is that enough reason to say it to him tonight?
+        options:
+          - { id: no, text: "No. Saying something true can still hurt, so the moment matters.", correct: true, feedback: "Yes. Whether to cite is a separate question from whether the report exists." }
+          - { id: yes, text: "Yes. A real report helps whoever hears it, at any time and in any tone.", feedback: "A true thing said as a jab can push a person away from it. Think about what Zara is trying to do." }
+          - { id: never, text: "No. Reports should be kept for classes and never brought into family talk.", feedback: "That is far wider than this case needs. A report can help in a kind moment." }
+        unsure: "Ask what Zara hopes will happen to Rayan when he hears it."
+        hint: "Ask what the words would do to him at this moment."
+
+  - id: read
+    title: Read two reports
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-6018"
+        teach_heading: Say good or stay silent
+        teach: |
+          A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+        applies: |
+          It does not say when quoting a report counts as saying good. This lesson's step is to ask that before quoting one at somebody.
+      - type: source
+        ref: "h:tirmidhi-2317"
+        teach_heading: A report often turned on others
+        teach: |
+          A report in Jami al-Tirmidhi (number 2317), narrated by Abu Hurayrah, says that part of the excellence of a person's Islam is leaving what does not concern them. Al-Tirmidhi calls it unusual: he knows it from Abu Salamah from Abu Hurayrah by one route only.
+        applies: |
+          As recorded in the open dataset, al-Albani grades it sound and Zubayr Ali Zai weak. A fair citation says so.
+      - type: gloss
+        term: wound
+      - type: gloss
+        term: timing
+      - type: gloss
+        term: disputed
+      - type: text
+        text: |
+          Ask three things before you cite. Who is it for, me or them? Will it help them now? Have I said its grading honestly? The wording about a person's own Islam fits self-examination well. Aimed at someone else, it can easily sound like a verdict on them.
+      - type: example
+        title: A worked example
+        setup: "Sami is tempted to quote 2317 when a friend asks about his family."
+        moves:
+          - { label: For whom, text: "Sami wants the friend to stop asking." }
+          - { label: Likely effect, text: "The friend may feel shut out and ashamed." }
+          - { label: Better use, text: "Say kindly that he would rather not talk about it." }
+
+  - id: try
+    title: Help or wound?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: help-wound
+        evidence: guided
+        prompt: "Which uses are likely to help, and which are likely to wound?"
+        categories:
+          - { id: help, label: Likely to help }
+          - { id: hurt, label: Likely to wound }
+        items:
+          - { id: self, text: "Reading 2317 alone while deciding whether to join a quarrel online.", category: help, feedback: "It is turned on one's own choices." }
+          - { id: jab, text: "Quoting it at a worried friend who asks how you are.", category: hurt, feedback: "It answers care with a rebuke." }
+          - { id: asked, text: "Sharing it, with its gradings, when a friend asks what you have been studying.", category: help, feedback: "It was asked for, and the dispute comes with it." }
+          - { id: crowd, text: "Quoting it in front of others about one person's curiosity.", category: hurt, feedback: "A public rebuke adds shame." }
+        hint: "Ask who asked, who is listening, and whose conduct it is aimed at."
+
+  - id: repair
+    title: Silence is not the whole answer
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The strongest case against holding back is this: a friend may be doing something harmful and need to hear it. That is true. Silence about a report is not silence about a friend. You can speak plainly and kindly, in your own words, and keep the report for a calmer moment.
+      - type: safety
+        title: When you must speak
+        text: |
+          If someone may be in danger, or is being hurt or threatened, do not stay quiet. Tell a trusted adult or the emergency services. Leaving what does not concern you never means ignoring a person who is unsafe.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In a group chat, Maya misreads a date and apologises. Someone knows al-Bukhari 6018. What is the wisest use of it?"
+        options:
+          - { id: apply, text: "Let it guide their own reply: a kind word, or nothing at all.", correct: true, feedback: "Yes. The report speaks about what a person says, so they can live by it without quoting it at anyone." }
+          - { id: post, text: "Post it under her message so that others learn to check before posting.", feedback: "Placed under her mistake, it reads as aimed at her." }
+          - { id: warn, text: "Send it to those who laughed, saying that they have broken it in public.", feedback: "This turns the report into a charge against them, in public." }
+        reason:
+          prompt: What makes that the wise choice?
+          options:
+            - { id: own, text: "It follows the teaching and puts no extra shame on anyone.", correct: true, feedback: "Yes. It acts on what the report asks of the speaker." }
+            - { id: rare, text: "Reports lose their value each time that they are repeated aloud.", feedback: "Nothing shows that. The issue here is the moment and the aim." }
+            - { id: hide, text: "A mistake should be passed over so that nobody ever hears of it.", feedback: "Maya has already owned it. The question is how to answer her." }
+        unsure: "Whose words does the report ask them to watch?"
+        hint: "Ask what each choice would do to Maya."
+        retry:
+          prompt: "Another one. Omar's friend asks, in private, what the reports say about guests. What fits?"
+          options:
+            - { id: tell, text: "Tell him, with the collection, number and narrator.", correct: true, feedback: "Yes. He asked, and a clear reference lets him check." }
+            - { id: quiet, text: "Say nothing, since keeping silent is safer than speaking.", feedback: "A sincere question invites a good answer. Silence is for when there is nothing good to add." }
+            - { id: hint, text: "Hint that he should first think about his own manners.", feedback: "That turns a question into a rebuke." }
+
+recall:
+  - { id: hd-g12.u7.l26.r1, q: "What does al-Bukhari 6018, narrated by Abu Hurayrah, say about speech?", a: "Say what is good or stay silent." }
+  - { id: hd-g12.u7.l26.r2, q: "How should al-Tirmidhi 2317 be cited, given its grading?", a: "With its dispute: al-Tirmidhi calls it unusual, and as recorded in the open dataset al-Albani grades it sound and Zubayr Ali Zai weak." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent two moments in which someone is tempted to quote a report at another person. For each, answer on paper: Who is it for? Will it help now? Have I said its grading honestly? Then write the two sentences the person could say instead, or write that they should speak at once because someone may be unsafe.

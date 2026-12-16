@@ -1,0 +1,137 @@
+id: hd-g12.u6.l21
+unit: hd-g12.u6
+number: 21
+slug: where-your-comment-begins
+title: Where your comment begins
+question: Where does the report end and your comment begin?
+outcome:
+  id: hd-g12.u6.o21
+  can: mark quotation, paraphrase and comment so that a reader can tell them apart
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: quotation, term: quotation, plain: "someone's exact words, shown in quotation marks and tied to the edition used" }
+  - { id: paraphrase, term: paraphrase, plain: "the same meaning put in your own words, with no quotation marks" }
+  - { id: comment, term: comment, plain: "what you yourself add: a question, a link or an opinion" }
+sources: ["h:bukhari-6018", "q:49:6"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Amira writes on a study page: "Bukhari 6018: be good to neighbours and guests, speak well or stay quiet, and this is why nobody should ever argue online." A reader thinks the last part is in the report.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why did the reader think so?
+        options:
+          - { id: run, text: "Her own idea runs on in the same sentence, unmarked.", correct: true, feedback: "Good first thought. Nothing shows where her words begin." }
+          - { id: num, text: "She gave a report number, which readers never bother to check.", feedback: "The number helps. The trouble is elsewhere in the line." }
+          - { id: short, text: "Her line was too short to hold two ideas.", feedback: "It holds two ideas already. They are not kept apart." }
+        unsure: "Read the line aloud. Where would you pause to say \"now this is me\"?"
+        hint: "Look at what joins the two halves."
+
+  - id: read
+    title: Read and mark
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-6018"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+        applies: |
+          The report says nothing about arguing online. Any line about that is the writer's own step, and must be marked as such.
+      - type: source
+        ref: "q:49:6"
+        teach: |
+          This verse tells believers that if an evil-liver brings them news, they should check it, so that they do not harm people in ignorance and then regret what they did.
+        applies: |
+          The verse speaks of news brought by such a person. Our step goes further: check where a line came from before passing it on.
+      - type: gloss
+        term: quotation
+      - type: gloss
+        term: paraphrase
+      - type: gloss
+        term: comment
+      - type: figure
+        asset: hd-g12-u6-three-layers
+      - type: example
+        title: A worked example
+        setup: "Amira rewrites her post in two marked parts."
+        moves:
+          - { label: Paraphrase, text: "Bukhari 6018, from Abu Hurayrah, says in my words: speak well or keep quiet." }
+          - { label: Comment, text: "My own thought: this makes me slow down before I reply." }
+
+      - type: text
+        text: |
+          Try a simple test on any sentence you write: whose is it? If it restates the report, say "the report says". If you add a case, a reason or a feeling, say "I think". When you cannot tell, split the sentence in two and label each half.
+
+  - id: try
+    title: Label the lines
+    minutes: 4
+    blocks:
+      - type: sort
+        id: line-sort
+        evidence: guided
+        prompt: "Sort these lines from one fictional post."
+        categories:
+          - { id: para, label: Paraphrase of the report }
+          - { id: com, label: Comment }
+        items:
+          - { id: p1, text: "It says a neighbour should not be harmed.", category: para, feedback: "This restates part of the report." }
+          - { id: p2, text: "It asks for generosity to a guest.", category: para, feedback: "This also restates it." }
+          - { id: c1, text: "I think this covers loud music at night.", category: com, feedback: "The report names no such case. This is an application." }
+          - { id: c2, text: "To me, silence is often the harder choice.", category: com, feedback: "This is the writer's own view." }
+          - { id: c3, text: "So every quiet person is a good neighbour.", category: com, feedback: "This is the writer's conclusion, and it goes beyond the report." }
+        hint: "Ask: is this in what the report says, or added by the writer?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "I put it in quotation marks to show it is from the report." Marks promise exact words. A summary in your own words never goes inside them. This school gives no translation of this report to copy, so here you paraphrase.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Tariq's club is planning a welcome evening. Which note keeps report and comment apart?"
+        options:
+          - { id: split, text: "Bukhari 6018 (Abu Hurayrah) asks generosity to a guest. My idea: we greet newcomers first.", correct: true, feedback: "Yes. The paraphrase is tied to its reference, and the idea is marked as his." }
+          - { id: blend, text: "Bukhari 6018 (Abu Hurayrah) asks all of us to greet newcomers first and to be generous to guests.", feedback: "Greeting newcomers first is his own idea, placed inside the report." }
+          - { id: marks, text: "Bukhari 6018 (Abu Hurayrah): \"a welcome evening is a duty for every club\".", feedback: "Quotation marks claim exact words, and the report says nothing of clubs." }
+          - { id: bare, text: "Be generous to guests, as everyone knows. We should greet newcomers first at our club.", feedback: "Without a reference and a marker, a reader cannot tell what comes from where." }
+        reason:
+          prompt: Why write "My idea" before the second sentence?
+          options:
+            - { id: own, text: "So a reader knows the plan is his and may question it.", correct: true, feedback: "Yes. The report's standing is not lent to his plan." }
+            - { id: humble, text: "So that he sounds polite, whatever it is that the plan says.", feedback: "Politeness is nice, but the point is who is speaking." }
+            - { id: safe, text: "So that nobody can disagree with the report.", feedback: "The marker opens the plan to discussion and says nothing about disagreeing with the report." }
+        unsure: "Which note could a reader split into the report's part and Tariq's part?"
+        hint: "Look for where one voice stops and the other starts."
+        retry:
+          prompt: "Another one. Noor writes about a noisy flat. Which note keeps the two apart?"
+          options:
+            - { id: ok, text: "Bukhari 6018 says not to harm a neighbour. I suggest we agree a quiet hour.", correct: true, feedback: "Yes. The first sentence is the report's point, the second is hers." }
+            - { id: hour, text: "Bukhari 6018 says not to harm a neighbour, and so it requires a nightly quiet hour.", feedback: "The word requires turns her suggestion into the report's demand." }
+            - { id: q, text: "Bukhari 6018: \"neighbours must keep a quiet hour every night\".", feedback: "These are invented words inside quotation marks." }
+
+recall:
+  - { id: hd-g12.u6.l21.r1, q: "What do quotation marks promise?", a: "That the words inside are exact, from a named edition. A summary does not go inside them." }
+  - { id: hd-g12.u6.l21.r2, q: "What does Bukhari 6018 ask about speech?", a: "To say what is good or stay silent." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three lines about Bukhari 6018. Put a P beside each paraphrase and a C beside each comment. Check that no line mixes them.

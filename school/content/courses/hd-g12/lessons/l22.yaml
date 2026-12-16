@@ -1,0 +1,136 @@
+id: hd-g12.u6.l22
+unit: hd-g12.u6
+number: 22
+slug: a-short-honest-post
+title: A short honest post
+question: What should a short post about a report contain?
+outcome:
+  id: hd-g12.u6.o22
+  can: draft a short post that states a report honestly with its reference and place read
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: reference, term: reference, plain: "the details that let someone find a thing: collection, number, narrator" }
+  - { id: draft, term: draft, plain: "a first version that you check before anyone else sees it" }
+sources: ["h:muslim-55", "q:33:70-71"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Samir has twelve words left in a short post about a report on sincere good will. He wonders whether to drop the reference and keep a warm sentence of his own.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which should he drop first?
+        options:
+          - { id: own, text: "His warm sentence, so the reference can stay.", correct: true, feedback: "Good first thought. Without a reference nobody can check the report." }
+          - { id: ref, text: "The reference, since readers can search for it.", feedback: "Searching without a number or collection is guesswork." }
+          - { id: narr, text: "The report itself, and post only the number.", feedback: "A bare number tells a reader nothing about what it says." }
+        unsure: "What could a reader not rebuild if it were missing?"
+        hint: "Ask which part a reader cannot supply alone."
+
+  - id: read
+    title: Read and draft
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:muslim-55"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih Muslim (number 55), narrated by Tamim al-Dari, says that religion is sincere good will. Asked to whom, Prophet Muhammad answered: to Allah, His Book, His Messenger, the leaders of the Muslims and their people in general.
+      - type: source
+        ref: "q:33:70-71"
+        teach: |
+          These verses tell believers to guard their duty to Allah and speak words straight to the point. They say Allah will set right their works and forgive their sins, and that whoever obeys Allah and His messenger has won a great success.
+        applies: |
+          The verses do not mention posts. Our step: a post about a report should be as straight as you can make it.
+      - type: gloss
+        term: reference
+      - type: gloss
+        term: draft
+      - type: figure
+        asset: hd-g12-u6-three-layers
+      - type: text
+        text: |
+          A short post holds: a paraphrase that keeps the whole point; the reference; where you read it; any comment, marked; and one honest limit, such as "I have not checked a printed edition."
+      - type: example
+        title: A worked example
+        setup: "Lina's draft about the report."
+        moves:
+          - { label: Paraphrase, text: "Religion is sincere good will: to Allah, His Book, His Messenger, Muslim leaders and people." }
+          - { label: Reference, text: "Sahih Muslim 55, Tamim al-Dari; read in an open dataset." }
+          - { label: Comment, text: "My question: what does good will to people look like this week?" }
+      - type: safety
+        title: Before you post
+        text: |
+          Put no names, places or private details in a post. If a stranger messages you about it or asks to meet, do not reply alone: tell a trusted adult or someone you trust.
+
+  - id: try
+    title: Check a draft
+    minutes: 4
+    blocks:
+      - type: sort
+        id: draft-sort
+        evidence: guided
+        prompt: "Which parts of this draft belong, and which should go?"
+        categories:
+          - { id: keep, label: Keep it }
+          - { id: cut, label: Cut or change it }
+        items:
+          - { id: k1, text: "Sahih Muslim 55, narrated by Tamim al-Dari.", category: keep, feedback: "This lets a reader find it." }
+          - { id: k2, text: "Read in an open dataset, not a printed edition.", category: keep, feedback: "An honest limit." }
+          - { id: c1, text: "Anyone who scrolls past this does not care about faith.", category: cut, feedback: "This judges strangers' hearts and is no part of the report." }
+          - { id: c2, text: "\"Religion is only about being nice.\"", category: cut, feedback: "Invented words in quotation marks, and narrower than the report's list." }
+          - { id: k3, text: "My question: what would good will to people look like?", category: keep, feedback: "Marked as the writer's own question." }
+        hint: "Ask whether each part helps a reader check, or pushes them."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "Short posts cannot be accurate, so near enough is fine." If the point does not fit, say less, not something else. You can name two or three recipients and add "among others" so nobody thinks the list is complete.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Farah writes a card for a library display. Which text is honest and complete?"
+        options:
+          - { id: good, text: "Sincere good will: to God, His Book, His Messenger, Muslim leaders and people. Muslim 55, Tamim al-Dari; open dataset.", correct: true, feedback: "Yes. The list is whole, the reference is there and the place read is named." }
+          - { id: cut, text: "Religion is sincere good will to God and to His Messenger, and that is all that this report says. Muslim 55, Tamim al-Dari.", feedback: "It drops three recipients and then claims nothing else is said." }
+          - { id: none, text: "Religion is good will to everyone, leaders included, as a great report teaches us clearly and simply.", feedback: "No collection, number or narrator, and the list is changed." }
+          - { id: push, text: "Muslim 55, Tamim al-Dari, shows that whoever disagrees with our club lacks good will towards it.", feedback: "The report says nothing about a club. It turns a teaching against people." }
+        reason:
+          prompt: Why keep the whole list?
+          options:
+            - { id: whole, text: "Leaving names out would change what the report says.", correct: true, feedback: "Yes. A summary must not narrow it silently." }
+            - { id: fill, text: "A long list makes the card look as if it is well researched.", feedback: "The aim is accuracy, not appearance." }
+            - { id: rule, text: "No card may ever be shorter than the report itself.", feedback: "A card can be shorter if it does not mislead." }
+        unsure: "Read each card against the report's recipients."
+        hint: "Check the list, then the reference, then any added claim."
+        retry:
+          prompt: "Another one. Karim writes a caption for the same report. Which is honest?"
+          options:
+            - { id: ok, text: "Muslim 55 (Tamim al-Dari): sincere good will, to God and others it names. Read online.", correct: true, feedback: "Yes. It says there are others it names and does not pretend the two are all." }
+            - { id: only, text: "Muslim 55 (Tamim al-Dari): religion is sincere good will, owed to God alone and nobody else. Read online.", feedback: "The report lists more than one recipient." }
+            - { id: add, text: "Muslim 55 (Tamim al-Dari): good will, above all to yourself. Read online.", feedback: "Yourself is not in the report's list." }
+
+recall:
+  - { id: hd-g12.u6.l22.r1, q: "What does a short honest post hold?", a: "A paraphrase that keeps the point, the reference, where you read it, any comment marked, and an honest limit." }
+  - { id: hd-g12.u6.l22.r2, q: "To whom is good will owed in Muslim 55?", a: "To Allah, His Book, His Messenger, the leaders of the Muslims and their people in general." }
+
+paper:
+  title: Without a screen
+  text: |
+    Cut a strip of paper about the width of a phone. Write your post on it. Circle the reference, underline the limit and mark any comment with a C.

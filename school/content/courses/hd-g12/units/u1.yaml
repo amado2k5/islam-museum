@@ -1,0 +1,230 @@
+id: hd-g12.u1
+number: 1
+slug: unit-1
+title: Following a reference
+question: What exactly is being cited?
+intro: |
+  A friend says a report is "number 13". Which work, which count, which copy, and did anyone open it? In this unit you take a reference apart, record its numbering, say honestly where you read, and keep a log that shows the misses as well as the finds.
+lessons: [hd-g12.u1.l1, hd-g12.u1.l2, hd-g12.u1.l3, hd-g12.u1.l4]
+likely_error: "Thinking that a number alone is a reference."
+repair: "A number means something only inside a named collection, and in a named count. Record the work, the number, the narrator and the edition or site you read."
+summary_points:
+  - "A reference names the collection, the number and often the book and the narrator, so a reader can find the entry."
+  - "Numbering can differ between editions and sites, so record whose count you used."
+  - "Cite only what you opened, with the date for a website or dataset, and say what you did not check."
+  - "A tracing log records what was opened, found and not found. Not found is not proof that it is absent."
+key_visual: hd-g12-u1-parts
+handout:
+  title: One reference card
+  task: |
+    Copy the reference for Sahih al-Bukhari 13. Add a read-on line that is true for you, or say that you have read only this course's description. Under it, rule a log with five columns and fill one line. Mark one thing you have not checked.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g12.u1.inv
+  title: The three notes
+  minutes: 30
+  brief: "Three notes about one report arrive in a shared folder. Find what each one gets right and wrong, write one reference that works and start a log."
+  steps:
+    - id: notes
+      title: Read the notes
+      minutes: 10
+      blocks:
+        - type: story
+          text: |
+            Three members of a study circle leave notes. Note one: "Number 13." Note two: "Sahih al-Bukhari 13, Anas ibn Malik." Note three: "Sahih al-Bukhari, Book 2, report 6, narrated by Anas ibn Malik. I read it in a printed volume." The writer of note three says later that she only copied the last sentence from someone else.
+        - type: sort
+          id: note-sort
+          evidence: guided
+          prompt: Which problem does each note have, if any?
+          categories:
+            - { id: find, label: Cannot be found as written }
+            - { id: claim, label: Claims a reading not done }
+            - { id: fine, label: Can be followed as written }
+          items:
+            - { id: one, text: "Note one: a number and nothing else.", category: find, feedback: "Without a collection nobody knows which work to open." }
+            - { id: two, text: "Note two: collection, number and narrator.", category: fine, feedback: "A reader has what is needed to find it. A read-on line would still improve it." }
+            - { id: three, text: "Note three: a printed volume she never opened.", category: claim, feedback: "The reference parts may work, but the reading claim is false." }
+          hint: "Ask two questions: can I find it, and did they do what they say?"
+    - id: repair-line
+      title: Write one that works
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A note reads only: \"Muslim 45.\""
+          moves:
+            - { label: Add the parts, text: "Sahih Muslim, number 45, narrated by Anas ibn Malik." }
+            - { label: Name the count, text: "Numbered as Muhammad Fuad Abd al-Baqi numbers it." }
+            - { label: Say what was read, text: "Only this course's description; no edition opened." }
+        - type: teachback
+          id: ref-line
+          prompt: "Write one reference for al-Bukhari's report that replaces all three notes. Add a read-on line that is true if you have read only this course's description."
+          model: |
+            Sahih al-Bukhari, number 13 (Book 2, report 6), narrated by Anas ibn Malik. Read only as described in this course; I have not opened the Arabic text, a dataset or a printed edition.
+          criteria:
+            - "The collection, a number and the narrator are all there."
+            - "The read-on line claims only what was done."
+            - "It says what was not opened."
+    - id: log
+      title: Start the log
+      minutes: 10
+      blocks:
+        - type: choice
+          id: log-line
+          evidence: independent
+          prompt: "A member looked in one small booklet for the report and did not see it. Which log line should go in?"
+          options:
+            - { id: nf, text: "\"Today: one booklet, searched 'brother'. Not found there.\"", correct: true, feedback: "Yes. Date, place, search and result, with no extra claim." }
+            - { id: absent, text: "\"Checked carefully. The report is not in any book at all.\"", feedback: "One booklet cannot show that." }
+            - { id: blank, text: "No line, since there was nothing worth keeping.", feedback: "A miss saves others from repeating it and belongs in the log." }
+          unsure: "What could a second person repeat from the line?"
+          hint: "Check that the line says where and how."
+          retry:
+            prompt: "Another one. A member saw a number on a website but did not read the entry. What goes in the log?"
+            options:
+              - { id: seen, text: "\"Saw the number listed; entry not yet read.\"", correct: true, feedback: "Yes. It separates seeing a listing from reading an entry." }
+              - { id: read, text: "\"Read the whole report and confirmed the number.\"", feedback: "He did not read it." }
+              - { id: none, text: "\"Nothing at all was found on this website.\"", feedback: "He did see a listing, so this is also untrue." }
+  product: "One working reference with an honest read-on line, and a two-line log."
+  self_check:
+    - "My reference names a collection, a number and a narrator."
+    - "My read-on line says only what I did."
+    - "My log names a place and how I searched it."
+    - "I marked at least one thing not checked."
+  paper: "Copy the three notes onto slips. Beside each, write its problem, then write your replacement reference and two log lines in a table."
+checks:
+  a:
+    id: hd-g12.u1.ca
+    title: Check A
+    items:
+      - id: hd-g12.u1.ca.1
+        goal: hd-g12.u1.o1
+        kind: recall
+        rationale: "Recall of the jobs of the parts of a reference, from lesson 1."
+        type: choice
+        prompt: "In a reference, which part tells a reader which work to open?"
+        options:
+          - { id: coll, text: "The collection.", correct: true, feedback: "Yes. Numbers and narrators are found inside a work." }
+          - { id: num, text: "The number.", feedback: "A number points to an entry inside a work already chosen." }
+          - { id: narr, text: "The narrator named.", feedback: "A narrator can appear in many works." }
+        unsure: "Think of taking a volume from a shelf."
+        hint: "Ask which part you need before any number can help."
+      - id: hd-g12.u1.ca.2
+        goal: hd-g12.u1.o2
+        kind: meaning
+        rationale: "Meaning of numbering, from lesson 2."
+        type: choice
+        prompt: "What does it mean to say that two sites use different numbering?"
+        options:
+          - { id: count, text: "They count entries by different systems.", correct: true, feedback: "Yes. So one entry may carry two numbers." }
+          - { id: text, text: "One of them holds the wrong report.", feedback: "A different count does not show the text is wrong." }
+          - { id: grade, text: "They give the report two different grades.", feedback: "A number is a label for finding, not a judgement." }
+        unsure: "What is a number on an entry for?"
+        hint: "Ask what a number does for a reader."
+      - id: hd-g12.u1.ca.3
+        goal: hd-g12.u1.o3
+        kind: source
+        show: "h:bukhari-13"
+        rationale: "Writing an honest read-on line from what was actually seen, from lesson 3."
+        type: choice
+        prompt: "Suppose the card shown here is all you have seen of this report. Which read-on line is honest?"
+        options:
+          - { id: card, text: "Read only as described on this course card.", correct: true, feedback: "Yes. It states exactly what you saw." }
+          - { id: print, text: "Read in the printed edition of al-Bukhari.", feedback: "Nothing here shows a printed edition was opened." }
+          - { id: arabic, text: "Read in full, word by word, in the Arabic original.", feedback: "The card is a description in English, not the Arabic text." }
+        unsure: "What exactly is in front of you?"
+        hint: "Compare each line with what you actually did."
+      - id: hd-g12.u1.ca.4
+        goal: hd-g12.u1.o4
+        kind: apply
+        rationale: "Sorting log lines, from lesson 4."
+        type: sort
+        prompt: "Sort these draft log lines."
+        categories:
+          - { id: ok, label: Fit for a log }
+          - { id: over, label: Claims too much }
+        items:
+          - { id: a, text: "4 June: one website, searched 'neighbour'. Not found there.", category: ok, feedback: "It names the date, place and search." }
+          - { id: b, text: "4 June: searched one page. It does not exist.", category: over, feedback: "One page cannot show that." }
+          - { id: c, text: "5 June: opened a list; saw the number; did not read the entry.", category: ok, feedback: "It separates seeing from reading." }
+          - { id: d, text: "5 June: saw the number. So it must be sound.", category: over, feedback: "Seeing a number is not a judgement." }
+        hint: "Ask whether the line says more than the looking could show."
+      - id: hd-g12.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, that a number alone is a reference."
+        type: choice
+        prompt: "A museum-style label in a school display reads only \"Report 45\" under a short description. What should the display team add first?"
+        options:
+          - { id: coll, text: "The name of the collection being numbered.", correct: true, feedback: "Yes. Without it the number points nowhere." }
+          - { id: size, text: "Larger lettering so visitors see the number.", feedback: "Clearer print does not say which work is meant." }
+          - { id: praise, text: "A sentence calling the report a famous one.", feedback: "Praise does not help a visitor find it." }
+        unsure: "Could a visitor follow this to a text?"
+        hint: "Imagine several works, each with a number 45."
+  b:
+    id: hd-g12.u1.cb
+    title: Check B
+    items:
+      - id: hd-g12.u1.cb.1
+        goal: hd-g12.u1.o4
+        kind: recall
+        rationale: "Recall of what a tracing log records, from lesson 4."
+        type: choice
+        prompt: "Which set of entries matches the five things a log line holds in this course?"
+        options:
+          - { id: five, text: "Date, opened, looked for, found, note.", correct: true, feedback: "Yes. A miss fits these as well as a find." }
+          - { id: grade, text: "Date, grade, collector, verdict, note.", feedback: "A log is a record of looking, not a list of verdicts." }
+          - { id: name, text: "Name, age, city, book, opinion.", feedback: "A log keeps what was checked, and no personal details are needed." }
+        unsure: "What would someone need to repeat your search?"
+        hint: "Think about the steps of a search, from start to result."
+      - id: hd-g12.u1.cb.2
+        goal: hd-g12.u1.o1
+        kind: meaning
+        rationale: "What the narrator in a reference does, from lesson 1."
+        type: choice
+        prompt: "Why is the narrator's name useful in a reference?"
+        options:
+          - { id: check, text: "It helps a reader confirm the entry is the right one.", correct: true, feedback: "Yes. It is a check after the work and number have led you there." }
+          - { id: grade, text: "It shows that trained scholars have now graded the whole report.", feedback: "A name is not a grading." }
+          - { id: count, text: "It replaces the number in every edition.", feedback: "One narrator has many reports, so the number is still needed." }
+        unsure: "You have reached an entry. How could you tell you are in the right one?"
+        hint: "Ask what you compare once you arrive."
+      - id: hd-g12.u1.cb.3
+        goal: hd-g12.u1.o2
+        kind: source
+        show: "h:muslim-45"
+        rationale: "Keeping a number with its work, from lesson 2."
+        type: choice
+        prompt: "What can a reader conclude from the card shown about the number 45?"
+        options:
+          - { id: own, text: "It is a number in Sahih Muslim's own entries.", correct: true, feedback: "Yes. It tells nothing about number 45 in any other work." }
+          - { id: all, text: "It is the number for this report in every work.", feedback: "Each work counts for itself." }
+          - { id: bukh, text: "It is also al-Bukhari's number for this report.", feedback: "The card does not show that, and al-Bukhari has its own count." }
+        unsure: "Which work is named beside the number?"
+        hint: "Read the whole label, not only the figure."
+      - id: hd-g12.u1.cb.4
+        goal: hd-g12.u1.o3
+        kind: apply
+        rationale: "An honest line after reading a website only, from lesson 3."
+        type: choice
+        prompt: "Tomas read an entry on a website today and also saw a page number quoted by a commenter. What should his line contain?"
+        options:
+          - { id: site, text: "The website and today's date, with no page number.", correct: true, feedback: "Yes. He cites what he read. The page number is not his reading." }
+          - { id: both, text: "The website and the page number, to look complete.", feedback: "He has not seen the page." }
+          - { id: page, text: "The page number alone, as if from a printed book.", feedback: "That claims a reading that never happened." }
+        unsure: "What has Tomas seen with his own eyes?"
+        hint: "Ask which details came from his own reading."
+      - id: hd-g12.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with a library setting."
+        type: choice
+        prompt: "At a library desk, Amira asks for \"number 13\". The librarian cannot help yet. What is she missing?"
+        options:
+          - { id: work, text: "Which collection she wants number 13 from.", correct: true, feedback: "Yes. Then the librarian can fetch the right work." }
+          - { id: why, text: "Why she would like to read that particular number.", feedback: "Her reasons do not identify a book." }
+          - { id: time, text: "When she first heard about that number.", feedback: "That tells the librarian nothing about which work." }
+        unsure: "What would you ask for if you were the librarian?"
+        hint: "Think of everything the librarian can search by."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

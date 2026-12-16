@@ -1,0 +1,71 @@
+id: hd-g12.exhibition
+title: A report dossier
+minutes: 90
+intro: |
+  This is the last piece of the course, and it is yours. You choose one report about everyday conduct, trace it in at least two collections, compare what each says, record any grading with its author, and write an annotated dossier with an essay of about 700 to 1,000 words. Then you give a three-minute talk and revise once.
+
+  Take several sittings; 90 minutes is a minimum. Use only the reports on this page or in the course. Nobody collects your work and there is nothing to upload. It is worth asking a teacher or another adult you trust to read it.
+steps:
+  - title: Choose a report.
+    text: "Pick one source card, one place card and one case card. Write the question your dossier answers. About 10 minutes."
+  - title: Trace it.
+    text: "Make a table: collection, number, narrator, what you read and where. Add a second collection from the course's source list, and write \"not checked\" where you did not look. About 25 minutes."
+  - title: Compare and annotate.
+    text: "In your own words, set out where the wordings agree and differ. Sketch the names of the chains if the course gives them. Record any grading with the scholar's name and where you read it. About 20 minutes."
+  - title: Write the essay.
+    text: "Say what the report teaches, where its reach stops, how it might be misused and how your case should be handled. Give your references. Aim for 700 to 1,000 words. About 25 minutes."
+  - title: Speak and listen.
+    text: "Give a three-minute talk to a trusted adult, or aloud alone. Then write the strongest question a careful listener could ask. About 5 minutes."
+  - title: Revise and record.
+    text: "Check against the list below, change what needs changing and write why. Say if an AI assistant helped, how, and what you checked yourself. About 10 minutes."
+cards:
+  sources:
+    - { id: src-love, label: "Loving for one's brother", ref: "h:bukhari-13", prompt: "Which other collections carry this report, and where does a narrator hesitate over a word?" }
+    - { id: src-nasihah, label: "Religion is sincere good will", ref: "h:muslim-55", prompt: "To whom is the good will owed, and how do other versions word the list?" }
+    - { id: src-speech, label: "Good words or silence", ref: "h:muslim-47", prompt: "What does this version say a believer does?" }
+    - { id: src-concern, label: "Leaving what does not concern you", ref: "h:tirmidhi-2317", prompt: "What do different scholars say about this chain, and what did al-Tirmidhi say?" }
+    - { id: src-follow, label: "Not following blindly", ref: "h:tirmidhi-2007", prompt: "What do the named scholars say, and how would you cite this honestly?" }
+    - { id: src-character, label: "Good character", ref: "h:tirmidhi-1987", prompt: "What three things does this report ask?" }
+  places:
+    - { id: place-library, label: "A library desk", prompt: "Where could you look up a printed edition, and whom could you ask?", caution: "Say what you actually opened. A catalogue entry is not the book." }
+    - { id: place-table, label: "A family table", prompt: "Someone quotes a saying with no source. How do you respond kindly?", caution: "Do not embarrass anyone." }
+    - { id: place-screen, label: "A shared chat", prompt: "A saying is forwarded as a hadith. What would you post?", caution: "Say only what you traced." }
+    - { id: place-board, label: "A notice board", prompt: "A poster quotes a report without a reference. What would a full one look like?", caution: "Ask before changing anyone's poster." }
+  cases:
+    - { id: case-forward, label: "The forwarded saying", prompt: "A friend sends a saying said to be a hadith and asks you to share it." }
+    - { id: case-grade, label: "Two gradings", prompt: "Two people argue because they read different gradings of one report." }
+    - { id: case-weapon, label: "A report used against someone", prompt: "Someone quotes a report to shame a classmate." }
+    - { id: case-notfound, label: "Not found", prompt: "You cannot find a saying your relative often repeats." }
+example:
+  theme: "How can I pass on a report about wishing others well without overstating it?"
+  source: "Sahih al-Bukhari 13, narrated by Anas ibn Malik, read in the open hadith dataset, 16 December 2026."
+  place: "A shared chat. Note: a short message needs its reference and nothing more than the report says."
+  case: "The forwarded saying. Seen: a message calls it a hadith. Not yet known: where it is recorded."
+  link: "Tracing comes before passing on, and the post says what was checked."
+models:
+  - level: clear
+    label: "Sahih al-Bukhari 13 and Sahih Muslim 45, both from Anas ibn Malik, say that a believer loves for his brother what he loves for himself; Muslim 45 records that a narrator was unsure between brother and neighbour. I read both in the open dataset on 16 December 2026 and checked no printed edition."
+    comment: "Clear. Two collections, the narrator, the hesitation and the limit of checking are stated. To make it strong, add the chain names, a reader's question and your own step, kept apart."
+  - level: strong
+    label: "Excerpt: the report is in al-Bukhari 13, Muslim 45, al-Tirmidhi 2515, al-Nasai 5016 and Ibn Majah 66, from Anas through Qatadah; Muslim 45 and Ibn Majah 66 keep a doubt between brother and neighbour. Al-Tirmidhi calls 2515 sound. My own step: I apply it to a shared chat, which no version mentions. A reader may ask whether 'brother' includes people of other faiths; I have not traced a scholar's answer, so I leave it open."
+    comment: "Strong. It traces widely, keeps each claim to what was read, names a grader, marks the writer's step and leaves an open question honestly."
+rubric:
+  - criterion: Tracing
+    look: "My report has no collection or number, or I name books I did not read."
+    clear: "I give collection, number, narrator and where I read it, for two collections."
+    strong: "I also show what I did not check, and keep wordings and chains apart."
+  - criterion: Wording
+    look: "I put my summary in quotation marks or merge two versions."
+    clear: "I describe each version in my own words."
+    strong: "I say what differs and what the difference does not show."
+  - criterion: Gradings and disagreement
+    look: "I give my own grade or name no one."
+    clear: "Each grading has its scholar and where I read it."
+    strong: "I report differing judgements side by side with no verdict."
+  - criterion: Passing on
+    look: "My talk or post says more than the report."
+    clear: "My talk keeps the report, my comment and my step apart."
+    strong: "I answer a careful listener's question, say what I checked and how any AI help was used, and revise."
+paper: "Fold two sheets into five headed parts: reference table, wordings, chain names, gradings, essay. Write the talk in notes on the back and mark every change in a second colour."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

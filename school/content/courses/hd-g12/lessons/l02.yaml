@@ -1,0 +1,131 @@
+id: hd-g12.u1.l2
+unit: hd-g12.u1
+number: 2
+slug: two-numbers-one-report
+title: Two numbers, one report
+question: Why can two numbers name one report?
+outcome:
+  id: hd-g12.u1.o2
+  can: record which numbering and which edition or site a number comes from
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: numbering, term: numbering, plain: "the system an edition or site uses to give each entry a number" }
+  - { id: edition, term: edition, plain: "one particular published form of a work, prepared by named people" }
+sources: ["h:bukhari-13", "h:muslim-45"]
+
+steps:
+  - id: open
+    title: Two notes
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Karim and Leila compare notes for a joint project. Karim wrote: Sahih al-Bukhari, number 13. Leila wrote: Sahih al-Bukhari, Book 2, report 6.
+
+          Karim says, "We found two different reports. One of us made a mistake."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is your first guess about the two notes?
+        options:
+          - { id: same, text: "They may be two ways of counting to one entry.", correct: true, feedback: "Yes. One count can run through the whole work and another can start again in each section. Only reading both will confirm it." }
+          - { id: diff, text: "Different numbers must mean two different reports.", feedback: "Think of a flat that has a street number and also a floor and door. Can two labels point to one place?" }
+          - { id: wrong, text: "Leila's note is wrong, since it has no single number.", feedback: "Her note has two numbers that work together. Ask what each one counts." }
+        unsure: "Think about what each number is counting from."
+        hint: "Ask where each count starts."
+
+  - id: read
+    title: Read both counts
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-13"
+        teach_heading: One report, two labels
+        teach: |
+          Sahih al-Bukhari 13, narrated by Anas ibn Malik, says that none of you truly has faith until they love for their brother what they love for themselves. The school's record also places it in Book 2 (Faith) as report 6.
+        applies: |
+          So in this record, 13 and Book 2, report 6 name the same entry. Karim and Leila can both be right.
+      - type: source
+        ref: "h:muslim-45"
+        teach_heading: A number in another work
+        teach: |
+          Sahih Muslim 45, also narrated by Anas ibn Malik, says that none of you truly believes until he loves for his brother, or said his neighbour, what he loves for himself.
+        applies: |
+          The number 45 belongs to Muslim, not to al-Bukhari. The school's numbers for Muslim follow the count of the editor Muhammad Fuad Abd al-Baqi.
+      - type: gloss
+        term: numbering
+      - type: gloss
+        term: edition
+      - type: text
+        text: |
+          Numbers were given so that readers could find entries. Editions and websites do not all count the same way, so numbering can differ. The cure is simple: write whose count you used and where you read it.
+
+          One number can also cover more than one chain of narrators. Muslim 45 is given with two.
+      - type: example
+        title: A worked example
+        setup: "Leila records the Muslim report."
+        moves:
+          - { label: Work and number, text: "Sahih Muslim, number 45, narrated by Anas ibn Malik." }
+          - { label: Which count, text: "Numbered as Muhammad Fuad Abd al-Baqi numbers it." }
+          - { label: Where read, text: "In an open hadith dataset, with the date she opened it." }
+
+  - id: try
+    title: What to record
+    minutes: 4
+    blocks:
+      - type: choice
+        id: record
+        evidence: guided
+        prompt: "A website shows a number for a report that differs from the number in your notes. The narrator and subject match. What do you write?"
+        options:
+          - { id: both, text: "Both numbers, each with where you met it.", correct: true, feedback: "Yes. A reader can then follow either count, and nothing is hidden." }
+          - { id: new, text: "Only the website's number, since it is newer.", feedback: "Newer does not mean the only one in use. Someone with another edition would be lost." }
+          - { id: old, text: "Only your old number, without any note.", feedback: "A reader who opens the website would not find it, and would not know why." }
+        unsure: "Which choice lets the next reader succeed whatever they open?"
+        hint: "Think about the person who checks your work with a different copy."
+
+  - id: repair
+    title: Do not decide too fast
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Matching narrator and subject are a good sign, not a proof. Read the entry itself before you say two labels name one report. If you cannot read it, write that the match is not yet checked.
+
+  - id: transfer
+    title: A shared folder
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A group's shared folder lists \"Muslim 45\" in one file and a different number for what looks like the same report in another. What is the best next step?"
+        options:
+          - { id: check, text: "Open both entries, compare them, and note which count each uses.", correct: true, feedback: "Yes. You look before you conclude, and you record the counting system." }
+          - { id: delete, text: "Delete the second file, because two different numbers will confuse the group.", feedback: "That throws away a clue that may be correct in another count." }
+          - { id: average, text: "Keep the smaller number, since early entries are safer.", feedback: "A smaller number says nothing about which label is right for a given edition." }
+        reason:
+          prompt: Why is that the best step?
+          options:
+            - { id: count, text: "A number depends on the count behind it.", correct: true, feedback: "Yes. So the text and the counting system must be checked together." }
+            - { id: two, text: "Two numbers always mean two reports.", feedback: "Not so. One report can carry two labels." }
+            - { id: one, text: "One report can only have one true number.", feedback: "Different editions and sites may count differently without either being false." }
+        unsure: "What would you need to see before saying they are one report?"
+        hint: "Ask what a number is counted from, and what you have read."
+        retry:
+          prompt: "Another one. Two students both wrote \"number 13\" but one means al-Bukhari and the other did not say which work. What should they do?"
+          options:
+            - { id: ask, text: "Ask which work was meant before matching them.", correct: true, feedback: "Yes. Equal numbers in unnamed works prove nothing." }
+            - { id: merge, text: "Treat them as one, since the numbers are equal.", feedback: "Every collection has its own count, so equal numbers can point to different texts." }
+            - { id: drop, text: "Remove both, since one is not complete.", feedback: "The complete note is still useful, and the other can be repaired." }
+
+recall:
+  - { id: hd-g12.u1.l2.r1, q: "In the school's record, which two labels name Anas's report in al-Bukhari?", a: "Number 13, and Book 2 (Faith), report 6." }
+  - { id: hd-g12.u1.l2.r2, q: "What do you record so that a number can be followed?", a: "The work, whose numbering you used if you know it, and the edition or site where you read it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two made-up shelves that number the same six cards differently: one counts straight through, one starts again in each section. Choose a card and write both of its labels. Then write the line you would add so that a reader knows which count you used.

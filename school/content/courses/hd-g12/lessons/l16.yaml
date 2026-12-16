@@ -1,0 +1,110 @@
+id: hd-g12.u4.l16
+unit: hd-g12.u4
+number: 16
+slug: who-may-weigh-a-chain
+title: Who may weigh a chain
+question: Why is a learner not the judge of a chain?
+outcome:
+  id: hd-g12.u4.o16
+  can: name kinds of knowledge that judging a chain calls on, and keep to tracing and reporting
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: trace, term: trace, plain: "to find where a report is recorded and write down what you found" }
+  - { id: judge, term: judge a chain, plain: "to decide how strong the line of narrators is, which needs training" }
+sources: ["h:tirmidhi-2317", "q:17:36"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hamza has drawn a chain with every name filled in. There are no gaps. He writes under it: Sound.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can a full list of names show by itself?
+        options:
+          - { id: names, text: "Who is said to have passed the report to whom.", correct: true, feedback: "Keep this guess. A list shows a claimed path. It does not test the path." }
+          - { id: sound, text: "That the report is sound, since no name is missing.", feedback: "Ask what else you would need to know about the people named." }
+          - { id: meet, text: "That each person named surely met the one before.", feedback: "A list can put two names side by side. Whether they met is a further question." }
+        unsure: "What would you still not know about a stranger from their name alone?"
+        hint: "Ask what is on the page and what is not."
+  - id: read
+    title: What the remarks rely on
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: trace
+      - type: gloss
+        term: judge
+      - type: source
+        ref: "h:tirmidhi-2317"
+        teach: "Jami al-Tirmidhi 2317, from Abu Hurayrah, is about leaving what does not concern one. Al-Tirmidhi calls it unusual, knowing it from Abu Salamah from Abu Hurayrah only through one route."
+        applies: "The open dataset records Ahmad Shakir and al-Albani calling it sound, Bashar Awwad Maruf fair, and Zubayr Ali Zai weak. Trained scholars differ on this one chain."
+      - type: source
+        ref: "q:17:36"
+        teach: "This verse tells the reader not to follow what one has no knowledge of, and says that hearing, sight and heart will each be asked about."
+        applies: "The lesson applies it to study: saying a chain is sound without knowing enough claims more than you know. That step is the lesson's."
+      - type: text
+        text: |
+          The remarks on these chains lean on wide knowledge: which other routes exist, who reports it differently, and who did or did not meet whom. A drawing of names holds none of that.
+
+          Some might say that a careful reader can spot a weak chain without training. The strongest form of that view is that some gaps are plain to see. Seeing a gap is useful tracing. It is still not the same as weighing every narrator and route, which the remarks here show takes wide knowledge. Write what you saw and leave the verdict to those trained.
+  - id: model
+    title: Your proper part
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Hamza's note, rewritten by us."
+        moves:
+          - { label: Traced, text: "Tirmidhi 2317, from Abu Hurayrah, as this school describes it." }
+          - { label: Reported, text: "Al-Albani calls it sound, Zubayr Ali Zai weak, as the open dataset records." }
+          - { label: Not done, text: "I have not examined the narrators and I give no grading." }
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Is each task part of a learner's tracing, or a judgement of the chain?
+        categories:
+          - { id: trace, label: Learner's tracing }
+          - { id: judge, label: Judging the chain }
+        items:
+          - { id: a, text: "Copying down the collection, number and narrator.", category: trace, feedback: "This records where the report is." }
+          - { id: b, text: "Deciding that a narrator is reliable enough.", category: judge, feedback: "This needs knowledge of the person and training." }
+          - { id: c, text: "Noting which scholar gave which recorded grading.", category: trace, feedback: "This reports a judgement without making one." }
+          - { id: d, text: "Concluding which of two disagreeing scholars is right.", category: judge, feedback: "Choosing between them is itself a judgement of the chain." }
+        hint: "Ask whether the task writes down or decides."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          At an invented study table, Ruba says to Hamza: Scholars disagree about 2317, so our guess is as good as theirs. You may answer her.
+      - type: choice
+        id: guess
+        evidence: independent
+        prompt: Which answer is strongest?
+        options:
+          - { id: diff, text: "Their difference is informed; we can report it, not settle it.", correct: true, feedback: "Yes. It takes the disagreement seriously without treating it as a free choice." }
+          - { id: equal, text: "She is right, since a split shows that nobody really knows.", feedback: "A disagreement among named scholars is not the same as nobody knowing anything." }
+          - { id: count, text: "She is wrong: most names say sound, so that settles it for us.", feedback: "Counting the names is still us deciding the chain." }
+        unsure: "What do the scholars have that the two of them have not yet studied?"
+        hint: "Ask what their disagreement rests on."
+        retry:
+          prompt: "Two invented mapmakers who surveyed a valley disagree about one path. A visitor who has never been there says his guess is as good. Best reply?"
+          options:
+            - { id: ground, text: "They disagree from knowledge of the ground; report both.", correct: true, feedback: "Yes. A split between informed people does not make an uninformed guess equal." }
+            - { id: any, text: "He is right, because even the two mapmakers cannot agree.", feedback: "Their disagreement does not give him their knowledge." }
+            - { id: vote, text: "Ask ten passers-by and draw whatever most of them say.", feedback: "A count of people who have not surveyed adds no survey." }
+
+recall:
+  - { id: hd-g12.u4.l16.r1, q: "Name two kinds of knowledge that remarks on a chain draw on.", a: "Any two: other routes of the report, who reports it differently, who met whom." }
+  - { id: hd-g12.u4.l16.r2, q: "What may a learner do with a disagreement about a chain?", a: "Trace it and report each view with its scholar's name, without choosing." }
+paper:
+  title: Two columns of work
+  text: "Draw two columns headed I can do this and This needs a trained scholar. Put six study tasks in them. Under the columns, write one sentence you could honestly put at the foot of a chain sketch."

@@ -1,0 +1,139 @@
+id: hd-g12.u6.l24
+unit: hd-g12.u6
+number: 24
+slug: answering-someone-who-disagrees
+title: Answering someone who disagrees
+question: How do you speak of a report to someone who disagrees?
+outcome:
+  id: hd-g12.u6.o24
+  can: answer a disagreement about a report calmly, stating what is known and what is not
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: overclaim, term: overclaim, plain: "to say more than your evidence shows" }
+  - { id: concede, term: concede, plain: "to admit that a point made by the other person is fair" }
+sources: ["q:16:125", "h:bukhari-6018"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Farah mentions a report in a discussion. Her cousin Samir says, "I do not accept it. Anyone can claim a saying." Farah wants to reply at once that he is simply wrong.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which first move is most likely to keep the talk useful?
+        options:
+          - { id: ask, text: "Ask what he doubts: the source, the chain or the meaning.", correct: true, feedback: "Good first thought. Then she can answer the doubt he actually has." }
+          - { id: loud, text: "Repeat the report more firmly and more often until he accepts it.", feedback: "Saying it louder adds no evidence." }
+          - { id: judge, text: "Say that only a person of weak faith would doubt it.", feedback: "This judges his heart, which she cannot see, and ends the talk." }
+        unsure: "Is there only one thing a person might doubt?"
+        hint: "Think of the three things kept apart: meaning, chain and source."
+
+  - id: read
+    title: Read and weigh
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:16:125"
+        teach_heading: What the verse says
+        teach: |
+          This verse tells the one addressed to call to the way of their Lord with wisdom and fair exhortation and to reason with people in the better way, and says that their Lord knows best who strays and who goes aright.
+        applies: |
+          The verse speaks of calling to the way of the Lord. Our step: answer a doubt about a report with the same care, and leave judging hearts to Allah.
+      - type: source
+        ref: "h:bukhari-6018"
+        teach: |
+          A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, includes that whoever believes in Allah and the Last Day should say what is good or stay silent.
+        applies: |
+          You may also choose to say nothing for now. That is no defeat.
+      - type: gloss
+        term: overclaim
+      - type: gloss
+        term: concede
+      - type: figure
+        asset: hd-g12-u6-three-layers
+      - type: text
+        text: |
+          A careful answer does four things: restates the other view fairly, concedes what is right in it, says what you know with its source, and says what you do not know. The strongest form of Samir's doubt is real: a saying must be traced before it is passed on.
+      - type: example
+        title: A worked example
+        setup: "Farah answers."
+        moves:
+          - { label: Restate, text: "You mean that a claim alone does not show who said it." }
+          - { label: Concede, text: "I agree. That is why I give a reference." }
+          - { label: Know, text: "This one is Sahih al-Bukhari 6018, from Abu Hurayrah." }
+          - { label: Not know, text: "I have not studied its chain myself." }
+      - type: safety
+        title: Online and with strangers
+        text: |
+          You may leave a discussion at any time. Share nothing private. If someone presses you to move to private messages or to meet, do not, and tell a trusted adult or someone you trust.
+
+  - id: try
+    title: Sort the replies
+    minutes: 4
+    blocks:
+      - type: sort
+        id: reply-sort
+        evidence: guided
+        prompt: "Which lines fit a careful answer?"
+        categories:
+          - { id: care, label: Careful }
+          - { id: over, label: Overclaims or attacks }
+        items:
+          - { id: a, text: "You are right that a saying should be traced.", category: care, feedback: "Conceding a fair point." }
+          - { id: b, text: "I read it in an open dataset, not a printed edition.", category: care, feedback: "An honest statement of what was checked." }
+          - { id: c, text: "Every scholar in history has accepted this.", category: over, feedback: "She has not checked every scholar." }
+          - { id: d, text: "People who ask that are looking for excuses.", category: over, feedback: "It attacks motives instead of answering." }
+          - { id: e, text: "I do not know how that was judged, and I can look it up.", category: care, feedback: "An honest gap and a next step." }
+        hint: "Ask whether the line shows evidence or presses the person."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "If I concede anything, I lose." Conceding a true point costs nothing that was yours. It makes it clearer where you really differ, and you can leave the matter open.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A workmate tells Lina, \"You people just quote things without checking.\" She had cited Bukhari 6018. Which reply is best?"
+        options:
+          - { id: fair, text: "\"Checking matters. It is Bukhari 6018; I read the dataset, not a printed edition. Look if you like.\"", correct: true, feedback: "Yes. It concedes, gives the reference and states the limit." }
+          - { id: sure, text: "\"I never quote without checking. It is Bukhari 6018, so it is beyond question by anyone at all.\"", feedback: "It claims certainty about her own habit and closes the matter too far." }
+          - { id: hit, text: "\"People who say that have usually never opened a book in their lives, so check it yourself.\"", feedback: "It insults rather than answers." }
+          - { id: drop, text: "\"Fine, forget I said anything at all about it. Reports are probably all unreliable anyway, as you say.\"", feedback: "Keeping the peace does not require saying something she has no reason to say." }
+        reason:
+          prompt: Why mention the limit of what she checked?
+          options:
+            - { id: true, text: "It keeps her claim as wide as her evidence.", correct: true, feedback: "Yes. That is the opposite of overclaiming." }
+            - { id: win, text: "It makes the other person feel they have won.", feedback: "The aim is honesty, not giving anyone a victory." }
+            - { id: hide, text: "It lets her avoid giving any reference at all.", feedback: "She still gives the reference." }
+        unsure: "Which reply says something true and leaves the other person room?"
+        hint: "Check for a fair point, a source and a limit."
+        retry:
+          prompt: "Another one. A friend says, \"That report cannot be real, it sounds too modern.\" Which reply is best?"
+          options:
+            - { id: ok, text: "\"Let's check it: here is the reference. How it sounds does not settle it either way.\"", correct: true, feedback: "Yes. It moves to what can be checked without claiming the result." }
+            - { id: all, text: "\"It is certainly real, because I have heard it many times from people I know.\"", feedback: "Hearing it often is not tracing it." }
+            - { id: mad, text: "\"You only say that because you have always disliked being told by others what you should do.\"", feedback: "It guesses at motives and leaves the claim untouched." }
+
+recall:
+  - { id: hd-g12.u6.l24.r1, q: "What four things does a careful answer do?", a: "Restates the other view fairly, concedes what is right in it, says what you know with its source, and says what you do not know." }
+  - { id: hd-g12.u6.l24.r2, q: "How does Qur'an 16:125 say to reason with people?", a: "In the better way, after calling with wisdom and fair exhortation." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write one sharp objection to citing a report. Answer it in four lines: restate, concede, know, not know. Then cross out any word that goes beyond your evidence.

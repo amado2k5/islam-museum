@@ -1,0 +1,110 @@
+id: hd-g12.u3.l11
+unit: hd-g12.u3
+number: 11
+slug: two-companions-two-reports
+title: Two Companions, two reports
+question: "Why can one Companion's report and another's differ?"
+outcome:
+  id: hd-g12.u3.o11
+  can: keep the reports of two Companions apart, with each narrator's own references and wordings
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: companion, term: Companion, plain: "a person who met Prophet Muhammad as a believer and died as one" }
+  - { id: chain, term: chain, plain: "the list of people who passed a report on, one to the next" }
+sources: ["h:abudawud-4944", "h:nasai-4197", "h:nasai-4199"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Farid merges every version of the report on good will into one rich paragraph. A friend asks which Companion reported that it was said three times, and Farid cannot say.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What did the merging lose?
+        options:
+          - { id: who, text: "The link between each detail and the person it came from.", correct: true, feedback: "Keep this guess. Each narrator's account needs to stay traceable." }
+          - { id: length, text: "Nothing much, since every detail is still in the paragraph.", feedback: "The details are there, but try to answer the friend's question." }
+          - { id: order, text: "Only the order in which the details were first said.", feedback: "Order may be unclear too, but the friend asked who reported it." }
+        unsure: "Think about what the friend needs in order to check the detail."
+        hint: "Ask what the friend asked for."
+  - id: read
+    title: Two narrators
+    minutes: 9
+    blocks:
+      - type: gloss
+        term: companion
+      - type: source
+        ref: "h:abudawud-4944"
+        teach: "Sunan Abi Dawud 4944, from Tamim al-Dari: religion is sincere good will, said three times, to Allah, His Book, His Messenger, the leaders of the believers and their people in general, and the leaders of the Muslims and their people in general."
+      - type: source
+        ref: "h:nasai-4197"
+        teach: "Sunan al-Nasai 4197, also from Tamim al-Dari: the recipients are Allah, His Book, His Messenger, the leaders of the Muslims and their people in general."
+      - type: source
+        ref: "h:nasai-4199"
+        teach: "Sunan al-Nasai 4199, from Abu Hurayrah: said three times, to Allah, His Book, His Messenger, the leaders of the Muslims and their people in general."
+      - type: gloss
+        term: chain
+      - type: text
+        text: |
+          Reports can differ between two Companions, and also between two books that name the same Companion. Each Companion's report has its own chains, with different people in them. These descriptions show that wordings differ. They do not tell us why, so an honest note does not choose a cause.
+
+          A full reference also shows what you have not seen. Write the collection, the number, the narrator and where you read it. Here that is this school's description, checked by the course's writer in an open dataset, which is not a printed scholarly edition.
+  - id: model
+    title: Keep them apart
+    minutes: 4
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Our own filing of the three reports above, by narrator."
+        moves:
+          - { label: Tamim al-Dari, text: "Abu Dawud 4944: two groups of leaders and people. Nasai 4197: one." }
+          - { label: Abu Hurayrah, text: "Nasai 4199: one group of leaders and people, with the opening said three times." }
+          - { label: Limit, text: "I filed what differs. I have not read a reason." }
+      - type: sort
+        id: file
+        evidence: guided
+        prompt: File each report under its Companion. Use the references above.
+        categories:
+          - { id: tamim, label: Tamim al-Dari }
+          - { id: hurayrah, label: Abu Hurayrah }
+        items:
+          - { id: ad, text: "Sunan Abi Dawud 4944", category: tamim, feedback: "Its narrator is Tamim al-Dari." }
+          - { id: nine, text: "Sunan al-Nasai 4199", category: hurayrah, feedback: "Its narrator is Abu Hurayrah." }
+          - { id: seven, text: "Sunan al-Nasai 4197", category: tamim, feedback: "Its narrator is Tamim al-Dari, though the collection matches 4199." }
+        hint: "Ask who the lesson names for that exact number, not only for that book."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          In an invented class, an AI assistant gives Huda one smooth paragraph about this report, saying that both Companions reported identical words. She has the three descriptions above open beside it.
+      - type: choice
+        id: check
+        evidence: independent
+        prompt: What should she do with the paragraph?
+        options:
+          - { id: split, text: "Check each claim against each numbered report, and note mismatches.", correct: true, feedback: "Yes. The assistant's sentence is a claim to test, and the references are how to test it." }
+          - { id: trust, text: "Keep it, since a fluent summary has probably read all of them.", feedback: "Fluent writing is not evidence. The descriptions beside it can be checked." }
+          - { id: drop, text: "Delete it and write instead that the two narrators always disagree.", feedback: "That is a new unchecked claim in the opposite direction." }
+        unsure: "How could she tell whether the words are identical?"
+        hint: "Ask what she has in front of her that can test the sentence."
+        retry:
+          prompt: "Another assistant tells Karim that Abu Dawud 4944 is narrated by Abu Hurayrah. He has the lesson's references. What should he do?"
+          options:
+            - { id: look, text: "Compare it with the reference for 4944 and correct the name.", correct: true, feedback: "Yes. The reference gives Tamim al-Dari. He also notes that the assistant was wrong here." }
+            - { id: both, text: "Write both names side by side, so that neither source is left out.", feedback: "The assistant is not a source for the report. Check it against the reference." }
+            - { id: ask, text: "Ask the assistant again and accept its second answer.", feedback: "A second answer from the same tool is not a check against the report." }
+
+recall:
+  - { id: hd-g12.u3.l11.r1, q: "Why keep each detail attached to its narrator and number?", a: "So that a reader can check it, and so that one version's detail is not passed off as another's." }
+  - { id: hd-g12.u3.l11.r2, q: "Do the descriptions say why the versions differ?", a: "No. They show the difference. A cause would be a guess." }
+paper:
+  title: Two piles
+  text: "Write the three references on three slips. Sort them into one pile for each Companion without looking. Under each slip write one detail of that version, then check the lesson. Finish with one sentence on what the piles cannot tell you."

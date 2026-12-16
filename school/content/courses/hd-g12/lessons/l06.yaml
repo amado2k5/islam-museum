@@ -1,0 +1,138 @@
+id: hd-g12.u2.l6
+unit: hd-g12.u2
+number: 6
+slug: where-the-routes-meet
+title: Where the routes meet
+question: Where do the chains meet?
+outcome:
+  id: hd-g12.u2.o6
+  can: draw the named narrators up to Anas and mark where the routes meet, without judging them
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: chain, term: chain, plain: "the line of named people who passed a report on" }
+  - { id: route, term: route, plain: "one such line, from the collector back to the narrator" }
+  - { id: meet, term: common link, plain: "a named person where several routes join" }
+sources: ["h:bukhari-13", "h:muslim-45", "h:ibnmajah-66"]
+
+steps:
+  - id: open
+    title: Lines on a page
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Karim writes out the names that come before the words of a report, one route per line. Some names appear on every line. "If they all join," he says, "I have proved the report."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can a drawing of joined routes show?
+        options:
+          - { id: share, text: "Which names the routes have in common.", correct: true, feedback: "Yes. That is something you can see and report." }
+          - { id: proof, text: "That the report is certainly sound.", feedback: "Judging a chain needs much more than seeing where lines join. What can you simply see?" }
+          - { id: first, text: "Who first wrote the report down in a book.", feedback: "The names show who passed it on, not who first wrote a book with it." }
+        unsure: "What is visible on the page without any special training?"
+        hint: "Separate what you can see from what would need study."
+
+  - id: read
+    title: The names
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-13"
+        teach_heading: Al-Bukhari 13
+        teach: |
+          Narrated by Anas ibn Malik. One route runs from al-Bukhari through Musaddad, Yahya, Shu'bah and Qatadah to Anas. It is also given from Husayn al-Mu'allim from Qatadah from Anas.
+      - type: source
+        ref: "h:muslim-45"
+        teach_heading: Muslim 45
+        teach: |
+          First route: Muhammad ibn al-Muthanna and Ibn Bashshar, from Muhammad ibn Ja'far, from Shu'bah, from Qatadah, from Anas. Second: Zuhayr ibn Harb, from Yahya ibn Sa'id, from Husayn al-Mu'allim, from Qatadah, from Anas.
+      - type: source
+        ref: "h:ibnmajah-66"
+        teach_heading: Ibn Majah 66
+        teach: |
+          Muhammad ibn Bashshar and Muhammad ibn al-Muthanna, from Muhammad ibn Ja'far, from Shu'bah, from Qatadah, from Anas.
+      - type: gloss
+        term: chain
+      - type: gloss
+        term: route
+      - type: gloss
+        term: meet
+      - type: figure
+        asset: hd-g12-u2-chains
+      - type: text
+        text: |
+          All the routes above pass through Qatadah and then Anas. Several also pass through Shu'bah. The school read these names in Arabic in the open dataset. It is a sketch of names, not a judgement.
+
+          Draw only what a route states. If two names look alike, such as Yahya and Yahya ibn Sa'id, do not join them unless your source shows they are the same person. A wrong join invents a meeting point. Keep each route readable from top to bottom, and write beside it which collection and entry it came from, so that a reader can return to it.
+      - type: example
+        title: A worked example
+        setup: "Adding one route to a drawing."
+        moves:
+          - { label: Start at the top, text: "Write Anas, then Qatadah under him." }
+          - { label: Follow downwards, text: "Add the next name only if the route gives it." }
+          - { label: Join only matches, text: "Join two lines where both routes name the same person." }
+
+  - id: try
+    title: Put one route in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: route
+        evidence: guided
+        prompt: "Order the second route of Muslim 45, starting with the name nearest to Anas ibn Malik."
+        items:
+          - { id: qat, text: "Qatadah" }
+          - { id: hus, text: "Husayn al-Mu'allim" }
+          - { id: yah, text: "Yahya ibn Sa'id" }
+          - { id: zuh, text: "Zuhayr ibn Harb" }
+        orders:
+          - [qat, hus, yah, zuh]
+        why: "The route runs: Zuhayr from Yahya from Husayn from Qatadah from Anas. Counting from Anas reverses the listing."
+        hint: "Read the route backwards from Anas."
+
+  - id: repair
+    title: Seeing is not judging
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A meeting point is easy to spot. Whether each link holds, and what a meeting point means, are questions for trained specialists. Your drawing may say "these routes join at Qatadah". It should not say that this makes them strong or weak.
+
+  - id: transfer
+    title: A caption to fix
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Noor draws three routes that join at one person. Which caption should she use?"
+        options:
+          - { id: names, text: "\"A sketch of names. These three routes join here.\"", correct: true, feedback: "Yes. It reports what is drawn and adds no verdict." }
+          - { id: strong, text: "\"Three routes join here, so this is a strong report.\"", feedback: "That grades the report, which a sketch cannot do." }
+          - { id: weak, text: "\"They rely on one person, so this is a weak report.\"", feedback: "A verdict in the other direction is still a verdict." }
+        reason:
+          prompt: Why that caption?
+          options:
+            - { id: see, text: "It says only what the drawing shows.", correct: true, feedback: "Yes. A drawing of names cannot weigh them." }
+            - { id: short, text: "Captions should never be long.", feedback: "Length is not the reason. Claim is." }
+            - { id: none, text: "Meeting points never matter to anyone.", feedback: "They may matter to specialists. A learner records them without judging." }
+        unsure: "Which caption would still be true if you knew nothing about the people?"
+        hint: "Look for words that pass judgement."
+        retry:
+          prompt: "Another one. A drawing shows two routes, one with Husayn and one with Shu'bah, under Qatadah. Which sentence is right?"
+          options:
+            - { id: q, text: "These two routes part below Qatadah.", correct: true, feedback: "Yes. They share Qatadah and differ after him." }
+            - { id: s, text: "Husayn and Shu'bah are the same person.", feedback: "Nothing shows that. They are two names on two lines." }
+            - { id: h, text: "The route with more names is better.", feedback: "Number of names is not a grade." }
+
+recall:
+  - { id: hd-g12.u2.l6.r1, q: "Where do all the routes in this lesson join?", a: "At Qatadah, who reports from Anas ibn Malik." }
+  - { id: hd-g12.u2.l6.r2, q: "What may a learner's drawing not say?", a: "It may not say that the routes are strong or weak." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw Anas at the top and Qatadah below. Under Qatadah, draw one line to Shu'bah and another to Husayn. Add the names under each from the lesson, then write the caption: a sketch of the names, not a judgement of the chain.

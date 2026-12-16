@@ -1,0 +1,131 @@
+id: hd-g12.u2.l8
+unit: hd-g12.u2
+number: 8
+slug: found-is-not-graded
+title: Found is not graded
+question: What has tracing shown, and what not?
+outcome:
+  id: hd-g12.u2.o8
+  can: separate what was found in a collection from what a named scholar graded
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: found, term: found in, plain: "seen written in a particular collection or place" }
+  - { id: grading, term: grading, plain: "a named person's judgement about the strength of a report or its chain" }
+sources: ["h:bukhari-13", "h:tirmidhi-2515"]
+
+steps:
+  - id: open
+    title: A tidy summary
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Farid ends his dossier like this: "I found it in five collections and checked the names, so I have confirmed it." His reader, a retired teacher, puts a question mark beside the word "confirmed".
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why might the teacher question that word?
+        options:
+          - { id: looked, text: "Finding and copying names is not judging them.", correct: true, feedback: "Yes. He has shown where it is written, not weighed it." }
+          - { id: few, text: "Five collections are too few to count as many.", feedback: "The problem is not the number of books. What kind of work did he do?" }
+          - { id: word, text: "The word is too long for the end of an essay.", feedback: "Style is not the issue here. Ask what he actually checked." }
+        unsure: "Which of his actions would give him the right to say confirmed?"
+        hint: "List what he did, then what the word claims."
+
+  - id: read
+    title: Two columns
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-13"
+        teach_heading: Found
+        teach: |
+          Al-Bukhari 13, narrated by Anas ibn Malik: none of you truly has faith until they love for their brother what they love for themselves. The school's record for this entry lists no separate grading.
+      - type: source
+        ref: "h:tirmidhi-2515"
+        teach_heading: Found, with a remark
+        teach: |
+          Al-Tirmidhi 2515, also from Anas: the teaching about loving for your brother. Al-Tirmidhi calls it sound.
+      - type: gloss
+        term: found
+      - type: gloss
+        term: grading
+      - type: text
+        text: |
+          Tracing answers "where". It can show the collection, number, narrator, names in a route and differences of wording. It does not show that you have judged anything.
+
+          Think of a library catalogue. It tells you which shelf holds a book. It does not tell you whether the book is any good. A tracing table is like that: it maps where a teaching sits. Judging a chain needs skills and study that tracing does not provide, so a careful learner keeps the two apart.
+
+          When a grading appears, write whose it is. The open dataset also records Ahmad Shakir, al-Albani and Bashar Awwad Maruf as calling al-Tirmidhi 2515 sound. These are their judgements, as recorded there. Your dossier reports them and adds none.
+      - type: example
+        title: A worked example
+        setup: "Two lines for the end of a dossier."
+        moves:
+          - { label: Found, text: "I found the teaching in al-Bukhari 13 and al-Tirmidhi 2515." }
+          - { label: Graded by others, text: "Al-Tirmidhi calls number 2515 sound." }
+          - { label: Not done, text: "I did not judge any chain or open a printed edition." }
+
+  - id: try
+    title: Found or graded
+    minutes: 4
+    blocks:
+      - type: sort
+        id: columns
+        evidence: guided
+        prompt: "Sort each line into the right column of a dossier."
+        categories:
+          - { id: found, label: What I found }
+          - { id: graded, label: A named judgement }
+        items:
+          - { id: num, text: "The entry is number 13 in al-Bukhari.", category: found, feedback: "A place where it is written." }
+          - { id: tir, text: "Al-Tirmidhi calls number 2515 sound.", category: graded, feedback: "A named person's judgement." }
+          - { id: nar, text: "Anas ibn Malik is the narrator.", category: found, feedback: "The entry names him." }
+          - { id: alb, text: "The dataset records al-Albani as calling 2515 sound.", category: graded, feedback: "A judgement, with where you read of it." }
+          - { id: word, text: "Number 2515 uses the word brother.", category: found, feedback: "A feature of the wording." }
+        hint: "Ask whether someone is weighing, or you are reporting what is written."
+
+  - id: repair
+    title: No empty verdicts
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "I checked it" can mean many things. Say which thing you checked: the number, the narrator, the names, the wording. If no judgement of a chain was recorded where you looked, say that. Do not fill the gap with your own.
+
+  - id: transfer
+    title: Rewrite the ending
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Amira wrote: \"I traced it, so it is authentic.\" Which rewrite is best?"
+        options:
+          - { id: exact, text: "\"I traced it to two entries. Al-Tirmidhi calls one sound.\"", correct: true, feedback: "Yes. It keeps her finding and the named judgement apart." }
+          - { id: mine, text: "\"I traced it and, having read the names, I find it sound.\"", feedback: "That is a verdict of her own, which tracing does not give." }
+          - { id: all, text: "\"Scholars have all agreed that it is sound.\"", feedback: "Nothing she read shows that all scholars agreed." }
+        reason:
+          prompt: Why that rewrite?
+          options:
+            - { id: apart, text: "It separates what she saw from who judged.", correct: true, feedback: "Yes. A reader can check each part." }
+            - { id: brief, text: "It is a little shorter, which most readers prefer.", feedback: "Length is not the reason." }
+            - { id: hedge, text: "It never says anything about strength.", feedback: "It does report a judgement, with its owner." }
+        unsure: "Who did the weighing in each sentence?"
+        hint: "Find the sentence where every claim has an owner or a place."
+        retry:
+          prompt: "Another one. A learner writes: \"It is in Ibn Majah, so it is weak.\" What is wrong?"
+          options:
+            - { id: both, text: "A place of finding is not a grading either way.", correct: true, feedback: "Yes. Neither praise nor blame follows from the shelf alone." }
+            - { id: fine, text: "Nothing, since some books rank lower.", feedback: "Even so, this line names no judge and no judgement of this entry." }
+            - { id: word, text: "The word should be \"doubtful\" and not the word \"weak\".", feedback: "A milder word is still the learner's own verdict." }
+
+recall:
+  - { id: hd-g12.u2.l8.r1, q: "What can tracing show?", a: "Where a report is written: collection, number, narrator, names and wording." }
+  - { id: hd-g12.u2.l8.r2, q: "Who calls al-Tirmidhi 2515 sound in this lesson?", a: "Al-Tirmidhi himself, and the open dataset records Ahmad Shakir, al-Albani and Bashar Awwad Maruf saying so." }
+
+paper:
+  title: Without a screen
+  text: |
+    Head one column "What I found" and the other "Who judged". Put five facts from this unit into the columns. Add a line at the bottom saying what you did not check.

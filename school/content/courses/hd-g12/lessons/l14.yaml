@@ -1,0 +1,110 @@
+id: hd-g12.u4.l14
+unit: hd-g12.u4
+number: 14
+slug: two-chains-one-remark
+title: Two chains, one remark
+question: What did al-Tirmidhi say about two chains?
+outcome:
+  id: hd-g12.u4.o14
+  can: restate al-Tirmidhi's remark about two chains, keeping it his and keeping its strength
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: collector, term: collector, plain: "a scholar who gathered reports into a book, here al-Tirmidhi" }
+  - { id: attribute, term: attribute, plain: "to say whose judgement or words something is" }
+sources: ["h:tirmidhi-2317", "h:tirmidhi-2318"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two learners summarise a remark. Jamal writes: The first chain is wrong. Salma writes: Al-Tirmidhi considers the second chain more correct than the first.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading, which difference between the two lines matters most?
+        options:
+          - { id: both, text: "One names who judged and keeps it a comparison.", correct: true, feedback: "Keep this guess. Watch both the name and the strength of the word." }
+          - { id: length, text: "One is longer, which makes it sound more learned.", feedback: "Length is not the point. Look at what each claims." }
+          - { id: none, text: "Neither, since more correct and wrong mean one thing.", feedback: "Test that. One of two things can be more correct without the other being called wrong." }
+        unsure: "Who is speaking in each line, and how strongly?"
+        hint: "Compare who is named, and what exactly is claimed."
+  - id: read
+    title: The two reports
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: collector
+      - type: source
+        ref: "h:tirmidhi-2317"
+        teach: "Jami al-Tirmidhi 2317, from Abu Hurayrah: part of the excellence of a person's Islam is leaving what does not concern them. Al-Tirmidhi calls it unusual: he knows it from Abu Salamah from Abu Hurayrah only through this one route."
+      - type: source
+        ref: "h:tirmidhi-2318"
+        teach: "Jami al-Tirmidhi 2318: the same teaching from Ali ibn al-Husayn, who names no Companion. Al-Tirmidhi says others report it this way, and to him it is more correct than the chain through Abu Salamah."
+      - type: gloss
+        term: attribute
+      - type: text
+        text: |
+          Both chains pass through al-Zuhri. In the first he reports from Abu Salamah, from Abu Hurayrah. In the second he reports from Ali ibn al-Husayn.
+
+          The remark is al-Tirmidhi's. It compares two chains. Other views exist: the open dataset records al-Albani calling 2317 sound and Zubayr Ali Zai calling it weak. This lesson records them and does not choose.
+
+          Keeping a remark faithful also means keeping its limits. He speaks of chains. He does not speak here of whether you should act on the teaching, or whether you should tell others. Those are different questions, and a short talk should not slip from one to the other.
+  - id: model
+    title: Keep it his
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Our own report of the remark, for a short talk."
+        moves:
+          - { label: Who, text: "Al-Tirmidhi, in his collection, at numbers 2317 and 2318." }
+          - { label: What, text: "He finds the chain without a Companion more correct than the one through Abu Salamah." }
+          - { label: Also, text: "Al-Albani, as the open dataset records, calls 2317 sound." }
+      - type: sort
+        id: faithful
+        evidence: guided
+        prompt: Does each line keep to the remark, or change it?
+        categories:
+          - { id: keeps, label: Keeps to it }
+          - { id: changes, label: Changes it }
+        items:
+          - { id: a, text: "Al-Tirmidhi judges the second chain the more correct of the two.", category: keeps, feedback: "It names him and keeps the comparison." }
+          - { id: b, text: "All scholars agree that the first chain is mistaken.", category: changes, feedback: "It turns one man's comparison into agreement, and other gradings are recorded." }
+          - { id: c, text: "He knows the route from Abu Salamah only in this one way.", category: keeps, feedback: "This restates why he calls 2317 unusual." }
+          - { id: d, text: "He says the teaching itself should not be passed on.", category: changes, feedback: "His remark is about chains. He says nothing of the kind about the teaching." }
+        hint: "Ask who is judging, what is judged and how strongly."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          In an invented club, Ms Rahma, who looks after the old records, writes: Of the two copies of our first minutes, I think the undated one is closer to the original.
+      - type: choice
+        id: minutes
+        evidence: independent
+        prompt: Which restatement is faithful?
+        options:
+          - { id: hers, text: "Ms Rahma thinks the undated copy is the closer one.", correct: true, feedback: "Yes. It stays hers, stays a comparison and keeps I think." }
+          - { id: fact, text: "The undated copy is the original set of the first minutes.", feedback: "She said closer to the original, not that it is the original, and it was her view." }
+          - { id: fake, text: "Ms Rahma says that the dated copy is a forgery.", feedback: "Preferring one copy does not call the other forged." }
+        unsure: "What did she compare, and how sure did she sound?"
+        hint: "Check the name, the comparison and the strength."
+        retry:
+          prompt: "A coach writes: In my view the second route is safer than the first. Which restatement is faithful?"
+          options:
+            - { id: view, text: "The coach regards the second route as safer.", correct: true, feedback: "Yes. The view is attributed and remains a comparison." }
+            - { id: danger, text: "The coach has said that the first route is dangerous.", feedback: "Less safe is not the same as dangerous." }
+            - { id: known, text: "It is known that the second route is completely safe.", feedback: "This drops the coach and turns safer into completely safe." }
+
+recall:
+  - { id: hd-g12.u4.l14.r1, q: "What does al-Tirmidhi say about the chain without a Companion?", a: "That others report the teaching this way, and that to him it is more correct than the chain through Abu Salamah." }
+  - { id: hd-g12.u4.l14.r2, q: "What two things should a restated remark keep?", a: "Whose it is, and how strong it is." }
+paper:
+  title: A one-minute talk
+  text: "Write five sentences on the two chains: the two numbers, the two narrators, al-Tirmidhi's remark, and one other recorded grading with its scholar's name. Say them aloud in one minute. Then underline every place where you named who judged."

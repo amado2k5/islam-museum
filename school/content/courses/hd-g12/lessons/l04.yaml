@@ -1,0 +1,129 @@
+id: hd-g12.u1.l4
+unit: hd-g12.u1
+number: 4
+slug: the-tracing-log
+title: The tracing log
+question: How do you keep a tracing log?
+outcome:
+  id: hd-g12.u1.o4
+  can: log what was opened, what was found and what was not found, without claiming more
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: tracing, term: tracing, plain: "following a report back to the places where it is written" }
+  - { id: log, term: tracing log, plain: "a dated list of what you looked at and what you saw" }
+sources: ["h:tirmidhi-2515"]
+
+steps:
+  - id: open
+    title: A lost afternoon
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Samira spent an afternoon looking for a report about loving for your brother. She opened several places. A week later she cannot say which ones she tried, or which one had it.
+
+          Her friend asks, "So is it in Jami al-Tirmidhi or not?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would have helped Samira most?
+        options:
+          - { id: each, text: "A line for each place she opened, with the result.", correct: true, feedback: "Yes. Then both the hits and the misses can be seen again." }
+          - { id: hits, text: "A neat list of only the places that did have the report.", feedback: "Better than nothing. But next week she would search the empty places again." }
+          - { id: memory, text: "Reading the report until she knew it by heart.", feedback: "Knowing the words does not tell her where she saw them." }
+        unsure: "Think about what her friend needs to hear."
+        hint: "Ask what a second person could repeat from her notes."
+
+  - id: read
+    title: What goes in a line
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:tirmidhi-2515"
+        teach_heading: The report she was after
+        teach: |
+          Jami al-Tirmidhi 2515, narrated by Anas ibn Malik, says that none of you believes until he loves for his brother what he loves for himself. Al-Tirmidhi calls it sound. The judgement is his, and a log keeps his name with it.
+        applies: |
+          Writing the judgement into a log is this lesson's step. The log records who said it. It adds no verdict of yours.
+      - type: text
+        text: |
+          Samira's problem was not a lack of effort. She looked in several places and kept nothing. A log turns an afternoon of looking into something another person can follow and repeat.
+      - type: gloss
+        term: tracing
+      - type: gloss
+        term: log
+      - type: text
+        text: |
+          Give each line five things: the date, what you opened, what you looked for, what you found, and a note. When you find nothing, write "not found" and name the place and the search words.
+
+          *Not found* means only that you did not see it there. It does not mean the report is absent, and it says nothing about whether it is genuine.
+
+          A good log also lets you stop and restart. If you work on your dossier over several weeks, you can see at once where you stopped, which places you have tried and which are still open. It helps a friend or tutor check your work without asking you to remember it.
+      - type: figure
+        asset: hd-g12-u1-log
+      - type: example
+        title: A worked example
+        setup: "A line from Samira's repaired log."
+        moves:
+          - { label: Opened, text: "An open hadith dataset, Jami al-Tirmidhi, on 16 December 2026." }
+          - { label: Found, text: "Number 2515, narrated by Anas ibn Malik." }
+          - { label: Note, text: "Al-Tirmidhi calls it sound. No printed edition checked." }
+
+  - id: try
+    title: Choose the honest line
+    minutes: 4
+    blocks:
+      - type: case
+        id: nothing
+        evidence: guided
+        prompt: "Idris searched one translated booklet for the report and did not see it. What does he write?"
+        branches:
+          - { id: nf, label: "Not found in this booklet, searched by the word brother", outcome: "A good line. It names the place and the search, and claims nothing more." }
+          - { id: none, label: "The report does not exist", outcome: "One booklet cannot show that. A search can miss a report under another word, or the booklet may not include it." }
+          - { id: skip, label: "Write nothing, because nothing was found", outcome: "Then he, or someone else, will search the booklet again. A miss is worth recording." }
+
+  - id: repair
+    title: A log is not a verdict
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A long log can feel like proof. It is a record of looking, not a ruling on the report. Keep other people's judgements under their names, and keep your own lines to what you saw.
+
+  - id: transfer
+    title: Someone else's log
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Leila's log about a saying reads: \"Looked. Not there. So it is made up.\" Which rewrite is best?"
+        options:
+          - { id: fix, text: "\"3 May: searched one book by two words. Not found there.\"", correct: true, feedback: "Yes. It gives date, place, method and result, and stops." }
+          - { id: soft, text: "\"Looked in very many places. Probably made up by someone.\"", feedback: "It names no place and still draws a conclusion the search cannot carry." }
+          - { id: trim, text: "\"Not there.\" with the last sentence taken out.", feedback: "The overclaim is gone, but nobody can tell where \"there\" was or when." }
+        reason:
+          prompt: What was wrong with drawing that conclusion?
+          options:
+            - { id: limit, text: "A search shows only what one search saw.", correct: true, feedback: "Yes. Another place or other words might give a different result." }
+            - { id: rude, text: "It is impolite to doubt what people repeat.", feedback: "Checking is welcome. The problem is concluding more than was checked." }
+            - { id: short, text: "A log line should always be much longer.", feedback: "Length is not the issue. A short line can be complete." }
+        unsure: "Which rewrite lets another person repeat the search?"
+        hint: "Look for what was done, and ask whether anything goes beyond it."
+        retry:
+          prompt: "Another one. A log reads: \"Found it. Sound.\" What must be added?"
+          options:
+            - { id: who, text: "Where it was found and who called it sound.", correct: true, feedback: "Yes. A reader needs the place, and a judgement needs a name." }
+            - { id: agree, text: "A sentence saying the writer agrees it is sound.", feedback: "A learner records judgements and does not give them." }
+            - { id: more, text: "The word \"very\", to show strong confidence.", feedback: "Stronger wording adds no information a reader can check." }
+
+recall:
+  - { id: hd-g12.u1.l4.r1, q: "What five things does a log line hold?", a: "The date, what you opened, what you looked for, what you found and a note." }
+  - { id: hd-g12.u1.l4.r2, q: "What does \"not found\" mean in a log?", a: "Only that you did not see it in that place with that search. It is not proof that it is absent or false." }
+
+paper:
+  title: Without a screen
+  text: |
+    Rule five columns: date, opened, looked for, found, note. Fill three made-up lines, one of which is a miss. Read the miss aloud and check that it says where and how you searched.

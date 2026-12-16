@@ -1,0 +1,238 @@
+id: hd-g12.u3
+number: 3
+slug: unit-3
+title: Wording and variation
+question: What changes between versions?
+intro: |
+  One teaching, several reports. In this unit you set versions side by side without copying them, say exactly what each names and leaves unnamed, keep two Companions' reports apart, and explain nasihah by the list of those it is owed to.
+lessons: [hd-g12.u3.l9, hd-g12.u3.l10, hd-g12.u3.l11, hd-g12.u3.l12]
+likely_error: "Thinking that if two versions are worded differently, one of them must be false."
+repair: "Say what differs and in which version, keep each with its reference, and ask. A difference or a silence does not by itself show that a version is false or why it differs."
+summary_points:
+  - "Compare versions in a table of your own paraphrases, each column headed by collection, number and narrator, with comments kept apart."
+  - "A phrase that one version does not mention is an omission. It is not a denial, and it does not say why."
+  - "Keep each detail with its narrator. Two books can name the same Companion and still differ."
+  - "Explain nasihah, sincere good will, by those it is owed to: Allah, His Book, His Messenger, the leaders of the Muslims and their people."
+key_visual: hd-g12-u3-recipients
+handout:
+  title: A comparison table
+  task: |
+    Take the reports Sahih Muslim 55 and Jami al-Tirmidhi 1926. Make two columns headed with collection, number and narrator. Fill one row for each point, in your own words. Add the line: read as described by this school, not in a printed edition. Put one question of your own under the table.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g12.u3.inv
+  title: The dossier page on variation
+  minutes: 30
+  brief: "An invented learner, Aisha, has mixed several versions of the report on sincere good will. Sort out what each names, then build one honest comparison page with references and limits."
+  steps:
+    - id: notes
+      title: Untangle the notes
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Aisha's notes read: Religion is sincere good will (Muslim 55, Tamim al-Dari). Said three times, without His Messenger (Tirmidhi 1926, Abu Hurayrah). Said three times, with His Messenger (Nasai 4199, Abu Hurayrah).
+        - type: sort
+          id: names
+          evidence: guided
+          prompt: Does each version name His Messenger? Use the notes.
+          categories:
+            - { id: yes, label: Names His Messenger }
+            - { id: no, label: Does not mention Him }
+          items:
+            - { id: m, text: "Sahih Muslim 55", category: yes, feedback: "Its list includes His Messenger." }
+            - { id: t, text: "Jami al-Tirmidhi 1926", category: no, feedback: "This wording does not mention His Messenger." }
+            - { id: n, text: "Sunan al-Nasai 4199", category: yes, feedback: "It has His Messenger in the list." }
+          hint: "Check each reference against the note beside it."
+    - id: judge
+      title: Say only what differs
+      minutes: 8
+      blocks:
+        - type: choice
+          id: sentence
+          evidence: guided
+          prompt: Aisha needs one sentence about 1926. Which keeps to the evidence?
+          options:
+            - { id: fair, text: "It does not mention His Messenger; no reason is given.", correct: true, feedback: "Yes. It states the omission and where knowledge stops." }
+            - { id: denies, text: "It denies that any good will at all is owed to His Messenger.", feedback: "A list that is silent about something does not deny it." }
+            - { id: error, text: "It is a copying mistake, since other versions differ.", feedback: "Nothing read says so. That is a guess." }
+          unsure: "What is written, and what would be added by you?"
+          hint: "Ask whether the sentence reports or explains."
+    - id: page
+      title: Build the page
+      minutes: 14
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Our own first rows of the page."
+          moves:
+            - { label: Head, text: "Muslim 55, Tamim al-Dari. Tirmidhi 1926, Abu Hurayrah. Nasai 4199, Abu Hurayrah." }
+            - { label: Row, text: "His Messenger named: yes, no, yes." }
+            - { label: Limit, text: "Read in this school's descriptions, not in a printed edition." }
+        - type: teachback
+          id: build
+          prompt: "Make the full page: the three columns, rows for the recipients, a note on Abu Dawud 4944 (Tamim al-Dari, with two groups of leaders and people), and two sentences on what you do not know."
+          model: |
+            Columns carry collection, number and narrator. Rows show Allah, His Book, His Messenger, leaders and people, and whether said three times. 4944 names leaders of the believers and of the Muslims. I do not know why the wordings differ, and I read descriptions, not an edition.
+          criteria:
+            - "Every column has collection, number and narrator."
+            - "Every cell is my own paraphrase with no quotation marks."
+            - "It states what I did not check and gives no cause."
+        - type: choice
+          id: close
+          evidence: independent
+          prompt: Aisha must write a read-on line for the page. Which is honest?
+          options:
+            - { id: desc, text: "Read in a school's descriptions on 3 March; no edition opened.", correct: true, feedback: "Yes. It says what she saw and what she did not see." }
+            - { id: orig, text: "Read in the original printed collections on 3 March.", feedback: "She read descriptions. This claims something she did not do." }
+            - { id: web, text: "Read online on 3 March, as everyone now does with reports like these.", feedback: "It names no publisher, edition or date, and says nothing a reader could check." }
+          unsure: "What did she actually have in front of her?"
+          hint: "Ask what a reader could check from the line."
+          retry:
+            prompt: "Another learner copied a number from a friend's slide and never looked it up. Which line is honest?"
+            options:
+              - { id: slide, text: "Number taken from a friend's slide; report not looked up.", correct: true, feedback: "Yes. It tells the reader where the number came from." }
+              - { id: checked, text: "Number checked in the collection by the learner and friend.", feedback: "Neither of them checked it, as far as the story says." }
+              - { id: none, text: "No line needed, since the number is short and well known.", feedback: "A short number can still be wrong. Say where it came from." }
+  product: "A one-page comparison of three versions with references, your own paraphrases, a note on 4944, a read-on line and two limits."
+  self_check:
+    - "Each column has collection, number and narrator."
+    - "I used no quotation marks for descriptions."
+    - "I said what differs without saying why or which is false."
+  paper: "Draw three columns on a sheet. Write each version from the story in your own words, add the Abu Dawud 4944 note below, and finish with the read-on line and two limits."
+checks:
+  a:
+    id: hd-g12.u3.ca
+    title: Check A
+    items:
+      - id: hd-g12.u3.ca.1
+        goal: hd-g12.u3.o9
+        kind: recall
+        rationale: "Recall of the parts of a column heading, from lesson 9."
+        type: choice
+        prompt: "Which three things head each column of a comparison of two reports?"
+        options:
+          - { id: ref, text: "Collection, number and narrator.", correct: true, feedback: "Yes. A reader can find and tell apart each version." }
+          - { id: date, text: "Date, page colour and length.", feedback: "None of these identifies the report." }
+          - { id: judge, text: "Your verdict, your mood and time.", feedback: "Your comments belong below the table, not in the heading." }
+        unsure: "Think of what a reader needs to look up a version."
+        hint: "Ask what would let another person find the same version."
+      - id: hd-g12.u3.ca.2
+        goal: hd-g12.u3.o10
+        kind: meaning
+        rationale: "Meaning of omission, from lesson 10."
+        type: choice
+        prompt: "What is an omission, in the sense used when comparing versions?"
+        options:
+          - { id: silent, text: "A point one version does not mention and another does.", correct: true, feedback: "Yes. It is about silence, not rejection." }
+          - { id: deny, text: "A point one version states to be untrue.", feedback: "That would be a denial, which needs words saying so." }
+          - { id: lie, text: "A point a narrator hid on purpose from the people who would read it.", feedback: "Nothing in a silence shows any purpose." }
+        unsure: "Think of the list without His Messenger."
+        hint: "Ask whether it says something or leaves something unsaid."
+      - id: hd-g12.u3.ca.3
+        goal: hd-g12.u3.o11
+        kind: source
+        show: "h:nasai-4197"
+        rationale: "Reading one narrator's version, from lesson 11."
+        type: choice
+        prompt: "Which statement keeps to what is shown about this report?"
+        options:
+          - { id: five, text: "Tamim al-Dari's version names His Messenger among the recipients.", correct: true, feedback: "Yes. The list includes His Messenger and names Tamim al-Dari." }
+          - { id: two, text: "It names two separate groups of leaders and people, as 4944 does, in full.", feedback: "One group of leaders and people is named here." }
+          - { id: hur, text: "It is narrated by Abu Hurayrah, like Nasai 4199.", feedback: "4199 is Abu Hurayrah's. 4197 is from Tamim al-Dari." }
+        unsure: "Check the narrator and then the list."
+        hint: "Read the description and test each statement against it."
+      - id: hd-g12.u3.ca.4
+        goal: hd-g12.u3.o12
+        kind: apply
+        rationale: "Using recipients to explain a word, from lesson 12, in a new setting."
+        type: choice
+        prompt: "An invented charter says a member owes respect to guests, tools and the rules. How would you explain respect?"
+        options:
+          - { id: each, text: "Ask how it shows toward guests, tools and rules.", correct: true, feedback: "Yes. A meaning must work for every recipient." }
+          - { id: bow, text: "Say it is greeting people, which is easiest to see.", feedback: "Greeting makes no sense toward a rule or a tool." }
+          - { id: skip, text: "Say it cannot be explained, as it has several objects.", feedback: "Several recipients make it broad, not inexplicable." }
+        unsure: "Would your meaning fit all three?"
+        hint: "Test your meaning against each recipient."
+      - id: hd-g12.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error that a different wording means one is false."
+        type: choice
+        prompt: "Two invented travel notes for one trip: one lists tickets and a map, the other only tickets. A friend says one note is fake. Best reply?"
+        options:
+          - { id: diff, text: "One omits the map; that alone shows no fakery.", correct: true, feedback: "Yes. It names the difference and asks no more of it than it shows." }
+          - { id: agree, text: "Yes, since two true notes would match word for word.", feedback: "True notes can be worded differently or leave things out." }
+          - { id: long, text: "The longer note is true, as it contains more.", feedback: "Length does not decide which is right." }
+        unsure: "What would you need to know before calling either fake?"
+        hint: "Ask what the difference itself shows."
+  b:
+    id: hd-g12.u3.cb
+    title: Check B
+    items:
+      - id: hd-g12.u3.cb.1
+        goal: hd-g12.u3.o12
+        kind: recall
+        rationale: "Recall of the recipients in Muslim 55, from lesson 12."
+        type: choice
+        prompt: "In Sahih Muslim 55, to whom is sincere good will owed?"
+        options:
+          - { id: five, text: "Allah, His Book, His Messenger, leaders, people.", correct: true, feedback: "Yes. These are the recipients it names, for the Muslims' leaders and people." }
+          - { id: fam, text: "Parents, neighbours, guests, travellers, orphans.", feedback: "These may matter, but this report's list is different." }
+          - { id: two, text: "Only Allah and the rulers of each place.", feedback: "The list is wider than this and includes ordinary people." }
+        unsure: "Picture the answer given when someone asked, to whom?"
+        hint: "Recall the list from the start, before the leaders."
+      - id: hd-g12.u3.cb.2
+        goal: hd-g12.u3.o9
+        kind: meaning
+        rationale: "Meaning of paraphrase against comment, from lesson 9."
+        type: choice
+        prompt: "Which line is a comment rather than a paraphrase?"
+        options:
+          - { id: mine, text: "I wonder why the two lists are not the same.", correct: true, feedback: "Yes. It is the writer's own question." }
+          - { id: a, text: "The report says that the good will is owed to Allah.", feedback: "This restates what the report holds." }
+          - { id: b, text: "One version says the opening three times over.", feedback: "This restates what a version contains." }
+        unsure: "Which line is about the writer's own thinking?"
+        hint: "Ask who is speaking: the report or the writer."
+      - id: hd-g12.u3.cb.3
+        goal: hd-g12.u3.o10
+        kind: source
+        show: "h:tirmidhi-1926"
+        rationale: "Reading an omission, from lesson 10."
+        type: choice
+        prompt: "Which statement keeps to what is shown?"
+        options:
+          - { id: silent, text: "The list does not mention His Messenger.", correct: true, feedback: "Yes. This wording does not mention Him." }
+          - { id: reject, text: "The list excludes His Messenger from good will.", feedback: "Not mentioning is not excluding." }
+          - { id: weak, text: "Al-Tirmidhi calls the report weak for the gap.", feedback: "He calls it fair and sound." }
+        unsure: "What is said, and what is only absent?"
+        hint: "Match every word of each statement to the description."
+      - id: hd-g12.u3.cb.4
+        goal: hd-g12.u3.o11
+        kind: apply
+        rationale: "Keeping two narrators' accounts apart, from lesson 11, in a new setting."
+        type: sort
+        prompt: "Two invented witnesses describe a meeting. Noor says it began late and ran long. Sami says it began late in a cold room. Sort these claims."
+        categories:
+          - { id: both, label: Both report it }
+          - { id: noor, label: Only Noor }
+          - { id: sami, label: Only Sami }
+        items:
+          - { id: late, text: "It began late.", category: both, feedback: "Both say this." }
+          - { id: long, text: "It ran long.", category: noor, feedback: "Only Noor says it." }
+          - { id: cold, text: "The room was cold.", category: sami, feedback: "Only Sami says it. Noor's silence does not deny it." }
+        hint: "Check each claim against each witness separately."
+      - id: hd-g12.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, with a merged account."
+        type: choice
+        prompt: "A classmate writes that all versions of a saying say exactly the same. You see one omits a phrase. What should be written?"
+        options:
+          - { id: note, text: "Note which version omits it, with its reference.", correct: true, feedback: "Yes. It states the difference where it is, without judging." }
+          - { id: drop, text: "Drop that version so that all of the others agree.", feedback: "Removing evidence to make agreement misleads the reader." }
+          - { id: false, text: "Call that version false, since it differs.", feedback: "A difference is not by itself proof of falsehood." }
+        unsure: "How would a reader find the version that differs?"
+        hint: "Ask how to keep the difference visible and checkable."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

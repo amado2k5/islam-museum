@@ -1,0 +1,240 @@
+id: hd-g12.u4
+number: 4
+slug: unit-4
+title: Chains and gaps
+question: What can a chain show?
+intro: |
+  A chain names who passed a report on. In this unit you find where one name is missing, restate what al-Tirmidhi said about two chains, read his words unusual and fair as his judgements, and see why tracing is your part and judging a chain is not.
+lessons: [hd-g12.u4.l13, hd-g12.u4.l14, hd-g12.u4.l15, hd-g12.u4.l16]
+likely_error: "Thinking that a chain with every name filled in is enough to show that a report is sound."
+repair: "Names show a claimed path. Judging it calls on training and wide knowledge of routes and narrators, so report the named scholars' gradings and give none of your own."
+summary_points:
+  - "In a mursal report, a person of a later generation gives it from Prophet Muhammad and no name stands between."
+  - "Al-Tirmidhi compares two chains and finds one more correct. Keep it his, and keep it a comparison."
+  - "In the remarks here, unusual means known through one route. Fair and weak are named scholars' judgements."
+  - "A learner traces and reports. A learner does not grade a chain or choose between scholars."
+key_visual: hd-g12-u4-two-chains
+handout:
+  title: A chain sketch
+  task: |
+    Draw the chain of Jami al-Tirmidhi 2318 from the collector back: Qutaybah, Malik, al-Zuhri, Ali ibn al-Husayn. Add a dashed box for the name that is not given. Under the sketch write: a sketch of the names, not a judgement of the chain. Then add al-Tirmidhi's remark in your own words.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g12.u4.inv
+  title: Sketch and report two chains
+  minutes: 30
+  brief: "Sketch two chains about leaving what does not concern one, mark where a name is missing, and write a report of al-Tirmidhi's remark that keeps it his."
+  steps:
+    - id: first
+      title: The two lists of names
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Chain one, from the collector's side: ... al-Awza'i, from Qurrah, from al-Zuhri, from Abu Salamah, from Abu Hurayrah (number 2317). Chain two: Qutaybah, from Malik, from al-Zuhri, from Ali ibn al-Husayn (number 2318). The dots stand for earlier names not listed here.
+        - type: sort
+          id: where
+          evidence: guided
+          prompt: Which chain does each name appear in?
+          categories:
+            - { id: one, label: Only 2317 }
+            - { id: two, label: Only 2318 }
+            - { id: both, label: Both }
+          items:
+            - { id: a, text: "Abu Hurayrah", category: one, feedback: "He appears in the first chain." }
+            - { id: b, text: "Malik", category: two, feedback: "Malik is in the second." }
+            - { id: c, text: "al-Zuhri", category: both, feedback: "Both chains pass through him." }
+            - { id: d, text: "Ali ibn al-Husayn", category: two, feedback: "He is the last name in the second." }
+          hint: "Read each chain name by name."
+    - id: gap
+      title: Where is the gap?
+      minutes: 7
+      blocks:
+        - type: choice
+          id: gap-choice
+          evidence: guided
+          prompt: In which chain is no Companion named before Prophet Muhammad?
+          options:
+            - { id: two, text: "In the chain of 2318, after Ali ibn al-Husayn.", correct: true, feedback: "Yes. The chain stops at a person of a later generation." }
+            - { id: one, text: "In the chain of 2317, straight after Abu Hurayrah.", feedback: "Abu Hurayrah is the Companion named there." }
+            - { id: neither, text: "In neither chain, since both have al-Zuhri.", feedback: "Sharing a name does not fill the gap further back." }
+          unsure: "Which last name belongs to a later generation?"
+          hint: "Look at the last name in each chain."
+    - id: report
+      title: Write the report
+      minutes: 15
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Our own opening lines of the report."
+          moves:
+            - { label: Sketch, text: "Two chains meet at al-Zuhri. This is a sketch of names, not a judgement." }
+            - { label: Remark, text: "Al-Tirmidhi finds the chain without a Companion more correct." }
+            - { label: Also, text: "Al-Albani, as the open dataset records, calls 2317 sound; Zubayr Ali Zai, weak." }
+        - type: teachback
+          id: write
+          prompt: "Write your report in five to eight sentences: the two numbers, the gap, al-Tirmidhi's remark as his, at least two named gradings of 2317, and what you did not check."
+          model: |
+            Two chains carry this teaching, at 2317 and 2318, and both pass through al-Zuhri. The second names no Companion. Al-Tirmidhi judges it more correct than the one through Abu Salamah. Al-Albani calls 2317 sound and Zubayr Ali Zai weak, as the dataset records. I did not examine narrators.
+          criteria:
+            - "The remark is attributed and stays a comparison."
+            - "Gradings have their scholars' names."
+            - "I give no grading of my own and say what I did not check."
+        - type: choice
+          id: closing
+          evidence: independent
+          prompt: Which closing line may honestly end the report?
+          options:
+            - { id: limit, text: "I report these views and do not decide between them.", correct: true, feedback: "Yes. It keeps your part as tracing and reporting." }
+            - { id: pick, text: "On balance I find the second chain sound.", feedback: "That is grading a chain, which is not a learner's part." }
+            - { id: vote, text: "Most of the names here say sound, so the matter is settled.", feedback: "Counting names is still deciding the chain." }
+          unsure: "What has the report done, and what has it not done?"
+          hint: "Ask whether the line records or decides."
+          retry:
+            prompt: "An invented report on a different saying ends with two scholars' opposite gradings. Which closing line is honest?"
+            options:
+              - { id: rec, text: "Both gradings are recorded here with their names.", correct: true, feedback: "Yes. It reports without choosing." }
+              - { id: mine, text: "I side with the stricter scholar, to be safe.", feedback: "Choosing a side grades the report yourself." }
+              - { id: none, text: "Since they differ, the report has no grading at all.", feedback: "It has two gradings, each with an owner." }
+  product: "Two chain sketches with the gap marked and a short report that names each judge and states its limits."
+  self_check:
+    - "The gap is marked in the right chain."
+    - "I kept al-Tirmidhi's remark his and as a comparison."
+    - "I said my sketch is not a judgement of any chain."
+  paper: "Copy the two name lists from the story onto two strips, meeting at al-Zuhri. Box the missing name in dashes, then write the report underneath."
+checks:
+  a:
+    id: hd-g12.u4.ca
+    title: Check A
+    items:
+      - id: hd-g12.u4.ca.1
+        goal: hd-g12.u4.o13
+        kind: recall
+        rationale: "Recall of what mursal means, from lesson 13."
+        type: choice
+        prompt: "Which description fits a mursal report?"
+        options:
+          - { id: later, text: "Given from Prophet Muhammad with no name between.", correct: true, feedback: "Yes. A person of a later generation relates it directly." }
+          - { id: many, text: "Carried by so many people that they could not all be wrong.", feedback: "That concerns number of carriers, not a gap." }
+          - { id: one, text: "Found in one printed book and nowhere else.", feedback: "That concerns books, not the names in a chain." }
+        unsure: "Think of the man of a later generation."
+        hint: "Ask what is unnamed in such a chain."
+      - id: hd-g12.u4.ca.2
+        goal: hd-g12.u4.o15
+        kind: meaning
+        rationale: "Meaning of unusual in the collector's remarks, from lesson 15."
+        type: choice
+        prompt: "In al-Tirmidhi's remarks on 2007 and 2317, what does unusual point to?"
+        options:
+          - { id: route, text: "He knows it through only one route.", correct: true, feedback: "Yes. It is about the path by which he has it." }
+          - { id: odd, text: "Its teaching strikes readers as odd.", feedback: "The remarks are about routes, not oddness." }
+          - { id: new, text: "It was written down recently.", feedback: "Nothing in the remarks concerns when." }
+        unsure: "What follows the word unusual in his remark?"
+        hint: "Recall the reason he gives."
+      - id: hd-g12.u4.ca.3
+        goal: hd-g12.u4.o14
+        kind: source
+        show: "h:tirmidhi-2318"
+        rationale: "Restating al-Tirmidhi's remark, from lesson 14."
+        type: choice
+        prompt: "Which statement keeps to what is shown?"
+        options:
+          - { id: more, text: "To al-Tirmidhi this chain is more correct than the other.", correct: true, feedback: "Yes. It names him and keeps a comparison." }
+          - { id: only, text: "Al-Tirmidhi calls this the only correct chain that exists.", feedback: "More correct than another is not the only correct one." }
+          - { id: meet, text: "Ali ibn al-Husayn met Ali ibn Abi Talib and heard him.", feedback: "The description says the opposite: they did not meet." }
+        unsure: "Look for the exact strength of the remark."
+        hint: "Compare each statement with the words about correctness."
+      - id: hd-g12.u4.ca.4
+        goal: hd-g12.u4.o16
+        kind: apply
+        rationale: "Sorting tracing from judging, from lesson 16, on another report."
+        type: sort
+        prompt: "For report 1987, which tasks are tracing and which are judging?"
+        categories:
+          - { id: trace, label: Tracing }
+          - { id: judge, label: Judging }
+        items:
+          - { id: a, text: "Note its narrator, Abu Dharr.", category: trace, feedback: "This records a fact of the reference." }
+          - { id: b, text: "Note al-Tirmidhi's words on it.", category: trace, feedback: "This reports his judgement." }
+          - { id: c, text: "Decide whether its narrators are reliable.", category: judge, feedback: "This weighs the chain." }
+          - { id: d, text: "Rule that one grader is wrong.", category: judge, feedback: "This is judging between scholars." }
+        hint: "Does the task write down something or decide something?"
+      - id: hd-g12.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error that a full list of names is enough."
+        type: choice
+        prompt: "An invented index shows a saying with six names, none missing. Ada says it is surely sound. Best reply?"
+        options:
+          - { id: names, text: "Names show a path; its strength is not shown.", correct: true, feedback: "Yes. A full list still needs knowledge of who those people were and whether they met." }
+          - { id: yes, text: "Agreed, as six complete names leave no doubt.", feedback: "A complete list is not a checked list." }
+          - { id: no, text: "No, a long chain is weaker than a short one.", feedback: "Length alone does not decide, and you have no grading here." }
+        unsure: "What would you know about the six from their names?"
+        hint: "Ask what a list cannot show."
+  b:
+    id: hd-g12.u4.cb
+    title: Check B
+    items:
+      - id: hd-g12.u4.cb.1
+        goal: hd-g12.u4.o16
+        kind: recall
+        rationale: "Recall of knowledge the remarks draw on, from lesson 16."
+        type: choice
+        prompt: "Which kind of knowledge do the remarks on these chains draw on?"
+        options:
+          - { id: meet, text: "Which narrators met, and what other routes exist.", correct: true, feedback: "Yes. These are used in the remarks on 2318." }
+          - { id: ink, text: "Which ink and paper the first copies used.", feedback: "No remark here concerns materials." }
+          - { id: popular, text: "Which wording most readers happen to remember today.", feedback: "Popularity today is not used in these remarks." }
+        unsure: "Recall the line about Ali ibn al-Husayn and Ali ibn Abi Talib."
+        hint: "Think of what al-Tirmidhi added about one narrator."
+      - id: hd-g12.u4.cb.2
+        goal: hd-g12.u4.o14
+        kind: meaning
+        rationale: "Meaning of attributing a remark, from lesson 14."
+        type: choice
+        prompt: "What does it mean to attribute a judgement?"
+        options:
+          - { id: who, text: "To say whose judgement it is.", correct: true, feedback: "Yes. The reader can then weigh and check it." }
+          - { id: agree, text: "To say you agree with it.", feedback: "Agreeing is your stance. Attributing names the owner." }
+          - { id: prove, text: "To show that it is correct first.", feedback: "Attributing does not test the judgement." }
+        unsure: "Think of the sentence that starts with Al-Tirmidhi."
+        hint: "Ask what a reader learns from the name."
+      - id: hd-g12.u4.cb.3
+        goal: hd-g12.u4.o15
+        kind: source
+        show: "h:tirmidhi-1987"
+        rationale: "Reading a collector's grading words, from lesson 15."
+        type: choice
+        prompt: "Which statement keeps to what is shown?"
+        options:
+          - { id: fs, text: "Al-Tirmidhi calls this report fair and sound.", correct: true, feedback: "Yes. These are his words as described." }
+          - { id: fu, text: "Al-Tirmidhi calls this report fair and unusual.", feedback: "That is said of 2007, not of 1987." }
+          - { id: all, text: "Every scholar agrees that this report is sound.", feedback: "Only al-Tirmidhi's judgement is shown." }
+        unsure: "Whose words are reported and what are they?"
+        hint: "Check each word against the description."
+      - id: hd-g12.u4.cb.4
+        goal: hd-g12.u4.o13
+        kind: apply
+        rationale: "Explaining a gap in a new chain, from lesson 13."
+        type: choice
+        prompt: "An invented note says: Sara reports what a grandfather said, and she was born after he died. Nobody else is named. What is missing?"
+        options:
+          - { id: person, text: "The person who passed his words to her.", correct: true, feedback: "Yes. Someone must have stood between, and the note names none." }
+          - { id: proof, text: "A sign that the words were never said.", feedback: "A gap is no sign either way." }
+          - { id: place, text: "The town in which the words were spoken.", feedback: "A place would not fill the missing link." }
+        unsure: "Could Sara have heard him herself?"
+        hint: "Ask who is between the two."
+      - id: hd-g12.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, with a disagreement."
+        type: choice
+        prompt: "A chain is full and two named scholars grade it differently. A learner writes: all the names are there, so the strict one is wrong. What is best?"
+        options:
+          - { id: report, text: "Report both gradings with names and decide nothing.", correct: true, feedback: "Yes. A full list does not let a learner settle a disagreement." }
+          - { id: keep, text: "Keep the learner's line, but soften its wording a little.", feedback: "Softening still chooses between the scholars." }
+          - { id: omit, text: "Leave out both gradings and give only the names.", feedback: "That hides what a reader needs to know." }
+        unsure: "What do the names show, and what do the scholars know?"
+        hint: "Ask whether the learner is recording or judging."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

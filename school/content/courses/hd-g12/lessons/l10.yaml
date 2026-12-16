@@ -1,0 +1,111 @@
+id: hd-g12.u3.l10
+unit: hd-g12.u3
+number: 10
+slug: the-missing-phrase
+title: The missing phrase
+question: Does a missing phrase change the meaning?
+outcome:
+  id: hd-g12.u3.o10
+  can: say what each of three versions names and leaves unnamed, without claiming more than that
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: wording, term: wording, plain: "the particular words in which a version is reported" }
+  - { id: omission, term: omission, plain: "something one wording does not mention and another does" }
+sources: ["h:muslim-55", "h:tirmidhi-1926", "h:nasai-4199"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Omar sees that one version of the report on sincere good will does not mention His Messenger. He says, "So that version teaches that good will is not owed to the Messenger."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading, what do you think of his sentence?
+        options:
+          - { id: more, text: "It says more than a silence in one list can show.", correct: true, feedback: "Keep this guess. Not naming something and denying it are different acts." }
+          - { id: right, text: "It follows, since a list states everything that counts.", feedback: "Test that. Ask whether the version says the list is complete or shuts anything out." }
+          - { id: same, text: "It is wrong, since all versions must use the same words.", feedback: "Versions can differ in wording. The reports themselves will show it." }
+        unsure: "Is leaving a name out of a list the same as saying no to it?"
+        hint: "Ask what the version actually states, and what it is silent about."
+  - id: read
+    title: Three versions
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: wording
+      - type: gloss
+        term: omission
+      - type: source
+        ref: "h:muslim-55"
+        teach: "Sahih Muslim 55, narrated by Tamim al-Dari: religion is sincere good will. Asked to whom, Prophet Muhammad answered: to Allah, His Book, His Messenger, the leaders of the Muslims and their people in general."
+      - type: source
+        ref: "h:tirmidhi-1926"
+        teach: "Jami al-Tirmidhi 1926, narrated by Abu Hurayrah: said three times, then Allah, His Book, the leaders of the Muslims and their people in general. His Messenger is not mentioned."
+      - type: source
+        ref: "h:nasai-4199"
+        teach: "Sunan al-Nasai 4199, also narrated by Abu Hurayrah: said three times, to Allah, His Book, His Messenger, the leaders of the Muslims and their people in general."
+      - type: text
+        text: |
+          So the omission is in one of these three versions, and another version from the same Companion does name the Messenger. That is worth writing down. It does not tell us why the wordings differ.
+
+          Some would say that a list which leaves a name out has changed its meaning. That view deserves a hearing: a reader who saw only the shorter list would not learn of the Messenger from it. What you can say is that the version differs in what it names. What you cannot say is that it denies anything.
+  - id: model
+    title: State it carefully
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Our own note on the difference, in three sentences."
+        moves:
+          - { label: What is there, text: "Muslim 55 and Nasai 4199 name His Messenger among those owed good will." }
+          - { label: What is not, text: "Tirmidhi 1926 does not mention Him in its list." }
+          - { label: What I do not know, text: "I have not read why. I will not guess." }
+      - type: sort
+        id: claims
+        evidence: guided
+        prompt: Is each sentence shown by the three descriptions, or does it go further?
+        categories:
+          - { id: shown, label: Shown }
+          - { id: further, label: Goes further }
+        items:
+          - { id: a, text: "One of the three versions does not mention His Messenger.", category: shown, feedback: "This is what the description of Tirmidhi 1926 says." }
+          - { id: b, text: "Abu Hurayrah is reported both with and without that phrase.", category: shown, feedback: "Compare Tirmidhi 1926 and Nasai 4199." }
+          - { id: c, text: "A narrator forgot the phrase when passing it on.", category: further, feedback: "None of the descriptions says why the phrase is absent." }
+          - { id: d, text: "The shorter version rejects what the longer ones say.", category: further, feedback: "Not mentioning is not the same as rejecting." }
+        hint: "Ask whether you can point to the words of a description that say it."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          An invented notice at a sports hall says: Please bring water, shoes and a towel. A second copy says: Please bring water and shoes. Nothing else is known about either.
+      - type: choice
+        id: notice
+        evidence: independent
+        prompt: Which statement is fair?
+        options:
+          - { id: silent, text: "The second does not mention a towel; why is not stated.", correct: true, feedback: "Yes. It reports the difference and stops where the information stops." }
+          - { id: ban, text: "The second shows that towels are not wanted at the hall.", feedback: "Silence about a towel is not a ban on it." }
+          - { id: mistake, text: "The second is a faulty copy, so it can be thrown away.", feedback: "Nothing shows which copy came first or whether either is faulty." }
+        unsure: "Which words would have to be there for the notice to forbid a towel?"
+        hint: "Ask what each copy states, then what neither states."
+        retry:
+          prompt: "Two invented invitations to one meal. One says it starts at six and to bring fruit. The other says only that it starts at six. What is fair?"
+          options:
+            - { id: nofruit, text: "The second says nothing about fruit, and gives no reason.", correct: true, feedback: "Yes. It names the gap without filling it." }
+            - { id: cancel, text: "The second cancels the request for fruit in the first.", feedback: "Cancelling would need words that say so." }
+            - { id: true, text: "Only one of them can be genuine, because their wording differs.", feedback: "Two genuine notes can be worded differently. Difference alone does not decide." }
+
+recall:
+  - { id: hd-g12.u3.l10.r1, q: "What is the difference between omitting a phrase and denying it?", a: "An omission is silence about something. A denial is a statement against it." }
+  - { id: hd-g12.u3.l10.r2, q: "Which of the three versions in this lesson does not mention His Messenger?", a: "Jami al-Tirmidhi 1926, narrated by Abu Hurayrah." }
+paper:
+  title: Three sentences
+  text: "Without looking, write three sentences on the three versions: what two of them name, what one does not mention, and what you do not know. Then check each sentence against the lesson and cross out any reason you supplied yourself."

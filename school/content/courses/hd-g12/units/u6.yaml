@@ -1,0 +1,222 @@
+id: hd-g12.u6
+number: 6
+slug: unit-6
+title: Saying only what it says
+question: How do you pass it on?
+intro: |
+  Passing on a report is easy. Passing it on accurately takes care. In this unit you mark where the report ends and your comment begins, draft a short honest post, write a public correction, and answer someone who doubts a report without claiming more than you know.
+lessons: [hd-g12.u6.l21, hd-g12.u6.l22, hd-g12.u6.l23, hd-g12.u6.l24]
+likely_error: "Thinking that a summary in your own words can go inside quotation marks, or that your comment belongs to the report."
+repair: "Quotation marks promise exact words from a named edition. A summary stays outside them, and your own comment is marked as yours."
+summary_points:
+  - "Quotation is exact words, paraphrase is your words, comment is your addition. Mark which is which."
+  - "A short post keeps the whole point, gives the reference and place read, and states a limit."
+  - "A correction says what you said, what is wrong, what you can say now and how you checked."
+  - "Answer doubt by restating it fairly, conceding what is right and saying what you do not know."
+key_visual: hd-g12-u6-three-layers
+handout:
+  title: Say, mark, check
+  task: |
+    Choose Muslim 55 or Bukhari 6018. Write a short post in your own words with its reference and where you read it. Mark your comment. Then invent one mistake you might have made and write a four-part correction for it. Use made-up people only and post nothing.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g12.u6.inv
+  title: From report to post to correction
+  minutes: 30
+  brief: "Take one report from reading to a short post, then repair a faulty post and answer a doubter. Everything stays on paper."
+  steps:
+    - id: draft
+      title: Draft a post
+      minutes: 12
+      blocks:
+        - type: source
+          ref: "h:bukhari-6018"
+          teach: |
+            Narrated by Abu Hurayrah: whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+        - type: example
+          title: A sample draft
+          setup: "A fictional pupil, Nadia, starts her post."
+          moves:
+            - { label: Paraphrase, text: "Do not harm a neighbour, be generous to guests, speak good or keep quiet." }
+            - { label: Reference, text: "Sahih al-Bukhari 6018, Abu Hurayrah." }
+            - { label: Comment, text: "My idea: pause before replying when I am annoyed." }
+        - type: selfcheck
+          id: post-check
+          prompt: Write your own post about this report, then check it.
+          criteria:
+            - "The paraphrase has no quotation marks."
+            - "The reference has collection, number and narrator."
+            - "My comment is marked as mine."
+    - id: repair
+      title: Repair a faulty post
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            A made-up post reads: Bukhari 6018 says "never argue with anyone".
+        - type: choice
+          id: faults
+          evidence: guided
+          prompt: "What is the main fault?"
+          options:
+            - { id: invent, text: "It puts invented words in quotation marks.", correct: true, feedback: "Yes. The report does not say never to argue, and the marks claim exact words." }
+            - { id: short, text: "It is too short to mention a report at all.", feedback: "A short post can be accurate." }
+            - { id: book, text: "It names the wrong collection for the report.", feedback: "The number 6018 does belong to Sahih al-Bukhari." }
+          unsure: "Compare the marked words with the teaching above."
+          hint: "Look at what the marks promise."
+    - id: answer
+      title: Correct and answer
+      minutes: 10
+      blocks:
+        - type: teachback
+          id: fix-and-reply
+          prompt: "Write a four-part correction of that post. Then answer a friend who says, \"Reports are just sayings anyone can claim.\""
+          model: |
+            Correction: I wrote that Bukhari 6018 says never to argue. That is wrong: it asks to say good or stay silent, among other things. I checked the report as described here. Answer: you are right that a claim alone proves little, so here is the reference; I have not studied its chain myself.
+          criteria:
+            - "The correction has all four parts."
+            - "The answer concedes a fair point."
+            - "The answer states something not checked."
+  product: "A short post, a correction and a calm answer, each on paper."
+  self_check:
+    - "No words of mine sit inside quotation marks as if they were the report's."
+    - "My post can be traced by its reference."
+    - "My correction says what was wrong and how I checked."
+    - "My answer claims no more than I have checked."
+  paper: "Use three slips: post, correction, answer. Lay them side by side and underline each place where you speak for yourself."
+checks:
+  a:
+    id: hd-g12.u6.ca
+    title: Check A
+    items:
+      - id: hd-g12.u6.ca.1
+        goal: hd-g12.u6.o23
+        kind: recall
+        rationale: "Recall of the parts of a correction, from lesson 23."
+        type: choice
+        prompt: "Which list holds the four parts of a correction taught here?"
+        options:
+          - { id: four, text: "What I said, what is wrong, what is right now, how I checked.", correct: true, feedback: "Yes. A reader can then fix their own notes." }
+          - { id: sorry, text: "An apology, a reason for the slip, a promise and a word of thanks.", feedback: "These may be polite, but they do not tell a reader what was wrong." }
+          - { id: quiet, text: "Delete the old post, wait, repost it, and say nothing more.", feedback: "Readers of the first version would not learn of the error." }
+        unsure: "What does a reader need in order to put their own copy right?"
+        hint: "Ask which list helps a reader change their notes."
+      - id: hd-g12.u6.ca.2
+        goal: hd-g12.u6.o21
+        kind: meaning
+        rationale: "Meaning of paraphrase against quotation, from lesson 21."
+        type: choice
+        prompt: "What is a paraphrase?"
+        options:
+          - { id: mine, text: "The same meaning in your own words, without quotation marks.", correct: true, feedback: "Yes. It keeps the meaning and claims no exact words." }
+          - { id: exact, text: "The exact words of a named edition, set within quotation marks.", feedback: "That describes a quotation." }
+          - { id: view, text: "Your own opinion about the meaning of the text.", feedback: "That is comment, not paraphrase." }
+        unsure: "Think of the three kinds: exact words, same meaning, your addition."
+        hint: "Ask whose words are used and whose meaning."
+      - id: hd-g12.u6.ca.3
+        goal: hd-g12.u6.o22
+        kind: source
+        show: "h:muslim-55"
+        rationale: "Reading Muslim 55 for a faithful short post, from lesson 22."
+        type: choice
+        prompt: "Which short line keeps to the report shown?"
+        options:
+          - { id: full, text: "Good will is owed to God, His Book, His Messenger, Muslim leaders and people.", correct: true, feedback: "Yes. All five are kept." }
+          - { id: some, text: "Good will is owed to God and to His Messenger, and to nobody else at all besides them.", feedback: "The report names three more and says nothing of nobody else." }
+          - { id: self, text: "Good will is owed first to yourself, then to Muslim leaders and people.", feedback: "Yourself is not among those named." }
+        unsure: "Count the recipients the report names."
+        hint: "Check each line against the report's list."
+      - id: hd-g12.u6.ca.4
+        goal: hd-g12.u6.o24
+        kind: apply
+        rationale: "Answering a doubt without overclaiming, from lesson 24."
+        type: choice
+        prompt: "A friend says, \"How do you know that report was said?\" You have only read it in one open dataset. What is best?"
+        options:
+          - { id: limit, text: "\"Fair question. Here is the reference; that is as far as I have checked.\"", correct: true, feedback: "Yes. It concedes and states the limit." }
+          - { id: sure, text: "\"It is in a collection, so no question about it can reasonably remain.\"", feedback: "Being found somewhere is not the same as being studied." }
+          - { id: hurt, text: "\"Asking that only shows that you do not respect anything at all that I believe.\"", feedback: "It turns a question into an accusation." }
+        unsure: "What did you actually check?"
+        hint: "Look for the reply that claims no more than you read."
+      - id: hd-g12.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a summary inside quotation marks."
+        type: choice
+        prompt: "Samir's slide shows \"be kind to guests\" in quotation marks beside Bukhari 6018. These are his own words. What should he do?"
+        options:
+          - { id: drop, text: "Remove the marks and present it as his summary.", correct: true, feedback: "Yes. The words stop claiming to be exact." }
+          - { id: stay, text: "Keep the marks, since the meaning is close enough.", feedback: "Marks promise exact words, however close the meaning is." }
+          - { id: bold, text: "Keep the marks and add bold type to show it is short.", feedback: "Bold changes the look, not the false claim of exactness." }
+        unsure: "Who chose those words?"
+        hint: "Ask what quotation marks promise a reader."
+  b:
+    id: hd-g12.u6.cb
+    title: Check B
+    items:
+      - id: hd-g12.u6.cb.1
+        goal: hd-g12.u6.o22
+        kind: recall
+        rationale: "Recall of what a short post holds, from lesson 22."
+        type: choice
+        prompt: "Besides a faithful paraphrase and the reference, what should a short honest post show?"
+        options:
+          - { id: place, text: "Where you read it, any comment marked, and a limit.", correct: true, feedback: "Yes. A reader sees what the post rests on." }
+          - { id: likes, text: "How many people have already shared the report.", feedback: "Sharing numbers say nothing about the report." }
+          - { id: warn, text: "A strong warning to anyone who does not go on to pass it on.", feedback: "Pressure is not part of an honest post." }
+        unsure: "What lets a reader judge how much weight your post carries?"
+        hint: "Think about checking and honesty."
+      - id: hd-g12.u6.cb.2
+        goal: hd-g12.u6.o24
+        kind: meaning
+        rationale: "Meaning of overclaim, from lesson 24."
+        type: choice
+        prompt: "Which line is an overclaim?"
+        options:
+          - { id: all, text: "\"No reader anywhere has ever doubted this report.\"", correct: true, feedback: "Yes. Nobody could have checked that." }
+          - { id: read, text: "\"I read this report in one open dataset today.\"", feedback: "This states only what was done." }
+          - { id: unsure, text: "\"I do not yet know how other people have judged its chain.\"", feedback: "This admits a limit." }
+        unsure: "Which claim could its speaker never have checked?"
+        hint: "Look for a claim bigger than any evidence."
+      - id: hd-g12.u6.cb.3
+        goal: hd-g12.u6.o23
+        kind: source
+        show: "q:49:6"
+        rationale: "Reading 49:6 for what it says, from lesson 23."
+        type: choice
+        prompt: "Which statement keeps to what the verse shown says?"
+        options:
+          - { id: check, text: "News from an evil-liver should be checked, lest people be harmed.", correct: true, feedback: "Yes. It keeps both the case and the reason." }
+          - { id: every, text: "All news should be ignored, since any bringer of it may be untrue.", feedback: "The verse says to verify, not to ignore, and speaks of an evil-liver." }
+          - { id: blame, text: "Anyone who passes on news unchecked must be publicly named.", feedback: "The verse says nothing about naming anyone." }
+        unsure: "Read who brings the news and what the hearers are told to do."
+        hint: "Match each statement to words in the verse."
+      - id: hd-g12.u6.cb.4
+        goal: hd-g12.u6.o21
+        kind: apply
+        rationale: "Marking report and comment apart in a new setting, from lesson 21."
+        type: sort
+        prompt: "Sort the lines of Noor's note about a guest."
+        categories:
+          - { id: rep, label: From Bukhari 6018 }
+          - { id: own, label: Noor's comment }
+        items:
+          - { id: r1, text: "Be generous to a guest.", category: rep, feedback: "The report says this." }
+          - { id: r2, text: "Say what is good or keep silent.", category: rep, feedback: "The report says this." }
+          - { id: o1, text: "I will offer tea as soon as someone arrives.", category: own, feedback: "Her own plan." }
+          - { id: o2, text: "Generosity is mostly about food.", category: own, feedback: "Her own opinion, which the report does not say." }
+        hint: "Ask whether the report itself says it."
+      - id: hd-g12.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: comment merged into the report."
+        type: choice
+        prompt: "A friend's post reads: \"Muslim 55 teaches good will to all, so our group should vote for my plan.\" Which note helps?"
+        options:
+          - { id: split, text: "Your plan is your own idea; keep it apart from what Muslim 55 says.", correct: true, feedback: "Yes. It separates report and comment and respects the friend." }
+          - { id: agree, text: "Good: having a report behind it makes your plan very much harder to oppose.", feedback: "That uses the report to carry a plan it does not mention." }
+          - { id: scold, text: "You are misusing religion and should be ashamed to post this.", feedback: "It judges the person rather than repairing the line." }
+        unsure: "Which part is in the report and which is the friend's?"
+        hint: "Look for where the word so joins two different things."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,244 @@
+id: hd-g12.u2
+number: 2
+slug: unit-2
+title: One report, several books
+question: Where else is it?
+intro: |
+  One teaching about loving for your brother appears in five collections. In this unit you fill a table across them, draw the names where the routes meet, report a narrator's doubt honestly and keep finding a report apart from grading it.
+lessons: [hd-g12.u2.l5, hd-g12.u2.l6, hd-g12.u2.l7, hd-g12.u2.l8]
+likely_error: "Thinking that more books means more true."
+repair: "Finding a report in several books shows where it is written. It does not grade it. Record any grading with the name of the person who gave it."
+summary_points:
+  - "Al-Bukhari 13, Muslim 45, al-Tirmidhi 2515, al-Nasai 5016 and Ibn Majah 66 report the teaching from Anas ibn Malik."
+  - "Muslim 45 and Ibn Majah 66 show a doubt between brother and neighbour; report both and do not choose."
+  - "The routes join at Qatadah. A drawing of names records where they meet and judges nothing."
+  - "Keep what you found apart from who graded it, and say what you did not check."
+key_visual: hd-g12-u2-chains
+handout:
+  title: Table and sketch
+  task: |
+    Fill a table of the five entries: collection, number, narrator and word at issue. Beneath it, draw Anas, then Qatadah, then the next names you know from the lessons. Add one caption that claims only what the drawing shows, and one line about what you did not check.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g12.u2.inv
+  title: The noticeboard
+  minutes: 30
+  brief: "A noticeboard draft about loving for your brother says too much. Check it against five entries, draw the routes and write a fair notice."
+  steps:
+    - id: draft
+      title: Read the draft
+      minutes: 10
+      blocks:
+        - type: story
+          text: |
+            A draft notice reads: "Five books agree word for word that we should love for our neighbour what we love for ourselves, so it is certain." The five are al-Bukhari 13, Muslim 45, al-Tirmidhi 2515, al-Nasai 5016 and Ibn Majah 66. Muslim 45 and Ibn Majah 66 show a doubt: brother, or neighbour. The other three give brother.
+        - type: sort
+          id: claim-sort
+          evidence: guided
+          prompt: Which parts of the draft do the entries support?
+          categories:
+            - { id: yes, label: Supported }
+            - { id: no, label: Not supported }
+          items:
+            - { id: five, text: "Five collections carry the teaching.", category: yes, feedback: "All five entries are listed." }
+            - { id: words, text: "All five use the same words.", category: no, feedback: "Two show a doubt that the others do not." }
+            - { id: nb, text: "Every entry says neighbour.", category: no, feedback: "Three give brother." }
+            - { id: certain, text: "Five books make it certain.", category: no, feedback: "Being found is not a grading." }
+          hint: "Check each claim against the description of the entries, not against what sounds right."
+    - id: routes
+      title: Draw the routes
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Start with the first route of Muslim 45."
+          moves:
+            - { label: Top of the drawing, text: "Anas, then Qatadah under him." }
+            - { label: Next, text: "Shu'bah, then Muhammad ibn Ja'far." }
+            - { label: Last, text: "Muhammad ibn al-Muthanna and Ibn Bashshar." }
+        - type: order
+          id: second-route
+          evidence: guided
+          prompt: "Order al-Bukhari's route through Shu'bah, starting nearest to Anas."
+          items:
+            - { id: qat, text: "Qatadah" }
+            - { id: shu, text: "Shu'bah" }
+            - { id: yah, text: "Yahya" }
+            - { id: mus, text: "Musaddad" }
+          orders:
+            - [qat, shu, yah, mus]
+          why: "Al-Bukhari has this route through Musaddad from Yahya from Shu'bah from Qatadah from Anas."
+          hint: "Read the route backwards from Anas."
+    - id: notice
+      title: Write a fair notice
+      minutes: 10
+      blocks:
+        - type: teachback
+          id: notice-text
+          prompt: "Rewrite the draft notice in three sentences: where the teaching is found, the difference in one word and what you have not judged."
+          model: |
+            The teaching is found in al-Bukhari 13, Muslim 45, al-Tirmidhi 2515, al-Nasai 5016 and Ibn Majah 66, from Anas ibn Malik. Muslim and Ibn Majah show doubt between brother and neighbour; the other three give brother. I have not judged any chain; al-Tirmidhi calls his own entry sound.
+          criteria:
+            - "It names the entries and the narrator."
+            - "It keeps both words and says which entries show the doubt."
+            - "Any grading has its owner, and nothing is judged by you."
+        - type: choice
+          id: last-check
+          evidence: independent
+          prompt: "A reader asks, \"Five books: does that not settle it?\" Which reply fits?"
+          options:
+            - { id: where, text: "\"It shows where it is written. A grading is separate.\"", correct: true, feedback: "Yes. It answers kindly and keeps the two questions apart." }
+            - { id: yes, text: "\"Yes, five collectors are enough to settle any report.\"", feedback: "Counting collections is not a grading." }
+            - { id: no, text: "\"No, because a report in five books must be weak.\"", feedback: "That grades it too, and nothing supports it." }
+          unsure: "What did the five entries actually show?"
+          hint: "Separate the two questions: where, and how strong."
+          retry:
+            prompt: "Another one. A reader asks, \"So which word is right?\""
+            options:
+              - { id: doubt, text: "\"Two entries show doubt. I will not pick one.\"", correct: true, feedback: "Yes. It tells the reader what the entries show." }
+              - { id: brother, text: "\"Brother, because more books have it.\"", feedback: "A count of books is not an answer to which word was said." }
+              - { id: neigh, text: "\"Neighbour, because that word includes more people.\"", feedback: "A pleasing meaning is not evidence." }
+  product: "A three-sentence notice and a sketch of the routes with an honest caption."
+  self_check:
+    - "My notice names the collections and the narrator."
+    - "I kept the doubt and named which entries show it."
+    - "My sketch's caption says it is names, not a judgement."
+    - "I wrote no grading of my own."
+  paper: "Write the five entries on five slips. Sort them by the word they give, then draw the routes on a sheet and add the notice underneath."
+checks:
+  a:
+    id: hd-g12.u2.ca
+    title: Check A
+    items:
+      - id: hd-g12.u2.ca.1
+        goal: hd-g12.u2.o5
+        kind: recall
+        rationale: "Recall of the narrator of the five entries, from lesson 5."
+        type: choice
+        prompt: "Who is named as narrator of the five entries about loving for your brother in this unit?"
+        options:
+          - { id: anas, text: "Anas ibn Malik", correct: true, feedback: "Yes. All five entries come from him." }
+          - { id: abu, text: "Abu Hurayrah", feedback: "He is the narrator of other reports, not of these five entries." }
+          - { id: tam, text: "Tamim al-Dari", feedback: "He is not named in these five entries." }
+        unsure: "All five entries share one name."
+        hint: "Think back to the rows of the table."
+      - id: hd-g12.u2.ca.2
+        goal: hd-g12.u2.o6
+        kind: meaning
+        rationale: "Meaning of common link, from lesson 6."
+        type: choice
+        prompt: "What is a common link in this unit's sense?"
+        options:
+          - { id: join, text: "A named person where several routes join.", correct: true, feedback: "Yes. It describes the drawing and grades nothing." }
+          - { id: proof, text: "A person whose presence proves a report sound.", feedback: "A meeting point is something seen, not a verdict." }
+          - { id: same, text: "Any word that two versions of a report share.", feedback: "The link here is a person in the chains, not a word." }
+        unsure: "Think of the lines in your drawing."
+        hint: "Ask what the lines of a drawing connect."
+      - id: hd-g12.u2.ca.3
+        goal: hd-g12.u2.o7
+        kind: source
+        show: "h:ibnmajah-66"
+        rationale: "Reading a narrator's doubt from the entry, from lesson 7."
+        type: choice
+        prompt: "Which statement keeps to the card shown?"
+        options:
+          - { id: doubt, text: "It gives brother or neighbour, as a doubt.", correct: true, feedback: "Yes. The card shows both, joined by a choice." }
+          - { id: both, text: "It gives brother and neighbour as one pair.", feedback: "The card offers one or the other, not both together." }
+          - { id: one, text: "It gives neighbour only and rejects brother.", feedback: "The card does not reject either word." }
+        unsure: "Look for the words that join the two."
+        hint: "Read how the two words are connected."
+      - id: hd-g12.u2.ca.4
+        goal: hd-g12.u2.o8
+        kind: apply
+        rationale: "Keeping finding apart from judgement, from lesson 8."
+        type: sort
+        prompt: "Sort these lines from a learner's dossier."
+        categories:
+          - { id: found, label: What was found }
+          - { id: judged, label: A named judgement }
+          - { id: own, label: The learner's own verdict }
+        items:
+          - { id: a, text: "Al-Nasai 5016 carries the teaching.", category: found, feedback: "It reports where it is written." }
+          - { id: b, text: "Al-Tirmidhi calls number 2515 sound.", category: judged, feedback: "The judgement has an owner." }
+          - { id: c, text: "I find the chain strong.", category: own, feedback: "This is a verdict the learner is not placed to give." }
+          - { id: d, text: "The word in al-Tirmidhi 2515 is brother.", category: found, feedback: "A feature of the wording." }
+        hint: "Ask who is doing the weighing, if anyone."
+      - id: hd-g12.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, that more books means more true."
+        type: choice
+        prompt: "A friend says a saying must be true because three websites repeat it. What is the best reply?"
+        options:
+          - { id: check, text: "\"Where is it first recorded, and who graded it?\"", correct: true, feedback: "Yes. It asks for the source and keeps judgement with a named person." }
+          - { id: count, text: "\"Find five websites and then we will know.\"", feedback: "More repeats are still repeats." }
+          - { id: false, text: "\"Three websites prove that somebody invented it.\"", feedback: "Repetition does not show invention either." }
+        unsure: "What does repetition show?"
+        hint: "Ask what you would need to see beyond the repeats."
+  b:
+    id: hd-g12.u2.cb
+    title: Check B
+    items:
+      - id: hd-g12.u2.cb.1
+        goal: hd-g12.u2.o6
+        kind: recall
+        rationale: "Recall of where the routes join, from lesson 6."
+        type: choice
+        prompt: "In the routes studied in this unit, where do they all join?"
+        options:
+          - { id: qat, text: "At Qatadah.", correct: true, feedback: "Yes. All routes shown pass through him." }
+          - { id: shu, text: "At Shu'bah.", feedback: "Several routes pass through him, but not the one through Husayn al-Mu'allim." }
+          - { id: mus, text: "At Musaddad.", feedback: "He appears in al-Bukhari's route, not in the others." }
+        unsure: "Think of the name under Anas."
+        hint: "Recall the lines that did not go through the same next person."
+      - id: hd-g12.u2.cb.2
+        goal: hd-g12.u2.o7
+        kind: meaning
+        rationale: "Meaning of a narrator's doubt, from lesson 7."
+        type: choice
+        prompt: "What does it mean that an entry shows a narrator's doubt about a word?"
+        options:
+          - { id: unsure, text: "Someone passing it on was not sure which word came.", correct: true, feedback: "Yes. The doubt is about that word only." }
+          - { id: fake, text: "The whole report has probably been made up by somebody later.", feedback: "A doubt about one word does not show that." }
+          - { id: two, text: "Prophet Muhammad gave two teachings at once.", feedback: "The entry shows uncertainty in passing on, not two teachings." }
+        unsure: "Which part of the report does the doubt touch?"
+        hint: "Ask who is unsure, and about what."
+      - id: hd-g12.u2.cb.3
+        goal: hd-g12.u2.o8
+        kind: source
+        show: "h:tirmidhi-2515"
+        rationale: "Keeping the collector's remark as his own, from lesson 8."
+        type: choice
+        prompt: "Which sentence keeps to the card shown?"
+        options:
+          - { id: his, text: "Al-Tirmidhi calls this report sound.", correct: true, feedback: "Yes. It says who gave the judgement." }
+          - { id: all, text: "Every scholar agrees this report is sound.", feedback: "The card shows one named judgement, not agreement of all." }
+          - { id: me, text: "This report is sound, as anyone can see.", feedback: "That drops the owner of the judgement." }
+        unsure: "Who is making the judgement on the card?"
+        hint: "Find the name attached to the judgement."
+      - id: hd-g12.u2.cb.4
+        goal: hd-g12.u2.o5
+        kind: apply
+        rationale: "Filling a table only from what was read, from lesson 5."
+        type: choice
+        prompt: "Karim is filling a table and has not opened Ibn Majah 66. What goes in its word cell?"
+        options:
+          - { id: not, text: "\"Not yet read.\"", correct: true, feedback: "Yes. The cell states the truth and reminds him to check." }
+          - { id: copy, text: "\"brother\", like the row above.", feedback: "Entries can differ, so a copied word is a guess." }
+          - { id: guess, text: "\"neighbour\", as a likely guess.", feedback: "A guess in a table looks like a finding." }
+        unsure: "What does a filled cell claim?"
+        hint: "Ask what Karim can report as seen."
+      - id: hd-g12.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with a new claim."
+        type: choice
+        prompt: "A leaflet says: \"Found in many collections, therefore beyond question.\" Which edit is best?"
+        options:
+          - { id: list, text: "\"Found in these collections, with these gradings by name.\"", correct: true, feedback: "Yes. It lists the places and the named judgements, and lets readers check." }
+          - { id: more, text: "\"Found in a great many collections, therefore completely certain.\"", feedback: "Stronger words do not turn a list into a grade." }
+          - { id: doubt, text: "\"Found in many collections, so probably mistaken.\"", feedback: "That gives an opposite verdict without reason." }
+        unsure: "What can a list of places support?"
+        hint: "Ask which word in the leaflet goes beyond a list of places."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,150 @@
+# The companion episode for Hadith 12: one episode for the whole course. A script only: no audio exists, and the
+# page says so. A line with `quote:` takes the exact English from the frozen snapshot.
+id: hd-g12.podcast
+episode: HD-G12-EN-01
+course_edition: "2026.12-draft.1"
+title: "Tracing a report and passing it on"
+language: en
+target_minutes: 10
+question: Where does a report come from, and what may you say about it?
+summary: |
+  Two voices walk through the course in about ten minutes: references, tracing across collections, wordings, chains and named judgements, passing a report on and the dossier.
+key_ideas:
+  - A reference names the collection, number, narrator and what you actually read.
+  - A grading belongs to the scholar who gave it; report differences without deciding them.
+  - Say only what a report says, mark your own comment, and correct yourself openly.
+pause_questions:
+  - What is missing from a bare number?
+  - Whose judgement is each grading you have heard?
+voices:
+  - { id: guide, role: Guide }
+  - { id: learner, role: Learner }
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such. The verse read aloud is its English meaning (Pickthall, 1930). Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: hd-g12.podcast.c1
+    start: "0:00"
+    title: "What a reference tells"
+    action: "Pause and say what is missing from a bare number."
+    lessons: [hd-g12.u1.l1, hd-g12.u1.l3, hd-g12.u1.l4]
+    lines:
+      - who: guide
+        text: "Welcome to Islam Museum School. This is the companion to Hadith 12, Tracing a report and passing it on. It lasts about ten minutes. The course teaches from within mainstream Sunni Islam. It grades no report and gives no personal rulings. I will ask you to pause now and then. There are no marks."
+      - who: learner
+        text: "A friend sent me a saying and wrote, hadith number forty-five. Is that a reference?"
+      - who: guide
+        text: "Pause and think what is missing. A number only counts inside a collection. Say which collection, which number, who narrated it, and where you read it. A website, a dataset and a printed edition are different things, so name the one you used, and keep a log of what you opened and what you could not find."
+      - who: learner
+        text: "Why bother with all that? If the saying is good, does it matter where it came from?"
+      - who: guide
+        text: "It matters because people will believe you. A reference lets them check your work, and lets you find the place again when you are asked. If two printings or websites number a report differently, the edition you name shows which one you meant."
+  - id: hd-g12.podcast.c2
+    start: "1:35"
+    title: "One report, several books"
+    action: "Say what finding a report in more books does and does not show."
+    lessons: [hd-g12.u2.l5, hd-g12.u2.l6, hd-g12.u2.l7]
+    lines:
+      - who: guide
+        text: "Take the report about loving for your brother. Al-Bukhari, number 13, narrated by Anas ibn Malik, says that none of you truly has faith until they love for their brother what they love for themselves. It is also in Sahih Muslim, al-Tirmidhi, al-Nasai and Ibn Majah, each from Anas."
+      - who: learner
+        text: "So five books make it true five times?"
+      - who: guide
+        text: "Finding it in five collections shows where it was recorded. Their routes meet at one man, Qatadah, who heard it from Anas, so these are not five independent witnesses. In Sahih Muslim 45, a narrator was unsure whether the word was brother or neighbour. Report that doubt; do not choose for him."
+      - who: learner
+        text: "How do I draw that without judging anything?"
+      - who: guide
+        text: "Write the names in order, from the collector back to Anas. Mark where the lines join. The drawing shows who is named as hearing from whom. It does not show how careful each person was. That is the study of specialists."
+  - id: hd-g12.podcast.c3
+    start: "3:10"
+    title: "Wordings and terms"
+    action: "Pause and compare two lists."
+    lessons: [hd-g12.u3.l9, hd-g12.u3.l10, hd-g12.u3.l12]
+    lines:
+      - who: guide
+        text: "Religion is sincere good will, says a report in Sahih Muslim, number 55, narrated by Tamim al-Dari. Asked to whom, Prophet Muhammad answered: to Allah, His Book, His Messenger, the leaders of the Muslims and their people in general. A version in al-Tirmidhi, number 1926, from Abu Hurayrah, does not mention His Messenger."
+      - who: learner
+        text: "Then one of them is wrong?"
+      - who: guide
+        text: "Not on that evidence. Say what each version contains, who narrated it and what is missing from your own checking. The Arabic word nasihah is wider than any one English word, and the list of those it is owed to helps to explain it."
+      - who: guide
+        text: "Try this. Make two columns, one for each version. Under each, write who narrated it and whom the good will is owed to, in your own words. Then circle what differs. Do not fill a gap in one version with words from the other."
+  - id: hd-g12.podcast.c4
+    start: "4:55"
+    title: "Chains and judgements"
+    action: "Say whose judgement each grading is."
+    lessons: [hd-g12.u4.l13, hd-g12.u4.l14, hd-g12.u5.l17]
+    lines:
+      - who: guide
+        text: "Al-Tirmidhi records that a part of good Islam is leaving what does not concern you, number 2317. He calls that chain unusual, and says the version from Ali ibn al-Husayn, who names no Companion, is to him more correct. Al-Albani grades 2317 sound. Zubayr Ali Zai grades it weak. Those are their judgements, as recorded in an open dataset."
+      - who: learner
+        text: "Which one is right?"
+      - who: guide
+        text: "This course will not decide, and you need not. Set the two side by side, name them and say where you read them. Ask a qualified scholar if it matters for your own life."
+      - who: guide
+        text: "Words such as sound, fair, weak and unusual are technical. When you meet one, say who used it. A collector may add a remark after a report, and a later scholar may judge the same chain differently. Both remarks can be reported truthfully."
+  - id: hd-g12.podcast.c5
+    start: "6:30"
+    title: "Passing it on"
+    action: "Think of how you would correct a mistake."
+    lessons: [hd-g12.u6.l21, hd-g12.u6.l23, hd-g12.u7.l27]
+    lines:
+      - who: guide
+        text: "Before you pass a report on, say only what it says and give its reference. Mark where your own comment begins. A verse of the Qur'an asks believers to check news brought by a wrongdoer, and another says this."
+      - who: guide
+        quote: "q:33:70-71"
+      - who: learner
+        text: "And if I have already posted something wrong?"
+      - who: guide
+        text: "Name the error plainly, give the right reference or say that you cannot find one, and ask people not to pass the old one on. And never use a report to shame someone."
+      - who: learner
+        text: "What about someone who disagrees with me about a report?"
+      - who: guide
+        text: "Say what you read and ask what they read. Speak to them well, and be ready to find that you were mistaken. Winning is not the aim; an accurate account is. Sometimes the kind thing is not to quote a report at all."
+  - id: hd-g12.podcast.c6
+    start: "7:55"
+    title: "Your dossier"
+    action: "What would a careful listener challenge?"
+    lessons: [hd-g12.u7.l28, hd-g12.u8.l29, hd-g12.u8.l32]
+    lines:
+      - who: learner
+        text: "What if I cannot trace a saying my aunt loves?"
+      - who: guide
+        text: "Say that you could not trace it, and where you looked. That is not proof that it is false. Ask someone who knows."
+      - who: guide
+        text: "In the last unit you build a dossier: references, wordings, chain names, gradings with their authors, the limits of what you checked, an essay and a short talk. Then you let a careful question change it."
+      - who: learner
+        text: "And after this course?"
+      - who: guide
+        text: "In Open Islamic Education, a free programme that awards no degree, the first-year hadith course reads a classical collection of forty reports in full. Any other study will ask you to find sources, name editions and claim no more than you read. This course earns no certificate and no place anywhere. It gives practice."
+      - who: guide
+        text: "Before you finish, read your dossier as a stranger would. Could they find every report from what you wrote? Can they tell your words from the source's? Is there a sentence that claims more than you read? Fix that one first, and say what you changed."
+      - who: guide
+        text: "Pause one last time. Which saying will you trace first, and where will you look?"
+pronunciation:
+  - { term: "Sahih al-Bukhari", say: "sa-HEEH al-boo-KHAA-ree" }
+  - { term: "al-Tirmidhi", say: "at-TIR-mi-thee" }
+  - { term: "al-Nasai", say: "an-na-SAA-ee" }
+  - { term: "Ibn Majah", say: "ib-un MAA-ja" }
+  - { term: "nasihah", say: "na-SEE-ha" }
+  - { term: "Qatadah", say: "qa-TAA-da" }
+  - { term: "Tamim al-Dari", say: "ta-MEEM ad-DAA-ree" }
+prohibited:
+  - No machine voice recites the Qur'an, in Arabic or in imitation of recitation.
+  - No voice plays Prophet Muhammad, any prophet, a Companion or a scholar. Their words are reported by the guide and never acted.
+  - No grading or verdict is added that the lessons do not attribute to a named person.
+  - No translation of a report is read; reports are described in the guide's own words.
+  - No request to comment, subscribe, sign in or send anything.
+sources:
+  - "h:bukhari-13"
+  - "h:muslim-45"
+  - "h:muslim-55"
+  - "h:tirmidhi-1926"
+  - "h:tirmidhi-2317"
+  - "h:tirmidhi-2318"
+  - "q:33:70-71"
+  - "q:49:6"
+disclosure: This script was drafted with AI help and has not been reviewed by a teacher or a scholar. No recording exists yet. When one is made, this page will say who performed it, whether any voice is synthetic, and who reviewed the final audio against the transcript.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

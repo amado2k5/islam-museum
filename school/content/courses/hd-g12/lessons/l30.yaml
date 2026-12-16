@@ -1,0 +1,133 @@
+id: hd-g12.u8.l30
+unit: hd-g12.u8
+number: 30
+slug: writing-the-annotation
+title: Writing the annotation
+question: How do you write the annotation?
+outcome:
+  id: hd-g12.u8.o2
+  can: write tracing notes that keep quotation, paraphrase and comment apart and give references and limits
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: paraphrase, term: paraphrase, plain: "saying what a source says in your own words, without adding to it" }
+  - { id: comment, term: comment, plain: "your own remark, question or judgement about a source" }
+  - { id: note, term: tracing note, plain: "a short note that says what you read, where, and what you did not" }
+sources: ["h:muslim-55", "h:tirmidhi-1926"]
+
+steps:
+  - id: open
+    title: A note that says too much
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sami writes under two references, "Both say the same thing, and the shorter one simply left a part out by mistake." His friend Amina asks how he knows about the mistake.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is wrong with Sami's note?
+        options:
+          - { id: cause, text: "It states a cause for the difference that he has not shown.", correct: true, feedback: "Yes. He can report the difference. Why it exists is a further question." }
+          - { id: short, text: "It is too short, so it should be written at greater length.", feedback: "Length is not the problem. A longer note could still claim the same thing." }
+          - { id: two, text: "It compares two reports, which a learner is not allowed to do.", feedback: "Comparing is part of tracing. The trouble is the added explanation." }
+        unsure: "Which part of the note did Sami read, and which did he suppose?"
+        hint: "Ask what evidence each part of the sentence rests on."
+
+  - id: read
+    title: Read two versions
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:muslim-55"
+        teach_heading: From Tamim al-Dari
+        teach: |
+          A report in Sahih Muslim (number 55), narrated by Tamim al-Dari, says that religion is sincere good will. Asked to whom, Prophet Muhammad answered: to Allah, His Book, His Messenger, the leaders of the Muslims and their people in general.
+      - type: source
+        ref: "h:tirmidhi-1926"
+        teach_heading: From Abu Hurayrah
+        teach: |
+          A report in Jami al-Tirmidhi (number 1926), narrated by Abu Hurayrah, says it three times and names Allah, His Book, the leaders of the Muslims and their people in general. It does not mention His Messenger. Al-Tirmidhi calls it fair and sound.
+        applies: |
+          These are two narrators' reports. A note keeps them apart and records the difference without calling either false.
+      - type: gloss
+        term: paraphrase
+      - type: gloss
+        term: comment
+      - type: gloss
+        term: note
+      - type: text
+        text: |
+          A tracing note gives collection, number, narrator and where you read it, then a paraphrase, then a label before any comment. Quotation marks go only round words you copied exactly, with their source. Your summary is never a quotation. Write the date you read an online page. If two versions differ, give each its own line and do not blend them into one smoother sentence.
+      - type: example
+        title: A worked example
+        setup: "Hana annotates al-Tirmidhi 1926."
+        moves:
+          - { label: Reference, text: "Jami al-Tirmidhi 1926, Abu Hurayrah, read in an open dataset, with date." }
+          - { label: Paraphrase, text: "Good will is owed to Allah, His Book, the Muslims' leaders and people." }
+          - { label: Comment, text: "I notice His Messenger is not named here; I do not know why." }
+
+  - id: try
+    title: Label each sentence
+    minutes: 4
+    blocks:
+      - type: sort
+        id: label
+        evidence: guided
+        prompt: "Label each sentence from Bilal's notes on Muslim 55."
+        categories:
+          - { id: ref, label: Reference or limit }
+          - { id: para, label: Paraphrase }
+          - { id: com, label: Comment }
+        items:
+          - { id: where, text: "Sahih Muslim 55, Tamim al-Dari.", category: ref, feedback: "It tells a reader where to look." }
+          - { id: list, text: "Religion is sincere good will, owed to Allah and others listed.", category: para, feedback: "His own words for what the report says." }
+          - { id: wonder, text: "I wonder why leaders and people are both named.", category: com, feedback: "His own question." }
+          - { id: limit, text: "I have not read any scholar's explanation.", category: ref, feedback: "It states what was not checked." }
+          - { id: mine, text: "In my view this list asks much of a person.", category: com, feedback: "A view, marked as his." }
+        hint: "Ask whether the words locate, restate or respond."
+
+  - id: repair
+    title: A summary is not a quotation
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is tempting to put your own short version inside quotation marks, because it looks exact. A reader would then believe those are the source's words. Drop the marks, say that the report "says that", and keep your comment after a label such as My comment.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An AI assistant gives Yusuf a tidy sentence in quotation marks, with a reference. What should his note do?"
+        options:
+          - { id: open, text: "Open the reference and paraphrase what he himself finds there.", correct: true, feedback: "Yes. The assistant's line is only a lead until he has read the source." }
+          - { id: keep, text: "Keep the quoted sentence, since the reference beside it vouches for it.", feedback: "A reference beside a sentence does not show that the sentence is there." }
+          - { id: cite, text: "Cite the assistant as the narrator of the report in his table.", feedback: "An assistant is not a narrator or a source for a report." }
+        reason:
+          prompt: Why is that needed?
+          options:
+            - { id: check, text: "Only the opened source can show what it says.", correct: true, feedback: "Yes. His note must rest on what he read." }
+            - { id: marks, text: "Quotation marks are never used in any kind of study.", feedback: "They are used for words copied exactly, with their source." }
+            - { id: ban, text: "Using an assistant at all makes the whole dossier worthless.", feedback: "Honest use is possible if it is said and checked." }
+        unsure: "What has Yusuf himself seen?"
+        hint: "Think about what has and has not been opened."
+        retry:
+          prompt: "Another one. A friend's note says a report is in a book but names no page or number. What fits?"
+          options:
+            - { id: mark, text: "Record it as not yet traced and look for the number.", correct: true, feedback: "Yes. It keeps the lead without claiming to have checked it." }
+            - { id: copy, text: "Copy the book name into the table as a finished reference.", feedback: "A finished reference needs what he actually opened." }
+            - { id: bin, text: "Delete it, because a missing number shows that it is false.", feedback: "A missing number shows only that the note is incomplete." }
+
+recall:
+  - { id: hd-g12.u8.l30.r1, q: "What three things should a note keep apart?", a: "Quotation, paraphrase and comment." }
+  - { id: hd-g12.u8.l30.r2, q: "How do al-Tirmidhi 1926 and Muslim 55 differ in the recipients listed?", a: "The version in al-Tirmidhi 1926, from Abu Hurayrah, does not mention His Messenger; Muslim 55, from Tamim al-Dari, does." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a tracing note for one of the two reports in four short lines: reference with narrator and where you read it; paraphrase; a line beginning My comment; a line beginning Not checked. Then check that no summary of yours sits inside quotation marks.

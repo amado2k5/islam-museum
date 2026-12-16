@@ -1,0 +1,137 @@
+id: hd-g12.u7.l27
+unit: hd-g12.u7
+number: 27
+slug: a-report-used-against-someone
+title: A report used against someone
+question: How can a report be used unfairly against a person?
+outcome:
+  id: hd-g12.u7.o3
+  can: spot a report being used unfairly against a person and say how to repair it
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: misuse, term: misuse, plain: "using something in a way that does harm or says more than it does" }
+  - { id: suspicion, term: suspicion, plain: "believing something bad about someone without knowing it" }
+  - { id: repair, term: repair, plain: "putting right what was said, to the people who heard it" }
+sources: ["q:49:12", "h:muslim-55"]
+
+steps:
+  - id: open
+    title: A message to the group
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A project group waits for Bilal's part, which is late. Hana writes to the whole group that religion is sincere good will, so anyone with sincerity would have sent it by now. Nobody has asked Bilal what happened.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the main problem with the message?
+        options:
+          - { id: verdict, text: "It uses a report to pass judgement on what is inside Bilal.", correct: true, feedback: "Yes. A late file does not show what he intends, and the report was not about deadlines." }
+          - { id: number, text: "It gives no number, so with a number it would be a fair message.", feedback: "A number would help a reader check, but the charge against Bilal would stay." }
+          - { id: group, text: "It was sent to a study group, which is the wrong place for religion.", feedback: "Religion can be spoken of there. Look at what the message does to Bilal." }
+        unsure: "What does the group actually know about Bilal?"
+        hint: "Ask what has been seen and what has been assumed."
+
+  - id: read
+    title: Read the report and the verse
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:muslim-55"
+        teach_heading: The report
+        teach: |
+          A report in Sahih Muslim (number 55), narrated by Tamim al-Dari, says that religion is sincere good will. Asked to whom, Prophet Muhammad answered: to Allah, His Book, His Messenger, the leaders of the Muslims and their people in general.
+        applies: |
+          People in general includes Bilal. That is this lesson's step: good will toward him would mean asking before judging.
+      - type: source
+        ref: "q:49:12"
+        teach_heading: The verse
+        teach: |
+          This verse tells believers to shun much suspicion, since some suspicion is a crime, and not to spy or speak ill of one another behind their backs. It compares that backbiting to something repellent and calls them to keep their duty to Allah.
+        applies: |
+          The verse does not mention group messages. The lesson applies it to assuming the worst about a member who is not there to answer.
+      - type: gloss
+        term: misuse
+      - type: gloss
+        term: suspicion
+      - type: gloss
+        term: repair
+      - type: text
+        text: |
+          Misuse often has three signs: the report is aimed at one named person, it claims to know their heart, and it says more than the report says. A fair use leaves room for facts you do not yet have.
+      - type: example
+        title: A worked example
+        setup: "Imran tells a friend that someone who skipped a meeting cannot love for others what he loves for himself."
+        moves:
+          - { label: Aimed at, text: "One named person, who is absent." }
+          - { label: Claims, text: "To know what that person loves." }
+          - { label: Repair, text: "Withdraw it to the same friend and ask the person what happened." }
+
+  - id: try
+    title: Find the fair sentence
+    minutes: 4
+    blocks:
+      - type: sort
+        id: fair
+        evidence: guided
+        prompt: "Sort what Hana might write next."
+        categories:
+          - { id: fair, label: Fair }
+          - { id: unfair, label: Unfair }
+        items:
+          - { id: ask, text: "Bilal, is everything all right? We still need your part.", category: fair, feedback: "It states a need and asks, without judging." }
+          - { id: heart, text: "Someone who cared about us would not need to be asked.", category: unfair, feedback: "It judges his care, which nobody can see." }
+          - { id: own, text: "I wrote a harsh line about you before asking. I take it back.", category: fair, feedback: "It names the error and corrects it." }
+          - { id: more, text: "The report says a late worker has no good will.", category: unfair, feedback: "The report says nothing about late work." }
+        hint: "Ask what each sentence claims to know."
+
+  - id: repair
+    title: Put it right
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          If you have misused a report, repair it where the harm was done. Say what you claimed, say that the report does not say it, and apologise to the person. Do not demand that they accept at once.
+      - type: safety
+        title: If it is aimed at you
+        text: |
+          If religious words are used to shame, control or frighten you or someone else, you do not have to answer alone. Talk to a trusted adult or a qualified person. If anyone is in danger, seek help at once.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "At a shared flat, one person leaves dishes. Another pins up a note: \"Those who love for others what they love for themselves wash up.\" What is the best repair?"
+        options:
+          - { id: talk, text: "Take the note down and ask the flatmates to agree a washing plan.", correct: true, feedback: "Yes. It removes the hidden charge and deals with the real problem openly." }
+          - { id: ref, text: "Add the collection and number under it so that nobody can argue.", feedback: "A reference does not make the charge fair. It may make it feel heavier." }
+          - { id: reply, text: "Pin up a second report underneath that the writer has not lived up to.", feedback: "This repeats the misuse in the other direction." }
+        reason:
+          prompt: Why is the note unfair as it stands?
+          options:
+            - { id: aim, text: "It hints that one person's faith or love is lacking.", correct: true, feedback: "Yes. Everyone knows who is meant, and dishes do not show that." }
+            - { id: dish, text: "No report may ever be applied to jobs around a home.", feedback: "A person may apply a teaching to a home. The problem is turning it into a charge." }
+            - { id: short, text: "It is too short to be understood by the other flatmates.", feedback: "They will understand it. That is why it stings." }
+        unsure: "Who will read the note as being about them?"
+        hint: "Ask what the note says about a person without saying it."
+        retry:
+          prompt: "Another one. A player tells a teammate who missed a shot, \"No sincere person plays like that.\" What fits?"
+          options:
+            - { id: back, text: "Take it back to them: a missed shot shows nothing about sincerity.", correct: true, feedback: "Yes. It names the error and removes the charge." }
+            - { id: soft, text: "Say it again more gently, in private, after the game has ended.", feedback: "A gentler tone leaves the unfair claim in place." }
+            - { id: proof, text: "Wait to see the next game, which will show whether they are sincere.", feedback: "No game can show that." }
+
+recall:
+  - { id: hd-g12.u7.l27.r1, q: "What three signs can show that a report is being misused against someone?", a: "It is aimed at a named person, it claims to know their heart, and it says more than the report says." }
+  - { id: hd-g12.u7.l27.r2, q: "According to Sahih Muslim 55, narrated by Tamim al-Dari, to whom is sincere good will owed?", a: "To Allah, His Book, His Messenger, the leaders of the Muslims and their people in general." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a short message that turns a report against a made-up person. Underline the words that judge the person. Then write a repair in three sentences: what was claimed, what the report does not say, and an apology. Finish with one question you would ask the person before saying anything more.

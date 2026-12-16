@@ -1,0 +1,225 @@
+id: hd-g12.u7
+number: 7
+slug: unit-7
+title: Living with a report
+question: What does a teaching ask of you?
+intro: |
+  Shared notes, a failed test, a late piece of group work, a saying with no address. In this unit you move from a report to a situation while keeping your own step visible, decide when to hold a report back, repair unfair use, and say honestly when you could not trace something.
+lessons: [hd-g12.u7.l25, hd-g12.u7.l26, hd-g12.u7.l27, hd-g12.u7.l28]
+likely_error: "Thinking that a report settles any case it seems to mention."
+repair: "A report gives a teaching. Moving from it to a case is your step: name it, give your reason and leave room for others to weigh it."
+summary_points:
+  - "Keep teaching, case and your own step on separate lines."
+  - "Before citing, ask whom it is for, whether it helps now and whether its grading is stated."
+  - "A report is misused when it judges a person's heart or says more than it says."
+  - "Not traced means not found where you looked. It is not proof either way."
+key_visual: hd-g12-u7-three-lines
+handout:
+  title: Before I quote
+  task: |
+    Make a card with four questions. What does the report say, and where is it? What are the facts? What is my own step? Would quoting it now help or wound? Add a fifth line for a saying you could not trace: where you looked and what you did not check.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g12.u7.inv
+  title: The kitchen rota
+  minutes: 30
+  brief: "A fictional shared kitchen has a quarrel and a quotation on the wall. Work out what the report says, what has happened and what a fair next step could be."
+  steps:
+    - id: scene
+      title: Read the notes
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            Four adult students share a kitchen. Omar has missed his cleaning turn twice. On the wall, Zara has written that none of you truly has faith until they love for their brother what they love for themselves, and under it: "So Omar, what does that make you?" Nobody has asked Omar why he missed his turns.
+        - type: sort
+          id: kitchen
+          evidence: guided
+          prompt: "Sort these into what the report says, what is known and what is assumed."
+          categories:
+            - { id: report, label: The report says }
+            - { id: known, label: Known }
+            - { id: assumed, label: Assumed }
+          items:
+            - { id: love, text: "Faith is tied to loving for one's brother what one loves for oneself.", category: report, feedback: "This restates al-Bukhari 13." }
+            - { id: missed, text: "Omar missed two cleaning turns.", category: known, feedback: "The notes state this." }
+            - { id: care, text: "Omar does not care about the others.", category: assumed, feedback: "Nobody has asked him." }
+            - { id: rota, text: "The report gives a rule about cleaning turns.", category: assumed, feedback: "It gives none. Someone has put one there." }
+          hint: "Ask where each sentence could be checked."
+    - id: reports
+      title: Read two reports
+      minutes: 9
+      blocks:
+        - type: source
+          ref: "h:bukhari-13"
+          teach: |
+            A report in Sahih al-Bukhari (number 13), narrated by Anas ibn Malik, says that none of you truly has faith until they love for their brother what they love for themselves.
+        - type: source
+          ref: "h:muslim-47"
+          teach: |
+            A report in Sahih Muslim (number 47), narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should say what is good or else be silent, should treat the neighbour well and should be generous to a guest.
+        - type: choice
+          id: which
+          evidence: guided
+          prompt: Which use of these reports is fair here?
+          options:
+            - { id: self, text: "Zara asks herself whether her wall note was a good thing to say.", correct: true, feedback: "Yes. The second report speaks of her own speech, so she can weigh her note by it." }
+            - { id: omar, text: "Zara uses the first report to show the others what Omar's faith is.", feedback: "A missed turn shows nothing about that." }
+            - { id: rule, text: "The group reads the second as a rule that guests must never clean.", feedback: "The report gives no rule about who cleans." }
+          unsure: "Whose conduct can each person honestly judge?"
+          hint: "Ask who would be examining whom."
+    - id: write
+      title: Write the repair
+      minutes: 14
+      blocks:
+        - type: teachback
+          id: repair-plan
+          prompt: "Write a three-line note for Zara: what the report says, what the facts are and her own step. Then write what she could say to Omar."
+          model: |
+            Report: al-Bukhari 13 (Anas) ties faith to loving for one's brother what one loves for oneself. Facts: two turns were missed; the reason is unknown. My step: I will remove the line under the report and ask. To Omar: I was wrong to write that about you. Is something making your turn hard, and shall we change the rota?
+          criteria:
+            - "The report is restated without quotation marks and with its reference."
+            - "No sentence claims to know what Omar feels or believes."
+            - "The step is marked as Zara's own."
+  product: "A three-line note and a short message of repair."
+  self_check:
+    - "I kept the report, the facts and the step apart."
+    - "I did not add anything to what the report says."
+    - "I asked before I judged."
+  paper: "Copy the notes onto slips, sort them into report, known and assumed, then write the note and the message on one sheet."
+checks:
+  a:
+    id: hd-g12.u7.ca
+    title: Check A
+    items:
+      - id: hd-g12.u7.ca.1
+        goal: hd-g12.u7.o2
+        kind: recall
+        rationale: "Recall of al-Bukhari 6018, from lesson 26."
+        type: choice
+        prompt: "Which thing does al-Bukhari 6018, narrated by Abu Hurayrah, ask of a believer's speech?"
+        options:
+          - { id: good, text: "To say what is good, or else to stay silent.", correct: true, feedback: "Yes. This is one of its three parts." }
+          - { id: often, text: "To remind others of reports as often as one can.", feedback: "The report gives no such instruction." }
+          - { id: truth, text: "To say every true thing, however it may land.", feedback: "The report speaks of saying good, or staying silent." }
+        unsure: "It gives two choices about speaking."
+        hint: "Ask which option leaves room for not speaking."
+      - id: hd-g12.u7.ca.2
+        goal: hd-g12.u7.o4
+        kind: meaning
+        rationale: "Meaning of untraced, from lesson 28."
+        type: choice
+        prompt: "What does it mean to call a saying untraced?"
+        options:
+          - { id: here, text: "It was not found where you searched.", correct: true, feedback: "Yes. The statement is about your search." }
+          - { id: false, text: "It has been shown that nobody ever said it.", feedback: "That is a much bigger claim than a search can carry." }
+          - { id: weak, text: "A scholar has judged its chain to be weak.", feedback: "A grading needs a report with a chain to grade, and a named person." }
+        unsure: "Is it a statement about the saying or about your search?"
+        hint: "Ask who did something in each option."
+      - id: hd-g12.u7.ca.3
+        goal: hd-g12.u7.o3
+        kind: source
+        show: "q:49:12"
+        rationale: "Reading 49:12 for what it says, from lesson 27."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: shun, text: "Shun much suspicion; do not spy or backbite.", correct: true, feedback: "Yes. These are among its commands." }
+          - { id: all, text: "All suspicion is a crime, whatever it is about.", feedback: "The verse says some suspicion is a crime." }
+          - { id: face, text: "Never tell a person to their face of any fault.", feedback: "The verse speaks of backbiting, not of speaking to the person." }
+        unsure: "Look at how much suspicion the verse calls a crime."
+        hint: "Check each option against the words much, some and backbite."
+      - id: hd-g12.u7.ca.4
+        goal: hd-g12.u7.o1
+        kind: apply
+        rationale: "Keeping teaching, case and step apart, from lesson 25."
+        type: sort
+        prompt: "Hana thinks about a new pupil who eats alone, using al-Bukhari 13. Sort her sentences."
+        categories:
+          - { id: teach, label: Teaching }
+          - { id: facts, label: Case }
+          - { id: step, label: Her step }
+        items:
+          - { id: love, text: "One loves for one's brother what one loves for oneself.", category: teach, feedback: "This restates the report." }
+          - { id: alone, text: "The new pupil has eaten alone this week.", category: facts, feedback: "This is what she has seen." }
+          - { id: ask, text: "I will ask whether she would like to join us.", category: step, feedback: "This is her own choice." }
+        hint: "Ask whether each sentence is read, seen or decided."
+      - id: hd-g12.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a report taken to settle any case it seems to mention."
+        type: choice
+        prompt: "Two cousins argue over who gets a bigger room. One says al-Bukhari 13 settles it, so the other must give way. What is fair?"
+        options:
+          - { id: both, text: "It asks each to think of the other; they must still decide.", correct: true, feedback: "Yes. The report bears on how they treat each other, but it names no rooms and speaks to both." }
+          - { id: first, text: "It does settle it, in favour of the one who quoted it first.", feedback: "Quoting it first gives no claim. It speaks to each of them." }
+          - { id: none, text: "It has no bearing at all, because rooms are never mentioned.", feedback: "A teaching can bear on a case it does not name. It just does not decide it alone." }
+        unsure: "To whom does the report speak?"
+        hint: "Try reading the report from the other cousin's side."
+  b:
+    id: hd-g12.u7.cb
+    title: Check B
+    items:
+      - id: hd-g12.u7.cb.1
+        goal: hd-g12.u7.o3
+        kind: recall
+        rationale: "Recall of Muslim 55, from lesson 27."
+        type: choice
+        prompt: "In Muslim 55, narrated by Tamim al-Dari, what is religion said to be?"
+        options:
+          - { id: will, text: "Sincere good will.", correct: true, feedback: "Yes. The report then says to whom." }
+          - { id: speech, text: "Speaking well or staying silent.", feedback: "That belongs to other reports you met." }
+          - { id: leave, text: "Leaving what is not your concern.", feedback: "That is the teaching of al-Tirmidhi 2317." }
+        unsure: "The answer is followed by a list of those it is owed to."
+        hint: "Ask which report names recipients."
+      - id: hd-g12.u7.cb.2
+        goal: hd-g12.u7.o1
+        kind: meaning
+        rationale: "Meaning of your step, from lesson 25."
+        type: choice
+        prompt: "In moving from a report to a situation, what is your step?"
+        options:
+          - { id: mine, text: "The choice you make to connect the teaching to the case.", correct: true, feedback: "Yes. It is yours and can be weighed by others." }
+          - { id: text, text: "The part of the report that gives its practical command.", feedback: "That belongs to the teaching, not to you." }
+          - { id: facts, text: "The list of what has happened in the situation so far.", feedback: "That is the case." }
+        unsure: "Which part did you decide?"
+        hint: "Ask who is responsible for each."
+      - id: hd-g12.u7.cb.3
+        goal: hd-g12.u7.o2
+        kind: source
+        show: "h:tirmidhi-2317"
+        rationale: "Reading al-Tirmidhi 2317 with its remark, from lesson 26."
+        type: choice
+        prompt: "Which sentence cites this report fairly to a friend who asked about it?"
+        options:
+          - { id: keep, text: "Leave what is not your concern; al-Tirmidhi calls this report unusual.", correct: true, feedback: "Yes. It gives the teaching and keeps the collector's remark as his." }
+          - { id: sure, text: "It orders you to stay out of other people's lives, and nobody at all doubts that.", feedback: "It adds an order and removes the dispute." }
+          - { id: false, text: "It is unusual, which means al-Tirmidhi says it should not be repeated.", feedback: "His remark is about the route he knows it by, not a ban." }
+        unsure: "What does the report say, and what does its collector say about it?"
+        hint: "Check for anything added or left out."
+      - id: hd-g12.u7.cb.4
+        goal: hd-g12.u7.o4
+        kind: apply
+        rationale: "Reporting a failed search, from lesson 28."
+        type: choice
+        prompt: "Imran searched one dataset for a saying and found nothing. A friend asks if it is genuine. What can he say?"
+        options:
+          - { id: not, text: "I did not find it there; I have not checked further.", correct: true, feedback: "Yes. It is exactly as far as his work went." }
+          - { id: no, text: "No, because a real saying would have come up at once.", feedback: "Searches miss wordings and do not cover everything." }
+          - { id: yes, text: "Yes, since nothing I saw there says that it is false.", feedback: "Silence in a dataset does not confirm a saying." }
+        unsure: "What did his search cover?"
+        hint: "Look for the answer that stops where his search stopped."
+      - id: hd-g12.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the likely error, in a new setting."
+        type: choice
+        prompt: "A club member says a report about guests proves the club must serve food at every meeting. What is the best reply?"
+        options:
+          - { id: step, text: "The report asks for generosity; food at every meeting is your proposal.", correct: true, feedback: "Yes. It accepts the teaching and marks the step as a proposal to be discussed." }
+          - { id: agree, text: "If the report mentions guests, then it decides what every club must serve.", feedback: "Mentioning guests does not settle what a club must do." }
+          - { id: drop, text: "The report is about homes, so a club may ignore it when guests arrive.", feedback: "The description names no home. Dropping the teaching says too much as well." }
+        unsure: "Which words are the report's, and which are the member's?"
+        hint: "Separate the teaching from the plan."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

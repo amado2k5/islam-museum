@@ -1,0 +1,130 @@
+id: hd-g12.u5.l17
+unit: hd-g12.u5
+number: 17
+slug: two-names-two-labels
+title: One report, two labels
+question: What do two scholars say about one report?
+outcome:
+  id: hd-g12.u5.o17
+  can: set two named gradings of one report side by side without merging or choosing between them
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: grading, term: grading, plain: "a named scholar's short label for a report, such as sound or weak" }
+  - { id: dataset, term: open dataset, plain: "a collection of texts published online; not a printed scholarly edition" }
+sources: ["h:tirmidhi-2317"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Salma is preparing notes on one report. In the open dataset she sees more than one name beside it, and the labels do not match. Her draft line says, "Scholars are not sure, so nothing can be said."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should her notes say instead?
+        options:
+          - { id: names, text: "Who gave which label, and where she read it.", correct: true, feedback: "Good first thought. Names and labels are something a reader can check." }
+          - { id: most, text: "The label that the larger number of names gave.", feedback: "Counting names hides the others, and a count is not a judgement she can make. Look at what each name said." }
+          - { id: none, text: "Nothing about labels, since they do not agree.", feedback: "Leaving them out hides something real that a reader needs to know." }
+        unsure: "If a friend asked, \"Who says that?\", what would Salma need on the page?"
+        hint: "Ask what a reader would need in order to check her line."
+
+  - id: read
+    title: Read the report and its labels
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:tirmidhi-2317"
+        teach_heading: What the report and its collector say
+        teach: |
+          A report in Jami al-Tirmidhi (number 2317), narrated by Abu Hurayrah, says that part of the excellence of a person's Islam is leaving what does not concern them. Al-Tirmidhi calls it unusual: he knows it from Abu Salamah from Abu Hurayrah only through this one route.
+        applies: |
+          Gradings as recorded in the open dataset: Ahmad Shakir and al-Albani call it sound, Bashar Awwad Maruf fair, and Zubayr Ali Zai weak. The lesson reports these. It does not judge between them, and neither should you.
+      - type: gloss
+        term: grading
+      - type: gloss
+        term: dataset
+      - type: text
+        text: |
+          A grading belongs to the person who gave it. Write the name, then the label, then where you read it. Put two side by side in the same kind of sentence, with no word such as *even* or *only* that pushes one down.
+
+          A disagreement does not mean that nobody knows anything. Here we know exactly who said what.
+      - type: figure
+        asset: hd-g12-u5-two-labels
+      - type: example
+        title: A worked example
+        setup: "Karim, a fictional student, writes two of the labels side by side."
+        moves:
+          - { label: First, text: "Al-Albani calls Tirmidhi 2317 sound, as recorded in the open dataset." }
+          - { label: Second, text: "Zubayr Ali Zai calls it weak, as recorded in the same dataset." }
+          - { label: Limit, text: "I have not read either scholar's own book, and other names are listed too." }
+
+  - id: try
+    title: Sort the sentences
+    minutes: 4
+    blocks:
+      - type: sort
+        id: fair-sort
+        evidence: guided
+        prompt: "Which sentences about Tirmidhi 2317 report the disagreement fairly?"
+        categories:
+          - { id: fair, label: Reports it }
+          - { id: unfair, label: Changes it }
+        items:
+          - { id: albani, text: "Al-Albani calls it sound, as recorded in the dataset.", category: fair, feedback: "Name, label and place are all there." }
+          - { id: maruf, text: "Bashar Awwad Maruf calls it fair, as recorded in the dataset.", category: fair, feedback: "His label is kept as his, and it is not turned into sound." }
+          - { id: all, text: "The report is sound, although one person disputes it.", category: unfair, feedback: "This states a grading in the writer's own voice and shrinks the other view. It also drops the label fair." }
+          - { id: weak, text: "Scholars have shown that the report is weak.", category: unfair, feedback: "One named scholar in this list calls it weak. That is not the same as scholars showing it." }
+          - { id: route, text: "Al-Tirmidhi says he knows it through only one route from Abu Salamah.", category: fair, feedback: "This keeps the collector's remark as his remark." }
+        hint: "Ask whose mouth each judgement is in."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "Two against one, so I will write sound." That makes you the judge. You can write that two named scholars call it sound, one fair and one weak, and stop there.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Noor gives a talk and has time for two of the labels. Which line is fair?"
+        options:
+          - { id: both, text: "In the open dataset al-Albani calls 2317 sound and Zubayr Ali Zai calls it weak; others are listed too.", correct: true, feedback: "Yes. Both are named, the place is given, and she says the list is longer." }
+          - { id: lean, text: "In the open dataset al-Albani, a scholar, calls 2317 sound, though a person named Zubayr Ali Zai disagrees.", feedback: "One is introduced as a scholar and the other merely as a person. The wording pushes the listener." }
+          - { id: mix, text: "In the open dataset the scholars call 2317 something between sound and weak, so it is probably about fair.", feedback: "Nobody gave an average. This invents a new grading." }
+          - { id: one, text: "In the open dataset al-Albani calls 2317 sound, which settles the question for everyone who reads it.", feedback: "One grading is real, but it does not remove the others." }
+        reason:
+          prompt: Why name both people?
+          options:
+            - { id: check, text: "A listener can see that the views differ and who holds each.", correct: true, feedback: "Yes. That is what lets someone check and ask." }
+            - { id: tie, text: "Naming two shows that both of the labels are equally strong ones.", feedback: "Naming two shows that they exist. It does not weigh them." }
+            - { id: long, text: "A longer line sounds more careful and more learned.", feedback: "Length is not the point. The names and labels are." }
+        unsure: "Which line lets a listener find out what each person actually said?"
+        hint: "Check each line for names, labels and fairness of wording."
+        retry:
+          prompt: "Another one. Farah writes a note for a study group. Which line is fair?"
+          options:
+            - { id: fair, text: "Ahmad Shakir calls 2317 sound and Zubayr Ali Zai weak, as recorded in the open dataset.", correct: true, feedback: "Yes. Two names, two labels and the place read." }
+            - { id: vote, text: "Most scholars accept 2317, so the one weak grading can safely be left out of this short note.", feedback: "The note would hide a named view. A short list of names is also not most scholars." }
+            - { id: self, text: "Having looked at both, I find 2317 sound, although Zubayr Ali Zai said otherwise.", feedback: "Farah has become the judge. Her task is to report who said what." }
+
+recall:
+  - { id: hd-g12.u5.l17.r1, q: "What three things go with a grading in your notes?", a: "The name of the person who gave it, the label, and where you read it." }
+  - { id: hd-g12.u5.l17.r2, q: "Which labels does the open dataset record for Tirmidhi 2317?", a: "Ahmad Shakir and al-Albani call it sound, Bashar Awwad Maruf fair, and Zubayr Ali Zai weak." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed with the names al-Albani and Zubayr Ali Zai. Under each write the label for Tirmidhi 2317, sound or weak, and "as recorded in the open dataset". Then write one sentence that holds both and chooses neither.

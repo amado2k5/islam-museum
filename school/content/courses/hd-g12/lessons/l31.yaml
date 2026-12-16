@@ -1,0 +1,132 @@
+id: hd-g12.u8.l31
+unit: hd-g12.u8
+number: 31
+slug: a-three-minute-talk
+title: A three-minute talk
+question: How do you give a short talk about your report?
+outcome:
+  id: hd-g12.u8.o3
+  can: draft, time and check a three-minute talk about one traced report
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: outline, term: outline, plain: "a short list of the points in the order you will say them" }
+  - { id: rehearse, term: to rehearse, plain: "to practise aloud before the real time" }
+  - { id: signpost, term: signpost, plain: "a phrase that tells listeners whose words or what kind of claim is coming" }
+sources: ["q:33:70-71", "h:bukhari-6018"]
+
+steps:
+  - id: open
+    title: Ninety seconds over
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Nadia has three minutes. She reads her whole essay aloud, fast. At four and a half minutes she is still on her opening, and nobody knows which words are from the report and which are hers.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Nadia change first?
+        options:
+          - { id: pick, text: "Choose a few points and signal whose words are whose.", correct: true, feedback: "Yes. A talk is its own piece, shorter than the essay, with clear signposts." }
+          - { id: fast, text: "Practise speaking faster until the whole essay fits the time.", feedback: "Faster speech is harder to follow, and the sources still blur." }
+          - { id: cut, text: "Drop the reference so that there is more time for her views.", feedback: "Without the reference a listener cannot check anything." }
+        unsure: "What must a listener be able to do after hearing her?"
+        hint: "Think about what listeners can hold and check."
+
+  - id: read
+    title: Read the guidance
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:33:70-71"
+        teach_heading: Straight words
+        teach: |
+          These verses tell believers to guard their duty to Allah and speak words straight to the point. They say that He will set right their works and forgive their sins, and that whoever obeys Allah and His messenger has won a great victory.
+        applies: |
+          The verses do not give rules for talks. This lesson reads straight words as a reason to say plainly what you know and do not know.
+      - type: source
+        ref: "h:bukhari-6018"
+        teach_heading: Good or silent
+        teach: |
+          A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+      - type: gloss
+        term: outline
+      - type: gloss
+        term: rehearse
+      - type: gloss
+        term: signpost
+      - type: text
+        text: |
+          A three-minute talk is often around 350 to 450 words, but your own timing is what counts. Plan four parts: the question, what the report says with its reference, what you did not check, and your own step. Say "The report says", then "My view is". Then rehearse once with a clock.
+      - type: example
+        title: A worked example
+        setup: "Rayan outlines a talk on al-Bukhari 6018."
+        moves:
+          - { label: Question, text: "What can this teach a study group about talking?" }
+          - { label: Report, text: "Number 6018, Abu Hurayrah: say good or stay silent." }
+          - { label: My step, text: "I will pause before I answer someone who is upset." }
+
+  - id: try
+    title: Order the talk
+    minutes: 4
+    blocks:
+      - type: order
+        id: order
+        evidence: guided
+        prompt: "Put the parts of a short talk in a clear order."
+        items:
+          - { id: q, text: "State the question the talk answers." }
+          - { id: r, text: "Give the report with its collection, number and narrator." }
+          - { id: l, text: "Say what you did not check." }
+          - { id: m, text: "Give your own step, marked as yours." }
+        orders:
+          - [q, r, l, m]
+          - [q, r, m, l]
+        why: "A question first lets listeners follow. The source comes before anything built on it."
+        hint: "Ask what a listener needs first in order to follow the rest."
+
+  - id: repair
+    title: Confidence is not certainty
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A confident voice can make a guess sound settled. You can speak clearly and still say "I did not check this". The strongest other view belongs in the talk too: a listener might say the report is about neighbours and guests, not study groups. Answer that fairly, and say that applying it is your step.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "After Tariq's talk someone asks a question he cannot answer. What is the best reply?"
+        options:
+          - { id: admit, text: "Say he does not know, and say how he would find out.", correct: true, feedback: "Yes. It is a straight answer and keeps his claims to what he checked." }
+          - { id: guess, text: "Give a confident answer, since stopping would look weak.", feedback: "A guess dressed as knowledge misleads listeners." }
+          - { id: scold, text: "Say the question is unfair, because the talk was about something else.", feedback: "That dismisses an honest question." }
+        reason:
+          prompt: Why is that the best reply?
+          options:
+            - { id: claim, text: "It claims no more than he has read and checked.", correct: true, feedback: "Yes. That is the standard the whole dossier follows." }
+            - { id: nice, text: "It makes him seem pleasant to everyone who is listening.", feedback: "Being liked is not the test." }
+            - { id: end, text: "It ends the talk early so that nothing else can go wrong.", feedback: "The aim is an honest answer, not escape." }
+        unsure: "What does he actually know about the question?"
+        hint: "Separate what he read from what he would be guessing."
+        retry:
+          prompt: "Another one. During a rehearsal Amina finds she is quoting a line she never opened. What fits?"
+          options:
+            - { id: out, text: "Check it, or take it out of the talk.", correct: true, feedback: "Yes. Only what she checked should stay as a claim." }
+            - { id: soft, text: "Keep it, but say it more softly than the other lines.", feedback: "A soft voice does not tell listeners it is unchecked." }
+            - { id: many, text: "Add two more like it so that it seems well supported.", feedback: "More unchecked lines do not support one." }
+
+recall:
+  - { id: hd-g12.u8.l31.r1, q: "What four parts can a short talk about a report have?", a: "The question, the report with its reference, what was not checked, and your own step." }
+  - { id: hd-g12.u8.l31.r2, q: "What do the verses 33:70-71 tell believers about speech?", a: "To speak words straight to the point." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write your four-part outline on a card. Rehearse aloud once while watching a clock or counting slowly. Note the time, cut one point if you ran over, and underline the two signposts that mark the report's words and your own.

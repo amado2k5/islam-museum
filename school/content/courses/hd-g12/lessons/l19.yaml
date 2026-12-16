@@ -1,0 +1,137 @@
+id: hd-g12.u5.l19
+unit: hd-g12.u5
+number: 19
+slug: meaning-chain-and-source
+title: Three things to keep apart
+question: Can a report's meaning be sound if its chain is debated?
+outcome:
+  id: hd-g12.u5.o19
+  can: keep a report's meaning, its chain and its source apart when speaking about it
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: meaning, term: meaning, plain: "what a report says or teaches" }
+  - { id: source, term: source, plain: "the book or page where you read the report" }
+sources: ["h:tirmidhi-2318", "h:bukhari-6018", "q:17:36"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Nadia likes the idea of leaving alone what is not her concern. She has found different gradings of the chain. "The idea is obviously wise," she says, "so the chain must be fine."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Does a wise idea show that its chain is sound?
+        options:
+          - { id: apart, text: "No. The idea and the chain are separate questions.", correct: true, feedback: "Good first thought. Liking what something says does not tell who passed it on." }
+          - { id: wise, text: "Yes. A false chain could not carry a wise idea.", feedback: "A wise sentence can be said by anyone and passed on by any path." }
+          - { id: drop, text: "No, so the idea must be dropped if the chain is debated.", feedback: "A debated chain does not by itself make the idea unwise. It changes what you may claim about who said it." }
+        unsure: "Could you agree with a saying and still not know who first said it?"
+        hint: "Ask what each question is about."
+
+  - id: read
+    title: Read and separate
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:tirmidhi-2318"
+        teach_heading: The report with a debated chain
+        teach: |
+          Jami al-Tirmidhi 2318, from Ali ibn al-Husayn, who names no Companion, teaches that leaving what does not concern one is part of the excellence of a person's Islam. As recorded in the open dataset, Ahmad Shakir calls it sound because of other supports, al-Albani sound, Bashar Awwad Maruf fair, and Zubayr Ali Zai weak.
+      - type: source
+        ref: "h:bukhari-6018"
+        teach_heading: A different report
+        teach: |
+          Sahih al-Bukhari 6018, narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+        applies: |
+          This is another report with its own chain. Its advice about silence is related in theme, but it does not grade 2318.
+      - type: source
+        ref: "q:17:36"
+        teach: |
+          This verse tells a person not to follow what they have no knowledge of, and says hearing, sight and heart will be asked about it.
+        applies: |
+          The verse does not mention reports. Our step: do not claim to know more about a chain than you do.
+      - type: gloss
+        term: meaning
+      - type: gloss
+        term: source
+      - type: figure
+        asset: hd-g12-u5-two-chains
+      - type: example
+        title: A worked example
+        setup: "Nadia rewrites her line in three parts."
+        moves:
+          - { label: Meaning, text: "It teaches leaving alone what does not concern you." }
+          - { label: Chain, text: "In 2318 no Companion is named, and labels differ." }
+          - { label: Source, text: "Read in the open dataset, Tirmidhi 2318, not a printed edition." }
+
+  - id: try
+    title: Sort the claims
+    minutes: 4
+    blocks:
+      - type: sort
+        id: layer-sort
+        evidence: guided
+        prompt: What is each sentence about?
+        categories:
+          - { id: mean, label: Meaning }
+          - { id: chain, label: Chain }
+          - { id: src, label: Source }
+        items:
+          - { id: m1, text: "It asks people to leave alone what is not their concern.", category: mean, feedback: "This says what the report teaches." }
+          - { id: c1, text: "Ali ibn al-Husayn names no Companion.", category: chain, feedback: "This is about who passed it on." }
+          - { id: s1, text: "I read it in the open dataset.", category: src, feedback: "This says where you read it." }
+          - { id: c2, text: "Zubayr Ali Zai calls it weak.", category: chain, feedback: "A grading speaks to the report's standing, which rests on its passing on." }
+          - { id: s2, text: "It is number 2318 in Jami al-Tirmidhi.", category: src, feedback: "This locates it." }
+        hint: "Ask whether the sentence tells what is said, who passed it on, or where to find it."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "Another report says something similar, so this one is proven." A similar idea shows that the theme appears elsewhere. Whether one report supports another's chain is a skilled question for scholars. Keep the two reports apart and name each.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Karim wants to mention 2318 in a talk about minding one's own business. Which sentence keeps the three apart?"
+        options:
+          - { id: three, text: "\"Its advice is to leave what is not yours; the chain is debated; I read Tirmidhi 2318 online.\"", correct: true, feedback: "Yes. Meaning, chain and source each get their own part." }
+          - { id: proof, text: "\"Because the advice is clearly right, Prophet Muhammad certainly said these words, in Tirmidhi 2318.\"", feedback: "Agreeing with the advice does not show who said it." }
+          - { id: reject, text: "\"The chain is debated, so the advice in Tirmidhi 2318 is wrong and should not be followed.\"", feedback: "A debate about the chain is not a verdict on the advice." }
+          - { id: borrow, text: "\"Bukhari 6018 also advises silence, so Tirmidhi 2318 is just as sound as that report.\"", feedback: "A shared theme does not pass one report's standing to another." }
+        reason:
+          prompt: Why does the chain need its own sentence?
+          options:
+            - { id: own, text: "A listener can agree with the advice and still ask who passed it on.", correct: true, feedback: "Yes. They are different questions." }
+            - { id: more, text: "A chain always matters far more than anything that a report actually says.", feedback: "The lesson does not rank them. It keeps them apart." }
+            - { id: skip, text: "It lets the speaker leave the meaning out of the talk.", feedback: "The meaning still belongs in the talk." }
+        unsure: "Find the sentence where one question is not used to answer another."
+        hint: "Watch for the words so and therefore."
+        retry:
+          prompt: "Another one. Noor finds the advice of Bukhari 6018 helpful and asks what she may say about 2318. Which is careful?"
+          options:
+            - { id: theme, text: "\"Both touch on restraint, but 2318 has its own chain and its own gradings.\"", correct: true, feedback: "Yes. It notices the link and keeps the standing separate." }
+            - { id: join, text: "\"The two together make one report with a firm chain from Abu Hurayrah.\"", feedback: "Two reports cannot be joined into one chain by a reader." }
+            - { id: none, text: "\"They have nothing at all in common, since their chains are not the same ones.\"", feedback: "Different chains do not stop two reports from touching one theme." }
+
+recall:
+  - { id: hd-g12.u5.l19.r1, q: "Which three things does this lesson keep apart?", a: "The meaning, the chain and the source." }
+  - { id: hd-g12.u5.l19.r2, q: "Why does Bukhari 6018 not grade Tirmidhi 2318?", a: "It is a different report with its own chain. A related theme does not settle the other chain." }
+
+paper:
+  title: Without a screen
+  text: |
+    Divide a page into three: meaning, chain, source. Fill it for Tirmidhi 2318 from memory, then check it against the lesson. Add no label of your own.

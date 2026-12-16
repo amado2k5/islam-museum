@@ -1,0 +1,135 @@
+id: hd-g12.u1.l1
+unit: hd-g12.u1
+number: 1
+slug: the-parts-of-a-reference
+title: The parts of a reference
+question: What does a hadith reference tell you?
+outcome:
+  id: hd-g12.u1.o1
+  can: take a report reference apart into collection, book, number and narrator, and say what each part tells a reader
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: reference, term: reference, plain: "the short line that lets a reader find the text you mean" }
+  - { id: collection, term: collection, plain: "a book in which a scholar gathered reports" }
+  - { id: narrator, term: narrator, plain: "a person named as passing a report on" }
+sources: ["h:bukhari-13"]
+
+steps:
+  - id: open
+    title: A number on a card
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Nadia, 18, is preparing a short talk for a study circle. A friend sends her one line: "It is in number 13." The friend adds that it is about loving for others what you love for yourself.
+
+          Nadia wants to read it before she repeats it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the biggest thing missing from the friend's line?
+        options:
+          - { id: which, text: "Which book the number belongs to.", correct: true, feedback: "Yes. Many books number their entries, so a number alone does not say where to look." }
+          - { id: full, text: "The full text of the report, word for word.", feedback: "Having the text would help, but a reference exists so that you can go and read it yourself. What would you open first?" }
+          - { id: opinion, text: "What the friend thinks the report means.", feedback: "An opinion may be useful later. It would not help Nadia find the place." }
+        unsure: "Imagine walking into a library with only that line. What would you ask at the desk?"
+        hint: "Ask what you would need in your hand before a number could help."
+
+  - id: read
+    title: Take it apart
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-13"
+        teach_heading: What this report says
+        teach: |
+          A report in Sahih al-Bukhari, number 13, narrated by Anas ibn Malik, says that none of you truly has faith until they love for their brother what they love for themselves. In the school's record it is also Book 2 (Faith), report 6.
+        applies: |
+          Here the report is our practice example. We are looking at how it is cited. What it asks of a person deserves its own careful study.
+      - type: gloss
+        term: reference
+      - type: gloss
+        term: collection
+      - type: gloss
+        term: narrator
+      - type: text
+        text: |
+          A full reference has parts, and each does a job. The *collection* says which work to open. The *book* is a large section inside that work, here the one on faith. The *number* points to the entry. The *narrator* helps you check that you have reached the right one.
+
+          A reference does not tell you which edition was read, what the report means, or what any scholar has said about its strength.
+      - type: figure
+        asset: hd-g12-u1-parts
+      - type: example
+        title: A worked example
+        setup: "Nadia writes: Sahih al-Bukhari, number 13, narrated by Anas ibn Malik."
+        moves:
+          - { label: Collection, text: "Sahih al-Bukhari tells a reader which work to open." }
+          - { label: Number, text: "13 tells the reader which entry to look for." }
+          - { label: Narrator, text: "Anas ibn Malik lets the reader confirm that the entry matches." }
+
+  - id: try
+    title: Sort the parts
+    minutes: 4
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: "Sort each piece of a note about Sahih al-Bukhari 13."
+        categories:
+          - { id: where, label: Helps find the place }
+          - { id: not, label: Does not help find it }
+        items:
+          - { id: coll, text: "Sahih al-Bukhari", category: where, feedback: "It names the work to open." }
+          - { id: num, text: "Number 13", category: where, feedback: "Inside that work, it points to the entry." }
+          - { id: book, text: "Book 2 (Faith), report 6", category: where, feedback: "A section and a place inside it is another way to the same entry." }
+          - { id: narr, text: "Narrated by Anas ibn Malik", category: where, feedback: "It helps you check that the entry you reached is the right one." }
+          - { id: like, text: "My favourite report about kindness", category: not, feedback: "This is the writer's comment. A reader cannot search a book with it." }
+          - { id: heard, text: "I heard it at a gathering last week", category: not, feedback: "This says how you met it, not where it is written." }
+        after: "A reference is made of the parts a stranger could use."
+        hint: "Ask whether a stranger in another town could use that piece."
+
+  - id: repair
+    title: A number is not a reference
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is easy to think that a number is enough, because numbers feel exact. But the same number can appear in many works and point to quite different texts. Keep the collection with the number, always. When you pass a reference on, add the edition or website you read.
+
+  - id: transfer
+    title: A new note
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Idris finds this note in an old file: \"Narrated by Anas ibn Malik, number 45.\" What should he add first so that a reader can find it?"
+        options:
+          - { id: coll, text: "The name of the collection that number 45 is in.", correct: true, feedback: "Yes. A number and a narrator still leave open which work to take from the shelf." }
+          - { id: prefer, text: "A sentence on why the report matters to him.", feedback: "His view may be worth writing, under his own name. It does not lead anyone to the text." }
+          - { id: longer, text: "A longer form of the narrator's name, with dates.", feedback: "That may help tell people apart, but a narrator can appear in many works. Which work is meant?" }
+        reason:
+          prompt: Why does that part matter so much?
+          options:
+            - { id: own, text: "Each work numbers its entries for itself.", correct: true, feedback: "Yes. So a number only means something inside a named work." }
+            - { id: true, text: "A named work shows that the report is true.", feedback: "Naming a work says where to look. It does not by itself settle anything about strength or meaning." }
+            - { id: style, text: "It makes the note look more scholarly.", feedback: "Looking careful is not the aim. A reader must be able to reach the text." }
+        unsure: "Try to follow the note yourself. Where do you get stuck?"
+        hint: "Picture several books on a table, each with a number 45."
+        retry:
+          prompt: "Another note reads: \"Sahih al-Bukhari, about faith.\" What would help a reader most?"
+          options:
+            - { id: num, text: "The number of the entry and the narrator's name.", correct: true, feedback: "Yes. The work is named already. Now the reader needs the place inside it." }
+            - { id: again, text: "The name of the work written out a second time, in full.", feedback: "The work is already clear. What is still missing is the place inside it." }
+            - { id: praise, text: "A remark that the work is widely known.", feedback: "That does not help anyone reach one entry among many." }
+
+recall:
+  - { id: hd-g12.u1.l1.r1, q: "What are the parts of a reference in this lesson, and what does the collection do?", a: "Collection, book, number and narrator. The collection says which work to open." }
+  - { id: hd-g12.u1.l1.r2, q: "Name one thing a reference does not tell you.", a: "Any one of these: which edition was read, what the report means, or what any scholar has said about its strength." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write on one card: Sahih al-Bukhari, number 13, narrated by Anas ibn Malik. Underline each part in a different way and write beside it what job it does. Then cover the collection name and say aloud why the card no longer works.
