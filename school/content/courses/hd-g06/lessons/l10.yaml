@@ -1,0 +1,145 @@
+id: hd-g06.u3.l10
+unit: hd-g06.u3
+number: 10
+slug: a-verse-beside-a-report
+title: A verse beside a report
+question: How does a verse of the Qur'an name what believers believe in?
+outcome:
+  id: hd-g06.u3.o10
+  can: compare Qur'an 2:285 with the report's list and say what each one names
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: verse, term: verse, plain: "a numbered part of a surah of the Qur'an, also called an ayah" }
+  - { id: scripture, term: scripture, plain: "a holy book. The verse speaks of Allah's scriptures" }
+  - { id: compare, term: compare, plain: "to look for what is the same and what is different" }
+sources: ["q:2:285", "h:muslim-8"]
+
+steps:
+  - id: open
+    title: Two places to look
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A report in Sahih Muslim (number 8) lists six things under iman: Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad. Your friend asks, "Does the Qur'an name what believers believe in too?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect a verse about believers to name?
+        options:
+          - id: some
+            text: At least some of the things that the report names.
+            correct: true
+            feedback: "Good thinking. Now read the verse and find which ones it names."
+          - id: none
+            text: Only things that the report never mentions.
+            feedback: "Read the verse and check. You will find names you already know from the report."
+          - id: copy
+            text: The same six, in the same words and the same order.
+            feedback: "Two texts can speak of the same matter in their own way. Read the verse and count what it names."
+        unsure: "Keep the six in mind as you read. Tick off each one you find."
+        hint: "Both texts speak about belief. Would you expect them to have nothing in common, everything, or something between?"
+
+  - id: read
+    title: Read the verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:2:285"
+        teach_heading: What this verse says
+        teach: |
+          The verse says the messenger believes in what has been sent down to him from his Lord, and so do the believers. Each one believes in Allah, His angels, His scriptures and His messengers. They make no difference between any of His messengers. They say that they hear and obey. They ask their Lord for forgiveness, and say that the journey is to Him.
+        applies: |
+          Muslims understand the messenger here to be Prophet Muhammad. We use this verse to see what it names under belief.
+      - type: gloss
+        term: verse
+      - type: gloss
+        term: scripture
+      - type: gloss
+        term: compare
+      - type: example
+        title: A worked example
+        setup: "Compare one item. The report names angels. Does the verse?"
+        moves:
+          - { label: Find it in the report, text: "\"His angels\" is in the list under iman." }
+          - { label: Find it in the verse, text: "The verse says each one believes in Allah and His angels." }
+          - { label: Record it, text: "Angels: named in both." }
+
+  - id: list
+    title: Set the report beside it
+    minutes: 2
+    blocks:
+      - type: source
+        ref: "h:muslim-8"
+        teach_heading: The report's list
+        teach: |
+          When a visitor asks about iman, Prophet Muhammad names belief in Allah, His angels, His books, His messengers and the Last Day, and belief in the decree, its good and its bad.
+        applies: |
+          Keep this list beside the verse. Check the two one item at a time.
+
+  - id: try
+    title: Compare the lists
+    minutes: 4
+    blocks:
+      - type: sort
+        id: where
+        evidence: guided
+        prompt: Where is each one named as something believed in?
+        categories:
+          - { id: both, label: "In the report and the verse" }
+          - { id: report, label: "In the report's list, not in the verse's list" }
+        items:
+          - { id: s1, text: "Allah.", category: both, feedback: "Both name belief in Allah." }
+          - { id: s2, text: "His books or scriptures.", category: both, feedback: "The report's books and the verse's scriptures match." }
+          - { id: s3, text: "The Last Day.", category: report, feedback: "The verse says the journey is to Allah, but its list does not use the name \"the Last Day\"." }
+          - { id: s4, text: "His messengers.", category: both, feedback: "Both name them. The verse adds that no difference is made between them." }
+          - { id: s5, text: "The decree, its good and its bad.", category: report, feedback: "This verse does not name it. The report does." }
+        after: "The verse's list names four. The report names those four and two more."
+        hint: "Go back to the sentence in the verse that begins with \"Each one\"."
+      - type: figure
+        asset: hd-u3-verse-and-report
+      - type: text
+        text: |
+          A shorter list in one verse does not cancel the other two. It only means that this verse does not name them in its list. A careful reader says what each text says, and no more.
+
+  - id: new
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A classmate writes under the verse: "Qur'an 2:285 lists all six beliefs from the report."
+      - type: choice
+        id: careful
+        evidence: independent
+        prompt: Which correction is the most accurate?
+        options:
+          - id: four
+            text: "The verse's list names Allah, angels, scriptures and messengers. The report names two more."
+            correct: true
+            feedback: "Yes. It says exactly what each text names, and does not add to either."
+          - id: wrong
+            text: "The verse and the report disagree, so only one of the two lists can be used."
+            feedback: "Naming fewer things is not disagreeing. Both can be read together: everything in the verse's list is also in the report's."
+          - id: hidden
+            text: "All six are there, because a verse about belief must include every one of them."
+            feedback: "We cannot put words into a verse because we expect them there. Read what it names."
+        unsure: "Put your finger on each name in the verse. How many of the six do you find?"
+        hint: "Test each of the six against the words of the verse, one at a time."
+        retry:
+          prompt: "Another claim: \"The report in Sahih Muslim number 8 says believers make no difference between messengers.\" What is the careful reply?"
+          options:
+            - { id: verse, text: "\"Those words are in Qur'an 2:285. The report's list names belief in Allah's messengers.\"", correct: true, feedback: "Yes. Each statement is put with the text that says it." }
+            - { id: agree, text: "\"Right. Both texts mention messengers, so both must use those same words.\"", feedback: "Mentioning the same people does not mean using the same words. Check which text says it." }
+            - { id: deny, text: "\"No. Neither text says anything at all about Allah's messengers.\"", feedback: "Both name messengers. The question is which one adds that no difference is made between them." }
+
+recall:
+  - { id: hd-g06.u3.l10.r1, q: "What does Qur'an 2:285 say each believer believes in?", a: "In Allah, His angels, His scriptures and His messengers." }
+  - { id: hd-g06.u3.l10.r2, q: "Which two things in the report's list are not named in the verse's list?", a: "The Last Day, and the decree, its good and its bad." }
+
+paper:
+  title: Two overlapping rings
+  text: |
+    Draw two large rings that overlap. Label one "Report: Sahih Muslim 8" and the other "Verse: Qur'an 2:285". Write what both name in the middle: Allah, angels, books or scriptures, messengers. Write what only the report's list names in its own part: the Last Day, the decree. Under the drawing, write one careful sentence about your picture.

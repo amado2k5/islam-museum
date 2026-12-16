@@ -16,8 +16,8 @@ reports:
     number: "1"
     in_book: "Book 1 (Revelation), report 1"
     narrator: "Umar ibn al-Khattab"
-    about: "Actions are judged by the intentions behind them, and each person receives according to what they intended. The report goes on to an example about what a person migrated for."
-    verified: "Number, narrator and subject checked in the open dataset, 16 Dec 2026. Edition check by a scholar: pending."
+    about: "Actions are judged by the intentions behind them, and each person receives according to what they intended. The report goes on to an example: whoever migrated for something of this world, or to marry, their migration was for that."
+    verified: "Read in full, in Arabic, in the open dataset on 16 Dec 2026: its chain runs from al-Bukhari through al-Humaydi, Sufyan, Yahya ibn Sa'id, Muhammad ibn Ibrahim and Alqamah ibn Waqqas to Umar. Edition check by a scholar: pending."
   - id: bukhari-3
     collection: Sahih al-Bukhari
     number: "3"
@@ -65,6 +65,69 @@ reports:
     number: "8"
     in_book: "Book of Faith, first report (also numbered 8a)"
     narrator: "Umar ibn al-Khattab, reported by his son Abdullah ibn Umar"
-    about: "A stranger asks Prophet Muhammad about islam, iman and ihsan; afterwards Prophet Muhammad tells Umar that the questioner was Jibril, who came to teach them their religion."
+    about: "A stranger asks Prophet Muhammad about islam (the testimony of faith, prayer, zakat, fasting Ramadan, Hajj if able), iman (belief in Allah, His angels, books, messengers, the Day of Judgment and the decree, good and bad), ihsan and the Hour. Afterwards Prophet Muhammad tells Umar it was Jibril, who came to teach them their religion."
     verified: "Read in full, in English, in the open dataset on 16 Dec 2026, where it is the first report of the Book of Faith (Arabic number 8, the dataset's running number 93). The lessons follow this longer report narrated by Umar. Edition check by a scholar: pending."
     open_question: "The museum's own record for Muslim 8 quotes words from a different, shorter report narrated by Abu Hurayrah, beside a summary of this one. The lessons do not use that record's wording. The record itself has been reported to the museum's editors and is not yet corrected."
+  - id: bukhari-10
+    collection: Sahih al-Bukhari
+    number: "10"
+    in_book: "Book 2 (Faith), report 3"
+    narrator: "Abdullah ibn Amr"
+    about: "A Muslim is one from whose tongue and hand other Muslims are safe, and one who migrates is one who leaves what Allah has forbidden."
+    verified: "Read in full, in Arabic and English, in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-50
+    collection: Sahih al-Bukhari
+    number: "50"
+    in_book: "Book 2 (Faith), report 43"
+    narrator: "Abu Hurayrah"
+    about: "Jibril asks Prophet Muhammad about iman, islam, ihsan (to worship Allah as though you see Him, for He sees you) and the Hour. Prophet Muhammad answers that the one asked knows no more about the Hour than the one asking, says it is among five things only Allah knows, speaks of some signs, and afterwards says that the questioner was Jibril, who came to teach the people their religion."
+    verified: "Read in full, in English, in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-54
+    collection: Sahih al-Bukhari
+    number: "54"
+    in_book: "Book 2 (Faith), report 47"
+    narrator: "Umar ibn al-Khattab"
+    about: "Deeds are by intention, and each person has what they intended. Whoever migrated for Allah and His Messenger, their migration was for that; whoever migrated for something of this world, or to marry, their migration was for that."
+    verified: "Read in full, in Arabic, in the open dataset on 16 Dec 2026: its chain runs from al-Bukhari through Abdullah ibn Maslamah, Malik, Yahya ibn Sa'id, Muhammad ibn Ibrahim and Alqamah ibn Waqqas to Umar. Edition check by a scholar: pending."
+  - id: bukhari-107
+    collection: Sahih al-Bukhari
+    number: "107"
+    in_book: "Book 3 (Knowledge), report 49"
+    narrator: "al-Zubayr ibn al-Awwam, reported by his son Abdullah"
+    about: "Al-Zubayr explains why he does not often narrate, although he was close to Prophet Muhammad: he heard him warn that whoever tells lies about him should expect a place in the Fire."
+    verified: "Read in full, in Arabic and English, in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-3461
+    collection: Sahih al-Bukhari
+    number: "3461"
+    in_book: "Book 60 (Prophets), report 128"
+    narrator: "Abdullah ibn Amr"
+    about: "Pass on from me even one verse; it is permitted to relate from the Children of Israel; and whoever deliberately lies about me should expect a place in the Fire."
+    verified: "Read in full, in Arabic and English, in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-6094
+    collection: Sahih al-Bukhari
+    number: "6094"
+    in_book: "Book 78 (Good Manners), report 121"
+    narrator: "Abdullah ibn Masud"
+    about: "Truthfulness leads to goodness and goodness to Paradise, and a person who keeps telling the truth becomes truthful. Lying leads to wrongdoing and wrongdoing to the Fire, and a person who keeps lying is written down with Allah as a liar."
+    verified: "Read in full, in Arabic and English, in the open dataset on 16 Dec 2026. The chain names only Abdullah, understood to be Abdullah ibn Masud: a scholar should confirm it. Edition check: pending."
+  - id: bukhari-6491
+    collection: Sahih al-Bukhari
+    number: "6491"
+    in_book: "Book 81 (Softening the Heart), report 80"
+    narrator: "Ibn Abbas"
+    about: "Prophet Muhammad relates from his Lord that whoever means to do a good deed and does not do it has one full good deed written; if they do it, ten to seven hundred and more; whoever means to do a bad deed and does not do it has one full good deed written; if they do it, one bad deed."
+    verified: "Read in full, in Arabic, in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."
+  - id: muslim-2564
+    collection: Sahih Muslim
+    number: "2564"
+    in_book: "Book of Good Manners and Family Ties"
+    narrator: "Abu Hurayrah"
+    about: "Allah does not look at your appearances or your wealth, but looks at your hearts and your deeds."
+    verified: "The wording with \"hearts and deeds\" was read in Arabic in the open dataset on 16 Dec 2026, where it carries the number 2564.03 (its running number 6543). Edition check by a scholar: pending."
+  - id: muslim-2589
+    collection: Sahih Muslim
+    number: "2589"
+    in_book: "Book of Good Manners and Family Ties"
+    narrator: "Abu Hurayrah"
+    about: "Prophet Muhammad asks what backbiting is, and says it is mentioning your brother in a way he dislikes. Asked what if it is true, he answers that if it is true it is backbiting, and if it is not, it is slander."
+    verified: "Read in full, in Arabic and English, in the open dataset on 16 Dec 2026. Edition check by a scholar: pending."

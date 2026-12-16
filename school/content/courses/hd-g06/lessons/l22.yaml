@@ -1,0 +1,165 @@
+id: hd-g06.u6.l22
+unit: hd-g06.u6
+number: 22
+slug: tongue-and-hand
+title: Words that leave the hand
+question: "Who is kept safe from a Muslim's tongue and hand?"
+outcome:
+  id: hd-g06.u6.o22
+  can: recognise harm done by words or by hands, including on a screen, and choose a way that keeps people safe
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: harm, term: harm, plain: "hurt done to a person, to their things or to their good name" }
+  - { id: apply, term: apply, plain: "to use a teaching on a new case that the words themselves may not name" }
+sources: ["h:bukhari-10", "q:50:18"]
+
+steps:
+  - id: open
+    title: A nickname in the chat
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a class group chat, someone types a mocking nickname for Sami. Laughing faces appear under it. Nobody has said a word aloud. Sami can read all of it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think about typed words like these?
+        options:
+          - id: harm
+            text: They can hurt Sami, just as spoken words can.
+            correct: true
+            feedback: "Yes, they can. Sami reads them, and others do too. Now read what a report says about a Muslim's tongue and hand."
+          - id: spoken
+            text: They matter less, because no voice was used.
+            feedback: "No voice was used, but Sami still reads the words. Ask what reaches him, not how it was sent."
+          - id: joke
+            text: They are only a game if the others are laughing.
+            feedback: "The others may enjoy it. That does not tell you how Sami feels, and his name is the one being mocked."
+        unsure: "Picture Sami opening the chat. What does he see?"
+        hint: "Think about the person the words are about."
+
+  - id: read
+    title: Read the report and the verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-10"
+        teach_heading: What the report says
+        teach: |
+          This report describes a Muslim as one from whose tongue and hand other Muslims are safe. It also says that one who migrates is one who leaves what Allah has forbidden.
+        applies: |
+          The first part names other Muslims. It gives nobody leave to *harm* anyone else.
+      - type: gloss
+        term: harm
+      - type: source
+        ref: "q:50:18"
+        teach_heading: What the verse says
+        teach: |
+          This verse says that a person does not speak a word without a watcher there, ready. It helps us remember that no word is too small to matter.
+      - type: gloss
+        term: apply
+      - type: text
+        text: |
+          The report names the tongue and the hand. It does not mention screens. We *apply* it to typed messages: a hand types them, and they say what a tongue could say.
+      - type: example
+        title: A worked example
+        setup: "A pupil is cross and wants to scribble on a classmate's drawing."
+        moves:
+          - { label: Tongue or hand, text: "The hand. No words are needed to spoil a drawing." }
+          - { label: Is someone harmed, text: "Yes. Their work is damaged." }
+          - { label: A safer way, text: "Put the pen down. Say calmly what made you cross, or ask an adult to help." }
+
+  - id: try
+    title: Choose in the chat
+    minutes: 4
+    blocks:
+      - type: case
+        id: chat
+        evidence: guided
+        prompt: The nickname is on your screen. What do you do?
+        note: You can open every choice and change your mind. Nothing is marked against you.
+        branches:
+          - id: laugh
+            label: Add a laughing face
+            outcome: "You typed no words. Still, one more laugh now sits under the nickname, and Sami can see it came from you."
+          - id: defend
+            label: Type an insult at the person who started it
+            outcome: "Now two people are being attacked in the chat instead of one. Others begin to take sides."
+          - id: help
+            label: Leave the nickname alone and get help
+            outcome: "You decide not to feed the chat. You still want Sami to be safe."
+            follow:
+              type: choice
+              id: step
+              prompt: Which next step helps most?
+              options:
+                - { id: adult, text: "Show a trusted adult the message, and ask Sami privately if he is all right.", correct: true, feedback: "Yes. An adult can act, and Sami learns that he is not alone. Showing the message to get help is not spreading it." }
+                - { id: share, text: "Send a copy of the chat to friends in another class, so they see how bad it was.", feedback: "That shows the nickname to people who had not seen it. The harm travels further." }
+                - { id: nothing, text: "Close the chat and say nothing, so that your own hands stay clean.", feedback: "You add no harm, but Sami is still being mocked. Someone who can help needs to know." }
+              unsure: "Which step brings help to Sami without showing the nickname to more people?"
+              hint: "Count who sees the nickname after each step."
+          - id: unsure
+            label: I am unsure
+            outcome: "Start with one question: will this make Sami safer or less safe?"
+
+  - id: repair
+    title: Silence is not the same as safety
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might think, "I did not start it, so it has nothing to do with me." Keeping your own tongue and hand from harm comes first. When a person is being hurt, getting help matters too.
+      - type: safety
+        title: If messages hurt or frighten
+        text: |
+          If messages hurt or frighten you or someone else, tell a trusted adult straight away. Keep the messages to show them. Do not answer back, and do not pass them on to other people. You do not have to solve it alone, and you do not need proof that it is serious.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Your team keeps its pictures for a project in one shared folder. You are annoyed with Zed, a teammate.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which choice keeps Zed safe from your tongue and your hand?
+        options:
+          - id: calm
+            text: Tell Zed calmly what annoyed you, without any insults.
+            correct: true
+            feedback: "Yes. You can deal with a real problem without harming Zed or his work."
+          - id: delete
+            text: Delete the pictures Zed added, without saying anything.
+            feedback: "No word is spoken, but your hand spoils Zed's work. The report names the hand as well as the tongue."
+          - id: behind
+            text: Make a joke about Zed to another teammate, out of his sight.
+            feedback: "Zed does not see it now, but your words lower him in someone else's eyes. His good name can be harmed."
+        unsure: "Check each choice twice: what do your words do, and what does your hand do?"
+        hint: "Look for harm to Zed himself, to his things and to his good name."
+        retry:
+          prompt: "Another one. A classmate left a tablet open on a shared document. You could type something silly under their name. What do you do?"
+          options:
+            - { id: leave, text: "Type nothing under their name, and tell them the tablet is open.", correct: true, feedback: "Yes. Your hand does them no harm, and you help them." }
+            - { id: small, text: "Type one small silly line, since it can be deleted later.", feedback: "Others may read it before it goes, and think they wrote it." }
+            - { id: show, text: "Call others over to read what the classmate had written.", feedback: "That uses your tongue to expose their work without their say. It can upset them." }
+
+recall:
+  - { id: hd-g06.u6.l22.r1, q: "How does Bukhari 10 describe a Muslim?", a: "As one from whose tongue and hand other Muslims are safe. The report also says that one who migrates is one who leaves what Allah has forbidden." }
+  - { id: hd-g06.u6.l22.r2, q: "Why does this lesson apply the report to typed messages?", a: "A hand types them and they say what a tongue could say. The report itself names the tongue and the hand, not screens." }
+
+explore:
+  - title: One report, two parts
+    text: |
+      Bukhari 10 also gives a new way to think about migrating. Who does it call one who migrates?
+    source: "h:bukhari-10"
+    answer: "One who leaves what Allah has forbidden."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a hand on a sheet, or just write "Tongue" and "Hand" as two headings. Under each, write two invented actions that would harm a classmate. Cross each one out and write a safe action beside it. Then finish this sentence: "If messages frighten someone, I will..."

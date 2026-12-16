@@ -31,7 +31,7 @@ test("the English meaning is shown as the printed book has it, and the snapshot 
   const site = loadSite({ root });
   assert.deepEqual(site.problems, []);
   const corrections = readYaml(root, CORRECTIONS).corrections;
-  assert.equal(corrections.length, 9, "nine verses were read on the page image of the 1930 printing");
+  assert.equal(corrections.length, 10, "ten verses were read on the page image of the 1930 printing");
   for (const c of corrections) {
     const v = site.quran.verses[c.ref];
     assert.ok(v.en.includes(c.print), `${c.ref} shows the printed words`);
@@ -86,7 +86,7 @@ test("the Sources page names the commit the verses were copied from and what was
   const page = text(readFileSync(join(out, "en/sources/index.html"), "utf8"));
   assert.ok(page.includes(`at commit ${commit.slice(0, 11)}.`), "the commit is printed, not left blank");
   assert.ok(!/at commit \./.test(page));
-  assert.match(page, /compared all 90 verses shown here, word by word, with a scan of the 1930 London printing/);
+  assert.match(page, /compared every verse shown here, word by word, with a scan of the 1930 London printing/);
   assert.match(page, /No person has repeated this check/);
   assert.match(page, /To the extent that Islam Museum holds rights in it: CC BY-SA 4\.0/);
   assert.ok(!/docs\/|\.yaml|\.md\b/.test(page), "no file name of the repository is printed on a public page");

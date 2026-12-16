@@ -1,0 +1,247 @@
+id: hd-g06.u2
+number: 2
+slug: unit-2
+title: Jibril asks about islam
+question: What did the visitor ask first?
+intro: |
+  A man nobody knew came and asked Prophet Muhammad questions. Later the people learned that he was Jibril. In this unit you follow the visit, see how questions can teach, name the five actions in the answer about islam, and compare two accounts. The two do not begin with the same question, so say which account you mean.
+lessons: [hd-g06.u2.l5, hd-g06.u2.l6, hd-g06.u2.l7, hd-g06.u2.l8]
+likely_error: "Thinking that a good deed outside the list of five is not part of being a Muslim."
+repair: "The report names the foundations. Other reports ask for more, such as keeping other Muslims safe from your tongue and hand, and being generous to a guest."
+summary_points:
+  - "In Sahih Muslim, number 8, Umar tells how a man nobody there knew asked about islam, iman, ihsan and the Hour. Afterwards Prophet Muhammad told Umar it was Jibril."
+  - "The questions brought out answers that listeners could hear. Prophet Muhammad said Jibril came to teach the people their religion."
+  - "Muslim 8 names five actions as islam: testimony, salah, zakat, fasting in Ramadan, and Hajj for the one able. Other good actions are asked of Muslims too."
+  - "Al-Bukhari, number 50, asks about iman first and does not name Hajj in its answer about islam. State what each account contains."
+key_visual: hd-u2-five
+handout:
+  title: A listener's page
+  task: |
+    Fold a sheet into four parts. In part 1, list the four questions in the order of Muslim 8. In part 2, write how Umar learned who the visitor was. In part 3, write the five actions named as islam, keeping the condition for Hajj, and then one good action from another report. In part 4, write one difference between Muslim 8 and al-Bukhari 50.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g06.u2.inv
+  title: A listener's notes
+  minutes: 20
+  brief: "Imagine you are making notes about the visit for someone who has never read the report. Your notes must keep to what the report says, in the order it says it."
+  steps:
+    - id: order
+      title: Follow the visit
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "h:muslim-8"
+          teach: |
+            Umar tells of a man whom the people with Prophet Muhammad did not know. He asked questions, got answers and left. Later Prophet Muhammad told Umar who he was.
+        - type: order
+          id: visit
+          evidence: guided
+          prompt: Put the notes in order.
+          items:
+            - { id: name, text: "Prophet Muhammad says the visitor was Jibril." }
+            - { id: arrive, text: "A man comes whom the people do not know." }
+            - { id: go, text: "The man goes away." }
+            - { id: ask, text: "The man asks questions and Prophet Muhammad answers." }
+          orders:
+            - [arrive, ask, go, name]
+          why: "He arrives, asks and is answered, leaves, and only afterwards is named to Umar."
+          hint: "The people do not know who he is until near the end."
+    - id: questions
+      title: Note how it taught
+      minutes: 5
+      blocks:
+        - type: example
+          title: A worked note
+          setup: "A visitor asks, in front of others, how to borrow a book. The librarian answers."
+          moves:
+            - { label: Asked, text: "How to borrow a book." }
+            - { label: Who heard the answer, text: "The visitor and everyone nearby." }
+        - type: choice
+          id: taught
+          evidence: guided
+          prompt: "Which note about the visit keeps to the report?"
+          options:
+            - { id: teach, text: "The visitor was Jibril, and he came to teach them their religion.", correct: true, feedback: "Yes. Prophet Muhammad said this to Umar." }
+            - { id: learn, text: "The visitor was a traveller who came because he wished to learn.", feedback: "Questions can come from someone who wants to learn. The end of this report says something else about why he came." }
+            - { id: test, text: "The visitor was Jibril, and he came to see who knew the answers.", feedback: "The report does not say he came to find out who knew. It says what he came to teach." }
+          unsure: "Look at the last thing Prophet Muhammad says to Umar."
+          hint: "Keep to the purpose the report itself gives."
+    - id: write
+      title: Write your notes
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: notes
+          prompt: "Write or say your notes: who came, what happened, who he was and why he came."
+          model: |
+            A man the people did not know came to Prophet Muhammad and asked him questions. Prophet Muhammad answered. The man left. Later Prophet Muhammad asked Umar whether he knew who it was, then told him: it was Jibril, who came to teach them their religion.
+          criteria:
+            - "The notes follow the order of the report."
+            - "They say that Umar learned the visitor's identity from Prophet Muhammad."
+            - "They add no words or events that the report does not have."
+    - id: add
+      title: Add the answer on islam
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Add to your notes. Asked about islam, Prophet Muhammad named five actions: testimony that there is no god but Allah and that Muhammad is the Messenger of Allah, salah, zakat, fasting in Ramadan, and Hajj to the House for the one able to make the journey.
+        - type: choice
+          id: margin
+          evidence: independent
+          prompt: "A helper writes in the margin: \"These five are the only things that matter for a Muslim.\" What should the margin say instead?"
+          options:
+            - { id: found, text: "These five are foundations. Muslims are asked to do other good things as well.", correct: true, feedback: "Yes. This gives the five their place without shrinking everything else." }
+            - { id: equal, text: "These five are examples. Any five good things could stand in their place.", feedback: "The answer names particular actions. They cannot be swapped for others." }
+            - { id: only, text: "These five matter, and other good actions are no part of a Muslim's life.", feedback: "That says the same as the helper's line. Other reports ask for more, such as keeping other Muslims safe from your tongue and hand." }
+          unsure: "Is a list of main things the same as a list of all things?"
+          hint: "Keep the five as they are, then ask what the margin claims about everything else."
+          retry:
+            prompt: "Another one. The margin now says: \"Hajj is asked of each person, whatever their means.\" What should it say?"
+            options:
+              - { id: able, text: "Hajj is named for the one who is able to make the journey.", correct: true, feedback: "Yes. The answer keeps this condition, so the notes keep it too." }
+              - { id: never, text: "Hajj is a good idea, but it is not one of the five.", feedback: "It is one of the five in Muslim 8." }
+              - { id: rich, text: "Hajj is only for people who are very rich.", feedback: "The report speaks of being able to make the journey. It does not say very rich." }
+  product: "One page of a listener's notes: the order of the visit, who the visitor was, why he came, and the five actions."
+  self_check:
+    - "My notes follow the order of the report."
+    - "I wrote how Umar learned who the visitor was."
+    - "I kept the condition for Hajj."
+    - "I added no words or events of my own."
+  paper: "Use one sheet. Write the four events in order, one under the other. Under them, write one sentence on why the visitor came, then the five actions as a numbered list. Read it back and cross out anything the report does not say."
+checks:
+  a:
+    id: hd-g06.u2.ca
+    title: Check A
+    items:
+      - id: hd-g06.u2.ca.1
+        goal: hd-g06.u2.o7
+        kind: recall
+        rationale: "Recall from lesson 7 of the five actions in the answer about islam."
+        type: choice
+        prompt: "Which list gives the five actions named as islam in Muslim 8?"
+        options:
+          - { id: five, text: "Testimony, salah, zakat, fasting in Ramadan, Hajj if able.", correct: true, feedback: "Yes. These are the five in the answer about islam, with the condition for Hajj." }
+          - { id: guest, text: "Testimony, salah, zakat, fasting in Ramadan, welcoming guests.", feedback: "Another report asks believers to be generous to guests. One action here is not in this answer, and one is missing." }
+          - { id: speech, text: "Testimony, salah, kind speech, fasting in Ramadan, Hajj if able.", feedback: "Kind speech is asked for in other reports. One of the five is missing from this list." }
+        unsure: "Say the five to yourself, starting with the testimony, before you look at the lists."
+        hint: "Recall the answer first, then compare each list with it item by item."
+      - id: hd-g06.u2.ca.2
+        goal: hd-g06.u2.o6
+        kind: meaning
+        rationale: "Meaning of confirm, from lesson 6."
+        type: choice
+        prompt: "After an answer, the visitor confirmed it. What does that mean?"
+        options:
+          - { id: right, text: "He said that the answer was right.", correct: true, feedback: "Yes. To confirm is to say that something is right." }
+          - { id: again, text: "He asked for the answer again.", feedback: "Asking again is asking for a repeat. To confirm is to respond to whether it is right." }
+          - { id: doubt, text: "He said that he had doubts about it.", feedback: "Confirming is the opposite of doubting." }
+        unsure: "Umar was surprised that the man asked and then did this. What would be surprising?"
+        hint: "Think of what a teacher does when an answer is correct."
+      - id: hd-g06.u2.ca.3
+        goal: hd-g06.u2.o5
+        kind: source
+        show: "h:muslim-8"
+        rationale: "Source use for lesson 5: when and how Umar learned who the questioner was."
+        type: choice
+        prompt: "Read the box about Muslim 8. How did Umar learn who the questioner was?"
+        options:
+          - { id: after, text: "Prophet Muhammad told him afterwards that it was Jibril.", correct: true, feedback: "Yes. The box says that Prophet Muhammad tells Umar afterwards." }
+          - { id: before, text: "Prophet Muhammad told him beforehand that Jibril would come.", feedback: "Look for the word in the box that says when Umar was told." }
+          - { id: self, text: "The questioner told Umar his name while asking the questions.", feedback: "The box names a different person as the one who tells Umar." }
+        unsure: "Find the words in the box that say who told Umar, and when."
+        hint: "Read the second half of the box's description."
+      - id: hd-g06.u2.ca.4
+        goal: hd-g06.u2.o8
+        kind: apply
+        rationale: "Application of lesson 8 to two tellings of an ordinary event."
+        type: choice
+        prompt: "Two reports of a sports day: the first names a relay race and a sack race. The second names only the relay race. Which sentence is careful?"
+        options:
+          - { id: each, text: "Both name the relay race, and only the first names the sack race.", correct: true, feedback: "Yes. This says exactly what each telling contains." }
+          - { id: none, text: "There was no sack race, because the second report leaves it out.", feedback: "The second report does not say there was none. It just does not mention it." }
+          - { id: wrong, text: "One report must be false, because the two of them are not alike.", feedback: "They do not clash. One holds more than the other." }
+        unsure: "Say what the first report contains, then what the second contains."
+        hint: "A careful sentence claims no more than the two tellings show."
+      - id: hd-g06.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error."
+        type: choice
+        prompt: "A classmate says, \"Returning something you borrowed is not one of the five, so it cannot matter to a Muslim.\" What is the best reply?"
+        options:
+          - { id: more, text: "The five are foundations. A Muslim is asked to do other good things too.", correct: true, feedback: "Yes. A deed can matter without being one of the five." }
+          - { id: add, text: "It does matter, so it should be added to the report as a sixth action.", feedback: "We do not add to a report to show that something matters." }
+          - { id: agree, text: "It is kind, but kindness is a separate thing from being a Muslim.", feedback: "Other reports ask Muslims for kindness, for example being generous to a guest." }
+        unsure: "Do other reports ask for things that are not among the five?"
+        hint: "Ask what a list of foundations says about everything else."
+  b:
+    id: hd-g06.u2.cb
+    title: Check B
+    items:
+      - id: hd-g06.u2.cb.1
+        goal: hd-g06.u2.o7
+        kind: recall
+        rationale: "Recall from lesson 7 of which actions are among the five."
+        type: sort
+        prompt: "Which of these are among the five named as islam in Muslim 8?"
+        categories:
+          - { id: five, label: "One of the five" }
+          - { id: other, label: "Not one of the five" }
+        items:
+          - { id: i1, text: "Establishing salah.", category: five, feedback: "The answer about islam names it." }
+          - { id: i2, text: "Being generous to a guest.", category: other, feedback: "Another report asks for this. It is not one of the five." }
+          - { id: i3, text: "Hajj to the House, for one who is able.", category: five, feedback: "The answer names it, with this condition." }
+          - { id: i4, text: "Visiting a neighbour who is ill.", category: other, feedback: "A kind act, but the answer about islam does not name it." }
+        hint: "Recall the answer about islam and check each action against it."
+      - id: hd-g06.u2.cb.2
+        goal: hd-g06.u2.o6
+        kind: meaning
+        rationale: "Meaning of a question-and-answer report for listeners, from lesson 6."
+        type: choice
+        prompt: "What does it mean to say that the visitor's questions helped to teach?"
+        options:
+          - { id: hear, text: "They drew out answers that the listeners could hear.", correct: true, feedback: "Yes. Each question opened a topic and the answer reached those present." }
+          - { id: self, text: "They showed the listeners how much the visitor knew.", feedback: "The report gives the purpose as teaching them their religion. Think about what reached them." }
+          - { id: end, text: "They ended the need for anyone to ask again.", feedback: "The report says no such thing. A good question can lead to more learning." }
+        unsure: "Who besides the asker heard the answers?"
+        hint: "Think about the people who were present."
+      - id: hd-g06.u2.cb.3
+        goal: hd-g06.u2.o5
+        kind: source
+        show: "h:muslim-8"
+        rationale: "Source use for lesson 5: why the visitor came, as Umar was told."
+        type: choice
+        prompt: "Read the box about Muslim 8. What does it say Jibril came to do?"
+        options:
+          - { id: teach, text: "To teach them their religion.", correct: true, feedback: "Yes. The box gives this as the reason." }
+          - { id: learn, text: "To learn their religion from them.", feedback: "He asked questions, but the box gives a different purpose. Read its last words." }
+          - { id: test, text: "To find out who among them knew it.", feedback: "The box does not say this. Read its last words." }
+        unsure: "Find the words after the name Jibril."
+        hint: "The end of the description gives the purpose."
+      - id: hd-g06.u2.cb.4
+        goal: hd-g06.u2.o8
+        kind: apply
+        rationale: "Application of lesson 8 to two tellings in a new setting."
+        type: choice
+        prompt: "Two pupils tell of a class walk. One says: first the pond, then the old tree. The other says: first the old tree, then the pond, then a gate. Which sentence is careful?"
+        options:
+          - { id: each, text: "They give the pond and tree in a different order, and only one mentions a gate.", correct: true, feedback: "Yes. This states what each telling contains." }
+          - { id: none, text: "There was no gate on the walk, since one of the two pupils did not speak of it.", feedback: "Leaving the gate out is not saying there was none." }
+          - { id: mix, text: "Both pupils saw the pond first, then the tree, then the gate, so they agree.", feedback: "This changes what the second pupil said. Keep each telling as it is." }
+        unsure: "Write down each pupil's telling by itself, then compare."
+        hint: "A careful sentence changes neither telling."
+      - id: hd-g06.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, with a different good action."
+        type: choice
+        prompt: "A pupil says, \"Stopping a hurtful message is not one of the five, so it has no place in a Muslim's life.\" What is the best reply?"
+        options:
+          - { id: place, text: "It is outside the five, and another report asks Muslims to keep others safe from their words.", correct: true, feedback: "Yes. Al-Bukhari 10 speaks of others being safe from a Muslim's tongue and hand." }
+          - { id: fast, text: "It is really a kind of fasting, so it already counts as one of the five.", feedback: "Fasting in Ramadan is its own action. We do not stretch one of the five to cover another." }
+          - { id: agree, text: "It may be nice, but only the five are asked of Muslims by any report.", feedback: "Other reports ask for more. Al-Bukhari 10 is one of them." }
+        unsure: "Is there a report that speaks about hurting others with words?"
+        hint: "Ask whether the list of five claims to be everything."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,144 @@
+id: hd-g06.u6.l24
+unit: hd-g06.u6
+number: 24
+slug: where-truth-leads
+title: One step, then another
+question: Where does the habit of truth lead?
+outcome:
+  id: hd-g06.u6.o24
+  can: say what the report in Bukhari 6094 says about the habits of telling the truth and of lying
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: habit, term: habit, plain: "something you do again and again until it is your usual way" }
+  - { id: truthfulness, term: truthfulness, plain: "telling what is so, without lying" }
+sources: ["h:bukhari-6094"]
+
+steps:
+  - id: open
+    title: The small story
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Noor forgot her reading book. "I left it at my aunt's," she says. It is not so. It worked, so next week she makes up another story. Soon the stories come before she has even thought.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might happen if Noor keeps on like this?
+        options:
+          - id: usual
+            text: Making things up may become her usual way.
+            correct: true
+            feedback: "That is how a habit grows. Now see what a report says about where habits lead."
+          - id: same
+            text: Each story stays separate and changes nothing in her.
+            feedback: "Each story may seem small. But notice that the later ones came more easily. Something was changing."
+          - id: better
+            text: Practice will teach her when lying is harmless.
+            feedback: "She may get quicker at it. That is not the same as it becoming harmless. See what the report says."
+        unsure: "Think about anything you have done many times. Was it easier at the end than at the start?"
+        hint: "Compare the first story with the later ones."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-6094"
+        teach_heading: What the report says
+        teach: |
+          This report shows two paths. *Truthfulness* leads to goodness, and goodness leads to Paradise. A person who keeps telling the truth becomes truthful. Lying leads to wrongdoing, and wrongdoing leads to the Fire. A person who keeps lying is written down with Allah as a liar.
+        applies: |
+          The report speaks of someone who keeps on. It is about what a repeated choice leads to. It is not a tool for calling a classmate a liar.
+      - type: gloss
+        term: truthfulness
+      - type: gloss
+        term: habit
+      - type: figure
+        asset: hd-u6-two-paths
+      - type: example
+        title: A worked example
+        setup: "A pupil breaks a ruler borrowed from a friend."
+        moves:
+          - { label: The choice, text: "Say what happened, or say it was already broken." }
+          - { label: The truthful step, text: "I bent it too far and it snapped. I am sorry." }
+          - { label: Why it counts, text: "Each honest answer is practice. The report says a person who keeps telling the truth becomes truthful." }
+
+  - id: try
+    title: Two paths
+    minutes: 4
+    blocks:
+      - type: sort
+        id: paths
+        evidence: guided
+        prompt: Which path of the report does each part belong to?
+        categories:
+          - { id: truth, label: "The path of truth" }
+          - { id: lie, label: "The path of lying" }
+        items:
+          - { id: p1, text: "It leads to goodness.", category: truth, feedback: "The report says truthfulness leads to goodness." }
+          - { id: p2, text: "It leads to wrongdoing.", category: lie, feedback: "The report says lying leads to wrongdoing." }
+          - { id: p3, text: "Goodness on this path leads to Paradise.", category: truth, feedback: "This is the next step on the path of truth." }
+          - { id: p4, text: "The person who keeps on is written down as a liar.", category: lie, feedback: "This is what the report says of someone who keeps lying." }
+          - { id: p6, text: "Wrongdoing on this path leads to the Fire.", category: lie, feedback: "This is the next step on the path of lying, as the report gives it." }
+          - { id: p5, text: "The person who keeps on becomes truthful.", category: truth, feedback: "Keeping on shapes the person." }
+        hint: "Follow one path from its first step before you start the other."
+
+  - id: repair
+    title: Truth with care
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Being truthful does not mean saying every true thing to everyone. You may stay silent instead of saying something unkind. A true thing said to lower someone can be backbiting. And if you have told a lie, you can go back and put it right.
+      - type: safety
+        title: Never lie to hide harm
+        text: |
+          If someone is being hurt or frightened, and anyone tells you to hide it or to say it did not happen, tell a trusted adult straight away. If you kept it back before, you can still tell now. It is not your fault that someone asked you to hide it.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Ilyas is playing a board game. When nobody looks, he moves his piece one square too far, and later says he did not. He thinks, "It is only a game. It has nothing to do with what I am like."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which answer uses the report well?
+        options:
+          - id: practice
+            text: Lying again and again, even in games, can lead further, so it is worth stopping now.
+            correct: true
+            feedback: "Yes. The report warns about where lying leads and about a person who keeps on. Stopping now is a truthful step."
+          - id: stuck
+            text: Ilyas has lied once, so he is now a liar and telling the truth later will not help.
+            feedback: "The report speaks of someone who keeps lying. It does not say one lie settles what a person is."
+          - id: games
+            text: The report is about serious matters only, so what is said in games does not count.
+            feedback: "The report speaks of lying. It does not make an exception for games. Saying you did not cheat when you did is a lie."
+        unsure: "Look for the answer that keeps the words about going on and on, and adds no exception."
+        hint: "Check each answer against the report: what has been added, and what left out?"
+        retry:
+          prompt: "Another one. Sara has started telling the truth about late homework, though it is awkward each time. What does the report suggest?"
+          options:
+            - { id: grow, text: "If she keeps on, she is becoming a truthful person.", correct: true, feedback: "Yes. The report says a person who keeps telling the truth becomes truthful." }
+            - { id: once, text: "One honest answer has finished the job for good.", feedback: "The report speaks of keeping on. It is a path, not one step." }
+            - { id: easy, text: "If it still feels awkward, it does not count.", feedback: "The report says nothing about it feeling easy. It speaks of telling the truth and keeping on." }
+
+recall:
+  - { id: hd-g06.u6.l24.r1, q: "According to Bukhari 6094, where does truthfulness lead?", a: "To goodness, and goodness leads to Paradise. A person who keeps telling the truth becomes truthful." }
+  - { id: hd-g06.u6.l24.r2, q: "What does the report say about lying?", a: "Lying leads to wrongdoing and wrongdoing to the Fire, and a person who keeps lying is written down with Allah as a liar." }
+
+explore:
+  - title: A private promise
+    text: |
+      Choose one everyday moment when a made-up excuse is tempting. Decide quietly what true sentence you could say instead. You do not need to share it.
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two paths from one starting dot. Label the steps of one: "Truthfulness", "Goodness", "Paradise". Label the other: "Lying", "Wrongdoing", "the Fire". Beside each path write what the report says about a person who keeps on. Then write one true sentence a pupil could say after breaking a borrowed ruler.

@@ -1,0 +1,179 @@
+id: hd-g06.podcast
+episode: HD-G06-EN-01
+course_edition: "2026.12-ai.1"
+title: "Who said it? Finding out what a report really says"
+language: en
+target_minutes: 11
+question: What should you know before you pass on a saying?
+summary: |
+  A message says "a hadith" and gives no source. Two voices walk through the course in about eleven minutes: finding a report, the visit of Jibril, intentions, speech, the chain of a report, and what to do with a saying you cannot trace. You are asked to pause and answer six times.
+key_ideas:
+  - A reference names a collection and a number. The narrator passed the report on, and the compiler gathered it.
+  - A careful retelling keeps every part of a report and adds nothing.
+  - A saying with no source is not called true or false by a pupil. It is checked, and held back until someone who knows has looked.
+pause_questions:
+  - What would you need to find this saying?
+  - What would you say instead of the sharp remark?
+voices:
+  - { id: guide, role: Guide }
+  - { id: learner, role: Learner }
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by two adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such; no real pupil's voice. Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: hd-g06.podcast.c1
+    start: "0:00"
+    title: A saying arrives
+    action: Pause and say what you would need to find it.
+    lessons: [hd-g06.u1.l1, hd-g06.u1.l2]
+    lines:
+      - who: guide
+        text: Welcome to Islam Museum School. This is the companion to Hadith 6, Who said it. It lasts about eleven minutes. The course teaches from within mainstream Sunni Islam. It explains ideas and gives no personal rulings. Six times I will ask you to pause and answer, aloud or in your head. There are no marks, and nobody is listening to you.
+      - who: learner
+        text: I have a message. It shows a garden and a beautiful sentence about patience. Under it are two words. "A hadith". The sender wants me to pass it to everyone.
+      - who: guide
+        text: Before you do, what is a hadith?
+      - who: learner
+        text: A report about something Prophet Muhammad said, did or accepted. It is not a verse of the Qur'an.
+      - who: guide
+        text: Good. So this message claims something about Prophet Muhammad. Pause here. What would you need in order to find the saying yourself?
+      - who: learner
+        text: A collection, and a number inside it. The message has neither.
+      - who: guide
+        text: Exactly. A collection is a work in which a scholar gathered reports. Sahih al-Bukhari and Sahih Muslim are two. Each is divided into named books, and each report has a number. That is the report's address.
+      - who: guide
+        text: "Two more words. The narrator is a person who passed the report on. The compiler is the scholar who gathered reports into the collection. When a report is in Sahih al-Bukhari and narrated by Abu Hurayrah, Abu Hurayrah passed it on and al-Bukhari gathered it. Neither job makes the words theirs."
+  - id: hd-g06.podcast.c2
+    start: "2:00"
+    title: A visitor asks questions
+    action: Say the order of the questions in the report.
+    lessons: [hd-g06.u2.l5, hd-g06.u3.l9, hd-g06.u4.l16]
+    lines:
+      - who: guide
+        text: One long report in Sahih Muslim, number 8, is told by Umar ibn al-Khattab. A man nobody there knew asks Prophet Muhammad questions, and hears the answers. Later Prophet Muhammad tells Umar that it was Jibril, who came to teach them their religion.
+      - who: learner
+        text: What did he ask?
+      - who: guide
+        text: "About islam. The answer names five actions: the testimony of faith, the prayer, zakat, fasting in Ramadan, and pilgrimage to the House for whoever is able. About iman. The answer names six beliefs: Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad."
+      - who: learner
+        text: And the third?
+      - who: guide
+        text: About ihsan. In our words, it is to worship Allah as though you see Him, and if you do not see Him, He sees you. He also asks about the Hour. The answer is that the one asked knows no more than the one asking. The report gives no date, and we do not guess one.
+      - who: guide
+        text: Pause. Say the order of the questions.
+      - who: learner
+        text: Islam, iman, ihsan, the Hour. Then we learn who the visitor was.
+      - who: guide
+        text: Yes. Al-Bukhari, number 50, tells of the visit too, narrated by Abu Hurayrah. It asks about iman first. A careful listener says which telling they mean.
+  - id: hd-g06.podcast.c3
+    start: "4:20"
+    title: Why you did it
+    action: Say what you can see in a deed, and what you cannot.
+    lessons: [hd-g06.u5.l17, hd-g06.u5.l18, hd-g06.u5.l19]
+    lines:
+      - who: learner
+        text: My classmate shared a snack today. I think she only did it to look kind.
+      - who: guide
+        text: You saw the sharing. Did you see the reason?
+      - who: learner
+        text: No.
+      - who: guide
+        text: A report in Sahih al-Bukhari, number 54, says that deeds are by intention, and each person has what they intended. It gives an example about people who migrated. Some moved for Allah and His Messenger, and some for something of this world, or to marry. The journey can look the same while the reason differs.
+      - who: guide
+        text: Another report, in Sahih Muslim, number 2564, says that Allah does not look at your appearances or your wealth, but at your hearts and your deeds. So a kind aim matters, and what you actually do matters too.
+      - who: learner
+        text: And if I meant to do something good and then could not?
+      - who: guide
+        text: A report in Sahih al-Bukhari, number 6491, says that whoever means to do a good deed and does not do it has one full good deed written.
+      - who: guide
+        text: Pause. Name one thing you can see in a deed, and one thing you cannot.
+      - who: learner
+        text: I can see the snack being shared. I cannot see why.
+  - id: hd-g06.podcast.c4
+    start: "6:20"
+    title: Words that help
+    action: Say something good, or keep the sentence back.
+    lessons: [hd-g06.u6.l21, hd-g06.u6.l23]
+    lines:
+      - who: learner
+        text: My friend made a model boat and one sail is crooked. A sharp remark jumped into my head.
+      - who: guide
+        text: A report in Sahih al-Bukhari, number 6018, says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+      - who: guide
+        text: Pause. What could you say instead?
+      - who: learner
+        text: "\"You built the whole hull yourself. Shall I help with the sail?\""
+      - who: guide
+        text: Those are good words. You could also keep quiet. One more thing. Staying silent is never right when someone is being hurt or is in danger. Then you tell a trusted adult straight away, and you do not need proof.
+      - who: learner
+        text: Is it wrong to say something about a person if it is true?
+      - who: guide
+        text: A report in Sahih Muslim, number 2589, says that backbiting is mentioning your brother in a way he dislikes, even if it is true. If it is not true, it is slander. Telling a trusted adult in order to protect someone is not backbiting.
+  - id: hd-g06.podcast.c5
+    start: "8:00"
+    title: Who told whom
+    action: Say what a chain shows, and what it does not settle.
+    lessons: [hd-g06.u7.l25, hd-g06.u7.l27]
+    lines:
+      - who: learner
+        text: How do reports reach us?
+      - who: guide
+        text: "A report has two parts. The text is what it says. The chain is the list of who passed it to whom. The words for these are matn and isnad. Take the report about intentions, number 1 in Sahih al-Bukhari. Al-Bukhari heard it from al-Humaydi, who had it from Sufyan, from Yahya ibn Sa'id, from Muhammad ibn Ibrahim, from Alqamah, from Umar."
+      - who: guide
+        text: The same report is also number 54, where the chain goes through Malik. The two chains meet at Yahya ibn Sa'id. Number 54 has a sentence that number 1 does not.
+      - who: guide
+        text: Pause. What can a chain show, and what can it not settle by itself?
+      - who: learner
+        text: It shows who passed it on. It does not judge the report. Trained scholars study each person and each link.
+  - id: hd-g06.podcast.c6
+    start: "9:40"
+    title: The message again
+    action: Say what you will do with the saying.
+    lessons: [hd-g06.u8.l31, hd-g06.u8.l32]
+    lines:
+      - who: guide
+        text: Now go back to your message about patience. A report in Sahih al-Bukhari, number 3461, asks people to pass on from Prophet Muhammad, even one verse, and warns whoever deliberately lies about him. The Qur'an also tells us not to follow what we have no knowledge of.
+      - who: guide
+        quote: "q:17:36"
+      - who: guide
+        text: Pause. What will you do?
+      - who: learner
+        text: I will ask which collection and number, ask someone who can check, and not pass it on as a hadith until then. I will not call it false. I just do not know yet.
+      - who: guide
+        text: That is the whole idea of the course. Find the report, read what it says, add nothing, and ask when you do not know. At the end there is a small exhibition, "One report, carefully told". You can do it on paper. Nobody collects it. Thank you for listening, and for pausing.
+pronunciation:
+  - { term: "hadith", say: "ha-DEETH" }
+  - { term: "Sahih al-Bukhari", say: "sa-HEEH al-boo-KHAA-ree" }
+  - { term: "Sahih Muslim", say: "sa-HEEH MOOS-lim" }
+  - { term: "Abu Hurayrah", say: "a-boo hoo-RAY-rah" }
+  - { term: "Umar ibn al-Khattab", say: "OO-mar ibn al-khat-TAAB" }
+  - { term: "Jibril", say: "jib-REEL" }
+  - { term: "iman", say: "ee-MAAN" }
+  - { term: "ihsan", say: "ih-SAAN" }
+  - { term: "isnad", say: "is-NAAD" }
+  - { term: "matn", say: "MATN" }
+  - { term: "al-Humaydi", say: "al-hoo-MAY-dee" }
+  - { term: "Yahya ibn Sa'id", say: "YAH-yaa ibn sa-EED" }
+prohibited:
+  - No machine voice recites the Qur'an, in Arabic or in imitation of recitation. The English meaning is read as a reading, not a recitation.
+  - No voice plays Prophet Muhammad, Jibril, any prophet, a Companion or a scholar. Their words are reported by the guide and never acted.
+  - The learner is played by an adult or a disclosed synthetic voice. No real pupil is recorded or imitated.
+  - After the name of Prophet Muhammad the guide says the salutation as the reviewing scholar directs. It is not shortened.
+  - No sentence says that a report is authentic or false on the learner's say-so.
+  - No sentence applies a sign of the Hour to any place or people.
+  - No request to comment, subscribe, sign in or send anything. No music or sound taken from a service without a written licence.
+sources:
+  - "h:muslim-8"
+  - "h:bukhari-50"
+  - "h:bukhari-54"
+  - "h:bukhari-1"
+  - "h:muslim-2564"
+  - "h:bukhari-6491"
+  - "h:bukhari-6018"
+  - "h:muslim-2589"
+  - "h:bukhari-3461"
+  - "q:17:36"
+disclosure: This script was drafted with AI help and has not been reviewed by a teacher or a scholar. No recording exists yet. When one is made, this page will say who performed it, whether any voice is synthetic, and who reviewed the final audio against the transcript.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

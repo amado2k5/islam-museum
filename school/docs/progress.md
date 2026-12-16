@@ -74,6 +74,15 @@ See `decisions.md`. After it was written:
 Per asset: `../assets/register.yaml` and `../assets/register.d/` (`needs_human`). Per decision: `decisions.md`
 section 4 and `founder-brief.md`.
 
+## The four other Grade 6 courses (session of 16 December 2026, Claude Sonnet 5.5)
+
+One branch and pull request per course, in the order Hadith, Islamic History, Qur'an, Arabic. A course enters
+`content/catalog.yaml` on `main` only in the pull request that releases it.
+
+- Engine for several courses: merged (amado2k5/islam-museum#11658).
+- Hadith (`hd-g06`, branch `school/grade6-hadith`): written and checked by machine; **next: AI reviews**.
+- Islamic History, Qur'an, Arabic: not started.
+
 ## Next action
 
 As of 16 December 2026: the founder starts "Build School" with the target `release` and then "Deploy School"

@@ -1,0 +1,251 @@
+id: hd-g06.u7
+number: 7
+slug: unit-7
+title: The road a report took
+question: How did a report travel, and what can each part show?
+intro: |
+  A report comes with two things: the message, and the people who passed it on. In this unit you tell them apart, put a chain of names in order and compare two chains of one report. Then you read why care with reports matters. You will not judge any report. That is the work of trained scholars.
+lessons: [hd-g06.u7.l25, hd-g06.u7.l26, hd-g06.u7.l27, hd-g06.u7.l28]
+likely_error: "Thinking that a list of names proves a report by itself."
+repair: "A chain shows who passed the report to whom. Scholars study each person and each link. A pupil does not judge whether a report is sound."
+summary_points:
+  - "A report has two parts: the chain (isnad), which names who passed it on, and the text (matn), which is what it says."
+  - "A chain shows who passed a report to whom. The list alone does not judge it: scholars study each person and each link."
+  - "Sahih al-Bukhari numbers 1 and 54 have chains that meet at Yahya ibn Sa'id. Number 54 includes a sentence about migrating for Allah and His Messenger that number 1 does not."
+  - "Reports warn against lying about Prophet Muhammad, and Qur'an 17:36 says not to follow what you have no knowledge of. So pass on with care."
+key_visual: hd-u7-two-parts
+handout:
+  title: Two chains, one meeting place
+  task: |
+    Turn a sheet sideways. At the bottom write "Prophet Muhammad", above it "Umar", then "Alqamah", "Muhammad ibn Ibrahim" and "Yahya ibn Sa'id". Now split into two paths. On the left write "Sufyan", then "al-Humaydi", and label the path "number 1". On the right write "Malik", then "Abdullah ibn Maslamah", and label it "number 54". Write "al-Bukhari" at the top of both. Circle the meeting place. Finish with two sentences: "A chain shows…" and "It does not by itself…"
+  needs: Paper and a pen.
+investigation:
+  id: hd-g06.u7.inv
+  title: Where do the chains meet?
+  minutes: 20
+  brief: "The intentions report is in Sahih al-Bukhari as number 1 and as number 54, with different chains. Draw both on one sheet, find where they meet, and say what your drawing shows and what it does not."
+  steps:
+    - id: first
+      title: The first chain
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "h:bukhari-1"
+          teach: |
+            This box describes the text: what the report says. The chain, the people who passed it on, is in the list below.
+        - type: sequence
+          title: Number 1, from the earliest pass to the latest
+          items:
+            - { text: "Umar had it from Prophet Muhammad." }
+            - { text: "Alqamah ibn Waqqas had it from Umar." }
+            - { text: "Muhammad ibn Ibrahim had it from Alqamah." }
+            - { text: "Yahya ibn Sa'id had it from Muhammad." }
+            - { text: "Sufyan had it from Yahya." }
+            - { text: "Al-Humaydi had it from Sufyan." }
+            - { text: "Al-Bukhari heard it from al-Humaydi." }
+        - type: selfcheck
+          id: draw1
+          prompt: Draw number 1 as a column of names with an arrow for each pass.
+          criteria:
+            - "Prophet Muhammad is at one end and al-Bukhari at the other."
+            - "Each arrow goes from the giver to the receiver."
+    - id: second
+      title: The second chain
+      minutes: 6
+      blocks:
+        - type: source
+          ref: "h:bukhari-54"
+          teach: |
+            This is the same teaching about intentions under another number. It includes a sentence about migrating for Allah and His Messenger.
+        - type: sequence
+          title: Number 54, from the earliest pass to the latest
+          items:
+            - { text: "Umar had it from Prophet Muhammad." }
+            - { text: "Alqamah ibn Waqqas had it from Umar." }
+            - { text: "Muhammad ibn Ibrahim had it from Alqamah." }
+            - { text: "Yahya ibn Sa'id had it from Muhammad." }
+            - { text: "Malik had it from Yahya." }
+            - { text: "Abdullah ibn Maslamah had it from Malik." }
+            - { text: "Al-Bukhari heard it from Abdullah ibn Maslamah." }
+        - type: selfcheck
+          id: draw2
+          prompt: Add number 54 to your drawing. Write a name only once when both chains share that step.
+          criteria:
+            - "The shared names appear once."
+            - "The two paths are labelled 1 and 54."
+    - id: meet
+      title: The meeting place
+      minutes: 4
+      blocks:
+        - type: choice
+          id: meet
+          evidence: guided
+          prompt: Coming from al-Bukhari, at which name do the two paths first join?
+          options:
+            - { id: yahya, text: "Yahya ibn Sa'id", correct: true, feedback: "Yes. Sufyan and Malik both had the report from him." }
+            - { id: umar, text: "Umar", feedback: "Umar is in both, but the paths have already joined before you reach him." }
+            - { id: malik, text: "Malik", feedback: "Malik is only in number 54. A meeting place must be in both." }
+          unsure: "Put a finger on al-Bukhari and follow each path until you touch a name the other also touches."
+          hint: "Follow each path in turn and stop at the first shared name."
+    - id: write
+      title: What the drawing shows
+      minutes: 5
+      blocks:
+        - type: choice
+          id: limit
+          evidence: independent
+          prompt: "Which caption for your drawing says no more than it shows?"
+          options:
+            - { id: path, text: "Two paths by which al-Bukhari received this report, as his chains name them.", correct: true, feedback: "Yes. The drawing records who is named as passing it to whom. Judging the people and links is scholars' work." }
+            - { id: proof, text: "Two chains that show my class has proved this report for itself.", feedback: "Your class copied names. It did not study the people or the links." }
+            - { id: double, text: "Two separate teachings that happen to have some names in common.", feedback: "Both numbers carry the teaching about intentions. They differ in what they include, such as one sentence." }
+          unsure: "Ask what you did: you wrote names and arrows. What can that record?"
+          hint: "Compare each caption with what you actually did on the paper."
+          retry:
+            prompt: "Another one. A drawing shows that two friends each heard the same news from one coach. Which caption is careful?"
+            options:
+              - { id: heard, text: "\"Both friends say they heard this from the coach.\"", correct: true, feedback: "Yes. It records the paths and no more." }
+              - { id: fact, text: "\"Two friends agree, so the news is certainly right.\"", feedback: "Both paths go back to one person, and nothing has been checked with the coach." }
+              - { id: two, text: "\"Two coaches gave two different pieces of news.\"", feedback: "The drawing shows one coach and one piece of news." }
+  product: "One sheet with both chains, the meeting place circled, and a caption that says only what the drawing shows."
+  self_check:
+    - "Each arrow goes from the giver to the receiver."
+    - "The chains join at Yahya ibn Sa'id."
+    - "My caption does not say that my drawing proves anything."
+  paper: "Use one sheet and a pencil. Copy each list of passes from the lesson pages or the unit handout. Draw the shared names once, then branch. Circle the meeting place and write your caption underneath."
+checks:
+  a:
+    id: hd-g06.u7.ca
+    title: Check A
+    items:
+      - id: hd-g06.u7.ca.1
+        goal: hd-g06.u7.o25
+        kind: recall
+        rationale: "Recall of the two parts of a report from lesson 25."
+        type: choice
+        prompt: "What is the matn of a report?"
+        options:
+          - { id: text, text: "What the report says.", correct: true, feedback: "Yes. The matn is the text, the message that was passed on." }
+          - { id: chain, text: "The people who passed it on.", feedback: "Those people make the chain, the isnad." }
+          - { id: ref, text: "Its collection and number.", feedback: "Those make a reference, which helps you find the report." }
+        unsure: "A report has a journey and a message. Which word goes with which?"
+        hint: "Ask whether this word points to the journey or to the message."
+      - id: hd-g06.u7.ca.2
+        goal: hd-g06.u7.o26
+        kind: meaning
+        rationale: "Meaning of one link in a chain, from lesson 26."
+        type: choice
+        prompt: "A chain has the words \"Sufyan had it from Yahya\". What do these words tell you?"
+        options:
+          - { id: give, text: "Yahya passed the report to Sufyan.", correct: true, feedback: "Yes. The name after \"from\" is the giver." }
+          - { id: back, text: "Sufyan passed the report to Yahya.", feedback: "This turns the link round. Look at which name follows \"from\"." }
+          - { id: agree, text: "Sufyan and Yahya agreed about the report.", feedback: "The words speak of passing on, not of agreeing." }
+        unsure: "Try the same words with a note: \"I had it from you.\" Who gave it?"
+        hint: "Ask who held the report first."
+      - id: hd-g06.u7.ca.3
+        goal: hd-g06.u7.o27
+        kind: source
+        show: "h:bukhari-54"
+        rationale: "Source use from lesson 27: comparing number 54 with what is said about number 1."
+        type: choice
+        prompt: "Number 1 speaks of intentions, but has no sentence about migrating for Allah and His Messenger. Read number 54. Which comparison is right?"
+        options:
+          - { id: both, text: "Both speak of intentions; number 54 also has that sentence.", correct: true, feedback: "Yes. One thing is shared and one differs." }
+          - { id: neither, text: "Both speak of intentions; neither one has that sentence.", feedback: "Read the box for number 54 again, to the end." }
+          - { id: other, text: "Only number 1 speaks of intentions; number 54 is about moving.", feedback: "Number 54 begins with intentions too, and its example about moving shows them." }
+        unsure: "Check two things in the box: does it speak of intentions, and does it have the sentence?"
+        hint: "Take the two parts of each option and check them one at a time."
+      - id: hd-g06.u7.ca.4
+        goal: hd-g06.u7.o28
+        kind: apply
+        rationale: "Application of lesson 28 to a saying with no source."
+        type: choice
+        prompt: "A pupil wants to write a saying on a class poster as the words of Prophet Muhammad. The pupil does not know its source. What is the careful step?"
+        options:
+          - { id: check, text: "Ask someone who can check it, and leave it off until then.", correct: true, feedback: "Yes. A warning stands against lying about him, so do not state what you do not know." }
+          - { id: small, text: "Write it in small letters, so that fewer people read it.", feedback: "Small letters make the same claim." }
+          - { id: good, text: "Write it, because the saying asks people to do good.", feedback: "A good message can still be put under the wrong name." }
+        unsure: "What does the poster claim, and do you know that claim?"
+        hint: "Separate what the saying asks from who is said to have said it."
+      - id: hd-g06.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the likely error: a list of names taken as proof."
+        type: choice
+        prompt: "A museum card says a story about an old bell passed from a mason to his son, then to a teacher. A visitor says, \"Three names, so it is proved.\" What is the careful reply?"
+        options:
+          - { id: path, text: "\"The names show its path. Someone would still need to check each step.\"", correct: true, feedback: "Yes. A path is a start for checking, not the end of it." }
+          - { id: more, text: "\"Three is too few. Five names would be enough to prove it.\"", feedback: "No count of names does the checking for you." }
+          - { id: useless, text: "\"The names do not matter. Only the story itself can tell us anything.\"", feedback: "The names matter a lot: they show whom to ask about." }
+        unsure: "What do you know after reading the names, and what do you not yet know?"
+        hint: "Ask what a name on the card lets someone do next."
+  b:
+    id: hd-g06.u7.cb
+    title: Check B
+    items:
+      - id: hd-g06.u7.cb.1
+        goal: hd-g06.u7.o25
+        kind: recall
+        rationale: "Recall of the word isnad from lesson 25."
+        type: choice
+        prompt: "What is the isnad of a report?"
+        options:
+          - { id: chain, text: "The people who passed it on.", correct: true, feedback: "Yes. The isnad is the chain." }
+          - { id: text, text: "The message it carries.", feedback: "The message is the text, the matn." }
+          - { id: book, text: "The book it is found in.", feedback: "The book is the collection. It is not the list of people who passed the report on." }
+        unsure: "One word names the journey and one the message."
+        hint: "Think about which part of a report is a list."
+      - id: hd-g06.u7.cb.2
+        goal: hd-g06.u7.o26
+        kind: meaning
+        rationale: "Meaning of a chain: a path to study, from lesson 26."
+        type: order
+        prompt: "A chain reads: \"Malik had it from Yahya. Abdullah ibn Maslamah had it from Malik. Al-Bukhari heard it from Abdullah ibn Maslamah.\" Order the people from earliest to latest."
+        items:
+          - { id: maslamah, text: "Abdullah ibn Maslamah" }
+          - { id: yahya, text: "Yahya" }
+          - { id: bukhari, text: "Al-Bukhari" }
+          - { id: malik, text: "Malik" }
+        orders:
+          - [yahya, malik, maslamah, bukhari]
+        why: "The giver comes before the receiver at every link."
+        hint: "For each sentence, find who gave and who received."
+      - id: hd-g06.u7.cb.3
+        goal: hd-g06.u7.o27
+        kind: source
+        show: "h:bukhari-1"
+        rationale: "Source use from lesson 27: what number 1 shares with number 54."
+        type: choice
+        prompt: "Number 54 says that each person has what they intended. Read number 1. What do the two share?"
+        options:
+          - { id: intend, text: "The teaching that what a person intends matters.", correct: true, feedback: "Yes. Both speak of intentions and of each person's own intention." }
+          - { id: warn, text: "A warning about telling lies about Prophet Muhammad.", feedback: "Number 1 does not speak of that. Reread its box." }
+          - { id: speak, text: "A teaching about saying good words or staying silent.", feedback: "That is another report. Number 1 is about something inside a person before the action." }
+        unsure: "What is the first thing the box for number 1 says?"
+        hint: "Set the sentence about number 54 beside each line of the box."
+      - id: hd-g06.u7.cb.4
+        goal: hd-g06.u7.o28
+        kind: apply
+        rationale: "Application of lesson 28: putting right a claim passed on too quickly."
+        type: choice
+        prompt: "You told a friend that a sentence was said by Prophet Muhammad. Now you see that you never checked. What do you do?"
+        options:
+          - { id: tell, text: "Tell your friend you have not checked it, and ask someone who can.", correct: true, feedback: "Yes. You put the claim right and then find out." }
+          - { id: hide, text: "Say nothing more, and hope your friend forgets what you said.", feedback: "Your friend may repeat it. A plain correction stops that." }
+          - { id: deny, text: "Tell your friend that he certainly did not say it.", feedback: "You do not know that either." }
+        unsure: "What did you claim, and what do you really know?"
+        hint: "Look for the reply that is true whatever a check finds."
+      - id: hd-g06.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the likely error, with a message carried by two paths."
+        type: choice
+        prompt: "A message about a school trip comes to you through two friends. Both heard it from the same pupil. A classmate says, \"Two chains, so it must be right.\" What do you reply?"
+        options:
+          - { id: one, text: "\"Both paths start with one pupil. Let us check what that pupil knows.\"", correct: true, feedback: "Yes. Two paths that meet still depend on what is behind the meeting place." }
+          - { id: sure, text: "\"Yes. When two friends say the same thing, no check is needed.\"", feedback: "Both may repeat one mistake that started before the paths parted." }
+          - { id: wrong, text: "\"No. A message with two paths is always a wrong one.\"", feedback: "Two paths do not make it wrong. It needs checking." }
+        unsure: "Draw the two paths. Where do they meet, and what comes before that point?"
+        hint: "Think about where each friend got the message."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

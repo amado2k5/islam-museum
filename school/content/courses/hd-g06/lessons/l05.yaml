@@ -1,0 +1,131 @@
+id: hd-g06.u2.l5
+unit: hd-g06.u2
+number: 5
+slug: the-unknown-visitor
+title: The visitor nobody knew
+question: Who was the visitor who asked Prophet Muhammad questions?
+outcome:
+  id: hd-g06.u2.o5
+  can: put the main events of the report in order and say how Umar learned who the visitor was
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: companion, term: Companion, plain: "a person who knew Prophet Muhammad and believed in him" }
+  - { id: angel, term: angel, plain: "one of the beings Allah created, who do what He commands" }
+sources: ["h:muslim-8"]
+
+steps:
+  - id: open
+    title: A question first
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A visitor comes to your class. Nobody knows who he is. He asks the teacher some questions, listens to the answers, and leaves. Everyone wonders about him.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: After he has gone, what would let you say for certain who he was?
+        options:
+          - { id: told, text: "Someone who really knows who he was tells you.", correct: true, feedback: "Yes. Knowing comes from someone who has good grounds. In today's report, Umar learns who the visitor was because Prophet Muhammad tells him." }
+          - { id: guess, text: "You think hard about his questions and make your best guess.", feedback: "Thinking may give you an idea, but an idea is still a guess. It does not make you certain. Who might actually know?" }
+          - { id: agree, text: "Most of the class agrees on the same idea about him.", feedback: "Many people can share the same mistake. Agreeing does not show who he was. Who might actually know?" }
+        unsure: "Think about the difference between an idea you have and something you know. What turns one into the other?"
+        hint: "Ask where the knowledge about him would come from."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A report can tell about a whole event: who was there, what was asked, and what happened next. Today's report is in Sahih Muslim, number 8. It is often called the hadith of Jibril. You will find out why at the end of it.
+      - type: gloss
+        term: companion
+      - type: gloss
+        term: angel
+      - type: source
+        ref: "h:muslim-8"
+        teach_heading: What happens in the report
+        teach: |
+          Umar, a Companion, says that he and others were sitting with Prophet Muhammad one day. A man came whom none of them knew. He asked Prophet Muhammad about islam, then iman, then ihsan, then the Hour. Prophet Muhammad answered him. Then the man went away.
+        applies: |
+          This lesson follows the order of events. The next lessons look more closely at what was asked and answered.
+      - type: text
+        text: |
+          Some time passed. Then Prophet Muhammad asked Umar whether he knew who had been asking the questions. Umar answered that Allah and His Messenger know best. This was a way of saying that he did not know.
+
+          Prophet Muhammad told him: it was Jibril, who had come to teach them their religion. Jibril is an angel.
+
+          Notice how Umar learned this. He did not guess. He waited to be told by someone who knew. In your retelling, keep the two moments apart: the visit itself, when nobody there knew the man, and the time afterwards, when the answer came.
+      - type: example
+        title: A worked example
+        setup: "How do we find the order of events in a report? Take this small one: a bell rang, the pupils lined up, and then the door opened."
+        moves:
+          - { label: Find the actions, text: "Rang, lined up, opened." }
+          - { label: Find the time words, text: "\"And then\" puts the door after the line." }
+          - { label: Say it back, text: "Bell first, line second, door last. Nothing added." }
+
+  - id: order
+    title: Put it in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: events
+        evidence: guided
+        prompt: Put these events from the report in order.
+        items:
+          - { id: told, text: "Prophet Muhammad tells Umar that the visitor was Jibril." }
+          - { id: islam, text: "The visitor asks about islam." }
+          - { id: leave, text: "The visitor goes away." }
+          - { id: come, text: "A man whom the people do not know comes to Prophet Muhammad." }
+          - { id: ask, text: "Prophet Muhammad asks Umar whether he knows who the visitor was." }
+          - { id: hour, text: "The visitor asks about the Hour." }
+        orders:
+          - [come, islam, hour, leave, ask, told]
+        why: "The visitor arrives, asks about islam first and the Hour later, and leaves. After some time Prophet Muhammad puts his question to Umar, and then gives the answer."
+        hint: "Find the arrival and the leaving first. Then decide what happened between them and after them."
+      - type: choice
+        id: learned
+        evidence: guided
+        prompt: How did Umar learn that the visitor was Jibril?
+        options:
+          - { id: told, text: "Prophet Muhammad told him after the visitor had gone.", correct: true, feedback: "Yes. Prophet Muhammad asked him first whether he knew, and then told him." }
+          - { id: said, text: "The visitor gave his own name before he started asking.", feedback: "The report has the people not knowing the man. Look at what happens after he leaves." }
+          - { id: worked, text: "Umar worked it out by himself from the questions.", feedback: "Umar answered that Allah and His Messenger know best. He did not claim to have worked it out." }
+        unsure: "Look at the last part of the retelling. Who asks a question there, and who answers it?"
+        hint: "Follow what each person says after the visitor has gone."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A pupil retells the report to a friend. The pupil says, "Umar knew from the start that the man was Jibril, so he watched him ask his questions."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which correction keeps to the report?
+        options:
+          - { id: after, text: "Umar did not know him then. Prophet Muhammad told him afterwards who the man was.", correct: true, feedback: "Yes. The report has nobody there knowing the man, and Umar learning the answer later." }
+          - { id: never, text: "Umar did not know him then, and he never found out who the man had been.", feedback: "The first half is right. The report goes on: Prophet Muhammad asks Umar about the visitor and then tells him." }
+          - { id: asked, text: "Umar did not know him, so he asked the man for his name before he left.", feedback: "The report, as retold here, has no such question from Umar. A retelling should not add one." }
+        unsure: "Take the pupil's sentence in two halves: what Umar knew, and when."
+        hint: "Check what was known at each point of the report."
+        retry:
+          prompt: "Another one. A pupil says, \"Jibril asked about the Hour first, and about islam at the end.\" Which correction keeps to Muslim 8?"
+          options:
+            - { id: swap, text: "Islam was asked about first. The Hour came after islam, iman and ihsan.", correct: true, feedback: "Yes. That is the order in this report." }
+            - { id: one, text: "Only islam was asked about. The other topics were not part of the visit.", feedback: "The report has four topics: islam, iman, ihsan and the Hour." }
+            - { id: keep, text: "The order does not matter, so the pupil's sentence can stay as it is.", feedback: "A retelling should not change what the report says happened. This report gives an order." }
+
+recall:
+  - { id: hd-g06.u2.l5.r1, q: "In Sahih Muslim, number 8, what are the four things the visitor asks about, in order?", a: "Islam, iman, ihsan and the Hour." }
+  - { id: hd-g06.u2.l5.r2, q: "How did Umar learn who the visitor was?", a: "Prophet Muhammad asked him if he knew. Umar said that Allah and His Messenger know best. Prophet Muhammad then told him that it was Jibril, who came to teach them their religion." }
+
+paper:
+  title: Without a screen
+  text: |
+    Cut six slips of paper. Write one event on each: a man comes; he asks about islam; he asks about the Hour; he goes away; Prophet Muhammad asks Umar who it was; Prophet Muhammad says it was Jibril. Mix them up, then lay them in order. Under the last slip, write one sentence saying how Umar learned who the visitor was.

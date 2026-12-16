@@ -1,0 +1,144 @@
+id: hd-g06.u3.l12
+unit: hd-g06.u3
+number: 12
+slug: what-a-list-cannot-show
+title: What a list cannot show
+question: Can anyone see what another person believes?
+outcome:
+  id: hd-g06.u3.o12
+  can: use the list of beliefs to understand, and hold back from judging what is in another person's heart
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: heart, term: heart, plain: "here, the inside of a person, where belief and intention are" }
+  - { id: judge, term: judge, plain: "to decide what is true about a person, often too quickly" }
+sources: ["h:muslim-8", "h:muslim-2564"]
+
+steps:
+  - id: open
+    title: A quick decision
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A new pupil stays quiet when the class talks about angels. Another pupil whispers, "I bet she does not believe in them."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does her silence show for certain?
+        options:
+          - id: quiet
+            text: Only that she did not speak during that talk.
+            correct: true
+            feedback: "Yes. That is all anyone saw. Why she was quiet is not known."
+          - id: nobelief
+            text: That she does not believe what the others were saying.
+            feedback: "Silence can have many reasons. She may be shy, tired or listening. Nobody saw what she believes."
+          - id: belief
+            text: That she believes it so firmly she has nothing to add.
+            feedback: "This is kinder, but it is still a guess about the inside of a person."
+        unsure: "Separate what was seen from what was decided about her."
+        hint: "What could a camera record here?"
+
+  - id: read
+    title: Read two reports
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:muslim-8"
+        teach_heading: The list
+        teach: |
+          Under iman the report names belief in Allah, His angels, His books, His messengers and the Last Day, and belief in the decree, its good and its bad.
+        applies: |
+          These are beliefs. A person holds a belief inside. The list helps us understand iman. It does not give us a way to see inside someone.
+      - type: source
+        ref: "h:muslim-2564"
+        teach_heading: What Allah looks at
+        teach: |
+          This report says that Allah does not look at your appearances or your wealth. He looks at your hearts and your deeds.
+        applies: |
+          Hearts and deeds are both named. We can see some of what a person does. We cannot see their heart.
+      - type: gloss
+        term: heart
+      - type: gloss
+        term: judge
+      - type: text
+        text: |
+          So use the list to learn what iman includes, and to think quietly about yourself. Do not use it as a test for a classmate. Allah knows hearts. We do not.
+      - type: example
+        title: A worked example
+        setup: "A thought comes: \"He never talks about the Last Day, so he does not believe in it.\""
+        moves:
+          - { label: What was seen, text: "He has not talked about it where you could hear." }
+          - { label: What was guessed, text: "What he believes." }
+          - { label: A better thought, text: "\"I do not know what is in his heart.\"" }
+
+  - id: try
+    title: Seen or not seen
+    minutes: 4
+    blocks:
+      - type: sort
+        id: seen
+        evidence: guided
+        prompt: Can you see or hear it, or is it inside a person where you cannot?
+        categories:
+          - { id: seen, label: "Can be seen or heard" }
+          - { id: hidden, label: "Cannot be seen" }
+        items:
+          - { id: s1, text: "A pupil says aloud that she is unsure what a word means.", category: seen, feedback: "You can hear the words. They tell you about a word, not about all she believes." }
+          - { id: s2, text: "Whether a pupil truly believes in the angels.", category: hidden, feedback: "Belief is inside a person." }
+          - { id: s3, text: "A boy holds the door for someone.", category: seen, feedback: "This is an action anyone there can see." }
+          - { id: s4, text: "The reason in his heart for holding the door.", category: hidden, feedback: "You see the door held. You do not see why." }
+          - { id: s5, text: "Whether a quiet girl has faith.", category: hidden, feedback: "Being quiet shows nothing about faith." }
+        hint: "Ask whether a person standing nearby could notice it with eyes or ears."
+      - type: safety
+        title: If someone is being picked on
+        text: |
+          If someone is being teased or left out because of what others say they believe, or if this happens to you, tell a trusted adult. You do not need proof. Telling an adult to get help is not tale-telling.
+
+  - id: new
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          In a reading group, a boy asks, "Why should anyone believe in the Last Day?" A friend of yours says, "He asked that, so he has no iman."
+      - type: choice
+        id: reply
+        evidence: independent
+        prompt: What is the best reply to your friend?
+        options:
+          - id: ask
+            text: "\"A question does not show us his heart. Let us help him find someone to ask.\""
+            correct: true
+            feedback: "Yes. It does not judge him, and it helps him with what he actually asked."
+          - id: agree
+            text: "\"Maybe you are right. We should watch him for a few days to make sure.\""
+            feedback: "Watching someone treats him as a suspect. Days of watching still would not show you his heart."
+          - id: list
+            text: "\"Let us read him the six beliefs and ask him which ones he fails.\""
+            feedback: "The list is for understanding, not for testing a classmate. This would likely make him afraid to ask anything."
+        unsure: "Think about what the boy did: he asked something. What does a person who asks usually need?"
+        hint: "Which reply leaves what is inside him alone, and still treats him well?"
+        retry:
+          prompt: "Another case. A girl does not join a talk about Allah's books. Someone says, \"She must not believe in them.\" What do you say?"
+          options:
+            - { id: unknown, text: "\"We don't know what she believes. Not joining a talk doesn't tell us.\"", correct: true, feedback: "Yes. It keeps to what was seen and leaves her heart to Allah." }
+            - { id: test, text: "\"Let's ask her in front of everyone to name the books she believes in.\"", feedback: "That puts her on trial in front of others. Belief is not ours to test." }
+            - { id: defend, text: "\"I am sure she believes more strongly than you do, so stop it.\"", feedback: "Standing up for her is kind. Yet this judges two hearts instead of one." }
+
+recall:
+  - { id: hd-g06.u3.l12.r1, q: "What does the report in Sahih Muslim, number 2564, say Allah looks at?", a: "At hearts and deeds, not at appearances or wealth." }
+  - { id: hd-g06.u3.l12.r2, q: "What should the list of six beliefs be used for, and not used for?", a: "Use it to understand iman and to think about yourself. Do not use it to judge what another person believes." }
+
+explore:
+  - title: Looking and seeing
+    text: |
+      The report in Sahih Muslim (number 2564), narrated by Abu Hurayrah, says that Allah does not look at how people look or what they own, but at their hearts and deeds. Privately, think of one quick judgement about looks or belongings that you could let go of when you meet someone new.
+    source: "h:muslim-2564"
+
+paper:
+  title: Two columns
+  text: |
+    Fold a sheet into two columns: "I can see or hear" and "I cannot see". Write these in the right column: a pupil asks a question; a pupil believes in the angels; a boy stays quiet; why a girl helps. The answers: the question and the quiet can be seen or heard; the belief and the reason cannot. Then write one sentence that starts: "I will not decide..."

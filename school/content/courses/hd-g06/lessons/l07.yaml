@@ -1,0 +1,135 @@
+id: hd-g06.u2.l7
+unit: hd-g06.u2
+number: 7
+slug: five-actions
+title: Five actions
+question: Which five actions does the report name as islam?
+outcome:
+  id: hd-g06.u2.o7
+  can: name the five actions in the answer about islam and tell them apart from other good actions
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: testify, term: testify, plain: "to say openly that something is true" }
+  - { id: salah, term: salah, plain: "the prayer Muslims pray" }
+  - { id: zakat, term: zakat, plain: "a set share of wealth that is given, for example to people in need" }
+sources: ["h:muslim-8", "h:bukhari-10", "h:bukhari-6018"]
+
+steps:
+  - id: open
+    title: What a list leaves out
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A note for a school trip is headed: "Five things you must not forget." It lists a lunch, water, a coat, a hat and a signed form.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Does the note say that nothing else matters on the trip?
+        options:
+          - { id: no, text: "No. It names five things that matter very much. Other things can matter too.", correct: true, feedback: "Yes. A list of the main things does not say that everything outside it is worth nothing." }
+          - { id: yes, text: "Yes. Anything that is not on the list has nothing to do with the trip.", feedback: "The note does not say that. Being kind to a classmate on the trip is not listed, and it still matters." }
+          - { id: any, text: "No. It means each pupil may swap any of the five for something else.", feedback: "The five must not be forgotten. Allowing other things is different from swapping these away." }
+        unsure: "Read the heading again. What does it say about the five? What does it not say about other things?"
+        hint: "Separate what a list says from what it leaves unsaid."
+
+  - id: read
+    title: Read the answer
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:muslim-8"
+        teach_heading: The answer about islam
+        teach: |
+          Asked about islam, Prophet Muhammad names five actions: to testify that there is no god but Allah and that Muhammad is the Messenger of Allah; to establish salah; to give zakat; to fast in Ramadan; and to make Hajj to the House, for the one who is able to make the journey.
+        applies: |
+          This lesson names the five. It does not decide anyone's own duties. For a question about yourself, ask a teacher or scholar you trust.
+      - type: gloss
+        term: testify
+      - type: gloss
+        term: salah
+      - type: gloss
+        term: zakat
+      - type: text
+        text: |
+          Muslims often call these the five pillars of islam. A pillar holds up a building. A building has walls and rooms as well.
+
+          Other reports ask for more. Al-Bukhari number 6018 asks whoever believes in Allah and the Last Day to be generous to a guest.
+
+          Notice the words about Hajj. They carry a condition: being able to make the journey. When you retell the five, keep that condition with it.
+      - type: source
+        ref: "h:bukhari-10"
+        teach_heading: Another report
+        teach: |
+          One thing this report says is that a Muslim is one from whose tongue and hand other Muslims are safe. This is not named among the five in Muslim 8, and it is still asked of a Muslim.
+      - type: example
+        title: A worked example
+        setup: "Is being generous to a guest one of the five? Does it still matter?"
+        moves:
+          - { label: Check the list, text: "Testimony, salah, zakat, fasting, Hajj. Hosting a guest is not there." }
+          - { label: Look further, text: "Another report, al-Bukhari 6018, asks for it." }
+          - { label: Say both, text: "It is not one of the five, and it is still asked of a believer." }
+
+  - id: practise
+    title: Sort the actions
+    minutes: 4
+    blocks:
+      - type: sort
+        id: five
+        evidence: guided
+        prompt: Which actions are among the five in Muslim 8?
+        categories:
+          - { id: five, label: "One of the five" }
+          - { id: other, label: "Good, but not one of the five" }
+        items:
+          - { id: i1, text: "Testifying that there is no god but Allah and Muhammad is His Messenger.", category: five, feedback: "This is the first action in the answer." }
+          - { id: i2, text: "Fasting in Ramadan.", category: five, feedback: "The answer names it." }
+          - { id: i3, text: "Being generous to a guest.", category: other, feedback: "Al-Bukhari 6018 asks for it. It is not in the five." }
+          - { id: i4, text: "Giving zakat.", category: five, feedback: "The answer names it." }
+          - { id: i5, text: "Keeping other Muslims safe from your tongue and hand.", category: other, feedback: "Al-Bukhari 10 speaks of this. It is not in the five." }
+          - { id: i6, text: "Hajj to the House, for one who is able.", category: five, feedback: "The answer names it, with its condition: being able to make the journey." }
+          - { id: i7, text: "Establishing salah.", category: five, feedback: "The answer names it." }
+        after: "Count the first group. There should be five."
+        hint: "Go through the answer about islam and tick each action it names."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A pupil says, "Being honest in a game is not one of the five pillars. So it has nothing to do with being a Muslim."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best reply?
+        options:
+          - { id: both, text: "It is not one of the five, but the five are not all that is asked of a Muslim.", correct: true, feedback: "Yes. The report names foundations. Other reports ask for more." }
+          - { id: six, text: "Honesty matters, so it should be counted as a sixth action in this report.", feedback: "The report names what it names. We do not add to it to show that something matters." }
+          - { id: agree, text: "That is right: a report about islam leaves out only things that do not matter.", feedback: "Al-Bukhari 10 and 6018 ask for things that are not in the five. Leaving them out of one answer does not make them empty." }
+        unsure: "Think of al-Bukhari 10 and 6018. Do they ask for things that are outside the five?"
+        hint: "Ask what the list of five says, and what it does not say."
+        retry:
+          prompt: "Another one. A pupil says, \"I read a report that asks believers to be generous to guests. So there must be six pillars.\" What is the best reply?"
+          options:
+            - { id: more, text: "It is asked of believers, and the five in Muslim 8 stay five.", correct: true, feedback: "Yes. A thing can be asked for without being one of the five." }
+            - { id: add, text: "Yes, each report that asks for something adds one more pillar.", feedback: "Muslim 8 gives five actions in its answer about islam. Other reports ask for more without changing that list." }
+            - { id: no, text: "No, so that other report cannot be asking anything of anyone.", feedback: "It does ask for something. It simply is not one of these five." }
+
+recall:
+  - { id: hd-g06.u2.l7.r1, q: "Name the five actions in Prophet Muhammad's answer about islam in Muslim 8.", a: "Testifying that there is no god but Allah and that Muhammad is the Messenger of Allah; salah; zakat; fasting in Ramadan; and Hajj to the House for the one able to make the journey." }
+  - { id: hd-g06.u2.l7.r2, q: "Is a good action outside the five still part of a Muslim's life?", a: "Yes. The five are the foundations. Other reports ask for more, such as keeping other Muslims safe from your tongue and hand." }
+
+explore:
+  - title: One report, three requests
+    text: |
+      Read what al-Bukhari 6018 says. It asks three things of whoever believes in Allah and the Last Day. Which of the three is about your words?
+    source: "h:bukhari-6018"
+    answer: "To say what is good or stay silent. The other two are about not harming a neighbour and being generous to a guest."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw five upright pillars under a roof. On each, write one action: testimony, salah, zakat, fasting in Ramadan, Hajj for the one able. Beside the drawing, write two good actions that are not among the five: generosity to a guest, and keeping other Muslims safe from your tongue and hand.

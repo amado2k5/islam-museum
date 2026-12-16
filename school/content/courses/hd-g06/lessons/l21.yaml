@@ -1,0 +1,160 @@
+id: hd-g06.u6.l21
+unit: hd-g06.u6
+number: 21
+slug: good-words-or-silence
+title: Before the words come out
+question: What choice does the report give a speaker?
+outcome:
+  id: hd-g06.u6.o21
+  can: choose good words or silence in a case, and know that silence is not the choice when someone is in danger
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: report, term: report, plain: "an account that passes on something about Prophet Muhammad, such as what he said" }
+  - { id: weigh, term: weigh, plain: "to think carefully about something before you choose" }
+sources: ["h:bukhari-6018", "q:33:70-71"]
+
+steps:
+  - id: open
+    title: A sentence on the tip of your tongue
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend shows you a model boat. It took all weekend. One sail is crooked, and the paint has run. A sentence jumps into your head: "That looks messy."
+
+          Your friend is smiling and waiting. You have about two seconds.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, what do you think is a good thing to weigh in those two seconds?
+        options:
+          - id: good
+            text: Whether the words I am about to say are good ones.
+            correct: true
+            feedback: "That is close to what the report you will read asks of a speaker. Read on and see what it offers if the words are not good."
+          - id: quick
+            text: Whether I can answer before my friend notices a pause.
+            feedback: "A quick answer can feel polite. But speed does not tell you whether the words are worth saying. A short pause is fine."
+          - id: clever
+            text: Whether the answer will make me sound as if I know a lot.
+            feedback: "It is natural to want to sound good. But the words are about your friend's boat. Think about what they will do for your friend."
+        unsure: "Think of a time when words came out too fast. What question would have been useful just before?"
+        hint: "Think about what the words will do once your friend hears them."
+
+  - id: read
+    title: Read the report and the verses
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-6018"
+        teach_heading: What the report says
+        teach: |
+          This *report* speaks to whoever believes in Allah and the Last Day. Such a person should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+        applies: |
+          This lesson looks at the part about speaking. It gives a speaker two choices: good words, or silence. Harmful words are not one of the two.
+      - type: gloss
+        term: report
+      - type: source
+        ref: "q:33:70-71"
+        teach_heading: What the verses say
+        teach: |
+          These verses speak to believers. They tell them to be mindful of their duty to Allah and to speak straight words. Then they say that Allah will set their deeds right and forgive their sins. Whoever obeys Allah and His Messenger has won a great success.
+      - type: gloss
+        term: weigh
+      - type: example
+        title: A worked example
+        setup: "The crooked boat. Your first thought is: That looks messy."
+        moves:
+          - { label: Weigh it, text: "Is this good to say? As it stands, it only hurts." }
+          - { label: Look for good words, text: "You can truthfully say: You built the whole hull yourself. Do you want a hand with the sail?" }
+          - { label: Or stay silent, text: "If you cannot find good words yet, you can keep the sentence back." }
+
+  - id: try
+    title: Try it
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sayings
+        evidence: guided
+        prompt: A pupil is about to speak. Where does each sentence belong?
+        categories:
+          - { id: say, label: "Good to say" }
+          - { id: keep, label: "Better kept back" }
+          - { id: adult, label: "Tell a trusted adult" }
+        items:
+          - { id: s1, text: "Thank you for saving me a seat.", category: say, feedback: "These are good words. They thank someone for a kindness." }
+          - { id: s2, text: "Your handwriting is a mess.", category: keep, feedback: "Said like this, it only stings. If help is wanted, offer help instead." }
+          - { id: s3, text: "A small child is crying because someone keeps frightening them.", category: adult, feedback: "Someone is being hurt. This must not stay silent. Tell a trusted adult straight away." }
+          - { id: s4, text: "You explained that sum really clearly.", category: say, feedback: "Honest praise is a good word." }
+          - { id: s5, text: "Nobody likes those shoes of yours.", category: keep, feedback: "These words do no good, and they can hurt for a long time." }
+        hint: "Ask of each one: who is helped, who is hurt, and does anyone need protecting?"
+
+  - id: repair
+    title: When silence is wrong
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might think that silence is always the safe choice. It is not. The report puts silence beside good words, as a way to hold back words that are not good. Telling an adult that someone needs help is a good use of your voice.
+      - type: safety
+        title: Speak up when someone is in danger
+        text: |
+          If someone is being hurt, is frightened or is in danger, do not stay silent. Tell a trusted adult straight away. This is true if it is you, and if it is someone else. You do not need proof first, even if someone asked you to say nothing.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a team game, a player on your side misses an easy shot. You are annoyed. The words "You are useless" are ready.
+      - type: choice
+        id: transfer
+        evidence: independent
+        multiple_ok: true
+        prompt: Which choices fit the report? There may be more than one.
+        options:
+          - id: kind
+            text: Say, "Good try. Shall we practise that shot later?"
+            correct: true
+            feedback: "Yes. These are good words. They help, and they do not pretend the shot went in."
+          - id: quiet
+            text: Say nothing about the miss, and get on with the game.
+            correct: true
+            feedback: "Yes. Silence is one of the two choices the report gives."
+          - id: honest
+            text: Say the words, because the player ought to hear how it looked.
+            feedback: "You may feel the player should know. But words that only insult are not good words. Is there a helpful way to say something, or a reason to wait?"
+          - id: later
+            text: Hold back now, and tell the others about it after the game.
+            feedback: "The silence at first is followed by words that do no good. The report asks about those words too."
+        reason:
+          prompt: What two choices does the report give a speaker?
+          options:
+            - { id: two, text: "Say what is good, or stay silent.", correct: true, feedback: "Yes. Those are the two." }
+            - { id: truth, text: "Say what is true, or say what is funny.", feedback: "The report does not offer being funny as a choice. Look again at the part about speaking." }
+            - { id: now, text: "Say it now, or say it when the person has gone.", feedback: "The report is about whether the words are good, not about choosing a time for harmful ones." }
+        unsure: "Test each choice in two ways. Are any words said? If so, are they good ones, including words said later?"
+        hint: "Follow each choice to its end, including what happens after the game."
+        retry:
+          prompt: "Another one. At break you see some older pupils frightening a younger child. A friend says, \"Stay silent. It is not our business.\" What do you do?"
+          options:
+            - { id: tell, text: "Tell a teacher or another trusted adult straight away.", correct: true, feedback: "Yes. A child is frightened and needs help. This is a time to speak." }
+            - { id: hush, text: "Stay silent, because the report allows silence.", feedback: "Silence holds back words that are not good. It does not mean leaving a child without help." }
+            - { id: wait, text: "Wait a few days to see whether it happens again.", feedback: "The child is frightened now. You do not need to see it twice before you ask an adult to help." }
+
+recall:
+  - { id: hd-g06.u6.l21.r1, q: "What two choices does Bukhari 6018 give a speaker?", a: "To say what is good, or to stay silent. It says this to whoever believes in Allah and the Last Day." }
+  - { id: hd-g06.u6.l21.r2, q: "What do you do if someone is being hurt or is in danger?", a: "Speak up. Tell a trusted adult straight away. Staying silent is not the right choice then." }
+
+explore:
+  - title: A pause of your own
+    text: |
+      Think of a short, private signal that reminds you to weigh words first, such as counting to three. You do not need to tell anyone what it is.
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes labelled "Good words" and "Silence". Outside them, draw a third box labelled "Tell a trusted adult now". Write these sentences on slips and place them: "Thank you for saving me a seat." "Your handwriting is a mess." "A small child keeps being frightened by someone." Then write one good sentence you could say about a friend's crooked model boat.

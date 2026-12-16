@@ -1,0 +1,133 @@
+id: hd-g06.u2.l6
+unit: hd-g06.u2
+number: 6
+slug: questions-that-teach
+title: Questions that teach
+question: Why does a question help people learn?
+outcome:
+  id: hd-g06.u2.o6
+  can: say what a question-and-answer report does for the people who hear it
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: confirm, term: confirm, plain: "to say that something is right" }
+sources: ["h:muslim-8", "h:bukhari-50"]
+
+steps:
+  - id: open
+    title: One asks, many hear
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend already knows how the class library works. Two new pupils do not. In front of them, your friend asks the teacher, "How long may we keep a book?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Your friend knows the answer. Why might asking still be useful?
+        options:
+          - { id: hear, text: "The new pupils get to hear the question and its answer.", correct: true, feedback: "Yes. A question asked aloud can teach everyone who is listening, not only the person who asks." }
+          - { id: show, text: "Your friend gets a chance to look clever in front of them.", feedback: "Asking to look clever is about the asker. Think about who else is there, and what they do not know yet." }
+          - { id: test, text: "Your friend can find out whether the teacher has forgotten the rule.", feedback: "Testing the teacher is not what the story points to. Think about who else is there, and what they do not know yet." }
+        unsure: "Count the people who can hear. Which of them needs the answer?"
+        hint: "Think about everyone in the room, not only the person asking."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:muslim-8"
+        teach_heading: Questions in the report
+        teach: |
+          A man whom the people did not know asked Prophet Muhammad questions, and Umar and others were there. After the answer about islam, the man said that Prophet Muhammad had spoken the truth. Umar says they were surprised: the man asked, and then confirmed the answer.
+        applies: |
+          Usually a person asks because they do not know. Here something else was going on, and the end of the report says what.
+      - type: gloss
+        term: confirm
+      - type: source
+        ref: "h:bukhari-50"
+        teach_heading: A second account
+        teach: |
+          Al-Bukhari's collection has an account too, narrated by Abu Hurayrah. It also has questions and answers, and it ends by saying that Jibril came to teach the people their religion.
+      - type: text
+        text: |
+          At the end of Umar's account, Prophet Muhammad told Umar that the visitor was Jibril, and that he had come to teach them their religion. So the questions were part of the teaching. The answers were given where people could hear them.
+
+          This does not mean every lesson has to be taught by questions. It shows that here, questions were used, and the report says the purpose was teaching.
+      - type: example
+        title: A worked example
+        setup: "What does a question-and-answer give a listener? Take one pair from the report."
+        moves:
+          - { label: The question, text: "What is islam? It shows the listener what is about to be explained." }
+          - { label: The answer, text: "Prophet Muhammad names actions. The listener hears them one by one." }
+          - { label: For the listener, text: "The answer now has a question to hang on. Later, asking the question can help bring it back." }
+
+  - id: practise
+    title: What did the listeners get?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: In Muslim 8, is each line a question, an answer or a reaction?
+        categories:
+          - { id: q, label: "A question" }
+          - { id: a, label: "An answer" }
+          - { id: r, label: "A reaction" }
+        items:
+          - { id: i1, text: "The visitor wants to be told about islam.", category: q, feedback: "This asks for something. It opens a topic." }
+          - { id: i2, text: "Prophet Muhammad names prayer, zakat and other actions.", category: a, feedback: "This gives what was asked for." }
+          - { id: i3, text: "The visitor says that what he heard is true.", category: r, feedback: "This responds to an answer already given." }
+          - { id: i4, text: "Umar and the others are surprised.", category: r, feedback: "This is how the listeners responded to what they saw." }
+          - { id: i5, text: "The visitor wants to be told about iman.", category: q, feedback: "This asks for something new." }
+        hint: "For each line, ask: does it ask for something, give something, or respond to something already said?"
+      - type: choice
+        id: what-for
+        evidence: guided
+        prompt: What did the questions do for the people who were listening?
+        options:
+          - { id: heard, text: "They brought out answers that the listeners could hear and learn.", correct: true, feedback: "Yes. Prophet Muhammad said the visitor came to teach them their religion, and they heard each answer." }
+          - { id: doubt, text: "They showed the listeners that the answers were still in doubt.", feedback: "The report points the other way: after an answer, the visitor said it was true." }
+          - { id: stop, text: "They showed the listeners that only visitors may ask things.", feedback: "The report gives no rule about who may ask. It says what this visitor came to do." }
+        unsure: "Read the last words Prophet Muhammad says to Umar. What had the visitor come to do, and for whom?"
+        hint: "The end of the report gives the purpose of the visit."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A pupil has looked after the class plant before. Three classmates are about to take a turn. They have never done it. The teacher is in the room.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: The pupil wants all three to learn. What is the most helpful thing to do?
+        options:
+          - { id: ask, text: "Ask the teacher a clear question about the plant while the three are listening.", correct: true, feedback: "Yes. The question opens the topic, and all three hear the answer." }
+          - { id: later, text: "Ask the teacher about the plant quietly, when the three have gone home.", feedback: "The question may be a good one, but the three cannot hear the answer." }
+          - { id: many, text: "Ask the teacher many questions at once, so that nothing gets left out.", feedback: "Many questions at once are hard to follow. A listener may not know which answer goes with which question." }
+        reason:
+          prompt: Why does your choice help?
+          options:
+            - { id: hear, text: "The listeners hear what was asked and what was answered.", correct: true, feedback: "Yes. Both halves reach them." }
+            - { id: know, text: "The asker is shown to know more than the others.", feedback: "The aim was for the three to learn. Think about what reaches them." }
+        unsure: "Picture the three classmates. In which plan do they end up with the answer, and know what it answers?"
+        hint: "Think about what each classmate would hear."
+        retry:
+          prompt: "Another one. A pupil knows where library books are returned. A new classmate does not. An adult is showing them both round the school. What helps the new classmate most?"
+          options:
+            - { id: ask, text: "Ask the adult, in the classmate's hearing, where books go back.", correct: true, feedback: "Yes. The classmate hears the question and the answer together." }
+            - { id: skip, text: "Say nothing, because the pupil already knows the answer.", feedback: "The pupil knows, but the classmate still does not." }
+            - { id: after, text: "Ask the adult privately another day, to check the place.", feedback: "Checking can be good, but the new classmate does not hear it." }
+
+recall:
+  - { id: hd-g06.u2.l6.r1, q: "Why were Umar and the others surprised, in Muslim 8?", a: "The visitor asked a question and then said the answer was true, as if he already knew it." }
+  - { id: hd-g06.u2.l6.r2, q: "According to the report, what had the visitor come to do?", a: "To teach them their religion. Prophet Muhammad told Umar this, and said the visitor was Jibril." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into three columns: "Question", "Answer", "Reaction". Write each of these in one column: the visitor wants to be told about islam; Prophet Muhammad names actions; the visitor says that is true; the listeners are surprised. Under the table, write one sentence that begins: "A question asked aloud helps listeners because…"

@@ -1,0 +1,42 @@
+# Hadith 6, Unit 2 pictures. Same fields as assets/register.yaml. Both are diagrams drawn for this course.
+assets:
+  - id: hd-u2-five
+    kind: diagram
+    file: hd-u2-five.svg
+    status: original
+    title: Five actions named as islam
+    concept: "The answer about islam in Sahih Muslim 8 names five actions. Hajj is named for the one able to make the journey."
+    alt_before: "A diagram headed: Named as islam in Muslim 8. Five numbered bars stand one above another: 1 Testimony, 2 Salah, 3 Zakat, 4 Fasting in Ramadan, 5 Hajj, if able. A note underneath says: Other good actions matter too."
+    text_equivalent:
+      - "The heading says: Named as islam in Muslim 8."
+      - "Bar 1 says: Testimony."
+      - "Bar 2 says: Salah."
+      - "Bar 3 says: Zakat."
+      - "Bar 4 says: Fasting in Ramadan."
+      - "Bar 5 says: Hajj, if able."
+      - "A note underneath says: Other good actions matter too."
+    caption: "The five actions in the order Muslim 8 gives them. A teaching diagram."
+    misconception: "That these five are the only good actions asked of a Muslim, or that the labels give the full wording of each."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a subject scholar to confirm the short labels; a teacher to check it at phone width."
+    needs_human: "Confirm that the short labels, especially Testimony for the two testimonies, are acceptable."
+    used_in: [hd-g06.u2]
+  - id: hd-u2-orders
+    kind: diagram
+    file: hd-u2-orders.svg
+    status: original
+    title: The order of questions in two accounts
+    concept: "Muslim 8 and al-Bukhari 50 give the questions about islam and iman in a different order. Both then have ihsan and the Hour."
+    alt_before: "A diagram headed: Order of the questions. Two columns of four boxes. The column labelled Muslim 8 reads from top to bottom: islam, iman, ihsan, the Hour. The column labelled Bukhari 50 reads: iman, islam, ihsan, the Hour."
+    text_equivalent:
+      - "The heading says: Order of the questions."
+      - "Left column, Muslim 8: first islam, second iman, third ihsan, fourth the Hour."
+      - "Right column, Bukhari 50: first iman, second islam, third ihsan, fourth the Hour."
+    caption: "The order of the four questions in each account. The answers differ in some details, which are not shown."
+    misconception: "That the order of the first two questions is the only difference between the accounts."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a subject scholar to confirm the order in each account."
+    needs_human: "Confirm the order of questions against a printed scholarly edition of each collection."
+    used_in: [hd-g06.u2.l8]

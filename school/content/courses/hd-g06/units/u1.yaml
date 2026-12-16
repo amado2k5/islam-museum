@@ -1,0 +1,249 @@
+id: hd-g06.u1
+number: 1
+slug: unit-1
+title: Find the report
+question: How do you find a report and say exactly where it is?
+intro: |
+  A saying is going around. Before you can think about it, you need to find it. In this unit you tell a report about Prophet Muhammad from a verse of the Qur'an. You read a reference: the collection, the book and the number. You learn who spoke, who narrated and who compiled. Then you retell a report without adding to it.
+lessons: [hd-g06.u1.l1, hd-g06.u1.l2, hd-g06.u1.l3, hd-g06.u1.l4]
+likely_error: "Treating \"Bukhari\" as the person speaking in a report."
+repair: "Al-Bukhari gathered reports into a collection. Ask three things of any report: whose words or actions are these, who narrated it, and who compiled the collection?"
+summary_points:
+  - "A hadith is a report about something Prophet Muhammad said, did or accepted. It is not a verse of the Qur'an."
+  - "Qur'an 33:21 says there is a good example in the messenger of Allah. So it matters that reports about him are passed on truly."
+  - "A reference names the collection and the number. The book, a named part of the collection, is a helpful extra clue."
+  - "The speaker, the narrator and the compiler have different jobs. Al-Bukhari compiled; he is not the speaker."
+  - "A fair paraphrase keeps the condition and every part, and adds nothing."
+key_visual: hd-u1-reference-card
+handout:
+  title: My report card
+  task: |
+    Fold a sheet in half. On the left, write a reference card for Sahih al-Bukhari, number 6018: collection, book (Book 78, Good Manners), number, narrator, and whose words. On the right, retell the report in your own words. Draw a box round the condition and number the parts. Under both halves, finish this sentence: "Al-Bukhari's job was…"
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g06.u1.inv
+  title: Make a reference card
+  minutes: 20
+  brief: "A class is starting a box of report cards. Each card must let another person find the report and must not claim more than the source. You will make the first card."
+  steps:
+    - id: kind
+      title: What kind of text is it?
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            A slip of paper in the box says only: "Words about being safe from someone's tongue and hand." Someone has added a line under it: "Sahih al-Bukhari, number 10. Book 2, Faith."
+        - type: source
+          ref: "h:bukhari-10"
+          teach: |
+            The heading gives a collection and a number. So this is a report, not a verse of the Qur'an. The words in it are Prophet Muhammad's. They say who a Muslim is and who a migrant is.
+        - type: choice
+          id: kind
+          evidence: guided
+          prompt: What shows that this text is a report and not a verse?
+          options:
+            - { id: coll, text: "It is cited by a collection of reports and a number.", correct: true, feedback: "Yes. A verse is cited by surah and verse number." }
+            - { id: faith, text: "It comes under a title about faith.", feedback: "The Qur'an speaks about faith too. A topic does not tell you the kind of text." }
+            - { id: short, text: "It is short enough to fit on a slip.", feedback: "Length does not decide. Some verses are short and some reports are long." }
+          unsure: "Look at how the line under the slip says where to find it."
+          hint: "Compare the reference with the way a verse is labelled."
+    - id: address
+      title: Write the address
+      minutes: 6
+      blocks:
+        - type: text
+          text: |
+            Take a card or a half sheet. Write three headings: Collection, Book, Number. Fill each one from the slip and the source box.
+        - type: sort
+          id: fields
+          evidence: guided
+          prompt: Where does each detail go on the card?
+          categories:
+            - { id: coll, label: Collection }
+            - { id: book, label: Book }
+            - { id: num, label: Number }
+          items:
+            - { id: c, text: "Sahih al-Bukhari", category: coll, feedback: "This is the whole work." }
+            - { id: b, text: "Faith (Book 2)", category: book, feedback: "This is a named part of the work." }
+            - { id: n, text: "10", category: num, feedback: "This is the report's place." }
+          hint: "Go from the largest thing to the smallest."
+    - id: check
+      title: Can someone use it?
+      minutes: 4
+      blocks:
+        - type: choice
+          id: test
+          evidence: guided
+          prompt: "A partner's card says only \"Number 10, Book 2\". What should you ask for?"
+          options:
+            - { id: coll, text: "The name of the collection.", correct: true, feedback: "Yes. Without it, a reader does not know which work to open." }
+            - { id: pages, text: "The number of pages in the book.", feedback: "That would not tell a reader which work to open." }
+            - { id: own, text: "The partner's own view of the report.", feedback: "A view may be interesting, but it does not help anyone find the report." }
+          unsure: "Imagine taking the card to a shelf with several collections."
+          hint: "Which step of finding it can you not do?"
+        - type: text
+          text: |
+            Add the name after "narrated by" to your card, under the heading Narrator.
+    - id: finish
+      title: Speaker and retelling
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            The words in this report are Prophet Muhammad's. The narrator passed it on. Al-Bukhari compiled the collection. Add "Speaker", "Narrator" and "Compiler" to your card, then retell both parts of the report.
+        - type: choice
+          id: card
+          evidence: independent
+          prompt: Which finished line can go on the card?
+          options:
+            - { id: fair, text: "Prophet Muhammad's words: a Muslim leaves other Muslims safe from tongue and hand, and a migrant leaves what Allah forbade.", correct: true, feedback: "Yes. The speaker is right and both parts are there." }
+            - { id: bukhari, text: "Al-Bukhari's words: a Muslim leaves other Muslims safe from tongue and hand, and a migrant leaves what Allah forbade.", feedback: "Both parts are there, but look at the speaker. What was al-Bukhari's job?" }
+            - { id: half, text: "Prophet Muhammad's words: a Muslim leaves other Muslims safe from tongue and hand, so a Muslim never argues.", feedback: "The second part of the report is gone, and \"never argues\" has been added." }
+          unsure: "Check two things: who is speaking, and how many parts the source box gives."
+          hint: "Check the speaker first, then count the parts."
+          retry:
+            prompt: "Another card is for Sahih al-Bukhari number 6018. Which line is right?"
+            options:
+              - { id: ok, text: "Narrated by Abu Hurayrah. Compiled by al-Bukhari.", correct: true, feedback: "Yes. Each name has its own job." }
+              - { id: swap, text: "Narrated by al-Bukhari. Compiled by Abu Hurayrah.", feedback: "The jobs are swapped. The collection carries the compiler's name." }
+              - { id: one, text: "Narrated and compiled by Abu Hurayrah.", feedback: "Abu Hurayrah narrated it. Whose name is on the collection?" }
+  product: "One reference card with the collection, book, number, narrator, speaker, compiler and a two-part retelling."
+  self_check:
+    - "Another person could find the report from my card."
+    - "I did not call al-Bukhari the speaker."
+    - "My retelling has both parts."
+    - "I added nothing to the report."
+  paper: "Use a card or half a sheet. Write the headings Collection, Book, Number, Narrator, Speaker, Compiler and Retelling. Fill them from Sahih al-Bukhari, Book 2 (Faith), number 10, narrated by Abdullah ibn Amr. The words are Prophet Muhammad's."
+checks:
+  a:
+    id: hd-g06.u1.ca
+    title: Check A
+    items:
+      - id: hd-g06.u1.ca.1
+        goal: hd-g06.u1.o2
+        kind: recall
+        rationale: "Recall from lesson 2 of what the collection's name in a reference does."
+        type: choice
+        prompt: "In the reference \"Sahih Muslim, number 8\", what does \"Sahih Muslim\" name?"
+        options:
+          - { id: coll, text: "The collection where the report is gathered.", correct: true, feedback: "Yes. It tells a reader which work to open." }
+          - { id: book, text: "One named part inside a larger collection.", feedback: "A named part is what lesson 2 calls a book, such as the Book of Faith. This name is for the whole work." }
+          - { id: narr, text: "The person who is speaking inside the report.", feedback: "A reference's first part tells you where to look, not who is speaking." }
+        unsure: "A reference goes from the whole work to one report in it."
+        hint: "A reference goes from big to small. How big is the thing this part names?"
+      - id: hd-g06.u1.ca.2
+        goal: hd-g06.u1.o3
+        kind: meaning
+        rationale: "Meaning of \"narrated by\" from lesson 3."
+        type: choice
+        prompt: "What does \"narrated by Abdullah ibn Amr\" mean?"
+        options:
+          - { id: passed, text: "Abdullah ibn Amr passed the report on.", correct: true, feedback: "Yes. It says who passed it on, not necessarily whose words are inside." }
+          - { id: said, text: "Every word in the report is his own saying.", feedback: "A narrator may pass on another person's words or actions." }
+          - { id: gathered, text: "He gathered the collection the report is in.", feedback: "Gathering a collection is the compiler's job." }
+        unsure: "There are three jobs: speaking, passing on and gathering."
+        hint: "Which of the three jobs does this phrase name?"
+      - id: hd-g06.u1.ca.3
+        goal: hd-g06.u1.o4
+        kind: source
+        show: "h:bukhari-10"
+        rationale: "Source use from lesson 4: keeping both parts and adding none."
+        type: choice
+        prompt: Which retelling is fair to this report?
+        options:
+          - { id: both, text: "A Muslim keeps other Muslims safe from their words and hands. A migrant leaves what Allah forbade.", correct: true, feedback: "Yes. Both parts are there and nothing is added." }
+          - { id: one, text: "A Muslim keeps other Muslims safe from their words and hands. A migrant travels to a new town.", feedback: "Check the second part against the box. What does it say a migrant leaves?" }
+          - { id: add, text: "A Muslim keeps other Muslims safe by never speaking. A migrant leaves what Allah forbade.", feedback: "The report asks that others be safe. It does not ask a person never to speak." }
+        unsure: "Take the two parts one at a time."
+        hint: "For each sentence, find the words in the box that support it."
+      - id: hd-g06.u1.ca.4
+        goal: hd-g06.u1.o1
+        kind: apply
+        rationale: "Application of lesson 1 to a new label."
+        type: choice
+        prompt: "A bookmark says: \"Surah 17, verse 36.\" A pupil calls it a hadith. What do you reply?"
+        options:
+          - { id: verse, text: "It points to a verse of the Qur'an, so it is not a hadith.", correct: true, feedback: "Yes. A surah and a verse number point into the Qur'an." }
+          - { id: agree, text: "It is a hadith, because a bookmark is meant to teach.", feedback: "What an object is used for does not decide the kind of text. Read the label." }
+          - { id: num, text: "It is a hadith, because a hadith is cited with a number.", feedback: "Verses are numbered too. Look at the word before the first number." }
+        unsure: "Read the label word by word."
+        hint: "What would you open to find this?"
+      - id: hd-g06.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with a new speaker, narrator and compiler."
+        type: choice
+        prompt: "A garden club leaflet prints: \"Water in the evening,\" said Mrs Noor. Told to us by her son. Leaflet put together by Mr Ali. A reader says, \"Mr Ali says to water in the evening.\" What is the careful reply?"
+        options:
+          - { id: noor, text: "The advice is Mrs Noor's. Her son passed it on, and Mr Ali put it in the leaflet.", correct: true, feedback: "Yes. Gathering words into a leaflet does not make them yours." }
+          - { id: ali, text: "That is right, because the advice is printed in the leaflet that Mr Ali put together.", feedback: "He printed it, but look at the name after \"said\"." }
+          - { id: son, text: "The advice is her son's, because he is the person who told it to the leaflet.", feedback: "Passing words on is the narrator's job. Whose words are they?" }
+        unsure: "Three people are named. Give each one a job."
+        hint: "Find who said it, who passed it on and who gathered it."
+  b:
+    id: hd-g06.u1.cb
+    title: Check B
+    items:
+      - id: hd-g06.u1.cb.1
+        goal: hd-g06.u1.o2
+        kind: recall
+        rationale: "Recall from lesson 2 of what a book inside a collection is."
+        type: choice
+        prompt: "A reference mentions the Book of Faith in Sahih Muslim. What is that book?"
+        options:
+          - { id: part, text: "A named part inside the collection, holding reports.", correct: true, feedback: "Yes. It helps a reader find the right place in the collection." }
+          - { id: other, text: "A second collection, gathered by another compiler.", feedback: "It is inside Sahih Muslim, not a separate work." }
+          - { id: one, text: "The title given to one single report and its number.", feedback: "A book in this sense holds reports. A number marks one of them." }
+        unsure: "Think of the order: collection, book, number."
+        hint: "Is it bigger or smaller than the collection, and than one report?"
+      - id: hd-g06.u1.cb.2
+        goal: hd-g06.u1.o3
+        kind: meaning
+        rationale: "Meaning of compiler, from lesson 3."
+        type: choice
+        prompt: What does a compiler of a hadith collection do?
+        options:
+          - { id: gather, text: "Gathers reports into a collection.", correct: true, feedback: "Yes. Al-Bukhari did this for Sahih al-Bukhari." }
+          - { id: speak, text: "Speaks the words inside each report.", feedback: "The speaker does that. A collection holds many people's words." }
+          - { id: first, text: "Passes on one report that they saw or heard happen.", feedback: "Passing a report on is a narrator's job. A compiler brings many reports together." }
+        unsure: "Think of the class booklet: who put it together?"
+        hint: "The word has to do with bringing many things into one place."
+      - id: hd-g06.u1.cb.3
+        goal: hd-g06.u1.o4
+        kind: source
+        show: "h:bukhari-3"
+        rationale: "Source use from lesson 4 on a different report: say no more than the description says."
+        type: choice
+        prompt: Which retelling of the reassurance adds nothing to this description?
+        options:
+          - { id: fair, text: "Khadijah swore Allah would never disgrace Prophet Muhammad, and recalled what he did for others.", correct: true, feedback: "Yes. Her oath and her reminder are both there, with nothing new." }
+          - { id: more, text: "Khadijah swore Allah would never let anything hard happen to Prophet Muhammad or his family.", feedback: "The box says \"never disgrace him\". Being spared every hardship is a bigger claim, and the family is not mentioned." }
+          - { id: less, text: "Khadijah said she hoped things would turn out well, and recalled what he did for others.", feedback: "A hope is weaker than what the box says she did." }
+        unsure: "Find the words about what she said, and how she said it."
+        hint: "Compare the strength of each sentence with the box."
+      - id: hd-g06.u1.cb.4
+        goal: hd-g06.u1.o1
+        kind: apply
+        rationale: "Application of lesson 1: care over a report that is about to be passed on."
+        type: choice
+        prompt: "A pupil wants to add a line of their own to a report about Prophet Muhammad, \"to make it sound better\". What is the best reply?"
+        options:
+          - { id: keep, text: "Keep your line apart, so no one thinks it is part of the report about him.", correct: true, feedback: "Yes. People learn from his example, so it matters that they know what the report really says." }
+          - { id: fine, text: "Add it if the line is kind, since kind words cannot mislead anyone about him.", feedback: "Even a kind line can make readers think he said something he did not." }
+          - { id: verse, text: "Add it and call the whole thing a verse, so that readers treat it with care.", feedback: "A report is not a verse, and a new line is neither. Labels should say what each text is." }
+        unsure: "What would a reader believe about the new line?"
+        hint: "Think about who the report is about and what readers would think he said."
+      - id: hd-g06.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, using the collection name in a sentence."
+        type: choice
+        prompt: "Sahih Muslim, number 8, says Prophet Muhammad told Umar who a visitor was. At a quiz someone says, \"Muslim told Umar.\" What is the careful repair?"
+        options:
+          - { id: pm, text: "\"Prophet Muhammad told Umar. Muslim is the scholar who compiled the collection.\"", correct: true, feedback: "Yes. The name in the reference tells you who gathered the report. Here the one telling Umar is Prophet Muhammad." }
+          - { id: ok, text: "\"Correct. The name on a collection shows who is speaking in each of its reports.\"", feedback: "The name shows who gathered the reports. Many different people speak in them." }
+          - { id: umar, text: "\"Umar told Muslim directly, so Umar is the one who compiled the collection.\"", feedback: "The collection carries the compiler's name, not Umar's." }
+        unsure: "The collection is named after a person. What job did that person have?"
+        hint: "Separate the person inside the story from the person who gathered it."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

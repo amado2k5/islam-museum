@@ -1,0 +1,176 @@
+id: hd-g06.u5.l18
+unit: hd-g06.u5
+number: 18
+slug: one-job-two-reasons
+title: One job, two reasons
+question: Can two people do the same thing for different reasons?
+outcome:
+  id: hd-g06.u5.o18
+  can: separate the action that can be seen from the intention that cannot be seen by watching
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: intention, term: intention, plain: "what you mean or aim to do something for" }
+  - { id: deed, term: deed, plain: "something a person does" }
+sources: ["h:bukhari-54", "h:muslim-2564"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils each carry a box of books to the library. Each box is the same size. Each pupil walks the same way and puts the box on the same table.
+
+          A classmate watching says, "I can tell exactly why they did that."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think the classmate can really tell by watching?
+        options:
+          - id: action
+            text: What the two pupils did, but not for certain why they did it.
+            correct: true
+            feedback: "That is a careful guess. The rest of the lesson shows how to keep the two apart."
+          - id: why
+            text: Why they did it, because people who do the same job want the same thing.
+            feedback: "Two people can do one job while wanting different things. Keep that in mind as you read."
+          - id: nothing
+            text: Nothing at all, not even that the books were carried to the table.
+            feedback: "Some things really can be seen here. Which part did the classmate watch happen?"
+        unsure: "Imagine you only watched. Which parts would your eyes give you?"
+        hint: "Ask what your eyes could report, and what they could not."
+
+  - id: read
+    title: Read the reports
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: deed
+      - type: source
+        ref: "h:muslim-2564"
+        teach_heading: Hearts and deeds
+        teach: |
+          A report in Sahih Muslim (number 2564), narrated by Abu Hurayrah, says that Allah does not look at your appearances or your wealth, but looks at your hearts and your deeds.
+        applies: |
+          The report names two things together: hearts and deeds. In this lesson, a deed is what a person does. What a person means by it is inside, and watching alone does not show it.
+      - type: gloss
+        term: intention
+      - type: source
+        ref: "h:bukhari-54"
+        teach: |
+          A report in Sahih al-Bukhari (number 54), narrated by Umar ibn al-Khattab, says deeds are by intention, and each person has what they intended. Its example is people who migrated: some for Allah and His Messenger, some for something of this world or to marry.
+      - type: figure
+        asset: hd-u5-deed-and-reason
+      - type: example
+        title: A worked example
+        setup: "A pupil shares a snack with a new classmate. You see it happen."
+        moves:
+          - { label: Seen, text: "The pupil gave half the snack to the new classmate." }
+          - { label: Not seen, text: "Why the pupil did it. It could be kindness, or wanting a turn on a game." }
+          - { label: Say only this, text: "\"I saw the snack being shared.\" Leave the reason alone." }
+
+  - id: try
+    title: Try it
+    minutes: 4
+    blocks:
+      - type: sort
+        id: seen
+        evidence: guided
+        prompt: A made-up story tells you about a pupil. Which parts could a watcher see?
+        categories:
+          - { id: see, label: "A watcher could see it" }
+          - { id: inside, label: "Watching does not show it" }
+        items:
+          - { id: s1, text: "She stacks the chairs.", category: see, feedback: "This is an action. Anyone nearby could watch it." }
+          - { id: s2, text: "She hopes the teacher will praise her.", category: inside, feedback: "This is what she means to get. Watching her hands does not show it." }
+          - { id: s3, text: "He wipes the board.", category: see, feedback: "This is an action that can be watched." }
+          - { id: s4, text: "He wants to help the cleaner.", category: inside, feedback: "This is his aim. A watcher cannot see an aim." }
+          - { id: s5, text: "She places the pens in the pot.", category: see, feedback: "This can be watched." }
+        after: "Deeds can be watched. What someone means by them cannot be seen that way."
+        hint: "Ask of each line: could a camera record it?"
+
+  - id: repair
+    title: Do not fill the gap
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          When we do not know someone's reason, it is easy to invent one. A guess about a real person can be unfair. You can describe what happened, and leave their heart to Allah, who looks at hearts and deeds.
+      - type: choice
+        id: gap
+        evidence: guided
+        prompt: A pupil tidies the shelves when the teacher is nearby. What can you fairly say?
+        options:
+          - id: did
+            text: "\"The pupil tidied the shelves. I do not know why.\""
+            correct: true
+            feedback: "Yes. You said what you saw and left the reason alone."
+          - id: show
+            text: "\"The pupil only tidied the shelves to impress the teacher.\""
+            feedback: "The teacher being near does not show what the pupil meant. That is a guess about their heart."
+          - id: good
+            text: "\"The pupil tidied because they are the kindest person in the class.\""
+            feedback: "Kind words can be guesses too. Watching does not show the reason, good or bad."
+        unsure: "Which sentence contains only things you could watch?"
+        hint: "Check each sentence for a claim about what the pupil wanted."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a sports day, two pupils each pass water to a runner. One of them says afterwards, "I wanted the runner to feel better." The other says nothing.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which statement keeps deed and intention apart?
+        options:
+          - id: fair
+            text: "Both passed water. One told us their aim, and we do not know the other's."
+            correct: true
+            feedback: "Yes. You kept to the deeds and to what was said, and you left the rest open."
+          - id: silent
+            text: "Both passed water, so the silent one had the very same aim as the speaker."
+            feedback: "One action does not show one aim. The other pupil has told us nothing about theirs."
+          - id: worse
+            text: "Only the speaker meant well, because the silent one did not explain."
+            feedback: "Saying nothing does not show a bad aim. It shows that we have not heard it."
+        reason:
+          prompt: Why can two people's aims differ here?
+          options:
+            - id: aim
+              text: The same deed can be done for different things.
+              correct: true
+              feedback: "Right. The report's example shows one kind of move made for different things."
+            - id: water
+              text: One cup of water was fuller than the other.
+              feedback: "The story says nothing about how full the cups were, and a cup does not show an aim."
+            - id: talk
+              text: Only people who speak have an intention at all.
+              feedback: "A person can have an aim without saying it aloud."
+        unsure: "List what each pupil did, then what each one said."
+        hint: "Make two lists: what was done, and what was said. Then check what is missing."
+        retry:
+          prompt: "Another one. Two pupils clap at the end of a play. One says they liked the music. What can you say?"
+          options:
+            - { id: fair, text: "\"Both clapped. One told us a reason; we do not know the other's.\"", correct: true, feedback: "Yes. This keeps to what was done and what was said." }
+            - { id: same, text: "\"Both clapped, so both of them loved the music most of all.\"", feedback: "The second pupil has said nothing about the music. Clapping does not show why." }
+            - { id: fake, text: "\"The quiet pupil only clapped to look polite.\"", feedback: "This guesses at the quiet pupil's heart. You did not see or hear it." }
+
+recall:
+  - { id: hd-g06.u5.l18.r1, q: "What two things does Sahih Muslim 2564 say Allah looks at?", a: "Hearts and deeds, and not appearances or wealth." }
+  - { id: hd-g06.u5.l18.r2, q: "Why should you not guess why a real person did something?", a: "Watching shows what they did, not what they meant. A guess can be unfair to them." }
+
+explore:
+  - title: Your own quiet moment
+    text: |
+      Think silently of one thing you did today. You do not need to tell anyone. Ask yourself privately what you did it for. Keep the answer to yourself.
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns: "A watcher could see" and "Watching does not show". Sort these: "She stacks the chairs." "She hopes to be praised." "He wipes the board." "He wants to help." Then write one fair sentence about a made-up pupil that has only what was seen.

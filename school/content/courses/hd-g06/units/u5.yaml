@@ -1,0 +1,218 @@
+id: hd-g06.u5
+number: 5
+slug: unit-5
+title: The reason behind a deed
+question: Why does the reason behind a deed matter?
+intro: |
+  You can watch what a person does. You cannot watch why. This unit reads a report about intentions, asks what happens when a good plan is not carried out, and tests the sentence "I meant well, so it is fine". All the people in the cases are made up, and you are never asked to judge a real person's heart.
+lessons: [hd-g06.u5.l17, hd-g06.u5.l18, hd-g06.u5.l19, hd-g06.u5.l20]
+likely_error: "Thinking \"I meant well, so it is fine\", as if a good intention settles everything about a deed."
+repair: "Sahih Muslim 2564 names hearts and deeds together. Check the aim and also what was done and who was affected. If a deed caused harm, own up and try to put it right."
+summary_points:
+  - "Sahih al-Bukhari 54 says deeds are by intention, and each person has what they intended. Its example is people who migrated for different things."
+  - "Watching shows a deed, not the reason behind it. Sahih Muslim 2564 says Allah looks at hearts and deeds."
+  - "Sahih al-Bukhari 6491: a good deed meant and not done, one full good deed; done, ten to seven hundred and more. A bad deed meant and not done, one full good deed; done, one bad deed."
+  - "A kind aim does not remove harm that a deed causes. Check both, and put right what you can."
+key_visual: hd-u5-deed-and-reason
+handout:
+  title: Aim and deed
+  task: |
+    Make up two children. Draw two boxes for each: "Deed" and "Aim". Give both children the same deed and different aims. Then add one made-up case where a kind aim led to harm, and write how to put it right. Under the page, write what Sahih al-Bukhari 6491 says about a good deed that is meant and not done. Do not write about real people.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g06.u5.inv
+  title: The intention diary
+  minutes: 20
+  brief: "Make a diary of made-up cases. Each page shows a deed, what the story says the person meant, and what can be seen. Use only made-up people. Do not write anything about yourself or anyone you know."
+  steps:
+    - id: sources
+      title: Read the two reports
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "h:bukhari-54"
+          teach: |
+            This report, narrated by Umar ibn al-Khattab, says deeds are by intention, and each person has what they intended. Its example is people who migrated for different things.
+        - type: source
+          ref: "h:muslim-2564"
+          teach: |
+            This report, narrated by Abu Hurayrah, says Allah does not look at appearances or wealth, but looks at hearts and deeds.
+    - id: diary
+      title: Write three diary pages
+      minutes: 10
+      blocks:
+        - type: example
+          title: A sample page
+          setup: "Made-up case: a pupil named Lina feeds the class fish."
+          moves:
+            - { label: What was seen, text: "Lina put food in the tank." }
+            - { label: What the story says she meant, text: "To help the class look after the fish." }
+            - { label: What a watcher cannot tell, text: "Her aim, unless someone tells them." }
+        - type: sort
+          id: pages
+          evidence: guided
+          prompt: Which lines belong under each heading on a diary page?
+          categories:
+            - { id: seen, label: "What was seen" }
+            - { id: aim, label: "What the story says was meant" }
+          items:
+            - { id: d1, text: "Sami carried the chairs to the hall.", category: seen, feedback: "This is an action." }
+            - { id: d2, text: "The story says he wanted to help set up.", category: aim, feedback: "This is the aim given by the story." }
+            - { id: d3, text: "Zara gave a pencil to a classmate.", category: seen, feedback: "This can be watched." }
+            - { id: d4, text: "The story says she wanted the classmate to be able to write.", category: aim, feedback: "This is what she meant." }
+          after: "Now write three pages of your own about made-up people, using these headings: What was seen, What was meant."
+          hint: "Ask whether a watcher could see it, or only the story can tell."
+    - id: check
+      title: Test a page
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Add one page about a made-up case where someone meant well and something went wrong. Then add a line: "What could put it right?"
+        - type: selfcheck
+          id: harm
+          prompt: Check your last page.
+          criteria:
+            - "It names the aim and the deed separately."
+            - "It names who was affected."
+            - "It suggests a way to put things right without blaming anyone's heart."
+  product: "A four-page diary of made-up cases, each with the deed and the aim kept apart, the last with a way to put harm right."
+  self_check:
+    - "Every person in my diary is made up."
+    - "Every page keeps what was seen apart from what was meant."
+    - "My last page shows harm and a way to put it right."
+    - "I did not judge any real person's heart."
+  paper: "Fold two sheets into a small booklet of four pages. Write the headings What was seen and What was meant on each page. On the last page add Who was affected and What could put it right."
+checks:
+  a:
+    id: hd-g06.u5.ca
+    title: Check A
+    items:
+      - id: hd-g06.u5.ca.1
+        goal: hd-g06.u5.o17
+        kind: recall
+        rationale: "Recall of the example in the report about intentions, from lesson 17."
+        type: choice
+        prompt: "The report about intentions gives an example. What is the example about?"
+        options:
+          - { id: move, text: "People who migrated for different things.", correct: true, feedback: "Yes. Some for Allah and His Messenger, some for something of this world or to marry." }
+          - { id: give, text: "People who gave different amounts of money.", feedback: "The report's example is not about money given away. Think about what the people in it did." }
+          - { id: pray, text: "People who prayed for different lengths of time.", feedback: "The report's example is not about how long anyone prayed. Think about what the people did." }
+        unsure: "The example follows the words about deeds and intention."
+        hint: "Think of what the people in the example did."
+      - id: hd-g06.u5.ca.2
+        goal: hd-g06.u5.o18
+        kind: meaning
+        rationale: "Meaning of intention, apart from the action, from lessons 17 and 18."
+        type: choice
+        prompt: What is a person's intention?
+        options:
+          - { id: aim, text: "What they mean or aim to do something for.", correct: true, feedback: "Yes. It is the aim behind a deed, and watching does not show it." }
+          - { id: act, text: "What other people can watch them do.", feedback: "That is the deed. The intention is what it is done for." }
+          - { id: end, text: "What happens after they have done it.", feedback: "That is the result. A result can be different from what was meant." }
+        unsure: "Think about the two boxes: the deed and the reason."
+        hint: "Which word goes with why, and which with what?"
+      - id: hd-g06.u5.ca.3
+        goal: hd-g06.u5.o19
+        kind: source
+        show: "h:bukhari-6491"
+        rationale: "Source use from lesson 19: what is written for a good deed meant and not done."
+        type: choice
+        prompt: "A pupil means to do a good deed and does not do it. What does this report say is written?"
+        options:
+          - { id: one, text: "One full good deed.", correct: true, feedback: "Yes. The report says so for a good deed meant and not done." }
+          - { id: none, text: "Nothing, as it was not done.", feedback: "Read the part about a good deed that is meant and not done." }
+          - { id: many, text: "Ten good deeds or more.", feedback: "The larger number is for a good deed that is done." }
+        unsure: "Find the sentence about meaning to do a good deed and not doing it."
+        hint: "Ask two things about the deed, then find that case in the report."
+      - id: hd-g06.u5.ca.4
+        goal: hd-g06.u5.o20
+        kind: apply
+        rationale: "Application of lesson 20: a kind aim and a harmful result."
+        type: choice
+        prompt: "Dana moves a classmate's model to make room for him, without asking, and a piece breaks. She meant to help. What is fair to say?"
+        options:
+          - { id: both, text: "Her aim was kind, and the broken piece still needs putting right.", correct: true, feedback: "Yes. Both are true. She can own up and offer to help mend it." }
+          - { id: fine, text: "Her aim was kind, so the broken piece does not really matter.", feedback: "The classmate's model is still broken. A kind aim does not mend it." }
+          - { id: mean, text: "The piece broke, so she cannot really have meant to help him.", feedback: "Nothing shows that. A deed can go wrong even when the aim was kind." }
+        unsure: "Ask two questions: what did she want, and what happened?"
+        hint: "Look at the aim and the result separately."
+      - id: hd-g06.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, \"I meant well, so it is fine\"."
+        type: choice
+        prompt: "Kareem shows the class a classmate's poem as a surprise, to praise it. The classmate is upset. Kareem says, \"I meant well, so it is fine.\" What is a good reply?"
+        options:
+          - { id: ask, text: "\"You meant well. It still upset them, so say sorry and ask first next time.\"", correct: true, feedback: "Yes. This keeps his aim and takes the deed seriously." }
+          - { id: agree, text: "\"You meant well, so they should be pleased that you shared it with us.\"", feedback: "The classmate is the one who is upset. His aim does not decide how they feel." }
+          - { id: blame, text: "\"You did not mean well at all. You just wanted everyone to look at you.\"", feedback: "That guesses at his heart. We can speak about what he did without guessing why." }
+        unsure: "Which reply looks at what happened without guessing at his heart?"
+        hint: "Check each reply: does it look at the deed, and does it guess at anyone's aim?"
+  b:
+    id: hd-g06.u5.cb
+    title: Check B
+    items:
+      - id: hd-g06.u5.cb.1
+        goal: hd-g06.u5.o17
+        kind: recall
+        rationale: "Recall of the rule at the start of the report about intentions, from lesson 17."
+        type: choice
+        prompt: "What does the report about intentions say deeds go by?"
+        options:
+          - { id: aim, text: "The intentions behind them.", correct: true, feedback: "Yes. Deeds are by intention, and each person has what they intended." }
+          - { id: seen, text: "How many people see them.", feedback: "The report says nothing about an audience. It speaks of what each person meant." }
+          - { id: hard, text: "How hard they were to do.", feedback: "The report does not mention difficulty. It speaks of what each person meant." }
+        unsure: "Think of the first words of the report."
+        hint: "Think of the rule that comes before the example."
+      - id: hd-g06.u5.cb.2
+        goal: hd-g06.u5.o18
+        kind: meaning
+        rationale: "Meaning of what watching can show, from lesson 18."
+        type: choice
+        prompt: "Rayan holds a door open. What can a watcher see for certain?"
+        options:
+          - { id: act, text: "That he holds the door open.", correct: true, feedback: "Yes. That is the deed. Why he does it is not shown." }
+          - { id: kind, text: "That he wants to be helpful.", feedback: "He may want to help, but watching does not show what he wants." }
+          - { id: praise, text: "That he hopes to be praised.", feedback: "That is a guess about his heart. Watching does not show it." }
+        unsure: "Which of these could a camera record?"
+        hint: "Separate what he does from what he wants."
+      - id: hd-g06.u5.cb.3
+        goal: hd-g06.u5.o19
+        kind: source
+        show: "h:bukhari-6491"
+        rationale: "Source use from lesson 19: a bad deed meant and not done."
+        type: choice
+        prompt: "A pupil means to do a bad deed and does not do it. What does this report say is written?"
+        options:
+          - { id: good, text: "One full good deed.", correct: true, feedback: "Yes. The report says so for a bad deed that is meant and not done." }
+          - { id: bad, text: "One bad deed.", feedback: "One bad deed is for a bad deed that is done." }
+          - { id: none, text: "Nothing at all.", feedback: "Read the part about a bad deed that is meant and not done." }
+        unsure: "Find the sentence about a bad deed that is meant."
+        hint: "Ask two things about the deed, then find that case in the report."
+      - id: hd-g06.u5.cb.4
+        goal: hd-g06.u5.o20
+        kind: apply
+        rationale: "Application of lesson 20 to a new well-meant deed that causes trouble."
+        type: choice
+        prompt: "Noor takes a ball from one group of pupils to give it to younger ones who have none. She meant to be kind. What is fair to say?"
+        options:
+          - { id: both, text: "Her aim was kind, but taking the ball affected the first group.", correct: true, feedback: "Yes. She can give it back and help both groups find a fair way." }
+          - { id: fine, text: "Her aim was kind, so the first group has nothing to complain about.", feedback: "They lost their ball without being asked. A kind aim does not change that." }
+          - { id: mean, text: "She upset a group, so her kind words about it cannot be true.", feedback: "Nothing shows that. A deed can affect people even when the aim was kind." }
+        unsure: "Who got something, and who lost something without being asked?"
+        hint: "Count everyone the deed touches."
+      - id: hd-g06.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, with a different setting."
+        type: choice
+        prompt: "A pupil sends a whole class a made-up \"good news\" message to cheer them up. Some believe it and are let down. The pupil says, \"I only wanted to make people happy.\" What is a good reply?"
+        options:
+          - { id: ask, text: "\"You wanted to cheer them. The message still misled people, so tell them it was made up.\"", correct: true, feedback: "Yes. The aim is heard, and the harm is put right." }
+          - { id: agree, text: "\"You wanted to cheer them, so there is nothing to fix. They will soon forget it.\"", feedback: "The people who believed it still believe something untrue until someone tells them." }
+          - { id: blame, text: "\"You did not want to cheer anyone. You wanted to fool them and laugh.\"", feedback: "That guesses at the pupil's heart. Speak about what happened and how to mend it." }
+        unsure: "What did the message do to the people who read it?"
+        hint: "Ask what is still wrong, and who can put it right."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

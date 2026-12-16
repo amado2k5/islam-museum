@@ -1,0 +1,149 @@
+id: hd-g06.u8.l32
+unit: hd-g06.u8
+number: 32
+slug: one-report-somewhere-new
+title: One report, a new place
+question: How would you use one report in a new situation?
+outcome:
+  id: hd-g06.u8.o32
+  can: apply one report to a new situation, say where the application stops, and present it with its source
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: apply, term: apply, plain: "to use an idea in a new situation" }
+  - { id: limit, term: limit, plain: "the place where a source stops and cannot tell you more" }
+sources: ["h:bukhari-6018", "h:bukhari-54"]
+
+steps:
+  - id: open
+    title: A new neighbour
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A new family has moved in next door. Your friend says, "I read a report about neighbours and guests. So the report says I must take them a cake today."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Do you think the report names a cake?
+        options:
+          - id: "no"
+            text: Probably not. A cake may be one idea for using it.
+            correct: true
+            feedback: "Yes. Reading the report will show what it names and what your friend has added."
+          - id: "yes"
+            text: Probably yes. A report about neighbours would list the gifts to take.
+            feedback: "That is a guess about its words. Read the report first and see what it names."
+          - id: never
+            text: Probably not, so your friend should not take anything to them.
+            feedback: "A report can leave a cake unnamed without forbidding it. Read what it does say."
+        unsure: "Think of the difference between what a source says and one way of doing it."
+        hint: "Is a cake part of the report, or part of your friend's plan?"
+
+  - id: read
+    title: Two reports
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-6018"
+        teach: |
+          Prophet Muhammad names three things for whoever believes in Allah and the Last Day: not harming a neighbour, being generous to a guest, and saying what is good or staying silent. No cake and no day are named.
+      - type: source
+        ref: "h:bukhari-54"
+        teach: |
+          Deeds are by intention, and each person has what they intended. Prophet Muhammad gives an example about people who migrated, which means they moved to live elsewhere. Some moved for Allah and His Messenger. Some moved for something of this world, or to marry. Each move was for what the person meant it for.
+      - type: gloss
+        term: apply
+      - type: gloss
+        term: limit
+
+  - id: model
+    title: Apply, then stop
+    minutes: 3
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A classmate from another school visits your club for a day."
+        moves:
+          - { label: Source, text: "Sahih al-Bukhari, number 6018, narrated by Abu Hurayrah." }
+          - { label: The part that fits, text: "Be generous to a guest." }
+          - { label: One way to do it, text: "Give the visitor a seat and a share of the materials. This is our idea." }
+          - { label: The limit, text: "The report does not say exactly what to give." }
+      - type: text
+        text: |
+          The report about intentions can help you ask yourself, "Why am I doing this?" It does not let you say what another person intends. You cannot see that.
+      - type: safety
+        title: Silence has a limit
+        text: |
+          "Say what is good or stay silent" is never a reason to hide harm. If someone is being hurt, feels unsafe or is frightened, tell a trusted adult straight away. That is good speech. You do not need proof.
+
+  - id: try
+    title: Where does it stop?
+    minutes: 2
+    blocks:
+      - type: sort
+        id: stops
+        evidence: guided
+        prompt: Each sentence is about Sahih al-Bukhari, number 6018. Does the report say it?
+        categories:
+          - { id: says, label: The report says this }
+          - { id: beyond, label: Goes beyond the report }
+        items:
+          - { id: s1, text: "A neighbour should not be harmed.", category: says, feedback: "This is one of the three things named." }
+          - { id: s2, text: "A guest must be given a cake.", category: beyond, feedback: "The report asks for generosity. It names no food." }
+          - { id: s3, text: "A person should say what is good or stay silent.", category: says, feedback: "This is one of the three things named." }
+          - { id: s4, text: "Neighbours should be visited every Friday.", category: beyond, feedback: "No day and no visit are named." }
+        hint: "Can you point to words in the source box for each sentence?"
+        unsure: "Read the three things in the box one at a time, then compare."
+
+  - id: transfer
+    title: Present it
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Your group is making a poster for a tidy-up day. One pupil says, "I am helping because I want my name on the thank-you board."
+      - type: choice
+        id: present
+        evidence: independent
+        prompt: Which talk about Sahih al-Bukhari, number 54, keeps to the report?
+        options:
+          - id: self
+            text: "\"Deeds are by intention. I can ask myself why I am helping today.\""
+            correct: true
+            feedback: "Yes. It states the report's point and applies it to your own choice, which you can think about."
+          - id: judge
+            text: "\"Deeds are by intention, so that pupil's help is worth nothing at all.\""
+            feedback: "That judges another person from one sentence. The report says each person has what they intended. It does not make you the judge."
+          - id: stop
+            text: "\"Deeds are by intention, so nobody should ever have a thank-you board.\""
+            feedback: "The report says nothing about boards or thanks. This adds a rule to it."
+        reason:
+          prompt: Why is that talk careful?
+          options:
+            - { id: limit, text: "It applies the point without saying what is in someone else's heart.", correct: true, feedback: "Yes. It stops where your knowledge stops." }
+            - { id: kind, text: "It is the talk that sounds the friendliest to the group.", feedback: "Friendly words can still add to a report. Check what it claims." }
+            - { id: short, text: "It is brief, and brief talks cannot add anything.", feedback: "A short sentence can add a lot. Check each claim against the report." }
+        unsure: "For each talk, ask whom it is judging and what rule it adds."
+        hint: "Which things can you know, and which belong to the report?"
+        retry:
+          prompt: "A new one. Two pupils are about to argue over a game. Which use of Sahih al-Bukhari, number 6018, keeps to the report?"
+          options:
+            - { id: own, text: "\"I will say something good or stay quiet, instead of an unkind reply.\"", correct: true, feedback: "Yes. It uses one part of the report on your own words and adds no claim." }
+            - { id: order, text: "\"The report says that everyone who argues over games must stop playing.\"", feedback: "Games and stopping play are not in the report." }
+            - { id: quiet, text: "\"The report says to stay quiet even if someone in the game is hurt.\"", feedback: "It offers good words or silence. It never says to hide harm. Tell a trusted adult." }
+
+recall:
+  - { id: hd-g06.u8.l32.r1, q: "What four things can you give when you present one report in a new situation?", a: "Its source, the part that fits, one way to do it, and the limit: what the report does not say." }
+  - { id: hd-g06.u8.l32.r2, q: "Does the report about intentions let you say why someone else did something?", a: "No. It can help you ask why you are doing something. You cannot see another person's intention." }
+
+explore:
+  - title: Your own presentation
+    text: |
+      Pick one of the two reports in this lesson. Make up a small situation with invented people. Say the source, the part that fits, one way to do it and the limit. Keep your own life out of it.
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into four and head the parts "Source", "Part that fits", "One way to do it" and "Limit". Use this report on an invented visitor to a club: Sahih al-Bukhari, number 6018, narrated by Abu Hurayrah, in which Prophet Muhammad says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent. Then say your four parts aloud.

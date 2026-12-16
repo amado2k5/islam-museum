@@ -1,0 +1,175 @@
+id: hd-g06.u7.l25
+unit: hd-g06.u7
+number: 25
+slug: chain-and-text
+title: Two strips of paper
+question: What are the two parts of a hadith?
+outcome:
+  id: hd-g06.u7.o25
+  can: tell the chain (isnad) of a report apart from its text (matn)
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: chain, term: chain (isnad), plain: "the people named as passing a report from one to the next" }
+  - { id: matn, term: text (matn), plain: "what the report says: the message that was passed on" }
+sources: ["h:bukhari-1", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Two strips
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil copies a report onto two strips of paper. The first strip has a list of names. The second strip has a teaching about why people do things.
+
+          The pupil asks, "Why does a report need the first strip at all?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think the list of names in a report is for?
+        options:
+          - id: passed
+            text: It shows who passed the report on, one person to the next.
+            correct: true
+            feedback: "Yes. That is the job of the list. You will meet its name in a moment."
+          - id: meant
+            text: It shows which people the teaching in the report is meant for.
+            feedback: "A teaching can be for many people who are not named. The names have another job: they belong to the report's journey."
+          - id: agreed
+            text: It shows which people liked the teaching and agreed with it.
+            feedback: "The list is not a vote. Think about how words from long ago could reach a book."
+        unsure: "Imagine a message that has travelled a long way. What would you want to know about its journey?"
+        hint: "Ask how words said long ago could reach a later writer."
+
+  - id: read
+    title: The two parts
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A hadith is a report about what Prophet Muhammad said, did or approved. A report has two parts.
+
+          One part is the *chain*, called the isnad. It names who passed the report to whom. The other part is the *text*, called the matn. It is what the report says.
+      - type: figure
+        asset: hd-u7-two-parts
+      - type: gloss
+        term: chain
+      - type: gloss
+        term: matn
+      - type: source
+        ref: "h:bukhari-1"
+        teach_heading: The text of this report
+        teach: |
+          This box describes the text of the report. It says that actions are judged by their intentions, and that each person receives according to what they intended. It goes on to an example about what a person migrated for, which means moved away for.
+        applies: |
+          The box does not list the chain. The chain of this report is set out next.
+      - type: sequence
+        title: The chain of Sahih al-Bukhari, number 1
+        note: "Read from the top. Each person had the report from the one below."
+        items:
+          - { text: "Al-Bukhari, who put the report in his collection, heard it from al-Humaydi." }
+          - { text: "Al-Humaydi had it from Sufyan." }
+          - { text: "Sufyan had it from Yahya ibn Sa'id al-Ansari." }
+          - { text: "Yahya had it from Muhammad ibn Ibrahim al-Taymi." }
+          - { text: "Muhammad ibn Ibrahim had it from Alqamah ibn Waqqas." }
+          - { text: "Alqamah had it from Umar." }
+          - { text: "Umar had it from Prophet Muhammad." }
+      - type: more
+        title: About the two words
+        source: "w:museum-records"
+        text: |
+          Isnad and matn are Arabic words that people use when they study reports. Isnad is the chain. Matn is the text. You do not need to read Arabic to use them.
+      - type: example
+        title: A worked example
+        setup: "Take one line from the list: \"Alqamah had it from Umar.\" Then take another: \"Actions are judged by their intentions.\""
+        moves:
+          - { label: Ask, text: "Is this about who passed the report on, or about what it says?" }
+          - { label: First line, text: "It tells who passed it to whom. It belongs to the chain." }
+          - { label: Second line, text: "It tells what the report teaches. It belongs to the text." }
+
+  - id: try
+    title: Sort the strips
+    minutes: 3
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: These lines are about Sahih al-Bukhari, number 1. Does each belong to the chain or the text?
+        categories:
+          - { id: chain, label: "Chain (isnad)" }
+          - { id: matn, label: "Text (matn)" }
+        items:
+          - { id: i1, text: "Al-Bukhari heard it from al-Humaydi.", category: chain, feedback: "This says who passed the report to whom." }
+          - { id: i2, text: "Actions are judged by the intentions behind them.", category: matn, feedback: "This is part of what the report says." }
+          - { id: i3, text: "Sufyan had it from Yahya ibn Sa'id.", category: chain, feedback: "This is one step of the report's journey." }
+          - { id: i4, text: "Each person receives according to what they intended.", category: matn, feedback: "This is part of the message itself." }
+          - { id: i5, text: "Alqamah had it from Umar.", category: chain, feedback: "Two people and a passing on: this is the chain." }
+          - { id: i6, text: "An example about what a person migrated for.", category: matn, feedback: "The example is inside the message, so it is part of the text." }
+        hint: "Ask of each line: is it about the journey or about the message?"
+
+  - id: repair
+    title: Not the same as the reference
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "Sahih al-Bukhari, number 1" is a reference. It names a collection and a number, so that you can find the report. It is not the list of people who passed the report on.
+      - type: choice
+        id: ref
+        evidence: guided
+        prompt: "A classmate says, \"The chain of this report is Sahih al-Bukhari, number 1.\" Which reply helps?"
+        options:
+          - id: find
+            text: "\"That tells us where to find it. The chain is the people who passed it on.\""
+            correct: true
+            feedback: "Yes. A reference helps you find a report. A chain names its journey from person to person."
+          - id: short
+            text: "\"Yes. The collection and number are a short way of writing the chain.\""
+            feedback: "A number does not name the people. It marks a place in a collection. Look at the list of names."
+          - id: text
+            text: "\"No. The collection and number are the text of the report itself.\""
+            feedback: "The text is what the report says, such as the teaching about intentions. A number says nothing of that."
+        unsure: "Think of a library label. Does it tell you what is in a book, who passed it on, or where to find it?"
+        hint: "Ask what you can do with a collection name and a number."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A card for a school display says: "I heard this from my aunt. She heard it from Mr Rao, the old caretaker: the big tree was planted by pupils."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which words on the card are its text (matn)?
+        options:
+          - id: tree
+            text: "\"The big tree was planted by pupils.\""
+            correct: true
+            feedback: "Yes. That is the message that was passed on. The other words tell how it travelled."
+          - id: aunt
+            text: "\"I heard this from my aunt.\""
+            feedback: "This says who passed the message to the writer. It is a step in the chain."
+          - id: rao
+            text: "\"She heard it from Mr Rao.\""
+            feedback: "This is another step: who passed it to the aunt. It tells about the journey, not the message."
+        unsure: "Cross out everything that says who told whom. What is left?"
+        hint: "Ask what you would still want to say if the names were unknown to you."
+        retry:
+          prompt: "Another one. A note says: \"Sam told me that our teacher told him the library opens early on Monday.\" Which part is the chain?"
+          options:
+            - { id: path, text: "That the teacher told Sam, and Sam told the writer.", correct: true, feedback: "Yes. These are the steps the message took." }
+            - { id: news, text: "That the library opens early on Monday.", feedback: "This is the message that travelled. It is the text." }
+            - { id: place, text: "That the note was written down on paper.", feedback: "Paper holds the message. The chain is about which person told which." }
+
+recall:
+  - { id: hd-g06.u7.l25.r1, q: "What are the two parts of a hadith called?", a: "The chain (isnad), which names who passed the report to whom, and the text (matn), which is what the report says." }
+  - { id: hd-g06.u7.l25.r2, q: "Is a collection name with a number the chain of a report?", a: "No. It is a reference that helps you find the report. The chain is the people who passed it on." }
+
+paper:
+  title: Without a screen
+  text: |
+    Cut two strips of paper. Label one "Chain (isnad)" and the other "Text (matn)". Put each of these on the right strip: "Al-Bukhari heard it from al-Humaydi." "Actions are judged by the intentions behind them." "Alqamah had it from Umar." "Each person receives according to what they intended." The answers are on the answer page for this lesson.

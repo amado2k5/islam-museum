@@ -1,0 +1,159 @@
+id: hd-g06.u7.l28
+unit: hd-g06.u7
+number: 28
+slug: care-over-reports
+title: Why so careful?
+question: Why did Muslims take such care over reports?
+outcome:
+  id: hd-g06.u7.o28
+  can: connect careful checking of reports with the warning against lying about Prophet Muhammad
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: deliberately, term: deliberately, plain: "on purpose, knowing what you are doing" }
+sources: ["h:bukhari-107", "h:bukhari-3461", "q:17:36"]
+
+steps:
+  - id: open
+    title: A saying arrives
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend says, "I heard that Prophet Muhammad said something lovely about kindness. I will tell the whole class."
+
+          Your friend does not know where the saying comes from.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should matter most before passing the saying on?
+        options:
+          - id: known
+            text: Whether your friend knows that he really said it.
+            correct: true
+            feedback: "Yes. The lesson shows why this matters so much."
+          - id: lovely
+            text: Whether the saying sounds lovely and teaches something kind.
+            feedback: "A kind sentence can still be put on the wrong person. Ask whose words they are."
+          - id: many
+            text: Whether many people in the class would enjoy hearing it.
+            feedback: "Enjoying it does not show who said it."
+        unsure: "Imagine someone put a kind sentence under your name, and you never said it. Would the kindness make it yours?"
+        hint: "Ask what is being claimed when you say who said a sentence."
+
+  - id: read
+    title: Two reports and a verse
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-107"
+        teach: |
+          Al-Zubayr was close to Prophet Muhammad, yet he did not often narrate. In this report he explains why: he had heard Prophet Muhammad warn that whoever tells lies about him should expect a place in the Fire.
+      - type: source
+        ref: "h:bukhari-3461"
+        teach: |
+          This report says to pass on from Prophet Muhammad, even if it is one verse. It permits relating from the Children of Israel. It warns that whoever deliberately lies about him should expect a place in the Fire.
+      - type: gloss
+        term: deliberately
+      - type: source
+        ref: "q:17:36"
+        teach: |
+          This verse says not to follow what you have no knowledge of. Your hearing, your sight and your heart will each be asked about.
+        applies: |
+          The verse is about far more than reports. We use it here for one thing: do not pass on as fact what you do not know.
+      - type: text
+        text: |
+          Together these help explain the care. Passing on is asked for, and lying about Prophet Muhammad is warned against. So a report is passed on with attention to where it came from.
+      - type: example
+        title: A worked example
+        setup: "A pupil has a saying with no collection and no number."
+        moves:
+          - { label: What is known, text: "Someone said it was from Prophet Muhammad." }
+          - { label: What is not known, text: "Whether he said it." }
+          - { label: Next step, text: "Ask someone who can check. Until then, do not state it as his." }
+
+  - id: try
+    title: Choose the careful step
+    minutes: 3
+    blocks:
+      - type: case
+        id: case
+        evidence: guided
+        prompt: Your friend wants to share the saying about kindness today. What do you do?
+        note: You can open every choice and change your mind.
+        branches:
+          - id: share
+            label: Share it, because it is about kindness
+            outcome: "The class now repeats it as the words of Prophet Muhammad, and nobody knows if that is so."
+            follow:
+              type: choice
+              id: mend
+              prompt: Which message puts this right?
+              options:
+                - { id: honest, text: "\"I do not know the source of that saying. Please do not pass it on as his.\"", correct: true, feedback: "Yes. It says what you do not know and stops the claim from travelling." }
+                - { id: fake, text: "\"That saying is false. Prophet Muhammad never said anything like it.\"", feedback: "You do not know that either. Not knowing a source is different from knowing it is false." }
+                - { id: wait, text: "\"It is a kind saying, so it does no harm to leave it as it is.\"", feedback: "The claim is about who said it. Kindness does not answer that." }
+              unsure: "Say only what you know. What do you know about where the saying came from?"
+              hint: "A careful message claims neither more nor less than you know."
+          - id: ask
+            label: Ask a teacher where it can be checked
+            outcome: "The teacher says, \"Good. Bring me the words, and we will look for a collection and a number.\""
+            follow:
+              type: choice
+              id: meanwhile
+              prompt: While you wait, what can you say?
+              options:
+                - { id: checking, text: "\"I heard a saying and I am checking where it comes from.\"", correct: true, feedback: "Yes. This is true, and it claims nothing you cannot support." }
+                - { id: surely, text: "\"He surely said it, and I will bring the number later.\"", feedback: "\"Surely\" states what you have not checked yet." }
+                - { id: most, text: "\"Most likely he said it, because it sounds like him.\"", feedback: "How a sentence sounds is not a source." }
+              unsure: "Which sentence would still be true whatever the teacher finds?"
+              hint: "Look for the sentence that would not need to be taken back."
+
+  - id: repair
+    title: Care, not fear
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          Number 3461 speaks of a deliberate lie. If you pass something on and then find you were unsure or mistaken, say so plainly and put it right. Care does not mean staying silent about every report: the same number says to pass on.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          For an assembly, a pupil has a report with a collection and number on one card, and a saying "from Prophet Muhammad" with no source on another.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which plan shows care?
+        options:
+          - id: split
+            text: Use the report after finding it, and hold back the other until someone checks it.
+            correct: true
+            feedback: "Yes. You pass on what you can trace, and you do not claim what you cannot."
+          - id: both
+            text: Use both, and say that the second one is probably from him too.
+            feedback: "\"Probably\" is not knowledge. The second card has nothing to show for its claim."
+          - id: neither
+            text: Use neither, because passing on any report is too risky.
+            feedback: "Number 3461 says to pass on. The care is about truth, not about never speaking."
+        unsure: "For each card, ask: what could I show someone who says, \"How do you know?\""
+        hint: "Judge each card by what you can show for it."
+        retry:
+          prompt: "Another one. A poster says a sentence is from Prophet Muhammad. You know you have never seen its source. A friend asks you to copy it. What do you do?"
+          options:
+            - { id: check, text: "Ask someone who can check it before you copy it.", correct: true, feedback: "Yes. A poster is not a source. Find out first." }
+            - { id: copy, text: "Copy it, because it is already printed on a poster.", feedback: "Printing a sentence does not show who said it." }
+            - { id: change, text: "Change a few words and copy it under his name.", feedback: "That would put words under his name that you know you changed. The warnings are about exactly this kind of claim." }
+
+recall:
+  - { id: hd-g06.u7.l28.r1, q: "Why did al-Zubayr say he did not often narrate?", a: "Because he had heard Prophet Muhammad warn that whoever tells lies about him should expect a place in the Fire (Sahih al-Bukhari, number 107)." }
+  - { id: hd-g06.u7.l28.r2, q: "What two things does number 3461 say about passing on and about lying?", a: "To pass on from Prophet Muhammad, even one verse, and that whoever deliberately lies about him should expect a place in the Fire." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into two columns: "I know" and "I do not know yet". A card says, "Prophet Muhammad said this about kindness," and gives no source. Write one line in each column. Then write the sentence you would say to a friend who wants to share it. The answers are on the answer page for this lesson.

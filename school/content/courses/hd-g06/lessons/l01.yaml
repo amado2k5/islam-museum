@@ -1,0 +1,146 @@
+id: hd-g06.u1.l1
+unit: hd-g06.u1
+number: 1
+slug: two-kinds-of-text
+title: Two cards, two kinds of text
+question: What is a hadith, and why do Muslims keep it carefully?
+outcome:
+  id: hd-g06.u1.o1
+  can: tell a verse of the Qur'an from a report about Prophet Muhammad, and say why reports matter to Muslims
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: hadith, term: hadith, plain: "a report about something Prophet Muhammad said, did or accepted" }
+  - { id: verse, term: verse, plain: "a numbered part of a surah, which is a chapter of the Qur'an" }
+sources: ["q:33:21", "h:bukhari-6018"]
+
+steps:
+  - id: open
+    title: Two cards
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil is making a wall display. Two cards lie on the desk. Both speak about Allah and the Last Day.
+
+          The first card says: "Surah 33, verse 21." The second card says: "Sahih al-Bukhari, number 6018." The pupil asks, "Are these both from the Qur'an?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is your first guess about the two cards?
+        options:
+          - { id: two, text: "One is from the Qur'an and the other is from a different book.", correct: true, feedback: "Yes. The labels point to two different places. Next you will see what each place is." }
+          - { id: both, text: "Both are from the Qur'an, because both speak about Allah.", feedback: "Many texts speak about Allah. What they talk about does not settle where they are from. Look at each label." }
+          - { id: neither, text: "Neither is from the Qur'an, because both cards have numbers.", feedback: "Numbers help people find a place in many books. The Qur'an's verses have numbers too. Look at the words beside the numbers." }
+        unsure: "Look at the words on each label, not only the numbers."
+        hint: "Ask what each label tells you to open."
+
+  - id: read
+    title: Read both
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:33:21"
+        teach_heading: What the verse says
+        teach: |
+          This verse says that there is a good example in the messenger of Allah. It is for whoever looks to Allah and the Last Day and remembers Allah much. The messenger here is Prophet Muhammad.
+        applies: |
+          A person who wants to follow an example needs to know what that person really said and did. The verse does not talk about collections or numbers. We are using it to see why this knowledge matters.
+      - type: gloss
+        term: verse
+      - type: source
+        ref: "h:bukhari-6018"
+        teach: |
+          This report passes on words of Prophet Muhammad. It is not part of the Qur'an. You can find it in a collection called Sahih al-Bukhari.
+      - type: gloss
+        term: hadith
+      - type: text
+        text: |
+          Muslims believe that the Qur'an is the word of Allah. A *hadith* is a different kind of text. It is a report that people passed on about Prophet Muhammad.
+      - type: example
+        title: A worked example
+        setup: "A card says: \"Sahih al-Bukhari, number 3, narrated by Aishah.\""
+        moves:
+          - { label: Read the label, text: "It names a collection of reports, not a surah and a verse." }
+          - { label: Decide, text: "This card points to a report, so it is not a verse of the Qur'an." }
+          - { label: Write it, text: "I write \"report\" at the top of the card and keep the whole label." }
+
+  - id: try
+    title: Sort the labels
+    minutes: 3
+    blocks:
+      - type: sort
+        id: labels
+        evidence: guided
+        prompt: Does each line belong to a verse of the Qur'an or to a report about Prophet Muhammad?
+        categories:
+          - { id: verse, label: A verse }
+          - { id: report, label: A report }
+        items:
+          - { id: s33, text: "Surah 33, verse 21.", category: verse, feedback: "A surah and a verse number point into the Qur'an." }
+          - { id: m8, text: "Sahih Muslim, number 8.", category: report, feedback: "Sahih Muslim is a collection of reports." }
+          - { id: s49, text: "Surah 49, verse 12.", category: verse, feedback: "Again, a surah and a verse." }
+          - { id: b10, text: "Sahih al-Bukhari, number 10.", category: report, feedback: "Sahih al-Bukhari is a collection of reports." }
+          - { id: word, text: "Part of the book that Muslims believe is the word of Allah.", category: verse, feedback: "This describes the Qur'an, and its parts are verses." }
+        after: "The label tells you which kind of text you are holding."
+        hint: "Ask where each line sends you: into a surah, or into a collection of reports?"
+
+  - id: repair
+    title: Why take care?
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The verse and the report both speak of Allah and the Last Day. Shared words do not make them one kind of text. So keep the label with the words.
+
+          Prophet Muhammad is an example for believers. If someone changes a report, others may think he said something he did not say.
+      - type: choice
+        id: why
+        evidence: guided
+        prompt: Why does the wall display need the right label under each text?
+        options:
+          - { id: truth, text: "So readers know what is Qur'an, what is a report, and where to check it.", correct: true, feedback: "Yes. A clear label stops people mixing the two, and lets them look for themselves." }
+          - { id: neat, text: "So the cards look neat and every card on the wall has the same shape.", feedback: "A neat wall is pleasant, but a label does a bigger job. Think about a reader who wants to check." }
+          - { id: rank, text: "So readers can skip any card that is not a verse of the Qur'an.", feedback: "Reports matter to Muslims too. The label is there to say what each text is, so that neither is mistaken for the other." }
+        unsure: "Imagine a visitor who wants to look the words up."
+        hint: "What can a reader do with a label that they cannot do without one?"
+
+  - id: transfer
+    title: A new shelf
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the school library, a shelf is labelled "Verses of the Qur'an". A pupil is about to put a card there. It says: "Sahih Muslim, number 2589, narrated by Abu Hurayrah."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What should happen to the card?
+        options:
+          - { id: move, text: "Keep it, but put it with the reports, because its label names a collection.", correct: true, feedback: "Yes. Sahih Muslim is a collection of reports, so this card is not a verse. It still belongs in the display." }
+          - { id: stay, text: "Leave it on the shelf, because a report about Prophet Muhammad is a verse.", feedback: "A report and a verse are different kinds of text. A verse is part of the Qur'an. Look at what this label names." }
+          - { id: remove, text: "Take it out of the display, because only verses are worth keeping with care.", feedback: "Muslims keep reports with care too. The card is only on the wrong shelf." }
+        reason:
+          prompt: Why do Muslims want reports passed on carefully?
+          options:
+            - { id: example, text: "Reports help them learn what Prophet Muhammad, their example, said and did.", correct: true, feedback: "Yes. If he is an example, it matters that the report about him is right." }
+            - { id: quran, text: "Every report is a verse of the Qur'an that uses different words.", feedback: "Reports are not verses. They are a different kind of text." }
+            - { id: old, text: "Anything that was written long ago must be kept exactly, whatever it says.", feedback: "Age alone is not the reason here. Think about whom the reports are about." }
+        unsure: "Read the card's label. Is it a surah and a verse, or a collection and a number?"
+        hint: "Start with the label, then ask what the shelf is for."
+        retry:
+          prompt: "Another card says: \"Surah 49, verse 12.\" Someone wants to put it with the reports. What do you say?"
+          options:
+            - { id: q, text: "It is a verse, so it goes on the Qur'an shelf.", correct: true, feedback: "Yes. A surah and a verse number point into the Qur'an." }
+            - { id: r, text: "It is a report, because it has a number in it.", feedback: "Both kinds of label have numbers. The word \"Surah\" tells you which book to open." }
+            - { id: any, text: "Either shelf is fine, since both speak about good things.", feedback: "The shelves sort by kind of text, not by topic. Which kind is this?" }
+
+recall:
+  - { id: hd-g06.u1.l1.r1, q: "What is a hadith?", a: "A report about something Prophet Muhammad said, did or accepted. It is not a verse of the Qur'an." }
+  - { id: hd-g06.u1.l1.r2, q: "Qur'an 33:21 speaks of a good example. How does that help explain care over reports?", a: "It says there is a good example in the messenger of Allah. To learn from an example, people want to know truly what he said and did." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make four cards. Write one label on each: "Surah 33, verse 21", "Sahih al-Bukhari, number 6018", "Surah 49, verse 12" and "Sahih Muslim, number 8". Fold a sheet in half. Head one side "Verse" and the other "Report". Place each card. Then say in one sentence why the label should stay with the words.

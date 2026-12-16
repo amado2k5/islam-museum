@@ -1,0 +1,161 @@
+id: hd-g06.u7.l26
+unit: hd-g06.u7
+number: 26
+slug: who-told-whom
+title: Hand to hand
+question: Who told whom?
+outcome:
+  id: hd-g06.u7.o26
+  can: put the chain of a report in order and say what a chain can show
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: link, term: link, plain: "one step in a chain, where one person passes a report to the next" }
+sources: ["h:bukhari-1"]
+
+steps:
+  - id: open
+    title: A parcel of words
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class plays a passing game. A pupil gives a folded note to a second pupil, who gives it to a third. At the end, the teacher asks, "Who did this note come from, and by which path?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A report has a list of names, each passing it to the next. What can the list show you?
+        options:
+          - id: path
+            text: The path the report is said to have taken, person by person.
+            correct: true
+            feedback: "Yes. It shows who passed it to whom. It does not settle every other question."
+          - id: true
+            text: That the report must be true, because people are named in it.
+            feedback: "Names show a path. Someone still has to study each person and each step before judging it."
+          - id: feel
+            text: How each person in the list felt when they heard the report.
+            feedback: "A list of names does not tell feelings. Think about what a list of passes can record."
+        unsure: "Think about the folded note. If every pupil wrote their name on it, what would the names tell you?"
+        hint: "Ask what a name added at each pass would record."
+
+  - id: read
+    title: Read the chain
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-1"
+        teach_heading: The report we are following
+        teach: |
+          Sahih al-Bukhari, number 1, says that actions are judged by their intentions and that each person receives according to what they intended. It goes on to an example about what a person migrated for.
+        applies: |
+          Here we follow its chain, not its teaching.
+      - type: text
+        text: |
+          Umar reports it from Prophet Muhammad. Alqamah ibn Waqqas had it from Umar. Muhammad ibn Ibrahim al-Taymi had it from Alqamah. Yahya ibn Sa'id al-Ansari had it from Muhammad. Sufyan had it from Yahya. Al-Humaydi had it from Sufyan. Al-Bukhari heard it from al-Humaydi and put it in his collection.
+
+          Each step is called a *link*. The person in the middle of two links does two jobs: first that person receives the report, and later passes it on.
+      - type: gloss
+        term: link
+      - type: example
+        title: A worked example
+        setup: "Take the line: \"Sufyan had it from Yahya.\""
+        moves:
+          - { label: Who gave, text: "The name after \"from\" is the giver: Yahya." }
+          - { label: Who received, text: "The other name is the receiver: Sufyan." }
+          - { label: Draw it, text: "Yahya, then an arrow, then Sufyan." }
+
+  - id: try
+    title: Put the chain in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: chain
+        evidence: guided
+        prompt: Order the chain of Sahih al-Bukhari, number 1, from the earliest pass to the latest.
+        items:
+          - { id: humaydi, text: "Al-Humaydi had it from Sufyan." }
+          - { id: alqamah, text: "Alqamah had it from Umar." }
+          - { id: bukhari, text: "Al-Bukhari heard it from al-Humaydi." }
+          - { id: umar, text: "Umar had it from Prophet Muhammad." }
+          - { id: yahya, text: "Yahya had it from Muhammad ibn Ibrahim." }
+          - { id: sufyan, text: "Sufyan had it from Yahya." }
+          - { id: muhammad, text: "Muhammad ibn Ibrahim had it from Alqamah." }
+        orders:
+          - [umar, alqamah, muhammad, yahya, sufyan, humaydi, bukhari]
+        why: "Each giver must have the report before passing it on. So the person who receives in one line is the giver in the next."
+        hint: "Start with the line whose giver is not a receiver in any other line."
+
+  - id: repair
+    title: What a chain cannot do alone
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A chain shows who passed the report to whom. Writing the names down does not by itself settle whether the report is sound. Trained scholars study each person and each link. A pupil does not judge a report.
+
+          You can still do a useful job. You can read the chain with care, say who passed the report to whom, and say which collection and number you used.
+      - type: choice
+        id: proves
+        evidence: guided
+        prompt: "A classmate says, \"It has a long list of names, so the list proves it.\" What is a careful reply?"
+        options:
+          - id: study
+            text: "\"The list shows the path. Scholars study each person and link to judge it.\""
+            correct: true
+            feedback: "Yes. The names give scholars something to study. The list alone is not the judgement."
+          - id: longer
+            text: "\"Not yet. It would need an even longer list to prove anything.\""
+            feedback: "More names do not do the work of checking them. Ask who the people are and whether each step holds."
+          - id: none
+            text: "\"Lists of names are of no use when anyone studies a report.\""
+            feedback: "They are very useful: they show whom to study. They are a starting point for checking."
+        unsure: "Imagine a list of names on a note. What would you still need to find out about them?"
+        hint: "Separate two things: writing a name down, and checking the person."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A recipe card says: "I had this from Lina. Lina had it from her neighbour. The neighbour had it from a baker."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Who passed the recipe directly to Lina?
+        options:
+          - id: neighbour
+            text: The neighbour.
+            correct: true
+            feedback: "Yes. The card says Lina had it from her neighbour."
+          - id: baker
+            text: The baker.
+            feedback: "The baker is one step further back. The baker passed it to the neighbour."
+          - id: writer
+            text: The writer of the card.
+            feedback: "The writer had it from Lina. So the writer received it after her."
+        reason:
+          prompt: How do you know?
+          options:
+            - { id: from, text: "The name after \"Lina had it from\" is the one who gave it to her.", correct: true, feedback: "Yes. You read the link itself." }
+            - { id: first, text: "The first name on the card always gave it to everyone else.", feedback: "Lina is named first, yet she received it from someone. Read each \"from\"." }
+            - { id: skill, text: "A neighbour is a likely person to share a recipe.", feedback: "That is a guess about people. The card itself tells you the link." }
+        unsure: "Find the sentence that begins with Lina's name. What follows \"from\"?"
+        hint: "Find the one sentence in which she is the receiver."
+        retry:
+          prompt: "Another one. A note says: \"Mr Rao told me. A parent told Mr Rao. The coach told the parent.\" Who told Mr Rao?"
+          options:
+            - { id: parent, text: "The parent.", correct: true, feedback: "Yes. The note says a parent told Mr Rao." }
+            - { id: coach, text: "The coach.", feedback: "The coach told the parent, one step earlier." }
+            - { id: me, text: "The writer of the note.", feedback: "The writer was told by Mr Rao, not the other way round." }
+
+recall:
+  - { id: hd-g06.u7.l26.r1, q: "What can a chain show?", a: "Who passed the report to whom. It does not by itself judge the report: scholars study each person and each link." }
+  - { id: hd-g06.u7.l26.r2, q: "In the chain of Sahih al-Bukhari, number 1, who did al-Bukhari hear the report from?", a: "From al-Humaydi, who had it from Sufyan." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write these names on seven slips: Prophet Muhammad, Umar, Alqamah, Muhammad ibn Ibrahim, Yahya, Sufyan, al-Humaydi. Lay them in the order the report of Sahih al-Bukhari, number 1, was passed on. Add an eighth slip for al-Bukhari at the end. Under your row, write what the row shows and one thing it does not settle. The answers are on the answer page for this lesson.

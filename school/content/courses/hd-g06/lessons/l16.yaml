@@ -1,0 +1,133 @@
+id: hd-g06.u4.l16
+unit: hd-g06.u4
+number: 16
+slug: the-whole-visit
+title: The whole visit
+question: What did Jibril come to teach?
+outcome:
+  id: hd-g06.u4.o16
+  can: put the parts of the report of Jibril together and say what the visit was for
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms: []
+sources: ["h:muslim-8", "h:bukhari-50", "h:bukhari-6018"]
+
+steps:
+  - id: open
+    title: One visit, many answers
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil has notes on separate slips of paper: islam, iman, ihsan, the Hour. "Are these four different lessons," the pupil wonders, "or one?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: At the end of the report, what is the visit said to be for?
+        options:
+          - { id: religion, text: "To teach people their religion.", correct: true, feedback: "Yes. Prophet Muhammad says that Jibril came to teach them their religion." }
+          - { id: hour, text: "To tell people when the Hour is.", feedback: "No time is given for the Hour. Think about everything that was asked." }
+          - { id: test, text: "To find out which person knew the most.", feedback: "The report does not describe a contest. Read how Prophet Muhammad explains the visit." }
+        unsure: "That is fine. The source box below ends with the answer."
+        hint: "Think about who was listening, and what they could take away."
+
+  - id: read
+    title: Put it together
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:muslim-8"
+        teach_heading: The parts of the report
+        teach: |
+          The visitor asks about islam, iman and ihsan, and also about the Hour. Afterwards Prophet Muhammad tells Umar that the questioner was the angel Jibril, who came to teach them their religion.
+      - type: source
+        ref: "h:bukhari-50"
+        teach_heading: The same visit, told again
+        teach: |
+          Sahih al-Bukhari, number 50, narrated by Abu Hurayrah, tells of the visit too. It also ends by saying that the questioner was Jibril, who came to teach the people their religion.
+        applies: |
+          This telling asks about iman before islam. So the list below follows the order in Sahih Muslim, number 8. Both collections help you read the visit.
+      - type: sequence
+        title: The order in Sahih Muslim, number 8
+        items:
+          - { label: Islam, text: "Five actions: the testimony of faith, prayer, zakat, fasting in Ramadan, and pilgrimage to the House for whoever is able." }
+          - { label: Iman, text: "Belief in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad." }
+          - { label: Ihsan, text: "Worship Allah as though you see Him; if you do not see Him, He sees you." }
+          - { label: The Hour, text: "The one asked knows no more than the one asking. Some signs follow." }
+          - { label: Afterwards, text: "Umar learns that the visitor was Jibril." }
+      - type: text
+        text: |
+          Read the parts side by side. *Islam* names actions. *Iman* names beliefs. *Ihsan* is about how a person worships: knowing that Allah sees. The answer about the Hour shows where knowledge stops.
+
+          Together, these are what the report calls teaching them their religion. It names foundations. It does not list every good deed, and other reports ask for more.
+
+          The visitor asked, and others could hear the answers. A good question can help more people than the one who asks it.
+
+          To remember the visit, start with the questions. Then add each answer under its question.
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: \"Jibril came to teach the five actions.\""
+        moves:
+          - { label: What is right, text: "The five actions are in the report, as the answer about islam." }
+          - { label: What is left out, text: "Iman, ihsan and the question about the Hour." }
+          - { label: Fuller sentence, text: "\"Jibril came to teach them their religion: islam, iman and ihsan, with a question about the Hour.\"" }
+
+  - id: try
+    title: Which part answers it?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Put each sentence with the part of the report it comes from.
+        categories:
+          - { id: islam, label: "Islam" }
+          - { id: iman, label: "Iman" }
+          - { id: ihsan, label: "Ihsan" }
+          - { id: hour, label: "The Hour" }
+        items:
+          - { id: a, text: "Giving zakat.", category: islam, feedback: "Zakat is one of the five actions." }
+          - { id: b, text: "Believing in Allah's books.", category: iman, feedback: "The books are among the beliefs named for iman." }
+          - { id: c, text: "He sees you.", category: ihsan, feedback: "This is from the second half of the answer about ihsan." }
+          - { id: d, text: "The one asked knows no more than the one asking.", category: hour, feedback: "This answers the question about the Hour." }
+          - { id: e, text: "Fasting in Ramadan.", category: islam, feedback: "Fasting is one of the five actions." }
+          - { id: f, text: "Believing in the Last Day.", category: iman, feedback: "The Last Day is something believed in, so it is named under iman. The question about *when* the Hour comes is a separate one." }
+        hint: "Look back at the list of parts. Is the sentence an action, a belief, a way of worshipping, or about a time?"
+
+  - id: somewhere
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A classmate's poster is headed \"What Jibril came to teach\". It lists only the five actions. What would you suggest?"
+        options:
+          - { id: add, text: "Add the beliefs, ihsan and the answer about the Hour.", correct: true, feedback: "Yes. The poster's heading is about the whole visit, so it needs all the parts." }
+          - { id: swap, text: "Replace the five actions with the six beliefs.", feedback: "Both are in the report. Swapping one for the other still leaves a part out." }
+          - { id: date, text: "Add the year when the Hour will come, to finish it.", feedback: "The report gives no year. Its time is known to Allah." }
+        unsure: "Count the questions asked in the report, then count what is on the poster."
+        hint: "Compare the heading of the poster with what is under it."
+        retry:
+          prompt: "Another one. A pupil says, \"Only the things in this report matter. Being kind to a guest is not in it, so it is not part of being a Muslim.\" What do you say?"
+          options:
+            - { id: more, text: "This report names foundations. Other reports ask more of a believer.", correct: true, feedback: "Yes. Sahih al-Bukhari, number 6018, is one: it asks a believer to be generous to a guest." }
+            - { id: agree, text: "That is right, because Jibril came to teach the whole of every good deed.", feedback: "The report does not list every good deed. Other reports add more that is asked of a believer." }
+            - { id: drop, text: "Then the report must be wrong, since guests are not mentioned in it.", feedback: "Leaving something out is not a mistake. One report does not have to say everything." }
+
+recall:
+  - { id: hd-g06.u4.l16.r1, q: "What did Prophet Muhammad say Jibril had come to do?", a: "To teach them their religion." }
+  - { id: hd-g06.u4.l16.r2, q: "Name the parts of the report of Jibril.", a: "Islam, iman, ihsan and the question about the Hour, and then who the visitor was." }
+
+explore:
+  - title: One report asks for more
+    text: |
+      A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent. Which of these does the report of Jibril not name?
+    source: "h:bukhari-6018"
+    answer: "None of the three is named in the answers about the five actions or the six beliefs. They are asked of a believer in another report."
+
+paper:
+  title: Without a screen
+  text: |
+    Cut five slips: islam, iman, ihsan, the Hour, afterwards. Shuffle them and lay them in the order of Sahih Muslim, number 8. Under each of the first four, write a few words about the answer. Under the last, write who the visitor was and why he came. The order and answers are in the list in this lesson.

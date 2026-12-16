@@ -1,0 +1,216 @@
+id: hd-g06.u5.l20
+unit: hd-g06.u5
+number: 20
+slug: flowers-from-next-door
+title: Flowers from next door
+question: Does a good intention make a harmful action good?
+outcome:
+  id: hd-g06.u5.o20
+  can: check both the intention and the action when a well-meant deed causes harm
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: intention, term: intention, plain: "what you mean or aim to do something for" }
+  - { id: sincere, term: sincere, plain: "meaning it truly, not for show" }
+sources: ["h:bukhari-54", "h:muslim-2564", "q:98:5"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a made-up story, Zara wants to cheer up her grandfather, who is ill. She picks all the roses from the garden next door without asking. The neighbour had been growing them for a long time.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Zara meant well. What do you think?
+        options:
+          - id: both
+            text: Her aim was kind, but taking the roses still matters.
+            correct: true
+            feedback: "That is a thoughtful start. The sources in this lesson look at both."
+          - id: fine
+            text: Her aim was kind, so taking the roses is fine.
+            feedback: "Many people say this. Think about the neighbour, and read on."
+          - id: unkind
+            text: Taking them was wrong, so she cannot have meant well.
+            feedback: "The story says she wanted to cheer him up. A deed can harm even when the aim was kind."
+        unsure: "Think about two people: the grandfather and the neighbour."
+        hint: "Look at the aim and at what happened, one at a time."
+
+  - id: read
+    title: Read and compare
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: intention
+      - type: source
+        ref: "h:bukhari-54"
+        teach: |
+          A report in Sahih al-Bukhari (number 54), narrated by Umar ibn al-Khattab, says deeds are by intention, and each person has what they intended.
+      - type: source
+        ref: "h:muslim-2564"
+        teach_heading: Hearts and deeds
+        teach: |
+          A report in Sahih Muslim (number 2564), narrated by Abu Hurayrah, says Allah does not look at your appearances or your wealth, but looks at your hearts and your deeds.
+        applies: |
+          Both are named: hearts and deeds. So a kind aim is not the only thing to check. We check the deed as well.
+      - type: gloss
+        term: sincere
+      - type: source
+        ref: "q:98:5"
+        teach: |
+          This verse says what some people were ordered to do: to serve Allah, keeping religion pure for Him, and to keep up prayer and pay the poor-due.
+        applies: |
+          "Pure for Him" is about being sincere. Prayer and the poor-due are things people do. In this verse the two come together.
+      - type: example
+        title: A worked example
+        setup: "A pupil moves a friend's painting to keep it safe, and it smudges."
+        moves:
+          - { label: The aim, text: "To keep the painting safe. That is a kind aim." }
+          - { label: The deed, text: "Touching wet paint. The painting was damaged." }
+          - { label: Put it right, text: "Say what happened, say sorry, and ask how to help. Next time, ask first." }
+
+  - id: try
+    title: Choose what to do
+    minutes: 4
+    blocks:
+      - type: case
+        id: case
+        evidence: guided
+        prompt: Zara's neighbour is looking at the empty rose bushes. What does Zara do?
+        note: You can open every choice and change your mind.
+        branches:
+          - id: own
+            label: Tell the neighbour what happened and say sorry
+            outcome: "Zara says why she took them, and that she should have asked. The neighbour listens."
+            follow:
+              type: choice
+              id: own-why
+              prompt: Why is it right for her to say sorry even though she meant well?
+              options:
+                - id: deed
+                  text: Her aim was kind, but the roses were taken without asking.
+                  correct: true
+                  feedback: "Yes. Both things are true at once, and the sorry is about the deed."
+                - id: aim
+                  text: Her aim turns out to have been unkind all along.
+                  feedback: "Nothing shows that. She wanted to cheer her grandfather. The problem is what she did."
+                - id: none
+                  text: She has nothing to be sorry for, but it is polite to say it.
+                  feedback: "The roses were not hers to take. That is something real to be sorry for."
+              unsure: "Which part of what happened affected the neighbour?"
+              hint: "Separate what she wanted from what she did."
+          - id: quiet
+            label: Say nothing, because she meant well
+            outcome: "The neighbour does not know what happened to the roses and feels upset."
+            follow:
+              type: choice
+              id: quiet-why
+              prompt: What did Zara's kind aim not change?
+              options:
+                - id: harm
+                  text: That the neighbour lost the roses.
+                  correct: true
+                  feedback: "Yes. The loss is still there, whatever she hoped for."
+                - id: care
+                  text: That she cares about her grandfather.
+                  feedback: "Her care is real and it is part of the story. Look for what happened to someone else."
+                - id: weather
+                  text: That the roses were in a garden.
+                  feedback: "That was so before and after. Ask who was affected by the deed."
+              unsure: "Who was not asked?"
+              hint: "Think about the person who grew the roses."
+          - id: next
+            label: Plan a way to cheer him that harms nobody
+            outcome: "Zara draws a picture of roses and reads her grandfather a story. She still tells the neighbour about the roses."
+            follow:
+              type: choice
+              id: next-why
+              prompt: What makes this plan better?
+              options:
+                - id: both
+                  text: The aim stays kind and the deed harms nobody.
+                  correct: true
+                  feedback: "Yes. Heart and deed are both looked after."
+                - id: bigger
+                  text: A drawing is always worth more than real flowers.
+                  feedback: "Nothing says that. The better part is that nobody loses anything."
+                - id: hide
+                  text: Nobody will ever find out about the first roses.
+                  feedback: "Hiding it would not help the neighbour. She still needs to say what happened."
+              unsure: "Compare the two ways of cheering him."
+              hint: "Look for who is affected by each way."
+
+  - id: repair
+    title: Fix the sentence
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Some people say, "I meant well, so it is fine." A kinder and fairer sentence is, "I meant well, and I still need to look at what I did."
+      - type: safety
+        title: If someone is hurt
+        text: |
+          If someone is hurt, unsafe or frightened, tell a trusted adult straight away, even if nobody meant any harm. You do not have to prove anything first.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up story, Sami finishes his friend's homework for him while the friend is out, so the friend can rest. The friend has not learned the work.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is a fair way to think about it?
+        options:
+          - id: both
+            text: "Sami meant to help. Doing the work for his friend still needs thought."
+            correct: true
+            feedback: "Yes. A kind aim stays kind, and the deed still has to be looked at."
+          - id: fine
+            text: "Sami meant to help, so doing the work for his friend was a good deed."
+            feedback: "A kind aim does not settle it. His friend has not learned the work, and the teacher will think he has."
+          - id: mean
+            text: "Sami did harm, so he was only pretending that he meant to help him."
+            feedback: "Nothing shows that he was pretending. Keep the aim and the deed apart."
+        reason:
+          prompt: What could Sami do that keeps the kind aim?
+          options:
+            - id: explain
+              text: Offer to go through the work together.
+              correct: true
+              feedback: "Right. He can help his friend learn, and nobody is misled."
+            - id: hand
+              text: Write it in handwriting like his friend's.
+              feedback: "That would make it harder for anyone to know. It misleads and does not help his friend learn."
+            - id: more
+              text: Do next week's work as well to be extra kind.
+              feedback: "More of the same deed means more work his friend does not learn."
+        unsure: "Ask: what did he want, what did he do, and who is affected?"
+        hint: "Ask about the aim and the deed separately."
+        retry:
+          prompt: "Another one. Dana throws away her brother's old paper shapes to tidy his room, but he was still using them. What is a fair way to think?"
+          options:
+            - { id: both, text: "She meant to help, and he still lost his shapes, so she owns up.", correct: true, feedback: "Yes. Both are true, and telling him is how to start putting it right." }
+            - { id: fine, text: "She meant to help, so he should be glad his room is tidy now.", feedback: "Her aim does not give him his shapes back. The deed still affected him." }
+            - { id: mean, text: "He lost his shapes, so she must have wanted to upset him.", feedback: "Nothing shows that. She wanted to tidy. The loss is real, but it does not prove a bad aim." }
+
+recall:
+  - { id: hd-g06.u5.l20.r1, q: "Which two things does Sahih Muslim 2564 name that Allah looks at?", a: "Your hearts and your deeds." }
+  - { id: hd-g06.u5.l20.r2, q: "A well-meant deed harms someone. What should you look at?", a: "Both the intention and the action. Then own up and try to put right what happened." }
+
+explore:
+  - title: Ask first
+    text: |
+      Make up a case where asking first would have saved trouble, even though the person meant well. What question could they have asked?
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into three: "Aim", "Deed", "Who is affected". Fill it in for Zara and the roses. Under it, write one thing Zara can do to put it right.

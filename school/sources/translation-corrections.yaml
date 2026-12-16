@@ -22,9 +22,12 @@ method: >-
   the scan's text layer. In the nine below a word of the digital file differs from the printed page,
   and each was then read on the page image itself. Capital letters and punctuation were not compared
   and are shown as the digital file has them.
+also_checked:
+  - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI). No person has repeated this check.", verses: "2:285, 17:36, 33:21, 33:70-71, 50:18, 98:5", how: "Compared word by word with the text layer of the same scan. 2:285 differed and was then read on the page image." }
 corrections:
   - { ref: "1:4", file: "Master of the Day", print: "Owner of the Day", page: 21, leaf: 33 }
   - { ref: "2:125", file: "(at Makka) a resort for mankind and sanctuary", print: "(at Mecca) a resort for mankind and a sanctuary", page: 39, leaf: 51 }
+  - { ref: "2:285", file: "(so do) believers", print: "(so do) the believers", page: 64, leaf: 76 }
   - { ref: "4:135", file: "(them ye are)", print: "(than ye are)", page: 111, leaf: 123 }
   - { ref: "5:6", file: "wash you faces", print: "wash your faces", page: 119, leaf: 131 }
   - { ref: "12:90", file: "for lo! Allah loseth not", print: "for verily Allah loseth not", page: 245, leaf: 257 }

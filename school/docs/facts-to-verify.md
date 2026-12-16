@@ -296,3 +296,26 @@ were changed after the review; the lesson file has the current text.
 One thing found in the frozen source itself: the English of Qur'an 5:6 in the snapshot reads
 "wash you faces". It is displayed as the source has it. If the source is corrected, the snapshot
 must be refreshed from it, never edited by hand.
+
+## Hadith 6 (`hd-g06`), written 16 December 2026
+
+Written by AI workers (Claude Sonnet 5.5), one for each unit, from `sources/hadith.yaml`, the snapshot and the
+syllabus, and read through by the same model. Nothing below is word for word in a cited source. No person has
+checked any of it.
+
+- **Definitions in plain words:** hadith (something Prophet Muhammad said, did or accepted or approved), verse,
+  surah, collection, book, narrator, speaker, compiler, angel, Companion, salah, zakat, the decree (what Allah has
+  decided), the Last Day, "the Hour", sign, to migrate, report, slander, habit, truthfulness.
+- **The two tellings:** that Muslim 8 and al-Bukhari 50 tell of the same event; that the report is often called the
+  hadith of Jibril; that the five actions are often called pillars.
+- **Qur'an:** that the messenger in 2:285 and 33:21 is Prophet Muhammad; the reading of "pure for Him" in 98:5 as
+  sincerity; 50:18 as a reminder that no word is too small; 17:36 applied to passing on reports.
+- **Applications the course makes itself:** ihsan applied to ordinary tasks; Bukhari 10 applied to typed messages
+  and damaged work; "brother" in Muslim 2589 applied to any classmate; a kind aim does not remove the harm a deed
+  causes (from Muslim 2564, not stated there); a missing source does not show a saying is false; "say good or stay
+  silent" never means hiding harm; telling a trusted adult is not backbiting.
+- **Chains:** that trained scholars study each person and each link; that the difference between al-Bukhari 1 and
+  54 is for scholars to explain.
+- **Numbering:** that editions count some reports differently; the in-book headings in the register.
+- **Narrator of al-Bukhari 6094:** the chain says only "Abdullah"; the register reads it as Ibn Masud.
+
