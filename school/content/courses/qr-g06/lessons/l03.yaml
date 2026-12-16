@@ -1,0 +1,125 @@
+id: qr-g06.u1.l3
+unit: qr-g06.u1
+number: 3
+slug: what-a-page-can-check
+title: What a page can check
+question: What can this course check, and what can it not?
+outcome:
+  id: qr-g06.u1.o3
+  can: sort what you can check in the text from what only a qualified listener can check
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
+terms:
+  - { id: tajwid, term: tajwid, plain: "the knowledge of saying each letter from its right place and reciting properly" }
+  - { id: listener, term: qualified listener, plain: "a qualified teacher or reciter who hears your reading and can check your pronunciation" }
+sources: ["q:103:2", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A screen cannot hear
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil finishes a reading and says to the page, "Was that right?" The page stays quiet. It cannot hear.
+
+          This course has no recording either. That is worth knowing before you start.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of these can a written page help you check on your own?
+        options:
+          - { id: place, text: "Which verse and word you are looking at.", correct: true, feedback: "Yes. References and word numbers are written down, so you can check them." }
+          - { id: sound, text: "How your voice sounded when you read aloud.", feedback: "A page does not listen. Someone needs to hear you." }
+          - { id: memory, text: "That you have memorised it with no mistakes.", feedback: "To be sure of that, a qualified teacher or reciter needs to hear you." }
+        unsure: "Ask which of these is written on the page, and which happens in the air."
+        hint: "Ask: could the answer be seen, or would someone have to hear it?"
+
+  - id: read
+    title: Two kinds of checking
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: tajwid
+      - type: more
+        title: Where this meaning comes from
+        text: "The museum's own record on tajwid describes it as the science of saying the letters from their places of sounding and doing the recitation properly. That record is still a draft."
+        source: "w:museum-records"
+      - type: text
+        text: |
+          Some things you can check yourself, because you can see them. You can find verse 103:2, count its words from the right, and find a small sign. You can read the English meaning and put it in your own words.
+
+          Other things need ears. Whether a letter sounded right, whether a hum was right, or whether you remembered every word needs a qualified teacher or reciter who hears you.
+      - type: text
+        text: |
+          Why does it matter? If you think a page has checked you, you may keep a mistake without noticing it. It is honest to say which part you have checked and which part is still waiting for a qualified teacher or reciter.
+
+          A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation. Asking is a normal part of learning, not a sign that you did badly.
+      - type: gloss
+        term: listener
+      - type: source
+        ref: "q:103:2"
+        teach: |
+          This verse says that people are in a state of loss.
+        applies: |
+          You can find this verse, count its words and restate its meaning on your own. Only a qualified teacher or reciter who hears you can check your pronunciation.
+      - type: example
+        title: A worked example
+        setup: "A pupil has read verse 103:2 and wonders what to check."
+        moves:
+          - { label: Check yourself, text: "Is this surah 103, verse 2? Does it have four words? Can I say what it means?" }
+          - { label: Ask a teacher or reciter, text: "Did my letters sound right? Did I join the words well?" }
+          - { label: Say honestly, text: "I have looked at the text. Nobody has heard me yet." }
+
+  - id: try
+    title: Sort the checks
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-checks
+        evidence: guided
+        prompt: Who can check each thing?
+        categories:
+          - { id: self, label: "I can check this from the text" }
+          - { id: ear, label: "A teacher or reciter must hear me" }
+        items:
+          - { id: i1, text: "That I am looking at verse 103:2.", category: self, feedback: "The reference is printed, so you can compare it." }
+          - { id: i2, text: "That my letters came from the right places.", category: ear, feedback: "Only hearing you can show how a letter was made." }
+          - { id: i3, text: "That verse 103:2 has four numbered words.", category: self, feedback: "You can count them on the page." }
+          - { id: i4, text: "That I recited it from memory with no slips.", category: ear, feedback: "A qualified teacher or reciter needs to hear you." }
+        after: "Seeing and hearing are two different checks. Keep them apart."
+        hint: "Ask of each: would a silent reader with the page be able to tell?"
+      - type: text
+        text: |
+          Listen with a teacher, or with a recitation your family already uses. A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A pupil found the pause sign in verse 104:4 and says, "So my stop sounded right." What is a fair reply?
+        options:
+          - { id: a, text: "You found the sign. Ask a qualified teacher to hear you.", correct: true, feedback: "Yes. Finding the sign is a check of the text. How you stopped is for someone who can hear you." }
+          - { id: b, text: "Yes, finding the sign shows your stop was right.", feedback: "Seeing the sign tells you where it is. It does not tell you how your voice sounded." }
+          - { id: c, text: "No, so the sign was not worth looking for.", feedback: "Finding the sign matters. It is one check, and there is a second one that needs ears." }
+        unsure: "What did the pupil actually see, and what did nobody hear?"
+        hint: "Separate what was looked at from what was heard."
+        retry:
+          prompt: "Another one. A pupil counted all the words of a verse correctly and says, \"So I have memorised it.\" What is fair?"
+          options:
+            - { id: a, text: "Counting is one check. Let a qualified teacher or reciter hear you.", correct: true, feedback: "Yes. Counting words on a page is not the same as saying them from memory to a qualified teacher or reciter." }
+            - { id: b, text: "Yes, a correct count means it is all in your memory.", feedback: "You could count words you cannot yet say without looking." }
+            - { id: c, text: "Counting is useless, so never count again.", feedback: "Counting helps you find your place. It only cannot show what is in your memory." }
+
+recall:
+  - { id: qr-g06.u1.l3.r1, q: "Name one thing you can check from the text and one that needs a teacher or reciter.", a: "From the text: the verse reference or a pause sign. Needs a qualified teacher or reciter: how a letter sounded, or memorisation." }
+  - { id: qr-g06.u1.l3.r2, q: "Can this course tell you whether your reading is sound?", a: "No. Only a qualified teacher or reciter who hears you can check your pronunciation." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in two. Head the halves "I can check" and "A teacher or reciter checks". Write three checks on each side, using your own words.

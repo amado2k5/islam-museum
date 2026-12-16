@@ -398,6 +398,21 @@ any of it.
   Constitution of Medina are the museum's records; the books they cite were not opened.
 - **Fictional cases and safety advice** are the course's own.
 
+## Qur'an 6 (`qr-g06`), 16 December 2026: for a reciter, a scholar and an Arabic specialist
+
+No person has checked any of these.
+
+- **Tajwid:** every statement in lessons 2, 7, 8, 12, 16 and 30 (pause signs, the lam of al-, ghunnah, qalqalah and
+  what stopping changes), and the word numbers pointed at in every lesson.
+- **67:12:** al-Tabari's reading ("without having seen Him") was read through a page summariser.
+- **67:5:** how Ma'arif's words on the lamps and the missiles are restated (lesson 20).
+- **67:14:** words 3 and 4 follow Pickthall; other translators construe them differently.
+- **The maker-and-model comparison** in unit 7 lesson 27 should not suggest that Allah came to know after creating.
+- **Tajwid** as a term rests on the museum's own unreviewed record.
+- **Nothing was checked character by character** against a second, independent Arabic edition: the text is the
+  museum's frozen Tanzil record, compared by the build.
+
+
 ## Hadith 8 (`hd-g08`), 16 December 2026: for a scholar or teacher
 
 No person has checked any of these.
@@ -408,3 +423,10 @@ No person has checked any of these.
 - **Numbering:** the variant numbers come from the open dataset.
 - **Safeguarding lines** (secrets, emergency services, unsafe invitations) are general care, not from a source.
 
+## Hadith 11 (`hd-g11`), 16 December 2026
+
+- **Commentary:** al-Nawawi and Ibn Hajar are restated from online editions read by an AI; page numbers and
+  attributions on fasting, drinking standing, writing, praise and accepting wealth want a scholar's check first.
+- **Method:** the order "reconcile, abrogation, preference, suspend" is given as Ibn Hajar's, from the museum's
+  record of mukhtalif al-hadith. The plain definition of a Companion was not checked against a source.
+- **Course framing:** the definitions of study, advice, ruling and caveat; all fictional cases and safety advice.

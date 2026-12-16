@@ -1,0 +1,190 @@
+id: hd-g11.u2.l5
+unit: hd-g11.u2
+number: 5
+slug: why-reports-can-look-opposed
+title: Why reports can look opposed
+question: Why can two true reports look opposed?
+outcome:
+  id: hd-g11.u2.o5
+  can: list how two reports differ in time, person, situation and wording
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
+terms:
+- id: situation
+  term: situation
+  plain: what is going on when something is said or done
+- id: wording
+  term: wording
+  plain: the exact choice of words used
+sources:
+- h:bukhari-1946
+- h:bukhari-1947
+steps:
+- id: open
+  title: Two notes
+  minutes: 3
+  blocks:
+  - type: story
+    text: In the fictional town of Hazelby, Sami finds two notes about a club. One says, "Do not bring food to the meeting." The other says, "Members who bring food are welcome." He says, "One of these must be a lie."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should Sami check first?
+    options:
+    - id: diff
+      text: Whether the notes are about different meetings, people or situations.
+      correct: true
+      feedback: Yes. Differences like these can explain an apparent clash.
+    - id: lie
+      text: Which writer is the liar, since both notes cannot be right.
+      feedback: There is no sign of anyone lying. Look at what differs first.
+    - id: long
+      text: Which note is longer, because the longer one is correct.
+      feedback: Length does not decide which note applies.
+    unsure: Ask what could differ between two sentences that seem to clash.
+    hint: What could be different even if both writers are honest?
+- id: read
+  title: Two reports about a journey
+  minutes: 7
+  blocks:
+  - type: source
+    ref: h:bukhari-1946
+    teach_heading: The first report
+    teach: A report in Sahih al-Bukhari (number 1946), narrated by Jabir ibn Abdullah, says that on a journey Prophet Muhammad saw a crowd around a man who was being shaded, and was told he was fasting. Prophet Muhammad said that it is not part of goodness to fast on a journey.
+    applies: 'This report has a scene: a crowd, a man being shaded, and a fast on a journey.'
+  - type: source
+    ref: h:bukhari-1947
+    teach_heading: The second report
+    teach: A report in Sahih al-Bukhari (number 1947), narrated by Anas ibn Malik, says that when they travelled with Prophet Muhammad, those who fasted did not find fault with those who did not, and the reverse.
+    applies: This report speaks of how travellers treated one another. It names no single person.
+  - type: gloss
+    term: situation
+  - type: gloss
+    term: wording
+  - type: text
+    text: 'At first the two can seem to pull apart: one speaks against fasting on a journey, the other shows people fasting without blame. Before naming a clash, list the differences. Time: the reports do not say whether it was the same journey. Person: one man, or many travellers. Situation: a crowd around one man, or travellers together, with no one person''s circumstances given. Wording: one gives a remark by Prophet Muhammad; the other tells what travellers did not do to one another.'
+  - type: example
+    title: A worked example
+    setup: Listing differences for two notes about a club.
+    moves:
+    - label: Time
+      text: Note one is about today's meeting; note two is about Friday.
+    - label: Person
+      text: Note one is for new members; note two is for all.
+    - label: Result
+      text: The notes may both be true.
+- id: try
+  title: Which difference?
+  minutes: 4
+  blocks:
+  - type: sort
+    id: kinds
+    evidence: guided
+    prompt: Which kind of difference does each sentence show?
+    categories:
+    - id: person
+      label: Person
+    - id: sit
+      label: Situation
+    - id: word
+      label: Wording
+    items:
+    - id: a
+      text: One report is about one man; the other about many travellers.
+      category: person
+      feedback: It is about who the report concerns.
+    - id: b
+      text: One report shows a crowd around a man being shaded; the other speaks of travellers together.
+      category: sit
+      feedback: It is about what was going on.
+    - id: c
+      text: One report says "not part of goodness"; the other says people did not find fault.
+      category: word
+      feedback: It is about the exact words.
+    hint: 'Ask of each: is it about who, about what was happening, or about the words?'
+- id: repair
+  title: Do not call it a clash yet
+  minutes: 3
+  blocks:
+  - type: choice
+    id: claim
+    evidence: guided
+    prompt: Sami says, "Report 1946 and report 1947 contradict each other." What is the fair next step?
+    options:
+    - id: list
+      text: List the differences in time, person, situation and wording before saying so.
+      correct: true
+      feedback: Yes. A clash is a claim that needs checking first.
+    - id: pick
+      text: Pick the report you like best and set the other aside.
+      feedback: Choosing by liking is not reading. Check the differences first.
+    - id: both
+      text: Say both are false, since two different sentences cannot both be true.
+      feedback: Two sentences can differ and both be true, for example when they concern different situations.
+    unsure: Think about what you have not yet checked.
+    hint: Which careful step comes before a label like contradiction?
+- id: transfer
+  title: Somewhere new
+  minutes: 3
+  blocks:
+  - type: story
+    text: A garden sign says, "Water the plants each morning." A second sign says, "Do not water after rain."
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Why may both signs be right?
+    options:
+    - id: sit
+      text: 'They apply in different situations: an ordinary morning, and a morning after rain.'
+      correct: true
+      feedback: Yes. The situation separates them.
+    - id: one
+      text: One sign must be an error, because a garden can only have one rule.
+      feedback: A garden can have rules for different days.
+    - id: new
+      text: The second sign is newer, so the first never applied.
+      feedback: Nothing here says which was written first, and newness alone does not cancel.
+    unsure: Look at when each sign is meant to apply.
+    hint: Does either sign speak of a particular kind of day?
+    reason:
+      prompt: Which difference explains it best?
+      options:
+      - id: sit
+        text: Situation.
+        correct: true
+        feedback: Yes. The weather changes what applies.
+      - id: word
+        text: Spelling.
+        feedback: Spelling is not the issue.
+      - id: person
+        text: Who painted the sign.
+        feedback: Who painted it does not change the advice.
+    retry:
+      prompt: Another one. One leaflet says "Visitors sign in at the desk." Another says "Pupils do not sign in." Why may both hold?
+      options:
+      - id: person
+        text: 'They are about different people: visitors and pupils.'
+        correct: true
+        feedback: Yes. The person differs.
+      - id: lie
+        text: One leaflet is made up, because signing in cannot be both yes and no.
+        feedback: It can be, for different groups.
+      - id: time
+        text: They were printed on different paper.
+        feedback: The paper says nothing about who must sign in.
+recall:
+- id: hd-g11.u2.l5.r1
+  q: Name four things to compare before calling two reports opposed.
+  a: Time, person, situation and wording.
+- id: hd-g11.u2.l5.r2
+  q: What do reports 1946 and 1947 show?
+  a: '1946: a remark about fasting on a journey, with a crowd around a man being shaded. 1947: travellers who fasted and those who did not found no fault with each other.'
+explore:
+- title: Two signs
+  text: Think of two signs that seem to disagree. Make them up if you like. Write the difference that could explain them.
+  answer: A good answer names time, person, situation or wording, without claiming the signs must clash.
+paper:
+  title: Without a screen
+  text: 'Make a table with four rows: time, person, situation, wording. Fill it for reports 1946 and 1947. Write "not said" where a report does not tell you.'

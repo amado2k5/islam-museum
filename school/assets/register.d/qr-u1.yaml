@@ -1,0 +1,40 @@
+# Unit 1 pictures.
+assets:
+  - id: qr-u1-right-to-left
+    kind: diagram
+    file: qr-u1-right-to-left.svg
+    status: original
+    title: Reading from the right
+    concept: "Word 1 is at the right and the count moves left."
+    alt_before: "Four boxes in a row. From right to left they are numbered 1, 2, 3, 4. An arrow under them points to the left. A label says: Start here, on the right."
+    text_equivalent:
+      - "There are four word boxes in a row."
+      - "From the right they are numbered 1, 2, 3, 4."
+      - "An arrow under the boxes points from right to left."
+      - "The label says: Start here, on the right."
+    caption: "A teaching diagram. The boxes stand for words; they are not a verse."
+    misconception: "That every word is the same length, or that a line always holds four words."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a teacher or qualified reciter to confirm the diagram; a teacher to check it at phone width."
+    needs_human: "Confirm that the simplification is right for this age."
+    used_in: [qr-g06.u1, qr-g06.u1.l1]
+  - id: qr-u1-ladder
+    kind: diagram
+    file: qr-u1-ladder.svg
+    status: original
+    title: The practice ladder
+    concept: "Six practice steps, climbed one after another."
+    alt_before: "A ladder of six steps, read from the bottom up: Listen, Follow, Pause, Repeat, Explain, Revisit."
+    text_equivalent:
+      - "The bottom step says Listen."
+      - "Next comes Follow, then Pause, then Repeat."
+      - "Above them is Explain."
+      - "The top step says Revisit."
+    caption: "A teaching diagram: one routine, not a rule."
+    misconception: "That a learner must finish the ladder in one sitting."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a teacher or qualified reciter to confirm the diagram; a teacher to check it at phone width."
+    needs_human: "Confirm that the simplification is right for this age."
+    used_in: [qr-g06.u1.l4]

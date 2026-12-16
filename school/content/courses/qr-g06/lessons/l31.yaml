@@ -1,0 +1,149 @@
+id: qr-g06.u8.l31
+unit: qr-g06.u8
+number: 31
+slug: a-fair-meaning
+title: Say it fairly
+question: How do you explain a meaning fairly?
+outcome:
+  id: qr-g06.u8.o31
+  can: restate a verse without adding to it, and name a commentary when adding what it explains
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
+terms:
+  - { id: restate, term: restate, plain: "to say the same thing again in your own words" }
+  - { id: commentary, term: commentary, plain: "a book that explains the verses" }
+sources: ["q:104:2-3", "q:67:2", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran"]
+
+steps:
+  - id: open
+    title: A guide that adds
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A guide on verses 104:2 and 104:3 says, "Having money is wicked, and every rich person is warned." A reader looks at the verses and frowns.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might be wrong with the guide's line?
+        options:
+          - id: adds
+            text: It may say more than the two verses say.
+            correct: true
+            feedback: "Yes. That is what to check. Read the verses and see whether they name everyone with money."
+          - id: short
+            text: It may be too short to be a real explanation.
+            feedback: "Short lines can be fair. The question is whether the words match the verses."
+          - id: order
+            text: It may put the two verses in the wrong order.
+            feedback: "The line does not give an order. Look at what it claims."
+        unsure: "Hold the line beside the verses. Is there any word in it that they do not have?"
+        hint: "Compare who the line speaks about with who the verses speak about."
+
+  - id: read
+    title: Read, then restate
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:104:2-3"
+        teach: |
+          These verses speak of a person who gathered wealth and counted it, and thought the wealth would make them live for ever.
+      - type: gloss
+        term: restate
+      - type: gloss
+        term: commentary
+      - type: text
+        text: |
+          A fair restatement keeps what the verses say and adds nothing. These two verses describe one kind of person: one who gathers wealth and thinks it will make him live for ever.
+
+          Commentaries help. Ma'arif al-Qur'an explains that owning wealth is not wrong in itself. The fault is in things such as greed, keeping back what is owed to others, and pride. A guide that uses this should say where it comes from.
+      - type: text
+        text: |
+          Three habits help you stay fair. Keep every condition the verse gives. Do not turn one kind of person into everyone. Do not add a date, a story or a promise that is not there.
+
+          Read your line again with the verse beside it before you keep it.
+
+          When two commentaries differ, say so, or keep to the words of the verse. You do not have to choose between scholars in your guide.
+      - type: more
+        title: A second voice
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: "Ibn Kathir explains that the person thinks the wealth will make him live for ever in this world."
+      - type: more
+        title: The named commentary
+        source: "w:maarif-al-quran"
+        text: "Ma'arif al-Qur'an also speaks of the duties a person can forget when busy with wealth."
+      - type: example
+        title: A worked example
+        setup: "Restate verse 2 and then add one explained point."
+        moves:
+          - { label: The verse, text: "It speaks of one who has gathered wealth and counted it." }
+          - { label: Restated, text: "The person gathers wealth and counts it." }
+          - { label: Named addition, text: "Ma'arif al-Qur'an explains that wealth itself is not the fault." }
+
+  - id: try
+    title: Sort fair from unfair
+    minutes: 4
+    blocks:
+      - type: sort
+        id: fair
+        evidence: guided
+        prompt: Sort each line about 104:2-3.
+        categories:
+          - { id: verse, label: "Says what the verses say" }
+          - { id: named, label: "Adds a point and names who explains it" }
+          - { id: unfair, label: "Adds something with no source" }
+        items:
+          - { id: a, text: "The person thinks his wealth will make him live for ever.", category: verse, feedback: "This is verse 3 in plain words." }
+          - { id: b, text: "Ma'arif al-Qur'an explains that owning wealth is not itself wrong.", category: named, feedback: "The addition is there, with its name." }
+          - { id: c, text: "The person lost all his money the next week.", category: unfair, feedback: "Neither verse says this, and no source is given." }
+          - { id: d, text: "Ibn Kathir explains that he thinks he will live for ever in this world.", category: named, feedback: "It adds \"in this world\" and says who explains it." }
+          - { id: e, text: "The person has gathered wealth and counted it.", category: verse, feedback: "This is verse 2." }
+        hint: "Look for two things: whether the verses hold the idea, and whether a name is given for anything more."
+
+  - id: transfer
+    title: A new verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:67:2"
+        teach: |
+          This verse says that He created life and death to try which of you is best in conduct, and that He is Mighty and Forgiving.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which line explains this verse fairly?
+        options:
+          - id: fair
+            text: "Allah created death and life to test which of you is best in conduct. He is the Mighty, the Forgiving."
+            correct: true
+            feedback: "Yes. It keeps the word best and both names, and adds nothing."
+          - id: most
+            text: "Life and death are a test of who does the most things. He is Mighty and Forgiving."
+            feedback: "The verse says best in conduct, not most. Both commentaries in this course stress that difference."
+          - id: fail
+            text: "Life and death are a test that anyone who makes one mistake has already failed."
+            feedback: "The verse does not say this, and it calls Him Forgiving."
+        reason:
+          prompt: What did you check first?
+          options:
+            - { id: words, text: "Whether each part of the line is in the verse.", correct: true, feedback: "Right. That is the first test of fairness." }
+            - { id: long, text: "Whether the line is longer than the others.", feedback: "Length does not make a line fair." }
+            - { id: nice, text: "Whether the line makes the reader feel good.", feedback: "A kind tone is welcome, but a line must first be true to the verse." }
+        unsure: "Compare each line with the verse, part by part."
+        hint: "Change one word at a time back into the verse's words. Where does a line differ?"
+        retry:
+          prompt: "A new one, from verse 67:13. It says: keep your opinion secret or proclaim it, He knows all that is in the breasts. Which line restates it fairly?"
+          options:
+            - { id: ok, text: "Whether words are kept secret or said openly, He knows what is inside people.", correct: true, feedback: "Yes. Both ways of speaking are there, and nothing is added." }
+            - { id: quiet, text: "Words should be kept secret, since He prefers those who speak quietly.", feedback: "The verse names both ways and ranks neither." }
+            - { id: aloud, text: "He knows the words people say openly, but the secret ones stay hidden.", feedback: "The verse says He knows all that is in the breasts." }
+
+recall:
+  - { id: qr-g06.u8.l31.r1, q: "What is a fair restatement?", a: "The same meaning in your own words, with nothing added." }
+  - { id: qr-g06.u8.l31.r2, q: "What should a guide do when it adds what a commentary explains?", a: "Name the commentary." }
+
+paper:
+  title: Without a screen
+  text: |
+    On your guide sheet, add a strip called Meaning. Restate one verse of surah 103 in two short sentences. Underline any idea or claim the verse does not support. Remove it, or say which commentary it comes from.

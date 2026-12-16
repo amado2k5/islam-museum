@@ -32,13 +32,26 @@ export function verseParts(v, quran) {
 }
 export const wordCount = (v, quran) => verseParts(v, quran).filter((p) => p.n !== null).length;
 
+/** The line break between the surah's opening line and the verse, so that word 1 starts its own line. The text is not changed. */
+const BREAK = '<br class="q-open">';
+
+/** The whole verse as HTML with no word marked: the opening line, where Tanzil gives one, on a line of its own. */
+export function verseHtml(v, quran) {
+  const n = openingLength(v, quran);
+  if (!n) return esc(v.text);
+  const head = String(v.text).split(" ").slice(0, n).join(" ") + " ";
+  return `${esc(head)}${BREAK}${esc(String(v.text).slice(head.length))}`;
+}
+
 /**
  * The whole verse as inline HTML, each word in its own element.
  * @param {Map<number, string[]>} marked  word number to the tags of the marks on it ([] marks it without a tag)
  */
 export function verseSpans(v, quran, marked = new Map()) {
-  return verseParts(v, quran).map(({ t, n }) => {
-    if (n === null) return esc(t);
+  const opening = openingLength(v, quran);
+  // The parts alternate words and spaces, so the space that ends the opening line is part 2n-1.
+  return verseParts(v, quran).map(({ t, n }, i) => {
+    if (n === null) return esc(t) + (opening && i === 2 * opening - 1 ? BREAK : "");
     const tags = marked.get(n);
     if (!tags) return `<span class="qw" data-w="${n}">${esc(t)}</span>`;
     return `<mark class="qw qw-on" data-w="${n}"${tags.length ? ` data-tag="${esc(tags.join(" "))}"` : ""}>${esc(t)}</mark>`;

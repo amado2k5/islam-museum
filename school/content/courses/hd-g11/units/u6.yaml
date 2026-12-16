@@ -1,0 +1,232 @@
+id: hd-g11.u6
+number: 6
+slug: unit-6
+title: Praising a person
+question: When is praise harmful?
+intro: |
+  A report warns strongly about praising someone too much. Another shows a good word said to a man's face. You read both, meet what two commentators say, and practise praise that names an act and leaves the judging of hearts alone.
+lessons: [hd-g11.u6.l21, hd-g11.u6.l22, hd-g11.u6.l23, hd-g11.u6.l24]
+likely_error: "Concluding that one should never praise anyone."
+repair: "The concern is excess and conceit, as al-Nawawi explains it. He says praise without these can even be recommended if it encourages good."
+summary_points:
+  - "The warning says, in a strong figure of speech, that excessive praise harms; one who must praise speaks only of what he knows, says he thinks so and leaves judgement to Allah."
+  - "In Bukhari 6062 Prophet Muhammad told Abu Bakr that he was not one who drags garments out of pride."
+  - "Al-Nawawi ties the warning to exaggeration or a risk of conceit; otherwise praise can even be recommended if it encourages good."
+  - "Ibn Hajar reports that Ibn Battal and al-Ghazali say similar things about when praise is harmful."
+  - "Fair praise names an act and does not judge the soul."
+key_visual: hd-g11-u6-praise-checks
+handout:
+  title: The praise card
+  task: |
+    Invent a fictional friend and one thing they did. Write a card with three lines: the act you saw, what it did for someone, and your view starting with "I think". Then write beneath it one sentence you decided not to include, and why it went too far.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g11.u6.inv
+  title: Write a praise card
+  minutes: 30
+  brief: "You turn a flattering message into a card that names an act, and you say which reports and commentators guide your choices."
+  steps:
+    - id: check
+      title: Check the first draft
+      minutes: 10
+      blocks:
+        - type: story
+          text: |
+            A made-up club member, Rayan, wants to thank Salma, who stayed late to label the club's specimen boxes. His draft says: "Salma, you are perfect. Your heart is purer than anyone's. Nobody has ever done so much."
+        - type: sort
+          id: draft
+          evidence: guided
+          prompt: "Which lines should go, and which could stay? The line starting I think is a suggested addition, not part of Rayan's draft."
+          categories:
+            - { id: go, label: "Goes too far" }
+            - { id: stay, label: "Could stay" }
+          items:
+            - { id: s1, text: "You are perfect.", category: go, feedback: "It claims far more than anyone could know." }
+            - { id: s2, text: "Your heart is purer than anyone's.", category: go, feedback: "No one can know what is in another's heart." }
+            - { id: s3, text: "You stayed late to label the boxes.", category: stay, feedback: "It names an act." }
+            - { id: s4, text: "Nobody has ever done so much.", category: go, feedback: "This compares her with everyone, which no one can know." }
+            - { id: s5, text: "I think the labels will help the next group.", category: stay, feedback: "It is a view about what the act may do." }
+          hint: "Ask: could Rayan have seen this, or is it a judgement about the whole person?"
+    - id: rewrite
+      title: Write the card
+      minutes: 10
+      blocks:
+        - type: teachback
+          id: card
+          prompt: "Rewrite Rayan's card for Salma in two or three sentences."
+          model: |
+            Salma, you stayed late to label all the specimen boxes. I think the next group will find things much faster because of it. Thank you.
+          criteria:
+            - "It names an act."
+            - "It marks a view as a view."
+            - "It does not judge Salma's heart or claim more than Rayan saw."
+    - id: explain
+      title: Say why, with names
+      minutes: 10
+      blocks:
+        - type: choice
+          id: why
+          evidence: independent
+          prompt: Which explanation of your card is best attributed?
+          options:
+            - id: named
+              text: "Al-Nawawi ties the warning to exaggeration or conceit, and says praise without these can even be recommended if it encourages good."
+              correct: true
+              feedback: "Yes. It names who holds it and keeps the condition."
+            - id: bare
+              text: "Islam says praise is fine if it is short."
+              feedback: "It speaks for a whole religion and adds a rule about length that no source in this unit gives."
+            - id: forbid
+              text: "The warning forbids all praise."
+              feedback: "The report gives a way to praise, and al-Nawawi limits the concern."
+          unsure: "Which explanation says whose it is?"
+          hint: "Look for a name and a condition."
+          retry:
+            prompt: "Another card thanks a friend for lending a book. Which explanation is best attributed?"
+            options:
+              - { id: ghazali, text: "Ibn Hajar reports that Ibn Battal and al-Ghazali say similar things about when praise harms.", correct: true, feedback: "Yes. It keeps the attribution." }
+              - { id: all, text: "Every scholar says that all praise harms.", feedback: "Nothing in this unit says that." }
+              - { id: me, text: "I have decided the report is no longer relevant.", feedback: "A reader does not set aside a report on their own." }
+  product: "A praise card that names an act, not a soul."
+  self_check:
+    - "My card names at least one act."
+    - "It uses \"I think\" or similar for my view."
+    - "It does not judge anyone's heart."
+    - "My explanation names who holds the view I mention."
+  paper: "Write the draft on one side of a sheet and your rewrite on the other. Circle the words you removed."
+checks:
+  a:
+    id: hd-g11.u6.ca
+    title: Check A
+    items:
+      - id: hd-g11.u6.ca.1
+        goal: hd-g11.u6.o1
+        kind: recall
+        rationale: "Recall of the advice with the warning, lesson 21."
+        type: choice
+        prompt: "What should the one who must praise say, according to the warning report?"
+        options:
+          - { id: think, text: "That he thinks the person is so, if he knows that of him, leaving the final judgement to Allah.", correct: true, feedback: "Yes." }
+          - { id: sure, text: "That he is certain the person is perfect.", feedback: "The advice does the opposite: it leaves the judgement open." }
+          - { id: quiet, text: "That nothing good can ever be said.", feedback: "The report speaks of one who must praise." }
+        unsure: "What words come after the warning?"
+        hint: "Think about how sure the speaker should sound."
+      - id: hd-g11.u6.ca.2
+        goal: hd-g11.u6.o3
+        kind: meaning
+        rationale: "Meaning of conceit from lesson 23."
+        type: choice
+        prompt: "What is conceit?"
+        options:
+          - { id: high, text: "Thinking too highly of yourself.", correct: true, feedback: "Yes." }
+          - { id: shy, text: "Being afraid to speak.", feedback: "That is a different thing." }
+          - { id: honest, text: "Telling the truth about someone else.", feedback: "Conceit is about how a person thinks of himself." }
+        unsure: "Think about who is being thought too highly of."
+        hint: "It concerns a person's view of himself."
+      - id: hd-g11.u6.ca.3
+        goal: hd-g11.u6.o2
+        kind: source
+        show: "h:bukhari-6062"
+        rationale: "Source use from lesson 22."
+        type: choice
+        prompt: "Which statement does the report shown support?"
+        options:
+          - { id: word, text: "A good word about a man was said to him directly.", correct: true, feedback: "Yes. Abu Bakr is told he is not one who does it out of pride." }
+          - { id: all, text: "Any amount of praise is allowed.", feedback: "The report answers one worry. It gives no rule about all praise." }
+          - { id: never, text: "A good word to someone's face is always harmful.", feedback: "The report shows a good word said to a face." }
+        unsure: "Who is spoken to, and about what?"
+        hint: "Note to whom the words are said."
+      - id: hd-g11.u6.ca.4
+        goal: hd-g11.u6.o4
+        kind: apply
+        rationale: "Applies lesson 24: naming an act."
+        type: choice
+        prompt: "A made-up pupil, Hana, explained a hard sum to a neighbour. Which comment is fairest?"
+        options:
+          - { id: act, text: "I think your drawing made that sum easier to follow.", correct: true, feedback: "Yes. It names an act and marks a view." }
+          - { id: soul, text: "You are the best human being I have met.", feedback: "It judges the whole person." }
+          - { id: inner, text: "I know you never want anything for yourself.", feedback: "It claims to know her heart." }
+        unsure: "Which one could be checked against what happened?"
+        hint: "Find the act."
+      - id: hd-g11.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error."
+        type: choice
+        prompt: "A group decides never to thank anyone, saying any kind word causes conceit. What is wrong?"
+        options:
+          - { id: wide, text: "The concern is excess and conceit; al-Nawawi says praise without these can even be recommended if it encourages good.", correct: true, feedback: "Yes. A blanket ban is wider than the reports and this reading." }
+          - { id: right, text: "Nothing, because the warning covers every kind word.", feedback: "The report gives a way to praise." }
+          - { id: flip, text: "They should praise without any limit instead.", feedback: "The warning is about excess." }
+        unsure: "What is the warning really about?"
+        hint: "Look for the limit on the warning."
+  b:
+    id: hd-g11.u6.cb
+    title: Check B
+    items:
+      - id: hd-g11.u6.cb.1
+        goal: hd-g11.u6.o2
+        kind: recall
+        rationale: "Recall of the report in lesson 22."
+        type: choice
+        prompt: "In the report about a slipping wrapper, what did Prophet Muhammad tell Abu Bakr?"
+        options:
+          - { id: not, text: "That he was not one of those who do that out of pride.", correct: true, feedback: "Yes." }
+          - { id: must, text: "That everyone must praise him.", feedback: "The report says nothing like that." }
+          - { id: cut, text: "That he had cut his companion's neck.", feedback: "That is from the warning about praising too much." }
+        unsure: "The talk was about pride. What was Abu Bakr told?"
+        hint: "Think about what Abu Bakr said about his wrapper."
+      - id: hd-g11.u6.cb.2
+        goal: hd-g11.u6.o1
+        kind: meaning
+        rationale: "Meaning of the figure of speech from lesson 21."
+        type: choice
+        prompt: "The warning speaks of cutting a neck. How is this to be understood?"
+        options:
+          - { id: figure, text: "As a strong picture of how harmful such praise can be.", correct: true, feedback: "Yes. It is a figure of speech." }
+          - { id: literal, text: "As a report that someone was physically hurt.", feedback: "It is about words of praise, not a physical act." }
+          - { id: joke, text: "As a sign that the man praised had done something wrong.", feedback: "The warning is addressed to the one who praised." }
+        unsure: "Were any blows struck?"
+        hint: "Words can be pictures."
+      - id: hd-g11.u6.cb.3
+        goal: hd-g11.u6.o3
+        kind: source
+        show: "h:muslim-3000"
+        rationale: "Source use from lesson 23: report against commentator."
+        type: choice
+        prompt: "A note says the report shown states that praise is harmful only when there is a risk of conceit. What is true?"
+        options:
+          - { id: com, text: "The report does not state it. Al-Nawawi, explaining it, names exaggeration, or a risk of conceit or similar harm.", correct: true, feedback: "Yes. The report gives the warning and the advice; the conditions are commentary, and there is more than one." }
+          - { id: rep, text: "The report itself states that condition.", feedback: "Read it again. It does not mention conceit." }
+          - { id: none, text: "No one has ever mentioned conceit.", feedback: "Al-Nawawi does." }
+        unsure: "Is the word conceit in the report?"
+        hint: "Separate report from explanation."
+      - id: hd-g11.u6.cb.4
+        goal: hd-g11.u6.o4
+        kind: apply
+        rationale: "Applies lesson 24 with different examples."
+        type: sort
+        prompt: "Sort these sentences from a made-up thank-you note."
+        categories:
+          - { id: fair, label: "Fair" }
+          - { id: far, label: "Goes too far" }
+        items:
+          - { id: p1, text: "\"You watered the plants all week.\"", category: fair, feedback: "It names an act." }
+          - { id: p2, text: "\"Nobody is as good as you, ever.\"", category: far, feedback: "It compares with everyone." }
+          - { id: p3, text: "\"I think your list made the job easier.\"", category: fair, feedback: "It is marked as a view." }
+          - { id: p4, text: "\"Your intentions are completely pure.\"", category: far, feedback: "No one can know that." }
+        hint: "Could the writer have seen it?"
+      - id: hd-g11.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "A coach of a made-up chess club wants a new player to keep practising. Which approach fits the unit?"
+        options:
+          - { id: name, text: "Say which move he played well and that it was, as the coach sees it, good thinking.", correct: true, feedback: "Yes. It names an act and can encourage good." }
+          - { id: silent, text: "Say nothing, ever, because praise is forbidden.", feedback: "The concern is excess, not every encouraging word." }
+          - { id: giant, text: "Tell him he is already unbeatable.", feedback: "It is exaggerated and could feed conceit." }
+        unsure: "Which approach is honest and could encourage?"
+        hint: "Look for an act and a limit."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }

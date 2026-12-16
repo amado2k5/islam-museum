@@ -35,6 +35,14 @@ label "Final exhibition: three things I can explain" is from the Grade 6 course 
 deferred, signed off by the AI. No teacher, scholar or historian has reviewed it. A historian should look first at
 the succession unit, the Elephant year and the treaty lessons.
 
+## Qur'an 6, 16 December 2026
+
+`qr-g06` ("Listen, follow, understand", 32 lessons: al-Asr, al-Humazah, al-Mulk 1 to 14 and three tajwid patterns)
+is released in the repository: ChatGPT read all 349 pages and Gemini all three parts; 94 findings fixed, rejected or
+deferred; signed off by the AI. **No teacher, scholar or reciter has checked the tajwid statements or anything else.**
+A qualified reciter should look first at unit 2 (lam and ghunnah), unit 3 lesson 12 (qalqalah) and the word numbers.
+No recording exists. The page layout now puts a surah's opening line on its own line in every course.
+
 ## Hadith 7, 16 December 2026
 
 `ih-g07` ("Cities that connected", 32 lessons) is released in the repository on the same route. Deployment is yours.
@@ -179,3 +187,7 @@ route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, r
 No teacher or scholar has reviewed it. It gives no ruling on any family, financial or legal matter. A scholar
 should look first at the lessons on parents and marriage, the debt, riba and waqf lessons, the school differences
 and the lessons on other faiths. Going live is your deploy.
+
+## Hadith 11, 16 December 2026
+
+The second Grade 11 course (32 lessons on commentaries, reports that seem to disagree and applying study with care, ending in a comparison with caveats) is released on the AI-review route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI. No teacher or scholar has reviewed it. It gives no ruling and never says which report prevails. A scholar should look first at the restatements of al-Nawawi and Ibn Hajar. Going live is your deploy.

@@ -1,0 +1,147 @@
+id: qr-g06.u2.l7
+unit: qr-g06.u2
+number: 7
+slug: moon-and-sun-letters
+title: Moon letters and sun letters
+question: When is the lam of "al-" heard, and when not?
+outcome:
+  id: qr-g06.u2.o7
+  can: use the marks in the text to tell whether the lam of al- is heard
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
+terms:
+  - { id: moon, term: moon letter, plain: "a letter before which the lam of al- is heard" }
+  - { id: sun, term: sun letter, plain: "a letter before which the lam of al- is not heard" }
+  - { id: doubling, term: doubling sign, plain: "a small sign (shaddah), shaped rather like a tiny w, that doubles a letter" }
+sources: ["q:103:1", "q:103:2", "q:103:3", "q:67:13", "q:67:14", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: A hidden lam
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Many Arabic words begin with "al-", which means "the". A pupil hears a recitation and says, "Sometimes I hear the lam (l), and sometimes it seems to vanish."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think decides whether the lam of "al-" is heard?
+        options:
+          - { id: next, text: "The letter that comes right after it.", correct: true, feedback: "Yes. The next letter decides. The marks in the text show you which way." }
+          - { id: long, text: "How long the whole word is.", feedback: "Short and long words can go either way. Look at the letters themselves." }
+          - { id: place, text: "Where the word stands in the verse.", feedback: "The place in the verse is not what decides. Look beside the lam." }
+        unsure: "Think about which neighbour of the lam might change its sound."
+        hint: "Ask what is closest to the lam."
+
+  - id: read
+    title: The rule
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: moon
+      - type: gloss
+        term: sun
+      - type: gloss
+        term: doubling
+      - type: text
+        text: |
+          In "al-", the lam (l) is the second letter: a tall stroke just after the a.
+
+          Before a *moon letter*, the lam is heard. In this text the lam has a small mark of its own, the no-vowel sign (sukun).
+
+          Before a *sun letter*, the lam is not heard. The lam has no mark, and the next letter carries a *doubling sign* (shaddah): the letter is doubled. A teacher can show you the sound; do not just say it louder.
+      - type: text
+        text: |
+          Do not guess from how a word looks at first. Find the lam, then look at the mark on it, then look at the very next letter. A doubling sign further on in the word does not count.
+
+          The two names are labels to help you remember the two cases. You can say "heard" and "not heard" if that is easier.
+      - type: more
+        title: Where the rule comes from
+        text: "A short poem on recitation, Tuhfat al-Atfal, sets out two cases for the lam of al-: heard before fourteen letters, and merged into the other fourteen. It calls the first moon and the second sun."
+        source: "w:tuhfat-al-atfal"
+      - type: text
+        text: |
+          The same rule works when a small word such as "and" or "in" is joined to the front. The a of "al-" may drop when you join on, but the lam rule stays the same.
+
+          Listening matters here. This page can show the marks, but it cannot hear whether your lam was quiet or clear.
+      - type: figure
+        asset: qr-u2-moon-sun
+      - type: verse
+        ref: "q:103:1"
+        marks:
+          - { words: [1], label: "A moon letter follows: the lam has its own small mark and is heard." }
+      - type: example
+        title: A worked example
+        setup: "Look at word 1 of verse 103:1 and word 5 of verse 103:3."
+        moves:
+          - { label: Word 1 of 103:1, text: "The lam has a small mark, so the lam is heard. It is a moon case." }
+          - { label: Word 5 of 103:3, text: "The lam has no mark and the next letter has a doubling sign, so the lam is not heard. It is a sun case." }
+          - { label: Listen, text: "A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation." }
+
+  - id: try
+    title: Sort the words
+    minutes: 4
+    blocks:
+      - type: verse
+        ref: "q:103:2"
+        numbered: true
+      - type: verse
+        ref: "q:103:3"
+        numbered: true
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: In each word, is the lam of "al-" heard?
+        categories:
+          - { id: moon, label: "Heard (moon)" }
+          - { id: sun, label: "Not heard (sun)" }
+        items:
+          - { id: i1, text: "Word 2 of verse 103:2.", category: moon, feedback: "The lam has its own small mark, so it is heard." }
+          - { id: i2, text: "Word 7 of verse 103:3.", category: moon, feedback: "The letter after the lam is not doubled, and the lam has a mark. A doubling sign later in the word does not count." }
+          - { id: i3, text: "Word 9 of verse 103:3.", category: sun, feedback: "The letter right after the lam carries a doubling sign, so the lam is not heard." }
+        after: "Always check the letter right after the lam, not a letter further on."
+        hint: "Ask what mark is on the lam itself, and what mark is on the letter right after it."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: verse
+        ref: "q:67:14"
+        numbered: true
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Look at words 6 and 7 of verse 67:14. In which is the lam of "al-" heard?
+        options:
+          - { id: a, text: "Only in word 7.", correct: true, feedback: "Yes. In word 7 the lam has its own mark. In word 6 the letter after the lam is doubled, so that lam merges." }
+          - { id: b, text: "Only in word 6.", feedback: "Look at the letter right after the lam in word 6. It has a doubling sign." }
+          - { id: c, text: "In both word 6 and word 7.", feedback: "Compare the lam in each word. One carries its own mark and one does not." }
+        reason:
+          prompt: What shows you that the lam is heard?
+          options:
+            - { id: mark, text: "The lam has its own small mark.", correct: true, feedback: "Yes. That is the sign of a moon case." }
+            - { id: double, text: "The next letter has a doubling sign.", feedback: "That is the sun case, where the lam is not heard." }
+            - { id: end, text: "The word comes at the end of the verse.", feedback: "The place in the verse does not decide this." }
+        unsure: "Find the lam in each word, then look at the mark on it and on the letter after it."
+        hint: "Ask of each word: which of the two letters carries a mark?"
+        retry:
+          prompt: "Another one. Look at word 9 of verse 67:13, shown below. Is the lam of \"al-\" heard?"
+          options:
+            - { id: a, text: "No. The next letter has a doubling sign.", correct: true, feedback: "Yes. It is a sun case, so the lam is not heard." }
+            - { id: b, text: "Yes. Every \"al-\" keeps its lam.", feedback: "Some words merge the lam into the next letter. Check the marks." }
+            - { id: c, text: "Yes. The lam has a mark of its own.", feedback: "Look closely: the lam is bare, and the letter after it is doubled." }
+      - type: verse
+        ref: "q:67:13"
+        numbered: true
+
+recall:
+  - { id: qr-g06.u2.l7.r1, q: "What happens to the lam of al- before a moon letter?", a: "It is heard. In this text the lam has a small mark of its own." }
+  - { id: qr-g06.u2.l7.r2, q: "How can you spot a sun case in the text?", a: "The lam has no mark and the letter right after it has a doubling sign." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed "Moon" and "Sun". Write the reference and word number for: word 1 of 103:1, word 5 of 103:3, word 2 of 103:2, word 9 of 103:3. Put each in its column.
