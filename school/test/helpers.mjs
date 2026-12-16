@@ -5,7 +5,7 @@ import { mkdtempSync, mkdirSync, cpSync, writeFileSync, readFileSync, rmSync, ex
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import YAML from "yaml";
-import { SCHOOL, sha256 } from "../src/lib/util.mjs";
+import { SCHOOL, sha256, walk } from "../src/lib/util.mjs";
 import { loadSite } from "../src/lib/load.mjs";
 import { reviewables, releaseDigest } from "../src/lib/release.mjs";
 
@@ -28,6 +28,8 @@ export function makeRoot({ menus = false, extras = false } = {}) {
   const copy = (rel) => cpSync(join(SCHOOL, rel), join(root, rel), { recursive: true });
   for (const rel of ["content/catalog.yaml", "content/pages.yaml", `${COURSE}/units/u1.yaml`, "sources", "assets/register.yaml", "assets/art/u1-empty-table.svg", "i18n/en.yaml", "reviews/policy.yaml"]) copy(rel);
   for (const n of ["l01", "l02", "l03", "l04"]) copy(`${COURSE}/lessons/${n}.yaml`);
+  // The real catalogue may list more courses than this one; the temporary school holds only the first.
+  editYaml(root, "content/catalog.yaml", (c) => { c.courses = ["is-g06"]; });
   const course = YAML.parse(readFileSync(join(SCHOOL, COURSE, "course.yaml"), "utf8"));
   course.units = ["is-g06.u1"];
   // The temporary school starts as a draft, whatever the real records say today (since 16 December
@@ -48,6 +50,39 @@ export function makeRoot({ menus = false, extras = false } = {}) {
   if (extras && existsSync(join(root, COURSE, "podcast.yaml"))) editYaml(root, `${COURSE}/podcast.yaml`, (p) => { p.review = asDraft(p.review); });
   writeYaml(root, "reviews/approvals.yaml", { approvals: [] });
   return root;
+}
+
+/**
+ * A school holding the whole of Islamic Studies 6 as committed, with its review log, and nothing else.
+ * `cloneCourse` adds further full-size courses to it.
+ */
+export function makeSchoolRoot() {
+  const root = tempDir();
+  const copy = (rel) => cpSync(join(SCHOOL, rel), join(root, rel), { recursive: true });
+  for (const rel of ["content/catalog.yaml", "content/pages.yaml", COURSE, "sources", "assets", "i18n", "reviews/policy.yaml", "reviews/approvals.yaml", "reviews/is-g06"]) copy(rel);
+  editYaml(root, "content/catalog.yaml", (c) => { c.courses = ["is-g06"]; });
+  return root;
+}
+
+/**
+ * A copy of Islamic Studies 6 under another id and subject, with every record id, the episode number and
+ * the review log renamed, listed in the catalogue as a second released course. Test data only: the text
+ * is the first course's, and no such course exists.
+ */
+export function cloneCourse(root, { id, subject, edition }) {
+  const rename = (text) => text.replaceAll("is-g06", id).replaceAll("IS-G06", id.toUpperCase());
+  for (const [from, to] of [[COURSE, `content/courses/${id}`], ["reviews/is-g06", `reviews/${id}`]]) {
+    for (const file of walk(join(SCHOOL, from))) {
+      mkdirSync(join(root, to, file, ".."), { recursive: true });
+      writeFileSync(join(root, to, file), rename(readFileSync(join(SCHOOL, from, file), "utf8")));
+    }
+  }
+  editYaml(root, `content/courses/${id}/course.yaml`, (c) => {
+    Object.assign(c, { subject, slug: subject, status: "published", title: `Example ${subject} course`, short: `Example ${subject}`, headline: `An example ${subject} course` });
+    if (edition) c.edition = edition;
+  });
+  if (edition) editYaml(root, `content/courses/${id}/podcast.yaml`, (p) => { p.course_edition = edition; });
+  editYaml(root, "content/catalog.yaml", (c) => { c.courses.push(id); });
 }
 
 export const readYaml = (root, rel) => YAML.parse(readFileSync(join(root, rel), "utf8"));
@@ -122,12 +157,10 @@ export function aiRelease(root, change = () => {}) {
 
 /** Every file under `dir` with its SHA-256, as one comparable object. */
 export async function treeHashes(dir) {
-  const { walk } = await import("../src/lib/util.mjs");
   return Object.fromEntries(walk(dir).map((f) => [f, sha256(readFileSync(join(dir, f)))]));
 }
 
 export const htmlPages = async (dir) => {
-  const { walk } = await import("../src/lib/util.mjs");
   return walk(dir).filter((f) => f.endsWith(".html")).map((f) => ({ file: f, html: readFileSync(join(dir, f), "utf8") }));
 };
 

@@ -1,8 +1,9 @@
 # Private planning record. NOT read by the build, the checker or any page: nothing here is published.
 #
 # The founder's plan is one course for each grade from 1 to 12 in five core subjects: 60 grade-course pairs,
-# plus optional electives. Only one of them exists: is-g06, the Grade 6 Islamic Studies pilot. Every other row
-# is a reserved identifier and nothing more. No row here is a promise, a date or a count that the site may show.
+# plus optional electives. A row marked `pilot` or `published` is a course in content/catalog.yaml. A row marked
+# `planned` is a reserved identifier and nothing more. No row here is a promise, a date or a count that the site
+# may show.
 #
 # Rules:
 #   - An id, once given, is never reused for another course (a renamed course keeps its id).
@@ -11,7 +12,7 @@
 #     and no "coming soon" for it.
 #   - General school subjects (mathematics, science, languages other than Arabic) are out of scope.
 #   - test/planning.stest.mjs checks this file's shape and that no planned course leaks into a build.
-status_values: [planned, pilot]
+status_values: [planned, pilot, published]
 address: "/en/grades/{grade number}/{subject slug}/"
 courses:
   # Islamic Studies

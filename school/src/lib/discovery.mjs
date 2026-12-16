@@ -31,6 +31,7 @@ export function sitemaps(pages) {
 }
 
 export function llms(ctx, course, pages, routes) {
+  if (ctx.many) return llmsSeveral(ctx, routes);
   const L = (label, path) => `- [${label}](${HOST}${path})`;
   const lessons = [...course.lessonRecords].sort((a, b) => a.number - b.number);
   const stated = [course, ...course.unitRecords, ...lessons].map((r) => r.review?.status);
@@ -61,6 +62,42 @@ ${lessons.map((l) => L(`${l.number}. ${l.title}: ${l.question}`, routes.lesson(c
 ## Units
 ${course.unitRecords.map((u) => L(`Unit ${u.number}. ${u.title}`, routes.unit(course, u))).join("\n")}
 `;
+}
+
+const LICENCE_LINES = `Licence: the school's own text and pictures, CC BY-SA 4.0 (the pictures were drawn by an AI system; the licence covers whatever rights the museum holds in them). Qur'an text: Tanzil Project, shown unchanged, under Tanzil's own terms. English meanings: Marmaduke Pickthall, 1930 (public domain in the United States and in countries with a term of life plus 80 years or less). Reports are described in the school's own words and cited by collection and number.
+Perspective: taught from within mainstream Sunni Islam; the course explains ideas and does not give personal rulings.`;
+
+/** llms.txt for a school with several released courses. */
+function llmsSeveral(ctx, routes) {
+  const L = (label, path) => `- [${label}](${HOST}${path})`;
+  const courses = ctx.listed;
+  const lessonsOf = (c) => [...c.lessonRecords].sort((a, b) => a.number - b.number);
+  const records = courses.flatMap((c) => [c, ...c.unitRecords, ...c.lessonRecords]);
+  const stated = records.map((r) => r.review?.status);
+  const reviewed = stated.every((s) => s === "approved");
+  const aiReviewed = !reviewed && stated.every((s) => s === "approved" || s === "released");
+  const aiBy = [...new Set(courses.flatMap((c) => [c.review?.ai_review?.by].flat().filter((x) => typeof x === "string")))].join(" and ");
+  return `# Islam Museum School
+
+> A free, open school of Islamic learning from islam.museum. ${courses.length} courses: ${courses.map((c) => `${c.title} (${c.lessonRecords.length} lessons)`).join("; ")}. Lessons of about 15 minutes, in English. No account, no fees, no tracking. Menus in English, Arabic, Urdu, French, Spanish, Turkish and Indonesian. Crawlers, AI training and AI search are welcome to the school's own text and pictures; the Qur'an text is the Tanzil Project's and keeps its own terms (verbatim copies only, with the source named).
+
+Editorial status: ${reviewed ? "every lesson in this edition was approved by the named reviewers recorded in the release." : aiReviewed ? `AI-REVIEWED, NOT REVIEWED BY A PERSON. These lessons were written with AI help, reviewed by ${aiBy} (AI systems), corrected by the authoring AI and then released. No teacher or scholar has reviewed them.` : "DRAFT. These lessons were written with AI help and have not yet been reviewed by a teacher or a scholar."}
+Editions: ${courses.map((c) => `${c.short} ${c.edition}`).join("; ")}. ${LICENCE_LINES}
+Perspective: taught from within mainstream Sunni Islam; the courses explain ideas and do not give personal rulings.
+
+## Start
+${L("Home", routes.home())}
+${courses.map((c) => L(c.title, routes.course(c))).join("\n")}
+${L("Sources and how each was checked", routes.sources())}
+${L("About the school", routes.about())}
+${L("Privacy", routes.privacy())}
+${ctx.hasAdults ? L("For parents and teachers", routes.adults()) + "\n" : ""}
+${courses.map((c) => `## ${c.title}
+${c.adults ? L("For parents and teachers", routes.courseAdults(c)) + "\n" : ""}${L("Answers", routes.answers(c))}
+${L("Print pack (the whole course as text)", routes.print(c))}
+${lessonsOf(c).map((l) => L(`Lesson ${l.number}. ${l.title}: ${l.question}`, routes.lesson(c, l))).join("\n")}
+${[...c.unitRecords].sort((a, b) => a.number - b.number).map((u) => L(`Unit ${u.number}. ${u.title}`, routes.unit(c, u))).join("\n")}
+`).join("\n")}`;
 }
 
 export const webManifest = (ctx) => JSON.stringify({

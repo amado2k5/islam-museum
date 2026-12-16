@@ -100,7 +100,15 @@ export function renderWork() {
   }
 }
 
-// ---- continue card (home and course) -------------------------------------------------------------
+// ---- continue card (home, course and, with several courses, practice) ------------------------------
+// The two below are used only by a school with several courses. The button names the course, because
+// unit numbers repeat from course to course; review cards are on their own course's practice page, so
+// "Quick review" goes to the course whose card has waited longest.
+const courseName = (data, lesson) => [el("span", { lang: "en", dir: "ltr", textContent: data.courses.find((c) => c.lessons.includes(lesson)).s }), " · "];
+function reviewPage(data) {
+  const [first] = dueNow(store.get().due, today(), 1);
+  return data.courses.find((c) => c.lessons.some((l) => l.r.includes(first)))?.p ?? C.practice;
+}
 export async function initContinue() {
   const boxes = $$("[data-continue]"); const at = store.get().at;
   if (!boxes.length || !at || document.documentElement.hasAttribute("data-classroom")) return;
@@ -110,9 +118,9 @@ export async function initContinue() {
   const due = dueNow(store.get().due, today(), 99).length;
   for (const box of boxes) {
     const title = el("span", { lang: "en", dir: "ltr", textContent: lesson.t });
-    const a = el("a", { className: "btn btn-main", href: `${lesson.u}${at.s && at.s !== "finish" ? `#${at.s}` : ""}` }, label("continue.label"), " · ", ...(unit ? [label("unit.n", { n: unit.n }), " · "] : []), title);
+    const a = el("a", { className: "btn btn-main", href: `${lesson.u}${at.s && at.s !== "finish" ? `#${at.s}` : ""}` }, label("continue.label"), " · ", ...(__MANY__ ? courseName(data, lesson) : []), ...(unit ? [label("unit.n", { n: unit.n }), " · "] : []), title);
     const row = el("p", { className: "actions" }, a);
-    if (due) row.append(el("a", { className: "btn", href: C.practice }, label("continue.review")));
+    if (due) row.append(el("a", { className: "btn", href: __MANY__ ? reviewPage(data) : C.practice }, label("continue.review")));
     box.replaceChildren(row); box.hidden = false;
     const start = box.parentElement.querySelector("[data-start]"); if (start) start.classList.remove("btn-main");
   }
@@ -132,7 +140,8 @@ export function initPractice() {
   };
   document.addEventListener("click", (e) => { const b = e.target.closest("[data-rate]"); if (b) rate(b.closest(".rc"), b.dataset.rate); });
   const deal = () => {
-    const due = dueNow(store.get().due, today(), 99).filter((id) => !used.has(id));
+    // A course's practice page holds that course's cards only: count and deal only what it can show.
+    const due = dueNow(store.get().due, today(), 99).filter(__MANY__ ? (id) => !used.has(id) && pool.some((li) => li.dataset.recall === id) : (id) => !used.has(id));
     let picks = due.slice(0, 3).map((id) => pool.find((li) => li.dataset.recall === id)).filter(Boolean);
     if (due.length) sub.replaceChildren(label("practice.quickDue", { n: due.length }));
     if (picks.length < 3) {

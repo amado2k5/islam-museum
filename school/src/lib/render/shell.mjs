@@ -43,7 +43,10 @@ export function shell(ctx, p) {
   const preview = ctx.target !== "release";
   const robots = preview || p.index === false ? "noindex, nofollow" : "index, follow, max-snippet:-1, max-image-preview:large";
   const title = p.kind === "home" ? `${p.title}` : `${p.title} · ${ctx.text("brand.name")} · ${ctx.text("brand.family")}`;
-  const nav = [["home", ctx.url("home"), "nav.home"], ["course", ctx.url("course", ctx.primary), "nav.course"], ["explore", ctx.url("explore"), "nav.explore"], ["practice", ctx.url("practice"), "nav.practice"]];
+  // One course: "Course" leads to it. Several: "Courses" leads to the list of them.
+  const courseHref = ctx.many ? ctx.coursesUrl : ctx.url("course", ctx.primary);
+  const courseKey = ctx.many ? "many.courses" : "nav.course";
+  const nav = [["home", ctx.url("home"), "nav.home"], ["course", courseHref, courseKey], ["explore", ctx.url("explore"), "nav.explore"], ["practice", ctx.url("practice"), "nav.practice"]];
   const navLinks = (cls) => nav.map(([id, href, key]) => `<li><a class="${cls}" href="${href}"${p.section === id ? ' aria-current="page"' : ""}>${icon(id)}${U(key)}</a></li>`).join("");
   const crumbs = p.crumbs?.length ? `<nav class="crumbs" data-chrome ${A("aria-label", "nav.breadcrumb")}><ol>${p.crumbs.map((c, i) => `<li>${i === p.crumbs.length - 1 && !c.href ? `<span aria-current="page">${c.html}</span>` : `<a href="${c.href}">${c.html}</a>`}</li>`).join("")}</ol></nav>` : "";
   const langs = Object.entries(LOCALE_NAMES).filter(([code]) => ctx.locales.includes(code)).map(([code, name]) => `<li><a href="?ui=${code}" lang="${code}" data-ui-choice="${code}" rel="nofollow">${esc(name)}</a></li>`).join("");
@@ -104,7 +107,7 @@ ${p.main}
 <div class="foot-cols">
 <div><h2>${U("foot.school")}</h2><ul>
 <li><a href="${ctx.url("home")}">${U("nav.home")}</a></li>
-<li><a href="${ctx.url("course", ctx.primary)}">${U("nav.course")}</a></li>
+<li><a href="${courseHref}">${U(courseKey)}</a></li>
 <li><a href="${ctx.url("explore")}">${U("nav.explore")}</a></li>
 <li><a href="${ctx.url("practice")}">${U("nav.practice")}</a></li>
 <li><a href="${ctx.url("work")}">${U("nav.work")}</a></li>
@@ -115,14 +118,14 @@ ${p.main}
 <li><a href="${ctx.url("privacy")}">${U("foot.privacy")}</a></li>
 <li><a href="${ctx.url("sources")}">${U("foot.sources")}</a></li>
 <li><a href="${ctx.url("errata")}">${U("foot.errata")}</a></li>
-${ctx.primary.adults ? `<li><a href="${ctx.url("adults")}">${U("foot.adults")}</a></li>` : ""}
+${ctx.hasAdults ? `<li><a href="${ctx.url("adults")}">${U("foot.adults")}</a></li>` : ""}
 </ul></div>
 <div><h2>${U("foot.museumHead")}</h2><ul>
 <li><a class="museum-link" data-museum href="${MUSEUM}/en/">${U("nav.museum")}</a></li>
 </ul></div>
 </div>
 <p class="promise">${U("foot.promise")}</p>
-<p class="foot-meta">${U("foot.english")} · ${U("foot.edition", { edition: ctx.edition })} · ${U("foot.licence")}</p>
+<p class="foot-meta">${U(ctx.many ? "many.english" : "foot.english")} · ${U("foot.edition", { edition: ctx.edition })} · ${U("foot.licence")}</p>
 </footer>
 <nav class="tabbar" data-chrome ${A("aria-label", "nav.schoolTabs")}><ul>${navLinks("tab-a")}</ul></nav>
 ${p.lessonBar ?? ""}

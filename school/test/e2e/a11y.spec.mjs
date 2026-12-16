@@ -35,8 +35,9 @@ async function problems(page, where) {
 async function expectClean(page, where) { expect(await problems(page, where)).toBe(""); }
 
 test("every page passes the automated WCAG 2.2 AA checks, folded and unfolded", async ({ page, request }) => {
-  test.setTimeout(600_000);
   const pages = await allPages(request);
+  // Every course adds its pages, so the time allowed grows with them.
+  test.setTimeout(Math.max(600_000, pages.length * 6000));
   expect(pages.length).toBeGreaterThan(15);
   const found = [];
   for (const path of pages) {
@@ -72,10 +73,11 @@ test("feedback after an answer is announced and passes the checks", async ({ pag
 for (const width of [320, 768, 1440]) {
   test(`no page scrolls sideways at ${width}px`, async ({ page, request }, info) => {
     test.skip(info.project.name !== "desktop", "widths are set explicitly; one project is enough");
-    test.setTimeout(300_000);
+    const pages = await allPages(request);
+    test.setTimeout(Math.max(300_000, pages.length * 3000));
     await page.setViewportSize({ width, height: 800 });
     const wide = [];
-    for (const path of await allPages(request)) {
+    for (const path of pages) {
       await open(page, path);
       await unfold(page);
       const over = await page.evaluate(() => {

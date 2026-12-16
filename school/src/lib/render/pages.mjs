@@ -23,10 +23,27 @@ const crumbUnit = (ctx, c, u) => ({ href: ctx.url("unit", c, u), html: `${ctx.U(
 const here = (html) => ({ html });
 const card = (href, inner, cls = "") => `<a class="card ${cls}" href="${href}">${inner}</a>`;
 const gradeOf = (ctx, c) => ctx.site.catalog.grades.find((g) => g.id === c.grade);
+// With several released courses, each has its own explore, practice and adults' pages, and the
+// school-wide addresses list the courses. With one, the school-wide pages are that course's.
+const exploreOf = (ctx, c) => (ctx.many ? ctx.url("courseExplore", c) : ctx.url("explore"));
+const practiceOf = (ctx, c) => (ctx.many ? ctx.url("coursePractice", c) : ctx.url("practice"));
+const adultsOf = (ctx, c) => (ctx.many ? ctx.url("courseAdults", c) : ctx.url("adults"));
+const subjectName = (ctx, c) => esc(ctx.text("subject." + c.subject));
+/** One card for each course, leading wherever `href` says. */
+const courseCards = (ctx, courses, href, meta = (c) => inline(c.headline)) => `<ul class="course-list">${courses.map((c) => `<li>${card(href(c), `<span class="card-n">${subjectName(ctx, c)}</span><span class="card-t">${esc(c.title)}</span><span class="card-meta">${meta(c)}</span><span class="tag">${ctx.U("course.english")}</span>`)}</li>`).join("")}</ul>`;
+const howItWorks = (ctx) => `<section class="band band-plain" aria-labelledby="how-h">
+<h2 id="how-h">${ctx.U("home.howHead")}</h2>
+<ul class="how">
+<li><h3>${ctx.U("home.how1h")}</h3><p>${ctx.U("home.how1")}</p></li>
+<li><h3>${ctx.U("home.how2h")}</h3><p>${ctx.U("home.how2")}</p></li>
+<li><h3>${ctx.U("home.how3h")}</h3><p>${ctx.U("home.how3")}</p></li>
+</ul>`;
+const websiteLd = (ctx) => ({ "@context": "https://schema.org", "@type": "WebSite", name: ctx.text("brand.full"), url: `${HOST}/en/`, inLanguage: "en", isAccessibleForFree: true, isPartOf: { "@type": "WebSite", name: "Islam Museum", url: `${MUSEUM}/` } });
 const reviewNote = (ctx, rec) => `<p class="review-note">${rec?.review?.status === "approved" ? ctx.U("review.approved") : rec?.review?.status === "released" ? ctx.U("review.released", { by: aiReviewers(rec) }) : ctx.U("review.draft")} ${ctx.U("review.updated", { date: rec.updated })}</p>`;
 
 // ---- home ------------------------------------------------------------------------------------
 export function homePage(ctx) {
+  if (ctx.many) return schoolHomePage(ctx);
   const { U } = ctx; const c = ctx.course;
   const first = allLessons(c)[0];
   const units = unitsOf(c);
@@ -54,30 +71,64 @@ ${c.bridges ? `<a href="${ctx.url("refreshers", c)}">${U("home.refresher")}</a>`
 <p class="sub">${U("home.unitsSub")}</p>
 <ol class="unit-grid">${units.map((u) => `<li>${card(ctx.url("unit", c, u), `<span class="card-n">${U("unit.n", { n: u.number })}</span><span class="card-t">${inline(u.title)}</span><span class="card-meta">${U("unit.lessonsCount", { n: lessonsOf(c, u).length })}</span>`, "unit-card")}</li>`).join("")}</ol>
 </section>
-<section class="band band-plain" aria-labelledby="how-h">
-<h2 id="how-h">${U("home.howHead")}</h2>
-<ul class="how">
-<li><h3>${U("home.how1h")}</h3><p>${U("home.how1")}</p></li>
-<li><h3>${U("home.how2h")}</h3><p>${U("home.how2")}</p></li>
-<li><h3>${U("home.how3h")}</h3><p>${U("home.how3")}</p></li>
-</ul>
+${howItWorks(ctx)}
 ${c.adults ? `<p><a href="${ctx.url("adults")}">${U("home.adults")}</a></p>` : ""}
 </section>`;
   return {
     path: ctx.url("home"),
     html: shell(ctx, {
       path: ctx.url("home"), kind: "home", section: "home", title: `${ctx.text("brand.full")}: ${c.title}`, desc: `${c.lede} ${ctx.text("home.promise")}`, main,
-      jsonld: { "@context": "https://schema.org", "@type": "WebSite", name: ctx.text("brand.full"), url: `${HOST}/en/`, inLanguage: "en", isAccessibleForFree: true, isPartOf: { "@type": "WebSite", name: "Islam Museum", url: `${MUSEUM}/` } },
+      jsonld: websiteLd(ctx),
     }),
   };
 }
 
+/** The front of a school with several courses: each course as a card, none put before the others. */
+function schoolHomePage(ctx) {
+  const { U } = ctx;
+  const main = `<section class="hero" aria-labelledby="hero-h">
+<div class="hero-t">
+<h1 id="hero-h">${U("brand.full")}</h1>
+<p class="lede">${U("home.promise")}</p>
+<div class="continue" data-continue hidden></div>
+<p class="quiet-links">
+<a href="${ctx.url("help")}#settings" data-open-settings>${U("home.settings")}</a>
+</p>
+<p class="english-note"><span class="tag">${U("many.english")}</span> ${U("course.englishNote")}</p>
+</div>
+<div class="hero-art">${emblem(180)}</div>
+</section>
+<section class="band" aria-labelledby="courses-h">
+<h2 id="courses-h">${U("many.courses")}</h2>
+${courseCards(ctx, ctx.listed, (c) => ctx.url("course", c))}
+</section>
+${howItWorks(ctx)}
+${ctx.hasAdults ? `<p><a href="${ctx.url("adults")}">${U("home.adults")}</a></p>` : ""}
+</section>`;
+  return { path: ctx.url("home"), html: shell(ctx, { path: ctx.url("home"), kind: "home", section: "home", title: ctx.text("brand.full"), desc: ctx.text("home.promise"), main, jsonld: websiteLd(ctx) }) };
+}
+
 // ---- grade -------------------------------------------------------------------------------------
+// Suggested combinations, by subject. A way is offered only when every course it names is released.
+/** @type {[string, string[]][]} */
+const STUDY_WAYS = [
+  ["many.wayOne", ["islamic-studies"]],
+  ["many.wayRegular", ["islamic-studies", "quran", "arabic"]],
+  ["many.wayFull", ["islamic-studies", "quran", "arabic", "islamic-history", "hadith"]],
+];
+function studyWays(ctx, courses) {
+  const released = courses.filter((c) => !c.fixture);
+  const ways = /** @type {[string, any[]][]} */ (STUDY_WAYS.map(([key, subjects]) => [key, subjects.map((s) => released.find((c) => c.subject === s))])).filter(([, list]) => list.every(Boolean));
+  if (!ways.length) return "";
+  return `\n<section aria-labelledby="ways-h"><h2 id="ways-h">${ctx.U("many.ways")}</h2>
+<ul class="link-list">${ways.map(([key, list]) => `<li><h3>${ctx.U(key)}</h3><p>${list.map((c) => `<a href="${ctx.url("course", c)}">${ctx.U("subject." + c.subject)}</a>`).join(" · ")}</p></li>`).join("")}</ul></section>`;
+}
+
 export function gradePage(ctx, grade, courses) {
   const { U } = ctx;
   const main = `<header class="page-head"><h1>${U("grade.n", { n: grade.number })}</h1><p class="lede">${U("grade.suggested")}</p></header>
 <ul class="course-list">${courses.map((c) => `<li>${card(ctx.url("course", c), `<span class="card-n">${esc(ctx.text("subject." + c.subject))}</span><span class="card-t">${esc(c.title)}</span><span class="card-meta">${inline(c.headline)}</span><span class="tag">${U("course.english")}</span>`)}</li>`).join("")}</ul>
-<p class="note">${U("grade.onlyPublished")}</p>`;
+<p class="note">${U("grade.onlyPublished")}</p>${ctx.many ? studyWays(ctx, courses) : ""}`;
   const path = ctx.url("grade", courses[0]);
   return { path, html: shell(ctx, { path, kind: "grade", section: "course", title: ctx.text("grade.n", { n: grade.number }), desc: ctx.text("grade.desc", { n: grade.number }), crumbs: [crumbHome(ctx), here(U("grade.n", { n: grade.number }))], main }) };
 }
@@ -120,7 +171,9 @@ ${c.exhibition ? `<li><a href="${ctx.url("exhibition", c)}">${U("course.exhibiti
 ${c.podcast ? `<li><a href="${ctx.url("podcast", c)}">${U("course.podcast")}</a></li>` : ""}
 <li><a href="${ctx.url("print", c)}">${U("course.print")}</a></li>
 <li><a href="${ctx.url("answers", c)}">${U("course.answers")}</a></li>
-${c.adults ? `<li><a href="${ctx.url("adults")}">${U("home.adults")}</a></li>` : ""}
+${c.adults ? `<li><a href="${adultsOf(ctx, c)}">${U("home.adults")}</a></li>` : ""}${ctx.many ? `
+<li><a href="${exploreOf(ctx, c)}">${U("nav.explore")}</a></li>
+<li><a href="${practiceOf(ctx, c)}">${U("nav.practice")}</a></li>` : ""}
 </ul>
 <div class="offline-box js-only" data-offline hidden></div>
 </section>
@@ -131,9 +184,15 @@ ${reviewNote(ctx, c)}`;
     path,
     html: shell(ctx, {
       path, kind: "course", section: "course", title: c.title, desc: c.lede, crumbs: [crumbHome(ctx), { href: ctx.url("grade", c), html: U("grade.n", { n: gradeOf(ctx, c).number }) }, here(esc(c.short))], main,
-      jsonld: { "@context": "https://schema.org", "@type": "Course", name: c.title, description: plain(c.about), url: `${HOST}${path}`, inLanguage: "en", isAccessibleForFree: true, educationalLevel: `Grade ${gradeOf(ctx, c).number} (suggested starting point)`, provider: { "@type": "Organization", name: "Islam Museum", url: `${MUSEUM}/` }, usageInfo: `${HOST}${ctx.url("sources")}`, hasCourseInstance: { "@type": "CourseInstance", courseMode: "online", courseWorkload: "PT12H45M" } },
+      jsonld: { "@context": "https://schema.org", "@type": "Course", name: c.title, description: plain(c.about), url: `${HOST}${path}`, inLanguage: "en", isAccessibleForFree: true, educationalLevel: `Grade ${gradeOf(ctx, c).number} (suggested starting point)`, provider: { "@type": "Organization", name: "Islam Museum", url: `${MUSEUM}/` }, usageInfo: `${HOST}${ctx.url("sources")}`, hasCourseInstance: { "@type": "CourseInstance", courseMode: "online", courseWorkload: workload(c) } },
     }),
   };
+}
+
+/** An ISO 8601 duration: about 90 minutes a unit, and the final exhibition. */
+function workload(c) {
+  const n = c.units.length * 90 + (c.exhibition?.minutes ?? 0);
+  return `PT${Math.floor(n / 60) ? `${Math.floor(n / 60)}H` : ""}${n % 60 ? `${n % 60}M` : ""}`;
 }
 
 // ---- unit --------------------------------------------------------------------------------------
@@ -206,7 +265,7 @@ ${explore}
 ${next ? `<li><a class="btn btn-main" href="${ctx.url("lesson", c, next)}" rel="next"><span>${U("lesson.nextLesson")}: <span lang="en">${inline(next.question)}</span></span>${icon("next", true)}</a></li>` : c.exhibition ? `<li><a class="btn btn-main" href="${ctx.url("exhibition", c)}">${U("course.exhibition")}${icon("next", true)}</a></li>` : ""}
 <li><a class="btn" href="${unitHref}">${U("lesson.backToUnit")}</a></li>
 ${u ? `<li><a class="btn" href="${ctx.url("check", c, u, "a")}">${U("unit.check")}</a></li>` : ""}
-<li><a class="btn" href="${ctx.url("practice")}">${U("nav.practice")}</a></li>
+<li><a class="btn" href="${practiceOf(ctx, c)}">${U("nav.practice")}</a></li>
 </ul>
 </nav>
 ${reviewNote(ctx, l)}
@@ -483,40 +542,61 @@ ${reviewNote(ctx, p)}
 }
 
 // ---- explore -----------------------------------------------------------------------------------
-export function explorePage(ctx) {
-  const { U, A } = ctx; const c = ctx.course;
+const searchBox = (ctx, labelKey = "explore.searchLabel") => `<search class="search js-only" data-search>
+<label for="q">${ctx.U(labelKey)}</label>
+<div class="search-row"><input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" ${ctx.A("placeholder", "explore.placeholder")}><button type="button" class="btn" data-search-clear hidden>${ctx.U("explore.clear")}</button></div>
+<p class="note">${ctx.U("explore.private")}</p>
+<div class="search-out" data-search-out role="status" aria-live="polite"></div>
+<ol class="search-results" data-search-results></ol>
+</search>`;
+
+/** One course's words, lesson questions and sources. */
+function exploreSections(ctx, c) {
+  const { U } = ctx;
   const lessons = allLessons(c);
   const words = lessons.flatMap((l) => l.terms.map((t) => ({ ...t, l }))).sort((a, b) => a.term.localeCompare(b.term, "en"));
   const srcMap = new Map();
   for (const l of lessons) for (const s of l.sources) { if (!srcMap.has(s)) srcMap.set(s, []); srcMap.get(s).push(l); }
-  const main = `<header class="page-head"><h1>${U("nav.explore")}</h1><p class="lede">${U("explore.lede")}</p></header>
-<search class="search js-only" data-search>
-<label for="q">${U("explore.searchLabel")}</label>
-<div class="search-row"><input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" ${A("placeholder", "explore.placeholder")}><button type="button" class="btn" data-search-clear hidden>${U("explore.clear")}</button></div>
-<p class="note">${U("explore.private")}</p>
-<div class="search-out" data-search-out role="status" aria-live="polite"></div>
-<ol class="search-results" data-search-results></ol>
-</search>
-<section aria-labelledby="xw-h"><h2 id="xw-h">${U("explore.words")}</h2>
+  return `<section aria-labelledby="xw-h"><h2 id="xw-h">${U("explore.words")}</h2>
 <dl class="words words-wide">${words.map((t) => `<div id="word-${domId(t.id)}-${t.l.number}"><dt>${esc(t.term)}</dt><dd>${inline(t.plain)}. <a href="${ctx.url("lesson", c, t.l)}">${U("lesson.n", { n: t.l.number })}</a></dd></div>`).join("")}</dl></section>
 <section aria-labelledby="xq-h"><h2 id="xq-h">${U("explore.questions")}</h2>
 <ol class="q-list">${lessons.map((l) => `<li value="${l.number}"><a href="${ctx.url("lesson", c, l)}">${inline(l.question)}</a></li>`).join("")}</ol></section>
 <section aria-labelledby="xs-h"><h2 id="xs-h">${U("explore.sources")}</h2>
 <ul class="src-list">${[...srcMap].map(([s, ls]) => `<li>${sourceLabel(s, ctx)} · ${ls.map((l) => `<a href="${ctx.url("lesson", c, l)}">${U("lesson.n", { n: l.number })}</a>`).join(", ")}</li>`).join("")}</ul>
 <p><a href="${ctx.url("sources")}">${U("source.seeRegister")}</a></p></section>`;
+}
+
+/** /en/explore/: the search, then the one course's contents, or the list of courses. */
+export function explorePage(ctx) {
+  const { U } = ctx;
+  const main = ctx.many
+    ? `<header class="page-head"><h1>${U("nav.explore")}</h1><p class="lede">${U("many.exploreLede")}</p></header>
+${searchBox(ctx, "many.searchLabel")}
+<section aria-labelledby="courses-h"><h2 id="courses-h">${U("many.courses")}</h2>
+${courseCards(ctx, ctx.listed, (c) => ctx.url("courseExplore", c))}</section>`
+    : `<header class="page-head"><h1>${U("nav.explore")}</h1><p class="lede">${U("explore.lede")}</p></header>
+${searchBox(ctx)}
+${exploreSections(ctx, ctx.course)}`;
   const path = ctx.url("explore");
-  return { path, html: shell(ctx, { path, kind: "explore", section: "explore", title: ctx.text("nav.explore"), desc: ctx.text("explore.lede"), crumbs: [crumbHome(ctx), here(U("nav.explore"))], main }) };
+  return { path, html: shell(ctx, { path, kind: "explore", section: "explore", title: ctx.text("nav.explore"), desc: ctx.text(ctx.many ? "many.exploreLede" : "explore.lede"), crumbs: [crumbHome(ctx), here(U("nav.explore"))], main }) };
+}
+
+export function courseExplorePage(ctx, c) {
+  const { U } = ctx;
+  const main = `<header class="page-head"><p class="eyebrow">${esc(c.short)}</p><h1>${U("nav.explore")}</h1><p class="lede">${U("many.courseExploreLede")}</p></header>
+${exploreSections(ctx, c)}`;
+  const path = ctx.url("courseExplore", c);
+  return { path, html: shell(ctx, { path, kind: "explore", section: "explore", title: `${ctx.text("nav.explore")}: ${c.short}`, desc: ctx.text("many.courseExploreLede"), crumbs: [crumbHome(ctx), crumbCourse(ctx, c), here(U("nav.explore"))], main }) };
 }
 
 // ---- practice ----------------------------------------------------------------------------------
-export function practicePage(ctx) {
-  const { U } = ctx; const c = ctx.course;
+function practiceSections(ctx, c) {
+  const { U } = ctx;
   const units = unitsOf(c);
   const cardOf = (r, l) => `<li class="rc" data-recall="${r.id}" data-lesson="${l.id}"><details class="recall"><summary>${inline(r.q)}</summary><p>${inline(r.a)}</p><p class="rc-from"><a href="${ctx.url("lesson", c, l)}">${U("lesson.n", { n: l.number })}: ${inline(l.title)}</a></p>
 <p class="rc-rate js-only"><span class="rc-ask">${U("practice.rateAsk")}</span> <button type="button" class="btn btn-small" data-rate="got">${U("practice.got")}</button> <button type="button" class="btn btn-small" data-rate="help">${U("practice.help")}</button> <button type="button" class="btn btn-small" data-rate="later">${U("practice.later")}</button></p></details></li>`;
   const loose = allLessons(c).filter((l) => !unitOf(c, l));
-  const main = `<header class="page-head"><h1>${U("nav.practice")}</h1><p class="lede">${U("practice.lede")}</p></header>
-<section class="quick js-only" data-quick aria-labelledby="qk-h"><h2 id="qk-h">${U("practice.quickHead")}</h2>
+  return `<section class="quick js-only" data-quick aria-labelledby="qk-h"><h2 id="qk-h">${U("practice.quickHead")}</h2>
 <p class="sub" data-quick-sub>${U("practice.quickSub")}</p>
 <ol class="recall-list quick-list" data-quick-list></ol>
 <p><button type="button" class="btn" data-quick-more>${U("practice.more")}</button></p></section>
@@ -526,13 +606,41 @@ ${units.length ? `<section aria-labelledby="uc-h"><h2 id="uc-h">${U("practice.ch
 <section aria-labelledby="all-h"><h2 id="all-h">${U("practice.allHead")}</h2><p class="sub">${U("practice.allSub")}</p>
 ${units.map((u) => `<h3>${U("unit.n", { n: u.number })}: ${inline(u.title)}</h3><ul class="recall-list" data-recall-pool>${lessonsOf(c, u).flatMap((l) => l.recall.map((r) => cardOf(r, l))).join("")}</ul>`).join("\n")}
 ${loose.length ? `<ul class="recall-list" data-recall-pool>${loose.flatMap((l) => l.recall.map((r) => cardOf(r, l))).join("")}</ul>` : ""}</section>`;
+}
+
+/** /en/practice/: the one course's practice, or the list of courses (with the place to continue from). */
+export function practicePage(ctx) {
+  const { U } = ctx;
+  const rest = ctx.many
+    ? `<div class="continue" data-continue hidden></div>
+<section aria-labelledby="courses-h"><h2 id="courses-h">${U("many.courses")}</h2>
+${courseCards(ctx, ctx.listed, (c) => ctx.url("coursePractice", c))}</section>`
+    : practiceSections(ctx, ctx.course);
+  const main = `<header class="page-head"><h1>${U("nav.practice")}</h1><p class="lede">${U("practice.lede")}</p></header>
+${rest}`;
   const path = ctx.url("practice");
   return { path, html: shell(ctx, { path, kind: "practice", section: "practice", title: ctx.text("nav.practice"), desc: ctx.text("practice.lede"), crumbs: [crumbHome(ctx), here(U("nav.practice"))], main }) };
 }
 
+export function coursePracticePage(ctx, c) {
+  const { U } = ctx;
+  const main = `<header class="page-head"><p class="eyebrow">${esc(c.short)}</p><h1>${U("nav.practice")}</h1><p class="lede">${U("practice.lede")}</p></header>
+${practiceSections(ctx, c)}`;
+  const path = ctx.url("coursePractice", c);
+  return { path, html: shell(ctx, { path, kind: "practice", section: "practice", title: `${ctx.text("nav.practice")}: ${c.short}`, desc: ctx.text("practice.lede"), crumbs: [crumbHome(ctx), crumbCourse(ctx, c), here(U("nav.practice"))], main }) };
+}
+
 // ---- my work -----------------------------------------------------------------------------------
+function workUnits(ctx, c, h) {
+  const { U } = ctx;
+  return unitsOf(c).map((u) => `<section class="work-unit" data-work-unit="${u.id}"><${h}><a href="${ctx.url("unit", c, u)}">${U("unit.n", { n: u.number })}: <span lang="en">${inline(u.title)}</span></a></${h}>
+<p class="work-line" data-work-line></p>
+<ul class="work-lessons">${lessonsOf(c, u).map((l) => `<li data-work-lesson="${l.id}" data-outcome="${l.outcome.id}"><a href="${ctx.url("lesson", c, l)}"><span lang="en">${inline(l.title)}</span></a> <span class="state" data-state></span><span class="can" lang="en" hidden>${inline(l.outcome.can)}</span></li>`).join("")}</ul></section>`).join("\n");
+}
+const workSheets = (ctx, c) => `<ul class="link-list"><li><a href="${ctx.url("print", c)}">${ctx.U("course.print")}</a></li><li><a href="${ctx.url("answers", c)}">${ctx.U("course.answers")}</a></li>${unitsOf(c).map((u) => `<li><a href="${ctx.url("summary", c, u)}">${ctx.U("unit.n", { n: u.number })}: ${ctx.U("summary.handout")}</a></li>`).join("")}</ul>`;
+
 export function workPage(ctx) {
-  const { U } = ctx; const c = ctx.course;
+  const { U } = ctx;
   const main = `<header class="page-head"><h1>${U("nav.work")}</h1><p class="lede">${U("work.lede")}</p></header>
 <noscript><p class="notice">${U("work.noscript")}</p></noscript>
 <section class="memory" aria-labelledby="mem-h"><h2 id="mem-h">${U("memory.head")}</h2>
@@ -546,14 +654,14 @@ export function workPage(ctx) {
 <section class="js-only" aria-labelledby="pr-h"><h2 id="pr-h">${U("work.progressHead")}</h2>
 <p class="sub">${U("work.progressSub")}</p>
 <div data-progress>
-${unitsOf(c).map((u) => `<section class="work-unit" data-work-unit="${u.id}"><h3><a href="${ctx.url("unit", c, u)}">${U("unit.n", { n: u.number })}: <span lang="en">${inline(u.title)}</span></a></h3>
-<p class="work-line" data-work-line></p>
-<ul class="work-lessons">${lessonsOf(c, u).map((l) => `<li data-work-lesson="${l.id}" data-outcome="${l.outcome.id}"><a href="${ctx.url("lesson", c, l)}"><span lang="en">${inline(l.title)}</span></a> <span class="state" data-state></span><span class="can" lang="en" hidden>${inline(l.outcome.can)}</span></li>`).join("")}</ul></section>`).join("\n")}
+${ctx.many ? ctx.listed.map((c) => `<section class="work-course" data-work-course="${c.id}"><h3><a href="${ctx.url("course", c)}" lang="en">${esc(c.title)}</a></h3>
+${workUnits(ctx, c, "h4")}
+<p class="note">${U("work.noCredit", { edition: c.edition })}</p></section>`).join("\n") : workUnits(ctx, ctx.course, "h3")}
 </div>
 <p class="btn-row"><button type="button" class="btn" data-print>${icon("print")}${U("work.printSummary")}</button></p>
-<p class="note">${U("work.noCredit", { edition: c.edition })}</p></section>
+${ctx.many ? "" : `<p class="note">${U("work.noCredit", { edition: ctx.course.edition })}</p>`}</section>
 <section aria-labelledby="sh-h"><h2 id="sh-h">${U("work.sheetsHead")}</h2>
-<ul class="link-list"><li><a href="${ctx.url("print", c)}">${U("course.print")}</a></li><li><a href="${ctx.url("answers", c)}">${U("course.answers")}</a></li>${unitsOf(c).map((u) => `<li><a href="${ctx.url("summary", c, u)}">${U("unit.n", { n: u.number })}: ${U("summary.handout")}</a></li>`).join("")}</ul></section>
+${ctx.many ? ctx.listed.map((c) => `<h3 lang="en">${esc(c.short)}</h3>\n${workSheets(ctx, c)}`).join("\n") : workSheets(ctx, ctx.course)}</section>
 <section class="js-only" aria-labelledby="off-h"><h2 id="off-h">${U("offline.head")}</h2><div class="offline-box" data-offline></div></section>`;
   const path = ctx.url("work");
   return { path, html: shell(ctx, { path, kind: "work", section: "work", title: ctx.text("nav.work"), desc: ctx.text("work.lede"), crumbs: [crumbHome(ctx), here(U("nav.work"))], main, index: false }) };
@@ -571,14 +679,24 @@ ${extra}
   return { path, html: shell(ctx, { path, kind: key, section: key === "help" ? "help" : null, title: plain(pg.title), desc: plain(pg.lede), crumbs: [crumbHome(ctx), here(inline(pg.title))], main }) };
 }
 
-export function adultsPage(ctx) {
-  const { U } = ctx; const c = ctx.course; const a = c.adults;
+/** The adults' guide of one course: at /en/parents-and-teachers/, or under the course when there are several. */
+export function adultsPage(ctx, c = ctx.course) {
+  const { U } = ctx; const a = c.adults;
   const main = `<article class="prose-page"><header class="page-head"><h1>${inline(a.title)}</h1><p class="lede">${U("adults.lede")}</p></header>
 ${a.sections.map((s) => `<section id="${esc(s.id)}"><h2>${inline(s.title)}</h2>${prose(s.text)}</section>`).join("\n")}
 <section><h2>${U("adults.mistakes")}</h2><div class="table-wrap" tabindex="0" role="group" aria-label="${esc(ctx.text("adults.mistakes"))}"><table class="compare"><thead><tr><th scope="col">${U("unit.word")}</th><th scope="col">${U("summary.mistake")}</th><th scope="col">${U("adults.repair")}</th></tr></thead><tbody>${unitsOf(c).map((u) => `<tr><th scope="row"><a href="${ctx.url("unit", c, u)}">${u.number}. ${inline(u.title)}</a></th><td>${inline(u.likely_error)}</td><td>${inline(u.repair)}</td></tr>`).join("")}</tbody></table></div></section>
 <ul class="link-list"><li><a href="${ctx.url("answers", c)}">${U("course.answers")}</a></li><li><a href="${ctx.url("print", c)}">${U("course.print")}</a></li><li><a href="${ctx.url("sources")}">${U("foot.sources")}</a></li></ul></article>`;
+  const path = adultsOf(ctx, c);
+  return { path, html: shell(ctx, { path, kind: "adults", title: plain(a.title), desc: ctx.text("adults.lede"), crumbs: [crumbHome(ctx), ...(ctx.many ? [crumbCourse(ctx, c)] : []), here(inline(a.title))], main }) };
+}
+
+/** With several courses, /en/parents-and-teachers/ lists each course's guide. */
+export function adultsHubPage(ctx) {
+  const { U } = ctx;
+  const main = `<header class="page-head"><h1>${U("foot.adults")}</h1><p class="lede">${U("many.adultsLede")}</p></header>
+${courseCards(ctx, ctx.listed.filter((c) => c.adults), (c) => ctx.url("courseAdults", c), (c) => inline(c.adults.title))}`;
   const path = ctx.url("adults");
-  return { path, html: shell(ctx, { path, kind: "adults", title: plain(a.title), desc: ctx.text("adults.lede"), crumbs: [crumbHome(ctx), here(inline(a.title))], main }) };
+  return { path, html: shell(ctx, { path, kind: "adults", title: ctx.text("foot.adults"), desc: ctx.text("many.adultsLede"), crumbs: [crumbHome(ctx), here(U("foot.adults"))], main }) };
 }
 
 // The school's own text and pictures. A page that also shows Qur'an text does not declare this licence for
@@ -587,11 +705,13 @@ const OWN_LICENCE = "https://creativecommons.org/licenses/by-sa/4.0/";
 
 // ---- source register ---------------------------------------------------------------------------
 export function sourcesPage(ctx) {
-  const { U } = ctx; const c = ctx.course; const site = ctx.site;
-  const usedBy = (ref) => allLessons(c).filter((l) => l.sources.includes(ref) || JSON.stringify(l.steps).includes(`"${ref}"`));
-  const qrefs = [...new Set(allLessons(c).flatMap((l) => l.sources.filter((s) => s.startsWith("q:"))))].sort((a, b) => { const [s1, a1] = a.slice(2).split(":").map((x) => parseInt(x, 10)); const [s2, a2] = b.slice(2).split(":").map((x) => parseInt(x, 10)); return s1 - s2 || a1 - a2; });
-  const lessonLinks = (ls) => ls.map((l) => `<a href="${ctx.url("lesson", c, l)}">${U("lesson.n", { n: l.number })}</a>`).join(", ");
-  const main = `<article class="prose-page"><header class="page-head"><h1>${U("foot.sources")}</h1><p class="lede">${U("sources.lede")}</p></header>
+  const { U } = ctx; const site = ctx.site; const courses = ctx.listed;
+  const usedBy = (ref) => courses.flatMap((c) => allLessons(c).filter((l) => l.sources.includes(ref) || JSON.stringify(l.steps).includes(`"${ref}"`)).map((l) => ({ c, l })));
+  const qrefs = [...new Set(courses.flatMap(allLessons).flatMap((l) => l.sources.filter((s) => s.startsWith("q:"))))].sort((a, b) => { const [s1, a1] = a.slice(2).split(":").map((x) => parseInt(x, 10)); const [s2, a2] = b.slice(2).split(":").map((x) => parseInt(x, 10)); return s1 - s2 || a1 - a2; });
+  const links = (uses) => uses.map(({ c, l }) => `<a href="${ctx.url("lesson", c, l)}">${U("lesson.n", { n: l.number })}</a>`).join(", ");
+  // Lesson numbers repeat from course to course, so with several courses each list names its course.
+  const lessonLinks = (uses) => (ctx.many ? courses.map((c) => [c, uses.filter((x) => x.c === c)]).filter(([, mine]) => mine.length).map(([c, mine]) => `<span lang="en">${esc(c.short)}</span>: ${links(mine)}`).join("; ") : links(uses));
+  const main = `<article class="prose-page"><header class="page-head"><h1>${U("foot.sources")}</h1><p class="lede">${U(ctx.many ? "many.sourcesLede" : "sources.lede")}</p></header>
 <section aria-labelledby="sq-h"><h2 id="sq-h">${U("sources.quran")}</h2>
 <p>${U("source.arabicCredit")} <a href="https://tanzil.net" rel="noopener external">tanzil.net</a>. ${esc(site.quran.source.notice ?? "")}</p>
 <p>${U("source.translationCredit")}</p>
@@ -605,13 +725,13 @@ export function sourcesPage(ctx) {
 <dl class="register">${site.assets.assets.map((a) => `<div><dt>${esc(a.title)}</dt><dd><p>${inline(a.rights)} ${inline(a.provenance)}</p><p class="note">${inline(a.reviewer)}</p></dd></div>`).join("")}</dl></section>
 </article>`;
   const path = ctx.url("sources");
-  return { path, html: shell(ctx, { path, kind: "sources", title: ctx.text("foot.sources"), desc: ctx.text("sources.lede"), crumbs: [crumbHome(ctx), here(U("foot.sources"))], main }) };
+  return { path, html: shell(ctx, { path, kind: "sources", title: ctx.text("foot.sources"), desc: ctx.text(ctx.many ? "many.sourcesLede" : "sources.lede"), crumbs: [crumbHome(ctx), here(U("foot.sources"))], main }) };
 }
 
 // ---- not found ---------------------------------------------------------------------------------
 export function notFoundPage(ctx) {
-  const { U } = ctx; const c = ctx.course;
+  const { U } = ctx; const c = ctx.primary;
   const main = `<header class="page-head"><h1>${U("notFound.head")}</h1><p class="lede">${U("notFound.text")}</p></header>
-<p class="actions"><a class="btn btn-main" href="${ctx.url("home")}">${U("nav.home")}</a> <a class="btn" href="${ctx.url("course", c)}">${U("nav.course")}</a> <a class="btn" href="${ctx.url("explore")}">${U("nav.explore")}</a></p>`;
+<p class="actions"><a class="btn btn-main" href="${ctx.url("home")}">${U("nav.home")}</a> <a class="btn" href="${ctx.many ? ctx.coursesUrl : ctx.url("course", c)}">${U(ctx.many ? "many.courses" : "nav.course")}</a> <a class="btn" href="${ctx.url("explore")}">${U("nav.explore")}</a></p>`;
   return { path: "/404.html", file: "404.html", html: shell(ctx, { path: "/404.html", kind: "notfound", title: ctx.text("notFound.head"), desc: ctx.text("notFound.text"), main, index: false }) };
 }

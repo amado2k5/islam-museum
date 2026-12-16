@@ -28,7 +28,7 @@ export async function initOffline() {
   let manifest = null, pack = null;
   const render = async (extra) => {
     pack = await savedPack();
-    const kids = [say("offline.intro")];
+    const kids = [say(__MANY__ ? "many.offlineIntro" : "offline.intro")];
     if (pack) {
       kids.push(say("offline.saved", { edition: pack.edition, date: new Date(pack.day * 86400000).toISOString().slice(0, 10) }), say("offline.audioNot"), say("offline.stale"));
       const row = el("p", { className: "btn-row" });
