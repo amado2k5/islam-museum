@@ -1,0 +1,152 @@
+id: hd-g09.u2.l5
+unit: hd-g09.u2
+number: 5
+slug: what-critics-asked
+title: Questions about a narrator
+question: What did critics want to know about a narrator?
+outcome:
+  id: hd-g09.u2.o5
+  can: list questions about a narrator's honesty and accuracy without judging anyone's heart
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
+terms:
+  - { id: narrator, term: narrator, plain: "a person who passes on a report in a chain" }
+  - { id: critic, term: critic, plain: "here, a hadith scholar who studied narrators and recorded what was found" }
+  - { id: accuracy, term: accuracy, plain: "keeping a report correctly and passing it on as it was received" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: The keeper of the minutes
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented nature club has lost the record of its first meeting. Lina remembers what was decided and wants it written down. Sami says, "Lina is kind and truthful. That settles it." Noor says, "I believe she is truthful. I still have another question."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which question could Noor still need to ask?
+        options:
+          - { id: keep, text: "How well has Lina kept the details since that day?", correct: true, feedback: "Yes. A truthful person can still forget or mix up details." }
+          - { id: heart, text: "What does Lina secretly feel about the other members?", feedback: "Nobody can see that, and it would not show whether the details are right." }
+          - { id: liked, text: "How many members of the club would call Lina their friend?", feedback: "Being liked does not show that a date or a decision was remembered correctly." }
+        unsure: "Think of an honest person who told you a wrong time by mistake."
+        hint: "Ask what could go wrong even when nobody means to deceive."
+
+  - id: read
+    title: What the critics studied
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          This course speaks from within mainstream Sunni Islam. A report reaches us through *narrators*. The museum's record on the chain of transmission says that hadith scholars studied narrators for two things: their integrity and their *accuracy*. They also checked whether the chain was connected.
+
+          Integrity is about being truthful and upright. Accuracy is about keeping a report correctly. One does not replace the other. A scholar who studied and judged narrators in this way is called a *critic*.
+      - type: gloss
+        term: narrator
+      - type: gloss
+        term: critic
+      - type: gloss
+        term: accuracy
+      - type: figure
+        asset: hd-g09-u2-two-checks
+      - type: text
+        text: |
+          Another record, on the study of narrators, names qualities of an accepted narrator, among them: trustworthy, accurate, understanding, of sound mind and adult, with conduct that does not spoil his good standing. It says that if a condition failed, the narration was rejected. Our own note: do not read this as saying a narrator had to be without any fault. Hearing a report and later passing it on are different moments, and this list is about the narrator whose report is accepted.
+
+          Critics relied on evidence about people. Their questions were not a licence to guess at hearts. That last sentence is our own guidance for you.
+      - type: more
+        title: Critics could be wrong too
+        text: "The museum's record reports that al-Nawawi asked critics to check carefully, because more than one had faulted people for things that do not discredit them. One example given is al-Nasa'i's harsh verdict on Ahmad ibn Salih al-Misri, although al-Bukhari relied on him. The record cites al-Suyuti's Tadrib al-Rawi, volume 5, page 546, for this, and Manhaj tawthiq al-sunna, pages 43 and 44, in the passage with the list of qualities. The school has opened neither."
+        source: "w:museum-records"
+      - type: example
+        title: "A worked example: two kinds of question"
+        setup: "For the invented club, Noor turns \"Can we rely on Lina's account?\" into questions that evidence could answer. This is our own example, not a critic's method."
+        moves:
+          - { label: Honesty, text: "Is there a known case where she told something she knew was false?" }
+          - { label: Accuracy, text: "Did she write it down then? Do her other dates match the club's papers?" }
+          - { label: Left out, text: "Noor does not ask what kind of person Lina is deep inside." }
+
+  - id: try
+    title: Sort the questions
+    minutes: 4
+    blocks:
+      - type: sort
+        id: questions
+        evidence: guided
+        prompt: An invented team is checking a timekeeper's report. Where does each question belong?
+        categories:
+          - { id: honesty, label: About honesty }
+          - { id: accuracy, label: About accuracy }
+          - { id: out, label: Not ours to judge }
+        items:
+          - { id: i1, text: "Has he been shown to report things he knew were untrue?", category: honesty, feedback: "This asks about truthfulness, and evidence could answer it." }
+          - { id: i2, text: "Do the times he wrote down match the printed results?", category: accuracy, feedback: "This checks whether what he recorded is correct." }
+          - { id: i3, text: "Does he often swap two runners' times when he recalls them later?", category: accuracy, feedback: "Mixing up details is about keeping them correctly, not about meaning to deceive." }
+          - { id: i4, text: "Is he, in his heart, a sincere person?", category: out, feedback: "Nobody can inspect this. Ask about what was said and done." }
+        after: "Honesty and accuracy are separate questions. A good answer to one leaves the other open."
+        hint: "For each card, ask what kind of evidence could answer it, if any could."
+
+  - id: repair
+    title: A kind person, a shaky memory
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A tempting shortcut is "She is a good person, so the detail is right." It answers the accuracy question with evidence about something else. The reverse shortcut also fails: one forgotten detail does not show that a person lied.
+      - type: choice
+        id: slip
+        evidence: guided
+        prompt: An invented librarian, known to be honest, gave a wrong shelf number from memory. What does this show?
+        options:
+          - { id: detail, text: "A detail was wrong, so her accuracy is worth checking.", correct: true, feedback: "Yes. It raises an accuracy question and nothing about lying." }
+          - { id: lied, text: "She was not truthful, since the number she gave was false.", feedback: "A mistake and a lie differ. Nothing shows she knew the number was wrong." }
+          - { id: fine, text: "Nothing needs checking, since an honest person gave the number.", feedback: "Honesty does not correct a wrong number." }
+        unsure: "Did she know the number was wrong when she said it?"
+        hint: "Decide which of the two questions this event speaks to."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On an invented museum volunteers' board, Teo posts that an old clock was repaired in 1990, "according to Mr. Arden". A reply says, "Mr. Arden is a very generous man, so the year is right."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which response deals with what the reply has left open?
+        options:
+          - { id: ask, text: "Ask how he knows the year and whether a record matches it.", correct: true, feedback: "Yes. These ask about how accurately the detail was received and kept." }
+          - { id: doubt, text: "Say that generous people often exaggerate, so drop the year.", feedback: "This swaps one guess about character for another." }
+          - { id: agree, text: "Accept the year, since generosity is a sign of a truthful heart.", feedback: "It judges what cannot be seen, and still says nothing about memory." }
+        reason:
+          prompt: Why is his generosity not enough?
+          options:
+            - { id: other, text: "It is not evidence about whether this detail was kept correctly.", correct: true, feedback: "Right. The claim is about a year." }
+            - { id: bad, text: "His generosity would matter only if the clock had been his gift.", feedback: "Even then, being generous would not show which year the repair was made." }
+            - { id: post, text: "Because the claim was posted on a board and not said aloud.", feedback: "Where it was written does not show whether the year was kept correctly." }
+        unsure: "What would you want to see to be confident about the year?"
+        hint: "Ask which question the praise answers, and which one the year needs."
+        retry:
+          prompt: "Another reply says, \"Ms. Vale has an excellent memory, so her story about who donated the clock must be honest.\" What has it left open?"
+          options:
+            - { id: honesty, text: "Whether there is evidence about her truthfulness.", correct: true, feedback: "Yes. A good memory is a point about accuracy. Honesty is a separate question." }
+            - { id: nothing, text: "Nothing, because a good memory settles both questions.", feedback: "Someone can remember well and still tell something untrue." }
+            - { id: heart, text: "How many other volunteers have repeated her story.", feedback: "Repeating shows that a story spread, not that the first telling was true." }
+
+recall:
+  - { id: hd-g09.u2.l5.r1, q: "What two things, according to the museum's record on the chain, did hadith scholars study in narrators?", a: "Their integrity and their accuracy. The scholars also checked whether the chain was connected." }
+  - { id: hd-g09.u2.l5.r2, q: "Why is it not enough to know that a narrator was truthful?", a: "A truthful person can still forget or confuse details, so accuracy is a separate question." }
+
+explore:
+  - title: Build a question card
+    text: "Invent a person who reports when a school tree was planted. Write two questions about honesty and two about accuracy that evidence could answer. Do not decide what the person is like inside."
+    answer: "Good questions point to things that can be checked, such as a note made at the time or a matching record."
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns: "Honesty", "Accuracy" and "Not ours to judge". Copy the four questions about the timekeeper into them. Then add one question of your own to each of the first two columns. The answers for the four cards are on the answer page.

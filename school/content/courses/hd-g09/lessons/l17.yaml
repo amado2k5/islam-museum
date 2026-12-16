@@ -1,0 +1,150 @@
+id: hd-g09.u5.l17
+unit: hd-g09.u5
+number: 17
+slug: two-wordings
+title: Same report, two lengths
+question: How can two narrations word one report differently?
+outcome:
+  id: hd-g09.u5.o17
+  can: compare two numbers of one report and mark what is shared and what only one gives
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
+terms:
+  - { id: narration, term: narration, plain: "one passing-on of a report, with its own chain and its own text" }
+  - { id: wording, term: wording, plain: "the exact words a text uses, which a description in other words does not show" }
+sources: ["h:bukhari-1", "h:bukhari-54"]
+
+steps:
+  - id: open
+    title: An extra sentence
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented study group, Rafi has the report about intentions from Sahih al-Bukhari, number 1. Dina has it from number 54. Hers includes a sentence about migrating for Allah and His Messenger. Rafi says, "Someone must have made that up."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should the group do first?
+        options:
+          - id: compare
+            text: Check both numbers and compare what each one gives.
+            correct: true
+            feedback: "Yes. Two numbers in one book can give one report at different lengths. Look before judging."
+          - id: fake
+            text: Set Dina's sentence aside as an addition somebody invented.
+            feedback: "A difference between two numbers is not proof of invention. Check what each number gives."
+          - id: same
+            text: Treat them as identical, since both are about intentions.
+            feedback: "Sharing a subject does not make two texts identical. A difference is worth noticing."
+        unsure: "Ask what Rafi has actually looked at, and what he has not."
+        hint: "Ask what each pupil has read, and what neither has checked."
+
+  - id: read
+    title: Two numbers, side by side
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          A report has a chain, the people who passed it on, and a text, what they passed on. One report may reach a collection by more than one *narration*.
+      - type: source
+        ref: "h:bukhari-1"
+        teach_heading: Number 1
+        teach: |
+          In Sahih al-Bukhari, number 1, narrated by Umar ibn al-Khattab, actions are judged by intentions and each person receives what they intended. It gives the example of migrating for something of this world, or to marry.
+      - type: source
+        ref: "h:bukhari-54"
+        teach_heading: Number 54
+        teach: |
+          Number 54, from the same Companion, also gives intentions and the worldly example. It includes one more case first: whoever migrated for Allah and His Messenger, their migration was for that.
+      - type: text
+        text: |
+          So the two share a main point and an example, and number 54 gives a case that number 1, as the school read it, does not. The numbers alone do not tell us why.
+
+          Be careful with English. The school describes number 1 with "actions" and number 54 with "deeds". Those are our words. They are not evidence that the Arabic *wording* differs there.
+      - type: figure
+        asset: hd-g09-u5-two-numbers
+      - type: gloss
+        term: narration
+      - type: gloss
+        term: wording
+      - type: more
+        title: The chains
+        text: "As read in an open dataset, number 1 runs through al-Humaydi and Sufyan, and number 54 through Abdullah ibn Maslamah and Malik. Both then pass through Yahya ibn Sa'id, Muhammad ibn Ibrahim and Alqamah ibn Waqqas to Umar. A scholar has not yet checked these entries against a printed edition."
+      - type: example
+        title: A worked example
+        setup: "To compare two numbers, keep your notes in three rows."
+        moves:
+          - { label: Shared, text: "Intentions decide, and a worldly aim or a marriage can be the aim of a migration." }
+          - { label: Only in 54, text: "Migrating for Allah and His Messenger." }
+          - { label: Not checked, text: "The Arabic word for word, and why the lengths differ." }
+
+  - id: try
+    title: Sort what you find
+    minutes: 4
+    blocks:
+      - type: sort
+        id: rows
+        evidence: guided
+        prompt: "Using the two descriptions above, where does each point belong?"
+        categories:
+          - { id: both, label: In both }
+          - { id: only54, label: Only in number 54 }
+          - { id: neither, label: In neither }
+        items:
+          - { id: s1, text: "Intentions matter to how actions are judged.", category: both, feedback: "Both numbers open with this point." }
+          - { id: s2, text: "A migration may be for the sake of Allah and His Messenger.", category: only54, feedback: "Number 54 gives this case. Number 1 as read does not." }
+          - { id: s3, text: "A migration may be in order to marry.", category: both, feedback: "The worldly example, including marriage, is in both." }
+          - { id: s4, text: "A person who migrates is one who leaves what Allah forbade.", category: neither, feedback: "Neither description says this. It belongs to another report." }
+          - { id: s5, text: "Each person has what they intended.", category: both, feedback: "Both numbers say this." }
+        hint: "Put your finger on the sentence in each description before you decide."
+
+  - id: fresh
+    title: Two copies of a notice
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          Two copies of an invented club notice hang in different rooms. One says, "Bring a torch for the night walk." The other says, "Bring a torch for the night walk, and tell your leader if you have none."
+      - type: choice
+        id: compare
+        evidence: independent
+        prompt: Which note compares the two copies fairly?
+        options:
+          - id: fair
+            text: Both ask for a torch. Only the second says what to do without one.
+            correct: true
+            feedback: "Yes. It states what is shared, then what only one copy gives, and adds no motive."
+          - id: forged
+            text: Both ask for a torch. The second was changed by someone who likes adding rules.
+            feedback: "Nothing shows who changed it, or why. The note has added a motive."
+          - id: equal
+            text: The two copies say the same thing, since both are about bringing a torch.
+            feedback: "A shared subject hides the extra instruction. A leader would want to know about it."
+          - id: first
+            text: The shorter copy must be the original, so the second can be ignored.
+            feedback: "Length does not show which came first. Ignoring one copy loses information."
+        reason:
+          prompt: Why is it a good comparison?
+          options:
+            - { id: rows-d, text: "It separates what is shared from what only one gives.", correct: true, feedback: "Yes. A reader can check each part." }
+            - { id: guess, text: "It explains who wrote each copy, and why they did so.", feedback: "It does not, and the notices give no way to know." }
+            - { id: long, text: "It prefers the longer copy because it says more.", feedback: "Comparing is not choosing a winner." }
+        unsure: "List what one copy says that the other does not."
+        hint: "Look for a note that reports both copies and guesses nothing."
+        retry:
+          prompt: "Copy A: \"Meet at the gate at nine.\" Copy B: \"Meet at the side gate at nine.\" Which note is fair?"
+          options:
+            - { id: fair, text: "Both give nine at a gate. Only B says which gate.", correct: true, feedback: "Yes. It keeps the shared part and names the difference." }
+            - { id: wrong, text: "Copy A is mistaken, because it leaves the gate unnamed.", feedback: "A shorter line is not shown to be wrong. It says less." }
+            - { id: same, text: "They are alike, so either one can be copied onto the board.", feedback: "The word side could send someone to another place." }
+
+recall:
+  - { id: hd-g09.u5.l17.r1, q: "As the lesson describes them, what does Sahih al-Bukhari 54 give that number 1 does not?", a: "The case of migrating for Allah and His Messenger." }
+  - { id: hd-g09.u5.l17.r2, q: "Why is it risky to compare the Arabic wording using two English descriptions?", a: "The descriptions are in the school's own words, so a difference in English need not be a difference in Arabic." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a short notice and a second copy with one change. Draw two columns. Under each, write what the copy says. Ring what is shared and underline what only one copy has. At the bottom write one thing you do not know, such as which copy came first.

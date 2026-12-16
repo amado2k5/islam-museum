@@ -1,0 +1,159 @@
+id: is-g11.u5.l18
+unit: is-g11.u5
+number: 18
+slug: who-zakat-is-for
+title: The list in one verse
+question: Who does zakat go to?
+outcome:
+  id: is-g11.u5.o18
+  can: name the groups in Qur'an 9:60 and say what the verse does not decide about one person
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
+terms:
+  - { id: zakat, term: zakat, plain: "the required giving that Muslims who meet its conditions owe" }
+  - { id: needy, term: the needy, plain: "people who lack what they need" }
+  - { id: wayfarer, term: wayfarer, plain: "a traveller, someone on the road" }
+sources: ["q:9:60"]
+
+steps:
+  - id: open
+    title: A box marked zakat
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a made-up community centre in Reedham, a volunteer called Hana finds a box marked zakat. Someone suggests using it to repaint the reception room, because a brighter room would please everyone.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect to find about who may receive zakat?
+        options:
+          - id: listed
+            text: The Qur'an names particular groups that it is for.
+            correct: true
+            feedback: "Yes. You will read the verse that names them."
+          - id: any
+            text: Any good use that the givers like is allowed.
+            feedback: "A good use is not the same as a named group. Look at how the verse begins."
+          - id: poor-only
+            text: It is only for people who have no money at all.
+            feedback: "The poor are named, but keep reading: the verse names more than one group."
+        unsure: "Think about whether a required gift would be likely to have rules about where it goes."
+        hint: "Predict whether the verse gives a list or leaves it open."
+
+  - id: read
+    title: Read the verse
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:9:60"
+        teach_heading: What this verse says
+        teach: |
+          The verse says the alms are only for these: the poor, the needy, those who collect them, those whose hearts are to be reconciled, the freeing of captives, people in debt, the cause of Allah, and the wayfarer. It calls this a duty set by Allah, who knows and is wise.
+        applies: |
+          Muslim scholars read this verse as the list for *zakat*. The word *only* shows that the list is closed to these headings. The older words about captives include freeing people from slavery, an institution of that time; scholars differ on how that heading applies. Who fits under each heading, and how much is due, are matters that scholars discuss.
+      - type: gloss
+        term: zakat
+      - type: gloss
+        term: needy
+      - type: gloss
+        term: wayfarer
+      - type: text
+        text: |
+          Notice three kinds of heading. Some name people by what they lack, such as the poor and the needy. Some name a task, such as collecting the alms. Some name a situation, such as being in debt or travelling.
+
+          The verse does not say whether any particular person is owed zakat, or whether a particular person must pay it. Those are questions for a qualified scholar who knows the facts.
+      - type: example
+        title: A worked example
+        setup: "Hana wants to know whether the reception paint fits."
+        moves:
+          - { label: Source says, text: "The alms are only for the groups the verse names." }
+          - { label: Check, text: "Is a fresh coat of paint for a room one of those groups? She does not find it there." }
+          - { label: Next step, text: "Keep the box for the named groups, and ask a qualified scholar about any doubtful case." }
+
+  - id: try
+    title: Sort the headings
+    minutes: 4
+    blocks:
+      - type: sort
+        id: headings
+        evidence: guided
+        prompt: Sort each item. Is it one of the headings named in the verse, or not?
+        categories:
+          - { id: named, label: "Named in 9:60" }
+          - { id: not, label: "Not named in 9:60" }
+        items:
+          - { id: h1, text: "People in debt", category: named, feedback: "The verse names debtors." }
+          - { id: h2, text: "A wayfarer", category: named, feedback: "The verse names the wayfarer." }
+          - { id: h3, text: "Those who collect the alms", category: named, feedback: "The verse names them." }
+          - { id: h4, text: "A prize for the best pupil", category: not, feedback: "No heading in the verse is about prizes." }
+          - { id: h5, text: "A new sign for a shop", category: not, feedback: "The verse names no such thing." }
+          - { id: h6, text: "Those whose hearts are to be reconciled", category: named, feedback: "This is one of the verse's headings. Scholars discuss how it applies." }
+        hint: "Read the verse again and find each item. If it is not there, do not stretch a heading to hold it."
+
+  - id: repair
+    title: A list is not a decision
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Knowing the list does not let you decide a real case. A heading such as the poor still needs facts, and the details are discussed by scholars.
+      - type: choice
+        id: decide
+        evidence: guided
+        prompt: A pupil says, "My friend's family seems poor, so they must be owed zakat." Which reply is careful?
+        options:
+          - id: ask
+            text: The verse names the poor, but I do not know the facts, and it is not mine to decide.
+            correct: true
+            feedback: "Yes. The verse is clear about the headings. It does not let an onlooker judge a particular family."
+          - id: yes
+            text: The verse names the poor, so anyone who looks poor is certainly owed it.
+            feedback: "Looking poor is a guess about someone's life. The verse does not turn a guess into a ruling."
+          - id: none
+            text: The verse gives headings only, so it cannot help anyone at all to give well.
+            feedback: "It does help: it says who zakat is for. What it cannot do alone is settle one person's case."
+        unsure: "Ask what you actually know, and who could check it respectfully."
+        hint: "Separate what the verse says from what the speaker assumes."
+
+  - id: transfer
+    title: A new setting
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the made-up village of Cordery, a committee holds money that people gave as zakat. A traveller arrives whose money for the journey home has run out.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What can the committee say with confidence from the verse?
+        options:
+          - id: heading
+            text: The wayfarer is a named heading. The facts and the details still need checking.
+            correct: true
+            feedback: "Yes. It states what the verse gives and leaves the case to people who can check it."
+          - id: auto
+            text: Every traveller must be paid from the fund, whatever their means.
+            feedback: "The verse names the wayfarer. It does not say that every journey, in every condition, qualifies. Details are discussed by scholars."
+          - id: no
+            text: A traveller cannot receive it, because only local people are named.
+            feedback: "The verse names no village or town. It does name the wayfarer."
+        unsure: "Look for the word in the verse that fits a person on a journey. Then ask what it leaves open."
+        hint: "Which heading fits, and what would you still need to know?"
+        retry:
+          prompt: "Another one. The same committee is asked to use the fund to buy chairs for its own meetings. What can it say from the verse?"
+          options:
+            - { id: chairs, text: "Chairs for meetings are not among the groups the verse names.", correct: true, feedback: "Yes. Find the groups, and this is not one. A doubtful case can be put to a qualified scholar." }
+            - { id: cause, text: "Anything that helps the committee counts as the cause of Allah.", feedback: "That stretches one heading to cover anything at all. Scholars discuss its meaning, and a committee should not decide it for its own comfort." }
+            - { id: collect, text: "Chairs are for those who collect, so the fund must pay for them.", feedback: "The verse names people who collect the alms. It does not say their meeting furniture is owed to them." }
+
+recall:
+  - { id: is-g11.u5.l18.r1, q: "Name the headings in 9:60.", a: "The poor, the needy, those who collect the alms, those whose hearts are to be reconciled, the freeing of captives, debtors, the cause of Allah, and the wayfarer." }
+  - { id: is-g11.u5.l18.r2, q: "What does the list not decide?", a: "Whether a particular person is owed zakat or must pay it. That needs facts and a qualified scholar." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the headings of 9:60 from memory, then check against the verse. Mark each one P for people described by what they lack, T for a task or S for a situation. A heading may fit more than one, or none neatly: say why. Under the list write one thing the verse does not decide.

@@ -1,0 +1,135 @@
+id: is-g12.u5.l18
+unit: is-g12.u5
+number: 18
+slug: the-reply-not-sent
+title: The reply not sent
+question: When is silence the better message?
+outcome:
+  id: is-g12.u5.o2
+  can: decide whether to post, reply privately, wait or say nothing, and give the reason
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: private, term: reply privately, plain: "answer one person directly, out of the group's view" }
+  - { id: straight, term: straight speech, plain: "words that are honest and to the point" }
+sources: ["h:bukhari-6018", "q:33:70-71"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a study group chat, Tariq posts a wrong answer to question 6 and writes, "Easy one!" Zara knows it is wrong. She has typed: "Easy? You clearly did not read it." Her thumb is over the send button.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Others may copy the wrong answer tonight. What seems best for Zara to do?
+        options:
+          - { id: correct, text: "Post the correct method calmly, without a remark about Tariq.", correct: true, feedback: "Yes. The group needs the right method. The jab adds nothing to it." }
+          - { id: send, text: "Send it as typed, since what she says about the reading is true.", feedback: "Even if he read carelessly, the remark shames him and does not show the method." }
+          - { id: hush, text: "Delete it and stay silent, since silence cannot do any harm.", feedback: "Silence would leave others copying a mistake. Here there is something good to say." }
+        unsure: "What do the other members need from Zara, and what do they not need?"
+        hint: "Separate what helps the group from what only answers Tariq."
+
+  - id: read
+    title: Read the sources
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-6018"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+        applies: |
+          The report speaks of what a person says. Using its last part for typed messages is this lesson's step. It asks two things in turn: is there something good to say, and if not, can I leave it unsaid?
+      - type: source
+        ref: "q:33:70-71"
+        teach_heading: What the verses say
+        teach: |
+          These verses tell believers to keep their duty to Allah and to speak words straight to the point. They say He will then set right their works and forgive their sins.
+        applies: |
+          Our step: silence is not always the answer. Where something true and useful is needed, say it directly.
+      - type: gloss
+        term: private
+      - type: gloss
+        term: straight
+      - type: example
+        title: A worked example
+        setup: "Maya sees that a friend posted the wrong meeting room."
+        moves:
+          - { label: "Is something needed?", text: "Yes. People may go to the wrong place." }
+          - { label: "Where?", text: "In the group, because the group was misled." }
+          - { label: Words, text: "\"I think it is room 4, not room 2. Can someone confirm?\"" }
+
+  - id: try
+    title: Four ways
+    minutes: 4
+    blocks:
+      - type: sort
+        id: ways
+        evidence: guided
+        prompt: "Choose the best first move for each made-up case."
+        categories:
+          - { id: post, label: Post to the group }
+          - { id: priv, label: Reply privately }
+          - { id: wait, label: "Wait, then look again" }
+          - { id: none, label: Say nothing }
+        items:
+          - { id: room, text: The group has been given a wrong exam room., category: post, feedback: "Everyone who read the mistake needs the correction." }
+          - { id: hurt, text: "A member sounds upset after one of your own remarks.", category: priv, feedback: "It is between the two of you. A direct, kind message spares an audience." }
+          - { id: angry, text: You are angry and have just typed a long answer to a jibe., category: wait, feedback: "Anger is a poor editor. After a pause you can decide what, if anything, is worth saying." }
+          - { id: mock, text: Others are piling jokes on a member's spelling and yours would be one more., category: none, feedback: "Your joke would add only harm. You might still check on the member privately." }
+        hint: "Ask who needs to hear it, whether it is needed now, and whether it helps."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "Silence is always the safe choice." It is not. A wrong date left uncorrected can cost someone. A person mocked while everyone watches may read the silence as agreement. Not adding a joke is the least; a kind private word, a calm "leave it" or telling a responsible adult may also be needed. Ask what the silence would do, as well as what the words would do.
+      - type: safety
+        title: If a message frightens or threatens
+        text: |
+          Do not answer a threat, or anything that frightens you, on your own. Keep the message. Tell a trusted adult who is not part of the problem. If they do not help, tell another. If anyone is in immediate danger, call the local emergency number. You do not need to prove anything first.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Rayan's sports team chat: a teammate, Sami, wrote that training is at 5. Rayan has the coach's note saying 4. Sami often gets defensive. What should Rayan do?"
+        options:
+          - { id: note, text: "Post \"The coach's note says 4\" with no comment on Sami.", correct: true, feedback: "Yes. It is straight, useful to all who read the error, and attacks nobody." }
+          - { id: quiet, text: "Send it only to Sami and leave the team to find out.", feedback: "Kind to Sami, but the others have read the wrong time." }
+          - { id: avoid, text: "Say nothing, so that Sami does not feel he is being attacked.", feedback: "Avoiding his reaction leaves teammates to arrive late." }
+          - { id: always, text: "Post that Sami has the time wrong, as he so often does.", feedback: "The first half helps; the second only wounds." }
+        reason:
+          prompt: What decides where the correction goes?
+          options:
+            - { id: reach, text: "Who was given the wrong information and may act on it.", correct: true, feedback: "Yes. The correction should reach those the mistake reached." }
+            - { id: mood, text: "How the person who made the mistake is likely to feel.", feedback: "That shapes the wording. It does not remove others' need to know." }
+            - { id: rank, text: "Whether the sender is the most senior one in the team.", feedback: "Anyone with the note can pass it on accurately." }
+        unsure: "Who will be affected if nothing is said?"
+        hint: "Follow the wrong time: where did it travel?"
+        retry:
+          prompt: "Another one. Hana sees that a classmate's post about a missed deadline was clearly meant for one person. What should she do?"
+          options:
+            - { id: tell, text: "Message the writer quietly so that the post can be removed.", correct: true, feedback: "Yes. The writer can act, and no extra attention is drawn to it." }
+            - { id: flag, text: "Reply in the group that this looks like it was sent by mistake.", feedback: "Well meant, but it points everyone's eyes at the post." }
+            - { id: share, text: "Forward it to a friend and ask whether the writer has noticed.", feedback: "This spreads something that was not meant for them." }
+
+recall:
+  - { id: is-g12.u5.l18.r1, q: "What does the report in Sahih al-Bukhari (number 6018) say about speech?", a: "That whoever believes in Allah and the Last Day should say what is good or stay silent." }
+  - { id: is-g12.u5.l18.r2, q: "Name four moves open to you before sending a message.", a: "Post to the group, reply privately, wait and look again, or say nothing." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a group chat with three messages, one of them wrong or unkind. Write the reply a hurried person might send. Then choose post, private, wait or nothing, give one reason, and if you speak, write the straight words.

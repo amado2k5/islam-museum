@@ -1,0 +1,133 @@
+id: is-g11.u3.l10
+unit: is-g11.u3
+number: 10
+slug: safe-from-harm
+title: Safe from your harm
+question: What does it mean to keep a neighbour safe from harm?
+outcome:
+  id: is-g11.u3.o2
+  can: sort harms from protections and write a fair clause about noise, shared space and privacy
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
+terms:
+  - { id: harm, term: harm, plain: "something that hurts, damages or troubles another person" }
+  - { id: clause, term: clause, plain: "one numbered part of an agreement or set of rules" }
+sources: ["h:bukhari-6016", "h:bukhari-6018"]
+
+steps:
+  - id: open
+    title: The shared stairs
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          In the fictional building on Heron Street, Mina practises her drum late in the evening. A bicycle blocks the stairs. A resident likes to watch who visits the flat opposite. Each person says, "I have not hurt anyone."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of these might count as harm to a neighbour?
+        keep_order: true
+        options:
+          - id: all
+            text: Late noise, a blocked stair and watching a neighbour's visitors could all trouble people.
+            correct: true
+            feedback: "Each can trouble a neighbour without anyone being struck. The reports below speak of harm in general."
+          - id: body
+            text: Only acts that injure a person's body.
+            feedback: "Injury is harm, but it is not the only kind. Think about who loses rest, access or peace here."
+          - id: intent
+            text: Only acts done on purpose to upset someone.
+            feedback: "A neighbour can be troubled even when nobody meant it. Think about the effect as well as the aim."
+        unsure: "For each act, ask who is affected and how."
+        hint: "Imagine you are the person on the other side of the wall or the stair."
+
+  - id: read
+    title: Two reports
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-6016"
+        teach: |
+          A report in Sahih al-Bukhari (number 6016), narrated by Abu Shurayh, says that Prophet Muhammad swore three times that a person does not truly believe if their neighbour is not safe from their harm.
+        applies: |
+          This is strong language about a real duty. It is not a tool for judging what is in any person's heart, and this lesson does not use it that way.
+      - type: source
+        ref: "h:bukhari-6018"
+        teach: |
+          A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+        applies: |
+          It joins neighbours, guests and speech. It does not list every harm. Noise, stairs and privacy are examples this lesson chooses.
+      - type: text
+        text: |
+          Harm is wider than a blow. A neighbour can lose sleep, a clear path or a sense of being left alone. When you test an action, ask who bears the cost and whether they had any say. A good rule protects the person who is least able to complain, and it can be checked by looking at what was done, not by guessing what someone meant.
+      - type: gloss
+        term: harm
+      - type: gloss
+        term: clause
+      - type: example
+        title: Writing one clause
+        setup: "A fictional building wants a clause about bins left in the corridor."
+        moves:
+          - { label: Name the harm, text: "Others cannot walk past, and the smell troubles them." }
+          - { label: Say the action, text: "Bins are kept inside each flat until collection day." }
+          - { label: Keep it fair, text: "It applies to everyone, and a resident who cannot carry a bin can ask for help." }
+      - type: safety
+        title: When something is unsafe
+        text: |
+          If you are unsafe, frightened or being hurt, tell a trusted adult as soon as you can. If they do not help, tell another. In immediate danger, contact local emergency services when it is safe. You do not need proof.
+
+  - id: try
+    title: Harm or protection
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort-harm
+        evidence: guided
+        prompt: Sort each action in the fictional building.
+        categories:
+          - { id: harm, label: Risks harm }
+          - { id: guard, label: Protects a neighbour }
+        items:
+          - { id: a, text: "Playing loud music after others have gone to bed.", category: harm, feedback: "It takes away rest." }
+          - { id: b, text: "Agreeing quiet hours together and keeping them.", category: guard, feedback: "It guards rest and tells everyone what to expect." }
+          - { id: c, text: "Gossiping about what you saw through a neighbour's window.", category: harm, feedback: "It troubles privacy. Telling a trusted adult that someone may be in danger is a different thing, and is right." }
+          - { id: d, text: "Leaving the corridor clear so a wheelchair can pass.", category: guard, feedback: "It keeps the way open for everyone." }
+        hint: "Ask whether a neighbour gains or loses rest, access or peace."
+
+  - id: use
+    title: Choose a clause
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A fictional youth hostel shares a kitchen. Which clause best keeps users safe from harm and is fair to all?
+        options:
+          - id: clear
+            text: Everyone cleans what they use before leaving and labels their own food; someone who needs help may ask for it.
+            correct: true
+            feedback: "Yes. It names actions anyone can check, applies to all and leaves room for need."
+          - id: nice
+            text: Everyone should try to be a good person in the kitchen.
+            feedback: "A good wish, but nobody can check it or know what to do. A clause needs an action."
+          - id: one
+            text: New residents clean the kitchen for everybody during their first month.
+            feedback: "It is checkable, yet it loads one group. Fairness means the duty falls on all who use the space."
+        unsure: "Which clause tells each person what to do and treats them alike?"
+        hint: "Test each clause by asking two things: can it be checked, and does it apply to everyone?"
+        retry:
+          prompt: "Another one. A fictional study hall has a shared quiet room. Which clause is best?"
+          options:
+            - { id: quiet, text: "Calls are taken outside the room, and anyone with a hearing need may agree another way with the organiser.", correct: true, feedback: "Yes. It is clear, fair and leaves room for need." }
+            - { id: vague, text: "Please be mindful of one another.", feedback: "Kind, but no one can tell whether it was kept." }
+            - { id: ban, text: "Only residents who have been here longest may speak in the room.", feedback: "That gives one group a privilege instead of protecting everyone." }
+
+recall:
+  - { id: is-g11.u3.l10.r1, q: "What does the report in Bukhari 6016 say about a neighbour and harm?", a: "Prophet Muhammad swore three times that a person does not truly believe if their neighbour is not safe from their harm." }
+  - { id: is-g11.u3.l10.r2, q: "Name the three things a believer should do in Bukhari 6018.", a: "Not harm a neighbour, be generous to a guest, and say what is good or stay silent." }
+paper:
+  title: Without a screen
+  text: |
+    Write three short clauses for a fictional building: one about noise, one about shared space and one about privacy. Under each, write the harm it prevents and how someone could check it. Then mark any part that comes from your own judgement and not from the two reports.

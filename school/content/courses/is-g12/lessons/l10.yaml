@@ -1,0 +1,145 @@
+id: is-g12.u3.l10
+unit: is-g12.u3
+number: 10
+slug: the-thirsty-dog
+title: The thirsty dog
+question: "What is owed to animals?"
+outcome:
+  id: is-g12.u3.o2
+  can: "retell the report of the thirsty dog, compare it with Qur'an 6:38 and choose a kind act that is safe"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: creature, term: creature, plain: "a living being, such as an animal or a bird" }
+  - { id: compare, term: compare, plain: "to set two things side by side and say what each adds" }
+sources: ["h:bukhari-2363", "q:6:38"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Lina, 17, walks home on a very hot day. A thin dog she does not know lies by a wall, panting. Her friend says, "It is only a stray. It is not your problem." Lina wants to do something, but the dog growls when she steps closer.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think Lina should weigh before she acts?
+        options:
+          - id: both
+            text: The dog's need, and her own safety while meeting it.
+            correct: true
+            feedback: "Both matter. Care for an animal does not require you to put yourself in danger."
+          - id: owner
+            text: Whether the dog has an owner, since only owned animals count.
+            feedback: "Ownership may affect whom to tell, but the dog is thirsty either way."
+          - id: touch
+            text: Whether she is brave enough to stroke it and calm it down.
+            feedback: "A growl is a warning. Kindness does not need touching."
+        unsure: "What does the dog need, and what could go wrong?"
+        hint: "Ask who could be helped and who could be hurt."
+
+  - id: read
+    title: Read the two sources
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-2363"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 2363), narrated by Abu Hurayrah, says that a thirsty man drank from a well, saw a dog as thirsty as he had been, climbed down again and watered it, and was forgiven for it. Asked whether there is reward in caring for animals, Prophet Muhammad said there is a reward for every living creature.
+        applies: |
+          The report does not tell anyone to climb down a well or to approach a strange dog. Applying it to Lina's street is this lesson's step.
+      - type: source
+        ref: "q:6:38"
+        teach_heading: What the verse says
+        teach: |
+          This verse says that every animal on the earth, and every creature that flies on two wings, are peoples like you, and that they will then be gathered to their Lord. It also says that nothing has been neglected in the Book of decrees.
+        applies: |
+          The verse does not give instructions about feeding or housing. The words "of Our decrees" are the translator's own explanation of which Book is meant, and commentators explain it in more than one way. The verse gives a reason to take animals seriously.
+      - type: gloss
+        term: creature
+      - type: gloss
+        term: compare
+      - type: example
+        title: A comparison
+        setup: "Set the report and the verse side by side."
+        moves:
+          - { label: The report adds, text: "An act of care, and reward for care of any living creature." }
+          - { label: The verse adds, text: "Animals are peoples like you, and they will be gathered to their Lord." }
+          - { label: Neither says, text: "What food to give, or that a helper may ignore danger." }
+      - type: safety
+        title: Stay safe around animals
+        text: |
+          Do not touch or corner an animal you do not know, even a small one. Never climb into water, a well or a road to reach it. Tell a responsible adult or a local animal rescue service. If you are bitten or scratched, tell an adult and get medical help at once.
+
+  - id: try
+    title: Choose the act
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-acts
+        evidence: guided
+        prompt: "Which of Lina's ideas are kind and safe here, and which carry a risk she should not take?"
+        categories:
+          - { id: safe, label: Kind and safe }
+          - { id: risk, label: Risky }
+        items:
+          - { id: bowl, text: "Ask a responsible adult to put water out without going near the dog.", category: safe, feedback: "The dog can drink when it chooses, and nobody approaches it." }
+          - { id: call, text: "Tell an animal rescue service where the dog is.", category: safe, feedback: "People with training can handle it." }
+          - { id: lift, text: "Carry the dog home in her arms.", category: risk, feedback: "A frightened dog may bite, and it may have an owner." }
+          - { id: hand, text: "Hold out food from her hand while it growls.", category: risk, feedback: "The growl is a warning to stay back." }
+        hint: "Ask how close each act brings her to the dog."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Some might say, "Animals are peoples like us, so an animal's need must always come before a person's." The verse does not say that. It says they are peoples like you; it does not rank every need. The opposite slip is to say animals do not matter at all. The report speaks of reward for care of a living creature. When needs pull against each other, say what the sources give and ask someone who knows the facts.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Adam, 18, finds that a bird is caught in loose netting high on a shared roof edge. Which plan is both kind and responsible?"
+        options:
+          - id: report
+            text: "Keep away from the edge, tell the building caretaker or a rescue service, and check back."
+            correct: true
+            feedback: "Yes. It acts for the bird and leaves the dangerous part to someone equipped for it."
+          - id: climb
+            text: "Climb out to it at once, because reward for helping creatures outweighs any danger to him."
+            feedback: "The report does not ask anyone to risk a fall. A second victim helps nobody."
+          - id: leave
+            text: "Leave it, because the sources speak only of dogs and of thirst, not of netting."
+            feedback: "The reply in the report speaks of every living creature, and the verse speaks of creatures that fly."
+        reason:
+          prompt: Why is that a good plan?
+          options:
+            - { id: care, text: "It takes the bird's need seriously without creating a new harm.", correct: true, feedback: "Yes. Care includes how the help is given." }
+            - { id: clear, text: "It lets him say he did something, whatever happens to the bird.", feedback: "He checks back because the bird matters, not to clear himself." }
+            - { id: rule, text: "A report has set out the exact steps for animals caught in nets.", feedback: "No source here sets out those steps. The plan is our own." }
+        unsure: "Which part of this can Adam do, and which needs someone else?"
+        hint: "Weigh the bird's need and Adam's safety together."
+        retry:
+          prompt: "Another one. A neighbour's cat looks ill on the stairs. What is a good first act?"
+          options:
+            - { id: tell, text: "Tell the neighbour what you saw, without handling the cat.", correct: true, feedback: "Yes. The person who cares for it can act, and nobody is scratched." }
+            - { id: medicine, text: "Give it some medicine from a cupboard to help it feel better.", feedback: "Medicines for people can harm animals. Leave that to someone qualified." }
+            - { id: wait, text: "Say nothing, since the cat is not yours to think about.", feedback: "A short message costs little and may matter." }
+
+recall:
+  - { id: is-g12.u3.l10.r1, q: "In the report in Sahih al-Bukhari (number 2363), what did Prophet Muhammad say when asked about reward in caring for animals?", a: "That there is a reward for every living creature." }
+  - { id: is-g12.u3.l10.r2, q: "What does Qur'an 6:38 call the animals and birds?", a: "Peoples like you, who will be gathered to their Lord." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent an animal in need. Write three columns: what the report gives, what the verse gives, and what you still need to know. Then write one act that is kind and safe, and one you would leave to someone else.

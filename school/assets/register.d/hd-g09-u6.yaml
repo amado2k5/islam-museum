@@ -1,0 +1,39 @@
+# Hadith 9, unit 6 pictures. Same fields as assets/register.yaml.
+assets:
+  - id: hd-g09-u6-card
+    kind: diagram
+    file: hd-g09-u6-card.svg
+    status: original
+    title: A reference card with six fields
+    concept: "The details that let a second reader find the same report: collection, number, narrator, edition or website, date, and what was and was not checked."
+    alt_before: "A card with six fields stacked from top to bottom: 1 Collection, 2 Number, 3 Narrator, 4 Edition or website, 5 Date looked, and, highlighted, 6 Checked and not checked. Below: a teaching diagram, our own tool."
+    text_equivalent:
+      - "Field 1 is the collection and field 2 the number."
+      - "Field 3 is the narrator and field 4 the edition or website."
+      - "Field 5 is the date you looked."
+      - "Field 6, highlighted, is what you checked and what you did not."
+    caption: "A teaching diagram. The six fields are our own tool, not a rule of scholarship."
+    misconception: "That filling a card shows that a report is sound."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher to confirm the labels can be read at phone width."
+    used_in: [hd-g09.u6, hd-g09.u6.inv]
+  - id: hd-g09-u6-layers
+    kind: diagram
+    file: hd-g09-u6-layers.svg
+    status: original
+    title: Five layers of words
+    concept: "A report's Arabic text, a translation, a description, an explanation and a reader's own step are different layers with different authors of the words."
+    alt_before: "Five boxes stacked from top to bottom. 1 The report in Arabic, handed down through a chain. 2 A translation, the translator's words. 3 A description, a retelling in the writer's words. 4 An explanation, what the words mean, and whose it is. 5 My own step, what I choose to do, in a dashed box. Below: a teaching diagram, not a chain."
+    text_equivalent:
+      - "Layer 1: the report in Arabic, handed down through a chain."
+      - "Layer 2: a translation, which gives the translator's words."
+      - "Layer 3: a description, a retelling in the writer's words."
+      - "Layer 4: an explanation of what the words mean, with whose it is."
+      - "Layer 5: my own step, what I choose to do, drawn with a dashed edge."
+    caption: "A teaching diagram of layers of wording. It is not a chain of narrators."
+    misconception: "That the boxes are a chain of narrators, or that a lower layer is always less careful."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher to confirm the labels can be read at phone width."
+    used_in: [hd-g09.u6.l23]

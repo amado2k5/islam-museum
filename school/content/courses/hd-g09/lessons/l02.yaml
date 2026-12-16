@@ -1,0 +1,172 @@
+id: hd-g09.u1.l2
+unit: hd-g09.u1
+number: 2
+slug: one-report-two-chains
+title: One report, two chains
+question: What happens when one report has more than one chain?
+outcome:
+  id: hd-g09.u1.o2
+  can: compare two numbers of one report and say what each chain and text adds
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
+terms:
+  - { id: route, term: route, plain: "one chain by which a report reached the person who collected it" }
+  - { id: shared, term: shared narrator, plain: "a narrator who appears in both routes being compared" }
+sources: ["h:bukhari-1", "h:bukhari-54"]
+
+steps:
+  - id: open
+    title: The same saying, twice
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yusuf looks up a saying about intentions in Sahih al-Bukhari. He finds it at number 1. Later he finds it again at number 54, with a different line of names at the start. He wonders whether one of them is a mistake.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is a likely explanation for finding it twice?
+        options:
+          - id: routes
+            text: The collector recorded it as it reached him by more than one chain.
+            correct: true
+            feedback: "Yes. One report can arrive by different routes, and a collector may record each one."
+          - id: error
+            text: One entry must be a copying slip, since good books do not repeat a saying.
+            feedback: "A repeat alone is not a mistake. Look at whether the chains differ."
+          - id: two
+            text: They must be two unrelated reports that happen to sound alike.
+            feedback: "They share a saying and several names, so there is more than chance to compare."
+        unsure: "What would be different in the two entries if the collector heard it twice from different people?"
+        hint: "Compare the names at the start of each entry."
+
+  - id: read
+    title: Two numbers, side by side
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-1"
+        teach_heading: Number 1
+        teach: |
+          Sahih al-Bukhari, number 1, narrated by Umar ibn al-Khattab: actions are judged by intentions, and each person receives what they intended. Its example is migrating for something of this world, or to marry.
+        applies: |
+          Route: al-Bukhari, al-Humaydi, Sufyan, Yahya ibn Sa'id, Muhammad ibn Ibrahim, Alqamah ibn Waqqas, Umar.
+      - type: source
+        ref: "h:bukhari-54"
+        teach_heading: Number 54
+        teach: |
+          Sahih al-Bukhari, number 54, also from Umar: deeds are by intention. Whoever migrated for Allah and His Messenger, their migration was for that. Whoever migrated for something of this world, or to marry, their migration was for that.
+        applies: |
+          Route: al-Bukhari, Abdullah ibn Maslamah, Malik, Yahya ibn Sa'id, Muhammad ibn Ibrahim, Alqamah ibn Waqqas, Umar.
+      - type: gloss
+        term: route
+      - type: gloss
+        term: shared
+      - type: example
+        title: "A worked example: what differs, what is shared"
+        setup: "Lay the two routes side by side, from al-Bukhari's end upward."
+        moves:
+          - { label: Differs, text: "Number 1 goes through al-Humaydi and Sufyan. Number 54 goes through Abdullah ibn Maslamah and Malik." }
+          - { label: Shared, text: "From Yahya ibn Sa'id upward to Umar, the two routes are the same." }
+          - { label: Text, text: "Both give the point about intentions. Number 54 adds the case of migrating for Allah and His Messenger." }
+          - { label: Limit, text: "\"Actions\" and \"deeds\" are our English words. Do not build a point on that difference." }
+
+  - id: try
+    title: Sort the findings
+    minutes: 4
+    blocks:
+      - type: sort
+        id: findings
+        evidence: guided
+        prompt: Where does each name or line belong, going by the two descriptions above?
+        categories:
+          - { id: one, label: Number 1 only }
+          - { id: both, label: Both numbers }
+          - { id: fifty, label: Number 54 only }
+        items:
+          - { id: i1, text: "Sufyan", category: one, feedback: "Sufyan is in the route of number 1." }
+          - { id: i2, text: "Yahya ibn Sa'id", category: both, feedback: "Both routes pass through him." }
+          - { id: i3, text: "Malik", category: fifty, feedback: "Malik is in the route of number 54." }
+          - { id: i4, text: "Migrating for Allah and His Messenger", category: fifty, feedback: "The description of number 54 includes this case." }
+          - { id: i5, text: "Migrating for something of this world, or to marry", category: both, feedback: "Both descriptions include this case." }
+        after: "Each entry adds names of its own, and number 54 adds a case in the text."
+        hint: "Read down both route lines together and tick each name you meet twice."
+
+  - id: repair
+    title: Two numbers are not two whole paths
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is tempting to say: "Two numbers, so two completely separate sources." Look again. Our own observation from the two routes: they split below Yahya ibn Sa'id and join at him. Above him there is one line in these two entries.
+
+          So count carefully. Say how many routes you compared, and where they meet. Weighing what that means is work for scholars.
+      - type: choice
+        id: meet
+        evidence: guided
+        prompt: Which statement matches these two entries?
+        options:
+          - id: join
+            text: The routes differ lower down and share a line from Yahya upward.
+            correct: true
+            feedback: "Yes. This says both where they differ and where they meet."
+          - id: apart
+            text: The two routes stay quite separate all the way back to Prophet Muhammad.
+            feedback: "Both pass through the same names from Yahya ibn Sa'id upward."
+          - id: same
+            text: The routes are identical, so the second number adds nothing.
+            feedback: "The lower names differ, and the text adds a case."
+        unsure: "Put a finger on each route and move up until the names match."
+        hint: "Find the first name that appears in both routes."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented archive has one story about a lost key in two copies. Copy A: Nadia, from Karim, from Salma, from the caretaker. Copy B: Idris, from Rana, from Salma, from the caretaker.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What can you say about these two copies?
+        options:
+          - id: meet
+            text: Their lower links differ, and they meet at Salma.
+            correct: true
+            feedback: "Yes. It names what differs and the point where the paths join."
+          - id: four
+            text: They are two fully separate accounts, from start to end.
+            feedback: "Both go through Salma and the caretaker."
+          - id: one
+            text: They are one and the same chain, copied out twice.
+            feedback: "Nadia and Karim do not appear in Copy B."
+        reason:
+          prompt: What shows where the two paths join?
+          options:
+            - { id: salma, text: "Salma is the first name found in both.", correct: true, feedback: "Right. From there upward the names match." }
+            - { id: length, text: "Both copies have four names.", feedback: "Equal length says nothing about which people are shared." }
+            - { id: key, text: "Both copies mention the same lost key story.", feedback: "A shared topic is about the text, not about the chain." }
+        unsure: "Write the two chains one under the other."
+        hint: "Compare name by name, starting from the newest end."
+        retry:
+          prompt: "Two copies of another story: Tariq, from Mona, from Zaid. And Huda, from Mona, from Zaid. What can you say?"
+          options:
+            - { id: meet, text: "They differ at the last link and meet at Mona.", correct: true, feedback: "Yes. Tariq and Huda both had it from Mona." }
+            - { id: four, text: "They are two wholly separate accounts from start to end.", feedback: "Mona and Zaid are in both." }
+            - { id: one, text: "They are exactly one chain written twice.", feedback: "Tariq and Huda are different people." }
+
+recall:
+  - { id: hd-g09.u1.l2.r1, q: "In the routes of Sahih al-Bukhari 1 and 54, where do they meet?", a: "At Yahya ibn Sa'id. From him up to Umar the names are the same." }
+  - { id: hd-g09.u1.l2.r2, q: "What does the text of number 54 include that our description of number 1 does not?", a: "The case of migrating for Allah and His Messenger." }
+
+explore:
+  - title: Where do yours meet?
+    text: "Invent two chains for one made-up announcement that share exactly one narrator. Draw them and circle where they meet."
+    answer: "A good answer has two different lower ends and one clearly circled shared name."
+
+paper:
+  title: Without a screen
+  text: |
+    Write the two routes in two columns, one name per line, with al-Bukhari at the bottom. Draw a line between names that match. Under the columns, write one sentence on where the routes meet and one on what number 54 adds. The answers are on the answer page for this lesson.

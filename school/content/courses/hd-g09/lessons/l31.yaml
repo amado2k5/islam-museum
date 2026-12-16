@@ -1,0 +1,133 @@
+id: hd-g09.u8.l31
+unit: hd-g09.u8
+number: 31
+slug: the-verification-note
+title: The verification note
+question: How do you write a verification note?
+outcome:
+  id: hd-g09.u8.o31
+  can: write a note that says what was checked, what was found and what was not checked
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
+terms:
+  - { id: note, term: verification note, plain: "a short written account of a check and its limits" }
+  - { id: limit, term: limit, plain: "something your check did not cover" }
+sources: ["h:bukhari-54", "h:bukhari-1"]
+
+steps:
+  - id: open
+    title: A number and a sentence
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented post says: "Sahih al-Bukhari 1 speaks of migrating for Allah and His Messenger." A pupil called Noor reads the school's description of number 1 and does not see that part there.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the fairest first thing for Noor to write down?
+        options:
+          - { id: seen, text: "That the description of number 1 does not mention that part.", correct: true, feedback: "Yes. It states what she saw, and leaves the full text to be checked." }
+          - { id: wrong, text: "That the post is false, because that part is not in number 1.", feedback: "She read a description. A short description may leave things out." }
+          - { id: fine, text: "That the post is right, since it sounds like a known report.", feedback: "Sounding familiar does not show what a numbered report says." }
+        unsure: "What did Noor actually read?"
+        hint: "Ask whether she read the report itself or an account of it."
+
+  - id: read
+    title: Two numbers, one note
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-1"
+        teach: |
+          A report in Sahih al-Bukhari (number 1), narrated by Umar ibn al-Khattab, says that actions are judged by their intentions. Its example here: whoever migrated for something of this world, or to marry, their migration was for that.
+      - type: source
+        ref: "h:bukhari-54"
+        teach: |
+          Number 54, also narrated by Umar, says deeds are by intention. It includes migrating for Allah and His Messenger, and also migrating for something of this world or to marry.
+        applies: |
+          So Noor can write that the part appears in the description of number 54. These are descriptions, so she should open an edition before saying what number 1 lacks.
+      - type: gloss
+        term: note
+      - type: gloss
+        term: limit
+      - type: example
+        title: A worked example
+        setup: "Noor's note, in our own wording."
+        moves:
+          - { label: Claim, text: "A post says number 1 speaks of migrating for Allah and His Messenger." }
+          - { label: Checked, text: "The school's descriptions of numbers 1 and 54, read on 16 December 2026. No printed edition." }
+          - { label: Found, text: "The part appears in the description of 54, not in that of 1." }
+          - { label: Not checked, text: "The full text of number 1 in a named edition." }
+
+  - id: try
+    title: Put each line in its place
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-note
+        evidence: guided
+        prompt: These lines come from an invented note about the same post. Where does each belong?
+        categories:
+          - { id: checked, label: "What I checked" }
+          - { id: found, label: "What I found" }
+          - { id: not, label: "What I did not check" }
+        items:
+          - { id: read, text: "I read the descriptions of numbers 1 and 54 on the Sources page.", category: checked, feedback: "This says what was opened." }
+          - { id: fifty, text: "The description of 54 includes migrating for Allah and His Messenger.", category: found, feedback: "This is a result of the reading." }
+          - { id: print, text: "I have not looked at a printed edition.", category: not, feedback: "This marks a limit of the check." }
+          - { id: grade, text: "I did not look for any scholar's grading.", category: not, feedback: "This is another limit, stated openly." }
+        after: "A reader can now see how far the note reaches."
+        hint: "Ask whether the line tells what was opened, what came out, or what is missing."
+
+  - id: repair
+    title: A note is not a verdict
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A likely mistake is to end with a confident verdict to make the note look finished. Stating a limit is part of the work, and it does not make your note weaker. It tells the next reader where to begin. No pupil grades a report: a grading belongs to a named scholar or collection.
+      - type: choice
+        id: ending
+        evidence: guided
+        prompt: Which last line suits Noor's note?
+        options:
+          - { id: next-c, text: "\"Next step: open number 1 in a named edition, or ask a teacher.\"", correct: true, feedback: "Yes. It says how the open question could be settled." }
+          - { id: verdict, text: "\"Result: number 1 lacks this part, so the post has the wrong report.\"", feedback: "A short description cannot show what the full text lacks." }
+          - { id: grade, text: "\"In my view the report is sound, as its meaning seems good to me.\"", feedback: "Liking a meaning is not a grading, and grading is the work of scholars." }
+        unsure: "What would still need doing before anyone could say more?"
+        hint: "Ask what a reader can do with the line."
+
+  - id: transfer
+    title: A new case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented post says a museum of toys opens on Sundays. You looked at one undated leaflet. It lists Saturday hours and says nothing about Sunday.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which note is accurate?
+        options:
+          - { id: careful, text: "\"An undated leaflet lists Saturday only; I asked no one.\"", correct: true, feedback: "Yes. It names what was checked, what it showed and what is left." }
+          - { id: closed, text: "\"I checked, and the museum is certainly closed on Sundays.\"", feedback: "A leaflet that says nothing about Sunday does not show that it is closed." }
+          - { id: open, text: "\"The post is probably right, as many museums open on Sundays.\"", feedback: "What other places do is not a check of this one." }
+        unsure: "What does the leaflet say, and what does it leave unsaid?"
+        hint: "Ask which sentence you could support by showing the leaflet."
+        retry:
+          prompt: "Another one. A post says a club meets at noon. You saw one old timetable that says one o'clock. Which note fits?"
+          options:
+            - { id: old, text: "\"An old timetable says one o'clock; I have not seen a current one.\"", correct: true, feedback: "Yes. It gives the finding and its age, and the gap." }
+            - { id: liar, text: "\"The post is false, and whoever wrote it wanted people to be late.\"", feedback: "An old timetable may be out of date, and nothing shows what the writer wanted." }
+            - { id: noon, text: "\"The time is noon, since the post is newer than the timetable I saw.\"", feedback: "Being newer does not show that the post is right." }
+
+recall:
+  - { id: hd-g09.u8.l31.r1, q: "What three things does a verification note state about a check?", a: "What was checked, what was found and what was not checked." }
+  - { id: hd-g09.u8.l31.r2, q: "You do not find a sentence in a description of a report. What should you do before saying the report lacks it?", a: "Open the report in a named edition, and until then say only that the description does not mention it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a note with four headings: Claim, Checked, Found, Not checked. Use the invented post from the start of the lesson and the two descriptions on the page. Keep it under 80 words.
