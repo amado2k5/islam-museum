@@ -44,8 +44,9 @@ test("wrangler.production.toml names exactly these resources, closed to search e
   const uat = configOf(config, "uat");
   assert.deepEqual([production.worker, production.host, production.customDomain, production.bucket, production.binding], ["islam-museum-school", "school.islam.museum", true, "islam-museum-search", "SCHOOL_BUCKET"]);
   assert.deepEqual([uat.worker, uat.host, uat.customDomain, uat.bucket, uat.binding], ["islam-museum-school-uat", "uat-school.islam.museum", true, "islam-museum-uat", "SCHOOL_BUCKET"]);
-  // Both start closed: production opens only when the founder releases an approved edition and changes this line.
-  assert.deepEqual([production.robots, uat.robots], ["noindex", "noindex"]);
+  // Production was opened to search engines by the founder on 16 December 2026 (school/docs/decisions.md D25), after
+  // the first released edition was live. UAT stays closed whatever it serves.
+  assert.deepEqual([production.robots, uat.robots], ["allow", "noindex"]);
   assert.deepEqual([production.indexNowKey, uat.indexNowKey], ["", ""]);
   assert.deepEqual([production.observability, uat.observability], ["false", "false"]);
   // The file says plainly which of its names do not exist yet, and whose the buckets are.
@@ -111,7 +112,7 @@ test("the command prints the environment's values for the workflow, or names eve
   assert.equal(uat.stdout, "bucket=islam-museum-uat\nwrangler_env=uat\nworker=islam-museum-school-uat\nhost=uat-school.islam.museum\nsite_url=https://uat-school.islam.museum\nrobots=noindex\n");
   const production = run("production", "--bucket", "islam-museum-search", "--wrangler-env", "");
   assert.equal(production.status, 0, production.stderr);
-  assert.equal(production.stdout, "bucket=islam-museum-search\nwrangler_env=\nworker=islam-museum-school\nhost=school.islam.museum\nsite_url=https://school.islam.museum\nrobots=noindex\n");
+  assert.equal(production.stdout, "bucket=islam-museum-search\nwrangler_env=\nworker=islam-museum-school\nhost=school.islam.museum\nsite_url=https://school.islam.museum\nrobots=allow\n");
   const crossed = run("uat", "--bucket", "islam-museum-search", "--wrangler-env", "");
   assert.equal(crossed.status, 1);
   assert.equal(crossed.stdout, "");
