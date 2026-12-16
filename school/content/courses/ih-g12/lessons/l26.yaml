@@ -1,0 +1,133 @@
+id: ih-g12.u7.l26
+unit: ih-g12.u7
+number: 26
+slug: who-says-it-is-heritage
+title: Who says it is heritage?
+question: Who says a practice is heritage?
+outcome:
+  id: ih-g12.u7.o2
+  can: apply UNESCO's community rule, keeping apart who recognises a practice and who puts it forward
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: intangible, term: intangible heritage, plain: "heritage that is practised, such as skills and customs, rather than a building or object" }
+  - { id: recognise, term: recognise, plain: "to accept something as part of your own heritage" }
+  - { id: inscribe, term: inscribe, plain: "to enter something on an official list" }
+sources: ["w:ih12-unesco-living", "w:ih12-unesco-calligraphy"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a made-up town, Samir watches his neighbours repair fishing nets by an old method. He thinks it is wonderful. He writes: "This is heritage. I have decided."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Under UNESCO's account of practised heritage, can Samir settle this alone?
+        options:
+          - { id: community, text: "No. The communities who practise it need to recognise it as heritage.", correct: true, feedback: "Yes. His admiration matters to him, but the rule looks to those who practise it." }
+          - { id: expert, text: "No. Only a museum or a university has the standing to decide that.", feedback: "An institution may study a practice. UNESCO's rule points to the communities who practise it." }
+          - { id: yes, text: "Yes. Anyone who values a practice may declare it heritage for others.", feedback: "You may say you value it. That does not make it others' heritage." }
+        unsure: "Whose practice is it?"
+        hint: "Ask who does the thing, and who is only watching."
+
+  - id: read
+    title: Read the rule and a case
+    minutes: 6
+    blocks:
+      - type: more
+        title: The community rule
+        source: w:ih12-unesco-living
+        text: According to UNESCO, heritage that is practised counts as heritage only when the communities who practise it recognise it.
+      - type: more
+        title: A case from 2021
+        source: w:ih12-unesco-calligraphy
+        text: According to UNESCO, Arabic calligraphy was inscribed on its list of intangible heritage in 2021. Sixteen states put it forward.
+      - type: gloss
+        term: intangible
+      - type: gloss
+        term: recognise
+      - type: gloss
+        term: inscribe
+      - type: text
+        text: |
+          Keep three roles apart. Communities practise and recognise. In the 2021 case, states put the practice forward. UNESCO entered it on a list. One body doing its part does not replace another.
+
+          The facts given here do not say how each community was asked, or what every calligrapher thought. So do not write that all calligraphers agreed. A list also does not rank practices. That something is missing from it does not show that it has no value to the people who keep it.
+      - type: example
+        title: A worked example
+        setup: "A learner drafts: \"UNESCO made Arabic calligraphy heritage in 2021.\""
+        moves:
+          - { label: Problem, text: "It sounds as if the practice became heritage only when listed, and by UNESCO alone." }
+          - { label: Check, text: "The rule looks to the communities who practise it. The listing is a later step." }
+          - { label: Better, text: "UNESCO inscribed Arabic calligraphy in 2021, after sixteen states put it forward." }
+
+  - id: try
+    title: Match the role
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort-roles
+        evidence: guided
+        prompt: "Sort each action by who does it in this lesson's account."
+        categories:
+          - { id: comm, label: Communities }
+          - { id: states, label: States }
+          - { id: unesco, label: UNESCO }
+        items:
+          - { id: rec, text: Recognise the practice as part of their heritage, category: comm, feedback: "This is the heart of the rule." }
+          - { id: put, text: Put Arabic calligraphy forward for the 2021 entry, category: states, feedback: "Sixteen states did this." }
+          - { id: list, text: Keep the list on which it was inscribed, category: unesco, feedback: "The list is UNESCO's." }
+          - { id: prac, text: Carry out the skill in daily life, category: comm, feedback: "Those who practise are the communities the rule speaks of." }
+        hint: "Ask: who does, who proposes, and who records?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "It is on a famous list, so everyone must see it as their heritage." The rule does not say that. It ties heritage to the communities who practise and recognise it. A neighbour may admire the practice without claiming it, and a community may keep a practice that no list mentions.
+      - type: text
+        text: |
+          The rule also guides your own wording. Say who recognises, who proposed and who recorded, each only as far as you know. If you know that states put a practice forward, do not turn this into a claim that every person in those states practises it. If you know that a list includes it, do not call it the finest or the oldest. Those would be new claims, and each would need its own source.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In a made-up region, a ministry wants to list a dance as heritage. The villagers who dance it say it is a game, not their heritage. What follows from UNESCO's rule?"
+        options:
+          - { id: not, text: "It does not yet count: those who practise it have not recognised it as heritage.", correct: true, feedback: "Yes. A ministry's wish does not replace the recognition of the dancers." }
+          - { id: ministry, text: "It counts, because a ministry is entitled to speak for everyone who lives in its region.", feedback: "The rule names the communities who practise, not whoever governs the area." }
+          - { id: old, text: "It counts if the dance is very old, whatever the dancers may now say of it.", feedback: "The rule as given says nothing about age replacing recognition." }
+        reason:
+          prompt: Which part of the rule decides this?
+          options:
+            - { id: by, text: "Recognition has to come from the communities who practise it.", correct: true, feedback: "Yes. That is the condition." }
+            - { id: list, text: "A practice has to be on a list before anyone can call it theirs.", feedback: "People can hold a practice as theirs with no list at all." }
+            - { id: fame, text: "A practice has to be admired widely before it can count.", feedback: "The rule does not ask for wide admiration." }
+        unsure: "Who dances, and what do they say?"
+        hint: "Look for the people the rule names."
+        retry:
+          prompt: "Another one. A made-up group of bakers says a way of making festival bread is their heritage. No list mentions it. What may you say?"
+          options:
+            - { id: theirs, text: "Its practitioners recognise it as heritage; being unlisted does not undo that.", correct: true, feedback: "Yes. Recognition by those who practise it is what the rule asks for." }
+            - { id: none, text: "It cannot be heritage until UNESCO or a state has formally written it down on some list.", feedback: "The rule looks to the community, not to a list." }
+            - { id: world, text: "All people in the region must now treat it as their own heritage too.", feedback: "The bakers can speak of their practice, not decide for everyone." }
+
+recall:
+  - { id: ih-g12.u7.l26.r1, q: "According to UNESCO, when does practised heritage count as heritage?", a: "Only when the communities who practise it recognise it." }
+  - { id: ih-g12.u7.l26.r2, q: "Who put Arabic calligraphy forward for the 2021 entry?", a: "Sixteen states." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a practice kept by a made-up group. Draw three boxes: Practise and recognise, Put forward, Record on a list. Write who might fill each box. Then write one sentence about the practice that claims nothing for people who have not said it.

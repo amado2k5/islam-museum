@@ -1,0 +1,70 @@
+id: ih-g12.exhibition
+title: A sourced digital exhibition
+minutes: 90
+intro: |
+  This is the last piece of the course. You plan and build a small exhibition of five to eight items, on screen or on paper, on one question about the recent past. Each item has a catalogue record and a label, every figure has its source and year, and you say what is missing. You write an essay of about 700 to 1,000 words, give a two-minute talk and revise once.
+
+  Take several sittings; 90 minutes is a minimum. Use the sources in this course or ones you have opened and can name. Use no photograph of a real person. Nobody collects your work. It is worth asking a teacher or another adult you trust to look at it.
+steps:
+  - title: Choose a question.
+    text: "Pick one theme card, one source card and one case card, and write the question your exhibition answers. About 10 minutes."
+  - title: Gather five to eight items.
+    text: "An item may be a figure, a chart, a timeline, a document or a building you can describe from a source. Note who published each, the year and where you read it. About 25 minutes."
+  - title: Write records and labels.
+    text: "Each record says what it is, who made or published it, its date and where read. Each label says what the item shows and, in one sentence, what it cannot show. About 25 minutes."
+  - title: Say what is missing and add a second view.
+    text: "Name whose experience your items do not show, and add one point a careful visitor might argue. About 10 minutes."
+  - title: Write and speak.
+    text: "Write your essay and give a two-minute talk to a trusted adult, or aloud alone. About 15 minutes."
+  - title: Revise.
+    text: "Check against the list, change what needs changing and write why. Say if an AI assistant helped, how, and what you checked. About 5 minutes."
+cards:
+  sources:
+    - { id: src-agreement, label: "The 1961 agreement", ref: "w:ih12-bpb-recruitment", prompt: "What did the two states agree, and for how long was the work meant to be?" }
+    - { id: src-migrants, label: "Muslim migrants", ref: "w:ih12-pew-migrants", prompt: "Which year and which group does the figure describe?" }
+    - { id: src-hajj, label: "Pilgrims by year", ref: "w:ih12-saudipedia-hajj", prompt: "Which years stand out, and what does the table not explain?" }
+    - { id: src-domid, label: "A community archive", ref: "w:ih12-domid", prompt: "Why was it started, in its own account?" }
+    - { id: src-calligraphy, label: "Arabic calligraphy", ref: "w:ih12-unesco-calligraphy", prompt: "What does inscription on the list record?" }
+    - { id: src-museum, label: "A museum's account", ref: "w:ih12-mia", prompt: "What does the museum say about itself, and what would you check elsewhere?" }
+  places:
+    - { id: place-museum, label: "A museum gallery", prompt: "Which five items would a small gallery on your question show?", caution: "Do not copy a museum's photographs or text." }
+    - { id: place-station, label: "A railway station", prompt: "Imagine a display on arrivals. What would a visitor need to know?", caution: "Do not invent anyone's memories." }
+    - { id: place-library, label: "A library shelf", prompt: "What would a reader need to check your figures?", caution: "Name the pages you actually opened." }
+  cases:
+    - { id: case-totals, label: "Two big numbers", prompt: "Two visitors argue whether a region with a large total is a region with a large share." }
+    - { id: case-temporary, label: "Meant to be short", prompt: "A label says workers came for a short stay. A visitor asks what happened next." }
+    - { id: case-missing, label: "Whose story?", prompt: "A visitor says your exhibition shows documents and no voices." }
+    - { id: case-self, label: "Its own account", prompt: "A visitor asks whether an institution's own page can be trusted about itself." }
+example:
+  theme: "How did work move people between Turkey and West Germany?"
+  source: "Bundeszentrale für politische Bildung, \"Das deutsch-türkische Anwerbeabkommen von 1961\", web page, read 16 December 2026."
+  place: "A railway station. Note: a display there can show a date and a figure; it cannot show what anyone felt."
+  case: "Meant to be short. Seen: the agreement set time-limited recruitment. Seen: many stayed. Not known from these items: why each person chose."
+  link: "The agreement and the later figures answer different questions and belong on two labels."
+models:
+  - level: clear
+    label: "Excerpt. Record: agreement between West Germany and Turkey, 30 October 1961, read on the bpb page, 16 December 2026. Label: it set up time-limited recruitment of workers. It does not show what any worker hoped or did."
+    comment: "Clear. The record can be checked and the label says what it cannot show. To make it strong, add a second source and a voice that is missing."
+  - level: strong
+    label: "Excerpt. Label: about 870,000 workers came from Turkey before recruitment stopped in 1973, and about half a million people went back in the same period (bpb). Visitors may think 'temporary' was simply wrong for everyone. It was not: many returned. The counts do not tell us why. A community archive, DOMiD, was later begun by immigrants to keep such history."
+    comment: "Strong. It gives figures with a source, answers a likely mistake with both numbers, marks what counts cannot show and brings in a second source."
+rubric:
+  - criterion: Records
+    look: "An item has no publisher, date or place read."
+    clear: "Each item has a record I can follow."
+    strong: "I also say which sources are an institution's own account."
+  - criterion: Figures and claims
+    look: "A figure has no year, or a label says more than the source."
+    clear: "Each figure has its source and year."
+    strong: "I compare totals and shares correctly and say what they cannot show."
+  - criterion: Voices and limits
+    look: "I present one view as the whole story."
+    clear: "I say what is missing."
+    strong: "I add the strongest other view and answer it with evidence."
+  - criterion: Essay, talk and revision
+    look: "My essay is a list and I changed nothing."
+    clear: "My essay answers the question and I revised something."
+    strong: "My essay argues from the items, my talk fits the time, and I explain each change and any AI help."
+paper: "Fold sheets into cards, one per item: record on the back, label on the front. Lay them in order, write the essay beside them and mark changes in a second colour."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

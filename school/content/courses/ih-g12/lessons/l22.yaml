@@ -1,0 +1,148 @@
+id: ih-g12.u6.l22
+unit: ih-g12.u6
+number: 22
+slug: air-land-and-sea
+title: Air, land and sea
+question: How do most pilgrims arrive now?
+outcome:
+  id: ih-g12.u6.o2
+  can: read shares of arrivals and say which group each share is a share of
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: share, term: share, plain: "a part of a whole, often given as a percentage" }
+  - { id: base, term: base, plain: "the whole that a share is a part of" }
+  - { id: abroad, term: from abroad, plain: "here, coming from outside Saudi Arabia" }
+sources: ["w:ih12-gastat-hajj-2025"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Rania's slide says: "95.3% of all pilgrims in 2025 came by air." Her partner Adam reads the source and frowns. "Check what the 95.3% is a percentage *of*," he says.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before using a percentage, what do you most need to know?
+        options:
+          - id: base
+            text: Which whole group it is a part of.
+            correct: true
+            feedback: "Yes. The same percentage of a different group means a different number of people."
+          - id: big
+            text: Whether it is above or below one half.
+            feedback: "That tells you its size, not what it is part of."
+          - id: point
+            text: How many decimal places the source printed.
+            feedback: "Decimals show precision of writing, not which people are counted."
+        unsure: "Think of \"half of the class\" and \"half of the school\". What differs?"
+        hint: "Ask: a part of what?"
+
+  - id: read
+    title: Read 2025
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          According to the General Authority for Statistics of Saudi Arabia, a government body, there were 1,673,230 pilgrims in 2025. Of these, 1,506,576 came from abroad. Of those from abroad, 1,435,017 came by air, which is 95.3%. The rest of them came by land, 4.4%, or by sea, 0.3%.
+      - type: gloss
+        term: abroad
+      - type: gloss
+        term: share
+      - type: gloss
+        term: base
+      - type: figure
+        asset: ih-g12-u6-arrivals
+      - type: text
+        text: |
+          So the base of 95.3% is the 1,506,576 from abroad, not all 1,673,230. The three ways of arriving add up to the whole of that group. This is one year only. It tells you how people arrived in 2025. It does not tell you how they arrived in 1970, so it cannot by itself show what changed.
+
+          The publisher matters too. This is a government authority reporting on an event held in its own country. It is the body that gathers the statistics, and a careful reader still names it beside the figure.
+      - type: example
+        title: A worked example
+        setup: "Fix the slide: \"95.3% of all pilgrims came by air.\""
+        moves:
+          - { label: Base, text: "Pilgrims from abroad: 1,506,576." }
+          - { label: By air, text: "1,435,017, or 95.3% of that base." }
+          - { label: Fixed sentence, text: "In 2025, 95.3% of pilgrims from abroad came by air (General Authority for Statistics)." }
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-gastat-hajj-2025"
+        text: "General Authority for Statistics, \"Hajj Statistics Publication 2025\", read on 16 December 2026. The address is in the course's source list."
+
+  - id: try
+    title: Find the base
+    minutes: 4
+    blocks:
+      - type: choice
+        id: find-base
+        evidence: guided
+        prompt: "About how many pilgrims in 2025 were not counted as from abroad? Work it out from the two totals."
+        options:
+          - id: diff
+            text: About 167,000.
+            correct: true
+            feedback: "Yes. 1,673,230 minus 1,506,576 is 166,654. This subtraction is the lesson's own working."
+          - id: air
+            text: About 238,000.
+            feedback: "That is the total minus those who came by air. Air arrivals are a part of those from abroad."
+          - id: land
+            text: About 72,000.
+            feedback: "That is those from abroad minus air arrivals: the land and sea group."
+        unsure: "Which two figures are both about where pilgrims came from, not how they travelled?"
+        hint: "Start with the largest total and ask which figure is a part of it."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is easy to say "air travel changed the Hajj" from these figures. The 2025 shares show that air is how most arrivals from abroad came *that year*. A claim about change needs at least two comparable times, counted in the same way for the same group of people. A fair opposing point is that 95.3% makes a past of little air travel likely. It may be so, but likely is not shown. Say what you would need to find.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up fair had 2,000 visitors, of whom 800 came from other towns. Of those 800, 75% came by bus. What is correct?"
+        options:
+          - id: six
+            text: 600 visitors from other towns came by bus.
+            correct: true
+            feedback: "Yes. 75% of 800 is 600."
+          - id: fifteen
+            text: 1,500 visitors to the fair came by bus.
+            feedback: "That takes 75% of all 2,000, but the share is of the 800."
+          - id: rest
+            text: 200 local visitors came to the fair by bus.
+            feedback: "The 200 are the other 25% of the 800, and nothing is said about locals' travel."
+        reason:
+          prompt: Why?
+          options:
+            - { id: of, text: "The percentage is a part of the group from other towns.", correct: true, feedback: "Yes. Find the base first." }
+            - { id: whole, text: "A percentage is normally taken from the largest number.", feedback: "It is taken from whichever group the source names." }
+            - { id: bus, text: "Buses carry only people who live outside a town.", feedback: "That is not in the figures and is not so in general." }
+        unsure: "Write the sentence with the words \"of the\" and finish it."
+        hint: "Underline the words that name the group being split."
+        retry:
+          prompt: "Another one. A made-up club has 100 members, 40 of them adults. 50% of the adults walk in. How many adults walk in?"
+          options:
+            - { id: twenty, text: "20 adults.", correct: true, feedback: "Yes. Half of 40." }
+            - { id: fifty, text: "50 adults.", feedback: "That is half of all members, not half of the adults." }
+            - { id: forty, text: "40 adults.", feedback: "That is the whole group of adults, not half." }
+
+recall:
+  - { id: ih-g12.u6.l22.r1, q: "In 2025, what share of pilgrims from abroad came by air, by land and by sea?", a: "95.3% by air, 4.4% by land and 0.3% by sea (General Authority for Statistics)." }
+  - { id: ih-g12.u6.l22.r2, q: "Why can one year's shares not show a change?", a: "Change needs at least two comparable times." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a large box for all pilgrims in 2025 and a smaller one inside it for those from abroad. Split the inner box into air, land and sea, and label each. Beside it, write the one sentence that fixes Rania's slide.

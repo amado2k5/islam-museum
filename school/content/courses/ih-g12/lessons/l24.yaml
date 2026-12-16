@@ -1,0 +1,147 @@
+id: ih-g12.u6.l24
+unit: ih-g12.u6
+number: 24
+slug: the-tented-terminal
+title: The tented terminal
+question: How does a building answer a crowd?
+outcome:
+  id: ih-g12.u6.o4
+  can: read a building as evidence, separating what is recorded from what is inferred
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: terminal, term: terminal, plain: "the part of an airport where travellers arrive and leave" }
+  - { id: infer, term: infer, plain: "to work something out from clues without being told it" }
+  - { id: award, term: award, plain: "a formal prize or honour" }
+sources: ["w:ih12-akdn-terminal", "w:ih12-saudipedia-hajj"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Ilyas is choosing an object for an exhibition on the Hajj. He picks a tented airport terminal. His first caption says, "This building solved the problem of crowds." His classmate Dina asks what the building has actually been recorded as doing.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A terminal is built for pilgrims. What does that alone show?
+        options:
+          - id: planned
+            text: Someone provided a place for pilgrims to pass through.
+            correct: true
+            feedback: "Yes. It shows a provision. How well it worked is another question."
+          - id: worked
+            text: Pilgrims passed through it without any delays.
+            feedback: "A building's existence does not report how travel in it went."
+          - id: all
+            text: Every pilgrim in later years arrived through it.
+            feedback: "Some came by land or sea, and nothing says all who flew used it."
+        unsure: "What would you need to see to judge how well a building did its job?"
+        hint: "Separate what was made from how it performed."
+
+  - id: read
+    title: Read the building
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          According to the Aga Khan Development Network, a tented pilgrim terminal at Jeddah airport was completed in 1981. It received an Aga Khan Award for Architecture in the 1981 to 1983 cycle. This is the network's own account, so name the network when you use it.
+      - type: gloss
+        term: terminal
+      - type: gloss
+        term: award
+      - type: gloss
+        term: infer
+      - type: text
+        text: |
+          Saudipedia, backed by the government of Saudi Arabia, gives 1,949,634 pilgrims for 1980. That is the year before the terminal was completed. It is tempting to say the terminal answered that crowd. We can *infer* that a building for pilgrims at an airport was meant for people arriving by air. The facts here do not give how many used it, how it was planned or why the jury chose it.
+
+          A building can still be good evidence. It is a physical result of a decision, with a date, which a later reader can set beside other records.
+      - type: example
+        title: A worked example
+        setup: "Split Ilyas's idea into layers."
+        moves:
+          - { label: Recorded, text: "A tented pilgrim terminal at Jeddah airport, completed in 1981, with an award." }
+          - { label: Inferred, text: "It was meant for pilgrims arriving by air." }
+          - { label: Not known here, text: "Its capacity, and whether it eased crowding." }
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-akdn-terminal"
+        text: "Aga Khan Development Network, \"Hajj Terminal\", read on 16 December 2026. The address is in the course's source list."
+      - type: more
+        title: The 1980 total
+        source: "w:ih12-saudipedia-hajj"
+        text: "Saudipedia, \"Timeline of the number of pilgrims from 1970 to 2025\", read on 16 December 2026."
+
+  - id: try
+    title: Sort the layers
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-terminal
+        evidence: guided
+        prompt: "Which layer does each sentence belong to?"
+        categories:
+          - { id: rec, label: Recorded }
+          - { id: inf, label: Reasonably inferred }
+          - { id: none, label: Not known from these facts }
+        items:
+          - { id: year, text: The terminal was completed in 1981., category: rec, feedback: "The date is in the account." }
+          - { id: prize, text: It received an award in the 1981 to 1983 cycle., category: rec, feedback: "This is in the account too." }
+          - { id: air, text: It was meant to serve pilgrims who came by air., category: inf, feedback: "A pilgrim terminal at an airport points to air travellers, though the facts do not say it outright." }
+          - { id: cap, text: It could hold every pilgrim of a season at once., category: none, feedback: "No capacity is given." }
+        hint: "Ask: was I told it, could I work it out, or neither?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          An award can seem to prove that a building did everything well. It shows that a jury chose to honour it, and the facts here do not say for what. The strongest case against your caution is that judges study a building closely. They may have, but their reasons are what you would need to read.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up record: \"A covered market hall beside the harbour was finished in 1970 and won a regional design prize.\" Which caption is fair?"
+        options:
+          - id: fair
+            text: Finished in 1970 beside the harbour, the hall won a design prize.
+            correct: true
+            feedback: "Yes. It gives what is recorded and claims no effect."
+          - id: trade
+            text: The hall, finished in 1970, brought a new wave of trade to the harbour.
+            feedback: "Trade is an effect that the record does not report."
+          - id: full
+            text: The hall's prize shows that traders found it easy to work in.
+            feedback: "A design prize is not a report from traders."
+        reason:
+          prompt: Why?
+          options:
+            - { id: rec, text: "The record gives a date, a place and a prize, and no results.", correct: true, feedback: "Yes. A caption should stay inside those." }
+            - { id: prizes, text: "A prize shows that a building worked well for the people who used it.", feedback: "A prize records a judgement by those who gave it. It does not report how users found the building." }
+            - { id: old, text: "Records of older buildings cannot be relied on.", feedback: "Age alone does not make a record unreliable." }
+        unsure: "Which words in each caption are not in the record?"
+        hint: "Underline each effect the caption claims."
+        retry:
+          prompt: "Another one. A made-up record says a footbridge was opened in 1990 to link a station and a stadium. What can you infer?"
+          options:
+            - { id: walk, text: "It was meant for people walking between the two.", correct: true, feedback: "Yes. A footbridge that links two places points to walkers." }
+            - { id: jam, text: "It ended all the queues on match days there.", feedback: "Nothing reports the effect on queues." }
+            - { id: cheap, text: "It cost less to build than a road bridge would.", feedback: "No cost is given." }
+
+recall:
+  - { id: ih-g12.u6.l24.r1, q: "What is recorded about the pilgrim terminal at Jeddah airport?", a: "It was tented, completed in 1981 and received an Aga Khan Award for Architecture in the 1981 to 1983 cycle." }
+  - { id: ih-g12.u6.l24.r2, q: "Name one thing you cannot know about it from these facts.", a: "For example how many it could hold, how many used it or whether it eased crowding." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three columns: recorded, inferred, not known. Sort what this lesson says about the terminal into them. Then write a caption of no more than 25 words that uses only the first column and names the publisher.

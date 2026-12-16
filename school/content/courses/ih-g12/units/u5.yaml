@@ -1,0 +1,242 @@
+id: ih-g12.u5
+number: 5
+slug: unit-5
+title: Learning, language and print
+question: How did learning and texts travel?
+intro: |
+  A university founded in 1961, a printing complex, radio from two cities and a decision at the United Nations. In this unit you read what each account says an institution or body did, and you stop where the account stops.
+lessons: [ih-g12.u5.l17, ih-g12.u5.l18, ih-g12.u5.l19, ih-g12.u5.l20]
+likely_error: "Thinking that a university or a press tells what everyone believes."
+repair: "It tells what it did. A founding, a total, a broadcast or a decision is a fact about an institution or body, not about what people thought."
+summary_points:
+  - "A founding account gives a date and a rule. It does not give what students came to think."
+  - "A producer's total needs its publisher, its wording, its date and what was counted."
+  - "A broadcast's start date is not an audience figure."
+  - "A language is official for the body that adopts it, from the date it decides."
+  - "Keep the dated fact apart from your own reading of it, and name who gave it."
+key_visual: ih-g12-u5-timeline
+handout:
+  title: A card for each dated fact
+  task: |
+    Make four cards: the university, the printing complex, the radio and the language decision. On each write the date or dates, who says so, what is recorded and one thing left open. Lay them in date order.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g12.u5.inv
+  title: The talk draft
+  minutes: 30
+  brief: "A made-up speaker, Nadia, has a draft about how learning and texts travelled. Separate quotation, paraphrase and comment, repair her claims, and write web page references in one style."
+  steps:
+    - id: draft
+      title: Read the draft
+      minutes: 10
+      blocks:
+        - type: story
+          text: |
+            Nadia's draft: "(1) The university in Madinah was founded on 5 September 1961. (2) Its students all came to think alike. (3) The complex there, open since 1984, reports over 361 million copies produced. (4) So every home has one. (5) I find the number astonishing."
+        - type: sort
+          id: draft-sort
+          evidence: guided
+          prompt: "Using only what this unit states, what is each sentence? A paraphrase restates a source; a comment is the speaker's own view."
+          categories:
+            - { id: para, label: Paraphrase of a source }
+            - { id: claim, label: Claim without support }
+            - { id: own, label: Speaker's own comment }
+          items:
+            - { id: s1, text: Sentence 1, category: para, feedback: "It restates the founding date." }
+            - { id: s2, text: Sentence 2, category: claim, feedback: "Nothing in the founding account reports what students thought." }
+            - { id: s3, text: Sentence 3, category: para, feedback: "It restates the opening year and the reported total." }
+            - { id: s4, text: Sentence 4, category: claim, feedback: "Copies produced do not show where they went." }
+            - { id: s5, text: Sentence 5, category: own, feedback: "It says how the speaker reacts. It is honest to keep it as such." }
+          hint: "Ask: could I point to the line of a source that says this?"
+    - id: reference
+      title: Write the references
+      minutes: 10
+      blocks:
+        - type: example
+          title: A web page reference in the course's style
+          setup: "Who published it, its title, its address and the date you read it."
+          moves:
+            - { label: Publisher, text: "Saudipedia, backed by the government of Saudi Arabia." }
+            - { label: Title, text: "\"Islamic University\"." }
+            - { label: Address, text: "Copy it from the course's source list." }
+            - { label: Date read, text: "16 December 2026, the date the course read it." }
+        - type: teachback
+          id: ref-write
+          prompt: "On paper, write references for the printing complex page and for UNESCO's page on World Arabic Language Day, in the same order."
+          model: |
+            Saudipedia, "King Fahd Glorious Quran Printing Complex", address from the source list, read 16 December 2026. UNESCO, "World Arabic Language Day", address from the source list, read 16 December 2026. If you open a page yourself, give your own reading date.
+          criteria:
+            - "Each reference has publisher, title, address and date read."
+            - "The date is the day the page was read, not the day of the event."
+            - "Both references follow the same order."
+    - id: repair-talk
+      title: Repair and speak
+      minutes: 10
+      blocks:
+        - type: choice
+          id: repair-four
+          evidence: independent
+          prompt: "Which rewrite of sentence 4 is fair?"
+          options:
+            - { id: fair, text: "The page reports copies produced, not where they went.", correct: true, feedback: "Yes. It keeps to output and names the limit." }
+            - { id: most, text: "So most homes in most countries are likely to have one.", feedback: "Softer words still claim where copies went." }
+            - { id: none, text: "So the total is probably wrong, since it has no date.", feedback: "A missing date limits its use. It does not show the figure is false." }
+          unsure: "What did the complex count?"
+          hint: "Compare what was counted with what each sentence claims."
+          retry:
+            prompt: "Another one. A made-up speaker says a new radio station 'reached the whole coast' because it opened there. What is fair?"
+            options:
+              - { id: open, text: "It opened there; how far people listened is not given.", correct: true, feedback: "Yes. An opening is not reach." }
+              - { id: half, text: "It must have reached at least half of the coast.", feedback: "No figure supports any part of the coast." }
+              - { id: silent, text: "It reached nobody, since no listener is named.", feedback: "Nothing shows that either." }
+        - type: teachback
+          id: talk
+          prompt: "Plan a talk of about one minute on one of the four cards. Say the fact, who reports it, what it leaves open, and the strongest reason someone might give for reading more into it."
+          model: |
+            "According to Saudipedia, which is backed by the government of Saudi Arabia, Saudi radio began broadcasting from Jeddah in 1949. That does not tell us who listened. Someone might say that a station would not continue without listeners. That is worth checking, but it needs audience evidence."
+          criteria:
+            - "It names who reports the fact."
+            - "It says one thing the fact leaves open."
+            - "It states the other view fairly before answering it."
+  product: "A marked draft, two web page references and notes for a one-minute talk."
+  self_check:
+    - "I kept paraphrase, unsupported claim and my own comment apart."
+    - "My references have publisher, title, address and date read."
+    - "My talk says what its fact leaves open and names a fair opposing view."
+  paper: "Copy the five sentences onto slips and sort them by hand. Write the two references on the back of one sheet and say your talk aloud."
+checks:
+  a:
+    id: ih-g12.u5.ca
+    title: Check A
+    items:
+      - id: ih-g12.u5.ca.1
+        goal: ih-g12.u5.o4
+        kind: recall
+        rationale: "Recall of the 1973 decision, from lesson 20."
+        type: choice
+        prompt: "According to UNESCO, what did the United Nations General Assembly decide on 18 December 1973?"
+        options:
+          - { id: adopt, text: "To adopt Arabic as an official language.", correct: true, feedback: "Yes. It became the sixth official language there." }
+          - { id: day, text: "To hold a yearly Arabic Language Day.", feedback: "The yearly day has been held since 2012." }
+          - { id: script, text: "To list Arabic calligraphy as heritage.", feedback: "That was a UNESCO entry in 2021." }
+        unsure: "Three events in lesson 20 have three different years."
+        hint: "Match each event to its year before you choose."
+      - id: ih-g12.u5.ca.2
+        goal: ih-g12.u5.o2
+        kind: meaning
+        rationale: "Meaning of an undated total, from lesson 18."
+        type: choice
+        prompt: "What does it mean that a total is undated?"
+        options:
+          - { id: nodate, text: "It does not say up to which date it counts.", correct: true, feedback: "Yes. So you cannot work out a rate or compare it safely." }
+          - { id: old, text: "It was counted a very long time ago.", feedback: "Without a date you cannot know how old it is." }
+          - { id: round, text: "It has been rounded to the nearest million.", feedback: "Rounding and dating are different things." }
+        unsure: "Think what you would need to work out a yearly number."
+        hint: "Ask what is missing from the figure, not how big it is."
+      - id: ih-g12.u5.ca.3
+        goal: ih-g12.u5.o1
+        kind: source
+        show: "q:49:13"
+        rationale: "Reading 49:13 for what it says, the habit of keeping to a text used in lesson 17."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "People were made nations and tribes so that they may know one another.", correct: true, feedback: "Yes. It states the purpose the verse gives." }
+          - { id: rank, text: "Some nations are nobler in the sight of Allah than other nations.", feedback: "The verse ties nobility to conduct, not to a nation." }
+          - { id: study, text: "People of every nation should travel so as to study together in one place.", feedback: "The verse says nothing about where anyone studies." }
+        unsure: "Find the words after \"that ye may\", and the words about who is noblest."
+        hint: "Test each statement against a line of the verse."
+      - id: ih-g12.u5.ca.4
+        goal: ih-g12.u5.o3
+        kind: apply
+        rationale: "Keeping a broadcast's start apart from its audience, from lesson 19."
+        type: choice
+        prompt: "A made-up record says a language service began broadcasting in 1980. Which label is fair?"
+        options:
+          - { id: start, text: "A service began in 1980; its listeners are not recorded.", correct: true, feedback: "Yes. It gives the start and marks the gap." }
+          - { id: learn, text: "From 1980 many listeners learned the language by radio.", feedback: "No learners or numbers are given." }
+          - { id: first, text: "This was the first time the language was heard abroad.", feedback: "Nothing in the record says it was first or heard abroad." }
+        unsure: "What happened in 1980, and what is said about people who heard it?"
+        hint: "Ask who the sentence is about: the station or the listeners."
+      - id: ih-g12.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: taking an institution as telling what everyone believes."
+        type: choice
+        prompt: "A made-up society's own page says it has published 300 books on one question. A student writes, \"So its members all hold one answer.\" What is the best reply?"
+        options:
+          - { id: did, text: "Publishing shows what was issued, not what each member holds.", correct: true, feedback: "Yes. Output is an act of the society, not a survey of minds." }
+          - { id: many, text: "With so many books, most members must agree with them.", feedback: "Number of books does not count agreeing members." }
+          - { id: false, text: "A society's own page cannot be used as a source at all.", feedback: "It can be used for what it says it did, with the source named." }
+        unsure: "What was counted, and who was asked?"
+        hint: "Separate what an institution did from what people think."
+  b:
+    id: ih-g12.u5.cb
+    title: Check B
+    items:
+      - id: ih-g12.u5.cb.1
+        goal: ih-g12.u5.o1
+        kind: recall
+        rationale: "Recall of the founding account in lesson 17."
+        type: choice
+        prompt: "According to Saudipedia, when was the Islamic University of Madinah founded?"
+        options:
+          - { id: sixtyone, text: "5 September 1961.", correct: true, feedback: "Yes. It is the date on the page." }
+          - { id: seventythree, text: "18 December 1973.", feedback: "That is the date of the decision on Arabic." }
+          - { id: eightyfour, text: "A day in 1984.", feedback: "1984 is the opening of the printing complex." }
+        unsure: "Which of the unit's four institutions belongs to each year?"
+        hint: "Recall the order of the unit's dates."
+      - id: ih-g12.u5.cb.2
+        goal: ih-g12.u5.o3
+        kind: meaning
+        rationale: "Meaning of broadcast, from lesson 19."
+        type: choice
+        prompt: "What is the best meaning of broadcast?"
+        options:
+          - { id: send, text: "To send sound or pictures out for many receivers to pick up.", correct: true, feedback: "Yes. It describes sending, not who received." }
+          - { id: heard, text: "To make sure that many people hear and understand a message.", feedback: "Sending does not secure hearing or understanding." }
+          - { id: print, text: "To make many copies of the same text for people to keep.", feedback: "That describes printing." }
+        unsure: "Does the word speak about the sender, or about the people who get it?"
+        hint: "Think about what a station does when it is on air."
+      - id: ih-g12.u5.cb.3
+        goal: ih-g12.u5.o2
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says, linked to lesson 18's rule of not claiming what you do not know."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: follow, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked.", correct: true, feedback: "Yes. It covers the whole verse as shown." }
+          - { id: seen, text: "Follow only what you have seen with your own eyes, since hearing and feeling can mislead you.", feedback: "The verse names hearing and the heart as well, and does not limit knowledge to sight." }
+          - { id: numbers, text: "Numbers printed by others are not knowledge and must be set aside.", feedback: "The verse says nothing about printed numbers." }
+        unsure: "Which three things does the verse say will be asked about?"
+        hint: "Check each statement against both sentences of the verse."
+      - id: ih-g12.u5.cb.4
+        goal: ih-g12.u5.o4
+        kind: apply
+        rationale: "Applying the scope of a status, from lesson 20."
+        type: sort
+        prompt: "A made-up note: \"The Harbour Assembly adopted Tern as an official language on 2 May 1995.\" Sort the statements."
+        categories:
+          - { id: yes, label: The note shows it }
+          - { id: no, label: The note does not show it }
+        items:
+          - { id: date, text: "The decision was made on 2 May 1995.", category: yes, feedback: "The date is in the note." }
+          - { id: body, text: "The Harbour Assembly treats Tern as official.", category: yes, feedback: "That is the body and its decision." }
+          - { id: speak, text: "Most people near the harbour speak Tern.", category: no, feedback: "No speakers are counted." }
+          - { id: other, text: "Every body in the area now treats Tern as official.", category: no, feedback: "A decision holds for the body that made it." }
+        hint: "Ask who decided, what and when."
+      - id: ih-g12.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, with an institution's admission rule."
+        type: choice
+        prompt: "A made-up institute states it admits students from any country. A blogger says, \"So it teaches the views of the whole world.\" What is fair?"
+        options:
+          - { id: rule, text: "Its rule is about who may join; it says nothing about what is taught or held.", correct: true, feedback: "Yes. An admission rule is not a record of views." }
+          - { id: mixed, text: "Students from many countries would bring their views, so it must teach all of them.", feedback: "Who is admitted gives no list of views." }
+          - { id: none, text: "It teaches only one view, since it is one institute.", feedback: "Nothing shows that either." }
+        unsure: "What would you need to read to know what is taught?"
+        hint: "Look for what the statement is actually about."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

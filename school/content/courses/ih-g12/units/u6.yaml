@@ -1,0 +1,221 @@
+id: ih-g12.u6
+number: 6
+slug: unit-6
+title: Pilgrimage in the air age
+question: What changed about reaching Makkah?
+intro: |
+  Eight years of pilgrim totals, one year of arrival shares and one airport building. In this unit you find out what these can tell about reaching Makkah, and where they cannot show a change.
+lessons: [ih-g12.u6.l21, ih-g12.u6.l22, ih-g12.u6.l23, ih-g12.u6.l24]
+likely_error: "Thinking that a big year shows more devotion."
+repair: "Totals turn on many things the source does not give. Read the figure, the year and the publisher, and give a cause only where the source gives one."
+summary_points:
+  - "A table of chosen years compares those years. It says nothing about the years between."
+  - "In 2025, 95.3% of pilgrims from abroad came by air. The base is those from abroad."
+  - "One year of shares cannot show how travel changed."
+  - "The source links 2020 to a pandemic. The facts used here give no reason for 2022."
+  - "A building shows what was provided. It does not by itself show how well it worked."
+key_visual: ih-g12-u6-totals
+handout:
+  title: Recorded, inferred, not known
+  task: |
+    Make three columns. Sort these into them: 1,949,634 pilgrims in 1980; a tented terminal completed in 1981; it was meant for air travellers; it eased crowding. Then write one sentence on what would move an item from one column to another.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g12.u6.inv
+  title: Checking an assistant's answer
+  minutes: 30
+  brief: "A made-up pupil asked an AI assistant what changed about reaching Makkah. Check its answer against this unit's figures, repair it, and write an honest note of what you used."
+  steps:
+    - id: answer
+      title: Read the answer
+      minutes: 10
+      blocks:
+        - type: story
+          text: |
+            The assistant's answer, as Yusuf copied it: "(1) Pilgrim numbers have risen steadily since 1970. (2) In 2025, 95.3% of pilgrims from abroad came by air. (3) The 1981 terminal ended crowding. (4) The 2020 total of 1,000 is linked to a pandemic."
+        - type: sort
+          id: claim-check
+          evidence: guided
+          prompt: "Check each claim against the unit's facts."
+          categories:
+            - { id: ok, label: Supported }
+            - { id: bad, label: Contradicted by the figures }
+            - { id: none, label: Not supported either way }
+          items:
+            - { id: c1, text: Claim 1, category: bad, feedback: "1990 has a smaller total than 1980, so the rise was not steady." }
+            - { id: c2, text: Claim 2, category: ok, feedback: "It matches the General Authority for Statistics figure and names the base." }
+            - { id: c3, text: Claim 3, category: none, feedback: "The record gives a building and an award, not its effect." }
+            - { id: c4, text: Claim 4, category: ok, feedback: "Saudipedia makes that link." }
+          hint: "Look for a row that breaks the claim, and then for a row that would prove it."
+    - id: repair
+      title: Repair and record
+      minutes: 10
+      blocks:
+        - type: teachback
+          id: fix
+          prompt: "Rewrite claims 1 and 3 so that they keep to the facts. Then write a two-line note on how you used and checked the assistant."
+          model: |
+            Claim 1: "Of the years listed, 2012 has the largest total; 1990 was below 1980, so the rise was not steady." Claim 3: "A tented pilgrim terminal at Jeddah airport was completed in 1981; its effect is not given here." Note: "I used an AI assistant's answer as a draft. I checked each claim against the Saudipedia table, the statistics authority's figures and the Aga Khan Development Network's account."
+          criteria:
+            - "Claim 1 says only what the listed years show."
+            - "Claim 3 gives no effect that is not recorded."
+            - "The note says what was used and what it was checked against."
+    - id: compare
+      title: Say what changed
+      minutes: 10
+      blocks:
+        - type: choice
+          id: change-answer
+          evidence: independent
+          prompt: "Which answer to \"What changed about reaching Makkah?\" is best supported by this unit?"
+          options:
+            - { id: limit, text: "By 2025 air was the main way from abroad; how that compares with earlier years is not shown.", correct: true, feedback: "Yes. It states the 2025 fact and the limit." }
+            - { id: before, text: "Before the air age most pilgrims came by sea or by land, and by 2025 nearly all of them flew.", feedback: "No fact here gives earlier ways of arriving." }
+            - { id: none, text: "Nothing changed, since the totals went up and down over the years.", feedback: "Totals going up and down do not show that travel stayed the same." }
+          unsure: "Which years do we have arrival methods for?"
+          hint: "A change needs two comparable times."
+          retry:
+            prompt: "Another one. A made-up report says 80% of visitors to a fair came by train this year. What can you say about change?"
+            options:
+              - { id: one, text: "Nothing yet; you need the same figure for an earlier year.", correct: true, feedback: "Yes. One year cannot show a change." }
+              - { id: rise, text: "Train travel to the fair must have grown to reach that share.", feedback: "It may have been 80% for years." }
+              - { id: car, text: "Fewer people can now afford to come to the fair by car.", feedback: "No figure on cars or cost is given." }
+  product: "A checked answer with two claims rewritten and an honest note of use."
+  self_check:
+    - "Each rewritten claim can be matched to a figure or an account."
+    - "I said what is not shown, not only what is."
+    - "My note says how the assistant was used and checked."
+  paper: "Write the four claims on slips. Put each under supported, contradicted or not shown, then write the two rewrites and your note."
+checks:
+  a:
+    id: ih-g12.u6.ca
+    title: Check A
+    items:
+      - id: ih-g12.u6.ca.1
+        goal: ih-g12.u6.o2
+        kind: recall
+        rationale: "Recall of the 2025 arrival shares, from lesson 22."
+        type: choice
+        prompt: "In 2025, about what share of pilgrims from abroad came by land?"
+        options:
+          - { id: land, text: "4.4%.", correct: true, feedback: "Yes. According to the General Authority for Statistics." }
+          - { id: sea, text: "0.3%.", feedback: "That was the share by sea." }
+          - { id: air, text: "95.3%.", feedback: "That was the share by air." }
+        unsure: "Three shares add up to the whole group from abroad."
+        hint: "Recall all three shares, then match each to its way of travel."
+      - id: ih-g12.u6.ca.2
+        goal: ih-g12.u6.o4
+        kind: meaning
+        rationale: "Meaning of inferred against recorded, from lesson 24."
+        type: choice
+        prompt: "What does it mean to infer something about a building?"
+        options:
+          - { id: work, text: "To work it out from clues, without being told it.", correct: true, feedback: "Yes. So you mark it as your inference." }
+          - { id: copy, text: "To copy it exactly from the account that describes it.", feedback: "That is reporting what is recorded." }
+          - { id: guess, text: "To choose any idea that you find interesting about it.", feedback: "An inference must rest on clues." }
+        unsure: "Compare what the account says with what you add."
+        hint: "Ask where the statement comes from."
+      - id: ih-g12.u6.ca.3
+        goal: ih-g12.u6.o3
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 and keeping to its words, linked to lesson 23's limit on giving causes."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of; you will be asked about your faculties.", correct: true, feedback: "Yes. It restates the verse's warning and its reason." }
+          - { id: cause, text: "Every event has a cause, and you should be able to name it.", feedback: "The verse does not say this." }
+          - { id: silent, text: "Say nothing about anything you did not witness, since only your own sight and hearing count.", feedback: "The verse speaks of knowledge, not only of witnessing." }
+        unsure: "What is the person told not to follow?"
+        hint: "Look for the statement that adds nothing."
+      - id: ih-g12.u6.ca.4
+        goal: ih-g12.u6.o1
+        kind: apply
+        rationale: "Reading a table with gaps, from lesson 21."
+        type: choice
+        prompt: "Using Saudipedia's totals, 1,839,154 for 2000 and 3,161,573 for 2012, what can you say?"
+        options:
+          - { id: two, text: "2012's total is larger than 2000's.", correct: true, feedback: "Yes. It compares the two given years only." }
+          - { id: even, text: "Totals rose by the same amount each year between them.", feedback: "No year in between is given." }
+          - { id: peak, text: "2012 had the most pilgrims of any year since 2000.", feedback: "Other years between are not in these two figures, so a claim about all years is not supported." }
+        unsure: "Which years do these two figures cover?"
+        hint: "Count how many years you actually have."
+      - id: ih-g12.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a large year read as more devotion."
+        type: choice
+        prompt: "A made-up shrine counted 2 million visitors in one year and 1 million the next. A writer says, \"People grew less devoted.\" What is the best reply?"
+        options:
+          - { id: count, text: "The figures count visitors; they do not measure devotion or give a cause.", correct: true, feedback: "Yes. Ask what else could differ between the years." }
+          - { id: half, text: "With half as many visitors, it is fair to say devotion fell, though perhaps not by half.", feedback: "A count of visits is not a measure of devotion." }
+          - { id: wrong, text: "Such a fall must be an error in the shrine's counting.", feedback: "A fall can be real. Nothing shows an error." }
+        unsure: "What exactly was counted?"
+        hint: "Ask whether the thing claimed was measured."
+  b:
+    id: ih-g12.u6.cb
+    title: Check B
+    items:
+      - id: ih-g12.u6.cb.1
+        goal: ih-g12.u6.o3
+        kind: recall
+        rationale: "Recall of the 2020 figure and the source's reason, from lesson 23."
+        type: choice
+        prompt: "Which year's total does Saudipedia link to a pandemic?"
+        options:
+          - { id: y20, text: "2020.", correct: true, feedback: "Yes. The total was 1,000." }
+          - { id: y22, text: "2022.", feedback: "The facts used here give no reason for 2022." }
+          - { id: y19, text: "2019.", feedback: "2019 had 2,489,406 pilgrims and no reason is given." }
+        unsure: "Which year has a total of only 1,000?"
+        hint: "Recall the figure beside each year."
+      - id: ih-g12.u6.cb.2
+        goal: ih-g12.u6.o1
+        kind: meaning
+        rationale: "Meaning of a gap in a table, from lesson 21."
+        type: choice
+        prompt: "In a table of chosen years, what is a gap?"
+        options:
+          - { id: notgiven, text: "A year or detail that the table does not give.", correct: true, feedback: "Yes. Do not fill it by guessing." }
+          - { id: fall, text: "A year in which the total fell below the year before.", feedback: "That is a drop, not a gap." }
+          - { id: zero, text: "A year in which no pilgrims at all were counted.", feedback: "A missing row does not mean zero." }
+        unsure: "Think of a year that is not in the table."
+        hint: "Ask what is different about a missing row and a small figure."
+      - id: ih-g12.u6.cb.3
+        goal: ih-g12.u6.o4
+        kind: source
+        show: "q:49:13"
+        rationale: "Reading 49:13 for what it says, the same care used for the terminal account in lesson 24."
+        type: choice
+        prompt: "Which statement keeps to what this verse says about people?"
+        options:
+          - { id: nobility, text: "The noblest in the sight of Allah is the best in conduct.", correct: true, feedback: "Yes. The verse says this after speaking of nations and tribes." }
+          - { id: travel, text: "Those who travel farthest to worship are the noblest of people.", feedback: "The verse says nothing about distance travelled." }
+          - { id: number, text: "The nation with the most people is the noblest of the nations.", feedback: "The verse ties nobility to conduct, not numbers." }
+        unsure: "Find the line about who is noblest."
+        hint: "Test each statement against that line."
+      - id: ih-g12.u6.cb.4
+        goal: ih-g12.u6.o2
+        kind: apply
+        rationale: "Finding the base of a share, from lesson 22."
+        type: choice
+        prompt: "A made-up event had 500 guests, 200 from another city; 60% of those 200 came by train. How many guests from the other city came by train?"
+        options:
+          - { id: onetwenty, text: "120.", correct: true, feedback: "Yes. 60% of 200." }
+          - { id: threehundred, text: "300.", feedback: "That is 60% of all 500." }
+          - { id: eighty, text: "80.", feedback: "That is the other 40% of the 200." }
+        unsure: "Finish the sentence: 60% of the ..."
+        hint: "Find which group the share is part of."
+      - id: ih-g12.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error with a new set of figures."
+        type: choice
+        prompt: "A made-up pilgrimage site lists 80,000 visitors in 2015 and 200,000 in 2016. A label says, \"Faith grew strongly in 2016.\" What is the best label?"
+        options:
+          - { id: plain, text: "Visitors counted: 80,000 in 2015, 200,000 in 2016. No cause is given.", correct: true, feedback: "Yes. It states the counts and leaves the cause open." }
+          - { id: soft, text: "Faith may have grown in 2016, as the visitor count rose sharply.", feedback: "Adding may does not give evidence about faith." }
+          - { id: open, text: "Better transport brought far more visitors to the site in 2016.", feedback: "No fact about transport is given." }
+        unsure: "Which sentence claims only what was counted?"
+        hint: "Ask what was measured and what was added."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

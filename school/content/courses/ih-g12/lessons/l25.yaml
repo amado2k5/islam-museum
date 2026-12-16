@@ -1,0 +1,140 @@
+id: ih-g12.u7.l25
+unit: ih-g12.u7
+number: 25
+slug: two-museums-two-accounts
+title: Two museums, two accounts
+question: What does a museum choose to show?
+outcome:
+  id: ih-g12.u7.o1
+  can: compare two museums' own accounts and say what each chooses to tell and what you still do not know
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: account, term: own account, plain: "what an institution says about itself" }
+  - { id: choose, term: selection, plain: "the act of picking some things to show or tell, and leaving others out" }
+  - { id: undated, term: undated figure, plain: "a number given without the year or day it was counted" }
+sources: ["w:ih12-mia", "w:ih12-iamm", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Nadia is planning a small exhibition. She reads two museum pages and writes in her notes: "Now I know what these two museums are about. Their pages tell me."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can a museum's page about itself give Nadia?
+        options:
+          - { id: told, text: "What the museum chose to say about itself, which she can quote as its own account.", correct: true, feedback: "Yes. It is good evidence of what the museum says. It is not a full view of the museum." }
+          - { id: all, text: "A complete record of the museum, since nobody knows a museum better than itself.", feedback: "The museum knows much, but a short page picks a few things. Knowing more is not the same as telling all." }
+          - { id: nothing, text: "Nothing she can use, since a museum writing about itself cannot be trusted at all.", feedback: "An own account can be used. Say whose it is and what it does not cover." }
+        unsure: "Think of how you would describe a place you run in four lines. What happens to the rest?"
+        hint: "Ask who wrote the page and how much room it had."
+
+  - id: read
+    title: Read the two accounts
+    minutes: 6
+    blocks:
+      - type: more
+        title: Doha, in the museum's own account
+        source: w:ih12-mia
+        text: According to its own page, the Museum of Islamic Art in Doha was founded in 2008. It reopened after upgrades on 5 October 2022.
+      - type: more
+        title: What Islam Museum's records add
+        source: w:museum-records
+        text: Islam Museum's records say the Doha museum was designed by I. M. Pei and stands on an artificial island.
+      - type: more
+        title: Kuala Lumpur, in the museum's own account
+        source: w:ih12-iamm
+        text: According to its own page, the Islamic Arts Museum Malaysia in Kuala Lumpur was inaugurated in December 1998. It reports more than 10,000 artefacts and gives no date for that figure.
+      - type: gloss
+        term: account
+      - type: gloss
+        term: choose
+      - type: gloss
+        term: undated
+      - type: text
+        text: |
+          The two accounts, as this lesson gives them, do not tell the same kinds of thing. One offers a founding year and a reopening day. The other offers an opening month and a size. That difference is in what we were shown. It does not prove that one museum cares less about dates or about objects.
+
+          Neither account tells us which objects stand in the rooms today, or what was left in store. A museum's rooms are also a selection. To study that, you would need a list of what is on display, with the date you read it.
+      - type: figure
+        asset: ih-g12-u7-who-chooses
+      - type: example
+        title: A worked example
+        setup: "Nadia reads the line that the Kuala Lumpur museum reports more than 10,000 artefacts."
+        moves:
+          - { label: Who says it, text: "The museum itself." }
+          - { label: What it counts, text: "Artefacts the museum reports. The line does not say how many are on display." }
+          - { label: When, text: "No date is given, so she writes: figure undated." }
+
+  - id: try
+    title: Sort what you know
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort-accounts
+        evidence: guided
+        prompt: "Using only the lines above, sort each statement."
+        categories:
+          - { id: said, label: Given in a source }
+          - { id: not, label: Not given here }
+        items:
+          - { id: reopen, text: The Doha museum reopened on 5 October 2022., category: said, feedback: "The museum's own page gives this day." }
+          - { id: shown, text: The Kuala Lumpur museum shows all its artefacts at once., category: not, feedback: "A reported total does not say what is on display." }
+          - { id: design, text: I. M. Pei designed the Doha building., category: said, feedback: "Islam Museum's records say this. Name them when you use it." }
+          - { id: bigger, text: The Kuala Lumpur collection is larger than the Doha one., category: not, feedback: "No figure for the Doha collection is given, so no comparison can be made." }
+        hint: "For each one, ask: which line says it?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is easy to think that a museum shows all that happened. A museum chooses: some objects, some stories, some words on a label. Choosing is part of its work, not a sign of bad faith. Your job is to notice the choice and say what you do not know.
+      - type: text
+        text: |
+          When you compare two accounts, set like beside like. A founding year can be set beside an opening month, because both are about beginnings. A reported count of artefacts has nothing beside it here, so leave that space empty and say why. An empty space is an honest result of a comparison.
+
+          Also notice who added what. The designer's name and the island come from Islam Museum's records, not from the Doha museum's page as quoted here.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up town museum's page says: \"Opened in 1984. Our rooms tell the story of the town's potters.\" Which sentence may a learner write?"
+        options:
+          - { id: says, text: "By its own account, the museum opened in 1984 and presents the town's potters.", correct: true, feedback: "Yes. It names the speaker and claims no more than the page does." }
+          - { id: only, text: "Pottery was the only work in this town, as the museum opened in 1984 shows.", feedback: "Choosing potters as a subject does not show that nobody did other work." }
+          - { id: whole, text: "Since 1984 visitors have been able to learn the whole history of the town there.", feedback: "The page speaks of potters. It does not claim the whole history." }
+        reason:
+          prompt: Why is that sentence safe?
+          options:
+            - { id: whose, text: "It says whose account it is and stays inside what the page states.", correct: true, feedback: "Yes. A reader can check both parts." }
+            - { id: official, text: "Museum pages are official, so anything near their wording is certain.", feedback: "Official does not mean complete, and \"near their wording\" may add claims." }
+            - { id: short, text: "A short sentence cannot go wrong, however much it may cover.", feedback: "A short sentence can claim a great deal. Length is not the test." }
+        unsure: "Which words of the page does each sentence add to?"
+        hint: "Ask what the page itself claims, and who is claiming it."
+        retry:
+          prompt: "Another one. A made-up library's page says: \"We report over 3,000 maps.\" No year is given. What may a learner write?"
+          options:
+            - { id: rep, text: "The library reports over 3,000 maps, in an undated figure.", correct: true, feedback: "Yes. It keeps the speaker, the wording of size and the missing date." }
+            - { id: now, text: "There are exactly 3,000 maps on show in the library this year.", feedback: "\"Over\" is not \"exactly\", nothing says they are on show, and no year is given." }
+            - { id: most, text: "The library holds more maps than any other in its region.", feedback: "No other library's figure is given, so this cannot be said." }
+
+recall:
+  - { id: ih-g12.u7.l25.r1, q: "What three questions can you ask of a figure in a museum's own account?", a: "Who says it, what exactly it counts, and when it was counted." }
+  - { id: ih-g12.u7.l25.r2, q: "Why does a museum's room not show all that happened?", a: "A museum chooses which objects and stories to present, so much is left out." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns headed "Given", "Who says it" and "Still unknown". Enter the dates and the count for the two museums from this lesson. Under "Still unknown", write two things you would need before comparing what the museums show.

@@ -1,0 +1,152 @@
+id: ih-g12.u2.l8
+unit: ih-g12.u2
+number: 8
+slug: is-that-a-big-number
+title: Is that a big number?
+question: How big is a number?
+outcome:
+  id: ih-g12.u2.o4
+  can: compare totals and shares and say which whole each share is part of
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: total, term: total, plain: "how many there are altogether" }
+  - { id: share, term: share, plain: "the part of a whole, often written as a percentage" }
+  - { id: points, term: percentage points, plain: "the plain difference between two percentages" }
+sources: ["w:ih12-destatis-migrants", "w:ih12-pew-migrants"]
+
+steps:
+  - id: open
+    title: Two headlines
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Karim sees two made-up headlines about one set of figures. One says "Hundreds of millions on the move." The other says "Still fewer than 4 in every 100 people." He asks which one is lying.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Can both headlines be true?
+        options:
+          - id: both
+            text: Yes. One gives a total and the other a share of all people.
+            correct: true
+            feedback: "Yes. A large total can be a small part of a larger whole."
+          - id: one
+            text: No. A single figure cannot be both large and small at the same time.
+            feedback: "Large and small depend on what you compare it with."
+          - id: neither
+            text: No. Headlines cannot be true, because they are short.
+            feedback: "Short lines can be true. Check what each one measures."
+        unsure: "What is each headline counting against?"
+        hint: "Ask whether each line counts people or compares a part with a whole."
+
+  - id: read
+    title: Totals and shares
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          Destatis, a German government statistics office citing UN DESA, gives about 304 million international migrants in 2024. They were 3.7% of the world's people. In 1990 the share was 2.9%. All religions are counted.
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-destatis-migrants"
+        text: "A page of Destatis, a government statistics office, citing UN DESA."
+      - type: text
+        text: |
+          Pew Research Center reports that there were about 40 million Muslim migrants in 1990 and about 80 million in 2020. In 2020 they were 29% of all migrants, while Muslims were about 25% of all people. It names Saudi Arabia as their commonest destination, with about 10.8 million, then the United Arab Emirates, with over 6 million.
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-pew-migrants"
+        text: "From Pew Research Center, Muslim migrants around the world, 2024."
+      - type: text
+        text: |
+          Each figure answers its own question. A total tells how many. A share tells how large a part of a named whole. Over time, a total can grow because the whole grows, because the part grows, or both. So a fair comparison looks at the count and the share together.
+      - type: gloss
+        term: total
+      - type: gloss
+        term: share
+      - type: gloss
+        term: points
+      - type: figure
+        asset: ih-g12-u2-shares
+      - type: example
+        title: A worked example
+        setup: "Compare the shares in 1990 and 2024."
+        moves:
+          - { label: Difference, text: "3.7% minus 2.9% is 0.8 percentage points." }
+          - { label: In people, text: "About 37 in every 1,000 people in 2024, against 29 in 1990." }
+          - { label: Caution, text: "A share of all people, not of Muslims, and not of one country." }
+
+  - id: try
+    title: Which whole?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-wholes
+        evidence: guided
+        prompt: "Each figure is a part of some whole, or is a count. Sort them."
+        categories:
+          - { id: people, label: Share of all people }
+          - { id: migrants, label: Share of all migrants }
+          - { id: count, label: A count }
+        items:
+          - { id: a37, text: "3.7% in 2024", category: people, feedback: "Migrants as a part of the world's people." }
+          - { id: a29, text: "29% in 2020 (Pew)", category: migrants, feedback: "Muslim migrants as a part of all migrants." }
+          - { id: a25, text: "About 25% in 2020 (Muslims)", category: people, feedback: "Muslims as a part of all people." }
+          - { id: a80, text: "About 80 million in 2020", category: count, feedback: "A number of people, not a part of a whole." }
+        hint: "Finish the sentence \"out of all ...\"."
+
+  - id: repair
+    title: Compare like with like
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Do not set 3.7% beside 29% as if they measured one thing. The first is a part of all people, the second a part of all migrants, and the years differ. Say "out of" what, and in which year.
+
+          If an AI assistant does a sum for you, do it again yourself and check the figures against the source before using it.
+
+  - id: transfer
+    title: A new pair
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up town had 200 newcomers in a population of 4,000 in 2000, and 300 in a population of 12,000 in 2020. What happened?"
+        options:
+          - id: up-down
+            text: The number of newcomers rose, while their share of the town fell.
+            correct: true
+            feedback: "Yes. 200 of 4,000 is 5%, and 300 of 12,000 is 2.5%."
+          - id: up-up
+            text: Both the number of newcomers and their share of the town rose.
+            feedback: "The number rose, but the whole grew much faster. Work out each share."
+          - id: down
+            text: The number of newcomers fell, because their share of the town fell.
+            feedback: "The count went from 200 to 300. A share can fall while a count rises."
+        reason:
+          prompt: Why can this happen?
+          options:
+            - { id: whole, text: "The whole grew faster than the part did.", correct: true, feedback: "Yes. A share depends on both." }
+            - { id: error, text: "One of the two counts must be wrong.", feedback: "Both can be right. Check the arithmetic." }
+            - { id: years, text: "Figures twenty years apart can never be compared.", feedback: "They can, if they count the same thing." }
+        unsure: "Work out how many out of every 100 in each year."
+        hint: "Divide the part by the whole for each year."
+        retry:
+          prompt: "Another one. A made-up school had 30 pupils in a club out of 300, then 40 out of 800. What happened?"
+          options:
+            - { id: up-down, text: "More pupils in the club, but a smaller share of the school.", correct: true, feedback: "Yes. 10 in 100 became 5 in 100." }
+            - { id: up-up, text: "More pupils in the club, and a larger share of the school.", feedback: "40 of 800 is 5%, which is less than 10%." }
+            - { id: same, text: "No change to speak of, since both of the club figures are still in the tens.", feedback: "The count and the share both changed." }
+
+recall:
+  - { id: ih-g12.u2.l8.r1, q: "What did the share of international migrants among the world's people change from and to?", a: "From 2.9% in 1990 to 3.7% in 2024, according to Destatis citing UN DESA." }
+  - { id: ih-g12.u2.l8.r2, q: "What is the difference between a total and a share?", a: "A total is how many altogether. A share is the part of a named whole." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two squares of 100 small boxes. Shade about 3 boxes in one for 1990 and about 4 in the other for 2024. Under each, write what the whole is. Then say in one sentence what the drawing hides, such as the number of people.

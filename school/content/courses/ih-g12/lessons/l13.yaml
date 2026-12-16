@@ -1,0 +1,147 @@
+id: ih-g12.u4.l13
+unit: ih-g12.u4
+number: 13
+slug: bars-by-region
+title: The bars by region
+question: Where do most Muslims live?
+outcome:
+  id: ih-g12.u4.o1
+  can: say in which region most Muslims lived in 2020, with the publisher and the year
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: region, term: region, plain: "a large part of the world, as a study chooses to group countries" }
+  - { id: population, term: population, plain: "all the people in a place or group, counted or estimated" }
+  - { id: estimate, term: estimate, plain: "a careful figure that is close but not an exact count" }
+sources: ["w:ih12-pew-change"]
+
+steps:
+  - id: open
+    title: A guess at the club
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Before a quiz, a made-up club member, Hamid, says, "Easy. Most Muslims live in the Middle East." His team mate Rosa asks him which figure he is thinking of.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which region do you expect to have the largest number of Muslims?
+        options:
+          - id: asia
+            text: Asia-Pacific, which takes in many large countries.
+            correct: true
+            feedback: "Yes. The figures in the next step show it."
+          - id: mena
+            text: The Middle East and North Africa, which many people picture first.
+            feedback: "What comes to mind first and where most people are can differ. Check the figures."
+          - id: ssa
+            text: Sub-Saharan Africa, which has a great many countries.
+            feedback: "Many countries do not by themselves make the largest number. Check the figures."
+        unsure: "Guess first, then compare your guess with the numbers."
+        hint: "Ask which places have very many people."
+
+  - id: read
+    title: Read the figures
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          According to Pew Research Center, in a report published in 2025, there were about 2.02 billion Muslims in 2020. Of all the world's Muslims, 59% were in Asia-Pacific, 20.5% in the Middle East and North Africa, 18.2% in sub-Saharan Africa, 2.2% in Europe and 0.3% in North America.
+
+          The largest Muslim populations were in Indonesia (about 239 million), Pakistan (about 227 million), India (213 million) and Bangladesh (151 million).
+      - type: more
+        title: The source
+        text: "Pew Research Center, How the Global Religious Landscape Changed From 2010 to 2020, June 2025. Latin America and the Caribbean had about 750,000 Muslims in 2020, a very small part of the world total."
+        source: w:ih12-pew-change
+      - type: gloss
+        term: region
+      - type: gloss
+        term: population
+      - type: gloss
+        term: estimate
+      - type: figure
+        asset: ih-g12-u4-where
+      - type: text
+        text: |
+          Rounded figures may not add to exactly 100. A region is also a choice made by the study: another study might group countries in another way. So name the publisher, give the year and keep its groups when you repeat the figures. Test any picture you hold against those four countries: does it fit each one?
+      - type: example
+        title: A worked example
+        setup: "Rosa turns Hamid's sentence into one that can be checked."
+        moves:
+          - { label: Claim, text: "In 2020, most of the world's Muslims lived in Asia-Pacific: 59%." }
+          - { label: Who says, text: "Pew Research Center, report of June 2025." }
+          - { label: Compare, text: "The Middle East and North Africa held 20.5%." }
+
+  - id: try
+    title: Put the regions in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: order-regions
+        evidence: guided
+        prompt: Order these regions by their share of the world's Muslims in 2020, largest first.
+        items:
+          - { id: europe, text: "Europe" }
+          - { id: mena, text: "Middle East and North Africa" }
+          - { id: asia, text: "Asia-Pacific" }
+          - { id: ssa, text: "Sub-Saharan Africa" }
+        orders:
+          - [asia, mena, ssa, europe]
+        why: "Pew gives 59% for Asia-Pacific, 20.5% for the Middle East and North Africa, 18.2% for sub-Saharan Africa and 2.2% for Europe."
+        hint: "Use the percentages of the world's Muslims."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Hamid now says, "Then the Middle East hardly matters." That is a different mistake. About one in five Muslims lived in the Middle East and North Africa in 2020. A smaller share of the total is not a sign of small importance. Numbers tell you how many people, not how much anything matters.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up chess league has 200 players: 120 live in the North town, 50 in the East town and 30 in the old town where the league was founded.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A newcomer says, "Most players must live in the old town, since the league began there." What is the best reply?
+        options:
+          - id: north
+            text: "No. 120 of 200 live in the North town today."
+            correct: true
+            feedback: "Yes. It answers with the count for today."
+          - id: yes
+            text: "Yes. The place of the founding keeps most of its players."
+            feedback: "Nothing shows that. Only 30 of the 200 live there."
+          - id: east
+            text: "No. Most players live in the East town, with 50 of them."
+            feedback: "50 is more than 30, but 120 is larger still."
+        reason:
+          prompt: Why?
+          options:
+            - { id: separate, text: "Where something began does not show where most of its people are now.", correct: true, feedback: "Yes. Origin and present numbers are separate facts." }
+            - { id: newer, text: "Newer towns always come to hold more people than the older towns do.", feedback: "That is a general guess, and the league's counts are what matter." }
+            - { id: names, text: "A town's name tells you how many of the players are likely to live there.", feedback: "A name gives no count." }
+        unsure: "Which of the three numbers is the largest?"
+        hint: "Ask which fact is about today and which is about the start."
+        retry:
+          prompt: "Another one. A made-up festival began in a village. Last year 40 visitors came from the village and 900 from elsewhere. What is fair?"
+          options:
+            - { id: else, text: "Last year most visitors came from outside the village.", correct: true, feedback: "Yes. 900 is far more than 40." }
+            - { id: village, text: "Most visitors are from the village, since it began there.", feedback: "The counts show the opposite for last year." }
+            - { id: always, text: "Every year most visitors have come from outside it.", feedback: "Only last year is counted." }
+
+recall:
+  - { id: ih-g12.u4.l13.r1, q: "According to Pew (2025), which region held most of the world's Muslims in 2020, and what share?", a: "Asia-Pacific, with 59%." }
+  - { id: ih-g12.u4.l13.r2, q: "Name the two countries with the largest Muslim populations in that report.", a: "Indonesia, about 239 million, and Pakistan, about 227 million." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw five bars for the five percentages in the reading, longest first, on squared or lined paper. Label each bar with its region and number. Under the chart write the publisher and the year of the figures.

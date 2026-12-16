@@ -1,0 +1,136 @@
+id: ih-g12.u8.l29
+unit: ih-g12.u8
+number: 29
+slug: the-question-comes-first
+title: The question comes first
+question: What is your exhibition's question?
+outcome:
+  id: ih-g12.u8.o1
+  can: write a narrow exhibition question and choose items and sources that could answer it
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: exhibition, term: exhibition, plain: "a chosen set of items, arranged and explained to make a point or answer a question" }
+  - { id: item, term: item, plain: "one thing in your exhibition, such as a document, a date line or a chart" }
+  - { id: scope, term: scope, plain: "what your work covers and what it leaves outside" }
+sources: ["w:ih12-domid"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusra has saved nine interesting pictures of old objects and buildings. "My exhibition is ready," she says. "The title is Muslims."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is Yusra missing most?
+        options:
+          - { id: q, text: "A question that says why these things belong together.", correct: true, feedback: "Yes. Without a question there is nothing for the items to answer." }
+          - { id: more, text: "Many more pictures, so that the subject is properly covered.", feedback: "More pictures make a bigger heap, not an argument." }
+          - { id: design, text: "A striking colour scheme and a clear order on the wall.", feedback: "Design helps readers, but it cannot tell them what is being argued." }
+        unsure: "What would a visitor understand after seeing all nine?"
+        hint: "Ask what the pictures are meant to show."
+
+  - id: read
+    title: From theme to question
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          An exhibition is an argument with sources. Start with a theme, such as keeping history. Narrow it to a question that evidence could answer: "Why did a group of newcomers start their own archive?"
+      - type: more
+        title: A founding account you can use
+        source: w:ih12-domid
+        text: DOMiD, a migration documentation centre in Germany, tells its own history. Immigrants from Turkey began it in 1990 to keep migrants' history, which they felt historians, museums and archives were not attending to. It took its present name in 2007 after a merger.
+      - type: gloss
+        term: exhibition
+      - type: gloss
+        term: item
+      - type: gloss
+        term: scope
+      - type: text
+        text: |
+          Choose five to eight items. Each needs a source you can name, and a job: what does it add to the answer? Say what lies outside your scope. The account above can answer what its founders set out to do. It cannot tell you what all newcomers felt.
+
+          Use published sources and your own drawings, date lines and charts. Use no photograph of a real person.
+      - type: figure
+        asset: ih-g12-u8-plan
+      - type: example
+        title: A worked example
+        setup: "Yusra starts again with the theme of keeping history."
+        moves:
+          - { label: Question, text: "Why did one group of immigrants begin its own archive in 1990?" }
+          - { label: Item and job, text: "A date line with 1990 and 2007: shows when it began and changed its name." }
+          - { label: Outside scope, text: "What other groups did: no source here for that." }
+      - type: safety
+        title: Collecting material
+        text: You do not need to contact anyone you do not know to make this exhibition. If someone online asks for your details, photographs or a meeting, do not agree, and tell a person you trust.
+
+  - id: try
+    title: Test the questions
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort-questions
+        evidence: guided
+        prompt: "Can a small exhibition answer each question with sources?"
+        categories:
+          - { id: work, label: Narrow enough to try }
+          - { id: not, label: Too wide or not answerable }
+        items:
+          - { id: agree, text: What did two dated labour agreements set out to arrange?, category: work, feedback: "Named documents and dates give you something to check." }
+          - { id: all, text: What is the whole story of all Muslims since 1950?, category: not, feedback: "No eight items could carry this." }
+          - { id: felt, text: What did every traveller feel on the journey?, category: not, feedback: "Numbers and documents do not show what each person felt." }
+          - { id: arrive, text: How did pilgrims from abroad reach Makkah in 2025?, category: work, feedback: "A single year and a published table can answer it." }
+        hint: "Ask: could you name the source that would answer it?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "An exhibition is a collection of pictures." Pictures can be items, but the exhibition is what you claim with them. Test each one: if you removed it, would the answer lose anything? If not, leave it out.
+      - type: text
+        text: |
+          Scope is a kind choice for your visitor. A small, clear question lets them test your answer. Write it where they will see it first. Then, beside your list of items, note the kind of source behind each: an own account, a statistics office, a research institute or a register. A visitor who knows the kind can judge what it is likely to know, and what it could not know.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Theme: printed books in a made-up city. Sources: a press's dated order book and a school's book list from 1960. Which question fits them?"
+        options:
+          - { id: ordered, text: "Which books did the school list in 1960, and did the press record orders for them?", correct: true, feedback: "Yes. Both sources can speak to it." }
+          - { id: loved, text: "Which books did the people of the made-up city love the most at various times during the twentieth century?", feedback: "Orders and a list do not show what people loved." }
+          - { id: print, text: "How did printing change the minds of people everywhere in the modern world?", feedback: "Two local records cannot answer a question about everywhere." }
+        reason:
+          prompt: Why does it fit?
+          options:
+            - { id: reach, text: "It asks only what these two records could show.", correct: true, feedback: "Yes. Question and evidence are the same size." }
+            - { id: hard, text: "It is the hardest of the three questions to answer.", feedback: "Difficulty is not the test. A fit with the evidence is." }
+            - { id: any, text: "It can be answered whatever the two records turn out to say, or not say.", feedback: "A good question must depend on what the records say." }
+        unsure: "For each question, what would the two records have to contain?"
+        hint: "Compare what each question asks with what each record notes."
+        retry:
+          prompt: "Another one. Sources: a museum's own page giving its opening year, and a dated floor plan. Which question fits?"
+          options:
+            - { id: rooms, text: "How did the museum's page and plan present it at the dates they carry?", correct: true, feedback: "Yes. It asks what the two sources can show." }
+            - { id: visit, text: "How did the first visitors to the museum feel when they walked through its many rooms?", feedback: "Neither source records visitors' feelings." }
+            - { id: best, text: "Is it the finest museum of its kind anywhere in the world?", feedback: "A verdict like this cannot come from these two sources." }
+
+recall:
+  - { id: ih-g12.u8.l29.r1, q: "What must every item in the exhibition have?", a: "A source you can name, and a job in answering the question." }
+  - { id: ih-g12.u8.l29.r2, q: "According to DOMiD's account, why was it begun?", a: "Immigrants from Turkey wanted to keep migrants' history, which they felt historians, museums and archives were not attending to." }
+
+paper:
+  title: Without a screen
+  text: |
+    On one sheet write a theme, then a narrower question under it. Make a list of five possible items. Beside each write its source and its job. Cross out any item with no job, and write one line saying what lies outside your scope.

@@ -1,0 +1,150 @@
+id: ih-g12.u4.l16
+unit: ih-g12.u4
+number: 16
+slug: one-label-many-places
+title: One label, many places
+question: "Why is one \"Muslim world\" too small an idea?"
+outcome:
+  id: ih-g12.u4.o4
+  can: argue from figures about the phrase "Muslim world", state the strongest other view and qualify the claim
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: claim, term: claim, plain: "a statement that you say is true and are ready to support" }
+  - { id: counter, term: strongest other view, plain: "the best case someone could make against your claim" }
+  - { id: qualify, term: qualify, plain: "say how far a claim goes and where it stops" }
+sources: ["w:ih12-pew-change", "q:49:13"]
+
+steps:
+  - id: open
+    title: A title for an essay
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Samir, a made-up student, begins an essay with, "The Muslim world is a hot, dry region where almost everyone is Muslim." His tutor asks him which Muslims the sentence has left out.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the main trouble with Samir's sentence?
+        options:
+          - id: left
+            text: It takes one region's picture and lays it over all Muslims.
+            correct: true
+            feedback: "Yes. Many Muslims live in places the sentence does not describe."
+          - id: hot
+            text: It should say warm rather than hot, to be more exact.
+            feedback: "A gentler word does not bring back the people left out."
+          - id: none
+            text: It has no trouble, since most Muslims live in one such region.
+            feedback: "Recall which region held most Muslims. The reading will set it out."
+        unsure: "Think of Muslims in Indonesia or in Europe. Does the sentence fit them?"
+        hint: "Ask who the sentence cannot describe."
+
+  - id: read
+    title: Figures and a verse
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          For 2020, Pew Research Center (2025) reports about 2.02 billion Muslims. In the Middle East and North Africa they were 94.2% of people, in Asia-Pacific 26.1%, in sub-Saharan Africa 32.8% and in Europe 6.0%. Asia-Pacific held 59% of them.
+      - type: more
+        title: The source
+        text: "Pew Research Center, How the Global Religious Landscape Changed From 2010 to 2020, June 2025."
+        source: w:ih12-pew-change
+      - type: source
+        ref: "q:49:13"
+        teach_heading: What the verse says
+        teach: |
+          This verse addresses all humankind. It says that God created people male and female and made them nations and tribes so that they may know one another, and that the noblest in God's sight is the best in conduct.
+        applies: |
+          It gives no figures and does not speak of regions or of the phrase "Muslim world". The lesson takes its own step: it is a good reason to get to know differences before summing people up.
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: counter
+      - type: gloss
+        term: qualify
+      - type: example
+        title: A worked example
+        setup: "Samir rebuilds his opening as an argument."
+        moves:
+          - { label: Claim, text: "One picture of a \"Muslim world\" hides great variety." }
+          - { label: Evidence, text: "Muslims were 94.2% of one region and 26.1% of the region holding most of them (Pew)." }
+          - { label: Other view, text: "A shared name is useful: many people count themselves part of one faith." }
+          - { label: Qualify, text: "The phrase can name a shared faith, but not one place or way of life." }
+
+  - id: try
+    title: Which part is it?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-argument
+        evidence: guided
+        prompt: Sort these lines from another student's argument.
+        categories:
+          - { id: claim, label: Claim }
+          - { id: evidence, label: Evidence }
+          - { id: other, label: Other view }
+          - { id: limit, label: Qualification }
+        items:
+          - { id: c, text: "Muslims cannot be described as one region.", category: claim, feedback: "This is the point being argued." }
+          - { id: e, text: "In 2020, Pew put 59% of Muslims in Asia-Pacific.", category: evidence, feedback: "A dated figure with its publisher." }
+          - { id: o, text: "Yet one short name lets writers speak of a shared faith.", category: other, feedback: "This gives the case against." }
+          - { id: q, text: "These figures count people and do not describe how they live.", category: limit, feedback: "This says how far the evidence reaches." }
+        hint: "Ask what job each sentence does."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The opposite mistake is to say, "So Muslims share nothing." The figures show differences in where people live and in shares. They do not measure what is shared or not shared. The strongest case for a common name is that a faith can join people across regions. A good essay answers that case rather than ignoring it.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up essay says: "The Choir World is a group of young singers in cold towns." The club's own count shows members in many towns, warm and cold, and of many ages.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which revision is strongest?
+        options:
+          - id: balanced
+            text: "Members share singing, but the count shows varied towns and ages."
+            correct: true
+            feedback: "Yes. It keeps what is shared and does not flatten the differences."
+          - id: none
+            text: "Members share nothing at all, so the club's name should be dropped."
+            feedback: "Variety does not show that nothing is shared."
+          - id: most
+            text: "Members are mostly young singers in cold towns, with a few others."
+            feedback: "The count shown does not give those shares. This keeps the old picture."
+        reason:
+          prompt: Why?
+          options:
+            - { id: both, text: "It answers the case for a common name and reports the differences.", correct: true, feedback: "Yes. It takes the other side seriously." }
+            - { id: longer, text: "It uses more words, so it must be giving more information than before.", feedback: "Length is no measure of accuracy." }
+            - { id: safe, text: "It avoids figures, and so nobody can find any mistake in it at all.", feedback: "A claim should be open to checking." }
+        unsure: "What would someone who likes the club's name want you to admit?"
+        hint: "Look for the sentence that answers both sides."
+        retry:
+          prompt: "Another one. Someone writes, \"Students are all night owls.\" A made-up survey of one hall found some early risers. Which reply is strongest?"
+          options:
+            - { id: varies, text: "Some in that hall rise early, so \"all\" is too wide.", correct: true, feedback: "Yes. It qualifies the claim to what was found." }
+            - { id: never, text: "That survey shows that no student anywhere is a night owl.", feedback: "Finding some early risers does not remove all late sleepers." }
+            - { id: trust, text: "The claim stands, since most people already believe it.", feedback: "A common belief is not evidence against the survey." }
+
+recall:
+  - { id: ih-g12.u4.l16.r1, q: "What four parts did the worked example give an argument?", a: "A claim, evidence, the strongest other view and a qualification." }
+  - { id: ih-g12.u4.l16.r2, q: "What does Qur'an 49:13 say people were made into nations and tribes for?", a: "So that they may know one another." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a four-line argument about the phrase "Muslim world": claim, evidence with publisher and year, strongest other view, qualification. Read it aloud once as a short talk, then cross out any word your evidence cannot support.

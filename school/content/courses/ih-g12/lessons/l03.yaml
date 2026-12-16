@@ -1,0 +1,152 @@
+id: ih-g12.u1.l3
+unit: ih-g12.u1
+number: 3
+slug: two-columns-after-an-interview
+title: Two columns after an interview
+question: What can one person's memory show?
+outcome:
+  id: ih-g12.u1.o3
+  can: keep what a person remembers apart from what a record shows
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: memory, term: memory account, plain: "what a person recalls and tells, usually some time after the events" }
+  - { id: record, term: record, plain: "something written or made to note a fact, such as a form or a register" }
+  - { id: paraphrase, term: paraphrase, plain: "another person's meaning put into your own words, with nothing added or taken away" }
+sources: ["q:49:13", "w:ih12-domid"]
+
+steps:
+  - id: open
+    title: An invented interview
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          This interview is made up. Amira, 17, listens to Mr Karim, who moved to her town as a young man. He says, "I came in spring. It was 1971, I think. The work was hard, and the bakery on the corner was kind to us."
+
+          She also has a made-up work card with his name and a start date in May 1972.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The years differ. What is the best first move?
+        options:
+          - id: both
+            text: Write down both, say which is which, and see what else could settle it.
+            correct: true
+            feedback: "Yes. The card may record a job's start, which need not be the day he arrived."
+          - id: card
+            text: Cross out his year, because a printed card must be right about everything.
+            feedback: "A card can hold errors, and it may answer a different question from the one he answered."
+          - id: him
+            text: Cross out the card's date, because he was there and the card was not.
+            feedback: "He was there, but he said \"I think\". Keep both until something settles it."
+        unsure: "Does the card say when he arrived, or when a job began?"
+        hint: "Ask what exactly each one is a statement about."
+
+  - id: read
+    title: Listen, then label
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:49:13"
+        teach_heading: What the verse says
+        teach: |
+          This verse speaks to all people. It says that God created them male and female and made them nations and tribes so that they may know one another. It says that the noblest in God's sight is the best in conduct, and that God knows.
+        applies: |
+          The verse is not about interviews. The lesson's own step is this: knowing one another includes listening with care and reporting what was said without changing it. In notes, cite it as Qur'an 49:13, translated by Pickthall, 1930.
+      - type: text
+        text: |
+          A memory can show what a person recalls, what stood out, and how they tell it now. It cannot show what everyone else went through.
+
+          DOMiD, a centre in Germany, says that immigrants from Turkey began it in 1990 to keep migrants' history, which they felt others were not attending to.
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-domid"
+        text: "DOMiD's own account of its founding, told in the school's words."
+      - type: gloss
+        term: memory
+      - type: gloss
+        term: record
+      - type: gloss
+        term: paraphrase
+      - type: example
+        title: A worked example
+        setup: "Three kinds of line in Amira's notes about Mr Karim."
+        moves:
+          - { label: Quotation, text: "He said, \"The bakery on the corner was kind to us.\"" }
+          - { label: Paraphrase, text: "He recalls that the bakery treated him and others well." }
+          - { label: Comment, text: "I would like to know who \"us\" were." }
+
+  - id: try
+    title: Sort the lines
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-memory
+        evidence: guided
+        prompt: "Sort these lines from Amira's file."
+        categories:
+          - { id: mem, label: He recalls it }
+          - { id: rec, label: The card shows it }
+          - { id: neither, label: Neither shows it }
+        items:
+          - { id: spring, text: "He came in spring.", category: mem, feedback: "This is in his telling." }
+          - { id: may, text: "A job start is noted for May 1972.", category: rec, feedback: "This is on the made-up card." }
+          - { id: hard, text: "The work was hard.", category: mem, feedback: "It is how he describes it." }
+          - { id: whole, text: "Every newcomer found the work hard.", category: neither, feedback: "One man's account does not reach everyone." }
+        hint: "Find the words or the entry that would carry each line."
+
+  - id: repair
+    title: Careful is not doubtful
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Keeping memory and record apart does not mean the person is untrustworthy. Each answers its own questions. Write "he recalls" or "the card shows", so your reader knows.
+      - type: safety
+        title: If you ever interview a real person
+        text: "Ask permission first and let them stop at any time. Meet only with a trusted adult's knowledge, and never meet alone a stranger you found online."
+
+  - id: transfer
+    title: A new pair
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In a made-up case, Mrs Noor says the school hall opened \"the year I started teaching\". A plaque gives 1984. What can Tariq write?"
+        options:
+          - id: apart
+            text: "The plaque gives 1984. Mrs Noor links the opening to her first teaching year."
+            correct: true
+            feedback: "Yes. Each claim stays with its source, and no start year is invented for her."
+          - id: start
+            text: "Mrs Noor started teaching in 1984, the year that the hall was opened."
+            feedback: "This may be so, but it joins two claims without saying so. Show that it is worked out."
+          - id: all
+            text: "Everyone who was at the school remembers that the hall opened in the year 1984."
+            feedback: "Neither source speaks for everyone."
+        reason:
+          prompt: Why?
+          options:
+            - { id: show, text: "A reader can see which claim rests on which source.", correct: true, feedback: "Yes. Then each can be checked." }
+            - { id: old, text: "A plaque lasts longer than a memory, so it needs no label.", feedback: "Lasting longer does not remove the need to say where a claim came from." }
+            - { id: short, text: "Two short sentences are easier to read than one long one.", feedback: "That is style. The point is where each claim comes from." }
+        unsure: "Which words in her sentence give a date, and which give her own life?"
+        hint: "Test each sentence: could you name the source of every part?"
+        retry:
+          prompt: "Another one. A made-up cyclist recalls that the bridge \"always\" flooded in winter. What is the careful note?"
+          options:
+            - { id: recalls, text: "She recalls winter floods at the bridge; flood records could be sought.", correct: true, feedback: "Yes. It keeps her claim and says what else would help." }
+            - { id: fact, text: "The bridge flooded in every winter without any exception.", feedback: "Her \"always\" is a way of recalling. It is not a count of winters." }
+            - { id: never, text: "She is surely mistaken, since no bridge could flood in every single winter for years.", feedback: "Nothing you have shows she is mistaken." }
+
+recall:
+  - { id: ih-g12.u1.l3.r1, q: "What is the difference between a quotation, a paraphrase and a comment?", a: "A quotation gives the exact words marked as copied, a paraphrase gives the meaning in your words, and a comment is your own thought or question." }
+  - { id: ih-g12.u1.l3.r2, q: "What does Qur'an 49:13 say nations and tribes are for?", a: "That people may know one another." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a two-line memory and a one-line record about the same made-up event. Rule two columns, "recalls" and "shows", and copy each claim into the right one. Add one question neither can answer.

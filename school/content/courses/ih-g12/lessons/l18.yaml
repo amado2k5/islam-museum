@@ -1,0 +1,147 @@
+id: ih-g12.u5.l18
+unit: ih-g12.u5
+number: 18
+slug: three-hundred-million-copies
+title: A very large count
+question: How did printing change the copy of the Qur'an?
+outcome:
+  id: ih-g12.u5.o2
+  can: report a producer's own total with its publisher, its wording and what is missing
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: copy, term: copy, plain: "here, one printed book or printed item made from a text" }
+  - { id: undated, term: undated total, plain: "a running total given without the date it counts up to" }
+  - { id: producer, term: producer, plain: "the body that makes the thing being counted" }
+sources: ["w:ih12-saudipedia-printing"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Omar's exhibition card reads: "Printing changed the Qur'an copy for ever: 361 million copies." His friend Lina asks, "Changed from what? And counted when?" Omar looks at the card and has no answer to either.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A printing house reports a very large total. What can the total alone show?
+        options:
+          - id: made
+            text: That the body says it has made about that many.
+            correct: true
+            feedback: "Yes. It is a report of output, from a named source, and no more on its own."
+          - id: read
+            text: That about that many people have read one.
+            feedback: "Making a copy is not reading it. One copy may be read by many, or by nobody."
+          - id: before
+            text: That copies were scarce before the house opened.
+            feedback: "A total from one house says nothing about the time before it."
+        unsure: "What was counted: books made, or something that happened to them later?"
+        hint: "Ask what the counting body is in a position to count."
+
+  - id: read
+    title: Read the figure
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          According to Saudipedia, an encyclopaedia backed by the government of Saudi Arabia, the King Fahd complex for printing the Qur'an in Madinah opened in 1984. The complex reports that it has produced over 361 million copies. The total has no date.
+      - type: gloss
+        term: copy
+      - type: gloss
+        term: producer
+      - type: gloss
+        term: undated
+      - type: figure
+        asset: ih-g12-u5-count-card
+      - type: text
+        text: |
+          Here *copy* means the printed item. The facts above speak of how many were produced. They say nothing about any change to the words of the Qur'an.
+
+          They also do not tell us how copies were made before 1984, so they cannot show what printing *changed*. What they do support is narrower: one place in Madinah, open since 1984, reports producing copies in very large numbers. We also have no definition here of what counts as one copy.
+
+          Reading the figure with care does not mean doubting it for its own sake. It means saying exactly how far it goes.
+      - type: example
+        title: A worked example
+        setup: "Rewrite the card: \"361 million copies.\""
+        moves:
+          - { label: Who reports, text: "The complex, as given by Saudipedia." }
+          - { label: How it is worded, text: "Over 361 million, so keep the word over." }
+          - { label: What is missing, text: "The date the total runs to, and what one copy is." }
+          - { label: A fair label, text: "The complex reports over 361 million copies produced, date of total not given (Saudipedia)." }
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-saudipedia-printing"
+        text: "Saudipedia, \"King Fahd Glorious Quran Printing Complex\", read on 16 December 2026. The address is in the course's source list."
+
+  - id: try
+    title: Check the claims
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-printing
+        evidence: guided
+        prompt: "Which sentences can the two facts carry, and which need other evidence?"
+        categories:
+          - { id: carry, label: These facts carry it }
+          - { id: need, label: Needs other evidence }
+        items:
+          - { id: opened, text: The complex opened in 1984., category: carry, feedback: "This is the dated event on the page." }
+          - { id: total, text: The complex reports producing over 361 million copies., category: carry, feedback: "It is worded as a report, with the same amount." }
+          - { id: yearly, text: It produces about ten million copies each year., category: need, feedback: "Without the date the total runs to, no yearly rate can be worked out." }
+          - { id: first, text: No printed copies existed before 1984., category: need, feedback: "Nothing here speaks of earlier printing." }
+        hint: "Ask whether any sum or earlier date in the sentence is really on the page."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A big figure can feel complete. It is not. To use it you need who gave it, when it was true and what was counted. You might argue that a producer knows its own output better than anyone, and that is a strong point. It is also the body with a share in how the figure sounds, so name it, and do not turn its report into your own claim.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up library leaflet says: \"Our press has printed over 2 million booklets.\" It gives no date. Which label is fair?"
+        options:
+          - id: report
+            text: The press reports over 2 million booklets; no date is given.
+            correct: true
+            feedback: "Yes. It keeps the publisher, the word over and the gap."
+          - id: now
+            text: By this year the press had printed exactly 2 million booklets.
+            feedback: "The leaflet gives no year, and over 2 million is not exactly 2 million."
+          - id: readers
+            text: Over 2 million readers have had a booklet from this press.
+            feedback: "Booklets printed are not readers reached."
+        reason:
+          prompt: Why is that label fair?
+          options:
+            - { id: keeps, text: "It says who counted and leaves the missing date visible.", correct: true, feedback: "Yes. The reader can judge what the figure is worth." }
+            - { id: small, text: "A total under 10 million needs no date to be exact.", feedback: "Size does not remove the need for a date." }
+            - { id: trust, text: "A press cannot be wrong about its own booklets.", feedback: "A producer can err. Naming it lets a reader weigh that." }
+        unsure: "Which words in the leaflet change the meaning if you drop them?"
+        hint: "Check the publisher, the wording of the amount and the date."
+        retry:
+          prompt: "Another one. A made-up museum page says it has \"over 4,000 printed items\" and gives no date. What can you write?"
+          options:
+            - { id: says, text: "The museum states over 4,000 printed items, undated.", correct: true, feedback: "Yes. It reports the statement and marks the gap." }
+            - { id: added, text: "The museum adds about 4,000 printed items every year.", feedback: "A total is not a yearly number." }
+            - { id: all, text: "All 4,000 items are on show to visitors in its rooms.", feedback: "Holding an item does not show that it is on display." }
+
+recall:
+  - { id: ih-g12.u5.l18.r1, q: "When did the King Fahd complex in Madinah open, and what total does it report?", a: "It opened in 1984 and reports over 361 million copies produced, with no date for the total (Saudipedia)." }
+  - { id: ih-g12.u5.l18.r2, q: "Why can these facts not show what printing changed?", a: "They say nothing about how copies were made before 1984." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write four headings on a card: who reports, amount and wording, date of the total, what is counted. Fill them in for 361 million. Write "not given" where the lesson has nothing. Then write the label in one sentence.

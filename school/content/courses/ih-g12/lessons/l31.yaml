@@ -1,0 +1,134 @@
+id: ih-g12.u8.l31
+unit: ih-g12.u8
+number: 31
+slug: the-voice-not-in-the-room
+title: The voice not in the room
+question: Whose voice is missing?
+outcome:
+  id: ih-g12.u8.o3
+  can: state the strongest other view of your exhibition fairly and add or name a second voice
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: voice, term: voice, plain: "a person, group or institution whose account is heard" }
+  - { id: strongest, term: strongest other view, plain: "the best case against yours, put as its holders would accept it" }
+  - { id: gap, term: missing statement, plain: "a plain sentence saying what your exhibition could not include" }
+sources: ["w:ih12-domid", "w:ih12-unesco-living"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Priya's exhibition on work and movement uses only government agreements and official counts. Her partner asks, "Who else had something to say?" She replies, "Official papers are the facts. That is all."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the best reply to Priya?
+        options:
+          - { id: both, text: "They show what was agreed and counted; other accounts may show other things.", correct: true, feedback: "Yes. It keeps their strength and names their limit." }
+          - { id: false, text: "Official papers are unreliable, so she should remove them from the exhibition.", feedback: "Nothing shows they are unreliable. The issue is what they can and cannot show." }
+          - { id: equal, text: "Any story anyone tells is just as good evidence as a signed agreement.", feedback: "Different sources are good for different questions. Each still has to be checked." }
+        unsure: "What can an agreement tell you, and what was it not written to tell?"
+        hint: "Ask what these papers were made to record."
+
+  - id: read
+    title: Hear the other side fairly
+    minutes: 6
+    blocks:
+      - type: more
+        title: A community's own archive
+        source: w:ih12-domid
+        text: DOMiD's account says immigrants from Turkey began it in 1990 to keep migrants' history, which they felt historians, museums and archives were not attending to.
+      - type: more
+        title: Who counts a practice as heritage
+        source: w:ih12-unesco-living
+        text: According to UNESCO, practised heritage counts as heritage only when the communities who practise it recognise it.
+      - type: gloss
+        term: voice
+      - type: gloss
+        term: strongest
+      - type: gloss
+        term: gap
+      - type: text
+        text: |
+          These two sources give you a question to ask: would the people concerned tell it this way? DOMiD's founders felt something was left unattended. That is their account. It does not prove that every museum or archive left it out.
+
+          Now turn the question on your own work. State the best case against your choice. Then add a second voice from a published source. If you cannot find one, write a missing statement. Never invent a quotation or a witness.
+      - type: example
+        title: A worked example
+        setup: "Priya answers her partner in writing."
+        moves:
+          - { label: Her view, text: "Signed agreements are the firmest dated starting point." }
+          - { label: Other view, text: "They record what states arranged, so the story told from them leaves out how those who moved would tell it." }
+          - { label: Change, text: "Add a community archive's founding account, or say that no such voice is included." }
+
+  - id: try
+    title: Fair or unfair?
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort-fair
+        evidence: guided
+        prompt: "Which lines state another view fairly?"
+        categories:
+          - { id: fair, label: Stated fairly }
+          - { id: unfair, label: Not stated fairly }
+        items:
+          - { id: f1, text: "A critic could say my charts count people but do not let them speak.", category: fair, feedback: "A real weakness, put so that the critic would agree." }
+          - { id: u1, text: "Some people only disagree because they have not looked at my charts.", category: unfair, feedback: "This guesses at their minds and states no view." }
+          - { id: f2, text: "Someone may argue that one group's archive cannot speak for all newcomers.", category: fair, feedback: "A sound objection with a clear reason." }
+          - { id: u2, text: "Opponents say that no facts matter at all, which is plainly silly.", category: unfair, feedback: "A weak view set up to be knocked down." }
+        hint: "Ask whether the holder of the view would accept the wording."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "One added voice makes it complete." One account adds one account. Say whose it is, and do not stretch it to stand for everyone. If you used an AI assistant to find other views, say so, and check each claim against a source you can read.
+      - type: text
+        text: |
+          A missing statement is specific. "Some voices are missing" says little. "No account by the people who made the journey is included" tells a visitor what to look for. Put it where it will be read, not in a hidden last line.
+
+          In a short talk you can say the same: what you argue, what someone could fairly answer, and what you could not find. A listener then knows where your evidence stops.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up exhibition about a market uses only the town council's records. The learner wants a second voice. Which step is sound?"
+        options:
+          - { id: traders, text: "Look for a published account by traders, and if none is found, say so.", correct: true, feedback: "Yes. It adds a voice honestly or names the gap." }
+          - { id: invent, text: "Write a likely quotation from a trader yourself, to show visitors how trading there felt.", feedback: "An invented quotation is not evidence. A made-up one has no place here." }
+          - { id: second, text: "Add a second council report, so that two sources now agree.", feedback: "It may help with facts, but it is the same voice." }
+        reason:
+          prompt: Why does this step answer the problem?
+          options:
+            - { id: kind, text: "A second voice must come from a different standpoint and be traceable.", correct: true, feedback: "Yes. Both parts matter." }
+            - { id: more, text: "Any extra document at all will remove the gap in an exhibition.", feedback: "More of the same standpoint leaves the gap." }
+            - { id: true, text: "Accounts given by traders are always bound to be truer than anything in a council's records.", feedback: "Neither is always truer. Each shows something." }
+        unsure: "Whose account is absent, and how would a visitor know it is real?"
+        hint: "Ask who is described in the records but does not speak in them."
+        retry:
+          prompt: "Another one. A made-up display on a school uses only the pupils' memories. What would widen it honestly?"
+          options:
+            - { id: doc, text: "A dated school record, with its own limits stated.", correct: true, feedback: "Yes. It brings a different kind of source." }
+            - { id: more, text: "Ten more memories from pupils in the same class.", feedback: "Useful perhaps, but it is the same standpoint." }
+            - { id: guess, text: "A paragraph guessing what the teachers likely thought.", feedback: "A guess is not a voice." }
+
+recall:
+  - { id: ih-g12.u8.l31.r1, q: "What makes another view the strongest one?", a: "It is the best case against yours, put so that its holders would accept the wording." }
+  - { id: ih-g12.u8.l31.r2, q: "What do you write if you cannot find a second voice?", a: "A missing statement that says plainly what is not included." }
+
+paper:
+  title: Without a screen
+  text: |
+    Take your exhibition plan, or invent one. Write three headings: My view, The strongest other view, What I changed. Under them write two or three sentences each. Then say the three aloud in about one minute, as practice for a short talk.

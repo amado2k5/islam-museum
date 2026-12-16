@@ -1,0 +1,134 @@
+id: ih-g12.u8.l30
+unit: ih-g12.u8
+number: 30
+slug: a-label-that-can-be-checked
+title: A label that can be checked
+question: How do you write a label?
+outcome:
+  id: ih-g12.u8.o2
+  can: write a catalogue record and a short label that keep quotation, paraphrase and comment apart and can be checked
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: record, term: catalogue record, plain: "the facts that identify an item: what it is, who made or published it, its date, and where you read it" }
+  - { id: label, term: label, plain: "the short text a visitor reads beside an item" }
+  - { id: paraphrase, term: paraphrase, plain: "a source's point put in your own words" }
+sources: ["w:ih12-mia"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Daniel writes a label beside his date line: "This wonderful museum in Doha is very old and everyone admires it."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Daniel fix first?
+        options:
+          - { id: check, text: "Its claims give a reader nothing that can be checked.", correct: true, feedback: "Yes. A label needs facts with a speaker, a date and a place to look." }
+          - { id: warm, text: "It should praise the museum with warmer and richer words.", feedback: "Praise is comment. It does not help a reader check anything." }
+          - { id: long, text: "It should be far longer, so that it looks well researched.", feedback: "Length does not make a claim checkable." }
+        unsure: "How would a visitor find out whether the sentence is true?"
+        hint: "Ask what a doubtful visitor could look up."
+
+  - id: read
+    title: Record first, then label
+    minutes: 6
+    blocks:
+      - type: more
+        title: The source used here
+        source: w:ih12-mia
+        text: The Museum of Islamic Art's page "About us" says the museum in Doha was founded in 2008 and reopened after upgrades on 5 October 2022. This course's writer read it on 16 December 2026.
+      - type: gloss
+        term: record
+      - type: gloss
+        term: label
+      - type: gloss
+        term: paraphrase
+      - type: text
+        text: |
+          For a web page, this course's style gives: publisher, title, address, date read. Copy the address from the course's Sources page. Write the date you read it, not someone else's.
+
+          Keep three things apart. A quotation is the source's exact words, in quotation marks. A paraphrase is its point in your words. A comment is your own thought, marked as yours. A label says what the item is, one or two facts with their speaker, and a limit.
+      - type: figure
+        asset: ih-g12-u8-record
+      - type: example
+        title: A worked example
+        setup: "A date line with two points, 2008 and 2022."
+        moves:
+          - { label: What it is, text: "A date line made by the learner." }
+          - { label: Source, text: "Museum of Islamic Art, \"About us\", address from the Sources page, with the date read." }
+          - { label: Label, text: "By its own account, the museum was founded in 2008 and reopened on 5 October 2022 after upgrades." }
+          - { label: Limit, text: "The line does not show what is in the museum's rooms." }
+
+  - id: try
+    title: Three kinds of sentence
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort-kinds
+        evidence: guided
+        prompt: "A made-up page says: \"Our library opened in 1975.\" Sort the learner's sentences."
+        categories:
+          - { id: quote, label: Quotation }
+          - { id: para, label: Paraphrase }
+          - { id: comm, label: Comment }
+        items:
+          - { id: q, text: "The page states: \"Our library opened in 1975.\"", category: quote, feedback: "The exact words stand in quotation marks." }
+          - { id: p, text: "According to the library, it first opened its doors in 1975.", category: para, feedback: "The point is restated in other words, with the speaker named." }
+          - { id: c, text: "I think 1975 makes a useful starting point for my date line.", category: comm, feedback: "This is the learner's own judgement, marked with \"I think\"." }
+          - { id: c2, text: "In my view, the page should also say who founded the library.", category: comm, feedback: "A wish about the source is the learner's comment." }
+        hint: "Ask whose words and whose thought each sentence carries."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "I changed two words, so it is mine." Changing a few words is neither a fair quotation nor a true paraphrase. Either copy exactly and mark it, or close the page, say the point in your own way, check it, and still name the source.
+      - type: text
+        text: |
+          Check the label against the record before you finish. Every date in the label should appear in your notes from the source. Every speaker should be named. If a sentence has no source, either mark it as your comment or remove it.
+
+          Short labels help readers, so put longer detail in the record. A visitor who wants to check you will look there first. A visitor who only reads the label should still learn who says so.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up society's page, read on 3 May 2027, says its hall was built in 1958. Which label is best?"
+        options:
+          - { id: good, text: "According to the society, its hall was built in 1958 (page read 3 May 2027).", correct: true, feedback: "Yes. Speaker, fact and date read are all there, and nothing is added." }
+          - { id: add, text: "The society's much loved hall was proudly built in 1958 by the hard work of local people.", feedback: "\"Much loved\", \"proudly\" and \"local people\" are not in what the page was said to state." }
+          - { id: bare, text: "The hall was built on 3 May 1958, a date that is now certain.", feedback: "3 May is when the page was read, and no certainty was given." }
+        reason:
+          prompt: What makes it checkable?
+          options:
+            - { id: trace, text: "A reader can see who says it and when it was read.", correct: true, feedback: "Yes. They can go and look." }
+            - { id: brief, text: "A short label is more likely to be correct than a long one.", feedback: "A short label can still be wrong." }
+            - { id: num, text: "A label with a year in it has shown that it is accurate.", feedback: "A year can be wrong. What matters is the trail to the source." }
+        unsure: "Which label adds nothing, and lets you trace the claim?"
+        hint: "Underline every word in each label that the page did not give you."
+        retry:
+          prompt: "Another one. A made-up report says a club had 40 members in 1990. Which label is fair?"
+          options:
+            - { id: then, text: "The report gives the club 40 members in 1990.", correct: true, feedback: "Yes. The count stays tied to its year and its speaker." }
+            - { id: now, text: "The club has 40 members, as a report makes clear.", feedback: "The figure is for 1990, not for now." }
+            - { id: grew, text: "By 1990 the club had grown to 40 eager members.", feedback: "Growth and eagerness are not given." }
+
+recall:
+  - { id: ih-g12.u8.l30.r1, q: "What four parts does the course's web page reference give?", a: "Publisher, title, address and date read." }
+  - { id: ih-g12.u8.l30.r2, q: "How do quotation, paraphrase and comment differ?", a: "Exact words in quotation marks; the source's point in your words; your own thought marked as yours." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a card with two halves. In the top half write a catalogue record for one item: what it is, who made or published it, its date and where you read it. In the bottom half write a label of at most three sentences, one of which states a limit.

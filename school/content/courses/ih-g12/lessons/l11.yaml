@@ -1,0 +1,152 @@
+id: ih-g12.u3.l11
+unit: ih-g12.u3
+number: 11
+slug: an-archive-of-their-own
+title: An archive of their own
+question: How do people keep their history?
+outcome:
+  id: ih-g12.u3.o3
+  can: report an institution's account of its founding, keeping quotation, paraphrase and comment apart
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: archive, term: archive, plain: "a place or collection where records are kept so that they can be studied" }
+  - { id: paraphrase, term: paraphrase, plain: "another person's meaning put into your own words, with credit" }
+  - { id: own, term: own account, plain: "what a person or institution says about itself" }
+sources: ["w:ih12-domid"]
+
+steps:
+  - id: open
+    title: Who keeps it?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Lina, a made-up student, wants to study the history of people who moved for work. A friend says, "Just ask a big national museum. If it matters, someone there will have kept it."
+
+          Lina wonders whether that is always so.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who might set up a collection of migrants' history?
+        options:
+          - id: themselves
+            text: Migrants themselves can, if they think others are not doing it.
+            correct: true
+            feedback: "Yes. Keeping history is something people can take up for themselves. The next step shows one case."
+          - id: experts
+            text: Only trained historians can, since records need expert care.
+            feedback: "Expert care helps, but others can begin a collection and keep it."
+          - id: state
+            text: Only a government can, since records belong to the state.
+            feedback: "Governments keep many records, but not all records are theirs."
+        unsure: "Think of a family that keeps old letters. Did anyone have to appoint them?"
+        hint: "Ask who has a reason to keep something."
+
+  - id: read
+    title: One founding account
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          DOMiD is a migration documentation centre in Germany. According to its own account, it was begun in 1990 by immigrants from Turkey. They aimed to keep migrants' history, which they felt that historians, museums and archives were not attending to. It took its present name in 2007, after a merger.
+
+          This is an institution telling its own story. It is good evidence for what the founders say they set out to do. It does not by itself show what every museum did before 1990.
+      - type: more
+        title: The reference
+        text: "DOMiD, Founding history, on its own website, read by the AI that wrote this course on 16 December 2026. In your own reference, add the address copied from the page and the date you read it."
+        source: w:ih12-domid
+      - type: gloss
+        term: archive
+      - type: gloss
+        term: paraphrase
+      - type: gloss
+        term: own
+      - type: text
+        text: |
+          Keep three layers apart. A *quotation* is the exact words, inside quotation marks, copied from the page. A *paraphrase* is the meaning in your words, with credit. A *comment* is what you think about it. A reader should always be able to tell which is which.
+      - type: example
+        title: A worked example
+        setup: "Lina writes her notes without any quotation marks, because she has copied no words."
+        moves:
+          - { label: Paraphrase, text: "DOMiD says immigrants from Turkey began it in 1990 to keep migrants' history." }
+          - { label: Comment, text: "I want to find a second source about museums at that time." }
+          - { label: Quotation, text: "None yet. I will copy exact words from the page if I need them." }
+      - type: safety
+        title: Before you record anyone
+        text: |
+          Family and neighbours' memories are private. Ask permission before you write or record anything, say who will see it, and accept a no. Do not arrange to meet someone you know only online. Ask a trusted adult first.
+
+  - id: try
+    title: Which layer is it?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-layers
+        evidence: guided
+        prompt: "A made-up interview note reads: the woman said, \"I kept every ticket.\" Sort Lina's lines about it."
+        categories:
+          - { id: quote, label: Quotation }
+          - { id: para, label: Paraphrase }
+          - { id: comment, label: Comment }
+        items:
+          - { id: exact, text: "\"I kept every ticket.\"", category: quote, feedback: "These are her exact words, inside quotation marks." }
+          - { id: meaning, text: "She says that she saved all her tickets.", category: para, feedback: "Her meaning, in Lina's words, and credited to her." }
+          - { id: think, text: "Tickets could help to date her journeys.", category: comment, feedback: "This is Lina's own idea about them." }
+          - { id: check, text: "I should ask whether any of them still exist.", category: comment, feedback: "This is Lina's plan, not the woman's words." }
+        hint: "Ask: whose words are these, and whose idea?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Lina could write, "No museum cared about migrants before 1990." That goes too far. DOMiD's account says what its founders *felt* was not being attended to. Report that as their view, with their name on it. It also does not tell you anyone's faith: immigrants from a country are not all of one belief.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up choir's leaflet says: "We started this choir in 2012 because we felt nobody was singing our grandparents' songs."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence reports the leaflet fairly?
+        options:
+          - id: fair
+            text: "The choir says it began in 2012 because its founders felt the songs were not sung."
+            correct: true
+            feedback: "Yes. It keeps the view tied to the people who hold it."
+          - id: proven
+            text: "Until the choir began in 2012, the grandparents' songs had gone completely unsung."
+            feedback: "The leaflet gives a feeling. It does not show that no one anywhere sang them."
+          - id: judge
+            text: "The choir wisely rescued songs that careless people had been happy to lose."
+            feedback: "This adds praise and blame that the leaflet does not give."
+        reason:
+          prompt: Why?
+          options:
+            - { id: attribute, text: "A group's account of itself should be reported as its account.", correct: true, feedback: "Yes. The words \"the choir says\" keep the claim where it belongs." }
+            - { id: false, text: "A group's account of itself is usually false and best left out.", feedback: "It is useful evidence. It only needs its label." }
+            - { id: short, text: "A leaflet is too short a source for any fact to be taken from it.", feedback: "A short source can still give a date and a stated aim." }
+        unsure: "Who felt that nobody was singing the songs?"
+        hint: "Ask whether the sentence shows who is speaking."
+        retry:
+          prompt: "Another one. A made-up shop sign says: \"Opened in 1998, because we saw no other bookshop here.\" Which note is fair?"
+          options:
+            - { id: says, text: "The shop says it saw no other bookshop when it opened in 1998.", correct: true, feedback: "Yes. It reports the claim and names who makes it." }
+            - { id: fact, text: "There was certainly no other bookshop anywhere in town in 1998.", feedback: "The sign says what the shop saw. It does not settle the matter." }
+            - { id: still, text: "There is no other bookshop in this town at the present time.", feedback: "The sign speaks of 1998, not of today." }
+
+recall:
+  - { id: ih-g12.u3.l11.r1, q: "According to its own account, who began DOMiD, when and why?", a: "Immigrants from Turkey, in 1990, to keep migrants' history, which they felt historians, museums and archives were not attending to." }
+  - { id: ih-g12.u3.l11.r2, q: "What is the difference between a quotation and a paraphrase?", a: "A quotation gives the exact words in quotation marks. A paraphrase gives the meaning in your own words, with credit." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent one sentence that a made-up person might say about keeping an old object. Under it, write a quotation, a paraphrase and a comment, each with its label. Then write one question you would need permission to ask a real person.

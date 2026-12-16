@@ -1,0 +1,147 @@
+id: ih-g12.u5.l20
+unit: ih-g12.u5
+number: 20
+slug: the-sixth-language
+title: The sixth language
+question: What makes a language official?
+outcome:
+  id: ih-g12.u5.o4
+  can: say which body decided a language's status, on what date, and what the decision does not tell
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: official, term: official language, plain: "a language that a body has formally adopted as one of its own" }
+  - { id: adopt, term: adopt, plain: "to accept something by a formal decision" }
+  - { id: inscribe, term: inscribe, plain: "here, to enter a practice on a list" }
+sources: ["w:ih12-unesco-arabic-day", "w:ih12-unesco-calligraphy"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Hana is writing a label: "Arabic became official in 1973." Her brother Karim asks, "Official where? Official for whom? Did nobody use it before?" Hana sees that her sentence has a gap in it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does it take for a language to be official?
+        options:
+          - id: decision
+            text: A body formally decides to treat it as one of its languages.
+            correct: true
+            feedback: "Yes. So ask which body, and when. Another body may decide differently."
+          - id: speakers
+            text: Enough people in the world speak and read it every single day.
+            feedback: "Many speakers may be a reason for a decision, but they are not the decision."
+          - id: old
+            text: It has been written and read for many centuries.
+            feedback: "Age does not give a language a formal place in any body."
+        unsure: "Think of the difference between using a language and deciding something about it."
+        hint: "Ask who has the power to say that something is official."
+
+  - id: read
+    title: Read the decision
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          According to UNESCO, the United Nations General Assembly adopted Arabic as an official language on 18 December 1973. It became the sixth official language there. UNESCO also says that World Arabic Language Day has been held on 18 December since 2012.
+      - type: gloss
+        term: official
+      - type: gloss
+        term: adopt
+      - type: text
+        text: |
+          Read the parts. The *body* is the General Assembly. The *date* is 18 December 1973. The *result* is a place among its official languages. The day in 2012 comes much later and takes the same date in the year: it is a yearly observance, not a second decision to adopt.
+
+          The statement does not tell us how many people speak Arabic, or that the language was unimportant before. A status in one body is not a status everywhere.
+
+          So when someone calls a language official, ask two questions before you repeat it: official for which body, and since which date?
+      - type: more
+        title: A different list
+        source: "w:ih12-unesco-calligraphy"
+        text: "In 2021 UNESCO inscribed Arabic calligraphy, with its knowledge, skills and practices, on its list of intangible heritage. Sixteen states put it forward. That entry concerns an art of writing. It did not make any language official."
+      - type: gloss
+        term: inscribe
+      - type: example
+        title: A worked example
+        setup: "Repair the label: \"Arabic became official in 1973.\""
+        moves:
+          - { label: Which body, text: "The United Nations General Assembly." }
+          - { label: Which day, text: "18 December 1973." }
+          - { label: Label, text: "The UN General Assembly adopted Arabic as an official language on 18 December 1973 (UNESCO)." }
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-unesco-arabic-day"
+        text: "UNESCO, \"World Arabic Language Day\", read on 16 December 2026. The address is in the course's source list."
+
+  - id: try
+    title: Put it in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: order-events
+        evidence: guided
+        prompt: Put these three events in order, earliest first.
+        items:
+          - { id: adopt, text: The General Assembly adopts Arabic as an official language. }
+          - { id: day, text: World Arabic Language Day begins to be held. }
+          - { id: call, text: Arabic calligraphy is inscribed on a UNESCO list. }
+        orders:
+          - [adopt, day, call]
+        why: "The adoption was in 1973, the yearly day has been held since 2012, and the calligraphy entry is from 2021."
+        hint: "Attach a year to each card before you move it."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A decision by one body can be read as a verdict on a whole language or people. It is not. It says what that body did. Someone might answer that a place among a few languages at the United Nations is a sign of weight in the world. That is a reasonable reading, but it is *interpretation*. Say so, and keep it apart from the dated fact.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up notice says: \"The Lake Council adopted Coastal as an official language in 1990.\" What can you fairly write?"
+        options:
+          - id: council
+            text: In 1990 the Lake Council made Coastal one of its official languages.
+            correct: true
+            feedback: "Yes. It names the body and year and claims a status only there."
+          - id: everywhere
+            text: In 1990 Coastal became an official language right across the region.
+            feedback: "The notice speaks of one council, not every body in a region."
+          - id: began
+            text: People around the lake began to speak Coastal in the year 1990.
+            feedback: "A formal decision does not show when anyone began to speak."
+        reason:
+          prompt: Why?
+          options:
+            - { id: scope, text: "An adoption holds for the body that made it.", correct: true, feedback: "Yes. Its scope is that body." }
+            - { id: late, text: "A language must be newly spoken to be adopted.", feedback: "Long use and a new status can go together." }
+            - { id: day, text: "A status is only real once it has a yearly day.", feedback: "A day may mark a decision, but the decision stands without it." }
+        unsure: "Who did the deciding, and over what?"
+        hint: "Ask how far the decision of this council goes."
+        retry:
+          prompt: "Another one. A made-up school union adopts a second language for its meetings. What has happened?"
+          options:
+            - { id: union, text: "The union has chosen that language for its own meetings.", correct: true, feedback: "Yes. The choice has the scope of the union's meetings." }
+            - { id: town, text: "The town now has two official languages for all matters.", feedback: "A union does not decide for a town." }
+            - { id: first, text: "The second language now ranks above the first one.", feedback: "Nothing about ranking is said." }
+
+recall:
+  - { id: ih-g12.u5.l20.r1, q: "Which body adopted Arabic as an official language, and when?", a: "The United Nations General Assembly, on 18 December 1973. It became its sixth." }
+  - { id: ih-g12.u5.l20.r2, q: "Since when has World Arabic Language Day been held, and on which date?", a: "Since 2012, on 18 December." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a label of two sentences for the 1973 decision: the first gives body, date and result with the publisher; the second says one thing the decision does not show. Then add one sentence of your own reading, beginning "I think".

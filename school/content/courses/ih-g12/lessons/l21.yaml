@@ -1,0 +1,146 @@
+id: ih-g12.u6.l21
+unit: ih-g12.u6
+number: 21
+slug: eight-years-in-a-table
+title: Eight years in a table
+question: How many came, and when?
+outcome:
+  id: ih-g12.u6.o1
+  can: read a table of pilgrim totals, naming year, figure and publisher, without filling gaps
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: pilgrim, term: pilgrim, plain: "here, a person who performs the Hajj, the pilgrimage to Makkah" }
+  - { id: total, term: total, plain: "the whole number counted for a period" }
+  - { id: gap, term: gap, plain: "a year or a detail that the source you hold does not give" }
+sources: ["w:ih12-saudipedia-hajj"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Maya finds two pilgrim totals: 1,079,760 for 1970 and 3,161,573 for 2012. She writes: "The numbers rose every year from 1970 to 2012." Her cousin Sami asks which years she has actually seen.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can two totals, forty-two years apart, show?
+        options:
+          - id: two
+            text: That the later of those two years has the larger total.
+            correct: true
+            feedback: "Yes. The years in between could have gone up and down."
+          - id: rose
+            text: That each year between them was larger than the one before.
+            feedback: "Two points cannot show what happened between them."
+          - id: devout
+            text: That people in the later year cared more about the Hajj.
+            feedback: "A total counts people who came. It does not measure what anyone cared about."
+        unsure: "Picture several different lines you could draw between two dots."
+        hint: "Ask what you know about the years you have not been given."
+
+  - id: read
+    title: Read the table
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          The totals below come from Saudipedia, an encyclopaedia backed by the government of Saudi Arabia, which cites the Saudi statistics authority. They are for chosen years only, and the choice of years is the page's, not this lesson's. Before you look for a story in them, notice the shape of the evidence: eight rows, spread unevenly over more than fifty years.
+      - type: gloss
+        term: pilgrim
+      - type: gloss
+        term: total
+      - type: figure
+        asset: ih-g12-u6-totals
+      - type: text
+        text: |
+          1970: 1,079,760. 1980: 1,949,634. 1990: 1,483,294. 2000: 1,839,154. 2012: 3,161,573. 2019: 2,489,406. 2020: 1,000, which the source links to a pandemic. 2022: 926,062.
+
+          Read each row as *year, figure, publisher*. You may compare two rows. You may not say what happened in a year that has no row.
+
+          The 1,000 for 2020 is very unlike its neighbours. A reader should keep it in the table and explain it only as far as the source does.
+      - type: gloss
+        term: gap
+      - type: example
+        title: A worked example
+        setup: "Compare 1980 and 1990."
+        moves:
+          - { label: Read, text: "1,949,634 in 1980 and 1,483,294 in 1990." }
+          - { label: Compare, text: "1990 is smaller, by about 466,000." }
+          - { label: Stop, text: "The table gives no reason, and nothing on 1981 to 1989. A sentence such as \"the numbers fell steadily in the 1980s\" would need those missing years." }
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-saudipedia-hajj"
+        text: "Saudipedia, \"Timeline of the number of pilgrims from 1970 to 2025\", read on 16 December 2026. The address is in the course's source list."
+
+  - id: try
+    title: Test the sentences
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-totals
+        evidence: guided
+        prompt: "Using only the rows above, which sentences are shown and which are not?"
+        categories:
+          - { id: shown, label: The rows show it }
+          - { id: not, label: The rows do not show it }
+        items:
+          - { id: more, text: 2012 has a larger total than 2019., category: shown, feedback: "3,161,573 is larger than 2,489,406." }
+          - { id: dip, text: 1990 has a smaller total than 1980., category: shown, feedback: "1,483,294 is smaller than 1,949,634." }
+          - { id: peak, text: 2012 was the largest year between 1970 and 2022., category: not, feedback: "Most years are missing, so a missing year could be larger." }
+          - { id: love, text: The 2012 pilgrims were more devoted than those of 1970., category: not, feedback: "No count measures devotion." }
+        hint: "Ask whether the sentence needs a year, or a fact, that is not in the list."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A large year can look like a measure of how much people wished to go. Totals turn on many things, and this source does not give them. Someone may answer that people do choose to go, so a total must say something. It does say that many people came. It does not say why more or fewer came in one year than another.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up museum counts visitors: 40,000 in 2001, 95,000 in 2011, 70,000 in 2016. What can you fairly say?"
+        options:
+          - id: fair
+            text: 2016 had fewer visitors than 2011 and more than 2001.
+            correct: true
+            feedback: "Yes. It compares the given years and claims nothing else."
+          - id: peak
+            text: The museum's busiest year of this century was 2011.
+            feedback: "Only three years are given, so another could be higher."
+          - id: liking
+            text: People had grown less fond of the museum by 2016.
+            feedback: "A count of visits does not measure fondness, and no cause is given."
+        reason:
+          prompt: Why is that fair?
+          options:
+            - { id: given, text: "It uses only the years and figures that are given.", correct: true, feedback: "Yes. No gap is filled." }
+            - { id: trend, text: "Three figures are enough to fix a steady trend.", feedback: "These three go up and then down, and years are missing." }
+            - { id: round, text: "Round figures are always safe to compare with others.", feedback: "Roundness is not the test. The years given are." }
+        unsure: "Which years do you have, and which sentences need other years?"
+        hint: "Test each option against the three years only."
+        retry:
+          prompt: "Another one. A made-up race had 300 runners in 2005 and 500 in 2015. What is fair?"
+          options:
+            - { id: more, text: "The 2015 race had 200 more runners than the 2005 one.", correct: true, feedback: "Yes. That is a comparison of two given years." }
+            - { id: grow, text: "The race grew by 20 runners in each year in between.", feedback: "An average is not what happened year by year." }
+            - { id: fit, text: "People in the town had become fitter by 2015.", feedback: "Nothing shows who ran or how fit anyone was." }
+
+recall:
+  - { id: ih-g12.u6.l21.r1, q: "What total does Saudipedia give for 1970 and for 2012?", a: "1,079,760 in 1970 and 3,161,573 in 2012." }
+  - { id: ih-g12.u6.l21.r2, q: "Why can you not say what happened in 1975 from this table?", a: "It has no row for 1975, and nothing may be read into a gap." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the eight rows. Ring the largest and the smallest of those eight. Write two sentences that compare years, then one sentence you would like to write but cannot, and say what you would need.

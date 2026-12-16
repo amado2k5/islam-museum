@@ -1,0 +1,155 @@
+id: ih-g12.u1.l4
+unit: ih-g12.u1
+number: 4
+slug: the-card-beside-the-source
+title: The card beside the source
+question: What should you write beside every source?
+outcome:
+  id: ih-g12.u1.o4
+  can: write a catalogue record giving what a source is, who made it, its date and where it was read
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: catalogue-record, term: catalogue record, plain: "a short set of labelled lines that says what an item is and where it came from" }
+  - { id: date-read, term: date read, plain: "the day you yourself looked at a page, noted because pages can change" }
+  - { id: own-account, term: own account, plain: "what a person or institution says about itself" }
+sources: ["w:ih12-mia", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A lost note
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Zaid copied "reopened on 5 October 2022" onto a slip. A week later he cannot say what reopened, who said so, or where he saw it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should he have written with the date?
+        options:
+          - id: full
+            text: What the thing is, who published it, any date of it and where he read it.
+            correct: true
+            feedback: "Yes. Then he, or anyone, can find it again."
+          - id: copy
+            text: The whole of the page copied out by hand, so that he never needs to go back to it.
+            feedback: "Copying a page takes long and still may not say who published it."
+          - id: word
+            text: The word "true" beside it, to show that he has decided to trust it.
+            feedback: "Trust has to be shown with details a reader can check."
+        unsure: "What would you need to find that sentence again?"
+        hint: "Ask the three things he cannot say a week later."
+
+  - id: read
+    title: The course's style
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          The Museum of Islamic Art in Doha, on its own page, says that it was founded in 2008 and reopened after upgrades on 5 October 2022.
+      - type: more
+        title: Where this comes from
+        source: "w:ih12-mia"
+        text: "The museum's page titled About us. It is the museum's own account."
+      - type: text
+        text: |
+          Islam Museum's records add that the building was designed by I. M. Pei on an artificial island.
+      - type: more
+        title: Where this comes from
+        source: "w:museum-records"
+        text: "From the Islam Museum knowledge graph, the records behind this school."
+      - type: text
+        text: |
+          Both statements are worth having, and they rest on different sources. A careful writer keeps them apart: one record for the museum's own page and one for the knowledge graph. If you merge them, a reader cannot tell which source said what, or check either one.
+      - type: gloss
+        term: catalogue-record
+      - type: gloss
+        term: date-read
+      - type: gloss
+        term: own-account
+      - type: text
+        text: |
+          For a verse of the Qur'an this course writes the sura and verse, with the translator and year of the English. For a report it writes the collection, number and narrator, with the edition or site read.
+
+          For a web page this course writes: who published it, its title, its address and the date you read it. For a book: author, title, publisher or edition, year and page. If you do not know something, write "not noted". Never fill a gap by guessing.
+      - type: figure
+        asset: ih-g12-u1-record-card
+      - type: example
+        title: A worked example
+        setup: "A record for the museum's page. Copy the address from this course's Sources page."
+        moves:
+          - { label: What, text: "A web page titled About us, the museum's own account." }
+          - { label: Who, text: "Museum of Islamic Art, Doha." }
+          - { label: Date of the page, text: "Not noted." }
+          - { label: Where read, text: "Its address, and the day you read it." }
+
+  - id: try
+    title: Find the faulty line
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-record
+        evidence: guided
+        prompt: "Which lines are fit for a record of the museum's page?"
+        categories:
+          - { id: ok, label: Fit to write }
+          - { id: fix, label: Needs fixing }
+        items:
+          - { id: who, text: "Publisher: Museum of Islamic Art, Doha", category: ok, feedback: "This names who speaks." }
+          - { id: title, text: "Title: About us", category: ok, feedback: "This is the page's title." }
+          - { id: guess, text: "Page date: probably 2022, since that year is mentioned", category: fix, feedback: "A year mentioned in the text is not the page's date. Write \"not noted\"." }
+          - { id: where, text: "Read: somewhere online", category: fix, feedback: "A reader could not find it. Give the address and the day." }
+        hint: "Ask whether a stranger could use the line, and whether it was guessed."
+
+  - id: repair
+    title: Borrowed help
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          An AI assistant may offer you a reference. Do not write it into a record until you have opened the source yourself and seen that it exists and says what was claimed. If you used an assistant, say in a line what you asked it for and how you checked.
+
+  - id: transfer
+    title: A book this time
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Mariam uses a sentence from page 40 of a made-up book. Which note is complete in this course's style?"
+        options:
+          - id: book
+            text: "R. Saleh, Harbour Years, Reed Press, 2004, page 40."
+            correct: true
+            feedback: "Yes. Author, title, publisher, year and page."
+          - id: short
+            text: "Harbour Years, a very good book about the harbour."
+            feedback: "No author, publisher, year or page. Praise does not help a reader find it."
+          - id: web
+            text: "R. Saleh, Harbour Years, read last Tuesday evening."
+            feedback: "A day of reading does not replace publisher, year and page for a book."
+        reason:
+          prompt: Why does the page number matter?
+          options:
+            - { id: find, text: "A reader can go to the very sentence and check it.", correct: true, feedback: "Yes. A record is for finding and checking." }
+            - { id: long, text: "A longer note shows that more work has been done.", feedback: "Length alone helps nobody. Each part has a job." }
+            - { id: price, text: "It shows that she owns or has borrowed a copy of the book.", feedback: "Ownership is not what a reference shows." }
+        unsure: "What does a book need that a web page does not?"
+        hint: "Go through the parts listed for a book."
+        retry:
+          prompt: "Another one. A made-up leaflet shows no year. What goes in the year line?"
+          options:
+            - { id: missing, text: "\"Year not noted\", so the gap can be seen.", correct: true, feedback: "Yes. An honest gap is better than a guess." }
+            - { id: thisyear, text: "The year in which you happen to be reading it.", feedback: "That is your date of reading, not the leaflet's year." }
+            - { id: leave, text: "Nothing at all, and remove the year line.", feedback: "Then a reader cannot tell whether you forgot or it was missing." }
+
+recall:
+  - { id: ih-g12.u1.l4.r1, q: "What four things does this course ask you to record for a web page?", a: "Who published it, its title, its address and the date you read it." }
+  - { id: ih-g12.u1.l4.r2, q: "What do you write when a detail is missing?", a: "That it is not noted. You do not guess it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Take any book or printed leaflet near you. On a slip, write its record in the course's style. Where a part cannot be found, write "not noted".

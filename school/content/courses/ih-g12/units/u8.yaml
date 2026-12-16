@@ -1,0 +1,236 @@
+id: ih-g12.u8
+number: 8
+slug: unit-8
+title: A sourced exhibition
+question: Can you curate honestly?
+intro: |
+  Now you build a small exhibition of your own, offline: a question, five to eight items, a record and a label for each, a date line or chart, a statement of what is missing, a short talk and one revision.
+lessons: [ih-g12.u8.l29, ih-g12.u8.l30, ih-g12.u8.l31, ih-g12.u8.l32]
+likely_error: "Thinking that an exhibition is a collection of pictures."
+repair: "An exhibition is an argument with sources: a question, items that help answer it, and honest limits."
+summary_points:
+  - "Begin with a narrow question and give every item a source and a job."
+  - "Write a record that lets a reader find your source, and keep quotation, paraphrase and comment apart."
+  - "State the strongest other view fairly, add a second voice or say that it is missing."
+  - "Revise so that no claim is larger than its evidence, and note what you changed."
+key_visual: ih-g12-u8-plan
+handout:
+  title: My exhibition sheet
+  task: |
+    Write your question at the top. Draw five to eight boxes. In each put the item, its source and its job. Add a date line or chart, a box headed "What is missing", and a last line "What I changed and why".
+  needs: Paper and a pen.
+investigation:
+  id: ih-g12.u8.inv
+  title: Build a three-item trial room
+  minutes: 30
+  brief: "Try the method on a small scale: a question, three items with records, a label, a missing statement and a short talk, using the facts given here."
+  steps:
+    - id: plan
+      title: Question and items
+      minutes: 15
+      blocks:
+        - type: story
+          text: |
+            Facts you may use. DOMiD's own account: immigrants from Turkey began it in 1990, to keep migrants' history, which they felt historians, museums and archives were not attending to; it took its present name in 2007 after a merger. UNESCO: practised heritage counts only when the communities who practise it recognise it.
+        - type: choice
+          id: pick-question
+          evidence: guided
+          prompt: Which question can a room with these two sources try to answer?
+          options:
+            - { id: keep, text: "Why did one group start its own archive, and who may speak for a heritage?", correct: true, feedback: "Yes. One source speaks to the first part and one to the second." }
+            - { id: all, text: "How have all the newcomers in every country remembered their own lives since 1950?", feedback: "Two sources cannot carry this." }
+            - { id: feel, text: "How did each immigrant feel on arriving in a new country?", feedback: "Neither source records each person's feelings." }
+          unsure: "What could each source show?"
+          hint: "Compare the size of each question with the facts given."
+        - type: sort
+          id: claim-sort
+          evidence: guided
+          prompt: Which claims may go on a label?
+          categories:
+            - { id: yes, label: Supported }
+            - { id: no, label: Not supported }
+          items:
+            - { id: y1990, text: "By its own account, DOMiD was begun in 1990.", category: yes, feedback: "It names the speaker and the year." }
+            - { id: y2007, text: "DOMiD took its present name in 2007 after a merger.", category: yes, feedback: "The account gives this." }
+            - { id: none, text: "No museum anywhere kept any record of migrants before 1990.", category: no, feedback: "The founders' feeling is not proof of this." }
+            - { id: allc, text: "All newcomers wanted an archive of their own.", category: no, feedback: "The account speaks of those who began it." }
+          hint: "Ask who said it and how far it reaches."
+    - id: build
+      title: Records, label, talk and revision
+      minutes: 15
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A record for a date line, using a made-up source."
+          moves:
+            - { label: What, text: "A date line drawn by the learner." }
+            - { label: Source, text: "A made-up society, \"Our story\", address noted, read 2 June 2027." }
+            - { label: Label, text: "According to the society, it was founded in 1970." }
+        - type: teachback
+          id: trial-room
+          prompt: "On paper, make three items (a date line, a quotation-free summary card and a \"missing\" card), with a record for each source used and one label each. State the strongest other view. Then give a two-minute talk aloud."
+          model: |
+            Question: why did one group start its own archive? Item one: a date line, 1990 and 2007. Item two: a card paraphrasing DOMiD's account of its aim. Item three: a missing card: no voice from the museums or archives the founders had in mind, and no visitor's view. Other view: one founding account cannot show what other institutions were doing.
+          criteria:
+            - "Each item has a source and a job."
+            - "The missing card names a real gap."
+            - "The other view is put fairly."
+        - type: choice
+          id: final-check
+          evidence: independent
+          prompt: "A draft label says, \"Historians ignored migrants.\" What is the best revision?"
+          options:
+            - { id: attr, text: "DOMiD's founders felt that historians were not attending to migrants' history.", correct: true, feedback: "Yes. It returns the claim to those who held it." }
+            - { id: soft, text: "Historians mostly ignored migrants, though there may have been a few who did not.", feedback: "The hedge does not supply evidence about historians." }
+            - { id: strong, text: "All historians refused to study migrants until this archive was founded.", feedback: "This adds a refusal and a claim about all historians." }
+          unsure: "Whose view is it?"
+          hint: "Look for the version that says who held the view."
+          retry:
+            prompt: "Another one. A label says, \"Communities chose what is heritage in every case.\" What is the best revision?"
+            options:
+              - { id: rule, text: "UNESCO says practised heritage counts when its communities recognise it.", correct: true, feedback: "Yes. It states the rule and its speaker, not every case." }
+              - { id: every, text: "Communities always chose, as UNESCO's rule proves about each case.", feedback: "A rule about what counts is not a record of what happened each time." }
+              - { id: none, text: "Communities have no real say in the matter, since it is states that put practices forward.", feedback: "The rule gives their recognition a necessary place." }
+  product: "A three-item trial room on paper with records, labels, a missing card, the strongest other view and a two-minute talk."
+  self_check:
+    - "My question is narrow enough for the items."
+    - "Each item has a record a reader could follow."
+    - "I stated the other view fairly and named what is missing."
+    - "I changed at least one thing and noted why."
+  paper: "Use three sheets as three items and one as the missing card. Draw the date line by hand."
+checks:
+  a:
+    id: ih-g12.u8.ca
+    title: Check A
+    items:
+      - id: ih-g12.u8.ca.1
+        goal: ih-g12.u8.o2
+        kind: recall
+        rationale: "Recall of the web page reference style, lesson 30."
+        type: choice
+        prompt: "Which set gives the course's reference style for a web page?"
+        options:
+          - { id: web, text: "Publisher, title, address and date read.", correct: true, feedback: "Yes. These let a reader find it and know when you saw it." }
+          - { id: report, text: "Collection, number, narrator and site read.", feedback: "That is for a report." }
+          - { id: book, text: "Author, title, edition, year and page.", feedback: "That is for a book or article." }
+        unsure: "What would you need to find a page again?"
+        hint: "Ask what is special about something that can change online."
+      - id: ih-g12.u8.ca.2
+        goal: ih-g12.u8.o3
+        kind: meaning
+        rationale: "Meaning of the strongest other view, lesson 31."
+        type: choice
+        prompt: "What is the strongest other view?"
+        options:
+          - { id: best, text: "The best case against yours, as its holders would accept it.", correct: true, feedback: "Yes. Fairness is part of it." }
+          - { id: loud, text: "The opposing view that the most people happen to shout about.", feedback: "Loud or popular is not the same as strong." }
+          - { id: easy, text: "The opposing view that is simplest for you to answer well.", feedback: "That would dodge the real challenge." }
+        unsure: "Strong for whom?"
+        hint: "Ask which view would test your argument hardest and fairly."
+      - id: ih-g12.u8.ca.3
+        goal: ih-g12.u8.o4
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says, lesson 32."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: ask, text: "The hearing, the sight and the heart will each be asked about.", correct: true, feedback: "Yes. The verse says this." }
+          - { id: eye, text: "What a person sees with their own eyes needs no checking.", feedback: "The verse says sight will be asked about, not that it needs no care." }
+          - { id: write, text: "Every claim that a person makes must be written down with its source and year.", feedback: "That is good practice from this course, not what the verse says." }
+        unsure: "Which three things does the verse name?"
+        hint: "Compare each statement with the words shown."
+      - id: ih-g12.u8.ca.4
+        goal: ih-g12.u8.o1
+        kind: apply
+        rationale: "Fitting a question to its sources, lesson 29."
+        type: choice
+        prompt: "You have a made-up bus company's timetables for 1970 and 1990. Which question fits?"
+        options:
+          - { id: routes, text: "How did the listed routes differ between those two years?", correct: true, feedback: "Yes. The timetables can show this." }
+          - { id: happy, text: "Were riders happier in 1990 than they had been in 1970?", feedback: "Timetables do not record happiness." }
+          - { id: world, text: "How did the ways people travel change across the whole world in those decades?", feedback: "One company's timetables cannot carry a world question." }
+        unsure: "What is written on a timetable?"
+        hint: "Ask which question the two papers could answer."
+      - id: ih-g12.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a heap of pictures taken for an exhibition."
+        type: choice
+        prompt: "Amir has twelve fine drawings of doors and no question. What should he do first?"
+        options:
+          - { id: ask, text: "Decide what he wants to find out, then keep only drawings that help.", correct: true, feedback: "Yes. The question decides what belongs." }
+          - { id: all, text: "Show all twelve, so that visitors can find their own point.", feedback: "Without a question and sources it is still only a set of pictures." }
+          - { id: more, text: "Add a caption praising the beauty of each door, so that the set feels complete to visitors.", feedback: "Praise gives no argument and no source." }
+        unsure: "What would the doors be evidence of?"
+        hint: "Ask what a visitor is meant to learn and how they could check it."
+  b:
+    id: ih-g12.u8.cb
+    title: Check B
+    items:
+      - id: ih-g12.u8.cb.1
+        goal: ih-g12.u8.o4
+        kind: recall
+        rationale: "Recall of the change note, lesson 32."
+        type: choice
+        prompt: "What does a change note record?"
+        options:
+          - { id: what, text: "What you changed and why you changed it.", correct: true, feedback: "Yes. It shows your checking." }
+          - { id: who, text: "Who visited and what they liked best.", feedback: "That is feedback from visitors, not your revision." }
+          - { id: list, text: "Every source that you decided not to open.", feedback: "Unopened sources are not the point of the note." }
+        unsure: "Think of the words change and note."
+        hint: "Ask what a reader of your revision would want to know."
+      - id: ih-g12.u8.cb.2
+        goal: ih-g12.u8.o1
+        kind: meaning
+        rationale: "Meaning of scope, lesson 29."
+        type: choice
+        prompt: "What does the scope of an exhibition mean?"
+        options:
+          - { id: in, text: "What it covers and what it leaves outside.", correct: true, feedback: "Yes. Saying both is honest." }
+          - { id: size, text: "How much wall and floor space its items take up.", feedback: "That is its physical size." }
+          - { id: aim, text: "How many visitors it hopes to attract.", feedback: "That is about audience numbers." }
+        unsure: "Think of a border around a subject."
+        hint: "Ask which answer draws a boundary."
+      - id: ih-g12.u8.cb.3
+        goal: ih-g12.u8.o3
+        kind: source
+        show: "q:49:13"
+        rationale: "Reading a shown verse for what it says, then hearing other voices, lesson 31."
+        type: choice
+        prompt: "A learner puts this verse in a note about hearing other voices. Which statement keeps to what it says?"
+        options:
+          - { id: know, text: "People were made nations and tribes so that they may know one another.", correct: true, feedback: "Yes. This is stated in the verse." }
+          - { id: agree, text: "People were made nations and tribes so that they may come to agree.", feedback: "The verse says know one another, not agree." }
+          - { id: equal, text: "Every account that any nation or tribe gives of its own past is equally accurate.", feedback: "The verse says nothing about the accuracy of accounts." }
+        unsure: "Find the word after so that."
+        hint: "Check the exact purpose the verse gives."
+      - id: ih-g12.u8.cb.4
+        goal: ih-g12.u8.o2
+        kind: apply
+        rationale: "Keeping quotation, paraphrase and comment apart, lesson 30."
+        type: sort
+        prompt: "A made-up page says: \"The garden was planted in 1960.\" Sort the learner's sentences."
+        categories:
+          - { id: q, label: Quotation }
+          - { id: p, label: Paraphrase }
+          - { id: c, label: Comment }
+        items:
+          - { id: a, text: "The page says: \"The garden was planted in 1960.\"", category: q, feedback: "Exact words in quotation marks." }
+          - { id: b, text: "According to the page, planting took place in 1960.", category: p, feedback: "The point in other words, with its speaker." }
+          - { id: d, text: "I find 1960 a helpful date to start my room.", category: c, feedback: "The learner's own judgement." }
+        hint: "Ask whose words and whose thought each sentence has."
+      - id: ih-g12.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: judging an exhibition by its argument, not its pictures."
+        type: choice
+        prompt: "Two made-up rooms: one has forty attractive images with no sources; one has five plain items with sources, a question and a stated gap. Which is the stronger exhibition?"
+        options:
+          - { id: five, text: "The five items, because they make an argument that can be checked.", correct: true, feedback: "Yes. It has a question, sources and limits." }
+          - { id: forty, text: "The forty images, because a visitor is able to see far more of the whole subject.", feedback: "Seeing more pictures is not learning what they show or whether it is so." }
+          - { id: same, text: "Neither is stronger, because liking a room is a matter of taste.", feedback: "Taste may vary, but whether claims can be checked does not." }
+        unsure: "Which room lets you test what it says?"
+        hint: "Ask which one you could argue with."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
