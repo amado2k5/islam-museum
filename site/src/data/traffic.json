@@ -386,6 +386,45 @@
       "kind": "public-download",
       "name": "Cisco Umbrella Top 1M list (2026-12-12), public download",
       "public": true
+    },
+    {
+      "id": "E59",
+      "kind": "public-download",
+      "name": "Tranco full list 8PNXV (2026-12-13), public download",
+      "sha256": "80fe2537b048ddcacc4639e40cbfbd2f1434d0ed187466eadf1418a619a00430",
+      "public": true
+    },
+    {
+      "id": "E60",
+      "kind": "public-download",
+      "name": "Cisco Umbrella Top 1M list (2026-12-13), public download",
+      "public": true
+    },
+    {
+      "id": "E61",
+      "kind": "public-download",
+      "name": "Tranco full list Q2ZV4 (2026-12-14), public download",
+      "sha256": "187c6c1623434712210580e352b53f221ed028827dc5b3160303eba2de80b11e",
+      "public": true
+    },
+    {
+      "id": "E62",
+      "kind": "public-download",
+      "name": "Cisco Umbrella Top 1M list (2026-12-14), public download",
+      "public": true
+    },
+    {
+      "id": "E63",
+      "kind": "public-download",
+      "name": "Tranco full list XNGGN (2026-12-15), public download",
+      "sha256": "28074d55e6cbf22630033064c6ebf923290eb2a796f9711a16d3618afa69a729",
+      "public": true
+    },
+    {
+      "id": "E64",
+      "kind": "public-download",
+      "name": "Cisco Umbrella Top 1M list (2026-12-15), public download",
+      "public": true
     }
   ],
   "rankings": [
@@ -630,6 +669,42 @@
       "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
     },
     {
+      "id": "tranco-2026-12-13",
+      "provider": "Tranco",
+      "metric": "rank",
+      "value": 313233,
+      "exact": true,
+      "observed": "2026-12-13",
+      "evidence": "E59",
+      "status": "verified-file",
+      "note": "Exact row '313233,islam.museum' in the full list 8PNXV of 4,252,587 domains (line 313233).",
+      "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
+    },
+    {
+      "id": "tranco-2026-12-14",
+      "provider": "Tranco",
+      "metric": "rank",
+      "value": 308114,
+      "exact": true,
+      "observed": "2026-12-14",
+      "evidence": "E61",
+      "status": "verified-file",
+      "note": "Exact row '308114,islam.museum' in the full list Q2ZV4 of 4,303,740 domains (line 308114).",
+      "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
+    },
+    {
+      "id": "tranco-2026-12-15",
+      "provider": "Tranco",
+      "metric": "rank",
+      "value": 303586,
+      "exact": true,
+      "observed": "2026-12-15",
+      "evidence": "E63",
+      "status": "verified-file",
+      "note": "Exact row '303586,islam.museum' in the full list XNGGN of 4,218,444 domains (line 303586).",
+      "url": "https://tranco-list.eu/api/ranks/domain/islam.museum"
+    },
+    {
       "id": "umbrella-2026-11-30",
       "provider": "Cisco Umbrella",
       "metric": "rank",
@@ -783,6 +858,42 @@
       "evidence": "E58",
       "status": "verified-file",
       "note": "islam.museum does not appear in the Cisco Umbrella Top 1M list published 2026-12-12 (the full file of 1,000,000 rows was checked; the CSV inside the published zip is timestamped 2026-12-12 01:36 UTC); it was likewise absent from the lists of 2026-12-10 and 2026-12-11, after standing at row '907539,islam.museum' in the list of 2026-12-09. Umbrella's daily DNS-query list is volatile.",
+      "url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv"
+    },
+    {
+      "id": "umbrella-2026-12-13",
+      "provider": "Cisco Umbrella",
+      "metric": "rank",
+      "value": 736089,
+      "exact": true,
+      "observed": "2026-12-13",
+      "evidence": "E60",
+      "status": "verified-file",
+      "note": "Exact row '736089,islam.museum' in the Cisco Umbrella Top 1M list of 1,000,000 domains (DNS-query popularity ranking); the CSV inside the published zip is timestamped 2026-12-13 00:54 UTC. The domain is back in the list after three consecutive days absent (2026-12-10, 2026-12-11 and 2026-12-12; it stood at row '907539,islam.museum' in the list of 2026-12-09). Umbrella recalculates daily from DNS query volume and swings widely.",
+      "url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv"
+    },
+    {
+      "id": "umbrella-2026-12-14",
+      "provider": "Cisco Umbrella",
+      "metric": "rank",
+      "value": 642694,
+      "exact": true,
+      "observed": "2026-12-14",
+      "evidence": "E62",
+      "status": "verified-file",
+      "note": "Exact row '642694,islam.museum' in the Cisco Umbrella Top 1M list of 1,000,000 domains (DNS-query popularity ranking); the CSV inside the published zip is timestamped 2026-12-14 01:02 UTC, up from row '736089,islam.museum' in the list of 2026-12-13. Umbrella recalculates daily from DNS query volume and swings widely.",
+      "url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv"
+    },
+    {
+      "id": "umbrella-2026-12-15",
+      "provider": "Cisco Umbrella",
+      "metric": "rank",
+      "value": 534716,
+      "exact": true,
+      "observed": "2026-12-15",
+      "evidence": "E64",
+      "status": "verified-file",
+      "note": "Exact row '534716,islam.museum' in the Cisco Umbrella Top 1M list of 1,000,000 domains (DNS-query popularity ranking); the CSV inside the published zip is timestamped 2026-12-15 01:09 UTC, up from row '642694,islam.museum' in the list of 2026-12-14. Umbrella recalculates daily from DNS query volume and swings widely.",
       "url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m.csv"
     },
     {
@@ -1089,6 +1200,21 @@
         {
           "date": "2026-12-12",
           "rank": 319427,
+          "status": "verified-file"
+        },
+        {
+          "date": "2026-12-13",
+          "rank": 313233,
+          "status": "verified-file"
+        },
+        {
+          "date": "2026-12-14",
+          "rank": 308114,
+          "status": "verified-file"
+        },
+        {
+          "date": "2026-12-15",
+          "rank": 303586,
           "status": "verified-file"
         }
       ],
