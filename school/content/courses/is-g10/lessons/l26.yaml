@@ -1,0 +1,135 @@
+id: is-g10.u7.l26
+unit: is-g10.u7
+number: 26
+slug: waste-at-harvest-and-table
+title: Harvest, table and waste
+question: What does the Qur'an say about waste at harvest and at the table?
+outcome:
+  id: is-g10.u7.o2
+  can: apply the verses' warning against wastefulness to a fictional choice and say where the verses stop
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
+terms:
+  - { id: prodigal, term: prodigal, plain: "wasteful: using or spending without proper limit" }
+  - { id: due, term: due, plain: "a share that is owed to someone" }
+sources: ["q:6:141", "q:7:31"]
+
+steps:
+  - id: open
+    title: A basket of figs
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At an invented orchard, Rania's family picks more figs than they can eat or give away this week. Her cousin says, "It is our fruit, so it does not matter if some of it rots."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect a verse about harvest to mention besides eating?
+        options:
+          - id: share
+            text: Something owed from the crop, and a warning about waste.
+            correct: true
+            feedback: "Read on and check this against the verse."
+          - id: only
+            text: Nothing else, because the grower may treat the crop as they wish.
+            feedback: "Keep this guess and look for anything the verse asks of the person who eats."
+          - id: forbid
+            text: A ban on eating the fruit until the whole crop is sold.
+            feedback: "Keep this guess and see what the verse says about eating."
+        unsure: "Guess whether the verse will only permit eating, or also ask something of the eater."
+        hint: "Think about what a harvest might involve besides food."
+
+  - id: read
+    title: Two verses
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:6:141"
+        teach_heading: At harvest
+        teach: |
+          This verse says that God produces gardens, trellised and not trellised, date palms, crops of different flavours, olives and pomegranates. It tells people to eat of the fruit when it comes, to pay its due on the day of harvest, and not to be prodigal, because God does not love the prodigals.
+        applies: |
+          Eating, giving what is due and avoiding waste stand together. The words shown here give no amount for the due.
+      - type: source
+        ref: "q:7:31"
+        teach_heading: At the table
+        teach: |
+          This verse addresses the children of Adam. It tells them to look to their adornment at every place of worship, to eat and drink, and not to be prodigal, because God does not love the prodigals.
+        applies: |
+          Eating and drinking are not discouraged; going to waste is warned against. The verse does not name a quantity of food or water.
+      - type: gloss
+        term: prodigal
+      - type: gloss
+        term: due
+      - type: text
+        text: |
+          Neither verse counts anything. To act on them, look at what is actually being lost in your own case, and say which part is your judgement.
+      - type: figure
+        asset: is-g10-u7-value-and-measure
+      - type: example
+        title: A worked example
+        setup: "An invented family cooks a large pot of rice and much is left at night."
+        moves:
+          - { label: The value, text: "Eat and drink, and do not be prodigal." }
+          - { label: The facts needed, text: "How much is left, and whether it can safely be kept or shared." }
+          - { label: A possible choice, text: "Cook less next time. This is our planning, not a figure from the verse." }
+
+  - id: try
+    title: Waste or not shown?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: In these invented cases, does the case itself show waste, or do you need to know more?
+        categories:
+          - { id: waste, label: "The case shows waste" }
+          - { id: more, label: "You need to know more" }
+        items:
+          - { id: i1, text: "Someone leaves a tap running all night with nothing using the water.", category: waste, feedback: "Water flows away for no purpose." }
+          - { id: i2, text: "A neighbour cooks a very large pot of soup.", category: more, feedback: "It may feed many guests. Size alone does not show waste." }
+          - { id: i3, text: "A grower throws away a good crate of figs that others could have eaten.", category: waste, feedback: "Food that could be used is lost." }
+          - { id: i4, text: "A garden is watered twice in one day.", category: more, feedback: "Plants, weather and soil differ. You would need to check." }
+        hint: "Ask what is lost, and whether the case tells you there is a good use for it."
+
+  - id: transfer
+    title: A choice to weigh
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          An invented community kitchen has made bread. By evening some loaves remain, still good to eat. Sami wants to bin them to tidy up. Huda wants to offer them to neighbours.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which answer applies the verses and says where they stop?
+        options:
+          - id: share
+            text: Offering the good loaves avoids waste; the verses do not say who gets them.
+            correct: true
+            feedback: "Yes. It applies the warning and marks the choice of neighbours as your own planning."
+          - id: rule
+            text: Offering the good loaves avoids waste; the verses say neighbours get them.
+            feedback: "The first half is sound, but neither verse names neighbours."
+          - id: bin
+            text: Binning the good loaves avoids waste; the verses ask for a tidy table.
+            feedback: "Good food that goes in a bin is lost. Look again at the warning in both verses."
+        unsure: "Ask which action loses something useful, and what the verses leave open."
+        hint: "Check two things: the effect on the food, and whether the verses actually name the detail."
+        retry:
+          prompt: "An invented picnic ends with half a jug of clean water. Which answer applies the verses and says where they stop?"
+          options:
+            - { id: use, text: "Put it to use, such as on a plant; the verses do not name that use.", correct: true, feedback: "Yes. The value is applied, and the particular use is your choice." }
+            - { id: named, text: "Put it on a plant; the verses say leftover water is for plants.", feedback: "Neither verse says that. Keep the use as your own idea." }
+            - { id: pour, text: "Pour it on the path; the verses speak of food and never of drink.", feedback: "The second verse mentions drinking as well as eating." }
+
+recall:
+  - { id: is-g10.u7.l26.r1, q: "What does 6:141 tell people to do at harvest?", a: "To eat of the fruit, to pay its due on the harvest day, and not to be prodigal." }
+  - { id: is-g10.u7.l26.r2, q: "What does 7:31 say about eating and drinking?", a: "Eat and drink, but do not be prodigal. It gives no quantity." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a table with three columns: eat, owe, waste. Under each, write what 6:141 says. Then take one invented leftover and write one sentence applying the warning, and one saying what the verses do not tell you. Answers: eat of the fruit; pay its due on harvest day; do not be prodigal.

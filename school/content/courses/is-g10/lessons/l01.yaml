@@ -1,0 +1,163 @@
+id: is-g10.u1.l1
+unit: is-g10.u1
+number: 1
+slug: faith-revelation-and-reason
+title: Three words to start with
+question: What do Muslims mean by faith, revelation and reason?
+outcome:
+  id: is-g10.u1.o1
+  can: sort statements by whether they rest on revelation, on observation and reasoning, or on neither
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
+terms:
+  - { id: faith, term: faith, plain: "believing and trusting in God and in what Muslims hold God has revealed (in Arabic, iman)" }
+  - { id: revelation, term: revelation, plain: "guidance that Muslims hold God sent to prophets; the Qur'an is revelation" }
+  - { id: reason, term: reason, plain: "the ability to think, compare, infer and check, using what you can observe and what you already know" }
+sources: ["q:3:190-191", "q:17:36"]
+
+steps:
+  - id: open
+    title: Two boxes or one?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Idris, an invented student, draws two boxes. In one he writes "faith: things you just accept". In the other he writes "reason: things you think about". He draws a thick wall between them.
+
+          His study partner asks, "Are you sure nothing crosses that wall?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A passage of the Qur'an speaks about the creation of the heavens and the earth. What do you expect it to say about the people who understand it?
+        options:
+          - id: both
+            text: They remember God and they also think about what has been created.
+            correct: true
+            feedback: "Read on and check. The verses you are about to read put remembering and considering side by side."
+          - id: feel
+            text: They remember God and leave questions about creation to other people.
+            feedback: "Remembering is part of it. Keep this prediction in mind and see whether the verses also mention thinking."
+          - id: study
+            text: They study creation closely and do not need to remember God at all.
+            feedback: "Close study is one half. Look in the verses for what these people do besides considering."
+        unsure: "That is fine. Make a guess about one thing: will the verses mention thinking, remembering or both?"
+        hint: "Ask what a person who understands might do, then check your guess against the verses."
+
+  - id: read
+    title: Read and define
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:3:190-191"
+        teach_heading: What the verses say
+        teach: |
+          These verses say that in the creation of the heavens and the earth, and in the difference of night and day, there are signs for people of understanding. Pickthall adds in brackets that they are signs of God's sovereignty. The verses describe these people as remembering Allah standing, sitting and reclining, and considering the creation. They say that their Lord did not create it in vain, praise Him, and ask to be kept from the punishment of the Fire.
+        applies: |
+          Here remembering, considering and praying appear in one description. This lesson uses that to question Idris's wall. The verses do not teach how to make a measurement, and they do not by themselves settle how faith and reason are related in every question.
+      - type: gloss
+        term: faith
+      - type: gloss
+        term: revelation
+      - type: gloss
+        term: reason
+      - type: text
+        text: |
+          These words name different things. *Faith* is a believing and trusting. *Revelation* is something received. *Reason* is something you do. These are working definitions; scholars' definitions are fuller and differ in wording. So a person can use reason while holding faith, for example by asking what a verse says and what it does not say.
+      - type: source
+        ref: "q:17:36"
+        teach_heading: A question to carry
+        teach: |
+          This verse says not to follow what you have no knowledge of. It says that hearing, sight and the heart will each be asked about.
+        applies: |
+          For this course it supports a habit: before repeating a claim, ask how you know it. The verse does not list which methods count as knowledge.
+      - type: example
+        title: A worked example
+        setup: "A statement: \"Maryam says the sun is setting earlier, because she noted the time of sunset every day for two weeks.\""
+        moves:
+          - { label: What is claimed, text: "The sun is setting earlier." }
+          - { label: What it rests on, text: "Her notes and reasoning. To say the days are shorter, she would need sunrise times too." }
+          - { label: What it does not rest on, text: "Revelation. She has not cited a verse or a report." }
+
+  - id: try
+    title: Sort the grounds
+    minutes: 5
+    blocks:
+      - type: sort
+        id: grounds
+        evidence: guided
+        prompt: Each sentence says what a person relies on. Sort by the ground given, not by whether you like the claim.
+        categories:
+          - { id: rev, label: "Rests on revelation" }
+          - { id: obs, label: "Rests on observation and reasoning" }
+          - { id: none, label: "Neither: a wish or a guess" }
+        items:
+          - { id: a, text: "Hana says people will answer for what they hear and see, because the Qur'an says so.", category: rev, feedback: "The ground she gives is a text of revelation." }
+          - { id: b, text: "Karim says the pond is lower, because it is below the mark he made last month.", category: obs, feedback: "He compared two observations and drew a conclusion." }
+          - { id: c, text: "Lina says it will not rain on Friday, because she has plans for Friday.", category: none, feedback: "Wanting something is not a reason to think it will happen." }
+          - { id: d, text: "Yusuf says the path is longer by the river, because he counted his steps on both routes.", category: obs, feedback: "Counting is observation; comparing the counts is reasoning." }
+          - { id: e, text: "Dana says Ramadan is a month of fasting for Muslims, because the Qur'an prescribes it.", category: rev, feedback: "Her ground is the revealed text. Who is excused and how is a further question." }
+          - { id: f, text: "Sami says the new boy is unfriendly, though he has not met or watched him.", category: none, feedback: "He has no observation and cites no text. It is a guess." }
+        hint: "For each sentence, look for the word because and ask what comes after it."
+
+  - id: repair
+    title: Repair the wall
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common slip is to say "reason and faith are rivals, so one must lose". Try asking what each question is asking for. "How low is the pond?" asks for a measurement. "Why should I care for it?" asks for reasons about what is good, and a Muslim may bring revelation to it.
+      - type: choice
+        id: kinds
+        evidence: guided
+        prompt: Which reply to Idris keeps the two kinds of support clear without setting them against each other?
+        options:
+          - id: ask
+            text: Ask what each question needs; one person may use both kinds of support.
+            correct: true
+            feedback: "Yes. It keeps the grounds distinct and lets them work in the same life, even in the same question."
+          - id: win
+            text: Ask which of the two is stronger, then keep that one for every question.
+            feedback: "This assumes a contest. A question about a pond's depth and a question about what is owed need different things."
+          - id: merge
+            text: Say they are one and the same, so there is no need to tell them apart.
+            feedback: "Then you could not say what a claim rests on. Keeping them distinct is useful."
+        unsure: "Think of the sorting task: did one category have to beat the others?"
+        hint: "Ask whether the reply still lets you say what each claim rests on."
+
+  - id: new
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: garden
+        evidence: independent
+        prompt: "A note at an invented community garden reads: \"We should not waste water, as the Qur'an warns against waste. The barrel is half empty; I marked it this morning.\" What does each sentence rest on?"
+        options:
+          - id: mix
+            text: The first on revelation; the second on observation.
+            correct: true
+            feedback: "Yes. The first cites a revealed text for a value. The second reports what someone looked at and marked."
+          - id: allrev
+            text: Both on revelation, since the first one cites a text.
+            feedback: "The text supports the first sentence. It says nothing about the level in this barrel."
+          - id: allobs
+            text: Both on observation, since a person wrote them both.
+            feedback: "Who wrote a sentence does not decide its ground. Look at what the writer says supports it."
+        unsure: "Ask of each sentence separately: what would you open or look at to check it?"
+        hint: "Take the sentences one at a time and ask what you would consult to check each."
+        retry:
+          prompt: "Another one: \"Giving to people in need matters, since the Qur'an tells believers to give. Eleven parcels are on the table; I counted them.\" What does each sentence rest on?"
+          options:
+            - { id: mix, text: "The first on revelation; the second on observation.", correct: true, feedback: "Yes. A text supports the value, and counting supports the number." }
+            - { id: num, text: "The first on observation; the second on revelation.", feedback: "The grounds are the other way round. The writer counted the parcels and cited the Qur'an for giving." }
+            - { id: none, text: "Neither sentence rests on anything that could be checked.", feedback: "Both can be checked: one in the text, one by counting again." }
+
+recall:
+  - { id: is-g10.u1.l1.r1, q: "How do faith, revelation and reason differ?", a: "Faith is believing and trusting in God and in what He revealed. Revelation is guidance Muslims hold God sent to prophets. Reason is the ability to think, compare and check. These are working definitions." }
+  - { id: is-g10.u1.l1.r2, q: "What do the verses 3:190-191 put together?", a: "Signs in the heavens, the earth, night and day; people of understanding who remember Allah and consider the creation; and their praise and prayer." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three columns: "revelation", "observation and reasoning", "neither". Write five sentences of your own about invented people, each with a "because". Place each in a column. For any sentence you cannot place, change it until the ground is clear. Check: could someone else look up or look at the ground you named?

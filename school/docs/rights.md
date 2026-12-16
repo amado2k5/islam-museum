@@ -118,3 +118,15 @@ Same rules as above. Reports: al-Bukhari 1, 67, 87, 89, 103, 113, 2463, 6014 to 
 Facts about the collections come from the museum's records, which cite reference works; the school read none of
 those works. No translation is reproduced. 16 drawings were written as SVG code by an AI system. No recording
 exists. This is not legal advice.
+
+## Islamic Studies 10 (`is-g10`), 16 December 2026
+
+- **Text and drawings:** written and drawn (SVG as code) by an AI, Claude Sonnet 5.5, for this course; CC BY-SA 4.0.
+  No third-party picture, photograph or recording. No ChatGPT or Gemini picture was used.
+- **Qur'an:** whole verses from the museum's frozen Tanzil records; Pickthall 1930, compared with the scan
+  (archive.org `MN40248ucmf_9`); differences are in `sources/translation-corrections.yaml`.
+- **Reports:** cited by collection and number in the school's words; checked in the open hadith dataset.
+- **Classical Arabic works** (al-Mustasfa, al-Munqidh, Fasl al-Maqal, Kitab al-Tawhid, Dar' Ta'arud al-'Aql
+  wa-al-Naql, al-Muwafaqat, Tafsir Ibn Kathir): public domain works, read as OpenITI digital texts of named
+  editions and restated; no editor's note, translation or verbatim passage is reproduced.
+- **Museum records:** facts on theology, pasture reserves and endowments, CC0.

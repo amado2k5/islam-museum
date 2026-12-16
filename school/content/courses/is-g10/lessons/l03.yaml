@@ -1,0 +1,166 @@
+id: is-g10.u1.l3
+unit: is-g10.u1
+number: 3
+slug: bring-your-proof
+title: Bring your proof
+question: Why does the Qur'an ask for proof and warn against guessing?
+outcome:
+  id: is-g10.u1.o3
+  can: tell a claim that comes with support from a claim that only repeats what others say
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
+terms:
+  - { id: claim, term: claim, plain: "something a person says is true" }
+  - { id: proof, term: proof, plain: "support that gives a real reason to accept a claim" }
+  - { id: custom, term: custom, plain: "what people do because those before them did it" }
+sources: ["q:2:111", "q:2:170", "q:17:36"]
+
+steps:
+  - id: open
+    title: "Everyone says so"
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two invented students argue about a school garden. Rami says, "Plant beans in spring. My family has always done it." Salma says, "The seed packet says to sow after the last frost, and I checked the dates."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect the Qur'an to say to people who only repeat what their fathers did?
+        options:
+          - id: ask
+            text: It will question them about whether those before them understood.
+            correct: true
+            feedback: "Hold that guess. You will check it against verse 2:170."
+          - id: praise
+            text: It will praise them because old customs are always the safest guide.
+            feedback: "Keep this guess and test it. Read what verse 2:170 does with the appeal to fathers."
+          - id: forbid
+            text: It will tell them that nothing learned from a parent can be right.
+            feedback: "That would be a very large claim. Check whether the verse says anything so wide."
+        unsure: "Guess one thing: does a long custom count as enough, or does it get questioned?"
+        hint: "Ask what would make a repeated habit a good guide, then look for that in the verse."
+
+  - id: read
+    title: Three verses
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:2:111"
+        teach_heading: Ask for the proof
+        teach: |
+          This verse reports a saying that none will enter paradise unless he is a Jew or a Christian. It calls such things their own desires, and tells Prophet Muhammad to say: bring your proof, if you are truthful.
+        applies: |
+          This lesson takes one method from it: a claim can be asked for its proof. It is not used here to judge any people today. It can also be a question you ask about a claim of your own.
+      - type: source
+        ref: "q:2:170"
+        teach_heading: When custom is the only answer
+        teach: |
+          When some are told to follow what Allah has revealed, they answer that they follow what they found their fathers doing. The verse asks: even though their fathers understood nothing and had no guidance?
+        applies: |
+          The verse questions answering revelation with custom alone. It does not by itself say that everything learned from parents is mistaken.
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: proof
+      - type: gloss
+        term: custom
+      - type: source
+        ref: "q:17:36"
+        teach_heading: Do not follow without knowledge
+        teach: |
+          Do not follow what you have no knowledge of; hearing, sight and the heart will each be asked about.
+        applies: |
+          Read together, these three verses suggest one reason to ask for proof and to avoid guessing: people are answerable for what they take as true and act on.
+      - type: example
+        title: A worked example
+        setup: "A friend says, \"The library closes early today. Everyone is saying it.\""
+        moves:
+          - { label: Claim, text: "The library closes early today." }
+          - { label: Support given, text: "Others are saying it. That copies a claim; it does not check it." }
+          - { label: Better support, text: "The opening hours posted at the door, or a question to a member of staff." }
+
+  - id: try
+    title: Proof or repeat?
+    minutes: 5
+    blocks:
+      - type: sort
+        id: support
+        evidence: guided
+        prompt: Sort each sentence by the support its speaker gives.
+        categories:
+          - { id: check, label: "Gives support that can be checked" }
+          - { id: copy, label: "Only repeats what others say or do" }
+        items:
+          - { id: a, text: "\"The bus was late: due 8:05, and the driver's log shows 8:20.\"", category: check, feedback: "A record that another person can open and read." }
+          - { id: b, text: "\"The new rule is bad; my whole table thinks so.\"", category: copy, feedback: "Agreement of a group is not a reason about the rule." }
+          - { id: c, text: "\"This plant may like shade; I moved one of two pots and compared them for a week.\"", category: check, feedback: "A comparison someone could repeat. More pots and time would be needed to be sure." }
+          - { id: d, text: "\"That recipe is best because we have always made it.\"", category: copy, feedback: "Long habit says what was done, not why it is best." }
+          - { id: e, text: "\"Water boiled in my test after six minutes; I timed it.\"", category: check, feedback: "A timed observation, and someone can time it again." }
+          - { id: f, text: "\"The park is closed, I heard it somewhere.\"", category: copy, feedback: "No one is named who checked, and nothing to look at." }
+        hint: "For each sentence ask: what could a second person look at or repeat?"
+
+  - id: repair
+    title: Copying and learning
+    minutes: 2
+    blocks:
+      - type: figure
+        asset: is-g10-u1-claim-card
+      - type: text
+        text: |
+          Rami's family may well know good things about beans. The point is not to throw custom away. The point is to notice that "we have always done it" does not show on its own that it works here, this year. He can ask what his family saw that made them do it.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: Which next step would improve Rami's claim?
+        options:
+          - id: find
+            text: Ask his family what they observed, and compare it with this year's conditions.
+            correct: true
+            feedback: "Yes. It keeps the custom and looks for the support behind it."
+          - id: louder
+            text: Ask more relatives to agree, so that the claim has a larger number behind it.
+            feedback: "More voices repeating it do not add a reason unless they saw something."
+          - id: drop
+            text: Reject the advice, since anything passed down in a family is unreliable.
+            feedback: "That is also a claim without proof. Inherited advice may be sound."
+        unsure: "What is missing from his sentence: a reason, or more people?"
+        hint: "Ask which step could actually tell you whether the advice is right."
+
+  - id: new
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: stall
+        evidence: independent
+        prompt: "At an invented market, a sign says, \"Our honey is the purest; people have trusted us for years.\" What is a fair thing to say?"
+        options:
+          - id: ask
+            text: Ask what test or record shows how pure the honey is.
+            correct: true
+            feedback: "Yes. It asks for support for the exact claim, without accusing the seller of anything."
+          - id: trust
+            text: Accept it, because years of trust are proof of purity.
+            feedback: "Long trust tells you that people bought it. It does not measure what is in the jar."
+          - id: false
+            text: Say the honey is not pure, because signs often exaggerate.
+            feedback: "That is a new claim with no support either. Missing proof does not show the opposite."
+        unsure: "Which reply asks for support, and which decides without it?"
+        hint: "Ask which reply leaves the answer open until something is checked."
+        retry:
+          prompt: "A message says a school trip is cancelled and adds, \"Ask anyone, we all know.\" What is a fair thing to do?"
+          options:
+            - { id: check, text: "Look for the school's own notice or ask the person who runs the trip.", correct: true, feedback: "Yes. Someone with knowledge of the trip can settle it." }
+            - { id: share, text: "Pass it on, since many people already know it.", feedback: "Numbers do not show that anyone checked." }
+            - { id: deny, text: "Tell others it is certainly false.", feedback: "You do not know that. Missing support does not make the opposite true." }
+
+recall:
+  - { id: is-g10.u1.l3.r1, q: "What does verse 2:111 say to answer the claim it reports?", a: "To ask for their proof, if they are truthful." }
+  - { id: is-g10.u1.l3.r2, q: "What question does 2:170 ask those who answer with custom?", a: "Even though their fathers understood nothing and had no guidance? Custom alone does not show that it is right." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three claims that invented people might make about a club or a garden. Under each, write "support given" and fill it in. Mark it C if it only repeats others and S if it gives something to check. For each C, add one thing you could check. Self-check: could a second person follow your step?

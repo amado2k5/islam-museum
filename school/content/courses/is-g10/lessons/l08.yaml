@@ -1,0 +1,144 @@
+id: is-g10.u2.l8
+unit: is-g10.u2
+number: 8
+slug: ibn-taymiyya-on-a-claimed-clash
+title: A claimed clash
+question: What did Ibn Taymiyya say about a clash between reason and report?
+outcome:
+  id: is-g10.u2.o4
+  can: say what Ibn Taymiyya held about reason and report, and what he said of claimed clashes
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
+terms:
+  - { id: sound, term: sound report, plain: "a report that is soundly established" }
+  - { id: clear, term: clear reason, plain: "what reason knows plainly" }
+sources: ["w:ibn-taymiyya-dar-taarud"]
+
+steps:
+  - id: open
+    title: A bold sentence
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented classmate writes on a study card: "When reason and report clash, you must choose a side." Nadia is not sure. She wants to know how one well-known scholar described such a clash before she copies the sentence.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, how do you expect Ibn Taymiyya to treat a claimed clash between clear reason and sound report?
+        options:
+          - id: question
+            text: He questions whether there is such a clash at all.
+            correct: true
+            feedback: "Yes. The reading shows why: he said the two do not stand against each other."
+          - id: reason
+            text: He says reason should win and report give way.
+            feedback: "His account is different. Read what he said about going against sound report."
+          - id: drop
+            text: He says reason has no place once a report exists.
+            feedback: "He speaks of clear reason as something a person can go against. Read on."
+        unsure: "Think about what it would mean if two sound things could not disagree."
+        hint: "The book's title speaks of averting a conflict. What might the author think about the conflict itself?"
+
+  - id: read
+    title: What he held
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: sound
+      - type: gloss
+        term: clear
+      - type: text
+        text: |
+          Taqi al-Din Ibn Taymiyya, who died in 728 AH (1328 CE), wrote a long work whose title speaks of averting a conflict between reason and transmitted report.
+
+          In it he held that whoever goes against sound report has also gone against clear reason. In other words, on his account the two are not rivals.
+
+          He also wrote that the messengers do not report what reason knows to be impossible. What they report includes things that reason cannot find out by itself. These two are different: "I could not have discovered this" does not mean "this cannot be so".
+
+          About the questions that people claimed set reason against revelation, he said that they are not among the things plainly known by clear reason. So, in his view, a claimed clash is not a clash with what reason knows plainly.
+      - type: text
+        text: |
+          As this course's own explanation, keep a report apart from someone's reading of it: showing that a report is sound does not by itself show that every reading offered for it is right.
+
+          Report him in his own terms. It would be wrong to turn this into "Ibn Taymiyya was against reason". It would be just as wrong to say he put reason above report.
+      - type: example
+        title: A worked example
+        setup: "Test the sentence: \"This report tells of something I could never have worked out, so reason rejects it.\""
+        moves:
+          - { label: What is claimed, text: "That not being able to work something out is the same as knowing it is impossible." }
+          - { label: His distinction, text: "Messengers may report what reason cannot reach, not what it knows to be impossible." }
+          - { label: A fair reply, text: "Ask whether clear reason knows it to be impossible. Not reaching it alone is not enough." }
+      - type: more
+        title: Where this comes from
+        text: "Dar' Ta'arud al-'Aql wa-al-Naql, volume 1, pages 100 and 147, in the edition the course uses. Restated, not quoted."
+        source: "w:ibn-taymiyya-dar-taarud"
+
+  - id: try
+    title: His words or not
+    minutes: 4
+    blocks:
+      - type: sort
+        id: held
+        evidence: guided
+        prompt: Which statements report what Ibn Taymiyya held, as you read it, and which do not?
+        categories:
+          - { id: held, label: "He held this" }
+          - { id: not, label: "Not what he held" }
+        items:
+          - { id: against, text: "Going against sound report is also going against clear reason.", category: held, feedback: "This is one of his statements in the reading." }
+          - { id: impossible, text: "Messengers do not report what reason knows to be impossible.", category: held, feedback: "He wrote this, and set it apart from what reason cannot reach." }
+          - { id: useless, text: "Clear reason has no value once a report has arrived.", category: not, feedback: "He treats clear reason as something one can go against, so it counts." }
+          - { id: defeats, text: "Where the two clash, reason wins and the report is dropped.", category: not, feedback: "The reading gives no such rule. He disputed the clash itself." }
+        hint: "Look for the sentence in the reading that says the same thing. If you find none, do not give it to him."
+
+  - id: transfer
+    title: A fresh card
+    minutes: 5
+    blocks:
+      - type: choice
+        id: card
+        evidence: independent
+        prompt: An invented pupil wants to replace "you must choose a side" with a fair report of Ibn Taymiyya. Which sentence does it?
+        options:
+          - id: fair
+            text: He held that sound report and clear reason do not stand against each other.
+            correct: true
+            feedback: "Yes. It names whose view it is and keeps both words that matter: sound and clear."
+          - id: report
+            text: He held that report should replace reason whenever the two appear to meet.
+            feedback: "He did not say report replaces reason. He said going against sound report goes against clear reason."
+          - id: all
+            text: All Muslim scholars held that no question of reason and report ever arises.
+            feedback: "This speaks for all scholars, and the reading reports one. It also says more than he did."
+        reason:
+          prompt: In his view, what about the questions claimed to set reason against revelation?
+          options:
+            - id: plain
+              text: They are not plainly known by clear reason.
+              correct: true
+              feedback: "Yes. That is his remark about such questions."
+            - id: proven
+              text: Clear reason has plainly proven them all.
+              feedback: "This is the reverse of what he said."
+            - id: banned
+              text: Nobody may ever think about them.
+              feedback: "The reading does not report any such ban."
+        unsure: "Which option keeps to one scholar and keeps the two conditions, sound and clear?"
+        hint: "Check who each sentence speaks for, and whether it adds a winner and a loser."
+        retry:
+          prompt: "A second card reads, \"Reason cannot discover this, so messengers who report it report the impossible.\" Which reply reports Ibn Taymiyya's distinction?"
+          options:
+            - { id: differ, text: "Not being able to discover something is not knowing it is impossible.", correct: true, feedback: "Yes. He separated what reason cannot reach from what it knows to be impossible." }
+            - { id: agree, text: "Whatever reason cannot discover alone is thereby shown impossible.", feedback: "This merges the two things he kept apart." }
+            - { id: skip, text: "Reason may not ask any question about what messengers report.", feedback: "He did not say this. His point concerns what messengers report and what reason knows." }
+
+recall:
+  - { id: is-g10.u2.l8.r1, q: "What did Ibn Taymiyya say about going against sound report?", a: "That whoever does so has also gone against clear reason." }
+  - { id: is-g10.u2.l8.r2, q: "What two things did he keep apart about what messengers report?", a: "What reason knows to be impossible, which they do not report, and what reason cannot find out by itself." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed "cannot find out alone" and "knows to be impossible". Put under each one invented example, such as what is in a sealed letter, and a square with five sides. Then write one sentence that reports Ibn Taymiyya's view and begins "He held that". Check: the letter goes in the first column, the five-sided square in the second, and your sentence names both sound report and clear reason, with no winner.
