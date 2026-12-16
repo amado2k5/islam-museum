@@ -33,11 +33,11 @@ steps:
             correct: true
             feedback: "Yes. These are what let another person check the map."
           - id: tidy
-            text: Whether the colours match and the lines are straight and neat.
-            feedback: "Neatness helps reading. It does not let the friend check anything."
+            text: Whether every point looks right from what you remember.
+            feedback: "Memory helps you start. The friend cannot check your memory."
           - id: full
-            text: Whether there is enough on the page to fill all the empty space.
-            feedback: "More dots are not better if nobody can check them. Empty space is fine."
+            text: Whether it has as many places as a printed map has.
+            feedback: "A few points that can be checked are better than many that cannot."
         unsure: "The friend wants to check. What does checking need?"
         hint: "Think about what the friend asked for."
 
@@ -63,13 +63,13 @@ steps:
         setup: "A pupil checks one label: Najran, 630 CE."
         moves:
           - { label: Find the problem, text: "The record gives 9 AH, which covers parts of 630 and 631." }
-          - { label: Mend it, text: "Najran, agreement, 9 AH (630 or 631 CE). Museum event record." }
+          - { label: Mend it, text: "Najran, agreement, 9 AH (630 or 631 CE). Al-Baladhuri, via the museum's record. Date approximate." }
           - { label: State a limit, text: "The CE year is converted, so it is not exact." }
       - type: more
         title: Places you could use
         source: "w:museum-records"
         text: |
-          From the museum's records: Makkah, left in September 622. Madinah, reached in September 622 (1 AH). Al-Hudaybiyyah, agreement, March 628 (6 AH), position approximate. Tabuk, agreement with Ayla, 630 (9 AH). Najran, far to the south-east of Makkah: an agreement with its Christians, made in Madinah, 9 AH.
+          From the museum's records, which use The Sealed Nectar, Ibn Hisham and al-Baladhuri among others: Makkah, left in September 622. Madinah, moved into after reaching Quba, September 622 (1 AH). Al-Hudaybiyyah, agreement, March 628 (6 AH), position approximate. Tabuk, agreement with Ayla, 630 (9 AH). Najran, far to the south-east of Makkah: an agreement with its Christians, made in Madinah, 9 AH.
 
   - id: try
     title: Check another map
@@ -113,11 +113,11 @@ steps:
             correct: true
             feedback: "Yes. A detailed line looks measured. Yours was not."
           - id: darker
-            text: Draw it darker, so that readers can see it more clearly.
-            feedback: "A darker line looks even surer. The trouble is that it is a guess."
+            text: Keep the line and write the names of the seas beside it.
+            feedback: "Names help a reader, but the line still looks measured when it is not."
           - id: detail
-            text: Add more bays and bends, so that it looks more like a real coast.
-            feedback: "More detail from memory makes a guess look more exact."
+            text: Draw it again slowly, so that the line is smooth and neat.
+            feedback: "A neater line from memory looks even more exact than it is."
         unsure: "Does the look of the line match what you really know?"
         hint: "Compare how exact it looks with how much you know."
 
@@ -131,12 +131,12 @@ steps:
         prompt: "A pupil maps a school sports day: \"Long jump here, 10 o'clock\", from memory. The teacher's printed plan says 10:30. What should the label say?"
         options:
           - id: plan
-            text: "Long jump, planned for 10:30, from the printed plan. I remember 10, so check."
+            text: "Long jump. Printed plan: 10:30. I remember 10:00. Actual start not checked."
             correct: true
-            feedback: "Yes. It names the source, says it is a plan and shows the difference honestly."
+            feedback: "Yes. It gives the scheduled time and your memory, and says what is not checked."
           - id: memory
             text: "Long jump, held at 10:00, because I was there and remember it clearly."
-            feedback: "Being there helps, but memory and the plan disagree. A reader should be told."
+            feedback: "Your memory may well be what happened. The plan gives the scheduled time, and a reader should see both."
           - id: middle
             text: "Long jump, held at 10:15, which is halfway between the two times."
             feedback: "Neither source says 10:15. Averaging makes up a new time."

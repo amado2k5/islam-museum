@@ -42,38 +42,38 @@ steps:
         ref: "q:105:1-5"
         teach_heading: What the surah tells
         teach: |
-          The surah speaks of how Allah dealt with the owners of the Elephant. He brought their plan to nothing. He sent flying creatures in flocks, which struck them with stones of baked clay, and he made them like eaten crops.
+          The surah speaks of how Allah dealt with the owners of the Elephant. He brought their plan ("stratagem") to nothing ("naught"). He sent flying creatures in flocks, which struck them with stones of baked clay, and he made them like eaten crops.
         applies: |
           The five verses do not name the leader, the town he came from or the year. Muslims believe the surah is Allah's word. Details such as names and dates come from other sources.
       - type: text
         text: |
-          History books in the museum's records add this. Abraha, a ruler of Yemen, marched with an elephant toward Makkah, meaning to destroy the Ka'bah. His army failed. People in Makkah remembered that time so well that they used it to date later events.
+          Books such as Ibn Ishaq's life of Prophet Muhammad and The Sealed Nectar add this. Abraha, a ruler of Yemen, marched with an elephant toward Makkah, meaning to destroy the Ka'bah. His army failed. People in Makkah remembered that time so well that they used it to date later events.
       - type: more
         title: Why did Abraha march?
         source: "w:museum-records"
         text: |
-          The records say that Abraha built a great church in San'a, in Yemen. The sources say he meant it to draw the Arabs' pilgrimage away from Makkah. An encyclopaedia suggests that the growing wealth of Makkah's trade may also have been a reason. These are explanations in books. The surah itself gives no reason.
+          Al-Tabari's history says that Abraha built a great church in San'a, in Yemen, and meant it to draw the Arabs' pilgrimage away from Makkah. The Encyclopaedia of Islam suggests that the growing wealth of Makkah's trade may also have prompted him. These are explanations in books. The surah itself gives no reason.
       - type: gloss
         term: tradition
       - type: gloss
         term: estimate
       - type: text
         text: |
-          Muslim tradition places this in the year Prophet Muhammad was born, about 570 CE. Scholars favour evidence from old writing on stone that points to an earlier date, about 552 CE. The museum records both and does not hide the difference.
+          Muslim tradition places this in the year Prophet Muhammad was born, about 570 CE. An inscription, old writing on stone, records an expedition by Abraha around 552 CE. Some historians have asked whether it is the same march. The inscription does not show that it was.
 
-          So one event can have a clear place in memory and still have two dates. A good history writer says who places it where, and keeps the word "about".
+          So one event can have a clear place in memory and still raise a question of date. A good history writer says who places it where, and keeps the word "about".
       - type: sequence
-        title: Two estimates for one march
-        note: "These are two estimates of one event, not two marches."
+        title: Two dates you may meet
+        note: "These may or may not be about the same march. It is not settled."
         items:
-          - { label: "About 552 CE", text: "The earlier estimate, from writing on stone, which scholars favour." }
-          - { label: "About 570 CE", text: "The date from Muslim tradition, the year of Prophet Muhammad's birth." }
+          - { label: "About 552 CE", text: "An inscription records an expedition by Abraha. It does not show this was the march on Makkah." }
+          - { label: "About 570 CE", text: "Muslim tradition: the Year of the Elephant, the year of Prophet Muhammad's birth." }
       - type: example
         title: A worked example
         setup: "A card must give the date of the march."
         moves:
           - { label: Name the tradition, text: "The tradition places it in the year of the Prophet Muhammad's birth, about 570 CE." }
-          - { label: Name the other date, text: "Some scholars favour about 552 CE." }
+          - { label: Name the other evidence, text: "An inscription records an Abraha expedition about 552 CE; it may not be this march." }
           - { label: Keep both careful, text: "Both numbers have the word \"about\"." }
 
   - id: try
@@ -115,29 +115,29 @@ steps:
         evidence: independent
         prompt: What is the best way to repair the timeline?
         options:
-          - { id: both, text: "\"Tradition places it about 570 CE. Some scholars favour about 552 CE.\"", correct: true, feedback: "Yes. It says who holds each date and does not claim to be certain." }
-          - { id: new, text: "\"552 CE, certain: Abraha marches on Makkah, as scholars have now proved.\"", feedback: "An estimate that scholars favour is still an estimate. This swaps one certainty for another." }
-          - { id: remove, text: "\"Abraha never marched, because people give two different dates for it.\"", feedback: "Disagreement about when is not proof that nothing happened." }
+          - { id: both, text: "\"Tradition places it about 570 CE. A stone of about 552 may not be about it.\"", correct: true, feedback: "Yes. It says where each date comes from and does not claim to be certain." }
+          - { id: new, text: "\"552 CE, certain: Abraha marches on Makkah, as an inscription proves.\"", feedback: "The inscription records an expedition by Abraha. It does not show it was the march on Makkah." }
+          - { id: remove, text: "\"Abraha never marched, because people give two different dates.\"", feedback: "A question about the date is not proof that nothing happened." }
         reason:
           prompt: Why should the word "certain" go?
           options:
-            - { id: two, text: "There is more than one estimate of the date.", correct: true, feedback: "Right. A timeline should show that." }
-            - { id: old, text: "Nothing that happened long ago can have a date.", feedback: "Many old things have good dates. Here the problem is that the estimates differ." }
+            - { id: two, text: "The date is not settled, so \"certain\" says too much.", correct: true, feedback: "Right. A timeline should show that." }
+            - { id: old, text: "Nothing that happened long ago can have a date.", feedback: "Many old things have good dates. Here the problem is that this date is not settled." }
             - { id: surah, text: "The surah gives a different year from 570 CE.", feedback: "The surah gives no year at all." }
-        unsure: "How many dates did the lesson give, and who holds each?"
+        unsure: "What did the lesson say about each of the two dates?"
         hint: "Say who places the event where."
         retry:
           prompt: "Another one. A label says: \"Prophet Muhammad was certainly born in 570 CE.\" The year of his birth is tied by tradition to the Elephant. What is the careful label?"
           options:
             - { id: trad, text: "\"Tradition places his birth in the Year of the Elephant, often given as about 570 CE.\"", correct: true, feedback: "Yes. It reports the tradition and keeps the word \"about\"." }
-            - { id: sure, text: "\"He was born in 552 CE, the true Year of the Elephant.\"", feedback: "552 is an estimate for the march that some scholars favour. It is not a settled birth year." }
-            - { id: blank, text: "\"Nobody has ever said anything about when he was born.\"", feedback: "The tradition does say: the Year of the Elephant." }
+            - { id: sure, text: "\"He was born in 552 CE, the true Year of the Elephant.\"", feedback: "552 is the date of an expedition on an inscription. It is not shown to be the Elephant march, or a birth year." }
+            - { id: blank, text: "\"He was born about 570 CE, as an inscription proves.\"", feedback: "No inscription in this lesson speaks of his birth. The date comes from tradition." }
 
 recall:
   - { id: ih-g06.u3.l11.r1, q: "What does Surah 105 say happened to the owners of the Elephant?", a: "Allah brought their plan to nothing. Flying creatures struck them with stones of baked clay, and they became like eaten crops." }
-  - { id: ih-g06.u3.l11.r2, q: "Which two dates are given for the march?", a: "Tradition: about 570 CE, the year of Prophet Muhammad's birth. Some scholars, using writing on stone: about 552 CE." }
+  - { id: ih-g06.u3.l11.r2, q: "What dates did you meet, and what does each rest on?", a: "Tradition: about 570 CE for the march, the year of Prophet Muhammad's birth. An inscription: an Abraha expedition about 552 CE, not shown to be the same." }
 
 paper:
   title: Without a screen
   text: |
-    Draw a line across a page. Mark a point "about 552" and a point further right "about 570". Under 552 write "favoured by scholars who study writing on stone". Under 570 write "tradition: year of Prophet Muhammad's birth". Then tell the account of the surah aloud in your own words.
+    Draw a line across a page. Mark a point "about 552" and a point further right "about 570". Under 552 write "an inscription: an expedition by Abraha. Same march? Not shown." Under 570 write "tradition: year of Prophet Muhammad's birth". Then tell the account of the surah aloud in your own words.

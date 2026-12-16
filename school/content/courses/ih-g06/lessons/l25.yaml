@@ -11,7 +11,7 @@ minutes: 15
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: companion, term: Companion, plain: "a Muslim who met Prophet Muhammad and believed in him" }
+  - { id: companion, term: Companion, plain: "a person who met Prophet Muhammad, believed in him and died a Muslim" }
   - { id: caliph, term: caliph, plain: "a leader of the Muslim community who came after Prophet Muhammad" }
 sources: ["h:bukhari-3667", "w:museum-records"]
 
@@ -30,9 +30,9 @@ steps:
         evidence: predict
         prompt: Before you read, what do you think Abu Bakr told the people?
         options:
-          - { id: truth, text: "He told them the truth of what had happened, and reminded them about Allah.", correct: true, feedback: "This is what the report describes. Read on to see the two things he said." }
+          - { id: truth, text: "He told them the truth of what had happened, and reminded them about Allah.", correct: true, feedback: "This is what the report describes. Read on to see two points of his speech." }
           - { id: wait, text: "He told them to wait, because the news might not be true after all.", feedback: "It is natural to hope that hard news is wrong. The report says Abu Bakr told the people plainly that Muhammad had died." }
-          - { id: home, text: "He told them to go home quietly and not to speak about it to anyone.", feedback: "The report does not say this. It says he spoke to them openly about what had happened." }
+          - { id: home, text: "He told them that he would now lead them, and gave them their first orders.", feedback: "The report's words about the death are not orders. The question of who would lead was discussed afterwards." }
         unsure: "Think of a person who wants to help others through sad news. What would they need to say?"
         hint: "Think about what helps people when they do not know what to believe."
 
@@ -44,7 +44,7 @@ steps:
         ref: "h:bukhari-3667"
         teach_heading: What the report says
         teach: |
-          A report in Sahih al-Bukhari (numbers 3667-3668), narrated by Aishah, says that Abu Bakr told the people two things. Muhammad had died. Allah is alive and does not die.
+          A report in Sahih al-Bukhari (numbers 3667-3668), narrated by Aishah, gives two points of Abu Bakr's speech. Muhammad had died. Allah is alive and does not die.
         applies: |
           The same report goes on to tell how a leader was chosen. This lesson stays with the words about the death.
       - type: gloss
@@ -60,13 +60,13 @@ steps:
         title: A worked example
         setup: "A pupil writes: \"Abu Bakr said that nothing had changed.\" Check it against the report."
         moves:
-          - { label: Find the words, text: "The report gives two things: Muhammad had died, and Allah is alive and does not die." }
+          - { label: Find the words, text: "The report gives two points: Muhammad had died, and Allah is alive and does not die." }
           - { label: Compare, text: "\"Nothing had changed\" is not one of them. Something big had changed." }
           - { label: Write it again, text: "\"Abu Bakr told the people that Muhammad had died and that Allah does not die.\"" }
       - type: more
         title: When was this?
         text: |
-          The museum's records place the death in Rabi' al-Awwal of the year 11 AH, which is about June 632 CE. The CE date is converted from the Hijri date, so different ways of counting can differ by a day.
+          The museum's records, which use Ibn Hisham, Sahih al-Bukhari and other works, place the death in Rabi' al-Awwal of the year 11 AH, which is about June 632 CE. The CE date is converted from the Hijri date, so different ways of counting can differ by a day.
         source: "w:museum-records"
 
   - id: try
@@ -81,8 +81,8 @@ steps:
           - { id: said, label: "The report says he said it" }
           - { id: not, label: "The report does not say it" }
         items:
-          - { id: a, text: "Muhammad had died.", category: said, feedback: "This is the first of the two things in the report." }
-          - { id: b, text: "Allah is alive and does not die.", category: said, feedback: "This is the second of the two things." }
+          - { id: a, text: "Muhammad had died.", category: said, feedback: "This is the first of the two points." }
+          - { id: b, text: "Allah is alive and does not die.", category: said, feedback: "This is the second of the two points." }
           - { id: c, text: "Nobody should feel sad.", category: not, feedback: "The report does not say this. Feeling sad when someone dies is natural." }
           - { id: d, text: "The news should be kept secret.", category: not, feedback: "He told the people openly." }
         after: "Two short sentences. One faces the loss. One points to what remains."
@@ -117,10 +117,10 @@ steps:
             - { id: swap, text: "Change it to say that Aishah gave the speech to the people.", feedback: "Aishah narrated the report. The words to the people were Abu Bakr's." }
 
 recall:
-  - { id: ih-g06.u7.l25.r1, q: "What two things did Abu Bakr tell the people when Prophet Muhammad died?", a: "That Muhammad had died, and that Allah is alive and does not die." }
+  - { id: ih-g06.u7.l25.r1, q: "What are two points of Abu Bakr's speech when Prophet Muhammad died?", a: "That Muhammad had died, and that Allah is alive and does not die." }
   - { id: ih-g06.u7.l25.r2, q: "Who narrated this report, and in which collection is it?", a: "Aishah narrated it. It is in Sahih al-Bukhari, numbers 3667-3668." }
 
 paper:
   title: Without a screen
   text: |
-    Fold a sheet in half. On one side write "Abu Bakr said". Under it, write the two things from the report in your own words. On the other side write "The report does not say". Put these two there: "Nobody should feel sad." "Keep the news secret." Under the sheet, write the source: Sahih al-Bukhari, 3667-3668, narrated by Aishah.
+    Fold a sheet in half. On one side write "Abu Bakr said". Under it, write the two points from the report in your own words. On the other side write "The report does not say". Put these two there: "Nobody should feel sad." "Keep the news secret." Under the sheet, write the source: Sahih al-Bukhari, 3667-3668, narrated by Aishah.

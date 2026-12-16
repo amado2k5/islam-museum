@@ -11,7 +11,7 @@ steps:
   - title: Draw your points.
     text: "Choose three or four places, including your place card. Put north at the top. A bigger north number goes higher and a bigger east number goes further right. Draw no borders. Write under the sheet: Sketch, not to scale. About 10 minutes."
   - title: Label each point.
-    text: "Give each one a name, a date, a source and a mark from your key: certain, approximate or believed. Number the points in order of time. About 15 minutes."
+    text: "Give each one a name, a date, a source and a mark from your key: certain, approximate or believed. A mark is about one claim, such as a position or a date. A claim can be both believed and approximate: then write both. Number the points in order of time. About 15 minutes."
   - title: State one limit for each label.
     text: "A limit is something the label does not show or cannot promise. For example, a date is converted, a point is approximate, or a source does not name the place. About 5 minutes."
   - title: Try the case, compare and revise.
@@ -25,8 +25,8 @@ cards:
     - { id: src-records, label: "The museum's records", ref: "w:museum-records", prompt: "Which date and which point do they give for your place? Do they call either one approximate, converted or traditional?" }
   places:
     - { id: place-makkah, label: "Makkah", prompt: "About 21.4 north, 39.8 east. Left in September 622, the traditional date.", caution: "The town can be found today. The day of leaving comes from tradition." }
-    - { id: place-mina, label: "Mina", prompt: "About 21.4 north, 39.9 east. A pledge at al-Aqaba, about June 622, the traditional date.", caution: "This is not the city of al-Aqaba far to the north. Some historians have asked whether there was only one meeting." }
-    - { id: place-madinah, label: "Madinah", prompt: "About 24.5 north, 39.6 east. Prophet Muhammad arrived in September 622, in the year 1 AH.", caution: "Records differ on the exact day of arrival." }
+    - { id: place-mina, label: "Mina", prompt: "About 21.4 north, 39.9 east. According to the traditional account, a pledge at al-Aqaba, about June 622.", caution: "This is not the city of al-Aqaba far to the north. Some historians have asked whether there was only one meeting." }
+    - { id: place-madinah, label: "Madinah", prompt: "About 24.5 north, 39.6 east. Prophet Muhammad moved into the town in September 622, 1 AH.", caution: "He reached Quba, just outside, first. Records differ on the exact day." }
     - { id: place-hudaybiyyah, label: "Al-Hudaybiyyah", prompt: "About 21.45 north, 39.7 east. An agreement, March 628 CE (6 AH).", caution: "The point is only approximate, and the CE date is converted." }
     - { id: place-tabuk, label: "Tabuk", prompt: "About 28.4 north, 36.6 east. An agreement with the people of Ayla, about 630 CE (9 AH).", caution: "The agreement was with Ayla, another town, and was made while Prophet Muhammad was at Tabuk." }
     - { id: place-najran, label: "Najran", prompt: "About 17.6 north, 44.2 east. An agreement with its Christians, 9 AH (630 or 631 CE).", caution: "The agreement was made in Madinah, not in Najran." }
@@ -35,22 +35,22 @@ cards:
     - { id: case-border, label: "The tidy border", prompt: "A friend wants to colour a large area around your place to make the map look finished. No record gives its edge." }
     - { id: case-road, label: "The smooth road", prompt: "A classmate joins all your numbered points with one solid line and calls it one journey." }
     - { id: case-day, label: "The exact day", prompt: "Someone asks you to add an exact day to a point, but your source gives only a month or a year." }
-    - { id: case-numbers, label: "Two numbers", prompt: "You want to add how many people were at the pledge under the tree. Your sources give two numbers." }
+    - { id: case-numbers, label: "Two numbers", prompt: "You want to add how many people were at the pledge under the tree. Jabir's words and al-Zuhri's report give different numbers." }
     - { id: case-belief, label: "A belief on the map", prompt: "You add the Ka'bah and want to say that Ibrahim and Isma'il raised its foundations." }
     - { id: case-blank, label: "No source", prompt: "You remember a date for a point, but you cannot say where you learned it." }
 example:
   theme: "Where did Muslims' year count begin, and how can a map show it?"
   source: "Sahih al-Bukhari, number 3934, narrated by Sahl ibn Sad: the Companions did not count the calendar from the day Prophet Muhammad was sent, or from his death, but from his arrival in Madinah."
-  place: "Madinah. Arrival, September 622 (1 AH). Sources: report 3934 for counting from the arrival; museum records for the date and point. Certain: the city's place. Limit: records differ on the exact day."
+  place: "Madinah. Moving into the town, September 622 (1 AH). Sources: report 3934 for counting from the arrival; museum records for the date and point. Certain: the city's place. Limit: records differ on the exact day."
   case: "The exact day. I write September 622 and no day, and add that records differ. A day I picked would look more certain than my sources are."
   link: "The report says why the arrival matters to the count. The point shows where. The case keeps the date honest."
 models:
   - level: clear
-    label: "1. Makkah: left in September 622, traditional date. Museum records. Believed date. Limit: the day is not exact. 2. Madinah: arrival, September 622 (1 AH). Museum records. Limit: records differ on the day. 3. Al-Hudaybiyyah: agreement, March 628 (6 AH). Museum records. Approximate. Limit: the point is not exact. Sketch, not to scale."
-    comment: "Clear. Each point has a name, date, source and limit, in order of time. To make it strong, say what each mark is about, and say what you did about your case."
+    label: "1. Makkah: left, Sept 622. Museum records. Date: believed (tradition) and approximate. Limit: day not exact. 2. Madinah: moved into, Sept 622. Museum records. Place certain; date believed and approximate. Limit: days differ. 3. Al-Hudaybiyyah: agreement, March 628. Museum records. Position approximate. Limit: CE date converted. Sketch, not to scale. Dates checked against my cards."
+    comment: "Clear. Each point has a name, date, source, mark and limit, in order of time. To make it strong, say which source supports which claim and show one change."
   - level: strong
-    label: "1. Madinah: arrival, September 622 (1 AH). Count from arrival: Bukhari 3934. Date: museum records, traditional. City: certain. Limit: day not agreed. 2. Al-Hudaybiyyah: agreement, March 628 (6 AH, converted). Museum records. Point: approximate. Limit: exact spot unknown. 3. Najran: agreement, 9 AH (630 or 631). Museum records. Limit: made in Madinah, not there. No road or border drawn. I removed \"one journey\"."
-    comment: "Strong. Sources are matched to claims, the marks say what is sure, each label has a limit, and one claim was removed because no source gave it."
+    label: "1. Madinah moved into, Sept 622. Count: Bukhari 3934; date: records. City certain; date believed, approximate. Limit: day disputed. 2. Al-Hudaybiyyah agreement, March 628. Event: Bukhari 2731; date: records. Point approximate. Limit: date converted. 3. Najran agreement, 9 AH (630/631). Records. Town certain; year approximate. Limit: made in Madinah. Sketch, not to scale. Before: one line, 'one journey'. After: no line, as no source gives one."
+    comment: "Strong. Each source is matched to its claim, each mark says what it is about, each limit fits, and one change is shown with its reason."
 rubric:
   - criterion: Name, date and source
     look: "A label is missing its name, date or source."

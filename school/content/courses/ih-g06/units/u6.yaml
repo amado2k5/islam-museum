@@ -10,9 +10,9 @@ likely_error: "Judging a treaty only by how it felt to people on the day."
 repair: "Keep three things apart: the terms (what each side agreed), the reactions (how people felt and what they said) and the later results (what happened afterwards, as far as a source shows)."
 summary_points:
   - "Prophet Muhammad set out in year 6 to make umrah. The Quraysh moved to stop the Muslims, envoys went back and forth, and an agreement was made at al-Hudaybiyyah."
-  - "The terms included ten years without fighting, a visit of three days the next year, and a one-way term about people who left without a guardian's permission."
-  - "Qur'an 48:18 speaks of the pledge beneath the tree. It gives no number. One report says 700 people and another says 1,400."
-  - "In year 9, agreements with Ayla and Najran also set out what would be given each year and what was promised. Najran's included freedom in their religion."
+  - "The terms included ten years without fighting, a visit of three days the next year, and a one-way term about men who came over from Makkah. Believing women were not handed back."
+  - "Qur'an 48:18 speaks of the pledge beneath the tree. It gives no number. A report from al-Zuhri says 700 people and words from Jabir say 1,400. Other numbers are reported too."
+  - "In year 9, agreements with Ayla and Najran set out what was to be given each year and what was promised. Najran was promised freedom in its religion."
 key_visual: ih-u6-two-columns
 handout:
   title: Terms in two columns
@@ -51,7 +51,7 @@ investigation:
       blocks:
         - type: text
           text: |
-            The terms: no fighting for ten years. The Muslims go home this year and may stay three days next year. A Qurayshi who comes to Prophet Muhammad without a guardian's permission is sent back; someone who goes to the Quraysh is not. Other groups may join either side.
+            The terms: no fighting for ten years. The Muslims go home this year and may stay three days next year. A man who comes over from Makkah is to be sent back; one who goes to the Quraysh is not. Believing women were not handed back. Other groups may join either side. The peace ended early, after about two years.
 
             Draw two columns, "The Muslims give" and "The Quraysh give". Write each term where it belongs. A promise that binds both goes across the middle.
         - type: choice
@@ -166,8 +166,8 @@ checks:
         prompt: "Two teams agree to share a court. A pupil says, \"My team groaned when they heard it, so it gives us nothing.\" What should the pupil do first?"
         options:
           - { id: read, text: "Read what each side agreed to give and get.", correct: true, feedback: "Yes. Start with the terms. The groan is a reaction and can be noted separately." }
-          - { id: trust, text: "Trust the groan, because a team knows what is good for it at once.", feedback: "A groan tells you how people felt. It does not list what was agreed." }
-          - { id: wait, text: "Wait a year, and never look at what was agreed at all.", feedback: "Later results matter, but the terms can be read today." }
+          - { id: trust, text: "Suppose the other team gained more, since that team looked pleased.", feedback: "Looks tell you how people felt. They do not list what was agreed." }
+          - { id: wait, text: "Ask the other team how they felt, and decide from that.", feedback: "Their feeling is a reaction too. It does not list what was agreed." }
         unsure: "What can the pupil check straight away?"
         hint: "Ask what would show what the team really gets."
   b:
@@ -195,7 +195,7 @@ checks:
         options:
           - { id: one, text: "It asked one side to send people back, and did not ask the same of the other.", correct: true, feedback: "Yes. The Muslims would send back; the Quraysh did not have to." }
           - { id: once, text: "It could be used only once, and after that it no longer counted.", feedback: "One-way is about which side must act, not how many times." }
-          - { id: road, text: "It said people could travel on the road in one direction only.", feedback: "The term was not about a road. It was about which side had to send people back." }
+          - { id: road, text: "It asked only one side to stop fighting, while the other could go on.", feedback: "The peace bound both sides. The one-way term was about sending men back." }
         unsure: "Think about who had to send a person back."
         hint: "Ask whether both sides had the same duty."
       - id: ih-g06.u6.cb.3
@@ -218,7 +218,7 @@ checks:
         type: choice
         prompt: Which sentence compares Ayla and Najran correctly?
         options:
-          - { id: right, text: "Each gave something yearly and was promised protection, but what they gave differed.", correct: true, feedback: "Yes. One likeness pair and one difference, as the records give them." }
+          - { id: right, text: "Each was to give something yearly and was promised protection, but the gifts differed.", correct: true, feedback: "Yes. One likeness pair and one difference, as the records give them." }
           - { id: same, text: "Each gave 2,000 garments yearly and was asked to host passing Muslims.", feedback: "That mixes the two. The garments were Najran's and the hosting was Ayla's." }
           - { id: nothing, text: "Ayla gave something yearly, but Najran was promised protection for nothing.", feedback: "Najran agreed to give 2,000 garments each year." }
         unsure: "Ask two questions of each place: what was given, and what was promised?"

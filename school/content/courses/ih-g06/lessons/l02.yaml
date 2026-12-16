@@ -11,7 +11,6 @@ minutes: 15
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: inscription, term: inscription, plain: "words written or cut on something hard, such as stone or a wall" }
   - { id: converted, term: converted date, plain: "a date changed from one calendar into another" }
   - { id: ah, term: AH, plain: "years counted in the Muslim calendar, starting from the Hijrah, the move to Madinah" }
 sources: ["w:museum-records"]
@@ -31,7 +30,7 @@ steps:
         options:
           - { id: calls, text: "That this writing gives him that title.", correct: true, feedback: "Yes. You know what the writing calls him. Whether others agreed is a separate question." }
           - { id: all, text: "That all the Arabs took him as their king.", feedback: "The stone gives one writer's words. It does not report what every Arab thought." }
-          - { id: false, text: "That the title is surely untrue and made up.", feedback: "Nothing here shows it is untrue. We simply need more than one stone to judge it." }
+          - { id: false, text: "That he gave himself this title while he was alive.", feedback: "The stone remembers him after he died. It does not show that he chose the words." }
         unsure: "Think about who chose the words on the stone."
         hint: "Separate what the stone says from what really happened."
 
@@ -41,13 +40,11 @@ steps:
     blocks:
       - type: text
         text: |
-          The first is the Namara *inscription*, five lines of Arabic in an older kind of letters. It was found at al-Namara in southern Syria and remembers Imru' al-Qays ibn Amr. Its own date uses a local calendar. That gives 7 December 328 CE, a *converted date*.
+          The first is the Namara inscription, five lines of Arabic in an older kind of letters. It was found at al-Namara in southern Syria and remembers Imru' al-Qays ibn Amr. Its own date uses a local calendar. That gives 7 December 328 CE, a *converted date*.
 
           The second is inside the Dome of the Rock in Jerusalem. It is a long band of writing made in mosaic, small pieces set in a wall. It is dated 72 *AH*, about 691 to 692 CE.
 
           Both writings give us a date from long ago. That is very useful, because it helps us put things in order. Still, each one says only what its makers chose to say.
-      - type: gloss
-        term: inscription
       - type: gloss
         term: converted
       - type: gloss
@@ -71,7 +68,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Here is more about the Dome writing. Part of it is a dedication, which says who had the work done. It first named the caliph Abd al-Malik. Later, his name was replaced by the name of another caliph, al-Ma'mun. A caliph is a Muslim ruler.
+          Here is more about the Dome writing. Part of it is a dedication, which says who had the work done. Historians who study it say it first named the caliph Abd al-Malik. Later, that name was replaced by al-Ma'mun's. Al-Ma'mun ruled more than a century after 72 AH. A caliph is a Muslim ruler.
       - type: sort
         id: dome
         evidence: guided
@@ -101,7 +98,7 @@ steps:
         evidence: guided
         prompt: Someone sees al-Ma'mun's name near the date 72 AH and says, "Al-Ma'mun had this dedication written in 72 AH." What is the problem?
         options:
-          - { id: later, text: "His name was put in later, in place of another name.", correct: true, feedback: "Yes. The dedication first named Abd al-Malik. The name we read now is a later change." }
+          - { id: later, text: "His name was put in later, in place of another name.", correct: true, feedback: "Yes. It first named Abd al-Malik. Al-Ma'mun ruled more than a century after 72 AH." }
           - { id: nodate, text: "The writing gives no year at all, so none can be used.", feedback: "It does give a year, 72 AH. The trouble is with the name beside it." }
           - { id: fake, text: "Because one name changed, every word must be false.", feedback: "A change in one place does not show that everything else is false. It tells us to look closely." }
         unsure: "Think about which name was there first."
@@ -121,7 +118,7 @@ steps:
         options:
           - { id: says, text: "The sign gives 2010 and calls the gardener the kindest.", correct: true, feedback: "Yes. It reports the sign's words without turning praise into proof." }
           - { id: proof, text: "The gardener was truly the kindest person in the town.", feedback: "Praise on a sign does not measure kindness. Nobody compared everyone." }
-          - { id: empty, text: "The sign tells us nothing, because it praises somebody.", feedback: "It still gives a year and words that were chosen. Praise does not make it useless." }
+          - { id: empty, text: "The sign shows that the garden was first planted in 2010.", feedback: "The sign says something was opened in 2010. It does not say when the garden was planted." }
         unsure: "Point to the words on the sign that support each option."
         hint: "Keep what is written apart from what the writing claims is true."
         retry:
@@ -129,7 +126,7 @@ steps:
           options:
             - { id: says, text: "The cup carries the year 2015 and calls a team the best ever.", correct: true, feedback: "Yes. It reports the words, and leaves the claim as a claim." }
             - { id: best, text: "No team before or since 2015 has played as well as this one.", feedback: "A cup cannot compare teams that played later. The words are praise." }
-            - { id: none, text: "The words are praise, so the year on the cup must be wrong.", feedback: "Praise does not make the year wrong. You would need evidence about the year." }
+            - { id: none, text: "The cup shows that it was made in 2015, the year written on it.", feedback: "The year on a cup may be the year of a win. The cup could have been made later." }
 
 recall:
   - { id: ih-g06.u1.l2.r1, q: "What can a dated writing show, and what might it not show?", a: "It shows its words and the date it gives. On its own it may not show whether a claim in it is true or whether words were changed." }

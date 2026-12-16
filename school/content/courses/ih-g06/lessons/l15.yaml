@@ -12,7 +12,7 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: calendar, term: calendar, plain: "a way of counting days, months and years" }
-  - { id: companions, term: Companions, plain: "the Muslims who met Prophet Muhammad, believed in him and remained Muslims" }
+  - { id: companions, term: Companions, plain: "people who met Prophet Muhammad, believed in him and died as Muslims" }
   - { id: caliph, term: caliph, plain: "a leader of the Muslims after Prophet Muhammad" }
 sources: ["h:bukhari-3934", "w:museum-records"]
 
@@ -64,19 +64,19 @@ steps:
 
           Keep two questions apart: where does the count start, and who decided it?
 
-          History books in the museum's records add more. They say that Umar, the second caliph, adopted the Hijrah as the start of the count. Some say he did this after Ali advised it. Reports differ on what led to it and on the year. One often given is 16 AH, about 637 CE, a converted date.
+          History books add more. Ibn al-Athir's history says that Umar, the second caliph, set the calendar in the year 16, on Ali's advice. A modern life of Ali by al-Sallabi also tells of this advice. Reports differ on what led to it and on the year. The year 16 AH is often given, about 637 CE, a converted date.
       - type: more
         title: AH and the first day
         source: "w:museum-records"
         text: |
-          AH marks a year counted from the Hijrah. Year 1 begins on the first day of Muharram, the first month. That day is 16 July 622, worked out later. Prophet Muhammad arrived in Madinah about two months after it, in Rabi' al-Awwal.
+          AH marks a year counted from the Hijrah. Year 1 begins on the first day of Muharram, the first month. That day is 16 July 622 in the Julian calendar, worked out later. Prophet Muhammad reached Quba about two months after it, in Rabi' al-Awwal.
       - type: example
         title: A worked example
         setup: "Someone writes: \"The report says Umar chose the start in 16 AH.\""
         moves:
           - { label: Check the report, text: "It says the Companions counted from the arrival in Madinah. It does not mention Umar or 16 AH here." }
-          - { label: Check the history books, text: "They add Umar, and often 16 AH." }
-          - { label: Fair sentence, text: "\"A report says the Companions counted from the arrival. History books say Umar adopted it, often dated 16 AH.\"" }
+          - { label: Check the history books, text: "Ibn al-Athir's history adds Umar and the year 16." }
+          - { label: Fair sentence, text: "\"A report says the Companions counted from the arrival. Ibn al-Athir's history says Umar adopted it, in 16 AH.\"" }
 
   - id: try
     title: Report or history book?
@@ -111,7 +111,7 @@ steps:
           - id: muharram
             text: The arrival picks the year, but the count begins on 1 Muharram.
             correct: true
-            feedback: "Yes. The arrival was in Rabi' al-Awwal, the third month. Year 1 is counted from the first day of its first month."
+            feedback: "Yes. He reached Quba in Rabi' al-Awwal, the third month. Year 1 is counted from the first day of its first month."
           - id: nothing
             text: Nothing, since the arrival and the start of year 1 are one day.
             feedback: "Look at the picture. The arrival comes about two months after year 1 began."
@@ -154,9 +154,9 @@ steps:
 
 recall:
   - { id: ih-g06.u4.l15.r1, q: "According to Sahih al-Bukhari 3934, where did the Companions start the calendar?", a: "From Prophet Muhammad's arrival in Madinah, not from the day he was sent or from his death." }
-  - { id: ih-g06.u4.l15.r2, q: "Does year 1 begin on the day of arrival?", a: "No. It begins on 1 Muharram. The arrival was in Rabi' al-Awwal, about two months later." }
+  - { id: ih-g06.u4.l15.r2, q: "Does year 1 begin on the day of arrival?", a: "No. It begins on 1 Muharram. Prophet Muhammad reached Quba in Rabi' al-Awwal, about two months later." }
 
 paper:
   title: Without a screen
   text: |
-    Fold a sheet in two. Head one half "The report" and the other "History books add". Write two statements in each. Under them draw three boxes: Muharram, Safar, Rabi' al-Awwal. Mark where year 1 begins and where the arrival falls.
+    Fold a sheet in two. Head one half "The report" and the other "History books add". Write two statements in each. Under them draw three boxes: Muharram, Safar, Rabi' al-Awwal. Mark where year 1 begins and where Quba is reached.

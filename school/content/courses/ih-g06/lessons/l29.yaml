@@ -14,7 +14,7 @@ terms:
   - { id: label, term: label, plain: "the few words beside a point on a map" }
   - { id: source, term: source, plain: "where a piece of information comes from" }
   - { id: certainty, term: certainty, plain: "how sure we can be about something" }
-sources: ["q:9:40", "w:museum-records"]
+sources: ["q:9:40", "h:bukhari-3905", "w:museum-records"]
 
 steps:
   - id: open
@@ -34,11 +34,11 @@ steps:
             correct: true
             feedback: "Yes. Now the friend can see which place is meant, when, and where to look to check it."
           - id: colour
-            text: A bright colour and a careful drawing of a mountain.
-            feedback: "A drawing can make a map easier to read. It does not tell the friend which cave, when, or how anyone knows."
+            text: The name of the cave and its direction from Makkah.
+            feedback: "That helps the friend find the place. It does not say when, or how anyone knows."
           - id: longer
-            text: A longer and more exciting sentence about the cave.
-            feedback: "More words are not the same as more information. Look at the three things the friend asked."
+            text: The name of the cave and what happened there.
+            feedback: "That tells more about the cave, but not when, or how anyone knows."
         unsure: "Read the friend's three questions again. What would answer each one?"
         hint: "Start from what the friend asked, one question at a time."
 
@@ -69,7 +69,7 @@ steps:
         ref: "q:9:40"
         teach_heading: What the verse names
         teach: |
-          This verse is about Prophet Muhammad. It says Allah helped him when those who disbelieved drove him out, and speaks of him as one of two in a cave. He told his companion not to grieve, because Allah was with them.
+          Old words: "forth" means out and "comrade" means companion. This verse is about Prophet Muhammad. It says Allah helped him when those who disbelieved drove him out, and speaks of him as one of two in a cave. He told his companion not to grieve, because Allah was with them.
         applies: |
           In the words shown, the cave has no name and there is no date. A label that gives a name and a date must say which other source they come from.
       - type: example
@@ -84,7 +84,13 @@ steps:
         title: Where these details come from
         source: "w:museum-records"
         text: |
-          The museum's records name the cave of Thawr and give it a point on the map. They describe a stay of three nights there during the Hijrah, the move from Makkah to Madinah. A place record can list several sources without saying which one gave the point.
+          A report in Sahih al-Bukhari (number 3905) names the cave of Thawr, a stay of three nights and a hired guide. The museum's records give the cave a point on the map and use The Sealed Nectar, a modern biography, and Ibn Hisham. A place record can list several sources without saying which gave the point.
+
+      - type: more
+        title: The report about the cave
+        source: "h:bukhari-3905"
+        text: |
+          Sahih al-Bukhari, number 3905, narrated by Aishah, is the long account of the move from Makkah to Madinah.
 
   - id: try
     title: Find the missing part
@@ -92,7 +98,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A label is short, so every word has a job. Take a point for al-Hudaybiyyah, west of Makkah. The museum's records give an agreement made there in March 628 CE, in 6 AH. They also say the point on the map is only approximate.
+          A label is short, so every word has a job. Take a point for al-Hudaybiyyah, west of Makkah. The museum's records, using the Encyclopaedia of Islam and The Sealed Nectar, give an agreement made there in March 628 CE, in 6 AH. They also say the point on the map is only approximate.
 
           The label should keep that doubt. If you drop the word approximate, a reader may think the spot is exactly known.
       - type: sort
@@ -129,12 +135,12 @@ steps:
       - type: choice
         id: mend
         evidence: guided
-        prompt: "This map shows names, years and marks. Which part of a full label would you still add beside each point?"
+        prompt: "This map shows names, events, years and marks. Which part of a full label would you still add beside each point?"
         options:
           - id: src
             text: The source, so a reader knows where to check the point and the year.
             correct: true
-            feedback: "Yes. The name, year and mark are there. The source of each point is not written beside it."
+            feedback: "Yes. The name, event, year and mark are there. The source of each point is not written beside it."
           - id: name
             text: The name, so a reader knows which place each dot is meant to show.
             feedback: "Look at the map again. Each point already has a name beside it."
@@ -178,8 +184,8 @@ steps:
         retry:
           prompt: "Another one. A sign says a tree was planted in spring, and a school diary gives the year as 1995. Which label fits, if you used both?"
           options:
-            - { id: good, text: "School tree. Planted in spring 1995. From the sign and the school diary.", correct: true, feedback: "Yes. It names the place, gives the date and says where each part came from." }
-            - { id: day, text: "School tree. Planted on 1 April 1995. From the sign and the school diary.", feedback: "Neither source gives a day. The label has added one." }
+            - { id: good, text: "School tree. Planted in spring 1995, going by the sign and the school diary.", correct: true, feedback: "Yes. It names the place, gives the date and says where each part came from." }
+            - { id: day, text: "School tree. Planted on 1 April 1995, going by the sign and the school diary.", feedback: "Neither source gives a day. The label has added one." }
             - { id: bare, text: "School tree. Planted in spring 1995, as everyone at the school knows.", feedback: "Saying everyone knows does not tell a reader where to check." }
 
 recall:

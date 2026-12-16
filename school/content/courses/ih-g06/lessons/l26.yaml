@@ -13,7 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: consultation, term: consultation, plain: "talking a matter over together before deciding" }
   - { id: pledge, term: pledge, plain: "a promise to accept someone as leader, called bay'ah in Arabic" }
-sources: ["q:42:38", "h:bukhari-3667", "w:museum-records"]
+sources: ["q:42:38", "h:bukhari-3667", "h:bukhari-4240", "w:museum-records"]
 
 steps:
   - id: open
@@ -32,7 +32,7 @@ steps:
         options:
           - { id: talk, text: "People talked it over, and then some pledged to a leader.", correct: true, feedback: "This is what the accounts describe. Read on to see who was chosen." }
           - { id: lots, text: "Names were drawn by chance, and the first name became the leader.", feedback: "Drawing names is one way groups choose. The accounts of this meeting describe speeches and discussion." }
-          - { id: eldest, text: "The oldest person in Madinah took charge, without any discussion.", feedback: "Age can bring respect. The accounts describe people discussing before anyone was pledged." }
+          - { id: eldest, text: "The Ansar chose one leader and the Muhajirun another, and both stayed.", feedback: "Some proposed two leaders, but the accounts end with a pledge to one. Read on." }
         unsure: "Think of a group that must decide something serious. What might they do first?"
         hint: "Why would people gather in one place?"
 
@@ -44,37 +44,44 @@ steps:
         ref: "q:42:38"
         teach_heading: What the verse says
         teach: |
-          This verse describes people who answer their Lord's call. They keep up worship, they settle their affairs by counsel, and they spend from what Allah has given them.
+          Old words: "establish worship" means keep up prayer. This verse describes people who answer their Lord's call. They keep up worship, they settle their affairs by counsel, and they spend from what Allah has given them.
         applies: |
           Counsel means consultation. The verse praises it as a quality of believers. The verse does not tell the story of the meeting.
       - type: gloss
         term: consultation
       - type: text
         text: |
-          Some Muhajirun, who had moved from Makkah, joined the Ansar. There were speeches.
+          Some Muhajirun, who had moved from Makkah, joined the Ansar. There were speeches, and there was disagreement.
       - type: source
         ref: "h:bukhari-3667"
         teach: |
-          A report in Sahih al-Bukhari (numbers 3667-3668), narrated by Aishah, says that after discussion Umar pledged allegiance to Abu Bakr, and the people did too.
+          A report in Sahih al-Bukhari (numbers 3667-3668), narrated by Aishah, says that after discussion Umar pledged allegiance to Abu Bakr, and others followed.
       - type: text
         text: |
-          The next day there was a wider pledge in the mosque. Abu Bakr asked the people to help him if he did well, and to correct him if he did wrong.
+          The next day there was a wider pledge in the mosque. Ibn Hisham's life of Prophet Muhammad says Abu Bakr asked the people to help him if he did well, and to correct him if he did wrong.
+
+          Not everyone agreed at once. A report says Ali gave his pledge some months later.
+      - type: more
+        title: A later pledge
+        text: |
+          The report about Ali's later pledge is in Sahih al-Bukhari (numbers 4240-4241), narrated by Aishah.
+        source: "h:bukhari-4240"
       - type: gloss
         term: pledge
       - type: text
         text: |
-          This is the Sunni account: leading members of the community chose Abu Bakr, and the choice was right. Shi'i Muslims understand it differently. They hold that Prophet Muhammad had already appointed Ali to lead.
+          Sunni Muslims recognise Abu Bakr as the rightful first caliph. Shi'i Muslims generally hold that Ali had a special claim. Twelver Shi'i Muslims hold that Prophet Muhammad had already appointed him.
       - type: example
         title: A worked example
         setup: "Someone says: \"Abu Bakr just took charge.\" Test this against the account."
         moves:
-          - { label: Look for talk, text: "The account has a meeting, speeches and discussion." }
-          - { label: Look for acceptance, text: "Umar pledged, others did too, and a wider pledge followed the next day." }
+          - { label: Look for talk, text: "The account has a meeting, speeches, discussion and disagreement." }
+          - { label: Look for acceptance, text: "Umar pledged, others followed, and a wider pledge came the next day. Some pledged later." }
           - { label: Better sentence, text: "\"After discussion, Abu Bakr was pledged, first at the shelter and then more widely.\"" }
       - type: more
-        title: Why do Sunni scholars speak of him first?
+        title: Why do Sunni books speak of him first?
         text: |
-          A Sunni book recorded by the museum gives reasons: Abu Bakr was first in merit, he had been put to lead the prayer in Prophet Muhammad's last illness, and the Companions agreed on him. The meeting is dated to 11 AH, about June 632 CE.
+          Lum'at al-I'tiqad, a Sunni book of belief by Ibn Qudama, gives reasons: Abu Bakr's merit and early faith, his leading the prayer in Prophet Muhammad's last illness, and the Companions' agreement. The museum's records, using Ibn Hisham, date the meeting to 11 AH, about June 632 CE.
         source: "w:museum-records"
 
   - id: try
@@ -101,15 +108,15 @@ steps:
     blocks:
       - type: story
         text: |
-          A reading group needs someone to lead it. Members meet and talk. Two people say they would accept Sara. The others have not yet spoken.
+          A reading group needs someone to lead it. Members meet and talk, and do not all agree. Two people say they would accept Sara. The others have not yet spoken.
       - type: choice
         id: group
         evidence: independent
         prompt: Which next step is most like the wider pledge in the account?
         options:
-          - { id: ask, text: "The other members are asked, and say openly that they accept Sara.", correct: true, feedback: "Yes. After the first pledges, a wider group also accepted." }
+          - { id: ask, text: "The other members are asked to say openly if they accept Sara, now or later.", correct: true, feedback: "Yes. A wider pledge followed, and not everyone agreed at once." }
           - { id: skip, text: "The two who spoke tell the others that the matter is closed for them.", feedback: "In the account, a wider group also came and pledged. Telling them is not the same as their accepting." }
-          - { id: self, text: "Sara writes her own name on the door with the word leader under it.", feedback: "That is a claim by one person. A pledge is something other people give." }
+          - { id: self, text: "The two who spoke put Sara's name on the door, so that everyone knows.", feedback: "Telling people a name is not the same as their accepting it. A pledge is something they give." }
         unsure: "Who gives a pledge, the leader or the people?"
         hint: "Think about what happened the day after the meeting."
         retry:
@@ -120,7 +127,7 @@ steps:
             - { id: avoid, text: "Members agree not to talk about it and to see what happens.", feedback: "Without talking, nobody has been consulted." }
 
 recall:
-  - { id: ih-g06.u7.l26.r1, q: "Where did the Ansar gather, and whom did people pledge to?", a: "At the shelter of Banu Saidah, the Saqifah. After discussion, Umar pledged to Abu Bakr and the people did too." }
+  - { id: ih-g06.u7.l26.r1, q: "Where did the Ansar gather, and whom did people pledge to?", a: "At the shelter of Banu Saidah, the Saqifah. After discussion, Umar pledged to Abu Bakr, others followed, and a wider pledge came the next day." }
   - { id: ih-g06.u7.l26.r2, q: "What did Abu Bakr ask of the people at the wider pledge?", a: "To help him if he did well, and to correct him if he did wrong." }
 
 paper:

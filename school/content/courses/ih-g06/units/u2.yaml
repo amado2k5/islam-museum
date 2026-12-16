@@ -9,10 +9,10 @@ lessons: [ih-g06.u2.l5, ih-g06.u2.l6, ih-g06.u2.l7, ih-g06.u2.l8]
 likely_error: "Drawing today's borders, or other lines no record gives, on a sketch of the old lands."
 repair: "Label places at the points the records give. Do not draw lines no record gives, and write that the sketch shows no borders."
 summary_points:
-  - "Arabia is a peninsula. The Red Sea is to its west, Syria to its north, Iraq to its north-east and Yemen is its south-west corner."
+  - "Arabia is a peninsula. The Red Sea is to its west, al-Sham (a region wider than today's Syria) to its north, Iraq to its north-east and Yemen is its south-west corner."
   - "North of Arabia were two great powers: the Byzantine Empire, called al-Rum by Arabs, and the Sasanian Persian Empire. Qur'an 30:2-5 names the Romans. Commentators explain that the Persians defeated them."
-  - "To the south was Himyar, in Yemen. Across the Red Sea was Aksum, a Christian kingdom that one history book says occupied Yemen twice."
-  - "Arab families served as allies: the Ghassanids for the Byzantines and Lakhm for the Persians. One history book says they were not fully independent."
+  - "To the south was Himyar, in Yemen. Across the Red Sea was Aksum, a Christian kingdom that The Sealed Nectar, a modern book, says occupied Yemen twice."
+  - "Arab families served as allies: the Ghassanids for the Byzantines and Lakhm for the Persians. The Sealed Nectar says they were not fully independent."
   - "A sketch from place records shows points. It shows no borders unless a record gives them."
 key_visual: ih-u2-points
 handout:
@@ -51,7 +51,7 @@ investigation:
       blocks:
         - type: text
           text: |
-            Constantinople was the capital of the Byzantine Empire, which ruled Egypt and Syria. Al-Mada'in was a city of the Sasanian Persian kings, who ruled Iraq. Arabs called the Byzantine Romans al-Rum.
+            Constantinople was the capital of the Byzantine Empire. For much of the time before the wars of the early 600s, it ruled Egypt and al-Sham (wider Syria). Al-Mada'in was a city of the Sasanian Persian kings, who ruled Iraq. Arabs called the Byzantine Romans al-Rum.
         - type: sort
           id: labels
           evidence: guided
@@ -92,7 +92,7 @@ investigation:
       blocks:
         - type: text
           text: |
-            Add the south and the allies. Zafar, in Yemen, was the capital of Himyar. Aksum, across the Red Sea, was the capital of the Aksumite kingdom. The Ghassanids in Syria were allies of the Byzantines. The Lakhmid kings at al-Hira were allies of the Persians.
+            Add the south and the allies. Zafar, in Yemen, was the capital of Himyar. Aksum, across the Red Sea, was the capital of the Aksumite kingdom. The Ghassanids in al-Sham were allies of the Byzantines. The Lakhmid kings at al-Hira were allies of the Persians.
         - type: teachback
           id: sketch
           prompt: "Make your sketch on paper. Then say in three sentences what it shows and what it does not show."
@@ -109,7 +109,7 @@ investigation:
           options:
             - { id: honest, text: "\"A sketch from place records. Not to scale. It shows no borders.\"", correct: true, feedback: "Yes. It tells the reader what the sketch is and what it is not." }
             - { id: exact, text: "\"An exact map of the old empires and all the lands that each one ruled.\"", feedback: "Your sketch has no edges of lands and is not measured exactly. This note promises more than it shows." }
-            - { id: today, text: "\"A map of the countries in this part of the world as they are now.\"", feedback: "Your sketch is about the time before Islam, not about countries today." }
+            - { id: today, text: "\"A map showing where each ruler's power ended, from place records.\"", feedback: "Your records give places, not where anyone's power ended. The note claims too much." }
           unsure: "Read each note and ask whether your sketch keeps its promise."
           hint: "A note should promise only what the drawing shows."
   product: "One paper sketch with places, labels for the powers, no borders and a note saying what it cannot show."
@@ -133,7 +133,7 @@ checks:
         options:
           - { id: red, text: "The Red Sea.", correct: true, feedback: "Yes. Jeddah is a port on it, west of Makkah." }
           - { id: gulf, text: "The Gulf.", feedback: "The Gulf is on the eastern side." }
-          - { id: none, text: "No sea: there is only desert.", feedback: "Arabia is a peninsula, with sea around much of it." }
+          - { id: none, text: "The Mediterranean Sea.", feedback: "That sea is further north-west, beyond al-Sham and Egypt." }
         unsure: "Think of the port of Jeddah. Which sea is it on?"
         hint: "Think about which side the port near Makkah faces."
       - id: ih-g06.u2.ca.2
@@ -144,8 +144,8 @@ checks:
         prompt: What does it mean to say Ghassan was an ally kingdom of the Byzantines?
         options:
           - { id: partner, text: "It was an Arab kingdom that helped the Byzantines and had their support.", correct: true, feedback: "Yes. An ally is a partner who helps and gets support." }
-          - { id: same, text: "It was another name for the Byzantine capital and the lands close to it.", feedback: "Ghassan was an Arab family's kingdom in Syria, not a city of the Romans." }
-          - { id: enemy, text: "It was a kingdom that fought the Byzantines and kept all its choices to itself.", feedback: "Ghassan served the Romans, who had made its family kings over Arabs in Syria." }
+          - { id: same, text: "It was a part of the Byzantine army that had been sent from Constantinople.", feedback: "Ghassan was an Arab family's kingdom in al-Sham, not troops sent from the capital." }
+          - { id: enemy, text: "It was a kingdom that fought the Byzantines and kept all its choices to itself.", feedback: "Ghassan served the Romans, who had made its family kings over Arabs in al-Sham." }
         unsure: "What does a partner do, and what does a partner get?"
         hint: "Think about what the two sides did for each other."
       - id: ih-g06.u2.ca.3
@@ -158,7 +158,7 @@ checks:
         options:
           - { id: win, text: "They will be victorious within ten years.", correct: true, feedback: "Yes. Verses 3 and 4 say this." }
           - { id: end, text: "They will never be victorious again.", feedback: "Verse 3 says the opposite. Read the words after \"after their defeat\"." }
-          - { id: exact, text: "They will be victorious after exactly ten years.", feedback: "The English says within ten years, which does not fix one year." }
+          - { id: exact, text: "They will be victorious after exactly ten years.", feedback: "The English says within ten years. The Arabic phrase means a few years, understood as three to nine." }
         unsure: "Read verses 3 and 4 slowly, one line at a time."
         hint: "Look for what comes after the word defeat."
       - id: ih-g06.u2.ca.4
@@ -173,7 +173,7 @@ checks:
         items:
           - { id: a, text: "Ruled in Yemen from Zafar.", category: him, feedback: "Zafar was Himyar's capital." }
           - { id: b, text: "Lay across the Red Sea in Africa.", category: aks, feedback: "Aksum was on the other side of the sea." }
-          - { id: c, text: "Took over from the older kingdom of Saba.", category: him, feedback: "This is how Himyar rose in Yemen." }
+          - { id: c, text: "Later took the older kingdom of Saba.", category: him, feedback: "Himyar grew strong over later centuries and then took Saba." }
           - { id: d, text: "Known to Arabs as the land of Abyssinia.", category: aks, feedback: "This is the Arabs' name for the land of Aksum." }
         hint: "Decide first which side of the sea each kingdom was on."
       - id: ih-g06.u2.ca.5
@@ -211,11 +211,11 @@ checks:
         type: choice
         prompt: "Lakhm was a buffer for the Persians. What does buffer mean here?"
         options:
-          - { id: between, text: "Something between the Persians and trouble from the desert.", correct: true, feedback: "Yes. Trouble met the Lakhmid kings first." }
+          - { id: between, text: "Something between the Persians and the tribes of the desert.", correct: true, feedback: "Yes. The Lakhmid kings stood between, guarding the frontier." }
           - { id: capital, text: "The city where the Persian kings lived and made their laws.", feedback: "That would be a capital. A buffer stands in between." }
           - { id: map, text: "A line on a map showing where Persian land came to an end.", feedback: "A buffer here is a kingdom with people in it, not a drawn line." }
         unsure: "Think of a cushion between two hard things. What does it do?"
-        hint: "Ask where the buffer stands and what it softens."
+        hint: "Ask where the buffer stands and what is on each side of it."
       - id: ih-g06.u2.cb.3
         goal: ih-g06.u2.o6
         kind: source
@@ -240,12 +240,11 @@ checks:
         prompt: Put these events in order, oldest first.
         items:
           - { id: muslims, text: "About 615 CE, early Muslims go to the land of Aksum." }
-          - { id: rise, text: "About 115 BCE, Himyar rises." }
-          - { id: second, text: "In 525 CE, Aksum occupies Yemen again." }
-          - { id: first, text: "In 340 CE, Aksum first occupies Yemen." }
+          - { id: rise, text: "About 115 BCE, Himyar arises." }
+          - { id: second, text: "In 525 CE, Aksum takes control of Yemen." }
         orders:
-          - [rise, first, second, muslims]
-        why: "BCE comes before CE. After that the numbers go up: 340, 525, then about 615."
+          - [rise, second, muslims]
+        why: "BCE comes before CE. After that the numbers go up: 525, then about 615."
         hint: "Sort the BCE date from the CE dates first."
       - id: ih-g06.u2.cb.5
         goal: transfer

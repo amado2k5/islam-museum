@@ -3,7 +3,7 @@ unit: ih-g06.u5
 number: 18
 slug: a-building-with-many-jobs
 title: A building with many jobs
-question: What was the first mosque for?
+question: What was the mosque in Madinah for?
 outcome:
   id: ih-g06.u5.o18
   can: describe how the mosque in Madinah was built and list what it was used for
@@ -14,7 +14,7 @@ terms:
   - { id: mosque, term: mosque, plain: "a place where Muslims gather to pray" }
   - { id: orphan, term: orphan, plain: "a child who has lost a parent" }
   - { id: qibla, term: qibla, plain: "the direction Muslims face when they pray" }
-sources: ["w:museum-records"]
+sources: ["h:bukhari-3932", "w:museum-records"]
 
 steps:
   - id: open
@@ -34,11 +34,11 @@ steps:
             correct: true
             feedback: "Yes. The museum's records name prayer and several other uses. You will list them soon."
           - id: only
-            text: People prayed there, and it was kept shut at all other times.
-            feedback: "Prayer was one use. The records describe others as well. Look for them as you read."
+            text: People used it for the daily prayers, and held lessons and meetings elsewhere.
+            feedback: "Prayer was one use. The records describe others in the same place. Look for them as you read."
           - id: show
-            text: It was built mainly to be admired, with rich decoration inside.
-            feedback: "It was a very simple building. Read what it was made of and what people did there."
+            text: It was mainly a place where the newcomers could trade and earn a living.
+            feedback: "New arrivals did need a living, but the records do not describe the mosque as a market. Read what people did there."
         unsure: "Think about the families in the story. What might they need one shared building for?"
         hint: "Think about everything a new community has to do together."
 
@@ -48,7 +48,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Soon after he arrived in Madinah, in 622 CE, year 1 after the Hijrah, Prophet Muhammad built a *mosque*. Muslim tradition says his camel knelt at the spot. The land belonged to two *orphans*. He did not take it as a gift. He bought it.
+          Soon after he arrived in Madinah, in 622 CE, year 1 after the Hijrah, Prophet Muhammad built a *mosque*. Muslim tradition says his camel knelt at the spot. The museum's records say the land belonged to two *orphans* and that he bought it.
 
           Prophet Muhammad carried bricks and stones along with his Companions. The walls were mud brick. Palm trunks were used as pillars, and palm leaves gave a roof for shade. At first the *qibla* was toward Jerusalem. Later it was changed to the Ka'bah in Makkah.
 
@@ -59,6 +59,11 @@ steps:
         term: orphan
       - type: gloss
         term: qibla
+      - type: more
+        title: Who tells us this
+        text: |
+          A report in Sahih al-Bukhari (number 3932), from Anas ibn Malik, says the mosque was built on land that its owners offered. The details of the orphans and the building come from the museum's records, which use The Sealed Nectar, a modern biography of Prophet Muhammad.
+        source: "h:bukhari-3932"
       - type: order
         id: steps
         evidence: guided
@@ -67,10 +72,10 @@ steps:
           - { id: walls, text: "The walls and pillars are put up on the land." }
           - { id: knelt, text: "The camel kneels at a spot." }
           - { id: use, text: "People gather in the finished building." }
-          - { id: buy, text: "The land at that spot is bought." }
+          - { id: buy, text: "The land at that spot is got from its owners." }
         orders:
           - [knelt, buy, walls, use]
-        why: "The camel's kneeling marked the spot. The land was bought before building on it, and the walls came before people could use the building."
+        why: "The camel's kneeling marked the spot. The land was got from its owners before building on it, and the walls came before people could use the building."
         hint: "Think about what has to happen before anyone may build on a piece of land."
 
   - id: uses
@@ -107,7 +112,7 @@ steps:
       - type: more
         title: A question historians ask
         text: |
-          The Islam Museum's records report two views from an encyclopaedia. One writer says the mosque served common worship from the start. Another says that in the earliest years it was mainly the home of Prophet Muhammad and a community courtyard, and doubts that it was yet the regular place of worship.
+          The Islam Museum's records report two views from the Encyclopaedia of Islam. One writer says the mosque served common worship from the start. Another says that in the earliest years it was mainly the home of Prophet Muhammad and a community courtyard, and doubts that it was yet the regular place of worship.
         source: "w:museum-records"
 
   - id: transfer
@@ -127,19 +132,19 @@ steps:
             correct: true
             feedback: "Yes. One place serves several real needs, including the needs of someone with nowhere to go."
           - id: one
-            text: Use the hall for one weekly gathering, and keep it locked for the rest of the week.
-            feedback: "That gives the hall a single use. The mosque was used for more than one part of community life."
+            text: Use the hall for gatherings and lessons, and send anyone who needs shelter elsewhere.
+            feedback: "Two uses are a start, but the mosque also sheltered people with no home."
           - id: nice
-            text: Fill the hall with fine furniture so that visitors can walk round and admire it.
-            feedback: "The mosque was simple, and it was built to be used. Ask which needs this plan meets."
+            text: Give the hall to the neighbours who arrived first, to use for their own meetings.
+            feedback: "Meeting is one need, but this plan leaves out others, and leaves out the newcomers."
         unsure: "Count the needs each plan meets."
         hint: "Recall the four uses, then check each plan against them."
         retry:
           prompt: "Another one. A school has one spare room. Which plan is closest to a place with several uses for the community?"
           options:
             - { id: several, text: "Pupils read there, groups meet there, and a tired pupil may rest there with a teacher's leave.", correct: true, feedback: "Yes. One room meets several needs." }
-            - { id: store, text: "The room is used to store old chairs until somebody thinks of a plan.", feedback: "Storing chairs meets none of the needs of the people." }
-            - { id: show, text: "The room is painted and shown to visitors, and no one else goes in.", feedback: "A room nobody uses serves no need, however smart it looks." }
+            - { id: store, text: "The room is kept for one club's weekly meeting and locked at other times.", feedback: "That meets one need of one group. The idea is one place with several uses." }
+            - { id: show, text: "The room is given to one new family to live in for the whole year.", feedback: "Shelter matters, but this gives the room one use only." }
 
 recall:
   - { id: ih-g06.u5.l18.r1, q: "Name four uses of the mosque in Madinah.", a: "Prayer, learning, meeting to handle community affairs, and shelter for poor emigrants." }

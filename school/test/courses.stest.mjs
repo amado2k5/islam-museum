@@ -176,3 +176,13 @@ test("the checker refuses two pictures with one id, two courses at one address a
   assert.match(errorsAfter((root) => editYaml(root, "content/courses/qr-g06/course.yaml", (c) => { c.slug = "islamic-studies"; })), /is already the address of is-g06/);
   for (const slug of ["explore", "practice", "parents-and-teachers"]) assert.match(errorsAfter((root) => editYaml(root, "content/courses/qr-g06/lessons/l01.yaml", (l) => { l.slug = slug; })), /not a reserved page name/, slug);
 });
+
+test("a unit summary lists a word once, however many of its lessons introduce it", async () => {
+  const root = makeSchoolRoot(1);
+  for (const n of ["l01", "l02"]) editYaml(root, `content/courses/is-g06/lessons/${n}.yaml`, (l) => { l.terms[0] = { id: l.terms[0].id, term: "Repeated word", plain: "a word both lessons introduce" }; });
+  const out = tempDir();
+  const built = await buildSite({ root, out, target: "preview", partial: true, quiet: true });
+  assert.equal(built.ok, true, JSON.stringify(built.errors));
+  const html = readFileSync(join(out, "en/grades/6/islamic-studies/unit-1/summary/index.html"), "utf8");
+  assert.equal(html.split("<dt>Repeated word</dt>").length - 1, 1);
+});

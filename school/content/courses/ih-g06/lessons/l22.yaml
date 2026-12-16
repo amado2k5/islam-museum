@@ -13,8 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: term, term: term, plain: "one part of an agreement: something a side must do, may do or must not do" }
   - { id: ally, term: ally, plain: "someone who joins your side and agrees to stand with you" }
-  - { id: guardian, term: guardian, plain: "the person responsible for looking after someone" }
-sources: ["h:bukhari-2731", "w:museum-records"]
+sources: ["h:bukhari-2731", "h:bukhari-4180", "w:museum-records"]
 
 steps:
   - id: open
@@ -64,11 +63,15 @@ steps:
 
           **The visit:** the Muslims would go home this year. Next year they could come and stay three days.
 
-          **Leaving Makkah:** someone from the Quraysh who came to Prophet Muhammad without a guardian's permission would be sent back. Someone who went from the Muslims to the Quraysh would not be sent back.
+          **Leaving Makkah:** a man who came from Makkah to the Muslims was to be sent back, even if he was a Muslim. The museum's records add "without his guardian's permission". A man who went over to the Quraysh was not to be sent back.
 
           **Others:** other groups could join either side.
-      - type: gloss
-        term: guardian
+      - type: source
+        ref: "h:bukhari-4180"
+        teach: |
+          Believing women were not handed back. A part of the Qur'an (60:10) was revealed about them.
+        applies: |
+          This was one agreement at one time in history. It is not a rule about what children should do today.
       - type: gloss
         term: ally
       - type: example
@@ -84,6 +87,8 @@ steps:
           The Islam Museum's records say that Ali wrote the agreement. The Quraysh objected to the words "Messenger of God" after the name Muhammad. Prophet Muhammad removed the words himself. Muslims believe that he is the Messenger of God. Removing the words from this paper did not change that belief.
 
           The records date the agreement to Dhu al-Qa'dah, year 6, about March 628 CE (a converted date).
+
+          The ten years did not last ten years. The museum's records say the peace broke after a quarrel between allies, and Makkah was opened about two years later, in 8 AH (630 CE).
         source: "w:museum-records"
 
   - id: sort
@@ -102,7 +107,7 @@ steps:
           - { id: s1, text: "Going home this year without making the visit.", category: muslims, feedback: "It was the Muslims who had come to visit, so it is they who give this up." }
           - { id: s2, text: "Letting the visitors stay for three days next year.", category: quraysh, feedback: "Makkah was led by the Quraysh. Opening it to the visitors is their part." }
           - { id: s3, text: "Not fighting the other side for ten years.", category: both, feedback: "The peace binds the two sides together." }
-          - { id: s4, text: "Sending back a person who comes without a guardian's permission.", category: muslims, feedback: "This term was one-way. Prophet Muhammad would send such a person back to the Quraysh." }
+          - { id: s4, text: "Sending back a man who comes over from Makkah.", category: muslims, feedback: "This term was one-way. The Muslims were to send him back. Believing women were not handed back." }
           - { id: s5, text: "Accepting that other groups may join the other side.", category: both, feedback: "Each side had to accept that others could join either one." }
         after: "Count the lines on each side if you like, but counting does not tell you how heavy each one is."
         hint: "Ask of each line: who would have been free to do otherwise if there were no agreement?"
@@ -121,7 +126,7 @@ steps:
         prompt: Which sentence lists correctly what each side gives?
         options:
           - id: right
-            text: Red gives up this week, Blue gives up two days next week, and both leave boxes alone.
+            text: Red gives up this week, Blue gives up two days next week, and neither moves the other club's boxes.
             correct: true
             feedback: "Yes. You found what each side gives, and the promise that both make."
           - id: red-only
@@ -141,8 +146,8 @@ steps:
               text: I read the first term and supposed the rest were the same.
               feedback: "The terms can differ. The first one is only part of the agreement."
             - id: like
-              text: I chose the club I like better and gave it the smaller share.
-              feedback: "Liking a side does not change what the agreement says."
+              text: I counted the sentences that name each club and compared the totals.
+              feedback: "A count does not say who gives what. Read each term."
         unsure: "Take the three sentences of the agreement one at a time."
         hint: "For every term, ask who now has to act differently."
         retry:
@@ -160,10 +165,10 @@ explore:
     answer: "Umm Salama helped with her advice: the people followed when Prophet Muhammad began."
 
 recall:
-  - { id: ih-g06.u6.l22.r1, q: "Name two terms of the Treaty of al-Hudaybiyyah.", a: "Any two of these: no fighting for ten years; the Muslims go home this year and may stay three days next year; a Qurayshi who comes without a guardian's permission is sent back, but not the other way round; other groups may join either side." }
-  - { id: ih-g06.u6.l22.r2, q: "Which term was one-way?", a: "The term about people leaving. A Qurayshi who came to Prophet Muhammad without a guardian's permission was sent back. Someone who went to the Quraysh was not." }
+  - { id: ih-g06.u6.l22.r1, q: "Name two terms of the Treaty of al-Hudaybiyyah.", a: "Any two of these: no fighting for ten years; the Muslims go home this year and may stay three days next year; a man who comes over from Makkah is sent back, but not the other way round; other groups may join either side." }
+  - { id: ih-g06.u6.l22.r2, q: "Which term was one-way?", a: "The term about men leaving. A man who came from Makkah to the Muslims was to be sent back. One who went to the Quraysh was not. Believing women were not handed back." }
 
 paper:
   title: Without a screen
   text: |
-    Draw two columns headed "The Muslims give" and "The Quraysh give", with a box under both headed "Both". Write these in the right places: no visit this year; three days for visitors next year; no fighting for ten years; send back a person who comes without a guardian's permission; others may join either side.
+    Draw two columns headed "The Muslims give" and "The Quraysh give", with a box under both headed "Both". Write these in the right places: no visit this year; three days for visitors next year; no fighting for ten years; send back a man who comes over from Makkah; others may join either side.

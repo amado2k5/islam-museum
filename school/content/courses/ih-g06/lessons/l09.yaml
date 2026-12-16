@@ -26,12 +26,11 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        multiple_ok: true
         prompt: What do you think could bring travellers to such a town? Use only the story.
         options:
           - { id: house, text: "Visiting the House that stood in the town.", correct: true, feedback: "That fits the story: people came to visit the House. You will read about it next." }
-          - { id: trade, text: "Buying and selling, if roads passed near the town.", correct: true, feedback: "A sensible idea. The story does not mention roads, but you will find that routes did meet at Makkah." }
-          - { id: farms, text: "Working on the rich farm fields all around the town.", feedback: "The story says there was no farming nearby. Look for another reason." }
+          - { id: trade, text: "Buying and selling, if roads passed near the town.", feedback: "A sensible guess, and you will find that routes did meet at Makkah. But the story does not mention roads, so it does not show this." }
+          - { id: farms, text: "Trading in crops grown on farms in the valley.", feedback: "The story says there was no farming nearby. Look for another reason." }
         unsure: "Read the story again. What does it say the town had, and what did it not have?"
         hint: "Separate what the town had from what it did not have."
 
@@ -41,7 +40,7 @@ steps:
     blocks:
       - type: text
         text: |
-          The town is Makkah. It lies in the Hijaz, in western Arabia, about 72 kilometres inland from Jeddah on the Red Sea coast. The museum's records say that routes led north to Syria, north-east to Iraq and south to Yemen.
+          The town is Makkah. It lies in the Hijaz, in western Arabia. The museum's record gives about 72 kilometres from Jeddah on the Red Sea coast, inland. The Encyclopaedia of Islam, which the record uses, says routes led north to Syria, north-east to Iraq and south to Yemen.
       - type: figure
         asset: ih-u3-makkah-places
         caption: "A sketch from the museum's place records. Not to scale. It shows no borders."
@@ -56,9 +55,9 @@ steps:
         ref: "q:2:125-127"
         teach_heading: What the verses tell
         teach: |
-          Allah made the House a place people come to and a place of safety. Ibrahim and Isma'il (Abraham and Ishmael in this English) were told to keep it pure for worshippers. Ibrahim prayed for the place to be safe, and for fruits for its believers. The answer adds that those who disbelieve are left in comfort for a while, then punished. The two raised the foundations of the House and asked Allah to accept it.
+          These are some points from the three verses, not all of them. "Resort" means a place people come back to. Allah made the House a place people come to and a place of safety. Ibrahim and Isma'il (Abraham and Ishmael in this English) were told to keep it pure for worshippers, who bow and prostrate (bow with the face to the ground). Ibrahim prayed for the place to be safe, and for fruits for its believers. The answer adds that those who disbelieve are left in comfort for a while, then punished. The two raised the foundations of the House and asked Allah to accept it.
         applies: |
-          Muslims believe this account. An encyclopaedia the museum uses says that Western scholars generally do not accept it as history, because they cannot connect it with other evidence.
+          Muslims believe this account. The Encyclopaedia of Islam looks at it as history: historians who look for evidence outside the tradition have not found any that confirms it.
       - type: example
         title: A worked example
         setup: "How do you answer: \"Who were the Quraysh?\""
@@ -80,7 +79,7 @@ steps:
           - { id: people, label: "The people" }
         items:
           - { id: valley, text: "It lay in a valley between hills.", category: place, feedback: "A valley and hills describe where Makkah is." }
-          - { id: jeddah, text: "It was about 72 kilometres inland from Jeddah.", category: place, feedback: "This is about where Makkah lies." }
+          - { id: jeddah, text: "It was some 72 kilometres inland from Jeddah.", category: place, feedback: "This is about where Makkah lies." }
           - { id: clans, text: "They were divided into many clans.", category: people, feedback: "Clans are family groups, so this is about the people." }
           - { id: keepers, text: "They looked after the Ka'bah.", category: people, feedback: "This is a job the Quraysh did." }
           - { id: routes, text: "Routes from it led to Syria and to Yemen.", category: place, feedback: "The routes help to say where Makkah stood among other lands." }
@@ -106,8 +105,8 @@ steps:
           prompt: What was wrong with the pupil's caption?
           options:
             - { id: king, text: "No single king ruled the town.", correct: true, feedback: "Right. The word \"king\" adds something the records do not say." }
-            - { id: name, text: "The tribe in Makkah was not called Quraysh.", feedback: "Quraysh is the right name. Look at who the pupil says was in charge." }
-            - { id: town, text: "Makkah was not a town where people lived.", feedback: "It was a town. Look at who the pupil says was in charge." }
+            - { id: name, text: "The Quraysh did not look after the Ka'bah.", feedback: "They did keep the Ka'bah. Look at who the pupil says was in charge." }
+            - { id: town, text: "The caption should have said the king was from Hashim.", feedback: "No clan gave the town a king. Jobs were shared among clans." }
         unsure: "Think about who shared the jobs of giving water and food to pilgrims."
         hint: "Check each word of the pupil's caption against the text about the tribe."
         retry:
@@ -118,17 +117,17 @@ steps:
             - { id: tribe, text: "\"Hashim was the tribe, and the Quraysh were one of its clans.\"", feedback: "It is the other way round: Quraysh was the tribe, and Hashim a clan inside it." }
 
 recall:
-  - { id: ih-g06.u3.l9.r1, q: "Where is Makkah?", a: "In the Hijaz in western Arabia, in a valley between hills, about 72 kilometres inland from Jeddah." }
+  - { id: ih-g06.u3.l9.r1, q: "Where is Makkah?", a: "In the Hijaz in western Arabia, in a valley between hills. The museum's record gives about 72 kilometres inland from Jeddah." }
   - { id: ih-g06.u3.l9.r2, q: "Who were the Quraysh?", a: "The tribe of Makkah, to which Prophet Muhammad belonged. It had many clans, kept the Ka'bah and traded." }
 
 explore:
   - title: Gathering the tribe
     text: |
-      The museum's records tell of Qusayy, a man of the Quraysh who gathered his scattered relatives and took charge of Makkah. One book in the records puts this at about 440 CE. An encyclopaedia says it was presumably in the fifth century. Why might a careful writer say "about"?
+      The museum's records tell of Qusayy, a man of the Quraysh who gathered his scattered relatives and took charge of Makkah. The Sealed Nectar, a modern book, puts this at about 440 CE. The Encyclopaedia of Islam says it was presumably in the fifth century. Why might a careful writer say "about"?
     source: "w:museum-records"
     answer: "Because these are estimates. The sources are not giving an exact, certain date."
 
 paper:
   title: Without a screen
   text: |
-    Fold a sheet in half. Head one side "Place" and the other "People". Write these under the right heading: valley between hills; many clans; kept the Ka'bah; about 72 kilometres inland from Jeddah; traders. Then write one sentence about Makkah and one about the Quraysh.
+    Fold a sheet in half. Head one side "Place" and the other "People". Write these under the right heading: valley between hills; many clans; kept the Ka'bah; some 72 kilometres inland from Jeddah; traders. Then write one sentence about Makkah and one about the Quraysh.

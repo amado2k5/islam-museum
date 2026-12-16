@@ -57,14 +57,14 @@ steps:
         caption: "A teaching diagram of a map key. The three marks are this course's choice."
       - type: text
         text: |
-          This course uses three marks. **Certain** is for something we can check, such as where Makkah is today. **Approximate** is for something roughly right. **Believed** is for something people hold because of faith or tradition. Always say who believes it.
+          This course uses three marks. A mark is about the claim itself. **Certain** is for something we can check, such as where Makkah is today. **Approximate** is for something roughly right. **Believed** is for something people hold because of faith or tradition. Always say who believes it.
 
-          Believed does not mean false. It tells the reader what kind of claim this is.
+          Believed does not mean false. It tells the reader what kind of claim this is. A claim can be both believed and approximate, such as a traditional date known only to the month. Then write both.
       - type: source
         ref: "q:2:127"
         teach_heading: A belief with its source
         teach: |
-          This verse speaks of Ibrahim and Isma'il, called Abraham and Ishmael in this English, raising the foundations of the House and asking their Lord to accept it from them. Muslims believe the Qur'an, and understand the House to be the Ka'bah.
+          Old words: "Thou art" means You are. This verse speaks of Ibrahim and Isma'il, called Abraham and Ishmael in this English, raising the foundations of the House and asking their Lord to accept it from them. Muslims believe the Qur'an, and understand the House to be the Ka'bah.
         applies: |
           A map could mark the Ka'bah with the believed mark and write: Muslims believe Ibrahim and Isma'il raised its foundations.
       - type: example
@@ -86,7 +86,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Before you choose a mark, say the claim in one sentence. What exactly are you claiming: where something is, when it happened, or what people hold about it?
+          Before you choose a mark, say the claim in one sentence. What exactly are you claiming: where something is, when it happened, or what took place? Mark that claim, not the sentence that says who holds it.
 
           Then ask how you know it. Can you check it today? Does your source call it rough or approximate? Does it rest on faith or on a tradition passed down? The answer gives you the mark.
       - type: sort
@@ -98,10 +98,10 @@ steps:
           - { id: rough, label: Approximate }
           - { id: held, label: Believed }
         items:
-          - { id: i1, text: "Madinah is a city you can find on a map today.", category: sure, feedback: "Anyone can check this today." }
-          - { id: i2, text: "The museum's record gives only a rough point for al-Hudaybiyyah.", category: rough, feedback: "The record itself says the position is not exact." }
-          - { id: i3, text: "Muslims hold that Ibrahim and Isma'il raised the foundations of the Ka'bah.", category: held, feedback: "This rests on faith, and the label says who holds it." }
-          - { id: i4, text: "A line drawn by hand to join two towns, without knowing the road.", category: rough, feedback: "The line only gives a rough link. It is not a road." }
+          - { id: i1, text: "Where the city of Madinah is today.", category: sure, feedback: "Anyone can check this today." }
+          - { id: i2, text: "The position of al-Hudaybiyyah shown on the map.", category: rough, feedback: "The museum's record says this position is not exact." }
+          - { id: i3, text: "Ibrahim and Isma'il raised the foundations of the Ka'bah.", category: held, feedback: "This rests on faith. The label says who holds it: Muslims." }
+          - { id: i4, text: "The spot of an old fair, which a record places only roughly.", category: rough, feedback: "The record gives a spot, but not an exact one." }
         hint: "Ask: can I check it, is it rough, or is it held in faith or tradition?"
 
   - id: repair
@@ -115,16 +115,16 @@ steps:
           If your source gives only two towns, you know the two towns. You do not know the path or any edge.
       - type: text
         text: |
-          A smooth, solid line looks exact. If you guessed the path, make the line dashed and write **sketch** beside it. Under the map write **not to scale**.
+          A smooth, solid line looks exact. If you do not know the path, leave the line out, or draw it dashed and write **order only, not the road**. Do not mark it approximate. Under the map write **not to scale**.
       - type: choice
         id: line
         evidence: guided
         prompt: You join Makkah and Madinah with a line, but you have no record of the exact path. What do you write beside it?
         options:
           - id: sketch
-            text: "Sketch: this joins the two towns and is not the exact road."
+            text: "Order only: this shows which town came first, not the road."
             correct: true
-            feedback: "Yes. The reader now knows what the line shows and what it does not."
+            feedback: "Yes. The reader knows the line shows order, not a road."
           - id: road
             text: "Road: travellers went straight along this line between the towns."
             feedback: "Without a record of the path, you cannot say they went straight."

@@ -50,9 +50,9 @@ steps:
         term: peninsula
       - type: text
         text: |
-          Arabia is a *peninsula*. To the west is the Red Sea. Makkah lies in a region called the Hijaz, about 72 km inland from the Red Sea port of Jeddah. Yathrib, later called Madinah, lies north of Makkah.
+          Arabia is a *peninsula*. To the west is the Red Sea. Makkah lies in a region called the Hijaz. The museum's record gives about 72 km from the Red Sea port of Jeddah, inland. Yathrib, later called Madinah, lies north of Makkah.
 
-          Arabia had neighbours. To the north was Syria, also called al-Sham. To the north-east was Iraq. Yemen is the south-west corner of Arabia. Across the Red Sea was the kingdom of Aksum, in Africa. To the east is the sea called the Gulf.
+          Arabia had neighbours. To the north was al-Sham, a region wider than today's Syria. To the north-east was Iraq. Yemen is the south-west corner of Arabia. Across the Red Sea was the kingdom of Aksum, in Africa. To the east is the sea called the Gulf.
 
           Two great empires had power to the north. So Arabia was not cut off. People and powers lay around it.
       - type: gloss
@@ -69,11 +69,11 @@ steps:
           Rulers' power did have edges. But the records used here give points, not *borders*. So our sketch shows none.
       - type: example
         title: A worked example
-        setup: "A record gives Makkah as about 21.4 north, and Damascus, in Syria, as about 33.5 north."
+        setup: "A record gives Makkah as about 21.4 north, and Damascus, in al-Sham, as about 33.5 north."
         moves:
           - { label: Compare, text: "33.5 is a bigger north number than 21.4." }
           - { label: Place, text: "So Damascus goes higher up the sheet than Makkah." }
-          - { label: Stop, text: "The numbers place two cities. They say nothing about where Syria ends." }
+          - { label: Stop, text: "The numbers place two cities. They say nothing about where al-Sham ends." }
       - type: more
         title: Where the places come from
         text: "The positions in this lesson come from the museum's place records. The numbers are rounded. No historian has checked them for this course."
@@ -111,7 +111,7 @@ steps:
           - { id: no, label: "Needs another record" }
         items:
           - { id: a, text: "A dot for Makkah at its coordinates.", category: yes, feedback: "The place record gives coordinates for Makkah." }
-          - { id: b, text: "A line where Syria stops and the desert starts.", category: no, feedback: "A city's position does not tell us where a land ends." }
+          - { id: b, text: "A line where al-Sham stops and the desert starts.", category: no, feedback: "A city's position does not tell us where a land ends." }
           - { id: c, text: "A dot for Aksum south of Yathrib.", category: yes, feedback: "Aksum's north number, 14.1, is smaller than Yathrib's, 24.5." }
           - { id: d, text: "A colour over all the land one king ruled.", category: no, feedback: "To colour an area, we would need to know its edges." }
         hint: "Ask whether the mark is one position, or a whole shape with edges."
@@ -148,7 +148,7 @@ steps:
             - { id: today, text: "The field lines that someone could see in that area today.", feedback: "Today's lines need not match the old ones. They are not in this record." }
 
 recall:
-  - { id: ih-g06.u2.l5.r1, q: "Name the sea west of Arabia and one land to its north.", a: "The Red Sea is to the west. Syria, also called al-Sham, is to the north. Iraq is to the north-east." }
+  - { id: ih-g06.u2.l5.r1, q: "Name the sea west of Arabia and one land to its north.", a: "The Red Sea is to the west. Al-Sham, a region wider than today's Syria, is to the north. Iraq is to the north-east." }
   - { id: ih-g06.u2.l5.r2, q: "Why does our sketch of old Arabia show dots but no borders?", a: "The place records used give positions for cities. They do not tell us where each land ended." }
 
 explore:

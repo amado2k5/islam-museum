@@ -34,11 +34,11 @@ steps:
             correct: true
             feedback: "Yes. That is what an agreement between groups is for. Now see what the records say this one set out."
           - id: one
-            text: Which single group may stay, while all of the others have to leave.
-            feedback: "An agreement made between several groups is about living together. Read what this one says."
+            text: Which one group is to rule, while the other groups have no part in it.
+            feedback: "An agreement between several groups usually says what each one does. Read what this one says."
           - id: food
-            text: What each family should cook on each day of every week of the year.
-            feedback: "A page between groups deals with shared matters, not each family's daily meals."
+            text: How all the groups are to worship, so that they worship in the same way.
+            feedback: "Living together does not have to mean worshipping the same way. Read what the records say about religion."
         unsure: "Think about what neighbours who disagree would most need to settle."
         hint: "Ask what could go wrong between the groups, and what they would need to promise."
 
@@ -50,7 +50,7 @@ steps:
         text: |
           The *agreement* is often called the Constitution of Madinah. The museum's records place it in 622 CE, year 1 after the Hijrah. A *clause* is one point in it. In short, the records say it set out these:
 
-          The believers are one community. Jewish groups keep their religion and their property. The Jews pay their own costs, and the Muslims pay theirs. They support one another against anyone who attacks the people of the page, and defend the town. They help a person who is wronged. Serious disputes are taken to Allah and to Prophet Muhammad.
+          The believers are one community. The Jewish groups named in the agreement keep their religion and their property. They pay their own costs, and the Muslims pay theirs. The sides support one another against anyone who attacks the people of the page, and defend the town. They help a person who is wronged. Serious disputes are taken to Allah and to Prophet Muhammad.
       - type: gloss
         term: agreement
       - type: gloss
@@ -63,7 +63,7 @@ steps:
       - type: more
         title: Where this comes from
         text: |
-          The Islam Museum's records take these points from early and later history books, among them the life of Prophet Muhammad by Ibn Hisham. They mark the agreement as debated.
+          The Islam Museum's records take these points from the life of Prophet Muhammad by Ibn Hisham and from The Sealed Nectar, a modern biography. They mark the agreement as debated.
         source: "w:museum-records"
       - type: sort
         id: says
@@ -74,10 +74,10 @@ steps:
           - { id: no, label: "Not in the summary" }
         items:
           - { id: a, text: "The believers are one community.", category: yes, feedback: "This is the first point in the summary." }
-          - { id: b, text: "Jewish groups keep their religion and their property.", category: yes, feedback: "The summary says this." }
-          - { id: c, text: "The people of the town vote for a new leader every year.", category: no, feedback: "The summary says nothing about voting. It is an idea from somewhere else." }
+          - { id: b, text: "The Jewish groups named keep their religion and their property.", category: yes, feedback: "The summary says this." }
+          - { id: c, text: "Every group has an equal vote on each new rule.", category: no, feedback: "The summary says nothing about voting. It is an idea from somewhere else." }
           - { id: d, text: "A person who is wronged is to be helped.", category: yes, feedback: "The summary names this." }
-          - { id: e, text: "Every child is to go to a free school.", category: no, feedback: "The summary does not mention schools. A good idea from today is not in the page just because it is good." }
+          - { id: e, text: "All groups pay the same yearly tax to the town.", category: no, feedback: "The summary says each side pays its own costs. It names no shared tax." }
         hint: "Put your finger on the words in the summary. If you cannot find them, it is not there."
 
   - id: today
@@ -122,15 +122,15 @@ steps:
         prompt: Which explanation reads the notice carefully?
         options:
           - id: says
-            text: It shows how two farms were to share a well, pay for gates and settle a quarrel about the well.
+            text: It shows how two farms were to share a well, repair their own gates and settle a well quarrel.
             correct: true
             feedback: "Yes. Every part of this is written in the notice."
           - id: more
             text: It shows that everyone in the village had an equal vote on every matter in village life.
             feedback: "The notice speaks of two farms, a well, gates and a miller. It says nothing about votes."
           - id: less
-            text: It shows nothing, because an old notice cannot tell us anything at all today.
-            feedback: "An old notice can tell us what it says. The careful step is to keep to that."
+            text: It shows that the two farms shared the well fairly and never broke these rules.
+            feedback: "A notice says what people were to do. It does not show what they really did."
         unsure: "Underline the words in the notice that each explanation rests on."
         hint: "Check each explanation against the notice, one claim at a time."
         retry:
@@ -141,7 +141,7 @@ steps:
             - { id: kept, text: "It shows that every member always cleaned the boat on time.", feedback: "A rule says what people were to do. It does not show what they really did." }
 
 recall:
-  - { id: ih-g06.u5.l20.r1, q: "Name three points the agreement of Madinah set out.", a: "Any three: the believers are one community; Jewish groups keep their religion and property; each side pays its own costs; they defend the town; they help the wronged; disputes go to Allah and Prophet Muhammad." }
+  - { id: ih-g06.u5.l20.r1, q: "Name three points the agreement of Madinah set out.", a: "Any three: the believers are one community; the Jewish groups named keep their religion and property; each side pays its own costs; they defend the town; they help the wronged; disputes go to Allah and Prophet Muhammad." }
   - { id: ih-g06.u5.l20.r2, q: "What do historians debate about it?", a: "Whether it was one document or several put together. Lists of its clauses also differ in number and order." }
 
 paper:

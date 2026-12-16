@@ -43,9 +43,9 @@ steps:
         term: kingdom
       - type: text
         text: |
-          Himyar was a *kingdom* in Yemen, the south-west corner of Arabia. It took over from an older kingdom called Saba. Its capital was Zafar. One history book dates its rise to about 115 BCE, and calls its dates estimates.
+          Himyar was a *kingdom* in Yemen, the south-west corner of Arabia. It arose about the end of the 2nd century BCE and grew strong over later centuries. Then it took an older kingdom called Saba. Its capital was Zafar. The Sealed Nectar, a modern book about Prophet Muhammad's life, puts its rise at about 115 BCE and calls its dates estimates.
 
-          Himyar did not stay strong. The same book says its trade shrank. Others took over the trade routes, and tribes in Yemen competed with each other.
+          Himyar did not stay strong. The Sealed Nectar says its trade shrank. Others took over the trade routes, and tribes in Yemen competed with each other.
       - type: gloss
         term: bce
       - type: text
@@ -55,7 +55,7 @@ steps:
         term: occupy
       - type: text
         text: |
-          The two kingdoms did not stay apart. Yemen and Aksum faced each other across the water. The same history book says Aksum *occupied* Yemen twice: from 340 to 378 CE, and again in 525 CE, with help from the Romans. Later, the Persians took control of Yemen.
+          The two kingdoms did not stay apart. Yemen and Aksum faced each other across the water. The same book says Aksum *occupied* Yemen twice, the second time in 525 CE, with help from the Romans. For the first time it gives 340 to 378 CE, which is less sure. Later, the Persians took control of Yemen.
 
           Around 615 CE, some early Muslims went to the land of Aksum for safety. Muslim tradition tells of a just king there. So this kingdom also belongs to the story of the first Muslims.
 
@@ -65,10 +65,10 @@ steps:
         caption: "Find Zafar and Aksum. A sketch from the museum's place records. Not to scale. It shows no borders."
       - type: example
         title: A worked example
-        setup: "Which came first: about 115 BCE or 340 CE?"
+        setup: "Which came first: about 115 BCE or 525 CE?"
         moves:
           - { label: Look at the letters, text: "BCE is before the year 1 CE. CE is from year 1 onwards." }
-          - { label: Order them, text: "So 115 BCE came first, long before 340 CE." }
+          - { label: Order them, text: "So 115 BCE came first, long before 525 CE." }
       - type: more
         title: How sure are these dates?
         text: "The museum's kingdom records follow The Sealed Nectar, a modern book about the life of Prophet Muhammad. Its author says the sources disagree widely about these years. For the first occupation, this course has only that book's account."
@@ -88,7 +88,7 @@ steps:
         items:
           - { id: a, text: "Its capital was Zafar.", category: him, feedback: "Zafar was Himyar's capital in Yemen." }
           - { id: b, text: "It lay across the Red Sea, in Africa.", category: aks, feedback: "Aksum was on the far side of the sea." }
-          - { id: c, text: "It took over from Saba.", category: him, feedback: "Himyar came after Saba in Yemen." }
+          - { id: c, text: "It later took the kingdom of Saba.", category: him, feedback: "Himyar grew strong and took Saba in Yemen." }
           - { id: d, text: "Early Muslims went to its land for safety around 615 CE.", category: aks, feedback: "Arabs knew this land as Abyssinia." }
         hint: "One kingdom was in Yemen and one was across the sea. Which clue belongs where?"
 
@@ -101,7 +101,7 @@ steps:
         evidence: guided
         prompt: "Which label is honest for Himyar's rise?"
         options:
-          - { id: about, text: "About 115 BCE, according to one history book.", correct: true, feedback: "Yes. It keeps the word about and says where the date comes from." }
+          - { id: about, text: "About 115 BCE, according to The Sealed Nectar.", correct: true, feedback: "Yes. It keeps the word about and says where the date comes from." }
           - { id: exact, text: "Exactly 115 BCE, as every writer agrees.", feedback: "The lesson gives one book's estimate. It does not say that every writer agrees." }
           - { id: none, text: "No date at all, since we can never know.", feedback: "An estimate still helps, when you label it as one." }
         unsure: "Look for the words the lesson used before 115 BCE."
@@ -136,14 +136,14 @@ steps:
 
 recall:
   - { id: ih-g06.u2.l7.r1, q: "Where were Himyar and Aksum?", a: "Himyar was in Yemen, the south-west corner of Arabia. Aksum was in Africa, across the Red Sea." }
-  - { id: ih-g06.u2.l7.r2, q: "Which is longer ago, 115 BCE or 340 CE?", a: "115 BCE. It is before the year 1 CE." }
+  - { id: ih-g06.u2.l7.r2, q: "Which is longer ago, 115 BCE or 525 CE?", a: "115 BCE. It is before the year 1 CE." }
 
 explore:
   - title: A line of dates
-    text: "Put these on a line from oldest to newest: 525 CE, about 615 CE, about 115 BCE and 340 CE. Then write what happened at each."
-    answer: "About 115 BCE, Himyar rose. In 340 CE, Aksum first occupied Yemen. In 525 CE, it did so again. About 615 CE, early Muslims went to the land of Aksum."
+    text: "Put these on a line from oldest to newest: 525 CE, about 615 CE and about 115 BCE. Then write what happened at each."
+    answer: "About 115 BCE, Himyar arose. In 525 CE, Aksum took control of Yemen. About 615 CE, early Muslims went to the land of Aksum."
 
 paper:
   title: Without a screen
   text: |
-    Fold a sheet in half. Head one side Himyar and the other Aksum. Under each, write where it was and its capital. Then draw a line at the bottom and mark on it: about 115 BCE, 340 CE, 525 CE and about 615 CE. Under each mark write what happened, and write "about" where the date is not exact.
+    Fold a sheet in half. Head one side Himyar and the other Aksum. Under each, write where it was and its capital. Then draw a line at the bottom and mark on it: about 115 BCE, 525 CE and about 615 CE. Under each mark write what happened, and write "about" where the date is not exact.

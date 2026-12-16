@@ -12,7 +12,7 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: ally, term: ally, plain: "a partner who helps another side and gets support in return" }
-  - { id: buffer, term: buffer, plain: "something in between two sides that softens trouble from one to the other" }
+  - { id: buffer, term: buffer, plain: "something that stands between two sides, so that they do not meet directly" }
   - { id: independent, term: independent, plain: "free to decide without another ruler's permission" }
 sources: ["w:museum-records"]
 
@@ -23,7 +23,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Imagine you rule a great empire. At its edge is a wide desert with many Arab tribes. Your soldiers do not know the desert well, and you cannot easily keep watch there.
+          Imagine you rule a great empire. At its edge is a wide desert where many Arab tribes live. You want to guard that frontier, deal with the tribes and answer any raids. Your soldiers do not know the desert well.
       - type: choice
         id: predict
         evidence: predict
@@ -31,9 +31,9 @@ steps:
         options:
           - { id: partner, text: "Support a local Arab king who watches the edge for you.", correct: true, feedback: "This is what both great empires did, as you will read." }
           - { id: wall, text: "Draw one line on a map and expect everyone to stay behind it.", feedback: "A line on a map does not stop anyone by itself. Someone has to be there." }
-          - { id: ignore, text: "Pay no attention to the desert, because it is far from the capital.", feedback: "Trouble at an edge still reaches an empire. Rulers looked for a way to deal with it." }
+          - { id: ignore, text: "Pay no attention to the desert, because it is far from the capital.", feedback: "What happens at an edge still matters to an empire. Rulers looked for a way to deal with it." }
         unsure: "Who knows the desert and its people best?"
-        hint: "Think about who lives close to the problem."
+        hint: "Think about who lives close to the frontier."
 
   - id: read
     title: Ghassan and Lakhm
@@ -47,14 +47,14 @@ steps:
         asset: ih-u2-allies
       - type: text
         text: |
-          The Romans made the Ghassanids, an Arab family, kings over the Arabs of Syria. They were to keep the desert Arabs in check and serve as a force against the Persians. Many Ghassanids were Christians. They served the Romans until the battle of Yarmuk, about 636 CE.
+          The Sealed Nectar says the Romans made the Ghassanids, an Arab family, kings over the Arabs of al-Sham, a region wider than today's Syria. They were to guard the frontier, handle relations with the tribes, answer raids and be a force against the Persians. Many Ghassanids were Christians. They served the Romans until the battle of Yarmuk, about 636 CE.
 
           The Persians did something similar. They set an Arab king over the Arabs of Iraq, at the city of al-Hira. His family was called Lakhm. These kings guarded the Persian frontier. A unit of Persian troops stayed at the king's court.
       - type: gloss
         term: independent
       - type: text
         text: |
-          These kings were Arabs, with their own courts. Yet one history book says they were not really *independent*. In about the early 600s, a Persian king turned against a Lakhmid king and put another man in his place.
+          These kings were Arabs, with their own courts. Yet The Sealed Nectar says they were not really *independent*. About 602 CE, a Persian king ended the rule of the Lakhmid kings.
 
           The allies did not control every tribe either. The same kind of record says that nearby desert tribes often obeyed these kings in name more than in fact.
       - type: example
@@ -63,10 +63,10 @@ steps:
         moves:
           - { label: Who is on each side, text: "The Persians on one side, and the desert and the Romans' allies on the other." }
           - { label: What is between, text: "The Arab kings at al-Hira." }
-          - { label: Answer, text: "Yes. Trouble met them first, before it reached the Persians." }
+          - { label: Answer, text: "Yes. They stood between the Persians and the desert, and guarded the frontier." }
       - type: more
         title: Where the books differ
-        text: "For the main seat of the Ghassanid kings, one history book names Dumat al-Jandal. The Encyclopaedia of Islam names al-Jabiya, south of Damascus. The museum's records keep both."
+        text: "For the main seat of the Ghassanid kings, The Sealed Nectar names Dumat al-Jandal. The Encyclopaedia of Islam names al-Jabiya, south of Damascus. The museum's records keep both. The Sealed Nectar also says a Lakhmid ruled again for a few months in 632."
         source: "w:museum-records"
 
   - id: try
@@ -82,11 +82,11 @@ steps:
           - { id: lk, label: "Lakhm" }
           - { id: both, label: "Both" }
         items:
-          - { id: a, text: "Ally of the Byzantines.", category: gh, feedback: "The Romans made the Ghassanids kings in Syria." }
+          - { id: a, text: "Ally of the Byzantines.", category: gh, feedback: "The Romans made the Ghassanids kings in al-Sham." }
           - { id: b, text: "Ruled from al-Hira.", category: lk, feedback: "Al-Hira was the Lakhmid city." }
           - { id: c, text: "Arab kings who were partners of a great empire.", category: both, feedback: "Each was an Arab house supported by an empire." }
           - { id: d, text: "Ally of the Persians.", category: lk, feedback: "Lakhm guarded the Persian frontier." }
-          - { id: e, text: "Kings over Arabs in Syria.", category: gh, feedback: "Syria was where the Ghassanids served." }
+          - { id: e, text: "Kings over Arabs in al-Sham.", category: gh, feedback: "Al-Sham, around Syria, was where the Ghassanids served." }
         hint: "Match each empire with its side of the desert."
 
   - id: repair
@@ -110,15 +110,15 @@ steps:
     blocks:
       - type: story
         text: |
-          In a made-up land, a queen supports a mountain chief. The chief watches the pass for her. She gives him gifts and guards. One day she replaces him with his cousin.
+          In a made-up land, a queen supports a mountain chief. The chief watches the pass for her. She gives him gifts and guards. One day she ends his family's rule and sends her own officer.
       - type: choice
         id: transfer
         evidence: independent
         prompt: What does this story show about the chief?
         options:
-          - { id: tied, text: "He was an ally who helped her, but he was not fully independent.", correct: true, feedback: "Yes. He had a role of his own, and she could still change who held it." }
-          - { id: free, text: "He was fully independent, because he had guards and a pass to watch.", feedback: "Guards and a job do not make him free of her. She was able to replace him." }
-          - { id: none, text: "He was never her ally, because an ally can never be replaced by anyone.", feedback: "He did help her, with her support. An ally can still be the weaker partner." }
+          - { id: tied, text: "He was an ally who helped her, but he was not fully independent.", correct: true, feedback: "Yes. He had a role of his own, and she could still end it." }
+          - { id: free, text: "He was fully independent, because he had guards and a pass to watch.", feedback: "Guards and a job do not make him free of her. She was able to end his rule." }
+          - { id: none, text: "He was never her ally, because an ally can never be removed by anyone.", feedback: "He did help her, with her support. An ally can still be the weaker partner." }
         unsure: "Who could decide whether the chief stayed in his place?"
         hint: "Look at what each of the two can do to the other."
         retry:
@@ -129,10 +129,10 @@ steps:
             - { id: same, text: "Part of both large towns equally.", feedback: "The story says it helps one of them and that one chooses its leader." }
 
 recall:
-  - { id: ih-g06.u2.l8.r1, q: "Which Arab family was the ally of each empire?", a: "The Ghassanids were allies of the Byzantines, in Syria. Lakhm were allies of the Persians, at al-Hira." }
-  - { id: ih-g06.u2.l8.r2, q: "Were these ally kings fully independent?", a: "One history book says they were not. For example, a Persian king removed a Lakhmid king and put another man in his place." }
+  - { id: ih-g06.u2.l8.r1, q: "Which Arab family was the ally of each empire?", a: "The Ghassanids were allies of the Byzantines, in al-Sham. Lakhm were allies of the Persians, at al-Hira." }
+  - { id: ih-g06.u2.l8.r2, q: "Were these ally kings fully independent?", a: "The Sealed Nectar says they were not. For example, about 602 CE a Persian king ended the rule of the Lakhmid kings." }
 
 paper:
   title: Without a screen
   text: |
-    Draw two boxes at the top and write Byzantines in one and Persians in the other. Under them draw two boxes: Ghassan (Syria) and Lakhm (al-Hira). Join each ally to its empire with a line marked "ally". Write under the diagram: "A diagram of links, not a map." Add one sentence saying why these allies were not fully independent.
+    Draw two boxes at the top and write Byzantines in one and Persians in the other. Under them draw two boxes: Ghassan (al-Sham) and Lakhm (al-Hira). Join each ally to its empire with a line marked "ally". Write under the diagram: "A diagram of links, not a map." Add one sentence saying why these allies were not fully independent.

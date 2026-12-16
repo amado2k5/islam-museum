@@ -33,9 +33,9 @@ investigation:
           text: |
             Object 1: the Namara inscription, words on stone remembering a man and calling him king of the Arabs, dated 328 CE (converted).
 
-            Object 2: the writing in mosaic inside the Dome of the Rock, dated 72 AH. A name in its dedication was later replaced.
+            Object 2: the writing in mosaic inside the Dome of the Rock, dated 72 AH. Historians who study it say a name in its dedication was later replaced by al-Ma'mun's. He ruled more than a century after 72 AH.
 
-            Object 3: a hoard, a group of silver coins found together near Umm Hajara in Syria. It was handed to Syria's antiquities office in 1970.
+            Object 3: a hoard, a group of silver coins from near Umm Hajara in Syria. A record of the find says they were found together and handed to Syria's antiquities office in 1970.
         - type: figure
           asset: ih-u1-four-kinds
         - type: sort
@@ -77,9 +77,9 @@ investigation:
           model: |
             Namara: inscription. Can show: its words and a date. Cannot show alone: that all Arabs took him as king.
 
-            Dome writing: inscription. Can show: a date and a change of name. Cannot show: how the workers felt.
+            Dome writing: inscription. Can show: a date, and the name written there now. Historians who study it can tell that a name was changed. Cannot show: how the workers felt.
 
-            Umm Hajara: coins. Can show: that these coins were found together. Cannot show alone: who gathered them or why.
+            Umm Hajara: coins. Can show: what is marked on them. The record of the find, not the coins, says they were found together. Cannot show alone: who gathered them or why.
           criteria:
             - "Each object has a kind."
             - "Each row says one thing it can show."
@@ -95,7 +95,7 @@ investigation:
           options:
             - { id: travel, text: "Where coins are found does not by itself show where they were made.", correct: true, feedback: "Yes. Coins can travel. To say where each was made you need more evidence, such as marks on the coins." }
             - { id: yes, text: "Yes, coins must have been made in the place where they are found.", feedback: "Coins are carried from place to place. The find-place alone does not show the making place." }
-            - { id: none, text: "No, because coins can never tell us anything about any place.", feedback: "Coins can tell us things, but each claim needs its own support." }
+            - { id: none, text: "No, coins that are hidden in one place were always made somewhere else.", feedback: "That claims too much in the other direction. Each coin's making place needs its own evidence." }
           unsure: "Think about what money does in a person's pocket."
           hint: "Ask what a coin can do after it is made."
           retry:
@@ -103,7 +103,7 @@ investigation:
             options:
               - { id: apart, text: "Knowing where it was found does not show every word is true.", correct: true, feedback: "Yes. The find-place and the truth of the words are separate questions." }
               - { id: yes, text: "Yes, a place of finding proves that the words are correct.", feedback: "A find-place tells where it lay. It does not check the claims." }
-              - { id: false, text: "No, any stone from long ago must be telling a lie.", feedback: "Old does not mean false. It means we ask careful questions." }
+              - { id: false, text: "No, where a stone was found is no use to anyone who studies it.", feedback: "A find-place is useful. It tells where the stone lay, though not that every word is true." }
   product: "A three-row evidence table saying what each object is, what it can show and what it cannot show by itself."
   self_check:
     - "Each row names a kind of evidence."
@@ -124,7 +124,7 @@ checks:
         options:
           - { id: stone, text: "Words written on a stone.", correct: true, feedback: "Yes. An inscription is writing on something hard, such as stone or a wall." }
           - { id: told, text: "A story told aloud by an older person.", feedback: "That is memory passed on. An inscription is something written on a surface." }
-          - { id: kept, text: "A number that a person remembers.", feedback: "A memory is not writing on a surface. Think about what is cut or set." }
+          - { id: kept, text: "A chapter written in a book of history.", feedback: "A book is writing too, but here it is its own kind. An inscription is on something hard." }
         unsure: "Think of the four kinds of clue. Which one did the Namara stone belong to?"
         hint: "Think back to what the lesson said an inscription is."
       - id: ih-g06.u1.ca.2
@@ -173,7 +173,7 @@ checks:
         options:
           - { id: ask, text: "Ask who wrote it, when, and how they know.", correct: true, feedback: "Yes. The label is a claim. Its source and basis need checking." }
           - { id: trust, text: "Accept it, because it is printed where anyone can see.", feedback: "Being on show does not check a claim. Ask where it comes from." }
-          - { id: reject, text: "Reject it, because all labels in windows are false.", feedback: "You have no reason to call it false either. Find out more first." }
+          - { id: reject, text: "Repeat it, if a second shop window says the same thing.", feedback: "A second shop may have copied the same claim. Ask where it comes from." }
         unsure: "What would you need to know before you repeated the claim?"
         hint: "Think about the three questions for anything written."
   b:
@@ -187,7 +187,7 @@ checks:
         type: choice
         prompt: "What happened to the dedication in the Dome of the Rock writing?"
         options:
-          - { id: name, text: "A caliph's name was later replaced by another's.", correct: true, feedback: "Yes. Al-Ma'mun's name replaced Abd al-Malik's." }
+          - { id: name, text: "A caliph's name was later replaced by another's.", correct: true, feedback: "Yes. Al-Ma'mun's name replaced Abd al-Malik's. Al-Ma'mun ruled more than a century after 72 AH." }
           - { id: date, text: "Its year was rubbed out and no year was left.", feedback: "The writing still gives 72 AH. The change was to a name." }
           - { id: moved, text: "The whole band was moved to a museum in Paris.", feedback: "It is still inside the building in Jerusalem. The Namara stone is the one in Paris." }
         unsure: "Think about the two caliphs named in the lesson."

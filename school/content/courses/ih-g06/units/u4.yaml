@@ -7,12 +7,12 @@ intro: |
   Every calendar counts from somewhere. The Muslim calendar counts from a move: the Hijrah. In this unit you follow the promises that came before it, the stages of the journey and the choice of where to start counting. Then you learn to read a Hijri date. Along the way you keep asking how we know, and how sure we are.
 lessons: [ih-g06.u4.l13, ih-g06.u4.l14, ih-g06.u4.l15, ih-g06.u4.l16]
 likely_error: "Thinking that year 1 of the Hijri calendar began on the day of the arrival in Madinah."
-repair: "Year 1 is counted from the first day of its first month, Muharram. The arrival was about two months later, in Rabi' al-Awwal. The arrival chose the year, not the first day."
+repair: "Year 1 is counted from the first day of its first month, Muharram. Prophet Muhammad reached Quba about two months later, in Rabi' al-Awwal. The arrival chose the year, not the first day."
 summary_points:
   - "Muslim tradition tells of meetings at al-Aqaba: six men about 620, a pledge by twelve about 621, and a pledge of protection by more than seventy men and two women about 622."
-  - "The journey went from Makkah to the cave of Thawr, along a coast road to Quba, and on into Madinah, in September 622. Records differ on some days."
-  - "A report says the Companions counted from the arrival in Madinah. History books add that Umar adopted it, often dated 16 AH."
-  - "Year 1 begins on 1 Muharram. A Hijri date is lunar, and a CE date beside it is often converted."
+  - "The journey went from Makkah to the cave of Thawr and along a coast road. He reached Quba in September 622, and later moved into Madinah. Records differ on some days."
+  - "A report says the Companions counted from the arrival in Madinah. Ibn al-Athir's history adds that Umar adopted it, often dated 16 AH."
+  - "Year 1 begins on 1 Muharram. A CE date beside a Hijri date is often converted. It fits that event, not two whole years."
 key_visual: ih-u4-journey
 handout:
   title: A dated journey strip
@@ -31,26 +31,26 @@ investigation:
       blocks:
         - type: text
           text: |
-            The team hands you five cards, from the museum's records.
+            The team hands you five cards, made from The Sealed Nectar and al-Bukhari 3905, as the museum's records use them.
 
-            A: Pledge of protection at al-Aqaba, about June 622.
+            A: Pledge of protection at al-Aqaba, about June 622 (traditional account).
             B: Prophet Muhammad and Abu Bakr leave Makkah, September 622.
             C: Three nights in the cave of Thawr.
-            D: Arrival at Quba, Rabi' al-Awwal 1 AH, September 622. Records differ on the day.
-            E: He goes on into Madinah.
+            D: Reaching Quba, Rabi' al-Awwal 1 AH, September 622. Records differ on the day.
+            E: Later, he moves into Madinah.
         - type: order
           id: strip
           evidence: guided
           prompt: Put the cards in order for the strip.
           items:
-            - { id: e, text: "E: He goes on into Madinah." }
+            - { id: e, text: "E: Later, he moves into Madinah." }
             - { id: b, text: "B: They leave Makkah." }
-            - { id: d, text: "D: Arrival at Quba." }
+            - { id: d, text: "D: Reaching Quba." }
             - { id: a, text: "A: Pledge of protection at al-Aqaba." }
             - { id: c, text: "C: Three nights in the cave of Thawr." }
           orders:
             - [a, b, c, d, e]
-          why: "The pledge came first, about June. Then they left Makkah, stayed in the cave, reached Quba and went on into Madinah."
+          why: "In the traditional account the pledge came first, about June. Then they left Makkah, stayed in the cave, reached Quba and later moved into Madinah."
           hint: "A promise of welcome was made before the journey began. Then follow the places."
     - id: certainty
       title: How sure is each date?
@@ -83,7 +83,7 @@ investigation:
       blocks:
         - type: text
           text: |
-            One more fact for your strip: Hijri year 1 begins on 1 Muharram, which is 16 July 622, worked out later. Draw your strip with cards A to E. Then add a mark for the start of year 1.
+            One more fact for your strip: Hijri year 1 begins on 1 Muharram, which is 16 July 622 in the Julian calendar, worked out later. Draw your strip with cards A to E. Then add a mark for the start of year 1.
         - type: choice
           id: mark
           evidence: independent
@@ -116,7 +116,7 @@ checks:
         kind: recall
         rationale: "Recall of what the second pledge promised, from lesson 13."
         type: choice
-        prompt: "At the second pledge of al-Aqaba, about June 622, what did the people of Yathrib promise?"
+        prompt: "In the traditional account, at the second pledge of al-Aqaba, about June 622, what did the people of Yathrib promise?"
         options:
           - { id: protect, text: "To protect Prophet Muhammad as they protected their own families.", correct: true, feedback: "Yes. This was the large pledge, before the Hijrah." }
           - { id: count, text: "To begin a new calendar from the day of that meeting.", feedback: "The calendar was chosen later, and it was counted from a different event." }
@@ -183,12 +183,12 @@ checks:
         type: order
         prompt: "Put these stages of the Hijrah in order."
         items:
-          - { id: q, text: "Arrival at Quba." }
+          - { id: q, text: "Reaching Quba." }
           - { id: m, text: "Leaving Makkah." }
           - { id: t, text: "The cave of Thawr." }
         orders:
           - [m, t, q]
-        why: "They left Makkah, hid in the cave of Thawr and later arrived at Quba."
+        why: "They left Makkah, hid in the cave of Thawr and later reached Quba."
         hint: "Start at the town they left and end near the town they reached."
       - id: ih-g06.u4.cb.2
         goal: ih-g06.u4.o13

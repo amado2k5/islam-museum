@@ -13,7 +13,7 @@ cards:
       options:
         - { id: words, text: "That its makers gave him this title in the writing.", correct: true, feedback: "Yes. You can see the words. Whether others accepted the title is another question." }
         - { id: all, text: "That every Arab of that time accepted him as their king.", feedback: "The stone gives what its makers chose to say. It does not tell us what every Arab thought." }
-        - { id: nothing, text: "Nothing at all, because one stone is only one clue.", feedback: "One clue still shows something. The words are there to read." }
+        - { id: nothing, text: "That the man himself chose this title while he was alive.", feedback: "The stone remembers him after his death. The words do not show that he chose them." }
       unsure: "Ask two things. What can you read on the stone? What would you need another source for?"
       hint: "Separate what the writing says from what happened."
     example: |
@@ -23,20 +23,20 @@ cards:
     title: When sources differ
     minutes: 2
     idea: |
-      Two books or records may give different numbers or dates. A fair writer gives each one and says who or what gives it.
+      Two books or records may give different numbers or dates. A fair writer gives each one and says who or what gives it. Ask too which source is closer to the event, and why trust it.
 
       Do not pick the one you like. Do not make up a number in between. Do not say that nothing happened.
     question:
       id: fair
-      prompt: "About the pledge under the tree, one report gives 700 people and words reported from Jabir give 1,400. Which sentence is fair?"
+      prompt: "For the pledge under the tree, Ibn Hisham's book passes on 700 from al-Zuhri and 1,400 in words reported from Jabir. Which sentence is fair?"
       options:
-        - { id: both, text: "Sources differ: one report gives 700, and words reported from Jabir give 1,400.", correct: true, feedback: "Yes. Both numbers stay, and each has its source beside it." }
+        - { id: both, text: "Sources differ: al-Zuhri's report gives 700, and words reported from Jabir give 1,400.", correct: true, feedback: "Yes. Both numbers stay, and each has its source beside it." }
         - { id: middle, text: "About 1,050 people were there, which is half way between the two.", feedback: "Neither source gives 1,050. A number in between is new." }
-        - { id: bigger, text: "There were 1,400 people, and every source agrees on this.", feedback: "Not every source agrees. One report gives 700." }
+        - { id: bigger, text: "There were 1,400 people, and every source agrees on this.", feedback: "Not every source agrees. Al-Zuhri's report gives 700, and other numbers are reported too." }
       unsure: "Check each sentence for a number that no source gave, and for a source that has gone missing."
       hint: "A reader should be able to see the difference."
     example: |
-      For the Year of the Elephant, tradition gives about 570 CE. Evidence from writing on stone, which scholars favour, points to about 552 CE. A careful card shows both.
+      For the Year of the Elephant, tradition gives about 570 CE. An inscription records an expedition by Abraha around 552 CE, but it does not show that this was the same march. A careful card says so.
     used_in: Units 1, 3, 4 and 6.
   - id: ih-g06.bridge.dates
     title: AH and CE
@@ -44,7 +44,7 @@ cards:
     idea: |
       *AH* marks a year counted from the Hijrah, the move to Madinah. *CE* is the year count used in many places. The Hijri calendar follows the moon, so the two counts do not line up year for year.
 
-      A *converted date* has been worked out from a date in another calendar. Say "converted" or "about" when that is so.
+      A *converted date* has been worked out from a date in another calendar. Say "converted" or "about" when that is so. A converted date is for one event. It does not mean that two whole years are the same.
     question:
       id: read
       prompt: "A label says \"6 AH / 628 CE\". How do you read it?"
@@ -63,12 +63,12 @@ cards:
     idea: |
       A record may give two numbers for a place: how far north and how far east. A bigger north number goes higher on your sheet. A bigger east number goes further to the right.
 
-      A point does not tell you a border or a road. If you draw a guess, say that it is a sketch.
+      A point does not tell you a border or a road. If you do not know the road, a line can only show the order or the link. Say so, or leave the line out.
     question:
       id: draw
       prompt: "Your records give the positions of Makkah and Madinah, and no path between them. You join them with a line. What must you do?"
       options:
-        - { id: sketch, text: "Draw it dashed and write that it is a sketch, not the road taken.", correct: true, feedback: "Yes. The reader learns that the two points come from records and the line does not." }
+        - { id: sketch, text: "Draw it dashed and write that it shows which places are linked, not the road.", correct: true, feedback: "Yes. The reader learns that the two points come from records and the line does not." }
         - { id: solid, text: "Draw it solid and neat, so that the reader can follow it easily.", feedback: "A neat solid line looks exact, and your records give no path." }
         - { id: land, text: "Colour the land on both sides of it, to show who ruled there.", feedback: "Colour would claim where rule began and ended. Two points do not tell you that." }
       unsure: "Ask who measured each thing on your sheet: the two dots, and then the line."

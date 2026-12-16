@@ -37,8 +37,8 @@ steps:
             text: One large meeting settled everything in a single night.
             feedback: "One night is famous, but it was not the first meeting. Read on and count the pilgrimage seasons."
           - id: letters
-            text: It was all arranged by letters, and nobody met face to face.
-            feedback: "Letters can carry a message. Here, though, people travelled and met. Look for the place where they met."
+            text: Prophet Muhammad visited Yathrib once, and they agreed there.
+            feedback: "That is a fair guess. In the accounts you will read, the meetings were near Makkah, when visitors came there."
         unsure: "That is fine. Think about how you come to trust someone. Read on and count the meetings."
         hint: "Think about how long it takes to make a very big promise."
 
@@ -56,25 +56,25 @@ steps:
         text: |
           The meetings were at al-Aqaba, a mountain pass at Mina, near Makkah. People came to this area in the pilgrimage season, so visitors from Yathrib could meet Prophet Muhammad there. A different al-Aqaba, a city far to the north, is not the same place.
 
-          These accounts come from Muslim tradition, gathered in books about the life of Prophet Muhammad. The museum's records use those books.
+          These accounts come from Muslim tradition, gathered in books such as Ibn Hisham's life of Prophet Muhammad and The Sealed Nectar. The museum's records use them.
       - type: sequence
-        title: The meetings, as the museum's records tell them
+        title: The meetings, as the traditional account tells them
         items:
           - { label: "About 620", text: "Six men from Yathrib meet Prophet Muhammad. They accept Islam and promise to call their people to it." }
           - { label: "About 621", text: "Twelve men make a pledge. Some of them had been among the six." }
           - { label: "About June 622", text: "More than seventy men and two women meet him secretly at night and make a second pledge." }
       - type: text
         text: |
-          At the first pledge, the promises included these: to worship nothing besides Allah, not to steal, not to tell slander (harmful lies about people), and to obey Prophet Muhammad in what is right. Afterwards he sent Mus'ab ibn Umayr to Yathrib to teach the Qur'an and Islam.
+          The Sealed Nectar, quoting al-Bukhari, says the first pledge included these promises: to worship nothing besides Allah, not to steal, not to tell slander (harmful lies about people), and to obey Prophet Muhammad in what is right. These accounts say that he then sent Mus'ab ibn Umayr to Yathrib to teach the Qur'an and Islam.
 
-          At the second pledge, they promised to protect Prophet Muhammad as they protected their own families. They also promised to listen and obey in easy and hard times. Twelve leaders were chosen from among them.
+          In the same accounts, at the second pledge they promised to protect Prophet Muhammad as they protected their own families. They also promised to listen and obey in easy and hard times. Twelve leaders were chosen from among them.
 
           Look at how the promises differ. The first is mostly about how to live. The second adds what the people of Yathrib would do for him when he came to their town.
       - type: more
         title: How sure are these dates?
         source: "w:museum-records"
         text: |
-          The museum's records give these dates from Muslim tradition, to the month at best. Some historians have asked whether there was only one meeting. An article in the Encyclopaedia of Islam judges that such careful talks would need more than one. So we say "about", and we name where the account comes from.
+          The Sealed Nectar gives these dates from Muslim tradition, to the month at best. Some historians have asked whether there was only one meeting. An article in the Encyclopaedia of Islam judges that such careful talks would need more than one. So we say "about", and we name where the account comes from.
       - type: example
         title: A worked example
         setup: "You want to report one meeting: the one with the six men."
@@ -90,14 +90,14 @@ steps:
       - type: order
         id: meetings
         evidence: guided
-        prompt: Put these in order, from first to last.
+        prompt: According to the traditional account used in this lesson, put these in order.
         items:
           - { id: protect, text: "They promise to protect Prophet Muhammad, and twelve leaders are chosen." }
           - { id: six, text: "Six men accept Islam and say they will call their people." }
           - { id: musab, text: "Twelve men pledge, and Mus'ab ibn Umayr is sent to teach in Yathrib." }
         orders:
           - [six, musab, protect]
-        why: "First the six men (about 620), then the twelve and the teacher (about 621), then the large pledge of protection (about June 622)."
+        why: "According to this account: first the six men (about 620), then the twelve and the teacher (about 621), then the large pledge of protection (about June 622)."
         hint: "A teacher is sent to people who have already begun to follow. Protection came with the largest group."
 
   - id: repair
@@ -154,10 +154,10 @@ steps:
             - { id: chief, text: "\"Mus'ab ibn Umayr was one of the six men who came from Yathrib.\"", feedback: "He was sent to Yathrib as a teacher. He was not one of its six visitors." }
 
 recall:
-  - { id: ih-g06.u4.l13.r1, q: "Name the three meetings at al-Aqaba in order.", a: "Six men accept Islam (about 620). Twelve men pledge (about 621). More than seventy men and two women make a second pledge (about June 622)." }
-  - { id: ih-g06.u4.l13.r2, q: "What did the second pledge add?", a: "A promise to protect Prophet Muhammad as they protected their own families, to listen and obey in easy and hard times, and the choice of twelve leaders." }
+  - { id: ih-g06.u4.l13.r1, q: "According to the traditional account, name the three meetings at al-Aqaba in order.", a: "Six men accept Islam (about 620). Twelve men pledge (about 621). More than seventy men and two women make a second pledge (about June 622)." }
+  - { id: ih-g06.u4.l13.r2, q: "According to the account, what did the second pledge add?", a: "A promise to protect Prophet Muhammad as they protected their own families, to listen and obey in easy and hard times, and the choice of twelve leaders." }
 
 paper:
   title: Without a screen
   text: |
-    Draw three boxes in a row. Write 620, 621 and 622 above them, each with the word "about". In each box write who came and one thing that was promised or done. Under the boxes write: "From Muslim tradition, as the museum's records give it."
+    Draw three boxes in a row. Write 620, 621 and 622 above them, each with the word "about". In each box write who came and one thing that was promised or done. Under the boxes write: "From Muslim tradition, as The Sealed Nectar gives it."

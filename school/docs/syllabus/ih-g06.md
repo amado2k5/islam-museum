@@ -77,7 +77,7 @@ places; do not draw lines no record gives.
 | Lesson | Question | Activity and outcome | Source anchors |
 | --- | --- | --- | --- |
 | 17 | Who lived in Yathrib before the Hijrah? | Name the groups without stereotypes | museum records |
-| 18 | What was the first mosque for? | List its building and its uses | museum records |
+| 18 | What was the mosque in Madinah for? | List its building and its uses | museum records |
 | 19 | How were newcomers paired with hosts? | Explain brotherhood; connect with 59:9 | 59:9; museum records |
 | 20 | What did the written agreement of Madinah set out? | State its main points and that historians debate it | museum records |
 

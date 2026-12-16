@@ -4,16 +4,16 @@ slug: unit-3
 title: Makkah and its people
 question: Why did people travel to Makkah?
 intro: |
-  Makkah stood in a valley with no farming nearby, yet people came and went. In this unit you find the city and its tribe, follow the caravans of winter and summer, hear the account of the Year of the Elephant and visit the old fairs. As you go, ask which source tells you each thing.
+  Makkah stood in a valley with no farming in it, yet people came and went. In this unit you find the city and its tribe, follow the caravans of winter and summer, hear the account of the Year of the Elephant and visit the old fairs. As you go, ask which source tells you each thing.
 lessons: [ih-g06.u3.l9, ih-g06.u3.l10, ih-g06.u3.l11, ih-g06.u3.l12]
 likely_error: "Treating a date that comes from tradition as certain."
-repair: "Say \"the tradition places it in...\" and name the other date. For the march of the Elephant: the tradition places it about 570 CE, and some scholars favour about 552 CE."
+repair: "Say \"the tradition places it in...\" and say what other evidence shows. For the march of the Elephant: the tradition places it about 570 CE. An inscription of about 552 CE records an expedition by Abraha, but does not show it was this march."
 summary_points:
   - "Makkah lies in the Hijaz, in a valley between hills. Its tribe, the Quraysh, had many clans, kept the Ka'bah and traded. Prophet Muhammad belonged to it."
-  - "Surah 106 speaks of journeys in winter and summer. Other books name Yemen for winter and al-Sham for summer."
+  - "Surah 106 speaks of journeys in winter and summer. Al-Razi's commentary names Yemen for winter and al-Sham for summer."
   - "Surah 105 tells how the plan of the owners of the Elephant was brought to nothing. It gives no year."
-  - "The march is placed by tradition about 570 CE. Some scholars favour about 552 CE."
-  - "Fairs such as Ukaz and Dhu al-Majaz drew people to trade and talk. In the four sacred months the Arabs held back from fighting."
+  - "Tradition places the march about 570 CE. An inscription records an expedition by Abraha about 552 CE. It does not show this was the same march."
+  - "Fairs such as Ukaz and Dhu al-Majaz drew people to trade and talk. In the four sacred months the Arabs held back from fighting, by a custom that was not always kept."
 key_visual: ih-u3-makkah-places
 handout:
   title: A trader's year
@@ -32,7 +32,7 @@ investigation:
       blocks:
         - type: text
           text: |
-            Your trader lives in Makkah, in the Hijaz, in a valley between hills, about 72 kilometres inland from Jeddah. The trader belongs to the Quraysh, a tribe of many clans. Write "Home: Makkah" in the middle of your page, with one sentence about the city.
+            Your trader lives in Makkah, in the Hijaz, in a valley between hills. The museum's record gives about 72 kilometres from Jeddah, inland. The trader belongs to the Quraysh, a tribe of many clans. Write "Home: Makkah" in the middle of your page, with one sentence about the city.
         - type: figure
           asset: ih-u3-makkah-places
           caption: "A sketch from the museum's place records. Not to scale. It shows no borders."
@@ -45,13 +45,13 @@ investigation:
           teach: |
             The surah speaks of the Quraysh and their journeys of winter and summer.
           applies: |
-            Use it for the two seasons only. For places and goods, use the diagram, which follows history books.
+            Use it for the two seasons only. For places and goods, use the diagram, which follows al-Razi's commentary.
         - type: figure
           asset: ih-u3-two-journeys
         - type: sort
           id: pack
           evidence: guided
-          prompt: Pack the trader's loads. Which journey brings each, according to the history books?
+          prompt: Pack the trader's loads. Which journey brings each, according to al-Razi's commentary?
           categories:
             - { id: winter, label: "Winter, from Yemen" }
             - { id: summer, label: "Summer, from al-Sham" }
@@ -66,14 +66,14 @@ investigation:
           setup: "How to write one line on your page."
           moves:
             - { label: Fact, text: "\"In winter my trader goes to Yemen.\"" }
-            - { label: Where from, text: "\"History books. The season is also in Surah 106.\"" }
+            - { label: Where from, text: "\"Al-Razi's commentary. The season is also in Surah 106.\"" }
     - id: months
       title: Months and fairs
       minutes: 5
       blocks:
         - type: text
           text: |
-            The four sacred months, when the Arabs held back from fighting, were Dhu al-Qi'dah, Dhu al-Hijjah, Muharram and Rajab. A history book says the fairs were held in them. Ukaz, near Ta'if, was for trade and poetry. Dhu al-Majaz, near Makkah, was visited in the pilgrimage season. Accounts differ on the exact weeks of Ukaz. Add these to your page in their own box, apart from winter and summer.
+            The four sacred months, when by custom the Arabs held back from fighting, were Dhu al-Qa'dah, Dhu al-Hijjah, Muharram and Rajab. The Sealed Nectar, a modern book, says the fairs were held in them. Ukaz, near Ta'if, was for trade and poetry. Dhu al-Majaz, near Makkah, was visited in the pilgrimage season. Accounts differ on the exact weeks of Ukaz. Add these to your page in their own box, apart from winter and summer.
         - type: choice
           id: season
           evidence: independent
@@ -105,7 +105,7 @@ checks:
         options:
           - { id: tribe, text: "A tribe of many clans in Makkah that kept the Ka'bah and traded.", correct: true, feedback: "Yes. That is the description in lesson 9." }
           - { id: king, text: "A family of kings who ruled Yemen and marched north with armies.", feedback: "The Quraysh were the tribe of Makkah, not rulers of Yemen." }
-          - { id: farm, text: "A group of farmers who grew crops in the fields around Makkah.", feedback: "Makkah had no farming nearby. Think about what its people did." }
+          - { id: farm, text: "A group of farmers who grew crops in the fields around Makkah.", feedback: "Makkah had no farming in its valley. Think about what its people did." }
         unsure: "Think about where the Quraysh lived and what they did there."
         hint: "Ask where they lived, what kind of group they were and what they did."
       - id: ih-g06.u3.ca.2
@@ -140,10 +140,10 @@ checks:
         type: choice
         prompt: "You are asked on a quiz show for pupils: \"When did the march of the Elephant happen?\" Which answer is best?"
         options:
-          - { id: two, text: "\"Tradition places it about 570 CE; some scholars favour about 552 CE.\"", correct: true, feedback: "Yes. It names who holds each date." }
+          - { id: two, text: "\"Tradition places it about 570 CE; an inscription of about 552 may not be it.\"", correct: true, feedback: "Yes. It names where each date comes from and what is not settled." }
           - { id: one, text: "\"Certainly in 570 CE, because that is what people have passed on.\"", feedback: "Something passed on is worth reporting, but it is not the same as certain." }
-          - { id: surah, text: "\"In 552 CE, because Surah 105 gives that year in its verses.\"", feedback: "The surah gives no year." }
-        unsure: "How many estimates did lesson 11 give?"
+          - { id: surah, text: "\"In 552 CE, because an inscription proves the march on Makkah.\"", feedback: "The inscription records an expedition by Abraha. It does not show it was the march on Makkah." }
+        unsure: "What did lesson 11 say each date rests on?"
         hint: "Ask who says so, and how sure they can be."
       - id: ih-g06.u3.ca.5
         goal: transfer
@@ -170,7 +170,7 @@ checks:
         options:
           - { id: valley, text: "In a valley in the Hijaz, inland from the Red Sea port of Jeddah.", correct: true, feedback: "Yes. It is about 72 kilometres inland from Jeddah." }
           - { id: coast, text: "On the Red Sea coast, where it was the main port for ships to the Hijaz.", feedback: "Jeddah is the port on the coast. Makkah is inland." }
-          - { id: farms, text: "On a wide farming plain in Yemen, south of the Arabian hills.", feedback: "Makkah is in the Hijaz, and it had no farming nearby." }
+          - { id: farms, text: "On a wide farming plain in Yemen, south of the Arabian hills.", feedback: "Makkah is in the Hijaz, in a valley with no farming in it." }
         unsure: "Picture the sketch: which is by the sea, Jeddah or Makkah?"
         hint: "Recall the region, the shape of the land and the nearest port."
       - id: ih-g06.u3.cb.2
@@ -208,8 +208,8 @@ checks:
         type: choice
         prompt: "A pupil is making a poster about the caravans. Which line is written most carefully?"
         options:
-          - { id: split, text: "\"Surah 106 names winter and summer; history books add Yemen and al-Sham.\"", correct: true, feedback: "Yes. Each source is credited with what it says." }
-          - { id: merged, text: "\"Surah 106 names winter and summer, and also Yemen and al-Sham.\"", feedback: "The surah names no place. Those come from other books." }
+          - { id: split, text: "\"Surah 106 names winter and summer; al-Razi adds Yemen and al-Sham.\"", correct: true, feedback: "Yes. Each source is credited with what it says." }
+          - { id: merged, text: "\"Surah 106 names winter and summer, and also Yemen and al-Sham.\"", feedback: "The surah names no place. Those come from al-Razi and other books." }
           - { id: swapped, text: "\"History books add that the winter caravan went north to al-Sham.\"", feedback: "In the books, winter is Yemen and summer is al-Sham." }
         unsure: "Check two things: who says it, and which season goes where."
         hint: "For each line ask which source it names, and whether that source says it."

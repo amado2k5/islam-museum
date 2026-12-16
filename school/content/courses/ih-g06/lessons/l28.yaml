@@ -13,8 +13,8 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: view, term: view, plain: "the way a person or group understands something" }
   - { id: mawla, term: mawla, plain: "an Arabic word with more than one meaning, such as close supporter or master" }
-  - { id: imam-title, term: Imam, plain: "here, the Shi'i title for a leader of the community chosen by Allah" }
-sources: ["w:museum-records", "w:shia-ghadir"]
+  - { id: imam-title, term: Imam, plain: "here, the Twelver Shi'i title for a leader of the community chosen by Allah" }
+sources: ["h:tirmidhi-3713", "w:museum-records", "w:shia-ghadir"]
 
 steps:
   - id: open
@@ -41,16 +41,20 @@ steps:
     blocks:
       - type: text
         text: |
-          Both Sunni and Shi'i writers tell of a stop at a place called Ghadir Khumm. It was on the way back from Prophet Muhammad's last pilgrimage. There he spoke about Ali. He said, in meaning, that whoever had him as *mawla* had Ali as *mawla* too.
+          Both Sunni and Shi'i writers tell of a stop at a place called Ghadir Khumm. It was on the way back from Prophet Muhammad's last pilgrimage. There he spoke about Ali.
+      - type: source
+        ref: "h:tirmidhi-3713"
+        teach: |
+          The words, in meaning, are that whoever had him as *mawla* had Ali as *mawla* too. This report is graded sahih, or sound.
       - type: gloss
         term: mawla
       - type: text
         text: |
           The two groups differ about what these words meant, so take them one at a time.
 
-          **The Sunni understanding.** These words show Ali's closeness to Prophet Muhammad and his merit. They did not appoint him as the next leader. Abu Bakr was rightly chosen first, and Ali was the fourth caliph.
+          **The Sunni understanding.** These words honour Ali and show his closeness and merit. They did not appoint him as the next leader. Abu Bakr was rightly chosen first, and Ali was the fourth caliph.
 
-          **The Shi'i understanding.** Shi'i Muslims hold that with these words Prophet Muhammad appointed Ali to lead after him. They call Ali the first Imam.
+          **The Shi'i understanding.** Shi'i Muslims generally hold that Ali had a special claim to lead. In the Twelver Shi'i understanding given here, with these words Prophet Muhammad appointed Ali to lead after him, and he is the first Imam.
 
           Each understanding belongs to the people who hold it. When you write or speak about it, say whose it is.
       - type: gloss
@@ -63,13 +67,13 @@ steps:
         title: A worked example
         setup: "A card says: \"At Ghadir Khumm, Prophet Muhammad made Ali the next leader.\" Make it fair."
         moves:
-          - { label: Ask, text: "Who understands it this way? Shi'i Muslims do." }
-          - { label: Add the holder, text: "\"Shi'i Muslims hold that at Ghadir Khumm Prophet Muhammad appointed Ali to lead.\"" }
-          - { label: Add the other, text: "\"Sunni Muslims understand the words as showing Ali's closeness and merit.\"" }
+          - { label: Ask, text: "Who understands it this way? Twelver Shi'i Muslims do." }
+          - { label: Add the holder, text: "\"Twelver Shi'i Muslims hold that at Ghadir Khumm Prophet Muhammad appointed Ali to lead.\"" }
+          - { label: Add the other, text: "\"Sunni Muslims understand the words as honouring Ali, not appointing him.\"" }
       - type: more
         title: Where these come from
         text: |
-          The museum's records place Ghadir Khumm in Dhu al-Hijjah 10 AH, about March 632 CE. They describe the Shi'i reading as that of Twelver Shi'i Muslims, one Shi'i group. There are others, and this lesson does not set out their views.
+          The museum's records, using Ibn Ishaq and the historian Watt, place Ghadir Khumm in Dhu al-Hijjah 10 AH, about March 632 CE. The appointing reading given here is that of Twelver Shi'i Muslims, one Shi'i group. There are others, and this lesson does not set out their views.
         source: "w:museum-records"
       - type: more
         title: A Shi'i source
@@ -87,13 +91,13 @@ steps:
         prompt: Who holds each statement?
         categories:
           - { id: sunni, label: "Sunni Muslims" }
-          - { id: shia, label: "Shi'i Muslims" }
+          - { id: shia, label: "Twelver Shi'i Muslims" }
           - { id: both, label: "Told by both" }
         items:
           - { id: a, text: "Prophet Muhammad spoke about Ali at Ghadir Khumm.", category: both, feedback: "Writers of both groups tell of this. They differ over what the words meant." }
-          - { id: b, text: "The words showed Ali's closeness and merit.", category: sunni, feedback: "This is the Sunni understanding." }
-          - { id: c, text: "The words appointed Ali to lead.", category: shia, feedback: "This is the Shi'i understanding." }
-          - { id: d, text: "Ali was the first Imam.", category: shia, feedback: "Shi'i Muslims give him this title in this sense." }
+          - { id: b, text: "The words honoured Ali but did not appoint him as the next leader.", category: sunni, feedback: "This is the Sunni understanding. Both groups honour Ali; they differ over appointment." }
+          - { id: c, text: "The words appointed Ali to lead.", category: shia, feedback: "This is the Twelver Shi'i understanding." }
+          - { id: d, text: "Ali was the first Imam.", category: shia, feedback: "Twelver Shi'i Muslims give him this title in this sense." }
           - { id: e, text: "Ali was the fourth of the rightly guided caliphs.", category: sunni, feedback: "This is how Sunni Muslims speak of the order of leaders." }
         hint: "Ask who would say this sentence about their own belief."
 
@@ -109,7 +113,7 @@ steps:
         evidence: independent
         prompt: Which rewrite is fair?
         options:
-          - { id: fair, text: "Sunni Muslims hold that Abu Bakr was rightly chosen first. Shi'i Muslims hold that Ali had been appointed.", correct: true, feedback: "Yes. Each view has its holder, and neither is given as everyone's." }
+          - { id: fair, text: "Sunni Muslims hold that Abu Bakr was rightly chosen first. Twelver Shi'i Muslims hold that Ali had been appointed.", correct: true, feedback: "Yes. Each view has its holder, and neither is given as everyone's." }
           - { id: flip, text: "Everyone agrees that Ali had been appointed to lead, and that the meeting came after this.", feedback: "This swaps one view for another and still calls it everyone's. Not all Muslims understand it this way." }
           - { id: vague, text: "Some people have some ideas about who was to lead, and other people have some other ideas.", feedback: "This takes no side, but it tells the reader nothing. Name the groups and what each holds." }
         unsure: "Find the word in the draft that speaks for all people."
@@ -117,15 +121,15 @@ steps:
         retry:
           prompt: "Another one. A draft says: \"The words at Ghadir Khumm only showed that Ali was close to Prophet Muhammad.\" What makes it fair?"
           options:
-            - { id: add, text: "Say this is the Sunni understanding, and add what Shi'i Muslims hold.", correct: true, feedback: "Yes. The sentence is one group's understanding, so name the group and give the other." }
+            - { id: add, text: "Say this is the Sunni understanding, and add what Twelver Shi'i Muslims hold.", correct: true, feedback: "Yes. The sentence is one group's understanding, so name the group and give the other." }
             - { id: louder, text: "Add the word certainly, so that readers are sure the sentence is right.", feedback: "A stronger word does not tell readers who holds the view." }
             - { id: delete, text: "Remove Ghadir Khumm from the wall, so there is nothing to differ about.", feedback: "Leaving it out hides something that writers of both groups tell of." }
 
 recall:
-  - { id: ih-g06.u7.l28.r1, q: "What do Shi'i Muslims hold about Ghadir Khumm?", a: "That Prophet Muhammad appointed Ali to lead after him. They call Ali the first Imam." }
-  - { id: ih-g06.u7.l28.r2, q: "How do Sunni Muslims understand the words about Ali?", a: "As showing Ali's closeness to Prophet Muhammad and his merit, not as appointing him the next leader." }
+  - { id: ih-g06.u7.l28.r1, q: "What do Twelver Shi'i Muslims hold about Ghadir Khumm?", a: "That Prophet Muhammad appointed Ali to lead after him. They call Ali the first Imam." }
+  - { id: ih-g06.u7.l28.r2, q: "How do Sunni Muslims understand the words about Ali?", a: "As honouring Ali and showing his closeness and merit, not as appointing him the next leader." }
 
 paper:
   title: Without a screen
   text: |
-    Draw one box in the middle: "Ghadir Khumm: words about Ali". Draw two arrows to two boxes, "Sunni Muslims understand" and "Shi'i Muslims understand". Write one sentence in each box. Check that each box names who holds it. Compare with the answer page for this lesson.
+    Draw one box in the middle: "Ghadir Khumm: words about Ali". Draw two arrows to two boxes, "Sunni Muslims understand" and "Twelver Shi'i Muslims understand". Write one sentence in each box. Check that each box names who holds it. Compare with the answer page for this lesson.

@@ -31,16 +31,16 @@ investigation:
       blocks:
         - type: text
           text: |
-            Put north at the top of a page. Draw Makkah low in the middle. Put Madinah above it, to the north. Put al-Hudaybiyyah right beside Makkah. The museum's records give these dates: Makkah, left in September 622; Madinah, reached in September 622; al-Hudaybiyyah, agreement, March 628. The record calls the al-Hudaybiyyah point approximate.
+            Put north at the top of a page. Draw Makkah low in the middle. Put Madinah above it, to the north. Put al-Hudaybiyyah right beside Makkah. The museum's records give these dates: Makkah, left in September 622; Madinah, moved into after reaching Quba, September 622; al-Hudaybiyyah, agreement, March 628. The record calls the al-Hudaybiyyah point approximate.
 
-            Beside each point write a name, a date and a source: museum records.
+            Beside each point write a name, a date and a source. For these dates, write "museum records, using The Sealed Nectar" (a modern biography).
     - id: key
       title: Add the key
       minutes: 7
       blocks:
         - type: text
           text: |
-            Draw a key with a filled circle for certain, a dashed circle for approximate and a diamond for believed. Mark each point for its position. Under the map write: Sketch, not to scale. Shows no borders.
+            Draw a key with a filled circle for certain, a dashed circle for approximate and a diamond for believed. Mark each point for its position, and add a second mark for its date if it needs one. A claim can be believed and approximate: write both. Under the map write: Sketch, not to scale. Shows no borders.
         - type: sort
           id: marks
           evidence: guided
@@ -51,8 +51,8 @@ investigation:
             - { id: held, label: Believed }
           items:
             - { id: a, text: "Where Makkah is today.", category: sure, feedback: "This can be checked today." }
-            - { id: b, text: "The record's rough point for al-Hudaybiyyah.", category: rough, feedback: "The record says it is not exact." }
-            - { id: c, text: "The Muslim belief that Allah helped Prophet Muhammad in the cave.", category: held, feedback: "This rests on faith, and the label says who holds it." }
+            - { id: b, text: "The position of al-Hudaybiyyah on your map.", category: rough, feedback: "The record says this position is not exact." }
+            - { id: c, text: "Allah helped Prophet Muhammad in the cave.", category: held, feedback: "Muslims believe this. It rests on faith, and the label says who holds it." }
           hint: "Ask whether each can be checked, is rough, or is held in faith."
     - id: check
       title: Test a line
@@ -64,9 +64,9 @@ investigation:
           prompt: "You want a line from Makkah to Madinah. No map of the exact path was given to you. What do you do?"
           options:
             - id: dashed
-              text: Draw it dashed and write that it is a sketch, not the road taken.
+              text: Draw it dashed and write that it shows order only, not the road.
               correct: true
-              feedback: "Yes. The reader sees a link and is not told more than you know."
+              feedback: "Yes. The reader sees an order and is not told more than you know."
             - id: solid
               text: Draw it solid and straight, since a straight line is the simplest to read.
               feedback: "A solid straight line looks like a known road. You do not have one."
@@ -140,10 +140,10 @@ checks:
           - { id: ready, label: Ready }
           - { id: mend, label: Needs mending }
         items:
-          - { id: a, text: "\"Oak tree, planted 2001, from the sign beside it.\"", category: ready, feedback: "It has a name, a date and a source a reader can visit." }
+          - { id: a, text: "\"Oak tree. Planted 2001, says the sign beside it. Sign only, year not checked.\"", category: ready, feedback: "It has a name, date, source, how sure and a limit." }
           - { id: b, text: "\"Old gate, built 1900.\"", category: mend, feedback: "There is no source, so nobody can check the year." }
           - { id: c, text: "\"Sketch, not to scale\" under the map.", category: ready, feedback: "This tells readers not to measure from it." }
-          - { id: d, text: "A solid path drawn through woods that the mapmaker has never seen.", category: mend, feedback: "It looks known but is a guess. Mark it or remove it." }
+          - { id: d, text: "A solid path through woods, with no survey, map or visit behind it.", category: mend, feedback: "It looks known but is a guess. Mark it or remove it." }
         hint: "Ask: can a reader check it, and does it look surer than it is?"
       - id: ih-g06.u8.ca.5
         goal: transfer
@@ -169,8 +169,8 @@ checks:
         prompt: "Which list gives the four parts of a history map label from this unit?"
         options:
           - { id: right, text: "Name, date, source, certainty.", correct: true, feedback: "Yes. Which place, when, from where and how sure." }
-          - { id: size, text: "Name, size, colour, certainty.", feedback: "Size and colour are not parts of the label. What lets a reader check it?" }
-          - { id: story, text: "Name, date, story, picture.", feedback: "A story or picture can help, but neither says where the facts came from or how sure they are." }
+          - { id: size, text: "Name, date, source, distance.", feedback: "Distance can be useful, but this list does not say how sure the reader can be." }
+          - { id: story, text: "Name, date, story, certainty.", feedback: "A story can help, but it does not say where the facts came from." }
         unsure: "Think of the questions a friend might ask about a dot."
         hint: "Think about which, when, and what else a reader needs to check."
       - id: ih-g06.u8.cb.2
@@ -203,7 +203,7 @@ checks:
         kind: apply
         rationale: "Application of lesson 32: stating a limit."
         type: choice
-        prompt: "A label reads: Market hall, opened 1950, from a neighbour's memory. Which limit is honest to add?"
+        prompt: "A label reads: Market hall, opened 1950, from a neighbour's memory. Nobody has checked the year. Which limit is honest to add?"
         options:
           - { id: mem, text: "This year comes from one person's memory and has not been checked.", correct: true, feedback: "Yes. It says where the year came from and what is still missing." }
           - { id: sure, text: "This year is certain, because the neighbour has lived here a long time.", feedback: "A long memory can still be mistaken. A second source would help." }
@@ -218,8 +218,8 @@ checks:
         prompt: "A pupil draws a firm outline round the area where an old fair was held. The only record gives one rough point. What is the best repair?"
         options:
           - { id: point, text: "Show one point marked approximate, and say the fair's edges are not known.", correct: true, feedback: "Yes. It keeps to what the record gives." }
-          - { id: thick, text: "Keep the outline and make it thicker, so readers notice the fair was there.", feedback: "A thicker edge looks even more certain. The record gives no edge." }
-          - { id: square, text: "Change the outline into a neat square, which is clearly only a symbol.", feedback: "A square still looks like an area with edges. The record gives a point." }
+          - { id: thick, text: "Keep the outline and write fair inside it, so readers know what it was.", feedback: "A word helps, but the outline still claims an edge the record does not give." }
+          - { id: square, text: "Keep the outline but colour it lightly, so that it looks less firm.", feedback: "A pale area still looks like an area with edges. The record gives a point." }
         unsure: "Does the record give a point or an area?"
         hint: "Draw no more than the record gives."
 updated: "2026-12-16"

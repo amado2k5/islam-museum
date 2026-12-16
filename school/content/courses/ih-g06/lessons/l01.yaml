@@ -32,8 +32,8 @@ steps:
         prompt: An old coin turns up in a field. What do you think it can tell someone who studies the past?
         options:
           - { id: some, text: "Some things, such as what marks or words were put on it.", correct: true, feedback: "Yes. A coin can show what is on it and what it is made of. It cannot tell the whole story." }
-          - { id: nothing, text: "Nothing at all, because a coin cannot speak or explain.", feedback: "A coin does not talk, but its marks, words and metal can still be studied." }
-          - { id: all, text: "Everything that happened in the place where it was found.", feedback: "One small object shows only a little. Coins also travel, so a coin may come from far away." }
+          - { id: nothing, text: "Exactly when it was lost, because it has lain in one spot.", feedback: "A coin may carry a year or a ruler's name, but that is not the day it was lost." }
+          - { id: all, text: "That the people of that field made it, as it was found there.", feedback: "Coins travel from place to place, so a coin may come from far away." }
         unsure: "Picture holding the coin. What could you see for yourself?"
         hint: "Think about what you could see on the object, and what you could not."
 
@@ -47,9 +47,9 @@ steps:
 
           First, writing on stone or on buildings. This is called an *inscription*. Second, coins. Third, books of history, where writers gathered what they had learned.
 
-          Fourth, memory passed on. One person tells another, who tells another. A person who passes on a report is a *narrator*. A book of reports about Prophet Muhammad, such as Sahih al-Bukhari, names a narrator for each report.
+          Fourth, memory and reports passed on. One person tells another, who tells another. A person who passes on a report is a *narrator*. Hadith reports about Prophet Muhammad were passed on by mouth and in writing, by named people, and scholars check them.
 
-          No single kind tells us everything. An inscription gives the words someone chose to put there. A coin can show a mark or a few words. A book gathers more, but its writer had to learn it from somewhere. A memory can carry details that nobody wrote down, yet details can change as they pass along. So people who study the past like to set one kind beside another.
+          No single kind tells us everything. An inscription gives the words someone chose to put there. A coin can show a mark or a few words. A book gathers more, but its writer had to learn it from somewhere. A memory can carry details that nobody wrote down, yet details can change. So it helps to set one kind beside another.
       - type: gloss
         term: evidence
       - type: gloss
@@ -108,8 +108,8 @@ steps:
         prompt: A friend says a sign must be right because it is written in large letters. What would you ask first?
         options:
           - { id: who, text: "Who wrote it, when, and what was it for?", correct: true, feedback: "Yes. These questions help you judge how much to trust it." }
-          - { id: size, text: "Are the letters big enough to read from far away?", feedback: "Big letters help people read. They do not show that the words are right." }
-          - { id: many, text: "How many people have walked past it today?", feedback: "Many people can pass a sign that has a mistake. Ask about who made it." }
+          - { id: size, text: "Is the same sentence written on a second sign too?", feedback: "A second sign may copy the same mistake. First ask who made the words." }
+          - { id: many, text: "Does the sign look old and worn, as true signs do?", feedback: "Age does not make words right. Ask who made them, when and why." }
         unsure: "Think about what would make you trust a note more, or less."
         hint: "Think about the person behind the writing."
 
@@ -141,7 +141,7 @@ steps:
           options:
             - { id: name, text: "It is a coin, and it shows that this name was put on it.", correct: true, feedback: "Yes. It shows what is on the coin. More evidence is needed to say what the ruler did." }
             - { id: good, text: "It is a coin, and it shows the ruler was fair to people.", feedback: "A name on a coin says nothing about how fair the ruler was." }
-            - { id: here, text: "It is a book, because it has writing that can be read.", feedback: "Writing on a coin does not make it a book. It is a coin with words on it." }
+            - { id: here, text: "It is a coin, and it shows that the ruler made it himself.", feedback: "A ruler's name on a coin does not show that he made it with his own hands." }
 
 recall:
   - { id: ih-g06.u1.l1.r1, q: "Name the four kinds of evidence in this lesson.", a: "Writing on stone or buildings (inscriptions), coins, books of history, and memory passed on." }

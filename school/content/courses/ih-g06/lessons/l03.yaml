@@ -14,7 +14,7 @@ terms:
   - { id: report, term: report, plain: "what someone passed on about what happened" }
   - { id: tradition, term: tradition, plain: "an account handed down and told over many years" }
   - { id: estimate, term: estimate, plain: "a careful best figure when the exact one is not certain" }
-sources: ["w:museum-records"]
+sources: ["h:bukhari-3932", "w:museum-records"]
 
 steps:
   - id: open
@@ -30,7 +30,7 @@ steps:
         prompt: What is a good first thought when two numbers differ?
         options:
           - { id: basis, text: "They may rest on different reports, so find out whose.", correct: true, feedback: "Yes. A careful reader asks where each number comes from." }
-          - { id: lie, text: "One writer is surely trying to trick the readers.", feedback: "A difference does not show that anyone meant to trick. People may have passed on different reports." }
+          - { id: lie, text: "One writer must have copied carelessly, so drop that book.", feedback: "A difference does not show carelessness. People may have passed on different reports." }
           - { id: big, text: "The larger number is the right one, so use that.", feedback: "Size does not make a number right. Look for who reported it." }
         unsure: "Think about where a writer gets a number from."
         hint: "A writer who was not there must get the number from somewhere."
@@ -41,11 +41,11 @@ steps:
     blocks:
       - type: text
         text: |
-          At al-Hudaybiyyah, near Makkah, Muslims made a promise to Prophet Muhammad under a tree. How many were there? In Ibn Ishaq's work, one *report*, from al-Zuhri, gives 700. Words reported from Jabir, who was there, give 1,400.
+          At al-Hudaybiyyah, near Makkah, Muslims made a promise to Prophet Muhammad under a tree. How many were there? Ibn Hisham's book gives a *report* from al-Zuhri of 700, and words reported from Jabir, who was there, of 1,400. Other numbers are reported too.
 
-          Another example is the Year of the Elephant, when an army with an elephant marched toward Makkah. *Tradition* places it around 570 CE. Evidence from writings on stone, which scholars favour, points to about 552 CE. Both years are *estimates* here.
+          Another question concerns the Year of the Elephant, when an army with an elephant marched toward Makkah. *Tradition* places it around 570 CE. An inscription records an expedition by Abraha around 552 CE. Some historians have asked whether it is the same march. The inscription does not show that it was.
 
-          Why can numbers differ? Sometimes books pass on what different people reported. Sometimes two dates rest on different kinds of evidence. The books do not always tell us the reason, and we should not invent one.
+          Ask too which source is closer to the event, and why trust it. Jabir was there, which is one reason to weigh his words. Books do not always say why numbers differ, and we should not invent a reason.
       - type: gloss
         term: report
       - type: gloss
@@ -56,14 +56,14 @@ steps:
         title: Where these facts come from
         source: "w:museum-records"
         text: |
-          The museum's records date the promise to 6 AH (628 CE). Their summary uses 1,400 and they also keep the report of 700. For the Year of the Elephant they keep both the traditional date and the earlier one from inscriptions. They also record the different lengths given for the stay at Quba.
+          The museum's records date the promise to 6 AH (628 CE). Their summary uses 1,400, and they keep the 700 that comes through Ibn Hisham. For the Year of the Elephant they keep the traditional date and also the date of about 552 from an inscription. They record different lengths for the stay at Quba.
       - type: example
         title: A worked example
         setup: "Write about the date of the Year of the Elephant, fairly."
         moves:
-          - { label: First view, text: "Tradition places it around 570 CE." }
-          - { label: Second view, text: "Evidence from inscriptions that scholars favour points to about 552 CE." }
-          - { label: What I do not do, text: "I do not drop one view just to have a single answer." }
+          - { label: Tradition, text: "Tradition places the Year of the Elephant around 570 CE." }
+          - { label: Inscription, text: "An inscription records an expedition by Abraha around 552 CE." }
+          - { label: What I do not do, text: "I do not say the inscription proves that this was the march on Makkah." }
 
   - id: try
     title: Report it fairly
@@ -107,7 +107,11 @@ steps:
     blocks:
       - type: story
         text: |
-          On the way to Madinah, Prophet Muhammad stayed at a village called Quba. Ibn Ishaq gives four days. A report in Sahih al-Bukhari gives fourteen nights.
+          On the way to Madinah, Prophet Muhammad stayed at a village called Quba. Ibn Ishaq gives four days. A report from Anas in Sahih al-Bukhari (number 3932) gives fourteen nights.
+      - type: more
+        title: The report with fourteen nights
+        source: "h:bukhari-3932"
+        text: "It is narrated by Anas ibn Malik. It says that on reaching Madinah, Prophet Muhammad stayed fourteen nights among a clan called Banu Amr ibn Awf, then moved on."
       - type: choice
         id: quba
         evidence: independent
@@ -122,14 +126,14 @@ steps:
           prompt: "Another one. A school newsletter says 30 trees were planted. A gardener's notebook says 45. Which sentence is fair?"
           options:
             - { id: both, text: "The newsletter gives 30 trees and the gardener's notebook gives 45.", correct: true, feedback: "Yes. Each number is kept with its source." }
-            - { id: last, text: "There were 45 trees, since a notebook is the only thing worth trusting.", feedback: "A notebook may be good evidence, but it is not the only thing. Say what each gives." }
-            - { id: none, text: "Nobody can say anything about the trees, because the numbers differ.", feedback: "You can still say what each source gives, and that they differ." }
+            - { id: last, text: "There were 45 trees, as the gardener was there, so leave out 30.", feedback: "Being there is a reason to weigh a source. Still say that the other one differs." }
+            - { id: none, text: "There were 30 trees, since a printed newsletter has been checked.", feedback: "Nothing says that it was checked. Printing alone does not settle it." }
 
 recall:
   - { id: ih-g06.u1.l3.r1, q: "How do you report two different numbers fairly?", a: "Give both, say who or what gives each one, and do not make up a number in between." }
-  - { id: ih-g06.u1.l3.r2, q: "What are the two dates for the Year of the Elephant?", a: "Tradition places it around 570 CE. Inscription evidence that scholars favour points to about 552 CE." }
+  - { id: ih-g06.u1.l3.r2, q: "What does tradition say about the Year of the Elephant, and what does the inscription show?", a: "Tradition places it around 570 CE. An inscription records an expedition by Abraha around 552 CE, but does not show it was the same march." }
 
 paper:
   title: Without a screen
   text: |
-    Write two cards. Card 1: the promise under the tree, with 700 (from a report by al-Zuhri) and 1,400 (from words reported from Jabir). Card 2: the Year of the Elephant, with about 570 CE (tradition) and about 552 CE (inscription evidence). On each card begin: "Sources differ." Then cover one number with your finger and ask whether the card is still fair.
+    Write two cards. Card 1: the promise under the tree, with 700 (from a report by al-Zuhri) and 1,400 (from words reported from Jabir, as Ibn Hisham passes them on; other numbers are reported too). Card 2: the Year of the Elephant, with about 570 CE (tradition), and about 552 CE, when an inscription records an expedition by Abraha that may not be the same march. Begin card 1: "Sources differ." Then cover one number with your finger and ask whether the card is still fair.

@@ -10,15 +10,15 @@ likely_error: "Telling one group's understanding as if it were everyone's."
 repair: "Say who holds each view. Sunni Muslims hold one understanding of who should lead after Prophet Muhammad, and Shi'i Muslims hold another."
 summary_points:
   - "When Prophet Muhammad died, Abu Bakr told the people that Muhammad had died and that Allah is alive and does not die."
-  - "After discussion at the shelter of Banu Saidah, Umar pledged to Abu Bakr and others did too. A wider pledge followed."
-  - "Umar was named by Abu Bakr. Uthman was pledged after a council's decision was left to one member. Ali was asked by Companions in Madinah."
+  - "There was discussion and disagreement at the shelter of Banu Saidah. Umar pledged to Abu Bakr, and a wider pledge followed. Not everyone agreed at once."
+  - "Umar was named by Abu Bakr. Uthman was pledged after one council member left the running and consulted. Ali was asked by Companions in Madinah."
   - "Sunni Muslims call these four the rightly guided caliphs."
-  - "Shi'i Muslims hold that Prophet Muhammad appointed Ali to lead after him. Sunni Muslims understand the words at Ghadir Khumm as showing his closeness and merit."
+  - "Twelver Shi'i Muslims hold that Prophet Muhammad appointed Ali to lead after him. Sunni Muslims understand the words at Ghadir Khumm as honouring him, not appointing him."
 key_visual: ih-u7-four-caliphs
 handout:
   title: A fair account card
   task: |
-    Draw four boxes in a row for Abu Bakr, Umar, Uthman and Ali. Under each, write one sentence on how he came to lead. Below the row, write two sentences: one that begins "Sunni Muslims hold" and one that begins "Shi'i Muslims hold". Add your source for each box: a report number, or "museum records".
+    Draw four boxes in a row for Abu Bakr, Umar, Uthman and Ali. Under each, write one sentence on how he came to lead. Below the row, write two sentences: one that begins "Sunni Muslims hold" and one that begins "Twelver Shi'i Muslims hold". Add your source for each box: a report number, or "museum records".
   needs: Paper and a pen.
 investigation:
   id: ih-g06.u7.inv
@@ -33,7 +33,7 @@ investigation:
         - type: source
           ref: "h:bukhari-3667"
           teach: |
-            The report, narrated by Aishah, tells how Abu Bakr spoke about the death, how the Ansar gathered at the shelter of Banu Saidah, and how Umar and then the people pledged to Abu Bakr.
+            The report, narrated by Aishah, tells how Abu Bakr spoke about the death, how the Ansar gathered at the shelter of Banu Saidah, and how, after discussion, Umar and then others pledged to Abu Bakr. A later report says Ali gave his pledge some months afterwards.
         - type: order
           id: events
           evidence: guided
@@ -52,13 +52,13 @@ investigation:
       blocks:
         - type: text
           text: |
-            Some sentences on a card are steps in an account. Others are judgements about what was right. A judgement needs its holder named. Sunni Muslims hold that Abu Bakr was rightly chosen. Shi'i Muslims hold that Prophet Muhammad had appointed Ali to lead.
+            Some sentences on a card are steps in an account. Others are judgements about what was right. A judgement needs its holder named. Sunni Muslims hold that Abu Bakr was rightly chosen. Twelver Shi'i Muslims hold that Prophet Muhammad had appointed Ali to lead.
         - type: example
           title: A worked example
           setup: "A draft card says: \"Ali should have been chosen.\""
           moves:
             - { label: Spot it, text: "This is a judgement, and no holder is named." }
-            - { label: Name the holder, text: "\"Shi'i Muslims hold that Prophet Muhammad had appointed Ali.\"" }
+            - { label: Name the holder, text: "\"Twelver Shi'i Muslims hold that Prophet Muhammad had appointed Ali.\"" }
             - { label: Add the other, text: "\"Sunni Muslims hold that Abu Bakr was rightly chosen.\"" }
         - type: sort
           id: cards
@@ -70,8 +70,8 @@ investigation:
           items:
             - { id: s1, text: "Some Ansar met at the shelter of Banu Saidah.", category: ready, feedback: "This is a step that the report tells." }
             - { id: s2, text: "Abu Bakr was the right choice.", category: needs, feedback: "This is a judgement. Say that Sunni Muslims hold it." }
-            - { id: s3, text: "Ali should have led first.", category: needs, feedback: "This is a judgement. Say that Shi'i Muslims hold that Ali had been appointed." }
-            - { id: s4, text: "Shi'i Muslims hold that Ali had been appointed.", category: ready, feedback: "The holder is already named." }
+            - { id: s3, text: "Ali should have led first.", category: needs, feedback: "This is a judgement. Say that Twelver Shi'i Muslims hold that Ali had been appointed." }
+            - { id: s4, text: "Twelver Shi'i Muslims hold that Ali had been appointed.", category: ready, feedback: "The holder is already named." }
             - { id: s5, text: "Sunni Muslims call Abu Bakr a rightly guided caliph.", category: ready, feedback: "The holder is already named." }
           hint: "Ask whether a Muslim from another group might understand it differently."
     - id: write
@@ -82,9 +82,9 @@ investigation:
           id: final
           prompt: "Write or say your card: two sentences about what happened, then two about how Muslims understand it."
           model: |
-            After Prophet Muhammad died, some Ansar met at the shelter of Banu Saidah. After discussion, Umar pledged to Abu Bakr, and others did too.
+            After Prophet Muhammad died, some Ansar met at the shelter of Banu Saidah. After discussion and disagreement, Umar pledged to Abu Bakr, and others followed. Not everyone agreed at once.
 
-            Sunni Muslims hold that Abu Bakr was rightly chosen. Shi'i Muslims hold that Prophet Muhammad had appointed Ali to lead after him.
+            Sunni Muslims hold that Abu Bakr was rightly chosen. Twelver Shi'i Muslims hold that Prophet Muhammad had appointed Ali to lead after him.
           criteria:
             - "The steps match the report."
             - "Each understanding names who holds it."
@@ -102,7 +102,7 @@ investigation:
           retry:
             prompt: "Another one. A friend adds: \"Ali was appointed, as we all know.\" What do you do?"
             options:
-              - { id: holder, text: "Change it to say that Shi'i Muslims hold that Ali was appointed.", correct: true, feedback: "Yes. It is one group's understanding, so the card says whose." }
+              - { id: holder, text: "Change it to say that Twelver Shi'i Muslims hold that Ali was appointed.", correct: true, feedback: "Yes. It is one group's understanding, so the card says whose." }
               - { id: keep, text: "Keep it, because it is polite to agree with a friend's sentence.", feedback: "Kindness to a friend is good, and the card still needs to be fair to readers." }
               - { id: wrong, text: "Change it to say that the people who believe this are mistaken.", feedback: "The card gives no verdict on either understanding." }
   product: "A short card with the steps in order and both understandings, each with its holder."
@@ -111,7 +111,7 @@ investigation:
     - "I named who holds each understanding."
     - "I gave no verdict."
     - "I did not judge anyone's heart."
-  paper: "On one card, write the three steps in order: the death, the meeting, the pledge. Under them write two sentences beginning \"Sunni Muslims hold\" and \"Shi'i Muslims hold\". Read it aloud and ask whether each view is named."
+  paper: "On one card, write the three steps in order: the death, the meeting, the pledge. Under them write two sentences beginning \"Sunni Muslims hold\" and \"Twelver Shi'i Muslims hold\". Read it aloud and ask whether each view is named."
 checks:
   a:
     id: ih-g06.u7.ca
@@ -124,7 +124,7 @@ checks:
         type: choice
         prompt: "Who pledged allegiance to Abu Bakr at the shelter of Banu Saidah, before others did too?"
         options:
-          - { id: umar, text: "Umar", correct: true, feedback: "Yes. After discussion, Umar pledged, and the people did too." }
+          - { id: umar, text: "Umar", correct: true, feedback: "Yes. After discussion, Umar pledged, and others followed." }
           - { id: ali, text: "Ali", feedback: "The report names another Companion as the one who pledged there." }
           - { id: uthman, text: "Uthman", feedback: "Uthman later became a caliph. The report names another Companion here." }
         unsure: "Go through the meeting in your head: gathering, discussion, then a first pledge. Who gave it?"
@@ -150,7 +150,7 @@ checks:
         prompt: "According to this report, what did Abu Bakr tell the people about Allah?"
         options:
           - { id: alive, text: "That Allah is alive and does not die.", correct: true, feedback: "Yes. He said this after telling them that Muhammad had died." }
-          - { id: soon, text: "That Allah would send another messenger soon.", feedback: "The report's summary says nothing about another messenger." }
+          - { id: soon, text: "That Allah would send another messenger soon.", feedback: "Muslims believe there is no prophet after him: Qur'an 33:40 calls Muhammad the Seal of all prophets." }
           - { id: ask, text: "That Allah had already named the next leader.", feedback: "The report tells of a discussion about leadership. It does not give this statement." }
         unsure: "Read the first sentence of the report's summary again."
         hint: "Find the part of the report that speaks about Allah."
@@ -161,7 +161,7 @@ checks:
         type: choice
         prompt: "A museum label says: \"Ali was the first Imam.\" How should it be written so a visitor knows whose belief this is?"
         options:
-          - { id: shia, text: "Shi'i Muslims call Ali the first Imam.", correct: true, feedback: "Yes. The holder of the view is named." }
+          - { id: shia, text: "Twelver Shi'i Muslims call Ali the first Imam.", correct: true, feedback: "Yes. The holder of the view is named." }
           - { id: sunni, text: "Sunni Muslims call Ali the first Imam.", feedback: "Sunni Muslims speak of Ali as the fourth caliph. The title of first Imam in this sense is used by another group." }
           - { id: all, text: "All Muslims call Ali the first Imam.", feedback: "Not all Muslims understand it so. Name the group that does." }
         unsure: "Which group understands the words at Ghadir Khumm as an appointment?"
@@ -187,11 +187,11 @@ checks:
         kind: recall
         rationale: "Recall of the wider pledge from lesson 26."
         type: choice
-        prompt: "What did Abu Bakr ask the people to do if he did wrong?"
+        prompt: "In Ibn Hisham's account, what did Abu Bakr ask the people to do if he did wrong?"
         options:
           - { id: correct, text: "To correct him.", correct: true, feedback: "Yes. He asked for help if he did well, and correction if he did wrong." }
           - { id: quiet, text: "To stay silent about it.", feedback: "He asked for the opposite of silence." }
-          - { id: leave, text: "To move away from Madinah.", feedback: "He did not ask this. He asked them to act so that things were put right." }
+          - { id: leave, text: "To choose a new leader at once.", feedback: "The account does not say this. He asked them to put him right." }
         unsure: "He asked for one thing if he did well and another if he did wrong."
         hint: "What helps a leader who has made a mistake?"
       - id: ih-g06.u7.cb.2
@@ -229,8 +229,8 @@ checks:
         type: choice
         prompt: "A visitor asks how Sunni Muslims understand the words about Ali at Ghadir Khumm. What do you say?"
         options:
-          - { id: merit, text: "They understand them as showing Ali's closeness and merit.", correct: true, feedback: "Yes. This is the Sunni understanding." }
-          - { id: appoint, text: "They understand them as appointing Ali to lead next.", feedback: "That is how Shi'i Muslims understand the words. The question asks about Sunni Muslims." }
+          - { id: merit, text: "As honouring Ali, but not appointing him to lead next.", correct: true, feedback: "Yes. This is the Sunni understanding." }
+          - { id: appoint, text: "They understand them as appointing Ali to lead next.", feedback: "That is how Twelver Shi'i Muslims understand the words. The question asks about Sunni Muslims." }
           - { id: none, text: "They say the stop at Ghadir Khumm was never told of.", feedback: "Writers of both groups tell of it. They differ over the meaning." }
         unsure: "Recall the difference between the two readings of one set of words."
         hint: "The question names one group. Which reading is theirs?"

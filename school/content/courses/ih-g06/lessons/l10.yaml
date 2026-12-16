@@ -30,7 +30,7 @@ steps:
         options:
           - { id: other, text: "Perhaps another book that explains more, if the surah does not name places.", correct: true, feedback: "A careful guess. Read the surah next and check whether any place is named." }
           - { id: seasons, text: "Only the words winter and summer, because each season has one fixed place.", feedback: "A season is a time, not a place. You would need something that names where they went." }
-          - { id: guess, text: "Nothing at all, because anyone can guess where traders must have gone.", feedback: "A guess is not evidence. You would want something that tells you." }
+          - { id: guess, text: "Only a map of today, because old trade roads must be the same.", feedback: "A map of today does not tell us where traders went long ago." }
         unsure: "Think about whether a time of year can tell you a place."
         hint: "Winter and summer answer the question \"when\". What answers \"where\"?"
 
@@ -42,7 +42,7 @@ steps:
         ref: "q:106:1-4"
         teach_heading: What the surah tells
         teach: |
-          The surah speaks of the Quraysh and their journeys of winter and summer. (Where this English says taming, commentaries explain the word ilaf.) It tells them to worship the Lord of this House, who fed them against hunger and made them safe from fear.
+          The surah speaks of the Quraysh and their journeys of winter and summer. (Where this old English says "taming", commentaries explain the word ilaf as agreements and safety. "Hath" means "has".) It tells them to worship the Lord of this House, who fed them against hunger and made them safe from fear.
         applies: |
           The verses name the two seasons. They do not name Yemen or Syria, and they do not list any goods. For those details you need other sources, and you should say that you are using them.
       - type: gloss
@@ -51,9 +51,9 @@ steps:
         term: ilaf
       - type: text
         text: |
-          Commentaries and history books in the museum's records add more. In winter the Quraysh caravan went to Yemen and brought perfumes, frankincense and cloth. In summer it went to al-Sham, the lands around Syria, and on to Abyssinia, and brought oil, grain and fabrics.
+          Al-Razi's commentary on this surah, which the museum's records use, adds more. In winter the Quraysh caravan went to Yemen and brought perfumes, frankincense and cloth. In summer it went to al-Sham, a region wider than today's Syria, and brought oil, grain and fabrics. The same record also names Abyssinia, a separate route across the sea.
 
-          A journey with goods had to be safe. An encyclopaedia in the records says that the merchants had to make agreements with rulers and with chiefs of travelling groups along the way. One commentator explains that the Quraysh, as the people of the House, were not raided, and so travelled in safety.
+          A journey with goods had to be safe. The Encyclopaedia of Islam says that the merchants had to make agreements with rulers and nomad chiefs along the way. Al-Razi explains that the Quraysh, as the people of the House, were not raided.
       - type: figure
         asset: ih-u3-two-journeys
       - type: example
@@ -61,8 +61,8 @@ steps:
         setup: "Where does this sentence come from: \"The summer caravan went to al-Sham\"?"
         moves:
           - { label: Look in the surah, text: "It says summer, but not al-Sham." }
-          - { label: Look further, text: "Other books in the museum's records name al-Sham." }
-          - { label: Write it carefully, text: "\"History books say the summer caravan went to al-Sham.\"" }
+          - { label: Look further, text: "Al-Razi's commentary names al-Sham." }
+          - { label: Write it carefully, text: "\"Al-Razi says the summer caravan went to al-Sham.\"" }
 
   - id: try
     title: Where does it come from?
@@ -97,31 +97,31 @@ steps:
         prompt: Which new label is fair to both the surah and the other books?
         options:
           - { id: split, text: "\"Surah 106 speaks of winter and summer journeys. Other books say what went where.\"", correct: true, feedback: "Yes. Each source is given only what it says." }
-          - { id: swap, text: "\"Surah 106 tells us that Quraysh carried frankincense to Yemen every winter.\"", feedback: "The goods and place now match the other books, but the label still says the surah tells us them." }
+          - { id: swap, text: "\"Surah 106 tells us that Quraysh brought frankincense from Yemen every winter.\"", feedback: "The goods, place and direction now match al-Razi, but the label still says the surah tells us them." }
           - { id: none, text: "\"Nothing is known about where the Quraysh went or what they carried.\"", feedback: "The other books do say. The label only needs to credit them, not the surah." }
         reason:
           prompt: What was the problem with the old label?
           options:
-            - { id: credit, text: "It gave the surah details that the verses do not contain.", correct: true, feedback: "Right. And the books link frankincense with the winter journey to Yemen." }
-            - { id: camel, text: "It was beside a model and not beside a real camel.", feedback: "A model is fine. Look at what the words claim." }
+            - { id: credit, text: "It gave the surah details that the verses do not contain.", correct: true, feedback: "Right. And al-Razi says frankincense was brought from Yemen on the winter journey." }
+            - { id: camel, text: "It named frankincense, which no record links with the caravans.", feedback: "Al-Razi does name frankincense, on the winter journey from Yemen." }
             - { id: season, text: "It mentioned summer, which the surah never mentions.", feedback: "The surah does mention summer. Look at the other details." }
         unsure: "Which words in the label can you find in the four verses?"
         hint: "Test each part of the label: season, goods, place."
         retry:
           prompt: "Another one. A card says: \"Surah 106 says the caravans went to Abyssinia.\" What is the fair version?"
           options:
-            - { id: books, text: "\"Some books say the summer journey reached Abyssinia. The surah names no place.\"", correct: true, feedback: "Yes. The detail is kept and credited to the right source." }
-            - { id: keep, text: "\"The surah says the caravans went to Abyssinia in the summer.\"", feedback: "Adding the season does not help. The surah still names no country." }
+            - { id: books, text: "\"Al-Razi also names Abyssinia, across the sea. The surah names no place.\"", correct: true, feedback: "Yes. The detail is kept and credited to the right source." }
+            - { id: keep, text: "\"The surah says the caravans crossed the sea to Abyssinia.\"", feedback: "Adding the sea does not help. The surah still names no country." }
             - { id: deny, text: "\"The surah says the caravans did not go to Abyssinia at all.\"", feedback: "Not naming a place is different from saying nobody went there." }
 
 recall:
   - { id: ih-g06.u3.l10.r1, q: "What does Surah 106 say about the journeys?", a: "That the Quraysh had journeys in winter and summer. It names no place and no goods." }
-  - { id: ih-g06.u3.l10.r2, q: "According to the museum's history records, where did the two caravans go?", a: "In winter to Yemen, and in summer to al-Sham and on to Abyssinia." }
+  - { id: ih-g06.u3.l10.r2, q: "According to al-Razi's commentary, where did the two caravans go?", a: "In winter to Yemen, and in summer to al-Sham. It also names Abyssinia, across the sea." }
 
 explore:
   - title: Who began the journeys?
     text: |
-      One history book in the museum's records passes on a report that Hashim, the man the Hashim clan is named after, first set up the two journeys. How would you write this carefully?
+      Ibn Hisham's book passes on a report that Hashim, the man the Hashim clan is named after, first set up the two journeys. How would you write this carefully?
     source: "w:museum-records"
     answer: "For example: \"It is reported that Hashim began the two journeys.\" The words \"it is reported\" show it is passed on, not proved by you."
 

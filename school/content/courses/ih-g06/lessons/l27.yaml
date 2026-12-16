@@ -31,8 +31,8 @@ steps:
         prompt: What is your guess?
         options:
           - { id: differ, text: "The way of choosing was different for Umar, Uthman and Ali.", correct: true, feedback: "Yes. You will now see the three ways." }
-          - { id: same, text: "All three were chosen at one meeting, held at the same time.", feedback: "The three came to lead at different times, years apart. Read how each one was chosen." }
-          - { id: family, text: "Each one was the son of the leader before him and followed him.", feedback: "That is one way some leaders follow each other. Read what the sources describe here." }
+          - { id: same, text: "Each was chosen at a meeting like the one that chose Abu Bakr.", feedback: "That is a fair thing to check. The accounts describe other ways for these three." }
+          - { id: family, text: "Each was named in writing by the leader who came just before him.", feedback: "That is true of one of them. Read what the sources say about the other two." }
         unsure: "Think about how many ways a group can choose someone."
         hint: "Think about whether the same people would be there, facing the same moment, each time."
 
@@ -42,23 +42,23 @@ steps:
     blocks:
       - type: text
         text: |
-          **Umar.** Near the end of Abu Bakr's life, he consulted Companions about who should follow him. Then he named Umar in a written document. It was read to the people, and they accepted.
+          **Umar.** Near the end of Abu Bakr's life, he consulted Companions about who should follow him. Then he named Umar in a written document. It was read to the people, and they accepted. The museum's records take this from the history of Ibn al-Athir.
       - type: gloss
         term: appoint
       - type: source
         ref: "h:bukhari-7207"
         teach_heading: "Uthman: what the report says"
         teach: |
-          A report in Sahih al-Bukhari (number 7207), narrated by al-Miswar ibn Makhramah, says that the group Umar had named asked Abd al-Rahman ibn Awf to decide among them. He consulted people for several nights. Then he pledged allegiance to Uthman, and others did too.
+          A report in Sahih al-Bukhari (number 7207), narrated by al-Miswar ibn Makhramah, says that Abd al-Rahman ibn Awf, one of the group Umar had named, took himself out of the running and was asked to choose. He consulted people for several nights. Then he pledged allegiance to Uthman, and others did too.
       - type: gloss
         term: council
       - type: text
         text: |
-          The museum's records say this council had six members. Ali and Uthman were two of them.
+          The museum's records, using al-Tabari's history, say this council had six members, Ali and Uthman among them.
 
-          **Ali.** After Uthman was killed, Companions in Madinah asked Ali to lead. At first he declined. Then people pledged allegiance to him. So here the people came to the person and asked.
+          **Ali.** After Uthman was killed, Companions in Madinah asked Ali to lead. At first he declined. Then people pledged allegiance to him. So here the people came to the person and asked. The records take this from Tarikh al-Khulafa by al-Suyuti and a modern book by al-Sallabi.
 
-          Shi'i Muslims hold that Ali had the right to lead from the start, because Prophet Muhammad had appointed him.
+          Twelver Shi'i Muslims hold that Ali had the right to lead from the start, because Prophet Muhammad had appointed him.
       - type: example
         title: A worked example
         setup: "How did Abu Bakr come to lead? Answer with the same three questions you can ask about the others."
@@ -69,7 +69,7 @@ steps:
       - type: more
         title: Years
         text: |
-          Umar led from 13 AH (634 CE), Uthman from 644 CE after Umar's death in 23 AH, and Ali from 35 AH (656 CE) until 661 CE. These come from the museum's records. CE years are converted and may be approximate.
+          Umar led from 13 AH (634 CE), Uthman from 644 CE after Umar's death in 23 AH, and Ali from 35 AH (656 CE) until 661 CE. These come from the museum's records. The years of rule follow the historian W. Montgomery Watt. CE years are converted and may be approximate.
         source: "w:museum-records"
       - type: figure
         asset: ih-u7-four-caliphs
@@ -88,7 +88,7 @@ steps:
           - { id: ali, label: Ali }
         items:
           - { id: a, text: "The leader before him named him in writing.", category: umar, feedback: "Abu Bakr named Umar in a written document, after consulting." }
-          - { id: b, text: "One member of a group consulted people and then pledged to him.", category: uthman, feedback: "Abd al-Rahman ibn Awf consulted and then pledged to Uthman." }
+          - { id: b, text: "One member of a group left the running, consulted and pledged to him.", category: uthman, feedback: "Abd al-Rahman ibn Awf consulted and then pledged to Uthman." }
           - { id: c, text: "Companions asked him, and at first he declined.", category: ali, feedback: "This is how the account of Ali's pledge begins." }
           - { id: d, text: "A council of six had a part in his choice.", category: uthman, feedback: "Umar had named the group that chose Uthman." }
         hint: "For each clue, ask who did the choosing."
@@ -119,7 +119,7 @@ steps:
 
 recall:
   - { id: ih-g06.u7.l27.r1, q: "How did Umar come to lead?", a: "Abu Bakr consulted Companions and named him in a written document, which was read to the people, who accepted." }
-  - { id: ih-g06.u7.l27.r2, q: "What did Abd al-Rahman ibn Awf do before pledging to Uthman?", a: "He consulted people for several nights." }
+  - { id: ih-g06.u7.l27.r2, q: "What did Abd al-Rahman ibn Awf do before pledging to Uthman?", a: "He took himself out of the running, and consulted people for several nights." }
 
 paper:
   title: Without a screen
