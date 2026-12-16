@@ -2,7 +2,7 @@
 # A line with `quote:` is not typed here: the build takes the exact English wording from the frozen snapshot.
 id: is-g11.podcast
 episode: IS-G11-EN-01
-course_edition: "2026.12-draft.1"
+course_edition: "2026.12-ai.1"
 title: "The charter on the wall: what can we promise each other?"
 language: en
 target_minutes: 11
@@ -91,7 +91,7 @@ chapters:
       - who: learner
         text: "\"Wooden box. Deep scratch inside the lid.\""
       - who: guide
-        text: Better. The Qur'an asks for a debt with a term to be written down. It calls for giving a debtor in real hardship time until things ease, and calls forgiving the debt as charity better. None of this is advice about a real contract or a real loan. For that, ask a qualified person.
+        text: Better. The Qur'an asks for a debt with a term to be written down. It directs that a debtor in real hardship be given more time until things ease. Forgiving the debt is a further step, encouraged as charity and not required. None of this is advice about a real contract or a real loan. For that, ask a qualified person.
   - id: is-g11.podcast.c5
     start: "6:00"
     title: Held in trust
@@ -156,4 +156,4 @@ prohibited:
 sources: ["q:2:256", "q:2:275", "q:2:280", "q:2:282", "q:4:36", "q:5:8", "q:9:60", "q:31:14-15", "q:49:13", "q:57:7", "q:60:8", "h:bukhari-2620", "h:bukhari-5991", "h:bukhari-6016", "h:muslim-102", "w:museum-records"]
 disclosure: This episode was written by an AI system and checked by other AI systems. No teacher or scholar has reviewed it, and no recording exists yet.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }

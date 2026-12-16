@@ -57,4 +57,4 @@ rubric:
   - { criterion: Fairness, look: Is anyone left out?, clear: "Tests one person.", strong: "Tests several people, including one of another faith, and revises." }
 paper: "Fold a sheet into three columns headed Clause, Source and Limit. Write three rows. Turn over and list the three people you tested and what you changed."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }

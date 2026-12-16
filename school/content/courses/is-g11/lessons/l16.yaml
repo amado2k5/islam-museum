@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
 terms:
   - { id: lenient, term: lenient, plain: "gentle and patient in asking for what one could insist on" }
   - { id: remit, term: remit, plain: "to let go of a debt, so that it is no longer owed" }
@@ -55,7 +55,7 @@ steps:
         teach: |
           If the debtor is in difficult circumstances, let the payment be postponed until a time of ease. And to remit the debt as charity would be better for you, if you only knew.
         applies: |
-          The verse calls for giving a debtor in real hardship time until things ease. Forgiving the debt is a further act of charity, described as better. The two are not the same. The lesson gives no advice about real money.
+          The verse directs that a debtor in real hardship be given more time until things ease. Forgiving the debt is a further step: encouraged as charity and described as better, not required. The two are not the same. The lesson gives no advice about real money.
       - type: text
         text: |
           Being easy does not mean being careless with the truth. The amount stays what it was until the person who is owed chooses otherwise. What changes is the manner: the voice, the timing and the room given to someone who is struggling. A kind question in private often does more than a demand in front of others, and it leaves both people their dignity.
