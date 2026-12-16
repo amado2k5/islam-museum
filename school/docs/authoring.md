@@ -37,7 +37,9 @@ as a second language, possibly on a small phone, possibly alone. So:
 
 Unit 2 holds lessons 5 to 8, unit 3 holds 9 to 12, and so on. `number` in a lesson is K.
 A lesson `slug` is lower-case words with hyphens, unique in the course, and becomes the address
-`/en/grades/6/islamic-studies/<slug>/`. A unit `slug` is always `unit-N`.
+`/en/grades/6/islamic-studies/<slug>/`. It cannot be a name the course's own pages use (`explore`, `practice`,
+`parents-and-teachers`, `answers`, `print`, `podcast`, `refreshers`, `exhibition`, `sources`, `offline`, `unit-N`).
+In another course the ids carry that course's id in place of `is-g06`. A unit `slug` is always `unit-N`.
 
 `title` is short and concrete, like a case file ("The missing box"). `question` is the lesson's
 question from the syllabus (plan section 6), word for word, ending in a question mark.
@@ -145,6 +147,7 @@ that needs no screen, and optionally one to three `explore` extensions.
 
 One file per unit: `assets/register.d/uN.yaml` (same fields as `assets/register.yaml`), with the
 drawings in `assets/art/`. Each unit needs its key visual and may add one more diagram.
+A picture id is used once across the whole register, for every course.
 
 - SVG only, with a `viewBox`. No `id`, no `style` attribute, no `<style>`, no script, no
   `<image>`, no outside link. Short Latin labels in `<text>` are fine.

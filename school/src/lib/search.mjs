@@ -7,13 +7,16 @@ const norm = (s) => plain(s).toLowerCase().normalize("NFKD").replace(/[̀-ͯ‘�
 
 export function searchIndex(ctx, courses, routes) {
   const out = [];
+  // With several courses a result also says which course it is from.
+  const of = (c, line) => (ctx.many ? `${plain(c.short)} · ${line}` : line);
   for (const c of courses) {
-    for (const u of c.unitRecords) out.push({ k: "unit", t: `Unit ${u.number}: ${plain(u.title)}`, u: routes.unit(c, u), x: plain(u.intro), w: norm(`${u.title} ${u.question} ${u.intro} ${u.summary_points.join(" ")}`) });
+    if (ctx.many) out.push({ k: "page", t: plain(c.title), u: routes.course(c), x: plain(c.headline), w: norm(`${c.title} ${c.short} ${c.headline} ${c.lede}`) });
+    for (const u of c.unitRecords) out.push({ k: "unit", t: `Unit ${u.number}: ${plain(u.title)}`, u: routes.unit(c, u), x: of(c, plain(u.intro)), w: norm(`${u.title} ${u.question} ${u.intro} ${u.summary_points.join(" ")}`) });
     for (const l of c.lessonRecords) {
       const stepText = l.steps.flatMap((s) => [s.title, ...s.blocks.filter((b) => ["story", "text"].includes(b.type)).map((b) => b.text)]).join(" ");
       const srcs = l.sources.map((s) => (s.startsWith("q:") ? `quran ${s.slice(2).replace(":", " ")} ${verseList(s, ctx).sura}` : s.slice(2).replace(/-/g, " "))).join(" ");
-      out.push({ k: "lesson", n: l.number, t: plain(l.title), u: routes.lesson(c, l), x: plain(l.question), w: norm(`${l.title} ${l.question} ${l.outcome.can} ${l.terms.map((t) => `${t.term} ${t.plain}`).join(" ")} ${stepText} ${srcs}`) });
-      for (const t of l.terms) out.push({ k: "word", t: t.term, u: `${routes.explore()}#word-${t.id}-${l.number}`, x: plain(t.plain), w: norm(`${t.term} ${t.plain}`) });
+      out.push({ k: "lesson", n: l.number, t: plain(l.title), u: routes.lesson(c, l), x: of(c, plain(l.question)), w: norm(`${l.title} ${l.question} ${l.outcome.can} ${l.terms.map((t) => `${t.term} ${t.plain}`).join(" ")} ${stepText} ${srcs}`) });
+      for (const t of l.terms) out.push({ k: "word", t: t.term, u: `${ctx.many ? routes.courseExplore(c) : routes.explore()}#word-${t.id}-${l.number}`, x: of(c, plain(t.plain)), w: norm(`${t.term} ${t.plain}`) });
     }
   }
   for (const [key, label] of [["help", "Help and settings"], ["about", "About the school"], ["privacy", "Privacy"], ["sources", "Sources"], ["adults", "For parents and teachers"]]) out.push({ k: "page", t: label, u: routes[key](), x: "", w: norm(label) });

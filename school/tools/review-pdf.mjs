@@ -4,6 +4,8 @@
 //
 //   node tools/review-pdf.mjs [course id] --out <folder outside the repository>
 //
+// The course id defaults to the first in the catalogue.
+//
 // It builds a preview of the school into a temporary folder, takes the content of every page of the course in
 // teaching order (course page, adults' guide, each unit with its four lessons, investigation, two checks and
 // summary, then the refreshers, the exhibition, the podcast script and the source list), opens every hint, answer
@@ -26,18 +28,20 @@ import { buildSite } from "../src/build.mjs";
 const args = process.argv.slice(2);
 const oi = args.indexOf("--out");
 const out = oi >= 0 ? resolve(args[oi + 1] || "") : "";
-const id = args.find((a, i) => !a.startsWith("--") && i !== oi + 1) || "is-g06";
+const asked = args.find((a, i) => !a.startsWith("--") && i !== oi + 1);
 if (!out) { console.error("usage: node tools/review-pdf.mjs [course id] --out <folder outside the repository>"); process.exit(1); }
 const rel = relative(REPO, out);
 if (!rel.startsWith("..") && !isAbsolute(rel)) { console.error("--out must be outside the repository: a review copy is never committed"); process.exit(1); }
 
 const site = loadSite({ root: SCHOOL });
-const course = site.courses.find((c) => c.id === id && !c.fixture);
-if (!course) { console.error(`no course "${id}" in content/catalog.yaml`); process.exit(1); }
+const course = site.courses.find((c) => !c.fixture && (!asked || c.id === asked));
+if (!course) { console.error(`no course "${asked}" in content/catalog.yaml`); process.exit(1); }
 const routes = makeRoutes(site);
+const many = site.courses.filter((c) => !c.fixture).length > 1;
+const grade = site.catalog.grades.find((g) => g.id === course.grade).number;
 
 const built = mkdtempSync(join(tmpdir(), "school-review-"));
-const result = await buildSite({ root: SCHOOL, out: built, target: "preview", quiet: true });
+const result = await buildSite({ root: SCHOOL, out: built, target: "preview", quiet: true, sourcesFor: course.id });
 if (!result.ok) { console.error("the preview did not build:\n" + (result.errors ?? []).join("\n")); process.exit(1); }
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]);
@@ -48,9 +52,9 @@ const unitFile = (u) => `${dir}/units/u${u.number}.yaml`;
 /** The pages of the review copy, in teaching order: [heading, address, record id, file]. */
 const pages = [
   [`Course page: ${course.title}`, routes.course(course), course.id, `${dir}/course.yaml`],
-  ["For parents and teachers", routes.adults(), `${course.id} adults' guide`, `${dir}/adults.yaml`],
+  ["For parents and teachers", many ? routes.courseAdults(course) : routes.adults(), `${course.id} adults' guide`, `${dir}/adults.yaml`],
 ];
-for (const u of course.unitRecords) {
+for (const u of [...course.unitRecords].sort((a, b) => a.number - b.number)) {
   pages.push([`Unit ${u.number}: ${u.title}`, routes.unit(course, u), u.id, unitFile(u)]);
   for (const l of course.lessonRecords.filter((x) => x.unit === u.id).sort((a, b) => a.number - b.number)) {
     pages.push([`Unit ${u.number}, Lesson ${l.number}: ${l.title}`, routes.lesson(course, l), l.id, lessonFile(l)]);
@@ -100,7 +104,7 @@ pages.forEach(([heading, address, record, file], i) => {
 const lessons = course.lessonRecords.length, units = course.unitRecords.length;
 const cover = `<section class="cover"><h1>${esc(course.title)}</h1>
 <p><strong>Review copy, built ${today}. Not published.</strong> Islam Museum School (school.islam.museum), the free school of islam.museum.
-Grade 6 (ages 11 to 12). Edition ${esc(course.edition)}.</p>
+Grade ${grade} (ages ${grade + 5} to ${grade + 6}). Edition ${esc(course.edition)}.</p>
 <p>This is the whole course as a learner can read it: ${units} units, ${lessons} lessons of about 15 minutes, one investigation and two
 check forms per unit, four refreshers, a final exhibition and a podcast script. Every hint, model answer and feedback panel is shown
 open. In a multiple-choice question the right option is marked "[Correct answer]" and each option is followed by the feedback a

@@ -11,6 +11,15 @@ export async function open(page, path) {
   return res;
 }
 
+/**
+ * From a school-wide page to the first course, however many courses there are: a school with several
+ * shows a card for each, and a school with one has its own links on the page already.
+ */
+export async function intoCourse(page) {
+  const card = page.locator(`main .course-list a[href="${COURSE}"]`);
+  if (await card.count()) await card.click();
+}
+
 /** Everything the page asked the network for, so a test can prove nothing left this origin. */
 export function watchNetwork(page) {
   const seen = [];

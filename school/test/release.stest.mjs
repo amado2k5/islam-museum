@@ -1,5 +1,5 @@
-// The school as it is committed, not a temporary copy: Islamic Studies 6 is released on its AI review
-// (the founder's decision of 16 December 2026, decisions.md D20). The other test files prove what the gate
+// The school as it is committed, not a temporary copy: every course in the catalogue is released on its AI
+// review (the founder's decision of 16 December 2026, decisions.md D20). The other test files prove what the gate
 // refuses, on fixtures. These tests hold the real records and the real review log to the same rules, so a
 // later edit cannot leave a course marked released with a finding unsettled, a record still a draft, or a
 // page claiming a review by a person.
@@ -12,9 +12,12 @@ import { loadSite } from "../src/lib/load.mjs";
 import { checkSite } from "../src/lib/schema.mjs";
 import { checkRelease } from "../src/lib/release.mjs";
 
-const DIR = "reviews/is-g06";
-const log = JSON.parse(readFileSync(join(SCHOOL, DIR, "review-log.json"), "utf8"));
+const courses = loadSite({ root: SCHOOL }).courses;
 const SERIOUS = ["medium", "high", "critical"];
+const dirOf = (c) => `reviews/${c.id}`;
+const logOf = (c) => JSON.parse(readFileSync(join(SCHOOL, dirOf(c), "review-log.json"), "utf8"));
+/** Run `check` for every course the catalogue lists, so that a course added later is held to the same rules. */
+const eachCourse = (name, check) => { for (const c of courses) test(`${c.id}: ${name}`, () => check(c, logOf(c), dirOf(c))); };
 
 test("the school as committed passes its checker and its release gate, and nobody is named as an approver", () => {
   const site = loadSite({ root: SCHOOL });
@@ -30,9 +33,9 @@ test("the school as committed passes its checker and its release gate, and nobod
   assert.deepEqual(site.approvals.approvals ?? [], []);
 });
 
-test("every record of the course says released, by AI, with no human review, and points at the course's log", () => {
-  const course = loadSite({ root: SCHOOL }).courses.find((c) => c.id === "is-g06");
+eachCourse("every record of the course says released, by AI, with no human review, and points at the course's log", (course, log, DIR) => {
   const records = [course, ...course.unitRecords, ...course.lessonRecords, course.exhibition, course.podcast];
+  // The course, its eight units and 32 lessons, the exhibition and the episode.
   assert.equal(records.length, 43);
   for (const r of records) {
     const v = r.review;
@@ -45,8 +48,8 @@ test("every record of the course says released, by AI, with no human review, and
   }
 });
 
-test("the review log settles every finding rated medium or worse, and leaves the low ones alone", () => {
-  assert.equal(log.course, "is-g06");
+eachCourse("the review log settles every finding rated medium or worse, and leaves the low ones alone", (course, log) => {
+  assert.equal(log.course, course.id);
   assert.equal(log.human_review, "none");
   assert.equal(log.pdf.committed, false);
   const ids = log.issues.map((i) => i.id);
@@ -65,7 +68,7 @@ test("the review log settles every finding rated medium or worse, and leaves the
   }
 });
 
-test("both reviewers read the whole course, their findings are on file, and the counts in the log are the real counts", () => {
+eachCourse("both reviewers read the whole course, their findings are on file, and the counts in the log are the real counts", (course, log) => {
   assert.deepEqual(log.reviews.map((r) => r.by), ["ChatGPT", "Gemini"]);
   for (const r of log.reviews) {
     assert.equal(r.read_whole_pdf, true, `${r.by} read the whole PDF`);
@@ -79,7 +82,7 @@ test("both reviewers read the whole course, their findings are on file, and the 
   for (const i of log.issues.filter((x) => x.by === "ChatGPT")) assert.match(chatgpt, new RegExp(`\\b${i.id}\\b`), `${i.id} is in ChatGPT's review`);
 });
 
-test("the sign-off is an AI's and claims no person; neither reviewer is recorded as approving", () => {
+eachCourse("the sign-off is an AI's and claims no person; neither reviewer is recorded as approving", (course, log, DIR) => {
   assert.match(log.sign_off.signed_off_by, /\(AI\)$/);
   assert.equal(log.sign_off.status, "released");
   assert.equal(log.sign_off.human_review, "none");

@@ -9,7 +9,7 @@ export const BLOCK_TYPES = ["story", "text", "more", "source", "gloss", "figure"
 export const ACTIVITY_TYPES = ["choice", "sort", "order", "case", "inspect", "listen", "teachback", "selfcheck"];
 export const EVIDENCE = ["predict", "guided", "independent"];
 export const CHECK_KINDS = ["recall", "meaning", "source", "apply"];
-const RESERVED_SLUGS = /^(unit-\d+|refreshers|exhibition|answers|print|podcast|sources|offline)$/;
+const RESERVED_SLUGS = /^(unit-\d+|refreshers|exhibition|answers|print|podcast|sources|offline|explore|practice|parents-and-teachers)$/;
 const ID = /^[a-z0-9]+(?:[.-][a-z0-9]+)*$/;
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -313,10 +313,13 @@ export function checkSite(site, opts = {}) {
 
   // ---- course -----------------------------------------------------------------------------
   const gradeIds = new Set((site.catalog.grades ?? []).map((g) => g.id));
+  const courseAddresses = new Map();
   const subjectIds = new Set((site.catalog.subjects ?? []).map((s) => s.id));
   for (const c of site.courses) {
     const where = `${c.dir}/course.yaml`;
     claimId(c.id, where);
+    const address = `${c.grade}/${c.slug}`;
+    if (courseAddresses.has(address)) E(`${where}.slug`, `"${c.slug}" in ${c.grade} is already the address of ${courseAddresses.get(address)}`); else courseAddresses.set(address, c.id);
     const unitIds = new Set(c.unitRecords.map((u) => u.id));
     const lessonsById = new Map(c.lessonRecords.map((l) => [l.id, l]));
     shape(c, where, {
@@ -415,6 +418,14 @@ export function checkSite(site, opts = {}) {
   }
 
   // ---- registers --------------------------------------------------------------------------
+  // The picture register is kept in parts (register.yaml and register.d/): an id is given once in all of them,
+  // because a page looks a picture up by its id alone and the first one found would be shown.
+  const pictures = new Set();
+  for (const a of site.assets.assets ?? []) {
+    if (typeof a?.id !== "string" || !ID.test(a.id)) E("assets", `"${a?.id}" is not a valid picture id`);
+    else if (pictures.has(a.id)) E("assets", `picture id "${a.id}" is registered twice`);
+    else pictures.add(a.id);
+  }
   for (const [i, a] of (site.assets.assets ?? []).entries()) {
     const w = `assets/register.yaml assets[${i}] (${a?.id})`;
     shape(a, w, {

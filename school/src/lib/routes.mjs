@@ -18,6 +18,10 @@ export function makeRoutes(site) {
     answers: (c) => `${course(c)}answers/`,
     print: (c) => `${course(c)}print/`,
     podcast: (c) => `${course(c)}podcast/`,
+    // Built only when the school has more than one released course (build.mjs).
+    courseExplore: (c) => `${course(c)}explore/`,
+    coursePractice: (c) => `${course(c)}practice/`,
+    courseAdults: (c) => `${course(c)}parents-and-teachers/`,
     explore: () => "/en/explore/",
     practice: () => "/en/practice/",
     work: () => "/en/my-work/",

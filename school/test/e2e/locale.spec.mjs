@@ -2,7 +2,7 @@
 // explicit choice, then a remembered choice, then the browser's first language, then English.
 // Lessons stay in English, left to right, whatever the menus do.
 import { test, expect } from "@playwright/test";
-import { open, LESSON1, COURSE, storageOf, expectNoSidewaysScroll, choose } from "./support.mjs";
+import { open, LESSON1, COURSE, intoCourse, storageOf, expectNoSidewaysScroll, choose } from "./support.mjs";
 import AxeBuilder from "@axe-core/playwright";
 
 const offered = async (page) => page.locator("a[data-ui-choice]").evaluateAll((as) => as.map((a) => a.dataset.uiChoice));
@@ -119,7 +119,8 @@ test("?ui= chooses the menus for this visit and beats the browser", async ({ pag
   expect((await ui(page)).ui).toBe("fr");
   // The choice travels with the links instead of being stored.
   expect(await storageOf(page)).toEqual({ local: {}, session: {}, cookie: "" });
-  await page.locator("main a[href*='/the-missing-box/']").first().click();
+  await intoCourse(page);
+  await page.locator(`main a[href*='${LESSON1}']`).first().click();
   await page.locator("html[data-ready]").waitFor({ state: "attached" });
   expect((await ui(page)).ui).toBe("fr");
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://school.islam.museum${LESSON1}`);

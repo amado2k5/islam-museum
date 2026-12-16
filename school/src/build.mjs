@@ -55,15 +55,26 @@ export async function buildSite(opts = {}) {
   const emit = (file, data) => { if (emitted.has(file)) throw new Error(`Two outputs claim ${file}`); emitted.set(file, true); writeFile(join(out, file), data); };
 
   const ui = makeUi(site.i18n);
+  // The browser is not sent the messages only a school with several courses shows.
+  const shipped = (flat) => (many ? flat : Object.fromEntries(Object.entries(flat).filter(([k]) => !k.startsWith("many."))));
   const routes = makeRoutes(site);
   const publicCourses = site.courses.filter((c) => !c.fixture);
   const courses = target === "fixture" ? site.courses : publicCourses;
   const primary = publicCourses[0] ?? courses[0];
   if (!primary) return { ok: false, stage: "check", errors: ["content/catalog.yaml lists no course"], warnings: [] };
+  // Fixture courses never change what the school's own pages do: only released courses are counted.
+  const listed = publicCourses.length ? publicCourses : courses;
+  const many = publicCourses.length > 1;
+  const hasAdults = listed.some((c) => c.adults);
+  // The edition of the school as a whole (school-wide pages, offline pack, build record): the newest of its courses'.
+  const edition = listed.map((c) => c.edition).sort().pop();
+  // A review copy of one course (tools/review-pdf.mjs): the Sources page covers that course's sources only.
+  const sourcesFor = opts.sourcesFor ?? null;
+  if (sourcesFor && (target === "release" || !listed.some((c) => c.id === sourcesFor))) return { ok: false, stage: "check", errors: [`sourcesFor: "${sourcesFor}" is not a course of this preview`], warnings: [] };
 
   // 3. Data files the browser scripts read: interface dictionaries, search index, course outline.
   const hashed = (name, ext, data) => { const file = `assets/${name}.${sha256(data).slice(0, 10)}.${ext}`; emit(file, data); return `/${file}`; };
-  const en = flatten(site.i18n.en);
+  const en = shipped(flatten(site.i18n.en));
   const dicts = {};
   // A menu language no native speaker has approved is labelled as such, or left out of a release
   // when the policy says "withhold". English is always offered.
@@ -71,13 +82,13 @@ export async function buildSite(opts = {}) {
   const withhold = target === "release" && site.policy?.interface_languages?.unreviewed === "withhold";
   const offered = LOCALES.filter((l) => l === "en" || (Object.keys(flatten(site.i18n[l] ?? {})).length && (!withhold || reviewed.includes(l))));
   for (const loc of offered.filter((l) => l !== "en")) {
-    const flat = flatten(site.i18n[loc] ?? {});
+    const flat = shipped(flatten(site.i18n[loc] ?? {}));
     if (Object.keys(flat).length) dicts[loc] = hashed(`i18n.${loc}`, "json", stableJson(flat));
   }
   const outline = {
-    edition: primary.edition,
+    edition,
     courses: courses.map((c) => ({
-      id: c.id, t: c.title, u: routes.course(c),
+      id: c.id, t: c.title, u: routes.course(c), ...(many ? { s: c.short, p: routes.coursePractice(c) } : {}),
       units: P.unitsOf(c).map((u) => ({ id: u.id, n: u.number, t: u.title, u: routes.unit(c, u), checks: [u.checks.a.id, u.checks.b.id] })),
       lessons: P.allLessons(c).map((l) => ({ id: l.id, n: l.number, t: l.title, q: l.question, u: routes.lesson(c, l), unit: l.unit, o: l.outcome.id, r: l.recall.map((r) => r.id) })),
     })),
@@ -85,7 +96,7 @@ export async function buildSite(opts = {}) {
   const svgCache = new Map();
   /** @type {Record<string, any>} */
   const ctx = {
-    site, target, ...ui, course: primary, primary, edition: primary.edition,
+    site, target, ...ui, course: primary, primary, edition, listed, many, hasAdults,
     // True while any course, unit or lesson of the public courses is not approved by named people: a release then carries a notice.
     unreviewed: publicCourses.some((c) => [c, ...c.unitRecords, ...c.lessonRecords].some((r) => r.review?.status !== "approved")),
     locales: offered,
@@ -101,18 +112,20 @@ export async function buildSite(opts = {}) {
       svgCache.set(id, svg); return svg;
     },
     pngIcons: [],
+    // Where "Courses" leads: the grade's list while every course is of one grade, else the home page's cards.
+    coursesUrl: new Set(listed.map((c) => c.grade)).size === 1 ? routes.grade(primary) : routes.home(),
     seq: () => ++ctx._n, _n: 0,
   };
   const search = hashed("search", "json", JSON.stringify({ items: searchIndex(ctx, courses, routes), aliases: ALIASES }));
   const outlineUrl = hashed("outline", "json", JSON.stringify(outline));
 
   // 4. Styles and scripts: bundled, minified, named by content hash. Fonts are copied by the same step.
-  const client = { locales: offered, reviewed, rtl: [...RTL], names: LOCALE_NAMES, dicts, search, outline: outlineUrl, offline: "/offline/manifest.json", edition: primary.edition, target, work: routes.work(), practice: routes.practice(), help: routes.help() };
+  const client = { locales: offered, reviewed, rtl: [...RTL], names: LOCALE_NAMES, dicts, search, outline: outlineUrl, offline: "/offline/manifest.json", edition, target, work: routes.work(), practice: routes.practice(), help: routes.help() };
   const bundle = await esbuild({
     absWorkingDir: SCHOOL, entryPoints: { site: "src/styles/site.css", ui: "src/client/ui.js", app: "src/client/app.js" },
     outdir: join(out, "assets"), bundle: true, minify: true, format: "iife", target: ["es2020", "chrome100", "firefox100", "safari15"],
     entryNames: "[name].[hash]", assetNames: "fonts/[name].[hash]", loader: { ".woff2": "file" }, metafile: true, legalComments: "none", logLevel: "silent", charset: "utf8",
-    define: { __SCHOOL__: JSON.stringify(client), __EN__: JSON.stringify(en) },
+    define: { __SCHOOL__: JSON.stringify(client), __EN__: JSON.stringify(en), __MANY__: String(many) },
   });
   const built = {};
   for (const [file, meta] of Object.entries(bundle.metafile.outputs)) {
@@ -180,15 +193,20 @@ export async function buildSite(opts = {}) {
     }
     page(P.answersPage(ctx, c), cDate);
     page(P.printPage(ctx, c), cDate);
+    if (many) {
+      page(P.courseExplorePage(ctx, c), cDate);
+      page(P.coursePracticePage(ctx, c), cDate);
+      if (c.adults) page(P.adultsPage(ctx, c), newest(c.updated));
+    }
   }
-  ctx.course = primary; ctx.edition = primary.edition;
+  ctx.course = primary; ctx.edition = edition;
   page(P.explorePage(ctx), siteDate);
   page(P.practicePage(ctx), siteDate);
   page(P.workPage(ctx), siteDate, { index: false });
   const errataLink = `<p><a href="https://github.com/amado2k5/islam-museum/issues" rel="noopener external">${ctx.U("errata.report")}</a></p>`;
   for (const key of ["help", "about", "privacy", "errata"]) page(P.prosePage(ctx, key, key === "errata" ? errataLink : ""), site.pages[key].updated);
-  if (primary.adults) page(P.adultsPage(ctx), primary.updated);
-  page(P.sourcesPage(ctx), siteDate);
+  if (hasAdults) page(many ? P.adultsHubPage(ctx) : P.adultsPage(ctx), many ? siteDate : primary.updated);
+  page(P.sourcesPage(sourcesFor ? ownSources(ctx, listed.find((c) => c.id === sourcesFor)) : ctx), siteDate);
   page(P.notFoundPage(ctx), siteDate, { index: false });
   // The bare host opens the English school without scripts. The host answers "/" with a redirect;
   // this file is the same promise for any plain file server.
@@ -221,12 +239,12 @@ export async function buildSite(opts = {}) {
   const offlineFiles = files.filter((f) => /\.html$|^assets\/[^/]+\.(css|js|json)$|^favicon\.svg$|^site\.webmanifest$|^icons\//.test(f) && f !== "index.html" || /^assets\/fonts\//.test(f))
     .map((f) => { const data = readFileSync(join(out, f)); return { path: `/${f.replace(/index\.html$/, "")}`, bytes: data.length, sha256: sha256(data), group: /nastaliq/.test(f) ? "ui-ur" : /noto-naskh/.test(f) ? "ui-ar" : /i18n\.(\w+)\./.test(f) ? `ui-${f.match(/i18n\.(\w+)\./)[1]}` : "core" }; });
   const packDigest = sha256(stableJson(offlineFiles));
-  emit("offline/manifest.json", JSON.stringify({ format: "im.school.offline/1", edition: primary.edition, language: "en", digest: packDigest, audio: "not-included", bytes: offlineFiles.filter((f) => f.group === "core").reduce((n, f) => n + f.bytes, 0), files: offlineFiles }));
+  emit("offline/manifest.json", JSON.stringify({ format: "im.school.offline/1", edition, language: "en", digest: packDigest, audio: "not-included", bytes: offlineFiles.filter((f) => f.group === "core").reduce((n, f) => n + f.bytes, 0), files: offlineFiles }));
 
   // 9. A record of what was built, for the packer and for reviewers.
   const commit = opts.commit ?? process.env.SCHOOL_COMMIT ?? gitHead();
   emit("build.json", JSON.stringify({
-    format: "im.school.build/1", product: "school", host: "school.islam.museum", target, partial, edition: primary.edition, schema: SCHEMA_VERSION, commit,
+    format: "im.school.build/1", product: "school", host: "school.islam.museum", target, partial, edition, schema: SCHEMA_VERSION, commit,
     // approved: every named approval is recorded (D10). releasable: the release gate is open. They differ when a
     // course is released on its AI review (D20): ai_release then names each such course and its sign-off, and
     // unreviewed counts what no person has reviewed.
@@ -243,6 +261,23 @@ export async function buildSite(opts = {}) {
   if (target === "release") { if (!gate.reviewed) log(`Released ${onAiReview}.`); }
   else log(gate.reviewed ? "This edition is fully approved." : gate.ok ? `Release gate: open ${onAiReview}. Previews carry the draft band and are closed to search engines.` : `Release gate: closed (${gate.missing.length} approvals or conditions missing). Previews are marked as drafts and closed to search engines.`);
   return { ok: true, out, pages, files: all, bytes, warnings: report.warnings, gate, unusedKeys: ui.keys().filter((k) => !ui.used.has(k)) };
+}
+
+/**
+ * The context of a Sources page that covers one course: its verses, the reports it cites, the pictures
+ * it shows and, among the hadith collections, those it cites. The other registered works serve the whole school.
+ */
+function ownSources(ctx, course) {
+  const { site } = ctx;
+  if (ctx.listed.length < 2) return ctx;
+  const { unitRecords, lessonRecords, bridges, exhibition, podcast, adults } = course;
+  const text = JSON.stringify([course, unitRecords, lessonRecords, bridges, exhibition, podcast, adults]);
+  const reports = site.hadith.reports.filter((r) => text.includes(`"h:${r.id}"`));
+  const uncited = new Set(site.hadith.reports.filter((r) => !reports.some((x) => x.collection === r.collection)).map((r) => r.collection));
+  const works = site.register.works.filter((w) => !uncited.has(w.title) || text.includes(`"w:${w.id}"`));
+  const own = (id) => id === course.id || String(id).startsWith(`${course.id}.`);
+  const assets = site.assets.assets.filter((a) => (a.used_in ?? []).some(own) || text.includes(`"asset":${JSON.stringify(a.id)}`) || text.includes(`"key_visual":${JSON.stringify(a.id)}`));
+  return { ...ctx, listed: [course], site: { ...site, hadith: { ...site.hadith, reports }, register: { ...site.register, works }, assets: { ...site.assets, assets } } };
 }
 
 function gitHead() {

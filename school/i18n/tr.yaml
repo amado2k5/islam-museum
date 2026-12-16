@@ -406,3 +406,17 @@ sources:
   snapshot: "{n} ayet, müzenin {commit} commit’indeki kayıtlarından değiştirilmeden kopyalandı."
   checked: "Kontrol edildi:"
   open: "Hâlâ açık:"
+# Used only when the school has more than one released course (not sent to the browser before then).
+many:
+  courses: "Kurslar"
+  english: "İngilizce kurslar"
+  searchLabel: "Bütün kurslarda ara"
+  exploreLede: "Bütün kurslarda ara ya da birini açıp kelimelerine, sorularına ve kaynaklarına göz at."
+  courseExploreLede: "Bu kursun kelimelerine, sorularına ve kaynaklarına göz at."
+  adultsLede: "Bu kursların bir çocukla veya bir sınıfla nasıl kullanılacağı. Kayıt yok, sınıf listesi yok ve hiçbir yere not gönderilmez."
+  sourcesLede: "Bu kursların kullandığı bütün kaynaklar, nasıl kontrol edildikleri ve hâlâ açık kalan noktalar."
+  offlineIntro: "Bütün kursları bu cihaza kaydet; böylece bağlantı olmadan da açılır. Yalnızca kurs dosyaları kaydedilir. Seninle ilgili hiçbir şey gönderilmez."
+  ways: "Çalışma yolları"
+  wayOne: "Tek kurs"
+  wayRegular: "Düzenli çalışma"
+  wayFull: "Tam program"
