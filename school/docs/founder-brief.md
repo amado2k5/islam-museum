@@ -53,6 +53,9 @@ No recording exists. The page layout now puts a surah's opening line on its own 
 
 ## Hadith 7, 16 December 2026
 
+`qr-g07` ("Tag and explain", 32 lessons) is released in the repository on the same route. A reciter should read it
+before anyone relies on its tajwid statements.
+
 `ih-g07` ("Cities that connected", 32 lessons) is released in the repository on the same route. Deployment is yours.
 One thing to fix outside the school: the museum's English Baghdad page gives the Basra and Kufa gates the other way
 round from Le Strange.

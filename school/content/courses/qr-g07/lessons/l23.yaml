@@ -1,0 +1,136 @@
+id: qr-g07.u6.l23
+unit: qr-g07.u6
+number: 23
+slug: restating-the-near-sight-calmly
+title: Restating a warning calmly
+question: How can verse 27 be restated calmly?
+outcome:
+  id: qr-g07.u6.o3
+  can: restate verse 67:27 in calm, plain words without adding a picture or judging anyone
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g07/review-log.json" }
+terms:
+  - { id: restate, term: restate, plain: "to say the same thing again in plain words, adding nothing" }
+  - { id: nigh, term: nigh, plain: "near" }
+  - { id: awry, term: awry, plain: "not as usual; here, the faces show distress" }
+sources: ["q:67:27", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils retell the same serious notice. The first adds loud words and new details. The second says only what the notice says, in an ordinary voice.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which retelling is likely to be the fairer one?
+        options:
+          - { id: second, text: "The second, since it adds nothing to what was said.", correct: true, feedback: "Yes. You will use the same test on verse 27." }
+          - { id: first, text: "The first, since loud words show how serious it is.", feedback: "A serious thing can be said quietly. Added details are not in the notice." }
+          - { id: either, text: "Either one, since both mention the same notice.", feedback: "Mentioning it is not enough. One of them added to it." }
+        unsure: "Think about which pupil a listener could check against the notice."
+        hint: "Ask what each pupil added."
+
+  - id: read
+    title: Read the verse
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:67:27"
+        teach_heading: What this verse says
+        teach: |
+          When they see it near, the faces of those who disbelieve will be awry. They will be told that this is what they used to call for. Ibn Kathir explains that those who denied it grieve when it is near, and are told that it is what they asked to hurry.
+        applies: |
+          The verse speaks of those who disbelieve. It names nobody alive today, and we do not decide who is meant.
+      - type: more
+        title: Ibn Kathir's commentary
+        text: "On this verse Ibn Kathir explains that those who denied it grieve when it is near, and are told that this is what they asked to hurry."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: gloss
+        term: restate
+      - type: gloss
+        term: nigh
+      - type: gloss
+        term: awry
+      - type: example
+        title: A worked example
+        setup: "Restate the first part of verse 27."
+        moves:
+          - { label: Find the moment, text: "It speaks of the time when they see it near." }
+          - { label: Say it plainly, text: "Then the faces of those who disbelieve will be awry." }
+          - { label: Check, text: "Nothing is added about a day, a place or a person we know." }
+      - type: text
+        text: |
+          The word "it" points back to what was asked about. A calm restatement keeps to the words and stops there. It does not need pictures or loud words to be serious.
+
+          Three checks help. Is each idea in the verse? Has anything been added, such as a date or a name? Is the voice plain enough for a younger reader to follow without alarm?
+
+  - id: try
+    title: Test each retelling
+    minutes: 4
+    blocks:
+      - type: sort
+        id: retellings
+        evidence: guided
+        prompt: Which sentences keep to verse 27?
+        categories:
+          - { id: keeps, label: "Keeps to the verse" }
+          - { id: adds, label: "Adds or changes" }
+        items:
+          - { id: near, text: "When they see it near, faces of disbelievers will be awry.", category: keeps, feedback: "This stays with the first part of the verse." }
+          - { id: told, text: "They will be told this is what they used to call for.", category: keeps, feedback: "This restates the second part." }
+          - { id: day, text: "This will happen on a day that is not far from now.", category: adds, feedback: "The verse gives no date counted from today." }
+          - { id: who, text: "It is about certain people in our own town.", category: adds, feedback: "The verse names no town and no living person." }
+        hint: "Ask whether you can find each idea in the verse."
+
+  - id: repair
+    title: Care when talk is frightening
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Some people retell warnings with dates, drama or threats against others. That goes beyond the verse.
+      - type: safety
+        title: If talk like this frightens you
+        text: |
+          If something you hear or read about the end of the world, or a threat from anyone, leaves you frightened or unsafe, tell a trusted adult straight away. You do not need to prove it first. If that adult does not help, tell another. If someone is in danger now, get help from local emergency services.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A pupil says to another, \"Verse 27 is about you, because you did not listen in class.\" What is the best reply?"
+        options:
+          - { id: no, text: "The verse names nobody here, so it is not fair to use it on a classmate.", correct: true, feedback: "Yes. We restate the verse and judge no real person." }
+          - { id: maybe, text: "It could be about him, but only if he keeps on not listening in class.", feedback: "Not listening in a lesson is not what the verse speaks of, and nobody here can decide that." }
+          - { id: you, text: "It is more about you, because you are the one who is being unkind.", feedback: "This turns the same mistake round. Neither pupil may decide who a warning falls on." }
+        reason:
+          prompt: Why?
+          options:
+            - { id: judge, text: "A warning in a verse does not let us judge a person we know.", correct: true, feedback: "Yes. What is in a person's heart is not ours to judge." }
+            - { id: rude, text: "The only problem is that the words were said rather loudly.", feedback: "A quiet voice would not make it fair." }
+            - { id: old, text: "Verses about warning have nothing to teach readers now.", feedback: "Readers can learn from it. What they may not do is aim it at someone." }
+        unsure: "Does the verse name the classmate?"
+        hint: "Ask who the verse names, and who gets to decide."
+        retry:
+          prompt: "A poster says, \"Verse 27: it is coming next month.\" What is the best reply?"
+          options:
+            - { id: nodate, text: "Verse 27 gives no date, so the words about next month should go.", correct: true, feedback: "Yes. Verse 26 had already said the knowledge is with Allah only." }
+            - { id: soft, text: "Change next month to next year, so that the poster is gentler.", feedback: "A later date is still a date that nobody was told." }
+            - { id: nigh, text: "Keep it, because the word nigh means within a few weeks.", feedback: "Nigh means near. It gives no number of weeks." }
+
+recall:
+  - { id: qr-g07.u6.l23.r1, q: "What is said to those who disbelieve in verse 67:27?", a: "That this is what they used to call for." }
+  - { id: qr-g07.u6.l23.r2, q: "Name two things a calm restatement does not add.", a: "Any two of these: a date, a picture, dramatic words, the name of a real person." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write verse 27 as two short sentences of your own: what happens when it is seen near, and what is said. Cross out any word that adds a date, a picture or a name.

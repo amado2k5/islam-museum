@@ -1,0 +1,145 @@
+id: qr-g07.u3.l11
+unit: qr-g07.u3
+number: 11
+slug: the-turn-before-ba
+title: The turn before ba
+question: What is iqlab?
+outcome:
+  id: qr-g07.u3.o3
+  can: find the case of iqlab in verse 67:19 and name the next letter that decides it
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g07/review-log.json" }
+terms:
+  - { id: iqlab, term: iqlab, plain: "turning: before ba, the n sound changes into a mim sound" }
+  - { id: ghunnah, term: nasal sound, plain: "a sound that comes through the nose; in Arabic, ghunnah" }
+  - { id: tanwin, term: tanwin, plain: "an added n sound, written as a doubled vowel mark" }
+sources: ["q:67:19", "q:67:30", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: A small mark
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil looks closely at a verse of surah al-Mulk and spots a very small letter mim above a word. "Why is there a tiny letter here?" she asks. Her friend says, "Look at the letter that comes next."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect the small mim on a tanwin might be telling a reader?
+        options:
+          - { id: change, text: "That a sound changes because of the letter that follows.", correct: true, feedback: "That is the idea to test. Now find out which letter brings the change." }
+          - { id: extra, text: "That the whole word should be read a second time over.", feedback: "Nothing in this lesson repeats a word. Think about what one letter can do to the sound before it." }
+          - { id: stop, text: "That a reader must always stop before the next word.", feedback: "Keep that guess and test it. The mark turns out to be about reading onwards." }
+        unsure: "Make a guess about whether it concerns the sound or the meaning."
+        hint: "Ask: what might one letter change about the letter before it?"
+
+  - id: read
+    title: Find the case
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Two things can bring this rule. A nun sakinah is a nun with no vowel. Tanwin is an added n sound, written as a doubled vowel mark. The rule applies when the next sound follows without a stop.
+      - type: gloss
+        term: tanwin
+      - type: gloss
+        term: iqlab
+      - type: gloss
+        term: ghunnah
+      - type: text
+        text: |
+          Iqlab is one of four rules for these two n sounds. Each rule is chosen by the next letter. For iqlab there is only one letter to remember, so look for it first: ba.
+      - type: words
+        title: The two letters
+        entries: [l-ba, l-mim]
+      - type: verse
+        ref: "q:67:19"
+        numbered: true
+        marks:
+          - { words: [14, 15], label: "A tanwin at the end of word 14, then ba at the start of word 15." }
+        teach: |
+          Word 14 ends in tanwin and word 15 begins with ba. So the n sound turns into a mim sound, hidden, with a nasal sound. The small mim on word 14 marks the change. Listen with a teacher or a recitation your family uses.
+      - type: more
+        title: Where the rule is listed
+        source: "w:tuhfat-al-atfal"
+        text: "A short poem on recitation by Sulayman al-Jamzuri gives one letter for this rule: ba. These lessons follow the reading of Hafs from Asim."
+      - type: text
+        text: |
+          To tag safely, do it in two steps. First find the tanwin or the nun with no vowel. Then find the first letter that follows it. Write the verse and word numbers, so that another person can check your work.
+      - type: example
+        title: A worked example
+        setup: "Tag words 14 and 15 of verse 67:19."
+        moves:
+          - { label: Spot, text: "Word 14 ends with a tanwin." }
+          - { label: Look ahead, text: "The first letter of word 15 is ba." }
+          - { label: Tag, text: "Write: 67:19, words 14 and 15, tanwin, ba, iqlab." }
+
+  - id: try
+    title: Which letter decides?
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Looking is only half of the work. A tag says what is written and which rule applies. It does not show how your own reading sounds, so listen with a teacher or a recitation your family uses.
+      - type: case
+        id: ahead
+        evidence: guided
+        prompt: "You have found a tanwin and you are reading on. What do you do next?"
+        branches:
+          - { id: next, label: "Look at the next letter", outcome: "This is the way. In words 14 and 15 the next letter is ba, so the rule is iqlab." }
+          - { id: shape, label: "Look only at how the tanwin is drawn", outcome: "The tanwin tells you there is an n sound. It is the next letter that decides the rule, so look there too." }
+          - { id: meaning, label: "Look at what the word means", outcome: "Meaning is worth learning, but it does not choose this rule. The next letter does." }
+
+  - id: repair
+    title: The end of a verse
+    minutes: 2
+    blocks:
+      - type: verse
+        ref: "q:67:30"
+        numbered: true
+        marks:
+          - { words: [10], label: "The last word of the surah, which ends in tanwin. No word follows it here." }
+        teach: |
+          Word 10 ends in tanwin and closes the surah. A reader who stops there applies none of the four rules. This printing also has a small mark after it, which this course does not explain: ask a teacher who recites.
+      - type: choice
+        id: stop
+        evidence: guided
+        prompt: "A pupil reads to the end of verse 67:30 and stops. What should his tag say about word 10?"
+        options:
+          - { id: none, text: "Tanwin at the end: no rule applies, because he stops.", correct: true, feedback: "Yes. A rule needs the next sound to follow without a stop." }
+          - { id: always, text: "Iqlab, because a small mark is printed after the last word.", feedback: "Iqlab needs a ba that follows. Within this verse nothing follows word 10." }
+          - { id: back, text: "Iqlab, because of the first letter of the verse he has just read.", feedback: "A rule looks ahead to the next sound, not back to the start of the verse." }
+        unsure: "Is any sound following without a stop?"
+        hint: "Ask: did the reader carry on or stop?"
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A practice card shows a nun with no vowel, read straight on into the letter {w:l-ba}. Which tag is right?"
+        options:
+          - { id: iqlab, text: "Iqlab: the n turns into a hidden mim sound, with a nasal sound.", correct: true, feedback: "Yes. A nun sakinah and a tanwin follow the same rule before ba." }
+          - { id: tanonly, text: "No rule: iqlab happens only after a tanwin, never after a nun.", feedback: "The rules cover both a nun sakinah and tanwin." }
+          - { id: clear, text: "Clear n: the n is said fully before ba, with no change of sound.", feedback: "Before ba the n changes. Look back at the small mim in verse 67:19." }
+        unsure: "Which two things do the rules apply to?"
+        hint: "Ask: what is the next letter, and does the rule care which kind of n sound comes before it?"
+        retry:
+          prompt: "A new card shows a tanwin read straight on into the letter {w:l-mim}. Is this iqlab?"
+          options:
+            - { id: no, text: "No. Iqlab is decided by ba alone, so mim brings a different rule.", correct: true, feedback: "Yes. Mim belongs to the merging letters, not to iqlab." }
+            - { id: yes, text: "Yes. A mim sound is heard in iqlab, so mim as next letter is iqlab.", feedback: "The mim sound is what results before ba. It is not the letter that brings the rule." }
+            - { id: any, text: "Yes. Any letter made with the lips turns a tanwin into iqlab.", feedback: "The rule lists one letter only, ba." }
+
+recall:
+  - { id: qr-g07.u3.l11.r1, q: "Which next letter brings iqlab, and what happens to the n sound?", a: "Ba. The n turns into a mim sound, hidden, with a nasal sound." }
+  - { id: qr-g07.u3.l11.r2, q: "Where in verses 67:19 is the case of iqlab?", a: "Words 14 and 15: a tanwin and then ba." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a tag strip with four boxes: verse and words, nun or tanwin, next letter, rule. Fill it in for verse 67:19, words 14 and 15, using a printed copy of the Qur'an. Under it, write one sentence about what a reader who stops at the end of a verse does. Then listen with a teacher or a recitation your family uses.

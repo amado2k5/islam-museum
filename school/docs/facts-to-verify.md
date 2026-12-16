@@ -430,3 +430,13 @@ No person has checked any of these.
 - **Method:** the order "reconcile, abrogation, preference, suspend" is given as Ibn Hajar's, from the museum's
   record of mukhtalif al-hadith. The plain definition of a Companion was not checked against a source.
 - **Course framing:** the definitions of study, advice, ruling and caveat; all fictional cases and safety advice.
+
+## Qur'an 7 (`qr-g07`), 16 December 2026: for a reciter or teacher
+
+1. Every tajwid statement, and the key of cases for 67:15 to 30 (lesson 31). No reciter has checked any of it.
+2. The nasal sound in ikhfa rests on standard teaching; the poem's line does not state it.
+3. The small mark after the last word of 67:30 is not explained. Someone who knows the Tanzil encoding should say
+   what it is.
+4. Pickthall's "Him who is in the heaven" (67:16 and 17) may need a note so that a child does not picture Allah as
+   inside a created place (ChatGPT's doubt).
+5. The restatements of 67:15 to 30, and what is attributed to Ibn Kathir (read in the English abridgement).
