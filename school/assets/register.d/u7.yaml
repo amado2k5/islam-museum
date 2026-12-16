@@ -1,0 +1,46 @@
+# Unit 7 pictures. Same fields as assets/register.yaml. Both are diagrams drawn for this course.
+assets:
+  - id: u7-three-links
+    kind: diagram
+    file: u7-three-links.svg
+    status: original
+    title: Three links
+    concept: "A report has three roles: the person whose words are reported, the narrator who passes it on, and the compiler who gathers it into a collection."
+    alt_before: "A diagram headed: How a report reaches the page. Three chain links are joined in a row, numbered 1, 2 and 3. Link 1 is labelled Whose words. Link 2 is labelled Narrator. Link 3 is labelled Compiler. An arrow under the links points from left to right, with the words: Three roles, in order of time."
+    alt_after: "The same three chain links: 1 Whose words, 2 Narrator, 3 Compiler. A name now sits under each link. Under link 1: Khadijah. Under link 2: Aishah. Under link 3: al-Bukhari. The arrow underneath still points from left to right."
+    text_equivalent:
+      - "The heading says: How a report reaches the page."
+      - "There are three links in a row, joined like a chain."
+      - "Link 1 is labelled: Whose words."
+      - "Link 2 is labelled: Narrator."
+      - "Link 3 is labelled: Compiler."
+      - "An arrow points from link 1 towards link 3. Under it are the words: Three roles, in order of time."
+      - "The links show roles, not people. No person is drawn."
+    caption: "Three roles in one report."
+    misconception: "That only one narrator stands between the speaker and the compiler. Other narrators carried the report from Aishah to al-Bukhari, each naming the one before."
+    rights: "Original drawing for this course. CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Fable 5.2), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a subject scholar to confirm the three roles as labelled; a teacher to check it at phone width."
+    needs_human: "Confirm that showing one middle link for all the narrators between Aishah and al-Bukhari is an acceptable simplification for this age. Confirm also that joining link 1 (Khadijah) to link 2 (Aishah) does not teach that Aishah heard the words from Khadijah herself."
+    used_in: [is-g06.u7, is-g06.u7.l26]
+  - id: u7-hajj-route
+    kind: diagram
+    file: u7-hajj-route.svg
+    status: original
+    title: Four boxes in a row
+    concept: "Several named places are connected to Hajj, and pilgrims move between them. A row of boxes can teach the names. It cannot guide a journey."
+    alt_before: "A diagram headed: Places connected to Hajj. Four boxes stand in a row, joined by short lines. They are labelled Makkah, Mina, Arafat and Muzdalifah. Under Makkah is a small dark cube with the words: the ancient House. Under the last two boxes an arrow points from Arafat towards Muzdalifah, labelled Qur'an 2:198. A note says the diagram is not to scale."
+    text_equivalent:
+      - "There are four boxes in a row. From left to right they are labelled Makkah, Mina, Arafat and Muzdalifah."
+      - "All four boxes are the same size, and short lines join each box to the next."
+      - "Under the Makkah box is a small dark cube with the words: the ancient House."
+      - "Under the Arafat and Muzdalifah boxes, an arrow points from Arafat towards Muzdalifah. It is labelled: Qur'an 2:198."
+      - "A note at the bottom says: A teaching diagram. Not to scale and not a guide for travel."
+      - "The diagram gives no distances, no times and no instructions."
+    caption: "A teaching diagram. Not to scale and not a guide for travel."
+    misconception: "That the row shows real distances, directions or a full plan of the days of Hajj, or that someone could travel by it."
+    rights: "Original drawing for this course. CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Fable 5.2), 16 December 2026. No third-party material. Places only: no person is depicted."
+    reviewer: "Pending: a subject scholar to confirm the four place names, the small cube and the arrow labelled Qur'an 2:198."
+    needs_human: "Confirm that the sacred monument of Qur'an 2:198 is rightly placed at Muzdalifah, and that a plain cube for the ancient House is acceptable. Confirm also that the left-to-right row and the short joining lines do not read as an order of days or rites."
+    used_in: [is-g06.u7.l28]

@@ -1,0 +1,70 @@
+# School lane: progress and continuation record
+
+Branch `school/grade6-pilot-fable`, worktree `~/islam-museum-school` (sparse: no `data/`, `content/`, `gaming/`). Nothing is pushed, merged or deployed. An agent that resumes this work reads this file, `decisions.md` and `requirements.md` first.
+
+Statuses used here: **done** (built and checked, the check is named), **partial**, **pending** (needs a person or an asset), **unverified** (a check that could not be run), **not started**.
+
+## Ownership of files
+
+| Change set | Paths | Checks that apply |
+|---|---|---|
+| School | `school/**`, `workers/school/**`, `.github/workflows/school-*.yml` | `npm --prefix school run check`, `typecheck`, `test`, `build`, `e2e`; `node --test workers/school/test/*.test.mjs` |
+| Museum integration | `site/src/components/SchoolFront.astro`, `school-front.css`, `Landing.astro`, `site/src/layouts/BaseLayout.astro`, `i18n/*.yaml` (`nav.school`, `school:`), `scripts/school-front.test.ts`, `scripts/university-front.test.ts`, `vitest.config.ts`, `workers/site/wrangler.production.toml`, `.github/workflows/validate.yml`, `build.yml`, `CANARY.md` | The two banner guards pass here (20 tests). The museum's `npm run validate`, full `npm test` and `npm run build` need a full checkout: **unverified**. See `museum-integration.md`. |
+| University | none: no gap was found | n/a |
+
+## Where things stand (16 December 2026)
+
+The requirement-by-requirement record is `requirements.md`. This file is the short continuation record.
+
+### Built and checked by machine
+- [x] Handoff, repository rules and change gates read; decisions recorded (`decisions.md`).
+- [x] Project skeleton, checker, build, local server, type check.
+- [x] Unit 1 Lesson 1 complete and tested in a browser; then lessons 2 to 32, eight investigations, four
+      refresher cards, 80 check prompts, 64 recall prompts, exhibition with rubric, print pack, answers page.
+- [x] Seven menu languages with key parity (349 keys); language-choice tests; right-to-left menus.
+- [x] Optional memory, shared-device controls, offline pack.
+- [x] 15 original drawings with alt text and text equivalents.
+- [x] Podcast script, transcript, player and feed code. **No recording.**
+- [x] Automated accessibility checks on every page.
+- [x] Private plan for 60 courses (`../planning/courses.yaml`); a fixture course made and tested in
+      `../test/planning.stest.mjs`.
+- [x] Museum banner and links, switched off, with guards (`museum-integration.md`).
+- [x] Worker, packer, release checker, publisher, IndexNow helper, smoke test, five workflows, runbook.
+- [x] An AI pre-review of every unit by a second AI reader; its clear fixes applied; the rest listed for
+      people (`reviews/ai-pre-review.md`).
+- [x] Evidence: `evidence/2026-12-16/` (commands and results, pictures at 320 to 1440 pixels, banner states).
+
+### Not done
+- [ ] Every human review: scholar, teacher, safeguarding, health educator, accessibility, six languages,
+      historian, privacy and operations, founder. **Approvals recorded: 0 of 74 records.**
+- [ ] A podcast recording, and the reciter's licence.
+- [ ] PNG app icons and a podcast cover.
+- [ ] A separate five-perspective review of the plan (`reviews/plan-review.md`), and stand-alone `schema.md`
+      and `routes.md` (the code and `authoring.md` are the record today).
+- [ ] The museum's own `validate`, full tests and build with these changes (not possible in the partial
+      checkout; the pull request's checks will run them).
+- [ ] Anything on GitHub or Cloudflare. No workflow has run. Nothing is deployed.
+
+## Decisions taken while working
+
+See `decisions.md`. After it was written:
+
+- 16 Dec: hints are compulsory on sorting and ordering tasks, because the Help page promises one for every
+  question (`src/lib/schema.mjs`).
+- 16 Dec: activities are `role="group"`, not landmarks, after two activities with the same question failed the
+  accessibility check.
+- 16 Dec: the museum's header and footer links have a switch of their own, apart from the banner's, because the
+  layout is baked into every museum page.
+- 16 Dec: the public pages' claims were checked against the code and corrected (`reviews/ai-pre-review.md`,
+  last section).
+- 16 Dec: no fixture course is kept in the repository; the test makes one each run (`../fixtures/README.md`).
+
+## Unresolved assets and approvals
+
+Per asset: `../assets/register.yaml` and `../assets/register.d/` (`needs_human`). Per decision: `decisions.md`
+section 4 and `founder-brief.md`.
+
+## Next action
+
+The founder reads `founder-brief.md`, reviews the uncommitted changes, and decides whether to commit them and
+open pull requests. Then the human reviews begin, with `reviews/how-to-approve.md`.

@@ -1,0 +1,232 @@
+id: is-g06.u4.l13
+unit: is-g06.u4
+number: 13
+slug: the-month-that-moves
+title: The month that moves
+question: Why does Ramadan move?
+outcome:
+  id: is-g06.u4.o13
+  can: explain why Ramadan comes about eleven days earlier each solar year, and say what purpose the Qur'an gives for fasting
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: lunar, term: lunar month, plain: "a month counted by the Moon, from one new crescent to the next: 29 or 30 days" }
+  - { id: solar, term: solar year, plain: "the time the Earth takes to go once round the Sun: about 365 days" }
+  - { id: mindful, term: mindful of Allah, plain: "remembering Allah in what you do, so that you hold back from wrong" }
+sources: ["q:2:183-185"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Tariq finds three old wall calendars in a drawer, from three years in a row. On each one, somebody has drawn a ring round the first day of Ramadan.
+
+          The rings are not on the same date.
+      - type: inspect
+        id: rings
+        prompt: Open each calendar. Where is the ring?
+        clues:
+          - { id: first, label: The oldest calendar, reveal: "The ring is round 30 June." }
+          - { id: second, label: The next year's calendar, reveal: "The ring is round 19 June. That is 11 days earlier." }
+          - { id: third, label: The newest calendar, reveal: "The ring is round 8 June. That is 11 days earlier again." }
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Tariq hangs up next year's calendar. Where do you expect the ring for the first day of Ramadan?
+        options:
+          - id: earlier
+            text: Near the end of May, about eleven days earlier again.
+            correct: true
+            feedback: "That is the pattern in the three calendars: each ring is about eleven days before the last one. Read on to find out why."
+          - id: same
+            text: On 8 June again, like a birthday that keeps its date.
+            feedback: "A birthday keeps its date because the birthday and the wall calendar follow the same count. Look at the three rings again. Did any of them stay still?"
+          - id: later
+            text: Around 19 June, about eleven days later.
+            feedback: "The rings do move by about eleven days, so you have spotted the size of the step. Now check the direction: 30 June, then 19 June, then 8 June."
+        unsure: "Lay the three dates in a row: 30 June, 19 June, 8 June. What happens to the date each year?"
+        hint: "Count the days between one ring and the next."
+
+  - id: read
+    title: Two ways to count a year
+    minutes: 3
+    blocks:
+      - type: gloss
+        term: solar
+      - type: gloss
+        term: lunar
+      - type: text
+        text: |
+          A wall calendar like Tariq's follows the Sun. Its year is a *solar year*, so each season stays in the same months.
+
+          The Islamic calendar follows the Moon. It has twelve *lunar months*, and Ramadan is the ninth. Twelve lunar months come to about 354 days.
+
+          So the lunar year finishes about 11 days before the solar year does, and Ramadan begins about 11 days earlier on the wall calendar each year. In about 33 years it passes through every season.
+
+          Ramadan has not changed its place. It is always the ninth lunar month. It only looks as if it moves when you mark it on a calendar that follows the Sun.
+      - type: figure
+        asset: u4-two-years
+      - type: example
+        title: A worked example
+        setup: "On one wall calendar Ramadan begins on 8 June. About when will it begin three years later?"
+        moves:
+          - { label: One year, text: "The lunar year is about 11 days shorter, so Ramadan begins about 11 days earlier." }
+          - { label: Three years, text: "Three steps of about 11 days make about 33 days." }
+          - { label: Count back, text: "33 days before 8 June is 6 May. So the answer is early May." }
+          - { label: Say how sure you are, text: "This is an estimate. The real day is announced when the month begins." }
+
+  - id: why
+    title: Why fast at all?
+    minutes: 4
+    blocks:
+      - type: listen
+        id: passage
+        ref: "q:2:183-185"
+        intro: "The calendar tells you *when* Ramadan comes. The Qur'an tells you *why* Muslims fast in it. Read the three verses slowly. The English is from 1930, so each verse has its idea in plain words underneath."
+        phrases:
+          - { ref: "q:2:183", gist: "Fasting is set down for believers, as it was for people before them. The verse gives the purpose: so that they guard themselves against wrong. Teachers explain this as becoming mindful of Allah." }
+          - { ref: "q:2:184", gist: "The fast lasts a set number of days. Someone who is ill or on a journey fasts the same number of days later. The verse also speaks of feeding a person in need. Who that applies to is a question for a teacher or scholar." }
+          - { ref: "q:2:185", gist: "Ramadan is the month in which the Qur'an was sent down as guidance. Whoever is present fasts the month. Allah wants ease for people, not hardship, and wants them to complete the days, to glorify Him and to be thankful." }
+        note: "This lesson uses verse 183 for the purpose of fasting and verse 185 for the name of the month. It does not teach the detailed rules of fasting."
+      - type: gloss
+        term: mindful
+      - type: text
+        text: |
+          In Ramadan, Muslims who fast go without food and drink from dawn until sunset. Hunger is not the purpose. Verse 183 gives the purpose. Its English says "ward off (evil)": to guard yourself against wrong. Many teachers explain this as becoming *mindful of Allah*: a person who can say no to food and drink for a time, for Allah's sake, is practising how to say no to wrong.
+      - type: choice
+        id: purpose
+        evidence: guided
+        prompt: According to verse 183, what is fasting for?
+        options:
+          - id: mindful
+            text: So that people guard themselves against wrong and become mindful of Allah.
+            correct: true
+            feedback: "Yes. The verse states its purpose at the end. Going without food and drink is the way, not the goal."
+          - id: hunger
+            text: So that people feel hungry for a time, because being hungry is good in itself.
+            feedback: "Hunger is part of the fast, but the verse does not name it as the purpose. Read the last words of verse 183 again."
+          - id: show
+            text: So that people can show others how strong they are.
+            feedback: "The verse says nothing about showing anyone. Its purpose is about a person and Allah. Look at how the verse ends."
+        unsure: "Find the end of verse 183. It begins with the word \"that\" and gives a reason."
+        hint: "The purpose is about what happens inside a person, not about food."
+
+  - id: try
+    title: Sort the two calendars
+    minutes: 2
+    blocks:
+      - type: sort
+        id: calendars
+        evidence: guided
+        prompt: Which calendar is each sentence true of?
+        categories:
+          - { id: moon, label: The lunar calendar }
+          - { id: sun, label: The solar calendar }
+          - { id: both, label: Both }
+        items:
+          - { id: c1, text: "Its year is about 354 days long.", category: moon, feedback: "Twelve lunar months come to about 354 days." }
+          - { id: c2, text: "Its year is about 365 days long.", category: sun, feedback: "That is one trip of the Earth round the Sun." }
+          - { id: c3, text: "A new month begins with the new crescent moon.", category: moon, feedback: "A lunar month runs from one new crescent to the next." }
+          - { id: c4, text: "The same month always falls in the same season.", category: sun, feedback: "The seasons follow the Sun, so a solar calendar keeps each month in its season. Lunar months drift through the seasons." }
+          - { id: c5, text: "It has twelve months.", category: both, feedback: "Both have twelve months. The lunar months are a little shorter, and that is where the 11 days come from." }
+          - { id: c6, text: "Ramadan is one of its months.", category: moon, feedback: "Ramadan is the ninth month of the lunar calendar that Muslims use." }
+        after: "Eleven days a year does not sound like much. Over about 33 years it carries Ramadan through every season."
+        hint: "Ask of each sentence: is this about the Moon's count, the Sun's count, or true of both?"
+
+  - id: repair
+    title: Two cousins, two days
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Tariq's cousin Yara lives in another city. This year her family began Ramadan one day after Tariq's family. Tariq wonders whether one family made a mistake.
+
+          Neither did. A lunar month begins with the new crescent moon, and Muslim communities confirm the new moon in different ways. So two communities can begin a day apart. Each family follows its own local community.
+      - type: more
+        title: Different ways of confirming the new moon
+        text: |
+          Some communities wait until the crescent has been seen where they live. Some accept a sighting from another place. Some use astronomers' calculations. Scholars have discussed these ways for a very long time. This lesson does not choose between them.
+
+          The dates on Tariq's calendars are made up to show the pattern. The real first day is announced each year.
+      - type: choice
+        id: cousins
+        evidence: guided
+        prompt: Tariq wants to tell Yara what he has worked out. Which message is fair?
+        options:
+          - id: both
+            text: "\"We started a day apart because our communities confirm the new moon in different ways.\""
+            correct: true
+            feedback: "Yes. It explains the difference and does not make either family wrong. Which way of confirming the moon is best is a question for scholars, not for this lesson."
+          - id: wrong
+            text: "\"Your city got it wrong. Ramadan started on our day.\""
+            feedback: "A one-day difference does not show that anyone made a mistake. Communities confirm the new moon in different ways, and each family follows its own."
+          - id: any
+            text: "\"It doesn't matter when anyone starts. People can pick any day they like, so nobody is ever wrong.\""
+            feedback: "The start is not picked at random. It follows the new moon, and in this story each family follows its own community. Look for the message that explains the difference."
+        unsure: "Think about what begins a lunar month. Could two places confirm it on different days?"
+        hint: "Look for the message that explains the difference without blaming anyone."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Mei is turning the pages of a family photo album. One photo is labelled "First day of Ramadan" and shows deep snow outside the window. Another, taken in the same town about sixteen years later, has the same label. This time the garden is full of summer flowers.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Mei's little brother says one of the labels must be wrong. What is the best explanation?
+        options:
+          - id: drift
+            text: Both labels can be right. In about sixteen years Ramadan can move from winter to summer.
+            correct: true
+            feedback: "Yes. Sixteen steps of about 11 days come to about half a year. That is enough to carry the month from one side of the year to the other."
+          - id: label
+            text: One of the labels must be wrong, because a month always comes in the same season of the year.
+            feedback: "That is true of months on a solar calendar. Ramadan is a lunar month. Think about what 11 days a year adds up to."
+          - id: weather
+            text: The weather in the town changed, so winter became summer.
+            feedback: "The seasons are still where they were on the wall calendar. It is the lunar month that has moved across them."
+        reason:
+          prompt: What makes the month move across the seasons?
+          options:
+            - id: shorter
+              text: A lunar year is about 11 days shorter than a solar year.
+              correct: true
+              feedback: "Right. The seasons follow the Sun, and the lunar year finishes about 11 days sooner each time."
+            - id: longer
+              text: A lunar month is longer than a month on the wall calendar.
+              feedback: "It is the other way round. A lunar month is 29 or 30 days, and twelve of them make a shorter year."
+            - id: chosen
+              text: Each year people choose a new season for Ramadan.
+              feedback: "Nobody chooses the season. It follows from counting months by the Moon."
+        unsure: "Start with one year: how many days earlier? Then think about many years in a row."
+        hint: "Sixteen years of about 11 days each. Roughly how many days is that?"
+        retry:
+          prompt: "Another one. A grandfather says, \"When I was a boy, Ramadan came at harvest time. Now it comes in the cold months.\" His grandson thinks he has remembered wrongly. What do you say?"
+          options:
+            - { id: fits, text: "He may well be right. Over many years Ramadan moves through all the seasons.", correct: true, feedback: "Yes. In about 33 years the month passes through every season, so one lifetime sees it in all of them." }
+            - { id: memory, text: "He must have remembered wrongly. Ramadan always comes in the cold months of the year.", feedback: "It is in the cold months now, where he lives. A lunar month does not stay in one season." }
+            - { id: random, text: "Ramadan jumps about from year to year, so nobody can tell.", feedback: "It does not jump. It moves steadily, about 11 days earlier each year, always in the same direction. That is why his memory fits." }
+
+recall:
+  - { id: is-g06.u4.l13.r1, q: "Why does Ramadan begin about 11 days earlier each year on a wall calendar?", a: "The wall calendar follows the Sun: about 365 days. Ramadan is a lunar month, and twelve lunar months come to about 354 days. The lunar year finishes about 11 days sooner." }
+  - { id: is-g06.u4.l13.r2, q: "What purpose does Qur'an 2:183 give for fasting?", a: "So that people guard themselves against wrong and become mindful of Allah. Hunger is not the purpose." }
+
+explore:
+  - title: Watch one lunar month
+    text: |
+      A lunar month begins with a thin crescent, low in the sky soon after sunset. With an adult, look for the Moon on a clear evening, then look again every few days. Draw its shape each time.
+
+      Does the Moon grow or shrink? About how many days pass between one thin crescent and the next?
+    answer: "The Moon grows from a thin crescent to a full circle in about two weeks, then shrinks again. One whole round takes 29 or 30 days. That is one lunar month."
+
+paper:
+  title: Without a screen
+  text: |
+    Cut two paper strips. Make one 36.5 cm long and write "solar year, about 365 days" on it. Make the other 35.4 cm long and write "lunar year, about 354 days". Lay them side by side with their left ends together. The gap at the right end stands for about 11 days. After three years the gap is three times as wide: about 33 days, a little more than a month. Next, write the six sentences from the sorting task on slips of paper and sort them under "Moon", "Sun" and "Both". Last, write one sentence that answers this: what purpose does Qur'an 2:183 give for fasting? The answers are on the answer page for this lesson.

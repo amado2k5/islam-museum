@@ -18,6 +18,9 @@ open a new block on top with the new version and today's date.
 ### Changed
 - The Open Islamic Education podcast feed now carries 55 published course episodes, up from 48, adding the Year 4 specialization electives CSP410 through QSP410 and linking each episode to its free course page.
 
+### Added
+- The school itself is a new workspace (`school/`) with its own Worker (`workers/school/`) and its own test, build and deploy workflows. Its first course, Islamic Studies for Grade 6 (32 lessons in eight units), is a draft written with AI help. No teacher or scholar has reviewed it yet, no audio has been recorded, and the school's release gate stays closed until named reviewers approve each lesson. Nothing of the school is published.
+
 ## v3.9.1 — 2026-12-15
 
 ### Changed

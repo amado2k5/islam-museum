@@ -1,0 +1,209 @@
+id: is-g06.u2.l8
+unit: is-g06.u2
+number: 8
+slug: the-friday-book-swap
+title: The Friday book swap
+question: If I trust Allah, why make a plan?
+outcome:
+  id: is-g06.u2.o8
+  can: put consulting, deciding and relying on Allah in order for a shared task, and explain why planning and trust belong together
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: consult, term: consult, plain: "to ask other people for their ideas before deciding" }
+  - { id: rely, term: rely, plain: "to put your trust in someone; here, to trust Allah with how things turn out" }
+  - { id: accountable, term: accountable, plain: "having to answer for what you did and what you left undone" }
+sources: ["q:3:159", "q:67:12-14"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          On Friday Zayd's class will run a book swap in the playground. Zayd is leading his group.
+
+          On Monday he says, "I trust Allah. It will go well. We don't need a list."
+
+          Hana holds up three pages. "I've written forty jobs. If we do every one, nothing can go wrong."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who has understood what trusting Allah means?
+        options:
+          - id: neither
+            text: Neither has fully understood. You do your part, and you trust Allah with how it turns out.
+            correct: true
+            feedback: "Hold on to that. The verse in this lesson puts planning and trust into one sentence, and you will see the order it gives."
+          - id: zayd
+            text: Zayd. If you really trust Allah, you do not need a plan.
+            feedback: "Many people think this. But look for what the verse tells Prophet Muhammad to do before the word trust appears. Trust comes into the verse after some work."
+          - id: hana
+            text: Hana. A complete plan makes sure that nothing goes wrong.
+            feedback: "A good list helps a great deal. But can a list control the weather, or who comes? Something is left over that no plan can reach."
+        unsure: "Picture each of them on Friday morning. What has Zayd left undone? What can Hana's list not control?"
+        hint: "The best answer may need a piece from each of them."
+
+  - id: read
+    title: Read and listen
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:3:159"
+        teach: |
+          This verse speaks to Prophet Muhammad. It says that by Allah's mercy he was gentle with the people around him, and that they would have left him if he had been harsh. It tells him to pardon them, to ask forgiveness for them and to consult them. Then, once he has decided, he is to put his trust in Allah. Allah loves those who trust Him.
+        applies: |
+          The verse speaks to Prophet Muhammad about the people he led at one particular time. We borrow its order for a classroom job: consult, decide, then rely on Allah. It does not say that a plan will turn out as people hope.
+      - type: gloss
+        term: consult
+      - type: gloss
+        term: rely
+      - type: text
+        text: |
+          Look at the order: gentleness and consulting, then a decision, then trust in Allah.
+
+          Consulting and trust are not a choice here. Prophet Muhammad is told to do both.
+      - type: example
+        title: A worked example
+        setup: "Two pupils must keep the class plant alive through a two-week holiday."
+        moves:
+          - { label: Consult, text: "They ask the caretaker how much water it needs." }
+          - { label: Decide, text: "One will water on Mondays, the other on Thursdays." }
+          - { label: Rely, text: "Each does their turn and trusts Allah with the rest. They cannot control a heatwave or a cracked pot." }
+          - { label: Not reliance, text: "Leaving the plant dry and saying, \"Allah will look after it.\" That skips their own part." }
+
+  - id: try
+    title: Plan the week
+    minutes: 4
+    blocks:
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: The book swap is on Friday. Put the group's week in an order that follows the verse.
+        items:
+          - { id: act, text: "Do the job you were given: collect books, make labels, set out the tables." }
+          - { id: consult, text: "Ask everyone in the group for ideas, and listen to the quiet ones too." }
+          - { id: rely, text: "Trust Allah with what is not in your hands, such as the weather and who comes." }
+          - { id: decide, text: "Choose one plan together and share out the jobs." }
+        orders:
+          - [consult, decide, act, rely]
+          - [consult, decide, rely, act]
+        why: "The verse gives the order: consult, then decide, then rely on Allah. Doing your job and trusting Allah carry on together after the decision, so either of those two may come third. What cannot come first is deciding alone, or trusting in place of doing."
+        hint: "Find the step in which nobody has decided anything yet."
+      - type: choice
+        id: rain
+        evidence: guided
+        prompt: On Friday it rains all morning. Few pupils come out, and far fewer books are swapped than the group hoped. What does that show?
+        options:
+          - id: part
+            text: The result was never fully in their hands. They did their part, and next time they can plan for rain.
+            correct: true
+            feedback: "Yes. Consulting, deciding and working were theirs to do, and they did them. The verse does not promise a result. Learning from Friday is part of planning well."
+          - id: weak
+            text: Their trust in Allah must have been weak.
+            feedback: "Nothing in the verse says that a disappointing result measures anyone's trust. And nobody can see how much another person trusts Allah. A rainy morning is a rainy morning."
+          - id: pointless
+            text: Planning was a waste of time.
+            feedback: "Without the plan there would have been no tables, no labels and no books to swap. The plan did its job. It was never able to choose the weather."
+        unsure: "Which things on Friday were the group's to do, and which were not?"
+        hint: "Rain is not a mark for or against anyone."
+
+  - id: repair
+    title: Repair the false choice
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Zayd promised to make the labels for the book boxes. Nobody will look at them before Friday, so nobody would know if he left them. Here a second passage helps.
+      - type: source
+        ref: "q:67:12-14"
+        teach: |
+          These verses say that people who fear their Lord when no one sees them will have forgiveness and a great reward. Whether people keep their words secret or say them aloud, Allah knows what is in every heart. He created, so He knows.
+        applies: |
+          We use the verses for one reminder: each person is accountable to Allah for their own part, even the part nobody else checks. They are not for guessing what is in a classmate's heart.
+      - type: gloss
+        term: accountable
+      - type: choice
+        id: labels
+        evidence: guided
+        prompt: "Which thought brings together \"rely\" and \"accountable\"?"
+        options:
+          - id: both
+            text: "\"I will make the labels tonight. Allah knows whether I did my part, and I trust Him with how Friday goes.\""
+            correct: true
+            feedback: "Yes. The job is Zayd's, seen or unseen. The result is not his to control. Both halves fit into one sentence."
+          - id: skip
+            text: "\"Nobody will check, and I trust Allah, so the labels will be fine.\""
+            feedback: "This uses trust as a reason to skip a job. The first verse puts trust with the deciding, not in place of the doing. The second passage says Allah knows what is hidden."
+          - id: perfect
+            text: "\"If my labels are perfect, the book swap is certain to go well.\""
+            feedback: "Good labels help. They do not make anything certain. Zayd answers for the labels, not for the result."
+        unsure: "Which part of Friday belongs to Zayd, and which does not?"
+        hint: "Look for the sentence with two halves: one about doing, one about trusting."
+      - type: text
+        text: |
+          So "plan or trust?" is a false choice. The honest answer is: plan *and* trust.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lina's football team has a match next week. "I have asked Allah to help us," she tells you, "so I'm going to skip practice."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best thing to say to Lina?
+        options:
+          - id: both
+            text: "\"Asking Allah is good. Now do your part too: ask the coach what to work on, come to practice, and leave the score to Allah.\""
+            correct: true
+            feedback: "Yes. It keeps Lina's trust and adds the part that is hers: consult, decide, do. The score stays where it belongs."
+          - id: agree
+            text: "\"You're right. If you practise as well, it shows that you don't really trust Allah to help.\""
+            feedback: "The verse tells Prophet Muhammad to consult and then, once he has decided, to trust Allah. Effort does not cancel trust. The two go together."
+          - id: only
+            text: "\"Forget asking. Only practice wins matches, so train every day until you cannot lose.\""
+            feedback: "This makes the same false choice from the other side. Practice is Lina's part, but it does not make a win certain, and asking Allah for help is not a mistake."
+        reason:
+          prompt: Why can practising and relying on Allah go together?
+          options:
+            - id: parts
+              text: Practice is the part Lina answers for. The result is not in her hands.
+              correct: true
+              feedback: "Right. One is hers to do. The other is hers to trust Allah with."
+            - id: win
+              text: Because enough practice makes winning certain.
+              feedback: "No amount of practice controls the other team, the referee or the weather."
+            - id: last
+              text: Because relying on Allah is only for people who have not practised.
+              feedback: "In the verse, trust follows consulting and deciding. It is for people who do their part, not a replacement for it."
+        unsure: "What can Lina do before the match? What can she not control during it?"
+        hint: "Split the week into two lists: Lina's to do, and not Lina's to decide."
+        retry:
+          prompt: "Another one. Sami revised his spellings every night. \"I can't fail now,\" he said. In the test he gets six words wrong. What is a fair thing for Sami to think?"
+          options:
+            - { id: learn, text: "\"I did my part. The mark was never promised. I can look at which words to practise differently.\"", correct: true, feedback: "Yes. Revising was his to do, and he did it. A disappointing mark is something to learn from, not a verdict on him." }
+            - { id: faith, text: "\"My trust in Allah must be too weak, or I would have got them all right.\"", feedback: "A spelling mark does not measure trust in Allah. Nothing in the verse says that it does." }
+            - { id: waste, text: "\"Revising every night was a waste of time. I will not bother next week.\"", feedback: "Without revising, far more words might have gone wrong. The plan helped. It could not make the result certain." }
+
+recall:
+  - { id: is-g06.u2.l8.r1, q: "In Qur'an 3:159, what is Prophet Muhammad told to do before he decides, and what once he has decided?", a: "Before: to pardon the people around him, ask forgiveness for them and consult them. Once he has decided: to put his trust in Allah." }
+  - { id: is-g06.u2.l8.r2, q: "A friend says, \"I trust Allah, so I don't need a plan.\" What is missing?", a: "The friend's own part. The verse puts consulting and deciding before trust. You do your part and are accountable for it, and you trust Allah with the result, which no plan can guarantee." }
+
+explore:
+  - title: Gentleness comes first
+    text: |
+      The verse mentions gentleness before it mentions consulting. It says that the people around Prophet Muhammad would have left him if he had been harsh.
+
+      Think about any group planning something together. Why might people share fewer ideas with a leader who is harsh?
+    source: "q:3:159"
+    answer: "The verse says the people would have left if they had been treated harshly. Consulting needs people who are willing to stay and to speak, so gentleness comes first."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes in a row and label them Consult, Decide, Rely. Under each box write what Zayd's group should do for the Friday book swap. Then draw a line down a fresh page. On the left, list three things about the book swap that are the group's to do. On the right, list three things that are not in their hands. Last, write one sentence that begins: "Plan and trust go together because…" Model answers are on the answer page for this lesson.

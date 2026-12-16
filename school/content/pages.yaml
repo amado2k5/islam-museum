@@ -1,0 +1,134 @@
+# Help, About, Privacy and Corrections. Plain English prose, the same rules as lesson text.
+# Each statement here is a public claim: it must be true of the site as built.
+help:
+  title: Help and settings
+  lede: How to find your way, get unstuck and make the pages easier to read.
+  updated: "2026-12-16"
+  sections:
+    - id: around
+      title: Finding your way
+      text: |
+        **Home** takes you to the start of the school. **Course** shows all eight units. **Explore** lets you search and browse. **Practice** gives you short review questions. **My work** shows what this browser remembers, if you asked it to remember.
+
+        Inside a lesson you move one step at a time. The bar at the bottom shows which step you are on. Press it to jump to any step. You can also show every step on one page.
+
+        Nothing is locked. You can open the last lesson first if you want to.
+    - id: stuck
+      title: When you are stuck
+      text: |
+        Every question has a hint. You can also open the answer and the reason for it: **Show me the answer** under a question with choices, **Where does it belong?** beside each sentence you sort, and **Show me an order that works** when you put things in order. Using a hint or an answer is never marked against you. It only means the question counts as practice, so you may want to try the changed example afterwards.
+
+        In a question with choices you can pick **I am not sure yet**. It gives you a simpler place to start.
+
+        If something in a lesson worries you, or someone might be in danger, talk to an adult you trust straight away. You do not need to prove anything first.
+    - id: reading
+      title: Reading and listening
+      text: |
+        Use **Text size** to make the words bigger, and **More space** to spread them out. Your browser's own zoom works too.
+
+        **Listen** reads the step aloud using a voice that is already on your device. It appears only when your device has such a voice. It skips all Arabic text, so it never reads the Qur'an: a machine voice is not a recitation.
+
+        No recitation and no podcast has been recorded yet. A recitation will be added only when a person has recited it and it has been checked. The podcast will say plainly whether its voices are people or a machine. Until then each page says that the sound is missing, and the full text is always there.
+    - id: languages
+      title: Languages
+      text: |
+        The lessons are in English. The menus and buttons can be in English, Arabic, Urdu, French, Spanish, Turkish or Indonesian. Open **More** and choose under **Menu language**. The school first uses the main language of your browser if it is one of these seven. Otherwise it uses English.
+
+        Arabic source text is always shown in Arabic, with its meaning in English beside it.
+    - id: saving
+      title: Saving your place
+      text: |
+        The school has no accounts, so it cannot know who you are. Unless you choose otherwise, nothing is saved at all. There are three things you can choose: **Remember on this browser**, **Remember my menu language on this browser**, and **Save for offline use**.
+
+        **Remember on this browser** keeps your place, which lessons you finished and when a review is due. It stays inside this browser. Other people who use the same browser may see it. If the browser is cleared, it is gone and nobody can bring it back.
+
+        **Use without saving** keeps your place only while the tab is open. **Clear this browser** removes everything the school stored here: your place, your settings, your menu language and any copy saved for offline use.
+
+        Your answers are never saved and never sent anywhere. The browser keeps only a short note for each skill, such as "practised" or "can apply".
+    - id: offline
+      title: Without internet
+      text: |
+        On the course page and in **My work** you can choose **Save for offline use**. The page shows how big the download is before it starts. Each file is checked before it is kept. A saved copy cannot receive corrections until the device is online again.
+
+        You can also print. The **print pack** holds the whole course as plain text, and every lesson has a task called **Without a screen**.
+    - id: classroom
+      title: In a classroom or on a shared device
+      text: |
+        Leave saving off, or turn on **Classroom view** in the settings to hide progress. Nobody needs to sign in and there is no list of pupils. A lesson can be shown on a large screen, and the answers can be opened one at a time.
+
+        The page for parents and teachers explains more.
+about:
+  title: About the school
+  lede: A free school of Islamic learning from Islam Museum. This is its first course.
+  updated: "2026-12-16"
+  sections:
+    - id: what
+      title: What this is
+      text: |
+        Islam Museum School is being built one course at a time. The first is Islamic Studies for Grade 6, called Faith in everyday life. Grade 6 is a suggested starting point. Anyone may take it, at any age.
+
+        Each lesson takes about fifteen minutes. It starts with a case, shows a source, lets you try, and then asks you to use the idea somewhere new.
+    - id: promise
+      title: What we promise
+      text: |
+        Every lesson, answer, printable sheet and source is free for everyone. There is no sign-up, no payment, no advert and no tracking. Nothing is locked behind another lesson. The same pages go to everyone.
+    - id: stands
+      title: Where the course stands
+      text: |
+        The course teaches from within mainstream Sunni Islam, as Islam Museum does, and says so. Where Muslims follow different recognised practices, the lesson says that they differ. It does not give personal rulings. For a question about your own situation, ask a teacher or scholar you trust.
+
+        The course is enrichment. It does not claim to match any country's school syllabus and it gives no marks, certificates or credit.
+    - id: made
+      title: How it was made
+      text: |
+        The first draft of these lessons was written with the help of an AI system, working from a plan set by the museum's founder. A draft is not a reviewed lesson. Until a named teacher and a named scholar have approved a lesson, the page says **Draft**. The school's own software will not build a public edition while any lesson, source or picture is still waiting for its reviewers.
+
+        The Arabic text of the Qur'an comes unchanged from the Tanzil Project. English meanings are from Marmaduke Pickthall's translation of 1930. Reports are described in the school's own words and cited by collection and number. The source list shows how each one was checked, and what is still to be checked.
+    - id: family
+      title: The Islam Museum family
+      text: |
+        The school is a sister of Islam Museum and of Open Islamic Education, the museum's programme for adults. Each has its own home page. The school's Home button always brings you back to the school.
+privacy:
+  title: Privacy
+  lede: The school asks for nothing about you and keeps nothing about you. This page says what does and does not happen, and what is still to be confirmed.
+  updated: "2026-12-16"
+  sections:
+    - id: none
+      title: What the school collects
+      text: |
+        Nothing. There are no accounts, no sign-in, no cookies, no adverts, no analytics and no tracking. The pages load nothing from other companies. No form on this site sends what you type or choose to anyone.
+
+        Your answers stay on the page in front of you. They are not saved and not sent.
+    - id: browser
+      title: What your browser may keep, if you ask
+      text: |
+        If you choose **Remember on this browser**, your browser keeps a small note for you: your place, which lessons you finished, a short state for each skill, the day a review is due, and your settings. The state for a skill is worked out from whether you answered alone or with help. The note holds no name, none of your answers, nothing you typed and no time more exact than a day. The school's pages never send it anywhere.
+
+        If you choose **Remember my menu language on this browser**, your browser keeps the name of that language and nothing else.
+
+        If you choose **Save for offline use**, your browser keeps a copy of the course files. **Clear this browser** in My work removes all three.
+    - id: host
+      title: What every website's host sees
+      text: |
+        To send a page to you, the network that hosts this site has to see the internet address of your device for that moment, as happens with every website. The school's own software is written to keep no record of visits.
+
+        Before the school opens to the public, the museum's founder will confirm in writing what the hosting company itself keeps and for how long, and this section will say so in plain words. Until then, this is a preview and not the public school.
+    - id: links
+      title: Links to other sites
+      text: |
+        Links to Islam Museum, to the source of the Qur'an text and to the project page for reporting mistakes are ordinary links. The school's pages ask your browser not to tell those sites which page you came from, and the links carry nothing about you. Those sites have their own privacy rules.
+errata:
+  title: Corrections
+  lede: When something in a lesson is wrong, it is fixed and listed here.
+  updated: "2026-12-16"
+  sections:
+    - id: list
+      title: Corrections so far
+      text: |
+        None yet. This edition is a draft and has not been published.
+    - id: report
+      title: Reporting a mistake
+      text: |
+        If you find a mistake, tell an adult. An adult can report it on the Islam Museum project page, using the link on this page. That page is public and belongs to another company, which asks for an account. Please say which lesson, which step and which sentence. Do not include a child's name or any personal details.
+
+        The source list shows every lesson that uses each source. When a source or a translation is corrected, its review is reopened, and no new edition can be released until a scholar has approved it again.

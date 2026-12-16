@@ -1,0 +1,97 @@
+// Shared test helpers. A test never builds into the project's own dist/ and never edits the
+// project's records: it copies Unit 1 (the finished, proven unit) into a temporary root and
+// works there. `buildSite({ root })` and `loadSite({ root })` accept such a root.
+import { mkdtempSync, mkdirSync, cpSync, writeFileSync, readFileSync, rmSync, existsSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import YAML from "yaml";
+import { SCHOOL, sha256 } from "../src/lib/util.mjs";
+import { loadSite } from "../src/lib/load.mjs";
+import { reviewables, releaseDigest } from "../src/lib/release.mjs";
+
+const COURSE = "content/courses/is-g06";
+const temps = [];
+process.on("exit", () => { for (const d of temps) rmSync(d, { recursive: true, force: true }); });
+
+export function tempDir(prefix = "school-test-") {
+  const d = mkdtempSync(join(tmpdir(), prefix));
+  temps.push(d);
+  return d;
+}
+
+/**
+ * A complete small school: the real course record cut down to Unit 1, with the real sources,
+ * picture, English dictionary and review policy. Other menu languages start empty unless asked for.
+ */
+export function makeRoot({ menus = false, extras = false } = {}) {
+  const root = tempDir();
+  const copy = (rel) => cpSync(join(SCHOOL, rel), join(root, rel), { recursive: true });
+  for (const rel of ["content/catalog.yaml", "content/pages.yaml", `${COURSE}/units/u1.yaml`, "sources", "assets/register.yaml", "assets/art/u1-empty-table.svg", "i18n/en.yaml", "reviews/policy.yaml"]) copy(rel);
+  for (const n of ["l01", "l02", "l03", "l04"]) copy(`${COURSE}/lessons/${n}.yaml`);
+  const course = YAML.parse(readFileSync(join(SCHOOL, COURSE, "course.yaml"), "utf8"));
+  course.units = ["is-g06.u1"];
+  writeYaml(root, `${COURSE}/course.yaml`, course);
+  // With `menus`, the real translated dictionaries come along (for right-to-left and language tests).
+  for (const loc of ["ar", "ur", "fr", "es", "tr", "id"]) { if (menus) copy(`i18n/${loc}.yaml`); else writeFileSync(join(root, "i18n", `${loc}.yaml`), "{}\n"); }
+  // With `extras`, the course-wide records that do not depend on other units come along too.
+  if (extras) for (const name of ["podcast.yaml", "adults.yaml"]) if (existsSync(join(SCHOOL, COURSE, name))) copy(`${COURSE}/${name}`);
+  writeYaml(root, "reviews/approvals.yaml", { approvals: [] });
+  return root;
+}
+
+export const readYaml = (root, rel) => YAML.parse(readFileSync(join(root, rel), "utf8"));
+export function writeYaml(root, rel, data) {
+  mkdirSync(join(root, rel, ".."), { recursive: true });
+  writeFileSync(join(root, rel), YAML.stringify(data, { lineWidth: 0 }));
+}
+export function editYaml(root, rel, fn) { const data = readYaml(root, rel); fn(data); writeYaml(root, rel, data); }
+
+/**
+ * Turn the temporary school into one that fictional reviewers have fully approved. This is how
+ * the tests reach a release build: by satisfying the gate with fixture approvals in a temporary
+ * root, never by switching the gate off.
+ */
+export function approveEverything(root) {
+  const lessons = ["l01", "l02", "l03", "l04"].map((n) => `${COURSE}/lessons/${n}.yaml`);
+  for (const rel of [`${COURSE}/course.yaml`, `${COURSE}/units/u1.yaml`, ...lessons]) editYaml(root, rel, (r) => { r.review = { status: "approved", authored_by: r.review.authored_by, human_review: "Fixture reviewers (test only)" }; });
+  if (existsSync(join(root, COURSE, "podcast.yaml"))) editYaml(root, `${COURSE}/podcast.yaml`, (p) => { p.review = { status: "approved", authored_by: p.review.authored_by, human_review: "Fixture reviewers (test only)" }; });
+  // The real registers record open questions, which rightly block a real release.
+  editYaml(root, "sources/hadith.yaml", (h) => { for (const r of h.reports) delete r.open_question; });
+  editYaml(root, "sources/register.yaml", (w) => { for (const r of w.works) delete r.open_question; });
+  const site = loadSite({ root });
+  const records = reviewables(site);
+  const digest = releaseDigest(records);
+  const policy = readYaml(root, "reviews/policy.yaml");
+  const approvals = [];
+  const sign = (role, target, hash) => approvals.push({ role, target, hash, name: `Fixture ${role}`, date: "2027-01-15", statement: "Fixture approval used only by the automated tests." });
+  for (const role of policy.roles) {
+    if (role.scope === "release") sign(role.id, "release", digest);
+    else for (const r of records.filter((x) => role.kinds.includes(x.kind))) sign(role.id, r.id, r.hash);
+  }
+  writeYaml(root, "reviews/approvals.yaml", { approvals });
+  return { approvals, digest };
+}
+
+/** Every file under `dir` with its SHA-256, as one comparable object. */
+export async function treeHashes(dir) {
+  const { walk } = await import("../src/lib/util.mjs");
+  return Object.fromEntries(walk(dir).map((f) => [f, sha256(readFileSync(join(dir, f)))]));
+}
+
+export const htmlPages = async (dir) => {
+  const { walk } = await import("../src/lib/util.mjs");
+  return walk(dir).filter((f) => f.endsWith(".html")).map((f) => ({ file: f, html: readFileSync(join(dir, f), "utf8") }));
+};
+
+/**
+ * Put stand-in bytes where a recording would be and describe them in the episode record. The
+ * bytes are not audio: the build only verifies and copies the file, and these tests are about
+ * that. Nothing here is, or is presented as, a real episode.
+ */
+export function standInRecording(root, status = "recorded", { file = "is-g06-en-01.mp3" } = {}) {
+  const data = Buffer.concat([Buffer.from("ID3"), Buffer.alloc(8189, 7)]);
+  mkdirSync(join(root, "media"), { recursive: true });
+  writeFileSync(join(root, "media", file), data);
+  editYaml(root, `${COURSE}/podcast.yaml`, (p) => { p.audio = { status, file, bytes: data.length, seconds: 720, sha256: sha256(data), published: "2027-01-20", performers: "Fixture voices (test only)." }; });
+  return data;
+}

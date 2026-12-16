@@ -1,0 +1,43 @@
+# Unit 6 pictures. Same fields as assets/register.yaml. Both are diagrams drawn for this course.
+assets:
+  - id: u6-four-marks
+    kind: diagram
+    file: u6-four-marks.svg
+    status: original
+    title: Four marks on a line
+    concept: "Four events in the order they happened. A line shows what came first. It cannot show what caused what."
+    alt_before: "A timeline headed: Four events, in order. It has four numbered marks, read from left to right. Mark 1: Hijrah, 622, year 1. Mark 2: Badr, 624, year 2. Mark 3: Uhud, 625, year 3. Mark 4: Al-Hudaybiyyah, 628, year 6. Marks 2 and 3 stand close together. Mark 4 stands further to the right. A note says the first number is the year CE and the second is the year counted from the Hijrah."
+    text_equivalent:
+      - "The first mark is the Hijrah, in 622 CE. Years are counted from it, so it is year 1."
+      - "The second mark is Badr, in 624 CE, which is year 2."
+      - "The third mark is Uhud, in 625 CE, which is year 3. It is close to the second mark, because the two are one year apart."
+      - "The fourth mark is the agreement at al-Hudaybiyyah, in 628 CE, which is year 6."
+      - "The line shows the order of the events and the gaps between them. Nothing on it says that one event caused another."
+    caption: "Four events in order. The line shows what came first, not what caused what."
+    misconception: "That an event further to the left must have caused the events to its right."
+    rights: "Original drawing for this course. CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Fable 5.2), 16 December 2026. No third-party material."
+    reviewer: "Pending: a historian to confirm the four dates; a teacher to confirm the labels can be read at phone width."
+    needs_human: "The dates (622, 624, 625 and 628 CE; years 1, 2, 3 and 6) were checked against the museum's records on 16 December 2026. A historian must confirm them before release."
+    used_in: [is-g06.u6, is-g06.u6.l23, is-g06.u6.l24]
+  - id: u6-two-cities
+    kind: diagram
+    file: u6-two-cities.svg
+    status: original
+    title: Two dots and an arrow
+    concept: "A map-like diagram can show where two cities are and which lies further north. It cannot show why anyone travelled between them."
+    alt_before: "A simple diagram with two markers. The upper one is labelled Madinah, once called Yathrib. The lower one is labelled Makkah. A dotted line with an arrowhead runs from Makkah up to Madinah, labelled The Hijrah, 622 CE. An arrow marked N points up. A note says: Not to scale."
+    text_equivalent:
+      - "There are two markers. The lower one is Makkah. The upper one is Madinah."
+      - "Under the name Madinah are the words: once called Yathrib."
+      - "An arrow marked N points to the top of the diagram, so Madinah lies to the north of Makkah."
+      - "A dotted line starts at Makkah and runs up to Madinah, where it ends in an arrowhead. Beside it are the words: The Hijrah, 622 CE."
+      - "A note at the bottom says: Not to scale. A teaching diagram, not a map for travel."
+      - "Nothing on the diagram says why anyone made the journey."
+    caption: "Not to scale. A teaching diagram, not a map for travel."
+    misconception: "That the diagram shows real distances or a route to follow, or that a place on a map explains why people went there."
+    rights: "Original drawing for this course. CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Fable 5.2), 16 December 2026. No third-party material. No coastline, border or modern country is shown."
+    reviewer: "Pending: a historian to confirm the placing of the two cities and the date; a teacher to check it at phone width."
+    needs_human: "Confirm that Madinah lies to the north of Makkah as drawn, that it was earlier called Yathrib, and the date 622 CE."
+    used_in: [is-g06.u6.l21]

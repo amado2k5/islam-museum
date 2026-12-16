@@ -1,0 +1,212 @@
+id: is-g06.u8.l32
+unit: is-g06.u8
+number: 32
+slug: two-quiet-minutes
+title: Two quiet minutes
+question: Can one small action matter?
+outcome:
+  id: is-g06.u8.o32
+  can: connect a small, quiet act of service to Surah al-Ma'un and Surah al-Asr, and improve a first answer using ideas from the whole course
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: kindness, term: small kindness, plain: "a little help that costs you almost nothing, such as lending, sharing or tidying" }
+  - { id: heedless, term: heedless, plain: "not paying attention to what really matters in what you are doing" }
+  - { id: revise, term: revise, plain: "to go back to an earlier answer and make it better" }
+sources: ["q:107:1-7", "q:103:1-3"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          The lunch club has ended. Chairs are scattered, a little juice has been spilt by the door, and a pencil that somebody borrowed is lying on the floor. Everyone is leaving. No adult is in the room, and nobody will ever know who tidied up. You have two minutes before the bell.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Does it matter what you do with those two minutes?
+        options:
+          - id: matters
+            text: Yes. The next class gets a safe, ready room, even if they never know who did it.
+            correct: true
+            feedback: "That is the idea this lesson tests. Someone will not slip, someone will find a chair, and someone will get a pencil back. None of them needs to know your name for it to count."
+          - id: tiny
+            text: No. Tidying for two minutes is so small that it makes no real difference to anyone.
+            feedback: "It can look that way from the doorway. Now picture the first person through the door after the bell, walking towards the spilt juice. Is it small to them?"
+          - id: seen
+            text: Only if a teacher finds out who did it, so that it goes on your record.
+            feedback: "Then the praise would matter more than the tidy room. Ask who is helped when the chairs are stacked. Does that change if nobody finds out?"
+        unsure: "Think about the next people to use the room. What will be different for them?"
+        hint: "Count who benefits, not who watches."
+
+  - id: read
+    title: Read and follow
+    minutes: 4
+    blocks:
+      - type: listen
+        id: maun
+        ref: "q:107:1-7"
+        intro: |
+          Surah al-Ma'un is the 107th surah (chapter) of the Qur'an. It has seven short ayahs (verses). Read each part slowly, then read the idea underneath it. The English meaning was written in 1930, so some of its words are old-fashioned.
+        phrases:
+          - { ref: "q:107:1-3", gist: "Have you noticed the person who denies the religion? That person pushes the orphan away and does not encourage feeding the needy." }
+          - { ref: "q:107:4-5", gist: "A warning to people who pray but are careless about their prayer." }
+          - { ref: "q:107:6-7", gist: "They want to be seen, and yet they hold back small kindnesses." }
+        note: "The surah describes a pattern of behaviour. It does not describe any group of people, and it is not a tool for deciding what is in another person's heart. In this lesson you look only at your own small actions."
+      - type: gloss
+        term: kindness
+      - type: gloss
+        term: heedless
+      - type: text
+        text: |
+          Look at what the surah puts side by side: how someone treats a person in need, how they pray, and whether they will do a *small kindness*. It ends with little things.
+
+          The words about being seen need care. Ask one question, and only about yourself: *Would I still do this if nobody knew?* If you are not sure, do the kind act anyway. You cannot see inside anyone else. Help given in front of everybody is still help.
+      - type: source
+        ref: "q:103:1-3"
+        teach_heading: What this can teach us
+        teach: |
+          Surah al-Asr opens with an oath by time. It says that people are in loss, except those who believe, do good deeds, encourage one another to truth and encourage one another to patience.
+        applies: |
+          Here we use one idea from it: *good deeds*. The surah does not say that a deed must be large or noticed. Time passes in small pieces, and two quiet minutes are one of them. That last thought is our link, not the surah's wording.
+      - type: example
+        title: A worked example
+        setup: "Every morning, before the others arrive, a pupil refills the class water jug. It takes one minute. Nobody has asked who does it."
+        moves:
+          - { label: The act, text: "Refilling a jug. Small, quiet and safe." }
+          - { label: Who benefits, text: "Everyone who drinks from it that day." }
+          - { label: The link to al-Ma'un, text: "It is a small kindness given, not held back." }
+          - { label: The link to al-Asr, text: "It is a good deed, done in a minute that would otherwise simply have passed." }
+
+  - id: sort
+    title: Small and safe
+    minutes: 3
+    blocks:
+      - type: sort
+        id: jobs
+        evidence: guided
+        prompt: "You look round the room. Which jobs can you quietly do yourself, and which need an adult first?"
+        categories:
+          - { id: now, label: "Do it quietly now" }
+          - { id: adult, label: "Tell an adult first" }
+        items:
+          - { id: j1, text: "Stack four light chairs by the wall.", category: now, feedback: "Light, safe and quick. The next class can walk straight in." }
+          - { id: j2, text: "Wipe up a small spill of juice with a paper towel.", category: now, feedback: "A minute's work, and nobody slips." }
+          - { id: j3, text: "Pick up the pieces of a broken glass.", category: adult, feedback: "Broken glass can cut. Keep others away and fetch an adult. Here, telling is the helpful act." }
+          - { id: j4, text: "Put the borrowed pencil back on its owner's desk.", category: now, feedback: "A small thing that was lent, returned without fuss." }
+          - { id: j5, text: "Push a loose plug back into the wall socket.", category: adult, feedback: "Leave anything electrical alone. Tell an adult, and you have still helped." }
+          - { id: j6, text: "Move the heavy bookcase that is blocking the window.", category: adult, feedback: "Too heavy to be safe, and it may be there for a reason. Mention it to the teacher." }
+        after: "Sometimes the small kindness is to tell the right person."
+        hint: "Ask of each job: could this hurt me or anyone else?"
+      - type: safety
+        title: Small and safe go together
+        text: |
+          A small kindness never needs a risk. Broken glass, electricity, heavy things and anything that worries you are for a trusted adult. Telling that adult is the kind act.
+
+  - id: repair
+    title: Repair the idea
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A thought that often gets in the way:
+
+          > "Small things do not count. Only big things that people notice make a difference."
+
+          Surah al-Ma'un points the other way. It warns people who hold back something small.
+      - type: choice
+        id: seen
+        evidence: guided
+        prompt: A classmate tidies the room and then tells everybody about it. Which question is yours to ask?
+        options:
+          - id: self
+            text: "\"Would I do the same if nobody knew?\" I ask it about myself."
+            correct: true
+            feedback: "Yes. This is the only version of the question that you are able to answer. It keeps the surah pointed at your own actions."
+          - id: them
+            text: "\"Is my classmate only doing it to show off?\""
+            feedback: "You cannot see why another person acts, and guessing would be unfair to them. The room is tidy and people are helped. Leave their reasons to them."
+          - id: never
+            text: "\"Is it always wrong to let people see a good deed?\""
+            feedback: "A fair question, but a general one, and a good one to take to a teacher you trust. Being seen is not the problem by itself, and some good deeds cannot be hidden. The surah speaks of people who want to be seen and yet hold back small kindnesses. Look for the question that only you can answer, about your own action."
+        unsure: "Whose reasons can you really know: your own, or someone else's?"
+        hint: "Pick the question you could answer honestly."
+
+  - id: transfer
+    title: Revise the first case
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Go back to the first case of this course. A friend sent you a photo of an empty table, with the message, "Someone took the money!" The organiser's note showed that the box had been moved to the office before the photo was taken.
+
+          A good first answer was: *check before you pass it on.* Now *revise* it. What would you add?
+      - type: gloss
+        term: revise
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which revised answer uses the most of what the whole course has taught?
+        options:
+          - id: full
+            text: Ask the organiser first. Tell my friend, kindly and in private, only what the note shows. Keep every name out of it, and be as fair to pupils I do not know as to my friend.
+            correct: true
+            feedback: "Yes. It checks first, chooses helpful words, says only what the source shows, protects people's dignity, and is fair to people you do not know. It is also small and quiet, and it still changes what happens next."
+          - id: shame
+            text: Ask the organiser first. Then tell the whole class what the note shows and who started the rumour, so that everyone learns to check and it never happens again.
+            feedback: "It checks first, which is good. But naming your friend in front of everyone forgets helpful words and dignity. Your friend made a guess. A quiet word repairs more."
+          - id: loyal
+            text: Believe my friend, because a loyal friend takes their friend's side. Then pass the message on politely, with no names in it, so that people can help to look for the money.
+            feedback: "Trusting your friend's honesty is fine, and leaving names out is good. The claim still needs checking, and a rumour about stolen money soon points at somebody. That person deserves fairness too."
+          - id: big
+            text: "Do something big instead of something quiet: start a new collection in every class to replace the money, and put up a poster to tell everyone why."
+            feedback: "Nobody knows that any money is missing. A big, visible action built on an unchecked guess could spread the rumour further. The small, careful step comes first."
+        reason:
+          prompt: Why does the revised answer mention pupils you do not know?
+          options:
+            - id: land
+              text: A rumour about stolen money soon points at someone, and that person is owed the same fairness as a friend.
+              correct: true
+              feedback: "Right. Fair treatment does not depend on how close someone is to you."
+            - id: guilty
+              text: People you do not know are more likely to have done it, so the answer has to keep them in mind.
+              feedback: "That is bias: leaning against someone before looking at what happened. Nothing in the case points at anyone."
+            - id: friend
+              text: Your friend's feelings do not matter in a case like this. Only the people you do not know need care.
+              feedback: "They do matter, which is why the answer says kindly and in private. Fairness covers your friend and the stranger together."
+        unsure: "Count the ideas in each answer: checking, helpful words, keeping to the source, dignity, fairness to everyone. Which answer leaves out the fewest?"
+        hint: "Look for the answer that is careful with the facts and gentle with people."
+        retry:
+          prompt: "Another one. A message in a group chat says: \"The new pupil broke the library window. I saw the glass.\" A first answer is: do not forward it. Which revision is strongest?"
+          options:
+            - { id: full, text: "Do not forward it. Tell the librarian about the glass. Say only what is known, leave the name out, and treat the new pupil by the same rule as an old friend.", correct: true, feedback: "Yes. An adult deals with the glass, the claim stays unshared, and the new pupil is treated fairly. Seeing glass is not the same as seeing who broke it." }
+            - { id: warn, text: "Do not forward it, but quietly warn your friends, one at a time, to keep away from the new pupil until someone finds out what happened.", feedback: "A quiet warning still passes the accusation on, one person at a time. It shuts the new pupil out because of a guess." }
+            - { id: maybe, text: "Forward it to the class, adding \"not sure if this is true\", so that everyone can keep away from the glass and decide for themselves.", feedback: "Telling an adult about the glass keeps people safe without a name. Here the name still travels with the message. Most readers will remember the name and forget the doubt." }
+      - type: teachback
+        id: revised
+        prompt: Now say or write your own revised answer to the missing-box message. Use at least three ideas from the whole course.
+        model: |
+          I would ask the organiser what happened to the box before telling anyone. I would tell my friend privately that the box was moved, without making them feel foolish. I would say only what the note shows, and not that all the money is safe. I would keep every name out of it, because no clue points at anyone, and I would want the same care for a pupil I had never met.
+        criteria:
+          - "It checks the claim before passing anything on."
+          - "It protects someone: no names, no blame, kind words."
+          - "It uses at least three ideas from the course, and says only what is known."
+
+recall:
+  - { id: is-g06.u8.l32.r1, q: "In Surah al-Ma'un, what do the people it warns hold back?", a: "Small kindnesses. The surah also describes pushing the orphan away, not encouraging the feeding of the needy, and praying but being careless about the prayer." }
+  - { id: is-g06.u8.l32.r2, q: "Name three things the whole course adds to the first answer, \"check before you pass it on\".", a: "Any three of these: choose helpful words; keep the source apart from what someone added; protect people's dignity and keep names out; be fair even to people you do not know; a small, quiet action counts." }
+
+explore:
+  - title: Five two-minute acts
+    text: |
+      On paper, list five acts of service that would each take about two minutes in a place that people share: a classroom, a corridor, a library, a sports hall. Next to each one, write who benefits. Cross out any that are not safe or that need an adult.
+
+      Keep the list private. Nobody needs to see it for it to be useful.
+
+paper:
+  title: Without a screen
+  text: |
+    At the top of a page, write the first answer to the missing-box case: "Check before you pass it on." Underneath, write five short lines, one for each idea the course has added: helpful words, source and addition, dignity, fairness to everyone, small quiet actions. Then write your own revised answer in three or four sentences. On the back, draw a room after a club has finished. Mark three two-minute jobs and one job that needs an adult. The answers are on the answer page for this lesson.

@@ -1,0 +1,41 @@
+# Unit 2 pictures. Same fields as assets/register.yaml. Both were drawn for this course.
+assets:
+  - id: u2-three-labels
+    kind: diagram
+    file: u2-three-labels.svg
+    status: original
+    title: One action, three labels
+    concept: "One action can be looked at from three sides: what is done (islam), what is believed (iman) and how well it is done (ihsan)."
+    alt_before: "A diagram. A card at the top reads: One action. Three strings lead down from the card to three hanging labels. The first label is marked with a square and reads: Islam, what is done. The second is marked with a circle and reads: Iman, what is believed. The third is marked with a diamond and reads: Ihsan, how well it is done."
+    text_equivalent:
+      - "A card at the top says: One action."
+      - "Three labels hang from that one card, so all three belong to the same action."
+      - "The first label says: Islam, what is done."
+      - "The second label says: Iman, what is believed."
+      - "The third label says: Ihsan, how well it is done."
+    caption: "A teaching diagram. One action, looked at from three sides."
+    misconception: "That the three labels are three separate piles of actions, or a score to give to other people."
+    rights: "Original drawing for this course. CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Fable 5.2), 16 December 2026. No third-party material."
+    reviewer: "Pending: a subject scholar to confirm the three short glosses; a teacher to confirm the labels can be read at phone width."
+    needs_human: "The three glosses (what is done, what is believed, how well it is done) simplify the report cited as Muslim 8. A scholar must confirm them with the lesson wording before release."
+    used_in: [is-g06.u2, is-g06.u2.l5, is-g06.u2.inv]
+  - id: u2-night-sky
+    kind: illustration
+    file: u2-night-sky.svg
+    status: original
+    title: The sky over the school field
+    concept: "What a careful observer can record from the sky: a shape, a count and a movement over one hour."
+    alt_before: "A night sky above a school field. A thin crescent moon is high on the left. Five bright stars make a zigzag above a tall tree and are marked 8:00. Five hollow rings make the same zigzag further to the right, above the school roof, and are marked 9:00. Many faint stars fill the rest of the sky."
+    text_equivalent:
+      - "It is night. A thin crescent moon is high on the left."
+      - "Five bright stars make a zigzag. At 8:00 the zigzag is above a tall tree. These five are drawn as solid points."
+      - "Five hollow rings show the same five stars at 9:00. The zigzag has moved to the right and is now above the school roof. Its shape has not changed."
+      - "Many faint stars are scattered across the rest of the sky."
+      - "Under the sky are the school field, the tall tree and the school building with three lit windows."
+    caption: "The sky over the school field at 8:00 and again at 9:00. A made-up sky, not a star chart."
+    misconception: "That the drawing is a real star chart, or that the passage from Surah al-Mulk describes this picture."
+    rights: "Original drawing for this course. CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Fable 5.2), 16 December 2026. No third-party material. The star pattern is invented and names no real constellation."
+    reviewer: "Pending: a teacher to confirm an eleven-year-old can find the moon, the two zigzags and the faint stars at phone width."
+    used_in: [is-g06.u2.l7]

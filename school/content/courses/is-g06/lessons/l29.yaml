@@ -1,0 +1,255 @@
+id: is-g06.u8.l29
+unit: is-g06.u8
+number: 29
+slug: the-line-call
+title: The line call
+question: Who deserves fair treatment?
+outcome:
+  id: is-g06.u8.o29
+  can: judge a small dispute by what happened and not by who is involved, even when a close friend is on one side
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: justice, term: justice, plain: "treating people fairly, by the same rule for everyone" }
+  - { id: witness, term: witness, plain: "someone who says truthfully what they saw or heard" }
+  - { id: bias, term: bias, plain: "leaning towards one side before you have looked at what happened" }
+sources: ["q:4:135"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At break, two teams are playing ball on the painted court. Your close friend Mina hits a long shot. The ball lands beside the back line.
+
+          "In!" shouts Mina. "Out!" shouts Jon, a pupil you hardly know.
+
+          You were standing at the line and saw the ball land just outside it. Both teams turn to you: "You saw it. Tell us."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Before you read on: what is the fair thing to say?"
+        options:
+          - id: out
+            text: "\"It was out.\""
+            correct: true
+            feedback: "That is what you saw, and it is the call you would want from anyone standing at the line. The rest of the lesson looks at why this can feel hard when a friend is involved."
+          - id: in
+            text: "\"It was in.\" Mina is your friend."
+            feedback: "It is natural to want to help a friend. But the teams asked where the ball landed, and you saw it land outside. Look again at what you were asked."
+          - id: unseen
+            text: "\"I didn't see it.\""
+            feedback: "This feels safe, because nobody can be angry with you. But you did see it, so it is not true, and Jon's team loses the call it was owed. Think about who loses when you stay silent."
+        unsure: "Try this. Cover the two names in the story. A ball landed. Where did it land?"
+        hint: "The teams did not ask who your friend is. They asked what you saw."
+
+  - id: read
+    title: Read the source
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:4:135"
+        teach_heading: What this can teach us
+        teach: |
+          This verse tells believers to stand firmly for justice, as witnesses for Allah. It says to do so even against themselves, their parents or their relatives, and whether the person is rich or poor, for Allah is nearer to both. It warns against following your own wishes and so turning away from what is true.
+        applies: |
+          The verse is about being a truthful witness, a serious matter. A line call is small. We use one idea from it: say what is true by the same rule for everyone. The verse names yourselves, parents and relatives. Taking the idea across to a close friend is our step.
+      - type: gloss
+        term: justice
+      - type: gloss
+        term: witness
+      - type: gloss
+        term: bias
+      - type: example
+        title: A worked example
+        setup: "Your class shares one computer. The rule: one turn each before anyone has a second. You keep the list. Your cousin Sara has had a turn and asks to go again. Lin, who is new, is waiting."
+        moves:
+          - { label: What happened, text: "Sara has had one turn. Lin has had none." }
+          - { label: Who is involved, text: "A cousin and a newcomer. The lean towards Sara is bias." }
+          - { label: The swap test, text: "Swap the names and ask again. If Lin had had a turn and Sara was waiting, Sara would go next. The rule decides, not the person." }
+          - { label: The fair answer, text: "\"Lin is next. Sara, you go again once everyone has had a turn.\"" }
+
+  - id: choose
+    title: Make the call
+    minutes: 4
+    blocks:
+      - type: case
+        id: case
+        evidence: guided
+        prompt: Both teams are looking at you. What do you say?
+        note: You can open every choice and change your mind. Nothing is marked against you.
+        branches:
+          - id: back-friend
+            label: "\"In!\" I back my friend"
+            outcome: "Mina's team keeps the point, and Mina grins at you. Jon's team saw where the ball landed. For the rest of break they stop asking you for calls. When you later call a ball correctly, nobody on their side believes you."
+            follow:
+              type: choice
+              id: mend
+              prompt: You want to put it right. Which choice helps most?
+              options:
+                - id: both
+                  text: "Say to both teams: \"I called that one wrong. It was out. The point should go to Jon's team.\""
+                  correct: true
+                  feedback: "This gives the point back to the team that earned it and tells everyone the true call. It is uncomfortable for a moment, and it is the only choice that repairs both the score and your word."
+                - id: whisper
+                  text: Tell Mina quietly, after the game, that the ball was really out, and leave the score as it is.
+                  feedback: "Mina now knows, but Jon's team is still a point down for something that did not happen. The people who were treated unfairly have been given nothing back."
+                - id: next
+                  text: Say nothing about it now, and make sure that you call the next ball fairly.
+                  feedback: "Calling fairly from now on is good. The wrong point is still on the score, though, and Jon's team still has a reason to doubt you."
+              unsure: "Who lost something because of the call? Which choice gives it back to them?"
+              hint: "Look for the answer that both teams can hear."
+          - id: say-out
+            label: "\"It was out.\" I say what I saw"
+            outcome: "Jon's team takes the point. Mina frowns and says nothing. After the game she comes over. \"I thought you were on my side,\" she says."
+            follow:
+              type: choice
+              id: reply
+              prompt: What can you say to Mina?
+              options:
+                - id: same
+                  text: "\"I am on your side. I just can't call a ball in when I saw it land out. I'd make the same call for you if it was Jon's shot.\""
+                  correct: true
+                  feedback: "This keeps the friendship and the truth together. It also gives Mina a promise worth having: your calls will be honest when they go her way too."
+                - id: sorry
+                  text: "\"Sorry. I should have backed you up. Next time the ball is close to the line, I'll call it your way.\""
+                  feedback: "That promises an unfair call in the future. A friend whose word can be bent is less help to Mina, not more."
+                - id: blame
+                  text: "\"I had to say it. Everybody was looking at me, and Jon's team would have been angry if I had called it in.\""
+                  feedback: "This makes the call sound like fear of Jon's team. The real reason is simpler and stronger: the ball landed outside the line."
+              unsure: "Is being on someone's side the same as agreeing with everything they say?"
+              hint: "Find the reply that is both friendly and true."
+          - id: not-seen
+            label: "\"I didn't see it.\" I stay out of it"
+            outcome: "Nobody can settle it. The argument grows louder and the game stops until the bell. You were standing at the line the whole time."
+            follow:
+              type: choice
+              id: silence
+              prompt: "What did \"I didn't see it\" really do?"
+              options:
+                - id: cost
+                  text: It kept you comfortable, and left Jon's team without the true call that only you could give.
+                  correct: true
+                  feedback: "Right. Staying silent is also a choice, and here the team that was in the right lost a point because of it. A witness is needed most when speaking is awkward."
+                - id: neutral
+                  text: It was the fair thing to do, because it took nobody's side and left the two teams to decide.
+                  feedback: "It sounds neutral. But one team was right and one was mistaken, so refusing to say left the mistake standing. It was also untrue: you did see."
+                - id: kind
+                  text: It was kind to Mina, it kept you out of the argument, and it did no harm to anyone.
+                  feedback: "The point was never settled, and the game ended in a quarrel. Jon's team went without a point it had earned, so someone was harmed, even if nobody said so."
+              unsure: "Ask who needed your answer, and what happened to them without it."
+              hint: "A true call was owed to someone."
+          - id: unsure
+            label: I am unsure
+            outcome: "That is an honest place to start. Weigh the reasons first. Some are about what happened. Some are about who is involved."
+            follow:
+              type: sort
+              id: weigh
+              prompt: Put each reason where it belongs.
+              categories:
+                - { id: what, label: "About what happened" }
+                - { id: who, label: "About who is involved" }
+              items:
+                - { id: r1, text: "The ball landed outside the line.", category: what, feedback: "You saw this. Anyone standing where you stood would have seen it too." }
+                - { id: r2, text: "Mina is my closest friend.", category: who, feedback: "True, and it matters to you. It does not move the ball." }
+                - { id: r3, text: "The rule says a ball that lands outside the line is out.", category: what, feedback: "A rule that both teams agreed on before the game is part of what happened." }
+                - { id: r4, text: "I hardly know Jon.", category: who, feedback: "How well you know someone does not change what they are owed in a fair game." }
+                - { id: r5, text: "Mina's team is losing, and a point would cheer her up.", category: who, feedback: "A kind wish, but it is about Mina and not about the ball. There are other ways to cheer up a friend." }
+              after: "A fair call uses only the first pile. Now go back to the choices."
+              hint: "Ask of each reason: would it still be true if two strangers were playing?"
+
+  - id: repair
+    title: Repair the idea
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A thought that often gets in the way:
+
+          > "A real friend always takes your side."
+
+          A false call would cost Jon a point he earned, and show both teams that your word depends on who is asking. Being fair to someone you hardly know takes nothing from a friend.
+      - type: choice
+        id: swap
+        evidence: guided
+        prompt: "Change one thing. Later, Jon hits a shot that lands inside the line. Mina shouts \"Out!\" Both teams look at you again. What do you say?"
+        options:
+          - id: in
+            text: "\"It was in.\""
+            correct: true
+            feedback: "Same eyes, same rule, different person. That is the swap test passed. It is the idea you took from the verse: justice does not bend for the people closest to you."
+          - id: out
+            text: "\"Out.\" I already went against Mina once today."
+            feedback: "This tries to make things up to Mina by taking a point from Jon. Each ball is judged where it lands. An earlier call cannot be paid back with a false one."
+          - id: skip
+            text: "\"Ask someone else this time.\""
+            feedback: "You may feel you have done your share. But you saw it, and a second honest call is what shows the first one was not about taking sides."
+        unsure: "Where did this ball land? Would your answer change if Mina had hit it?"
+        hint: "Use the swap test from the worked example."
+      - type: safety
+        title: When it is not a game
+        text: |
+          A line call is a small dispute between equals. If someone is being hurt, threatened, picked on again and again or left out on purpose, that is not yours to settle. Tell a trusted adult straight away. You do not need proof, and telling is not disloyal.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your class is holding a quiz, and you keep the score. Your best friend's team and another team are level. Then you notice that you gave your friend's team one point too many. Nobody else has seen it.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What do you do?
+        options:
+          - id: correct
+            text: Tell the quiz leader and correct the score, even though your friend's team drops behind.
+            correct: true
+            feedback: "Yes. The score should show what happened. The verse says to stand for justice even against yourselves, and here the mistake you have to admit is your own."
+          - id: leave
+            text: Leave it. It was an honest mistake, nobody else has noticed, and it is only one point.
+            feedback: "The mistake was honest. Leaving it once you have seen it is a choice. The other team would be playing against a point that was never scored."
+          - id: even
+            text: Quietly give the other team an extra point as well, so that the mistake cancels out.
+            feedback: "Now two scores are untrue, and the fix is hidden. A fair score is one that everybody can check."
+        reason:
+          prompt: What makes that the fair choice?
+          options:
+            - id: happened
+              text: The score should show what happened, whoever it helps.
+              correct: true
+              feedback: "Right. The rule is the same whether the extra point belongs to a friend, a stranger or yourself."
+            - id: caught
+              text: Someone might find out later and be angry.
+              feedback: "That could happen, but it is a reason about being caught. The fair choice would be the same if nobody could ever find out."
+            - id: enough
+              text: Your friend's team has won plenty of times already.
+              feedback: "That is still judging by who they are. A team that had never won would have to lose the extra point too."
+        unsure: "Do the swap test. If the extra point had gone to the other team by mistake, what would you want the scorekeeper to do?"
+        hint: "Think about what keeping score is for."
+        retry:
+          prompt: "Another one. You are judging a paper-plane contest. The rule: the plane that flies furthest wins. A classmate who was rude to you last week flies 7 metres. Your neighbour, whom you like, flies 6 metres. What do you announce?"
+          options:
+            - { id: seven, text: "The 7-metre plane wins.", correct: true, feedback: "Yes. The rule was distance. Fair treatment is owed to people you find difficult as well as to people you like." }
+            - { id: six, text: "The 6-metre plane wins, because rude people should not get prizes.", feedback: "The contest measured distance, not manners. If last week's rudeness needs sorting out, that is a separate matter." }
+            - { id: again, text: "Everyone flies again, until your neighbour's plane goes furthest.", feedback: "Repeating a contest until the person you like wins is not a contest. The first result was measured fairly." }
+
+recall:
+  - { id: is-g06.u8.l29.r1, q: "Qur'an 4:135 tells believers to stand firmly for justice. Even against whom?", a: "Even against themselves, their parents and their relatives, and whether the person is rich or poor." }
+  - { id: is-g06.u8.l29.r2, q: "What is the swap test, and what does it catch?", a: "Swap the names of the people in a dispute and ask whether your answer changes. If it does, you were judging by who is involved and not by what happened. It catches bias." }
+
+explore:
+  - title: The hardest call
+    text: |
+      The verse begins its list with *yourselves*. Imagine a game in which your own foot crosses the line and nobody else sees it. On paper, write the exact words you could say. Then write one reason why this call may be harder than a call against a friend.
+    source: "q:4:135"
+    answer: "One possible answer: \"My foot was over the line. That one doesn't count.\" It may be harder because you lose something yourself, and because nobody would ever know if you kept quiet."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw the back line of a court and mark a cross just outside it, where the ball landed. Write "In!" on one side and "Out!" on the other. Fold a sheet in half. Write "What happened" on one half and "Who is involved" on the other, and copy each of the five reasons from the lesson into the half where it belongs. Write the call you would make. Then do the swap test: swap the two names and check that your call stays the same. The answers are on the answer page for this lesson.

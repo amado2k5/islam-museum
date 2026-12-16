@@ -1,0 +1,308 @@
+id: is-g06.u7
+number: 7
+slug: unit-7
+title: Whose words are these?
+question: Who carries knowledge forward?
+intro: |
+  Knowledge does not travel by itself. People carry it. In this unit you meet Khadijah, who steadied Prophet Muhammad with evidence, and Aishah, who narrated the report about it. You learn to find three roles in any report: whose words, who narrated, and who compiled. Then you read a verse about the worth of people from every nation, and follow the places where pilgrims from far away gather for Hajj.
+lessons: [is-g06.u7.l25, is-g06.u7.l26, is-g06.u7.l27, is-g06.u7.l28]
+likely_error: "Thinking that the person who narrates a report is always the person whose words are in it."
+repair: "A narrator can describe somebody else's words. Ask three questions of any report: whose words or actions are these, who narrated them, and who later gathered the report into a collection?"
+summary_points:
+  - "Khadijah reassured Prophet Muhammad with evidence: his own good character, shown in what he did for relatives, the poor, guests and people in hardship."
+  - "A report has three roles: the person whose words or actions are reported, the narrator who passes it on, and the compiler who gathers it into a collection."
+  - "A narrator can describe somebody else's words. Aishah narrated the report. The reassurance in it was Khadijah's."
+  - "Qur'an 49:13 says people were made into nations and tribes to know one another, and that the most honoured with Allah is the best in conduct. Allah knows who that is. The verse does not ask people to rank each other."
+  - "The Hajj passages give two purposes of gathering: remembering Allah together, and benefit for people, including feeding the poor. A teaching diagram of the places is not a travel guide."
+key_visual: u7-three-links
+handout:
+  title: Person, source, claim
+  task: |
+    Fold a sheet into three columns and head them "Person", "Source" and "Careful claim". Fill in three rows: Khadijah, Aishah and al-Bukhari. For each person, name the source and write one claim that says no more than the source supports. Under the table, draw three linked rings labelled "Whose words", "Narrator" and "Compiler", and write the three names under them. Finish with one sentence that begins: "A narrator can…"
+  needs: Paper and a pen.
+investigation:
+  id: is-g06.u7.inv
+  title: The three-card file
+  minutes: 20
+  brief: "A school exhibition needs three cards about people who carried knowledge forward. Each card pairs a named person with a source and one carefully limited claim. Your job is to keep every claim as small as its source."
+  steps:
+    - id: pair
+      title: Three names, one source
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The exhibition team has pinned up three names: Khadijah, Aishah and al-Bukhari. Beside them is one source box. The team leader says, "One card each. And no card may say more than its source does."
+        - type: source
+          ref: "h:bukhari-3"
+          teach: |
+            Read the box from the top. The heading gives the collection, the number and the narrator. The line that begins "In our words" says what the report is about, and names the person whose reassurance it describes.
+          applies: |
+            Everything on your three cards has to come from this box, or from a plain reference fact that the card labels as one.
+        - type: sort
+          id: roles
+          evidence: guided
+          prompt: What does the source box tell you about each person?
+          categories:
+            - { id: words, label: "Her words are reported" }
+            - { id: narr, label: "Narrated the report" }
+            - { id: comp, label: "Compiled the collection" }
+          items:
+            - { id: k, text: "Khadijah.", category: words, feedback: "The box says the report tells how she reassured Prophet Muhammad. The reassurance is hers." }
+            - { id: a, text: "Aishah.", category: narr, feedback: "Her name follows the words \"narrated by\"." }
+            - { id: b, text: "Al-Bukhari.", category: comp, feedback: "The collection carries his name: Sahih al-Bukhari." }
+            - { id: n, text: "The person whose name follows \"narrated by\".", category: narr, feedback: "That phrase always points to a narrator." }
+            - { id: c, text: "The person the collection is named after.", category: comp, feedback: "A collection is named after the scholar who gathered it." }
+          after: "Three people, three roles. Keep them apart on your cards."
+          hint: "Read the heading of the box for two of the roles, and the description for the third."
+    - id: limit
+      title: Keep the claim small
+      minutes: 6
+      blocks:
+        - type: text
+          text: |
+            A careful claim is one its source can carry. A wide claim says more than the source does, even when it sounds like praise.
+        - type: example
+          title: A worked example
+          setup: "A notice on a door says: \"Library closed this Friday for cleaning.\""
+          moves:
+            - { label: Careful claim, text: "\"The library is closed this Friday.\"" }
+            - { label: Wide claim, text: "\"The library is always closed on Fridays.\"" }
+            - { label: The test, text: "Can you point to the words in the source that carry the claim? For \"always\", you cannot." }
+        - type: sort
+          id: claims
+          evidence: guided
+          prompt: Careful, or too wide for the source box?
+          categories:
+            - { id: careful, label: "The source supports this" }
+            - { id: wide, label: "Wider than the source" }
+          items:
+            - { id: c1, text: "The report says Khadijah reassured Prophet Muhammad by reminding him of his good character.", category: careful, feedback: "This is what the source box says, and no more." }
+            - { id: c2, text: "Khadijah was never worried about anything in her life.", category: wide, feedback: "The source box does not say this. It describes one moment and what she said in it." }
+            - { id: c3, text: "Aishah narrated this report.", category: careful, feedback: "The heading of the box says exactly this." }
+            - { id: c4, text: "Aishah narrated every report in the collection.", category: wide, feedback: "The box is about one report. Aishah narrated many reports, but not all of them." }
+            - { id: c5, text: "This report is number 3 in Sahih al-Bukhari.", category: careful, feedback: "The collection and the number are both in the heading." }
+            - { id: c6, text: "Al-Bukhari was there when revelation began.", category: wide, feedback: "He died in 870 CE and compiled his collection more than two centuries after the events." }
+          after: "A small claim that is true is worth more on a card than a grand one that nobody can check."
+          hint: "Words like \"every\" and \"never\" usually reach further than one source can."
+    - id: chain
+      title: Who came when?
+      minutes: 4
+      blocks:
+        - type: figure
+          asset: u7-three-links
+          state: after
+        - type: order
+          id: path
+          evidence: guided
+          prompt: Put these in the order the report travelled.
+          items:
+            - { id: compile, text: "Al-Bukhari gathers the report into his collection." }
+            - { id: visitor, text: "A visitor reads your card at the exhibition." }
+            - { id: speak, text: "Khadijah speaks words of reassurance." }
+            - { id: narrate, text: "Aishah narrates the report." }
+          orders:
+            - [speak, narrate, compile, visitor]
+          why: "The words come first, then the narrator who passes them on, then the compiler more than two centuries later, and last of all the reader."
+          hint: "Start with the person speaking inside the report."
+        - type: choice
+          id: mixed
+          evidence: guided
+          prompt: "A visitor reads the Aishah card and says, \"So it was Aishah who gave the reassurance.\" What do you say?"
+          options:
+            - id: apart
+              text: "\"Aishah narrated the report. The reassurance in it was Khadijah's.\""
+              correct: true
+              feedback: "Yes. A narrator can describe somebody else's words. The visitor has joined two roles that the source box keeps apart."
+            - id: yes-her
+              text: "\"Yes. Whoever narrates a report is the one speaking in it.\""
+              feedback: "Sometimes a narrator reports their own words. Often they report someone else's. Check the description in the source box: whose reassurance is it?"
+            - id: bukhari
+              text: "\"No, it was al-Bukhari, because the collection is his.\""
+              feedback: "Al-Bukhari gathered the report long afterwards. He is neither its speaker nor its first narrator."
+          unsure: "Look at the source box. One name follows \"narrated by\". Whose name is in the description of what happened?"
+          hint: "Two different women are named in the box, and they have different roles."
+    - id: write
+      title: Write the cards
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: cards
+          prompt: "Write or say your three cards. Each card has a person, a source and one careful claim."
+          model: |
+            Khadijah. Source: Sahih al-Bukhari, number 3. Claim: the report says she reassured Prophet Muhammad by reminding him of his own good character.
+
+            Aishah. Source: the same report. Claim: she is its narrator.
+
+            Al-Bukhari. Source: his collection, Sahih al-Bukhari. Claim: he compiled the collection in which this report is number 3.
+          criteria:
+            - "Each card names a person and a source."
+            - "Each claim says no more than its source supports."
+            - "The cards do not mix up the speaker, the narrator and the compiler."
+        - type: choice
+          id: fourth-card
+          evidence: independent
+          prompt: "Someone hands in a fourth card: \"Sahih al-Bukhari, number 3, proves that Khadijah was the wisest person of her time.\" What do you do with it?"
+          options:
+            - id: trim
+              text: "Trim it to what the source says: how she reassured Prophet Muhammad."
+              correct: true
+              feedback: "Yes. The card may well be meant as praise. A card still has to keep to its source, and this source describes what she did in one moment."
+            - id: keep
+              text: Keep it. It is a kind thing to say about her.
+              feedback: "Kindness is not the test for a card. The test is whether the source carries the claim. Can you point to \"wisest of her time\" in the source box?"
+            - id: bin
+              text: Throw it away. Nothing at all can be said about Khadijah from this source.
+              feedback: "Something can be said, and it matters: she reassured him, and how. The card needs trimming, not throwing away."
+          unsure: "Put a finger on the words in the source box that carry the claim. Which words of the card have nothing under them?"
+          hint: "\"Proves\" and \"wisest of her time\" are bigger than anything in the box."
+          retry:
+            prompt: "Another one. A card says: \"Qur'an 49:13 proves that our school is the most welcoming in the city.\" What is the careful version?"
+            options:
+              - { id: verse, text: "\"Qur'an 49:13 says people were made into nations and tribes so that they may know one another.\"", correct: true, feedback: "Yes. This keeps to what the verse says. Whether a school lives up to it is a different question, and the verse does not answer it." }
+              - { id: keep, text: "Leave it as it is, because the verse is about welcoming people.", feedback: "The verse says nothing about any school or city. The card has put its own claim under the verse's name." }
+              - { id: stronger, text: "\"Qur'an 49:13 proves that our school is the best in the country.\"", feedback: "That is an even wider claim on the same source. Go the other way: make the claim as small as the verse." }
+  product: "Three cards, each with a named person, a source and one carefully limited claim, and a three-ring diagram of whose words, narrator and compiler."
+  self_check:
+    - "Each card has a person, a source and one claim."
+    - "No claim says more than its source."
+    - "I can point to the speaker, the narrator and the compiler."
+    - "My cards describe what people did or said, never what anyone looked like."
+  paper: "Cut three cards from paper. Write a name at the top of each, the source in the middle and one careful claim at the bottom. Draw the three linked rings on a fourth card. The unit handout sets out the same task for printing."
+checks:
+  a:
+    id: is-g06.u7.ca
+    title: Check A
+    items:
+      - id: is-g06.u7.ca.1
+        goal: is-g06.u7.o25
+        kind: recall
+        rationale: "Recall of the evidence Khadijah pointed to, as taught in lesson 25."
+        type: choice
+        prompt: "In the report about the beginning of revelation, what did Khadijah point to when she reassured Prophet Muhammad?"
+        options:
+          - { id: character, text: "His own good character, shown in how he treated other people.", correct: true, feedback: "Yes. The report says she reminded him of his own good character. That is evidence: it looks at what he had already done for other people." }
+          - { id: wealth, text: "His wealth and his position in the city.", feedback: "She did not point to wealth or rank. Her evidence was about how he treated people." }
+          - { id: promise, text: "A promise that nothing hard would ever happen to him or to his family.", feedback: "That would be a promise about the future, which nobody can check. The evidence she pointed to was his own good character." }
+        unsure: "Reassurance can rest on a wish, on rank or on evidence. Which of these did the report describe?"
+        hint: "Think about what kind of thing can be checked."
+      - id: is-g06.u7.ca.2
+        goal: is-g06.u7.o26
+        kind: meaning
+        rationale: "Meaning of the word narrator from lesson 26: what \"narrated by\" does and does not tell you."
+        type: choice
+        prompt: "A report is marked \"narrated by Aishah\". What does that tell you?"
+        options:
+          - { id: passed, text: "That Aishah passed the report on.", correct: true, feedback: "Yes. \"Narrated by\" answers one question: who passed it on? The words inside the report may be somebody else's." }
+          - { id: spoke, text: "That every word in the report was first said by Aishah.", feedback: "A narrator can describe somebody else's words. In report number 3 the reassurance is Khadijah's." }
+          - { id: wrote, text: "That Aishah put together the collection the report is in.", feedback: "Gathering reports into a collection is the compiler's job. For this collection that was al-Bukhari, much later." }
+        unsure: "There are three roles: whose words, narrator, compiler. Which one does \"narrated by\" name?"
+        hint: "\"Narrated by\" answers one question only. Which question is it?"
+      - id: is-g06.u7.ca.3
+        goal: is-g06.u7.o27
+        kind: source
+        rationale: "Source use from lesson 27: the purpose Qur'an 49:13 gives for human differences."
+        type: choice
+        prompt: "Qur'an 49:13 says people were made into nations and tribes. What does the verse say this is for?"
+        options:
+          - { id: know, text: "So that they may know one another.", correct: true, feedback: "Yes. The verse gives differences a purpose, and the purpose is knowing one another." }
+          - { id: rank, text: "So that some nations may be counted as better than others.", feedback: "The verse names no nation or tribe as better. It says the most honoured with Allah is the best in conduct." }
+          - { id: apart, text: "So that people stay apart from one another.", feedback: "The verse points the other way: towards knowing one another, not keeping apart." }
+        unsure: "The verse gives a reason straight after the words about nations and tribes."
+        hint: "The purpose is something people do together."
+      - id: is-g06.u7.ca.4
+        goal: is-g06.u7.o28
+        kind: apply
+        rationale: "Application of lesson 28: a teaching diagram of Hajj places is not current travel guidance."
+        type: choice
+        prompt: "A classmate wants to send the four-box Hajj diagram to an uncle who travels next month, \"so he knows where to go each day\". What is the best reply?"
+        options:
+          - { id: guide, text: "\"The diagram only teaches the names. Your uncle should follow his Hajj group's guidance and ask a scholar he trusts.\"", correct: true, feedback: "Yes. The diagram is not to scale and has no days, distances or instructions. Real guidance comes from people whose job that is." }
+          - { id: send, text: "\"Good idea. The boxes are in a row, so he can follow them from left to right, one box for each day of the journey.\"", feedback: "A neat row is not a plan. The diagram shows no days and no distances, and it says so underneath." }
+          - { id: useless, text: "\"Don't bother. The diagram is wrong about everything, so nobody should look at it at all.\"", feedback: "The diagram is not wrong. It does a small job well: names, and one idea. It simply is not a guide." }
+        unsure: "What does a traveller need that four boxes of the same size cannot give?"
+        hint: "Remember the note under the boxes."
+      - id: is-g06.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error: speaker, narrator and compiler in a new setting."
+        type: sort
+        prompt: "A village cookbook prints: \"Always toast the spices first,\" said Grandma Salma. Told to us by her neighbour, Mr Rao. Cookbook put together by the school. Who has which role?"
+        categories:
+          - { id: words, label: "Whose words" }
+          - { id: narr, label: "Narrator" }
+          - { id: comp, label: "Compiler" }
+        items:
+          - { id: t1, text: "Grandma Salma.", category: words, feedback: "Her name follows \"said\". The advice about the spices is hers." }
+          - { id: t2, text: "Mr Rao.", category: narr, feedback: "He passed on what she said. The words stay hers." }
+          - { id: t3, text: "The school.", category: comp, feedback: "The school gathered the recipes into one book, as a compiler does." }
+        hint: "Three verbs: said, told, put together."
+  b:
+    id: is-g06.u7.cb
+    title: Check B
+    items:
+      - id: is-g06.u7.cb.1
+        goal: is-g06.u7.o26
+        kind: recall
+        rationale: "Recall of the three roles in Sahih al-Bukhari number 3, from lesson 26."
+        type: choice
+        prompt: "In Sahih al-Bukhari, number 3, who is the narrator?"
+        options:
+          - { id: aishah, text: "Aishah.", correct: true, feedback: "Yes. Her name follows the words \"narrated by\"." }
+          - { id: khadijah, text: "Khadijah.", feedback: "The reassurance in the report is hers, so she is the one speaking inside it. Whose name follows \"narrated by\"?" }
+          - { id: bukhari, text: "Al-Bukhari.", feedback: "He compiled the collection, more than two centuries after the events. The narrator is the person who passed the report on." }
+        unsure: "Three names belong to this report. One spoke, one narrated and one compiled."
+        hint: "The narrator's name follows \"narrated by\"."
+      - id: is-g06.u7.cb.2
+        goal: is-g06.u7.o25
+        kind: meaning
+        rationale: "Meaning of reassurance with evidence, from lesson 25, apart from kind words alone."
+        type: choice
+        prompt: What makes reassurance with evidence different from kind words alone?
+        options:
+          - { id: done, text: "It points to true things the person has already done.", correct: true, feedback: "Yes. Because those things really happened, the person can check them, and the comfort holds." }
+          - { id: cheer, text: "It is said in a more cheerful voice.", feedback: "A cheerful voice is pleasant, but it is not evidence. Look at what the words point to." }
+          - { id: result, text: "It promises a good result.", feedback: "Nobody can promise a result. Evidence looks back at what has been done." }
+        unsure: "Think of what Khadijah reminded Prophet Muhammad of. What kind of thing was it?"
+        hint: "Evidence can be checked."
+      - id: is-g06.u7.cb.3
+        goal: is-g06.u7.o28
+        kind: source
+        rationale: "Source use from lesson 28: purposes of gathering named in Qur'an 22:27-29."
+        type: sort
+        prompt: "Which of these does Qur'an 22:27-29 name?"
+        categories:
+          - { id: named, label: "Named in the passage" }
+          - { id: absent, label: "Not in the passage" }
+        items:
+          - { id: s1, text: "Mentioning Allah's name on appointed days.", category: named, feedback: "Verse 28 says this." }
+          - { id: s2, text: "Feeding the poor.", category: named, feedback: "Verse 28 tells the pilgrims to eat and to feed the poor." }
+          - { id: s3, text: "Showing which nation has sent the most people.", category: absent, feedback: "Nothing in the passage is about comparing nations." }
+          - { id: s4, text: "Going round the ancient House.", category: named, feedback: "Verse 29 says this." }
+        hint: "Ask of each line: could I point to words for this in verses 27 to 29?"
+      - id: is-g06.u7.cb.4
+        goal: is-g06.u7.o27
+        kind: apply
+        rationale: "Application of lesson 27 to a new example of including someone."
+        type: choice
+        prompt: "A school band is joined by a pupil who has just arrived from far away. She plays an instrument nobody in the band has seen. Which response fits Qur'an 49:13 best?"
+        options:
+          - { id: learn, text: "Ask her to show the band how it is played, and write a part for it.", correct: true, feedback: "Yes. She is given a real place, and the difference becomes a way of knowing one another." }
+          - { id: switch, text: "Tell her to learn one of the band's usual instruments first, and then join in.", feedback: "This lets her in only if she sets aside what is different about her. The verse treats difference as something to get to know." }
+          - { id: sit, text: "Let her sit with the band, but give her no part to play.", feedback: "She is in the room and has nothing to do. Being on the list is not the same as belonging." }
+        unsure: "Which response gets to know her and also gives her something real to do?"
+        hint: "The verse gives a purpose for differences."
+      - id: is-g06.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, with a different speaker, narrator and compiler."
+        type: choice
+        prompt: "A book of village memories prints: \"The river froze in the year I was born,\" said the old ferryman. It was told by his daughter and collected by the village teacher fifty years later. A reader says, \"The daughter said the river froze, so they are her words.\" What is the careful reply?"
+        options:
+          - { id: roles, text: "\"The words are the ferryman's. His daughter passed them on, and the teacher collected them later.\"", correct: true, feedback: "Yes. Three people, three roles. Passing words on does not make them yours." }
+          - { id: teller, text: "\"Right. Whoever tells a story is the one whose words they are.\"", feedback: "The daughter told it, but look at the name after \"said\". A narrator can describe somebody else's words." }
+          - { id: teacher, text: "\"They are the teacher's words, because the teacher made the book.\"", feedback: "The teacher collected the memories fifty years later. That is a compiler's job, not a speaker's." }
+        unsure: "Find three verbs in the question: said, told, collected. Who did each?"
+        hint: "Ask who first spoke the words, not who repeated them."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }

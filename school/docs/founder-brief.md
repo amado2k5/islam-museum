@@ -1,0 +1,66 @@
+# For the founder: what only you can do
+
+Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
+uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
+
+## What exists
+
+A complete **draft** of the Grade 6 Islamic Studies pilot, the school's own build, tests, Worker and workflows,
+and the museum's banner and links, switched off. `docs/requirements.md` has every requirement with its status.
+
+**It is not ready to publish, and the software will not let it be published.** `npm run build:release` stops
+with 145 conditions missing. That is the release gate doing its job.
+
+## Decisions and people needed
+
+| Who | What | Where to start |
+| --- | --- | --- |
+| **A scholar** (Sunni, named) | Approve each of 32 lessons, 8 units, the exhibition, the refresher cards, the podcast script and the three source registers. Settle the open question on the wording and edition of Sahih Muslim 8. Decide the flagged points first: Lesson 25 (what Khadijah said), Lesson 7 (Qur'an 67:5 shown whole), Lesson 10 (Qur'an 5:6 shown whole), Lesson 18 (Qur'an 20:39). | `docs/reviews/ai-pre-review.md`, `docs/facts-to-verify.md`, `docs/reviews/how-to-approve.md` |
+| **A qualified teacher** (named) | Approve the same records for teaching quality, level and fairness of the questions. | The same |
+| **A safeguarding lead** | Approve the release as a whole, and Lesson 10's private card and every safety note in particular (Lessons 1, 2, 10, 14, 20). | `docs/reviews/ai-pre-review.md` |
+| **A health educator** | Write or decline the "fuller explanation" card in Lesson 10. Today it is a placeholder that says it is unwritten. | `content/courses/is-g06/lessons/l10.yaml` |
+| **An accessibility reviewer** | Test with screen readers, switch and voice control, 200% and 400% zoom, braille and print. Record the results. | `docs/accessibility.md` |
+| **Six native-language reviewers** (Arabic, Urdu, French, Spanish, Turkish, Indonesian) | Approve the 349 menu strings of each language, and the museum banner's strings. | `docs/reviews/menu-languages.md`, `docs/museum-integration.md` |
+| **A historian** | Confirm the dates in Unit 6 and the year of al-Bukhari's death. | `docs/facts-to-verify.md` |
+| **Performers, or a licensed voice, and a reciter's licence** | Record the podcast. No episode exists. | `docs/podcast-production.md` |
+| **An artist or a tool that makes raster images** | PNG app icons and a podcast cover. Only an SVG favicon exists. | `docs/requirements.md` R6.2 |
+| **You** | Privacy and operations approval; founder approval; confirm in writing what Cloudflare keeps about each request and for how long, then update the Privacy page. Until then the hosting statement is an open privacy blocker. | `docs/cloudflare-runbook.md` sections 6 and 8 |
+| **You** | Decide on two proposed edits to files an agent must not change: add the school's publisher to the deny list in `.claude/settings.json`, and name `school-deploy*.yml` in `AGENTS.md`'s deploy block. | `docs/release-boundary.md` section 8 |
+
+## Publication sequence (founder only)
+
+Each step is yours. An agent runs none of them.
+
+1. **Review the diff and commit it** in separable parts: the school (`school/`, `workers/school/`,
+   `.github/workflows/school-*.yml`), then the museum integration (`docs/museum-integration.md` lists the files).
+   Open pull requests to `main`. The museum's own checks (`validate`, tests, build) run there; they could not be
+   run in the partial checkout this was written in.
+2. **Collect the approvals** in `school/reviews/approvals.yaml`. Any later change to a record reopens its review.
+3. **Cloudflare and GitHub set-up**, once: two R2 buckets, one API token, the Environments `school-uat` and
+   `school-production` with you as required reviewer, their secrets, two Custom Domains
+   (`docs/cloudflare-runbook.md` sections 1 to 5). Confirm logging and observability are off (section 6).
+4. **Build**: `school-build.yml` on `main` with target `release`. It refuses if any approval is missing.
+5. **UAT**: `school-deploy-uat.yml` with `check`, then `release`, naming the build's run id. Look at
+   `https://uat-school.islam.museum/` yourself: first visit, a lesson, the last lesson's address, offline, the
+   seven menu languages, the museum link and Back.
+6. **Production**: `school-deploy.yml` with `check`, then `release`. The smoke test must pass. The Worker ships
+   with `ROBOTS = "noindex"`, so nothing is indexed yet.
+7. **Post-deployment check**: the same walk on `https://school.islam.museum/`; confirm the build's commit and
+   edition in `/build.json`; confirm no cookie is set and no request leaves the host.
+8. **Open to search engines** when you choose: change `ROBOTS` to `"allow"` in
+   `workers/school/wrangler.production.toml` in a reviewed pull request, set the IndexNow key (runbook section 7),
+   and release again. Only then does the IndexNow step run, for the school's own addresses only.
+9. **Turn on the museum's banner**, then later its header and footer links (`docs/museum-integration.md`,
+   "Turning it on"). The links rewrite every museum page; batch them with a planned full publish.
+10. **Podcast**, when a recording is approved: a new release adds the player and the feed. Submitting the feed
+    to a directory or uploading to YouTube is yours.
+
+**Rollback**: `school-deploy.yml` (or the UAT one) with `rollback` makes the previous release live again
+(`docs/cloudflare-runbook.md` section 10). To withdraw the museum's banner or links, set the switch back to
+`false` and publish the museum.
+
+## What has and has not been deployed
+
+Nothing has been deployed, to UAT or to production. No workflow has been run. No DNS record, bucket, Worker,
+token, secret or Environment has been created or changed. IndexNow has not been contacted. No audio exists, so
+none was uploaded. No message was sent to any outside service or person.

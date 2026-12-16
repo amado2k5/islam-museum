@@ -1,0 +1,258 @@
+id: is-g06.u2.l6
+unit: is-g06.u2
+number: 6
+slug: four-lines-no-picture
+title: Four lines, no picture
+question: What does it mean that Allah is One?
+outcome:
+  id: is-g06.u2.o6
+  can: say what Surah al-Ikhlas affirms about Allah, and tell those four statements apart from a comparison that someone imagined
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: surah, term: surah, plain: "a chapter of the Qur'an" }
+  - { id: affirm, term: affirm, plain: "to say clearly that something is true" }
+  - { id: comparison, term: comparison, plain: "saying that one thing is like another thing" }
+sources: ["q:112:1-4"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lina's group is making a poster for the school corridor. Its subject is Surah al-Ikhlas: four short lines of the Qur'an about Allah.
+
+          Idris looks at the plain sheet. "Words are dull," he says. "Let's add a big picture, so people can see what Allah is like."
+
+          Lina shakes her head. "I don't think this surah lets us. Read the last line first."
+      - type: gloss
+        term: surah
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Before you read the surah: who do you think is right about the picture?"
+        options:
+          - id: lina
+            text: Lina. If the surah tells us about Allah in its own words, those words are what belong on the poster.
+            correct: true
+            feedback: "Keep that thought. When you read the surah, look at its fourth line and ask what any picture would be a picture of."
+          - id: idris
+            text: Idris. A picture always helps people to understand.
+            feedback: "Pictures help with many subjects: a map, a leaf, a machine. Here the surah itself has something to say about comparing Allah with anything. Read its last line and see."
+          - id: depends
+            text: It depends on how good the drawing is.
+            feedback: "For most posters a careful drawing is better than a careless one. But ask a different question first: could any drawing, however skilful, show what this surah says? Read the last line."
+        unsure: "That is fine. As you read, ask yourself one thing: what would the picture actually show?"
+        hint: "Lina has told you where to look: the last line."
+
+  - id: read
+    title: Read and listen
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:112:1-4"
+        teach: |
+          This surah begins with the command *Say*. It then states four things about Allah. Allah is One. All depend on Allah. Allah has no child and was not born. And nothing at all is comparable to Allah.
+        applies: |
+          This lesson stays with these four statements. It uses them to tell what the surah affirms apart from pictures that people make up. It does not try to say anything about Allah beyond what the surah says.
+      - type: gloss
+        term: affirm
+      - type: gloss
+        term: comparison
+      - type: text
+        text: |
+          The fourth line does a special job. It rules out every comparison. A person might picture something huge, or bright, or strong. Whatever they picture is something else. Any picture, shape or likeness that someone imagines is not Allah.
+
+          So what *can* be said? What Allah has told us. This surah gives four statements to begin with.
+      - type: example
+        title: A worked example
+        setup: "Lina writes three sentences and checks each one against the surah."
+        moves:
+          - { label: "\"Allah is One.\"", text: "The surah affirms this in its first line. It stays on the poster." }
+          - { label: "\"Everything needs Allah.\"", text: "The surah affirms this in its second line: all depend on Allah. It stays." }
+          - { label: "\"Allah is like a mountain, only bigger.\"", text: "This is a comparison that Lina imagined. The fourth line says nothing is comparable to Allah. It comes off." }
+
+  - id: try
+    title: Decide about the poster
+    minutes: 4
+    blocks:
+      - type: case
+        id: poster
+        evidence: guided
+        prompt: Idris still wants people to notice the poster. What does the group do?
+        note: You can open every choice and change your mind. Nothing is marked against you.
+        branches:
+          - id: draw
+            label: Draw something huge and bright to stand for Allah
+            outcome: "A younger pupil stops at the poster, points at the drawing and asks, \"Is that what Allah looks like?\" The drawing has taught something the surah never said."
+            follow:
+              type: choice
+              id: line
+              prompt: Which line of the surah does the drawing go against?
+              options:
+                - id: fourth
+                  text: "The fourth: nothing is comparable to Allah."
+                  correct: true
+                  feedback: "Yes. A drawing is a likeness. The fourth line says there is no likeness to draw."
+                - id: first
+                  text: "The first: Allah is One."
+                  feedback: "The trouble with the drawing is not about number. It is that it offers a likeness at all. Look further down the surah."
+                - id: none
+                  text: None of them. The surah does not mention drawings.
+                  feedback: "It does not use the word drawing. But it says nothing is comparable to Allah, and a drawing claims to be comparable. Which line says that?"
+              unsure: "What is a drawing, if not a way of saying \"it is like this\"?"
+              hint: "Ask what a drawing claims to be. Then read the four lines again."
+          - id: words
+            label: Write the meaning of the four lines in large, clear letters, with a patterned border
+            outcome: "Visitors stop and read four statements. The border is a pattern, not a picture of anything. Nobody walks away with a made-up image."
+            follow:
+              type: choice
+              id: visitor
+              prompt: "A visitor asks, \"But what is Allah like?\" Which answer keeps to the surah?"
+              options:
+                - id: four
+                  text: "\"The surah tells us this much: Allah is One, all depend on Him, He has no child and was not born, and nothing is comparable to Him.\""
+                  correct: true
+                  feedback: "Yes. It answers with what the surah affirms and adds no picture."
+                - id: strong
+                  text: "\"Think of the strongest person in the world. Like that, but more.\""
+                  feedback: "This starts from a person and stretches. However far it stretches, it is still a comparison, and the fourth line rules comparisons out."
+                - id: nothing
+                  text: "\"Nobody can say anything about Allah at all.\""
+                  feedback: "The surah begins with the word Say and then gives four statements. So there is something to say: what Allah has told us."
+              unsure: "Which answer uses only the four lines?"
+              hint: "Check each answer against the surah, one line at a time."
+          - id: blank
+            label: Leave the poster blank, because nothing can be said about Allah
+            outcome: "The corridor gets an empty sheet. Yet the surah opens with a command to say something, and then it says four things."
+            follow:
+              type: sort
+              id: says
+              prompt: Sort these sentences. Which does the surah affirm?
+              categories:
+                - { id: affirms, label: "The surah affirms this" }
+                - { id: imagined, label: "Someone imagined this" }
+              items:
+                - { id: s1, text: "Allah is One.", category: affirms, feedback: "This is the first line." }
+                - { id: s2, text: "Allah was not born.", category: affirms, feedback: "This is in the third line." }
+                - { id: s3, text: "Allah is like the ocean, only deeper.", category: imagined, feedback: "A comparison. The fourth line says nothing is comparable to Allah." }
+                - { id: s4, text: "All depend on Allah.", category: affirms, feedback: "This is the second line." }
+              after: "So the poster does not have to be blank. There are four statements to write."
+              hint: "Read the four lines of the surah again. Is the sentence one of them, in other words?"
+          - id: unsure
+            label: I am unsure
+            outcome: "That is an honest place to start. Go back to the surah and count what it tells you."
+            follow:
+              type: choice
+              id: count
+              prompt: How many statements about Allah does the surah give the group to put on the poster?
+              options:
+                - id: four
+                  text: "Four: Allah is One; all depend on Him; no child and not born; nothing comparable."
+                  correct: true
+                  feedback: "Yes. Four lines, four statements. That is plenty for a poster."
+                - id: zero
+                  text: None. It only says what Allah is not.
+                  feedback: "Two lines do say what is not true of Allah. But \"Allah is One\" and \"all depend on Him\" are clear statements of what is true."
+                - id: many
+                  text: As many as the group can imagine.
+                  feedback: "Imagining is exactly what the fourth line stops. The surah gives four statements. Keep to those."
+              unsure: "Read the plain-words summary under the surah again. How many statements about Allah does it list?"
+              hint: "Go through the surah one line at a time."
+
+  - id: repair
+    title: Repair a sentence
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Idris tries once more. He writes one sentence for the bottom of the poster:
+
+          > "Allah is like the strongest thing you can think of, only stronger."
+
+          He means it respectfully. But look at how the sentence works. It starts from something we know and stretches it. However far you stretch a comparison, it is still a picture of something else.
+      - type: choice
+        id: mend
+        evidence: guided
+        prompt: How should Idris repair his sentence?
+        options:
+          - id: keep
+            text: "Take out the comparison and keep to the surah: \"Allah is One. All depend on Him. Nothing is comparable to Him.\""
+            correct: true
+            feedback: "Yes. The repaired sentence says only what the surah affirms. Nothing has been lost except the made-up picture."
+          - id: bigger
+            text: "Choose a bigger comparison: \"like the whole sky, only greater\"."
+            feedback: "A bigger comparison is still a comparison. The fourth line does not say \"choose large things\". It says there is nothing comparable."
+          - id: delete
+            text: Delete it and write nothing, because we cannot know anything about Allah.
+            feedback: "That goes too far the other way. The surah tells us four things clearly. Not being able to picture Allah is different from knowing nothing."
+        unsure: "Which repair leaves only words that are in the surah?"
+        hint: "The problem word in Idris's sentence is \"like\"."
+      - type: text
+        text: |
+          One more thing makes a poster fair. This surah states what Muslims believe about Allah. Explaining your own belief never needs an unkind word about what someone else believes.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At home that evening, Lina's five-year-old cousin tugs her sleeve. "Is Allah bigger than a mountain?"
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which answer is the best one for Lina to give?
+        options:
+          - id: surah
+            text: "\"The Qur'an says nothing is comparable to Allah, so I can't measure Him against a mountain. It does say that Allah is One.\""
+            correct: true
+            feedback: "Yes. It takes the question seriously and gives the child something true to hold on to. Muslims do say that Allah is greater than everything. That is about greatness, not size, so there is nothing to measure."
+          - id: thousand
+            text: "\"Yes. Like a thousand mountains put together. That is the best way to picture it.\""
+            feedback: "It sounds grand, but it still measures Allah against mountains. The fourth line of the surah rules out every comparison, large ones included."
+          - id: hush
+            text: "\"You must not ask questions like that. Go and play, and don't think about it again.\""
+            feedback: "The question is a fair one, and the surah gives an answer to say. Stopping the question leaves the child alone with a picture of their own."
+        reason:
+          prompt: "Why is \"a thousand mountains\" not a good answer?"
+          options:
+            - id: still
+              text: It still compares Allah with something He created.
+              correct: true
+              feedback: "Right. The trouble is the comparing, however large the thing compared."
+            - id: small
+              text: A thousand is too small a number.
+              feedback: "A million would have the same problem. The trouble is the comparing, not the size of the number."
+            - id: rude
+              text: Mountains are too ordinary. Something grander would be better.
+              feedback: "Something grander would have the same problem. The trouble is using any created thing as a measure for Allah."
+        unsure: "What does the cousin need: a size to picture, or something true to say about Allah?"
+        hint: "Check each answer against the fourth line of the surah."
+        retry:
+          prompt: "Another one. A classmate is making slides about Surah al-Ikhlas. For the slide headed \"Allah\" he wants to use a photo of a galaxy. What do you suggest?"
+          options:
+            - { id: move, text: "Put the galaxy on a slide about what Allah created, and keep the \"Allah\" slide to the surah's four statements.", correct: true, feedback: "Yes. The galaxy is part of creation and can be shown as that. The slide about Allah keeps to what the surah affirms." }
+            - { id: keep, text: "Keep it. A galaxy is so vast that it is close enough, and it will make the slide look good.", feedback: "Closeness is the problem. The surah says nothing is comparable, so no photo can be \"close enough\"." }
+            - { id: blank, text: "Take the photo off and leave the slide empty, with no picture and no words either.", feedback: "The surah gives four statements to say. Words that restate them belong on the slide." }
+
+recall:
+  - { id: is-g06.u2.l6.r1, q: "What four things does Surah al-Ikhlas affirm about Allah?", a: "Allah is One. All depend on Allah. Allah has no child and was not born. Nothing is comparable to Allah." }
+  - { id: is-g06.u2.l6.r2, q: "Someone says, \"Allah is like the ocean, only deeper.\" What is the problem, and how do you repair it?", a: "It is a comparison that someone imagined, and the surah says nothing is comparable to Allah. Repair it by taking out the comparison and saying what the surah affirms." }
+
+explore:
+  - title: Two lines say, two lines rule out
+    text: |
+      Read the four lines again. Two of them state something that is true of Allah. Two of them rule something out.
+
+      Which are which?
+    source: "q:112:1-4"
+    answer: "Lines 1 and 2 state what is true: Allah is One, and all depend on Him. Lines 3 and 4 rule things out: He has no child and was not born, and nothing is comparable to Him."
+
+paper:
+  title: Without a screen
+  text: |
+    Write the four statements of the surah in plain words on four strips of paper. On two more strips copy these sentences: "Allah is like a mountain, only bigger." "Allah is like the ocean, only deeper." Mix the six strips and sort them into two piles: the surah affirms this, or someone imagined this. Then design a poster border with a repeating pattern. Do not draw a picture for the poster. The answers are on the answer page for this lesson.

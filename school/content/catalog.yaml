@@ -1,0 +1,26 @@
+# The school's permanent identifiers. A grade or subject is shown on the site only when a
+# course in it is published, so nothing here creates an empty page or card.
+# Planned courses live in planning/ and are never read by the build.
+grades:
+  - { id: g01, number: 1, band: "1-2" }
+  - { id: g02, number: 2, band: "1-2" }
+  - { id: g03, number: 3, band: "3-5" }
+  - { id: g04, number: 4, band: "3-5" }
+  - { id: g05, number: 5, band: "3-5" }
+  - { id: g06, number: 6, band: "6-8" }
+  - { id: g07, number: 7, band: "6-8" }
+  - { id: g08, number: 8, band: "6-8" }
+  - { id: g09, number: 9, band: "9-12" }
+  - { id: g10, number: 10, band: "9-12" }
+  - { id: g11, number: 11, band: "9-12" }
+  - { id: g12, number: 12, band: "9-12" }
+subjects:
+  - { id: islamic-studies, slug: islamic-studies, kind: core }
+  - { id: quran, slug: quran, kind: core }
+  - { id: arabic, slug: arabic, kind: core }
+  - { id: islamic-history, slug: islamic-history, kind: core }
+  - { id: hadith, slug: hadith, kind: core }
+  - { id: topics, slug: topics, kind: elective }
+# Courses that are built into the public site. One visible pilot.
+courses:
+  - is-g06

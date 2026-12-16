@@ -1,0 +1,406 @@
+# Interface text: menus, buttons, labels, help and status messages. English is the source.
+# The six other files carry the same keys. Lesson text is not here: lessons are in English only.
+# {name} is a placeholder. A record with "one"/"other" is a plural.
+brand:
+  name: School
+  family: Islam Museum
+  full: Islam Museum School
+nav:
+  skip: Skip to the main part
+  home: Home
+  course: Course
+  explore: Explore
+  practice: Practice
+  work: My work
+  more: More
+  museum: Back to Islam Museum
+  help: Help and settings
+  helpShort: Help
+  breadcrumb: You are here
+  school: School
+  schoolTabs: School sections
+lang:
+  menu: Menu language
+  note: Lessons are in English. This changes the menus only.
+  remember: Remember my menu language on this browser
+  unreviewed: These menus were translated with AI help and have not yet been checked by a native speaker.
+foot:
+  school: School
+  about: About
+  aboutSchool: About the school
+  privacy: Privacy
+  sources: Sources
+  errata: Corrections
+  adults: For parents and teachers
+  museumHead: Explore Islam Museum
+  promise: Free for everyone, with no sign-up, no adverts and no tracking. Every lesson opens for everyone.
+  english: Course in English
+  edition: "Edition {edition}"
+  licence: Free to share with credit (CC BY-SA 4.0)
+draft:
+  band: Draft preview. No teacher or scholar has reviewed these lessons yet. Not for teaching.
+  fixture: Test build. These records are fictional and exist only for testing.
+  tag: Draft
+review:
+  approved: Reviewed.
+  draft: Draft written with AI help. Not yet reviewed by a teacher or a scholar.
+  updated: "Last changed {date}."
+time:
+  minutes:
+    one: "{n} min"
+    other: "{n} min"
+subject:
+  islamic-studies: Islamic Studies
+  quran: Qur’an
+  arabic: Arabic
+  islamic-history: Islamic History
+  hadith: Hadith
+  topics: Special topics
+grade:
+  n: "Grade {n}"
+  suggested: The grade is a suggested starting point. Anyone can start here.
+  onlyPublished: Only finished courses are listed.
+  desc: "Free courses for Grade {n} at Islam Museum School."
+home:
+  start: "Start the first case · {n} min"
+  allUnits: "See all {n} units"
+  refresher: I want a quick refresher
+  settings: Text size and settings
+  promise: Free for everyone. Start anywhere. New to the subject? Help is built in.
+  unitsHead: Eight questions to investigate
+  unitsSub: Start with any of them. Nothing is locked.
+  howHead: How it works
+  how1h: Open a case
+  how1: Each lesson starts with something that could happen to you. Look at the clues before you decide.
+  how2h: Read a source
+  how2: See what the Qur’an or a report says, in Arabic and in plain English, and what it can teach us.
+  how3h: Try it somewhere new
+  how3: Use the idea in a different situation. Hints and answers are always there. Nothing is marked against you.
+  adults: For parents and teachers
+course:
+  english: Course in English
+  englishNote: Menus can be in your language. The lessons are in English.
+  aboutHead: About this course
+  timeHead: How long it takes
+  perspectiveHead: Where this course stands
+  outlineHead: "{n} units"
+  outlineSub: Each unit asks one question. Take them in any order.
+  moreHead: More for this course
+  exhibition: "Final exhibition: three things I can explain"
+  podcast: Podcast episode
+  print: Print pack (text only)
+  answers: Answers
+connect:
+  head: Before you start
+  none: You can start here. No other course needed.
+  refreshers: Four quick refreshers, two minutes each
+  builds-on: Builds on
+  alongside: Learn alongside
+  leads-to: Where this leads
+unit:
+  n: "Unit {n}"
+  word: Unit
+  lessonsCount:
+    one: "{n} lesson"
+    other: "{n} lessons"
+  investigation: Investigation
+  check: Unit check
+  checkOther: a second set of questions
+  summary: Unit summary
+  time: "About 90 minutes: four lessons, an investigation and a check."
+  lessonsHead: Lessons
+  anyOrder: Take them in any order. Nothing is locked.
+  thenHead: Then
+lesson:
+  n: "Lesson {n}"
+  stepOf: "Step {n} of {total}"
+  ofUnit: "lesson {n} of {total}"
+  stepsCount:
+    one: "{n} step"
+    other: "{n} steps"
+  goal: By the end you can
+  where: Where am I?
+  whereText: "This is lesson {n} of {total} in"
+  whereFree: You can start here. Nothing is locked.
+  seeCourse: See the whole course
+  startCourse: Start at lesson 1
+  stepsNav: Steps in this lesson
+  back: Back
+  nextStep: Next
+  next: Next
+  finish: Finish
+  endHead: You reached the end
+  endShort: Finish
+  endGoal: You set out to
+  recallHead: Questions to come back to
+  recallSub: Try to answer before you open each one.
+  wordsHead: Words in this lesson
+  exploreHead: Explore if curious
+  paperHead: Without a screen
+  printLink: Printable version
+  answersLink: Answers
+  sourcesHead: Sources
+  nextHead: Where next?
+  nextLesson: Next lesson
+  backToUnit: Back to the unit
+  barLabel: Lesson controls
+  unitShort: Unit
+  listen: Listen
+  stopListening: Stop
+  contentsHead: Steps in this lesson
+  allSteps: Show all steps on one page
+  descTail: "A free {n}-minute lesson. No sign-up."
+  readMore: Read more
+  word: Word
+  means: means
+lessonHelp:
+  head: Stuck? That is fine.
+  hint: Every question has a hint. Open it whenever you like.
+  show: “Show me the answer” gives the answer and the reason. Using it is never marked against you.
+  skip: You can skip any step and come back later.
+  adult: If something worries you, talk to an adult you trust.
+  more: All help and settings
+act:
+  ifChosen: If you choose this
+  unsure: I am not sure yet
+  hint: Give me a hint
+  check: Check my answer
+  chooseOne: Choose one answer
+  showMe: Show me the answer
+  another: Try another example
+  whereGoes: Where does it belong?
+  moveUp: Move up
+  moveDown: Move down
+  orderHow: Use the arrows to put these in order.
+  showOrder: Show me an order that works
+  otherOrders: Other orders can work too.
+  close: Close
+  print: Print
+case:
+  whatHappens: "What happens:"
+  backToChoices: Back to the choices
+  how: Open any choice. You can try them all.
+fig:
+  describe: Describe this picture
+  pictureSays: "Picture:"
+source:
+  surah: Surah
+  arabicCredit: "Arabic text: Tanzil Project, Uthmani text, shown unchanged,"
+  translationCredit: "English meaning: Marmaduke Pickthall, 1930 (public domain)."
+  teach: What this can teach us
+  applies: How we are using it here
+  noRecitation: A recitation has not been recorded for this page yet. Ask someone who recites well to read it to you.
+  narratedBy: narrated by
+  inOurWords: "In our words:"
+  hadithCredit: Reports are described in the school’s own words and cited by collection and number.
+  seeRegister: See the source list
+listen:
+  title: Read and follow
+  gist: "The idea:"
+teach:
+  how: Say it out loud, or write it on paper. Nothing you say or write is recorded.
+  showModel: Show me a model answer
+  criteria: "A good explanation does three things:"
+selfcheck:
+  note: These ticks are for you. They are not saved.
+invest:
+  product: What you will make
+  selfCheck: Check your own work
+check:
+  itemOf: "Question {n} of {total}"
+  kind:
+    recall: Remember
+    meaning: Explain
+    source: Read a source
+    apply: Use it
+  lede: Five questions about the whole unit. Take your time. You can look at any answer.
+  noTimer: No timer
+  endHead: Finished?
+  endText: A question you answered with a hint, or after looking at the answer, counts as practice. That is a good way to learn. Try the second set when you are ready.
+  tryOther: Try the second set of questions
+summary:
+  points: The main ideas
+  mistake: A common mistake
+  canHead: What you can do now
+  words: Words from this unit
+  handout: Handout
+  needs: "You need:"
+bridges:
+  head: Quick refreshers
+  example: Show me an example
+  usedIn: "You will use this in:"
+exhibit:
+  how: How it works
+  choose: Choose your three things
+  sources: A source
+  places: A place or an object
+  cases: A new case
+  private: Your choices stay on this page. Nothing is sent and nothing is saved.
+  printSheet: Print my exhibition sheet
+  exampleHead: A worked example
+  theme: The linking question
+  link: How they connect
+  modelsHead: Two model labels
+  rubricHead: Check your own labels
+  rubricSub: Choose one thing to improve, then revise it.
+rubric:
+  look: Needs another look
+  clear: Clear
+  strong: Strong
+answers:
+  lede: Every answer with its reason. Looking is allowed.
+  why: "Why:"
+print:
+  lede: The whole course as plain text for printing. No pictures are needed.
+podcast:
+  listen: Listen to the episode
+  notRecorded: This episode has not been recorded yet. The script below is a draft for review.
+  transcript: Transcript
+  script: Draft script
+  action: "Try this:"
+  ideas: Three ideas to listen for
+  speed: Speed
+  playFrom: Play from here
+  download: Download the audio
+  deeper: "Go deeper:"
+  unreviewedAudio: This recording has not been reviewed yet. It may differ from the script below.
+explore:
+  lede: Search this course, or browse its words, questions and sources.
+  searchLabel: Search this course
+  placeholder: "Try: rumour, prayer, Madinah"
+  clear: Clear
+  private: Searching happens on your device. What you type is not sent anywhere.
+  words: Words
+  questions: Lesson questions
+  sources: Sources used
+  results:
+    one: "{n} result"
+    other: "{n} results"
+  none: Nothing found. Try a shorter word.
+  kind:
+    lesson: Lesson
+    unit: Unit
+    word: Word
+    source: Source
+    page: Page
+practice:
+  lede: Short practice that helps you remember. No scores are kept.
+  quickHead: Quick review
+  quickSub: Answer in your head, then open the card.
+  quickDue: "Due for review today: {n}. Answer in your head, then open the card."
+  more: Give me three more
+  rateAsk: How did it go?
+  got: I remembered
+  help: I needed help
+  later: Try later
+  rated: Noted on this browser.
+  ratedNoSave: Good. Nothing is saved, so this is only for now.
+  caseHead: Try a case again
+  caseSub: The last step of each lesson uses the idea somewhere new.
+  checksHead: Unit checks
+  allHead: All review questions
+  allSub: Open any card to see the answer.
+memory:
+  head: What this browser remembers
+  plain: Nothing is saved unless you choose. The school has no accounts and never receives your answers.
+  remember: Remember on this browser
+  without: Use without saving
+  clear: Clear this browser
+  stateNone: Nothing is being saved.
+  stateLocal: This browser is remembering your place. Other people who use this browser may see it. If it is cleared, we cannot bring it back.
+  stateSession: Your place is kept only while this tab is open. It is gone when you close the tab.
+  clearHead: Clear this browser?
+  clearText: This removes your place, your review dates, your settings and any saved offline copy from this browser. It cannot be undone.
+  clearYes: Yes, clear everything
+  clearNo: Keep it
+  cleared: Cleared. This browser remembers nothing.
+  blocked: This browser is blocking storage, so nothing can be saved. Every lesson still works.
+  ask: Do you want this browser to remember your place?
+work:
+  lede: See what this browser remembers, print a sheet, or clear everything.
+  noscript: This page needs scripts to show what the browser remembers. Without scripts nothing is ever saved, and every lesson still opens.
+  progressHead: Progress on this browser
+  progressSub: Only this browser knows this. Nobody else can see it.
+  printSummary: Print a summary
+  noCredit: "A personal record for edition {edition}. It is not a certificate and carries no academic credit."
+  sheetsHead: Printable sheets
+  empty: Nothing yet. Start any lesson.
+  unitLine: "{done} of {total} lessons finished"
+  hidden: Progress is hidden in classroom view.
+state:
+  none: Not started
+  visited: Visited
+  finished: Finished
+  practice: Practised with help
+  explain: Can explain
+  apply: Can apply
+  later: Remembered later
+continue:
+  label: Continue
+  review: Quick review
+offline:
+  head: Use without internet
+  intro: Save the course on this device so it opens without a connection. Only the course files are saved. Nothing about you is sent.
+  save: Save for offline use
+  size: "{size} · English · edition {edition}"
+  saving: "Saving {done} of {total} files"
+  saved: "Saved on this device. Edition {edition}, checked on {date}."
+  audioNot: Audio is not saved.
+  update: A newer edition is available.
+  updateBtn: Update the saved copy
+  remove: Remove the saved copy
+  removed: The saved copy was removed.
+  failed: Saving stopped because a file did not match its checksum. Nothing was replaced.
+  unsupported: This browser cannot save the course for offline use. The print pack works without internet once it is printed.
+  stale: A saved copy cannot receive corrections until this device is online again.
+settings:
+  head: Settings
+  noscript: Settings need scripts. Your browser’s own zoom and reader view work on every page.
+  size: Text size
+  sizeA: Standard
+  sizeB: Large
+  sizeC: Larger
+  spacing: More space between letters and lines
+  quiet: Quiet view, with fewer extras on the page
+  lowdata: Use less data, with device fonts and no audio
+  motion: Reduce movement
+  classroom: Classroom view, with progress hidden
+  note: Settings last for this page unless you choose “Remember on this browser”.
+fb:
+  yes: "Yes."
+  notYet: "Not yet."
+  chooseFirst: Choose an answer first.
+  shown: Answer shown. This one counts as practice.
+  tryAgain: Have another go, or open the hint.
+  simpler: This one is tricky. You can look at the answer, or go on and come back later.
+  reasonNext: Now choose the reason.
+  sortScore: "{right} of {total} are where they belong."
+  sortAll: All of them are where they belong.
+  sortFirst: "Look again at:"
+  orderRight: That order works.
+  orderFirst: "Look again at position {n}."
+  moved: "Moved to position {n} of {total}."
+  clues: "{n} of {total} clues found"
+  ownWork: You answered the last task on your own.
+  withHelp: You used a hint or looked at an answer on the last task, so it counts as practice. Try the changed example when you like.
+  notTried: You have not tried the last task yet. You can still go on.
+  checkScore: "{own} of {total} answered on your own."
+  checkHelp: "{n} with help. Those count as practice."
+errata:
+  report: Report a mistake on the Islam Museum project page (for adults)
+notFound:
+  head: We could not find that page
+  text: The page may have moved. Start from one of these.
+adults:
+  lede: How to use this course with a child or a class. There is no sign-up, no roster, and no marks are sent anywhere.
+  mistakes: Likely mistakes and how to repair them
+  repair: A way to repair it
+sources:
+  lede: Every source this course uses, how it was checked, and what is still open.
+  quran: Qur’an passages
+  hadith: Reports (hadith)
+  works: Works
+  pictures: Pictures
+  snapshot: "{n} verses copied unchanged from the museum’s records at commit {commit}."
+  checked: "Checked:"
+  open: "Still open:"

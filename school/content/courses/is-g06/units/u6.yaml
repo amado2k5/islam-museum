@@ -1,0 +1,298 @@
+id: is-g06.u6
+number: 6
+slug: unit-6
+title: Four marks on a line
+question: How did a community take shape?
+intro: |
+  Between 622 and 628 CE a community left one city, was welcomed in another, met success and then a setback, and made an agreement that felt hard. In this unit you place those four events on a line. You use a map for *where* and sources for *why*. You count what a welcome costs. You see how a community was told to treat its own mistake. And you keep two questions apart: what came next, and what caused it?
+lessons: [is-g06.u6.l21, is-g06.u6.l22, is-g06.u6.l23, is-g06.u6.l24]
+likely_error: "Thinking that because one event came after another, the first one must have caused it."
+repair: "Order in time tells you what came first. To say \"because\", you need a source that links the two events. A date alone cannot do that. \"After\" and \"because\" are different claims."
+summary_points:
+  - "A map shows where two cities are. Only a source can say why people moved. Qur'an 9:40 says those who disbelieved drove Prophet Muhammad out, and that Allah helped him."
+  - "Qur'an 59:9 praises those who received the migrants: they loved them, felt no wish for what they were given, and put them first even when in need. A real welcome costs something."
+  - "Badr (year 2) came before Uhud (year 3). After the setback, Qur'an 3:159 speaks of gentleness, pardon, consultation and then trust in Allah."
+  - "Historians say that at al-Hudaybiyyah (year 6) some found the agreement hard at the time, and that the peace later allowed many more people to hear the message. Reactions belong to the day. Outcomes need time."
+  - "\"After\" gives the order of events. \"Because\" needs a source that links them."
+key_visual: u6-four-marks
+handout:
+  title: The four-mark timeline
+  task: |
+    Draw a line across a sheet and make four marks: 622 CE (year 1), 624 CE (year 2), 625 CE (year 3) and 628 CE (year 6). Above each mark write the event: the Hijrah, Badr, Uhud, and the agreement at al-Hudaybiyyah. Below each mark write one consequence and the source that supports it, such as Qur'an 59:9 or Qur'an 3:159. Then choose two marks and write two sentences about them: one with "after" and one with "because". Under the "because" sentence, name the source that makes the link, or write "no source yet".
+  needs: Paper, a ruler and a pen.
+investigation:
+  id: is-g06.u6.inv
+  title: The four-card timeline
+  minutes: 20
+  brief: "Four event cards are on the table. Each has a date and a source. Put them in order, give each event one consequence that a source supports, and then test a sentence that says \"because\"."
+  steps:
+    - id: cards
+      title: Read the four cards
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            A school is preparing a small display called "A community takes shape". The teacher in charge hands you four cards. "One line, four marks," she says. "And nothing goes on the wall unless a source supports it."
+        - type: figure
+          asset: u6-four-marks
+        - type: inspect
+          id: file
+          prompt: Open each card and read it slowly.
+          clues:
+            - { id: a, label: "Card A · The Hijrah", reveal: "622 CE, year 1. Prophet Muhammad and the early Muslims migrate from Makkah to Madinah. Source: Qur'an 9:40 says those who disbelieved drove him out, and that Allah helped him." }
+            - { id: b, label: "Card B · Badr", reveal: "624 CE, year 2 after the Hijrah. Source: Qur'an 3:123 says Allah gave the believers victory at Badr when they were weak, and tells them to be mindful of Him so that they may be thankful." }
+            - { id: c, label: "Card C · Uhud", reveal: "625 CE, year 3. Scholars explain that Qur'an 3:152-159 speaks about this day: a good beginning, a setback when an instruction was not kept, and then forgiveness." }
+            - { id: d, label: "Card D · Al-Hudaybiyyah", reveal: "628 CE, year 6. The Muslims set out to visit the Ka'bah, and an agreement was made instead. Source: Sahih al-Bukhari 2731-2732 gives the long account of the journey and the agreement. Many scholars explain that Qur'an 48:1 is about it." }
+        - type: order
+          id: timeline
+          evidence: guided
+          prompt: Put the four cards in the order the events happened.
+          items:
+            - { id: uhud, text: "Uhud." }
+            - { id: hudaybiyyah, text: "The agreement at al-Hudaybiyyah." }
+            - { id: hijrah, text: "The Hijrah." }
+            - { id: badr, text: "Badr." }
+          orders:
+            - [hijrah, badr, uhud, hudaybiyyah]
+          why: "The years settle it: 622, 624, 625 and 628 CE. Counted from the Hijrah, those are years 1, 2, 3 and 6."
+          hint: "Every card begins with a year."
+    - id: consequences
+      title: One consequence each
+      minutes: 6
+      blocks:
+        - type: text
+          text: |
+            A consequence is something that followed from an event. On the display, each consequence must name the source that supports it.
+        - type: sort
+          id: match
+          evidence: guided
+          prompt: Match each consequence to its event.
+          categories:
+            - { id: hijrah, label: "The Hijrah" }
+            - { id: badr, label: "Badr" }
+            - { id: uhud, label: "Uhud" }
+            - { id: hudaybiyyah, label: "Al-Hudaybiyyah" }
+          items:
+            - { id: m1, text: "Those already settled in the city loved the people who migrated to them and put them first, even when in need (Qur'an 59:9).", category: hijrah, feedback: "The migrants arrived, and this is how the verse describes the people who received them. Scholars explain that the city is Madinah." }
+            - { id: m2, text: "The believers are reminded of their victory and told to be mindful of Allah, so that they may be thankful (Qur'an 3:123).", category: badr, feedback: "The verse names Badr itself, and it ties the victory to thankfulness." }
+            - { id: m3, text: "Prophet Muhammad is told to pardon the community, to consult them, and then to trust in Allah (Qur'an 3:159).", category: uhud, feedback: "This verse closes the passage about the setback. Pardon and consultation come after a mistake." }
+            - { id: m4, text: "The Qur'an speaks of a clear victory, a word that can also mean an opening (Qur'an 48:1, as many scholars explain it).", category: hudaybiyyah, feedback: "Many scholars connect this verse with the agreement. The card says so honestly: \"as many scholars explain it\"." }
+            - { id: m5, text: "The Islamic calendar counts its years from this event.", category: hijrah, feedback: "This is a plain reference fact, not a line from a verse. On the display it would be labelled as that." }
+          after: "Every consequence on your line now has a source, or a label that says where it comes from."
+          hint: "Look for a verse number or a key word that a sentence shares with one of the cards."
+    - id: because
+      title: After, or because?
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Now the hard part. Badr and Uhud sit side by side on the line. A visitor reads the two cards and says, "Badr was a victory. So that is why Uhud went badly."
+        - type: example
+          title: A worked example
+          setup: "Test this sentence first: \"It rained after I washed my bike, so washing my bike made it rain.\""
+          moves:
+            - { label: Check the order, text: "True. The rain came after the washing." }
+            - { label: Look for a link, text: "Does any source or reason connect the two? No." }
+            - { label: Verdict, text: "\"After\" is right. \"Because\" is not supported." }
+        - type: choice
+          id: visitor
+          evidence: guided
+          prompt: What can you fairly say to the visitor?
+          options:
+            - id: order
+              text: "\"The cards show that Uhud came after Badr. No source on them says that Badr caused what happened at Uhud.\""
+              correct: true
+              feedback: "Right. The source for Uhud gives its own reason: an instruction was not kept. It does not mention Badr. \"After\" is on the cards. \"Because\" is not."
+            - id: agree
+              text: "\"Yes. A victory always leads to a setback.\""
+              feedback: "No card says \"always\", and no source here links the two days. The visitor has turned an order into a cause."
+            - id: nothing
+              text: "\"Nothing ever causes anything else.\""
+              feedback: "That goes too far. Causes are real, and sources sometimes give them. Card C gives one for the setback. The point is to take the cause from a source, not from the order."
+          unsure: "Read Card C again. What reason does it give for the setback? Is Badr part of that reason?"
+          hint: "Two cards next to each other show an order. Do they show a link?"
+    - id: label
+      title: Write a label
+      minutes: 4
+      blocks:
+        - type: teachback
+          id: label
+          prompt: "Write or say a label for one mark on the line, in three sentences: the event with its year, one consequence with its source, and one thing the line does not prove."
+          model: |
+            In 625 CE, year 3 after the Hijrah, came the day of Uhud. Afterwards Prophet Muhammad was told to pardon the community, to consult them and then to trust in Allah (Qur'an 3:159). The line shows that Uhud came after Badr, but it does not show that Badr caused it.
+          criteria:
+            - "It gives the event and its year."
+            - "It gives one consequence and names the source."
+            - "It says one thing that the order alone does not prove."
+        - type: choice
+          id: last-card
+          evidence: independent
+          prompt: "A fifth card is handed in: \"The Hijrah happened in 622, so it caused the agreement of 628.\" Does it go on the wall?"
+          options:
+            - id: not-yet
+              text: "Not as it is written. The dates give the order. The card needs a source for the word \"caused\"."
+              correct: true
+              feedback: "Right. 622 comes before 628, and that is all the dates can show. The word \"caused\" is a bigger claim, and it needs a source of its own."
+            - id: yes-order
+              text: Yes. 622 comes before 628, so the first caused the second.
+              feedback: "Coming first is not the same as causing. Many things happened before 628. Ask what the card would need before it could say \"caused\"."
+            - id: unrelated
+              text: No, because the two events have nothing to do with each other.
+              feedback: "That goes too far the other way. The community that made the agreement was the one that had migrated. The card does not need throwing away. It needs a source for its biggest word."
+          unsure: "Which word on the card says more than a date can show?"
+          hint: "The card has two dates and one verb. Look hard at the verb."
+          retry:
+            prompt: "Another one. A pupil writes: \"Our school opened a library in May. In June the football team won the cup. So the library made the team win.\" What is the best comment?"
+            options:
+              - { id: order, text: "\"June comes after May. That is the order. Nothing here links the library to the football.\"", correct: true, feedback: "Yes. The order is right and the link is missing. To say \"made\", the pupil would need a reason or a source that connects the two." }
+              - { id: must, text: "\"It must be true, because the win came straight afterwards.\"", feedback: "Coming straight afterwards still only shows the order. Closeness in time is not a link." }
+              - { id: untrue, text: "\"It is false. Libraries never help anyone.\"", feedback: "That is a new claim with no support either. The careful comment is smaller: the order is shown, and the cause is not." }
+  product: "A timeline with four dated events, one consequence and its source under each, and a three-sentence label for one of the marks."
+  self_check:
+    - "My four marks are in the order of their years."
+    - "Every consequence names a source, or says that it is a reference fact."
+    - "I used \"because\" only where a source links two things."
+    - "My label says one thing the timeline does not prove."
+  paper: "Copy the four cards onto slips of paper and lay them along a drawn line. Write one consequence under each, with its source. Then write the three-sentence label for one mark. The unit handout sets out the same task for printing."
+checks:
+  a:
+    id: is-g06.u6.ca
+    title: Check A
+    items:
+      - id: is-g06.u6.ca.1
+        goal: is-g06.u6.o23
+        kind: recall
+        rationale: "Recall of the order of Badr and Uhud after the Hijrah, as placed on the timeline in lesson 23."
+        type: order
+        prompt: Put these three events in the order they happened.
+        items:
+          - { id: uhud, text: "Uhud." }
+          - { id: hijrah, text: "The Hijrah to Madinah." }
+          - { id: badr, text: "Badr." }
+        orders:
+          - [hijrah, badr, uhud]
+        why: "The Hijrah was in 622 CE, and the years are counted from it. Badr was in year 2 and Uhud in year 3."
+        hint: "One of the three is the event the years are counted from."
+      - id: is-g06.u6.ca.2
+        goal: is-g06.u6.o24
+        kind: meaning
+        rationale: "Meaning of reaction and outcome from lesson 24, in an everyday classroom example."
+        type: choice
+        prompt: "A class agrees to move its reading hour to the morning. Which sentence is an outcome, not a reaction?"
+        options:
+          - { id: later, text: "By the end of term the class has read twice as many books.", correct: true, feedback: "Yes. It could only be seen after weeks had passed. That is what makes it an outcome." }
+          - { id: groan, text: "Half the class groans when the change is announced.", feedback: "A groan on the day is a reaction. It tells you how the change felt, not what it led to." }
+          - { id: unfair, text: "Someone says, \"This is unfair!\" as soon as the vote is counted.", feedback: "Words said straight away are a reaction. Look for the sentence that needed time." }
+        unsure: "Ask of each sentence: could you have seen this on the very first day?"
+        hint: "Outcomes need time before anyone can see them."
+      - id: is-g06.u6.ca.3
+        goal: is-g06.u6.o22
+        kind: source
+        rationale: "Source use from lesson 22: what Qur'an 59:9 says about those who received the migrants, without adding to it."
+        type: choice
+        prompt: "Qur'an 59:9 praises those who were settled first and received the people who migrated to them. Which of these does the verse say about them?"
+        options:
+          - { id: prefer, text: "They put others before themselves, even when they were in need.", correct: true, feedback: "Yes. This is the third thing the verse praises, after love and feeling no wish for what the migrants were given." }
+          - { id: list, text: "They gave exactly half of everything they owned to the people who came.", feedback: "The verse does not list what they gave, or how much. Keep to what the passage says." }
+          - { id: rich, text: "They were rich, so sharing was easy for them.", feedback: "The verse says the opposite: they gave even though they were in need themselves." }
+        unsure: "The verse praises three things in these people. Try to recall them before you read the answers again."
+        hint: "Keep to what the verse says. Do any of the answers add something to it?"
+      - id: is-g06.u6.ca.4
+        goal: is-g06.u6.o21
+        kind: apply
+        rationale: "Application of lesson 21 to a new display: what a map can show and what needs a source."
+        type: sort
+        prompt: "A poster shows two harbour towns and a ferry line between them. Sort the questions."
+        categories:
+          - { id: map, label: "The map can show this" }
+          - { id: source, label: "You need a source" }
+        items:
+          - { id: a1, text: "Which town lies further south?", category: map, feedback: "Direction is what a map is for." }
+          - { id: a2, text: "Why did the first ferry start running?", category: source, feedback: "A line on a map gives no reasons. Someone who knows has to say." }
+          - { id: a3, text: "Are the two towns on the same coast?", category: map, feedback: "You can see this by looking at the map." }
+          - { id: a4, text: "Who decided where the ferry would stop?", category: source, feedback: "A map shows the stops. It cannot show who chose them." }
+        hint: "Could you answer by pointing at the poster? If not, you need a source."
+      - id: is-g06.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error: an order in time taken as a cause, in a new setting."
+        type: choice
+        prompt: "In January a class gets a new wall clock. In February its test marks go up. A pupil says, \"The clock made us cleverer.\" What is the careful reply?"
+        options:
+          - { id: order, text: "\"The marks went up after the clock arrived. That shows the order. It does not show the cause.\"", correct: true, feedback: "Yes. \"After\" is shown by the two months. \"Because\" is a second claim. It would need a reason or a source, and nothing here gives one yet." }
+          - { id: clock, text: "\"True. The marks went up straight afterwards, in the very next month, so it must have been the clock.\"", feedback: "Straight afterwards still only tells you the order. Many other things happened in January too." }
+          - { id: never, text: "\"False. A clock on the wall could never help anyone to learn.\"", feedback: "That is another claim with no support. The careful reply is smaller: the order is known, and the cause is not." }
+        unsure: "What do the two months tell you for certain? What do they leave open?"
+        hint: "Two dates can show an order. Can they show a link?"
+  b:
+    id: is-g06.u6.cb
+    title: Check B
+    items:
+      - id: is-g06.u6.cb.1
+        goal: is-g06.u6.o21
+        kind: recall
+        rationale: "Recall of what the Hijrah was and when, from lesson 21."
+        type: choice
+        prompt: What was the Hijrah?
+        options:
+          - { id: migration, text: "The migration of Prophet Muhammad and the early Muslims from Makkah to Madinah in 622 CE.", correct: true, feedback: "Yes. The Islamic calendar counts its years from it." }
+          - { id: battle, text: "A battle that the Muslim community fought at a place called Uhud, a year after its victory at Badr.", feedback: "That battle was Uhud, in year 3. The Hijrah was a migration, and the years are counted from it." }
+          - { id: agreement, text: "The journey from Madinah towards Makkah in year 6, which ended in an agreement.", feedback: "That journey ended in the agreement at al-Hudaybiyyah. The Hijrah came first of all, in 622 CE." }
+        unsure: "Think of the line with four marks. Which mark are the years counted from, and what happened then?"
+        hint: "The years in this unit are counted from it."
+      - id: is-g06.u6.cb.2
+        goal: is-g06.u6.o22
+        kind: meaning
+        rationale: "Meaning of a welcome that costs something, from lesson 22, in a new everyday example."
+        type: choice
+        prompt: "A football team with one ball gets three new players. Which is a welcome that costs the old players something?"
+        options:
+          - { id: turns, text: "The old players take shorter turns so that the new ones play too.", correct: true, feedback: "Yes. They give up playing time they would have liked to keep. That is where a welcome becomes real." }
+          - { id: cheer, text: "The old players cheer and then play as before.", feedback: "Cheering is friendly and nearly free. The three new players still have no turn." }
+          - { id: after, text: "The new players may use the ball when everyone else has gone home.", feedback: "The old players lose nothing, and the newcomers get what is left over." }
+        unsure: "For each answer, ask what the old players give up."
+        hint: "Look for the answer in which the people who were there first have less than before."
+      - id: is-g06.u6.cb.3
+        goal: is-g06.u6.o24
+        kind: source
+        rationale: "Source use from lesson 24: what Qur'an 48:1 says, kept apart from what scholars explain about it."
+        type: sort
+        prompt: "Sort these sentences about Qur'an 48:1."
+        categories:
+          - { id: verse, label: "The verse says this" }
+          - { id: explain, label: "Not in the verse itself" }
+        items:
+          - { id: v1, text: "Allah has given Prophet Muhammad a clear victory.", category: verse, feedback: "This is what the verse itself says." }
+          - { id: v2, text: "The verse is about the agreement at al-Hudaybiyyah.", category: explain, feedback: "The verse does not name the place. Many scholars make this connection." }
+          - { id: v3, text: "The agreement was made in year 6 after the Hijrah.", category: explain, feedback: "The date is not in the verse. It comes from historical records." }
+        hint: "Ask of each sentence: is a place name or a year written in the verse?"
+      - id: is-g06.u6.cb.4
+        goal: is-g06.u6.o23
+        kind: apply
+        rationale: "Application of lesson 23's three ideas (responsibility, patience, consultation) to a new setback."
+        type: sort
+        prompt: "A school choir forgot its second song at the concert. Sort what the choir leader says afterwards."
+        categories:
+          - { id: resp, label: "Responsibility" }
+          - { id: pat, label: "Patience" }
+          - { id: cons, label: "Consultation" }
+        items:
+          - { id: b1, text: "\"We did not practise the second song enough.\"", category: resp, feedback: "It says plainly what went wrong, and it says \"we\"." }
+          - { id: b2, text: "\"I'm not angry. Let's take a breath.\"", category: pat, feedback: "Staying gentle after a disappointment is patience." }
+          - { id: b3, text: "\"How do you think we should practise next time?\"", category: cons, feedback: "Asking for the group's views before deciding is consultation." }
+          - { id: b4, text: "\"I should have checked the song list with you.\"", category: resp, feedback: "The leader owns a part of the mistake without hiding it." }
+        hint: "Is the sentence telling the truth about the mistake, staying gentle, or asking the group?"
+      - id: is-g06.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, with a different pair of events."
+        type: choice
+        prompt: "A town builds a bridge in spring. In summer more tourists come. A sign claims, \"The bridge brought the tourists.\" What would make that claim fair?"
+        options:
+          - { id: source, text: "A visitor survey in which tourists say they came because of the bridge.", correct: true, feedback: "Yes. A source that makes the link turns \"after\" into a supported \"because\"." }
+          - { id: dates, text: "The two dates. Summer always comes after spring.", feedback: "The dates show the order, and nothing more. Summer comes after spring whether or not a bridge is built." }
+          - { id: big, text: "The size of the bridge. A bridge as big as that one must bring more people to the town.", feedback: "\"Must\" is the sound of a guess. Size is not a link. What would actually connect the bridge to the visitors?" }
+        unsure: "The sign says \"brought\". What kind of evidence would connect the bridge to the tourists?"
+        hint: "Order is already known. Look for the answer that adds a link."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }

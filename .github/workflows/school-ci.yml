@@ -1,0 +1,79 @@
+name: School checks
+
+# Checks the school (school/) and its host (workers/school/) on a pull request that touches them. It builds a preview
+# to prove that the build, the browser tests, the packer and the host agree, and then throws the build away: it keeps
+# no artifact, reads no secret and deploys nothing. Releasing the school is the founder's step, taken by hand
+# (school-deploy-uat.yml, school-deploy.yml).
+#
+# It runs only for the school's own paths, so a change to the website, the games, DIVE or the open-learning programme
+# never starts it, and it starts none of theirs. A change to school/docs/ alone starts nothing: the documents are read
+# by people, not by a check.
+on:
+  pull_request:
+    paths:
+      - "school/**"
+      - "!school/docs/**"
+      - "workers/school/**"
+      - ".github/workflows/school-*.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: school-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Check, test and build the preview
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      # Only the school's own folders are checked out, with the two museum folders its Qur'an snapshot is verified
+      # against (school/tools/snapshot-quran.mjs reads them from git and changes nothing) and the workflow files the
+      # host's tests read. Nothing later in the job talks to GitHub, so the token is not kept.
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            school
+            workers/school
+            data/passage
+            data/work/quran-source
+            .github/workflows
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: school/package-lock.json
+      - name: Install the school's own dependencies
+        working-directory: school
+        run: npm ci --no-audit --no-fund
+      - name: Content checks (records, sources, approvals, links)
+        working-directory: school
+        run: npm run check
+      - name: The Qur'an snapshot matches the museum's records
+        working-directory: school
+        run: npm run snapshot:verify
+      - name: Types
+        working-directory: school
+        run: npm run typecheck
+      - name: Unit tests
+        working-directory: school
+        run: npm test
+      - name: Build the preview (drafts labelled, closed to search engines)
+        working-directory: school
+        run: npm run build
+      - name: Browser tests (journey, offline, locale, accessibility)
+        working-directory: school
+        run: |
+          npx playwright install --with-deps chromium
+          npm run e2e
+      # The host's own tests use a stand-in bucket and a mock server on the runner; with SCHOOL_BUILT_TREE they also
+      # pack the preview just built and serve it through the Worker's code, so a page the packer or the host would
+      # refuse is caught here and not on the day of a release.
+      - name: Tests of the host, the packer, the publisher and the IndexNow tool
+        env:
+          SCHOOL_BUILT_TREE: school/dist/preview
+        run: node --test workers/school/test/*.test.mjs

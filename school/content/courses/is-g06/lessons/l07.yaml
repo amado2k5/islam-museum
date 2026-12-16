@@ -1,0 +1,224 @@
+id: is-g06.u2.l7
+unit: is-g06.u2
+number: 7
+slug: the-sky-notebook
+title: The sky notebook
+question: What can we observe, and what do we learn through revelation?
+outcome:
+  id: is-g06.u2.o7
+  can: separate what was observed in the sky from the message of Surah al-Mulk, verses 1 to 5, and say which kind of question each one answers
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: observe, term: observe, plain: "to notice something carefully with your senses or with an instrument" }
+  - { id: revelation, term: revelation, plain: "what Allah has made known to people through His messengers; the Qur'an is revelation" }
+  - { id: flaw, term: flaw, plain: "a crack, a gap or a fault" }
+sources: ["q:67:1-5"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Mina's class meets on the school field after sunset for a sky evening. Each pupil has a notebook page ruled into two columns. One is headed *I observed*. The other is headed *The passage tells me*.
+
+          "Fill the first column with your eyes," says the teacher. "We will read the passage indoors."
+      - type: figure
+        asset: u2-night-sky
+      - type: inspect
+        id: sky
+        prompt: Look at the sky with Mina. What can you find?
+        clues:
+          - { id: moon, label: The moon, reveal: "A thin crescent, high on the left. Mina sketches its shape in her first column." }
+          - { id: pattern, label: The five bright stars, reveal: "Five stars make a zigzag. Mina counts them twice. At 8:00 the zigzag is above the tall tree." }
+          - { id: later, label: "The same stars at 9:00", reveal: "The hollow rings show where the five stars are an hour later. The zigzag has moved to the right. Its shape has not changed." }
+          - { id: faint, label: The faint stars, reveal: "Many smaller stars are scattered between the bright ones. Mina stops counting at twenty." }
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of these could Mina find out just by looking?
+        options:
+          - id: shape
+            text: The zigzag of stars moves across the sky and keeps its shape.
+            correct: true
+            feedback: "Yes. She watched it happen, and anyone standing beside her could check it. That is an observation."
+          - id: able
+            text: The One who made the sky is able to do all things.
+            feedback: "Mina believes this, and the passage she is about to read says it. But she did not read it off the sky like a measurement. Keep asking: which column does a sentence belong in?"
+          - id: test
+            text: Life is a test of who does best.
+            feedback: "This is in the passage Mina will read. It is not something an hour of star-watching shows. Hold on to it for the second column."
+        unsure: "Ask of each sentence: could a classmate with good eyesight check it tonight, without reading anything?"
+        hint: "Which sentence could Mina's eyes give her, with no book in her hand?"
+
+  - id: read
+    title: Read and listen
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:67:1-5"
+        teach: |
+          These verses open Surah al-Mulk. They say that all rule belongs to Allah and that He is able to do all things. He created death and life to test which people are best in what they do. He created seven heavens in harmony. The reader is told to look for any flaw, and then to look again and again: the eyes will come back tired, having found none.
+        applies: |
+          We use the passage for its message: who made what we see, and that what we do matters. It is not a star chart. Verse 5 speaks of lamps that beautify the nearest heaven, and also of the devils and a punishment. *Missiles* is an old word for things thrown. Scholars explain this verse with care: ask a teacher.
+      - type: gloss
+        term: observe
+      - type: gloss
+        term: revelation
+      - type: gloss
+        term: flaw
+      - type: text
+        text: |
+          The two columns answer different questions.
+
+          Observing answers: *What is there? How many? How does it move?* Anyone can look and check.
+
+          The passage answers: *Who made this? What are we here for?* Muslims learn that from revelation.
+
+          The passage itself sends the reader back to the sky: look again. The two columns are not rivals.
+      - type: example
+        title: A worked example
+        setup: "Indoors, Mina fills in the first row of her page."
+        moves:
+          - { label: I observed, text: "The moon was a thin crescent, high in the sky." }
+          - { label: The passage tells me, text: "All rule belongs to Allah, and He is able to do all things (verse 1)." }
+          - { label: Keeping them apart, text: "Verse 1 was read, not seen, and it does not give the moon's shape tonight. Each sentence stays in its own column." }
+
+  - id: try
+    title: Finish Mina's page
+    minutes: 3
+    blocks:
+      - type: sort
+        id: columns
+        evidence: guided
+        prompt: Help Mina finish the page. Put each sentence in its column.
+        categories:
+          - { id: observed, label: "I observed" }
+          - { id: passage, label: "The passage tells me" }
+        items:
+          - { id: c1, text: "Five bright stars made a zigzag.", category: observed, feedback: "Mina counted them herself. Anyone on the field could check." }
+          - { id: c2, text: "Allah created death and life to test who is best in what they do.", category: passage, feedback: "This is the message of verse 2. No telescope shows it." }
+          - { id: c3, text: "By 9:00 the zigzag had moved to the right.", category: observed, feedback: "She watched it for an hour. That is observation over time." }
+          - { id: c4, text: "No flaw can be found in what Allah created, however often you look.", category: passage, feedback: "This is what verses 3 and 4 say. They invite the looking, but the sentence itself comes from the passage." }
+          - { id: c5, text: "I stopped counting faint stars at twenty.", category: observed, feedback: "A count is an observation, even an unfinished one." }
+          - { id: c6, text: "He created seven heavens in harmony.", category: passage, feedback: "This is in verse 3. Mina counted stars tonight. She did not count heavens." }
+        after: "Mina keeps both columns. One records what she saw. The other records what she read. Neither column does the other's job."
+        hint: "Ask: did Mina need her eyes for this sentence, or the passage?"
+
+  - id: repair
+    title: Repair two muddles
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Two classmates have muddled their pages.
+
+          > Rafi wrote: "The passage says the zigzag has five stars."
+
+          > Dana wrote: "We have telescopes now, so the second column can stay empty."
+
+          Rafi has put his own counting into the passage. Dana expects a telescope to answer questions it was never built for: who made the sky, and what our lives are for.
+      - type: choice
+        id: rafi
+        evidence: guided
+        prompt: How should Rafi repair his sentence?
+        options:
+          - id: split
+            text: "\"I counted five stars in the zigzag. The passage tells me to look again and find no flaw.\""
+            correct: true
+            feedback: "Yes. Now each half is in its own column. The count belongs to Rafi's eyes, and the invitation to look belongs to the passage."
+          - id: swap
+            text: "\"The passage says there are five stars, and I checked that it is right.\""
+            feedback: "The passage does not count the stars in a zigzag. This still gives the passage words it does not say. Take the count back to the observation column."
+          - id: drop
+            text: Cross out the passage and keep only the count.
+            feedback: "The count is fine, but now the page has lost its second question. Rafi's mistake was mixing the columns, not having two of them."
+        unsure: "Who did the counting: Rafi, or the passage?"
+        hint: "A good repair gives each column a sentence of its own."
+      - type: choice
+        id: dana
+        evidence: guided
+        prompt: What could Mina say to Dana?
+        options:
+          - id: both
+            text: "\"A telescope shows me more stars. It still doesn't tell me who made them or what I am here for. I need both columns.\""
+            correct: true
+            feedback: "Yes. Better instruments make the first column longer. They answer the first column's questions. The second column has questions of its own."
+          - id: no-telescope
+            text: "\"Then we should stop using telescopes.\""
+            feedback: "The passage tells the reader to look, and to look again. Careful looking, with eyes or with instruments, fits the passage. Nothing has to be given up."
+          - id: one-wins
+            text: "\"One column has to win. Pick whichever you like.\""
+            feedback: "The columns are not in a contest. They answer different questions, so both can be filled in honestly."
+        unsure: "What kind of question can a telescope answer? What kind can it not?"
+        hint: "Dana thinks the two columns do the same job. Do they?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Next week, in the school garden, Idris watches a bee and writes two lines:
+
+          "The bee visited six flowers in one minute."
+
+          "Allah is able to do all things."
+
+          His partner frowns. "Cross out the second line. It isn't a measurement, so it doesn't belong."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best thing for Idris to do?
+        options:
+          - id: label
+            text: "Keep both lines and label them: the first is what he observed, the second is what the passage tells him."
+            correct: true
+            feedback: "Yes. The second line is not a measurement, and it does not pretend to be one. Labelled properly, each line answers its own question."
+          - id: cross
+            text: Cross out the second line, because only measurements are true.
+            feedback: "The line about the bee answers the question \"what happened?\" The second line answers a different question, and it comes from the passage. Not being a measurement does not make it false."
+          - id: merge
+            text: "Join them into one line: \"By counting six flowers in a minute, I observed that Allah is able to do all things.\""
+            feedback: "Counting six flowers shows that a bee visited six flowers. The second line comes from the passage, not from the count. Joined together, the columns are muddled again."
+        reason:
+          prompt: Which question does the line about six flowers answer?
+          options:
+            - id: what
+              text: What happened, and how many times.
+              correct: true
+              feedback: "Right. That is the observing question."
+            - id: who
+              text: Who made the bee.
+              feedback: "Counting visits cannot tell you that. It is the passage's kind of question."
+            - id: why
+              text: What our lives are for.
+              feedback: "That is the second column's question. The count answers something much smaller and more exact."
+        unsure: "Does each line have to do the same job?"
+        hint: "Mina's page had two columns for a reason."
+        retry:
+          prompt: "Another one. At the beach a pupil writes: \"The tide rose past three steps in an hour. The passage says the tide rises three steps an hour.\" Which sentence needs repairing?"
+          options:
+            - { id: second, text: "The second. The pupil counted the steps. The passage did not.", correct: true, feedback: "Yes. The measurement came from watching the steps. Giving it to the passage puts words there that it does not say." }
+            - { id: first, text: "The first. Tides should not be measured.", feedback: "Measuring the tide is good observing. Nothing in the passage discourages careful looking." }
+            - { id: neither, text: "Neither. Both sentences are fine as they are.", feedback: "Look at the second one again. Who actually counted the steps?" }
+
+recall:
+  - { id: is-g06.u2.l7.r1, q: "What kind of question does observing the sky answer, and what kind does the opening of Surah al-Mulk answer?", a: "Observing answers what is there, how many, and how it moves. The passage answers who made it and what our lives are for: Allah created death and life to test who is best in what they do." }
+  - { id: is-g06.u2.l7.r2, q: "A pupil writes, \"The passage says the zigzag has five stars.\" What went wrong?", a: "The pupil counted the stars and then put the count into the passage. The count is an observation. The passage tells the reader to look again and find no flaw. It does not count the stars." }
+
+explore:
+  - title: Look again
+    text: |
+      Verses 3 and 4 tell the reader to look, then to look again, and then again.
+
+      Try it with something small: a leaf, a shell, or a feather you have found. Look once and write one thing you notice. Look a second and a third time. What did you see on the third look that you missed on the first?
+    source: "q:67:1-5"
+
+paper:
+  title: Without a screen
+  text: |
+    Rule a page into two columns: "I observed" and "The passage tells me". On a clear evening, with an adult's permission, look at the sky for ten minutes and write three things in the first column: a shape, a count and a movement. If the sky is cloudy, observe a tree or a plant instead. Then read the plain-words summary of the opening of Surah al-Mulk in the print pack for this lesson, and write two sentences in the second column. Last, check that no sentence has wandered into the wrong column.

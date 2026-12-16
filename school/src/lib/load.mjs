@@ -1,0 +1,64 @@
+// Reads the school's records from disk into one model. No rendering and no checking here:
+// `schema.mjs` checks the model and `render/` turns it into pages.
+import { join } from "node:path";
+import { SCHOOL, readYaml, readText, walk, exists, sha256, stableJson } from "./util.mjs";
+
+export const LOCALES = ["en", "ar", "ur", "fr", "es", "tr", "id"];
+export const RTL = new Set(["ar", "ur"]);
+
+/**
+ * @param {{ root?: string, fixtures?: boolean }} [opts]
+ *   root: the folder holding content/, sources/, assets/ and i18n/ (default: the school project).
+ *   fixtures: also load the unpublished expansion fixtures (tests only; never packaged).
+ */
+export function loadSite(opts = {}) {
+  const root = opts.root ?? SCHOOL;
+  const problems = [];
+  const read = (file) => {
+    try { return readYaml(file); } catch (e) { problems.push(`${rel(root, file)}: ${e.message.split("\n")[0]}`); return null; }
+  };
+
+  const catalog = read(join(root, "content", "catalog.yaml")) ?? { grades: [], subjects: [], courses: [] };
+  const courseDirs = [...(catalog.courses ?? []).map((id) => ["content/courses", id])];
+  if (opts.fixtures) for (const f of walk(join(root, "fixtures")).filter((p) => p.endsWith("/course.yaml"))) courseDirs.push(["fixtures", f.split("/")[0]]);
+
+  const courses = [];
+  for (const [base, id] of courseDirs) {
+    const dir = join(root, base, id);
+    const course = read(join(dir, "course.yaml"));
+    if (!course) continue;
+    course.dir = `${base}/${id}`;
+    course.fixture = base === "fixtures";
+    const lessonFiles = walk(join(dir, "lessons")).filter((f) => f.endsWith(".yaml"));
+    const lessons = lessonFiles.map((f) => withFile(read(join(dir, "lessons", f)), `${course.dir}/lessons/${f}`)).filter(Boolean);
+    const unitFiles = walk(join(dir, "units")).filter((f) => f.endsWith(".yaml"));
+    const units = unitFiles.map((f) => withFile(read(join(dir, "units", f)), `${course.dir}/units/${f}`)).filter(Boolean);
+    course.unitRecords = units;
+    course.lessonRecords = lessons;
+    for (const extra of ["bridges", "exhibition", "podcast", "adults"]) {
+      const file = join(dir, `${extra}.yaml`);
+      course[extra] = exists(file) ? withFile(read(file), `${course.dir}/${extra}.yaml`) : null;
+    }
+    courses.push(course);
+  }
+
+  const quran = exists(join(root, "sources", "quran.snapshot.json")) ? JSON.parse(readText(join(root, "sources", "quran.snapshot.json"))) : { verses: {}, source: {}, translation: {} };
+  const hadith = read(join(root, "sources", "hadith.yaml")) ?? { reports: [] };
+  const register = read(join(root, "sources", "register.yaml")) ?? { works: [] };
+  // One register, kept in parts: register.yaml plus one file per unit under register.d/.
+  const assets = read(join(root, "assets", "register.yaml")) ?? { assets: [] };
+  assets.assets = [...(assets.assets ?? [])];
+  for (const f of walk(join(root, "assets", "register.d")).filter((p) => p.endsWith(".yaml")).sort()) assets.assets.push(...(read(join(root, "assets", "register.d", f))?.assets ?? []));
+  const i18n = Object.fromEntries(LOCALES.map((l) => [l, read(join(root, "i18n", `${l}.yaml`)) ?? {}]));
+  const policy = exists(join(root, "reviews", "policy.yaml")) ? read(join(root, "reviews", "policy.yaml")) : { roles: [] };
+  const approvals = exists(join(root, "reviews", "approvals.yaml")) ? read(join(root, "reviews", "approvals.yaml")) : { approvals: [] };
+  const pages = exists(join(root, "content", "pages.yaml")) ? read(join(root, "content", "pages.yaml")) : {};
+
+  return { root, catalog, courses, quran, hadith, register, assets, i18n, policy, approvals, pages, problems };
+}
+
+const rel = (root, file) => file.startsWith(root) ? file.slice(root.length + 1) : file;
+function withFile(rec, file) { if (rec && typeof rec === "object") Object.defineProperty(rec, "file", { value: file, enumerable: false }); return rec; }
+
+/** The hash an approval binds to: the record exactly as written, key order ignored. */
+export const contentHash = (record) => sha256(stableJson(record));

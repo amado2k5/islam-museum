@@ -1,0 +1,57 @@
+name: Deploy School to UAT
+
+# UAT for the school: https://uat-school.islam.museum. Manual only, like every deploy here, and started by the
+# founder; no agent or session starts it, and no push, schedule or other workflow does. It publishes a pack already
+# built and tested by "Build School" into the GitHub Environment school-uat: bucket islam-museum-school-uat (under
+# school/), Worker islam-museum-school-uat. Nothing it does reaches school.islam.museum, the production bucket or
+# anything of another product: the shared workflow refuses a UAT run that names a production resource.
+#
+# UAT is never offered to a search engine (the Worker answers X-Robots-Tag: noindex, nofollow and a disallow-all
+# robots.txt, whatever is published), and this workflow never notifies IndexNow or anyone else.
+#
+# The first run creates the Worker and, because its Custom Domain is declared in
+# workers/school/wrangler.production.toml, the DNS record and certificate for uat-school.islam.museum. Before it, the
+# founder creates the bucket, the Environment and its secrets (school/docs/cloudflare-runbook.md). Start with action
+# "check": it writes nothing.
+#
+# Review flow: start this workflow, look at https://uat-school.islam.museum, then start "Deploy School to production"
+# with the same build_run_id.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "check: verify the pack and say what would happen, writing nothing. release: publish it and make it live. rollback: make the release before the live one live again."
+        required: true
+        type: choice
+        options: [check, release, rollback]
+        default: check
+      build_run_id:
+        description: "Run id of \"Build School\" to deploy (shown in that run's summary). Needed by check and release; ignored by rollback."
+        required: false
+        type: string
+      allow_preview:
+        description: "Publish a preview build: every page labelled as an unreviewed draft, closed to search engines."
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  deployments: write
+  # Read another run's artifact.
+  actions: read
+
+concurrency:
+  group: school-deploy-uat
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  uat:
+    uses: ./.github/workflows/school-deploy-env.yml
+    with:
+      environment: uat
+      action: ${{ inputs.action }}
+      build_run_id: ${{ inputs.build_run_id }}
+      allow_preview: ${{ inputs.allow_preview }}
+    secrets: inherit

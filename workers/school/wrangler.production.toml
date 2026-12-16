@@ -1,0 +1,64 @@
+# The school's host. A TEMPLATE: on 16 December 2026 nothing named here exists. No Worker, no bucket, no Custom
+# Domain and no DNS record has been made (school/docs/cloudflare-runbook.md lists what the founder creates, and in
+# which order). The names are the plan's proposals; if the founder chooses others, change them here and in
+# workers/school/tools/environment.mjs together (test/environment.test.mjs holds the two in step).
+#
+# Deployed only by the school's own workflows (.github/workflows/school-deploy*.yml), started by the founder, never
+# by the website's, the games', DIVE's or the open-learning programme's deploy and never by an agent. The Worker
+# reads objects under school/ in the environment's bucket and nothing else.
+#
+# Production: https://school.islam.museum, Worker islam-museum-school, bucket islam-museum-school (a bucket of the
+# school's own, so the museum's clean-up tools never see school objects and the school's keys can write nowhere else).
+name = "islam-museum-school"
+main = "src/index.js"
+compatibility_date = "2025-10-11"
+routes = [{ pattern = "school.islam.museum", custom_domain = true }]
+# The school is reached at its own name only: no workers.dev address and no preview addresses, which would be second
+# hosts with the same pages.
+workers_dev = false
+preview_urls = false
+# No log of any request leaves the Worker: not to a log store, not to a tail consumer.
+logpush = false
+
+# Privacy is a promise to learners (school/content/pages.yaml, the privacy page): Workers Logs and traces stay off.
+# The Worker itself writes no log line either (test/privacy.test.mjs). What Cloudflare keeps on its own side of the
+# network is described, as unverified, in school/docs/cloudflare-runbook.md.
+[observability]
+enabled = false
+
+[[r2_buckets]]
+binding = "SCHOOL_BUCKET"
+bucket_name = "islam-museum-school"
+
+[vars]
+# "noindex" or "allow". Every lesson is an AI-written draft that no teacher or scholar has reviewed, so no page is
+# offered to a search engine: every response carries X-Robots-Tag: noindex, nofollow and /robots.txt disallows
+# everything. Production switches to "allow" only when the founder releases an approved edition (a release build,
+# school/docs/decisions.md D10). Even then the Worker keeps a preview closed: "allow" opens a reviewed release only.
+ROBOTS = "noindex"
+# The IndexNow key, public by design. Empty: /<key>.txt is an ordinary 404 and nothing is announced. The production
+# deploy passes the key from the repository secret SCHOOL_INDEXNOW_KEY when the founder has set one.
+INDEXNOW_KEY = ""
+
+# ---------------------------------------------------------------------------------------------
+# UAT: the same Worker code and the same release, deployed with the --env uat option as a second, independent
+# Worker islam-museum-school-uat on the UAT bucket, reached at https://uat-school.islam.museum. Bindings and vars
+# are not inherited by a wrangler environment, so they are stated again. Nothing in this section names a production
+# resource, so a UAT deploy cannot touch school.islam.museum or the bucket islam-museum-school.
+[env.uat]
+routes = [{ pattern = "uat-school.islam.museum", custom_domain = true }]
+workers_dev = false
+preview_urls = false
+logpush = false
+
+[env.uat.observability]
+enabled = false
+
+[[env.uat.r2_buckets]]
+binding = "SCHOOL_BUCKET"
+bucket_name = "islam-museum-school-uat"
+
+[env.uat.vars]
+# UAT is never offered to a search engine, whatever it serves, and never announces a page.
+ROBOTS = "noindex"
+INDEXNOW_KEY = ""

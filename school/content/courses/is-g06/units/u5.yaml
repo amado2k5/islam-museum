@@ -1,0 +1,289 @@
+id: is-g06.u5
+number: 5
+slug: unit-5
+title: What the passage says
+question: What can a story teach us?
+intro: |
+  Four accounts from the Qur'an: the raising of the House, a baby at a river, help at a watering place, and brothers who meet again. In each one you read the passage closely and keep two things apart: what the passage says, and what a reader, a picture or a film adds. You will find that "the passage does not say" can be a strong and honest answer, and that what the passage does say is enough to learn from.
+lessons: [is-g06.u5.l17, is-g06.u5.l18, is-g06.u5.l19, is-g06.u5.l20]
+likely_error: "Treating details from films, pictures or retellings as if they were in the passage."
+repair: "Go back to the passage and point to the words. A detail you cannot find goes under \"I infer\" with its clue, or it comes off. Remove invented dialogue, and remove geography that has no source."
+summary_points:
+  - "A photograph shows a place as it is on the day it was taken. A passage can report who did something, what was prayed and why. They answer different questions."
+  - "Qur'an 2:127 says that Prophet Ibrahim and Prophet Isma'il raised the foundations of the House, with a prayer that Allah would accept it."
+  - "In Qur'an 28:7 to 13, the mother of Prophet Musa, his sister and Pharaoh's wife each do a part, and the passage presents every step as Allah's plan. Some details stay unknown."
+  - "Qur'an 28:26 names two qualities: strong and trustworthy. They are named after actions. The reasons behind the words are the reader's inference."
+  - "Revenge hurts back. Accountability names a wrong and puts it right. Forgiveness lets go of payback. Qur'an 12:89 to 92 has accountability and forgiveness, and no revenge."
+key_visual: u5-says-infer
+handout:
+  title: The two-panel display
+  task: |
+    Fold a sheet of paper in half. Head the left half "The passage says" and the right half "I infer".
+
+    Choose one passage from this unit. On the left, write four things the passage reports, each with its verse number. On the right, write two things you infer, and under each one write the clue it rests on. At the bottom, list two things the passage does not tell you. Last, check every card. Is there any speech, place name or description that you cannot point to in the verses? If so, move it or take it off.
+  needs: Paper, a pen and the passage.
+investigation:
+  id: is-g06.u5.inv
+  title: The two-panel display
+  minutes: 20
+  brief: "A pupil has drafted a display about Prophet Musa as a baby at the river. Some of her cards keep to the passage, some are fair inferences and some were invented. Sort them, mend them, and then make your own two-panel display: \"The passage says\" and \"I infer\"."
+  steps:
+    - id: read
+      title: Read the passage
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Leila has drafted a display for the corridor. It has two panels, headed "The passage says" and "I infer". Her cards are in a pile, and she is not sure where each one goes.
+
+            Before you help her, read the passage that the display is about.
+        - type: listen
+          id: verses
+          ref: "q:28:7-13"
+          intro: "Seven verses from Surah al-Qasas. The English is from 1930. It writes Moses for Prophet Musa, and \"We\" is how Allah speaks in these verses. Pharaoh is a ruler, and in verse 8 \"hosts\" means armies. Under each part is its idea in plain words."
+          phrases:
+            - { ref: "q:28:7", gist: "Allah inspires Musa's mother to nurse him and, when she fears for him, to put him into the river. She is told not to fear or grieve: he will be brought back to her and made a messenger." }
+            - { ref: "q:28:8", gist: "Pharaoh's household take him up. The verse says he would become an enemy and a sorrow to them, and that Pharaoh, Haman and their armies kept doing wrong." }
+            - { ref: "q:28:9", gist: "Pharaoh's wife says he may be a comfort to her and to Pharaoh. She asks that he should not be killed, and says he may be useful, or they may take him as a son. The verse adds that they did not realise." }
+            - { ref: "q:28:10-11", gist: "His mother's heart becomes empty. She would have revealed who he was, but Allah strengthens her heart. She tells his sister to follow him. The sister watches from a distance, and they do not notice." }
+            - { ref: "q:28:12-13", gist: "Allah has kept other nurses from him. So his sister asks: shall I show you a household that will bring him up and care for him? He is given back to his mother, so that she is comforted and knows that Allah's promise is true." }
+        - type: figure
+          asset: u5-says-infer
+    - id: sort
+      title: Sort Leila's cards
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Each card goes to one of three places. If you can point to the words in the passage, it goes under "The passage says". If it is your own idea but rests on a clue in the passage, it goes under "I infer". If it has no words and no clue behind it, it comes off the display.
+        - type: sort
+          id: cards
+          evidence: guided
+          prompt: Where does each of Leila's cards go?
+          categories:
+            - { id: says, label: The passage says }
+            - { id: infer, label: I infer }
+            - { id: remove, label: Take it off }
+          items:
+            - { id: c1, text: "\"Pharaoh's household took him up.\"", category: says, feedback: "Verse 8." }
+            - { id: c2, text: "\"His sister watched from a distance.\"", category: says, feedback: "Verse 11." }
+            - { id: c3, text: "\"His sister was careful not to be noticed.\"", category: infer, feedback: "The passage says that she watched from afar and that they did not notice. That she was being careful is a fair idea resting on those clues." }
+            - { id: c4, text: "\"She whispered, 'Don't cry, little brother.'\"", category: remove, feedback: "The passage reports no such words. This is invented dialogue." }
+            - { id: c5, text: "\"The palace stood on the east bank, beside a grove of palms.\"", category: remove, feedback: "The passage mentions the river and nothing more about the place. This is geography with no source." }
+            - { id: c6, text: "\"His sister's offer was how he came back to his mother.\"", category: infer, feedback: "The passage puts her offer (verse 12) straight before the return (verse 13). It does not spell out the steps between them. Joining the two is a fair inference." }
+            - { id: c7, text: "\"He was given back to his mother.\"", category: says, feedback: "Verse 13." }
+          after: "Two cards came off: one piece of invented speech and one piece of invented geography."
+          hint: "Try to put your finger on the words in a verse. If you cannot, ask what clue the card rests on."
+    - id: clue
+      title: Give every inference its clue
+      minutes: 5
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "An \"I infer\" card is only as good as its clue. Here is one of Leila's cards, finished properly."
+          moves:
+            - { label: I infer, text: "His sister was careful not to be noticed." }
+            - { label: My clue, text: "Verse 11: she watched from a distance, and they did not notice." }
+            - { label: "How sure am I?", text: "Fairly sure. Another reader might say she was simply far away. So it stays under \"I infer\"." }
+        - type: choice
+          id: fair
+          evidence: guided
+          prompt: "Leila wants one more \"I infer\" card. Which one has a real clue behind it?"
+          options:
+            - id: quick
+              text: "\"His sister thought quickly.\" Clue: in verse 12 she offers a household just when one is needed."
+              correct: true
+              feedback: "Yes. The idea is the reader's, and it points to words in the passage."
+            - id: age
+              text: "\"His sister was about twelve years old.\" Clue: she looks about twelve in the film and in a picture book."
+              feedback: "A film or a picture book is not the passage. The passage gives no age, and there is no clue in it to rest on."
+            - id: night
+              text: "\"It all happened at night.\" Clue: it feels like a night-time story."
+              feedback: "A feeling is not a clue. No verse mentions the time of day."
+          unsure: "For each card, look at the clue. Is the clue in the passage, or somewhere else?"
+          hint: "A real clue has a verse number."
+    - id: make
+      title: Make your own display
+      minutes: 5
+      blocks:
+        - type: selfcheck
+          id: made
+          prompt: "Now make your own two-panel display on paper. When it is done, check it."
+          criteria:
+            - "Four cards under \"The passage says\", each with a verse number."
+            - "Two cards under \"I infer\", each with its clue."
+            - "No speech that is not in the passage."
+            - "No place names or scenery that the passage does not mention."
+        - type: source
+          ref: "q:28:26"
+          teach_heading: One verse from another passage
+          teach: |
+            The same display works for any passage. In this verse one of two women speaks to her father about Prophet Musa. Earlier in the passage (verse 24) he watered their flock. She asks her father to hire him, and says that the best person to hire is the strong, the trustworthy.
+        - type: choice
+          id: card
+          evidence: independent
+          prompt: "Which card belongs under \"The passage says\" for this verse?"
+          options:
+            - id: named
+              text: "\"She named two qualities: strong and trustworthy.\""
+              correct: true
+              feedback: "Yes. Both words are in the verse."
+            - id: stone
+              text: "\"She had seen him lift a heavy stone.\""
+              feedback: "This verse does not mention a stone. If you have heard that detail, ask a teacher where it comes from. It cannot go under \"The passage says\" for this verse."
+            - id: strongest
+              text: "\"Everyone knew he was the strongest man in the whole land.\""
+              feedback: "The verse says strong. It does not say that he was stronger than everyone else, or what other people knew."
+          unsure: "Read the verse once more and look for each card's key word."
+          hint: "Two of the cards add something. One only repeats what is there."
+          retry:
+            prompt: "Another one, from the same verse. Which card belongs under \"I infer\", with a clue?"
+            options:
+              - { id: noticed, text: "\"She had noticed how he behaved.\" Clue: she is able to describe him to her father.", correct: true, feedback: "Yes. The verse does not say what she noticed, so this is the reader's idea. It rests on her words." }
+              - { id: hire, text: "\"She asked her father to hire him.\"", feedback: "That is in the verse itself, so it goes under \"The passage says\"." }
+              - { id: tall, text: "\"She had watched him work for many days.\" Clue: trust takes a long time.", feedback: "The verse gives no length of time, and the clue is not in the passage. This card comes off." }
+  product: "A two-panel paper display: four cards under \"The passage says\", each with its verse number, and two cards under \"I infer\", each with its clue."
+  self_check:
+    - "Every card under \"The passage says\" has a verse number."
+    - "Every card under \"I infer\" has a clue from the passage."
+    - "I removed any speech that is not in the passage."
+    - "I removed any place name or scenery that has no source."
+  paper: "Ask someone to read the passage to you, or use the print pack. Fold a sheet in half for the two panels and write your cards straight onto it. The unit handout sets out the same task for printing."
+checks:
+  a:
+    id: is-g06.u5.ca
+    title: Check A
+    items:
+      - id: is-g06.u5.ca.1
+        goal: is-g06.u5.o18
+        kind: recall
+        rationale: "Recall of the sequence in Qur'an 28:7 to 13, as ordered in lesson 18."
+        type: order
+        prompt: "Put these events in the order that the passage about Musa's mother and sister gives them."
+        items:
+          - { id: inspired, text: "His mother is inspired to put him into the river when she fears for him." }
+          - { id: taken, text: "Pharaoh's household take him up." }
+          - { id: watches, text: "His sister watches from a distance." }
+          - { id: offer, text: "His sister offers to show them a household that will care for him." }
+          - { id: back, text: "He is given back to his mother." }
+        orders:
+          - [inspired, taken, watches, offer, back]
+        why: "The passage moves from the inspiration (verse 7), to Pharaoh's household (verses 8 and 9), to the sister watching (verse 11), to her offer (verse 12), to the return (verse 13)."
+        hint: "It begins with his mother and it ends with his mother."
+      - id: is-g06.u5.ca.2
+        goal: is-g06.u5.o20
+        kind: meaning
+        rationale: "Meaning of accountability against revenge, from lesson 20."
+        type: choice
+        prompt: "What is the difference between accountability and revenge?"
+        options:
+          - { id: mend, text: "Accountability names the wrong and puts it right. Revenge hurts the person back.", correct: true, feedback: "Yes. One mends. The other adds a second wrong." }
+          - { id: same, text: "They are the same thing. Both make the person pay for what they did to someone else.", feedback: "They can look alike from a distance. Ask what each one is for: mending the wrong, or causing pain." }
+          - { id: soft, text: "Accountability means saying that it did not matter.", feedback: "That would hide the wrong. Accountability does the opposite: it names the wrong honestly." }
+        unsure: "Which of the two tries to mend something?"
+        hint: "One of them can be done by the very person who did the wrong."
+      - id: is-g06.u5.ca.3
+        goal: is-g06.u5.o19
+        kind: source
+        rationale: "Source reading from lesson 19: the two qualities named in Qur'an 28:26."
+        type: choice
+        prompt: "In Qur'an 28:26 one of the two women asks her father to hire Prophet Musa. Which two qualities does she name?"
+        options:
+          - { id: pair, text: "Strong and trustworthy.", correct: true, feedback: "Yes. Those are the two words in the verse." }
+          - { id: rich, text: "Rich and well known.", feedback: "Neither word is in the verse. In verse 24 he prays as someone in need." }
+          - { id: looks, text: "Gentle and hard-working.", feedback: "A reader might think so, but the verse uses neither word. Look for the two words she gives as reasons for hiring him." }
+        unsure: "Think about what someone would want in a person they hire."
+        hint: "One quality is about ability. The other is about being relied on."
+      - id: is-g06.u5.ca.4
+        goal: is-g06.u5.o17
+        kind: apply
+        rationale: "Application of lesson 17: a present-day photograph cannot prove how something looked when it was built."
+        type: choice
+        prompt: "A postcard shows the Ka'bah today, with its black cloth and marble courtyard. A pupil writes underneath: \"This is how it looked when Prophet Ibrahim and Prophet Isma'il raised its foundations.\" Which detail can the picture not prove?"
+        options:
+          - { id: then, text: "How the House looked when its foundations were raised.", correct: true, feedback: "Yes. The photo records today. Qur'an 2:127 says who raised the foundations. It does not describe how the House looked." }
+          - { id: cloth, text: "That the Ka'bah is covered with a black cloth at the present time.", feedback: "That is exactly what a present-day photo can show." }
+          - { id: stands, text: "That the Ka'bah is standing today.", feedback: "The photo does show that. Look for the detail about the past." }
+        unsure: "When was the photo taken? Which time is the caption making a claim about?"
+        hint: "A camera records the day it is used."
+      - id: is-g06.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error: a picture's details are not the text's details."
+        type: choice
+        prompt: "A school's first report says: \"In its first year the school had one room and twelve pupils.\" A mural in the hall shows the first pupils under a big tree beside a red door. A visitor says, \"So lessons were held under a tree.\" What do you say?"
+        options:
+          - { id: report, text: "\"The report says one room and twelve pupils. The tree is the painter's.\"", correct: true, feedback: "Yes. You went back to the text and found the words. The painter had to fill the wall with something." }
+          - { id: mural, text: "\"Yes. The mural shows it, so that is how it must have been.\"", feedback: "A mural is a painter's idea. The report is the source, and it mentions one room. It does not mention a tree." }
+          - { id: nothing, text: "\"We can't know anything at all about the school's first year, so nobody can say.\"", feedback: "We can: the report gives two clear facts. Checking does not mean doubting everything. It means asking which details come from where." }
+        unsure: "Which of the two is the written record: the report or the mural?"
+        hint: "Put your finger on the words of the report."
+  b:
+    id: is-g06.u5.cb
+    title: Check B
+    items:
+      - id: is-g06.u5.cb.1
+        goal: is-g06.u5.o20
+        kind: recall
+        rationale: "Recall of Prophet Yusuf's words in Qur'an 12:92, as read in lesson 20."
+        type: choice
+        prompt: "In Qur'an 12:92, what does Prophet Yusuf say to his brothers after they admit that they were in the wrong?"
+        options:
+          - { id: fear, text: "He tells them to have no fear that day, and prays that Allah will forgive them.", correct: true, feedback: "Yes. That is verse 92." }
+          - { id: punish, text: "He tells them that they will now be punished as they deserve.", feedback: "The passage reports no punishment and no threat. Read verse 92 again." }
+          - { id: silent, text: "He says nothing and sends them away.", feedback: "He does speak, and what he says is the heart of the passage." }
+        unsure: "The verse begins with words about fear and ends with words about mercy."
+        hint: "He asks Allah for something on their behalf."
+      - id: is-g06.u5.cb.2
+        goal: is-g06.u5.o17
+        kind: meaning
+        rationale: "Meaning from lesson 17: what a text can report that a photograph cannot."
+        type: choice
+        prompt: "What can a passage tell you that a present-day photograph cannot?"
+        options:
+          - { id: who, text: "Who made something, what was prayed and what it was for.", correct: true, feedback: "Yes. Those are reports about people and purposes. A camera records surfaces on one day." }
+          - { id: colour, text: "What colour something is today.", feedback: "A photo taken today shows that well. Think about what lies behind the surface." }
+          - { id: more, text: "Nothing. A photograph always tells you more.", feedback: "A photo tells you different things, not more. It cannot show a prayer, or a builder from long ago." }
+        unsure: "Think of Qur'an 2:127 and a postcard. What does the verse report that the postcard cannot?"
+        hint: "A photo shows what. A text can also say who and why."
+      - id: is-g06.u5.cb.3
+        goal: is-g06.u5.o18
+        kind: source
+        rationale: "Source reading from lesson 18: what Qur'an 28:11 reports about the sister, and no more."
+        type: choice
+        prompt: "In Qur'an 28:11 Musa's mother tells his sister to follow him. Which sentence about the sister is reported in that verse?"
+        options:
+          - { id: afar, text: "His sister watched from a distance.", correct: true, feedback: "Yes. It is in the verse." }
+          - { id: reeds, text: "His sister hid among the tall reeds.", feedback: "The verse mentions no reeds and no hiding place. That detail comes from pictures." }
+          - { id: age, text: "His sister was ten years old.", feedback: "The verse gives no age. That is an unknown." }
+        unsure: "Think back to the verse. Which of these details have you only met in pictures or films?"
+        hint: "Two of the sentences add something that the verse leaves unknown."
+      - id: is-g06.u5.cb.4
+        goal: is-g06.u5.o19
+        kind: apply
+        rationale: "Application of lesson 19: separating the reported actions and words from the reader's inference about reasons."
+        type: sort
+        prompt: "A pupil writes about Qur'an 28:23 to 26. Sort each sentence."
+        categories:
+          - { id: says, label: The passage says }
+          - { id: infer, label: I infer }
+        items:
+          - { id: p1, text: "He watered the flock for the two women.", category: says, feedback: "Verse 24." }
+          - { id: p2, text: "One of them called him strong and trustworthy.", category: says, feedback: "Verse 26." }
+          - { id: p3, text: "She chose those words because of how he had helped.", category: infer, feedback: "The passage gives her words, not her reasons. This is a fair inference, and it should be labelled as one." }
+          - { id: p4, text: "He expected nothing in return.", category: infer, feedback: "The passage reports no request to the women for payment. What he expected is not stated, so this is an inference." }
+        hint: "Words like \"because\" often mark the reader's own idea."
+      - id: is-g06.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, in a different setting: a film's additions are not in the written record."
+        type: choice
+        prompt: "An old diary says: \"We crossed the river at dawn. The water was high. Everyone reached the other side.\" A film of the crossing shows a rope bridge snapping while a boy shouts, \"Jump!\" Which details came from the film-makers?"
+        options:
+          - { id: film, text: "The rope bridge and the shout.", correct: true, feedback: "Yes. The diary mentions a river, dawn, high water and a safe crossing. It has no bridge and no speech." }
+          - { id: dawn, text: "The dawn and the high water.", feedback: "Both of those are in the diary. Look for what the diary does not mention." }
+          - { id: none, text: "None. A film of a true event shows what happened.", feedback: "A film has to show something every second, so film-makers add scenes and speech. Go back to the diary's three sentences." }
+        unsure: "Read the diary's three sentences. Which of the film's details can you find in them?"
+        hint: "The diary reports no speech at all."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }

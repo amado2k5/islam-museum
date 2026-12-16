@@ -1,0 +1,257 @@
+id: is-g06.u5.l19
+unit: is-g06.u5
+number: 19
+slug: at-the-water-of-midian
+title: At the water of Midian
+question: What made someone trustworthy?
+outcome:
+  id: is-g06.u5.o19
+  can: name the two qualities Qur'an 28:26 identifies, and point to the reported actions that come before them without claiming more than the passage says
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: trustworthy, term: trustworthy, plain: "able to be relied on to do what is right with what you are given, even when nobody is checking" }
+  - { id: quality, term: quality, plain: "something about the way a person acts that others can count on, such as honesty or patience" }
+  - { id: infer, term: infer, plain: "to work something out from clues when the text does not say it directly" }
+sources: ["q:28:22-28"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A youth club needs someone to carry the trip money to the bus station and hand it in. The leader asks the group, "Who should we trust with it?"
+
+          "Zara," says one. "Everybody likes her." "Emre," says another. "He says he is the most honest person here." A third says, "Mina. Last week she found a purse in the hall and handed it straight in. She didn't wait to be thanked."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which reason tells you most about whether someone can be trusted?
+        options:
+          - id: did
+            text: What Mina did when she found the purse.
+            correct: true
+            feedback: "Yes. It is something a person did, when she could have done otherwise. Keep that idea in mind as you read the passage."
+          - id: liked
+            text: That everybody likes Zara.
+            feedback: "Being liked is pleasant. It does not show what Zara does with something that is not hers. Which reason describes an action?"
+          - id: says
+            text: That Emre says he is honest.
+            feedback: "He may well be. But what a person says about themselves is not evidence. Which of the three reasons is something a person was seen to do?"
+        unsure: "Which of the three could you have watched happening?"
+        hint: "One reason is a feeling, one is a claim and one is an action."
+
+  - id: read
+    title: Read the passage
+    minutes: 5
+    blocks:
+      - type: listen
+        id: verses
+        ref: "q:28:22-28"
+        intro: "In this passage from Surah al-Qasas, Prophet Musa is on his way toward a place called Midian. The English is from 1930 and writes Moses for Musa. Under each part is its idea in plain words."
+        phrases:
+          - { ref: "q:28:22", gist: "Musa turns toward Midian and hopes that his Lord will guide him to the right road." }
+          - { ref: "q:28:23-24", gist: "At the water of Midian he finds a crowd of men watering, and two women holding their flock back. He asks what is wrong. They must wait for the shepherds to go, and their father is very old. He waters their flock, then turns aside into the shade and prays." }
+          - { ref: "q:28:25", gist: "One of the two women comes to him, walking shyly. Her father invites him, to reward him for watering the flock. Musa tells him his story, and the father says: do not fear, you have escaped from the wrongdoing people." }
+          - { ref: "q:28:26", gist: "One of the two women says: father, hire him. The best person you can hire is the strong, the trustworthy." }
+          - { ref: "q:28:27-28", gist: "The father and Musa make an agreement: Musa will marry one of the daughters and work for the father for eight years, or ten if he chooses. Allah is their witness." }
+      - type: gloss
+        term: quality
+      - type: gloss
+        term: trustworthy
+      - type: gloss
+        term: infer
+      - type: text
+        text: |
+          The passage names two *qualities*: strong and trustworthy (verse 26). It does not say how she knew.
+
+          So look at what it reports before her words. He found two women holding their flock back. He asked what was wrong. He watered their flock. Then he stepped aside into the shade and prayed. The passage reports no request to the women for anything in return. A reward is mentioned later, and it is the father's idea.
+
+          From those actions a reader may *infer* why she chose those two words. That is fair, so long as you say: this part is my inference.
+      - type: example
+        title: A worked example
+        setup: "Make two cards from verses 23 and 24."
+        moves:
+          - { label: The passage says, text: "He watered the flock for them. Then he turned aside into the shade and prayed." }
+          - { label: I infer, text: "He helped without looking for a reward." }
+          - { label: My clue, text: "The passage reports no request to the women for anything in return. The reward is the father's idea (verse 25)." }
+          - { label: Check, text: "Could another careful reader see it differently? Yes. So it stays on the \"I infer\" side." }
+
+  - id: try
+    title: Test three captions
+    minutes: 4
+    blocks:
+      - type: case
+        id: captions
+        evidence: guided
+        prompt: "Three pupils each write a caption that answers \"What made someone trustworthy?\" Open each one and test it against the passage."
+        note: You can open every caption. Nothing is marked against you.
+        branches:
+          - id: strong
+            label: "\"He was trustworthy because he was strong.\""
+            outcome: "The passage names two qualities side by side: the strong, the trustworthy. It does not say that one causes the other."
+            follow:
+              type: choice
+              id: pair
+              prompt: What is the difference between the two qualities?
+              options:
+                - id: both
+                  text: Strength is being able to do the job. Trustworthiness is doing it rightly.
+                  correct: true
+                  feedback: "Yes. A trustworthy person does the job rightly even with nobody checking. A person can have one quality without the other. The verse names both together as what makes someone good to hire."
+                - id: same
+                  text: "They are two words for the same thing: being good at work."
+                  feedback: "Think of someone strong who cannot be relied on, or someone reliable who cannot lift the load. The verse lists two qualities, not one."
+                - id: only
+                  text: Only strength really matters for work, so the second word does not add much.
+                  feedback: "The verse does not stop at strong. It adds trustworthy. Ask why a person hiring someone would want both."
+              unsure: "Could a person be strong and still not be someone you can rely on?"
+              hint: "One quality is about what you can do. The other is about what you will do."
+          - id: acts
+            label: "\"He helped and then stepped away. That showed it.\""
+            outcome: "This caption points to actions the passage reports. Then it joins them to the word trustworthy. That last step is the pupil's own."
+            follow:
+              type: sort
+              id: split
+              prompt: Which parts are reported, and which are inferred?
+              categories:
+                - { id: says, label: The passage says }
+                - { id: infer, label: I infer }
+              items:
+                - { id: a1, text: "He watered the flock for them.", category: says, feedback: "Verse 24." }
+                - { id: a2, text: "He turned aside into the shade and prayed.", category: says, feedback: "Verse 24." }
+                - { id: a3, text: "One of the women called him strong and trustworthy.", category: says, feedback: "Verse 26." }
+                - { id: a4, text: "She chose those words because of how he had helped.", category: infer, feedback: "The passage gives her words but not her reasons. This is a fair inference, and it should be labelled as one." }
+                - { id: a5, text: "He did not want a reward.", category: infer, feedback: "The passage reports no request to the women for payment. What he wanted is not stated, so this is an inference." }
+              after: "A good caption can use an inference. It just has to say so."
+              hint: "Look for a verse you could point to. If there is none, it is an inference."
+          - id: stone
+            label: "\"He lifted a huge stone off the well by himself. That showed it.\""
+            outcome: "Search verses 22 to 28. There is water, a crowd, two women, a flock and some shade. There is no stone, and in this translation the word is water, not well."
+            follow:
+              type: choice
+              id: source
+              prompt: What should the pupil do with this caption?
+              options:
+                - id: ask
+                  text: "Take it off the \"passage says\" side, and ask a teacher where the detail comes from."
+                  correct: true
+                  feedback: "Yes. The detail may come from somewhere worth knowing about. But it is not in this passage, so it cannot be labelled as if it were."
+                - id: keep
+                  text: Keep it, because lots of books tell it that way.
+                  feedback: "Many books repeating a detail does not put it into the passage. Go back to the verses and look."
+                - id: add
+                  text: Keep it, and add how heavy the stone was.
+                  feedback: "That adds a second detail the passage does not give. Check verse 23 again: what does it say he found?"
+              unsure: "Can you point to a stone anywhere in the seven verses?"
+              hint: "Verse 23 says what he found when he arrived."
+          - id: unsure
+            label: I am unsure
+            outcome: "That is an honest place to start. First put what happened in order."
+            follow:
+              type: order
+              id: events
+              prompt: Put the events in the order the passage gives them.
+              items:
+                - { id: e1, text: "He arrives at the water of Midian." }
+                - { id: e2, text: "He waters the flock for the two women." }
+                - { id: e3, text: "He turns aside into the shade and prays." }
+                - { id: e4, text: "One of the women comes with her father's invitation." }
+                - { id: e5, text: "One of the women calls him strong and trustworthy." }
+              orders:
+                - [e1, e2, e3, e4, e5]
+              why: "These are verses 23 to 26, in order. Notice that the two qualities are named last, after everything he did."
+              hint: "The qualities are named at the end."
+
+  - id: repair
+    title: Words and reasons
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The likely mistake here is to say more than the passage does about *why*. The passage gives her words. It does not give her reasons. A careful reader says "the passage says" for the words and "I infer" for the reasons.
+
+          Retellings often add details, such as a heavy stone. A teacher can tell you where a detail like that comes from. It is not in these seven verses.
+      - type: choice
+        id: why
+        evidence: guided
+        prompt: "A classmate asks, \"How did she know he was trustworthy?\" Which answer is the most careful?"
+        options:
+          - id: labelled
+            text: "\"The passage doesn't say. I infer it was from how he helped and then stepped away.\""
+            correct: true
+            feedback: "Yes. You gave an answer and labelled it honestly as your own inference, with its clue."
+          - id: scene
+            text: "\"The passage says she watched him refuse to be paid.\""
+            feedback: "The passage reports no such scene. It reports no request for payment, which is not the same as refusing one. Keep to the words that are there."
+          - id: looks
+            text: "\"She could tell from how he looked.\""
+            feedback: "The passage says nothing about how he looked. And looks are not evidence that a person can be trusted."
+        unsure: "Which answer keeps the passage's words and the reader's idea apart?"
+        hint: "A careful answer says where each part comes from."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A school librarian must choose a pupil to keep the key to the book cupboard. She has three notes.
+
+          Note 1: "Ravi is the tallest in the class and wins every race." Note 2: "Farah told me she is very responsible." Note 3: "Twice this term Dewi stayed to put the books back when the others had gone. Both times the count was right."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which note is the best evidence that a pupil can be trusted with the key?
+        options:
+          - id: acts
+            text: Note 3. It reports what Dewi did when nobody was checking.
+            correct: true
+            feedback: "Yes. It is an action, it happened more than once and the result could be checked."
+          - id: tall
+            text: Note 1. A strong, fast pupil can look after a key better than anyone.
+            feedback: "Strength is one quality. Keeping a key safe needs the other one: being reliable. Note 1 says nothing about that."
+          - id: told
+            text: Note 2. Farah knows herself better than anyone.
+            feedback: "She may be right. But her own claim is not evidence that someone else can check. Look for a note that reports an action."
+        reason:
+          prompt: What does Note 3 still not prove?
+          options:
+            - id: always
+              text: That Dewi will never make a mistake.
+              correct: true
+              feedback: "Right. Two good actions are good evidence. They are not a promise about everything to come. A careful reader says so."
+            - id: stayed
+              text: That Dewi stayed behind.
+              feedback: "That is exactly what the note reports."
+            - id: count
+              text: That the count was right.
+              feedback: "The note reports that too. Think about what lies beyond the two times it describes."
+        unsure: "Which note describes something that was done, not something that was said or how someone looks?"
+        hint: "One note is about size, one is a claim and one is a record of actions."
+        retry:
+          prompt: "Another one. A football coach needs a player to look after the team's first-aid bag. Which reason is the best evidence?"
+          options:
+            - { id: did, text: "\"Last month Arda carried the bag to every match, and it was never left behind.\"", correct: true, feedback: "Yes. It is a record of what he did, over several matches." }
+            - { id: fast, text: "\"Arda is the fastest runner on the team, so he can fetch the bag quicker than anyone.\"", feedback: "Speed is useful in a match. It says nothing about remembering a bag." }
+            - { id: promise, text: "\"Arda says he would never forget it, and he sounds very sure.\"", feedback: "A promise is about the future. Evidence is about what has already been done." }
+
+recall:
+  - { id: is-g06.u5.l19.r1, q: "Which two qualities does Qur'an 28:26 name?", a: "Strong and trustworthy. One of the two women says that the best person to hire is the strong, the trustworthy." }
+  - { id: is-g06.u5.l19.r2, q: "The passage gives her words. Does it give her reasons?", a: "No. It reports what Musa did before she spoke: he watered the flock, stepped aside and prayed. Joining those actions to her words is the reader's inference." }
+
+explore:
+  - title: Water, not well
+    text: |
+      Read verse 23 again. In this translation he comes to *the water* of Midian. Many retellings say *the well*.
+
+      Which word would you put on the "passage says" side of a display, and where would the other one go?
+    answer: "\"Water\" goes on the \"passage says\" side, because it is the word in the verse as we have it here. \"Well\" may be a reasonable idea, but it belongs under \"I infer\" unless you can show a source for it."
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in half and head the halves "The passage says" and "I infer". From verses 23 to 26, write four things under the first heading: he asked what was wrong, he watered the flock, he stepped into the shade and prayed, and one of the women called him strong and trustworthy. Under the second heading, write one inference of your own and the clue it rests on. Then make up a note about someone who is good at looking after things. What did that person do? The answers are on the answer page for this lesson.

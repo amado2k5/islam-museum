@@ -1,0 +1,86 @@
+id: is-g06.exhibition
+title: Three things I can explain
+minutes: 45
+intro: |
+  This is the last piece of the course, and it is yours. You choose three things: one source, one place or object, and one new case. You write or say a short label for each, as a museum does, and then you join all three with a single question.
+
+  You can work on paper, on a printed sheet or with the cards on this page. Nobody collects your work. There is nothing to upload, no gallery, no journey to make, and no adult has to mark it. At the end you compare your labels with two models, improve one claim, and keep your work somewhere private.
+steps:
+  - title: Choose three things.
+    text: "Pick one source card, one place or object card and one case card. Choose ones you could explain to a younger pupil. If none of the cases suits you, make up an ordinary new one with no real people in it. If a case reminds you of something real that worries you, tell a trusted adult. You do not need proof. About 5 minutes."
+  - title: Write or rehearse three labels.
+    text: "A label is two or three sentences. For the source: what it says, in your own words, with its reference. For the place or object: what it is and what it is for. For the case: what happened and what you would do. Write them, or say them out loud. About 15 minutes."
+  - title: Keep the object and the principle apart.
+    text: "Add one sentence to your place or object label. Say which part is only a place or a thing, and which part is the principle. The principle comes from the source, and it still works when the object is not there. About 5 minutes."
+  - title: Join them with one question.
+    text: "Write a single question that all three labels help to answer, like the one in the worked example. If a label does not help to answer it, change the label or change the question. About 5 minutes."
+  - title: Compare and revise.
+    text: "Read the two model labels and the four lines of the checklist. Find one claim in your own work that says more than you know, or more than the source says, and rewrite it. About 10 minutes."
+  - title: Keep it.
+    text: "Put your sheet in a notebook or a folder of your own. You do not have to show it to anyone. About 5 minutes."
+cards:
+  sources:
+    - { id: src-verify, label: "Check a report first", ref: "q:49:6", prompt: "What does this verse tell believers to do with a report before acting on it, and what could happen if they do not?" }
+    - { id: src-suspicion, label: "Suspicion, spying and backbiting", ref: "q:49:12", prompt: "Which three things does this verse tell believers to keep away from?" }
+    - { id: src-good-word, label: "The neighbour, the guest and good words", ref: "h:bukhari-6018", prompt: "This report links belief to three everyday behaviours. What are they?" }
+    - { id: src-intention, label: "Actions and intentions", ref: "h:bukhari-1", prompt: "According to this report, what are actions judged by, and what does each person receive?" }
+    - { id: src-quiet-giving, label: "Giving openly or quietly", ref: "q:2:271", prompt: "What does this verse say about giving that people can see, and about giving that is hidden?" }
+    - { id: src-newcomers, label: "Putting newcomers first", ref: "q:59:9", prompt: "This verse praises people who loved those who came to them for refuge. What did they do, even when they had little themselves?" }
+    - { id: src-ease, label: "Prayer when someone is ill", ref: "h:bukhari-1117", prompt: "Which three ways of praying does this report give for a person who is ill?" }
+    - { id: src-justice, label: "Stand firmly for justice", ref: "q:4:135", prompt: "Whom does this verse name when it says to stand for justice even against them?" }
+    - { id: src-measure, label: "Full measure", ref: "q:83:1-3", prompt: "What two-sided pattern do these verses warn against?" }
+    - { id: src-waste, label: "Do not be wasteful", ref: "q:7:31", prompt: "What limit does this verse set on eating and drinking?" }
+    - { id: src-planting, label: "Planting as charity", ref: "h:bukhari-2320", prompt: "According to this report, who may eat from what was planted for it to count as charity?" }
+    - { id: src-kindness, label: "Small kindnesses", ref: "q:107:1-7", prompt: "What does the last ayah of this surah say is being held back?" }
+  places:
+    - { id: place-reception, label: "A reception room", prompt: "A room where a guest is welcomed, seated and listened to.", caution: "The room is only a place. The principle is the care shown to the guest and to the guest's good name. It is the same in any room." }
+    - { id: place-well, label: "A well", prompt: "A place where people and animals come for water.", caution: "The well is an object, and no particular well is meant. The principle is sharing water and not wasting it." }
+    - { id: place-scale, label: "A market scale", prompt: "A tool for weighing what is bought and sold.", caution: "The scale is a tool, and a tool can be set wrongly. The principle is giving full measure, with or without a scale." }
+    - { id: place-prayer, label: "A prayer space", prompt: "A clean, quiet space set aside for prayer.", caution: "The space is a place. The principle is paying attention in prayer, and it does not depend on how the room looks." }
+    - { id: place-board, label: "A notice board", prompt: "A board where messages are pinned up for everyone to read.", caution: "The board only holds what people pin on it. The principle is checking a message and choosing helpful words." }
+    - { id: place-box, label: "A donation box", prompt: "A sealed box into which people put what they give.", caution: "The box is an object. The principles are sincere giving, and not guessing about what you cannot see." }
+    - { id: place-seedling, label: "A planted seedling", prompt: "A young plant that somebody put in the ground on purpose.", caution: "The plant is one living thing in one place. The principle is caring for what will feed others, and not wasting what it needs." }
+    - { id: place-line, label: "A painted line on a playground", prompt: "A line that shows whether a ball is in or out.", caution: "The line is paint. The principle is judging by what happened and not by who is involved." }
+  cases:
+    - { id: case-guest, label: "A rumour about a guest", prompt: "A visitor is coming to speak at school. A message goes round: \"I heard she was sent away from her last job.\" Nobody knows who wrote it first." }
+    - { id: case-slices, label: "The shrinking slices", prompt: "At a class cake sale the sign says \"One slice: 1 token\". By the afternoon the slices are being cut half as wide. The sign has not changed." }
+    - { id: case-bottles, label: "The half-full bottles", prompt: "After a sports day, dozens of half-full water bottles are left on the field, a few steps from a dry flower bed." }
+    - { id: case-screenshot, label: "The cropped screenshot", prompt: "A screenshot of a chat shows one unkind sentence. The messages before it and after it have been cut off." }
+    - { id: case-seat, label: "The empty seat", prompt: "A new pupil has eaten lunch alone for three days. Nobody has been unkind. Nobody has said anything at all." }
+    - { id: case-prize, label: "The helper's prize", prompt: "A poster says: \"Litter pick on Friday. The best helper wins a prize and a photo on the board.\" What question could a helper ask, and only about themselves?" }
+    - { id: case-teams, label: "The last two", prompt: "Teams are being picked. The last two waiting are your best friend and a pupil who is new. The rule was to take turns choosing, and it is not your turn." }
+    - { id: case-cast, label: "Six weeks on the bench", prompt: "A classmate has a broken leg and cannot join the usual games at break for six weeks." }
+    - { id: case-book, label: "The wet book", prompt: "A book you borrowed from the class shelf got wet in your bag. Nobody knows who had it last." }
+example:
+  theme: "How do we protect another person's dignity?"
+  source: "Qur'an 49:12. Label: this verse tells believers to keep away from much suspicion, not to spy, and not to backbite one another."
+  place: "A reception room. Label: a room where a guest is welcomed, seated and listened to. The room is only a place. The principle is the care shown to the guest, and it would be the same in a kitchen or a classroom."
+  case: "A rumour about a guest. Label: a message says something bad about a visitor who is coming to school, and nobody knows who wrote it first. I would not pass it on, and I would not go looking for more."
+  link: "The verse names what to avoid. The reception room shows care for a guest face to face. The rumour tests whether that care goes on when the guest cannot hear. The principle comes from the verse, not from the room: a fine room does not make anyone kind."
+models:
+  - level: clear
+    label: "Qur'an 83:1-3 warns people who take a full measure for themselves but give less to others. A market scale is used for weighing things that are sold. The principle is giving full measure. In my case the cake slices get smaller, but the sign stays the same. I would ask the sellers to change the sign or to cut full slices. My question: did everyone get what they were told they would get?"
+    comment: "Clear. All three things are named. The source is retold accurately, a principle is named, the case says what happened and what the writer would do, and one question joins them. To make it strong, show where the source stops, show that the principle works without the scale, say who gains and who loses, and revise one claim."
+  - level: strong
+    label: "Source: Qur'an 83:1-3 warns those who demand full measure when they receive and give less when they measure for others. Using the verses for cake is my own step. Object: a market scale. It is only a tool. The principle is full measure, with or without a scale. Case: the slices shrink but the sign still says \"One slice: 1 token\". Late buyers get less. I would ask for full slices or a new sign, so no buyer loses. My question: do I give what I promised? First I wrote \"the sellers are greedy\". I changed it to \"the slice does not match the sign\", because I can see the slice, not their reasons."
+    comment: "Strong. It keeps to what the verses say and admits which step is the writer's own. It names the principle and shows that it works without the tool. It says who loses and who benefits. It shows one claim that was revised, with the reason."
+rubric:
+  - criterion: The source
+    look: "My label says \"Islam says\" or gives no reference."
+    clear: "My label names the source and retells it in my own words."
+    strong: "My label also shows where the source stops and where my own idea begins."
+  - criterion: Object and principle
+    look: "My label treats the place or object as if it were the teaching."
+    clear: "My label says what the place or object is, and names a principle."
+    strong: "My label shows that the principle still works without the object."
+  - criterion: The case
+    look: "My label blames someone, or guesses what they were thinking."
+    clear: "My label says what happened and what I would do."
+    strong: "My label also says who benefits and who could be hurt."
+  - criterion: The linking question
+    look: "My three labels sit side by side with nothing joining them."
+    clear: "One question fits all three labels."
+    strong: "I revised one claim after comparing with a model, and I can say why."
+paper: "Print this page, or copy one card from each list by hand. Fold a sheet into three columns headed Source, Place or object, and Case. Write your label in each column. Across the bottom, write your linking question. On the back, copy the four lines of the checklist, mark where each label stands, rewrite one claim, and keep the sheet somewhere of your own."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }

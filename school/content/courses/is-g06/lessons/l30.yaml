@@ -1,0 +1,222 @@
+id: is-g06.u8.l30
+unit: is-g06.u8
+number: 30
+slug: the-short-cup
+title: The short cup
+question: What makes an exchange fair?
+outcome:
+  id: is-g06.u8.o30
+  can: explain what a buyer needs to know for an exchange to be fair, and spot an unclear label or a short measure
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: exchange, term: exchange, plain: "when two people each give something and each get something back" }
+  - { id: measure, term: measure, plain: "an agreed amount, such as a cup, a length or a weight" }
+  - { id: short-measure, term: short measure, plain: "giving less than the amount that was promised" }
+sources: ["q:83:1-3"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          It is the school fair, and everyone pays with paper tokens. One stall sells popcorn. Its sign says: "FULL CUP: 2 tokens".
+
+          You hand over two tokens. The seller dips the cup in, gives it a shake so that some falls back, and tips the rest into a paper cone for you.
+      - type: figure
+        asset: u8-stall-sign
+      - type: inspect
+        id: stall
+        prompt: Look closely at the stall. What can you find?
+        clues:
+          - { id: sign, label: The sign, reveal: "\"FULL CUP: 2 tokens.\" The price is clear, and so is the promise: a full cup." }
+          - { id: cup, label: The cup, reveal: "A dotted line marks \"full\" at the rim. The popcorn stops well below it. About a quarter of the cup is empty." }
+          - { id: bag, label: The bag, reveal: "\"BIG BAG: special price!\" The label does not say how much is in the bag, or what the price is." }
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: You have paid your two tokens. What is the buyer's problem here?
+        options:
+          - id: less
+            text: I was promised a full cup and I was given less.
+            correct: true
+            feedback: "Yes. The price was clear and you agreed to it. The trouble is that what you were given does not match what the sign promised."
+          - id: dear
+            text: Two tokens is too much to pay for one cup of popcorn.
+            feedback: "You might think so. But the price was written on the sign, and you were free to walk past. A clear price that you agreed to is not the problem. Compare the sign with the cup."
+          - id: bad
+            text: The seller is a dishonest person who cannot be trusted.
+            feedback: "The picture shows a cup, not what is inside a person. The seller may be rushed, or copying what others do. What you can see is that the cup does not match the sign. Start there."
+        unsure: "Read the sign once more, then look at the cup. Do the two say the same thing?"
+        hint: "One word on the sign is not true of the cup."
+
+  - id: read
+    title: Read the source
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:83:1-3"
+        teach_heading: What this can teach us
+        teach: |
+          These verses open with a strong warning to people who cheat when they measure. When they take a measure from other people, they demand it in full. But when they measure or weigh for others, they give them less.
+        applies: |
+          The verses are about measuring and weighing goods. A popcorn stall is a small, made-up case of the same pattern: full for me, short for you. This lesson gives no rules for shops or trade. For a question about real buying and selling, ask a teacher or scholar you trust.
+      - type: gloss
+        term: exchange
+      - type: gloss
+        term: measure
+      - type: gloss
+        term: short-measure
+      - type: text
+        text: |
+          The seller can see everything: the cup, the bag, the scale. The buyer usually cannot check. They rely on the label and the *measure*. So the buyer's concern is simple: *Am I getting what I was told I would get?* An exchange is fair when both sides can answer yes.
+      - type: example
+        title: A worked example
+        setup: "Another stall sells ribbon. Its sign says: \"1 token for a length.\" The seller cuts each piece without measuring. Some buyers get a long piece and some a short one."
+        moves:
+          - { label: What was promised, text: "\"A length.\" Nobody can tell how long that is." }
+          - { label: The buyer's concern, text: "I cannot know what I am paying for." }
+          - { label: The kind of problem, text: "An unclear label. Nothing may be short on purpose, but the buyer still cannot check." }
+          - { label: A fair fix, text: "Mark one arm's length on the table, cut every piece to the mark, and write: \"1 token for a piece this long.\"" }
+
+  - id: sort
+    title: Walk round the fair
+    minutes: 3
+    blocks:
+      - type: sort
+        id: stalls
+        evidence: guided
+        prompt: Sort what you find at each stall.
+        categories:
+          - { id: clear, label: "Clear and fair" }
+          - { id: unclear, label: "Unclear label" }
+          - { id: short, label: "Short measure" }
+        items:
+          - { id: t1, text: "Sign: \"FULL CUP: 2 tokens.\" The cup is filled to the rim.", category: clear, feedback: "The sign makes a promise and the cup keeps it." }
+          - { id: t2, text: "Label: \"BIG BAG: special price!\" No amount and no price.", category: unclear, feedback: "A buyer cannot tell what they would get or what it costs." }
+          - { id: t3, text: "The sign says a full cup. The seller shakes some out before pouring.", category: short, feedback: "The promise was clear. What was handed over was less." }
+          - { id: t4, text: "Sign: \"Juice: small 1 token, large 2 tokens.\" Both cups stand on the counter.", category: clear, feedback: "You can see both sizes before you choose, and the prices are written down." }
+          - { id: t5, text: "Label: \"Mystery mix: about a handful.\"", category: unclear, feedback: "Whose hand? The amount changes with whoever is serving." }
+          - { id: t6, text: "The scale already shows a weight before anything is put on it.", category: short, feedback: "Every buyer pays for a little weight that is not there. They cannot see it unless they look at the empty scale." }
+        after: "Unclear labels and short measures are different problems with the same result: the buyer cannot be sure of getting what was promised."
+        hint: "Ask two questions. Is the promise clear? Was the promise kept?"
+
+  - id: repair
+    title: Repair the idea
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A thought that often gets in the way:
+
+          > "It is only a little less. Nobody will notice."
+
+          Count it. If every cup is a quarter empty, then after four buyers the stall has kept one whole cup of popcorn that those buyers paid for. And buyers trusted the sign *because* they could not check.
+
+          Later you see the popcorn seller at the juice stall. "Right to the top, please," says the seller.
+      - type: choice
+        id: pattern
+        evidence: guided
+        prompt: "Which part of this matches the pattern described in Qur'an 83:1-3?"
+        options:
+          - id: both
+            text: Wanting a full cup when buying, while giving a short cup when selling.
+            correct: true
+            feedback: "Yes. Asking for a full cup of juice is fine: it is what the seller paid for. The pattern in the verses is the two together: full for me, less for you."
+          - id: ask
+            text: Asking for the juice cup to be filled right to the top when buying a drink.
+            feedback: "Asking for what you paid for is fair. On its own it is not the problem. Look for what the seller does when the cup is going to someone else."
+          - id: buy
+            text: Buying at one stall and selling at another on the same day.
+            feedback: "Everyone at the fair buys and sells. The verses are not against that. They describe someone who uses two different measures."
+        unsure: "The verses describe two moments: receiving, and giving. What does the seller do in each?"
+        hint: "Compare the juice cup with the popcorn cup."
+      - type: choice
+        id: fix
+        evidence: guided
+        multiple_ok: true
+        prompt: How could the popcorn stall put things right? More than one answer works.
+        options:
+          - id: fill
+            text: Fill every cup to the rim, as the sign says.
+            correct: true
+            feedback: "This keeps the promise on the sign."
+          - id: resign
+            text: "Change the sign to \"Three-quarters of a cup: 2 tokens\", and mark that level on the cup."
+            correct: true
+            feedback: "This changes the promise to match what is really given. The buyer can now see what they will get, and decide."
+          - id: smile
+            text: Keep the cup and the sign as they are, and be extra friendly to buyers.
+            feedback: "Friendliness is good, but the cup still does not match the sign. The buyer's concern has not been answered."
+        unsure: "A fair exchange needs the promise and the cup to match. Which choices make them match?"
+        hint: "You can change what is given, or change what is promised."
+      - type: more
+        title: What can the buyer do?
+        text: |
+          A calm question is usually enough: "The sign says a full cup. Could you fill it, please?" If that does not work, tell the adult who runs the fair.
+
+          There is no need to tell the whole queue what you think of the seller. You can see a cup that is not full. You cannot see why.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Now you are the seller. Your class runs a stall with packets of flower seeds. Every packet says "20 seeds". You are filling the last packets when the jar runs low. Three packets get only 12 seeds each.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What do you do with the three short packets?
+        options:
+          - id: relabel
+            text: "Cross out \"20\", write \"12 seeds\" on those three, and charge less for them."
+            correct: true
+            feedback: "Yes. The label now tells the truth and the price matches. The buyer knows exactly what they are getting and can choose."
+          - id: sell
+            text: Sell them as they are, for the usual price. Nobody counts the seeds in a packet.
+            feedback: "Nobody counts them, and that is the point. The buyer has only your label to go on, so the label has to be right."
+          - id: hide
+            text: Put them at the back of the table, so that they are the last ones to be sold.
+            feedback: "Whoever comes last still pays for 20 seeds and gets 12. Moving the packets changes who goes short, not whether someone does."
+        reason:
+          prompt: Why does the label matter so much here?
+          options:
+            - id: trust
+              text: The buyer cannot check the packet, so they rely on what it says.
+              correct: true
+              feedback: "Right. The less a buyer can check, the more the label and the measure have to be honest."
+            - id: teacher
+              text: A teacher might count the seeds afterwards and find the short packets.
+              feedback: "That is a reason about being found out. The buyer's concern is the same whether or not anyone ever checks."
+            - id: cost
+              text: Seeds are expensive, so every single one of them matters.
+              feedback: "Cheap or expensive, the question is the same: does the buyer get what the packet says?"
+        unsure: "Stand on the other side of the table. You are handed a packet marked \"20 seeds\". What do you expect to find inside?"
+        hint: "There are two honest ways out: change what is in the packet, or change what the packet says."
+        retry:
+          prompt: "Another one. You swap stickers with a classmate: \"my five for your five\". At home you find that you handed over only four by mistake. What do you do?"
+          options:
+            - { id: bring, text: "Bring the fifth sticker tomorrow and say what happened.", correct: true, feedback: "Yes. The swap was five for five. A mistake explains how it went wrong. Putting it right is still up to you." }
+            - { id: accident, text: "Nothing. It was an accident, so it does not count.", feedback: "It was an accident, and nobody should blame you for it. But your classmate is still one sticker short of what you both agreed." }
+            - { id: wait, text: "Wait and see whether they notice.", feedback: "If they never count, they never get what they were promised. A fair exchange does not depend on the other person checking." }
+
+recall:
+  - { id: is-g06.u8.l30.r1, q: "What pattern do the first three verses of Qur'an 83 warn against?", a: "Demanding full measure when you receive from others, but giving less when you measure or weigh for them." }
+  - { id: is-g06.u8.l30.r2, q: "What is the buyer's concern in an exchange, and why is it hard for the buyer to settle?", a: "Whether they are getting what they were told they would get. The buyer often cannot check, so they have to rely on the label and the measure." }
+
+explore:
+  - title: How much is a quarter?
+    text: |
+      Ask at home first. Then find a cup and something dry and safe to pour, such as rice, beans or small stones. Fill the cup to the rim and tip it onto a plate. Now fill it three-quarters full and tip that beside it. Look at the two piles.
+
+      Then do the sum. A stall serves 40 cups in a day, and each one is a quarter short. How many full cups were paid for and never given? Put everything back when you have finished.
+    answer: "A quarter of 40 is 10. Ten full cups were paid for and never given."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw the stall from the description: a sign that says "FULL CUP: 2 tokens", a cup that is three-quarters full, and a bag marked "BIG BAG: special price!" Circle anything unclear in one colour and anything short in another. Then rewrite the sign and the bag label so that a buyer knows exactly what they will get. Finish this sentence: "The buyer needs to know…" The answers are on the answer page for this lesson.

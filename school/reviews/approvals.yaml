@@ -1,0 +1,11 @@
+# Approvals by named people. Empty today: every lesson is an AI-written draft, so a release
+# build stops and writes nothing.
+#
+# One entry per approval:
+#   - role: teacher                # an id from policy.yaml (or language-reviewer for a menu language)
+#     name: "Full name"
+#     date: "2027-01-15"
+#     target: is-g06.u1.l1         # a record id, or "release" for a release-scope role
+#     hash: "<64 hex characters>"  # from: node tools/review-hashes.mjs
+#     statement: "What I checked, in one or two sentences."
+approvals: []

@@ -1,0 +1,266 @@
+id: is-g06.u7.l27
+unit: is-g06.u7
+number: 27
+slug: the-new-teammate
+title: The new teammate
+question: Does where you come from decide your worth?
+outcome:
+  id: is-g06.u7.o27
+  can: explain what Qur'an 49:13 says about human differences and honour, and compare it with a modern example of including someone
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: diversity, term: diversity, plain: "the many differences among people, such as language, country and family" }
+  - { id: dignity, term: dignity, plain: "the respect that every human being is owed" }
+  - { id: inclusion, term: inclusion, plain: "making sure that everyone can take part and belong" }
+sources: ["q:49:13"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class is picking teams for the science fair. Yusra joined the school three weeks ago. She comes from far away and is still learning the language of the classroom.
+
+          One pupil whispers, "Let's pick people from our own street first. We know them."
+
+          Another says, "Has anyone asked Yusra what she is good at?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Every pupil gets a place in a team. What should decide how the team treats Yusra and which job she takes?
+        options:
+          - id: does
+            text: What she is like and what she enjoys doing, which the team will only learn by getting to know her.
+            correct: true
+            feedback: "Yes. Her place is not in question. Which job fits her depends on what she is like, and nobody knows that yet, so the first step is to ask her."
+          - id: street
+            text: Whether she comes from the same street as the others.
+            feedback: "Picking people you already know feels safe. But a street tells you nothing about how someone works or how they treat others. What would?"
+          - id: pity
+            text: Whether the team feels sorry for her.
+            feedback: "Kindness matters. But pity treats Yusra as a problem and not as a teammate. What would the team need to find out first?"
+        unsure: "That is fine. Ask what a science team needs from its members. Does any of it depend on where a person was born?"
+        hint: "The second pupil in the story has asked a useful question."
+
+  - id: read
+    title: Read the source
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:49:13"
+        teach: |
+          This verse speaks to all people. It says that Allah created them male and female, and made them into nations and tribes so that they may know one another. It says the most honoured of them with Allah is the one who is best in conduct. It ends by saying that Allah knows and is aware.
+        applies: |
+          We are using the verse for one question: does where you come from decide your worth? It gives two answers. Differences have a purpose, which is knowing one another. And honour with Allah rests on conduct. The verse ends by saying that Allah knows. It does not give people the job of ranking each other.
+      - type: gloss
+        term: diversity
+      - type: gloss
+        term: dignity
+      - type: text
+        text: |
+          Put the two halves together. People really are different. That is *diversity*, and the verse says Allah made them so. But no nation, tribe, language or street is named as better, so every person is owed the same *dignity*. What counts is how a person lives, mindful of Allah. Classmates cannot measure that in each other. They can do something else: get to know one another, and be fair.
+      - type: gloss
+        term: inclusion
+      - type: example
+        title: A worked example
+        setup: "A football club gets a new player who speaks another language. Check a first thought against the verse."
+        moves:
+          - { label: First thought, text: "\"He isn't from here. Put him on the bench.\"" }
+          - { label: Check with the verse, text: "Differences are for knowing one another. Where he is from is not a measure of his worth." }
+          - { label: Better thought, text: "\"Let's find out where he plays best, and learn a few of each other's words.\"" }
+          - { label: What changed, text: "The difference became a reason to learn, not a reason to leave him out." }
+      - type: compare
+        title: The verse and the classroom
+        columns: ["Qur'an 49:13", "Yusra's class"]
+        rows:
+          - { label: People are different, cells: ["People were made into nations and tribes.", "Yusra comes from far away and speaks another language."] }
+          - { label: What differences are for, cells: ["So that people may know one another.", "The class can ask what she knows, and learn from her."] }
+          - { label: What does not decide worth, cells: ["Nation or tribe. The verse says the most honoured are the best in conduct, and Allah knows who they are.", "Her street or her accent. Neither says what kind of teammate she is."] }
+
+  - id: try
+    title: Pick the teams
+    minutes: 4
+    blocks:
+      - type: case
+        id: teams
+        evidence: guided
+        prompt: The teams are being picked. What do you do?
+        branches:
+          - id: street
+            label: Pick people from your own street first
+            outcome: "Your team is full of people you know. Yusra is the last one left and is added to a team without being asked anything. She says nothing all week."
+            follow:
+              type: choice
+              id: ignored
+              prompt: Which part of the verse did this choice leave out?
+              options:
+                - id: know
+                  text: That differences are there so that people may know one another.
+                  correct: true
+                  feedback: "Yes. Nobody tried to know Yusra. The team stayed with what was familiar, and the difference became a wall."
+                - id: origin
+                  text: That people were created male and female.
+                  feedback: "That part is in the verse, and it matters. But the choice went wrong at a more exact point. What did nobody do for Yusra?"
+                - id: aware
+                  text: That Allah knows and is aware.
+                  feedback: "That is how the verse ends, and it is always true. Look for the part that says what differences are for."
+              unsure: "What did the team never find out about Yusra?"
+              hint: "The verse gives a purpose for nations and tribes."
+          - id: ask
+            label: Ask Yusra what she likes doing, and offer her a real job
+            outcome: "Yusra says she likes drawing diagrams, so she draws the poster. While she works she teaches the team the word for water in her language, and they help her with the labels."
+            follow:
+              type: choice
+              id: real
+              prompt: What made this inclusion real?
+              options:
+                - id: job
+                  text: She was asked, and she was given a job the team needed.
+                  correct: true
+                  feedback: "Yes. The team got to know something about her and then relied on it. Both sides learned from each other."
+                - id: polite
+                  text: The team was polite to her.
+                  feedback: "Politeness is good. But a team can be polite and still leave someone with nothing to do. Look at what Yusra actually received."
+                - id: easy
+                  text: She was given the easiest task.
+                  feedback: "The task was not chosen for being easy. It was chosen because she said she likes it and the team needed it done."
+              unsure: "What did the team find out, and what did they do with it?"
+              hint: "Look at what Yusra was given to do, and how the team knew to give it to her."
+          - id: token
+            label: Put Yusra in the team, but do all the work yourselves
+            outcome: "Yusra's name is on the poster. She sat at the table all week and nobody asked her anything. The team tells the teacher, \"We included her.\""
+            follow:
+              type: choice
+              id: name-only
+              prompt: Was Yusra included?
+              options:
+                - id: name
+                  text: Her name was included. She was not.
+                  correct: true
+                  feedback: "Right. Nobody got to know her and nobody needed her. Being on a list is not the same as belonging."
+                - id: was
+                  text: Yes. She was in the team.
+                  feedback: "She was at the table. But look at the meaning of inclusion: taking part and belonging. Which of those did she get?"
+                - id: fault
+                  text: No, and it was her fault for staying quiet.
+                  feedback: "She was new and still learning the language. Nobody asked her anything. It is the team's job to invite her in."
+              unsure: "Inclusion means taking part and belonging. Did Yusra do either?"
+              hint: "Compare her name on the poster with what she did all week."
+          - id: unsure
+            label: I am unsure
+            outcome: "That is an honest place to start. First sort what tells you how someone acts from what does not."
+            follow:
+              type: sort
+              id: tells
+              prompt: Does it tell you how a person acts?
+              categories:
+                - { id: acts, label: "Tells you how someone acts" }
+                - { id: other, label: "Tells you nothing about that" }
+              items:
+                - { id: t1, text: "The country they were born in.", category: other, feedback: "A birthplace is part of who someone is. It does not show how they treat people or how they work." }
+                - { id: t2, text: "Keeping a promise to the team.", category: acts, feedback: "This is something a person does. You can see it." }
+                - { id: t3, text: "The language they speak at home.", category: other, feedback: "A language is something to learn about. It is not a measure of conduct." }
+                - { id: t4, text: "Sharing the materials fairly.", category: acts, feedback: "Fairness shows in what a person does." }
+                - { id: t5, text: "The street they live on.", category: other, feedback: "A street is an address. It says nothing about conduct." }
+              after: "Now go back to the choices. Which one looks at what Yusra does?"
+              hint: "Ask of each one: is this something a person does, or something that is simply true about them?"
+
+  - id: repair
+    title: Repair two mistakes
+    minutes: 2
+    blocks:
+      - type: choice
+        id: rank
+        evidence: guided
+        prompt: "A pupil says, \"The verse says the best person is the best in conduct. So I can work out who the best person in our class is.\" What is a careful reply?"
+        options:
+          - id: allah
+            text: The verse says honour is with Allah, and that Allah knows. It does not ask us to rank each other.
+            correct: true
+            feedback: "Yes. You can see what a classmate does, and be fair about it. You cannot see into a heart, and the verse does not ask you to."
+          - id: list
+            text: Good idea. Make a list from best to worst.
+            feedback: "A list like that would need knowledge nobody in the class has. Read how the verse ends: who is it that knows?"
+          - id: marks
+            text: Yes. The pupil with the best marks is the best in conduct.
+            feedback: "Marks measure schoolwork. Conduct is how a person lives and treats others, mindful of Allah. They are different things."
+        unsure: "Read the end of the verse again. Who is said to know?"
+        hint: "Honour \"with Allah\" is not the same as honour in the class."
+      - type: choice
+        id: same
+        evidence: guided
+        prompt: "Another pupil says, \"So differences don't matter. We should pretend everyone is the same.\" What is a careful reply?"
+        options:
+          - id: purpose
+            text: Differences are real, and the verse gives them a purpose, which is knowing one another.
+            correct: true
+            feedback: "Yes. The verse does not hide differences. It turns them into a reason to learn about each other."
+          - id: identical
+            text: Right. The verse says all people are the same in every way.
+            feedback: "The verse speaks of nations and tribes, so it plainly says people differ. What it rejects is ranking them by that."
+          - id: hide
+            text: Right. Yusra should stop using her own language.
+            feedback: "Nothing in the verse asks anyone to hide who they are. Her language is one of the things the class can get to know."
+        unsure: "Does the verse say people are identical, or that they were made into different nations and tribes?"
+        hint: "Look for the words that say what nations and tribes are for."
+      - type: safety
+        title: If it turns unkind
+        text: |
+          Leaving someone out can turn into teasing or worse. If anyone is being hurt or frightened because of where they come from, tell a trusted adult straight away. You do not need proof first.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A neighbourhood garden has twelve plots. A family who has just arrived from another part of the world asks for one. They grow a vegetable nobody here has seen. One gardener says, "Plots are for people who have always lived here."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which answer fits the verse best?
+        options:
+          - id: learn
+            text: "\"Give them a plot like anyone else, and let's ask them to show us how that vegetable grows.\""
+            correct: true
+            feedback: "Yes. The family is treated like every other gardener, and the difference becomes a way to know one another."
+          - id: first
+            text: "\"The gardener is right. People who came first matter more.\""
+            feedback: "The verse names no group as worth more: not those who came first, and not those who came last. What does it say differences are for?"
+          - id: copy
+            text: "\"They can have a plot if they grow the same things as everyone else.\""
+            feedback: "This lets them in only if they hide what is different about them. The verse treats difference as something to get to know."
+        reason:
+          prompt: Which idea from the verse does that answer use?
+          options:
+            - id: know
+              text: Differences are a reason to get to know one another.
+              correct: true
+              feedback: "Right. Asking to learn about the vegetable is a small way of knowing one another."
+            - id: newcomers
+              text: Newcomers are better than people who have always lived here.
+              feedback: "The verse does not put newcomers above anyone, or below. It names no group as better."
+            - id: alike
+              text: Everyone should grow the same vegetables.
+              feedback: "The verse does not ask people to become alike. It speaks of many nations and tribes."
+        unsure: "Which answer treats the new family like any other gardener and also shows interest in what is different?"
+        hint: "The verse gives a purpose for differences."
+        retry:
+          prompt: "Another one. A reading club needs a helper for the younger children. A member says, \"Pick Omar's cousin. Their family is well known.\" Which reply fits the verse?"
+          options:
+            - { id: conduct, text: "\"Let's pick someone who is patient with the little ones and comes every week.\"", correct: true, feedback: "Yes. This looks at what a person does, which everyone can see, and not at a family name." }
+            - { id: family, text: "\"Yes, a well-known family is the safest choice.\"", feedback: "A family name tells you nothing about how someone treats young children. The verse does not measure people by family or tribe." }
+            - { id: nobody, text: "\"Nobody new should be the helper.\"", feedback: "This shuts people out for being new. Being new says nothing about conduct." }
+
+recall:
+  - { id: is-g06.u7.l27.r1, q: "According to Qur'an 49:13, why were people made into nations and tribes?", a: "So that they may know one another." }
+  - { id: is-g06.u7.l27.r2, q: "According to the verse, who is the most honoured with Allah, and who knows this?", a: "The one who is best in conduct. Allah knows it: the verse ends by saying that Allah knows and is aware. People are not asked to rank each other." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns. Head the first "Qur'an 49:13" and the second "Yusra's class". Fill in three rows: people are different, what differences are for, and what gives honour. Then write two questions a team could ask a new member in order to get to know them. Keep the questions about skills and interests, not about private matters.

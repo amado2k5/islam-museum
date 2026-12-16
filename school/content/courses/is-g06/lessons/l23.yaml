@@ -1,0 +1,210 @@
+id: is-g06.u6.l23
+unit: is-g06.u6
+number: 23
+slug: after-the-setback
+title: After the setback
+question: How do communities learn from setbacks?
+outcome:
+  id: is-g06.u6.o23
+  can: place Badr and Uhud in order, and explain what Qur'an 3:152-159 teaches about responsibility, patience and consultation after a setback
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: setback, term: setback, plain: "something that goes wrong and holds a group back for a while" }
+  - { id: responsibility, term: responsibility, plain: "saying honestly what went wrong and what your own part was, without hiding it" }
+  - { id: consultation, term: consultation, plain: "asking others for their views before a decision is made" }
+sources: ["q:3:123", "q:3:152-159", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class ran a book stall at the spring fair, and it went well. At the summer fair they ran it again. The plan was simple: two pupils stay with the cash box until the end.
+
+          When the raffle prizes were carried past, the two pupils went to look. The queue broke up and the stall had to close early. Nothing was lost, but the class was upset.
+
+          On Monday the class captain has to speak.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should the captain do first?
+        options:
+          - id: steady
+            text: Speak calmly, say plainly what went wrong, and ask the class what to do next time.
+            correct: true
+            feedback: "This does three things. It is honest about the mistake, it stays calm, and it keeps asking the group. Hold on to those three. You are about to meet them in a source."
+          - id: blame
+            text: Name the two pupils in front of the whole class, so that nobody ever does it again.
+            feedback: "The class would learn whom to blame. It might not learn what to do differently, and two pupils would remember the shame longer than the lesson."
+          - id: alone
+            text: Stop asking the class and decide everything alone from now on.
+            feedback: "It feels safer. But the plan did not fail because people were asked. It failed because a task was left. Is ending the asking a fair answer to that?"
+          - id: hide
+            text: Say nothing, so that nobody feels bad.
+            feedback: "It is kind for a day. Then nobody knows what went wrong, and the same thing can happen at the next fair."
+        unsure: "That is fine. Ask what the class needs on Monday: to know what happened, to feel safe, or to have a say? Could one answer give all three?"
+        hint: "Look for the answer that does not need anyone to be shamed or silenced."
+
+  - id: read
+    title: Read and follow
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Now two real events. In its early years at Madinah the Muslim community fought battles. Two of them are named Badr and Uhud, after the places where they happened. Badr was in year 2 after the Hijrah (624 CE). Uhud was in year 3 (625 CE). This lesson is about what the community learned, not about the fighting.
+      - type: figure
+        asset: u6-four-marks
+      - type: source
+        ref: "q:3:123"
+        teach: |
+          This verse reminds the believers that Allah had already given them victory at Badr, at a time when they were weak. It tells them to be mindful of Allah, so that they may be thankful.
+        applies: |
+          We are using it to fix the order: Badr came first, and it was a victory. The verse ties victory to thankfulness.
+      - type: gloss
+        term: setback
+      - type: listen
+        id: passage
+        ref: "q:3:152-159"
+        intro: |
+          The next passage is longer. Scholars explain that it speaks about the day of Uhud. Read two of its verses slowly. The verses between them speak about the grief of that day, the calm that followed, and forgiveness.
+        phrases:
+          - { ref: "q:3:152", gist: "The day began well. Then some people lost courage, disagreed about an instruction and did not keep to it, once they saw what they longed for. The day turned against them, as a test. Then the verse says Allah has forgiven them." }
+          - { ref: "q:3:159", gist: "By Allah's mercy Prophet Muhammad was gentle with them. Harshness would have driven them away. He is told to pardon them, to ask forgiveness for them and to consult them. Once he has decided, he is to put his trust in Allah." }
+        note: "The passage does not name anyone who made the mistake. It says what went wrong, and then it turns to forgiveness."
+      - type: gloss
+        term: responsibility
+      - type: gloss
+        term: consultation
+      - type: text
+        text: |
+          Three ideas stand out. *Responsibility*: verse 152 says plainly what went wrong. *Patience*: the answer to the setback is gentleness, not harshness. *Consultation*: even after the setback, the instruction is to keep asking the community for its views.
+      - type: example
+        title: A worked example
+        setup: "Verse 159 speaks to Prophet Muhammad. Read it as four steps that any leader can learn from after a setback."
+        moves:
+          - { label: Stay gentle, text: "Harshness would have driven people away." }
+          - { label: Pardon, text: "Forgive them, and ask Allah to forgive them." }
+          - { label: Consult, text: "Ask for their views on what to do." }
+          - { label: Decide and trust, text: "When the decision is made, rely on Allah and go forward." }
+      - type: more
+        title: Where the dates come from
+        text: |
+          The years of Badr (624 CE, year 2) and Uhud (625 CE, year 3) are taken from the Islam Museum's records.
+        source: "w:museum-records"
+
+  - id: try
+    title: Order, then sort
+    minutes: 4
+    blocks:
+      - type: order
+        id: line
+        evidence: guided
+        prompt: Put these in the order they happened.
+        items:
+          - { id: uhud, text: "Uhud: a day that began well and ended in a setback (year 3)." }
+          - { id: hijrah, text: "The Hijrah from Makkah to Madinah (622 CE)." }
+          - { id: counsel, text: "The instruction to pardon the community and consult them (Qur'an 3:159)." }
+          - { id: badr, text: "Badr: a victory when the community was weak (year 2)." }
+        orders:
+          - [hijrah, badr, uhud, counsel]
+        why: "The Hijrah comes first, because the years are counted from it. Badr was in year 2 and Uhud in year 3. Verse 159 speaks about how to treat the community after the setback, so it comes last."
+        hint: "Start with the event the years are counted from."
+      - type: sort
+        id: ideas
+        evidence: guided
+        prompt: Which of the three ideas does each sentence show?
+        categories:
+          - { id: resp, label: "Responsibility" }
+          - { id: pat, label: "Patience" }
+          - { id: cons, label: "Consultation" }
+        items:
+          - { id: s1, text: "The passage says that some people did not keep to an instruction.", category: resp, feedback: "Saying plainly what went wrong is where responsibility begins. Notice that no names are given." }
+          - { id: s2, text: "Prophet Muhammad was gentle, when harshness would have driven people away.", category: pat, feedback: "Staying gentle after a setback is patience you can see." }
+          - { id: s3, text: "Prophet Muhammad is told to consult the community.", category: cons, feedback: "That is consultation. It is asked for after the setback, not only before it." }
+          - { id: s4, text: "The class captain says, \"We left the cash box. Next time two of us stay to the end.\"", category: resp, feedback: "The captain says \"we\", names the mistake and says what will change." }
+          - { id: s5, text: "The captain asks the class, \"What would make the stall work better?\"", category: cons, feedback: "The captain is asking for views before deciding. That is consultation." }
+          - { id: s6, text: "The captain waits until everyone is calm before talking about it.", category: pat, feedback: "Waiting for calm and speaking without anger is patience." }
+        after: "Honest about the mistake, gentle with the people, and still asking for their views."
+        hint: "Ask of each sentence: is it about telling the truth, staying gentle, or asking others?"
+
+  - id: repair
+    title: Repair the idea
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          After a setback it is tempting to find someone to blame and then to stop asking the group anything. The passage does the opposite.
+      - type: choice
+        id: still-ask
+        evidence: guided
+        prompt: After the setback, verse 159 tells Prophet Muhammad to consult the community. What does that show?
+        options:
+          - id: keep
+            text: A setback is not a reason to stop consulting people.
+            correct: true
+            feedback: "Yes. The community that went through the setback is the same community he is told to consult. Trust is rebuilt by keeping people in the conversation."
+          - id: caused
+            text: Consulting people is what caused the setback.
+            feedback: "The passage says the trouble came when an instruction was not kept. It does not blame consultation, and it asks for more of it afterwards."
+          - id: crowd
+            text: After a setback the leader must do whatever most people want.
+            feedback: "The verse says to consult, and then, once he has decided, to trust in Allah. Listening comes first. A decision still has to be made."
+        unsure: "Look at when the instruction to consult comes: before the setback, or after it?"
+        hint: "Look at who is to be consulted. Is it a new group, or the same community?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          The gardening club's tomato plants died over the holiday. There was a watering rota, but in the second week several members stopped coming. Today is the first meeting since.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which opening from the club leader follows the three ideas best?
+        options:
+          - id: three
+            text: "\"We did not keep to the rota and we lost the plants. I'm not angry. Let's hear ideas for a holiday rota, and then we'll decide.\""
+            correct: true
+            feedback: "All three are here. Responsibility: it says what went wrong, and says \"we\". Patience: no anger. Consultation: ideas first, then a decision."
+          - id: blame
+            text: "\"Three of you stopped coming and ruined it for everyone. I am angry. From now on I write the rota myself.\""
+            feedback: "It is honest that something went wrong. But it shames people and ends the asking. Two of the three ideas are missing."
+          - id: hide
+            text: "\"Never mind. Plants die sometimes, and it is nobody's fault. Let's not talk about it. We can just start again.\""
+            feedback: "It is gentle. But nobody says what went wrong, and nobody is asked how to do better. The next plants are in the same danger."
+        reason:
+          prompt: What makes the best opening different from simply being nice?
+          options:
+            - id: honest
+              text: It says honestly what went wrong before it moves on.
+              correct: true
+              feedback: "Right. Being gentle without being honest hides the problem. The passage you read does both: it names the mistake, and it forgives."
+            - id: long
+              text: It is the longest of the three.
+              feedback: "Length does not make it better. Look at what each sentence does: one admits, one calms, one asks."
+            - id: strict
+              text: It punishes the members who stopped coming.
+              feedback: "It punishes nobody and names nobody. It still tells the truth about the rota. That balance is the point."
+        unsure: "Check each opening for three things: the truth about what happened, a calm voice, and a question to the group."
+        hint: "Only one opening has all three."
+        retry:
+          prompt: "Another one. In the class play the lights came on late, because the pupil at the switch had gone to watch from the front. What should the director say at the next rehearsal?"
+          options:
+            - { id: three, text: "\"The lights were late because the switch was left. It happens. How can we make sure someone is always there?\"", correct: true, feedback: "Yes. It names what went wrong without naming a person, stays calm and asks the group." }
+            - { id: alone, text: "\"The lights were late, so from now on I'm doing them myself. Nobody else can be trusted with the switch again.\"", feedback: "One mistake has become a reason to trust nobody and to ask nobody. The passage points the other way." }
+            - { id: perfect, text: "\"The play was perfect. Well done, everyone. There is nothing we need to change for next time.\"", feedback: "It is kind, and it is not true. If nobody says the lights were late, they may be late again." }
+
+recall:
+  - { id: is-g06.u6.l23.r1, q: "Which came first, Badr or Uhud, and in which years after the Hijrah?", a: "Badr came first, in year 2 after the Hijrah (624 CE). Uhud was in year 3 (625 CE)." }
+  - { id: is-g06.u6.l23.r2, q: "After the setback, what does Qur'an 3:159 tell Prophet Muhammad to do?", a: "To pardon the community and ask forgiveness for them, to consult them, and, once a decision is made, to trust in Allah. The verse says his gentleness with them came from Allah's mercy." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line and mark three points on it: the Hijrah (622 CE), Badr (year 2) and Uhud (year 3). Under Uhud, write the four steps of verse 159: stay gentle, pardon, consult, decide and trust. On the back, write what the class captain could say on Monday in three sentences: one for responsibility, one for patience and one for consultation.

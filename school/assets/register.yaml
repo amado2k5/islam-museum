@@ -1,0 +1,28 @@
+# One record per picture, diagram, emblem or recording: what it is for, what a learner should
+# notice, the words that give the same clues, where it came from and who must still look at it.
+# status: original (drawn for this course, file in assets/art/), pending-commission,
+# pending-rights (a third-party item not yet cleared), pending-recording.
+assets:
+  - id: u1-empty-table
+    kind: illustration
+    file: u1-empty-table.svg
+    status: original
+    title: The empty table
+    concept: "A photograph shows one place at one moment. The message under it adds a guess."
+    alt_before: "A phone screen with a message from a sender shown as \"Your friend\". It shows a photo of a table in a hall, with a window and a noticeboard behind it. The time 8:05 is in the corner of the photo. On the tablecloth there is a pale rectangle where something used to stand. Nothing is on the table. Under the photo is a message bubble that says: \"Someone took the money!\""
+    alt_after: "The same phone screen. The photo of the empty table now has the time 8:05 circled, and the message bubble is still under it. The organiser's signed office note is shown with the picture. It says: \"Sealed donation box moved to the office at 7:40 a.m., before the hall opened.\""
+    note:
+      heading: Office note
+      text: "Sealed donation box moved to the office at 7:40 a.m., before the hall opened."
+      signed: Signed by the organiser
+    text_equivalent:
+      - "The corner of the photo shows the time 8:05. You know it was taken this morning."
+      - "The table has a cloth on it. A pale rectangle on the cloth shows where something stood."
+      - "Nothing is on the table now."
+      - "Under the photo your friend wrote: \"Someone took the money!\" Those words are your friend's. They are not part of the photo."
+    caption: "The photo your friend sent."
+    misconception: "That an empty table shows why it is empty."
+    rights: "Original drawing for this course. CC BY-SA 4.0."
+    provenance: "Drawn as layered SVG by the authoring agent (Claude Fable 5.2), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher to confirm an eleven-year-old can find the three clues at phone width."
+    used_in: [is-g06.u1, is-g06.u1.l1]

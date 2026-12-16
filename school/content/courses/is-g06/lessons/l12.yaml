@@ -1,0 +1,278 @@
+id: is-g06.u3.l12
+unit: is-g06.u3
+number: 12
+slug: a-chair-if-you-need-it
+title: A chair if you need it
+question: What if someone needs support?
+outcome:
+  id: is-g06.u3.o12
+  can: explain that prayer is fitted to what a person is able to do, choose a considerate way to make space, and say who to ask about a personal situation
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none, note: "For the scholar: the lesson says that the man asked Prophet Muhammad. That follows the well-known wording of the report, not the one-line summary in sources/hadith.yaml, which names no one. Check it against a printed edition before release." }
+terms:
+  - { id: ability, term: ability, plain: "what a person is able to do at this time" }
+  - { id: accommodation, term: accommodation, plain: "a change that lets someone take part who could not do so otherwise" }
+  - { id: considerate, term: considerate, plain: "thinking about what other people need" }
+sources: ["h:bukhari-1117"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          The community room fills up before the prayer. An older visitor comes in slowly, leaning on a walking stick. "I can't stand for long these days," she says quietly to the woman beside her.
+
+          The rows are already close together. The chairs are stacked in the far corner. Aya is standing nearest to them.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect will happen when the prayer begins?
+        options:
+          - id: sit
+            text: The visitor may pray sitting down, if she needs to.
+            correct: true
+            feedback: "That fits the report in this lesson. Read it, and look for what it makes the deciding factor."
+          - id: wait
+            text: The visitor will wait outside until she is well enough to stand.
+            feedback: "It can seem that prayer needs a body able to make every movement. Read the report in this lesson and see what was said to a man who was ill."
+          - id: same
+            text: The visitor will have to stand, because everyone prays in the same way.
+            feedback: "Most people in the room will pray in the same way. But is the same way asked of someone who cannot do it? The report in this lesson answers that."
+        unsure: "Think about what would be fair to ask of someone who cannot stand for long."
+        hint: "Ask what the person is able to do."
+
+  - id: read
+    title: Read and listen
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-1117"
+        teach: |
+          A report in Sahih al-Bukhari (number 1117), narrated by Imran ibn Husayn, says that a man who was ill asked Prophet Muhammad about prayer. He was told to pray standing. If he could not stand, he was to pray sitting. If he could not sit, he was to pray lying on his side.
+        applies: |
+          We use the report for one idea: prayer is fitted to what a person is able to do. It answers one man's question and is not medical advice. For your own situation, ask a parent, a teacher or a scholar you trust.
+      - type: gloss
+        term: ability
+      - type: text
+        text: |
+          The report gives three positions: standing, sitting, lying on the side. What moves a person from one to the next is *ability*.
+
+          People know their own ability best. Nobody else needs to be told the reason, and nobody should ask.
+
+          What others can do is make it easy: a chair within reach, a clear path, and no fuss.
+      - type: gloss
+        term: accommodation
+      - type: gloss
+        term: considerate
+      - type: example
+        title: A worked example
+        setup: "A different room: the school hall before assembly. A pupil arrives on crutches."
+        moves:
+          - { label: Notice, text: "The pupil will need a seat and somewhere to rest the crutches." }
+          - { label: Act quietly, text: "A classmate moves a chair to the end of a row. No announcement is made." }
+          - { label: Offer, text: "\"There's a seat here if you'd like it.\" The pupil decides." }
+          - { label: Do not ask, text: "What happened and how it feels are private, unless the pupil chooses to say." }
+
+  - id: try
+    title: Choose what to do
+    minutes: 4
+    blocks:
+      - type: case
+        id: chair
+        evidence: guided
+        prompt: Aya is nearest to the chairs. What does she do?
+        note: You can open every choice and change your mind. Nothing is marked against you.
+        branches:
+          - id: offer
+            label: Quietly bring a chair to a clear spot and tell the visitor it is there
+            outcome: "The visitor nods, sits down and leans her stick against the wall. The people nearby move along to make room. Nobody stares, and the prayer begins on time."
+            follow:
+              type: choice
+              id: why-worked
+              prompt: Why did this work well?
+              options:
+                - id: quiet
+                  text: It offered help without asking for a reason and without drawing attention.
+                  correct: true
+                  feedback: "Yes. The chair is an accommodation. The visitor chose to use it, and her reasons stayed her own."
+                - id: older
+                  text: Because older people must always sit.
+                  feedback: "Many older people stand to pray. Age does not decide it. Ability does, and each person knows their own."
+                - id: told
+                  text: Because Aya told everyone to move out of the way.
+                  feedback: "She did not need to. A quiet offer was enough. An announcement would have turned every head toward the visitor."
+              unsure: "What did Aya leave out that she might have been tempted to say?"
+              hint: "Look for the answer in which nobody is asked to explain anything."
+          - id: question
+            label: Ask the visitor what is wrong with her legs
+            outcome: "The visitor looks down. Two people in the next row turn round. A private matter has just been made public, and still nobody has brought a chair."
+            follow:
+              type: choice
+              id: instead
+              prompt: What could Aya say instead?
+              options:
+                - id: seat
+                  text: "\"There's a chair here if you'd like one.\""
+                  correct: true
+                  feedback: "Yes. It offers the help and asks for nothing in return: no reason and no explanation."
+                - id: ill
+                  text: "\"Are you ill?\""
+                  feedback: "It is still a question about her health, asked in front of others. Offer the chair. Leave the reasons with her."
+                - id: whisper
+                  text: Say nothing, and whisper about it to a friend.
+                  feedback: "Now the visitor has no chair and is being talked about. A short, kind offer would have done more."
+              unsure: "Which sentence helps the visitor without asking her for anything?"
+              hint: "An offer is not a question about someone's body."
+          - id: same
+            label: "Do nothing: everyone should pray in the same way"
+            outcome: "The visitor is left to struggle, or to leave. Yet the report says that a person who cannot stand prays sitting. Looking the same was never the test."
+            follow:
+              type: choice
+              id: decides
+              prompt: According to the report, what decides how a person prays?
+              options:
+                - id: able
+                  text: What the person is able to do.
+                  correct: true
+                  feedback: "Yes. Standing comes first. If that is not possible, sitting. If that is not possible, lying on the side."
+                - id: most
+                  text: What most people in the room are doing.
+                  feedback: "Most people will stand, because most are able to. The report does not ask the same of someone who is not."
+                - id: others
+                  text: What the people nearby think is fair.
+                  feedback: "The people nearby cannot see another person's ability. The report leaves it with what the person can do."
+              unsure: "Read the report again. What makes the man move from standing to sitting?"
+              hint: "Look at what has to be true before the man moves from standing to sitting."
+          - id: unsure
+            label: I am unsure
+            outcome: "That is an honest place to start. Sort some actions first."
+            follow:
+              type: sort
+              id: kind
+              prompt: Which of these are considerate?
+              categories:
+                - { id: considerate, label: "Considerate" }
+                - { id: not, label: "Not considerate" }
+              items:
+                - { id: a1, text: "Keeping a few chairs at the side, where anyone can reach one.", category: considerate, feedback: "Nobody has to ask or explain." }
+                - { id: a2, text: "Asking someone, in front of others, why they are sitting.", category: not, feedback: "Reasons are private. The question puts the person on the spot." }
+                - { id: a3, text: "Leaving a clear path to the door.", category: considerate, feedback: "It helps anyone who moves slowly or needs to step out." }
+                - { id: a4, text: "Telling a seated person that they are praying wrongly.", category: not, feedback: "The report says that a person who cannot stand prays sitting. And nobody else can see what they are able to do." }
+              after: "Now go back to the choices. Which one helps the visitor without putting her on the spot?"
+              hint: "Ask of each one: does it leave the choice with the visitor?"
+
+  - id: repair
+    title: Repair two mistakes
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          After the prayer Aya overhears a whisper:
+
+          > "She walked in without help. She could have stood. She was just being lazy."
+
+          The speaker has decided what another person's body can do. Nobody can know that from outside.
+      - type: choice
+        id: whisper
+        evidence: guided
+        prompt: What is the fairest reply?
+        options:
+          - id: cannot
+            text: "\"We can't see what someone else is able to do. That is for her to know, not for us to judge.\""
+            correct: true
+            feedback: "Yes. It stops the judging without starting an argument, and it does not guess at the visitor's health either."
+          - id: defend
+            text: "\"She's probably got a bad back. My uncle has that.\""
+            feedback: "It means to be kind, but it is still a guess about her health, passed on to someone else. Leave her reasons with her."
+          - id: agree
+            text: "\"Maybe. Someone should check whether she really needs the chair.\""
+            feedback: "Nobody in the room has the job of checking another person's body. The report leaves it with what the person is able to do, and she knows that best."
+        unsure: "Can anyone see, from across a room, what another person is able to do?"
+        hint: "The fair reply makes no guess at all about her health."
+      - type: text
+        text: |
+          Aya's cousin has hurt his knee and wonders how he should pray this week. The report gives the principle. It cannot examine his knee.
+      - type: choice
+        id: route
+        evidence: guided
+        prompt: Where should Aya's cousin take his question?
+        options:
+          - id: adult
+            text: To a parent, a teacher or a scholar he trusts, who can hear about his situation.
+            correct: true
+            feedback: "Yes. A question about your own situation goes to someone who knows the religion and can listen to the details. A sore knee is a matter for a parent or carer too."
+          - id: aya
+            text: To Aya, who can decide for him from the report.
+            feedback: "Aya knows the principle, and that is worth a lot. She is not the person to apply it to someone's injury. The question should go to an adult who can."
+          - id: guess
+            text: Nowhere. He should work it out by guessing.
+            feedback: "He does not have to guess, and he does not have to manage alone. Trusted adults are there for exactly this kind of question."
+        unsure: "Who can listen to the details of his situation and also knows the religion well?"
+        hint: "The lesson named three kinds of people to ask."
+      - type: safety
+        title: If you are in pain or unwell
+        text: |
+          Tell a parent, a carer or a teacher. A lesson cannot give medical advice, and you do not have to work out a health problem by yourself.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          On a class trip, pupils who wish to pray are shown to a side room. Zayd's leg is in a cast. Two classmates argue loudly about whether he is "allowed" to sit.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the considerate thing to do?
+        options:
+          - id: room
+            text: Make room for a chair and leave the choice to Zayd. He can ask the teacher if he has a question.
+            correct: true
+            feedback: "Yes. Zayd gets what he needs without being discussed, and any question about his own case goes to an adult he trusts."
+          - id: vote
+            text: Ask everyone in the room to vote on whether Zayd may sit, so that the decision is fair.
+            feedback: "A vote turns Zayd's leg into a public debate. The report makes ability the deciding factor, and Zayd knows his own."
+          - id: outside
+            text: Tell Zayd kindly that he should wait outside and join in again when his leg has healed.
+            feedback: "The report says the opposite: someone who cannot stand prays sitting. Being unable to stand is not a reason to be left out."
+        reason:
+          prompt: Why is it not for the classmates to decide?
+          options:
+            - id: knows
+              text: Zayd knows what he is able to do, and questions about his own case go to a trusted adult.
+              correct: true
+              feedback: "Right. The classmates' job is to make it easy, not to rule on it."
+            - id: never
+              text: Because the classmates have not read the report.
+              feedback: "Even someone who knows the report well cannot see what Zayd's leg can manage. The report leaves that with the person."
+            - id: cast
+              text: Because a cast always means that a person must sit.
+              feedback: "A cast does not settle it either way. What Zayd can do settles it, and he is the one who knows."
+        unsure: "Who knows what Zayd's leg can manage? Who could answer a question about his prayer?"
+        hint: "Think of what Aya did with the chair, and what she did not ask."
+        retry:
+          prompt: "Another one. An elderly neighbour is visiting your home when it is time to pray. She looks at the floor and hesitates. What helps most?"
+          options:
+            - { id: chair, text: "Bring a chair to a clear spot and say that it is there if she wants it.", correct: true, feedback: "Yes. An offer she can take or leave, with no question attached." }
+            - { id: ask, text: "Ask her to explain what is wrong with her knees.", feedback: "That asks for private information she may not want to give. The chair helps without it." }
+            - { id: silent, text: "Say nothing, so that she is not embarrassed.", feedback: "The wish not to embarrass her is a good one. But silence leaves her without a chair. A quiet offer does both jobs." }
+
+recall:
+  - { id: is-g06.u3.l12.r1, q: "A report in Sahih al-Bukhari (number 1117) gives three positions for prayer. What are they, and what decides between them?", a: "Standing; if a person cannot stand, sitting; if they cannot sit, lying on their side. What decides is the person's ability." }
+  - { id: is-g06.u3.l12.r2, q: "Someone you know has a question about how to pray while injured. Who should they ask, and what should you not do?", a: "They should ask a parent, a teacher or a scholar they trust. You should not decide for them, guess at their health, or ask them to explain it in front of others." }
+
+explore:
+  - title: Accommodations around you
+    text: |
+      Look around a public building you know, such as a library or a station.
+
+      Find two things that let more people take part: a ramp, a handrail, a seat near the door. Who can use them without having to ask anyone?
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a simple plan of a room with rows for prayer. Mark where you would keep three chairs so that anyone can reach one without asking, and draw a clear path to the door. Underneath, write two short sentences that a considerate person might say when offering a seat, and one question they should not ask. Then copy and finish this sentence: "The report teaches that prayer is fitted to…"

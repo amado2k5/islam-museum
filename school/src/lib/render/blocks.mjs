@@ -1,0 +1,274 @@
+// Renders content blocks to semantic HTML that works without scripts: every question shows
+// its feedback and answer through native <details>, and the browser scripts only add to that.
+import { esc, expandVerses } from "../util.mjs";
+import { inline, prose } from "../text.mjs";
+
+export const domId = (id) => String(id).replace(/[^a-zA-Z0-9_-]+/g, "-");
+
+/**
+ * @param {object} ctx  { U, A, site, svg(assetId), recordId, outcomeId, h (heading level for activity titles) }
+ */
+export function renderBlocks(blocks, ctx) {
+  return (blocks ?? []).map((b) => renderBlock(b, ctx)).join("\n");
+}
+
+export function renderBlock(b, ctx) {
+  const fn = RENDER[b.type];
+  if (!fn) throw new Error(`No renderer for block type "${b.type}"`);
+  return fn(b, ctx);
+}
+
+const H = (ctx, extra = 0) => `h${Math.min(6, (ctx.h ?? 3) + extra)}`;
+const actAttrs = (b, ctx, type) => {
+  const full = `${ctx.recordId}.${b.id}`;
+  return { full, dom: domId(full), attrs: `id="${domId(full)}" data-act="${type}" data-id="${esc(full)}"${b.evidence ? ` data-evidence="${b.evidence}"` : ""}${ctx.outcomeId ? ` data-outcome="${esc(ctx.outcomeId)}"` : ""}` };
+};
+
+// ---- sources ---------------------------------------------------------------------------------
+export function verseList(ref, ctx) {
+  const q = ctx.site.quran;
+  const verses = expandVerses(ref.slice(2)).map((k) => ({ key: k, ...q.verses[k] }));
+  const first = verses[0], last = verses[verses.length - 1];
+  const label = `Qur’an ${first.sura}:${first.aya}${last.aya !== first.aya ? `–${last.aya}` : ""}`;
+  return { verses, label, sura: first.sura_name };
+}
+
+function sourceQuran(b, ctx) {
+  const { U } = ctx;
+  const { verses, label, sura } = verseList(b.ref, ctx);
+  const id = `src-${domId(b.ref)}-${ctx.seq()}`;
+  const rows = verses.map((v) => `<li class="ayah" value="${v.aya}">
+<p class="ar quran" lang="ar" dir="rtl">${esc(v.text)}</p>
+<p class="tr">${esc(v.en)}</p></li>`).join("\n");
+  return `<figure class="source source-quran" aria-labelledby="${id}">
+<figcaption id="${id}"><span class="source-ref">${esc(label)}</span> <span class="source-sura">${U("source.surah")} ${esc(sura)}</span></figcaption>
+<ol class="ayat">${rows}</ol>
+<p class="credit">${U("source.arabicCredit")} <a href="https://tanzil.net" rel="noopener external">tanzil.net</a>. ${U("source.translationCredit")}</p>
+${b.teach ? `<div class="teach"><${H(ctx)}>${esc(b.teach_heading ?? ctx.text("source.teach"))}</${H(ctx)}>${prose(b.teach)}</div>` : ""}
+${b.applies ? `<div class="applies"><${H(ctx, 1)}>${U("source.applies")}</${H(ctx, 1)}>${prose(b.applies)}</div>` : ""}
+<p class="recite-note">${U("source.noRecitation")}</p>
+</figure>`;
+}
+
+function sourceHadith(b, ctx) {
+  const { U } = ctx;
+  const r = ctx.site.hadith.reports.find((x) => `h:${x.id}` === b.ref);
+  const id = `src-${domId(b.ref)}-${ctx.seq()}`;
+  return `<figure class="source source-hadith" aria-labelledby="${id}">
+<figcaption id="${id}"><span class="source-ref">${esc(r.collection)} ${esc(r.number)}</span> <span class="source-sura">${U("source.narratedBy")} ${esc(r.narrator)}</span></figcaption>
+<p class="about"><span class="about-label">${U("source.inOurWords")}</span> ${inline(r.about)}</p>
+${b.teach ? `<div class="teach"><${H(ctx)}>${esc(b.teach_heading ?? ctx.text("source.teach"))}</${H(ctx)}>${prose(b.teach)}</div>` : ""}
+${b.applies ? `<div class="applies"><${H(ctx, 1)}>${U("source.applies")}</${H(ctx, 1)}>${prose(b.applies)}</div>` : ""}
+<p class="credit">${U("source.hadithCredit")} <a href="${ctx.url("sources")}#${domId(`h-${r.id}`)}">${U("source.seeRegister")}</a></p>
+</figure>`;
+}
+
+// ---- shared pieces of an activity ---------------------------------------------------------------
+function optionRows(options, name, ctx, /** @type {{ unsure?: string }} */ { unsure } = {}) {
+  const { U } = ctx;
+  const rows = options.map((o) => `<div class="opt" data-opt="${esc(o.id)}"${o.correct ? " data-correct" : ""}>
+<label><input type="radio" name="${name}" value="${esc(o.id)}"> <span class="opt-t">${inline(o.text)}</span></label>
+<details class="fb"><summary>${U("act.ifChosen")}</summary><p class="fb-t">${inline(o.feedback)}</p></details>
+</div>`);
+  if (unsure) rows.push(`<div class="opt opt-unsure" data-opt="unsure">
+<label><input type="radio" name="${name}" value="unsure"> <span class="opt-t">${U("act.unsure")}</span></label>
+<details class="fb"><summary>${U("act.ifChosen")}</summary><p class="fb-t">${inline(unsure)}</p></details>
+</div>`);
+  return rows.join("\n");
+}
+const modelAnswer = (options, ctx) => options.filter((o) => o.correct).map((o) => `<p class="model"><strong>${inline(o.text)}</strong></p><p>${inline(o.feedback)}</p>`).join("\n");
+const hintBox = (hint, ctx) => (hint ? `<details class="hint"><summary>${ctx.U("act.hint")}</summary><p>${inline(hint)}</p></details>` : "");
+const checkBtn = (ctx) => `<p class="act-btns js-only"><button type="submit" class="btn">${ctx.U("act.check")}</button></p>`;
+const outBox = () => `<div class="act-out" role="status" aria-live="polite"></div>`;
+
+function choiceForm(b, dom, ctx, /** @type {{ stage?: string, prompt?: string, options: any[], unsure?: string, hint?: string }} */ { stage = "main", prompt, options, unsure, hint }) {
+  const { U } = ctx;
+  const name = `${dom}-${stage}`;
+  return `<form class="act-form" data-stage="${stage}">
+<fieldset class="opts" aria-labelledby="${name}-q ${name}-how"><legend class="vh" id="${name}-how">${U("act.chooseOne")}</legend>
+${optionRows(options, name, ctx, { unsure })}
+</fieldset>
+${checkBtn(ctx)}
+${outBox()}
+${hintBox(hint, ctx)}
+<details class="answer"><summary>${U("act.showMe")}</summary>${modelAnswer(options, ctx)}</details>
+</form>`;
+}
+
+// ---- block renderers ------------------------------------------------------------------------------
+const RENDER = {
+  story: (b) => `<div class="story">${prose(b.text)}</div>`,
+  text: (b) => `<div class="text">${prose(b.text)}</div>`,
+  more: (b, ctx) => `<details class="more"><summary>${ctx.U("lesson.readMore")}: ${inline(b.title)}</summary>${prose(b.text)}${b.source ? `<p class="credit">${sourceLabel(b.source, ctx)}</p>` : ""}</details>`,
+  source: (b, ctx) => (b.ref.startsWith("q:") ? sourceQuran(b, ctx) : sourceHadith(b, ctx)),
+  gloss: (b, ctx) => {
+    const t = ctx.terms.find((x) => x.id === b.term);
+    return `<aside class="gloss"><p><span class="gloss-label">${ctx.U("lesson.word")}</span> <dfn id="term-${domId(t.id)}">${esc(t.term)}</dfn> ${ctx.U("lesson.means")} ${inline(t.plain)}.</p></aside>`;
+  },
+  figure: (b, ctx) => {
+    const a = ctx.site.assets.assets.find((x) => x.id === b.asset);
+    const state = b.state ?? "before";
+    const alt = state === "after" ? a.alt_after : a.alt_before;
+    return `<figure class="fig" data-asset="${esc(a.id)}" data-state="${state}">
+<div class="fig-art" role="img" aria-label="${esc(alt)}">${ctx.svg(a.id)}</div>
+${state === "after" && a.note ? `<aside class="paper-note"><p class="paper-note-h">${inline(a.note.heading)}</p><p>${inline(a.note.text)}</p><p class="paper-note-s">${inline(a.note.signed)}</p></aside>` : ""}
+<figcaption>${inline(b.caption ?? a.caption ?? a.title)}</figcaption>
+<details class="fig-desc"><summary>${ctx.U("fig.describe")}</summary>${state === "after" ? `<p>${inline(a.alt_after)}</p>` : `<ul>${a.text_equivalent.map((t) => `<li>${inline(t)}</li>`).join("")}</ul>`}</details>
+</figure>`;
+  },
+  example: (b, ctx) => `<section class="example"><${H(ctx)}>${inline(b.title)}</${H(ctx)}>
+<p class="setup">${inline(b.setup)}</p>
+<dl>${b.moves.map((m) => `<div><dt>${inline(m.label)}</dt><dd>${inline(m.text)}</dd></div>`).join("")}</dl></section>`,
+  compare: (b) => `<div class="table-wrap" tabindex="0" role="group"${b.title ? ` aria-label="${esc(b.title)}"` : ""}><table class="compare">${b.title ? `<caption>${inline(b.title)}</caption>` : ""}
+<thead><tr><td></td>${b.columns.map((c) => `<th scope="col">${inline(c)}</th>`).join("")}</tr></thead>
+<tbody>${b.rows.map((r) => `<tr><th scope="row">${inline(r.label)}</th>${r.cells.map((c) => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`,
+  sequence: (b, ctx) => `<section class="sequence">${b.title ? `<${H(ctx)}>${inline(b.title)}</${H(ctx)}>` : ""}
+<ol>${b.items.map((it) => `<li>${it.label ? `<strong>${inline(it.label)}</strong> ` : ""}${inline(it.text)}</li>`).join("")}</ol>${b.note ? `<p class="note">${inline(b.note)}</p>` : ""}</section>`,
+  safety: (b, ctx) => `<aside class="safety" role="note"><${H(ctx)}>${inline(b.title)}</${H(ctx)}>${prose(b.text)}</aside>`,
+
+  choice: (b, ctx) => {
+    const { dom, attrs } = actAttrs(b, ctx, "choice");
+    const { U } = ctx;
+    const reason = b.reason ? `<div class="act-reason" data-part="reason"><${H(ctx, 1)} id="${dom}-reason-q" class="act-q2">${inline(b.reason.prompt)}</${H(ctx, 1)}>
+${choiceForm(b, dom, ctx, { stage: "reason", options: b.reason.options })}</div>` : "";
+    const retry = b.retry ? `<details class="act-retry" data-part="retry"><summary>${U("act.another")}</summary><p id="${dom}-retry-q" class="act-q2">${inline(b.retry.prompt)}</p>
+${choiceForm(b, dom, ctx, { stage: "retry", options: b.retry.options })}</details>` : "";
+    return `<section class="act act-choice" role="group" ${attrs} aria-labelledby="${dom}-main-q">
+<${H(ctx)} class="act-q" id="${dom}-main-q">${inline(b.prompt)}</${H(ctx)}>
+${choiceForm(b, dom, ctx, { stage: "main", options: b.options, unsure: b.unsure, hint: b.hint })}
+${reason}
+${retry}
+</section>`;
+  },
+
+  sort: (b, ctx) => {
+    const { dom, attrs } = actAttrs(b, ctx, "sort");
+    const { U } = ctx;
+    const label = (id) => b.categories.find((c) => c.id === id).label;
+    const items = b.items.map((it) => `<fieldset class="sort-item" data-item="${esc(it.id)}" data-answer="${esc([it.category, ...(it.also ?? [])].join(" "))}">
+<legend>${inline(it.text)}</legend>
+<div class="sort-cats">${b.categories.map((c) => `<label><input type="radio" name="${dom}-${esc(it.id)}" value="${esc(c.id)}"> <span>${inline(c.label)}</span></label>`).join("")}</div>
+<details class="fb"><summary>${U("act.whereGoes")}</summary><p class="fb-t"><strong>${inline(label(it.category))}</strong> ${inline(it.feedback)}</p></details>
+<p class="item-out" hidden></p>
+</fieldset>`).join("\n");
+    return `<section class="act act-sort" role="group" ${attrs} aria-labelledby="${dom}-q">
+<${H(ctx)} class="act-q" id="${dom}-q">${inline(b.prompt)}</${H(ctx)}>
+<form class="act-form">
+${items}
+${checkBtn(ctx)}
+${outBox()}
+${hintBox(b.hint, ctx)}
+</form>
+${b.after ? `<p class="act-after">${inline(b.after)}</p>` : ""}
+</section>`;
+  },
+
+  order: (b, ctx) => {
+    const { dom, attrs } = actAttrs(b, ctx, "order");
+    const { U, A } = ctx;
+    const text = (id) => b.items.find((i) => i.id === id).text;
+    // Shown in the order written in the record, which authors keep different from the model order.
+    const items = b.items.map((it) => `<li class="order-item" data-item="${esc(it.id)}"><span class="order-t">${inline(it.text)}</span>
+<span class="order-btns js-only"><button type="button" class="btn-icon" data-move="up" ${A("aria-label", "act.moveUp")}><span aria-hidden="true">↑</span></button><button type="button" class="btn-icon" data-move="down" ${A("aria-label", "act.moveDown")}><span aria-hidden="true">↓</span></button></span></li>`).join("\n");
+    return `<section class="act act-order" role="group" ${attrs} data-orders="${esc(JSON.stringify(b.orders))}" aria-labelledby="${dom}-q">
+<${H(ctx)} class="act-q" id="${dom}-q">${inline(b.prompt)}</${H(ctx)}>
+<p class="act-how js-only">${U("act.orderHow")}</p>
+<form class="act-form">
+<ol class="order-list">${items}</ol>
+${checkBtn(ctx)}
+${outBox()}
+${hintBox(b.hint, ctx)}
+<details class="answer"><summary>${U("act.showOrder")}</summary><ol>${b.orders[0].map((id) => `<li>${inline(text(id))}</li>`).join("")}</ol><p>${inline(b.why)}</p>${b.orders.length > 1 ? `<p>${U("act.otherOrders")}</p>` : ""}</details>
+</form>
+</section>`;
+  },
+
+  case: (b, ctx) => {
+    const { dom, attrs } = actAttrs(b, ctx, "case");
+    const { U } = ctx;
+    const branches = b.branches.map((br) => {
+      const inner = br.follow ? renderBlock({ ...br.follow, id: `${b.id}.${br.id}.${br.follow.id}` }, { ...ctx, h: (ctx.h ?? 3) + 1 }) : "";
+      return `<li class="branch" data-branch="${esc(br.id)}"><details name="${dom}">
+<summary><span class="branch-label">${inline(br.label)}</span></summary>
+<div class="branch-body"><p class="outcome"><span class="outcome-label">${U("case.whatHappens")}</span> ${inline(br.outcome)}</p>
+${inner}
+<p class="branch-back"><a href="#${dom}">${U("case.backToChoices")}</a></p></div>
+</details></li>`;
+    }).join("\n");
+    return `<section class="act act-case" role="group" ${attrs} aria-labelledby="${dom}-q">
+<${H(ctx)} class="act-q" id="${dom}-q" tabindex="-1">${inline(b.prompt)}</${H(ctx)}>
+${b.note ? `<p class="act-how">${inline(b.note)}</p>` : `<p class="act-how">${U("case.how")}</p>`}
+<ul class="branches">${branches}</ul>
+</section>`;
+  },
+
+  inspect: (b, ctx) => {
+    const { dom, attrs } = actAttrs(b, ctx, "inspect");
+    return `<section class="act act-inspect" role="group" ${attrs} aria-labelledby="${dom}-q">
+<${H(ctx)} class="act-q" id="${dom}-q">${inline(b.prompt)}</${H(ctx)}>
+<ul class="clues">${b.clues.map((c) => `<li><details data-clue="${esc(c.id)}"><summary>${inline(c.label)}</summary><p>${inline(c.reveal)}</p></details></li>`).join("")}</ul>
+</section>`;
+  },
+
+  listen: (b, ctx) => {
+    const { dom, attrs } = actAttrs(b, ctx, "listen");
+    const { U } = ctx;
+    const phrases = b.phrases.map((p) => {
+      const { verses, label } = verseList(p.ref, ctx);
+      return `<li class="phrase"><p class="phrase-ref">${esc(label)}</p>
+${verses.map((v) => `<p class="ar quran" lang="ar" dir="rtl">${esc(v.text)}</p><p class="tr">${esc(v.en)}</p>`).join("\n")}
+<p class="gist"><span class="about-label">${U("listen.gist")}</span> ${inline(p.gist)}</p></li>`;
+    }).join("\n");
+    return `<section class="act act-listen" role="group" ${attrs} aria-labelledby="${dom}-q">
+<${H(ctx)} class="act-q" id="${dom}-q">${U("listen.title")}</${H(ctx)}>
+${prose(b.intro)}
+<p class="recite-note">${U("source.noRecitation")}</p>
+<ol class="phrases">${phrases}</ol>
+<p class="credit">${U("source.arabicCredit")} <a href="https://tanzil.net" rel="noopener external">tanzil.net</a>. ${U("source.translationCredit")}</p>
+${b.note ? `<p class="note">${inline(b.note)}</p>` : ""}
+</section>`;
+  },
+
+  teachback: (b, ctx) => {
+    const { dom, attrs } = actAttrs(b, ctx, "teachback");
+    const { U } = ctx;
+    return `<section class="act act-teachback" role="group" ${attrs} aria-labelledby="${dom}-q">
+<${H(ctx)} class="act-q" id="${dom}-q">${inline(b.prompt)}</${H(ctx)}>
+<p class="act-how">${U("teach.how")}</p>
+<details class="answer"><summary>${U("teach.showModel")}</summary>${prose(b.model)}
+<p>${U("teach.criteria")}</p><ul class="criteria">${b.criteria.map((c, i) => `<li><label><input type="checkbox" name="${dom}-c${i}"> <span>${inline(c)}</span></label></li>`).join("")}</ul></details>
+</section>`;
+  },
+
+  selfcheck: (b, ctx) => {
+    const { dom, attrs } = actAttrs(b, ctx, "selfcheck");
+    return `<section class="act act-selfcheck" role="group" ${attrs} aria-labelledby="${dom}-q">
+<${H(ctx)} class="act-q" id="${dom}-q">${inline(b.prompt)}</${H(ctx)}>
+<ul class="criteria">${b.criteria.map((c, i) => `<li><label><input type="checkbox" name="${dom}-c${i}"> <span>${inline(c)}</span></label></li>`).join("")}</ul>
+<p class="act-how">${ctx.U("selfcheck.note")}</p>
+</section>`;
+  },
+};
+
+/** A short readable label for a source reference, used in lists. */
+export function sourceLabel(ref, ctx) {
+  if (ref.startsWith("q:")) { const { label, sura } = verseList(ref, ctx); return `${esc(label)} (${esc(sura)})`; }
+  if (ref.startsWith("h:")) { const r = ctx.site.hadith.reports.find((x) => `h:${x.id}` === ref); return `${esc(r.collection)} ${esc(r.number)}, ${esc(ctx.text("source.narratedBy"))} ${esc(r.narrator)}`; }
+  const w = ctx.site.register.works.find((x) => `w:${x.id}` === ref); return esc(w.title);
+}
+
+/** The answer to one activity as plain reading, for the answer key and the print pack. */
+export function answerOf(b, ctx) {
+  const { U } = ctx;
+  const opts = (options) => options.filter((o) => o.correct).map((o) => `<p><strong>${inline(o.text)}</strong> ${inline(o.feedback)}</p>`).join("");
+  const others = (options) => { const wrong = options.filter((o) => !o.correct); return wrong.length ? `<ul class="why-not">${wrong.map((o) => `<li><em>${inline(o.text)}</em> ${inline(o.feedback)}</li>`).join("")}</ul>` : ""; };
+  switch (b.type) {
+    case "choice": return `<div class="ans"><p class="ans-q">${inline(b.prompt)}</p>${opts(b.options)}${others(b.options)}${b.reason ? `<p class="ans-q">${inline(b.reason.prompt)}</p>${opts(b.reason.options)}` : ""}${b.retry ? `<p class="ans-q">${inline(b.retry.prompt)}</p>${opts(b.retry.options)}` : ""}</div>`;
+    case "sort": return `<div class="ans"><p class="ans-q">${inline(b.prompt)}</p><ul>${b.items.map((it) => `<li>${inline(it.text)} <strong>${inline(b.categories.find((c) => c.id === it.category).label)}</strong> ${inline(it.feedback)}</li>`).join("")}</ul></div>`;
+    case "order": return `<div class="ans"><p class="ans-q">${inline(b.prompt)}</p><ol>${b.orders[0].map((id) => `<li>${inline(b.items.find((i) => i.id === id).text)}</li>`).join("")}</ol><p>${inline(b.why)}</p></div>`;
+    case "case": return `<div class="ans"><p class="ans-q">${inline(b.prompt)}</p><ul>${b.branches.map((br) => `<li><strong>${inline(br.label)}</strong> ${inline(br.outcome)}${br.follow ? answerOf(br.follow, ctx) : ""}</li>`).join("")}</ul></div>`;
+    case "inspect": return `<div class="ans"><p class="ans-q">${inline(b.prompt)}</p><ul>${b.clues.map((c) => `<li><strong>${inline(c.label)}</strong> ${inline(c.reveal)}</li>`).join("")}</ul></div>`;
+    case "teachback": return `<div class="ans"><p class="ans-q">${inline(b.prompt)}</p>${prose(b.model)}</div>`;
+    default: return "";
+  }
+}

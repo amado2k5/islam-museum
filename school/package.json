@@ -1,0 +1,39 @@
+{
+  "name": "islam-museum-school",
+  "version": "0.1.0",
+  "private": true,
+  "description": "school.islam.museum: a free open school of Islamic learning. Built and released apart from the museum's site.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node tools/check.mjs",
+    "build": "node src/build.mjs --target preview",
+    "build:release": "node src/build.mjs --target release",
+    "build:fixture": "node src/build.mjs --target fixture",
+    "serve": "node tools/serve.mjs",
+    "typecheck": "tsc -p jsconfig.json",
+    "test": "node --test \"test/*.stest.mjs\"",
+    "e2e": "playwright test -c test/e2e/playwright.config.mjs",
+    "coverage": "node tools/coverage.mjs",
+    "measure": "node tools/measure.mjs",
+    "snapshot:verify": "node tools/snapshot-quran.mjs --verify"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@fontsource/amiri-quran": "^5.3.1",
+    "@fontsource/atkinson-hyperlegible-next": "^5.3.1",
+    "@fontsource/noto-naskh-arabic": "^5.3.1",
+    "@fontsource/noto-nastaliq-urdu": "^5.3.1",
+    "@fontsource/source-serif-4": "^5.3.2",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^22.20.7",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3"
+  }
+}

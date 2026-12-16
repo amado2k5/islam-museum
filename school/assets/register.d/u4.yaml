@@ -1,0 +1,41 @@
+# Unit 4 pictures. Same fields as assets/register.yaml. Both are diagrams drawn for this course.
+assets:
+  - id: u4-two-years
+    kind: diagram
+    file: u4-two-years.svg
+    status: original
+    title: Two years, side by side
+    concept: "A lunar year of twelve months ends about 11 days before a solar year of twelve months. That gap is why Ramadan comes earlier each year on a solar calendar."
+    alt_before: "Two bars, one above the other, starting from the same dotted line on the left. The top bar is dark and is labelled: Solar year, about 365 days. The lower bar is lighter and shorter and is labelled: Lunar year, about 354 days. Each bar is divided into twelve months. A dashed box marks the gap at the end of the lower bar, labelled: about 11 days."
+    text_equivalent:
+      - "The top bar is the solar year, marked with a small sun. It has twelve months and is about 365 days long."
+      - "The lower bar is the lunar year, marked with a small crescent moon. It also has twelve months, each a little shorter, and is about 354 days long."
+      - "Both bars start at the same line on the left."
+      - "The lunar bar ends before the solar bar does. The gap between their ends is labelled: about 11 days."
+      - "A note at the bottom says: Twelve months in each. A teaching diagram. Not to scale."
+    caption: "Two ways to count a year. A teaching diagram. Not to scale."
+    misconception: "That the gap is as wide as it is drawn. At true scale, eleven days out of 365 would be a thin sliver."
+    rights: "Original drawing for this course. CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Fable 5.2), 16 December 2026. No third-party material."
+    reviewer: "Pending: a science teacher to confirm the three figures; a teacher to confirm the labels can be read at phone width."
+    needs_human: "Confirm the figures: a lunar year of about 354 days, a solar year of about 365 days, and a difference of about 11 days."
+    used_in: [is-g06.u4, is-g06.u4.l13]
+  - id: u4-record-sheet
+    kind: diagram
+    file: u4-record-sheet.svg
+    status: original
+    title: The sealed box and the record sheet
+    concept: "A collection can be open about the money and silent about the people. The box hides who gave what. The sheet shows dates, totals, who counted and where the money went."
+    alt_before: "On the left, a closed box with a slot in the lid and a paper seal across the opening. On the right, a record sheet with four column headings: Date, Total, Counted by, Handed to. Two rows are filled in. Each has a date, a total, three signatures and the word Office. A third row is empty."
+    text_equivalent:
+      - "On the left is a closed box with a slot in the lid. A paper seal runs across the opening."
+      - "On the right is a record sheet with four headings: Date, Total, Counted by, Handed to."
+      - "The first row reads: Fri 7, a total of 38, three signatures, Office. The second row reads: Fri 14, a total of 45, three signatures, Office. A third row is empty."
+      - "There is no column for the names of people who gave, and no column for the people who received."
+      - "A line under the picture says: Money, dates and jobs. No names of givers or receivers."
+    caption: "A sealed box and its record sheet. A teaching diagram of a made-up class collection."
+    misconception: "That a trustworthy record has to list who gave what. This sheet records the money and the counting, and no giver's name."
+    rights: "Original drawing for this course. CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Fable 5.2), 16 December 2026. No third-party material. The dates and totals are invented."
+    reviewer: "Pending: a teacher to confirm the four headings can be read at phone width."
+    used_in: [is-g06.u4.inv]
