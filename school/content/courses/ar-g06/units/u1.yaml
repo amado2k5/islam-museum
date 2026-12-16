@@ -9,15 +9,16 @@ lessons: [ar-g06.u1.l1, ar-g06.u1.l2, ar-g06.u1.l3, ar-g06.u1.l4]
 likely_error: "Reading an Arabic word from left to right, as in English."
 repair: "Put your finger on the right end of the word before you read it, and move it leftwards. Then read each letter with its mark."
 summary_points:
-  - "Arabic is read from right to left. Fatha adds a, kasra adds i and damma adds u."
-  - "A sukun means no vowel follows the letter. A shaddah means say it twice. A long vowel uses alif, ya or waw."
+  - "Arabic is read from right to left. Fatḥa adds a, kasra adds i and ḍamma adds u."
+  - "A sukūn means no vowel follows the letter. A shadda means say it twice. A long vowel uses alif, yāʾ or wāw."
   - "Before a sun letter the l of al- is not heard and the letter is doubled. Before a moon letter the l is heard."
-  - "To name a thing, use hadha with a masculine noun and hadhihi with a feminine noun."
+  - "In the ordinary singular nouns studied here, the ending depends on the noun's job: -un, -an, -in without al-, and -u, -a, -i with it. It is often not said when you stop."
+  - "To name a thing, for one near thing, this course uses hādhā with a masculine noun and hādhihi with a feminine noun."
 key_visual: ar-u1-vowels
 handout:
   title: My sign card
   task: |
-    Fold a sheet into four boxes. In box 1, draw an arrow to show which way Arabic is read. In box 2, draw a square with a stroke above, a square with a stroke below and a square with a curl above, and write the sound for each. In box 3, draw a small circle and a tiny w-shaped sign and write what each tells you. In box 4, write two signs in Latin letters: one with hadha and one with hadhihi.
+    Fold a sheet into four boxes. In box 1, draw an arrow to show which way Arabic is read. In box 2, draw a square with a stroke above, a square with a stroke below and a square with a curl above, and write the sound for each. In box 3, draw a small circle and a tiny w-shaped sign and write what each tells you. In box 4, write two signs in Latin letters: one with hādhā and one with hādhihi.
   needs: Paper and a pen.
 investigation:
   id: ar-g06.u1.inv
@@ -29,6 +30,9 @@ investigation:
       title: Read the six words
       minutes: 8
       blocks:
+        - type: text
+          text: |
+            Reading first: cover the Latin letters and try the Arabic. On paper, copy the Arabic of {w:bab}, or point to it.
         - type: words
           title: The six things
           entries: [bab, shubbak, tawila, kitab, misbah, kharita]
@@ -39,8 +43,8 @@ investigation:
           title: A worked example
           setup: "Read {w:bab}, a door."
           moves:
-            - { label: Right end, text: "b with a fatha, then an alif: a long ba." }
-            - { label: Left end, text: "b again, with the ending un. Together: babun." }
+            - { label: Right end, text: "b with a fatḥa, then an alif: a long bā." }
+            - { label: Left end, text: "b again, with the ending un. Together: bābun." }
         - type: choice
           id: first-end
           evidence: guided
@@ -60,53 +64,53 @@ investigation:
           prompt: "What help do you meet in each word?"
           categories:
             - { id: double, label: "A doubled letter" }
-            - { id: long, label: "A long a with alif" }
+            - { id: long, label: "A long ā with alif" }
           items:
-            - { id: h1, text: "{w:shubbak}", category: double, also: [long], feedback: "The b is said twice, and the a after it is long, so both fit." }
-            - { id: h2, text: "{w:bab}", category: long, feedback: "An alif follows the fatha, so the a is long." }
-            - { id: h3, text: "{w:kitab}", category: long, feedback: "An alif follows the fatha on the t, so the a is long." }
+            - { id: h1, text: "{w:muallim}", category: double, feedback: "The l is said twice. This word means a teacher." }
+            - { id: h2, text: "{w:bab}", category: long, feedback: "An alif follows the fatḥa, so the ā is long." }
+            - { id: h3, text: "{w:kitab}", category: long, feedback: "An alif follows the fatḥa on the t, so the ā is long." }
             - { id: h4, text: "{w:sullam}", category: double, feedback: "The l is said twice. This word means stairs." }
-          hint: "Look for a small sign above a letter, or an alif after a fatha."
+          hint: "Look for a small sign above a letter, or an alif after a fatḥa."
         - type: text
           text: |
-            Trace each word in the air from right to left and say it slowly. A teacher or fluent speaker can check how you say it.
+            Trace each word in the air from right to left and say it slowly. The course cannot check how you say it; an adult who knows Arabic can. Ask a parent, carer, teacher or another adult your parent or carer approves. Do not send recordings or personal details to strangers online.
     - id: labels
       title: Make the labels
       minutes: 5
       blocks:
         - type: text
           text: |
-            Write one label for each of your six things. Each label says this is, then the thing. Use hadha or hadhihi. Write it in Latin letters, or copy the Arabic from the table if you can.
+            Write one label for each of your six things. Each label says this is, then the thing. Use hādhā or hādhihi. Write it in Latin letters, or copy the Arabic from the table if you can.
         - type: teachback
           id: six
           prompt: "Write your six labels. Then read them aloud."
           model: |
-            hadha babun. hadha shubbakun. hadhihi tawilatun. hadha kitabun. hadha misbahun. hadhihi kharitatun.
+            hādhā bābun. hādhā shubbākun. hādhihi ṭāwilatun. hādhā kitābun. hādhā miṣbāḥun. hādhihi kharīṭatun.
           criteria:
             - "All six things have a label."
-            - "The nouns ending in atun have hadhihi."
+            - "The feminine nouns (table and map here) have hādhihi."
             - "Each label starts with the word for this."
         - type: choice
           id: new-label
           evidence: independent
-          prompt: "A seventh thing is a picture, {w:sura}. Which label is right?"
+          prompt: "A seventh thing is a picture, {w:sura}. Which label follows the pattern taught?"
           options:
-            - { id: f, text: "hadhihi suratun", correct: true, feedback: "Yes. A picture is feminine here, so it takes hadhihi." }
-            - { id: m, text: "hadha suratun", feedback: "Look at the end of the noun. Which word group does it show?" }
-            - { id: o, text: "suratun hadha", feedback: "The word for this comes first, and the noun's group decides which one." }
-          unsure: "Look at how suratun ends."
+            - { id: f, text: "hādhihi ṣūratun", correct: true, feedback: "Yes. A picture is feminine here, so it takes hādhihi." }
+            - { id: m, text: "hādhā ṣūratun", feedback: "ṣūratun is a feminine noun; its round ta is a clue. Which word goes with it?" }
+            - { id: o, text: "ṣūratun hādhā", feedback: "The word for this comes first, and the noun's group decides which one." }
+          unsure: "ṣūratun is feminine. Which word goes with a feminine noun?"
           hint: "First find the noun's group."
           retry:
-            prompt: "An eighth thing is a pen, {w:qalam}. Which label is right?"
+            prompt: "An eighth thing is a pen, {w:qalam}. Which label follows the pattern taught?"
             options:
-              - { id: m, text: "hadha qalamun", correct: true, feedback: "Yes. A pen is masculine here." }
-              - { id: f, text: "hadhihi qalamun", feedback: "This noun has no atun ending. In this unit it takes the other word." }
-              - { id: o, text: "qalamun hadha", feedback: "Put the word for this first." }
+              - { id: m, text: "hādhā qalamun", correct: true, feedback: "Yes. A pen is masculine here." }
+              - { id: f, text: "hādhihi qalamun", feedback: "qalamun is a masculine noun, so it takes hādhā." }
+              - { id: o, text: "qalamun hādhā", feedback: "Put the word for this first." }
   product: "Six labels, each with the word for this and a noun."
   self_check:
     - "I started each word at its right end."
     - "I said doubled letters twice and held long vowels."
-    - "Each label uses hadha or hadhihi to match its noun."
+    - "Each label uses hādhā or hādhihi to match its noun."
   paper: "Cut six paper labels. Write one label on each and put it beside a drawing of the thing. The unit handout sets out the sign card for printing."
 checks:
   a:
@@ -116,12 +120,12 @@ checks:
       - id: ar-g06.u1.ca.1
         goal: ar-g06.u1.o2
         kind: recall
-        rationale: "Recall of the sukun from lesson 2."
+        rationale: "Recall of the sukūn from lesson 2."
         type: choice
-        prompt: "What does a sukun tell you about a letter?"
+        prompt: "What does a sukūn tell you about a letter?"
         options:
           - { id: none, text: "No vowel comes after it.", correct: true, feedback: "Yes. The letter closes a syllable." }
-          - { id: twice, text: "Say the letter twice.", feedback: "That is the job of another sign, the shaddah." }
+          - { id: twice, text: "Say the letter twice.", feedback: "That is the job of another sign, the shadda." }
           - { id: long, text: "Hold the vowel longer.", feedback: "A long vowel is made with a helper letter, not with this circle." }
         unsure: "Think of the small circle above a letter."
         hint: "It is about what comes after the letter."
@@ -141,27 +145,27 @@ checks:
         goal: ar-g06.u1.o1
         kind: source
         show: "q:96:4"
-        rationale: "Reading direction applied to a verse shown whole. Only the direction is asked, not the meaning."
+        rationale: "Reading direction and a short vowel mark, found in a word of the verse shown. No meaning is asked."
         type: choice
-        prompt: "A verse is shown with its Arabic. Where does a reader begin the Arabic line?"
+        prompt: "The Qur'an's spelling has extra signs. Small attached words like wa- and bi- count as part of the word they join. Counting from where the line starts, which short vowel is on the first letter of word 3? In today's words: \"teacheth\" = teaches."
         options:
-          - { id: right, text: "At the right end of the line.", correct: true, feedback: "Yes. Arabic runs from right to left, in a verse as on a sign." }
-          - { id: left, text: "At the left end of the line.", feedback: "The English meaning starts at the left. The Arabic runs the other way." }
-          - { id: middle, text: "At the middle of the line.", feedback: "A line has a first word at one end. Which end, in Arabic?" }
-        unsure: "Think about which way Arabic words run."
-        hint: "Which way does Arabic writing go?"
+          - { id: kasra, text: "A kasra, the stroke below.", correct: true, feedback: "Yes. Counting from the right, word 3 starts with a letter that has a stroke below." }
+          - { id: fatha, text: "A fatḥa, the stroke above.", feedback: "Check that you counted from the right, then look below the first letter too." }
+          - { id: damma, text: "A ḍamma, the small curl above.", feedback: "There is no curl on that letter. Find word 3 again, starting at the right." }
+        unsure: "Start at the right and count three words."
+        hint: "The first letter of a word is at its right end."
       - id: ar-g06.u1.ca.4
         goal: ar-g06.u1.o4
         kind: apply
-        rationale: "Applies hadha and hadhihi to a new sign."
+        rationale: "Applies hādhā and hādhihi to a new sign."
         type: choice
-        prompt: "A sign goes beside a library. A library is {w:maktaba}. Which sign says this is a library?"
+        prompt: "A sign goes beside a library. A library is {w:maktaba}. Which sign follows the pattern taught and says this is a library?"
         options:
-          - { id: f, text: "hadhihi maktabatun", correct: true, feedback: "Yes. The noun is feminine, so it takes hadhihi." }
-          - { id: m, text: "hadha maktabatun", feedback: "The noun ends in atun. Which word group is that in this unit?" }
-          - { id: o, text: "maktabatun hadha", feedback: "The word for this comes first, and it must match the noun." }
+          - { id: f, text: "hādhihi maktabatun", correct: true, feedback: "Yes. The noun is feminine, so it takes hādhihi." }
+          - { id: m, text: "hādhā maktabatun", feedback: "maktabatun is a feminine noun; its round ta is a clue." }
+          - { id: o, text: "maktabatun hādhā", feedback: "The word for this comes first, and it must match the noun." }
         unsure: "Find the noun's group, then the word order."
-        hint: "Look at the end of the noun."
+        hint: "Which group is the noun? The round ta is a clue."
       - id: ar-g06.u1.ca.5
         goal: transfer
         kind: apply
@@ -185,36 +189,36 @@ checks:
         type: choice
         prompt: "Which word for this goes before a feminine noun?"
         options:
-          - { id: f, text: "hadhihi", correct: true, feedback: "Yes. hadhihi goes before a feminine noun." }
-          - { id: m, text: "hadha", feedback: "hadha goes before a masculine noun." }
-          - { id: wa, text: "wa", feedback: "wa means and. It does not mean this." }
+          - { id: f, text: "hādhihi", correct: true, feedback: "Yes. hādhihi goes before a feminine noun." }
+          - { id: m, text: "hādhā", feedback: "hādhā goes before a masculine noun." }
+          - { id: either, text: "Either one, because the noun does not affect the choice.", feedback: "The group of the noun decides which word for this goes with it." }
         unsure: "Think of the sign on a room, ghurfatun."
         hint: "Two words mean this. Which one did a feminine noun take?"
       - id: ar-g06.u1.cb.2
         goal: ar-g06.u1.o2
         kind: meaning
-        rationale: "Meaning of shaddah from lesson 2."
+        rationale: "Meaning of shadda from lesson 2."
         type: choice
-        prompt: "A letter has a shaddah. What does that mean?"
+        prompt: "A letter has a shadda. What does that mean?"
         options:
           - { id: twice, text: "Say that letter twice.", correct: true, feedback: "Yes. The first one closes a syllable and the second starts the next." }
-          - { id: none, text: "Say no vowel after that letter.", feedback: "That is the sukun." }
+          - { id: none, text: "Say no vowel after that letter.", feedback: "That is the sukūn." }
           - { id: skip, text: "Leave that letter out when reading.", feedback: "The sign asks for more of the letter, not less." }
-        unsure: "Think of shubbakun."
+        unsure: "Think of shubbākun."
         hint: "Think about a word with two b letters in the Latin spelling."
       - id: ar-g06.u1.cb.3
         goal: ar-g06.u1.o1
         kind: source
         show: "q:67:5"
-        rationale: "Reading direction applied to another verse shown whole. Only the direction is asked."
+        rationale: "Reading direction and a short vowel mark, found in a word of the verse shown. No meaning is asked."
         type: choice
-        prompt: "A verse is shown with its Arabic. You want to point to its first Arabic word. Where do you point?"
+        prompt: "The Qur'an's spelling has extra signs. Small attached words like wa- and bi- count as part of the word they join. Counting from where the line starts, which short vowel is on the first letter of word 2? In today's words: \"the world's heaven\" = the nearest sky; \"verily\" = truly."
         options:
-          - { id: right, text: "At the right end of the first Arabic line.", correct: true, feedback: "Yes. Arabic starts at the right." }
-          - { id: left, text: "At the left end of the first Arabic line.", feedback: "That is where English starts. The Arabic starts at the other end." }
-          - { id: last, text: "At the left end of the last Arabic line.", feedback: "That is near where the Arabic finishes, not where it starts." }
-        unsure: "Remember which way Arabic writing runs."
-        hint: "Think of where a reader's finger begins on a sign."
+          - { id: fatha, text: "A fatḥa, the stroke above.", correct: true, feedback: "Yes. The first letter of word 2, at its right end, has a stroke above." }
+          - { id: kasra, text: "A kasra, the stroke below.", feedback: "Look at the right-hand end of word 2. Where is the stroke?" }
+          - { id: damma, text: "A ḍamma, the small curl above.", feedback: "There is no curl there. Count from the right and look again." }
+        unsure: "Start at the right and count two words."
+        hint: "Look at the right-hand letter of word 2."
       - id: ar-g06.u1.cb.4
         goal: ar-g06.u1.o3
         kind: apply
@@ -243,4 +247,4 @@ checks:
         unsure: "Think about which way Arabic writing runs."
         hint: "Which end comes first in Arabic?"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }

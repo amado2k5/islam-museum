@@ -9,11 +9,11 @@ outcome:
   can: read an Arabic word from right to left and name its three short vowel marks
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
 terms:
-  - { id: fatha, term: fatha, plain: "a small stroke above a letter; it adds the short sound a" }
+  - { id: fatha, term: fatḥa, plain: "a small stroke above a letter; it adds the short sound a" }
   - { id: kasra, term: kasra, plain: "a small stroke below a letter; it adds the short sound i" }
-  - { id: damma, term: damma, plain: "a small curl above a letter; it adds the short sound u" }
+  - { id: damma, term: ḍamma, plain: "a small curl above a letter; it adds the short sound u" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -51,6 +51,11 @@ steps:
           Arabic runs from right to left. The first letter of a word is at the right, and you move your finger leftwards.
 
           Most Arabic letters are consonants, like b or k. A short vowel is a small mark written above or below a letter. You read the letter first, then the mark.
+      - type: text
+        text: |
+          In our Latin letters, a line over a vowel (ā, ī, ū) means it is long. A dot under ḥ, ṣ, ḍ, ṭ or ẓ marks a different Arabic letter. ʿ is the letter ʿayn and ʾ is hamza, a catch in the throat.
+
+          From lesson 2 on you need the Arabic alphabet: learn it first or ask an adult. Cover the Latin letters and try the Arabic first.
       - type: gloss
         term: fatha
       - type: gloss
@@ -66,9 +71,9 @@ steps:
         title: A worked example
         setup: "Read the word {w:kataba}, which means he wrote."
         moves:
-          - { label: Start, text: "Put your finger on the right-hand letter. It has a fatha, so read ka." }
-          - { label: Move left, text: "The middle letter has a fatha too. Read ta." }
-          - { label: Finish, text: "The left-hand letter has a fatha. Read ba. Join them: kataba." }
+          - { label: Start, text: "Put your finger on the right-hand letter. It has a fatḥa, so read ka." }
+          - { label: Move left, text: "The middle letter has a fatḥa too. Read ta." }
+          - { label: Finish, text: "The left-hand letter has a fatḥa. Read ba. Join them: kataba." }
       - type: text
         text: |
           Some words in this course end with the sound un, as in {w:bab}. It has its own mark at the end. You do not need to learn the ending now.
@@ -91,13 +96,13 @@ steps:
         evidence: guided
         prompt: Which vowel mark does each sound need?
         categories:
-          - { id: fatha, label: "Fatha: stroke above" }
+          - { id: fatha, label: "Fatḥa: stroke above" }
           - { id: kasra, label: "Kasra: stroke below" }
-          - { id: damma, label: "Damma: curl above" }
+          - { id: damma, label: "Ḍamma: curl above" }
         items:
-          - { id: s1, text: "The sound ta.", category: fatha, feedback: "A short a is written with a fatha, the stroke above the letter." }
+          - { id: s1, text: "The sound ta.", category: fatha, feedback: "A short a is written with a fatḥa, the stroke above the letter." }
           - { id: s2, text: "The sound ki.", category: kasra, feedback: "A short i is written with a kasra, the stroke below the letter." }
-          - { id: s3, text: "The sound mu.", category: damma, feedback: "A short u is written with a damma, the small curl above the letter." }
+          - { id: s3, text: "The sound mu.", category: damma, feedback: "A short u is written with a ḍamma, the small curl above the letter." }
           - { id: s4, text: "The sound li.", category: kasra, feedback: "The vowel is i, so the mark sits below the letter." }
           - { id: s5, text: "The sound du.", category: damma, feedback: "The vowel is u, so the small curl sits above the letter." }
           - { id: s6, text: "The sound na.", category: fatha, feedback: "The vowel is a, so a straight stroke sits above the letter." }
@@ -124,7 +129,7 @@ steps:
           - id: right-above
             text: At the right end, with a stroke above it.
             correct: true
-            feedback: "Yes. Reading starts at the right, and a short a is a fatha above the letter."
+            feedback: "Yes. Reading starts at the right, and a short a is a fatḥa above the letter."
           - id: left-above
             text: At the left end, with a stroke above it.
             feedback: "The stroke above is right for a short a. Check the end: which side does an Arabic word begin?"
@@ -136,13 +141,13 @@ steps:
         retry:
           prompt: "Another card says {w:kutub}. Where is the letter for the first sound, ku, and where is its mark?"
           options:
-            - { id: ok, text: "At the right end, with a small curl above it.", correct: true, feedback: "Yes. The first letter is at the right, and a short u is a damma above the letter." }
+            - { id: ok, text: "At the right end, with a small curl above it.", correct: true, feedback: "Yes. The first letter is at the right, and a short u is a ḍamma above the letter." }
             - { id: left, text: "At the left end, with a small curl above it.", feedback: "The curl is right for u. The word starts at the other end." }
             - { id: below, text: "At the right end, with a stroke below it.", feedback: "The end is right. A stroke below gives i, and the sound here is u." }
 
 recall:
   - { id: ar-g06.u1.l1.r1, q: "Which way do you read an Arabic word?", a: "From right to left. The first letter is at the right." }
-  - { id: ar-g06.u1.l1.r2, q: "Where do fatha, kasra and damma sit, and what sounds do they add?", a: "Fatha is a stroke above, for a. Kasra is a stroke below, for i. Damma is a small curl above, for u." }
+  - { id: ar-g06.u1.l1.r2, q: "Where do fatḥa, kasra and ḍamma sit, and what sounds do they add?", a: "Fatḥa is a stroke above, for a. Kasra is a stroke below, for i. Ḍamma is a small curl above, for u." }
 
 paper:
   title: Without a screen

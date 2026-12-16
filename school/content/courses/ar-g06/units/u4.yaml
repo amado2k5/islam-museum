@@ -7,10 +7,10 @@ intro: |
   Look at the words for writing, a writer and a library. The same three letters sit inside them. In this unit you find roots, meet the k-t-b family and the words for in and out, and see one root in one verse of the Qur'an.
 lessons: [ar-g06.u4.l13, ar-g06.u4.l14, ar-g06.u4.l15, ar-g06.u4.l16]
 likely_error: "Thinking that every word with the same letters means the same thing."
-repair: "A root gives a clue about an idea. It does not give the whole meaning. Check the whole word in a dictionary or a word list."
+repair: "A root gives a clue about an idea. It does not give the whole meaning. Check the whole word in a dictionary or a word list. Some root letters drop or change (waqafa, yaqifu)."
 summary_points:
   - "A root is a set of letters, usually three, that a family of words is built around, kept in one order."
-  - "k-t-b links words about writing: kataba, kitab, katib, maktub, maktab, maktaba. They do not mean the same thing."
+  - "k-t-b links words about writing: kataba, kitāb, kātib, maktūb, maktab, maktaba. They do not mean the same thing."
   - "d-kh-l links enter and entrance. kh-r-j links go out and exit."
   - "In Qur'an 2:2 the second word holds k-t-b. A root does not explain a verse."
 key_visual: ar-u4-root-family
@@ -29,6 +29,9 @@ investigation:
       title: Find the family
       minutes: 5
       blocks:
+        - type: text
+          text: |
+            Reading first: cover the Latin letters and try the Arabic. On paper, copy the Arabic of {w:kitab}, or point to it.
         - type: sort
           id: fam
           evidence: guided
@@ -59,7 +62,6 @@ investigation:
             - { id: a, text: "{w:katib}", category: per, feedback: "A writer is a person." }
             - { id: b, text: "{w:kitab}", category: thing, feedback: "A book is a thing." }
             - { id: c, text: "{w:maktaba}", category: place, feedback: "A library is a place." }
-            - { id: d, text: "{w:maktab}", category: place, feedback: "An office or a school is a place." }
           hint: "Read the meaning of the whole word."
     - id: write
       title: Write the card
@@ -121,7 +123,7 @@ checks:
           - { id: letters, text: "Letters, usually three, that a family of words is built around.", correct: true, feedback: "Yes. They stay in the same order." }
           - { id: first, text: "The first letter of a word, which gives its meaning.", feedback: "The first letter can be an extra one, such as m-." }
           - { id: vowels, text: "The vowels that go between the letters of a word.", feedback: "Vowels change between words. The root is made of consonants here." }
-        unsure: "Think of what kataba and kitab share."
+        unsure: "Think of what kataba and kitāb share."
         hint: "Think of what stays the same in a family of words."
       - id: ar-g06.u4.ca.2
         goal: ar-g06.u4.o14
@@ -131,7 +133,7 @@ checks:
         prompt: "What does {w:maktaba} mean?"
         options:
           - { id: lib, text: "A library.", correct: true, feedback: "Yes. It names a place." }
-          - { id: writer, text: "A writer.", feedback: "A writer is katib. maktaba begins with ma-." }
+          - { id: writer, text: "A writer.", feedback: "A writer is kātib. maktaba begins with ma-." }
           - { id: books, text: "Books.", feedback: "Books are kutub. maktaba names a place." }
         unsure: "Think of the family: which word names a place with many books?"
         hint: "Look at the start and the end of the word."
@@ -141,12 +143,12 @@ checks:
         show: "q:2:2"
         rationale: "Finds a root in one word of a verse, from lesson 16. It does not ask what the verse means."
         type: choice
-        prompt: "The word read al-kitabu is translated \"the Scripture\" here. Which root does it hold?"
+        prompt: "The Qur'an's spelling has extra signs. Small attached words like wa- and bi- count as part of the word they join. Count from the right to word 2 of the verse. Which root does it hold? In today's words: \"whereof\" = about which; \"unto\" = to; \"ward off\" = keep away."
         options:
           - { id: ktb, text: "k-t-b", correct: true, feedback: "Yes. After the article al- come k, t and b." }
           - { id: alk, text: "a-l-k", feedback: "al- is the article, meaning the. It is not part of the root." }
-          - { id: kta, text: "k-t-a", feedback: "a is a vowel here. Look for the third consonant." }
-        unsure: "Set aside al- at the start, then the vowels."
+          - { id: dkl, text: "d-kh-l", feedback: "That is the root of entering. Look at the letters of word 2 again." }
+        unsure: "Find word 2 and set aside al- at the start."
         hint: "The article is not part of a root."
       - id: ar-g06.u4.ca.4
         goal: ar-g06.u4.o15
@@ -167,8 +169,8 @@ checks:
         type: choice
         prompt: "A pupil says, \"maktab has k-t-b, so it must mean a book.\" What do you reply?"
         options:
-          - { id: check, text: "\"Check the whole word. maktab means an office or a school.\"", correct: true, feedback: "Yes. A root is a clue, not the whole meaning." }
-          - { id: yes, text: "\"You are right, because words with one root mean one thing.\"", feedback: "kataba and katib share the root, but one means he wrote and the other a writer." }
+          - { id: check, text: "\"Check the whole word. maktab means a desk or an office.\"", correct: true, feedback: "Yes. A root is a clue, not the whole meaning." }
+          - { id: yes, text: "\"You are right, because words with one root mean one thing.\"", feedback: "kataba and kātib share the root, but one means he wrote and the other a writer." }
           - { id: no, text: "\"No. Its letters are not k-t-b at all.\"", feedback: "They are. maktab is ma- with k, t and b." }
         unsure: "Think about what a root can and cannot tell you."
         hint: "Compare the meanings of words you know from this family."
@@ -196,7 +198,7 @@ checks:
         prompt: "A friend says that sit-words such as yajlisu and majlis share the root j-l-s. What does that mean?"
         options:
           - { id: share, text: "These words are built around j, l and s, in that order.", correct: true, feedback: "Yes. The letters stay while other parts change." }
-          - { id: same, text: "These words always mean exactly the same thing.", feedback: "One is a verb, and one names a place or a sitting room." }
+          - { id: same, text: "These words always mean exactly the same thing.", feedback: "One is a verb, and one names a place for sitting or meeting." }
           - { id: start, text: "These words all begin with j.", feedback: "yajlisu begins with ya-, and majlis with ma-." }
         unsure: "Look at both words for the three letters."
         hint: "A root is about letters that stay."
@@ -204,14 +206,14 @@ checks:
         goal: ar-g06.u4.o16
         kind: source
         show: "q:96:4"
-        rationale: "Checks the root of a word whose meaning is near writing, shown in a verse, from lessons 13 and 16. It does not ask what the verse means."
+        rationale: "Checks the root of a word found in a verse, from lessons 13 and 16. It does not ask what the verse means."
         type: choice
-        prompt: "The English meaning names a pen. The Arabic word for a pen is {w:qalam}. Does qalam share the root k-t-b?"
+        prompt: "The Qur'an's spelling has extra signs. Small attached words like wa- and bi- count as part of the word they join. In word 3, after its joined start, is a word for a writing thing. Does it have the root k-t-b? In today's words: \"teacheth\" = teaches."
         options:
-          - { id: no, text: "No. Its letters are q, l and m, even though pens are used to write.", correct: true, feedback: "Yes. A shared idea does not make a shared root." }
-          - { id: yes, text: "Yes. Anything to do with writing has the root k-t-b.", feedback: "Roots are about letters. qalam has none of k, t or b." }
-          - { id: all, text: "Yes. Every word in a verse about writing shares one root.", feedback: "Each word has its own letters. Check them one by one." }
-        unsure: "Look for k, t and b in qalam."
+          - { id: no, text: "No. Its letters are q, l and m.", correct: true, feedback: "Yes. A shared idea does not make a shared root." }
+          - { id: yes, text: "Yes. Its letters are k, t and b.", feedback: "Look at the letters of word 3 one by one. There is no k, t or b in the word for the thing." }
+          - { id: other, text: "No. Its letters are d, r and s.", feedback: "Those are the letters of lesson. Find word 3 and look again." }
+        unsure: "Find word 3 and name its consonants."
         hint: "Compare letters, not ideas."
       - id: ar-g06.u4.cb.4
         goal: ar-g06.u4.o14
@@ -222,7 +224,7 @@ checks:
         options:
           - { id: ok, text: "{w:katib}", correct: true, feedback: "Yes. A writer." }
           - { id: letter, text: "{w:maktub}", feedback: "This means written, or a letter." }
-          - { id: place, text: "{w:maktab}", feedback: "This is an office or a school, a place." }
+          - { id: place, text: "{w:maktab}", feedback: "This is a desk or an office." }
         unsure: "Who does the writing, a person or a place?"
         hint: "Ask if each word names a person, a thing or a place."
       - id: ar-g06.u4.cb.5
@@ -232,10 +234,10 @@ checks:
         type: choice
         prompt: "A card reads \"{w:maktub} means the same as {w:kitab}, because both have k-t-b.\" What is the fix?"
         options:
-          - { id: fix, text: "\"They share a root, but maktub means written or a letter, and kitab a book.\"", correct: true, feedback: "Yes. Related words can mean different things." }
+          - { id: fix, text: "\"They share a root, but maktūb means written or a letter, and kitāb a book.\"", correct: true, feedback: "Yes. Related words can mean different things." }
           - { id: keep, text: "\"Keep the card, since one root gives one meaning.\"", feedback: "One root can give many meanings. Check each word." }
           - { id: unrel, text: "\"They have nothing in common, so take both words off.\"", feedback: "Both are built on k-t-b, so they are related." }
         unsure: "Look up both meanings."
         hint: "Related does not mean the same."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }

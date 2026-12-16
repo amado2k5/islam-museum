@@ -6,13 +6,13 @@ title: "Ma- with an ending"
 question: "How does ma-...-a make a place?"
 outcome:
   id: ar-g06.u5.o19
-  can: "read place words with ma- and a final a, and use hadhihi with them"
+  can: "read place words with ma- and a final a, and use hādhihi with them"
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
 terms:
   - { id: ending, term: ending, plain: "letters added at the end of a word" }
-  - { id: feminine, term: feminine word, plain: "a word that takes hadhihi for \"this\"" }
+  - { id: feminine, term: feminine word, plain: "a noun of one of the two Arabic groups; for one near one, say hādhihi" }
 sources: ["w:thatcher-arabic-grammar"]
 steps:
   - id: open
@@ -40,9 +40,9 @@ steps:
     blocks:
       - type: text
         text: |
-          Some place words have ma at the front and an **ending** with a at the back. The model is {w:u5-mould-mafala}. The "atun" at the end is made of a vowel, a special last letter and its vowel.
+          Some place words have ma at the front and an **ending** with a at the back. The pattern is {w:u5-mould-mafala}, shown without its case ending; the examples carry -un. The -atun at the end is the vowel, the t sound of the round ta and the case ending together.
 
-          Words like this are usually **feminine**. To say "this is", use {w:hadhihi}, not {w:hadha}.
+          Words like this are usually **feminine**; the round ta at the end is a clue. You hear {w:ta-marbuta}: a vowel, the t sound of the letter and the ending, together. To say "this is", use {w:hadhihi}, not {w:hadha}.
       - type: gloss
         term: ending
       - type: gloss
@@ -51,8 +51,8 @@ steps:
         title: A worked example
         setup: "Build the sign \"This is a library.\""
         moves:
-          - { label: Word, text: "maktabatun is ma, k, t, a, b, and the ending atun. The root is k-t-b, about writing." }
-          - { label: This, text: "The word has the ending, so choose hadhihi." }
+          - { label: Word, text: "maktabatun is ma, k, t, a, b, and -atun, which is the vowel, the round ta and the ending. The root is k-t-b, about writing." }
+          - { label: This, text: "maktabatun is a feminine noun, so choose hādhihi." }
           - { label: Sentence, text: "{w:u5-hadhihi-maktaba}." }
       - type: text
         text: |
@@ -72,7 +72,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Before you choose a word for "this", look at the end of the noun. Then look at its meaning. A mistake here is easy to fix: change only the first word.
+          Before you choose a word for "this", ask which group the noun belongs to; the round ta is a clue. Then look at its meaning. A mistake here is easy to fix: change only the first word.
 
           A shared mould makes two words look alike. A shared root links their letters. Keep those two ideas apart.
       - type: sort
@@ -80,14 +80,14 @@ steps:
         evidence: guided
         prompt: Which word for "this" goes before each one?
         categories:
-          - { id: m, label: "hadha" }
-          - { id: f, label: "hadhihi" }
+          - { id: m, label: "hādhā" }
+          - { id: f, label: "hādhihi" }
         items:
-          - { id: s1, text: "maktabatun (a library)", category: f, feedback: "It has the ending, so hadhihi." }
-          - { id: s2, text: "maktabun (an office)", category: m, feedback: "It has no ending of this kind, so hadha." }
-          - { id: s3, text: "madrasatun (a school)", category: f, feedback: "The ending atun is there." }
-          - { id: s4, text: "majlisun (a sitting room)", category: m, feedback: "It ends after the root letter s with un, so hadha." }
-        hint: "Look at how each word ends."
+          - { id: s1, text: "maktabatun (a library)", category: f, feedback: "It is a feminine noun, so hādhihi. The round ta is a clue." }
+          - { id: s2, text: "maktabun (an office)", category: m, feedback: "maktabun is a masculine noun, so hādhā." }
+          - { id: s3, text: "madrasatun (a school)", category: f, feedback: "A feminine noun; the round ta is a clue." }
+          - { id: s4, text: "majlisun (a meeting room)", category: m, feedback: "majlisun is a masculine noun, so hādhā." }
+        hint: "Which group is each noun? Look for the round ta as a clue."
       - type: choice
         id: family
         evidence: guided
@@ -108,29 +108,29 @@ steps:
       - type: choice
         id: sign
         evidence: independent
-        prompt: "A sign for a school in a paper town must say \"This is a school.\" Which is right?"
+        prompt: "A sign for a school in a paper town must say \"This is a school.\" Which follows the pattern taught?"
         options:
-          - { id: right, text: "hadhihi madrasatun", correct: true, feedback: "Yes. madrasatun has the ending, so it takes hadhihi." }
-          - { id: hadha, text: "hadha madrasatun", feedback: "The school word has the feminine ending, so hadha does not fit." }
-          - { id: lesson, text: "hadha darsun", feedback: "This says \"this is a lesson\". It shares the root but not the meaning." }
+          - { id: right, text: "hādhihi madrasatun", correct: true, feedback: "Yes. madrasatun is a feminine noun, so it takes hādhihi." }
+          - { id: hadha, text: "hādhā madrasatun", feedback: "The school word is a feminine noun, so hādhā does not fit." }
+          - { id: lesson, text: "hādhā darsun", feedback: "This says \"this is a lesson\". It shares the root but not the meaning." }
         reason:
           prompt: "What told you which word for \"this\" to use?"
           options:
-            - { id: end, text: "The ending of the place word.", correct: true, feedback: "Yes. The ending is the clue here." }
-            - { id: ma, text: "The ma at the front.", feedback: "maktabun also starts with ma, and it takes hadha." }
+            - { id: end, text: "The group of the noun, with its round ta as a clue.", correct: true, feedback: "Yes. It is a feminine noun, and the round ta helps you see it." }
+            - { id: ma, text: "The ma at the front.", feedback: "maktabun also starts with ma, and it takes hādhā." }
             - { id: size, text: "How big the place is.", feedback: "Size has no part in the choice." }
-        unsure: "First pick the word for school. Then look at its last letters."
+        unsure: "First pick the word for school. Then ask which group it belongs to."
         hint: "Choose the noun first, then the word for \"this\"."
         retry:
-          prompt: "A new one. A sign must say \"This is an office.\" Which is right?"
+          prompt: "A new one. A sign must say \"This is an office.\" Which follows the pattern taught?"
           options:
-            - { id: right, text: "hadha maktabun", correct: true, feedback: "Yes. maktabun has no feminine ending." }
-            - { id: f, text: "hadhihi maktabun", feedback: "hadhihi goes with a feminine word. maktabun is not one." }
-            - { id: lib, text: "hadhihi maktabatun", feedback: "This is a good sentence, but it says \"library\"." }
+            - { id: right, text: "hādhā maktabun", correct: true, feedback: "Yes. maktabun is a masculine noun." }
+            - { id: f, text: "hādhihi maktabun", feedback: "hādhihi goes with a feminine word. maktabun is not one." }
+            - { id: lib, text: "hādhihi maktabatun", feedback: "This is a good sentence, but it says \"library\"." }
 recall:
   - { id: ar-g06.u5.l19.r1, q: "Which two words from this lesson have ma at the front and a feminine ending?", a: "maktabatun, a library, and madrasatun, a school." }
-  - { id: ar-g06.u5.l19.r2, q: "Say \"This is a library\" in Arabic.", a: "hadhihi maktabatun." }
+  - { id: ar-g06.u5.l19.r2, q: "Say \"This is a library\" in Arabic.", a: "hādhihi maktabatun." }
 paper:
   title: Without a screen
   text: |
-    Make two columns headed "hadha" and "hadhihi". Put maktabun, maktabatun, majlisun and madrasatun in the right column. Then write one sign sentence from each column. Check: maktabun and majlisun go under hadha; maktabatun and madrasatun go under hadhihi.
+    Make two columns headed "hādhā" and "hādhihi". Put maktabun, maktabatun, majlisun and madrasatun in the right column. Then write one sign sentence from each column. Check: maktabun and majlisun go under hādhā; maktabatun and madrasatun go under hādhihi.

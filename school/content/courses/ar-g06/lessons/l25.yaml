@@ -9,7 +9,7 @@ outcome:
   can: match seven Arabic object words, with their Latin letters, to what they name
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
 terms:
   - { id: label, term: label, plain: "a small card that says what a thing is" }
   - { id: collection, term: collection, plain: "the set of things a museum keeps and shows" }
@@ -56,9 +56,9 @@ steps:
         asset: ar-u7-shelf
       - type: text
         text: |
-          Read the Latin letters aloud, slowly. A teacher or a fluent speaker can check how you say them.
+          Cover the Latin letters and try to read the Arabic first. Then uncover them and read aloud, slowly. The course cannot check how you say them.
 
-          Some words need care. {w:dirham} is a coin. {w:khazaf} means pottery as a kind of thing, so a label can use it for a clay bowl or a jar. {w:bisat} is a large carpet. {w:sura} is a picture.
+          Some words need care. {w:dirham} is a dirham, a kind of coin. {w:khazaf} means pottery as a kind of thing, so a label can use it for a clay bowl or a jar. {w:bisat} is a large carpet. {w:sura} is a picture.
       - type: text
         text: |
           A label is small, so it must be right. Check three things before you write it. Does the English meaning fit the drawing? Are the Latin letters copied letter for letter? Is the Arabic copied from the table, not from memory?
@@ -80,29 +80,29 @@ steps:
         moves:
           - { label: Name it in English, text: "It is a map." }
           - { label: Find the word, text: "In the table, a map is {w:kharita}." }
-          - { label: Write the label, text: "Write the Arabic, then the Latin letters kharitatun, then the word map." }
+          - { label: Write the label, text: "Write the Arabic, then the Latin letters kharīṭatun, then the word map." }
 
   - id: practise
-    title: Look at the endings
+    title: Look for the round ta
     minutes: 4
     blocks:
       - type: text
         text: |
-          Look at the last sounds of each word. Some of these words end in *-atun*. The others end in *-un* without the *-at* in front. This small clue helps later, when you describe an object.
+          Look at the last Arabic letter of each word. Some of these words end in the round ta, heard with its vowel and ending as {w:ta-marbuta}. It is a useful clue that a noun is feminine, but not a test. Some feminine words lack it, and a word without it is not thereby masculine. This clue helps later, when you describe an object.
       - type: sort
         id: endings
         evidence: guided
-        prompt: Sort the words by how their Latin letters end.
+        prompt: "Look at the Arabic. Does the word end in the round ta?"
         categories:
-          - { id: atun, label: "Ends in -atun" }
-          - { id: other, label: "Ends in -un, with no -at" }
+          - { id: atun, label: "Ends in the round ta" }
+          - { id: other, label: "No round ta" }
         items:
-          - { id: i1, text: "{w:kharita}", category: atun, feedback: "kharitatun finishes with -atun." }
-          - { id: i2, text: "{w:misbah}", category: other, feedback: "misbahun finishes with -hun. There is no -at before the -un." }
-          - { id: i3, text: "{w:sura}", category: atun, feedback: "suratun finishes with -atun." }
-          - { id: i4, text: "{w:kitab}", category: other, feedback: "kitabun finishes with -bun. There is no -at before the -un." }
-          - { id: i5, text: "{w:dirham}", category: other, feedback: "dirhamun finishes with -mun. There is no -at before the -un." }
-        hint: "Read only the last four Latin letters of each word."
+          - { id: i1, text: "{w:kharita}", category: atun, feedback: "The round ta is there. kharīṭatun is a feminine noun." }
+          - { id: i2, text: "{w:misbah}", category: other, feedback: "No round ta. miṣbāḥun is a masculine noun: learn that with the word." }
+          - { id: i3, text: "{w:sura}", category: atun, feedback: "The round ta is there. ṣūratun is a feminine noun." }
+          - { id: i4, text: "{w:kitab}", category: other, feedback: "No round ta. kitābun is a masculine noun: learn that with the word." }
+          - { id: i5, text: "{w:dirham}", category: other, feedback: "No round ta. dirhamun is a masculine noun: learn that with the word." }
+        hint: "Look at the last Arabic letter, at the left end."
 
   - id: transfer
     title: A different museum
@@ -119,8 +119,8 @@ steps:
         evidence: independent
         prompt: Which word goes on the label?
         options:
-          - { id: misbah, text: "{w:misbah}", correct: true, feedback: "Yes. misbahun is a lamp, a thing that gives light." }
-          - { id: bisat, text: "{w:bisat}", feedback: "bisatun is a large carpet. Look in the table for the thing that shines." }
+          - { id: misbah, text: "{w:misbah}", correct: true, feedback: "Yes. miṣbāḥun is a lamp, a thing that gives light." }
+          - { id: bisat, text: "{w:bisat}", feedback: "bisāṭun is a large carpet. Look in the table for the thing that shines." }
           - { id: khazaf, text: "{w:khazaf}", feedback: "khazafun is pottery. A lamp can be made of clay, but the word asked for is the one that names the light itself." }
         reason:
           prompt: How did you choose?
@@ -130,11 +130,11 @@ steps:
         unsure: "Say what the drawing does in one English word, then find the object that does it."
         hint: "Start from the meaning column, then move across to the Arabic."
         retry:
-          prompt: "Now she hands you a drawing of a small round coin. Which label fits?"
+          prompt: "Now she hands you a drawing of a dirham, a small round coin. Which label fits?"
           options:
-            - { id: dirham, text: "{w:dirham}", correct: true, feedback: "Yes. dirhamun is a coin called a dirham." }
-            - { id: kitab, text: "{w:kitab}", feedback: "kitabun is a book. Find the coin in the list." }
-            - { id: sura, text: "{w:sura}", feedback: "suratun is a picture. Your drawing is a picture, but the label names the thing drawn." }
+            - { id: dirham, text: "{w:dirham}", correct: true, feedback: "Yes. dirhamun is a dirham, a kind of coin." }
+            - { id: kitab, text: "{w:kitab}", feedback: "kitābun is a book. Find the dirham in the list." }
+            - { id: sura, text: "{w:sura}", feedback: "ṣūratun is a picture. Your drawing is a picture, but the label names the thing drawn." }
 
 recall:
   - { id: ar-g06.u7.l25.r1, q: "Which word in this lesson means a map, and which means a lamp?", a: "{w:kharita} is a map and {w:misbah} is a lamp." }
@@ -144,9 +144,9 @@ explore:
   - title: A shelf of your own
     text: |
       Draw three of the seven objects on small cards. Turn them face down. Turn one over and say its Arabic word from memory, then check it in the table.
-    answer: "Check each word against the table of seven objects. A teacher or fluent speaker can listen to how you say it."
+    answer: "Check each word against the table of seven objects. The course cannot check how you say it; an adult who knows Arabic can. Ask a parent, carer, teacher or another adult your parent or carer approves. Do not send recordings or personal details to strangers online."
 
 paper:
   title: Without a screen
   text: |
-    Draw seven small objects: a book, a map, a lamp, a coin, a clay bowl, a large carpet and a picture. Copy the seven words in Latin letters on seven slips: kitabun, kharitatun, misbahun, dirhamun, khazafun, bisatun, suratun. Match each slip to its drawing. Then put a star on the slips that end in -atun.
+    Draw seven small objects: a book, a map, a lamp, a dirham, a clay bowl, a large carpet and a picture. Copy the seven words in Latin letters on seven slips: kitābun, kharīṭatun, miṣbāḥun, dirhamun, khazafun, bisāṭun, ṣūratun. Match each slip to its drawing. Then put a star on the slips whose Arabic ends in the round ta.

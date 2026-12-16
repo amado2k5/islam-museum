@@ -9,7 +9,7 @@ outcome:
   can: give a short tour from the entrance to the exit and check that no part is missing
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
 terms:
   - { id: tour, term: tour, plain: "a short walk in which a guide shows someone round" }
   - { id: check-list, term: checklist, plain: "a short list you tick, to make sure nothing is missed" }
@@ -45,12 +45,12 @@ steps:
       - type: sequence
         title: The parts of a tour
         items:
-          - { label: Greet, text: "Say hello and welcome." }
+          - { label: Greet, text: "Give a greeting and a welcome." }
           - { label: Places, text: "Name three places." }
           - { label: Directions, text: "Give two directions." }
           - { label: Actions, text: "Say two things you do, or will do." }
           - { label: Objects, text: "Name two objects." }
-          - { label: Close, text: "End politely." }
+          - { label: Close, text: "Send your visitor to the exit, then end politely." }
       - type: figure
         asset: ar-u8-tour-plan
       - type: text
@@ -73,6 +73,7 @@ steps:
           - { label: Direction, text: "{w:u8-go-hall-m}. {w:u8-then-right}." }
           - { label: Place, text: "{w:u8-this-room}." }
           - { label: Action and object, text: "{w:u8-we-look-book}." }
+          - { label: Way out, text: "{w:u8-go-exit-m}, then {w:salam}." }
       - type: more
         title: Where these forms come from
         text: |
@@ -121,7 +122,7 @@ steps:
         evidence: independent
         prompt: What is the best advice for her?
         options:
-          - { id: split, text: "Use several short sentences with forms she has learned, and ask a teacher to check them.", correct: true, feedback: "Yes. Short learned forms are safer, and a teacher can catch what a page cannot." }
+          - { id: split, text: "Use several short sentences with forms she has learned, and ask an adult who knows Arabic to check them.", correct: true, feedback: "Yes. Short learned forms are safer, and a teacher can catch what a page cannot." }
           - { id: keep, text: "Keep the long sentence, but say it fast, so that any mistake is hard to notice.", feedback: "Saying it fast does not make it correct, and the visitor may not follow. What can she do with what she knows?" }
           - { id: stop, text: "Leave out the Arabic for the whole tour, so that nothing can possibly go wrong.", feedback: "She has learned many short sentences. She does not need to give them all up." }
         unsure: "Think about which sentences she can be fairly sure of."
@@ -140,13 +141,13 @@ steps:
           - "I name three places."
           - "I give two directions, with the right form for a boy or a girl."
           - "I say two things we do, or will do, and name two objects."
-          - "I close politely at the exit."
+          - "I give the way out, and close politely at the exit."
 
 recall:
-  - { id: ar-g06.u8.l32.r1, q: "Name the six parts of the tour.", a: "Greet, places, directions, actions, objects and close." }
-  - { id: ar-g06.u8.l32.r2, q: "What should you do if a sentence you want is too hard?", a: "Break it into short sentences with forms you have learned, and ask a teacher to check." }
+  - { id: ar-g06.u8.l32.r1, q: "Name the six parts of the tour.", a: "A greeting and a welcome, places, directions, actions, objects and close." }
+  - { id: ar-g06.u8.l32.r2, q: "What should you do if a sentence you want is too hard?", a: "Break it into short sentences with forms you have learned, and ask a parent, carer, teacher or another adult your parent or carer approves to check." }
 
 paper:
   title: Without a screen
   text: |
-    Draw the plan with five places. Write the six parts of the tour down the side of a sheet. Next to each part, write one or two short sentences in Latin letters from this course. Walk a coin from the entrance to the exit as you say them. Tick each part. A partner or teacher can listen.
+    Draw the plan with five places. Write the six parts of the tour down the side of a sheet. Next to each part, write one or two short sentences in Latin letters from this course. Walk a coin from the entrance to the exit as you say them. Tick each part. The course cannot check how you say them; an adult who knows Arabic can. Ask a parent, carer, teacher or another adult your parent or carer approves. Do not send recordings or personal details to strangers online.

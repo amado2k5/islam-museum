@@ -3,13 +3,13 @@ unit: ar-g06.u1
 number: 3
 slug: the-lam-of-al
 title: Sun letters, moon letters
-question: When is the lam of "al-" heard before a sign word?
+question: When is the lām of "al-" heard before a sign word?
 outcome:
   id: ar-g06.u1.o3
   can: say whether the l of al- is heard before a sign word
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
 terms:
   - { id: article, term: "al-", plain: "the Arabic word for the; it joins the front of a word" }
   - { id: sun, term: sun letter, plain: "a letter that hides the l of al- and is said twice" }
@@ -54,10 +54,15 @@ steps:
         term: moon
       - type: text
         text: |
-          Sun letters are t, th, d, dh, r, z, s, sh, l and n. Arabic has heavier kinds of s, d, t and z, which we write the same way. They are sun letters too. Every other letter is a moon letter, such as b, k, q and m.
+          There are 14 sun letters. Here each is shown with a fatḥa. Every other letter is a moon letter, such as b, k, q and m.
+      - type: words
+        title: The 14 sun letters
+        entries: [sun-ta, sun-tha, sun-da, sun-dha, sun-ra, sun-za, sun-sa, sun-sha, sun-s-dot-a, sun-d-dot-a, sun-t-dot-a, sun-z-dot-a, sun-la, sun-na]
       - type: text
         text: |
-          On the page, you can see the difference. Before a moon letter, the l has a sukun. Before a sun letter, the l has no mark, and the next letter has a shaddah.
+          You hear the vowel of al- when you start with the word. When you say the words together without a pause, leave out the first helping vowel; if you begin after a pause, say it. This course reads word by word.
+
+          On the page, you can see the difference. Before a moon letter, the l has a sukūn. Before a sun letter, the l has no mark, and the next letter has a shadda.
       - type: words
         title: Moon and sun
         entries: [al-bab, al-qamar, ash-shams, u1-ad-dars]
@@ -79,7 +84,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Use the same three moves each time. Find the first sound of the word. Look for it in the sun list. If it is there, leave the l silent and double the letter. If it is not there, say the l.
+          Cover the Latin letters and try the Arabic first. Use the same three moves each time. Find the first sound of the word. Look for it in the sun list. If it is there, leave the l silent and double the letter. If it is not there, say the l.
       - type: sort
         id: sunmoon
         evidence: guided
@@ -88,12 +93,12 @@ steps:
           - { id: heard, label: "The l is heard" }
           - { id: hidden, label: "The l is not heard" }
         items:
-          - { id: w1, text: "{w:kitab}", category: heard, feedback: "k is a moon letter: al-kitabu." }
+          - { id: w1, text: "{w:kitab}", category: heard, feedback: "k is a moon letter: al-kitābu." }
           - { id: w2, text: "{w:dars}", category: hidden, feedback: "d is a sun letter: ad-darsu." }
-          - { id: w3, text: "{w:bab}", category: heard, feedback: "b is a moon letter: al-babu." }
-          - { id: w4, text: "{w:tawila}", category: hidden, feedback: "t is a sun letter: at-tawilatu." }
+          - { id: w3, text: "{w:bab}", category: heard, feedback: "b is a moon letter: al-bābu." }
+          - { id: w4, text: "{w:tawila}", category: hidden, feedback: "t is a sun letter: aṭ-ṭāwilatu." }
           - { id: w5, text: "{w:qalam}", category: heard, feedback: "q is a moon letter: al-qalamu." }
-          - { id: w6, text: "{w:sura}", category: hidden, feedback: "s is a sun letter: as-suratu." }
+          - { id: w6, text: "{w:sura}", category: hidden, feedback: "s is a sun letter: aṣ-ṣūratu." }
         hint: "What is the first sound of the word, and is it in the sun list?"
       - type: text
         text: |
@@ -115,16 +120,16 @@ steps:
         prompt: "How do you say the pupil?"
         options:
           - id: at
-            text: at-tilmidhu
+            text: at-tilmīdhu
             correct: true
             feedback: "Yes. t is a sun letter, so the l is not heard and the t is doubled."
           - id: al
-            text: al-tilmidhu
+            text: al-tilmīdhu
             feedback: "This says the l. Check which group the first letter belongs to."
           - id: none
-            text: a-tilmidhu
+            text: a-tilmīdhu
             feedback: "The l is dropped, but something takes its place. What happens to the next letter?"
-        unsure: "Find the first sound of tilmidhun, then look in the list of sun letters."
+        unsure: "Find the first sound of tilmīdhun, then look in the list of sun letters."
         hint: "Which group is the first letter in, and what does that group do?"
         retry:
           prompt: "Another card will say the mosque. A mosque is {w:masjid}. How do you say the mosque?"
@@ -134,10 +139,10 @@ steps:
             - { id: none, text: "a-masjidu", feedback: "For this letter the l stays. Look at the list again." }
 
 recall:
-  - { id: ar-g06.u1.l3.r1, q: "What happens to the l of al- before a sun letter?", a: "It is not heard. The sun letter is said twice and has a shaddah." }
+  - { id: ar-g06.u1.l3.r1, q: "What happens to the l of al- before a sun letter?", a: "It is not heard. The sun letter is said twice and has a shadda." }
   - { id: ar-g06.u1.l3.r2, q: "Is the l heard in al- before b and before sh?", a: "Before b it is heard, because b is a moon letter. Before sh it is not." }
 
 paper:
   title: Without a screen
   text: |
-    Draw a sun and a moon on two halves of a sheet. Under each, write these words with al- added, as you say them: kitabun (a book), darsun (a lesson), shamsun (a sun), qamarun (a moon). Say them aloud to a teacher or a fluent speaker if you can.
+    Draw a sun and a moon on two halves of a sheet. Under each, write these words with al- added, as you say them: kitābun (a book), darsun (a lesson), shamsun (a sun), qamarun (a moon). The course cannot check how you say them; an adult who knows Arabic can. Ask a parent, carer, teacher or another adult your parent or carer approves. Do not send recordings or personal details to strangers online.

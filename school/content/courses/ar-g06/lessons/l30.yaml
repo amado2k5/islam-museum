@@ -9,7 +9,7 @@ outcome:
   can: give a short route on a plan with two directions in the right order
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
 terms:
   - { id: route, term: route, plain: "the way you go from one place to another" }
   - { id: plan, term: floor plan, plain: "a simple drawing of rooms seen from above" }
@@ -49,7 +49,7 @@ steps:
         entries: [idhhab, idhhabi, yamin, shimal, thumma]
       - type: text
         text: |
-          Use {w:idhhab} to a boy and {w:idhhabi} to a girl. {w:yamin} means to the right and {w:shimal} means to the left. Put {w:thumma}, then, in front of the second step.
+          Use {w:idhhab} to a boy and {w:idhhabi} to a girl. {w:yamin} means to the right and {w:shimal} means to the left. Put {w:thumma}, then, in front of the second step. When you say the words together without a pause, leave out the first helping vowel; if you begin after a pause, say it. So thumma idhhab is heard as thumma-dhhab. This course writes it word by word.
 
           On the plan, right and left are those of a visitor who has just come in and faces the top of the page. Use short sentences, one step at a time.
       - type: example
@@ -96,11 +96,11 @@ steps:
         evidence: guided
         prompt: A girl asks the way to the hall. Which sentence is for her?
         options:
-          - { id: f, text: "{w:u8-go-hall-f}", correct: true, feedback: "Yes. idhhabi is the form for a girl." }
-          - { id: m, text: "{w:u8-go-hall-m}", feedback: "idhhab, without the last -i, is the form for a boy." }
+          - { id: f, text: "{w:u8-go-hall-f}", correct: true, feedback: "Yes. idhhabī is the form for a girl." }
+          - { id: m, text: "{w:u8-go-hall-m}", feedback: "idhhab, without the last -ī, is the form for a boy." }
           - { id: ex, text: "{w:u8-go-exit-f}", feedback: "This is the girl form, but it sends her to the exit." }
         unsure: "Check two things: the ending of the first word, and the place at the end."
-        hint: "Which form of go has a long -i at the end?"
+        hint: "Which form of go has a long -ī at the end?"
 
   - id: transfer
     title: A different visitor
@@ -136,4 +136,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Draw a plan: entrance at the bottom, hall in the middle, a room on the right, a library on the left and an exit at the top. Move a small coin along the plan while you say the route to the room for a boy: idhhab ila al-qa'ati, then thumma idhhab yaminan. Then say the route to the library for a girl, using idhhabi and shimalan.
+    Draw a plan: entrance at the bottom, hall in the middle, a room on the right, a library on the left and an exit at the top. Move a small coin along the plan while you say the route to the room for a boy: idhhab ilā al-qāʿati, thumma idhhab yamīnan. Then say the route to the library for a girl, using idhhabī and shimālan.

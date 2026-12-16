@@ -9,7 +9,7 @@ outcome:
   can: talk about a plan by putting sa- before a present verb
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
 terms: []
 sources: ["w:thatcher-arabic-grammar"]
 
@@ -41,7 +41,9 @@ steps:
     blocks:
       - type: text
         text: |
-          To speak about the future, put **sa-** in front of a present verb. The present verb keeps its own start and end. Arabic also has a separate word, sawfa, used for the same job. In this course you use sa-.
+          One way to say "later" is to put **sa-** in front of a present verb. The present verb keeps its own start and end. Arabic also has a separate word, sawfa, used for the same job. In this course you use sa-.
+
+          A present verb can describe what happens now or regularly, and can also point to the future in some contexts. sa- points to the future, and is used here for plans. A word such as {w:ghadan} can show that.
 
           Do not put sa- in front of a past verb. A past verb such as {w:dakhala} tells what already happened.
       - type: words
@@ -49,11 +51,16 @@ steps:
         entries: [sa-nanzuru, sa-naqrau, u3-sa-adkhulu, u3-sa-yadkhuluna]
       - type: text
         text: |
+          The ʾ in sa-ʾadkhulu is the same hamza catch that starts adkhulu. In our Latin letters we do not write it at the start of a word, and it shows after sa-.
+
+          A plan can also be for later today: {w:u3-plan-today}, we will read the book today.
+      - type: text
+        text: |
           A plan is something that has not happened yet. A guide tells visitors what will happen next: you will enter, we will look, we will read.
 
           The word for *tomorrow* is {w:ghadan}. It helps the listener know when. The word for *today* is {w:al-yawm}. A plan can use either word.
 
-          Check your plan at the end. Every verb about later should begin with sa-. Every verb about now should not.
+          Check your plan at the end. In this lesson, mark each verb about later with sa-. A verb without sa- is not always about now: look for a time word too.
 
           The part sa- is written joined to the front of the verb, as one word.
       - type: example
@@ -77,16 +84,16 @@ steps:
       - type: sort
         id: times
         evidence: guided
-        prompt: Is each verb about the past, now, or later?
+        prompt: Which form is each verb?
         categories:
-          - { id: past, label: Past }
-          - { id: now, label: Now }
-          - { id: later, label: Later }
+          - { id: past, label: "Past form" }
+          - { id: now, label: "Present without sa-" }
+          - { id: later, label: "Present with sa-" }
         items:
-          - { id: a, text: "{w:dakhala}", category: past, feedback: "This means he entered. It has no ya- at the start." }
-          - { id: b, text: "{w:enter-he}", category: now, feedback: "A present verb with ya-, and no sa-." }
-          - { id: c, text: "{w:sa-naqrau}", category: later, feedback: "sa- in front of the present means later." }
-          - { id: d, text: "{w:katabtu}", category: past, feedback: "I wrote. The ending -tu is a past ending." }
+          - { id: a, text: "{w:dakhala}", category: past, feedback: "This means he entered. It does not have the present-tense beginning." }
+          - { id: b, text: "{w:enter-he}", category: now, feedback: "A present verb with ya-, and no sa-. No time word is shown." }
+          - { id: c, text: "{w:sa-naqrau}", category: later, feedback: "sa- in front of the present points to later." }
+          - { id: d, text: "{w:nazara}", category: past, feedback: "He looked. It does not have the present-tense beginning." }
           - { id: e, text: "{w:u3-sa-adkhulu}", category: later, feedback: "sa- then a- for I: I will enter." }
         hint: "Look for sa- first. If it is not there, look at the start and end."
 
@@ -100,11 +107,11 @@ steps:
       - type: choice
         id: fix
         evidence: guided
-        prompt: "Which way makes \"they will enter\"?"
+        prompt: "Which way uses sa- to say \"they will enter\"?"
         options:
-          - { id: ok, text: "sa- before the present for they: {w:u3-sa-yadkhuluna}.", correct: true, feedback: "Yes. The present for they keeps ya- and -una, and sa- goes in front." }
+          - { id: ok, text: "sa- before the present for they: sa-yadkhulūna.", correct: true, feedback: "Yes. The present for they keeps ya- and -ūna, and sa- goes in front." }
           - { id: past, text: "sa- before the past form, sa-dakhala.", feedback: "A past verb tells what already happened. sa- goes on a present verb." }
-          - { id: plain, text: "The present for they alone, {w:enter-t}, with nothing added.", feedback: "This has no small part that points to later." }
+          - { id: plain, text: "The present for they alone, yadkhulūna, with nothing added.", feedback: "This has no sa-. The question asks for the form with sa-." }
         unsure: "Which verb do you start from: past or present?"
         hint: "Think about which kind of verb sa- can join."
 
@@ -127,7 +134,7 @@ steps:
           prompt: Why does this verb fit?
           options:
             - { id: both, text: "It is about later, and it is about we.", correct: true, feedback: "Yes. Two clues: the day and the speaker." }
-            - { id: note, text: "Every verb in a written note takes sa-.", feedback: "A note can be about yesterday or now as well. Only plans for later take sa-." }
+            - { id: note, text: "It is about we, and sa- is the part that means we.", feedback: "sa- points to later. na- is the part that marks we." }
             - { id: two, text: "Two people always need the ta- start.", feedback: "The friend says we, and we takes na-." }
         unsure: "Ask when it will happen, and who is speaking."
         hint: "Find the time word in the story, then find who is doing the looking."
@@ -139,7 +146,7 @@ steps:
             - { id: he, text: "{w:read-he}", feedback: "This is he reads. The plan speaks as we, about later." }
 
 recall:
-  - { id: ar-g06.u3.l12.r1, q: "What do you put in front of a present verb to make it about the future?", a: "sa-. Arabic also uses sawfa." }
+  - { id: ar-g06.u3.l12.r1, q: "Name one way to make a present verb about later.", a: "Put sa- in front (Arabic also uses sawfa). A time word such as ghadan can also show later." }
   - { id: ar-g06.u3.l12.r2, q: "Can sa- go on a past verb?", a: "No. It goes on a present verb." }
 
 paper:

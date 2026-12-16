@@ -9,7 +9,7 @@ outcome:
   can: "follow a short route on a drawn plan and give one in the same short forms"
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
 terms:
   - { id: route, term: route, plain: "the way from one place to another, step by step" }
 sources: ["w:thatcher-arabic-grammar"]
@@ -46,6 +46,8 @@ steps:
         text: |
           A route is a list of short commands in order. Join them with {w:thumma}, "then".
 
+          When you say the words together without a pause, leave out the first helping vowel; if you begin after a pause, say it. So thumma idhhab is heard as thumma-dhhab. This course writes it word by word.
+
           You need these: {w:u6-go-door}, "go to the door"; {w:udkhul}, "enter"; {w:u6-go-right}, "go to the right"; and {w:u6-look-map}, "look at the map".
 
           For a girl, change the command: {w:u6-go-right-f}.
@@ -53,15 +55,15 @@ steps:
         title: A worked example
         setup: "Guide the boy from Start to the map."
         moves:
-          - { label: One, text: "idhhab ila al-babi: go to the door." }
+          - { label: One, text: "idhhab ilā al-bābi: go to the door." }
           - { label: Two, text: "thumma udkhul: then enter." }
-          - { label: Three, text: "thumma idhhab yaminan: then go to the right." }
-          - { label: Four, text: "unzur ila al-kharitati: look at the map." }
+          - { label: Three, text: "thumma idhhab yamīnan: then go to the right." }
+          - { label: Four, text: "unẓur ilā al-kharīṭati: look at the map." }
       - type: text
         text: |
           Keep each sentence short. Check the order with a finger on the plan. Each step must be possible from the place where the last step ended.
 
-          Your route may have other correct forms. A teacher or fluent speaker can check what you write or say.
+          Your route may have other correct forms. The course cannot check what you say.
       - type: words
         title: Route words
         entries: [thumma, u6-go-door, udkhul, u6-go-right, u6-go-left, u6-look-map]
@@ -83,10 +85,10 @@ steps:
         evidence: guided
         prompt: "The boy starts at Start and ends by seeing the map. Put the commands in order."
         items:
-          - { id: look, text: "unzur ila al-kharitati (look at the map)" }
+          - { id: look, text: "unẓur ilā al-kharīṭati (look at the map)" }
           - { id: enter, text: "udkhul (enter)" }
-          - { id: right, text: "idhhab yaminan (go to the right)" }
-          - { id: door, text: "idhhab ila al-babi (go to the door)" }
+          - { id: right, text: "idhhab yamīnan (go to the right)" }
+          - { id: door, text: "idhhab ilā al-bābi (go to the door)" }
         orders:
           - [door, enter, right, look]
         why: "He reaches the door, goes through it, turns to the map room on his right, and then looks at the map."
@@ -136,4 +138,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Draw a hall with a door at the bottom, a room on each side and a room at the top. Put your finger at the door and write three short commands in Latin letters that lead to one room. Ask a teacher or fluent speaker to check them, or follow them yourself with your finger.
+    Draw a hall with a door at the bottom, a room on each side and a room at the top. Put your finger at the door and write three short commands in Latin letters that lead to one room. Follow them with your finger. To check how you say them, ask a parent, carer, teacher or another adult your parent or carer approves, who knows Arabic. Do not send recordings or personal details to strangers online.

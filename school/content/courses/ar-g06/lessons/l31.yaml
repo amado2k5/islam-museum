@@ -9,9 +9,9 @@ outcome:
   can: say what you and a visitor do now and what you will do next
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
 terms:
-  - { id: present, term: present verb, plain: "a doing word for what is happening now" }
+  - { id: present, term: present verb, plain: "a doing word for what happens now or regularly; in some contexts it can point to the future" }
   - { id: future, term: future, plain: "what has not happened yet" }
 sources: ["w:thatcher-arabic-grammar"]
 
@@ -47,12 +47,14 @@ steps:
         entries: [enter-n, look-n, read-n, sa-nadkhulu, sa-nanzuru, sa-naqrau]
       - type: text
         text: |
-          A present verb for *we* begins with *na-*. To say *we will*, put *sa-* in front of it. Nothing else changes.
+          A present verb for *we* begins with *na-*. One way to say *we will* is to put *sa-* in front of it. A word such as {w:ghadan} can also show later.
 
-          After look, use {w:ila} before the thing you look at. It works like the word at in English. After enter and read, the thing comes straight after the verb, and its ending is *-a*.
+          A present verb can describe what happens now or regularly, and can also point to the future in some contexts. sa- points to the future, and is used here for plans.
+
+          After look, use {w:ila} before the thing you look at. It works like the word at in English. After enter and read, the thing comes straight after the verb. In these sentences the noun is the direct object, so this singular noun ends in -a. A noun after a verb can instead be its subject; an ordinary singular definite subject ends in -u.
       - type: text
         text: |
-          The words *nadkhulu*, *nanzuru* and *naqra'u* all begin with na-. That sound shows that you and your visitor do it together. The next letters tell you which action it is: entering, looking or reading.
+          The words *nadkhulu*, *nanẓuru* and *naqraʾu* all begin with na-. In our museum example, we means the guide and the visitor. In the verbs studied here, na- at the start marks we. The next letters tell you which action it is: entering, looking or reading.
 
           A sentence with sa- is a plan. You have not done it yet. Do not add sa- to a word about the past, such as something you read yesterday.
       - type: words
@@ -81,22 +83,22 @@ steps:
       - type: sort
         id: when
         evidence: guided
-        prompt: Is each sentence about now, or about later?
+        prompt: Does each sentence use sa-?
         categories:
-          - { id: now, label: "Now" }
-          - { id: later, label: "Later" }
+          - { id: now, label: "Without sa-" }
+          - { id: later, label: "With sa-, so later" }
         items:
-          - { id: i1, text: "{w:u8-we-enter-museum}", category: now, feedback: "nadkhulu has no sa- in front." }
+          - { id: i1, text: "{w:u8-we-enter-museum}", category: now, feedback: "nadkhulu has no sa- in front, and no time word." }
           - { id: i2, text: "{w:u8-will-enter-library}", category: later, feedback: "sa- shows that it is still to come." }
-          - { id: i3, text: "{w:u8-we-read-book}", category: now, feedback: "naqra'u begins with na-, with no sa-." }
+          - { id: i3, text: "{w:u8-we-read-book}", category: now, feedback: "naqraʾu begins with na-, with no sa-." }
           - { id: i4, text: "{w:u8-will-look-picture}", category: later, feedback: "sa- is at the front of the verb." }
-        hint: "Listen to the first sound of each sentence."
+        hint: "Look for the first sound of each sentence."
       - type: choice
         id: map
         evidence: guided
         prompt: Which sentence says that we are looking at the book now?
         options:
-          - { id: ok, text: "{w:u8-we-look-book}", correct: true, feedback: "Yes. nanzuru is we look, ila is at, and the book comes last." }
+          - { id: ok, text: "{w:u8-we-look-book}", correct: true, feedback: "Yes. nanẓuru is we look, ilā is at, and the book comes last." }
           - { id: read, text: "{w:u8-we-read-book}", feedback: "This says we read the book. The question asks about looking." }
           - { id: map, text: "{w:u8-we-look-map}", feedback: "This is about looking, but at the map." }
         unsure: "Check the verb first, then the object."
@@ -115,25 +117,25 @@ steps:
       - type: choice
         id: transfer
         evidence: independent
-        prompt: Which sentence do you say?
+        prompt: Which sentence uses sa- to say this?
         options:
           - { id: will, text: "sa-nadkhulu al-ghurfata", correct: true, feedback: "Yes. sa- shows later, na- shows we, and the room is al-ghurfata." }
           - { id: lib, text: "sa-nadkhulu al-maktabata", feedback: "This is about later, but it names the library." }
-          - { id: now, text: "nadkhulu al-ghurfata", feedback: "This is about now. You are still in the hall. What goes in front to show later?" }
+          - { id: now, text: "nadkhulu al-ghurfata", feedback: "This has no sa-. Which choice uses sa- to show later?" }
         unsure: "Say when it happens, then say which place."
         hint: "Two clues: when, and where."
         retry:
-          prompt: "Later you stand before a picture and will look at it in a moment. Which sentence fits?"
+          prompt: "Later you stand before a picture and will look at it in a moment. Which sentence uses sa- to say this?"
           options:
-            - { id: will, text: "sa-nanzuru ila as-surati", correct: true, feedback: "Yes. sa-nanzuru is we will look, and ila comes before the picture." }
-            - { id: now, text: "nanzuru ila as-surati", feedback: "This says we look now. What shows that it is still to come?" }
-            - { id: read, text: "sa-naqra'u al-kitaba", feedback: "This is about reading a book later." }
+            - { id: will, text: "sa-nanẓuru ilā aṣ-ṣūrati", correct: true, feedback: "Yes. sa-nanẓuru is we will look, and ilā comes before the picture." }
+            - { id: now, text: "nanẓuru ilā aṣ-ṣūrati", feedback: "This has no sa-. Which choice uses sa- to show that it is still to come?" }
+            - { id: read, text: "sa-naqraʾu al-kitāba", feedback: "This is about reading a book later." }
 
 recall:
   - { id: ar-g06.u8.l31.r1, q: "What do you add to nadkhulu to say we will enter?", a: "Put sa- in front: {w:sa-nadkhulu}." }
-  - { id: ar-g06.u8.l31.r2, q: "Which word comes after nanzuru before the thing you look at?", a: "{w:ila}, which here works like at." }
+  - { id: ar-g06.u8.l31.r2, q: "Which word comes after nanẓuru before the thing you look at?", a: "{w:ila}, which here works like at." }
 
 paper:
   title: Without a screen
   text: |
-    Draw a line across a sheet. Write "now" on the left and "later" on the right. Copy these into the correct side: nadkhulu al-mathafa, sa-naqra'u al-kitaba, nanzuru ila al-kharitati, sa-nadkhulu al-maktabata. Then make one more sentence of your own with sa-. Ask a teacher to check it.
+    Draw a line across a sheet. Write "now" on the left and "later" on the right. Copy these into the correct side: nadkhulu al-matḥafa, sa-naqraʾu al-kitāba, nanẓuru ilā al-kharīṭati, sa-nadkhulu al-maktabata. Then make one more sentence of your own with sa-. Ask a parent, carer, teacher or another adult your parent or carer approves, who knows Arabic, to check it. Do not send recordings or personal details to strangers online.

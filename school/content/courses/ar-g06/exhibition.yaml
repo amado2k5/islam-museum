@@ -4,12 +4,12 @@ minutes: 45
 intro: |
   This is the last piece of the course. You guide a pretend visitor through a museum you draw on paper: greet them, name places, give directions, say what people do and name objects.
 
-  Work on paper with the course words beside you. Nobody collects your work, and there is nothing to upload. If you speak it aloud, ask a teacher or a fluent speaker to listen; this page cannot hear you.
+  Work on paper with the course words beside you. Nobody collects your work, and there is nothing to upload. If you speak it aloud, ask a parent, carer, teacher or another adult your parent or carer approves, who knows Arabic, to listen; this page cannot hear you. Do not send recordings or personal details to strangers online.
 steps:
   - { title: Draw your museum., text: "Draw three rooms and a door on one sheet. Label the rooms with words you have learned. About 10 minutes." }
   - { title: Pick your cards., text: "Pick one room card, one object card and one case card. About 5 minutes." }
-  - { title: Write the tour., text: "Greet, name three places, give two directions, say two things visitors do, name two objects and close politely. Keep sentences short. About 20 minutes." }
-  - { title: Check and revise., text: "Check the first letters of your verbs, and whether you spoke to a boy or a girl. Change one line. About 10 minutes." }
+  - { title: Write the tour., text: "Give a greeting and a welcome, name three places, give two directions, say two things visitors do, name two objects, send your visitor to the exit and close politely. Keep sentences short. About 20 minutes." }
+  - { title: Check and revise., text: "Check the beginnings and endings of your verbs and commands, and whether you spoke to a boy or a girl. Change one line. About 10 minutes." }
 cards:
   sources:
     - { id: "src-door", label: "The first room: the door", ref: "w:thatcher-arabic-grammar", prompt: "Greet your visitor at the door and say where you are." }
@@ -29,22 +29,22 @@ cards:
     - { id: "case-ask", label: "A question", prompt: "A pretend visitor asks what you are looking at. Answer in one sentence." }
 example:
   theme: "A tour of one room that names two objects and gives a direction."
-  source: "The first room: {w:salam}. {w:look-n} at {w:kitab}."
-  place: "The object: {w:kitab}, on the table. Say what you see and nothing more."
-  case: "A lost visitor: {w:idhhab} to {w:al-bab}."
+  source: "The first room: {w:salam}. {w:u8-we-look-book} (we look at the book)."
+  place: "The object: {w:u1-hadha-kitab} (this is a book). {w:u1-hadha-misbah} (this is a lamp). Say what you see and nothing more."
+  case: "A lost visitor: {w:u6-go-door} (go to the door)."
   link: "The greeting opens the tour; the verb says what we do; the direction moves us on."
 models:
   - level: clear
-    label: "A clear tour: {w:salam}. {w:look-n} at the book. {w:udkhul} and go to the right. Goodbye with the same greeting."
-    comment: "Clear. It greets, names a thing, gives a direction and closes. To make it strong, name two places, use two directions and say what visitors do."
+    label: "To a boy. {w:salam} (peace). {w:u8-marhaban-bika} (welcome). {w:u5-hadha-madkhal} (entrance). {w:u8-go-hall-m} (to the hall). {w:u8-this-hall} (a hall). {w:u8-then-right} (then right). {w:u8-this-room} (a room). {w:u8-we-look-book} (we look at the book). {w:u8-we-read-book} (we read it). {w:u1-hadha-misbah} (a lamp). {w:u1-hadhihi-kharita} (a map). {w:u8-go-exit-m} (to the exit). {w:salam} (goodbye)."
+    comment: "Clear. A greeting and welcome, three places, two directions, two things we do, two objects, the way out and a close."
   - level: strong
-    label: "A strong tour: {w:ahlan}. {w:sa-nadkhulu} the museum. {w:look-n} at a lamp in front of you. {w:idhhab} to the door behind the table. {w:hayya} to the next room. My page cannot hear me; a teacher or fluent speaker can."
-    comment: "Strong. It has a greeting, a future verb, a place, two directions, an object and an honest limit."
+    label: "To a girl. {w:salam} (peace). {w:u8-marhaban-biki} (welcome). {w:u5-hadha-madkhal} (entrance). {w:u8-go-hall-f} (to the hall). {w:u8-this-hall} (a hall). {w:u8-then-left-f} (then left). {w:u8-this-library} (a library). {w:u8-we-look-map} (we look at the map). {w:u8-will-read-book} (we will read). {w:u1-hadha-misbah} (a lamp). {w:u1-hadha-kitab} (a book). {w:u8-go-exit-f} (to the exit). {w:salam} (goodbye)."
+    comment: "Strong. All six parts, with the girl forms, a plan with sa- and a second step with thumma."
 rubric:
+  - { criterion: Six parts, look: "A part of the tour is missing.", clear: "I have a greeting and welcome, three places, two directions, two actions, two objects, the way out and a close.", strong: "A new reader could follow my tour on my drawing." }
   - { criterion: Words, look: "Words are missing or misspelt in Latin letters.", clear: "Each word is one you learned, with its meaning.", strong: "I can also say which words share a root or a pattern." }
-  - { criterion: Verbs, look: "The start of a verb does not match the doer.", clear: "The start of each verb matches who does it.", strong: "I also changed one verb to speak to a girl or a group." }
-  - { criterion: Directions, look: "A direction word is wrong or missing.", clear: "Two directions lead the visitor on.", strong: "A new reader could follow my directions on my drawing." }
-  - { criterion: Honesty, look: "I claim my speaking is right with nobody listening.", clear: "I say a teacher or speaker must listen.", strong: "I also changed one line after checking it." }
-paper: "Print this page, or copy one card from each list by hand. Draw a paper museum of three rooms. Write your tour in order: greeting, three places, two directions, two things visitors do, two objects and a closing. Copy the four lines of the checklist and mark where you stand."
+  - { criterion: Beginnings and endings, look: "A verb or command does not fit who it is about or said to.", clear: "The beginning and the ending of each verb and command fit the person.", strong: "I also changed one command from a boy to a girl, or from a girl to a boy." }
+  - { criterion: Honesty, look: "I claim my speaking is right with nobody listening.", clear: "I say an adult who knows Arabic must listen.", strong: "I also changed one line after checking it." }
+paper: "Print this page, or copy one card from each list by hand. Draw a paper museum of three rooms. Write your tour in order: a greeting and a welcome, three places, two directions, two things visitors do, two objects, the way out and a close. Copy the four lines of the checklist and mark where you stand."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }

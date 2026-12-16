@@ -9,7 +9,7 @@ outcome:
   can: find a word from the root k-t-b in a verse shown whole
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
 terms: []
 sources: ["q:2:2", "w:thatcher-arabic-grammar"]
 
@@ -24,12 +24,12 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: "The word you know is kitab. Which three root letters will you look for?"
+        prompt: "The word you know is kitāb. Which three root letters will you look for?"
         options:
-          - { id: ktb, text: "k, t and b.", correct: true, feedback: "Yes. These are the root letters of kitab." }
+          - { id: ktb, text: "k, t and b.", correct: true, feedback: "Yes. These are the root letters of kitāb." }
           - { id: kit, text: "k, i and t.", feedback: "i is a vowel. A root here is three consonants." }
           - { id: tab, text: "t, a and b.", feedback: "The k is a root letter too, and a is a vowel." }
-        unsure: "Take the vowels out of kitab."
+        unsure: "Take the vowels out of kitāb."
         hint: "Keep the consonants only."
 
   - id: read
@@ -40,14 +40,14 @@ steps:
         ref: "q:2:2"
         marks:
           - words: [2]
-            label: "Read al-kitabu. It holds the root k-t-b."
+            label: "Read al-kitābu. It holds the root k-t-b."
         teach: |
-          The second word is al-kitabu. It begins with al-, meaning *the*, and then k, t and b. Pickthall's English uses *the Scripture* for it. In the word list, kitab means a book. This lesson studies this word only. It does not explain the verse.
+          The second word is al-kitābu. It begins with al-, meaning *the*, and then k, t and b. Pickthall's English uses *the Scripture* for it. In today's words: "whereof" means about which, "unto" means to, and "ward off (evil)" means keep evil away. In the word list, kitāb means a book. This lesson studies this word only. It does not explain the verse.
       - type: text
         text: |
-          The writing in this copy of the verse is not quite like the word list. The long a in this word is shown as a small mark above the line, and in the word list it is a full letter. The root letters k, t and b are the same.
+          The Qur'an is written in its own spelling with extra signs. The everyday spelling of the word we study is {w:kitab} (a vocabulary form, not part of the verse). The writing in this copy of the verse is not quite like the word list. The long ā in this word is shown as a small mark above the line, and in the word list it is a full letter. The root letters k, t and b are the same.
 
-          Words do not explain a verse on their own. For what a verse means, ask a teacher or scholar you trust.
+          Words do not explain a verse on their own. For what a verse means, ask a parent, carer, teacher or another adult your parent or carer approves, who can help you find a scholar.
       - type: text
         text: |
           The verse is shown whole, with its English meaning by Pickthall. You do not need to read all the Arabic. Look at the letter A under one word.
@@ -60,7 +60,7 @@ steps:
           - { label: Name it, text: "k, t and b are left: the root you know." }
       - type: more
         title: Where this comes from
-        text: "Thatcher's grammar gives kitab as a book and describes the article al-."
+        text: "Thatcher's grammar gives kitāb as a book and describes the article al-."
         source: "w:thatcher-arabic-grammar"
 
   - id: try
@@ -103,7 +103,7 @@ steps:
     blocks:
       - type: story
         text: |
-          You have a new card box. One card holds a word from the same root as al-kitabu. The others do not.
+          You have a new card box. One card holds a word from the same root as al-kitābu. The others do not.
       - type: choice
         id: transfer
         evidence: independent
@@ -121,17 +121,17 @@ steps:
         unsure: "Find k, t and b on each card."
         hint: "Look at the consonants, not the meaning."
         retry:
-          prompt: "Another one. Which of these cards shares the root of al-kitabu?"
+          prompt: "Another one. Which of these cards shares the root of al-kitābu?"
           options:
             - { id: kutub, text: "{w:kutub}", correct: true, feedback: "Yes. It holds k, t and b." }
             - { id: dars, text: "{w:dars}", feedback: "A lesson may be written down, but its letters are d, r and s." }
             - { id: qamar, text: "{w:qamar}", feedback: "Its letters are q, m and r." }
 
 recall:
-  - { id: ar-g06.u4.l16.r1, q: "Which word in Qur'an 2:2, studied in this unit, holds the root k-t-b?", a: "The second word, al-kitabu." }
-  - { id: ar-g06.u4.l16.r2, q: "Does finding one root explain a whole verse?", a: "No. It helps with one word. Ask a teacher or scholar about the meaning of the verse." }
+  - { id: ar-g06.u4.l16.r1, q: "Which word in Qur'an 2:2, studied in this unit, holds the root k-t-b?", a: "The second word, al-kitābu." }
+  - { id: ar-g06.u4.l16.r2, q: "Does finding one root explain a whole verse?", a: "No. It helps with one word. Ask a parent, carer or teacher about the meaning of the verse." }
 
 paper:
   title: Without a screen
   text: |
-    On a card write "Qur'an 2:2, word 2: al-kitabu". Under it write "root: k-t-b" and then "kitab, a book". Keep the card in a clean place.
+    On a card write "Qur'an 2:2, word 2: al-kitābu". Under it write "root: k-t-b" and then "kitāb, a book". Keep the card in a clean place.

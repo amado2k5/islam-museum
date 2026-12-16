@@ -9,7 +9,7 @@ outcome:
   can: "say that something is above, under, between or beside other things"
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
 terms:
   - { id: phrase, term: phrase, plain: "a few words that work together but may not be a whole sentence" }
 sources: ["w:thatcher-arabic-grammar"]
@@ -44,16 +44,16 @@ steps:
         text: |
           Here are four position words. {w:fawqa} is "above". {w:tahta} is "under". {w:bijanibi} is "beside". {w:bayna} is "between".
 
-          Each comes before the thing it points to, and that noun ends in i. The word for table starts with a sun letter. So al is heard as at, and you write at-tawilati.
+          Each comes before the thing it points to, and that noun is in the genitive, the form used after such words. The singular nouns in these exercises show it with -i after al-, or -in without it. The word for table starts with a sun letter. So al is heard as at, and you write aṭ-ṭāwilati.
 
-          Between needs two things, joined by {w:wa}, "and".
+          Between needs two things. When the two are named one by one, they are joined with {w:wa}, "and".
       - type: gloss
         term: phrase
       - type: example
         title: A worked example
         setup: "Say: The lamp is above the table."
         moves:
-          - { label: Thing, text: "al-misbahu, the lamp." }
+          - { label: Thing, text: "al-miṣbāḥu, the lamp." }
           - { label: Phrase, text: "{w:u6-fawqa-tawila}" }
           - { label: Sentence, text: "{w:u6-misbah-fawqa}." }
       - type: text
@@ -66,7 +66,7 @@ steps:
         entries: [u6-fawqa-tawila, u6-tahta-tawila, u6-bijanib-bab, u6-bayna-bab-shubbak, misbah, bisat, sura]
       - type: more
         title: Where this comes from
-        text: "G. W. Thatcher's Arabic grammar (1911) gives bayna on page 51, tahta on page 300, fawqa on page 301 and bi-janibi on page 390."
+        text: "G. W. Thatcher's Arabic grammar (1911) gives bayna on page 51, taḥta on page 300, fawqa on page 301 and bi-jānibi on page 390."
         source: "w:thatcher-arabic-grammar"
   - id: try
     title: Place the objects
@@ -96,9 +96,9 @@ steps:
           - { id: two, label: "Two things" }
         items:
           - { id: s1, text: "fawqa", category: one, feedback: "Above one thing." }
-          - { id: s2, text: "bayna", category: two, feedback: "Between two things, joined by wa." }
-          - { id: s3, text: "tahta", category: one, feedback: "Under one thing." }
-          - { id: s4, text: "bi-janibi", category: one, feedback: "Beside one thing." }
+          - { id: s2, text: "bayna", category: two, feedback: "Between two things, joined by wa when named one by one." }
+          - { id: s3, text: "taḥta", category: one, feedback: "Under one thing." }
+          - { id: s4, text: "bi-jānibi", category: one, feedback: "Beside one thing." }
         hint: "Think of the English meaning of each."
   - id: transfer
     title: A new room
@@ -127,9 +127,9 @@ steps:
             - { id: beside, text: "{w:u6-bijanib-bab}", feedback: "This names only the door and leaves out the window." }
             - { id: under, text: "{w:u6-tahta-tawila}", feedback: "That means under the table. No table was mentioned." }
 recall:
-  - { id: ar-g06.u6.l22.r1, q: "What do fawqa and tahta mean?", a: "Above and under." }
-  - { id: ar-g06.u6.l22.r2, q: "Which position word needs two things, and what joins them?", a: "bayna, between, with wa, and." }
+  - { id: ar-g06.u6.l22.r1, q: "What do fawqa and taḥta mean?", a: "Above and under." }
+  - { id: ar-g06.u6.l22.r2, q: "Which position word needs two things, and what joins them?", a: "bayna, between. When the two things are named one by one, wa, and, joins them." }
 paper:
   title: Without a screen
   text: |
-    Draw a table. Draw a lamp above it and a carpet below it. Draw a door with a picture beside it. Write one sentence in Latin letters for each of the three objects. A teacher or fluent speaker can check your sentences.
+    Draw a table. Draw a lamp above it and a carpet below it. Draw a door with a picture beside it. Write one sentence in Latin letters for each of the three objects. Ask a parent, carer, teacher or another adult your parent or carer approves, who knows Arabic, to check your sentences.

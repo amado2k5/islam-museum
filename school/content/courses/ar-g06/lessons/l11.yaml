@@ -9,7 +9,7 @@ outcome:
   can: explain why the w of the verb for stop is missing in the present, and recognise its present forms
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
 terms:
   - { id: weak, term: weak letter, plain: "a root letter, such as w, that can change or drop out of some forms of a word" }
 sources: ["w:thatcher-arabic-grammar"]
@@ -82,7 +82,7 @@ steps:
         items:
           - { id: a, text: "{w:stop-a}", category: i, feedback: "a- at the start is I." }
           - { id: b, text: "{w:stop-n}", category: we, feedback: "na- at the start is we." }
-          - { id: c, text: "{w:stop-t}", category: they, feedback: "ya- with -una is they." }
+          - { id: c, text: "{w:stop-t}", category: they, feedback: "ya- with -ūna is they." }
         after: "None of the three has the w."
         hint: "Read how each word begins and ends."
 
@@ -123,7 +123,7 @@ steps:
           prompt: Why is there no w?
           options:
             - { id: weak, text: "The w is a weak letter and drops in the present of this verb.", correct: true, feedback: "Yes. This is the rule you met." }
-            - { id: girl, text: "A verb about a girl never takes the letter w.", feedback: "The w also drops for he, I and we. It is about the present, not about a girl." }
+            - { id: girl, text: "The w drops in every form of this verb, past and present.", feedback: "Look at waqafa. The past keeps the w." }
             - { id: end, text: "The verb stands at the end of a sentence.", feedback: "Its place in a sentence does not matter. The tense does." }
         unsure: "Think of the other present forms. Did any of them keep the w?"
         hint: "Compare the past word with all the present words."
@@ -131,7 +131,7 @@ steps:
           prompt: "Another one. You tell a boy what he is doing now: you stop. Which verb?"
           options:
             - { id: m, text: "{w:stop-m}", correct: true, feedback: "Yes. ta- for you, one boy, and no w." }
-            - { id: f, text: "{w:stop-f}", feedback: "This speaks to one girl. It ends with -ina." }
+            - { id: f, text: "{w:stop-f}", feedback: "This speaks to one girl. It ends with -īna." }
             - { id: a, text: "{w:stop-a}", feedback: "This means I stop." }
 
 recall:
@@ -141,4 +141,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Write w, q and f on three small squares of paper. Lay them out to show the past. Then take the w square away and put a square marked "a" in front. Read the new word: {w:stop-a}. Do the same with "na" for we. A teacher or a fluent speaker can listen to you.
+    Make three consonant squares, w, q and f, and three squares with the vowel a. Lay out w, a, q, a, f, a to build {w:u3-waqafa}. Then make extra squares for the vowels i and u. Take away w and lay out a, q, i, f, u to build {w:stop-a}. Make a square marked na and put it in place of the first a to build {w:stop-n}. The course cannot check how you say it; an adult who knows Arabic can. Ask a parent, carer, teacher or another adult your parent or carer approves. Do not send recordings or personal details to strangers online.

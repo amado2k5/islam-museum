@@ -22,7 +22,7 @@ cards:
     title: Who is doing it
     minutes: 2
     idea: |
-      The start of a present verb shows who is doing it: a- means I, na- means we, ta- means you or she, and ya- means he.
+      In the present verbs taught here, the start and end give clues to who is doing it: a- marks I, na- we, ta- you or she, and ya- he. The beginning and ending give clues, but tanẓuru can mean 'you look' (to a boy) or 'she looks'; the surrounding words tell you which.
     question:
       id: present
       prompt: "Which word means 'we look'?"
@@ -47,7 +47,7 @@ cards:
         - { id: kitab, text: "{w:kitab}", correct: true, feedback: "Yes. It holds k, t and b and is about writing." }
         - { id: bab, text: "{w:bab}", feedback: "It has other letters. Look for k, t and b." }
         - { id: qamar, text: "{w:qamar}", feedback: "Its letters are different. Look for k, t and b." }
-      unsure: "Say each word and listen for k, t and b."
+      unsure: "Say each word and look for k, t and b."
       hint: "Look for the three letters of the first word."
     example: |
       {w:maktaba} is a library, a place with writing.
@@ -67,5 +67,5 @@ cards:
       unsure: "Read the two words in the idea again."
       hint: "One of the two words in the idea is the answer."
     example: |
-      {w:al-bab} {w:khalfa} the table is a door behind it.
+      {w:door-behind-table}: the door is behind the table.
     used_in: Units 6, 7 and 8.

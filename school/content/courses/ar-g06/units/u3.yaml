@@ -2,22 +2,22 @@ id: ar-g06.u3
 number: 3
 slug: unit-3
 title: "They go, we go"
-question: How do you talk about a group, and about plans?
+question: How do you talk to and about three or more people, and about plans?
 intro: |
-  A guide often speaks to many people at once, and talks about other people too. In this unit you speak to a group and tell about a group. You meet one verb that drops a letter. Then you make a plan by putting sa- before a present verb.
+  A guide often speaks to many people at once, and talks about other people too. In this unit you speak to a male or mixed group of three or more and tell about one. You meet one verb that drops a letter. Then you make a plan by putting sa- before a present verb, which is one way to say later.
 lessons: [ar-g06.u3.l9, ar-g06.u3.l10, ar-g06.u3.l11, ar-g06.u3.l12]
 likely_error: "Adding sa- to a past verb to talk about the future."
 repair: "sa- goes in front of a present verb. First find the present form for the right person, then put sa- on it. A past verb tells what already happened."
 summary_points:
-  - "To a group, a present verb begins with ta- and ends with -una. About a group, it begins with ya- and ends with -una."
-  - "These forms are for a group of men or boys, or a mixed group. A group of only women or girls takes other forms."
+  - "To three or more, a present verb begins with ta- and ends with -ūna. About a male or mixed group of three or more, it begins with ya- and ends with -ūna."
+  - "These forms are for three or more boys or men, or a mixed group of three or more. Two people, and a group of only women or girls, take other forms, not learned in this course."
   - "In the verb for stop, the w drops in the present: aqifu, naqifu, taqifu."
-  - "sa- in front of a present verb speaks of the future. It does not go on a past verb."
+  - "sa- points to the future and is used here for plans. A present verb can also point to the future in some contexts. sa- does not go on a past verb."
 key_visual: ar-u3-group-forms
 handout:
   title: A plan for a visit
   task: |
-    Fold a sheet into two columns. Head them "Now" and "Later". Under "Now" write two sentences to a group, using the forms that begin ta- and end -una. Under "Later" write two sentences with sa- in front of a present verb. Use only words from this unit. Underline the start of each verb. Read the plan aloud to a teacher or a fluent speaker if you can.
+    Fold a sheet into two columns. Head them "Now" and "Later". Under "Now" write two sentences to a male or mixed group of three or more, using the forms that begin ta- and end -ūna. Under "Later" write two sentences with sa- in front of a present verb. Use only words from this unit. Underline the start of each verb. Read the plan aloud. The course cannot check how you say it; an adult who knows Arabic can. Ask a parent, carer, teacher or another adult your parent or carer approves. Do not send recordings or personal details to strangers online.
   needs: Paper and a pen.
 investigation:
   id: ar-g06.u3.inv
@@ -29,9 +29,12 @@ investigation:
       title: To them or about them
       minutes: 5
       blocks:
+        - type: text
+          text: |
+            Reading first: cover the Latin letters and try the Arabic. On paper, copy the Arabic of {w:enter-p}, or point to it.
         - type: story
           text: |
-            Two groups are at the museum door. You speak to the first group. You tell a friend about the second group.
+            Two mixed groups of boys and girls, each of three or more, are at the museum door. You speak to the first group. You tell a friend about the second group.
         - type: sort
           id: groups
           evidence: guided
@@ -40,10 +43,10 @@ investigation:
             - { id: to, label: "To your group: you" }
             - { id: about, label: "About the other group: they" }
           items:
-            - { id: a, text: "{w:enter-p}", category: to, feedback: "ta- and -una: you, a group." }
-            - { id: b, text: "{w:sit-t}", category: about, feedback: "ya- and -una: they." }
-            - { id: c, text: "{w:look-p}", category: to, feedback: "ta- and -una: you, a group." }
-            - { id: d, text: "{w:write-t}", category: about, feedback: "ya- and -una: they." }
+            - { id: a, text: "{w:enter-p}", category: to, feedback: "ta- and -ūna: you, three or more, male or mixed." }
+            - { id: b, text: "{w:sit-t}", category: about, feedback: "ya- and -ūna: they." }
+            - { id: c, text: "{w:look-p}", category: to, feedback: "ta- and -ūna: you, three or more, male or mixed." }
+            - { id: d, text: "{w:write-t}", category: about, feedback: "ya- and -ūna: they." }
           hint: "Look at the start of each word."
     - id: order
       title: Put the visit in order
@@ -79,8 +82,8 @@ investigation:
 
             {w:hum} {w:sit-t}.
           criteria:
-            - "Two verbs begin with ta- and end with -una."
-            - "One verb begins with ya- and ends with -una."
+            - "Two verbs begin with ta- and end with -ūna."
+            - "One verb begins with ya- and ends with -ūna."
             - "Each sentence is short."
     - id: later
       title: Add tomorrow
@@ -88,11 +91,11 @@ investigation:
       blocks:
         - type: text
           text: |
-            To speak of tomorrow, put sa- in front of a present verb: {w:sa-nadkhulu}. The verb for stop loses its w in the present: {w:stop-n}. Add two sentences about tomorrow to make five.
+            One way to speak of tomorrow is to put sa- in front of a present verb: {w:sa-nadkhulu}. The verb for stop loses its w in the present: {w:stop-n}. Add two sentences about tomorrow, using sa-, to make five.
         - type: choice
           id: plan
           evidence: independent
-          prompt: "Your last line must say: we will look, tomorrow. Which line do you write?"
+          prompt: "Your last line must say: we will look, tomorrow, using sa-. Which line do you write?"
           options:
             - { id: ok, text: "{w:sa-nanzuru} {w:ghadan}", correct: true, feedback: "Yes. sa- and na-: we will look." }
             - { id: enter, text: "{w:sa-nadkhulu} {w:ghadan}", feedback: "This is about later and about we, but the verb means enter. The line needs look." }
@@ -100,15 +103,15 @@ investigation:
           unsure: "Which verb begins with sa- and speaks about we?"
           hint: "Think about the time and the person."
           retry:
-            prompt: "Another one. The line must say: they will enter."
+            prompt: "Another one. Which form uses sa- to say: they will enter?"
             options:
               - { id: ok, text: "{w:u3-sa-yadkhuluna}", correct: true, feedback: "Yes. sa- in front of the present for they." }
-              - { id: now, text: "{w:enter-t}", feedback: "This is they enter, now. It has no sa-." }
+              - { id: now, text: "{w:enter-t}", feedback: "This is the form for they enter without sa-. The question asks for the form with sa-." }
               - { id: we, text: "{w:sa-nadkhulu}", feedback: "This means we will enter." }
   product: "A visit plan of five short sentences, with at least one for your group, one about another group and two about tomorrow."
   self_check:
-    - "My group verbs begin with ta- and end with -una."
-    - "My they verb begins with ya- and ends with -una."
+    - "My group verbs begin with ta- and end with -ūna."
+    - "My they verb begins with ya- and ends with -ūna."
     - "My future verbs have sa- before a present verb."
     - "No sentence has sa- on a past verb."
   paper: "Write the five sentences on a strip of paper, one under another, with the English meaning beside each. Draw a small sun beside the sentences about tomorrow."
@@ -122,10 +125,10 @@ checks:
         kind: recall
         rationale: "Recall of the start and end of the group form from lesson 9."
         type: choice
-        prompt: "A present verb speaks to a group. How does it begin and end?"
+        prompt: "A present verb speaks to a male or mixed group of three or more. How does it begin and end?"
         options:
-          - { id: ta, text: "It begins with ta- and ends with -una.", correct: true, feedback: "Yes. This is the you form for a group." }
-          - { id: ya, text: "It begins with ya- and ends with -una.", feedback: "This tells about a group. It does not speak to it." }
+          - { id: ta, text: "It begins with ta- and ends with -ūna.", correct: true, feedback: "Yes. This is the you form for a male or mixed group of three or more." }
+          - { id: ya, text: "It begins with ya- and ends with -ūna.", feedback: "This tells about a male or mixed group of three or more. It does not speak to them." }
           - { id: na, text: "It begins with na- and has no ending.", feedback: "na- is the start for we." }
         unsure: "Think of the word you use for many listeners, then its verb."
         hint: "Two parts matter: the start and the end."
@@ -145,15 +148,15 @@ checks:
         goal: ar-g06.u3.o10
         kind: source
         show: "q:2:2"
-        rationale: "Uses the English meaning shown with a verse to choose the pronoun for a group spoken about, from lesson 10. It does not ask what the verse means."
+        rationale: "Finds the thing named by one word of the verse, then chooses the form for people spoken about, lesson 10. It does not ask what the verse means."
         type: choice
-        prompt: "The English meaning ends with people: \"those who ward off (evil)\". You tell a friend about people like this. Which word for them do you use?"
+        prompt: "The Qur'an's spelling has extra signs. Small attached words like wa- and bi- count as part of the word they join. Find word 2 from the right. Three boys and girls look at such a thing; you tell a friend about them. Which fits? In today's words: \"whereof\" = about which; \"unto\" = to; \"ward off\" = keep away."
         options:
-          - { id: hum, text: "{w:hum}", correct: true, feedback: "Yes. You are speaking about a group, not to it: they." }
-          - { id: antum, text: "{w:antum}", feedback: "This speaks to a group. Here you tell your friend about them." }
-          - { id: nahnu, text: "{w:nahnu}", feedback: "This means we. It includes you, the speaker." }
-        unsure: "Are you talking to these people or about them?"
-        hint: "Find who your listener is."
+          - { id: hum, text: "{w:hum} {w:look-t}, at a {w:kitab}", correct: true, feedback: "Yes. Word 2 names a book, and you speak about three or more, mixed." }
+          - { id: antum, text: "{w:antum} {w:look-p}, at a {w:kitab}", feedback: "This speaks to them. You are telling your friend about them." }
+          - { id: pen, text: "{w:hum} {w:look-t}, at a {w:qalam}", feedback: "The people are right, but word 2 does not name a pen." }
+        unsure: "Find word 2 first, then decide whether you speak to them or about them."
+        hint: "Two things must fit: the thing and the people."
       - id: ar-g06.u3.ca.4
         goal: ar-g06.u3.o12
         kind: apply
@@ -173,9 +176,9 @@ checks:
         type: choice
         prompt: "A pupil wants to say he will enter and writes \"sa-dakhala\". What is the fix?"
         options:
-          - { id: ok, text: "Put sa- on the present verb {w:enter-he}.", correct: true, feedback: "Yes. sa- goes before a present verb." }
-          - { id: end, text: "Keep {w:dakhala} and add -una at the end.", feedback: "-una is a group ending. The past verb still tells what already happened." }
-          - { id: day, text: "Keep \"sa-dakhala\" and add {w:ghadan}.", feedback: "A day word does not repair the verb. The verb itself is past." }
+          - { id: ok, text: "Put sa- on the present verb yadkhulu.", correct: true, feedback: "Yes. sa- goes before a present verb." }
+          - { id: end, text: "Keep dakhala and add -ūna at the end.", feedback: "-ūna is a group ending. The past verb still tells what already happened." }
+          - { id: day, text: "Keep \"sa-dakhala\" and add ghadan.", feedback: "A day word does not repair the verb. The verb itself is past." }
         unsure: "Which kind of verb does sa- join?"
         hint: "Check what tense the word after sa- is."
   b:
@@ -187,10 +190,10 @@ checks:
         kind: recall
         rationale: "Recall of the start of the they form from lesson 10."
         type: choice
-        prompt: "How does a present verb begin and end when you talk about a group?"
+        prompt: "How does a present verb begin and end when you talk about a male or mixed group of three or more?"
         options:
-          - { id: ya, text: "It begins with ya- and ends with -una.", correct: true, feedback: "Yes. This is the they form." }
-          - { id: ta, text: "It begins with ta- and ends with -una.", feedback: "This speaks to the group." }
+          - { id: ya, text: "It begins with ya- and ends with -ūna.", correct: true, feedback: "Yes. This is the they form." }
+          - { id: ta, text: "It begins with ta- and ends with -ūna.", feedback: "This speaks to a male or mixed group of three or more." }
           - { id: a, text: "It begins with a- and has no ending.", feedback: "a- is the start for I." }
         unsure: "Think of the word for they and its verb."
         hint: "The start tells who, the end tells how many."
@@ -202,7 +205,7 @@ checks:
         prompt: "What does {w:u3-sa-adkhulu} mean?"
         options:
           - { id: will, text: "I will enter.", correct: true, feedback: "Yes. sa- for later and a- for I." }
-          - { id: now, text: "I am entering at this moment.", feedback: "Without sa-, this would be about now. The sa- points to later." }
+          - { id: now, text: "I am entering at this moment.", feedback: "This reading leaves out sa-. Here sa- points to later." }
           - { id: past, text: "I entered before now.", feedback: "A past verb does this, and sa- is not used with a past verb." }
         unsure: "Look at what is at the very front."
         hint: "Split the word into three parts: future, person and verb."
@@ -210,15 +213,15 @@ checks:
         goal: ar-g06.u3.o9
         kind: source
         show: "q:96:4"
-        rationale: "Uses the object named in the verse's English meaning in a sentence to a group, from lesson 9. It does not ask what the verse means."
+        rationale: "The verse supplies the thing handed out; the sentence to a group is the course's own."
         type: choice
-        prompt: "The English meaning names a pen. A guide hands pens to some boys and girls and tells them: you are writing. Which verb?"
+        prompt: "The Qur'an's spelling has extra signs. Small attached words like wa- and bi- count as part of the word they join. A guide hands the thing in word 3 to three boys and girls: you are drawing it. Which fits? In today's words: \"teacheth\" = teaches."
         options:
-          - { id: p, text: "{w:write-p}", correct: true, feedback: "Yes. It speaks to a mixed group." }
-          - { id: m, text: "{w:write-m}", feedback: "This speaks to one boy only." }
-          - { id: t, text: "{w:write-t}", feedback: "This talks about them. The guide is speaking to them." }
-        unsure: "How many people does the guide speak to?"
-        hint: "Decide who is listening, then look at the start of the verb."
+          - { id: p, text: "{w:draw-p}, holding a {w:qalam}", correct: true, feedback: "Yes. Word 3 holds the word for a pen, and the verb speaks to three or more." }
+          - { id: book, text: "{w:draw-p}, holding a {w:kitab}", feedback: "The verb fits, but the thing in word 3 is not a book." }
+          - { id: m, text: "{w:draw-m}, holding a {w:qalam}", feedback: "The thing is right, but this speaks to one boy only." }
+        unsure: "Find word 3, then count the listeners."
+        hint: "Two things must fit: the thing and the number of listeners."
       - id: ar-g06.u3.cb.4
         goal: ar-g06.u3.o11
         kind: apply
@@ -238,10 +241,10 @@ checks:
         type: choice
         prompt: "Which line says \"we will look\" with the future part from this unit?"
         options:
-          - { id: ok, text: "{w:sa-nanzuru}", correct: true, feedback: "Yes. sa- is in front of a present verb." }
-          - { id: past, text: "sa- joined to the past form, sa-nazara.", feedback: "nazara is past. sa- does not join a past verb." }
-          - { id: none, text: "{w:look-n}", feedback: "This says we look, without the future part." }
+          - { id: ok, text: "sa-nanẓuru", correct: true, feedback: "Yes. sa- is in front of a present verb." }
+          - { id: past, text: "sa- joined to the past form, sa-naẓara.", feedback: "naẓara is past. sa- does not join a past verb." }
+          - { id: none, text: "nanẓuru", feedback: "This says we look, without the future part." }
         unsure: "Which verb after sa- is a present one?"
         hint: "Check the verb that follows sa-."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }

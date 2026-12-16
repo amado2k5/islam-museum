@@ -9,11 +9,11 @@ outcome:
   can: tell a past verb from a present verb about one man or boy
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
 terms:
   - { id: verb, term: verb, plain: "a word for an action, like write or enter" }
   - { id: past, term: past, plain: "an action that has already happened" }
-  - { id: present, term: present, plain: "an action that happens now or usually" }
+  - { id: present, term: present, plain: "a verb form for what happens now or regularly; in some contexts it can point to the future" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -39,7 +39,7 @@ steps:
           - id: other
             text: It uses a completely different word with other letters.
             feedback: "Look for letters the two verbs share. You can find k, t and b in both."
-        unsure: "Say kataba and yaktubu slowly, and listen for what is shared."
+        unsure: "Say kataba and yaktubu slowly, and look for what is shared."
         hint: "Compare the two verbs from the start of each."
 
   - id: read
@@ -54,9 +54,11 @@ steps:
         term: present
       - type: text
         text: |
-          For one man or boy, the past form ends in a: kataba, he wrote. The present form begins with ya and ends in u: yaktubu, he writes. It can also mean he is writing.
+          In the regular verbs studied here, when we speak of "he", the past ends in a: kataba, he wrote. The present begins with ya and ends in u: yaktubu, he writes. It can also mean he is writing.
 
-          The three letters k, t and b stay in both. What changes is the front, the end and the small vowels.
+          A present verb can describe what happens now or regularly, and can also point to the future in some contexts. sa- points to the future, and is used here for plans.
+
+          The three letters k, t and b stay in both. What changes is the beginning, the end and the small vowels. The past does not have the present-tense beginning.
       - type: words
         title: Past and present
         entries: [kataba, write-he, dakhala, enter-he, nazara, look-he]
@@ -64,7 +66,7 @@ steps:
         title: A worked example
         setup: "Is {w:u2-dakhala-amsi} about the past or the present?"
         moves:
-          - { label: Look at the start, text: "dakhala has no ya at the front." }
+          - { label: Look at the start, text: "dakhala does not have the present-tense beginning." }
           - { label: Look at the end, text: "It ends in a, like kataba." }
           - { label: Check the time word, text: "amsi means yesterday. So it says: he entered yesterday." }
       - type: text
@@ -81,7 +83,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Before you sort, look at both ends of each verb. A past form about one man ends in a and has nothing extra in front. A present form about one man starts with ya and ends in u.
+          Before you sort, look at both ends of each verb. In these regular verbs, a past form about "he" ends in a and does not have the present-tense beginning. A present form about "he" starts with ya and ends in u.
 
           A time word can help too, but the shape of the verb tells you even without it.
       - type: sort
@@ -92,16 +94,16 @@ steps:
           - { id: past, label: "Past" }
           - { id: present, label: "Present" }
         items:
-          - { id: v1, text: "{w:dakhala}", category: past, feedback: "No ya at the front, and it ends in a: he entered." }
+          - { id: v1, text: "{w:dakhala}", category: past, feedback: "It does not have the present-tense beginning, and it ends in a: he entered." }
           - { id: v2, text: "{w:look-he}", category: present, feedback: "It begins with ya and ends in u: he looks." }
-          - { id: v3, text: "{w:nazara}", category: past, feedback: "It ends in a, with no ya in front: he looked." }
+          - { id: v3, text: "{w:nazara}", category: past, feedback: "It ends in a and does not have the present-tense beginning: he looked." }
           - { id: v4, text: "{w:enter-he}", category: present, feedback: "It begins with ya: he enters." }
           - { id: v5, text: "{w:go-he}", category: present, feedback: "It begins with ya and ends in u: he goes." }
           - { id: v6, text: "{w:kataba}", category: past, feedback: "He wrote. It ends in a." }
         hint: "What comes at the front, and what comes at the end?"
       - type: text
         text: |
-          A likely slip is to add ya but keep the past ending. The present form changes both ends.
+          A likely slip is to change only one part. The present has its own beginning and its own vowels.
 
   - id: transfer
     title: A new page
@@ -121,7 +123,7 @@ steps:
           - id: past
             text: He drew.
             correct: true
-            feedback: "Yes. It has no ya in front and ends in a, like the other past forms."
+            feedback: "Yes. It does not have the present-tense beginning, and it ends in a, like the other past forms."
           - id: present
             text: He draws.
             feedback: "He draws is yarsumu. Check what stands at the front of this form."
@@ -131,17 +133,17 @@ steps:
         unsure: "Put rasama beside kataba and beside yaktubu. Which one does it look like?"
         hint: "Which of the two shapes from this lesson has the same start and end?"
         retry:
-          prompt: "Another line says yanzuru. What does it mean?"
+          prompt: "Another line says yanẓuru. What does it mean?"
           options:
             - { id: present, text: "He looks.", correct: true, feedback: "Yes. It starts with ya and ends in u: present." }
-            - { id: past, text: "He looked.", feedback: "He looked is nazara. This form has ya in front." }
-            - { id: wrote, text: "He wrote.", feedback: "Check the letters in the middle: n, z and r belong to the verb look." }
+            - { id: past, text: "He looked.", feedback: "He looked is naẓara. This form has ya in front." }
+            - { id: wrote, text: "He wrote.", feedback: "Check the letters in the middle: n, ẓ and r belong to the verb look." }
 
 recall:
-  - { id: ar-g06.u2.l5.r1, q: "How can you tell he writes from he wrote?", a: "He writes is yaktubu: ya at the front, u at the end. He wrote is kataba: no ya, a at the end." }
+  - { id: ar-g06.u2.l5.r1, q: "How can you tell he writes from he wrote?", a: "He writes is yaktubu: ya at the front, u at the end. He wrote is kataba: no present-tense beginning, and it ends in a." }
   - { id: ar-g06.u2.l5.r2, q: "Give the past and present of he entered.", a: "dakhala, and yadkhulu." }
 
 paper:
   title: Without a screen
   text: |
-    Make two columns headed yesterday and today. Write kataba, dakhala and nazara under yesterday. Next to each, under today, write the present form with ya. Underline the ya.
+    Make two columns headed yesterday and today. Write kataba, dakhala and naẓara under yesterday. Next to each, under today, write the present form with ya. Underline the ya.

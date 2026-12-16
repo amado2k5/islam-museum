@@ -9,10 +9,10 @@ outcome:
   can: say what you see a boy or a girl doing with a present verb
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
 terms:
-  - { id: ta, term: ta-, plain: "the prefix for you, spoken to one person" }
-  - { id: ina, term: "-ina", plain: "the extra ending when you speak to a girl or woman" }
+  - { id: ta, term: ta-, plain: "a beginning used for you (to one person) and also for she; the surrounding words tell which" }
+  - { id: ina, term: "-īna", plain: "the ending that takes the place of the last -u when you speak to a girl or woman" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -34,7 +34,7 @@ steps:
           - id: end
             text: The end of the verb gets longer.
             correct: true
-            feedback: "Yes. Both start with ta, and the girl's form adds ina at the end."
+            feedback: "Yes. Both start with ta, and in the girl's form -īna takes the place of the last -u."
           - id: start
             text: The front of the verb is different.
             feedback: "Look at the front of both words. They begin in the same way."
@@ -45,7 +45,7 @@ steps:
         hint: "Where do the two words stop being alike?"
 
   - id: read
-    title: ta- and -ina
+    title: ta- and -īna
     minutes: 4
     blocks:
       - type: gloss
@@ -54,9 +54,9 @@ steps:
         term: ina
       - type: text
         text: |
-          To one boy, the present starts with ta: taktubu, you write. To one girl, it starts with ta and ends in ina: taktubina, you write.
+          To one boy, the present starts with ta: taktubu, you write. To one girl, it starts with ta, and -īna takes the place of the last -u: taktub-u becomes taktub-īna, you write.
 
-          You can add the pronoun: {w:u2-anta-taktubu} to a boy, and {w:u2-anti-taktubina} to a girl. Do not add ina to the boy's form.
+          You can add the pronoun: {w:u2-anta-taktubu} to a boy, and {w:u2-anti-taktubina} to a girl. Do not use -īna for a boy.
       - type: words
         title: You, two ways
         entries: [enter-m, enter-f, look-m, look-f, write-m, write-f, draw-m, draw-f]
@@ -65,11 +65,11 @@ steps:
         setup: "A girl is looking at a map. How does the guide say you look?"
         moves:
           - { label: Start, text: "You, so the word begins with ta." }
-          - { label: Verb, text: "The look letters are n, z and r: tanzur." }
-          - { label: End, text: "A girl, so add ina: {w:look-f}." }
+          - { label: Verb, text: "The look letters are n, ẓ and r: tanẓur." }
+          - { label: End, text: "A girl, so put -īna in place of the last -u: tanẓur-u becomes {w:look-f}." }
       - type: text
         text: |
-          The verb read has a girl's form with a spelling this course has not checked, so we use it only for a boy: {w:read-m}.
+          This course teaches read only for a boy: {w:read-m}. You will meet the girl's form later.
       - type: more
         title: Where this comes from
         text: "The forms for you are in Thatcher's Arabic grammar of 1911, page 72."
@@ -81,9 +81,9 @@ steps:
     blocks:
       - type: text
         text: |
-          When a guide speaks to a visitor, the front is ta for both a boy and a girl. Only the end changes. For a girl, listen for ina at the end of the word.
+          When a guide speaks to a visitor, the front is ta for both a boy and a girl. Only the end changes. For a girl, look for īna at the end of the word.
 
-          If there is no ina, the guide is speaking to a boy.
+          If there is no īna, the guide is speaking to a boy.
       - type: sort
         id: whom
         evidence: guided
@@ -92,11 +92,11 @@ steps:
           - { id: boy, label: "To a boy" }
           - { id: girl, label: "To a girl" }
         items:
-          - { id: v1, text: "{w:enter-f}", category: girl, feedback: "It ends in ina: to a girl." }
-          - { id: v2, text: "{w:look-m}", category: boy, feedback: "No ina at the end: to a boy." }
-          - { id: v3, text: "{w:draw-f}", category: girl, feedback: "It ends in ina: to a girl." }
-          - { id: v4, text: "{w:go-m}", category: boy, feedback: "No ina at the end: to a boy." }
-          - { id: v5, text: "{w:sit-f}", category: girl, feedback: "It ends in ina: to a girl." }
+          - { id: v1, text: "{w:enter-f}", category: girl, feedback: "It ends in īna: to a girl." }
+          - { id: v2, text: "{w:look-m}", category: boy, feedback: "No īna at the end: to a boy." }
+          - { id: v3, text: "{w:draw-f}", category: girl, feedback: "It ends in īna: to a girl." }
+          - { id: v4, text: "{w:go-m}", category: boy, feedback: "No īna at the end: to a boy." }
+          - { id: v5, text: "{w:sit-f}", category: girl, feedback: "It ends in īna: to a girl." }
         hint: "Which end of the word answers the question?"
 
   - id: transfer
@@ -105,7 +105,7 @@ steps:
     blocks:
       - type: text
         text: |
-          First decide who is listening. Then choose the form. You cannot tell from the action whether to add ina. You need to know whether the listener is a boy or a girl.
+          First decide who is listening. Then choose the form. You cannot tell from the action whether to add īna. You need to know whether the listener is a boy or a girl.
 
           Say the form softly, and check each end before you answer.
       - type: story
@@ -117,12 +117,12 @@ steps:
         prompt: "What should the friend say?"
         options:
           - id: f
-            text: taktubina
+            text: taktubīna
             correct: true
-            feedback: "Yes. ta- for you, and ina because she is a girl."
+            feedback: "Yes. ta- for you, and -īna in place of the last -u because she is a girl."
           - id: m
             text: taktubu
-            feedback: "This form is for a boy. What extra part does a girl's form need?"
+            feedback: "This form is for a boy. Which ending takes the place of the last -u for a girl?"
           - id: she
             text: yaktubu
             feedback: "ya- tells about a man or boy, not about the person you are talking to."
@@ -131,15 +131,15 @@ steps:
         retry:
           prompt: "A boy called Sami is looking at a lamp. What should you say to him: you look?"
           options:
-            - { id: m, text: "tanzuru", correct: true, feedback: "Yes. ta- for you, with no ina for a boy." }
-            - { id: f, text: "tanzurina", feedback: "The ending ina is for a girl or woman." }
-            - { id: we, text: "nanzuru", feedback: "na- means we. You are speaking to Sami only." }
+            - { id: m, text: "tanẓuru", correct: true, feedback: "Yes. ta- for you, with no īna for a boy." }
+            - { id: f, text: "tanẓurīna", feedback: "The ending īna is for a girl or woman." }
+            - { id: we, text: "nanẓuru", feedback: "na- means we. You are speaking to Sami only." }
 
 recall:
-  - { id: ar-g06.u2.l7.r1, q: "How do you say you write to a boy and to a girl?", a: "taktubu to a boy, taktubina to a girl." }
-  - { id: ar-g06.u2.l7.r2, q: "Which two parts mark you for a girl?", a: "The prefix ta- and the ending -ina." }
+  - { id: ar-g06.u2.l7.r1, q: "How do you say you write to a boy and to a girl?", a: "taktubu to a boy, taktubīna to a girl." }
+  - { id: ar-g06.u2.l7.r2, q: "Which two parts mark you for a girl?", a: "The prefix ta- and the ending -īna." }
 
 paper:
   title: Without a screen
   text: |
-    Fold a sheet into two halves headed boy and girl. Write the you form of enter, look and write on each side. Put a ring round every ina. A teacher or fluent speaker can check how you say them.
+    Fold a sheet into two halves headed boy and girl. Write the you form of enter, look and write on each side. Put a ring round every īna. The course cannot check how you say them; an adult who knows Arabic can. Ask a parent, carer, teacher or another adult your parent or carer approves. Do not send recordings or personal details to strangers online.

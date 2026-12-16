@@ -9,10 +9,10 @@ outcome:
   can: say what he or she is doing with a present verb
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
 terms:
-  - { id: ya, term: ya-, plain: "the prefix for he" }
-  - { id: ta-she, term: ta-, plain: "the prefix for she" }
+  - { id: ya, term: ya-, plain: "a beginning used for he in the verbs taught here" }
+  - { id: ta-she, term: ta-, plain: "a beginning used for she and also for you (to a boy); the surrounding words tell which" }
 sources: ["w:thatcher-arabic-grammar"]
 
 steps:
@@ -81,7 +81,7 @@ steps:
     blocks:
       - type: text
         text: |
-          The front letters now have two jobs. ya- is only for he in this unit. ta- can be you to a boy, or she. To know which, look at the pronoun or think about who is being spoken to.
+          The beginning and ending give clues, but tanẓuru can mean 'you look' (to a boy) or 'she looks'; the surrounding words tell you which. In the verbs taught here, ya- is used for he in this unit. Look at the pronoun or think about who is being spoken to.
 
           huwa goes with ya-, and hiya goes with ta-. A pair that matches is a good check.
       - type: sort
@@ -122,7 +122,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Speaking to someone is different from speaking about them. To a girl, you use the you form with -ina. About a girl, you use she, with ta-.
+          Speaking to someone is different from speaking about them. To a girl, you use the you form with -īna. About a girl, you use she, with ta-.
       - type: story
         text: |
           Your friend asks what the girl at the window is doing. She is looking. You want to tell your friend about her, not speak to her.
@@ -132,14 +132,14 @@ steps:
         prompt: "What do you say?"
         options:
           - id: she
-            text: hiya tanzuru
+            text: hiya tanẓuru
             correct: true
-            feedback: "Yes. hiya shows you mean she, and tanzuru starts with ta."
+            feedback: "Yes. hiya shows you mean she, and tanẓuru starts with ta."
           - id: you
-            text: anti tanzurina
+            text: anti tanẓurīna
             feedback: "That speaks to the girl. Here you are talking about her to someone else."
           - id: he
-            text: hiya yanzuru
+            text: hiya yanẓuru
             feedback: "ya- belongs with he. The pronoun and the prefix should match."
         unsure: "Ask who you are talking to and who you are talking about."
         hint: "Is the girl the listener or the topic?"
@@ -157,4 +157,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Draw two boxes headed huwa and hiya. In each, write the forms for enter, look and write. Then write one short sentence about a boy and one about a girl. A teacher or fluent speaker can check them.
+    Draw two boxes headed huwa and hiya. In each, write the forms for enter, look and write. Then write one short sentence about a boy and one about a girl. Ask a parent, carer, teacher or another adult your parent or carer approves, who knows Arabic, to check them.

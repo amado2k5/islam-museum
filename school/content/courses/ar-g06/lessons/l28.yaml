@@ -9,7 +9,7 @@ outcome:
   can: find the words for lamps and the pen in two verses, and keep what a verse says apart from a museum label
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
 terms:
   - { id: verse, term: verse, plain: "one numbered part of a surah of the Qur'an" }
   - { id: context, term: context, plain: "the words around a word, which show what is being spoken about" }
@@ -45,13 +45,13 @@ steps:
         marks:
           - { words: [5], label: "The word given in English as with lamps." }
         teach: |
-          In this verse, Allah says that the world's heaven has been beautified with lamps. The verse goes on to say more about them and about devils. Here we study one word only. Ask a teacher or scholar you trust about the rest.
+          In this verse, Allah says that the world's heaven has been beautified with lamps. In today's words: "verily" means truly, and "the world's heaven" means the nearest sky. The verse goes on to say more about them and about devils. The Qur'an is written in its own spelling with extra signs. The everyday spelling of the word we study is {w:misbah} (a vocabulary form, not part of the verse). Here we study one word only. About the rest, ask a parent, carer, teacher or another adult your parent or carer approves.
       - type: words
         title: Two forms of one word
         entries: [misbah, u7-v-lamps]
       - type: text
         text: |
-          The old dictionary gives *masabih* as the plural, the word for more than one, of *misbah*. You can see that shape inside *bi-masabiha*.
+          The old dictionary gives *maṣābīḥ* as the plural, the word for more than one, of *miṣbāḥ*. You can see that shape inside *bi-maṣābīḥa*.
       - type: gloss
         term: context
       - type: text
@@ -72,17 +72,17 @@ steps:
         marks:
           - { words: [3], label: "The word given in English as by the pen." }
         teach: |
-          This short verse speaks of the One who teaches by the pen. The word {w:qalam}, a pen, can be seen inside the marked word, after its joined beginning.
+          The Qur'an is written in its own spelling with extra signs. The everyday spelling of the word we study is {w:qalam} (a vocabulary form, not part of the verse). This short verse speaks of the One who teaches by the pen. In today's words: "teacheth" means teaches. The word {w:qalam}, a pen, can be seen inside the marked word, after its joined beginning.
       - type: example
         title: A worked example
         setup: "A label beside a reed pen in the paper museum."
         moves:
-          - { label: About the object, text: "This is a pen: hadha qalamun." }
+          - { label: About the object, text: "This is a pen: hādhā qalamun." }
           - { label: About the verse, text: "Qur'an 96:4 speaks of teaching by the pen." }
           - { label: Keep them apart, text: "The label does not say this pen is the one in the verse." }
       - type: text
         text: |
-          A label is written by a museum maker about an object. A verse is part of the Qur'an. Both can use a word for a lamp or a pen. That does not make them say the same thing. When a visitor asks what a verse means, say what the English shows and send them to a teacher or scholar for more.
+          A label is written by a museum maker about an object. A verse is part of the Qur'an. Both can use a word for a lamp or a pen. That does not make them say the same thing. When a visitor asks what a verse means, say what the English shows and suggest they ask a parent, carer or teacher for more.
       - type: sort
         id: which
         evidence: guided
@@ -103,15 +103,15 @@ steps:
     blocks:
       - type: story
         text: |
-          A new helper writes this label under the drawing of the clay lamp: "misbahun. This is one of the lamps of Qur'an 67:5."
+          A new helper writes this label under the drawing of the clay lamp: "miṣbāḥun. This is one of the lamps of Qur'an 67:5."
       - type: choice
         id: transfer
         evidence: independent
         prompt: How should the label be changed?
         options:
           - { id: split, text: "Say it is a clay lamp, and say separately that 67:5 uses a form of the same word.", correct: true, feedback: "Yes. The first sentence is about the object. The second is about the word. The verse speaks of lamps in the world's heaven." }
-          - { id: keep, text: "Keep it, because misbahun and bi-masabiha are forms of one word for a lamp.", feedback: "The words are linked, but the verse places its lamps in the world's heaven. A clay lamp on a table is not one of them." }
-          - { id: drop, text: "Remove the word misbahun, because it may only be used when reading the Qur'an.", feedback: "Nothing shows that. misbahun is an ordinary word for a lamp, and a label may use it." }
+          - { id: keep, text: "Keep it, because miṣbāḥun and bi-maṣābīḥa are forms of one word for a lamp.", feedback: "The words are linked, but the verse places its lamps in the world's heaven. A clay lamp on a table is not one of them." }
+          - { id: drop, text: "Remove the word miṣbāḥun, because it may only be used when reading the Qur'an.", feedback: "Nothing shows that. miṣbāḥun is an ordinary word for a lamp, and a label may use it." }
         unsure: "Read the teaching note on 67:5 again. Where are its lamps?"
         hint: "A shared word does not make two things the same thing."
         retry:
@@ -122,7 +122,7 @@ steps:
             - { id: none, text: "This is a thing for writing, and the Qur'an does not mention it.", feedback: "Qur'an 96:4 does speak of the pen. The careful label need not hide that." }
 
 recall:
-  - { id: ar-g06.u7.l28.r1, q: "Which two museum words did you meet in 67:5 and 96:4?", a: "The word for lamp, in the form bi-masabiha (with lamps), and the word for pen, in the form bil-qalami (by the pen)." }
+  - { id: ar-g06.u7.l28.r1, q: "Which two museum words did you meet in 67:5 and 96:4?", a: "The word for lamp, in the form bi-maṣābīḥa (with lamps), and the word for pen, in the form bil-qalami (by the pen)." }
   - { id: ar-g06.u7.l28.r2, q: "Why should a museum label not say that its lamp is one of the lamps in 67:5?", a: "The verse speaks of lamps in the world's heaven. A shared word does not make the museum object one of them." }
 
 paper:

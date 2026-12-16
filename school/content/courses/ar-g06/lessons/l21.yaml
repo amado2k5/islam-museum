@@ -9,7 +9,7 @@ outcome:
   can: "say that something is to the right or left, or in front of or behind something"
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g06/review-log.json" }
 terms:
   - { id: position, term: position word, plain: "a word that says where something is" }
 sources: ["w:thatcher-arabic-grammar"]
@@ -48,14 +48,14 @@ steps:
 
           Two **position words** go before a thing: {w:amama}, "in front of", and {w:khalfa}, "behind".
 
-          After amama and khalfa, the noun ends in i. So "the door", {w:al-bab}, ends in i here.
+          After amāma and khalfa, the noun is in the genitive, the form used after such words; the singular nouns in these exercises show it with -i after al-, or -in without it. So "the door", {w:al-bab}, ends in i here.
       - type: gloss
         term: position
       - type: example
         title: A worked example
         setup: "Say: The map is in front of the door."
         moves:
-          - { label: Thing, text: "Start with the thing: al-kharitatu, the map." }
+          - { label: Thing, text: "Start with the thing: al-kharīṭatu, the map." }
           - { label: Where, text: "Add the position word and the door: {w:u6-amama-bab}." }
           - { label: Sentence, text: "{w:u6-kharita-amama}." }
       - type: text
@@ -66,7 +66,7 @@ steps:
         entries: [yamin, shimal, amama, khalfa, u6-amama-bab, u6-khalfa-bab, kharita, khazaf]
       - type: more
         title: Where this comes from
-        text: "G. W. Thatcher's Arabic grammar (1911) gives khalfa on page 300, amama on page 301 and the words for to the right and to the left on page 310."
+        text: "G. W. Thatcher's Arabic grammar (1911) gives khalfa on page 300, amāma on page 301 and the words for to the right and to the left on page 310."
         source: "w:thatcher-arabic-grammar"
   - id: try
     title: Use the words
@@ -85,10 +85,10 @@ steps:
           - { id: updown, label: "Up or down" }
           - { id: sides, label: "To a side" }
         items:
-          - { id: s1, text: "amama", category: updown, feedback: "In front of you is up the page." }
-          - { id: s2, text: "shimalan", category: sides, feedback: "Your left side." }
+          - { id: s1, text: "amāma", category: updown, feedback: "In front of you is up the page." }
+          - { id: s2, text: "shimālan", category: sides, feedback: "Your left side." }
           - { id: s3, text: "khalfa", category: updown, feedback: "Behind you is down the page." }
-          - { id: s4, text: "yaminan", category: sides, feedback: "Your right side." }
+          - { id: s4, text: "yamīnan", category: sides, feedback: "Your right side." }
         hint: "Picture yourself in the middle of the cross."
       - type: choice
         id: behind
@@ -130,9 +130,9 @@ steps:
             - { id: left, text: "{w:shimal}", feedback: "That was true when the visitor faced up. Now the visitor has turned round." }
             - { id: front, text: "{w:amama}", feedback: "That means in front of. The lamp is still to the side." }
 recall:
-  - { id: ar-g06.u6.l21.r1, q: "What do yaminan and shimalan mean?", a: "To the right and to the left." }
-  - { id: ar-g06.u6.l21.r2, q: "How do you say \"behind the door\"?", a: "khalfa al-babi." }
+  - { id: ar-g06.u6.l21.r1, q: "What do yamīnan and shimālan mean?", a: "To the right and to the left." }
+  - { id: ar-g06.u6.l21.r2, q: "How do you say \"behind the door\"?", a: "khalfa al-bābi." }
 paper:
   title: Without a screen
   text: |
-    Draw a box marked "me" with four arrows. Label them amama, khalfa, yaminan and shimalan. Turn the paper so the front arrow points down and say each word again with a finger on its arrow. A teacher or fluent speaker can listen.
+    Draw a box marked "me" with four arrows. Label them amāma, khalfa, yamīnan and shimālan. Turn the paper so the front arrow points down and say each word again with a finger on its arrow. The course cannot check how you say them; an adult who knows Arabic can. Ask a parent, carer, teacher or another adult your parent or carer approves. Do not send recordings or personal details to strangers online.
