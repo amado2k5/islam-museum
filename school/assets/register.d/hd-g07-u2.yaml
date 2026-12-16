@@ -1,0 +1,39 @@
+# hd-g07 unit 2 pictures. Same fields as assets/register.yaml. Both were drawn for this course.
+assets:
+  - id: hd-g07-u2-carried
+    kind: diagram
+    file: hd-g07-u2-carried.svg
+    status: original
+    title: Four cares in carrying a report
+    concept: "The four ideas of the unit in order: ask when unsure, keep by memory or writing, name who passed it on, and study, because names are not proof."
+    alt_before: "Four cards, one under another, joined by downward arrows. 1. Ask, until it is clear, with a speech bubble and question mark. 2. Keep, remember or write, with a notebook. 3. Name, who passed it on, with linked rings. 4. Study, names are not proof, with a magnifying glass."
+    text_equivalent:
+      - "Card 1 says: Ask, until it is clear."
+      - "Card 2 says: Keep, remember or write."
+      - "Card 3 says: Name, who passed it on."
+      - "Card 4 says: Study, names are not proof."
+      - "Arrows lead from each card to the next."
+    caption: "A teaching sketch of the unit's four ideas. It is not a method that scholars follow step by step."
+    misconception: "That these four steps are how a report is judged, or that a pupil can judge one by following them."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by an AI system (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher to confirm the labels can be read at phone width; a subject scholar to confirm the sketch does not suggest a method of grading."
+    used_in: [hd-g07.u2]
+  - id: hd-g07-u2-chain-one
+    kind: diagram
+    file: hd-g07-u2-chain-one.svg
+    status: original
+    title: The chain of Sahih al-Bukhari, number 1
+    concept: "The named links of one chain, from Umar down to al-Bukhari, in the order of passing on."
+    alt_before: "Seven name boxes, one under another, joined by downward arrows. From the top: Umar ibn al-Khattab, Alqamah ibn Waqqas, Muhammad ibn Ibrahim, Yahya ibn Sa'id, Sufyan, al-Humaydi, al-Bukhari."
+    text_equivalent:
+      - "Umar ibn al-Khattab is at the top and passes the report to Alqamah ibn Waqqas."
+      - "Alqamah passes it to Muhammad ibn Ibrahim, who passes it to Yahya ibn Sa'id."
+      - "Yahya passes it to Sufyan, who passes it to al-Humaydi."
+      - "Al-Humaydi passes it to al-Bukhari, who is at the bottom."
+    caption: "A teaching sketch of the names in one chain. Umar reports the words from Prophet Muhammad. An arrow shows who is said to have passed it to whom."
+    misconception: "That drawing the arrows shows the report has been tested, or that a chain is a family tree."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by an AI system (Claude Sonnet 5.5), 16 December 2026. Names and order from the record of bukhari-1 in sources/hadith.yaml."
+    reviewer: "Pending: a subject scholar to check the seven names and their order against a printed edition."
+    used_in: [hd-g07.u2.l8]

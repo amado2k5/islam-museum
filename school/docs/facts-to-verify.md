@@ -334,3 +334,30 @@ No person has checked any of these.
 - **The course's own applications** of each source to school life, labelled as such in the lessons.
 - **Safeguarding:** lessons 24 and 27 and the unit 2 cards on whom to ask.
 
+## Islamic Studies 8 (`is-g08`), 16 December 2026
+
+Written by AI workers (Claude Sonnet 5.5). Nothing below is word for word in a cited source; no person has checked
+any of it.
+
+- **Definitions in plain words:** guidance and knowing about, the Unseen, veil, context, inference, right, trust,
+  gift and loan, consent, evidence, claim and promise, finding.
+- **Other faiths:** what many Jews, Christians and Sikhs hold or do (Sabbath, festivals, the Torah and the four
+  Gospels). No source from those communities is cited.
+- **Readings the course makes its own:** 10:57 as speaking of the Qur'an; "no argument" in 4:165; applying 49:6,
+  49:11-12, 42:38 and 3:159 to a market review; using Bukhari 893 and 2442 in school settings.
+- **Ibn Kathir's commentary** (abridged English, read on quran.com) for 2:136, 16:43, 39:18 and 2:282.
+- **Fiqh left unexplained:** the choice to cancel a sale (al-Bukhari 2079); which exchanges are forbidden even with
+  consent; the witness rules of 2:282.
+- **Safety and practical advice** (lamps, weighing, secrets, money threats) is general care, not from a source.
+
+## Hadith 7 (`hd-g07`), 16 December 2026: for a scholar or teacher
+
+No person has checked any of these.
+
+- **Al-Bukhari 2463:** reading the Arabic word as timber, and no ruling given on whether allowing it is a duty.
+- **6016 and 6017:** how the course reads "does not believe" and the direction of the small gift.
+- **Collections (Unit 3):** dates, arrangement and the Six Books, taken from the museum's records.
+- **4:36, 60:8, 41:34, 24:27-28:** the applications to neighbours, and the line on enslavement citing 90:13.
+- **Definitions:** Companion, weak report, the chain of al-Bukhari 1.
+- **Safeguarding:** visits, gifts, food and emergencies in Units 6 and 7.
+

@@ -1,0 +1,162 @@
+id: is-g08.u2.l5
+unit: is-g08.u2
+number: 5
+slug: why-messengers-were-sent
+title: Why messengers were sent
+question: Why were messengers sent?
+outcome:
+  id: is-g08.u2.o1
+  can: state the purpose of the messengers that two verses give, and add nothing to it
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: messenger, term: messenger, plain: "a person Allah sends with a message for people" }
+  - { id: purpose, term: purpose, plain: "what something is for" }
+sources: ["q:16:36", "q:4:165"]
+
+steps:
+  - id: open
+    title: A card for the wall
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Nadia is making a wall display. One card says: "Messengers were sent to tell each nation what would happen in the future." She likes how it sounds. She has not opened any source yet.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Nadia do before the card goes on the wall?
+        options:
+          - id: verses
+            text: Find verses that give a reason, and compare them with her card.
+            correct: true
+            feedback: "Yes. The card claims to give a reason. A source that states a reason is what can test it."
+          - id: vote
+            text: Ask several classmates whether the sentence sounds right to them.
+            feedback: "Classmates can help with wording. Their agreement does not show what any source says."
+          - id: keep
+            text: Keep it, since a messenger would surely know about the future.
+            feedback: "That is a second idea about messengers. It still does not show why they were sent."
+        unsure: "The card says why something happened. Where could a reason like that be checked?"
+        hint: "Ask where the sentence on the card came from."
+
+  - id: read
+    title: Read two verses
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: messenger
+      - type: gloss
+        term: purpose
+      - type: source
+        ref: "q:16:36"
+        teach_heading: What the verse says
+        teach: |
+          Allah says that He raised a messenger in every nation, with the message: serve Allah and keep away from false gods. People did not all respond alike. Some of them Allah guided, and on some of them error took hold. The hearer is then told to travel in the land and see what happened in the end to those who denied.
+        applies: |
+          We use it to answer why messengers were sent: here they bring a call. The verse does not name the nations or their messengers, and it gives a reader no task of deciding who today is guided.
+      - type: source
+        ref: "q:4:165"
+        teach_heading: A second verse
+        teach: |
+          The messengers brought good cheer and warning, so that people would have no argument against Allah after the messengers. The verse ends by calling Allah Mighty and Wise.
+        applies: |
+          Good cheer means good news, and warning means telling people of danger before it comes. This lesson reads "no argument" as meaning that people could not later say that nobody had told them.
+      - type: text
+        text: |
+          Keep both verses side by side. One tells you what the messengers called people to. The other tells you what they brought and why.
+      - type: example
+        title: A worked example
+        setup: "A draft card says: \"Messengers were sent to teach people how to build cities.\""
+        moves:
+          - { label: Look for it, text: "Neither verse mentions building or cities." }
+          - { label: What the verses give, text: "A call to serve Allah, good news and warning, and no argument left after the messengers." }
+          - { label: A fair card, text: "Messengers called people to serve Allah and brought good news and warning (16:36; 4:165)." }
+
+  - id: try
+    title: Sort the reasons
+    minutes: 4
+    blocks:
+      - type: sort
+        id: reasons
+        evidence: guided
+        prompt: Do the two verses give each of these, or not?
+        categories:
+          - { id: given, label: "The verses give this" }
+          - { id: not, label: "The verses do not say this" }
+        items:
+          - { id: serve, text: "To call people to serve Allah and keep away from false gods.", category: given, feedback: "This is the message in 16:36." }
+          - { id: news, text: "To bring good news and warning.", category: given, feedback: "4:165 says messengers brought good cheer and warning." }
+          - { id: force, text: "To make every person accept the message.", category: not, feedback: "16:36 says people responded differently. Neither verse says messengers made anyone accept." }
+          - { id: argue, text: "So that people would have no argument against Allah after them.", category: given, feedback: "4:165 states this as the reason." }
+          - { id: dates, text: "To give people the dates of future events.", category: not, feedback: "Warning is in 4:165, but no dates are mentioned." }
+        hint: "For each line, find the words in one of the two verses that would carry it."
+        after: "A reason can sound sensible and still be missing from the verses in front of you."
+
+  - id: repair
+    title: Repair a sentence
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common slip is to finish the story for the verse: a messenger came, so everyone believed. The first verse says something else about how people responded.
+      - type: choice
+        id: repair-card
+        evidence: guided
+        prompt: "A card says: \"Every nation had a messenger, so every person believed.\" Which repair fits 16:36?"
+        options:
+          - id: differ
+            text: Every nation had a messenger, and people responded in different ways.
+            correct: true
+            feedback: "Yes. The verse speaks of some who were guided and some on whom error took hold."
+          - id: some
+            text: Some nations had a messenger, and every person there believed.
+            feedback: "This changes the first half, which the verse states, and keeps the part it does not support."
+          - id: none
+            text: Every nation had a messenger, and none of the people accepted him.
+            feedback: "The verse says that some of them Allah guided."
+        unsure: "Read the middle of the verse again. What does it say about the people?"
+        hint: "Look at what the verse says after the message."
+
+  - id: new
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: audio
+        evidence: independent
+        prompt: You are recording one line for an audio guide about 16:36 and 4:165. Which line do the verses support?
+        options:
+          - id: call
+            text: Messengers called people to serve Allah, with good news and warning.
+            correct: true
+            feedback: "Yes. The first part comes from 16:36 and the second from 4:165."
+          - id: judge
+            text: Messengers warned that whoever disagrees today is a wrongdoer.
+            feedback: "Neither verse asks a listener to judge any person. The line adds a purpose of its own."
+          - id: easy
+            text: Messengers brought good news only, so that people would feel at ease.
+            feedback: "4:165 gives good cheer and warning together. This line drops one and adds a new reason."
+        reason:
+          prompt: Which verse gives the words about having no argument against Allah?
+          options:
+            - { id: nisa, text: "4:165", correct: true, feedback: "Yes. It states that reason after good cheer and warning." }
+            - { id: nahl, text: "16:36", feedback: "16:36 gives the call and how people responded. Look at the other verse." }
+        unsure: "Take each line apart. Can you point to each part in a verse?"
+        hint: "Test every part of a line, not only its first words."
+        retry:
+          prompt: "A classmate writes: \"Allah sent messengers to a few chosen nations.\" What is the best correction?"
+          options:
+            - { id: every, text: "Change it: 16:36 says a messenger was raised in every nation.", correct: true, feedback: "Yes. The verse's word is every." }
+            - { id: names, text: "Keep it: the nations are not all named, so only a few had one.", feedback: "Not naming them is different from saying they had no messenger. The verse says every nation." }
+            - { id: drop, text: "Delete it: the verses say nothing about who received messengers.", feedback: "16:36 does say something: every nation." }
+
+recall:
+  - { id: is-g08.u2.l5.r1, q: "What message does 16:36 give for the messengers?", a: "Serve Allah and keep away from false gods." }
+  - { id: is-g08.u2.l5.r2, q: "What two things does 4:165 say messengers brought, and why?", a: "Good cheer and warning, so that people would have no argument against Allah after the messengers." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes labelled 16:36 and 4:165. In each, write the purpose that verse gives, in your own words. Under the boxes, write one sentence that people might add which neither verse says, and cross it out.

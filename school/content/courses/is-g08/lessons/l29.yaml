@@ -1,0 +1,166 @@
+id: is-g08.u8.l29
+unit: is-g08.u8
+number: 29
+slug: saw-or-guessed
+title: Three stalls, two columns
+question: What did you see, and what did you guess?
+outcome:
+  id: is-g08.u8.o29
+  can: separate what was observed from what was inferred at three market stalls
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: observation, term: observation, plain: "something you saw, heard or read yourself" }
+  - { id: inference, term: inference, plain: "an idea you work out from what you observed, which may be wrong" }
+sources: ["q:49:6"]
+
+steps:
+  - id: open
+    title: A first walk
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lantern Lane Market is a made-up market. You are helping to review it. At the date stall, a sign says "Dates, 1 kg bag". You watch the seller put one bag on the stall's own scale. It reads 900 g.
+      - type: figure
+        asset: is-g08-u8-lane
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which sentence can you write down as something you saw?
+        options:
+          - id: reading
+            text: The one bag I watched read 900 g on the stall's scale.
+            correct: true
+            feedback: "Yes. It names one bag, one scale and one reading, and says nothing more."
+          - id: all
+            text: The date bags at this stall are lighter than one kilogram.
+            feedback: "You watched one bag. You did not see the others weighed."
+          - id: meant
+            text: The seller filled the bag short in order to earn more.
+            feedback: "The scale shows a weight. It cannot show who packed the bag or why."
+        unsure: "Imagine only the scale and the bag in front of you. What could you say?"
+        hint: "Ask how many bags you saw weighed, and what a scale can show."
+
+  - id: read
+    title: Read the source
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:49:6"
+        teach_heading: What this can teach us
+        teach: |
+          This verse speaks to believers. If an evil-liver (a wrongdoer) brings them news, they are to verify it, so that they do not harm people without knowing and then regret what they did.
+        applies: |
+          Nobody at Lantern Lane has been shown to be a wrongdoer. We use one idea from the verse: check before you act on news, because acting without knowing can hurt people.
+      - type: gloss
+        term: observation
+      - type: gloss
+        term: inference
+      - type: text
+        text: |
+          An *inference* is not a bad thing. It can tell you what to check next. The trouble starts when you write it as if you had seen it.
+      - type: example
+        title: A worked example
+        setup: "At a bread stall in another market, the last shelf is empty at noon."
+        moves:
+          - { label: Observation, text: "The last shelf was empty at noon." }
+          - { label: Inference, text: "The bread may have sold out early." }
+          - { label: Still open, text: "Whether any bread was put on that shelf today." }
+
+  - id: stalls
+    title: Two more stalls
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          At the lamp stall, the sign says "Every lamp tested. The best in the lane!" One lamp box has a cracked corner. You hear the seller tell a buyer, "I promise it works." You do not see any lamp switched on.
+
+          At the book stall, a card says "2 coins" in big letters. Under it, in small letters: "each when you buy three. One book: 3 coins." A buyer pays 3 coins for one book and says, "I thought it was 2."
+      - type: sort
+        id: columns
+        evidence: guided
+        prompt: Which sentences did you observe, and which would be inferences?
+        categories:
+          - { id: saw, label: Observed }
+          - { id: inferred, label: Inferred }
+        items:
+          - { id: crack, text: "One lamp box has a cracked corner.", category: saw, feedback: "You saw the corner of the box." }
+          - { id: broken, text: "The lamp in that box is broken.", category: inferred, feedback: "The crack is on the box. You have not seen the lamp switched on." }
+          - { id: said, text: "A buyer said, \"I thought it was 2.\"", category: saw, feedback: "You heard these words." }
+          - { id: trick, text: "The book seller wants buyers to miss the small letters.", category: inferred, feedback: "What a seller wants cannot be seen on a card." }
+          - { id: small, text: "The words about buying three are in small letters.", category: saw, feedback: "Anyone standing at the card can see this." }
+        hint: "Ask of each sentence: did my eyes or ears get this, or did I work it out?"
+
+  - id: repair
+    title: Repair a note
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A notebook line reads: \"The lamp seller lied.\" Which line should replace it?"
+        options:
+          - id: fair
+            text: "\"The seller said it works. I did not see it switched on.\""
+            correct: true
+            feedback: "Yes. It keeps what was said and marks what is still not known."
+          - id: maybe
+            text: "\"The seller probably lied, because the box is cracked.\""
+            feedback: "Adding \"probably\" does not turn a guess into something seen. A cracked box does not show whether the lamp works."
+          - id: clear
+            text: "\"The seller told the truth, because she promised.\""
+            feedback: "A promise is something you heard. It is not a test of the lamp."
+        unsure: "Which line could you defend if someone asked, how do you know?"
+        hint: "Ask what the writer saw and heard, and what is still open."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a school book swap, one table has a box marked "Complete sets". You open one set and count four books. The list on its lid names five.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the fairest first note?
+        options:
+          - id: count
+            text: In the box I opened, I counted four books; its lid lists five.
+            correct: true
+            feedback: "Yes. It gives what you counted and what the lid says, for one box."
+          - id: boxes
+            text: The sets on this table are missing books, though the sign says complete.
+            feedback: "You opened one box. You did not count the others."
+          - id: taken
+            text: Someone took a book from the set before the swap began today.
+            feedback: "Nobody saw that. The book might be elsewhere, or was never packed."
+        reason:
+          prompt: What would you check next?
+          options:
+            - id: table
+              text: Ask the person running the table whether the fifth book is elsewhere.
+              correct: true
+              feedback: "Yes. It is a direct, calm check of the open point."
+            - id: who
+              text: Ask other pupils who they think had the box before.
+              feedback: "That collects guesses about people, not facts about the book."
+        unsure: "What did you count, and what did the lid say?"
+        hint: "Ask how many boxes you opened, and what you actually counted."
+        retry:
+          prompt: "A poster says \"Free drink with every ticket\". You see one visitor leave the desk with a ticket and no drink. What is the fairest note?"
+          options:
+            - { id: one, text: "I saw one visitor leave with a ticket and without a drink.", correct: true, feedback: "Yes. One visitor, one moment. You do not know whether a drink was offered." }
+            - { id: none, text: "The desk is not giving the free drinks it promises.", feedback: "One visitor does not show that. The visitor may have said no, or may collect it later." }
+            - { id: cheat, text: "The poster was put up to trick people into buying.", feedback: "This is a claim about why. Nothing you saw shows it." }
+
+recall:
+  - { id: is-g08.u8.l29.r1, q: "What is the difference between an observation and an inference?", a: "An observation is something you saw, heard or read yourself. An inference is an idea you work out from it, and it may be wrong." }
+  - { id: is-g08.u8.l29.r2, q: "At the date stall, why can you not say that every bag is short?", a: "Only one bag was watched on the stall's scale. You did not see the others weighed." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "Observed" and "Inferred". Write one line of each for the three stalls: dates (one bag read 900 g), lamps (one box has a cracked corner; a promise was heard) and books (small letters under a big "2 coins"; a buyer said "I thought it was 2"). Underline any word that says why someone did something.

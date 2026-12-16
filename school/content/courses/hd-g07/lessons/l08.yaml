@@ -1,0 +1,136 @@
+id: hd-g07.u2.l8
+unit: hd-g07.u2
+number: 8
+slug: what-a-name-list-leaves-open
+title: What the list leaves open
+question: What can a chain show, and what can it not?
+outcome:
+  id: hd-g07.u2.o4
+  can: separate what a list of names shows from what scholars must still study
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
+terms:
+  - { id: sound, term: sound, plain: "judged by trained scholars to be reliably passed on" }
+sources: ["h:bukhari-1"]
+
+steps:
+  - id: open
+    title: A very full list
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A poster in a made-up club room says, "The founder of our club liked early mornings. Jo had this from Max, Max from Rina, Rina from Theo." A visitor reads it and says, "Four names! It must be true." Another visitor is not so sure, but cannot yet say why. The poster looks careful because it names people, and nobody has asked any of them.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do the names on the poster give the visitor?
+        options:
+          - id: start
+            text: A path that someone could follow up, asking about each person and step.
+            correct: true
+            feedback: "Yes. The names show where to look."
+          - id: proof
+            text: Proof of the claim, since four different people are named in it.
+            feedback: "Naming people does not test them. Nobody has yet asked what each one heard."
+          - id: nothing
+            text: Nothing of use, since any list of names could have been made up.
+            feedback: "A list can be checked, so it is useful. It is a place to begin."
+        unsure: "Imagine you want to test the claim. What do the names let you do?"
+        hint: "Ask what you could do with a name that you could not do without it."
+
+  - id: read
+    title: Two kinds of question
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-1"
+        teach_heading: One chain to look at
+        teach: |
+          Sahih al-Bukhari, number 1, narrated by Umar ibn al-Khattab, says that what a deed is worth depends on its intention, and each person is judged by what they intended. The diagram shows the names in its chain.
+        applies: |
+          This lesson asks what names can show. It does not test this report, and it asks you to judge nothing about it.
+      - type: figure
+        asset: hd-g07-u2-chain-one
+      - type: gloss
+        term: sound
+      - type: text
+        text: |
+          A list shows the names and their order: who is said to have had the report from whom. By itself it does not show who each person was, how well they remembered, or whether each step really happened. Trained scholars study each person and each link. Writing names down does not do that work. You can still do something useful: read who is named, and say clearly what you have not checked.
+      - type: example
+        title: A worked example
+        setup: "Take the link \"Alqamah had it from Umar.\""
+        moves:
+          - { label: The list shows, text: "Alqamah is named as receiving it from Umar." }
+          - { label: Still to study, text: "Who Alqamah was, how careful he was, and whether this step holds." }
+          - { label: Not my job, text: "A pupil does not give the judgement." }
+
+  - id: try
+    title: Which pile?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: piles
+        evidence: guided
+        prompt: A list reads "Dee had it from Eli, who had it from Fay." Where does each question go?
+        categories:
+          - { id: list, label: The list answers it }
+          - { id: study, label: It needs more study }
+        items:
+          - { id: who, text: From whom is Dee said to have had it?, category: list, feedback: "The list names Eli." }
+          - { id: order, text: "Who is named earliest, before the others?", category: list, feedback: "Fay is at the far end of the path." }
+          - { id: careful, text: Did Eli remember the words carefully?, category: study, feedback: "A name does not tell how well someone remembers." }
+          - { id: met, text: Did Fay and Eli really meet each other?, category: study, feedback: "The list says Eli had it from Fay. Checking that is further work." }
+        hint: "For each question ask: can I answer it just by reading the list?"
+
+  - id: repair
+    title: Two mistakes to avoid
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          "A list of names proves it" goes too far. "So no report can be trusted" also goes too far. Sunni scholars rank Sahih al-Bukhari among the most reliable collections. The list is where study starts, not where it ends.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A plaque in a story reads: \"This tree was planted by a teacher. Uma heard it from Raj, who heard it from the gardener.\" Which statement is fair?"
+        options:
+          - id: said
+            text: The plaque gives a path for the story; the path still has to be checked.
+            correct: true
+            feedback: "Yes. It reads the list and leaves the testing open."
+          - id: proven
+            text: The plaque proves a teacher planted it, because it names who heard it.
+            feedback: "Names on a plaque are not a test of what each person heard."
+          - id: false
+            text: The plaque is surely wrong, because the story passed through people.
+            feedback: "Passing through people does not make it wrong. It has not been shown either way."
+        reason:
+          prompt: Why is that fair?
+          options:
+            - { id: separate, text: "Reading who told whom is one task, and testing them is another.", correct: true, feedback: "Yes. You did the first and did not claim the second." }
+            - { id: official, text: "A plaque is an official thing, so what it says has been tested.", feedback: "Nothing here says anyone tested it." }
+            - { id: count, text: "Only two people are named, and three names would settle it.", feedback: "No number of names does the checking." }
+        unsure: "Which things can you read on the plaque, and which would you have to find out?"
+        hint: "Ask what has been read and what has been tested."
+        retry:
+          prompt: "Another one. A message says, \"The match is moved. I had it from Kim, who had it from the captain.\" What is fair to say?"
+          options:
+            - { id: check, text: "It names a path, so I can check with the captain or the organiser.", correct: true, feedback: "Yes. The names show whom to ask." }
+            - { id: sure, text: "It names the captain, so the match has certainly been moved.", feedback: "The captain is named, but you have not heard it from the captain." }
+            - { id: drop, text: "It came second hand, so I can be sure the match has not moved.", feedback: "Second hand news may well be right. It still needs checking." }
+
+recall:
+  - { id: hd-g07.u2.l8.r1, q: "What can a list of names show?", a: "Who is said to have passed a report to whom, and in what order." }
+  - { id: hd-g07.u2.l8.r2, q: "What must still be studied?", a: "Each person and each link. Deciding whether a report is sound is the work of trained scholars." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a message with three names in it. Fold a page in two. On the left, write two questions the names answer. On the right, write two questions that need more checking. Under both, write one sentence that does not claim too much.

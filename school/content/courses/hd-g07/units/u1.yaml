@@ -1,0 +1,259 @@
+id: hd-g07.u1
+number: 1
+slug: unit-1
+title: Passing it on
+question: How did people who were not there learn?
+intro: |
+  Two neighbours take turns to learn. Visitors are told to take words home. Those present are asked to tell those away. Then a message shifts on the way. In this unit you see how people who were not there could learn, and what care the passing on asks.
+lessons: [hd-g07.u1.l1, hd-g07.u1.l2, hd-g07.u1.l3, hd-g07.u1.l4]
+likely_error: "Thinking, \"I heard it, so I may pass it on as it sounded to me.\""
+repair: "Keep to what was heard. Check what you are unsure of before you pass it on, or say that you are unsure."
+summary_points:
+  - "In Sahih al-Bukhari (number 89), Umar and a neighbour from the Ansar took turns, one day each, and brought each other the news."
+  - "In Sahih al-Bukhari (number 87), a delegation was told to remember what it received and tell those left behind."
+  - "In Sahih al-Bukhari (number 67), those present are asked to tell those absent, who may understand it better."
+  - "Compare a passed-on message with the first one. Look for additions and losses, and verify what you are unsure of."
+key_visual: hd-g07-u1-turns
+handout:
+  title: A message line
+  task: |
+    Write a made-up message with three details in the first box. In the next two boxes, write how it might arrive if one detail were lost and if one were added. Mark each change, then write what you would check and whom you would ask.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g07.u1.inv
+  title: The message line
+  minutes: 20
+  brief: "A made-up message is passed along a line of four pupils. Compare the ends, find where things changed, and write a careful version to send on."
+  steps:
+    - id: line
+      title: Read the line
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            Teacher to Aya: "The seed swap is in the library on Thursday. Bring seeds in a paper bag."
+
+            Aya to Bo: "The seed swap is in the library on Thursday. Bring seeds in a bag."
+
+            Bo to Cem: "The seed swap is in the library on Thursday. Bring seeds in a bag. Big seeds only."
+
+            Cem to Dee: "The seed swap is on Friday. Bring seeds in a bag. Big seeds only."
+        - type: sort
+          id: compare-ends
+          evidence: guided
+          prompt: Compare Dee's version with the teacher's. Where does each part belong?
+          categories:
+            - { id: kept, label: Still there }
+            - { id: lost, label: Lost }
+            - { id: added, label: Added }
+          items:
+            - { id: bag, text: Bring seeds in a bag, category: kept, feedback: "The teacher asked for seeds in a bag, and Dee still hears it." }
+            - { id: paper, text: The bag should be paper, category: lost, feedback: "Aya's words to Bo no longer say paper." }
+            - { id: library, text: The swap is in the library, category: lost, feedback: "Cem's words to Dee name no place." }
+            - { id: big, text: Big seeds only, category: added, feedback: "The teacher never said this. It first appears in Bo's words." }
+          hint: "Ask two questions of each part: did the teacher say it, and can Dee see it?"
+    - id: where
+      title: Find where it changed
+      minutes: 6
+      blocks:
+        - type: order
+          id: change-order
+          evidence: guided
+          prompt: Put these changes in the order in which they first appear in the line.
+          items:
+            - { id: day, text: "Thursday turns into Friday." }
+            - { id: paper, text: "The word paper drops out." }
+            - { id: big, text: "Big seeds only appears." }
+          orders:
+            - [paper, big, day]
+          why: "Paper is missing from Aya's words to Bo, big seeds is new in Bo's words to Cem, and the day changes in Cem's words to Dee."
+          hint: "Ask of each version: what is different from the one just before it?"
+        - type: choice
+          id: judge
+          evidence: guided
+          prompt: What can fairly be said about why Cem said Friday?
+          options:
+            - { id: unknown, text: "The lines show the change, but not why it happened.", correct: true, feedback: "Yes. The words show where it changed, not what was in Cem's mind." }
+            - { id: lie, text: "The lines show that Cem wanted to mislead Dee.", feedback: "Nothing shows what Cem wanted. A day can be misheard or forgotten." }
+            - { id: bo, text: "The lines show that Bo told Cem the wrong day.", feedback: "Bo's words say Thursday. Look at which line first has Friday." }
+          unsure: "Read what Bo said, then what Cem said."
+          hint: "Ask what you can see in the lines and what you would have to guess."
+    - id: repair-line
+      title: Send a careful version
+      minutes: 7
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A different line: \"Bring a ruler\" arrived as \"Bring a ruler and glue.\""
+          moves:
+            - { label: Keep, text: "Bring a ruler." }
+            - { label: Mark, text: "Glue is new." }
+            - { label: Check, text: "Ask the person who sent the first message whether glue is needed." }
+        - type: teachback
+          id: careful-version
+          prompt: "You are Dee and have since seen the teacher's words written on the board. Write the message you would send on, and say in one sentence what you would do if you had not seen the board."
+          model: |
+            "The seed swap is in the library on Thursday. Bring seeds in a paper bag." If I had not seen the board, I would ask the teacher before sending the parts I was unsure of, or say that I was unsure.
+          criteria:
+            - "It keeps to the teacher's words."
+            - "It leaves out Big seeds only."
+            - "It says what to do when unsure."
+        - type: choice
+          id: check-line
+          evidence: independent
+          prompt: "A new line: the librarian says, \"Return books by Monday.\" The fourth pupil hears, \"Return books by Monday or pay.\" What is careful?"
+          options:
+            - { id: ask, text: "Pass on the date, and ask the librarian about paying.", correct: true, feedback: "Yes. The date matches the first message; the rest is checked." }
+            - { id: all, text: "Pass on both parts, since both were heard clearly.", feedback: "Heard clearly is not the same as said first. Paying was not in the librarian's words." }
+            - { id: drop, text: "Pass on nothing, since the message has been changed.", feedback: "One part still matches and is useful. Pass it on and check the rest." }
+          unsure: "Which part did the librarian say?"
+          hint: "Ask what you can trace back to the first speaker."
+          retry:
+            prompt: "Another one. The first message is \"Meet at the gate at ten.\" You hear \"Meet at ten.\" You saw the first message. What do you send?"
+            options:
+              - { id: gate, text: "Meet at the gate at ten.", correct: true, feedback: "Yes. You restore the lost part from the message you saw." }
+              - { id: short, text: "Meet at ten, as you heard it.", feedback: "The place has been lost, and you know it from the first message." }
+              - { id: new, text: "Meet at the door at ten.", feedback: "The first message said the gate, not the door." }
+  product: "A message line with each change marked, and one careful version to send on."
+  self_check:
+    - "I compared the last version with the first, part by part."
+    - "I marked losses and additions without guessing why they happened."
+    - "My careful version keeps to what the teacher said."
+    - "I said what I would check, and whom I would ask."
+  paper: "Copy the four lines onto four strips. Lay them in order. Underline what is new in each strip and circle what has gone, then write your careful version on a fifth strip."
+checks:
+  a:
+    id: hd-g07.u1.ca
+    title: Check A
+    items:
+      - id: hd-g07.u1.ca.1
+        goal: hd-g07.u1.o1
+        kind: recall
+        rationale: "Recall of the taking of turns in Sahih al-Bukhari 89, from lesson 1."
+        type: choice
+        prompt: "In Sahih al-Bukhari (number 89), how did Umar and his neighbour arrange their going to Prophet Muhammad?"
+        options:
+          - { id: turns, text: "They took turns, one day each, and shared the news of the day.", correct: true, feedback: "Yes. Each brought the other the news." }
+          - { id: together, text: "They went together each day and compared what they had heard.", feedback: "The report speaks of turns, not of going together." }
+          - { id: one, text: "The neighbour went each day and brought Umar the news at night.", feedback: "Both took turns, so Umar went on his days too." }
+        unsure: "Think about the words one day each."
+        hint: "Ask who went, and who received the news."
+      - id: hd-g07.u1.ca.2
+        goal: hd-g07.u1.o2
+        kind: meaning
+        rationale: "Meaning of passing on, from lesson 2."
+        type: choice
+        prompt: "What does it mean to pass on a message you have received?"
+        options:
+          - { id: give, text: "To give another person what you received.", correct: true, feedback: "Yes. It moves on from you to them." }
+          - { id: improve, text: "To make what you received better before others hear it.", feedback: "Changing it means they no longer receive what you did." }
+          - { id: store, text: "To keep what you received safely until you are asked.", feedback: "Keeping it is remembering. Passing on gives it to someone." }
+        unsure: "Think about where the message goes next."
+        hint: "Ask who has it at the end."
+      - id: hd-g07.u1.ca.3
+        goal: hd-g07.u1.o3
+        kind: source
+        show: "h:bukhari-67"
+        rationale: "Reading Sahih al-Bukhari 67 for the reason it gives, from lesson 3."
+        type: choice
+        prompt: "Which statement keeps to the description shown about the absent person?"
+        options:
+          - { id: may, text: "Someone who was away may understand the words better than a hearer.", correct: true, feedback: "Yes. It keeps the may." }
+          - { id: always, text: "Someone who was away will understand the words better than any hearer.", feedback: "The report says may, not will." }
+          - { id: less, text: "Someone who was away can only understand the words less well than a hearer.", feedback: "The report gives the other possibility." }
+        unsure: "Find the word may or might in the report's description."
+        hint: "Ask how strong the report's claim is."
+      - id: hd-g07.u1.ca.4
+        goal: hd-g07.u1.o4
+        kind: apply
+        rationale: "Spotting an addition and a loss, from lesson 4."
+        type: sort
+        prompt: "First message: \"Art club is on Wednesday. Bring an old shirt.\" It arrives as: \"Art club is on Wednesday. It costs a coin.\" Sort the parts."
+        categories:
+          - { id: kept, label: Kept }
+          - { id: lost, label: Lost }
+          - { id: added, label: Added }
+        items:
+          - { id: day, text: "Art club is on Wednesday", category: kept, feedback: "Both versions have it." }
+          - { id: shirt, text: "Bring an old shirt", category: lost, feedback: "It is in the first message only." }
+          - { id: coin, text: "It costs a coin", category: added, feedback: "It is in the later message only." }
+        hint: "Ask of each part: is it in the first message, the later one, or both?"
+      - id: hd-g07.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: passing on whatever one heard."
+        type: choice
+        prompt: "You overhear that the school play is moved, but you did not catch the new day. A friend asks you. What is careful?"
+        options:
+          - { id: say, text: "Say you heard it moved, do not know the day, and will check.", correct: true, feedback: "Yes. It says what you know and what you do not." }
+          - { id: guess, text: "Give the day that seems most likely, so that your friend can plan.", feedback: "A guess told as news can mislead your friend." }
+          - { id: firm, text: "Say firmly that it moved to next week, as that is what moving means.", feedback: "Moved does not say to when. That would be an addition." }
+        unsure: "Which parts did you actually hear?"
+        hint: "Ask what you know and what you would be filling in."
+  b:
+    id: hd-g07.u1.cb
+    title: Check B
+    items:
+      - id: hd-g07.u1.cb.1
+        goal: hd-g07.u1.o2
+        kind: recall
+        rationale: "Recall of the request in Sahih al-Bukhari 87, from lesson 2."
+        type: choice
+        prompt: "In Sahih al-Bukhari (number 87), what was the delegation told to do with what it was given?"
+        options:
+          - { id: tell, text: "To remember it and tell those they had left behind.", correct: true, feedback: "Yes. Both tasks are named." }
+          - { id: keep, text: "To remember it and keep it for those who had made the journey.", feedback: "They were told to tell those left behind." }
+          - { id: ask, text: "To ask those at home to travel and hear it for themselves.", feedback: "The visitors were to carry it home." }
+        unsure: "Think about the people who did not travel."
+        hint: "Ask what was to happen after they left."
+      - id: hd-g07.u1.cb.2
+        goal: hd-g07.u1.o4
+        kind: meaning
+        rationale: "Meaning of verifying, from lesson 4."
+        type: choice
+        prompt: "What does it mean to verify a piece of news?"
+        options:
+          - { id: find, text: "To find out whether it is true before relying on it.", correct: true, feedback: "Yes. Checking comes before acting on it." }
+          - { id: repeat, text: "To repeat it carefully in the same words that you heard.", feedback: "Careful repeating does not show whether it is true." }
+          - { id: judge, text: "To decide whether you like the person who brought it.", feedback: "Liking someone does not show whether the news is true." }
+        unsure: "Which choice looks for whether it is true?"
+        hint: "Ask what you learn from each action."
+      - id: hd-g07.u1.cb.3
+        goal: hd-g07.u1.o1
+        kind: source
+        show: "h:bukhari-89"
+        rationale: "Reading Sahih al-Bukhari 89 for what it says, from lesson 1."
+        type: choice
+        prompt: "Which statement keeps to the description shown about the news?"
+        options:
+          - { id: each, text: "Each neighbour brought the other the news of the day he went.", correct: true, feedback: "Yes. The news went both ways." }
+          - { id: oneway, text: "Umar brought his neighbour the news and received none in return.", feedback: "The report says each brought the other the news." }
+          - { id: week, text: "Each neighbour saved the news and shared it once at the end of a week.", feedback: "The report speaks of one day each and the news of that day, not of a week." }
+        unsure: "Look for the word each."
+        hint: "Ask who brought news to whom, and when."
+      - id: hd-g07.u1.cb.4
+        goal: hd-g07.u1.o3
+        kind: apply
+        rationale: "Retelling the request and reason in a new setting, from lesson 3."
+        type: choice
+        prompt: "Tia is at a talk about recycling; her brother is not. She wants to act on the idea in Sahih al-Bukhari (number 67). What fits?"
+        options:
+          - { id: tell, text: "Tell him what was said, as he may understand it well.", correct: true, feedback: "Yes. It passes it to the absent person with the report's reason." }
+          - { id: keep, text: "Keep it to herself, as she understood it at the talk.", feedback: "Her understanding does not give him the words." }
+          - { id: only, text: "Tell him only the parts she thinks he can follow.", feedback: "He may follow more than she expects. The report says an absent person may understand it better." }
+        unsure: "What is Tia asked to do for someone who was not there?"
+        hint: "Ask who was present and who was not."
+      - id: hd-g07.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, with a tempting way of passing news on."
+        type: choice
+        prompt: "A friend says, \"The canteen is closing for good.\" You have heard it only from this friend. A younger pupil asks you about it. What is fair?"
+        options:
+          - { id: unsure, text: "Say you heard it from a friend, have not checked it, and can ask an adult.", correct: true, feedback: "Yes. It shows where it came from and how sure you are." }
+          - { id: repeat, text: "Say it is closing, since you are only repeating the words as you heard them.", feedback: "Repeating it as fact makes it sound checked." }
+          - { id: deny, text: "Say it is not closing, since such big news is unlikely to be true.", feedback: "You have not checked that either. It would be a claim of your own." }
+        unsure: "How do you know this news, and how sure can you be?"
+        hint: "Ask where the words came from."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }

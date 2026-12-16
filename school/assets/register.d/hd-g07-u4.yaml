@@ -1,0 +1,40 @@
+# Hadith 7, unit 4 pictures. Same fields as assets/register.yaml. Both were drawn for this course.
+assets:
+  - id: hd-g07-u4-reference-tag
+    kind: diagram
+    file: hd-g07-u4-reference-tag.svg
+    status: original
+    title: Three parts of one reference
+    concept: "A reference names the collection, the number and the narrator."
+    alt_before: "A diagram headed: One reference. A luggage-tag shape holds three rows. Collection: Sahih al-Bukhari. Number: 6014. Narrator: Aishah."
+    text_equivalent:
+      - "The heading says: One reference."
+      - "The first row is labelled Collection, which work, and reads: Sahih al-Bukhari."
+      - "The second row is labelled Number, which report, and reads: 6014."
+      - "The third row is labelled Narrator, passed on from, and reads: Aishah."
+    caption: "A teaching diagram of one reference. It is not the only order in which a reference can be written."
+    misconception: "That what the report says is one of the parts of its reference."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by an AI system (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a subject scholar to confirm the number and narrator; a teacher to check it at phone width."
+    used_in: [hd-g07.u4, hd-g07.u4.l13]
+  - id: hd-g07-u4-tracing-path
+    kind: diagram
+    file: hd-g07-u4-tracing-path.svg
+    status: original
+    title: Tracing a saying
+    concept: "The steps for checking a saying with no source, with two ways it can end."
+    alt_before: "A flow diagram headed: Tracing a saying. Four boxes run downwards: hold it back, ask for collection and number, open and read that place, compare. From compare, one arrow leads to: matches, share with the reference. Another leads to: does not match, do not pass it on. A side arrow from the ask box leads to: none found, say you could not trace it."
+    text_equivalent:
+      - "Step 1: hold it back."
+      - "Step 2: ask for a collection and a number."
+      - "If none can be found: say you could not trace it, and stop."
+      - "Step 3: open and read that place."
+      - "Step 4: compare the report with the saying."
+      - "If it matches, share it with the reference. If it does not match, do not pass it on."
+    caption: "A teaching sketch of a checking habit. It does not decide whether a report is sound, which is the work of scholars."
+    misconception: "That reaching the end of the path proves a report sound, or that not finding a saying proves it false."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by an AI system (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a subject scholar to confirm the wording of the two endings; a teacher to check it at phone width."
+    used_in: [hd-g07.u4, hd-g07.u4.l16]
