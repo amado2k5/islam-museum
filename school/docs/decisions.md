@@ -99,6 +99,8 @@ The founder's instructions for this lane are kept in `school/docs/founder-brief.
 
 **D36. Grade 12 is the leaving year, stated as a design aim and nothing more (16 December 2026).** `docs/syllabus/g12-readiness.md` records what the first year of Open Islamic Education asks for and where Grades 6 to 12 teach it, with the gaps (mathematics is not taught; safe keeping of files and account security are not taught; no school course teaches Arabic pronunciation by ear). The Grade 12 courses practise notes, one stated reference style, the strongest other view, a short talk, planning and honest use of an AI assistant. No page says that finishing Grade 12 qualifies anyone for anything. The programme is named in words and not linked: lesson text holds no address and the records have no field for one outside link.
 
+**D37. Qur'an 6 teaches three patterns as they appear on the page and leaves the sound to a person (16 December 2026).** `qr-g06` numbers words without pause marks or the surah's opening line, and the page now puts that opening line on a line of its own, above verse 1 (the text is unchanged; the engine change applies to every course). Ghunnah and qalqalah are taught for the written signs met in these passages only, with the general rule named; no count of beats is taught because no source the course opened states one; no recording exists, and every page says a qualified teacher or reciter must check how a learner sounds. Commentaries are reported by name; where they differ or only one speaks, the lesson says which.
+
 ## 3. What is deliberately not built
 
 A general map editor, an Arabic composition engine, public collaboration, automated essay marking, accounts, any server-side code per visitor, any model call from a page, analytics of any kind.

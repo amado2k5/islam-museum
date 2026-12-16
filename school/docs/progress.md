@@ -82,7 +82,8 @@ One branch and pull request per course, in the order Hadith, Islamic History, Qu
 - Engine for several courses: merged (amado2k5/islam-museum#11658).
 - Hadith (`hd-g06`): **released in the repository** on its AI review; `reviews/hd-g06/`, `docs/evidence/2026-12-16/checks-hd-g06.md`.
 - Islamic History (`ih-g06`): **released in the repository** on its AI review; `reviews/ih-g06/`, `docs/evidence/2026-12-16/checks-ih-g06.md`.
-- Next: Qur'an (`qr-g06`), then Arabic (`ar-g06`).
+- Qur'an (`qr-g06`): **released in the repository** on its AI review; `reviews/qr-g06/`, `docs/evidence/2026-12-16/checks-qr-g06.md`.
+- Next: Arabic (`ar-g06`).
 
 ## Grade 7 (second session of 16 December 2026, Claude Sonnet 5.5)
 

@@ -397,3 +397,18 @@ any of it.
 - **History:** the 586 date for Hilf al-Fudul, twelve men and four women to Abyssinia, and the summary of the
   Constitution of Medina are the museum's records; the books they cite were not opened.
 - **Fictional cases and safety advice** are the course's own.
+
+## Qur'an 6 (`qr-g06`), 16 December 2026: for a reciter, a scholar and an Arabic specialist
+
+No person has checked any of these.
+
+- **Tajwid:** every statement in lessons 2, 7, 8, 12, 16 and 30 (pause signs, the lam of al-, ghunnah, qalqalah and
+  what stopping changes), and the word numbers pointed at in every lesson.
+- **67:12:** al-Tabari's reading ("without having seen Him") was read through a page summariser.
+- **67:5:** how Ma'arif's words on the lamps and the missiles are restated (lesson 20).
+- **67:14:** words 3 and 4 follow Pickthall; other translators construe them differently.
+- **The maker-and-model comparison** in unit 7 lesson 27 should not suggest that Allah came to know after creating.
+- **Tajwid** as a term rests on the museum's own unreviewed record.
+- **Nothing was checked character by character** against a second, independent Arabic edition: the text is the
+  museum's frozen Tanzil record, compared by the build.
+
