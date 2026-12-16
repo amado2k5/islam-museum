@@ -1,0 +1,250 @@
+id: ih-g06.u7
+number: 7
+slug: unit-7
+title: Who would lead?
+question: How did the first four caliphs come to lead?
+intro: |
+  When Prophet Muhammad died, the Muslims faced a new question: who would lead them? In this unit you hear what Abu Bakr told the people, follow how he was chosen, and compare how Umar, Uthman and Ali came to lead. The Sunni account comes first. You also learn that Shi'i Muslims understand the question differently, and how to say so fairly.
+lessons: [ih-g06.u7.l25, ih-g06.u7.l26, ih-g06.u7.l27, ih-g06.u7.l28]
+likely_error: "Telling one group's understanding as if it were everyone's."
+repair: "Say who holds each view. Sunni Muslims hold one understanding of who should lead after Prophet Muhammad, and Shi'i Muslims hold another."
+summary_points:
+  - "When Prophet Muhammad died, Abu Bakr told the people that Muhammad had died and that Allah is alive and does not die."
+  - "After discussion at the shelter of Banu Saidah, Umar pledged to Abu Bakr and others did too. A wider pledge followed."
+  - "Umar was named by Abu Bakr. Uthman was pledged after a council's decision was left to one member. Ali was asked by Companions in Madinah."
+  - "Sunni Muslims call these four the rightly guided caliphs."
+  - "Shi'i Muslims hold that Prophet Muhammad appointed Ali to lead after him. Sunni Muslims understand the words at Ghadir Khumm as showing his closeness and merit."
+key_visual: ih-u7-four-caliphs
+handout:
+  title: A fair account card
+  task: |
+    Draw four boxes in a row for Abu Bakr, Umar, Uthman and Ali. Under each, write one sentence on how he came to lead. Below the row, write two sentences: one that begins "Sunni Muslims hold" and one that begins "Shi'i Muslims hold". Add your source for each box: a report number, or "museum records".
+  needs: Paper and a pen.
+investigation:
+  id: ih-g06.u7.inv
+  title: The fair account card
+  minutes: 20
+  brief: "A library wants a card about how Abu Bakr came to lead. It must be fair: it says what the accounts say, and it says who holds each understanding."
+  steps:
+    - id: facts
+      title: Collect the steps
+      minutes: 7
+      blocks:
+        - type: source
+          ref: "h:bukhari-3667"
+          teach: |
+            The report, narrated by Aishah, tells how Abu Bakr spoke about the death, how the Ansar gathered at the shelter of Banu Saidah, and how Umar and then the people pledged to Abu Bakr.
+        - type: order
+          id: events
+          evidence: guided
+          prompt: Put the steps in order.
+          items:
+            - { id: pledge, text: "After discussion, Umar pledges to Abu Bakr." }
+            - { id: death, text: "Prophet Muhammad dies." }
+            - { id: meet, text: "The Ansar gather to discuss who will lead." }
+          orders:
+            - [death, meet, pledge]
+          why: "The question came after the death, and the discussion came before the pledge."
+          hint: "Ask what each step depends on."
+    - id: holders
+      title: Who holds it?
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            Some sentences on a card are steps in an account. Others are judgements about what was right. A judgement needs its holder named. Sunni Muslims hold that Abu Bakr was rightly chosen. Shi'i Muslims hold that Prophet Muhammad had appointed Ali to lead.
+        - type: example
+          title: A worked example
+          setup: "A draft card says: \"Ali should have been chosen.\""
+          moves:
+            - { label: Spot it, text: "This is a judgement, and no holder is named." }
+            - { label: Name the holder, text: "\"Shi'i Muslims hold that Prophet Muhammad had appointed Ali.\"" }
+            - { label: Add the other, text: "\"Sunni Muslims hold that Abu Bakr was rightly chosen.\"" }
+        - type: sort
+          id: cards
+          evidence: guided
+          prompt: Is each card sentence ready to use, or does it need a holder?
+          categories:
+            - { id: ready, label: "Ready to use" }
+            - { id: needs, label: "Needs a holder" }
+          items:
+            - { id: s1, text: "Some Ansar met at the shelter of Banu Saidah.", category: ready, feedback: "This is a step that the report tells." }
+            - { id: s2, text: "Abu Bakr was the right choice.", category: needs, feedback: "This is a judgement. Say that Sunni Muslims hold it." }
+            - { id: s3, text: "Ali should have led first.", category: needs, feedback: "This is a judgement. Say that Shi'i Muslims hold that Ali had been appointed." }
+            - { id: s4, text: "Shi'i Muslims hold that Ali had been appointed.", category: ready, feedback: "The holder is already named." }
+            - { id: s5, text: "Sunni Muslims call Abu Bakr a rightly guided caliph.", category: ready, feedback: "The holder is already named." }
+          hint: "Ask whether a Muslim from another group might understand it differently."
+    - id: write
+      title: Write the card
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: final
+          prompt: "Write or say your card: two sentences about what happened, then two about how Muslims understand it."
+          model: |
+            After Prophet Muhammad died, some Ansar met at the shelter of Banu Saidah. After discussion, Umar pledged to Abu Bakr, and others did too.
+
+            Sunni Muslims hold that Abu Bakr was rightly chosen. Shi'i Muslims hold that Prophet Muhammad had appointed Ali to lead after him.
+          criteria:
+            - "The steps match the report."
+            - "Each understanding names who holds it."
+            - "No sentence speaks for everyone about who should have led."
+        - type: choice
+          id: check-card
+          evidence: independent
+          prompt: "A friend adds a last line: \"So now everybody knows who was right.\" What do you do?"
+          options:
+            - { id: cut, text: "Take it out, because the card reports two understandings and gives no verdict.", correct: true, feedback: "Yes. The card's job is to say who holds what, so that a reader is told fairly." }
+            - { id: keep, text: "Keep it, because a card should always finish by saying which side won.", feedback: "A fair account card gives no verdict. The line also speaks for everybody." }
+            - { id: soften, text: "Change it to say that most readers will surely agree with the first view.", feedback: "That still pushes the reader to one side, and nothing shows what readers think." }
+          unsure: "Who is \"everybody\" in that line? Does the card show that?"
+          hint: "Think about what job the card was given."
+          retry:
+            prompt: "Another one. A friend adds: \"Ali was appointed, as we all know.\" What do you do?"
+            options:
+              - { id: holder, text: "Change it to say that Shi'i Muslims hold that Ali was appointed.", correct: true, feedback: "Yes. It is one group's understanding, so the card says whose." }
+              - { id: keep, text: "Keep it, because it is polite to agree with a friend's sentence.", feedback: "Kindness to a friend is good, and the card still needs to be fair to readers." }
+              - { id: wrong, text: "Change it to say that the people who believe this are mistaken.", feedback: "The card gives no verdict on either understanding." }
+  product: "A short card with the steps in order and both understandings, each with its holder."
+  self_check:
+    - "My steps match the report."
+    - "I named who holds each understanding."
+    - "I gave no verdict."
+    - "I did not judge anyone's heart."
+  paper: "On one card, write the three steps in order: the death, the meeting, the pledge. Under them write two sentences beginning \"Sunni Muslims hold\" and \"Shi'i Muslims hold\". Read it aloud and ask whether each view is named."
+checks:
+  a:
+    id: ih-g06.u7.ca
+    title: Check A
+    items:
+      - id: ih-g06.u7.ca.1
+        goal: ih-g06.u7.o26
+        kind: recall
+        rationale: "Recall of the meeting and first pledge from lesson 26."
+        type: choice
+        prompt: "Who pledged allegiance to Abu Bakr at the shelter of Banu Saidah, before others did too?"
+        options:
+          - { id: umar, text: "Umar", correct: true, feedback: "Yes. After discussion, Umar pledged, and the people did too." }
+          - { id: ali, text: "Ali", feedback: "The report names another Companion as the one who pledged there." }
+          - { id: uthman, text: "Uthman", feedback: "Uthman later became a caliph. The report names another Companion here." }
+        unsure: "Go through the meeting in your head: gathering, discussion, then a first pledge. Who gave it?"
+        hint: "Think about the step between the discussion and the pledge by others."
+      - id: ih-g06.u7.ca.2
+        goal: ih-g06.u7.o27
+        kind: meaning
+        rationale: "Meaning of a council in the account of Uthman, from lesson 27."
+        type: choice
+        prompt: "Umar named a council to deal with who would lead. What is a council here?"
+        options:
+          - { id: group, text: "A small group asked to discuss and decide the matter.", correct: true, feedback: "Yes. In the report, the group asked one member to decide, and he consulted people." }
+          - { id: writing, text: "A written paper that already holds the next leader's name.", feedback: "That describes how Umar was named. A council is made of people." }
+          - { id: crowd, text: "Everyone in the town, each giving a pledge on the same day.", feedback: "A wide pledge is something many people give. A council is much smaller." }
+        unsure: "Think about who was asked to choose Uthman."
+        hint: "Is it people or a thing, and how many?"
+      - id: ih-g06.u7.ca.3
+        goal: ih-g06.u7.o25
+        kind: source
+        show: "h:bukhari-3667"
+        rationale: "Source use from lesson 25: what the report says Abu Bakr told the people."
+        type: choice
+        prompt: "According to this report, what did Abu Bakr tell the people about Allah?"
+        options:
+          - { id: alive, text: "That Allah is alive and does not die.", correct: true, feedback: "Yes. He said this after telling them that Muhammad had died." }
+          - { id: soon, text: "That Allah would send another messenger soon.", feedback: "The report's summary says nothing about another messenger." }
+          - { id: ask, text: "That Allah had already named the next leader.", feedback: "The report tells of a discussion about leadership. It does not give this statement." }
+        unsure: "Read the first sentence of the report's summary again."
+        hint: "Find the part of the report that speaks about Allah."
+      - id: ih-g06.u7.ca.4
+        goal: ih-g06.u7.o28
+        kind: apply
+        rationale: "Application of lesson 28: saying who holds a view."
+        type: choice
+        prompt: "A museum label says: \"Ali was the first Imam.\" How should it be written so a visitor knows whose belief this is?"
+        options:
+          - { id: shia, text: "Shi'i Muslims call Ali the first Imam.", correct: true, feedback: "Yes. The holder of the view is named." }
+          - { id: sunni, text: "Sunni Muslims call Ali the first Imam.", feedback: "Sunni Muslims speak of Ali as the fourth caliph. The title of first Imam in this sense is used by another group." }
+          - { id: all, text: "All Muslims call Ali the first Imam.", feedback: "Not all Muslims understand it so. Name the group that does." }
+        unsure: "Which group understands the words at Ghadir Khumm as an appointment?"
+        hint: "Recall who reads the words about Ali as naming a leader."
+      - id: ih-g06.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "Two families tell the story of who first planted the village tree, and they tell it differently. A sign is being written. Which sentence is fair?"
+        options:
+          - { id: both, text: "One family says a baker planted it; the other says a teacher did.", correct: true, feedback: "Yes. Each account is given with the people who tell it." }
+          - { id: first, text: "Everyone knows that a baker planted the tree many years ago.", feedback: "This gives one family's account as everyone's." }
+          - { id: mix, text: "A baker and a teacher planted it together on one afternoon.", feedback: "Neither family said this. Joining the two accounts makes a third one." }
+        unsure: "Who told each version?"
+        hint: "Could a reader tell whose account each sentence is?"
+  b:
+    id: ih-g06.u7.cb
+    title: Check B
+    items:
+      - id: ih-g06.u7.cb.1
+        goal: ih-g06.u7.o26
+        kind: recall
+        rationale: "Recall of the wider pledge from lesson 26."
+        type: choice
+        prompt: "What did Abu Bakr ask the people to do if he did wrong?"
+        options:
+          - { id: correct, text: "To correct him.", correct: true, feedback: "Yes. He asked for help if he did well, and correction if he did wrong." }
+          - { id: quiet, text: "To stay silent about it.", feedback: "He asked for the opposite of silence." }
+          - { id: leave, text: "To move away from Madinah.", feedback: "He did not ask this. He asked them to act so that things were put right." }
+        unsure: "He asked for one thing if he did well and another if he did wrong."
+        hint: "What helps a leader who has made a mistake?"
+      - id: ih-g06.u7.cb.2
+        goal: ih-g06.u7.o27
+        kind: meaning
+        rationale: "Meaning of appoint, from lesson 27."
+        type: choice
+        prompt: "Abu Bakr appointed Umar. What does appointed mean here?"
+        options:
+          - { id: named, text: "He named Umar to do the job of leading.", correct: true, feedback: "Yes. He named him in writing, after consulting." }
+          - { id: met, text: "He arranged a time to meet Umar and talk.", feedback: "That is another meaning of an appointment. Here a person is named for a job." }
+          - { id: praised, text: "He said kind words about Umar's good manners.", feedback: "Praise is not the same as giving someone a job." }
+        unsure: "What did the written document do?"
+        hint: "Think about what changed for Umar."
+      - id: ih-g06.u7.cb.3
+        goal: ih-g06.u7.o25
+        kind: source
+        show: "h:bukhari-3667"
+        rationale: "Source use from lesson 25: separating what the report says from what it does not."
+        type: sort
+        prompt: "Does this report say each of these?"
+        categories:
+          - { id: yes, label: "The report says it" }
+          - { id: no, label: "The report does not say it" }
+        items:
+          - { id: s1, text: "Abu Bakr told the people that Muhammad had died.", category: yes, feedback: "The summary says this." }
+          - { id: s2, text: "The Ansar had gathered at the shelter of Banu Saidah.", category: yes, feedback: "The summary says this too." }
+          - { id: s3, text: "Umar pledged allegiance to Abu Bakr.", category: yes, feedback: "After discussion, he did." }
+          - { id: s4, text: "The meeting at the shelter lasted three days.", category: no, feedback: "The report gives no length of time." }
+        hint: "Find words for each line in the report before you decide."
+      - id: ih-g06.u7.cb.4
+        goal: ih-g06.u7.o28
+        kind: apply
+        rationale: "Application of lesson 28: stating the Sunni view with its holder."
+        type: choice
+        prompt: "A visitor asks how Sunni Muslims understand the words about Ali at Ghadir Khumm. What do you say?"
+        options:
+          - { id: merit, text: "They understand them as showing Ali's closeness and merit.", correct: true, feedback: "Yes. This is the Sunni understanding." }
+          - { id: appoint, text: "They understand them as appointing Ali to lead next.", feedback: "That is how Shi'i Muslims understand the words. The question asks about Sunni Muslims." }
+          - { id: none, text: "They say the stop at Ghadir Khumm was never told of.", feedback: "Writers of both groups tell of it. They differ over the meaning." }
+        unsure: "Recall the difference between the two readings of one set of words."
+        hint: "The question names one group. Which reading is theirs?"
+      - id: ih-g06.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, with a different example."
+        type: choice
+        prompt: "In a class, some pupils think a poem is about friendship and others think it is about home. You report back to the teacher. What do you say?"
+        options:
+          - { id: both, text: "\"Some of us read it as about friendship, and others as about home.\"", correct: true, feedback: "Yes. The teacher learns both readings and that different pupils hold them." }
+          - { id: one, text: "\"We all read it as a poem about friendship, and that was that.\"", feedback: "Some pupils read it differently. This leaves them out." }
+          - { id: mine, text: "\"It is about home, and the others have not understood it yet.\"", feedback: "This gives a verdict and calls others mistaken. The job was to report." }
+        unsure: "Did everyone in the class think the same?"
+        hint: "Would each group agree that you had told their reading?"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

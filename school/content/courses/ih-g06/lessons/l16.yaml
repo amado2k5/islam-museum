@@ -1,0 +1,164 @@
+id: ih-g06.u4.l16
+unit: ih-g06.u4
+number: 16
+slug: reading-a-hijri-date
+title: Reading a Hijri date
+question: How do you read a Hijri date?
+outcome:
+  id: ih-g06.u4.o16
+  can: read a Hijri date beside a CE date and say when one of them was converted
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: lunar, term: lunar, plain: "following the moon" }
+  - { id: hijri, term: Hijri date, plain: "a date in the calendar counted from the Hijrah, marked AH" }
+  - { id: converted, term: converted date, plain: "a date worked out from a date in another calendar" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Two numbers on one label
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A label in an exhibition reads: "6 AH / 628 CE". A pupil asks, "Are these two different events?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, what is your guess?
+        options:
+          - id: same
+            text: It is one time, written in two calendars.
+            correct: true
+            feedback: "That is what you will learn to read."
+          - id: two
+            text: There are two events, one in year 6 and one in year 628.
+            feedback: "It is a natural thought. Read about what AH and CE count from."
+          - id: range
+            text: The event lasted from year 6 until year 628.
+            feedback: "A slash here does not mean \"until\". Read about the two calendars."
+        unsure: "That is fine. Think of saying one age in years and also in months."
+        hint: "Ask what each pair of letters might be telling you."
+
+  - id: read
+    title: Moon months
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: hijri
+      - type: gloss
+        term: lunar
+      - type: text
+        text: |
+          The Hijri calendar is lunar. Its year has 12 months. Muharram is first, Safar second and Rabi' al-Awwal third. Dhu al-Qa'da is eleventh and Dhu al-Hijjah twelfth.
+
+          Muslims use this calendar for times such as Ramadan and Hajj.
+
+          Read a full Hijri date in this order: the day, if given, then the month, then the year. The letters AH tell you the year is counted from the Hijrah.
+
+          A lunar year is about 11 days shorter than a year that follows the sun. So Hijri months move through the seasons.
+
+          CE means Common Era. It is the year count used in many places. Its months follow the sun's year, not the moon.
+
+          When a label shows both, the two dates point to the same time. The slash or the brackets do not mean a span of years.
+      - type: gloss
+        term: converted
+      - type: more
+        title: Why one date may say "about"
+        source: "w:museum-records"
+        text: |
+          A date given in one calendar can be worked out in the other. The museum calculates these conversions, and marks them. An old account may not give enough to name an exact day. Then we give the month or the year, and say the date was converted.
+      - type: example
+        title: A worked example
+        setup: "Read this from the museum's records: \"Dhu al-Qa'da 6 AH, March 628 CE (converted).\""
+        moves:
+          - { label: Month, text: "Dhu al-Qa'da, the eleventh month." }
+          - { label: Hijri year, text: "Year 6 counted from the Hijrah." }
+          - { label: CE, text: "About March 628, worked out from the Hijri date." }
+      - type: text
+        text: |
+          Ask three things of any Hijri date. Which month is it? Which year from the Hijrah? Was the CE date given by the source, or converted?
+
+          The calendars do not line up year for year. Writing on the Dome of the Rock gives the year 72 AH. In CE that falls across two years, 691 and 692.
+
+  - id: try
+    title: Line them up
+    minutes: 3
+    blocks:
+      - type: order
+        id: dates
+        evidence: guided
+        prompt: Put these dates in order, earliest first.
+        items:
+          - { id: dome, text: "72 AH: writing on the Dome of the Rock." }
+          - { id: arrive, text: "Rabi' al-Awwal 1 AH: arrival in Madinah." }
+          - { id: decree, text: "16 AH: a year often given for adopting the calendar." }
+          - { id: hudaybiyyah, text: "Dhu al-Qa'da 6 AH: the journey to al-Hudaybiyyah." }
+        orders:
+          - [arrive, hudaybiyyah, decree, dome]
+        why: "All four are in the same count, so the AH year gives the order: 1, 6, 16, 72."
+        hint: "When dates share one calendar, compare the years first."
+
+  - id: repair
+    title: Do not just add
+    minutes: 2
+    blocks:
+      - type: choice
+        id: add
+        evidence: guided
+        prompt: "A pupil says, \"To turn an AH year into CE, I just add 621 every time.\" What do you say?"
+        options:
+          - id: not-exact
+            text: It does not work exactly, because lunar years are shorter. Use a proper conversion.
+            correct: true
+            feedback: "Yes. The gap between the two year numbers slowly changes, because the Hijri year is about 11 days shorter."
+          - id: yes
+            text: That is exact, since both calendars have twelve months.
+            feedback: "Twelve months each, but of different total length. About 11 days a year adds up."
+          - id: never
+            text: The two calendars can never be compared at all.
+            feedback: "They can. Conversions are calculated, and a good label says when a date was converted."
+        unsure: "Think about what happens to an 11-day difference after many years."
+        hint: "Are the two years the same length?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On a new label you see: "Rabi' al-Awwal 1 AH (September 622 CE, converted)."
+      - type: choice
+        id: label
+        evidence: independent
+        prompt: Which reading is right?
+        options:
+          - id: right
+            text: The third month of Hijri year 1. The CE month was worked out from it.
+            correct: true
+            feedback: "Yes. Month, year counted from the Hijrah, and a CE date marked as converted."
+          - id: first
+            text: The first month of Hijri year 1. The CE month was written at that time.
+            feedback: "Check the month order. Also, the word converted tells you how the CE date was found."
+          - id: two
+            text: Two separate events, one in Hijri year 1 and one in CE year 622.
+            feedback: "Brackets here give the same time in the other calendar."
+        unsure: "Read the label in three parts: month, Hijri year, and the part in brackets."
+        hint: "Count the months from Muharram, then read the word at the end."
+        retry:
+          prompt: "Another one. A label says: \"Safar 9 AH (converted to CE: 630).\" Which reading is right?"
+          options:
+            - { id: second, text: "The second month of Hijri year 9, with a CE year worked out from it.", correct: true, feedback: "Yes. Safar comes after Muharram, and the CE year is marked as converted." }
+            - { id: ninth, text: "The ninth month of Hijri year 2, with a CE year worked out from it.", feedback: "The number beside AH is the year. The month is named: Safar." }
+            - { id: seasons, text: "Safar is a season, so this date falls at the same time each sun year.", feedback: "Safar is a lunar month. Lunar months move through the seasons." }
+
+recall:
+  - { id: ih-g06.u4.l16.r1, q: "What is the first month of the Hijri year, and what is the third?", a: "Muharram is first. Rabi' al-Awwal is third." }
+  - { id: ih-g06.u4.l16.r2, q: "What does \"converted\" tell you about a date?", a: "It was worked out from a date in another calendar." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three cards: "Rabi' al-Awwal 1 AH", "Dhu al-Qa'da 6 AH" and "72 AH". Put them in order. On the back of each, write the CE date: September 622, March 628, and 691 to 692. Mark each CE date "converted".

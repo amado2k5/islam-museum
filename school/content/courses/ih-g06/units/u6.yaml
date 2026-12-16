@@ -1,0 +1,242 @@
+id: ih-g06.u6
+number: 6
+slug: unit-6
+title: Terms on both sides
+question: What does a treaty ask each side to give?
+intro: |
+  In year 6 after the Hijrah, a journey to visit the Ka'bah ended in a written agreement. In this unit you put the events in order, list what each side gave, and read about a promise made beneath a tree. Then you compare two later agreements, with Ayla and with Najran.
+lessons: [ih-g06.u6.l21, ih-g06.u6.l22, ih-g06.u6.l23, ih-g06.u6.l24]
+likely_error: "Judging a treaty only by how it felt to people on the day."
+repair: "Keep three things apart: the terms (what each side agreed), the reactions (how people felt and what they said) and the later results (what happened afterwards, as far as a source shows)."
+summary_points:
+  - "Prophet Muhammad set out in year 6 to make umrah. The Quraysh moved to stop the Muslims, envoys went back and forth, and an agreement was made at al-Hudaybiyyah."
+  - "The terms included ten years without fighting, a visit of three days the next year, and a one-way term about people who left without a guardian's permission."
+  - "Qur'an 48:18 speaks of the pledge beneath the tree. It gives no number. One report says 700 people and another says 1,400."
+  - "In year 9, agreements with Ayla and Najran also set out what would be given each year and what was promised. Najran's included freedom in their religion."
+key_visual: ih-u6-two-columns
+handout:
+  title: Terms in two columns
+  task: |
+    Fold a sheet into two columns headed "The Muslims give" and "The Quraysh give". Write the terms of al-Hudaybiyyah where they belong, and write the ones that bind both across the middle. Under the columns, write three short lines headed "Term", "Reaction" and "Later result", with one example of each. Beside each example write where you learned it.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g06.u6.inv
+  title: The treaty file
+  minutes: 20
+  brief: "A museum corner needs one page about the agreement at al-Hudaybiyyah. Visitors should see what each side gave before anyone tells them whether it was good."
+  steps:
+    - id: order
+      title: How they came to meet
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            The file holds four notes about year 6 after the Hijrah. Prophet Muhammad set out from Madinah to make umrah, a visit to the Ka'bah. On the way, news came that the Quraysh of Makkah meant to stop the Muslims. The Muslims halted at al-Hudaybiyyah. After envoys had come and gone, the Quraysh sent Suhayl ibn Amr to settle an agreement.
+        - type: order
+          id: path
+          evidence: guided
+          prompt: Put the four notes in order for the top of your page.
+          items:
+            - { id: halt, text: "The Muslims halt at al-Hudaybiyyah." }
+            - { id: agree, text: "Suhayl ibn Amr comes to settle an agreement." }
+            - { id: news, text: "News comes that the Quraysh mean to stop the Muslims." }
+            - { id: setout, text: "Prophet Muhammad sets out to make umrah." }
+          orders:
+            - [setout, news, halt, agree]
+          why: "The journey came first, the news came on the way, then the halt, and then the talks that ended in an agreement."
+          hint: "Ask what had to happen before each note could happen."
+    - id: columns
+      title: Terms in two columns
+      minutes: 10
+      blocks:
+        - type: text
+          text: |
+            The terms: no fighting for ten years. The Muslims go home this year and may stay three days next year. A Qurayshi who comes to Prophet Muhammad without a guardian's permission is sent back; someone who goes to the Quraysh is not. Other groups may join either side.
+
+            Draw two columns, "The Muslims give" and "The Quraysh give". Write each term where it belongs. A promise that binds both goes across the middle.
+        - type: choice
+          id: check
+          evidence: guided
+          prompt: "A visitor says, \"The terms felt hard, so the treaty asked nothing of the Quraysh.\" What do you answer?"
+          options:
+            - id: terms
+              text: "\"The Quraysh agreed to ten years of peace and to three days of visiting next year.\""
+              correct: true
+              feedback: "Yes. You answered from the terms. How something felt cannot tell you what was in it."
+            - id: agree
+              text: "\"True. If people felt it was hard, the other side cannot have given anything.\""
+              feedback: "A feeling is not a list of terms. Read your two columns again."
+            - id: nofeel
+              text: "\"Nobody found it hard, so the treaty was easy for both sides.\""
+              feedback: "The records say Umar asked questions about it. Feelings can be real and still tell you nothing about the full list."
+          unsure: "Look at the column for the Quraysh. Is it empty?"
+          hint: "Ask what the terms say, apart from how anyone felt."
+    - id: after
+      title: Term, reaction, later result
+      minutes: 5
+      blocks:
+        - type: figure
+          asset: ih-u6-two-columns
+          caption: "Compare your two columns with this one."
+        - type: text
+          text: |
+            Two more notes are in the file. The records say Umar asked questions about the agreement. They also say that the next year the Muslims made the umrah.
+        - type: sort
+          id: kinds
+          evidence: independent
+          prompt: Term, reaction or later result?
+          categories:
+            - { id: term, label: "Term" }
+            - { id: reaction, label: "Reaction" }
+            - { id: result, label: "Later result" }
+          items:
+            - { id: k1, text: "Umar asks questions about the agreement.", category: reaction, feedback: "This is how one person responded." }
+            - { id: k2, text: "No fighting for ten years.", category: term, feedback: "This is something both sides agreed." }
+            - { id: k3, text: "The next year the Muslims make the umrah.", category: result, feedback: "This is what happened afterwards." }
+            - { id: k4, text: "Other groups may join either side.", category: term, feedback: "This was written into the agreement." }
+          hint: "Ask of each line: was it agreed, was it a response, or did it happen afterwards?"
+  product: "One page: four events in order, two columns of terms, and one labelled example each of a term, a reaction and a later result."
+  self_check:
+    - "My events are in order."
+    - "Each term is beside the side that gives it, or across the middle."
+    - "I did not use a feeling as if it were a term."
+  paper: "Do all of it on one sheet. Number four events across the top. Draw two columns below for the terms, with promises that bind both across the middle. At the bottom write Term, Reaction and Later result, with one example beside each."
+checks:
+  a:
+    id: ih-g06.u6.ca
+    title: Check A
+    items:
+      - id: ih-g06.u6.ca.1
+        goal: ih-g06.u6.o21
+        kind: recall
+        rationale: "Recall from lesson 21 of why the journey began."
+        type: choice
+        prompt: "In year 6 after the Hijrah, what did Prophet Muhammad set out from Madinah to do?"
+        options:
+          - { id: umrah, text: "To make umrah, a visit to the Ka'bah.", correct: true, feedback: "Yes. He set out for umrah and was not seeking war." }
+          - { id: fight, text: "To take Makkah by fighting the Quraysh.", feedback: "The records say the Muslims were not seeking war. They came to worship." }
+          - { id: trade, text: "To trade goods in the markets of Makkah.", feedback: "The account does not speak of trade. It speaks of a visit for worship." }
+        unsure: "Think of the word for the smaller pilgrimage."
+        hint: "Ask what the journey was for before any news arrived."
+      - id: ih-g06.u6.ca.2
+        goal: ih-g06.u6.o22
+        kind: meaning
+        rationale: "Meaning of a term of a treaty, from lesson 22."
+        type: choice
+        prompt: What is a term of a treaty?
+        options:
+          - { id: part, text: "One part of what the sides agreed.", correct: true, feedback: "Yes. A term says what a side must, may or must not do." }
+          - { id: feel, text: "How one side felt about the treaty.", feedback: "That is a reaction. A term is inside the agreement itself." }
+          - { id: later, text: "Something that happened after the treaty.", feedback: "That is a later result. A term is agreed at the time." }
+        unsure: "Think of the ten years of peace. What kind of thing is that in the agreement?"
+        hint: "Ask whether it is something agreed, felt or seen later."
+      - id: ih-g06.u6.ca.3
+        goal: ih-g06.u6.o23
+        kind: source
+        show: "q:48:18"
+        rationale: "Using the verse from lesson 23 and keeping it apart from reports."
+        type: choice
+        prompt: Which sentence does this verse support?
+        options:
+          - { id: pleased, text: "Allah was well pleased with the believers who pledged beneath the tree.", correct: true, feedback: "Yes. The verse says this." }
+          - { id: count, text: "Exactly fourteen hundred believers pledged beneath the tree.", feedback: "The verse gives no number. That figure comes from a report." }
+          - { id: words, text: "The believers each said the same long sentence as their promise.", feedback: "The verse does not give the words of the promise." }
+        unsure: "Read the English slowly. Which of the three can you find there?"
+        hint: "Ask which sentence you could point to words for."
+      - id: ih-g06.u6.ca.4
+        goal: ih-g06.u6.o24
+        kind: apply
+        rationale: "Applying the comparison of Ayla and Najran from lesson 24."
+        type: sort
+        prompt: A museum makes two labels. Put each fact on the right label.
+        categories:
+          - { id: ayla, label: "Ayla label" }
+          - { id: najran, label: "Najran label" }
+        items:
+          - { id: m1, text: "Its leader came to Prophet Muhammad at Tabuk.", category: ayla, feedback: "Yuhanna ibn Ru'bah of Ayla came to Tabuk." }
+          - { id: m2, text: "2,000 garments were to be given each year.", category: najran, feedback: "This was in the agreement with Najran." }
+          - { id: m3, text: "Passing Muslims were to be hosted.", category: ayla, feedback: "This term was in the Ayla agreement." }
+          - { id: m4, text: "A group came to Madinah, and freedom in their religion was promised.", category: najran, feedback: "This was Najran." }
+        hint: "Ask which town or city each fact was about in the lesson."
+      - id: ih-g06.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the unit's likely error: judging an agreement by feeling alone."
+        type: choice
+        prompt: "Two teams agree to share a court. A pupil says, \"My team groaned when they heard it, so it gives us nothing.\" What should the pupil do first?"
+        options:
+          - { id: read, text: "Read what each side agreed to give and get.", correct: true, feedback: "Yes. Start with the terms. The groan is a reaction and can be noted separately." }
+          - { id: trust, text: "Trust the groan, because a team knows what is good for it at once.", feedback: "A groan tells you how people felt. It does not list what was agreed." }
+          - { id: wait, text: "Wait a year, and never look at what was agreed at all.", feedback: "Later results matter, but the terms can be read today." }
+        unsure: "What can the pupil check straight away?"
+        hint: "Ask what would show what the team really gets."
+  b:
+    id: ih-g06.u6.cb
+    title: Check B
+    items:
+      - id: ih-g06.u6.cb.1
+        goal: ih-g06.u6.o21
+        kind: recall
+        rationale: "Recall from lesson 21 of who was sent to settle the agreement."
+        type: choice
+        prompt: Whom did the Quraysh send to settle the agreement at al-Hudaybiyyah?
+        options:
+          - { id: suhayl, text: "Suhayl ibn Amr.", correct: true, feedback: "Yes. After other envoys, Suhayl ibn Amr was sent." }
+          - { id: uthman, text: "Uthman ibn Affan.", feedback: "Uthman went to Makkah to speak with the Quraysh. Who came from their side to settle it?" }
+          - { id: yuhanna, text: "Yuhanna ibn Ru'bah.", feedback: "He was the leader of Ayla, in a later agreement." }
+        unsure: "Think of the last envoy in the order of events."
+        hint: "Ask which side each person was speaking for."
+      - id: ih-g06.u6.cb.2
+        goal: ih-g06.u6.o22
+        kind: meaning
+        rationale: "Meaning of a one-way term, from lesson 22."
+        type: choice
+        prompt: "One term of al-Hudaybiyyah was one-way. What does that mean?"
+        options:
+          - { id: one, text: "It asked one side to send people back, and did not ask the same of the other.", correct: true, feedback: "Yes. The Muslims would send back; the Quraysh did not have to." }
+          - { id: once, text: "It could be used only once, and after that it no longer counted.", feedback: "One-way is about which side must act, not how many times." }
+          - { id: road, text: "It said people could travel on the road in one direction only.", feedback: "The term was not about a road. It was about which side had to send people back." }
+        unsure: "Think about who had to send a person back."
+        hint: "Ask whether both sides had the same duty."
+      - id: ih-g06.u6.cb.3
+        goal: ih-g06.u6.o23
+        kind: source
+        show: "q:48:18"
+        rationale: "Reporting the pledge and the numbers with the right source, from lesson 23."
+        type: choice
+        prompt: "A pupil writes: \"This verse says 700 people pledged.\" What is the best correction?"
+        options:
+          - { id: split, text: "\"The verse speaks of the pledge but gives no number. A report from al-Zuhri says 700.\"", correct: true, feedback: "Yes. Each source now carries only what it says." }
+          - { id: other, text: "\"The verse says that 1,400 people pledged beneath the tree, so your number of 700 is the wrong one.\"", feedback: "The verse gives no number at all. Read it again." }
+          - { id: none, text: "\"The verse cannot be about this pledge at all, because the old reports give two different numbers.\"", feedback: "Reports can differ on a number while both speak of the same event. The verse speaks of the pledge." }
+        unsure: "Look for any number in the English of the verse."
+        hint: "Ask which source gives the number."
+      - id: ih-g06.u6.cb.4
+        goal: ih-g06.u6.o24
+        kind: apply
+        rationale: "Applying the comparison from lesson 24 to a new sentence."
+        type: choice
+        prompt: Which sentence compares Ayla and Najran correctly?
+        options:
+          - { id: right, text: "Each gave something yearly and was promised protection, but what they gave differed.", correct: true, feedback: "Yes. One likeness pair and one difference, as the records give them." }
+          - { id: same, text: "Each gave 2,000 garments yearly and was asked to host passing Muslims.", feedback: "That mixes the two. The garments were Najran's and the hosting was Ayla's." }
+          - { id: nothing, text: "Ayla gave something yearly, but Najran was promised protection for nothing.", feedback: "Najran agreed to give 2,000 garments each year." }
+        unsure: "Ask two questions of each place: what was given, and what was promised?"
+        hint: "Check each part of a sentence against both places."
+      - id: ih-g06.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the unit's likely error, with a new agreement."
+        type: sort
+        prompt: "Two families agree to share a garden gate. Sort these notes."
+        categories:
+          - { id: term, label: "Term" }
+          - { id: reaction, label: "Reaction" }
+          - { id: result, label: "Later result" }
+        items:
+          - { id: g1, text: "Each family will shut the gate after using it.", category: term, feedback: "This is what they agreed." }
+          - { id: g2, text: "On the day, one child says it is unfair.", category: reaction, feedback: "This is how someone responded." }
+          - { id: g3, text: "A month later the dog has not got out once.", category: result, feedback: "This is what was seen afterwards. A note that it was because of the gate rule would need support." }
+        hint: "Ask of each note: was it agreed, was it a response, or did it happen later?"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

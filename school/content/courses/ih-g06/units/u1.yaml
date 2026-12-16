@@ -1,0 +1,245 @@
+id: ih-g06.u1
+number: 1
+slug: unit-1
+title: How do we know?
+question: What can a piece of evidence show, and what can it not?
+intro: |
+  Nobody alive today saw life long ago. We learn from what was left and what was passed on: writing on stone, coins, books and memory. In this unit you ask what each can show, what it cannot show, and how to write it honestly, even when sources differ or we do not know.
+lessons: [ih-g06.u1.l1, ih-g06.u1.l2, ih-g06.u1.l3, ih-g06.u1.l4]
+likely_error: "Thinking that because something is written, it is certain."
+repair: "Ask who wrote it, when it was written and what it was for. Then say what it shows and what it does not, and name the source."
+summary_points:
+  - "Evidence includes writing on stone or buildings, coins, books of history and memory passed on."
+  - "A dated inscription shows its words and date. A claim in it is not proved just by being written, and words can be changed later."
+  - "When records give different numbers, give each one and say who or what gives it. Do not make up a middle number."
+  - "A careful sentence has a claim, a source and how sure you are. It can also say that we do not know."
+key_visual: ih-u1-three-questions
+handout:
+  title: The evidence table
+  task: |
+    Draw a table with three rows: the Namara inscription, the writing in the Dome of the Rock, and a group of silver coins found near Umm Hajara. Make four columns: "Kind", "What it can show", "What it cannot show alone", and "A question to ask". Fill every box. Then write one sentence about one row that names the source and says how sure you are.
+  needs: Paper, a ruler and a pen.
+investigation:
+  id: ih-g06.u1.inv
+  title: Three objects, one table
+  minutes: 20
+  brief: "A museum display needs an evidence table for three objects. For each one, you say what kind of evidence it is, what it can show and what it cannot show by itself."
+  steps:
+    - id: meet
+      title: Meet the three objects
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Object 1: the Namara inscription, words on stone remembering a man and calling him king of the Arabs, dated 328 CE (converted).
+
+            Object 2: the writing in mosaic inside the Dome of the Rock, dated 72 AH. A name in its dedication was later replaced.
+
+            Object 3: a hoard, a group of silver coins found together near Umm Hajara in Syria. It was handed to Syria's antiquities office in 1970.
+        - type: figure
+          asset: ih-u1-four-kinds
+        - type: sort
+          id: kinds
+          evidence: guided
+          prompt: Which kind of evidence is each object?
+          categories:
+            - { id: inscription, label: "Writing on stone or a building" }
+            - { id: coins, label: "Coins" }
+          items:
+            - { id: a, text: "The Namara stone.", category: inscription, feedback: "Words on stone are an inscription." }
+            - { id: b, text: "The mosaic writing in the Dome of the Rock.", category: inscription, feedback: "Writing on a building is an inscription too." }
+            - { id: c, text: "The Umm Hajara hoard.", category: coins, feedback: "A hoard is a group of coins found together." }
+          hint: "Ask: are these words on a surface, or money?"
+    - id: limits
+      title: Show or not show
+      minutes: 5
+      blocks:
+        - type: sort
+          id: shows
+          evidence: guided
+          prompt: Do the facts you read about the three objects tell you this?
+          categories:
+            - { id: yes, label: "Yes, they tell us" }
+            - { id: no, label: "No, they do not" }
+          items:
+            - { id: s1, text: "A stone calls a man king of the Arabs.", category: yes, feedback: "These are the words reported for the Namara stone." }
+            - { id: s2, text: "Every Arab accepted that man as king.", category: no, feedback: "A title on one stone does not report what all people thought." }
+            - { id: s3, text: "A name in the Dome writing was later changed.", category: yes, feedback: "The card for Object 2 says so." }
+            - { id: s4, text: "Who first put the coins together, and why.", category: no, feedback: "The card says where they were found and handed in, not who gathered them." }
+          hint: "Look back at the three cards and find the words that support each line."
+    - id: table
+      title: Make the table
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: table-row
+          prompt: "Make your table on paper, one row for each object, with the columns: kind, can show, cannot show alone."
+          model: |
+            Namara: inscription. Can show: its words and a date. Cannot show alone: that all Arabs took him as king.
+
+            Dome writing: inscription. Can show: a date and a change of name. Cannot show: how the workers felt.
+
+            Umm Hajara: coins. Can show: that these coins were found together. Cannot show alone: who gathered them or why.
+          criteria:
+            - "Each object has a kind."
+            - "Each row says one thing it can show."
+            - "Each row says one thing it cannot show by itself."
+    - id: check
+      title: One more sentence
+      minutes: 5
+      blocks:
+        - type: choice
+          id: hoard
+          evidence: independent
+          prompt: "A visitor says, \"The coins were found in Syria, so they were all made in Syria.\" What is the best reply?"
+          options:
+            - { id: travel, text: "Where coins are found does not by itself show where they were made.", correct: true, feedback: "Yes. Coins can travel. To say where each was made you need more evidence, such as marks on the coins." }
+            - { id: yes, text: "Yes, coins must have been made in the place where they are found.", feedback: "Coins are carried from place to place. The find-place alone does not show the making place." }
+            - { id: none, text: "No, because coins can never tell us anything about any place.", feedback: "Coins can tell us things, but each claim needs its own support." }
+          unsure: "Think about what money does in a person's pocket."
+          hint: "Ask what a coin can do after it is made."
+          retry:
+            prompt: "Another one. A visitor says, \"The stone was found at al-Namara, so everything it says is true.\" What is the best reply?"
+            options:
+              - { id: apart, text: "Knowing where it was found does not show every word is true.", correct: true, feedback: "Yes. The find-place and the truth of the words are separate questions." }
+              - { id: yes, text: "Yes, a place of finding proves that the words are correct.", feedback: "A find-place tells where it lay. It does not check the claims." }
+              - { id: false, text: "No, any stone from long ago must be telling a lie.", feedback: "Old does not mean false. It means we ask careful questions." }
+  product: "A three-row evidence table saying what each object is, what it can show and what it cannot show by itself."
+  self_check:
+    - "Each row names a kind of evidence."
+    - "No \"can show\" box says more than the facts given."
+    - "Each \"cannot show\" box names something real that is missing."
+  paper: "Draw the table on a sheet with three rows: Namara stone, Dome of the Rock writing, Umm Hajara coins. Use the facts on the three cards above. If you have no screen, ask someone to read the cards to you."
+checks:
+  a:
+    id: ih-g06.u1.ca
+    title: Check A
+    items:
+      - id: ih-g06.u1.ca.1
+        goal: ih-g06.u1.o1
+        kind: recall
+        rationale: "Recall of the four kinds of evidence from lesson 1."
+        type: choice
+        prompt: "In this unit, which of these is an inscription?"
+        options:
+          - { id: stone, text: "Words written on a stone.", correct: true, feedback: "Yes. An inscription is writing on something hard, such as stone or a wall." }
+          - { id: told, text: "A story told aloud by an older person.", feedback: "That is memory passed on. An inscription is something written on a surface." }
+          - { id: kept, text: "A number that a person remembers.", feedback: "A memory is not writing on a surface. Think about what is cut or set." }
+        unsure: "Think of the four kinds of clue. Which one did the Namara stone belong to?"
+        hint: "Think back to what the lesson said an inscription is."
+      - id: ih-g06.u1.ca.2
+        goal: ih-g06.u1.o2
+        kind: meaning
+        rationale: "Meaning of a converted date, from lesson 2."
+        type: choice
+        prompt: "What does it mean to call a date converted?"
+        options:
+          - { id: calendar, text: "It was changed from one calendar into another.", correct: true, feedback: "Yes. A date in an old calendar can be worked out in ours." }
+          - { id: guess, text: "It was made up by a writer long after.", feedback: "Converting works from a real written date. It is not making one up." }
+          - { id: carved, text: "It was cut into stone at a later time.", feedback: "Converting is about calendars, not about carving." }
+        unsure: "Different peoples counted years from different starting points."
+        hint: "Think about how one day can have two different year numbers."
+      - id: ih-g06.u1.ca.3
+        goal: ih-g06.u1.o4
+        kind: source
+        show: "q:17:36"
+        rationale: "Source use from lesson 4: what the verse says will be asked about."
+        type: choice
+        prompt: "According to Qur'an 17:36, which three will be asked about?"
+        options:
+          - { id: three, text: "The hearing, the sight and the heart.", correct: true, feedback: "Yes. The verse names these three after telling a person not to follow what they do not know." }
+          - { id: speech, text: "The tongue, the hands and the feet.", feedback: "These are not the three named here. Read the second part of the verse." }
+          - { id: deeds, text: "The wealth, the work and the family.", feedback: "The verse shown does not name these. Look for the three words after \"Lo!\"." }
+        unsure: "Read the English again, the sentence after the first one."
+        hint: "Find the list in the second half of the verse."
+      - id: ih-g06.u1.ca.4
+        goal: ih-g06.u1.o3
+        kind: apply
+        rationale: "Reporting a difference fairly, from lesson 3, with a new case."
+        type: choice
+        prompt: "One old account says a bridge had 6 arches. Another says 8. Which sentence is fair?"
+        options:
+          - { id: both, text: "One account gives 6 arches and another gives 8.", correct: true, feedback: "Yes. Both numbers are kept, and the reader knows there is a difference." }
+          - { id: seven, text: "The bridge had 7 arches, between the two accounts.", feedback: "No account says 7. A middle number is made up." }
+          - { id: eight, text: "The bridge had 8 arches, and every account agrees.", feedback: "One account says 6, so they do not all agree." }
+        unsure: "Which sentence could you support from the two accounts?"
+        hint: "Check that each number in a sentence comes from an account."
+      - id: ih-g06.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: written does not mean certain."
+        type: choice
+        prompt: "A label in a shop window says, \"This chair is 300 years old.\" Nobody says who wrote it. What is the best response?"
+        options:
+          - { id: ask, text: "Ask who wrote it, when, and how they know.", correct: true, feedback: "Yes. The label is a claim. Its source and basis need checking." }
+          - { id: trust, text: "Accept it, because it is printed where anyone can see.", feedback: "Being on show does not check a claim. Ask where it comes from." }
+          - { id: reject, text: "Reject it, because all labels in windows are false.", feedback: "You have no reason to call it false either. Find out more first." }
+        unsure: "What would you need to know before you repeated the claim?"
+        hint: "Think about the three questions for anything written."
+  b:
+    id: ih-g06.u1.cb
+    title: Check B
+    items:
+      - id: ih-g06.u1.cb.1
+        goal: ih-g06.u1.o2
+        kind: recall
+        rationale: "Recall of the change in the Dome of the Rock writing, from lesson 2."
+        type: choice
+        prompt: "What happened to the dedication in the Dome of the Rock writing?"
+        options:
+          - { id: name, text: "A caliph's name was later replaced by another's.", correct: true, feedback: "Yes. Al-Ma'mun's name replaced Abd al-Malik's." }
+          - { id: date, text: "Its year was rubbed out and no year was left.", feedback: "The writing still gives 72 AH. The change was to a name." }
+          - { id: moved, text: "The whole band was moved to a museum in Paris.", feedback: "It is still inside the building in Jerusalem. The Namara stone is the one in Paris." }
+        unsure: "Think about the two caliphs named in the lesson."
+        hint: "Recall what in the writing was changed."
+      - id: ih-g06.u1.cb.2
+        goal: ih-g06.u1.o1
+        kind: meaning
+        rationale: "Meaning of narrator and passed-on memory, from lesson 1."
+        type: choice
+        prompt: "What does a narrator do?"
+        options:
+          - { id: pass, text: "Passes on a report to someone else.", correct: true, feedback: "Yes. A narrator is a link in passing a report on." }
+          - { id: strike, text: "Makes coins with words on them.", feedback: "Making coins is called striking them. A narrator passes on reports." }
+          - { id: carve, text: "Cuts words into stone or walls.", feedback: "That would make an inscription. A narrator passes a report on." }
+        unsure: "Think of memory passed from one person to the next."
+        hint: "Think about which of the four kinds of evidence a narrator belongs to."
+      - id: ih-g06.u1.cb.3
+        goal: ih-g06.u1.o4
+        kind: source
+        show: "q:17:36"
+        rationale: "Source use from lesson 4: what the verse tells a person not to follow."
+        type: choice
+        prompt: "What does Qur'an 17:36 tell a person not to follow?"
+        options:
+          - { id: unknown, text: "What they have no knowledge of.", correct: true, feedback: "Yes. The verse begins with this, then names hearing, sight and heart." }
+          - { id: friends, text: "What their friends like to do.", feedback: "The verse shown does not mention friends. Read its first sentence." }
+          - { id: old, text: "What is written in old books.", feedback: "The verse does not mention books. It is about having knowledge." }
+        unsure: "Read the first sentence of the English."
+        hint: "Look at the part that comes before the list of three."
+      - id: ih-g06.u1.cb.4
+        goal: ih-g06.u1.o3
+        kind: apply
+        rationale: "Reporting a difference fairly, from lesson 3, with a different case."
+        type: choice
+        prompt: "A recipe card says a village fair lasted 2 days. A letter says 3. Which sentence is fair?"
+        options:
+          - { id: both, text: "The card says 2 days; the letter says 3.", correct: true, feedback: "Yes. Each number stays with its source." }
+          - { id: letter, text: "The fair lasted 3 days, as everyone says.", feedback: "The card says 2, so it is not true that everyone says 3." }
+          - { id: drop, text: "No fair took place, as the two disagree.", feedback: "They disagree about how long, not about whether there was a fair." }
+        unsure: "Which sentence keeps both sources?"
+        hint: "Look for a sentence that lets the reader see where each number came from."
+      - id: ih-g06.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "A certificate on a wall says, \"The first prize was won by the Blue team in 1999.\" A pupil says it must be certain. What is a good reply?"
+        options:
+          - { id: ask, text: "It is good evidence; still ask who made it and when.", correct: true, feedback: "Yes. It is worth using, and it is also worth asking about." }
+          - { id: print, text: "Yes, anything printed and framed is certain.", feedback: "A frame and printing do not check the facts. Ask about its maker." }
+          - { id: useless, text: "No, a certificate is never any use as evidence.", feedback: "It can be useful evidence. It is just not proof by itself." }
+        unsure: "Think about what would raise or lower your trust in it."
+        hint: "Think of the difference between evidence and certainty."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

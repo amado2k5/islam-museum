@@ -1,0 +1,78 @@
+intro: "Four short cards for anyone who would like a quick reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back to it later. Nothing is marked."
+cards:
+  - id: ih-g06.bridge.evidence
+    title: What a clue can show
+    minutes: 2
+    idea: |
+      *Evidence* is something left or passed on that helps us find out what happened. Writing on stone, coins, books of history and passed-on memory are four kinds.
+
+      Each can show some things and not others. A dated writing on stone shows its words and its date. It does not prove on its own that every claim in it is true.
+    question:
+      id: shows
+      prompt: "A stone calls a man \"king of the Arabs\". What does the stone show for sure?"
+      options:
+        - { id: words, text: "That its makers gave him this title in the writing.", correct: true, feedback: "Yes. You can see the words. Whether others accepted the title is another question." }
+        - { id: all, text: "That every Arab of that time accepted him as their king.", feedback: "The stone gives what its makers chose to say. It does not tell us what every Arab thought." }
+        - { id: nothing, text: "Nothing at all, because one stone is only one clue.", feedback: "One clue still shows something. The words are there to read." }
+      unsure: "Ask two things. What can you read on the stone? What would you need another source for?"
+      hint: "Separate what the writing says from what happened."
+    example: |
+      "The Namara inscription calls Imru' al-Qays king of the Arabs" is careful. "He ruled all Arabs" says more than the stone alone can show.
+    used_in: Unit 1, and every label you write in unit 8.
+  - id: ih-g06.bridge.differ
+    title: When sources differ
+    minutes: 2
+    idea: |
+      Two books or records may give different numbers or dates. A fair writer gives each one and says who or what gives it.
+
+      Do not pick the one you like. Do not make up a number in between. Do not say that nothing happened.
+    question:
+      id: fair
+      prompt: "About the pledge under the tree, one report gives 700 people and words reported from Jabir give 1,400. Which sentence is fair?"
+      options:
+        - { id: both, text: "Sources differ: one report gives 700, and words reported from Jabir give 1,400.", correct: true, feedback: "Yes. Both numbers stay, and each has its source beside it." }
+        - { id: middle, text: "About 1,050 people were there, which is half way between the two.", feedback: "Neither source gives 1,050. A number in between is new." }
+        - { id: bigger, text: "There were 1,400 people, and every source agrees on this.", feedback: "Not every source agrees. One report gives 700." }
+      unsure: "Check each sentence for a number that no source gave, and for a source that has gone missing."
+      hint: "A reader should be able to see the difference."
+    example: |
+      For the Year of the Elephant, tradition gives about 570 CE. Evidence from writing on stone, which scholars favour, points to about 552 CE. A careful card shows both.
+    used_in: Units 1, 3, 4 and 6.
+  - id: ih-g06.bridge.dates
+    title: AH and CE
+    minutes: 2
+    idea: |
+      *AH* marks a year counted from the Hijrah, the move to Madinah. *CE* is the year count used in many places. The Hijri calendar follows the moon, so the two counts do not line up year for year.
+
+      A *converted date* has been worked out from a date in another calendar. Say "converted" or "about" when that is so.
+    question:
+      id: read
+      prompt: "A label says \"6 AH / 628 CE\". How do you read it?"
+      options:
+        - { id: same, text: "One time, written in two ways of counting.", correct: true, feedback: "Yes. Both point to the same time. The slash does not mean a span of years." }
+        - { id: span, text: "A time that lasted from year 6 to year 628.", feedback: "The letters AH and CE show two counts. They are not the start and end of one span." }
+        - { id: two, text: "Two events, one of them long before the other.", feedback: "A label that shows both dates gives one time in two calendars." }
+      unsure: "Look at the letters after each number. Do they belong to the same calendar?"
+      hint: "Read the letters before you compare the numbers."
+    example: |
+      The museum's records date the journey to al-Hudaybiyyah to Dhu al-Qa'dah, 6 AH, which is about March 628 CE (converted).
+    used_in: Unit 4 onwards.
+  - id: ih-g06.bridge.map
+    title: Points, not borders
+    minutes: 2
+    idea: |
+      A record may give two numbers for a place: how far north and how far east. A bigger north number goes higher on your sheet. A bigger east number goes further to the right.
+
+      A point does not tell you a border or a road. If you draw a guess, say that it is a sketch.
+    question:
+      id: draw
+      prompt: "Your records give the positions of Makkah and Madinah, and no path between them. You join them with a line. What must you do?"
+      options:
+        - { id: sketch, text: "Draw it dashed and write that it is a sketch, not the road taken.", correct: true, feedback: "Yes. The reader learns that the two points come from records and the line does not." }
+        - { id: solid, text: "Draw it solid and neat, so that the reader can follow it easily.", feedback: "A neat solid line looks exact, and your records give no path." }
+        - { id: land, text: "Colour the land on both sides of it, to show who ruled there.", feedback: "Colour would claim where rule began and ended. Two points do not tell you that." }
+      unsure: "Ask who measured each thing on your sheet: the two dots, and then the line."
+      hint: "What does your record give, and what did your pencil add?"
+    example: |
+      Makkah is about 21.4 north and Madinah about 24.5 north, so Madinah goes higher. Under the drawing write: Sketch, not to scale. It shows no borders.
+    used_in: Unit 2 and unit 8.

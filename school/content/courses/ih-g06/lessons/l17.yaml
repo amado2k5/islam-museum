@@ -1,0 +1,153 @@
+id: ih-g06.u5.l17
+unit: ih-g06.u5
+number: 17
+slug: who-was-already-there
+title: Who was already there?
+question: Who lived in Yathrib before the Hijrah?
+outcome:
+  id: ih-g06.u5.o17
+  can: name the groups who lived in Yathrib before the Hijrah, and describe them without stereotypes
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: yathrib, term: Yathrib, plain: "the older name of the town now called Madinah" }
+  - { id: clan, term: clan, plain: "a group of related families inside a larger tribe" }
+  - { id: stereotype, term: stereotype, plain: "saying that everyone in a group is the same" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Before the newcomers
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend draws a town for a history project. The drawing is called "Before the Hijrah". It shows empty houses and nobody at all. "The story starts when the newcomers arrive," your friend says.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think Prophet Muhammad and the Muslims from Makkah found when they moved to this town?
+        options:
+          - id: groups
+            text: A town where different groups already lived, with their own past.
+            correct: true
+            feedback: "Yes. People had lived there for a long time before the Hijrah. In this lesson you meet the main groups."
+          - id: empty
+            text: An empty place that was waiting for people to come and build it.
+            feedback: "It is easy to start a story with the newcomers. But the town already had people, homes and quarrels of its own. Read on to meet them."
+          - id: alike
+            text: A town where everyone belonged to one family and agreed on everything.
+            feedback: "A town is rarely like that, and this one was not. It had more than one group, and some had quarrelled for years."
+        unsure: "Think about a town that newcomers move to today. Is it usually empty before they come?"
+        hint: "Ask what was there the day before the newcomers arrived."
+
+  - id: read
+    title: Meet the groups
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          The *Hijrah* is the move of Prophet Muhammad from Makkah to the town of *Yathrib*, in 622 CE. That is year 1 in the Muslim calendar. The town was later called Madinah.
+
+          Two large Arab tribes lived in Yathrib: the *Aws* and the *Khazraj*. Each was made up of *clans*. The two sides had quarrelled for a long time. They had fought a battle, called Bu'ath, some years before the Hijrah.
+
+          Jewish clans lived in Yathrib too. They had their own religion and were part of the life of the town.
+
+          Some people of the Aws and Khazraj had become Muslims before the Hijrah. Others had not. Those who became Muslims and helped the newcomers came to be called the *Ansar*, which means "helpers".
+      - type: gloss
+        term: yathrib
+      - type: gloss
+        term: clan
+      - type: figure
+        asset: ih-u5-town-groups
+      - type: more
+        title: Where this comes from
+        text: |
+          These facts are taken from the Islam Museum's records, which draw on books of early history. The records give the date of the Hijrah as 622 CE, year 1 after the Hijrah. Three of the larger Jewish groups named in those records are Qaynuqa, Nadir and Qurayza.
+        source: "w:museum-records"
+
+  - id: fair
+    title: Describe people fairly
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Naming a group is useful. It does not tell you what each person in it was like. A *stereotype* says that everyone in a group is the same. A careful historian says what a record shows about what people did, and where they lived, and stops there.
+      - type: gloss
+        term: stereotype
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: \"The Aws and Khazraj were people who always fought.\""
+        moves:
+          - { label: What the record says, text: "The two sides had quarrelled for a long time and had fought a battle." }
+          - { label: What goes too far, text: "\"Always\" and \"people who fight\" turn a quarrel into what every person was like." }
+          - { label: A fairer sentence, text: "\"The Aws and Khazraj had a long quarrel before the Hijrah.\"" }
+      - type: sort
+        id: where
+        evidence: guided
+        prompt: Who already lived in Yathrib, and who came from Makkah?
+        categories:
+          - { id: there, label: "Already in Yathrib" }
+          - { id: came, label: "Came from Makkah" }
+        items:
+          - { id: aws, text: "The clans of the Aws.", category: there, feedback: "The Aws were one of the two large Arab tribes of the town." }
+          - { id: khazraj, text: "The clans of the Khazraj.", category: there, feedback: "The Khazraj were the other large Arab tribe of the town." }
+          - { id: jewish, text: "The Jewish clans.", category: there, feedback: "They lived in Yathrib before the Hijrah." }
+          - { id: muhajirun, text: "The Muslims who migrated, called the Muhajirun.", category: came, feedback: "Muhajirun means emigrants. They left Makkah and moved to the town." }
+          - { id: abubakr, text: "Abu Bakr, who travelled with Prophet Muhammad.", category: came, feedback: "Abu Bakr made the journey from Makkah with Prophet Muhammad." }
+        after: "The town had its own people before anyone arrived from Makkah."
+        hint: "For each one, ask: did they have to travel from Makkah to be there?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A new family moves to a village. The village has a rowing club and a choir. The two once argued about who could use the hall. A pupil is writing about the village before the family came.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence is the fairest one to write?
+        options:
+          - id: fair
+            text: The village already had a rowing club and a choir, which once argued about the hall.
+            correct: true
+            feedback: "Yes. It names who was there and says what happened, and it claims nothing about what every member is like."
+          - id: always
+            text: The village was full of people who argue, as rowers and singers always do.
+            feedback: "One argument about a hall does not show what every rower or singer is like. That is a stereotype."
+          - id: nothing
+            text: Nothing much happened in the village until the new family arrived there.
+            feedback: "The clubs and their argument were there first. This sentence leaves out the people who already lived there."
+        reason:
+          prompt: What makes the sentence you chose fair?
+          options:
+            - id: keeps
+              text: It says who was there and what is known, and no more.
+              correct: true
+              feedback: "Right. Names and known events, with nothing added about what each person is like."
+            - id: nice
+              text: It only says pleasant things about the people in the village.
+              feedback: "Fair is not the same as pleasant. The sentence does mention an argument. It keeps to what happened."
+            - id: short
+              text: It is the one that uses the fewest words about the two clubs.
+              feedback: "A short sentence can still be unfair. Look at whether it claims more than is known."
+        unsure: "For each sentence, ask: who does it leave out, and what does it claim about everyone?"
+        hint: "Watch for words that stretch one event over every person."
+        retry:
+          prompt: "Another one. A school had a chess group before a new pupil came. Two members once disagreed about a rule. Which sentence is fairest?"
+          options:
+            - { id: fair, text: "The school already had a chess group, where two members once disagreed about a rule.", correct: true, feedback: "Yes. It says who was there and what happened, and no more." }
+            - { id: all, text: "Chess players are people who like to argue about rules.", feedback: "One disagreement between two members says nothing about all chess players." }
+            - { id: none, text: "Chess at the school began on the day the new pupil came.", feedback: "The group was there before. This sentence forgets the people who were already playing." }
+
+recall:
+  - { id: ih-g06.u5.l17.r1, q: "Which groups lived in Yathrib before the Hijrah?", a: "Two Arab tribes, the Aws and the Khazraj, made up of clans, and Jewish clans." }
+  - { id: ih-g06.u5.l17.r2, q: "What is a stereotype, and what should you write instead?", a: "A stereotype says everyone in a group is the same. Write what is known about what people did and where they lived, and no more." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a town outline. Write inside it the groups who lived in Yathrib before the Hijrah: the Aws, the Khazraj and Jewish clans. Draw an arrow coming in from outside and label it "Muslims from Makkah, 622 CE". Under the drawing, write one fair sentence about two of the groups. Check it for the words "all" and "always".

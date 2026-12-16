@@ -32,7 +32,7 @@ works:
     title: "Islam Museum knowledge graph"
     holder: "Islam Museum"
     link: "https://islam.museum"
-    use: "Dates and places of events named in the history lessons, where a lesson says so."
+    use: "Dates, places and historical facts in history lessons, where a lesson cites it. Islamic History 6 rests much of its history on these records."
     rights: "Data released by the museum under CC0."
     status: "Every date taken from it is on the school's list of facts for a historian to check. No historian has checked them yet."
   - id: hadith-open-dataset
@@ -90,3 +90,10 @@ works:
     use: "Cited in Hadith 6, lesson 23, for its chapter on cases where speaking of an absent person is allowed. Nothing is quoted from it."
     rights: "The Arabic work is in the public domain. No modern translation is reproduced."
     status: "On 16 December 2026 the AI that maintains the course read the heading of chapter 256 and the reports placed under it on sunnah.com. The author's preface listing the cases was not shown there; ChatGPT, one of the two AI reviewers, reported reading it in another edition, and the AI that maintains the course did not. No scholar has checked this."
+  - id: shia-ghadir
+    title: "Ghadir Khumm: Meaning and Implication"
+    holder: "Ahlul Bayt Digital Islamic Library Project (al-islam.org), with excerpts from Shi'i scholars"
+    link: "https://al-islam.org/ghadir/meaning.html"
+    use: "Cited in Islamic History 6 for how Shi'i Muslims themselves describe what happened at Ghadir Khumm and what it means. Nothing is quoted from it."
+    rights: "The page is published by its holders. The school reproduces none of its wording."
+    status: "Read on 16 December 2026 by an AI, through an automated page reader. No Shi'i or Sunni scholar has checked how the school restates it."

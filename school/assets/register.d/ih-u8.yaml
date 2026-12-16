@@ -1,0 +1,41 @@
+# Islamic History 6, unit 8 pictures. Same fields as assets/register.yaml. Both were drawn for this course.
+assets:
+  - id: ih-u8-map
+    kind: map
+    file: ih-u8-map.svg
+    status: original
+    title: Four places, four years
+    concept: "A map label gives a place, a year and a mark for how sure we are, and a sketch line shows order, not a road."
+    alt_before: "A sketch map headed: Four places, four years. North is at the top. 4 Tabuk, 630 CE is at the upper left. 2 Madinah, 622 CE is at the middle right. Below it are 1 Makkah, 622 CE and 3 al-Hudaybiyyah, 628 CE, close together. A dashed line joins 1 to 2."
+    text_equivalent:
+      - "The map says it is a sketch, not to scale. An arrow marked N points to the top."
+      - "1 Makkah, 622 CE, is near the bottom right, with a solid dot: a town that can be found today."
+      - "2 Madinah, 622 CE, is above Makkah, to the north, with a solid dot."
+      - "3 al-Hudaybiyyah, 628 CE, is very close to Makkah, with a dashed ring: its position is approximate."
+      - "4 Tabuk, 630 CE, is far to the north-west, with a solid dot."
+      - "A dashed line joins Makkah and Madinah. A note under the map says it shows order only, not the road taken."
+    caption: "A sketch from the museum's place records. Not to scale. It shows no borders."
+    misconception: "That the dashed line is the road travelled, or that the four numbers are stops on one single journey."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026, with points placed from the museum's place records. No person is depicted."
+    reviewer: "Pending: a historian to check places and years; a teacher to check it at phone width."
+    needs_human: "Confirm the positions and years, and that a solid dot for a town that can be found today does not suggest that its year is equally sure."
+    used_in: [ih-g06.u8, ih-g06.u8.l29, ih-g06.u8.l31]
+  - id: ih-u8-key
+    kind: diagram
+    file: ih-u8-key.svg
+    status: original
+    title: A key with three marks
+    concept: "A key explains each mark, so a reader knows whether a claim can be checked, is rough, or is held in faith or tradition."
+    alt_before: "A diagram headed: A key with three marks. A solid circle means Certain: we can check it. A dashed circle means Approximate: roughly right, not exact. A diamond means Believed: held in faith or tradition; say by whom."
+    text_equivalent:
+      - "The heading says: A key with three marks."
+      - "A solid circle is labelled: Certain, we can check it."
+      - "A dashed circle is labelled: Approximate, roughly right, not exact."
+      - "A diamond is labelled: Believed, held in faith or tradition; say by whom."
+    caption: "A teaching diagram of a map key. The three marks are this course's choice."
+    misconception: "That Believed means untrue, or that every map uses these same three marks."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a teacher to check that the three words are clear to the age group."
+    used_in: [ih-g06.u8.l30, ih-g06.u8.l32]

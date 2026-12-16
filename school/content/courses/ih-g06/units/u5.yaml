@@ -1,0 +1,279 @@
+id: ih-g06.u5
+number: 5
+slug: unit-5
+title: One town, many people
+question: How did different people make one town work?
+intro: |
+  In 622 CE Prophet Muhammad moved from Makkah to a town then called Yathrib, later Madinah. People already lived there, and newcomers came. In this unit you meet the groups, visit the first mosque built in the town itself, see how emigrants were paired with helpers, and read what a written agreement set out. You also practise saying no more than a record says.
+lessons: [ih-g06.u5.l17, ih-g06.u5.l18, ih-g06.u5.l19, ih-g06.u5.l20]
+likely_error: "Reading today's ideas into an old document."
+repair: "Say what the record says the document set out, and no more. If you cannot find the words for your claim in the record, leave the claim out."
+summary_points:
+  - "Before the Hijrah, the Arab tribes of the Aws and the Khazraj, and Jewish clans, lived in Yathrib."
+  - "The mosque in Madinah was simple, and was used for prayer, learning, meeting and shelter."
+  - "Prophet Muhammad made a brotherhood that joined each emigrant with a helper. Qur'an 59:9 praises those who received the newcomers."
+  - "A written agreement set out how groups were to live together. Historians debate whether it was one document or several."
+key_visual: ih-u5-town-groups
+handout:
+  title: A town page
+  task: |
+    Fold a sheet into two columns. In the left column write four promises for a made-up club where different groups share one room. In the right column, beside each promise, write the point from the agreement of Madinah that is like it, or write "our own idea". The points are: one community of believers; Jewish groups keep their religion and property; each side pays its own costs; defend the town together; help the wronged; take disputes to Allah and Prophet Muhammad. Finish with one thing historians debate.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g06.u5.inv
+  title: A charter for the garden club
+  minutes: 20
+  brief: "A made-up garden club has old members and new ones, and one shared shed. Write a short charter for it. Then compare your charter with the record of the agreement of Madinah, without adding to the record."
+  steps:
+    - id: groups
+      title: Who is in the club?
+      minutes: 4
+      blocks:
+        - type: story
+          text: |
+            The Green Lane Garden Club has three groups: people who have gardened there for years, a few families who have just joined, and a school group that comes on Fridays. Two of the old members once argued about the watering cans.
+        - type: choice
+          id: describe
+          evidence: guided
+          prompt: Which sentence describes the club fairly?
+          options:
+            - id: fair
+              text: The club has long-time members, new families and a school group.
+              correct: true
+              feedback: "Yes. It names who is there and claims nothing about what every person is like."
+            - id: stereo
+              text: The club has old members who like arguing and new families who do not.
+              feedback: "Two people once argued. That says nothing about everyone in a group."
+            - id: gone
+              text: The club began when the new families came to join it on Green Lane.
+              feedback: "Others were gardening there before. This leaves them out."
+          unsure: "Who was there before the new families?"
+          hint: "Watch for claims about everyone in a group."
+    - id: place
+      title: One shared shed
+      minutes: 4
+      blocks:
+        - type: text
+          text: |
+            The mosque in Madinah was used for prayer, learning, meeting and shelter. Your club has one shed. Think of more than one need it could meet.
+        - type: sort
+          id: shed
+          evidence: guided
+          prompt: Sort these plans for the shed.
+          categories:
+            - { id: serves, label: "Meets a need of the members" }
+            - { id: idle, label: "Meets no need yet" }
+          items:
+            - { id: a, text: "A dry place to wait when it rains.", category: serves, feedback: "It shelters people." }
+            - { id: b, text: "A shelf of books on how to grow beans.", category: serves, feedback: "It helps members learn." }
+            - { id: c, text: "A table where the groups plan the week.", category: serves, feedback: "It gives the club a place to meet." }
+            - { id: d, text: "A locked door that nobody has a key for.", category: idle, feedback: "A shed that nobody can enter helps nobody." }
+          hint: "Ask who would be helped."
+    - id: charter
+      title: Write the charter
+      minutes: 6
+      blocks:
+        - type: teachback
+          id: charter
+          prompt: "Write or say a charter of four short promises for the club."
+          model: |
+            1. Everyone in the three groups is part of the club.
+            2. Each group pays for its own gloves.
+            3. We help anyone who is treated unfairly.
+            4. A quarrel goes to the club leader.
+          criteria:
+            - "There are four short promises."
+            - "Each promise is about how groups live together."
+            - "No promise is unfair to one group."
+    - id: compare
+      title: Compare with the record
+      minutes: 6
+      blocks:
+        - type: more
+          title: What the record says it set out
+          text: |
+            The believers are one community. Jewish groups keep their religion and property. The Jews pay their own costs, and the Muslims theirs. They support one another against attackers and defend the town. They help the wronged. Serious disputes go to Allah and to Prophet Muhammad. Historians debate whether this was one document or several.
+          source: "w:museum-records"
+        - type: sort
+          id: compare
+          evidence: guided
+          prompt: "Compare the club lines with the record. Which have a like point in the record?"
+          categories:
+            - { id: like, label: "The record has a like point" }
+            - { id: own, label: "Only the club's idea" }
+          items:
+            - { id: a, text: "We help anyone who is treated unfairly.", category: like, feedback: "The record speaks of helping the wronged." }
+            - { id: b, text: "A quarrel goes to the club leader.", category: like, feedback: "The record also names where disputes go, though to Allah and Prophet Muhammad." }
+            - { id: c, text: "Members water the beans every Monday.", category: own, feedback: "Nothing in the record is about watering or a day for it." }
+            - { id: d, text: "Each group pays for its own gloves.", category: like, feedback: "It is like each side paying its own costs, though gloves are a much smaller matter." }
+            - { id: e, text: "Every member gets one vote on new plants.", category: own, feedback: "The record says nothing about voting. That idea is the club's own." }
+          hint: "Find the words in the record first."
+        - type: choice
+          id: claim
+          evidence: independent
+          prompt: "A pupil says, \"Our charter has a vote, so the agreement of Madinah must have had one too.\" What is the careful reply?"
+          options:
+            - id: no
+              text: "\"The record I read says nothing about a vote, so I will not say it had one.\""
+              correct: true
+              feedback: "Yes. A good idea of ours is not proof of what an old page said."
+            - id: yes
+              text: "\"Probably, because an agreement between groups usually needs a vote.\""
+              feedback: "That reads an idea from somewhere else into the page. Keep to what the record says."
+            - id: never
+              text: "\"Certainly not. It is proved that nobody there ever voted on anything.\""
+              feedback: "Silence in a summary does not prove that. Say only that the record does not mention it."
+          unsure: "Can you find the word vote in the record?"
+          hint: "Think about the difference between not mentioned and proved false."
+          retry:
+            prompt: "Another one. \"Our charter has a library, so the agreement must have set one up.\" What do you say?"
+            options:
+              - { id: no, text: "\"The record I read does not mention a library in the agreement.\"", correct: true, feedback: "Yes. You report what is and is not in the record." }
+              - { id: yes, text: "\"It must have, since the mosque was a place of learning.\"", feedback: "That the mosque was used for learning does not show that the agreement set up a library." }
+              - { id: never, text: "\"No book in the whole town could ever have existed then.\"", feedback: "That is a large claim the record does not give. Keep to the agreement." }
+  product: "A one-page charter of four promises, each marked as like a point in the record or as the club's own idea."
+  self_check:
+    - "I described the groups without saying what everyone is like."
+    - "My charter has four promises."
+    - "I marked each promise as like the record or as my own idea."
+    - "I did not add anything to the record."
+  paper: "Write the three group names at the top of a sheet and four promises below. Beside each, write \"like the record\" or \"our idea\". The unit handout lists the record's points."
+checks:
+  a:
+    id: ih-g06.u5.ca
+    title: Check A
+    items:
+      - id: ih-g06.u5.ca.1
+        goal: ih-g06.u5.o17
+        kind: recall
+        rationale: "Recall of the groups in Yathrib before the Hijrah, from lesson 17."
+        type: choice
+        prompt: Which list names groups who lived in Yathrib before the Hijrah?
+        options:
+          - { id: right, text: "The Aws, the Khazraj and Jewish clans.", correct: true, feedback: "Yes. These groups already lived in the town." }
+          - { id: makkah, text: "The Muhajirun, the Aws and the Khazraj.", feedback: "The Muhajirun were the emigrants. They arrived from Makkah at the Hijrah or around it." }
+          - { id: one, text: "One Arab tribe with no other groups.", feedback: "There was more than one group in the town, and two large Arab tribes." }
+        unsure: "Which groups did not have to travel from Makkah?"
+        hint: "Think about who was at home in the town before anyone migrated."
+      - id: ih-g06.u5.ca.2
+        goal: ih-g06.u5.o18
+        kind: meaning
+        rationale: "What it means that the mosque had several uses, from lesson 18."
+        type: choice
+        prompt: "What does it mean to say that the mosque in Madinah had several uses?"
+        options:
+          - { id: more, text: "It served prayer and also other parts of community life.", correct: true, feedback: "Yes. It was used for prayer, learning, meeting and shelter." }
+          - { id: rooms, text: "It was a group of several buildings, one for each kind of work.", feedback: "The uses were in the same mosque. A list of uses is not a list of buildings." }
+          - { id: change, text: "It stopped being a place of prayer and became a meeting hall.", feedback: "Prayer stayed. The other uses were alongside it." }
+        unsure: "Think of the four boxes around one box."
+        hint: "Count how many buildings and how many uses there were."
+      - id: ih-g06.u5.ca.3
+        goal: ih-g06.u5.o19
+        kind: source
+        show: "q:59:9"
+        rationale: "Source use from lesson 19: what Qur'an 59:9 says about those who received newcomers."
+        type: choice
+        prompt: What does this verse say those who were there first do, even when they are in need?
+        options:
+          - { id: prefer, text: "They put those who came to them before themselves.", correct: true, feedback: "Yes. The verse says they prefer the others to themselves, even in need." }
+          - { id: half, text: "They give the newcomers exactly half of all they own.", feedback: "The verse names no amount. Keep to what it says." }
+          - { id: ask, text: "They ask the newcomers to pay them back later on.", feedback: "The verse says nothing about paying back." }
+        unsure: "Read the words just before the part about poverty."
+        hint: "Find the words about need in the verse, and read what comes before them."
+      - id: ih-g06.u5.ca.4
+        goal: ih-g06.u5.o20
+        kind: apply
+        rationale: "Application of lesson 20: matching situations to points of the agreement."
+        type: sort
+        prompt: "The agreement set out, among other things, that the wronged are helped and that the town is defended together. Which point fits each moment?"
+        categories:
+          - { id: wrong, label: "Helping the wronged" }
+          - { id: defend, label: "Defending the town together" }
+          - { id: faith, label: "Keeping religion and property" }
+        items:
+          - { id: a, text: "A person has been treated unjustly.", category: wrong, feedback: "This is about a person who is wronged." }
+          - { id: b, text: "The town is under attack.", category: defend, feedback: "The groups were to support one another and defend the town." }
+          - { id: c, text: "A Jewish family keeps its own house and way of worship.", category: faith, feedback: "Jewish groups kept their religion and property." }
+        hint: "Ask who or what is at risk in each moment."
+      - id: ih-g06.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, reading today's ideas into an old text."
+        type: choice
+        prompt: "An old school rule says, \"Pupils from both houses share the yard.\" A pupil says, \"So the school had a student council.\" What is the careful reply?"
+        options:
+          - { id: not, text: "\"The rule speaks of sharing the yard. It does not mention a council.\"", correct: true, feedback: "Yes. A council may be a good idea, but the rule does not say it." }
+          - { id: must, text: "\"Yes, because a school with two houses would need a council to manage them.\"", feedback: "That is a guess about what the school needed. The rule does not say it." }
+          - { id: false, text: "\"No. The rule proves that there was never any council in that school.\"", feedback: "The rule does not mention a council. That does not prove there was none." }
+        unsure: "Which words of the rule would carry the word council?"
+        hint: "Separate what is written from what would be likely."
+  b:
+    id: ih-g06.u5.cb
+    title: Check B
+    items:
+      - id: ih-g06.u5.cb.1
+        goal: ih-g06.u5.o17
+        kind: recall
+        rationale: "Recall that not all of the Aws and Khazraj had become Muslims before the Hijrah, from lesson 17."
+        type: choice
+        prompt: "Which sentence about the Aws and the Khazraj at the time of the Hijrah is right?"
+        options:
+          - { id: some, text: "Some of them had become Muslims and others had not.", correct: true, feedback: "Yes. Both were true at that time." }
+          - { id: none, text: "None of them had become Muslims until long after the Hijrah.", feedback: "Some had become Muslims before the Hijrah." }
+          - { id: came, text: "They were emigrants who had come with Prophet Muhammad.", feedback: "The Aws and Khazraj already lived in Yathrib. The emigrants were the Muhajirun." }
+        unsure: "Think about who already lived in the town, and whether they all believed the same."
+        hint: "Be careful with words like none and all."
+      - id: ih-g06.u5.cb.2
+        goal: ih-g06.u5.o18
+        kind: meaning
+        rationale: "What shelter means as a use of the mosque, from lesson 18."
+        type: choice
+        prompt: "The mosque gave shelter. What does that mean?"
+        options:
+          - { id: stay, text: "People with no home could stay there.", correct: true, feedback: "Yes. Poor emigrants found a place there." }
+          - { id: shade, text: "It had a roof that kept the sun off, and no more.", feedback: "Shade is one thing a roof gives. Here shelter means that poor emigrants with no home could stay." }
+          - { id: hide, text: "It was kept secret so that nobody could find it.", feedback: "It was a public place of prayer and meeting. Shelter means a place to stay." }
+        unsure: "Think of the new arrivals who had no house."
+        hint: "Ask who needs a shelter."
+      - id: ih-g06.u5.cb.3
+        goal: ih-g06.u5.o19
+        kind: source
+        show: "q:59:9"
+        rationale: "Source use from lesson 19: telling apart what the verse says from the pairing story."
+        type: sort
+        prompt: "Which of these does Qur'an 59:9 say?"
+        categories:
+          - { id: verse, label: "The verse says this" }
+          - { id: other, label: "Not said in the verse" }
+        items:
+          - { id: a, text: "They love those who came to them for refuge.", category: verse, feedback: "The verse says this." }
+          - { id: b, text: "They were joined in pairs in a house.", category: other, feedback: "The pairs come from the museum's records, not from the verse." }
+          - { id: c, text: "Whoever is saved from their own greed is successful.", category: verse, feedback: "The verse ends with this." }
+          - { id: d, text: "Ninety men took part.", category: other, feedback: "The number comes from the records, not the verse." }
+        hint: "Point to words in the verse for each line."
+      - id: ih-g06.u5.cb.4
+        goal: ih-g06.u5.o20
+        kind: apply
+        rationale: "Application of lesson 20: saying what is reported and what is debated."
+        type: choice
+        prompt: "A class poster will show the agreement of Madinah. Which label is careful?"
+        options:
+          - { id: good, text: "\"Main points, from history books. Historians debate if it was one document or several.\"", correct: true, feedback: "Yes. It says where the points come from and what is open." }
+          - { id: exact, text: "\"The exact words of every clause, in the only order that was ever written down.\"", feedback: "The order and number differ between lists, and the records give a summary." }
+          - { id: modern, text: "\"The first modern law book, with all the rights that people have today.\"", feedback: "That reads today's ideas into an old page. The points are about groups in one town long ago." }
+        unsure: "Which label claims only what the records give?"
+        hint: "Check each label for a claim of certainty that the records do not give."
+      - id: ih-g06.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error with a different old text."
+        type: choice
+        prompt: "An old market note says, \"Sellers keep their own scales.\" A pupil says, \"So every seller could set any price.\" What is the careful reply?"
+        options:
+          - { id: not, text: "\"The note is about scales. It does not say anything about prices.\"", correct: true, feedback: "Yes. A claim about prices needs words about prices." }
+          - { id: must, text: "\"Yes. People who keep their own scales can usually set their own prices.\"", feedback: "That adds an idea that the note does not give." }
+          - { id: false, text: "\"No. The note shows that the prices were all fixed by the market.\"", feedback: "The note says nothing about who set prices, either way." }
+        unsure: "What is the note about?"
+        hint: "Name the thing the note speaks of, then name the thing the pupil speaks of."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

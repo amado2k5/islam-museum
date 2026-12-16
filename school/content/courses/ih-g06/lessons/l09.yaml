@@ -1,0 +1,134 @@
+id: ih-g06.u3.l9
+unit: ih-g06.u3
+number: 9
+slug: a-town-between-hills
+title: A town between hills
+question: Where is Makkah, and who were the Quraysh?
+outcome:
+  id: ih-g06.u3.o9
+  can: describe where Makkah lies and who the Quraysh were
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: tribe, term: tribe, plain: "a large group of families who count themselves as related" }
+  - { id: clan, term: clan, plain: "a smaller family group inside a tribe" }
+sources: ["q:2:125-127", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A puzzle about a place
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Long ago, before Islam, a town stood in a valley between bare hills. There was no farming nearby. In the town was a House that people came to visit.
+      - type: choice
+        id: predict
+        evidence: predict
+        multiple_ok: true
+        prompt: What do you think could bring travellers to such a town? Use only the story.
+        options:
+          - { id: house, text: "Visiting the House that stood in the town.", correct: true, feedback: "That fits the story: people came to visit the House. You will read about it next." }
+          - { id: trade, text: "Buying and selling, if roads passed near the town.", correct: true, feedback: "A sensible idea. The story does not mention roads, but you will find that routes did meet at Makkah." }
+          - { id: farms, text: "Working on the rich farm fields all around the town.", feedback: "The story says there was no farming nearby. Look for another reason." }
+        unsure: "Read the story again. What does it say the town had, and what did it not have?"
+        hint: "Separate what the town had from what it did not have."
+
+  - id: read
+    title: The city and the tribe
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          The town is Makkah. It lies in the Hijaz, in western Arabia, about 72 kilometres inland from Jeddah on the Red Sea coast. The museum's records say that routes led north to Syria, north-east to Iraq and south to Yemen.
+      - type: figure
+        asset: ih-u3-makkah-places
+        caption: "A sketch from the museum's place records. Not to scale. It shows no borders."
+      - type: gloss
+        term: tribe
+      - type: gloss
+        term: clan
+      - type: text
+        text: |
+          The *Quraysh* were the tribe of Makkah, and Prophet Muhammad belonged to it. They kept the Ka'bah, the House in Makkah, and they were traders. The tribe had many clans, such as Hashim, Umayyah, Makhzum and Taym. No single king ruled the town. Jobs such as giving water and food to pilgrims were shared among clans.
+      - type: source
+        ref: "q:2:125-127"
+        teach_heading: What the verses tell
+        teach: |
+          Allah made the House a place people come to and a place of safety. Ibrahim and Isma'il (Abraham and Ishmael in this English) were told to keep it pure for worshippers. Ibrahim prayed for the place to be safe, and for fruits for its believers. The answer adds that those who disbelieve are left in comfort for a while, then punished. The two raised the foundations of the House and asked Allah to accept it.
+        applies: |
+          Muslims believe this account. An encyclopaedia the museum uses says that Western scholars generally do not accept it as history, because they cannot connect it with other evidence.
+      - type: example
+        title: A worked example
+        setup: "How do you answer: \"Who were the Quraysh?\""
+        moves:
+          - { label: Say what kind of group, text: "A tribe made of many clans." }
+          - { label: Say where, text: "In Makkah." }
+          - { label: Say what they did, text: "They kept the Ka'bah and traded." }
+
+  - id: try
+    title: Sort the facts
+    minutes: 4
+    blocks:
+      - type: sort
+        id: facts
+        evidence: guided
+        prompt: Does each sentence describe the place or the people?
+        categories:
+          - { id: place, label: "The place" }
+          - { id: people, label: "The people" }
+        items:
+          - { id: valley, text: "It lay in a valley between hills.", category: place, feedback: "A valley and hills describe where Makkah is." }
+          - { id: jeddah, text: "It was about 72 kilometres inland from Jeddah.", category: place, feedback: "This is about where Makkah lies." }
+          - { id: clans, text: "They were divided into many clans.", category: people, feedback: "Clans are family groups, so this is about the people." }
+          - { id: keepers, text: "They looked after the Ka'bah.", category: people, feedback: "This is a job the Quraysh did." }
+          - { id: routes, text: "Routes from it led to Syria and to Yemen.", category: place, feedback: "The routes help to say where Makkah stood among other lands." }
+        hint: "Ask of each sentence: is it about where the town was, or about what people were or did?"
+        after: "Where a town is and who lives in it are two different questions."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A pupil writes this caption for a class wall: "Makkah was ruled by the king of the Quraysh."
+      - type: choice
+        id: fix
+        evidence: independent
+        prompt: Which caption fits what the lesson's records say?
+        options:
+          - { id: clans, text: "Makkah was home to the Quraysh, whose clans shared important jobs.", correct: true, feedback: "Yes. The records show a tribe of many clans, with jobs shared among them and no single king." }
+          - { id: one, text: "Makkah was home to the Quraysh, who were one family with one head.", feedback: "The Quraysh were a tribe made of many clans, not one small family with one head." }
+          - { id: farm, text: "Makkah was home to the Quraysh, who were farmers ruled by a king.", feedback: "The records describe traders in a town with no farming nearby, and no single king." }
+        reason:
+          prompt: What was wrong with the pupil's caption?
+          options:
+            - { id: king, text: "No single king ruled the town.", correct: true, feedback: "Right. The word \"king\" adds something the records do not say." }
+            - { id: name, text: "The tribe in Makkah was not called Quraysh.", feedback: "Quraysh is the right name. Look at who the pupil says was in charge." }
+            - { id: town, text: "Makkah was not a town where people lived.", feedback: "It was a town. Look at who the pupil says was in charge." }
+        unsure: "Think about who shared the jobs of giving water and food to pilgrims."
+        hint: "Check each word of the pupil's caption against the text about the tribe."
+        retry:
+          prompt: "Another one. A caption says: \"Every trader in Makkah belonged to the clan of Hashim.\" Which is the better caption?"
+          options:
+            - { id: many, text: "\"The Quraysh of Makkah had many clans, and Hashim was one of them.\"", correct: true, feedback: "Yes. Hashim was one clan among many." }
+            - { id: only, text: "\"The Quraysh of Makkah had only one clan, and it was called Hashim.\"", feedback: "The lesson names several clans, such as Umayyah, Makhzum and Taym." }
+            - { id: tribe, text: "\"Hashim was the tribe, and the Quraysh were one of its clans.\"", feedback: "It is the other way round: Quraysh was the tribe, and Hashim a clan inside it." }
+
+recall:
+  - { id: ih-g06.u3.l9.r1, q: "Where is Makkah?", a: "In the Hijaz in western Arabia, in a valley between hills, about 72 kilometres inland from Jeddah." }
+  - { id: ih-g06.u3.l9.r2, q: "Who were the Quraysh?", a: "The tribe of Makkah, to which Prophet Muhammad belonged. It had many clans, kept the Ka'bah and traded." }
+
+explore:
+  - title: Gathering the tribe
+    text: |
+      The museum's records tell of Qusayy, a man of the Quraysh who gathered his scattered relatives and took charge of Makkah. One book in the records puts this at about 440 CE. An encyclopaedia says it was presumably in the fifth century. Why might a careful writer say "about"?
+    source: "w:museum-records"
+    answer: "Because these are estimates. The sources are not giving an exact, certain date."
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in half. Head one side "Place" and the other "People". Write these under the right heading: valley between hills; many clans; kept the Ka'bah; about 72 kilometres inland from Jeddah; traders. Then write one sentence about Makkah and one about the Quraysh.

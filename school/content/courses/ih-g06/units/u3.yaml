@@ -1,0 +1,229 @@
+id: ih-g06.u3
+number: 3
+slug: unit-3
+title: Makkah and its people
+question: Why did people travel to Makkah?
+intro: |
+  Makkah stood in a valley with no farming nearby, yet people came and went. In this unit you find the city and its tribe, follow the caravans of winter and summer, hear the account of the Year of the Elephant and visit the old fairs. As you go, ask which source tells you each thing.
+lessons: [ih-g06.u3.l9, ih-g06.u3.l10, ih-g06.u3.l11, ih-g06.u3.l12]
+likely_error: "Treating a date that comes from tradition as certain."
+repair: "Say \"the tradition places it in...\" and name the other date. For the march of the Elephant: the tradition places it about 570 CE, and some scholars favour about 552 CE."
+summary_points:
+  - "Makkah lies in the Hijaz, in a valley between hills. Its tribe, the Quraysh, had many clans, kept the Ka'bah and traded. Prophet Muhammad belonged to it."
+  - "Surah 106 speaks of journeys in winter and summer. Other books name Yemen for winter and al-Sham for summer."
+  - "Surah 105 tells how the plan of the owners of the Elephant was brought to nothing. It gives no year."
+  - "The march is placed by tradition about 570 CE. Some scholars favour about 552 CE."
+  - "Fairs such as Ukaz and Dhu al-Majaz drew people to trade and talk. In the four sacred months the Arabs held back from fighting."
+key_visual: ih-u3-makkah-places
+handout:
+  title: A trader's year
+  task: |
+    Invent a trader of Makkah and give the trader a made-up name. On one half of a sheet, show the journeys of winter and summer. On the other half, list the four sacred months and one fair. Beside each fact write where it comes from: "Surah 106", "history books" or "made up by me". Do not guess which season a sacred month fell in.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g06.u3.inv
+  title: A trader's year
+  minutes: 20
+  brief: "Make a one-page year for an invented trader of Makkah. The trader is made up. The facts about journeys, months and fairs must show where they come from."
+  steps:
+    - id: home
+      title: Start at home
+      minutes: 4
+      blocks:
+        - type: text
+          text: |
+            Your trader lives in Makkah, in the Hijaz, in a valley between hills, about 72 kilometres inland from Jeddah. The trader belongs to the Quraysh, a tribe of many clans. Write "Home: Makkah" in the middle of your page, with one sentence about the city.
+        - type: figure
+          asset: ih-u3-makkah-places
+          caption: "A sketch from the museum's place records. Not to scale. It shows no borders."
+    - id: journeys
+      title: Two journeys
+      minutes: 11
+      blocks:
+        - type: source
+          ref: "q:106:1-4"
+          teach: |
+            The surah speaks of the Quraysh and their journeys of winter and summer.
+          applies: |
+            Use it for the two seasons only. For places and goods, use the diagram, which follows history books.
+        - type: figure
+          asset: ih-u3-two-journeys
+        - type: sort
+          id: pack
+          evidence: guided
+          prompt: Pack the trader's loads. Which journey brings each, according to the history books?
+          categories:
+            - { id: winter, label: "Winter, from Yemen" }
+            - { id: summer, label: "Summer, from al-Sham" }
+          items:
+            - { id: frank, text: "Frankincense", category: winter, feedback: "The diagram puts it on the winter journey." }
+            - { id: oil, text: "Oil", category: summer, feedback: "The diagram puts it on the summer journey." }
+            - { id: perfume, text: "Perfumes", category: winter, feedback: "The diagram puts them on the winter journey." }
+            - { id: grain, text: "Grain", category: summer, feedback: "The diagram puts it on the summer journey." }
+          hint: "Follow each arrow in the diagram and read the list beside it."
+        - type: example
+          title: A worked line
+          setup: "How to write one line on your page."
+          moves:
+            - { label: Fact, text: "\"In winter my trader goes to Yemen.\"" }
+            - { label: Where from, text: "\"History books. The season is also in Surah 106.\"" }
+    - id: months
+      title: Months and fairs
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            The four sacred months, when the Arabs held back from fighting, were Dhu al-Qi'dah, Dhu al-Hijjah, Muharram and Rajab. A history book says the fairs were held in them. Ukaz, near Ta'if, was for trade and poetry. Dhu al-Majaz, near Makkah, was visited in the pilgrimage season. Accounts differ on the exact weeks of Ukaz. Add these to your page in their own box, apart from winter and summer.
+        - type: choice
+          id: season
+          evidence: independent
+          prompt: "A friend wants to write \"Muharram: in the winter journey\" on the page. What do you say?"
+          options:
+            - { id: apart, text: "\"Keep them apart. Our facts do not say which season Muharram fell in.\"", correct: true, feedback: "Yes. Do not join two facts that no source has joined." }
+            - { id: join, text: "\"Put it in. Muharram is sacred, so it must have been in winter.\"", feedback: "Being sacred says nothing about the season." }
+            - { id: summer, text: "\"Move it to summer, since that journey was the longer one.\"", feedback: "Our facts do not compare the lengths, or place any month in a season." }
+          unsure: "Look for a sentence on your page that joins a month to a season. Is there one?"
+          hint: "Ask what source would be needed to put a month beside a season."
+  product: "A one-page trader's year: home, two journeys, four sacred months and one fair, each fact marked with where it comes from."
+  self_check:
+    - "My trader is marked as made up."
+    - "Each fact says where it comes from."
+    - "Winter and summer are not mixed with the sacred months."
+    - "Any date from tradition is written as tradition, not as certain."
+  paper: "Fold a sheet into three strips: Home, Journeys, Months and fairs. Copy the facts from the steps into the strips and write beside each one where it comes from."
+checks:
+  a:
+    id: ih-g06.u3.ca
+    title: Check A
+    items:
+      - id: ih-g06.u3.ca.1
+        goal: ih-g06.u3.o9
+        kind: recall
+        rationale: "Recall of who the Quraysh were, from lesson 9."
+        type: choice
+        prompt: Which describes the Quraysh?
+        options:
+          - { id: tribe, text: "A tribe of many clans in Makkah that kept the Ka'bah and traded.", correct: true, feedback: "Yes. That is the description in lesson 9." }
+          - { id: king, text: "A family of kings who ruled Yemen and marched north with armies.", feedback: "The Quraysh were the tribe of Makkah, not rulers of Yemen." }
+          - { id: farm, text: "A group of farmers who grew crops in the fields around Makkah.", feedback: "Makkah had no farming nearby. Think about what its people did." }
+        unsure: "Think about where the Quraysh lived and what they did there."
+        hint: "Ask where they lived, what kind of group they were and what they did."
+      - id: ih-g06.u3.ca.2
+        goal: ih-g06.u3.o12
+        kind: meaning
+        rationale: "Meaning of the sacred months, from lesson 12."
+        type: choice
+        prompt: What did it mean for the Arabs that a month was sacred?
+        options:
+          - { id: hold, text: "They held back from fighting during it.", correct: true, feedback: "Yes. That is why it helped travel and trade." }
+          - { id: stay, text: "They held back from travelling during it.", feedback: "Fairs drew travellers in these months. It was something else they held back from." }
+          - { id: sell, text: "They held back from buying and selling during it.", feedback: "Fairs for buying and selling were held then." }
+        unsure: "Think about what would make a journey to a fair safer."
+        hint: "Think about what trade needed."
+      - id: ih-g06.u3.ca.3
+        goal: ih-g06.u3.o10
+        kind: source
+        show: "q:106:1-4"
+        rationale: "Source use from lesson 10: what Surah 106 does and does not say."
+        type: choice
+        prompt: Read the four verses. Which sentence do they support?
+        options:
+          - { id: fed, text: "The Quraysh were fed against hunger and made safe from fear.", correct: true, feedback: "Yes. The last verse says their Lord did this." }
+          - { id: yemen, text: "The winter caravan of the Quraysh went each year to Yemen.", feedback: "Other books say this. Can you find Yemen in the verses?" }
+          - { id: goods, text: "The summer caravan of the Quraysh carried oil and grain.", feedback: "Other books list goods. The verses do not." }
+        unsure: "Put a finger on the words in the verses that carry each sentence."
+        hint: "Look for the words themselves, not what you know from other places."
+      - id: ih-g06.u3.ca.4
+        goal: ih-g06.u3.o11
+        kind: apply
+        rationale: "Application of lesson 11: stating the date of the Elephant with the right certainty."
+        type: choice
+        prompt: "You are asked on a quiz show for pupils: \"When did the march of the Elephant happen?\" Which answer is best?"
+        options:
+          - { id: two, text: "\"Tradition places it about 570 CE; some scholars favour about 552 CE.\"", correct: true, feedback: "Yes. It names who holds each date." }
+          - { id: one, text: "\"Certainly in 570 CE, because that is what people have passed on.\"", feedback: "Something passed on is worth reporting, but it is not the same as certain." }
+          - { id: surah, text: "\"In 552 CE, because Surah 105 gives that year in its verses.\"", feedback: "The surah gives no year." }
+        unsure: "How many estimates did lesson 11 give?"
+        hint: "Ask who says so, and how sure they can be."
+      - id: ih-g06.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the likely error, with an invented town."
+        type: choice
+        prompt: "In an invented town, grandparents say the old bridge was built in the year of the great flood, about 1900. A town record suggests about 1885. What should the sign say?"
+        options:
+          - { id: both, text: "\"By family tradition about 1900; a town record suggests about 1885.\"", correct: true, feedback: "Yes. Both dates appear, each with who says it." }
+          - { id: family, text: "\"Built in 1900, the year of the great flood, as everyone knows.\"", feedback: "What many people say may still be uncertain, and there is a second date." }
+          - { id: average, text: "\"Built in about 1892, which is halfway between the two dates.\"", feedback: "Nobody said 1892. Splitting the difference invents a new date." }
+        unsure: "What would a reader need to know to judge for themselves?"
+        hint: "Think about who gives each date."
+  b:
+    id: ih-g06.u3.cb
+    title: Check B
+    items:
+      - id: ih-g06.u3.cb.1
+        goal: ih-g06.u3.o9
+        kind: recall
+        rationale: "Recall of where Makkah lies, from lesson 9."
+        type: choice
+        prompt: Which describes where Makkah lies?
+        options:
+          - { id: valley, text: "In a valley in the Hijaz, inland from the Red Sea port of Jeddah.", correct: true, feedback: "Yes. It is about 72 kilometres inland from Jeddah." }
+          - { id: coast, text: "On the Red Sea coast, where it was the main port for ships to the Hijaz.", feedback: "Jeddah is the port on the coast. Makkah is inland." }
+          - { id: farms, text: "On a wide farming plain in Yemen, south of the Arabian hills.", feedback: "Makkah is in the Hijaz, and it had no farming nearby." }
+        unsure: "Picture the sketch: which is by the sea, Jeddah or Makkah?"
+        hint: "Recall the region, the shape of the land and the nearest port."
+      - id: ih-g06.u3.cb.2
+        goal: ih-g06.u3.o12
+        kind: meaning
+        rationale: "Meaning of a fair, from lesson 12."
+        type: choice
+        prompt: What was a fair such as Ukaz?
+        options:
+          - { id: market, text: "A gathering at a known time, to trade and to hear poetry.", correct: true, feedback: "Yes. It was a place to trade and to talk." }
+          - { id: court, text: "A palace where a king of the Quraysh gave orders to the tribes.", feedback: "No single king ruled, and a fair was a gathering, not a palace." }
+          - { id: caravan, text: "The group of camels that carried goods from Makkah to Yemen.", feedback: "That is a caravan. A fair is where people gathered." }
+        unsure: "Think about what people came to Ukaz to do."
+        hint: "Ask whether it was a place to gather, a ruler or a way of travelling."
+      - id: ih-g06.u3.cb.3
+        goal: ih-g06.u3.o11
+        kind: source
+        show: "q:105:1-5"
+        rationale: "Source use from lesson 11: what Surah 105 itself tells."
+        type: sort
+        prompt: Read Surah 105. Which of these does it tell you?
+        categories:
+          - { id: told, label: "Told in these verses" }
+          - { id: not, label: "Not in these verses" }
+        items:
+          - { id: plan, text: "Their plan was brought to nothing.", category: told, feedback: "Verse 2 says this." }
+          - { id: birds, text: "Flying creatures were sent against them.", category: told, feedback: "Verse 3 says this." }
+          - { id: name, text: "Their leader was called Abraha.", category: not, feedback: "The name comes from other books." }
+          - { id: year, text: "It happened about 570 CE.", category: not, feedback: "The verses give no year." }
+        hint: "Try to point to words in the verses for each line."
+      - id: ih-g06.u3.cb.4
+        goal: ih-g06.u3.o10
+        kind: apply
+        rationale: "Application of lesson 10: crediting each source with what it says."
+        type: choice
+        prompt: "A pupil is making a poster about the caravans. Which line is written most carefully?"
+        options:
+          - { id: split, text: "\"Surah 106 names winter and summer; history books add Yemen and al-Sham.\"", correct: true, feedback: "Yes. Each source is credited with what it says." }
+          - { id: merged, text: "\"Surah 106 names winter and summer, and also Yemen and al-Sham.\"", feedback: "The surah names no place. Those come from other books." }
+          - { id: swapped, text: "\"History books add that the winter caravan went north to al-Sham.\"", feedback: "In the books, winter is Yemen and summer is al-Sham." }
+        unsure: "Check two things: who says it, and which season goes where."
+        hint: "For each line ask which source it names, and whether that source says it."
+      - id: ih-g06.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the likely error, with a different invented setting."
+        type: choice
+        prompt: "An invented village song says a great tree was planted in the year of the long winter. Villagers say that was about 1920. A gardener who studied the tree thinks about 1950. What is the careful entry for the village book?"
+        options:
+          - { id: both, text: "\"Village tradition says about 1920; a gardener's study suggests about 1950.\"", correct: true, feedback: "Yes. Each date is given with where it comes from." }
+          - { id: song, text: "\"Planted in 1920 without doubt, because the song has always said so.\"", feedback: "In this story the villagers give the number, and another estimate exists." }
+          - { id: study, text: "\"Planted in 1950, and the village tradition should now be forgotten.\"", feedback: "The gardener's date is an estimate too, and the tradition is still worth recording." }
+        unsure: "Is either number certain? What can the book honestly report?"
+        hint: "A careful entry shows who says what."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

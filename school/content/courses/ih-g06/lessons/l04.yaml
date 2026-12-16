@@ -1,0 +1,151 @@
+id: ih-g06.u1.l4
+unit: ih-g06.u1
+number: 4
+slug: how-sure
+title: How sure are you?
+question: How do we write what we know and what we do not?
+outcome:
+  id: ih-g06.u1.o4
+  can: write a sentence about the past that names its source and says how sure it is
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: source, term: source, plain: "where a piece of information comes from" }
+  - { id: certain, term: certain, plain: "sure, with good reason" }
+  - { id: tradition, term: tradition, plain: "an account handed down and told over many years" }
+sources: ["q:17:36", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A card for a wall
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class is making cards for a history wall. One card is about the year an army with an elephant marched toward Makkah. Tradition and writings on stone point to different years.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which card do you think tells the truth best?
+        options:
+          - { id: says, text: "\"Tradition places it around 570 CE; other evidence suggests about 552.\"", correct: true, feedback: "Yes. It shows where each date comes from and that they are not the same." }
+          - { id: flat, text: "\"It happened in the year 570 CE, and this is completely certain.\"", feedback: "Some evidence points to a different year, so \"completely certain\" says too much." }
+          - { id: blank, text: "\"Nobody knows anything at all about when this happened.\"", feedback: "We do know something: there are two dates and reasons for them." }
+        unsure: "Which card could a reader check, and which gives more than we know?"
+        hint: "Compare how sure each card sounds with what you were told."
+
+  - id: read
+    title: Say what you know
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What this verse tells us
+        teach: |
+          This verse tells a person not to follow what they have no knowledge of. It says that hearing, sight and the heart will each be asked about.
+        applies: |
+          The verse is not about history books. We use one idea from it here: take care not to say more than you know.
+      - type: text
+        text: |
+          A good history sentence has three parts. First, a claim. Second, the *source*, meaning where it comes from. Third, how sure we are.
+
+          Sometimes we are *certain* about what a source says, but not about whether it happened just so. "The stone calls him king" is safer than "He was king of everyone".
+
+          Useful words for how sure you are: "the writing says", "tradition places", "sources differ", and "we have not found out". Saying "we do not know" is honest work, not a failure.
+      - type: gloss
+        term: source
+      - type: gloss
+        term: certain
+      - type: gloss
+        term: tradition
+      - type: more
+        title: Where the history comes from
+        source: "w:museum-records"
+        text: |
+          The museum's records give the Namara inscription the converted date 328 CE. For the Year of the Elephant they keep a traditional date of about 570 CE and an earlier one of about 552 CE from inscription evidence.
+      - type: example
+        title: A worked example
+        setup: "Write one sentence about the Namara stone."
+        moves:
+          - { label: Claim, text: "The writing calls Imru' al-Qays \"king of the Arabs\"." }
+          - { label: Source, text: "The Namara inscription, as the museum's record describes it." }
+          - { label: How sure, text: "Sure about the words on it. Not sure from this alone that all Arabs agreed." }
+
+  - id: try
+    title: Match the words to the evidence
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          You have three facts. The Dome of the Rock writing is dated 72 AH. Tradition and inscription evidence give different years for the Year of the Elephant. Nothing you were told says what colour the Namara stone is.
+      - type: sort
+        id: sure
+        evidence: guided
+        prompt: Which way of writing fits each one?
+        categories:
+          - { id: state, label: "State it, naming the source" }
+          - { id: differ, label: "Say the sources differ" }
+          - { id: unknown, label: "Say we have not been told" }
+        items:
+          - { id: i1, text: "The date written in the Dome of the Rock.", category: state, feedback: "The writing gives 72 AH. Name it as the source." }
+          - { id: i2, text: "The year of the march with the elephant.", category: differ, feedback: "There are two dates, so give both." }
+          - { id: i3, text: "The colour of the Namara stone.", category: unknown, feedback: "You were not told, so do not guess." }
+          - { id: i4, text: "The words \"king of the Arabs\" on the Namara stone.", category: state, feedback: "The record reports these words. Name the stone as the source." }
+        hint: "Ask: do the facts above give one answer, two answers or none?"
+
+  - id: repair
+    title: Not "it is written, so it is sure"
+    minutes: 2
+    blocks:
+      - type: figure
+        asset: ih-u1-three-questions
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "A card says: \"A book says it, so it is certain.\" Which change makes it careful?"
+        options:
+          - { id: name, text: "Name the book, say what it says, and say how sure we are.", correct: true, feedback: "Yes. The reader can see where it came from and check it." }
+          - { id: louder, text: "Write the word \"certain\" in bigger letters on the card.", feedback: "Bigger letters add no evidence. The card still hides which book and why." }
+          - { id: drop, text: "Remove the book's name, so that the card is short and clear.", feedback: "Without the source, nobody can check. Keep the name." }
+        unsure: "What would a reader need in order to check the card?"
+        hint: "Think about the three parts of a good history sentence."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A school wants to write about its old bell. A dated school notice says it was hung in 1985. A retired helper remembers it being there in 1983.
+      - type: choice
+        id: bell
+        evidence: independent
+        prompt: Which sentence is the most careful?
+        options:
+          - { id: both, text: "A notice says 1985; a helper remembers it there in 1983.", correct: true, feedback: "Yes. Both sources are named, and the difference stays visible. More checking could follow." }
+          - { id: notice, text: "The bell was hung in 1985, because written things are never wrong.", feedback: "A notice is good evidence, but writing can have mistakes. The memory is also evidence." }
+          - { id: helper, text: "The bell was hung before 1983, because the helper saw it herself.", feedback: "A memory from long ago can be mixed up. Keep both until more is found." }
+        reason:
+          prompt: Why is that sentence careful?
+          options:
+            - { id: shows, text: "It says who gives each year and does not settle what is not settled.", correct: true, feedback: "Yes. It claims only what each source gives." }
+            - { id: short, text: "It is shorter than the other sentences, so it is safer to print.", feedback: "Length does not make a sentence careful. Look at what it claims." }
+            - { id: nice, text: "It keeps the helper happy by putting her memory in the sentence.", feedback: "The aim is not to please anyone. It is to say what each source gives." }
+        unsure: "Look for the sentence that lets a reader see both sources."
+        hint: "Ask what each source can support, and whether they agree."
+        retry:
+          prompt: "Another one. A sign says a footbridge was built in 1970. Nobody has found anything else about it. Which sentence is careful?"
+          options:
+            - { id: sign, text: "A sign says the footbridge was built in 1970.", correct: true, feedback: "Yes. It names the only source and claims no more." }
+            - { id: proven, text: "It is proven that the footbridge was built in 1970.", feedback: "One sign is evidence, but \"proven\" claims more than you have shown." }
+            - { id: never, text: "We cannot mention a year, because there is only one sign.", feedback: "You can give the year, as long as you say where it comes from." }
+
+recall:
+  - { id: ih-g06.u1.l4.r1, q: "What three parts does a careful history sentence have?", a: "A claim, the source it comes from, and how sure we are." }
+  - { id: ih-g06.u1.l4.r2, q: "What does Qur'an 17:36 tell a person not to follow?", a: "What they have no knowledge of. It adds that hearing, sight and the heart will each be asked about." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three sentences on paper, each with a claim, a source and how sure you are. Use these facts: the Dome of the Rock writing is dated 72 AH; tradition places the Year of the Elephant around 570 CE and inscription evidence points to about 552 CE; you have not been told the colour of the Namara stone. For the last one, say plainly that you do not know.

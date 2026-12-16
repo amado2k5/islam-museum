@@ -1,0 +1,192 @@
+id: ih-g06.u8.l29
+unit: ih-g06.u8
+number: 29
+slug: what-a-label-says
+title: A label that answers questions
+question: What must a map label say?
+outcome:
+  id: ih-g06.u8.o29
+  can: write a map label with a name, a date, a source and how sure it is
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: label, term: label, plain: "the few words beside a point on a map" }
+  - { id: source, term: source, plain: "where a piece of information comes from" }
+  - { id: certainty, term: certainty, plain: "how sure we can be about something" }
+sources: ["q:9:40", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A dot and a word
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil draws a dot on a page and writes one word beside it: "Cave". The pupil is proud. A friend looks and asks, "Which cave? When? How do you know?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which addition would help the friend check the map?
+        options:
+          - id: who
+            text: The name of the cave, a date, and where both came from.
+            correct: true
+            feedback: "Yes. Now the friend can see which place is meant, when, and where to look to check it."
+          - id: colour
+            text: A bright colour and a careful drawing of a mountain.
+            feedback: "A drawing can make a map easier to read. It does not tell the friend which cave, when, or how anyone knows."
+          - id: longer
+            text: A longer and more exciting sentence about the cave.
+            feedback: "More words are not the same as more information. Look at the three things the friend asked."
+        unsure: "Read the friend's three questions again. What would answer each one?"
+        hint: "Start from what the friend asked, one question at a time."
+
+  - id: read
+    title: Four parts of a label
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: label
+      - type: gloss
+        term: source
+      - type: gloss
+        term: certainty
+      - type: text
+        text: |
+          A good history label says four things:
+
+          **Name:** which place is this?
+
+          **Date:** when did the thing on your map happen there?
+
+          **Source:** where did you get this?
+
+          **Certainty:** how sure can the reader be?
+
+          A place can be easy to find while a date is less exact. So say what your certainty is about.
+      - type: source
+        ref: "q:9:40"
+        teach_heading: What the verse names
+        teach: |
+          This verse is about Prophet Muhammad. It says Allah helped him when those who disbelieved drove him out, and speaks of him as one of two in a cave. He told his companion not to grieve, because Allah was with them.
+        applies: |
+          In the words shown, the cave has no name and there is no date. A label that gives a name and a date must say which other source they come from.
+      - type: example
+        title: A worked example
+        setup: "A pupil wants to label the cave, using the museum's records."
+        moves:
+          - { label: Name, text: "Cave of Thawr, south of Makkah." }
+          - { label: Date, text: "September 622 CE, the traditional date." }
+          - { label: Source, text: "The museum's place and event records." }
+          - { label: Certainty, text: "The date comes from tradition." }
+      - type: more
+        title: Where these details come from
+        source: "w:museum-records"
+        text: |
+          The museum's records name the cave of Thawr and give it a point on the map. They describe a stay of three nights there during the Hijrah, the move from Makkah to Madinah. A place record can list several sources without saying which one gave the point.
+
+  - id: try
+    title: Find the missing part
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A label is short, so every word has a job. Take a point for al-Hudaybiyyah, west of Makkah. The museum's records give an agreement made there in March 628 CE, in 6 AH. They also say the point on the map is only approximate.
+
+          The label should keep that doubt. If you drop the word approximate, a reader may think the spot is exactly known.
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: This is a label for al-Hudaybiyyah. Which part of the label is each line?
+        categories:
+          - { id: name, label: Name }
+          - { id: date, label: Date }
+          - { id: source, label: Source }
+          - { id: sure, label: Certainty }
+        items:
+          - { id: i1, text: "al-Hudaybiyyah", category: name, feedback: "This tells the reader which place is meant." }
+          - { id: i2, text: "March 628 CE (6 AH)", category: date, feedback: "This tells when. AH years are counted from the Hijrah." }
+          - { id: i3, text: "Museum place and event records", category: source, feedback: "This tells the reader where to look." }
+          - { id: i4, text: "The point on the map is approximate", category: sure, feedback: "This says how sure we are, and about what: the position." }
+        hint: "Match each line with a question: which, when, from where, how sure?"
+
+  - id: repair
+    title: Mend a weak label
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Look for what is missing. A label with no date leaves the reader asking when. A label with no source leaves them nowhere to check. A label with no certainty lets them think everything on it is equally sure.
+
+          You can put long sources in a list under the map. Give each one a small number that matches its label.
+      - type: text
+        text: |
+          A common mistake is to think a neat, printed label must be right. Neat writing shows care. It does not show where the information came from.
+      - type: figure
+        asset: ih-u8-map
+        caption: "A sketch from the museum's place records. Not to scale. It shows no borders."
+      - type: choice
+        id: mend
+        evidence: guided
+        prompt: "This map shows names, years and marks. Which part of a full label would you still add beside each point?"
+        options:
+          - id: src
+            text: The source, so a reader knows where to check the point and the year.
+            correct: true
+            feedback: "Yes. The name, year and mark are there. The source of each point is not written beside it."
+          - id: name
+            text: The name, so a reader knows which place each dot is meant to show.
+            feedback: "Look at the map again. Each point already has a name beside it."
+          - id: year
+            text: The year, so a reader knows when to place each point in time.
+            feedback: "Each label already gives a year in CE. Check the four parts one by one."
+        unsure: "Tick off name, date, source and certainty on one label of the map."
+        hint: "Count the four parts on one label."
+
+  - id: transfer
+    title: A label somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: newlabel
+        evidence: independent
+        prompt: "A map of a town trail needs a label for an old well. A leaflet from the town library says it was dug in about 1800. Which label is complete and honest?"
+        options:
+          - id: full
+            text: "Old well. Dug about 1800. From the town library leaflet. The year is approximate."
+            correct: true
+            feedback: "Yes. It has a name, a date, a source and how sure it is, and it keeps the word about."
+          - id: exact
+            text: "Old well. Dug in 1800. From the town library leaflet. The year is certain."
+            feedback: "The leaflet says about 1800. This label makes the year more exact than its source."
+          - id: nosrc
+            text: "Old well. Dug about 1800, a long time ago. The year is approximate."
+            feedback: "A reader cannot check this. Which of the four parts is missing?"
+        reason:
+          prompt: Why keep the word about?
+          options:
+            - id: keep
+              text: Because the source did not give an exact year.
+              correct: true
+              feedback: "Right. A label should not be more exact than what it rests on."
+            - id: short
+              text: Because every old date on a map is written that way.
+              feedback: "Some dates are known exactly. The word depends on what your source says."
+        unsure: "Compare each label with the leaflet. Which one says all four things and no more?"
+        hint: "Check the four parts, then compare the date with the leaflet."
+        retry:
+          prompt: "Another one. A sign says a tree was planted in spring, and a school diary gives the year as 1995. Which label fits, if you used both?"
+          options:
+            - { id: good, text: "School tree. Planted in spring 1995. From the sign and the school diary.", correct: true, feedback: "Yes. It names the place, gives the date and says where each part came from." }
+            - { id: day, text: "School tree. Planted on 1 April 1995. From the sign and the school diary.", feedback: "Neither source gives a day. The label has added one." }
+            - { id: bare, text: "School tree. Planted in spring 1995, as everyone at the school knows.", feedback: "Saying everyone knows does not tell a reader where to check." }
+
+recall:
+  - { id: ih-g06.u8.l29.r1, q: "What four things should a history map label say?", a: "The name of the place, the date, the source, and how sure we can be." }
+  - { id: ih-g06.u8.l29.r2, q: "Qur'an 9:40 speaks of a cave. Why would a map label need another source for its name?", a: "The words shown do not name the cave or give a date. A label that gives them must say where they come from." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw one dot. Beside it write four short lines that begin Name, Date, Source and Certainty. Fill them in for the cave of Thawr: Cave of Thawr; September 622 CE; museum records; the date comes from tradition. Then cover one line and ask what a reader can no longer know.

@@ -1,0 +1,243 @@
+id: ih-g06.u4
+number: 4
+slug: unit-4
+title: A journey and a calendar
+question: Why does the Muslim calendar start with a journey?
+intro: |
+  Every calendar counts from somewhere. The Muslim calendar counts from a move: the Hijrah. In this unit you follow the promises that came before it, the stages of the journey and the choice of where to start counting. Then you learn to read a Hijri date. Along the way you keep asking how we know, and how sure we are.
+lessons: [ih-g06.u4.l13, ih-g06.u4.l14, ih-g06.u4.l15, ih-g06.u4.l16]
+likely_error: "Thinking that year 1 of the Hijri calendar began on the day of the arrival in Madinah."
+repair: "Year 1 is counted from the first day of its first month, Muharram. The arrival was about two months later, in Rabi' al-Awwal. The arrival chose the year, not the first day."
+summary_points:
+  - "Muslim tradition tells of meetings at al-Aqaba: six men about 620, a pledge by twelve about 621, and a pledge of protection by more than seventy men and two women about 622."
+  - "The journey went from Makkah to the cave of Thawr, along a coast road to Quba, and on into Madinah, in September 622. Records differ on some days."
+  - "A report says the Companions counted from the arrival in Madinah. History books add that Umar adopted it, often dated 16 AH."
+  - "Year 1 begins on 1 Muharram. A Hijri date is lunar, and a CE date beside it is often converted."
+key_visual: ih-u4-journey
+handout:
+  title: A dated journey strip
+  task: |
+    Turn a sheet sideways and draw a line across it. Mark, in order: the pledge of protection at al-Aqaba, leaving Makkah, the cave of Thawr, Quba and Madinah. Give each a date you can support, such as "about June 622" or "September 622". Under the line, mark where Hijri year 1 begins. Finish with: "One thing I am not sure of is..."
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g06.u4.inv
+  title: The journey strip
+  minutes: 20
+  brief: "An exhibition needs a strip that shows the road to the Hijri calendar. It must give each date no more exactly than the records allow."
+  steps:
+    - id: gather
+      title: Gather the cards
+      minutes: 7
+      blocks:
+        - type: text
+          text: |
+            The team hands you five cards, from the museum's records.
+
+            A: Pledge of protection at al-Aqaba, about June 622.
+            B: Prophet Muhammad and Abu Bakr leave Makkah, September 622.
+            C: Three nights in the cave of Thawr.
+            D: Arrival at Quba, Rabi' al-Awwal 1 AH, September 622. Records differ on the day.
+            E: He goes on into Madinah.
+        - type: order
+          id: strip
+          evidence: guided
+          prompt: Put the cards in order for the strip.
+          items:
+            - { id: e, text: "E: He goes on into Madinah." }
+            - { id: b, text: "B: They leave Makkah." }
+            - { id: d, text: "D: Arrival at Quba." }
+            - { id: a, text: "A: Pledge of protection at al-Aqaba." }
+            - { id: c, text: "C: Three nights in the cave of Thawr." }
+          orders:
+            - [a, b, c, d, e]
+          why: "The pledge came first, about June. Then they left Makkah, stayed in the cave, reached Quba and went on into Madinah."
+          hint: "A promise of welcome was made before the journey began. Then follow the places."
+    - id: certainty
+      title: How sure is each date?
+      minutes: 8
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Card A says: \"about June 622\"."
+          moves:
+            - { label: What it claims, text: "The month, roughly, not the day." }
+            - { label: On the strip, text: "\"About June 622\", with the word about kept." }
+            - { label: Where it comes from, text: "Muslim tradition, as the museum's records give it." }
+        - type: sort
+          id: sure
+          evidence: guided
+          prompt: Which labels keep to the cards, and which claim too much?
+          categories:
+            - { id: keeps, label: "Keeps to the cards" }
+            - { id: more, label: "Claims too much" }
+          items:
+            - { id: k1, text: "About June 622: pledge of protection.", category: keeps, feedback: "Card A says this, with about." }
+            - { id: m1, text: "1 June 622, at midday: pledge of protection.", category: more, feedback: "No card gives a day or a time of day." }
+            - { id: k2, text: "Quba, September 622; the day differs in records.", category: keeps, feedback: "This gives the month and says what differs." }
+            - { id: m2, text: "All records agree on the day of arrival.", category: more, feedback: "Card D says the records differ." }
+            - { id: k3, text: "Cave of Thawr: three nights.", category: keeps, feedback: "Card C says this." }
+          hint: "Look for words and numbers that are not on any card."
+    - id: draw
+      title: Draw and mark the start
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            One more fact for your strip: Hijri year 1 begins on 1 Muharram, which is 16 July 622, worked out later. Draw your strip with cards A to E. Then add a mark for the start of year 1.
+        - type: choice
+          id: mark
+          evidence: independent
+          prompt: Where does the mark for 1 Muharram 1 AH go?
+          options:
+            - { id: between, text: "After card A (June) and before card B (September).", correct: true, feedback: "Yes. July falls after June and before September. Year 1 had already begun when they left Makkah." }
+            - { id: atd, text: "On card D, because the arrival is when year 1 began.", feedback: "Year 1 is counted from the first day of its first month, which came earlier." }
+            - { id: after, text: "After card E, because the calendar was chosen later.", feedback: "The choice came later, but the date it counts from is 16 July 622. Place it by that date." }
+          unsure: "Compare the month of 16 July with the months on cards A and B."
+          hint: "Put it in order by its CE month."
+          retry:
+            prompt: "Another one. Where on a strip of months does the start of year 1 go: at Muharram or at Rabi' al-Awwal?"
+            options:
+              - { id: muh, text: "At Muharram, the first month of the year.", correct: true, feedback: "Yes. A year begins with its first month." }
+              - { id: rab, text: "At Rabi' al-Awwal, the month of the arrival.", feedback: "Rabi' al-Awwal is the third month. The year had already started." }
+  product: "A dated journey strip with five stages, the start of year 1 marked, and one limit written underneath."
+  self_check:
+    - "My five stages are in order."
+    - "No date is more exact than the card it came from."
+    - "The start of year 1 is before the journey began, not on the arrival."
+    - "I wrote one thing I am not sure of."
+  paper: "Copy the five cards on scraps of paper, put them in order, and glue or copy them onto a strip. Add the mark for 1 Muharram between June and September. The unit handout gives the same task for printing."
+checks:
+  a:
+    id: ih-g06.u4.ca
+    title: Check A
+    items:
+      - id: ih-g06.u4.ca.1
+        goal: ih-g06.u4.o13
+        kind: recall
+        rationale: "Recall of what the second pledge promised, from lesson 13."
+        type: choice
+        prompt: "At the second pledge of al-Aqaba, about June 622, what did the people of Yathrib promise?"
+        options:
+          - { id: protect, text: "To protect Prophet Muhammad as they protected their own families.", correct: true, feedback: "Yes. This was the large pledge, before the Hijrah." }
+          - { id: count, text: "To begin a new calendar from the day of that meeting.", feedback: "The calendar was chosen later, and it was counted from a different event." }
+          - { id: move, text: "To move from Yathrib to live in Makkah with him.", feedback: "The move went the other way: he and the Muslims went to their town." }
+        unsure: "Think about what they would need to do when he came to live with them."
+        hint: "This pledge looked ahead to his coming to their town."
+      - id: ih-g06.u4.ca.2
+        goal: ih-g06.u4.o16
+        kind: meaning
+        rationale: "Meaning of lunar, from lesson 16."
+        type: choice
+        prompt: "The Hijri calendar is lunar. What does that mean?"
+        options:
+          - { id: moon, text: "Its months follow the moon.", correct: true, feedback: "Yes. That is why its year is shorter than a sun year." }
+          - { id: sun, text: "Its months follow the sun.", feedback: "Lunar is about the other light in the sky." }
+          - { id: fixed, text: "Its months stay in the same season every year.", feedback: "Hijri months move through the seasons, because the year is about 11 days shorter." }
+        unsure: "Lunar comes from a word for something in the night sky."
+        hint: "Which object in the sky does the word lunar point to?"
+      - id: ih-g06.u4.ca.3
+        goal: ih-g06.u4.o15
+        kind: source
+        show: "h:bukhari-3934"
+        rationale: "Reading the calendar report without adding to it, from lesson 15."
+        type: choice
+        prompt: "Which sentence says only what this report says?"
+        options:
+          - { id: arrival, text: "The Companions counted from the arrival in Madinah.", correct: true, feedback: "Yes. It was not from the day he was sent or from his death." }
+          - { id: umar, text: "Umar chose the arrival as the start in 16 AH.", feedback: "History books add this. The report's box does not name Umar or give a year." }
+          - { id: sent, text: "The Companions counted from the day he was sent.", feedback: "The box says they did not." }
+        unsure: "Find the names and events in the box. Which sentence uses only those?"
+        hint: "Check each name and number against the box."
+      - id: ih-g06.u4.ca.4
+        goal: ih-g06.u4.o14
+        kind: apply
+        rationale: "Placing a stage of the journey in order, from lesson 14."
+        type: choice
+        prompt: "A guide card says, \"Here they waited three nights before going on by the coast road.\" Which place does the card belong to?"
+        options:
+          - { id: thawr, text: "The cave of Thawr.", correct: true, feedback: "Yes. They hid there, then travelled on with a guide." }
+          - { id: quba, text: "Quba.", feedback: "Quba came at the end of the road, near Madinah." }
+          - { id: aqaba, text: "Al-Aqaba at Mina.", feedback: "That is where the pledges were made, before the journey." }
+        unsure: "Think about which stage came just before the road."
+        hint: "Picture the stages in order and find the one before the coast road."
+      - id: ih-g06.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer of the likely error to a new counting system."
+        type: choice
+        prompt: "A garden club counts its years from the season a tree was planted. Its year 1 begins on the first day of the club's first month. The tree was planted in the third month. When did year 1 begin?"
+        options:
+          - { id: first, text: "On the first day of the first month, before the planting.", correct: true, feedback: "Yes. The planting chose the year. The year still begins at its own first day." }
+          - { id: plant, text: "On the day the tree was planted, in the third month.", feedback: "Read the rule again: where does each year begin?" }
+          - { id: end, text: "After the third month ended, once planting was over.", feedback: "The year was already running while they planted." }
+        unsure: "The question gives the rule for where a year begins. Use it."
+        hint: "Separate which year is number 1 from which day it starts."
+  b:
+    id: ih-g06.u4.cb
+    title: Check B
+    items:
+      - id: ih-g06.u4.cb.1
+        goal: ih-g06.u4.o14
+        kind: recall
+        rationale: "Recall of the stages of the journey, from lesson 14."
+        type: order
+        prompt: "Put these stages of the Hijrah in order."
+        items:
+          - { id: q, text: "Arrival at Quba." }
+          - { id: m, text: "Leaving Makkah." }
+          - { id: t, text: "The cave of Thawr." }
+        orders:
+          - [m, t, q]
+        why: "They left Makkah, hid in the cave of Thawr and later arrived at Quba."
+        hint: "Start at the town they left and end near the town they reached."
+      - id: ih-g06.u4.cb.2
+        goal: ih-g06.u4.o13
+        kind: meaning
+        rationale: "Meaning of pledge, from lesson 13."
+        type: choice
+        prompt: "The people of Yathrib made a pledge. What is a pledge?"
+        options:
+          - { id: promise, text: "A serious promise made to someone.", correct: true, feedback: "Yes. It binds the one who makes it to do what they said." }
+          - { id: guess, text: "A guess about what someone will do.", feedback: "A guess is about others. A pledge is about what you yourself will do." }
+          - { id: list, text: "A list of places on a long journey.", feedback: "That would be a route. A pledge is something you say you will do." }
+        unsure: "Think about what the twelve men and the larger group said they would do."
+        hint: "Is it something you think, something you promise, or something you draw?"
+      - id: ih-g06.u4.cb.3
+        goal: ih-g06.u4.o15
+        kind: source
+        show: "h:bukhari-3934"
+        rationale: "Reading what the report says about where the count starts, from lesson 15."
+        type: choice
+        prompt: "Read the report. Which sentence says only what it says about where the calendar's count starts?"
+        options:
+          - { id: arrival, text: "The count starts from Prophet Muhammad's arrival in Madinah, not from his being sent or from his death.", correct: true, feedback: "Yes. The report names the arrival and sets aside the other two." }
+          - { id: sent, text: "The count starts from the day Prophet Muhammad was first sent with his message.", feedback: "The report names this day as one that was not taken. Read it again." }
+          - { id: day, text: "The count starts on the exact day of the month on which he reached Madinah.", feedback: "The report speaks of the arrival as the starting point. It does not say which day of which month the count begins on." }
+        unsure: "The report names three events. Which one does it say was taken?"
+        hint: "Sort the events in the report into those taken and those not taken."
+      - id: ih-g06.u4.cb.4
+        goal: ih-g06.u4.o16
+        kind: apply
+        rationale: "Reading a Hijri date beside a converted CE date, from lesson 16."
+        type: choice
+        prompt: "A label says \"Muharram 72 AH (CE date converted)\". Which reading is right?"
+        options:
+          - { id: right, text: "First month of Hijri year 72; the CE date was worked out.", correct: true, feedback: "Yes. Muharram is the first month, and converted means calculated from the Hijri date." }
+          - { id: ce, text: "First month of CE year 72; the Hijri date was guessed.", feedback: "AH marks the Hijri count, so 72 is a Hijri year." }
+          - { id: third, text: "Third month of Hijri year 72; the CE date was worked out.", feedback: "Count the months again: Muharram comes before Safar." }
+        unsure: "Which letters follow the number 72?"
+        hint: "Read the month name, then the letters after the year."
+      - id: ih-g06.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer of the likely error: a starting point against a starting day."
+        type: choice
+        prompt: "A reading group counts from the year it got its own room. Its years always begin on the first day of the spring term. It got the room in the summer of that year. When did year 1 begin?"
+        options:
+          - { id: spring, text: "On the first day of that year's spring term.", correct: true, feedback: "Yes. The room picked the year, and the year begins where all their years begin." }
+          - { id: room, text: "On the summer day when they got the room.", feedback: "Read the rule: their years always begin at the spring term." }
+          - { id: next, text: "On the first day of the spring term a year later.", feedback: "Year 1 is the year in which they got the room, not the one after." }
+        unsure: "Two facts matter: which year is picked, and where a year starts."
+        hint: "Apply the rule for where their years begin to the year they got the room."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

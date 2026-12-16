@@ -1,0 +1,151 @@
+id: ih-g06.u6.l24
+unit: ih-g06.u6
+number: 24
+slug: ayla-and-najran
+title: "Ayla and Najran"
+question: "What other agreements were made in writing?"
+outcome:
+  id: ih-g06.u6.o24
+  can: "compare the agreements with Ayla and with Najran, saying what each side gave"
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: jizyah, term: jizyah, plain: "a yearly payment that some people who were not Muslims agreed to make under a treaty" }
+  - { id: protection, term: protection, plain: "a promise to keep people safe from harm" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Two letters
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil finds two old club agreements in a box. She wants to know how they are alike and how they differ.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is a good way to compare two agreements?
+        options:
+          - id: same
+            text: Ask the same questions of both, such as who made it and what each side gave.
+            correct: true
+            feedback: "Yes. The same questions make the likenesses and differences easy to see."
+          - id: longer
+            text: Count the words and decide that the longer agreement must be the better one.
+            feedback: "Length does not tell you what people promised. Ask what is in each one."
+          - id: one
+            text: Read one of them carefully and suppose the other one says the same things.
+            feedback: "Two agreements can differ a lot. You need to read both."
+        unsure: "Think what you would want to know about each agreement."
+        hint: "Ask how you could put the two side by side."
+
+  - id: read
+    title: Read the two agreements
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Al-Hudaybiyyah was not the only agreement. The Islam Museum's records tell of others, from year 9 after the Hijrah. Here are two of them. As you read, ask the same questions of each: who made it, where, what was given, and what was promised?
+
+          **Ayla** was a town in the north. While Prophet Muhammad was at Tabuk, its leader, Yuhanna ibn Ru'bah, came to him and made peace. His people would pay *jizyah* each year. They would also host Muslims who passed through, which means welcoming them as guests. Prophet Muhammad wrote them a letter promising *protection*.
+      - type: gloss
+        term: jizyah
+      - type: gloss
+        term: protection
+      - type: text
+        text: |
+          **Najran** was a city in the south with a Christian community. A group of them came to Madinah. They did not accept Islam, and an agreement was made. Under it they would give 2,000 garments, or pieces of clothing, each year. They were given the protection of Allah and His Messenger, and freedom in their religion.
+      - type: figure
+        asset: ih-u6-places
+        caption: "A sketch from the museum's place records. Not to scale. It shows no borders."
+      - type: example
+        title: A worked example
+        setup: "Ask one question of both: what was given each year?"
+        moves:
+          - { label: Ayla, text: "A payment of jizyah." }
+          - { label: Najran, text: "2,000 garments." }
+          - { label: What to notice, text: "Both gave something each year, but not the same thing." }
+      - type: more
+        title: Dates and details
+        text: |
+          Year 9 after the Hijrah falls in about 630 to 631 CE (converted). The records date the Ayla agreement to about 630 CE.
+
+          For Ayla, the historian al-Baladhuri gives one gold coin a year for each adult, 300 in all. Another history book, by Ibn Ishaq, says that Prophet Muhammad's letter to Yuhanna and the people of Ayla was a letter of safety.
+        source: "w:museum-records"
+
+  - id: sort
+    title: Ayla, Najran or both?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: compare
+        evidence: guided
+        prompt: Which agreement does each line describe?
+        categories:
+          - { id: ayla, label: "Ayla only" }
+          - { id: najran, label: "Najran only" }
+          - { id: both, label: "Both" }
+        items:
+          - { id: c1, text: "Passing Muslims are to be hosted.", category: ayla, feedback: "The account of Ayla gives this term." }
+          - { id: c2, text: "2,000 garments are given each year.", category: najran, feedback: "This is what Najran agreed to give." }
+          - { id: c3, text: "Protection is promised.", category: both, feedback: "Ayla had a letter of protection, and Najran was given protection too." }
+          - { id: c4, text: "The agreement was made when a group came to Madinah.", category: najran, feedback: "The group from Najran came to Madinah. The leader of Ayla came to Tabuk." }
+          - { id: c5, text: "Something is to be given each year.", category: both, feedback: "Jizyah from Ayla, garments from Najran." }
+        after: "Some things match and some do not. A fair comparison says both."
+        hint: "Ask of each line: can I find it in the Ayla paragraph, the Najran paragraph, or each of them?"
+        unsure: "Read one paragraph, then the other, looking for the same idea."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A gardening group makes two agreements. The school lets the group use a plot, and the group gives the school some vegetables each month. The library lets the group use a shelf, and the group gives a talk each term. Both say the group's things will be kept safe.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which is the fairest comparison?
+        options:
+          - id: fair
+            text: Both keep the group's things safe, but the group gives vegetables to one and a talk to the other.
+            correct: true
+            feedback: "Yes. You named what is alike and what differs, and added nothing."
+          - id: same
+            text: The two are the same agreement, because the same group made both of them.
+            feedback: "The same group is on one side, but it gives different things. Look at each term."
+          - id: guess
+            text: The school must have been kinder, because vegetables are nicer than a talk.
+            feedback: "Neither agreement says who was kinder. Compare what they say."
+        reason:
+          prompt: What did you do to compare them?
+          options:
+            - id: same-q
+              text: I asked the same questions of both and noted what matched and what did not.
+              correct: true
+              feedback: "Right. That works for Ayla and Najran too."
+            - id: one-q
+              text: I looked only for the things that were alike.
+              feedback: "A comparison needs differences as well as likenesses."
+            - id: fav
+              text: I started by picking the agreement I liked more.
+              feedback: "Liking comes after, if at all. First find out what each one says."
+        unsure: "Ask of each agreement: what does the group get, and what does it give?"
+        hint: "Ask the same two or three questions of each agreement."
+        retry:
+          prompt: "Another one. A team may use the park on Fridays if it tidies up. It may use the hall on Sundays if it pays a small fee. Which comparison is right?"
+          options:
+            - { id: right, text: "Each gives the team a place on one day; one asks for tidying and one for a fee.", correct: true, feedback: "Yes. One likeness and one difference, both taken from the story." }
+            - { id: money, text: "Both ask the team to pay money for using the place.", feedback: "Only the hall asks for a fee. The park asks for tidying." }
+            - { id: days, text: "They have nothing at all alike, since the days differ.", feedback: "The days differ, but each gives the team a place and asks something back." }
+
+recall:
+  - { id: ih-g06.u6.l24.r1, q: "What did the agreement with Ayla ask, and what did it promise?", a: "Jizyah each year and hosting for passing Muslims. A letter promised protection." }
+  - { id: ih-g06.u6.l24.r2, q: "What did the agreement with Najran ask, and what did it promise?", a: "2,000 garments each year. It promised the protection of Allah and His Messenger and freedom in their religion." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a table with three rows: "Where was it agreed?", "What was given each year?" and "What was promised?". Make two columns, Ayla and Najran, and fill them in. Circle one likeness and underline one difference. At the top write "Year 9 after the Hijrah, from the Islam Museum's records".

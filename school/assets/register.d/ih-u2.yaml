@@ -1,0 +1,44 @@
+# Islamic History 6, unit 2 pictures. Same fields as assets/register.yaml.
+assets:
+  - id: ih-u2-points
+    kind: map
+    file: ih-u2-points.svg
+    status: original
+    title: Places around Arabia before Islam
+    concept: "Place records give points for cities. A sketch can show where they lie in relation to each other without drawing any borders."
+    alt_before: "A sketch map with dots and names only. Constantinople is far to the north-west. Damascus, al-Mada'in and al-Hira are in the north. Yathrib and Makkah are in the middle. Aksum and Zafar are in the south, with the words Red Sea and Gulf. No borders or coasts are drawn."
+    text_equivalent:
+      - "Constantinople, marked as the Byzantine capital, is the dot furthest north and furthest west."
+      - "Al-Mada'in, marked as the city of the Persian kings, is in the north-east. Al-Hira is just south of it."
+      - "Damascus is in the north, west of al-Mada'in."
+      - "Yathrib and Makkah are in the middle, with Yathrib north of Makkah."
+      - "Aksum and Zafar are furthest south. Zafar is marked Himyar and lies east of Aksum."
+      - "The words Red Sea stand west of Makkah. The word Gulf stands to the east."
+      - "An arrow shows north. A note says: not to scale, and no borders are shown."
+    caption: "A sketch from the museum's place records. Not to scale. It shows no borders."
+    misconception: "That the empty paper around a dot shows how far a ruler's power reached, or that the sea names mark exact coasts."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026, from coordinates in the museum's place records. No person is depicted."
+    reviewer: "Pending: a historian to check the points and names; a teacher to check it at phone width."
+    needs_human: "Confirm the place of the words Red Sea and Gulf, which come from general reference and not from a coordinate record."
+    used_in: [ih-g06.u2, ih-g06.u2.l5]
+  - id: ih-u2-allies
+    kind: diagram
+    file: ih-u2-allies.svg
+    status: original
+    title: Two empires, two Arab allies
+    concept: "Each great northern empire had an Arab ally kingdom between it and many desert tribes."
+    alt_before: "A diagram headed Two empires, two Arab allies. The Byzantines are linked down to Ghassan, kings in Syria. The Persians are linked down to Lakhm, kings at al-Hira. Dashed lines join both Arab kingdoms to a box labelled Arab tribes of the desert. A note says it is not a map."
+    text_equivalent:
+      - "Top row: Byzantines on the left, Persians on the right."
+      - "A line marked ally joins the Byzantines to Ghassan, kings in Syria."
+      - "A line marked ally joins the Persians to Lakhm, kings at al-Hira."
+      - "Dashed lines join Ghassan and Lakhm to one box: Arab tribes of the desert."
+      - "The note says: a diagram of links, not a map."
+    caption: "A diagram of links, not a map."
+    misconception: "That every desert tribe obeyed one of the two kingdoms. The records say the obedience of nearby tribes was often in name only."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a historian to confirm the two links as labelled."
+    needs_human: "Confirm that one box for the desert tribes is a fair simplification for this age."
+    used_in: [ih-g06.u2.l8]

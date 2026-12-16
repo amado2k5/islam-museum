@@ -1,0 +1,169 @@
+id: ih-g06.u8.l32
+unit: ih-g06.u8
+number: 32
+slug: make-and-check-your-map
+title: Make it, then check it
+question: Can you make your own dated, sourced map?
+outcome:
+  id: ih-g06.u8.o32
+  can: make a sketch map with dated, sourced labels and check it, stating its limits
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: draft, term: draft, plain: "a first version that you expect to improve" }
+  - { id: limit, term: limit, plain: "something your work does not show or cannot promise" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Finished, or not yet?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil finishes a map. It has colours, a neat line and three dots. "Done!" the pupil says. A friend asks, "Can I check it?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should the pupil look at first?
+        options:
+          - id: parts
+            text: Whether each point says what, when, from where and how sure.
+            correct: true
+            feedback: "Yes. These are what let another person check the map."
+          - id: tidy
+            text: Whether the colours match and the lines are straight and neat.
+            feedback: "Neatness helps reading. It does not let the friend check anything."
+          - id: full
+            text: Whether there is enough on the page to fill all the empty space.
+            feedback: "More dots are not better if nobody can check them. Empty space is fine."
+        unsure: "The friend wants to check. What does checking need?"
+        hint: "Think about what the friend asked for."
+
+  - id: read
+    title: Draft, check, improve
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: draft
+      - type: gloss
+        term: limit
+      - type: text
+        text: |
+          Make a draft first. Choose three or four places. Put them roughly where they belong, using north at the top. Give each one a name, a date, a source and a mark from your key. Number them in order of time.
+
+          Write under the map: **Sketch, not to scale.** Do not draw borders if no record gives them.
+
+          Then check it. For each point, ask the four questions. For each line, ask: do I know this path?
+
+          Last, write one limit beside each label. A limit is honest, not a failure.
+      - type: example
+        title: A worked example
+        setup: "A pupil checks one label: Najran, 630 CE."
+        moves:
+          - { label: Find the problem, text: "The record gives 9 AH, which covers parts of 630 and 631." }
+          - { label: Mend it, text: "Najran, agreement, 9 AH (630 or 631 CE). Museum event record." }
+          - { label: State a limit, text: "The CE year is converted, so it is not exact." }
+      - type: more
+        title: Places you could use
+        source: "w:museum-records"
+        text: |
+          From the museum's records: Makkah, left in September 622. Madinah, reached in September 622 (1 AH). Al-Hudaybiyyah, agreement, March 628 (6 AH), position approximate. Tabuk, agreement with Ayla, 630 (9 AH). Najran, far to the south-east of Makkah: an agreement with its Christians, made in Madinah, 9 AH.
+
+  - id: try
+    title: Check another map
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A second pair of eyes helps. Ask someone to choose one point and try to check it using only what is on your page. If they get stuck, something is missing.
+
+          You do not need to fill every gap. If you do not know a date, write that the date is not known from your source. That is better than a neat guess.
+      - type: sort
+        id: check
+        evidence: guided
+        prompt: "A draft map has these features. Which are ready, and which need mending?"
+        categories:
+          - { id: ready, label: Ready }
+          - { id: mend, label: Needs mending }
+        items:
+          - { id: i1, text: "\"Sketch, not to scale\" is written under the map.", category: ready, feedback: "This stops a reader measuring distances from it." }
+          - { id: i2, text: "A border is drawn round a large area, with no record for it.", category: mend, feedback: "The line looks exact but rests on nothing. Remove it." }
+          - { id: i3, text: "The al-Hudaybiyyah point is marked approximate.", category: ready, feedback: "This matches what the museum's place record says." }
+          - { id: i4, text: "A date is written for Tabuk, with no source.", category: mend, feedback: "A reader cannot check it. Add where it came from." }
+        hint: "Ask of each: would a reader be misled, or unable to check?"
+
+  - id: repair
+    title: Mind the sharp line
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The most common trap is a line that looks exact but is a guess. A wavy coast, a tidy border or a smooth road can all fool a reader, even when you meant no harm.
+
+          Look at each line and ask who measured it. If you have no record, take it out, or mark it as a sketch or a guess.
+      - type: choice
+        id: sharp
+        evidence: guided
+        prompt: "Your coast is a sharp, detailed line that you drew from memory. What is the best repair?"
+        options:
+          - id: remove
+            text: Take it out, or draw it loosely and label it as a guess.
+            correct: true
+            feedback: "Yes. A detailed line looks measured. Yours was not."
+          - id: darker
+            text: Draw it darker, so that readers can see it more clearly.
+            feedback: "A darker line looks even surer. The trouble is that it is a guess."
+          - id: detail
+            text: Add more bays and bends, so that it looks more like a real coast.
+            feedback: "More detail from memory makes a guess look more exact."
+        unsure: "Does the look of the line match what you really know?"
+        hint: "Compare how exact it looks with how much you know."
+
+  - id: transfer
+    title: Check your own
+    minutes: 3
+    blocks:
+      - type: choice
+        id: final
+        evidence: independent
+        prompt: "A pupil maps a school sports day: \"Long jump here, 10 o'clock\", from memory. The teacher's printed plan says 10:30. What should the label say?"
+        options:
+          - id: plan
+            text: "Long jump, planned for 10:30, from the printed plan. I remember 10, so check."
+            correct: true
+            feedback: "Yes. It names the source, says it is a plan and shows the difference honestly."
+          - id: memory
+            text: "Long jump, held at 10:00, because I was there and remember it clearly."
+            feedback: "Being there helps, but memory and the plan disagree. A reader should be told."
+          - id: middle
+            text: "Long jump, held at 10:15, which is halfway between the two times."
+            feedback: "Neither source says 10:15. Averaging makes up a new time."
+        reason:
+          prompt: Why not say the jump was held at 10:30?
+          options:
+            - id: plan-not
+              text: A plan says what was meant to happen, not what did happen.
+              correct: true
+              feedback: "Right. That is a limit of this source."
+            - id: print
+              text: Printed times are usually wrong, so they should never be used.
+              feedback: "Printed plans are often useful. They answer a different question: what was planned."
+        unsure: "What can a plan show, and what can it not?"
+        hint: "Ask what each source can tell you."
+        retry:
+          prompt: "Another one. A label says \"Bake sale, May\" from a poster made before the sale. What limit should you write?"
+          options:
+            - { id: lim, text: "The poster shows the plan. It does not show that the sale took place.", correct: true, feedback: "Yes. That says exactly what the poster cannot show." }
+            - { id: none, text: "There is no limit, since a poster is written down and printed.", feedback: "Written does not mean certain. Ask what the poster was for." }
+            - { id: false, text: "The sale did not happen in May, because posters are often wrong.", feedback: "Nothing shows the sale did not happen. You only lack proof that it did." }
+
+recall:
+  - { id: ih-g06.u8.l32.r1, q: "What should you check for every point on your map?", a: "Its name, date, source and how sure it is." }
+  - { id: ih-g06.u8.l32.r2, q: "Give one limit of a sketch map.", a: "It is not to scale, so you cannot measure distances from it." }
+
+paper:
+  title: Without a screen
+  text: |
+    On a blank page put north at the top. Draw Makkah low in the middle, Madinah above it, and Tabuk higher and to the left. Label each with a name, a date, a source and a mark. Number them by date. Write "Sketch, not to scale" below, and one limit for each label.

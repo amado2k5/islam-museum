@@ -1,0 +1,141 @@
+id: ih-g06.u1.l2
+unit: ih-g06.u1
+number: 2
+slug: words-on-stone
+title: What the stone says
+question: What can a dated writing on stone tell us?
+outcome:
+  id: ih-g06.u1.o2
+  can: say what the date and words of an inscription show, and what they do not show
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: inscription, term: inscription, plain: "words written or cut on something hard, such as stone or a wall" }
+  - { id: converted, term: converted date, plain: "a date changed from one calendar into another" }
+  - { id: ah, term: AH, plain: "years counted in the Muslim calendar, starting from the Hijrah, the move to Madinah" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A title on a stone
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Long before Islam, someone had words written on a stone to remember a man who had died. The words call him "king of the Arabs".
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: If a stone calls a man "king of the Arabs", what do you know for sure?
+        options:
+          - { id: calls, text: "That this writing gives him that title.", correct: true, feedback: "Yes. You know what the writing calls him. Whether others agreed is a separate question." }
+          - { id: all, text: "That all the Arabs took him as their king.", feedback: "The stone gives one writer's words. It does not report what every Arab thought." }
+          - { id: false, text: "That the title is surely untrue and made up.", feedback: "Nothing here shows it is untrue. We simply need more than one stone to judge it." }
+        unsure: "Think about who chose the words on the stone."
+        hint: "Separate what the stone says from what really happened."
+
+  - id: read
+    title: Two dated writings
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          The first is the Namara *inscription*, five lines of Arabic in an older kind of letters. It was found at al-Namara in southern Syria and remembers Imru' al-Qays ibn Amr. Its own date uses a local calendar. That gives 7 December 328 CE, a *converted date*.
+
+          The second is inside the Dome of the Rock in Jerusalem. It is a long band of writing made in mosaic, small pieces set in a wall. It is dated 72 *AH*, about 691 to 692 CE.
+
+          Both writings give us a date from long ago. That is very useful, because it helps us put things in order. Still, each one says only what its makers chose to say.
+      - type: gloss
+        term: inscription
+      - type: gloss
+        term: converted
+      - type: gloss
+        term: ah
+      - type: more
+        title: Where these facts come from
+        source: "w:museum-records"
+        text: |
+          The museum's records give the place, the date and the words described here. The Namara stone is now in the Louvre museum in Paris. The records say the museum relied on a research summary and did not open the pages behind it.
+      - type: example
+        title: A worked example
+        setup: "Read the Namara stone: what does it show?"
+        moves:
+          - { label: Shows, text: "Words remembering a man, giving him the title king of the Arabs." }
+          - { label: Shows, text: "A date for his death in an old local calendar." }
+          - { label: Does not show alone, text: "Whether all Arabs accepted the title." }
+
+  - id: try
+    title: Read the mosaic
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Here is more about the Dome writing. Part of it is a dedication, which says who had the work done. It first named the caliph Abd al-Malik. Later, his name was replaced by the name of another caliph, al-Ma'mun. A caliph is a Muslim ruler.
+      - type: sort
+        id: dome
+        evidence: guided
+        prompt: Does the writing, with what you just read about it, tell us this?
+        categories:
+          - { id: yes, label: "It tells us this" }
+          - { id: no, label: "It does not tell us this" }
+        items:
+          - { id: i1, text: "A year, 72 AH, is given.", category: yes, feedback: "The writing carries this date." }
+          - { id: i2, text: "The name in the dedication was changed later.", category: yes, feedback: "The record reports that al-Ma'mun's name replaced Abd al-Malik's." }
+          - { id: i3, text: "How the workers felt as they set the pieces.", category: no, feedback: "Nothing you read says anything about their feelings." }
+          - { id: i4, text: "How many people read it on the first day.", category: no, feedback: "The writing does not count its readers." }
+          - { id: i5, text: "The writing is inside a building in Jerusalem.", category: yes, feedback: "It runs inside the Dome of the Rock." }
+        hint: "Ask of each line: did the text about the Dome say anything about this?"
+
+  - id: repair
+    title: Writing can be changed
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "It is carved or set in a wall, so it has never changed." That is not safe. The Dome writing had a name changed. Ask who made the words, when, and what they were for.
+      - type: figure
+        asset: ih-u1-three-questions
+      - type: choice
+        id: changed
+        evidence: guided
+        prompt: Someone sees al-Ma'mun's name near the date 72 AH and says, "Al-Ma'mun had this dedication written in 72 AH." What is the problem?
+        options:
+          - { id: later, text: "His name was put in later, in place of another name.", correct: true, feedback: "Yes. The dedication first named Abd al-Malik. The name we read now is a later change." }
+          - { id: nodate, text: "The writing gives no year at all, so none can be used.", feedback: "It does give a year, 72 AH. The trouble is with the name beside it." }
+          - { id: fake, text: "Because one name changed, every word must be false.", feedback: "A change in one place does not show that everything else is false. It tells us to look closely." }
+        unsure: "Think about which name was there first."
+        hint: "Ask whether the words you see are all from the same time."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A sign on a garden gate reads: "Opened in 2010 by the kindest gardener in town."
+      - type: choice
+        id: gate
+        evidence: independent
+        prompt: Which sentence says what the sign shows?
+        options:
+          - { id: says, text: "The sign gives 2010 and calls the gardener the kindest.", correct: true, feedback: "Yes. It reports the sign's words without turning praise into proof." }
+          - { id: proof, text: "The gardener was truly the kindest person in the town.", feedback: "Praise on a sign does not measure kindness. Nobody compared everyone." }
+          - { id: empty, text: "The sign tells us nothing, because it praises somebody.", feedback: "It still gives a year and words that were chosen. Praise does not make it useless." }
+        unsure: "Point to the words on the sign that support each option."
+        hint: "Keep what is written apart from what the writing claims is true."
+        retry:
+          prompt: "Another one. A cup in a case reads: \"Best team ever, 2015.\" Which sentence says what it shows?"
+          options:
+            - { id: says, text: "The cup carries the year 2015 and calls a team the best ever.", correct: true, feedback: "Yes. It reports the words, and leaves the claim as a claim." }
+            - { id: best, text: "No team before or since 2015 has played as well as this one.", feedback: "A cup cannot compare teams that played later. The words are praise." }
+            - { id: none, text: "The words are praise, so the year on the cup must be wrong.", feedback: "Praise does not make the year wrong. You would need evidence about the year." }
+
+recall:
+  - { id: ih-g06.u1.l2.r1, q: "What can a dated writing show, and what might it not show?", a: "It shows its words and the date it gives. On its own it may not show whether a claim in it is true or whether words were changed." }
+  - { id: ih-g06.u1.l2.r2, q: "What changed in the Dome of the Rock writing?", a: "In the dedication, the name of the caliph Abd al-Malik was later replaced by the name of al-Ma'mun." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed "Shows" and "Does not show by itself". Think of the Namara stone, which calls a man king of the Arabs and gives a date in a local calendar (328 CE when converted). Write two things in each column. Then write one sentence about why a name in an inscription might not be the first name written there.

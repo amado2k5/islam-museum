@@ -1,0 +1,170 @@
+id: ih-g06.u4.l14
+unit: ih-g06.u4
+number: 14
+slug: the-road-to-madinah
+title: The road to Madinah
+question: How did the journey to Madinah go?
+outcome:
+  id: ih-g06.u4.o14
+  can: trace the journey to Madinah in stages, with its dates and how sure they are
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: hijrah, term: Hijrah, plain: "the move of Prophet Muhammad and the Muslims from Makkah to Madinah" }
+  - { id: stage, term: stage, plain: "one part of a journey" }
+sources: ["q:9:40", "h:bukhari-3905", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Straight there?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil draws the Hijrah as one straight arrow from Makkah to Madinah, with one date beside it. "Done," she says.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, what do you think the arrow leaves out?
+        options:
+          - id: stops
+            text: Stops on the way, and more than one date.
+            correct: true
+            feedback: "You will find out. The journey had stages, and more than one date belongs to it."
+          - id: nothing
+            text: Nothing, because a journey is just a start and an end.
+            feedback: "A start and an end are part of it. Read on and see what happened in between."
+          - id: return
+            text: A trip back to Makkah in the middle of the journey.
+            feedback: "Look for stages that lead forward. The account you will read does not have him go back in the middle."
+        unsure: "That is fine. Think of a long journey. What happens between leaving and arriving?"
+        hint: "Think about what a traveller does besides move."
+
+  - id: read
+    title: Sources and stages
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: hijrah
+      - type: source
+        ref: "q:9:40"
+        teach_heading: What the verse says
+        teach: |
+          The verse says that Allah helped him when the disbelievers drove him out. He was one of two in a cave. He told his companion not to grieve, because Allah was with them. Allah sent down peace and supported him with forces that could not be seen.
+        applies: |
+          The verse mentions the cave. It does not give a date or name the companion. Muslim tradition says the companion was Abu Bakr and the cave was Thawr.
+      - type: source
+        ref: "h:bukhari-3905"
+        teach: |
+          This is a long account of the move from Makkah to Madinah, narrated by Aishah.
+      - type: gloss
+        term: stage
+      - type: text
+        text: |
+          Breaking a journey into stages helps you ask a fair question about each part. Where were they? What happened there? Which source tells us? Each stage can have a different answer.
+
+          Some parts rest on the Qur'an verse. Many details, such as place names, the guide and the dates, come from books of history that the museum's records use. A good map keeps these apart and does not make the dates look more certain than they are.
+
+          Notice what the records leave open. They give one general path, from Makkah to the cave, then along the road to Quba and Madinah. They do not agree on everything, such as the exact day of arrival. A careful map says both things: what is agreed and what is not.
+      - type: sequence
+        title: The stages, from the museum's records
+        items:
+          - { label: "Makkah", text: "Many Muslims have already left in small groups. Prophet Muhammad leaves with Abu Bakr when opponents plan to stop him. One history book gives a night in late Safar, September 622." }
+          - { label: "Cave of Thawr", text: "They hide there for three nights." }
+          - { label: "The road", text: "With a guide, Abdullah ibn Urayqit, they take a road by the coast, not the usual one." }
+          - { label: "Quba", text: "They arrive at Quba, at the edge of Madinah, in Rabi' al-Awwal, September 622. Ali joins them after returning things people had left in trust." }
+          - { label: "Madinah", text: "Prophet Muhammad goes on into Madinah." }
+      - type: more
+        title: Where the accounts differ
+        source: "w:museum-records"
+        text: |
+          Records do not agree on the exact day of arrival. They also give different lengths for the stay at Quba, from 4 nights to 24. So we can safely say: Rabi' al-Awwal, September 622.
+      - type: example
+        title: A worked example
+        setup: "You want to label the stage at the cave."
+        moves:
+          - { label: Name the place, text: "The cave of Thawr." }
+          - { label: Say what happened, text: "They stayed three nights." }
+          - { label: Say where it comes from, text: "Muslim tradition and the museum's records. The verse mentions a cave but not its name." }
+
+  - id: try
+    title: Trace the route
+    minutes: 3
+    blocks:
+      - type: order
+        id: route
+        evidence: guided
+        prompt: Put the stages in order.
+        items:
+          - { id: quba, text: "Arrival at Quba." }
+          - { id: cave, text: "Three nights in the cave of Thawr." }
+          - { id: leave, text: "Leaving Makkah with Abu Bakr." }
+          - { id: coast, text: "Travelling by the coast road with a guide." }
+          - { id: city, text: "Going on into Madinah." }
+        orders:
+          - [leave, cave, coast, quba, city]
+        why: "They left Makkah, hid in the cave, travelled by the coast road, reached Quba and then went into Madinah."
+        hint: "Start where the journey began. Quba is at the edge of the town where it ended."
+
+  - id: repair
+    title: What does the verse show?
+    minutes: 2
+    blocks:
+      - type: choice
+        id: verse-limit
+        evidence: guided
+        prompt: "A card says, \"Qur'an 9:40 tells us they reached Quba in September 622.\" What do you say?"
+        options:
+          - id: apart
+            text: The verse speaks of the cave. The date comes from history records.
+            correct: true
+            feedback: "Yes. Each source gets credit only for what it says."
+          - id: agree
+            text: The card is right, because the verse is about the Hijrah.
+            feedback: "A verse can be about an event without giving its date. Read its words again. Is a month or a town named?"
+          - id: wrong
+            text: The card is wrong, because nobody dates the arrival at all.
+            feedback: "History records do give September 622, though they differ on the day. The problem is which source the card names."
+        unsure: "Look at the verse. Can you find Quba or a month in it?"
+        hint: "Ask which source each part of the card rests on."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A museum club wants one sentence for a map about the arrival.
+      - type: choice
+        id: sentence
+        evidence: independent
+        prompt: Which sentence is the most honest?
+        options:
+          - id: careful
+            text: "\"They reached Quba in Rabi' al-Awwal, September 622; records differ on the day.\""
+            correct: true
+            feedback: "Yes. It gives the date as closely as the records allow and says where they differ."
+          - id: day
+            text: "\"They reached Quba on one certain day that all records give in exactly the same way.\""
+            feedback: "The records do not agree on the day. A label should not claim more agreement than there is."
+          - id: silent
+            text: "\"They reached Quba at a time that is completely unknown to all records.\""
+            feedback: "The month and year are given. Say what is known, and then what differs."
+        unsure: "Which parts of the date do the records share, and which part differs?"
+        hint: "Check each sentence against the note about where the accounts differ."
+        retry:
+          prompt: "Another one. A label about Quba says, \"The stay lasted exactly four nights.\" What is the better label?"
+          options:
+            - { id: range, text: "\"Records give different lengths for the stay, from 4 nights to 24.\"", correct: true, feedback: "Yes. It reports the difference and does not pick one without a reason." }
+            - { id: big, text: "\"The stay lasted exactly 24 nights, since the largest number is best.\"", feedback: "A larger number is not a better reason. Records differ, so say that." }
+            - { id: none, text: "\"There was no stay at Quba, since the numbers do not match.\"", feedback: "The records agree that there was a stay. They differ on how long it was." }
+
+recall:
+  - { id: ih-g06.u4.l14.r1, q: "Name the stages of the journey in order.", a: "Leaving Makkah, the cave of Thawr, the coast road, Quba, then Madinah." }
+  - { id: ih-g06.u4.l14.r2, q: "What does Qur'an 9:40 say about the cave?", a: "He was one of two in the cave, and told his companion not to grieve because Allah was with them." }
+
+paper:
+  title: Without a screen
+  text: |
+    On a strip of paper draw four dots joined by a line. Label them Makkah, cave of Thawr, Quba and Madinah. Write "September 622" at Makkah and at Quba. Under the strip write: "A sketch of the stages. Not to scale. It is not the road taken."

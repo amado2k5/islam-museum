@@ -1,0 +1,182 @@
+id: ih-g06.u8.l30
+unit: ih-g06.u8
+number: 30
+slug: marks-for-doubt
+title: Three marks in a key
+question: How do you draw what you are not sure of?
+outcome:
+  id: ih-g06.u8.o30
+  can: use a key to show what is certain, what is approximate and what is believed
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: key, term: key, plain: "a small list that says what each mark on a map means" }
+  - { id: approximate, term: approximate, plain: "roughly right, but not exact" }
+  - { id: belief, term: belief, plain: "something people hold to be true because of their faith or tradition" }
+sources: ["q:2:127", "w:museum-records"]
+
+steps:
+  - id: open
+    title: The same dot for everything
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend draws a map with three dots that look exactly the same. One is a town you can find today. One is a spot your friend could only place roughly. One marks something a family tradition says happened.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the trouble with using the same dot for all three?
+        options:
+          - id: same
+            text: A reader will think all three are known equally well.
+            correct: true
+            feedback: "Yes. Marks that look alike suggest the same amount of certainty."
+          - id: ugly
+            text: A reader will find the map dull and may stop looking at it.
+            feedback: "A map may look plain and still be honest. Think about what the reader will believe."
+          - id: wrong
+            text: A reader will think that two of the three dots must be false.
+            feedback: "Nothing on the map suggests that any dot is false. What do matching dots suggest?"
+        unsure: "Imagine you only see the map. What would you guess about the three dots?"
+        hint: "Think about what a reader can learn from the dots alone."
+
+  - id: read
+    title: A key with three marks
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: key
+      - type: gloss
+        term: approximate
+      - type: gloss
+        term: belief
+      - type: figure
+        asset: ih-u8-key
+        caption: "A teaching diagram of a map key. The three marks are this course's choice."
+      - type: text
+        text: |
+          This course uses three marks. **Certain** is for something we can check, such as where Makkah is today. **Approximate** is for something roughly right. **Believed** is for something people hold because of faith or tradition. Always say who believes it.
+
+          Believed does not mean false. It tells the reader what kind of claim this is.
+      - type: source
+        ref: "q:2:127"
+        teach_heading: A belief with its source
+        teach: |
+          This verse speaks of Ibrahim and Isma'il, called Abraham and Ishmael in this English, raising the foundations of the House and asking their Lord to accept it from them. Muslims believe the Qur'an, and understand the House to be the Ka'bah.
+        applies: |
+          A map could mark the Ka'bah with the believed mark and write: Muslims believe Ibrahim and Isma'il raised its foundations.
+      - type: example
+        title: A worked example
+        setup: "The museum's place record says the point for al-Hudaybiyyah is approximate."
+        moves:
+          - { label: The claim, text: "Where al-Hudaybiyyah is on the map." }
+          - { label: The mark, text: "A dashed circle: approximate." }
+          - { label: The note, text: "Position approximate, from the museum's place record." }
+      - type: more
+        title: One place, more than one mark
+        source: "w:museum-records"
+        text: |
+          Marks belong to claims, not only to places. A town's position can be certain while the day something happened there comes from tradition. The museum's records call many early dates traditional.
+
+  - id: try
+    title: Choose the mark
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Before you choose a mark, say the claim in one sentence. What exactly are you claiming: where something is, when it happened, or what people hold about it?
+
+          Then ask how you know it. Can you check it today? Does your source call it rough or approximate? Does it rest on faith or on a tradition passed down? The answer gives you the mark.
+      - type: sort
+        id: marks
+        evidence: guided
+        prompt: Which mark fits each claim?
+        categories:
+          - { id: sure, label: Certain }
+          - { id: rough, label: Approximate }
+          - { id: held, label: Believed }
+        items:
+          - { id: i1, text: "Madinah is a city you can find on a map today.", category: sure, feedback: "Anyone can check this today." }
+          - { id: i2, text: "The museum's record gives only a rough point for al-Hudaybiyyah.", category: rough, feedback: "The record itself says the position is not exact." }
+          - { id: i3, text: "Muslims hold that Ibrahim and Isma'il raised the foundations of the Ka'bah.", category: held, feedback: "This rests on faith, and the label says who holds it." }
+          - { id: i4, text: "A line drawn by hand to join two towns, without knowing the road.", category: rough, feedback: "The line only gives a rough link. It is not a road." }
+        hint: "Ask: can I check it, is it rough, or is it held in faith or tradition?"
+
+  - id: repair
+    title: A line can mislead
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Lines need the same care as dots. A dot shows one claim about a place. A line seems to claim every step between two places. A border seems to claim that someone knows where one area ended and the next began.
+
+          If your source gives only two towns, you know the two towns. You do not know the path or any edge.
+      - type: text
+        text: |
+          A smooth, solid line looks exact. If you guessed the path, make the line dashed and write **sketch** beside it. Under the map write **not to scale**.
+      - type: choice
+        id: line
+        evidence: guided
+        prompt: You join Makkah and Madinah with a line, but you have no record of the exact path. What do you write beside it?
+        options:
+          - id: sketch
+            text: "Sketch: this joins the two towns and is not the exact road."
+            correct: true
+            feedback: "Yes. The reader now knows what the line shows and what it does not."
+          - id: road
+            text: "Road: travellers went straight along this line between the towns."
+            feedback: "Without a record of the path, you cannot say they went straight."
+          - id: nothing
+            text: "Nothing: readers already know that lines on maps are only rough."
+            feedback: "Many map lines are exact, so a reader cannot know yours is rough unless you say."
+        unsure: "What would a reader think the line shows if you wrote nothing?"
+        hint: "Say what the line shows, and no more."
+
+  - id: transfer
+    title: Marks somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: newmarks
+        evidence: independent
+        prompt: "On a village map, a family says their great-grandmother's shop stood somewhere along Mill Lane. No record gives the spot. How do you show it?"
+        options:
+          - id: rough
+            text: A dashed circle on Mill Lane, with a note that the family places it roughly there.
+            correct: true
+            feedback: "Yes. The mark shows the spot is rough, and the note says who told you."
+          - id: solid
+            text: A solid dot in the middle of Mill Lane, with the shop's name written beside it.
+            feedback: "A solid dot says the spot is known and can be checked. No record gives it."
+          - id: leave
+            text: Nothing at all, because a map may only show things that are fully certain.
+            feedback: "A map can show uncertain things if it says they are uncertain."
+        reason:
+          prompt: Why add who told you?
+          options:
+            - id: who
+              text: So a reader can judge where the information came from.
+              correct: true
+              feedback: "Right. The source helps the reader decide how much to rest on it."
+            - id: proof
+              text: So the dot becomes certain once a name is written next to it.
+              feedback: "A name does not make the spot exact. It shows where the claim comes from."
+        unsure: "Is the exact spot known? Choose a mark that tells the truth about that."
+        hint: "Ask what is known, what is not, and who said it."
+        retry:
+          prompt: "Another one. An old story in the village says a spring appeared after a kind deed. The spring is there today. How do you label it?"
+          options:
+            - { id: both, text: "Spring: its place can be checked. The story about it is marked believed, told in the village.", correct: true, feedback: "Yes. There are two claims, so each gets its own mark." }
+            - { id: allsure, text: "Spring: marked certain, so the story about how it appeared is certain too.", feedback: "Seeing the spring today cannot check how it first appeared." }
+            - { id: allfalse, text: "Spring: left off the map, because a story about it cannot be checked.", feedback: "You can check where the spring is. Keep it, and mark the story separately." }
+
+recall:
+  - { id: ih-g06.u8.l30.r1, q: "What are the three marks in this course's key?", a: "Certain, approximate and believed." }
+  - { id: ih-g06.u8.l30.r2, q: "Does believed mean false? What should a believed label also say?", a: "No. It shows the claim rests on faith or tradition, and it should say who holds it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a key: a filled circle for certain, a dashed circle for approximate, a diamond for believed. Then mark these three: where Madinah is today; the point for al-Hudaybiyyah, which the museum calls approximate; the Muslim belief that Ibrahim and Isma'il raised the foundations of the Ka'bah. Write who holds the belief.

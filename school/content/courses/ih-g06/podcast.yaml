@@ -1,0 +1,175 @@
+id: ih-g06.podcast
+episode: IH-G06-EN-01
+course_edition: "2026.12-ai.1"
+title: "How do we know? Making a map that says how sure it is"
+language: en
+target_minutes: 11
+question: What can a piece of evidence show, and what can it not?
+summary: |
+  A pupil has a map with neat dots and no sources. Two voices walk through the course in about eleven minutes: kinds of evidence, Arabia and its neighbours, the move to Madinah and the calendar, agreements, who led after Prophet Muhammad, and how to label what you are not sure of. You are asked to pause and answer six times.
+key_ideas:
+  - A careful history sentence has a claim, a source and how sure you are. It can also say that we do not know.
+  - When records differ, give each account and say who or what gives it.
+  - A point on a map is not a road or a border. Each label should name its source and one limit.
+pause_questions:
+  - What would a friend need in order to check your map?
+  - What is one limit of a label you wrote?
+voices:
+  - { id: guide, role: Guide }
+  - { id: learner, role: Learner }
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by two adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such; no real pupil's voice. Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: ih-g06.podcast.c1
+    start: "0:00"
+    title: A map with no sources
+    action: Pause and say what a friend would need to check the map.
+    lessons: [ih-g06.u1.l1, ih-g06.u1.l2, ih-g06.u1.l3, ih-g06.u1.l4]
+    lines:
+      - who: guide
+        text: Welcome to Islam Museum School. This is the companion to Islamic History 6, How do we know? It lasts about eleven minutes. The course teaches from within mainstream Sunni Islam, and it says which things are evidence and which are beliefs. Six times I will ask you to pause and answer, aloud or in your head. There are no marks.
+      - who: learner
+        text: I drew a map. It has three neat dots and some dates. It looks finished.
+      - who: guide
+        text: It may look finished. Pause here. What would a friend need in order to check it?
+      - who: learner
+        text: Where each date and dot came from.
+      - who: guide
+        text: Yes. We call something that helps us find out what happened evidence. Writing on stone, coins, books of history and memory passed on are four kinds. A stone found at al-Namara, in Syria, calls a man king of the Arabs. Its date works out as 328 CE. It shows the words its makers chose. It does not show on its own that all Arabs agreed.
+      - who: learner
+        text: And if two books give different numbers?
+      - who: guide
+        text: Give both, and say who gives each. About a pledge you will hear of soon, one report gives seven hundred people, and words reported from a man who was there give fourteen hundred. Do not make up a number in between. And when you have not been told something, say that you do not know.
+  - id: ih-g06.podcast.c2
+    start: "1:50"
+    title: Arabia and its neighbours
+    action: Say what a point on a map does not tell you.
+    lessons: [ih-g06.u2.l5, ih-g06.u2.l6, ih-g06.u2.l8, ih-g06.u3.l9]
+    lines:
+      - who: guide
+        text: Now to Arabia before Islam. It has the Red Sea to the west and the Gulf to the east. To the north were two great powers. The Byzantines, or Eastern Romans, had their capital at Constantinople. The Persians, called Sasanians, had a city called al-Mada'in. Each had Arab kings as partners near the desert.
+      - who: learner
+        text: Were there kingdoms in the south too?
+      - who: guide
+        text: Yes. Himyar was in Yemen. Across the Red Sea was Aksum, a Christian kingdom in Africa. And in the Hijaz, in a valley between hills, stood Makkah. Its tribe was the Quraysh. They kept the Ka'bah and they traded, with journeys in winter and summer.
+      - who: learner
+        text: Does the Qur'an say where those journeys went?
+      - who: guide
+        text: The short surah about the Quraysh names the two seasons. It names no place. Commentaries and history books say that the winter journey went to Yemen, and the summer one to al-Sham, the lands around Syria. When you use them, say that you are using them.
+      - who: learner
+        text: Can I colour in each empire?
+      - who: guide
+        text: Our records give points for places. They do not give borders. Pause. What does a dot for a city not tell you?
+      - who: learner
+        text: How far the ruler's land reached, or which road people took.
+      - who: guide
+        text: Exactly. So we write that our drawing is a sketch.
+  - id: ih-g06.podcast.c3
+    start: "3:40"
+    title: The road and the calendar
+    action: Say where the Muslim year count starts.
+    lessons: [ih-g06.u4.l13, ih-g06.u4.l14, ih-g06.u4.l15, ih-g06.u4.l16]
+    lines:
+      - who: guide
+        text: Muslim tradition tells of meetings at al-Aqaba, near Makkah, with people from Yathrib, the town later called Madinah. At one they promised to protect Prophet Muhammad. These accounts come from books of history, and their dates are to the month at best. In 622 CE he left Makkah with Abu Bakr. The Qur'an speaks of two in a cave.
+      - who: guide
+        quote: "q:9:40"
+      - who: learner
+        text: Does the verse give the date?
+      - who: guide
+        text: No. In the words we read, there is no date and the cave has no name. Books of history give the name Thawr and the month, Rabi' al-Awwal. So a label says which source gave which detail.
+      - who: guide
+        text: A report in Sahih al-Bukhari, number 3934, says that the Companions did not start the calendar from the day Prophet Muhammad was sent, or from his death, but from his arrival in Madinah.
+      - who: guide
+        text: Pause. Where does the count start?
+      - who: learner
+        text: From the arrival in Madinah. Years counted that way are marked AH.
+      - who: guide
+        text: Good. Year 1 begins on the first day of the month of Muharram, about two months before the arrival. When a CE date has been worked out from an AH date, we call it converted.
+  - id: ih-g06.podcast.c4
+    start: "5:30"
+    title: Agreements
+    action: Say one thing each side gave.
+    lessons: [ih-g06.u5.l20, ih-g06.u6.l22, ih-g06.u6.l23, ih-g06.u6.l24]
+    lines:
+      - who: guide
+        text: In Madinah, different groups lived in one town. A written agreement set out how they were to live together. In short, the believers were one community, Jewish groups kept their religion and property, and they were to defend the town together and help a person who was wronged. Historians debate whether it was one document or several.
+      - who: learner
+        text: So should I call it a modern law book?
+      - who: guide
+        text: No. Say what the record says it set out, and stop there. The museum gives a summary, not every word.
+      - who: guide
+        text: In year 6 after the Hijrah, Prophet Muhammad set out to visit the Ka'bah. At al-Hudaybiyyah a treaty was made with the Quraysh instead. There was to be no fighting for ten years. The Muslims would go home that year and could visit for three days the next year.
+      - who: guide
+        text: Pause. Name one thing each side gave.
+      - who: learner
+        text: The Muslims gave up the visit that year. The Quraysh let them come the next year.
+      - who: guide
+        text: Yes. Later there were other agreements, such as those with Ayla and with the Christians of Najran. In each, something was to be given each year and protection was promised. Ask the same questions of each agreement. Who made it, what was given, and what was promised?
+  - id: ih-g06.podcast.c5
+    start: "7:20"
+    title: Who should lead
+    action: Say who holds each understanding.
+    lessons: [ih-g06.u7.l25, ih-g06.u7.l26, ih-g06.u7.l27, ih-g06.u7.l28]
+    lines:
+      - who: guide
+        text: Prophet Muhammad died in Madinah in 11 AH, about June 632 CE. A report says that Abu Bakr told the people that Muhammad had died, and that Allah is alive and does not die. If this feels heavy, you can talk to a trusted adult.
+      - who: guide
+        text: Here is the Sunni account. After discussion, Abu Bakr was pledged as the first caliph, which means leader of the Muslims after Prophet Muhammad. Then came Umar, whom Abu Bakr named. Then Uthman, chosen after a small council and consultation. Then Ali, whom Companions asked to lead. Sunni Muslims call these four the rightly guided caliphs.
+      - who: learner
+        text: Do all Muslims understand it this way?
+      - who: guide
+        text: No. Shi'i Muslims hold that Prophet Muhammad appointed Ali to lead after him, at a place called Ghadir Khumm, and they call Ali the first Imam. Sunni Muslims understand his words there as showing Ali's closeness and merit.
+      - who: guide
+        text: Pause. Who holds each understanding?
+      - who: learner
+        text: Appointment is the Shi'i understanding. Closeness and merit is the Sunni one. When I write either one, I say whose it is.
+  - id: ih-g06.podcast.c6
+    start: "9:20"
+    title: Back to your map
+    action: Give one limit of one label.
+    lessons: [ih-g06.u8.l29, ih-g06.u8.l30, ih-g06.u8.l31, ih-g06.u8.l32]
+    lines:
+      - who: guide
+        text: Now mend your map. Give each point a name, a date, a source and how sure you are. Use one mark for certain, one for approximate and one for believed. Believed does not mean false. It says that people hold something because of faith or tradition. For example, Muslims believe that Ibrahim and Isma'il raised the foundations of the Ka'bah. Say who believes it.
+      - who: learner
+        text: I number my points by date. Do I join them up?
+      - who: guide
+        text: A number shows order in time, not one journey. Join points only if you have a reason, and call the line a sketch.
+      - who: guide
+        text: Pause. Give one limit of one label.
+      - who: learner
+        text: For al-Hudaybiyyah, the point on the map is only approximate.
+      - who: guide
+        text: That is a fair limit. The course ends with a task called A map that says how sure it is. You can do it on paper. Nobody collects it. Thank you for listening, and for pausing.
+pronunciation:
+  - { term: "al-Namara", say: "an-na-MAA-ra" }
+  - { term: "Byzantine", say: "BIZ-an-tine" }
+  - { term: "Sasanian", say: "sa-SAY-ni-an" }
+  - { term: "al-Aqaba", say: "al-A-ka-ba" }
+  - { term: "Hijrah", say: "HIJ-rah" }
+  - { term: "Rabi' al-Awwal", say: "ra-BEE al-OW-wal" }
+  - { term: "al-Hudaybiyyah", say: "al-hoo-day-BEE-yah" }
+  - { term: "Najran", say: "naj-RAAN" }
+  - { term: "Ghadir Khumm", say: "gha-DEER KHOOM" }
+  - { term: "Shi'i", say: "SHEE-ee" }
+prohibited:
+  - No machine voice recites the Qur'an, in Arabic or in imitation of recitation. The English meaning is read as a reading, not a recitation.
+  - No voice plays Prophet Muhammad, any prophet, a Companion or a scholar. Their words are reported by the guide and never acted.
+  - The learner is played by an adult or a disclosed synthetic voice. No real pupil is recorded or imitated.
+  - After the name of Prophet Muhammad the guide says the salutation as the reviewing scholar directs. It is not shortened.
+  - No sentence judges Sunni or Shi'i Muslims or anyone else for what they believe.
+  - No sound effects of fighting, and no request to comment, subscribe, sign in or send anything. No music or sound taken from a service without a written licence.
+sources:
+  - "w:museum-records"
+  - "w:shia-ghadir"
+  - "q:9:40"
+  - "h:bukhari-3934"
+  - "h:bukhari-2731"
+  - "h:bukhari-3667"
+  - "h:bukhari-7207"
+disclosure: This script was drafted with AI help. No teacher, scholar or historian has reviewed it. No recording exists yet. When one is made, this page will say who performed it, whether any voice is synthetic, and who reviewed the final audio against the transcript.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

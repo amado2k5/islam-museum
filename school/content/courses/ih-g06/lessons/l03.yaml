@@ -1,0 +1,135 @@
+id: ih-g06.u1.l3
+unit: ih-g06.u1
+number: 3
+slug: two-numbers
+title: Two numbers, one event
+question: Why do two history books sometimes give different numbers?
+outcome:
+  id: ih-g06.u1.o3
+  can: report a difference between records fairly, saying who or what gives each number
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: report, term: report, plain: "what someone passed on about what happened" }
+  - { id: tradition, term: tradition, plain: "an account handed down and told over many years" }
+  - { id: estimate, term: estimate, plain: "a careful best figure when the exact one is not certain" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Which number?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil reads two books about the same day. One says 700 people were there. The other says 1,400. "One of them must be wrong on purpose," he says.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is a good first thought when two numbers differ?
+        options:
+          - { id: basis, text: "They may rest on different reports, so find out whose.", correct: true, feedback: "Yes. A careful reader asks where each number comes from." }
+          - { id: lie, text: "One writer is surely trying to trick the readers.", feedback: "A difference does not show that anyone meant to trick. People may have passed on different reports." }
+          - { id: big, text: "The larger number is the right one, so use that.", feedback: "Size does not make a number right. Look for who reported it." }
+        unsure: "Think about where a writer gets a number from."
+        hint: "A writer who was not there must get the number from somewhere."
+
+  - id: read
+    title: Two real examples
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          At al-Hudaybiyyah, near Makkah, Muslims made a promise to Prophet Muhammad under a tree. How many were there? In Ibn Ishaq's work, one *report*, from al-Zuhri, gives 700. Words reported from Jabir, who was there, give 1,400.
+
+          Another example is the Year of the Elephant, when an army with an elephant marched toward Makkah. *Tradition* places it around 570 CE. Evidence from writings on stone, which scholars favour, points to about 552 CE. Both years are *estimates* here.
+
+          Why can numbers differ? Sometimes books pass on what different people reported. Sometimes two dates rest on different kinds of evidence. The books do not always tell us the reason, and we should not invent one.
+      - type: gloss
+        term: report
+      - type: gloss
+        term: tradition
+      - type: gloss
+        term: estimate
+      - type: more
+        title: Where these facts come from
+        source: "w:museum-records"
+        text: |
+          The museum's records date the promise to 6 AH (628 CE). Their summary uses 1,400 and they also keep the report of 700. For the Year of the Elephant they keep both the traditional date and the earlier one from inscriptions. They also record the different lengths given for the stay at Quba.
+      - type: example
+        title: A worked example
+        setup: "Write about the date of the Year of the Elephant, fairly."
+        moves:
+          - { label: First view, text: "Tradition places it around 570 CE." }
+          - { label: Second view, text: "Evidence from inscriptions that scholars favour points to about 552 CE." }
+          - { label: What I do not do, text: "I do not drop one view just to have a single answer." }
+
+  - id: try
+    title: Report it fairly
+    minutes: 4
+    blocks:
+      - type: sort
+        id: fair
+        evidence: guided
+        prompt: Use what you read about the tree. Fair report or not?
+        categories:
+          - { id: fair, label: "Fair" }
+          - { id: unfair, label: "Not fair" }
+        items:
+          - { id: i1, text: "One report gives 700; words reported from Jabir give 1,400.", category: fair, feedback: "Both numbers are given, with who reported them." }
+          - { id: i2, text: "Everyone agrees that there were 1,400 people.", category: unfair, feedback: "The other report, 700, is left out, so \"everyone agrees\" is not so." }
+          - { id: i3, text: "The sources differ: 700 in one report, 1,400 in another.", category: fair, feedback: "It tells the reader there is a difference." }
+          - { id: i4, text: "There were about 1,050, half way between the two.", category: unfair, feedback: "No report gives 1,050. Averaging invents a new number." }
+        hint: "Ask: would a reader learn what each report says, and nothing that nobody said?"
+
+  - id: repair
+    title: Two traps
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A fair writer lets the reader see the difference. One trap is to pick the number you like. Another is to say, "They differ, so nothing happened." A difference in one detail does not cancel the event both reports are about.
+      - type: choice
+        id: trap
+        evidence: guided
+        prompt: A friend says, "The numbers differ, so the promise under the tree never happened." What do you reply?
+        options:
+          - { id: detail, text: "The reports differ on how many, not on whether it happened.", correct: true, feedback: "Yes. Both numbers are about the same promise. The difference is in one detail." }
+          - { id: agree, text: "Yes, any difference means the whole story is made up.", feedback: "Two people can count differently and still both be talking about something that happened." }
+          - { id: pick, text: "No, because the larger number removes all the doubt.", feedback: "A larger number does not settle it. Say what each report gives." }
+        unsure: "What is the same in the two reports, and what is different?"
+        hint: "Look at what both reports are about."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On the way to Madinah, Prophet Muhammad stayed at a village called Quba. Ibn Ishaq gives four days. A report in Sahih al-Bukhari gives fourteen nights.
+      - type: choice
+        id: quba
+        evidence: independent
+        prompt: Which sentence should go on a museum card?
+        options:
+          - { id: both, text: "Accounts differ: Ibn Ishaq gives four days; one report gives fourteen nights.", correct: true, feedback: "Yes. The reader sees both numbers and where each comes from." }
+          - { id: four, text: "Prophet Muhammad stayed at Quba for four days, and no account says otherwise.", feedback: "Another account gives fourteen nights, so this is not true of the accounts." }
+          - { id: mid, text: "Prophet Muhammad stayed at Quba for nine days, which settles the two accounts.", feedback: "Neither account gives nine. A middle number is made up." }
+        unsure: "Which card could a reader check against both accounts?"
+        hint: "A fair card lets the reader see where each figure comes from."
+        retry:
+          prompt: "Another one. A school newsletter says 30 trees were planted. A gardener's notebook says 45. Which sentence is fair?"
+          options:
+            - { id: both, text: "The newsletter gives 30 trees and the gardener's notebook gives 45.", correct: true, feedback: "Yes. Each number is kept with its source." }
+            - { id: last, text: "There were 45 trees, since a notebook is the only thing worth trusting.", feedback: "A notebook may be good evidence, but it is not the only thing. Say what each gives." }
+            - { id: none, text: "Nobody can say anything about the trees, because the numbers differ.", feedback: "You can still say what each source gives, and that they differ." }
+
+recall:
+  - { id: ih-g06.u1.l3.r1, q: "How do you report two different numbers fairly?", a: "Give both, say who or what gives each one, and do not make up a number in between." }
+  - { id: ih-g06.u1.l3.r2, q: "What are the two dates for the Year of the Elephant?", a: "Tradition places it around 570 CE. Inscription evidence that scholars favour points to about 552 CE." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two cards. Card 1: the promise under the tree, with 700 (from a report by al-Zuhri) and 1,400 (from words reported from Jabir). Card 2: the Year of the Elephant, with about 570 CE (tradition) and about 552 CE (inscription evidence). On each card begin: "Sources differ." Then cover one number with your finger and ask whether the card is still fair.
