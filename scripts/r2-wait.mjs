@@ -21,12 +21,23 @@ export function blocksCleanup(run, environment) {
 
 export async function waitForPublishers(environment, list, pause = sleep) {
   if (!['production', 'uat'].includes(environment)) throw new Error('Unknown R2 environment');
+  let listingFailures = 0;
   for (;;) {
     const busy = new Set();
-    for (const status of ['requested', 'waiting', 'pending', 'queued', 'in_progress']) {
-      for (const run of await list(status)) {
-        if (blocksCleanup(run, environment)) busy.add(run.id);
+    try {
+      for (const status of ['requested', 'waiting', 'pending', 'queued', 'in_progress']) {
+        for (const run of await list(status)) {
+          if (blocksCleanup(run, environment)) busy.add(run.id);
+        }
       }
+      listingFailures = 0;
+    } catch (error) {
+      // Runs can change status between paginated requests. An incomplete list
+      // never authorizes cleanup: retry the entire admission check instead.
+      if (++listingFailures >= 5) throw error;
+      console.log('Publisher listing unavailable; retrying without starting cleanup:', error.message);
+      await pause(60000);
+      continue;
     }
     if (!busy.size) return;
     console.log('Waiting for', environment, 'publisher runs', [...busy].join(', '));

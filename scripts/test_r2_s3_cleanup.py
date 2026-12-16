@@ -55,6 +55,22 @@ class CleanupTests(unittest.TestCase):
                 c.delete_plan(store, 'bucket', [ROW], SNAPSHOTS, out)
             self.assertEqual(store.calls, [])
 
+    def test_head_seconds_require_exact_fresh_listing_match(self):
+        row = {**ROW, 'modified': STAMP.replace(microsecond=251000).isoformat()}
+        head = {k: ROW[k] for k in ('etag', 'size', 'modified')}
+        class Listed:
+            def list_objects_v2(self, **kwargs):
+                self.args = kwargs
+                return {'Contents': [self.object]}
+        store = Listed()
+        store.object = {'Key': row['key'], 'ETag': row['etag'], 'Size': row['size'],
+                        'LastModified': datetime.fromisoformat(row['modified'])}
+        self.assertTrue(c.matches_inventory(store, 'bucket', row, head))
+        self.assertEqual(store.args, {'Bucket':'bucket', 'Prefix':row['key'], 'MaxKeys':1})
+        store.object['LastModified'] = STAMP.replace(microsecond=252000)
+        self.assertFalse(c.matches_inventory(store, 'bucket', row, head))
+        self.assertFalse(c.matches_inventory(store, 'bucket', row, {**head, 'etag':'changed'}))
+
     def test_partial_delete_records_only_confirmed_success(self):
         rows = [ROW, {**ROW, 'key': 'ar/old/index.html', 'size': 200}]
         store = Store(rows, fail=rows[1]['key'])

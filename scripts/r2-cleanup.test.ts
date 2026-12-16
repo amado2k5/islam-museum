@@ -122,5 +122,22 @@ test("cleanup waits for its publishers and ignores other environments, builds an
   expect(waits).toBe(2);
   expect(blocksCleanup(run("r2-seed.yml"), "production")).toBe(true);
   expect(blocksCleanup(run("games-media.yml"), "uat")).toBe(true);
-  await expect(waitForPublishers("production", () => { throw Error("unavailable"); })).rejects.toThrow("unavailable");
+  await expect(waitForPublishers("production", () => { throw Error("unavailable"); }, async () => {})).rejects.toThrow("unavailable");
+});
+
+
+test('incomplete publisher listings retry the full check and never authorize cleanup', async () => {
+  let calls = 0, pauses = 0;
+  await waitForPublishers('production', async () => {
+    if (++calls === 1) throw new Error('Incomplete Actions listing for queued');
+    return [];
+  }, async () => { pauses++; });
+  expect(pauses).toBe(1);
+  expect(calls).toBe(6);
+  let attempts = 0;
+  await expect(waitForPublishers('production', async () => {
+    attempts++;
+    throw new Error('listing unavailable');
+  }, async () => {})).rejects.toThrow('listing unavailable');
+  expect(attempts).toBe(5);
 });

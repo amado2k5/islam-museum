@@ -28,6 +28,23 @@ def metadata(s3, bucket, key):
         raise
 
 
+def matches_inventory(s3, bucket, row, head):
+    expected = {k: row[k] for k in ('etag', 'size', 'modified')}
+    if head == expected:
+        return True
+    # ListObjectsV2 can retain milliseconds while HTTP HEAD Last-Modified only
+    # has whole seconds. Confirm the exact original timestamp with a fresh LIST;
+    # do not discard timestamp precision or relax the ETag/size comparison.
+    if (head['etag'] != row['etag'] or head['size'] != row['size'] or
+            datetime.fromisoformat(head['modified']) !=
+            datetime.fromisoformat(row['modified']).replace(microsecond=0)):
+        return False
+    objects = s3.list_objects_v2(Bucket=bucket, Prefix=row['key'], MaxKeys=1).get('Contents', [])
+    return len(objects) == 1 and objects[0]['Key'] == row['key'] and {
+        'etag': objects[0]['ETag'], 'size': objects[0]['Size'],
+        'modified': objects[0]['LastModified'].isoformat()} == expected
+
+
 def plan_from_inventory(folder, report, scope, days, referenced, channels, pins=()):
     if scope not in ('museum', *APPS) or not isinstance(days, int) or days < 7:
         raise ValueError('Invalid scope or retention (minimum 7 days)')
@@ -81,20 +98,23 @@ def delete_plan(s3, bucket, rows, snapshots, output, max_objects=0):
         def record(row):
             receipt.write(json.dumps(row) + '\n')
             receipt.flush()
+        def inspect(row):
+            head = metadata(s3, bucket, row['key'])
+            return head, head is None or matches_inventory(s3, bucket, row, head)
         offset = 0
         try:
             while offset < len(selected):
                 size = 25 if offset == 0 else 1000
                 batch = selected[offset:offset + size]
                 check_snapshots(s3, bucket, snapshots)
-                heads = list(pool.map(lambda x: metadata(s3, bucket, x['key']), batch))
+                checks = list(pool.map(inspect, batch))
                 present = []
-                for row, head in zip(batch, heads):
+                for row, (head, unchanged) in zip(batch, checks):
                     if head is None:
                         stats['already_absent'] += 1
                         record({'key': row['key'], 'status': 'already-absent', 'bytes_reclaimed': 0})
-                    elif head != {k: row[k] for k in ('etag', 'size', 'modified')}:
-                        raise ValueError(f"Object changed since inventory: {row['key']}")
+                    elif not unchanged:
+                        raise ValueError(f"Object changed since inventory: {row['key']}; inventory={row}; head={head}")
                     else:
                         present.append(row)
                 check_snapshots(s3, bucket, snapshots)

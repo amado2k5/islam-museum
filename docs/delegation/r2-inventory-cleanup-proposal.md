@@ -10,3 +10,5 @@ Scope: `scripts/r2_inventory.py`, `scripts/r2_s3_cleanup.py`, their Python tests
 4. Report retained/reclaimed bytes and investigate generated-page churn separately. Do not change page generation or serving semantics without a concrete follow-up diff.
 
 A bucket-wide age expiry is explicitly excluded. An old object can still be live. Missing/changed metadata, partial publishes, listing failures, or per-object deletion errors stop cleanup. No credentials enter artifacts or logs.
+
+Runtime follow-up within this approved cleanup: handle HEAD/list timestamp precision without weakening exact metadata checks, and retry incomplete publisher admission listings in `scripts/r2-wait.mjs` while remaining blocked.
