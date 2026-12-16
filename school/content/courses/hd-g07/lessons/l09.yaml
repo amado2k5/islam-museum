@@ -1,0 +1,155 @@
+id: hd-g07.u3.l9
+unit: hd-g07.u3
+number: 9
+slug: two-names-on-one-reference
+title: Two names on one line
+question: "What is a hadith collection?"
+outcome:
+  id: hd-g07.u3.o1
+  can: say what a compiler does and tell a compiler from a narrator
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
+terms:
+  - { id: collection, term: hadith collection, plain: "a book in which reports have been gathered" }
+  - { id: compiler, term: compiler, plain: "the person who gathers reports and puts them into a book" }
+  - { id: narrator, term: narrator, plain: "a person who passes a report on" }
+sources: ["h:bukhari-6014", "w:sahih-al-bukhari", "w:sahih-muslim"]
+
+steps:
+  - id: open
+    title: A line on a card
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Idris is making a card for a class wall. He copies this line: "Sahih al-Bukhari, number 6014, narrated by Aishah." His classmate reads it and says, "So Aishah made the book, and al-Bukhari is just its name."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What do you predict the words \"narrated by Aishah\" tell you?"
+        options:
+          - id: passed
+            text: That Aishah is one of the people who passed this report on.
+            correct: true
+            feedback: "Yes. A narrator passes a report on. Who made the book is a different question."
+          - id: made
+            text: That Aishah gathered all the reports and made the whole book.
+            feedback: "Look at which words sit beside her name. \"Narrated by\" is about passing a report on, not about making a book."
+          - id: about
+            text: That the whole report is a description of Aishah and her life.
+            feedback: "The words name who passed the report on. They do not say what the report is about."
+        unsure: "Think about the word \"narrated\". Is it about telling something, or about binding a book?"
+        hint: "Ask what job the words before her name describe."
+
+  - id: read
+    title: Compiler and narrator
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-6014"
+        teach_heading: What the report says
+        teach: |
+          Sahih al-Bukhari, number 6014, narrated by Aishah, says that Jibril kept urging Prophet Muhammad to treat the neighbour well, until he thought that Jibril would make the neighbour an heir.
+        applies: |
+          An heir is someone who receives from what a person leaves at death. Here we use this report to look at the names in its reference.
+      - type: gloss
+        term: collection
+      - type: gloss
+        term: compiler
+      - type: gloss
+        term: narrator
+      - type: text
+        text: |
+          Al-Bukhari was a compiler. He lived from 194 to 256 AH (810 to 870 CE). His collection, called his *Sahih*, is arranged by topics. Muslim was also a compiler. He died in 261 AH (875 CE), and his Sahih is arranged by chapters.
+
+          AH counts years from the Hijrah. So al-Bukhari was born long after the time of Prophet Muhammad. You can work out that other people passed the report on before it reached him.
+      - type: more
+        title: The two books
+        source: "w:sahih-al-bukhari"
+        text: "Sahih al-Bukhari is the collection of Muhammad ibn Ismail al-Bukhari. It is arranged by topics."
+      - type: more
+        title: The second Sahih
+        source: "w:sahih-muslim"
+        text: "Sahih Muslim is the collection of Muslim ibn al-Hajjaj. It is arranged by chapters."
+      - type: example
+        title: A worked example
+        setup: "Take the reference \"Sahih Muslim, number 2625, narrated by Abu Dharr\"."
+        moves:
+          - { label: The book, text: "Sahih Muslim is the collection. Its compiler is Muslim." }
+          - { label: The place in it, text: "The number 2625 helps you find the report." }
+          - { label: The narrator, text: "Abu Dharr is named as the one who reported it." }
+
+  - id: try
+    title: Sort the names
+    minutes: 3
+    blocks:
+      - type: sort
+        id: names
+        evidence: guided
+        prompt: "Two references: \"Sahih al-Bukhari 6014, narrated by Aishah\" and \"Sahih Muslim 2625, narrated by Abu Dharr\". Sort the four names."
+        categories:
+          - { id: compiler, label: Compiler of the book }
+          - { id: narrator, label: Narrator named }
+        items:
+          - { id: bukhari, text: Al-Bukhari, category: compiler, feedback: "His name is in the title of the collection he gathered." }
+          - { id: aishah, text: Aishah, category: narrator, feedback: "The first reference says \"narrated by\" her." }
+          - { id: muslim, text: Muslim, category: compiler, feedback: "Sahih Muslim is the collection he gathered." }
+          - { id: dharr, text: Abu Dharr, category: narrator, feedback: "The second reference says \"narrated by\" him." }
+        hint: "For each name, ask: is it beside \"narrated by\", or inside the title of a book?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Idris's classmate mixed up two jobs. Gathering reports into a book is one job. Passing a report on is another. A careful card keeps them apart: "Collected by al-Bukhari. Narrated by Aishah."
+
+          A compiler's name tells you which book to open. It does not mean that he was there when the words were first said.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up school booklet of garden tips says: "Tip 12, told by Mrs Okafor." The front says: "Tips gathered and put in order by Mr Haddad."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Whose job in this booklet is most like a compiler's?"
+        options:
+          - id: haddad
+            text: Mr Haddad, who gathered the tips and put them in order.
+            correct: true
+            feedback: "Yes. Gathering and arranging into a book is what a compiler does."
+          - id: okafor
+            text: Mrs Okafor, whose name is written beside tip 12.
+            feedback: "She passed one tip on, which is like a narrator. Look for who made the booklet."
+          - id: reader
+            text: Whoever reads tip 12 and then tries it in a garden.
+            feedback: "A reader uses the booklet. The question is who gathered it."
+        reason:
+          prompt: How can you tell?
+          options:
+            - { id: front, text: "The front says who gathered the tips and arranged them.", correct: true, feedback: "Yes. You used what the booklet states." }
+            - { id: skill, text: "The person who knows most about gardens must make the book.", feedback: "That is a guess about skill. The booklet itself says who gathered the tips." }
+            - { id: named, text: "Anyone named inside a booklet helped to put it together.", feedback: "A name beside one tip shows who told it. It does not show who arranged the booklet." }
+        unsure: "Find the sentence about the whole booklet, not about one tip."
+        hint: "Ask who did something to all the tips."
+        retry:
+          prompt: "Another one. A recipe book says on its cover \"Collected by Lina\". Page 3 says \"Mr Sato told this\". What is Mr Sato's job here?"
+          options:
+            - { id: teller, text: "He passed one recipe on, rather like a narrator.", correct: true, feedback: "Yes. His name is beside one item that he told." }
+            - { id: maker, text: "He collected the whole book, rather like a compiler.", feedback: "The cover gives that job to Lina." }
+            - { id: cook, text: "He invented this recipe before anyone else did.", feedback: "Telling something is not the same as inventing it. The page only says that he told it." }
+
+recall:
+  - { id: hd-g07.u3.l9.r1, q: "What is the difference between a compiler and a narrator?", a: "A compiler gathers reports into a book. A narrator passes a report on." }
+  - { id: hd-g07.u3.l9.r2, q: "In \"Sahih al-Bukhari 6014, narrated by Aishah\", who is the compiler and who is the narrator named?", a: "Al-Bukhari is the compiler. Aishah is the narrator named." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make up a small booklet of three tips about looking after a classroom. Beside each tip write a made-up name for who told it. On the cover write a different made-up name for who gathered them. Then label each name "compiler" or "narrator".

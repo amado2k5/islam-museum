@@ -1,0 +1,146 @@
+id: is-g08.u5.l17
+unit: is-g08.u5
+number: 17
+slug: keep-it-until-friday
+title: "Keep it until Friday"
+question: "What is a trust, and to whom is it returned?"
+outcome:
+  id: is-g08.u5.o17
+  can: "tell safekeeping, a gift and a loan apart, and say who a thing goes back to and when"
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: trust, term: "trust", plain: "something placed in your care, to look after for someone and give back" }
+  - { id: gift, term: "gift", plain: "something given to you to become your own" }
+  - { id: loan, term: "loan", plain: "something you may use for a time and must then give back" }
+sources: ["q:4:58", "q:8:27"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Noor's classmate Yusra hands her a box of drawing pens. "Keep this for me until Friday," Yusra says. "My bag is full." On Wednesday, Noor has an art task and no pens of her own.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: On Wednesday, what is the box to Noor?
+        options:
+          - { id: hers, text: "Hers until Friday, so she may use it.", feedback: "Friday tells Noor when the keeping ends. Yusra asked her to keep the box, and said nothing about using it." }
+          - { id: kept, text: "Still Yusra's, and left for safe keeping.", correct: true, feedback: "Yes. Yusra asked Noor to keep it for her. Nothing was said about using it, so Noor would need to ask." }
+          - { id: lent, text: "A loan, because Yusra chose to hand it over.", feedback: "Handing something over is not enough to make a loan. Listen for the words: was Noor offered the use of it?" }
+        unsure: "Read Yusra's words again. What did she ask Noor to do, and for whom?"
+        hint: "Ask what was said, and what was not said."
+
+  - id: read
+    title: Read the sources
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:4:58"
+        teach_heading: What the verse says
+        teach: |
+          Allah commands people to give back what has been left with them to its owners. When they judge between people, they are to judge justly. The verse ends by saying that Allah hears and sees.
+        applies: |
+          We use the first part here. What is left with you still has an owner, and it goes back to that owner.
+      - type: source
+        ref: "q:8:27"
+        teach: |
+          This verse tells believers not to betray Allah and His messenger, and not to betray their trusts when they know what they are doing.
+        applies: |
+          It does not list what counts as a trust. Our examples of pens and keys are our own.
+      - type: gloss
+        term: trust
+      - type: gloss
+        term: gift
+      - type: gloss
+        term: loan
+      - type: figure
+        asset: is-g08-u5-three-ways
+      - type: text
+        text: |
+          Ask two questions about anything you are handed. Whose is it now? What did they say you may do with it? Safekeeping and a loan both involve trust, because both go back. With a loan, you were also offered the use of it.
+      - type: example
+        title: A worked example
+        setup: "A neighbour says, \"Hold my parcel until I get home at six.\""
+        moves:
+          - { label: Whose is it, text: "The neighbour's. Holding it does not change the owner." }
+          - { label: What is allowed, text: "Keeping it safe. Nothing was said about opening or using it." }
+          - { label: When it goes back, text: "At six, to the neighbour. If they ask sooner, hand it over then." }
+
+  - id: sort
+    title: Sort the handovers
+    minutes: 3
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Read the words said. Is each thing kept safe for someone, a gift, or lent to you to use?
+        categories:
+          - { id: trust, label: "Kept safe for someone" }
+          - { id: gift, label: "A gift" }
+          - { id: loan, label: "Lent to you to use" }
+        items:
+          - { id: coat, text: "\"Look after my coat while I play.\"", category: trust, feedback: "You are asked to look after it. It is still theirs." }
+          - { id: marker, text: "\"Have this marker. I don't want it back.\"", category: gift, feedback: "The owner says it is now yours." }
+          - { id: ruler, text: "\"Use my ruler for the test, then give it back.\"", category: loan, feedback: "You may use it for a time, and it goes back." }
+          - { id: money, text: "\"Hold this envelope of club money until the organiser comes.\"", category: trust, feedback: "It is held for others. Nothing lets you spend any of it." }
+        hint: "Listen for who owns it afterwards, and whether use was offered."
+
+  - id: repair
+    title: Repair a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Suppose Noor leaves the box on a wet bench and says, "I was only holding it." Holding is exactly what she agreed to do.
+      - type: choice
+        id: damaged
+        evidence: guided
+        prompt: The box got wet. What fits a person who was trusted with it?
+        options:
+          - { id: hide, text: "Dry it quietly and hand it back on Friday.", feedback: "Drying helps, but Yusra does not learn what happened to her own pens. Some may no longer work." }
+          - { id: tell, text: "Tell Yusra what happened and ask how to put it right.", correct: true, feedback: "Yes. It is honest, and Yusra, the owner, can say what she needs." }
+          - { id: shrug, text: "Say the bench was wet, so it was not her doing.", feedback: "The bench was wet, but Noor chose where to put the box. It was in her care." }
+        unsure: "Who owns the pens, and what does the owner not know yet?"
+        hint: "Think about what the owner needs from you."
+      - type: safety
+        title: A secret is different
+        text: |
+          Someone may ask you to keep a secret "as a trust". If it is about a person being hurt, unsafe or frightened, tell a trusted adult straight away. You do not need proof.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A neighbour leaves a door key with your family and asks you to look after it: "Give it back to me on Sunday." On Saturday, someone you do not know says, "I'm their friend. Give me the key."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What should you do?
+        options:
+          - { id: give, text: "Hand it over, since a friend can pass it on.", feedback: "You were asked to give it back to the neighbour. You do not know this person, or what the neighbour wants." }
+          - { id: keep, text: "Keep it, and get an adult to check with the neighbour.", correct: true, feedback: "Yes. The key is returned to its owner, and only the owner can name someone else. Let an adult deal with a stranger." }
+          - { id: use, text: "Go with them and unlock the door yourself.", feedback: "That uses the key in a way nobody asked for, and could put you in danger. Call an adult." }
+        unsure: "Who gave you the key, and whom did they name?"
+        hint: "Ask who has the right to say where it goes."
+        retry:
+          prompt: "Another one. A friend says, \"Keep my puzzle book until I ask for it.\" On Tuesday she asks, while you are halfway through a puzzle in it that she never offered you."
+          options:
+            - { id: finish, text: "Finish the puzzle first, then return the book.", feedback: "The puzzle was never offered to you, and she has asked. The time to return it is now." }
+            - { id: now, text: "Give it back now and say you wrote in it.", correct: true, feedback: "Yes. She asked, so it goes back, and she should know what was done to it." }
+            - { id: friday, text: "Return it at the end of the week, as usual.", feedback: "No day was set. She said until she asks, and she has asked." }
+
+recall:
+  - { id: is-g08.u5.l17.r1, q: "What does Qur'an 4:58 say about things left with people?", a: "Allah commands that they be given back to their owners. The verse also says to judge justly when judging between people." }
+  - { id: is-g08.u5.l17.r2, q: "How is a trust for safe keeping different from a gift and a loan?", a: "A gift becomes yours. A loan is offered for you to use and give back. Something left for safe keeping stays the owner's, and you look after it and return it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three columns: kept safe for someone, a gift, lent to you to use. Put these in them: "Look after my coat while I play." "Have this marker. I don't want it back." "Use my ruler for the test, then give it back." Under each thing that goes back, write to whom and when. The answers are on the answer page for this lesson.

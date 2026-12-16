@@ -1,0 +1,143 @@
+id: is-g08.u3.l10
+unit: is-g08.u3
+number: 10
+slug: whom-do-you-ask
+title: The right person to ask
+question: Whom do you ask when you do not know?
+outcome:
+  id: is-g08.u3.o10
+  can: choose a suitable person for a question and say why that person can know
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: first-hand, term: first-hand, plain: "knowing something because you saw or did it yourself" }
+  - { id: trained, term: trained, plain: "having studied or practised a subject with people who know it" }
+sources: ["q:16:43"]
+
+steps:
+  - id: open
+    title: Two confident answers
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Nasir wants to know whether the community garden is open on Sunday. One friend answers at once, "Of course it is." Another says, "I don't look after it. I'm not sure."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the best reason to choose someone to ask?
+        options:
+          - { id: know, text: "They are in a position to know this particular thing.", correct: true, feedback: "Yes. Ask what the person has seen, done or studied that is linked to your question." }
+          - { id: fast, text: "They answer quickly and sound completely sure of it.", feedback: "Sounding sure is about the voice. A person can be sure and still be guessing." }
+          - { id: liked, text: "They are someone you like and have always trusted.", feedback: "Trust in a friend matters, but an honest friend may simply not know this thing." }
+        unsure: "Think of the last time you needed a fact. How could the person you asked have known it?"
+        hint: "Ask how this person could have found out the answer."
+
+  - id: read
+    title: Read the verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:16:43"
+        teach_heading: What this verse says
+        teach: |
+          This verse says that the messengers Allah sent before were men whom Allah inspired. It tells those who do not know to ask the followers of the Remembrance.
+        applies: |
+          The verse is about messengers. We use one idea from it here: when you do not know, ask someone who has the knowledge. The verse does not name whom to ask about buses, gardens or health.
+      - type: gloss
+        term: first-hand
+      - type: gloss
+        term: trained
+      - type: text
+        text: |
+          Two questions help you choose. Has this person seen or done the thing *first-hand*? Or is this person *trained* in the subject? An organiser knows the plan because they made it. A teacher or scholar you trust has studied what a verse means.
+
+          A good person to ask can also say, "I don't know," and point you further.
+      - type: example
+        title: A worked example
+        setup: "Samira wants to know why one verse is explained in two ways."
+        moves:
+          - { label: The kind of question, text: "It is about meaning, so study matters." }
+          - { label: A suitable person, text: "A teacher or scholar she trusts, who has studied the explanations." }
+          - { label: What to ask, text: "\"Which explanations are there, and where are they written?\"" }
+          - { label: What is still open, text: "Scholars may differ. She can report the views without picking one." }
+
+  - id: match
+    title: Match the question
+    minutes: 4
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Who is the most suitable person to ask first?
+        categories:
+          - { id: organiser, label: "The person running the event" }
+          - { id: scholar, label: "A teacher or scholar who studies the Qur'an" }
+          - { id: adult, label: "A parent or trusted adult, at once" }
+        items:
+          - { id: i1, text: "What time does the gate open for the book fair?", category: organiser, feedback: "The people running the fair set the time." }
+          - { id: i2, text: "What does a hard word in a verse mean?", category: scholar, feedback: "Meaning needs someone who has studied it." }
+          - { id: i3, text: "A cut on my hand has become swollen and hot.", category: adult, feedback: "This is about your health. Tell a trusted adult, who can get proper care." }
+          - { id: i4, text: "Will the fair move indoors if it rains?", category: organiser, feedback: "The organiser makes that plan, so they know it first-hand." }
+          - { id: i5, text: "Why do explanations of a verse differ?", category: scholar, feedback: "This needs study of the explanations." }
+          - { id: i6, text: "Someone online asks me to keep our chats secret.", category: adult, feedback: "Tell a trusted adult now. You do not need proof first." }
+        hint: "Who has done it, studied it, or can keep you safe?"
+      - type: safety
+        title: Do not wait on safety or health
+        text: |
+          If you feel unsafe or unwell, or someone asks you to keep a worrying secret, tell a parent or trusted adult straight away. Searching and asking friends can wait.
+
+  - id: repair
+    title: Fix a mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: sure
+        evidence: guided
+        prompt: "A pupil says, \"My cousin knows lots about many things, so my cousin will know what this verse means.\" What helps most?"
+        options:
+          - { id: study, text: "Ask your cousin where they learned it, or ask someone who has studied it.", correct: true, feedback: "Yes. Knowing many things is not the same as having studied this one. It is fair to ask." }
+          - { id: accept, text: "Accept the answer, because a person who knows many things is rarely wrong.", feedback: "Knowledge of one subject does not carry over to every subject by itself." }
+          - { id: insult, text: "Tell your cousin that people in your family cannot explain any verse.", feedback: "That is unfair, and you do not know it. Your cousin may have studied it. Ask." }
+        unsure: "Is there anything that shows your cousin has studied verses?"
+        hint: "Ask what links this person to this subject."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Huda's group has a trip tomorrow. She does not know whether the bus leaves from the front gate or the back gate.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Whom should Huda ask?
+        options:
+          - { id: lead, text: "The adult who arranged the bus.", correct: true, feedback: "Yes. That person knows the plan first-hand." }
+          - { id: chat, text: "The group chat, taking the reply most pupils give.", feedback: "Many replies can all repeat one guess. Ask who arranged it." }
+          - { id: last, text: "A pupil who went on a trip from the front gate last year.", feedback: "Last year's trip does not tell you tomorrow's plan." }
+        reason:
+          prompt: Why that person?
+          options:
+            - { id: plan, text: "They can know because they made this plan.", correct: true, feedback: "Yes. You named what links the person to the question." }
+            - { id: older, text: "They are older than the pupils in the group.", feedback: "Age alone does not tell anyone where this bus will be." }
+            - { id: easy, text: "They are the easiest person to reach right now.", feedback: "Easy to reach helps only if the person can also know." }
+        unsure: "Who decided where the bus would stop?"
+        hint: "Ask who is closest to the decision itself."
+        retry:
+          prompt: "Another one. Idris does not know which plants in the shared garden still need water today."
+          options:
+            - { id: keeper, text: "Ask the person who looks after the garden this week.", correct: true, feedback: "Yes. They have seen what was watered." }
+            - { id: friend, text: "Ask a friend who says all gardens are the same.", feedback: "That does not tell you what happened in this garden today." }
+            - { id: water, text: "Ask nobody and water every plant again, to be safe.", feedback: "Some plants may get too much. One question first is safer for them." }
+
+recall:
+  - { id: is-g08.u3.l10.r1, q: "What two questions help you choose whom to ask?", a: "Has this person seen or done the thing first-hand? Or has this person studied the subject?" }
+  - { id: is-g08.u3.l10.r2, q: "What does 16:43 tell those who do not know to do, and what is the verse about?", a: "To ask the followers of the Remembrance. The words around it are about the earlier messengers being men whom Allah inspired." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three made-up questions on three slips: one about a plan, one about the meaning of a verse and one about safety. Draw three boxes: organiser, teacher or scholar, parent or trusted adult. Put each slip in a box and write one line saying why that person can know.

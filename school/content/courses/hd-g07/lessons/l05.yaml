@@ -1,0 +1,152 @@
+id: hd-g07.u2.l5
+unit: hd-g07.u2
+number: 5
+slug: asking-again-until-clear
+title: Ask until it is clear
+question: Why did Aishah ask again?
+outcome:
+  id: hd-g07.u2.o1
+  can: ask a clear question when unsure of what was said
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
+terms:
+  - { id: clear-question, term: clear question, plain: "a question that says exactly which part you are not sure about" }
+sources: ["h:bukhari-103"]
+
+steps:
+  - id: open
+    title: Half an instruction
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At the end of art club, the leader says, "Bring your work back on Thursday, the finished one." Sana has two pieces at home. One is a painting and one is a clay tile. She is not sure which one the leader means. Everyone else is packing up, and some pupils are already at the door.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think will help Sana most?
+        options:
+          - id: ask
+            text: Ask the leader which of her two pieces should come back.
+            correct: true
+            feedback: "Yes. The leader can settle it, and the question names the doubt."
+          - id: both
+            text: Choose the piece she likes better and hope it is the right one.
+            feedback: "That is a guess. It may be right, but nothing she heard tells her so."
+          - id: nod
+            text: Wait until Thursday and watch what the other pupils bring in.
+            feedback: "Others may have different pieces, and by then it may be too late to fetch hers."
+        unsure: "Ask who knows which piece is meant."
+        hint: "Ask where a sure answer could come from."
+
+  - id: read
+    title: Read the report
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-103"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 103), told about Aishah by Ibn Abi Mulaykah, says that whenever she heard something she did not understand, she asked again until she understood it. It gives a case: she asked about how people will be called to account before Allah on the Last Day, and how that fits a verse of the Qur'an. Prophet Muhammad explained the difference she was asking about.
+        applies: |
+          The report is about Aishah and what she heard. This lesson borrows her habit for everyday listening. It does not say that every question suits every moment.
+      - type: gloss
+        term: clear-question
+      - type: text
+        text: |
+          The report gives the reason for asking again: she had not yet understood. So she did not stop at the first try. A clear question helps the other person answer the right thing. It can say what you did hear, and then the part you are still unsure of.
+      - type: example
+        title: A worked example
+        setup: "A coach says, \"Meet at the second gate.\" Yusra knows of two gates that could be called second."
+        moves:
+          - { label: What I heard, text: "We meet at the second gate." }
+          - { label: What I am unsure of, text: "Which gate counts as second." }
+          - { label: My question, text: "\"Do you mean the gate by the field or the gate by the road?\"" }
+
+  - id: try
+    title: Choose what happens next
+    minutes: 4
+    blocks:
+      - type: case
+        id: after-answer
+        evidence: guided
+        prompt: Sana asks, and the leader says, "The finished one." Sana still does not know. Choose her next step and see where it leads.
+        branches:
+          - id: again
+            label: She asks again, naming her two pieces.
+            outcome: "The leader can now say which one. Sana has not repeated the same words; she has made the doubt easier to see."
+          - id: stop
+            label: She stops, because she has already asked once.
+            outcome: "She leaves still unsure. Asking once did not give her what she needed. She could still ask before she goes, or send a polite question through an adult."
+          - id: same
+            label: She says only, "Sorry, what?"
+            outcome: "The leader may repeat the same sentence. It helps to say which part is unclear: the painting or the tile."
+      - type: choice
+        id: best-again
+        evidence: guided
+        prompt: Which second question would help the leader answer?
+        options:
+          - id: which
+            text: "\"I have a painting and a clay tile. Which should I bring?\""
+            correct: true
+            feedback: "Yes. It names the two things she cannot choose between."
+          - id: day
+            text: "\"Can you tell me again that the day is Thursday, please?\""
+            feedback: "That is polite, but Thursday was already clear to her. It asks about the wrong part."
+          - id: all
+            text: "\"Could you please explain the whole instruction once more?\""
+            feedback: "This may help, but the leader cannot tell which part troubled her."
+        unsure: "Which part of the instruction is Sana still missing?"
+        hint: "Ask what she already knows and what she still needs."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          Someone may think, "If I ask again, it shows I was not listening." Not understanding is different from not listening. In the report, Aishah asked again because she wanted to understand. You can also choose a good moment, or ask quietly afterwards.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A neighbour says, \"Could you tell your aunt the parcel is at number 14 or 40?\" You did not catch which number. What is the best next step?"
+        options:
+          - id: check
+            text: "Ask, \"Did you say fourteen, one four, or forty, four zero?\""
+            correct: true
+            feedback: "Yes. It names the two possibilities, so the neighbour can settle it at once."
+          - id: pick
+            text: "Tell your aunt number 14, since it is the one you heard first."
+            feedback: "The neighbour may have said either. A firm message would hide your doubt."
+          - id: vague
+            text: "Say to the neighbour, \"Sorry, I did not get all of that.\""
+            feedback: "Better than guessing, but the neighbour does not yet know which part to repeat."
+        reason:
+          prompt: Why is that the better step?
+          options:
+            - { id: part, text: "It points to the exact part in doubt, before it is passed on.", correct: true, feedback: "Yes. The doubt is settled while the speaker is still there." }
+            - { id: long, text: "It is a longer question, and longer questions get better answers.", feedback: "Length is not what helps. Naming the doubtful part does." }
+            - { id: blame, text: "It shows that the neighbour did not speak clearly enough.", feedback: "The aim is to understand, not to find who was at fault." }
+        unsure: "Which single detail could be wrong if you passed it on now?"
+        hint: "Ask which question the speaker could answer in one go."
+        retry:
+          prompt: "Another one. A librarian says, \"Return it by the fifteenth.\" You may have heard \"fiftieth\", which is not a date. What do you do?"
+          options:
+            - { id: ask, text: "Ask, \"Do you mean the fifteenth of this month?\"", correct: true, feedback: "Yes. It checks your best reading of the part you doubted." }
+            - { id: note, text: "Write down \"sometime\" and look for the date later on.", feedback: "The librarian is there now and can answer. A vague note keeps the doubt." }
+            - { id: friend, text: "Ask a friend who was not there what date it was likely to be.", feedback: "A friend who did not hear it can only guess." }
+
+recall:
+  - { id: hd-g07.u2.l5.r1, q: "What did Aishah do when she did not understand something she heard?", a: "She asked again until she understood it, as the report in Sahih al-Bukhari (number 103) says." }
+  - { id: hd-g07.u2.l5.r2, q: "What makes a question clear?", a: "It says exactly which part you are not sure about." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write an instruction with one doubtful part, such as "Put it in the blue box" when there are two blue boxes. Under it, write three lines: what I heard, what I am unsure of, and my question. Then check that your question could be answered in one sentence.

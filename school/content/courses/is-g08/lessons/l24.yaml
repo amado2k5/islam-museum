@@ -1,0 +1,180 @@
+id: is-g08.u6.l24
+unit: is-g08.u6
+number: 24
+slug: payment-day
+title: Payment day
+question: What can you do when someone cannot pay yet?
+outcome:
+  id: is-g08.u6.o24
+  can: weigh more time, letting a debt go and honest talk, without shaming anyone
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - id: debtor
+    term: debtor
+    plain: the person who owes
+  - id: postpone
+    term: postpone
+    plain: to move something to a later time
+  - id: remit
+    term: remit
+    plain: to let someone off a payment, all or part of it
+sources:
+  - q:2:280-281
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: In the made-up Lantern Lane Market, Yusuf owes Hana 10 coins for a shelf, due today. He comes to her stall and says, "I cannot pay yet. My stall was shut all week." Hana was counting on the coins.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is a sensible first thing for Hana to find out?
+        options:
+          - id: when
+            text: When Yusuf can pay, and how much at a time.
+            feedback: Yes. This turns a problem into something two people can plan.
+            correct: true
+          - id: meant
+            text: Whether Yusuf ever meant to pay for the shelf.
+            feedback: Nothing here shows what was in his mind, and asking this way treats him as dishonest.
+          - id: others
+            text: Which other stallholders think Yusuf is careless.
+            feedback: That spreads his difficulty and does not help either of them.
+        unsure: What does Hana need in order to make her own plans?
+        hint: Which question can Yusuf answer and act on?
+  - id: read
+    title: Read the verses
+    minutes: 5
+    blocks:
+      - type: source
+        ref: q:2:280-281
+        teach_heading: What the passage says
+        teach: If the debtor is in difficulty, there is to be postponement until a time of ease. Letting the debt go as charity would be better still, if people only knew. The next verse tells believers to guard themselves against a day when they will be brought back to Allah. Each soul will then be paid in full what it has earned, and none will be wronged.
+        applies: We use this to think about patience with a person who truly cannot pay. The last sentence is about that day with Allah. It is not a rule about market prices.
+      - type: gloss
+        term: debtor
+      - type: gloss
+        term: postpone
+      - type: gloss
+        term: remit
+      - type: text
+        text: "Giving time and letting a debt go are different. With more time, the debt stays and the day moves. When it is remitted, that part is no longer owed. The person who owes can be honest: say early what they can do, and keep to it or speak again."
+      - type: example
+        title: A worked example
+        setup: Rami owes 8 coins and can manage 2 a week. The lender agrees to wait.
+        moves:
+          - label: Honest talk
+            text: Rami says what he can manage, before the day passes.
+          - label: New terms
+            text: 2 coins each Friday for four weeks, written down.
+          - label: What stays
+            text: The whole 8 coins are still owed, with no one shamed.
+  - id: try
+    title: Try it
+    minutes: 3
+    blocks:
+      - type: case
+        id: hana
+        evidence: guided
+        prompt: Yusuf truly cannot pay today. What might Hana do?
+        note: Open any choice. Nothing is marked against you.
+        branches:
+          - id: time
+            label: Agree a later day with Yusuf
+            outcome: Giving time is what the verse asks. Hana checks what Yusuf can manage, and he says he can pay after two market days. They write the day down. The 10 coins are still owed.
+          - id: part
+            label: Let part of the debt go
+            outcome: This is the better, free choice. Hana says 4 coins need not be paid. Yusuf owes 6 and still gets time for them, on a day he can manage.
+          - id: shame
+            label: Tell the whole market
+            outcome: People talk about Yusuf. He is embarrassed, and he still cannot pay. What the verse asks is time.
+            follow:
+              type: choice
+              id: mend
+              prompt: What helps to put this right?
+              options:
+                - id: private
+                  text: Say she was wrong to announce it, then agree a time privately.
+                  feedback: Yes. It owns the harm. Then she gives the time the verse asks for, on a day he can manage. Letting some go is a better, free choice.
+                  correct: true
+                - id: again
+                  text: Explain to the market once more exactly what he owes.
+                  feedback: This repeats what embarrassed him.
+                - id: cancel
+                  text: Say nothing about it and hope that people forget.
+                  feedback: The harm is left unmended, and they still have no plan.
+              unsure: Who needs to hear from Hana first?
+              hint: Ask which step does not spread his trouble further.
+          - id: unsure
+            label: I am unsure
+            outcome: "Check what Yusuf can manage. He truly cannot pay, so the verse asks for time. Letting some go is a better, free choice."
+  - id: repair
+    title: Repair the mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: It is a mistake to think that the only choices are "pay now" or "forget it". It is also a mistake to think that waiting means the debt has vanished. Say which you mean.
+      - type: safety
+        title: Money and fear
+        text: If anyone threatens or frightens you or someone else about money, or asks you to keep such trouble secret, tell a trusted adult straight away. A child does not have to solve an adult's money problem.
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Tess owes Noor 3 coins for a club badge. Tess says honestly that she has nothing until next week. Which reply fits the idea in 2:280?
+        options:
+          - id: later
+            text: '"All right. Could you manage next Wednesday?"'
+            feedback: Yes. Giving time is what the verse asks, and Noor checks that the day works. Letting the debt go would be a better, free choice.
+            correct: true
+          - id: now
+            text: '"You agreed on today, so find it today."'
+            feedback: The agreement matters, but the verse speaks of postponement when the debtor is in difficulty.
+          - id: tell
+            text: '"I will tell the club, so that you hurry."'
+            feedback: This uses shame as pressure. It does not give her time until she can pay.
+        unsure: What does the verse say for a debtor in difficulty?
+        hint: Which reply changes something that Tess can manage?
+        reason:
+          prompt: After the new day is agreed, what is true?
+          options:
+            - id: owed
+              text: Tess still owes the 3 coins, with a later day.
+              feedback: Right. Postponing moves the day. It does not remove the debt.
+              correct: true
+            - id: gone
+              text: Tess owes nothing, because Noor was willing to wait.
+              feedback: Waiting and remitting are different. Noor did not say the coins need not be paid.
+            - id: open
+              text: Tess may pay whenever she likes, or not at all.
+              feedback: A new day was agreed. That is now part of the terms.
+        retry:
+          prompt: Another one. Noor says instead, "You need not pay me back." Noor means it. What has happened?
+          options:
+            - id: remit
+              text: Noor has let the debt go.
+              feedback: Yes. This is remitting, which the verse says is better still as charity.
+              correct: true
+            - id: post
+              text: Noor has moved the day to later.
+              feedback: No new day was set. Noor said that no payment is needed.
+            - id: lost
+              text: Tess has refused to pay what she owes.
+              feedback: Tess refused nothing. The choice to let it go was Noor's.
+recall:
+  - id: is-g08.u6.l24.r1
+    q: What is the difference between postponing a debt and remitting it?
+    a: Postponing keeps the debt and moves the day. Remitting lets the person off all or part of it.
+  - id: is-g08.u6.l24.r2
+    q: What does Qur'an 2:280 say about a debtor in difficulty?
+    a: There is to be postponement until a time of ease, and letting the debt go as charity would be better still.
+paper:
+  title: Without a screen
+  text: 'Make three cards: "More time", "Let part go" and "Talk privately". For a made-up debt of 10 coins, write on each card what would be owed afterwards and one honest sentence someone could say.'

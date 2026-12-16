@@ -1,0 +1,253 @@
+id: hd-g07.u5
+number: 5
+slug: unit-5
+title: "The neighbour's right"
+question: What is owed to a neighbour?
+intro: |
+  A reminder repeated, a list with people missing, a bag against a gate, shopping on a step. In this unit you retell a report about neighbours, find who counts, spot harm and plan a generous act without adding to what the sources say.
+lessons: [hd-g07.u5.l17, hd-g07.u5.l18, hd-g07.u5.l19, hd-g07.u5.l20]
+likely_error: "Neighbour means only my friends."
+repair: "Qur'an 4:36 names the neighbour who is kin and the neighbour who is not. Someone you hardly know can be your neighbour."
+summary_points:
+  - "Sahih al-Bukhari (6014): Jibril kept urging Prophet Muhammad to treat the neighbour well, until he thought the neighbour would be made an heir."
+  - "Qur'an 4:36 names a neighbour who is kin and a neighbour who is not."
+  - "Sahih al-Bukhari (6016) warns strongly against leaving a neighbour unsafe from your harm."
+  - "Sahih al-Bukhari (6019) asks for generosity to the neighbour. Label your own example as yours."
+key_visual: hd-g07-u5-street
+handout:
+  title: A made-up street
+  task: |
+    Draw a street of five homes with made-up families. Mark which are kin to the home in the middle. Give two homes a need you could see and one a trouble that reaches next door. For each, write one safe step and who the pupil would ask first.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g07.u5.inv
+  title: Juniper Lane
+  minutes: 20
+  brief: "Notes about a made-up street. Find who the neighbours are, separate what was seen from what was guessed, and plan safe help."
+  steps:
+    - id: who
+      title: Who lives near?
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Idris is a made-up pupil on Juniper Lane. His uncle lives in the house on the left. Mrs Chen, who is not related to him, lives on the right. A family he has never met lives opposite. His best friend lives across the city.
+        - type: sort
+          id: lane-sort
+          evidence: guided
+          prompt: Sort each person using the two kinds of neighbour in Qur'an 4:36.
+          categories:
+            - { id: kin, label: Neighbour who is kin }
+            - { id: notkin, label: Neighbour who is not kin }
+            - { id: other, label: Not shown to be a neighbour }
+          items:
+            - { id: uncle, text: His uncle on the left, category: kin, feedback: "He lives near and is family." }
+            - { id: chen, text: Mrs Chen on the right, category: notkin, feedback: "She lives near and is not related." }
+            - { id: opposite, text: The family opposite who are not related to him and whom he has not met, category: notkin, feedback: "They live near, and the story gives no family tie." }
+            - { id: friend, text: His best friend across the city, category: other, feedback: "A friend, but nothing shows that this friend lives near." }
+          hint: "Ask: near or not, and family or not?"
+    - id: seen
+      title: Seen or guessed?
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Idris writes four notes. Mrs Chen's post is sticking out of her box. She must be away. The opposite family's gate is open. They are careless.
+        - type: sort
+          id: seen-sort
+          evidence: guided
+          prompt: Which notes could Idris observe, and which did he infer?
+          categories:
+            - { id: obs, label: Observed }
+            - { id: inf, label: Inferred }
+          items:
+            - { id: post, text: "Mrs Chen's post is sticking out of her box.", category: obs, feedback: "He can see it." }
+            - { id: away, text: She must be away., category: inf, feedback: "Post may wait for many reasons." }
+            - { id: gate, text: "The opposite family's gate is open.", category: obs, feedback: "He can see it." }
+            - { id: careless, text: They are careless., category: inf, feedback: "An open gate does not show why, or what they are like." }
+          hint: "Ask whether he could point at it or had to work it out."
+    - id: check
+      title: Check safely
+      minutes: 5
+      blocks:
+        - type: choice
+          id: safe-check
+          evidence: guided
+          prompt: "Idris wonders about Mrs Chen. What is a safe way to check?"
+          options:
+            - { id: adult, text: "Tell a parent what he saw, so the parent can decide how to check on her.", correct: true, feedback: "Yes. It passes on what was seen and lets an adult decide." }
+            - { id: inside, text: "Go round the back alone and look through her windows to see if she is in.", feedback: "That takes him somewhere alone and looks into her private home." }
+            - { id: tell, text: "Tell others on the lane that Mrs Chen is away, so they can watch her house.", feedback: "He does not know she is away, and saying so could put her home at risk." }
+          unsure: "Who can check without guessing or prying?"
+          hint: "Ask what is known and who should act on it."
+    - id: plan
+      title: Plan and draw
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: lane-plan
+          prompt: "Draw Juniper Lane. Mark each home as kin or not kin. Add one generous act for one home and one harm to avoid. Say what the report says and label your own example."
+          model: |
+            The uncle is a neighbour who is kin. Mrs Chen and the family opposite are neighbours who are not kin. The report in Sahih al-Bukhari (number 6019) asks for generosity to the neighbour. My example: with my parent, offer to take Mrs Chen's post to her. Harm to avoid: leaving a bicycle across her path.
+          criteria:
+            - "Homes are marked kin or not kin, including neighbours Idris has not met."
+            - "The example is labelled as an example and involves an adult."
+            - "It names a harm to avoid."
+        - type: choice
+          id: check-plan
+          evidence: independent
+          prompt: "A made-up classmate says, \"Idris need not include the family opposite. He does not know them.\" What is the best reply?"
+          options:
+            - { id: name, text: "Qur'an 4:36 names neighbours who are not kin, and not knowing them does not remove them.", correct: true, feedback: "Yes. It uses the verse and meets the reason given." }
+            - { id: later, text: "They can be added to the map later, once he has made friends with their children.", feedback: "They live near now. Friendship is not what makes them neighbours." }
+            - { id: kin, text: "Qur'an 4:36 asks kindness to kin first, so people he has not met can be left out.", feedback: "The verse names both kinds of neighbour and leaves neither out." }
+          unsure: "What makes someone a neighbour in this unit?"
+          hint: "Ask whether knowing someone is part of what the verse says."
+          retry:
+            prompt: "Another one. Someone says, \"Only homes that share a wall with Idris count.\" What is the best reply?"
+            options:
+              - { id: none, text: "The verse gives no rule about walls, so that limit is not something it says.", correct: true, feedback: "Yes. It names kinds of neighbour and gives no distance." }
+              - { id: wall, text: "The verse says a neighbour is one who shares a wall, so the classmate is right.", feedback: "Look again. The verse says nothing about walls." }
+              - { id: town, text: "The verse says everyone in a town is a neighbour, so walls cannot matter at all.", feedback: "The verse does not say that either. It gives no distance." }
+  product: "A map of Juniper Lane with each neighbour marked, one labelled example of generosity and one harm to avoid."
+  self_check:
+    - "My map includes neighbours Idris does not know."
+    - "I kept what was seen apart from what was guessed."
+    - "My example is labelled as mine and involves a trusted adult."
+  paper: "Write the people of Juniper Lane on slips. Sort them into kin, not kin and not shown to be near. Then draw the lane and add your example and the harm to avoid."
+checks:
+  a:
+    id: hd-g07.u5.ca
+    title: Check A
+    items:
+      - id: hd-g07.u5.ca.1
+        goal: hd-g07.u5.o1
+        kind: recall
+        rationale: "Recall of how far the urging went, from lesson 17."
+        type: choice
+        prompt: "In Sahih al-Bukhari (number 6014), Jibril kept urging good treatment of the neighbour until Prophet Muhammad thought what?"
+        options:
+          - { id: heir, text: "That Jibril would make the neighbour an heir.", correct: true, feedback: "Yes. This shows how strong the urging was." }
+          - { id: family, text: "That Jibril would count the neighbour as kin.", feedback: "The report speaks of being an heir, not of becoming a relative." }
+          - { id: first, text: "That Jibril would put the neighbour before parents.", feedback: "The report does not compare neighbours with parents." }
+        unsure: "Think about what an heir has."
+        hint: "Ask how far the report says the urging went."
+      - id: hd-g07.u5.ca.2
+        goal: hd-g07.u5.o2
+        kind: meaning
+        rationale: "Meaning of neighbour who is not kin, from lesson 18."
+        type: choice
+        prompt: "Which made-up person is a neighbour who is not kin to Hana?"
+        options:
+          - { id: near, text: "A man living next door who is not her relative.", correct: true, feedback: "Yes. He lives near and is not family." }
+          - { id: cousin, text: "A cousin of hers who lives in the next house.", feedback: "A cousin next door is a neighbour who is kin." }
+          - { id: far, text: "A classmate who lives on the far side of town.", feedback: "Not family, but nothing shows that this person lives near." }
+        unsure: "Two things must be true. Which two?"
+        hint: "Ask about nearness and about family."
+      - id: hd-g07.u5.ca.3
+        goal: hd-g07.u5.o3
+        kind: source
+        show: "h:bukhari-6016"
+        rationale: "Reading 6016 for what it says, from lesson 19."
+        type: choice
+        prompt: "Which statement keeps to this report?"
+        options:
+          - { id: unsafe, text: "Prophet Muhammad warned that one whose neighbour is not safe from their harm does not truly believe.", correct: true, feedback: "Yes. It keeps the warning and its subject." }
+          - { id: list, text: "Prophet Muhammad listed noise, harsh words and rubbish as the harms a neighbour must be kept safe from.", feedback: "Those are good examples to think about, but the report gives no list." }
+          - { id: judge, text: "Prophet Muhammad told people to find out which of their neighbours do not truly believe.", feedback: "The report is about the harm a person does. It gives no task of judging others." }
+        unsure: "What is the warning about?"
+        hint: "Check whether each statement adds something."
+      - id: hd-g07.u5.ca.4
+        goal: hd-g07.u5.o4
+        kind: apply
+        rationale: "Practical example kept apart from the report, from lesson 20."
+        type: choice
+        prompt: "A made-up neighbour is struggling with a heavy box, and Zaid's mother is with him. Which plan is best?"
+        options:
+          - { id: ask, text: "With his mother, ask whether help is wanted, and call it his own example of generosity.", correct: true, feedback: "Yes. It asks, involves an adult and keeps the example labelled." }
+          - { id: grab, text: "Take the other end of the box at once, since a generous person does not stop to ask.", feedback: "Grabbing may unbalance the box, and it is the neighbour's to decide." }
+          - { id: says, text: "Carry it, and say that the report tells people to carry boxes for their neighbours.", feedback: "Helping may be kind, but the report does not mention boxes." }
+        unsure: "What should happen before touching the box?"
+        hint: "Ask who decides, and whose words are whose."
+      - id: hd-g07.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: neighbour means only friends."
+        type: choice
+        prompt: "At a made-up allotment, Sara shares water only with the plot holders she likes. The plots beside hers are other people's. What should she weigh, using this unit's idea of kindness to those nearby?"
+        options:
+          - { id: near, text: "Being nearby can give a claim to kindness, so liking is not the only thing to weigh.", correct: true, feedback: "Yes. It carries the unit's idea to a new place without claiming the verse mentions plots." }
+          - { id: like, text: "Kindness is owed to friends, so her choice needs no further thought at all.", feedback: "The verse names a neighbour who is not kin and does not ask that they be a friend." }
+          - { id: verse, text: "The verse orders people to water every plot beside theirs, so she has no choice to make.", feedback: "The verse says nothing about plots or water." }
+        unsure: "Who did this unit say is easy to leave out?"
+        hint: "Ask whether liking someone is what gives them a place."
+  b:
+    id: hd-g07.u5.cb
+    title: Check B
+    items:
+      - id: hd-g07.u5.cb.1
+        goal: hd-g07.u5.o2
+        kind: recall
+        rationale: "Recall of the two kinds of neighbour in 4:36, from lesson 18."
+        type: choice
+        prompt: "Which two kinds of neighbour does Qur'an 4:36 name?"
+        options:
+          - { id: kin, text: "The one who is kin and the one who is not.", correct: true, feedback: "Yes. Both are named." }
+          - { id: friend, text: "The one who is a friend and the one who is not.", feedback: "The verse divides them by family tie, not friendship." }
+          - { id: near, text: "The one who is next door and the one who is far.", feedback: "The verse gives no distance." }
+        unsure: "Think of the word used for relatives."
+        hint: "Ask what tells the two apart."
+      - id: hd-g07.u5.cb.2
+        goal: hd-g07.u5.o3
+        kind: meaning
+        rationale: "Meaning of harm by words, noise or waste, from lesson 19."
+        type: sort
+        prompt: "Sort each made-up act by what it does to the neighbour."
+        categories:
+          - { id: harm, label: Likely to trouble them }
+          - { id: not, label: Not shown to trouble them }
+        items:
+          - { id: mock, text: Mocking them loudly beside their open window, category: harm, feedback: "The words reach them." }
+          - { id: dump, text: Leaving rubbish across their doorway, category: harm, feedback: "The waste is in their way." }
+          - { id: drum, text: Drumming by the shared wall while they are trying to sleep, category: harm, feedback: "The noise reaches them." }
+          - { id: read, text: Reading quietly in your own room, category: not, feedback: "Nothing here reaches the neighbour." }
+        hint: "Ask what reaches the neighbour."
+      - id: hd-g07.u5.cb.3
+        goal: hd-g07.u5.o1
+        kind: source
+        show: "h:bukhari-6014"
+        rationale: "Reading 6014 for what it says, from lesson 17."
+        type: choice
+        prompt: "Which statement keeps to this report?"
+        options:
+          - { id: urged, text: "Jibril urged good treatment of the neighbour so much that Prophet Muhammad expected the neighbour to be made an heir.", correct: true, feedback: "Yes. It keeps the urging and how far it went." }
+          - { id: made, text: "Jibril urged good treatment of the neighbour and then made the neighbour an heir along with the family.", feedback: "The report speaks of what Prophet Muhammad thought, not of this being done." }
+          - { id: asked, text: "Prophet Muhammad kept asking Jibril about neighbours until Jibril told him what each one is owed.", feedback: "In the report it is Jibril who keeps urging, and no list of dues is given." }
+        unsure: "Who is urging whom?"
+        hint: "Check who acts, and what actually happens."
+      - id: hd-g07.u5.cb.4
+        goal: hd-g07.u5.o4
+        kind: apply
+        rationale: "Choosing a labelled, fitting example of generosity, from lesson 20."
+        type: choice
+        prompt: "A made-up family next door has a new baby and says they need quiet in the afternoons. Which answer gives a fitting example and keeps it apart from the report?"
+        options:
+          - { id: quiet, text: "The report asks for generosity to neighbours; my example is to play indoors quietly after lunch.", correct: true, feedback: "Yes. It meets the stated need and labels the example." }
+          - { id: says, text: "The report asks everyone to keep quiet in the afternoon when a neighbour has a new baby.", feedback: "The report does not mention babies or afternoons." }
+          - { id: cake, text: "The report asks for generosity to neighbours; my example is to sing them a loud welcome.", feedback: "It is labelled, but it goes against the need the family stated." }
+        unsure: "What did the family say they need?"
+        hint: "Test whether it helps and whether it adds to the report."
+      - id: hd-g07.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, with safe checking in a new setting."
+        type: choice
+        prompt: "A made-up pupil, Ali, is on a school trip. A child in the next tent, whom he does not know, is crying. What is a good step?"
+        options:
+          - { id: tell, text: "Tell a leader straight away what he has heard, without guessing why.", correct: true, feedback: "Yes. He cares about someone nearby and lets an adult check." }
+          - { id: skip, text: "Leave it, because he owes care to his own friends and not to this child.", feedback: "Someone nearby may need help whether or not they are a friend." }
+          - { id: alone, text: "Go into the tent on his own and find out who has upset the child.", feedback: "This puts him in the middle and guesses a cause. A leader should check." }
+        unsure: "Who is able to check safely?"
+        hint: "Ask what Ali knows and who should be told."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }

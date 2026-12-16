@@ -1,0 +1,243 @@
+id: is-g08.u3
+number: 3
+slug: unit-3
+title: Reading with care
+question: How can a reader avoid putting words into a source?
+intro: |
+  A short line can travel a long way from where it started. In this unit you read a line with its neighbours, choose whom to ask, test a sentence that begins "Islam says" and weigh advice by its reasons. Each time you keep two things apart: what a source says, and what you work out from it.
+lessons: [is-g08.u3.l9, is-g08.u3.l10, is-g08.u3.l11, is-g08.u3.l12]
+likely_error: "Treating a familiar saying as a source."
+repair: "Find who said it, where it is written and what the words are about. If you cannot find that yet, say so."
+summary_points:
+  - "The words before and after a line can show what it is about."
+  - "Ask someone who can know: a person who saw or did the thing, or one who has studied it."
+  - "Before saying \"Islam says\", look for the source. No source found means unknown, not the opposite."
+  - "A report in Sahih al-Bukhari (number 52) speaks of clear things and of doubtful matters that many people do not know about."
+  - "The verses 39:17-18 praise those who hear and follow the best of it. Compare reasons and sources, and stay respectful."
+key_visual: is-g08-u3-line-and-neighbours
+handout:
+  title: The card check
+  task: |
+    Take a card with one line on it that someone calls Islamic. Write four headings: Who said it? Where is it written? What are the words around it about? What is still unknown? Fill in only what you can show. Then write one sentence you could honestly say about the card.
+  needs: Paper and a pen.
+investigation:
+  id: is-g08.u3.inv
+  title: The shared card
+  minutes: 20
+  brief: "A card is being passed round. It gives a saying, says Islam teaches it and prints a verse number. Check it, mark what you cannot yet settle and write a fairer card."
+  steps:
+    - id: look
+      title: Look at the card
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The card reads: "Islam says: ask anyone, and you will know. See 16:43." At the bottom, in small letters: "Everyone knows this one."
+        - type: inspect
+          id: card
+          prompt: Open each part of the card.
+          clues:
+            - { id: saying, label: The saying, reveal: "\"Ask anyone, and you will know.\" No speaker is named." }
+            - { id: number, label: The number, reveal: "The card points to verse 16:43." }
+            - { id: small, label: The small letters, reveal: "\"Everyone knows this one.\" This tells you the card's maker finds it familiar." }
+        - type: choice
+          id: first
+          evidence: predict
+          prompt: What should you do with the words "Everyone knows this one"?
+          options:
+            - { id: notsource, text: "Treat them as no proof, and check the number.", correct: true, feedback: "Yes. A familiar saying still needs a source." }
+            - { id: proof, text: "Count them as proof, since many people know it.", feedback: "Many people can know a saying without knowing where it came from." }
+            - { id: false, text: "Treat them as proof that the card is false.", feedback: "They do not show that either. They simply settle nothing." }
+          unsure: "Does that line tell you who said the saying or where it is written?"
+          hint: "Ask what these words let you check."
+    - id: check
+      title: Read the verse
+      minutes: 10
+      blocks:
+        - type: source
+          ref: "q:16:43-44"
+          teach: |
+            The earlier messengers were men whom Allah inspired. Those who do not know are told to ask the followers of the Remembrance. The next verse speaks of proofs and writings. It says the Remembrance was revealed to Prophet Muhammad so that he would explain it to people, and that perhaps they would reflect.
+        - type: sort
+          id: compare
+          evidence: guided
+          prompt: Which of these are in the verses, and which are not?
+          categories:
+            - { id: yes, label: "In the verses" }
+            - { id: no, label: "Not in these verses" }
+          items:
+            - { id: s1, text: "Asking when you do not know.", category: yes, feedback: "The verse tells those who do not know to ask." }
+            - { id: s2, text: "Asking \"anyone\".", category: no, feedback: "The verse names the followers of the Remembrance, not anyone at all." }
+            - { id: s3, text: "A promise that you will then know.", category: no, feedback: "Neither verse makes this promise to the asker." }
+            - { id: s4, text: "A link to messengers who came before.", category: yes, feedback: "The line stands after words about those messengers." }
+          after: "The number is real and the card shares one idea with the verse. Two of its words or promises are not there."
+          hint: "Point to the words in the verses that say it."
+    - id: write
+      title: Write a fairer card
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: fair
+          prompt: "Write a new card of two or three sentences: what the verse says, what you work out from it and what you do not know."
+          model: |
+            Verse 16:43 tells those who do not know to ask the followers of the Remembrance, in a passage about earlier messengers. I work out that asking people who know is a good habit. I have found no source for "ask anyone, and you will know".
+          criteria:
+            - "It reports the verse without adding \"anyone\"."
+            - "It marks your own idea as your own."
+            - "It says what you have not found, without calling the maker dishonest."
+        - type: choice
+          id: pass
+          evidence: independent
+          prompt: "Another card says, \"A kind word is never wasted. Islam teaches this.\" No source is given. What is fair to write on it?"
+          options:
+            - { id: nf, text: "\"A saying. I have not yet found where Islam teaches these words.\"", correct: true, feedback: "Yes. It neither accepts nor rejects what has not been checked." }
+            - { id: yes, text: "\"True, because kindness is good and Islam teaches good things.\"", feedback: "That goes from a good idea to a teaching with these words. No source was shown." }
+            - { id: no, text: "\"False, because the card gives no verse and no report number.\"", feedback: "A missing reference does not show it is false. It shows it is unchecked." }
+          unsure: "What has been checked, and what has not?"
+          hint: "Ask what you could show if someone asked, \"Where?\""
+          retry:
+            prompt: "A third card says, \"Verse 17:36: never speak.\" The verse says not to follow what you have no knowledge of. What do you write?"
+            options:
+              - { id: fix, text: "\"The verse is about not following what you do not know. It does not say never speak.\"", correct: true, feedback: "Yes. You keep to the verse and name the difference." }
+              - { id: keep, text: "\"Fine, since staying silent is one way to avoid mistakes.\"", feedback: "That may be a thought of yours, but the card gives it as the verse." }
+              - { id: drop, text: "\"The card is wrong, so the verse number must be made up.\"", feedback: "The number is a real verse. The card's words about it are what differ." }
+  product: "A rewritten card that separates the verse, your inference and what is unknown."
+  self_check:
+    - "My card gives the verse number."
+    - "My card does not add words to the verse."
+    - "I marked my own idea as mine."
+    - "I wrote what I have not found yet."
+  paper: "Copy the card onto paper. Beside each part write \"the source says\", \"I infer\" or \"not found yet\". Then write the fairer card below it."
+checks:
+  a:
+    id: is-g08.u3.ca
+    title: Check A
+    items:
+      - id: is-g08.u3.ca.1
+        goal: is-g08.u3.o9
+        kind: recall
+        rationale: "Recall of what stands around the line about asking, from lesson 9."
+        type: choice
+        prompt: What do the words just before "Ask the followers of the Remembrance" speak about?
+        options:
+          - { id: men, text: "Earlier messengers being men whom Allah inspired.", correct: true, feedback: "Yes. That is the first part of 16:43." }
+          - { id: scales, text: "Giving a full measure and weighing with a true balance.", feedback: "That is in another verse about trade, not beside this line." }
+          - { id: news, text: "Checking news that a wrongdoer brings to believers.", feedback: "That is another verse, 49:6. Think of what 16:43 begins with." }
+        unsure: "Which people does 16:43 mention first?"
+        hint: "Recall the start of the verse that holds the line."
+      - id: is-g08.u3.ca.2
+        goal: is-g08.u3.o10
+        kind: meaning
+        rationale: "Meaning of a suitable person to ask, from lesson 10."
+        type: choice
+        prompt: What makes someone a suitable person to ask?
+        options:
+          - { id: link, text: "They have done or studied the thing you ask about.", correct: true, feedback: "Yes. Their knowledge is linked to your question." }
+          - { id: sure, text: "They give a firm answer and do not change it later.", feedback: "Holding firm does not show that the answer was ever checked." }
+          - { id: many, text: "They are asked by many other people in the group.", feedback: "Being popular to ask does not show knowledge of this subject." }
+        unsure: "How could the person have come to know it?"
+        hint: "Ask what connects the person to the question."
+      - id: is-g08.u3.ca.3
+        goal: is-g08.u3.o11
+        kind: source
+        show: "h:bukhari-52"
+        rationale: "Keeping to what report 52 says, from lesson 11."
+        type: choice
+        prompt: Which sentence can you draw from this report without adding to it?
+        options:
+          - { id: between, text: "Many people do not know about some matters that lie between.", correct: true, feedback: "Yes. The report speaks of doubtful matters that many do not know about." }
+          - { id: all, text: "Every matter that a person has not met before is unlawful.", feedback: "The report puts doubtful matters between the clear ones. It does not call every new thing unlawful." }
+          - { id: judge, text: "People who are unsure about something have weak faith.", feedback: "The report makes no judgement like this about such a person." }
+        unsure: "Look for the middle group in the report."
+        hint: "Ask which sentence you could point to in the report."
+      - id: is-g08.u3.ca.4
+        goal: is-g08.u3.o12
+        kind: apply
+        rationale: "Comparing advice by reason and fit, from lesson 12."
+        type: choice
+        prompt: "For fixing a torn book, one friend says \"Use any tape; tape is tape.\" Another says \"Ask the librarian, who repairs these books.\" Which is stronger?"
+        options:
+          - { id: lib, text: "The second, since the reason is about these books.", correct: true, feedback: "Yes. It fits the case and leads to someone who knows." }
+          - { id: tape, text: "The first, since it lets you mend the book at once.", feedback: "Speed is useful, but the wrong tape may damage the page." }
+          - { id: same, text: "Neither, since two friends have disagreed about it.", feedback: "Disagreement is a reason to compare, not to stop." }
+        unsure: "Which advice gives a reason about this book?"
+        hint: "Ask what each piece of advice rests on."
+      - id: is-g08.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: a familiar saying is not a source."
+        type: choice
+        prompt: "A family friend has often said a short saying and calls it a hadith. You want to put it on a club poster. What first?"
+        options:
+          - { id: find, text: "Ask where it is written, and hold it back until you have found out.", correct: true, feedback: "Yes. Hearing it often does not show its source. A teacher or scholar can help." }
+          - { id: often, text: "Put it up, because you have heard it many times from a kind person.", feedback: "Kindness and repetition do not show who first said it." }
+          - { id: tell, text: "Tell your family friend that the saying is certainly not a hadith.", feedback: "You do not know that either. It is unchecked, not disproved." }
+        unsure: "Has anyone shown you where it is written?"
+        hint: "Ask whether hearing something often tells you who said it."
+  b:
+    id: is-g08.u3.cb
+    title: Check B
+    items:
+      - id: is-g08.u3.cb.1
+        goal: is-g08.u3.o11
+        kind: recall
+        rationale: "Recall of 17:36, from lesson 11."
+        type: choice
+        prompt: Which three does 17:36 say will be asked about?
+        options:
+          - { id: hsh, text: "Hearing, sight and the heart.", correct: true, feedback: "Yes. The verse names these three." }
+          - { id: hands, text: "Speech, hands and the feet.", feedback: "These matter in other ways, but the verse names different ones." }
+          - { id: wealth, text: "Time, wealth and the family.", feedback: "Those are not named in this verse." }
+        unsure: "Think of the ways we take in and hold what we learn."
+        hint: "Ask which parts of a person receive and keep knowledge."
+      - id: is-g08.u3.cb.2
+        goal: is-g08.u3.o9
+        kind: meaning
+        rationale: "Meaning of context, from lesson 9."
+        type: choice
+        prompt: A speaker says, "Read it in context." What is being asked?
+        options:
+          - { id: around, text: "Read the words around it and see what they are about.", correct: true, feedback: "Yes. That shows what the line is doing there." }
+          - { id: slow, text: "Read the single line again, more slowly and aloud.", feedback: "Care helps, but context is what surrounds the line." }
+          - { id: mine, text: "Read it as being about your own day and your own needs.", feedback: "That adds your setting. First find the setting of the words." }
+        unsure: "Think of a note where one sentence only made sense with the next."
+        hint: "Ask where the meaning of \"it\" or \"anything\" would come from."
+      - id: is-g08.u3.cb.3
+        goal: is-g08.u3.o12
+        kind: source
+        show: "q:39:18"
+        rationale: "Source use from lesson 12."
+        type: choice
+        prompt: Which sentence keeps to this verse?
+        options:
+          - { id: best, text: "It praises people who listen and then follow the best of it.", correct: true, feedback: "Yes. Listening and choosing the best are both there." }
+          - { id: all, text: "It praises people who accept everything that they are told.", feedback: "The verse says they follow the best of it, not all of it." }
+          - { id: none, text: "It praises people who avoid listening so as not to be misled.", feedback: "The verse describes people who do hear." }
+        unsure: "Find the two actions in the verse."
+        hint: "Ask what the people in the verse do first, and what next."
+      - id: is-g08.u3.cb.4
+        goal: is-g08.u3.o10
+        kind: apply
+        rationale: "Choosing whom to ask, from lesson 10."
+        type: choice
+        prompt: "You do not know why two teachers explain a verse differently. What is a good next step?"
+        options:
+          - { id: ask, text: "Ask one of them, or a scholar, where each explanation is found.", correct: true, feedback: "Yes. They have studied it, and you can ask for the source." }
+          - { id: vote, text: "Ask your friends to vote on which teacher is more likely right.", feedback: "Votes show opinions. Your friends may not have studied it." }
+          - { id: pick, text: "Choose the explanation that sounds better and report only that.", feedback: "That hides that there are two views." }
+        unsure: "Who has studied both explanations?"
+        hint: "Ask who can show where an explanation comes from."
+      - id: is-g08.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, with a printed source."
+        type: choice
+        prompt: "A shop-style calendar from an unknown maker prints a saying under the word \"Islamic\". No reference is given. What can you say?"
+        options:
+          - { id: unk, text: "It is called Islamic, but I have not seen its source.", correct: true, feedback: "Yes. You report the label and your own state of knowledge." }
+          - { id: print, text: "It is Islamic, because it was printed with that word.", feedback: "Printing a label is not the same as giving a source." }
+          - { id: fake, text: "It is invented, because the maker is not known to me.", feedback: "An unknown maker does not show that the words are invented." }
+        unsure: "What does the calendar let you check?"
+        hint: "Ask who said it and where it is written."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }

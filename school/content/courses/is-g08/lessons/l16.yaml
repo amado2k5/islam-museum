@@ -1,0 +1,158 @@
+id: is-g08.u4.l16
+unit: is-g08.u4
+number: 16
+slug: everyones-job
+title: Everyone's job
+question: What happens when a job belongs to everyone?
+outcome:
+  id: is-g08.u4.o4
+  can: plan how a shared job gets done and who checks it
+minutes: 15
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+- id: enjoin
+  term: enjoin
+  plain: to tell or urge people to do something
+- id: forbid
+  term: forbid
+  plain: to tell people not to do something
+- id: check
+  term: check
+  plain: looking afterwards to see whether the job was done
+sources:
+- q:3:104
+- q:9:71
+- q:5:2
+steps:
+- id: open
+  title: The chairs
+  minutes: 2
+  blocks:
+  - type: story
+    text: After a meeting in the community hall, the chairs are still out. The hall is needed again. Ten people can see the chairs, and each one walks past thinking, "Someone else will do it."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is most likely to get the chairs put away?
+    options:
+    - id: plan
+      text: Agree who stacks which row, by when, and who looks afterwards.
+      correct: true
+      feedback: Each part now has a person and a time, and someone will notice a gap.
+    - id: remind
+      text: Say loudly that the chairs are everyone's job and then go home.
+      feedback: It is a true reminder, but still nobody knows which part is theirs.
+    - id: hope
+      text: Trust that with ten people, at least a few are sure to do it.
+      feedback: More people can make each one feel less needed. Hoping is not a plan.
+    unsure: Imagine you are one of the ten. Which gives you something definite to do?
+    hint: Look for who, what and when.
+- id: read
+  title: Read the verses
+  minutes: 5
+  blocks:
+  - type: source
+    ref: q:3:104
+    teach_heading: What this can teach us
+    teach: This verse asks that there come from among the believers a community that invites to good, enjoins what is right and forbids what is wrong, and says such people are successful.
+    applies: The verse speaks of good and wrong, not of chairs. It shows a shared task of care. This lesson does not decide which person must do which part of it.
+  - type: source
+    ref: q:9:71
+    teach_heading: What this can teach us
+    teach: This verse says believing men and women are protecting friends of one another. They enjoin the right and forbid the wrong, keep up worship, give the poor-due and obey Allah and His messenger.
+    applies: We notice that the verse names both men and women, and links being friends to one another with caring about what is right.
+  - type: source
+    ref: q:5:2
+    teach_heading: What this can teach us
+    teach: One part of this longer verse tells believers to help one another in goodness and duty to Allah, and not to help one another in sin or aggression.
+    applies: 'So joining in is not enough: ask first whether the job is good.'
+  - type: gloss
+    term: enjoin
+  - type: gloss
+    term: forbid
+  - type: gloss
+    term: check
+  - type: text
+    text: 'Helping with a shared job is one example of doing good together. Verses 3:104 and 9:71 also speak of calling to what is right.
+
+
+      Our planning idea, which these verses do not spell out: a shared job gets done when it has named people, a time and a *check*. Checking is for the job, not for blaming someone.'
+  - type: example
+    title: A worked example
+    setup: A class wants a tidy shared bookshelf.
+    moves:
+    - label: Who and what
+      text: Two named pupils sort books; one collects loose pages.
+    - label: When
+      text: Friday, before the last lesson ends.
+    - label: Check
+      text: A fourth looks at the shelf and tells the group what is left.
+- id: try
+  title: Test the plans
+  minutes: 4
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: A group must water the hall plants for a week. Which plan has a person, a time and a check for each day?
+    options:
+    - id: rota
+      text: A list names one person per day at noon; another ticks the soil each afternoon.
+      correct: true
+      feedback: Every day has a name and time, and someone looks.
+    - id: group
+      text: The group promises that all members will water whenever they pass by.
+      feedback: No day has a named person, so plants may get nothing or too much.
+    - id: one
+      text: One keen member says they will take care of it, and nobody else is told when.
+      feedback: There is a name, but no time and nobody to check or cover a missed day.
+    unsure: Try each plan on a day when one person is absent. Would anyone know?
+    hint: Look for all three parts in one plan.
+- id: new
+  title: Somewhere new
+  minutes: 4
+  blocks:
+  - type: safety
+    title: Do not take on unsafe jobs
+    text: Children are not expected to police others or confront anyone dangerous. Tell a trusted adult. Shared care never means handling broken glass, chemicals, electricity or heavy loads, or going somewhere alone. Tell an adult about a hazard and keep away from it.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A lost-property table keeps overflowing and each class thinks another one sorts it. Which first step helps most?
+    options:
+    - id: assign
+      text: With the adult in charge, give one class each week and name a checker.
+      correct: true
+      feedback: It names who and when, involves the person responsible and adds a check.
+    - id: poster
+      text: Put up a poster saying that lost property is every pupil's duty.
+      feedback: It may remind people, but no class knows when its turn is.
+    - id: blame
+      text: Find out which class has left the most items there and tell the others.
+      feedback: Blame does not sort the table, and leaving an item is not the same as failing to sort.
+    unsure: 'What is missing now: more feeling, or a clear turn?'
+    hint: Ask which step would tell a class what to do this week.
+    retry:
+      prompt: Chalk for a shared board keeps running out. Everyone assumes someone else asks for more. What helps?
+      options:
+      - id: name
+        text: Agree one person to look each Monday and tell the adult, and one to check.
+        correct: true
+        feedback: A name, a time and a check close the gap.
+      - id: wish
+        text: Ask everyone to care more about the board from now on.
+        feedback: A good wish, but nobody has a turn.
+      - id: hide
+        text: Take chalk home so that there is some when your class needs it.
+        feedback: This takes from what is shared and leaves others with less.
+recall:
+- id: is-g08.u4.l16.r1
+  q: What does Qur'an 5:2 say about helping one another?
+  a: Help one another in goodness and duty to Allah, not in sin or aggression.
+- id: is-g08.u4.l16.r2
+  q: What three things does our plan give a shared job?
+  a: Named people, a time and a check. This is a planning idea, not wording from the verses.
+paper:
+  title: Without a screen
+  text: 'Choose a shared job in a made-up club. Draw a table with three columns: who, by when, who checks. Fill in three rows. Then cross out one name as if that person is away, and write what happens next.'

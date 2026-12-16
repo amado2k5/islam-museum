@@ -1,0 +1,98 @@
+intro: "Four short cards for anyone who would like a quick reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back to it later. Nothing is marked."
+cards:
+  - id: is-g08.bridge.reference
+    title: How to read a reference
+    minutes: 2
+    idea: |
+      The Qur'an has chapters called *surahs*. Each surah is made of verses, and a verse is called an *ayah*. A reference gives two numbers with a colon between them: the surah first, then the ayah. So "Qur'an 49:6" means surah 49, ayah 6. A dash shows a run of ayahs: "83:1-3" means surah 83, ayahs 1 to 3.
+    question:
+      id: reference
+      prompt: "A lesson cites Qur'an 4:58. Where is that?"
+      options:
+        - id: surah-first
+          text: Surah 4, ayah 58.
+          correct: true
+          feedback: "Yes. The number before the colon is the surah, and the number after it is the ayah."
+        - id: swapped
+          text: Surah 58, ayah 4.
+          feedback: "The surah always comes first. Swapping the numbers sends you somewhere else in the Qur'an."
+        - id: page
+          text: Page 4, line 58.
+          feedback: "A reference does not use pages or lines, which change between printed copies."
+      unsure: "One number sits before the colon and one after. Which is the chapter, and which is the verse inside it?"
+      hint: "The bigger unit is named first."
+    example: |
+      Take "Qur'an 55:7-9". The first number, 55, is the surah. After the colon come ayahs 7 to 9, three verses.
+    used_in: "Every lesson that shows a passage from the Qur'an."
+  - id: is-g08.bridge.report
+    title: Who said it, and where is it written?
+    minutes: 2
+    idea: |
+      A *hadith* is a report about what Prophet Muhammad said, did or approved. A reference to a report names a collection and a number, for example Sahih al-Bukhari 2076. The *narrator* is the person who passed it on. The *compiler* gathered many reports into a book. These are three different jobs.
+    question:
+      id: report
+      prompt: "A card says: \"Sahih al-Bukhari 2076, narrated by Jabir ibn Abdullah.\" Who is Jabir in that line?"
+      options:
+        - id: narrator
+          text: A narrator, one of the people who passed the report on.
+          correct: true
+          feedback: "Yes. The line names the collection, the number and a narrator."
+        - id: compiler
+          text: The compiler who gathered the whole collection.
+          feedback: "The collection's name already tells you the compiler: al-Bukhari."
+        - id: speaker
+          text: The speaker of the words in the report.
+          feedback: "A narrator passes words on. The report itself says whose words they are."
+      unsure: "Which name in the line belongs to the book, and which belongs to a person who passed the report on?"
+      hint: "Ask what each name in the line is doing."
+    example: |
+      "Sahih Muslim 55, narrated by Tamim al-Dari": the collection is Sahih Muslim, the number is 55, and Tamim al-Dari passed the report on.
+    used_in: "Every lesson that cites a report."
+  - id: is-g08.bridge.observe
+    title: Seen, or worked out?
+    minutes: 2
+    idea: |
+      An *observation* is something you saw, heard or read yourself. An *inference* is what you work out from it. An inference can be sensible and still be wrong, so say which is which and look for a way to check.
+    question:
+      id: observe
+      prompt: "A shop's shutter is down at three o'clock. Which sentence is an observation?"
+      options:
+        - id: seen
+          text: The shutter is down.
+          correct: true
+          feedback: "Yes. It says only what you can see."
+        - id: closed
+          text: The shop has closed for good.
+          feedback: "That is worked out from the shutter. There could be other reasons."
+        - id: lazy
+          text: The owner could not be bothered to open.
+          feedback: "This guesses a person's reason, which the shutter cannot show."
+      unsure: "Which sentence could a camera confirm on its own?"
+      hint: "Ask what a photo would show."
+    example: |
+      "The scale shows 900 grams for a bag marked 1 kilogram" is an observation. "The trader is cheating" is an inference, because a faulty scale or a mistake could also explain it.
+    used_in: "Lessons about checking, especially in the last unit."
+  - id: is-g08.bridge.trust
+    title: Kept safe, a gift or a loan
+    minutes: 2
+    idea: |
+      A *gift* becomes yours. A *loan* is yours to use and must be given back. A thing *kept safe for someone* stays theirs: you look after it and give it back. Both keeping it safe and borrowing it involve *trust*. In a loan of money, the person who receives it pays back the same amount.
+    question:
+      id: trust
+      prompt: "A neighbour asks you to hold their spare key while they are away. What is the key to you?"
+      options:
+        - id: trust
+          text: Kept safe for someone, to be given back.
+          correct: true
+          feedback: "Yes. It is not yours to use as you like."
+        - id: gift
+          text: A gift, since it is now in your hand.
+          feedback: "Holding something does not make it yours."
+        - id: loan
+          text: Lent to you, so you may use it whenever you like.
+          feedback: "A thing lent is for you to use. This key was left for safekeeping, for the neighbour's sake."
+      unsure: "Whose good is the key kept for?"
+      hint: "Ask who the thing is kept for, and what you may do with it."
+    example: |
+      Money left with you to hand to a club treasurer is kept safe for someone: you pass it on whole, and you do not borrow from it.
+    used_in: "Unit 5 and the marketplace review."

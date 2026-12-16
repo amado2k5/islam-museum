@@ -1,0 +1,251 @@
+id: is-g08.u7
+number: 7
+slug: unit-7
+title: Nothing hidden
+question: Can a seller deceive without saying a false word?
+intro: |
+  A heap that is dry on top, a notice with only praise, a very sure voice. In this unit you look for what a buyer cannot see, write what should be said, ask for evidence and find a generous way through a disagreement.
+lessons: [is-g08.u7.l25, is-g08.u7.l26, is-g08.u7.l27, is-g08.u7.l28]
+likely_error: "Thinking that a seller who says nothing false cannot deceive anyone."
+repair: "Ask what the other person would need to know, and whether what they see or do not hear gives them a wrong idea."
+summary_points:
+  - "The way goods are laid out can mislead. In the report in Sahih Muslim 102, Prophet Muhammad asked why the wet part of the food was not where people could see it."
+  - "Sahih al-Bukhari 2079 links blessing in a sale with truth and clarity from buyer and seller. Its choice to cancel is a matter for a teacher or scholar, and this course does not explain it."
+  - "Sahih al-Bukhari 2087 says that swearing may sell goods but takes away the blessing. To learn about quality, look for evidence."
+  - "Sahih al-Bukhari 2076 prays for mercy on a person who is lenient in selling, buying and asking for what is owed."
+key_visual: is-g08-u7-heap
+handout:
+  title: A fair notice
+  task: |
+    Choose a made-up used object. Write a notice with four lines: what it is; its faults; what has not been checked; and the price. Then swap the notice with a partner, or read it as a stranger would. Write one question it leaves open and how it could safely be answered.
+  needs: Paper and a pen.
+investigation:
+  id: is-g08.u7.inv
+  title: The second-hand bicycle
+  minutes: 20
+  brief: "A made-up seller has cleaned a bicycle and written a short notice. Find what a buyer is not told, and write a fairer one."
+  steps:
+    - id: clues
+      title: Read the file
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            The notice says: "Shiny bicycle. Great ride!" The bicycle has been polished. You may open the seller's three private notes.
+        - type: figure
+          asset: is-g08-u7-bicycle
+          state: before
+        - type: inspect
+          id: file
+          prompt: Open each note.
+          clues:
+            - { id: brake, label: Note about the back brake, reveal: "\"The back brake does not stop the wheel.\"" }
+            - { id: bell, label: Note about the bell, reveal: "\"Bell replaced last week. It rings.\"" }
+            - { id: gears, label: Note about the gears, reveal: "\"I never change gear, so I don't know if they all work.\"" }
+        - type: choice
+          id: most
+          evidence: predict
+          prompt: Which fact matters most for a buyer's safety?
+          options:
+            - { id: brake, text: "The back brake does not stop the wheel.", correct: true, feedback: "Yes. A brake that does not work can lead to someone being hurt." }
+            - { id: bell, text: "The bell was replaced last week and rings.", feedback: "This is useful news, but it describes a part that works." }
+            - { id: shine, text: "The frame has been polished and is shiny.", feedback: "Shine changes how the bicycle looks. It does not stop it." }
+          unsure: "Which fact, if unknown, could get someone hurt?"
+          hint: "Think about what happens on a slope."
+    - id: sort
+      title: Told, hidden or unknown
+      minutes: 7
+      blocks:
+        - type: sort
+          id: status
+          evidence: guided
+          prompt: Compare the notice with the notes. Where does each fact stand?
+          categories:
+            - { id: told, label: "The notice tells it" }
+            - { id: untold, label: "Seller knows, notice leaves it out" }
+            - { id: unknown, label: "Seller does not know" }
+          items:
+            - { id: k1, text: "The bicycle is shiny.", category: told, feedback: "The notice says so." }
+            - { id: k2, text: "The back brake does not stop the wheel.", category: untold, feedback: "The private note shows the seller knows. The notice says nothing." }
+            - { id: k3, text: "Whether every gear works.", category: unknown, feedback: "The seller's note says so plainly." }
+            - { id: k4, text: "The bell was replaced and rings.", category: untold, feedback: "Good news can be missing from a notice too." }
+          hint: "Read the notice word by word first. Then turn to the notes."
+        - type: safety
+          title: Do not test a faulty brake
+          text: |
+            Never ride a bicycle to find out whether its brakes work. Telling a buyer is not enough. Keep the bicycle out of use until a responsible adult has had it checked or repaired.
+    - id: write
+      title: Write a fair notice
+      minutes: 6
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A fair notice for a different object, a scooter with a loose handle."
+          moves:
+            - { label: Fault, text: "The handle is loose. It stays out of use until an adult has had it checked or repaired." }
+            - { label: Unknown, text: "I have not checked how worn the wheels are." }
+        - type: teachback
+          id: notice
+          prompt: "Write or say a fair notice for the bicycle in three or four sentences."
+          model: |
+            Polished bicycle with a newly replaced bell that rings. The back brake does not stop the wheel, so it stays out of use until a responsible adult has had it checked or repaired. I have not tried all the gears and do not know if they work.
+          criteria:
+            - "It states the brake fault plainly and keeps the bicycle out of use until it is checked or repaired."
+            - "It says that the gears are not known to work."
+            - "It claims nothing that the notes do not show."
+        - type: choice
+          id: ask
+          evidence: independent
+          prompt: "The seller says, \"If nobody asks about the brake, I have told no lie.\" What is the best answer?"
+          options:
+            - { id: need, text: "A buyer needs to know it, so say it before they ask.", correct: true, feedback: "Yes. The buyer may think it is ready to ride. Telling is not enough here: it also stays out of use until an adult has had it checked or repaired." }
+            - { id: ask, text: "That is fair, because checking is the buyer's job alone.", feedback: "The buyer may not think to ask, and testing a brake by riding is unsafe. The seller already knows." }
+            - { id: cheap, text: "Say nothing, but take a few coins off the price.", feedback: "A lower price does not tell anyone that the brake fails." }
+          unsure: "What would the buyer believe after reading only the notice?"
+          hint: "Ask what the buyer would need to know before deciding."
+          retry:
+            prompt: "Another one. A seller knows that a chair has one leg that gives way, and says, \"Nobody asked me.\" What is the best answer?"
+            options:
+              - { id: say, text: "Keep it out of use and tell any buyer that the leg gives way.", correct: true, feedback: "Yes. The buyer needs the fact, and nobody should sit until an adult has had it checked or repaired." }
+              - { id: wall, text: "Stand the chair against a wall so that it looks firm.", feedback: "This makes the fault harder to see." }
+              - { id: wait, text: "Explain about the leg if the buyer comes back.", feedback: "By then the buyer has paid and may have fallen." }
+  product: "A sorted list of facts and a fair notice for the bicycle."
+  self_check:
+    - "My notice states the brake fault and keeps the bicycle out of use."
+    - "I kept what is unknown apart from what is known."
+    - "My notice adds no claim that the notes do not show."
+    - "I did not suggest riding the bicycle to test it."
+  paper: "Copy the notice and the three notes onto cards. Make three piles: told, left out and not known. Write the fair notice underneath."
+checks:
+  a:
+    id: is-g08.u7.ca
+    title: Check A
+    items:
+      - id: is-g08.u7.ca.1
+        goal: is-g08.u7.o25
+        kind: recall
+        rationale: "Recall of the question asked in the report taught in lesson 25."
+        type: choice
+        prompt: "In the report about the wet food, what did Prophet Muhammad ask the seller?"
+        options:
+          - { id: top, text: "Why the wet part was not on top, where people could see it.", correct: true, feedback: "Yes. The question is about what people could see." }
+          - { id: rain, text: "Why the food had been left out where rain could reach it.", feedback: "The seller mentions rain, but the question that follows is about where the wet part was placed." }
+          - { id: price, text: "Why the price of wet food was the same as that of dry food.", feedback: "The report does not speak of a price." }
+        unsure: "Think about where the wetness was found."
+        hint: "Was the question about the weather, the money or what buyers could see?"
+      - id: is-g08.u7.ca.2
+        goal: is-g08.u7.o26
+        kind: meaning
+        rationale: "Meaning of making things clear, from lesson 26."
+        type: choice
+        prompt: "Which seller is making things clear about a used camera?"
+        options:
+          - { id: clear, text: "\"The flash is broken. I haven't tried the video.\"", correct: true, feedback: "Yes. A known fault and an unknown are both stated." }
+          - { id: praise, text: "\"A wonderful camera that takes wonderful pictures.\"", feedback: "Praise gives no fact that a buyer can check." }
+          - { id: hint, text: "\"It has its little ways, as old cameras often do.\"", feedback: "This hints at something but does not say what. The buyer is left guessing." }
+        unsure: "After which sentence does a buyer know what they are getting?"
+        hint: "Ask what facts a buyer could repeat after hearing each one."
+      - id: is-g08.u7.ca.3
+        goal: is-g08.u7.o27
+        kind: source
+        show: "h:bukhari-2087"
+        rationale: "Keeping to what the report on swearing says, from lesson 27."
+        type: choice
+        prompt: "Which sentence keeps to the report shown?"
+        options:
+          - { id: both, text: "Swearing may sell goods, but it takes away the blessing.", correct: true, feedback: "Yes. Those are the two things the report says." }
+          - { id: fail, text: "Goods sold with an oath will soon break or stop working.", feedback: "The report speaks of blessing, not of the goods breaking." }
+          - { id: proof, text: "An oath shows the buyer that the goods are of good quality.", feedback: "The report does not say this. Selling and being good are different things." }
+        unsure: "Find the two things the report says: one about the sale and one about what is lost."
+        hint: "Which words of the report could you point to for each sentence?"
+      - id: is-g08.u7.ca.4
+        goal: is-g08.u7.o28
+        kind: apply
+        rationale: "Choosing a generous and clear answer, from lesson 28."
+        type: choice
+        prompt: "A buyer asks for one more day to pay three coins. Which answer is generous and clear?"
+        options:
+          - { id: day, text: "\"Yes, tomorrow is fine. It stays at three coins.\"", correct: true, feedback: "Yes. It gives time and leaves nothing to guess." }
+          - { id: vague, text: "\"Sure. We can sort something out one of these days.\"", feedback: "Neither person knows when, or what is to be paid." }
+          - { id: harsh, text: "\"No. Three coins today, or you get nothing from me.\"", feedback: "It is clear but gives no ease." }
+        unsure: "Does the answer make things easier, and would both know what was agreed?"
+        hint: "Imagine both people telling a friend what was agreed. Would the stories match?"
+      - id: is-g08.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer to a new setting aimed at the unit's likely error."
+        type: choice
+        prompt: "A pupil offers a phone case. A crack runs along the side. In the photo, a ribbon covers it. The words under the photo are all true. What is wrong?"
+        options:
+          - { id: cover, text: "The photo leads buyers to think the side is whole.", correct: true, feedback: "Yes. True words do not undo a picture that hides the fault." }
+          - { id: none, text: "Nothing is wrong, since every written word is true.", feedback: "A buyer learns from the picture too. What would they believe about the side?" }
+          - { id: ribbon, text: "Ribbons should never appear in a photo of goods.", feedback: "A ribbon in itself is no problem. What matters is what it covers." }
+        unsure: "What does a buyer learn from the picture, apart from the words?"
+        hint: "Ask what the buyer would be surprised to find."
+  b:
+    id: is-g08.u7.cb
+    title: Check B
+    items:
+      - id: is-g08.u7.cb.1
+        goal: is-g08.u7.o28
+        kind: recall
+        rationale: "Recall of the three moments in the report taught in lesson 28."
+        type: choice
+        prompt: "The report on being lenient names three moments. Which are they?"
+        options:
+          - { id: three, text: "Selling, buying and asking for what is owed.", correct: true, feedback: "Yes. All three are named." }
+          - { id: give, text: "Selling, buying and giving something for free.", feedback: "Giving is kind, but it is not the third moment in this report." }
+          - { id: pay, text: "Buying, lending and keeping a promise to pay.", feedback: "Selling is missing, and lending and promising are not named." }
+        unsure: "Think of a sale from both sides, and then of money still to come."
+        hint: "Who is in a sale, and what may be left over afterwards?"
+      - id: is-g08.u7.cb.2
+        goal: is-g08.u7.o27
+        kind: meaning
+        rationale: "Meaning of evidence as against strong words, from lesson 27."
+        type: choice
+        prompt: "A seller says a ball holds air. Which is evidence about that?"
+        options:
+          - { id: watch, text: "You see it pumped up and still firm an hour later.", correct: true, feedback: "Yes. You watched this ball. It shows how it held air during that hour, and no more." }
+          - { id: swear, text: "The seller swears that it has never once gone soft.", feedback: "This is a strong statement. It gives you nothing about this ball that you can check." }
+          - { id: many, text: "The seller says that many people have bought one.", feedback: "Other sales tell you nothing about the air in this ball." }
+        unsure: "Which one tells you something about how this ball holds air?"
+        hint: "For each, ask: does this help show whether this ball holds air?"
+      - id: is-g08.u7.cb.3
+        goal: is-g08.u7.o26
+        kind: source
+        show: "h:bukhari-2079"
+        rationale: "Using the part of the report on truth and clarity, from lesson 26."
+        type: choice
+        prompt: "What does the report shown say about truth and clarity?"
+        options:
+          - { id: both, text: "When buyer and seller are truthful and clear, their sale is blessed.", correct: true, feedback: "Yes. The report speaks of both sides." }
+          - { id: seller, text: "Only the seller needs to be truthful for the sale to be blessed.", feedback: "Read who is named. The report speaks of the two of them." }
+          - { id: price, text: "A truthful seller will always be paid a better price.", feedback: "The report speaks of blessing. It does not promise a price." }
+        unsure: "Look at who is being spoken about, and what follows truthfulness."
+        hint: "How many people does the report speak of? What does it say they receive?"
+      - id: is-g08.u7.cb.4
+        goal: is-g08.u7.o25
+        kind: apply
+        rationale: "Finding the hidden fact in a new arrangement, from lesson 25."
+        type: choice
+        prompt: "A tray of buns has this morning's buns in front and yesterday's behind, under one sign: Baked today. What should change?"
+        options:
+          - { id: label, text: "Set the two apart and label each with its day.", correct: true, feedback: "Yes. A buyer can see which is which, and the sign says nothing false." }
+          - { id: front, text: "Put all of yesterday's buns right at the back.", feedback: "That hides them further, and the sign would still be wrong for them." }
+          - { id: cheaper, text: "Keep the sign and charge a little less for all.", feedback: "The buyer would still believe that every bun was baked today." }
+        unsure: "What would a buyer believe about a bun taken from the back?"
+        hint: "Test the sign against every bun on the tray."
+      - id: is-g08.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer to a new setting aimed at the unit's likely error."
+        type: choice
+        prompt: "A pupil swaps a game with a friend and knows that it freezes at level three. The friend does not ask. What should the pupil do?"
+        options:
+          - { id: tell, text: "Say that it freezes, before they agree to the swap.", correct: true, feedback: "Yes. The friend needs to know this to agree to what they are really getting." }
+          - { id: wait, text: "Stay quiet, and answer if the friend asks later.", feedback: "By then the swap is made, and the friend agreed without knowing." }
+          - { id: praise, text: "Say only that levels one and two are very good.", feedback: "If that is true it is still not the whole picture. The friend would expect the rest to work." }
+        unsure: "What does the friend think they are getting?"
+        hint: "Would the friend want to know this before agreeing?"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }

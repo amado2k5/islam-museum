@@ -1,0 +1,175 @@
+id: ih-g06.u5.l19
+unit: ih-g06.u5
+number: 19
+slug: a-pair-for-each-newcomer
+title: How newcomers were paired with hosts
+question: How were newcomers paired with hosts?
+outcome:
+  id: ih-g06.u5.o19
+  can: explain how emigrants were paired with helpers as brothers, and connect this with Qur'an 59:9
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
+terms:
+  - { id: muhajirun, term: Muhajirun, plain: "\"emigrants\": the Muslims who moved from Makkah to Madinah" }
+  - { id: ansar, term: Ansar, plain: "\"helpers\": the Muslims of Madinah who received them" }
+  - { id: brotherhood, term: brotherhood, plain: "a bond in which two people are to treat each other as brothers" }
+sources: ["q:59:9", "w:tafsir-ibn-kathir-abridged", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A new place
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Imagine arriving in a town without your house or your things. Many people there are kind. But you do not know whom to ask first.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think helped the Muslims who came from Makkah?
+        options:
+          - id: pair
+            text: Help from one particular person who lived there.
+            correct: true
+            feedback: "Yes. One account in the records tells of ninety men paired, half from each side. Read how."
+          - id: alone
+            text: Each one managing alone, so that nobody in the town was troubled.
+            feedback: "The records describe something different: the people of the town took a share of the need."
+          - id: apart
+            text: All of them living far away from the town until they had made their own homes.
+            feedback: "The newcomers were received into the town. Read what the records say about pairs."
+        unsure: "Think of the first day somewhere new. What would make it easier to ask for help?"
+        hint: "Think about the difference between many kind people and one person who is yours to ask."
+
+  - id: pairs
+    title: Brothers in pairs
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          The Muslims from Makkah are the *Muhajirun*, the emigrants. The Muslims of Madinah are the *Ansar*, the helpers. In the year of the Hijrah, 622 CE, Prophet Muhammad made a *brotherhood* that paired members of the two groups. One account in the museum's records gives ninety men, half from each side, in the house of Anas ibn Malik.
+      - type: gloss
+        term: muhajirun
+      - type: gloss
+        term: ansar
+      - type: gloss
+        term: brotherhood
+      - type: example
+        title: One pair
+        setup: "Abd al-Rahman ibn Awf, an emigrant, was paired with Sa'd ibn al-Rabi', a helper."
+        moves:
+          - { label: The offer, text: "Sa'd offered to divide his property with Abd al-Rahman." }
+          - { label: The answer, text: "Abd al-Rahman blessed the offer, asking Allah to bless Sa'd." }
+          - { label: What it shows, text: "A pair gave the newcomer a particular person who offered to share." }
+      - type: text
+        text: |
+          The Ansar also offered to share their date palms with the Muhajirun.
+      - type: more
+        title: Where this comes from
+        text: |
+          The number of men, the house and the offers are taken from the Islam Museum's records. They follow The Sealed Nectar, a modern biography of Prophet Muhammad, which draws on Ibn al-Qayyim's Zad al-Maad and on Sahih al-Bukhari.
+        source: "w:museum-records"
+      - type: choice
+        id: check-pair
+        evidence: guided
+        prompt: Which sentence says what the brotherhood did?
+        options:
+          - id: joined
+            text: It paired emigrants with helpers, who were to treat each other as brothers.
+            correct: true
+            feedback: "Yes. A pair made the help personal: one newcomer and one host."
+          - id: sent
+            text: It sent the helpers to Makkah to take the places of the emigrants.
+            feedback: "The movement was the other way. The emigrants came to Madinah, and the helpers received them there."
+          - id: family
+            text: It joined only people who were already born into the same family.
+            feedback: "These pairs joined people from two towns who were not born as brothers. That is why it mattered."
+        unsure: "Look at who was in the example. Where had each of the two men lived before?"
+        hint: "Ask which two sides the pairs came from."
+
+  - id: verse
+    title: A verse about welcome
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:59:9"
+        teach: |
+          Old words: "flee unto them" means come to them for safety, and "avarice" means greed. This verse praises those who were settled in the city, and in faith, before others came to them. They love those who come to them for refuge. They feel no wish for what the newcomers are given. They put the newcomers before themselves, even when they are in need. It says that whoever is saved from their own greed is successful.
+        applies: |
+          Scholars explain that the verse is about the Ansar. The verse does not mention pairs. We set it beside the pairing because both are about the people of Madinah receiving those who came to them.
+      - type: more
+        title: Who the verse is about
+        text: |
+          A commentary on the Qur'an by Ibn Kathir is one place where this explanation is given.
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: choice
+        id: which-part
+        evidence: guided
+        prompt: "Sa'd offered to divide his property with his new brother. Which line of the verse is this most like?"
+        options:
+          - id: prefer
+            text: Putting others before themselves.
+            correct: true
+            feedback: "Yes. An offer to give part of what is yours puts the other person's need high. The verse does not name Sa'd. We are setting the two side by side."
+          - id: first
+            text: Being settled in the city before the others came.
+            feedback: "That tells us who the people are. It does not describe an offer. Look for the part about how they treat the newcomers."
+          - id: given
+            text: Feeling no wish for what the newcomers are given.
+            feedback: "That is about not minding what others receive. Sa'd was offering something of his own. Which line is about giving others the first place?"
+        unsure: "Say the three things the verse praises in them. Which one is about giving something up?"
+        hint: "Think about what it costs to offer part of what is yours."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Six new pupils join a class. The class wants to copy one idea from the story: a particular person for each newcomer.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which plan uses that idea best?
+        options:
+          - id: named
+            text: Each new pupil is joined with one classmate who agrees to show them around and share what helps.
+            correct: true
+            feedback: "Yes. Each newcomer has someone in particular to ask, and that person has agreed to help."
+          - id: all
+            text: The whole class is told to be kind to all six, and nobody is given a special task.
+            feedback: "Kindness matters. But a newcomer may not know whom to ask, and each person may think someone else will help."
+          - id: together
+            text: The six new pupils are put at one table so that they can help each other.
+            feedback: "They may be friends, but none of them knows the school yet, and none of the old pupils has taken part."
+        reason:
+          prompt: What does a pair give that general kindness may not?
+          options:
+            - id: someone
+              text: Someone in particular who has taken on helping you.
+              correct: true
+              feedback: "Right. A pair makes the help belong to someone."
+            - id: rules
+              text: A longer list of rules that the newcomer has to learn and follow.
+              feedback: "A pair is about a person, not more rules. Think about what the newcomer can do when stuck."
+            - id: prize
+              text: A reward for whichever pupil in the class is the friendliest of all.
+              feedback: "The story is not about prizes. Think about what the newcomer receives."
+        unsure: "Imagine you are one of the six. In which plan do you know whom to ask?"
+        hint: "Count how many people in each plan have a clear job for one newcomer."
+        retry:
+          prompt: "Another one. A sports club gets three new members. Which plan uses the pairing idea?"
+          options:
+            - { id: named, text: "Each new member is joined with an older member who agrees to help them learn the club's ways.", correct: true, feedback: "Yes. One newcomer, one helper who has agreed." }
+            - { id: poster, text: "A welcome poster is hung by the door for everyone who is new.", feedback: "A poster is friendly, but no particular person has taken on helping." }
+            - { id: wait, text: "The new members watch for a month before anyone talks with them.", feedback: "This leaves them without any helper. The idea is to join them to someone at the start." }
+
+recall:
+  - { id: ih-g06.u5.l19.r1, q: "What did Prophet Muhammad do to pair the emigrants and the helpers?", a: "He made a brotherhood that paired members of the two groups, who were to treat each other as brothers." }
+  - { id: ih-g06.u5.l19.r2, q: "What does Qur'an 59:9 praise in those who received the newcomers?", a: "Loving those who came to them, feeling no wish for what they were given, and putting them first even when in need." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns: "Muhajirun" and "Ansar". Draw a line joining one person mark on the left with one on the right, and write the names Abd al-Rahman ibn Awf and Sa'd ibn al-Rabi'. Under the line, write what Sa'd offered. Then write one line of what Qur'an 59:9 praises, in your own words.

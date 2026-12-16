@@ -1,0 +1,136 @@
+id: is-g08.u1.l1
+unit: is-g08.u1
+number: 1
+slug: asking-the-way
+title: Asking the way
+question: What does it mean to ask for guidance?
+outcome:
+  id: is-g08.u1.o1
+  can: tell knowing about something apart from being guided in it, and say what the request in verse 1:6 asks
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: guidance, term: guidance, plain: "being shown the right way to go" }
+  - { id: request, term: request, plain: "words that ask for something" }
+  - { id: unseen, term: the Unseen, plain: "realities beyond our senses, such as angels and the life to come" }
+sources: ["q:1:5-6", "q:2:2-5"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Rami has studied a plan of a large sports centre. He can name every hall and every door. Today he has to reach the room for his first class, and he is standing at the entrance, not sure which way to turn.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Rami already knows many names. What would guidance add?
+        options:
+          - { id: shown, text: "Someone or something shows him the way, so he can take it.", correct: true, feedback: "Yes. Knowing the names tells him about the building. Guidance helps him go the right way in it." }
+          - { id: names, text: "A longer list of the halls and doors, which he can learn by heart.", feedback: "More names may help a little, but he could know every one and still stand at the entrance. What is he missing?" }
+          - { id: nothing, text: "Nothing, because someone who knows the plan is already in the right room.", feedback: "He is still at the entrance. Knowing about a place and arriving there are different things." }
+        unsure: "Picture Rami at the entrance. What can he not do yet?"
+        hint: "Ask what Rami still cannot do, although he knows the names."
+
+  - id: read
+    title: Read and listen
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          In this lesson, *knowing about* something means you can say things about it. Being *guided* in it means being shown the way and going along it. These are our working words, and they help us read two passages.
+      - type: gloss
+        term: guidance
+      - type: source
+        ref: "q:1:5-6"
+        teach: |
+          These verses come from al-Fatihah, the first surah of the Qur'an. The speakers tell Allah that they worship Him alone and ask Him alone for help. Then they make a request: to be shown the straight path.
+        applies: |
+          The words ask to be shown a way. They are not a list of facts about the way. The next verse says more about the path. Here we stay with verse 1:6.
+      - type: gloss
+        term: request
+      - type: source
+        ref: "q:2:2-5"
+        teach: |
+          These verses call the Scripture a guidance to those who ward off evil. They describe such people: they believe in the Unseen, establish worship and give from what Allah has given them. They believe in what was revealed to Prophet Muhammad and before him, and are certain of the life to come. They depend on guidance from their Lord.
+      - type: gloss
+        term: unseen
+      - type: example
+        title: A worked example
+        setup: "A pupil says: I can recite a verse that asks for the straight path."
+        moves:
+          - { label: Knowing about, text: "The pupil can say the words and tell you where they are." }
+          - { label: The request, text: "The words themselves ask Allah to show the way." }
+          - { label: A careful limit, text: "Nobody can see from a recital what is in the pupil's heart, so we do not guess." }
+
+  - id: try
+    title: Sort the two
+    minutes: 4
+    blocks:
+      - type: sort
+        id: two-kinds
+        evidence: guided
+        prompt: Is each sentence about knowing about something, or about being guided in it?
+        categories:
+          - { id: know, label: "Knowing about" }
+          - { id: guided, label: "Being guided" }
+        items:
+          - { id: i1, text: "Sami can list the stops on a bus route.", category: know, feedback: "He can say facts about the route. The sentence does not show anyone leading him along it." }
+          - { id: i2, text: "A neighbour shows Sami which bus to take, and he takes it.", category: guided, feedback: "He is shown the way and he goes along it." }
+          - { id: i3, text: "Lina can say how many steps a recipe has.", category: know, feedback: "This is a fact about the recipe." }
+          - { id: i4, text: "Lina's aunt shows her the next step when she is stuck, and Lina does it.", category: guided, feedback: "Lina is shown what to do and follows." }
+        hint: "Ask of each sentence whether anyone is shown a way and goes along it."
+      - type: choice
+        id: asks
+        evidence: guided
+        prompt: What does the request in verse 1:6 ask for?
+        options:
+          - { id: show, text: "To be shown the straight path.", correct: true, feedback: "Yes. That is what the words ask." }
+          - { id: facts, text: "To be told many facts about paths.", feedback: "The words ask to be shown a path. They do not ask for a collection of facts." }
+          - { id: done, text: "To be told that the path is finished.", feedback: "The verse makes a request to be shown the way. It does not say the journey is over." }
+        unsure: "Read verse 1:6 again. What do the speakers want to happen to them?"
+        hint: "Ask what the speakers want to receive."
+
+  - id: repair
+    title: Repair the idea
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common slip is to add details to a short verse, such as describing what the path looks like. Mark what the verse says. If you add something of your own, say that it is not in the verse. A question of your own can begin "I wonder".
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Noor tells a friend: "I have learned what the word guidance means, so there is nothing more to ask for."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reply fits what you read?
+        options:
+          - { id: differs, text: "Knowing the word is one thing. Verse 1:6 asks to be shown the way.", correct: true, feedback: "Yes. It keeps knowing about apart from being guided, and stays with what the verse says." }
+          - { id: enough, text: "That works, because verse 1:6 asks only to learn what the path is called.", feedback: "The verse asks to be shown the path. It does not ask for its name." }
+          - { id: stop, text: "Stop learning words, because facts take a person away from guidance.", feedback: "Neither passage says that. Knowing and being guided are different, but one does not cancel the other." }
+        unsure: "Does the verse ask about a word, or ask for something to happen?"
+        hint: "Compare what Noor has with what verse 1:6 asks for."
+        retry:
+          prompt: "Another one. A card reads: Anyone who can describe a route is being guided along it. What is the best change?"
+          options:
+            - { id: split, text: "Say that describing a route and being shown along it are different.", correct: true, feedback: "Yes. A description is knowing about the route." }
+            - { id: longer, text: "Say that the longer the description, the more a person is guided.", feedback: "A longer description is still a description. Is anyone being shown the way?" }
+            - { id: never, text: "Say that someone who knows a route can never be guided on it.", feedback: "Knowing a route does not stop someone from being shown along it." }
+
+recall:
+  - { id: is-g08.u1.l1.r1, q: "What does verse 1:6 ask for?", a: "To be shown the straight path." }
+  - { id: is-g08.u1.l1.r2, q: "What is the difference between knowing about something and being guided in it, as this lesson uses the words?", a: "Knowing about it means you can say things about it. Being guided means being shown the way and going along it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "Knowing about" and "Being guided". Invent one pair of your own, such as a map and someone who shows the way, and write one sentence in each column. Under the columns, copy the words of verse 1:6 from your class copy or say what it asks in your own words.

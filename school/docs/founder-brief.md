@@ -3,6 +3,27 @@
 Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
 uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 
+## Islamic Studies 12, 16 December 2026
+
+`is-g12` (32 lessons, "Asking well and serving well") is released in the repository: reviewed by ChatGPT and Gemini,
+settled and signed off by the AI. No teacher or scholar has reviewed it. A scholar should look first at lesson 13
+(the neighbour report), lesson 14 (other faiths' celebrations) and lesson 26 (76:8). Open item for you: the pages
+name Open Islamic Education in words only; a link to it would need a place in the school's records. Also: the menu
+label "Final exhibition: three things I can explain" is from the Grade 6 course and is shown on every course.
+
+## Islamic History 6, 16 December 2026
+
+`ih-g06` (32 lessons) is released in the repository: reviewed by ChatGPT and Gemini, 113 findings settled or
+deferred, signed off by the AI. No teacher, scholar or historian has reviewed it. A historian should look first at
+the succession unit, the Elephant year and the treaty lessons.
+## Hadith 7, 16 December 2026
+
+`hd-g07` ("How did it reach us?", 32 lessons) is released in the repository on the same route: ChatGPT and Gemini
+reviewed all of it, every medium or worse finding is fixed or rejected with a reason, and Claude Sonnet 5.5 signed
+it off as an AI. No teacher or scholar has reviewed it. A person should look first at lesson 24 (the report about
+wood set in a neighbour's wall), the facts about the collections in Unit 3, the reading of 6016 and 6017, and the
+safety wording about visits and emergencies in Units 6 and 7. It goes live only at your next school deploy.
+
 ## Islamic Studies 7, 16 December 2026
 
 The first Grade 7 course (`is-g07`, "Growing into responsibility", 32 lessons) is released in the repository on the
@@ -11,6 +32,16 @@ fixed or rejected with a reason, and Claude Sonnet 5.5 signed it off as an AI. N
 it. A person should look first at Unit 2 (becoming answerable), Unit 3 (the conditions of repentance), Unit 4
 (fasting in illness, the ransom in 2:184, shortening the prayer), the grading of Abu Dawud 4398 and the safeguarding
 wording in lessons 24 and 27. It goes live only at your next school deploy.
+
+## Islamic Studies 8, 16 December 2026
+
+The third course in the repository, Islamic Studies for Grade 8 (`is-g08`, 32 lessons on divine guidance,
+community duties and honest exchange, ending with the review of a made-up market), is released on the AI-review
+route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI.
+No teacher or scholar has reviewed it. It gives no ruling on any product or contract. A scholar should look first
+at the report descriptions, the handling of other faiths, the debt and consent lessons and the four verses whose
+English now follows the 1930 printing. Going live is your deploy.
+
 
 ## Hadith 6, 16 December 2026
 

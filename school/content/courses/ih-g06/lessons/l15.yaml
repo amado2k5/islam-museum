@@ -1,0 +1,162 @@
+id: ih-g06.u4.l15
+unit: ih-g06.u4
+number: 15
+slug: where-the-calendar-starts
+title: Where the counting starts
+question: Who chose where the calendar starts?
+outcome:
+  id: ih-g06.u4.o15
+  can: say what the report about the calendar states and what other records add or differ on
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
+terms:
+  - { id: calendar, term: calendar, plain: "a way of counting days, months and years" }
+  - { id: companions, term: Companions, plain: "people who met Prophet Muhammad, believed in him and died as Muslims" }
+  - { id: caliph, term: caliph, plain: "a leader of the Muslims after Prophet Muhammad" }
+sources: ["h:bukhari-3934", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Year one of what?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Every counted year needs a starting point. A pupil asks, "Muslims could have started counting from many events. Which one did they use?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, which event do you think they counted from?
+        options:
+          - id: arrival
+            text: Prophet Muhammad's arrival in Madinah.
+            correct: true
+            feedback: "Read the report next and see that this is what it says."
+          - id: mission
+            text: The day Prophet Muhammad was first sent with his message.
+            feedback: "A very important day. The report you will read mentions it, and says it was not the starting point."
+          - id: death
+            text: The day that Prophet Muhammad died.
+            feedback: "Some might think of it. The report mentions it too, and says it was not used."
+        unsure: "That is fine. Read the report and look for what was not used, and what was."
+        hint: "Any of these could be chosen. Ask what each event changed for the Muslims."
+
+  - id: read
+    title: What the report says
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: calendar
+      - type: gloss
+        term: companions
+      - type: source
+        ref: "h:bukhari-3934"
+        teach: |
+          The report, narrated by Sahl ibn Sad, says that the Companions did not start the calendar from the day Prophet Muhammad was sent, or from his death. They started it from his arrival in Madinah.
+        applies: |
+          The report answers where the count starts. It names the Companions. As described here, it names no one caliph and gives no year for the decision.
+      - type: gloss
+        term: caliph
+      - type: text
+        text: |
+          People often need to date letters and records in the same way. A shared starting point lets them do that.
+
+          Keep two questions apart: where does the count start, and who decided it?
+
+          History books add more. Ibn al-Athir's history says that Umar, the second caliph, set the calendar in the year 16, on Ali's advice. A modern life of Ali by al-Sallabi also tells of this advice. Reports differ on what led to it and on the year. The year 16 AH is often given, about 637 CE, a converted date.
+      - type: more
+        title: AH and the first day
+        source: "w:museum-records"
+        text: |
+          AH marks a year counted from the Hijrah. Year 1 begins on the first day of Muharram, the first month. That day is 16 July 622 in the Julian calendar, worked out later. Prophet Muhammad reached Quba about two months after it, in Rabi' al-Awwal.
+      - type: example
+        title: A worked example
+        setup: "Someone writes: \"The report says Umar chose the start in 16 AH.\""
+        moves:
+          - { label: Check the report, text: "It says the Companions counted from the arrival in Madinah. It does not mention Umar or 16 AH here." }
+          - { label: Check the history books, text: "Ibn al-Athir's history adds Umar and the year 16." }
+          - { label: Fair sentence, text: "\"A report says the Companions counted from the arrival. Ibn al-Athir's history says Umar adopted it, in 16 AH.\"" }
+
+  - id: try
+    title: Report or history book?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: where
+        evidence: guided
+        prompt: Where does each statement come from in this lesson?
+        categories:
+          - { id: report, label: "The report (3934)" }
+          - { id: books, label: "Added by history books" }
+        items:
+          - { id: s1, text: "The count did not start from the day Prophet Muhammad was sent.", category: report, feedback: "The report says this." }
+          - { id: s2, text: "Umar adopted the Hijrah as the start.", category: books, feedback: "The report names the Companions. Umar's name comes from history books." }
+          - { id: s3, text: "The count started from the arrival in Madinah.", category: report, feedback: "This is the main point of the report." }
+          - { id: s4, text: "Ali advised starting from the Hijrah.", category: books, feedback: "Some history books say this. The report does not." }
+          - { id: s5, text: "The year of the decision was 16 AH.", category: books, feedback: "Often given in history books, and reports differ." }
+        hint: "Look back at what the report's box says. Anything that is not there was added elsewhere."
+
+  - id: repair
+    title: Day one of year one
+    minutes: 2
+    blocks:
+      - type: figure
+        asset: ih-u4-year-one
+      - type: choice
+        id: day-one
+        evidence: guided
+        prompt: "A card says, \"Year 1 began on the day Prophet Muhammad arrived in Madinah.\" What needs fixing?"
+        options:
+          - id: muharram
+            text: The arrival picks the year, but the count begins on 1 Muharram.
+            correct: true
+            feedback: "Yes. He reached Quba in Rabi' al-Awwal, the third month. Year 1 is counted from the first day of its first month."
+          - id: nothing
+            text: Nothing, since the arrival and the start of year 1 are one day.
+            feedback: "Look at the picture. The arrival comes about two months after year 1 began."
+          - id: death
+            text: The count really began when Prophet Muhammad died.
+            feedback: "The report says the Companions did not start from his death. Look at which month begins the year."
+        unsure: "Find two marks on the picture: where year 1 begins and where the arrival falls."
+        hint: "A year can be chosen because of an event and still begin on its own first day."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A library guide writes, "One man, all alone, decided the Muslim calendar, and nobody has ever differed on any detail."
+      - type: choice
+        id: guide
+        evidence: independent
+        prompt: Which rewrite is the fairest?
+        options:
+          - id: fair
+            text: "\"A report says the Companions counted from the arrival. History books say Umar adopted it; details differ.\""
+            correct: true
+            feedback: "Yes. It keeps the report and the history books apart and says that details differ."
+          - id: alone
+            text: "\"A report says Umar alone chose the arrival, and gives the exact year of his choice.\""
+            feedback: "The report names the Companions, not Umar, and gives no year here."
+          - id: nobody
+            text: "\"Nobody knows anything about how the count began, so the guide should leave it out.\""
+            feedback: "The report does tell us something clear: where the count starts. Keep that, and say what differs."
+        unsure: "Ask of each rewrite: who does it say the report names?"
+        hint: "Compare each rewrite with the two places the information came from."
+        retry:
+          prompt: "Another one. A poster says, \"The report gives the day, month and year when the calendar was chosen.\" What is the careful version?"
+          options:
+            - { id: start, text: "\"The report says where the count starts. It does not date the choice.\"", correct: true, feedback: "Yes. The starting point and the date of choosing it are different things." }
+            - { id: day, text: "\"The report says the choice was made on 1 Muharram, 1 AH.\"", feedback: "1 Muharram is where year 1 begins. The choice was made later." }
+            - { id: sent, text: "\"The report says the count starts from the day he was sent.\"", feedback: "The report says the opposite about that day." }
+
+recall:
+  - { id: ih-g06.u4.l15.r1, q: "According to Sahih al-Bukhari 3934, where did the Companions start the calendar?", a: "From Prophet Muhammad's arrival in Madinah, not from the day he was sent or from his death." }
+  - { id: ih-g06.u4.l15.r2, q: "Does year 1 begin on the day of arrival?", a: "No. It begins on 1 Muharram. Prophet Muhammad reached Quba in Rabi' al-Awwal, about two months later." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in two. Head one half "The report" and the other "History books add". Write two statements in each. Under them draw three boxes: Muharram, Safar, Rabi' al-Awwal. Mark where year 1 begins and where Quba is reached.

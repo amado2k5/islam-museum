@@ -1,0 +1,148 @@
+id: hd-g07.u8.l30
+unit: hd-g07.u8
+number: 30
+slug: two-reports-two-columns
+title: Two reports, two columns
+question: What can two reports about neighbours show side by side?
+outcome:
+  id: hd-g07.u8.o2
+  can: compare what two reports about neighbours each say, without merging them
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
+terms:
+  - { id: compare, term: compare, plain: "to look at two things together and notice what is alike and what is different" }
+  - { id: merge, term: merge, plain: "to blend two things so that nobody can tell which part came from which" }
+sources: ["h:bukhari-6014", "h:muslim-2625"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Noor has notes on two reports about neighbours. One speaks of Jibril. The other speaks of broth, a soup made with water.
+
+          In a hurry she writes one sentence: "Jibril told Prophet Muhammad to add water to the broth for the neighbours."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Noor's two notes are both about neighbours. What might be wrong with her sentence?
+        options:
+          - id: join
+            text: It joins parts from two reports into an event that neither note describes.
+            correct: true
+            feedback: "Yes. Each half came from a note, but the joined sentence says something new."
+          - id: none
+            text: Nothing is wrong, because both reports are about being good to neighbours.
+            feedback: "A shared subject does not let the details move from one report into the other."
+          - id: short
+            text: It is too short, so she should add more details about the broth and Jibril.
+            feedback: "Adding detail would not undo the joining, and might add things neither report says."
+        unsure: "Ask which note mentions Jibril, and which mentions broth."
+        hint: "Ask whether either note, read alone, says the whole sentence."
+
+  - id: read
+    title: Read both, one at a time
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-6014"
+        teach_heading: The first report
+        teach: |
+          A report in Sahih al-Bukhari (number 6014), narrated by Aishah, says that Jibril kept urging Prophet Muhammad to treat the neighbour well, until he thought that Jibril would make the neighbour an heir, someone with a share of what a person leaves at death.
+      - type: source
+        ref: "h:muslim-2625"
+        teach_heading: The second report
+        teach: |
+          A report in Sahih Muslim (number 2625), narrated by Abu Dharr, gives this advice from Prophet Muhammad: when you make a broth, add water to it and give some of it to your neighbours, with kindness. It is in the parts of 2625 marked b and c.
+      - type: gloss
+        term: compare
+      - type: gloss
+        term: merge
+      - type: example
+        title: A worked example
+        setup: "Put the two in columns before you write any sentence about both."
+        moves:
+          - { label: Alike, text: "Both concern how a neighbour is treated." }
+          - { label: Different, text: "The first tells of Jibril's repeated urging. The second gives an action with food." }
+          - { label: Careful sentence, text: "One report shows how strongly good treatment was urged; another gives one thing to do." }
+      - type: compare
+        columns: ["Sahih al-Bukhari 6014", "Sahih Muslim 2625"]
+        rows:
+          - { label: Narrator, cells: ["Aishah", "Abu Dharr"] }
+          - { label: Main point, cells: ["Jibril kept urging good treatment of the neighbour", "Add water to broth and share some with neighbours"] }
+
+  - id: try
+    title: Which report?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: which-report
+        evidence: guided
+        prompt: "Where does each statement belong? Use only the two reports."
+        categories:
+          - { id: first, label: Only 6014 }
+          - { id: second, label: Only 2625 }
+          - { id: both, label: Both }
+          - { id: neither, label: Neither }
+        items:
+          - { id: heir, text: "It mentions making someone an heir.", category: first, feedback: "Only the report in Sahih al-Bukhari speaks of an heir." }
+          - { id: water, text: "It says to add water when cooking.", category: second, feedback: "Only the report in Sahih Muslim speaks of broth and water." }
+          - { id: neighbour, text: "It concerns how a neighbour is treated.", category: both, feedback: "Each speaks of the neighbour." }
+          - { id: weekly, text: "It says to give a neighbour food once every week.", category: neither, feedback: "Neither sets a day or a number of times. The broth report says what to do when you make broth." }
+        hint: "Read each column again and ask where the words for this idea appear."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Setting reports side by side does not prove that one explains the other. You may notice a shared subject. That is your observation. A claim that both were said on one day, or to one person, would need a source, and these notes give none.
+
+          So keep two kinds of sentence apart. An observation says what you can point to in a note: "The second report mentions water." An inference goes further: "Sharing food is one way of treating a neighbour well." An inference can be sensible, but say that it is yours.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A class poster needs one sentence using both Sahih al-Bukhari (number 6014) and Sahih Muslim (number 2625). Which keeps them apart?"
+        options:
+          - id: apart
+            text: "Bukhari 6014 tells of Jibril urging care for the neighbour; Muslim 2625 advises sharing broth."
+            correct: true
+            feedback: "Yes. Each reference carries only its own point."
+          - id: blended
+            text: "Bukhari 6014 and Muslim 2625 tell of Jibril urging that broth be shared with the neighbour."
+            feedback: "The broth report as described does not mention Jibril, and the other does not mention broth."
+          - id: cause
+            text: "Jibril urged care in Bukhari 6014, and that is why the broth advice in Muslim 2625 was given."
+            feedback: "Neither report says that one led to the other. That link is added."
+        reason:
+          prompt: What makes that sentence safe?
+          options:
+            - { id: own, text: "Each point sits beside its own reference and no new link is claimed.", correct: true, feedback: "Yes. A reader can check each half where it came from." }
+            - { id: two, text: "Using two collections shows that both reports say the very same thing.", feedback: "They differ in content. Two references do not make them one." }
+            - { id: long, text: "A longer sentence has room for both, so nothing from either can be lost.", feedback: "Length does not stop details from moving between reports." }
+        unsure: "For each half of a sentence, ask which report you would open to check it."
+        hint: "Ask whether any word has crossed from one report to the other."
+        retry:
+          prompt: "Another one. Hana writes: \"Aishah narrated that neighbours should be given broth.\" What is the fix?"
+          options:
+            - { id: abu, text: "Give the broth advice to Sahih Muslim 2625 and its narrator, Abu Dharr.", correct: true, feedback: "Yes. The narrator had crossed over from the other report." }
+            - { id: add, text: "Keep Aishah and add Abu Dharr, saying that both narrated the broth advice.", feedback: "Nothing here says Aishah narrated the broth advice." }
+            - { id: drop, text: "Remove every narrator's name, so that no name can be in the wrong place.", feedback: "Then a reader loses part of the attribution. Put each name where it belongs." }
+
+recall:
+  - { id: hd-g07.u8.l30.r1, q: "What does the report in Sahih Muslim (number 2625), narrated by Abu Dharr, advise?", a: "When making a broth, add water to it and give some to your neighbours, with kindness." }
+  - { id: hd-g07.u8.l30.r2, q: "What does it mean to merge two reports, and why avoid it?", a: "To blend them so the parts cannot be told apart. The blend can say something neither report says." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "Bukhari 6014" and "Muslim 2625". Under each, write the narrator and the main point. Then write one sentence that begins "Both concern" and one that begins "Only one mentions".

@@ -1,0 +1,146 @@
+id: is-g08.u3.l11
+unit: is-g08.u3
+number: 11
+slug: before-islam-says
+title: Before you say "Islam says"
+question: What should you check before saying "Islam says"?
+outcome:
+  id: is-g08.u3.o11
+  can: test a claim against a source and state what is still unknown
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: claim, term: claim, plain: "a statement that something is so, which may or may not have been checked" }
+  - { id: doubtful, term: doubtful matter, plain: "something a person cannot clearly place as allowed or not allowed" }
+sources: ["q:17:36", "h:bukhari-52"]
+
+steps:
+  - id: open
+    title: A confident sentence
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a group, someone says, "Islam says you must answer every message at once." Nobody names a verse or a report. Two people nod.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you know after hearing this?
+        options:
+          - { id: said, text: "Someone made a claim. No source has been shown yet.", correct: true, feedback: "Yes. That is all that has happened so far." }
+          - { id: true, text: "It is part of Islam, since others in the group agreed.", feedback: "Nodding shows that people accept it. It does not show where it is written." }
+          - { id: false, text: "It is certainly not part of Islam, since no one gave a source.", feedback: "A missing source means not checked. It does not show that the claim is false." }
+        unsure: "Separate two things: what was said, and what was shown."
+        hint: "Ask what you would be able to show someone else right now."
+
+  - id: read
+    title: Read two sources
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What this verse says
+        teach: |
+          This verse says not to follow what you have no knowledge of. Hearing, sight and the heart will each be asked about.
+        applies: |
+          We use it as a reason to stop and check before repeating a claim as something you know.
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: doubtful
+      - type: source
+        ref: "h:bukhari-52"
+        teach_heading: What this report says
+        teach: |
+          A report in Sahih al-Bukhari (number 52), narrated by An-Nu'man ibn Bashir, says that what is lawful is clear and what is unlawful is clear, and between them are *doubtful matters* that many people do not know about. Whoever keeps away from these protects their religion and honour.
+        applies: |
+          The report is about what is allowed and not allowed. We use one idea from it: not everything is clear to everyone, so it is honest to say when you are unsure.
+      - type: text
+        text: |
+          A claim can sound kind, serious or familiar and still be unchecked. Ask three things: who said it, where it is written, and what the words are about.
+      - type: figure
+        asset: is-g08-u3-three-checks
+      - type: example
+        title: A worked example
+        setup: "A poster says: \"Islam says whoever asks a question is weak.\""
+        moves:
+          - { label: Who and where, text: "No speaker, verse or report is named." }
+          - { label: Compare, text: "Verse 16:43 tells those who do not know to ask. That does not fit the poster." }
+          - { label: Say honestly, text: "\"I found no source for the poster, and one verse tells people to ask.\"" }
+
+  - id: check
+    title: What the report settles
+    minutes: 3
+    blocks:
+      - type: sort
+        id: settle
+        evidence: guided
+        prompt: Someone uses report 52 in a talk. Which sentences does the report say, and which does it leave open?
+        categories:
+          - { id: says, label: "The report says this" }
+          - { id: open, label: "The report does not settle this" }
+        items:
+          - { id: i1, text: "Some things are clearly lawful.", category: says, feedback: "It begins with what is clear." }
+          - { id: i2, text: "There are doubtful matters that many people do not know about.", category: says, feedback: "This is the middle group in the report." }
+          - { id: i3, text: "A new game in our club is a doubtful matter.", category: open, feedback: "The report names no game. Someone would have to show why." }
+          - { id: i4, text: "Keeping away from doubtful matters protects a person's religion and honour.", category: says, feedback: "The report says so." }
+          - { id: i5, text: "A person who is unsure has bad intentions.", category: open, feedback: "The report says nothing like this, and nobody can see another's heart." }
+        hint: "Can you point to the sentence of the report that says it?"
+
+  - id: repair
+    title: When you find nothing
+    minutes: 2
+    blocks:
+      - type: choice
+        id: nothing
+        evidence: guided
+        prompt: You looked and found no source for the message claim. What may you honestly say?
+        options:
+          - { id: unknown, text: "\"I haven't found a source. I don't know whether it is right.\"", correct: true, feedback: "Yes. It reports your search and leaves the open part open." }
+          - { id: deny, text: "\"I looked, so now I can tell you that Islam says the opposite.\"", feedback: "Finding nothing is not finding the opposite. That would be a new claim with no source." }
+          - { id: soften, text: "\"Islam probably says it, so it is safest to repeat it.\"", feedback: "Adding \"probably\" still passes it on as a teaching of Islam." }
+        unsure: "What did your search actually give you?"
+        hint: "Ask which of these sentences you could defend with what you have in your hand."
+      - type: text
+        text: |
+          A question about what is allowed in your own life goes to a teacher or scholar you trust.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a craft table, Bilal says, "Islam says you must finish one job before starting another. My neighbour told me." Samira is writing a sign for the table and wants to add it.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What should Samira do first?
+        options:
+          - { id: ask-source, text: "Ask where it is written, and leave it off until she has checked.", correct: true, feedback: "Yes. A neighbour passing it on is a starting point, not the source." }
+          - { id: add, text: "Add it, since it is good advice that would help the table.", feedback: "Good advice can go on a sign as advice. Saying that Islam says it needs a source." }
+          - { id: name, text: "Add it with the words \"Bilal's neighbour says Islam says this\".", feedback: "That is more honest about the route, but it still puts an unchecked teaching on a sign." }
+        reason:
+          prompt: What is still unknown?
+          options:
+            - { id: where, text: "Whether any verse or report says it.", correct: true, feedback: "Yes. That is the open point." }
+            - { id: kind, text: "Whether the neighbour is a kind person.", feedback: "A person's kindness does not show where words are written." }
+            - { id: jobs, text: "Whether finishing jobs is ever useful.", feedback: "It may well be useful. The question is about what Islam says." }
+        unsure: "What would Samira need to see before writing \"Islam says\"?"
+        hint: "Ask where the words come from before the neighbour."
+        retry:
+          prompt: "Another one. A card says, \"Islam says blue is the best colour for a notice.\" You find no source on the card."
+          options:
+            - { id: check, text: "Say that no source is given and that you do not know of one.", correct: true, feedback: "Yes. You report what you have seen." }
+            - { id: trust, text: "Repeat it, because someone took the trouble to print it.", feedback: "Printing does not show where a teaching comes from." }
+            - { id: red, text: "Tell people that Islam says red is better than blue.", feedback: "That makes a second claim with no source." }
+
+recall:
+  - { id: is-g08.u3.l11.r1, q: "What does 17:36 tell a person not to do?", a: "Not to follow what they have no knowledge of. It also says that hearing, sight and the heart will each be asked about." }
+  - { id: is-g08.u3.l11.r2, q: "You find no source for a claim. What can you say?", a: "That you have not found a source and do not know whether it is right. It does not mean the opposite is true." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write one made-up claim that begins "Islam says". Under it make four lines: Who said it? Where is it written? What are the words about? What do I still not know? Fill in only what you can show. Leave the rest as "not found yet".

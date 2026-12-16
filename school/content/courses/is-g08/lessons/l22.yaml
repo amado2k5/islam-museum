@@ -1,0 +1,162 @@
+id: is-g08.u6.l22
+unit: is-g08.u6
+number: 22
+slug: a-yes-under-pressure
+title: A quick yes
+question: What does consent in a trade need?
+outcome:
+  id: is-g08.u6.o22
+  can: spot pressure and missing information that spoil an agreement, and suggest a repair
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - id: consent
+    term: consent
+    plain: "a real yes: the person agrees freely"
+  - id: pressure
+    term: pressure
+    plain: pushing someone so that saying no feels very hard
+sources:
+  - q:4:29
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: At a made-up stall in Lantern Lane Market, Nia is looking at a lamp. The seller holds the bag open and says, "Yes or no? Now! I am counting to three." Nia says yes. At home she finds that the lamp needs a battery, which nobody mentioned.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Nia said yes. What would you ask before calling this a sound agreement?
+        options:
+          - id: free
+            text: Could she freely say no, and did she know enough?
+            feedback: Yes. A yes can be spoken while the person is rushed or missing something important.
+            correct: true
+          - id: loud
+            text: Did she say the word yes clearly enough to be heard?
+            feedback: The seller heard her. The question is what stood behind the word.
+          - id: cheap
+            text: Was the lamp cheaper than lamps at the other stalls?
+            feedback: A low price can be welcome, but it does not show that she was unhurried or informed.
+        unsure: Think about what happened just before and just after she spoke.
+        hint: What did the counting do, and what was she not told?
+  - id: read
+    title: Read and name
+    minutes: 5
+    blocks:
+      - type: source
+        ref: q:4:29
+        teach_heading: What the passage says
+        teach: The verse speaks to believers. It tells them not to use up one another's wealth wrongly, except through trade that both sides agree to. It also tells them not to kill one another, and says that Allah is merciful to them.
+        applies: The verse names mutual consent in trade. It does not list what spoils consent. The two checks in this lesson, pressure and missing information, are our way of applying it.
+      - type: gloss
+        term: consent
+      - type: gloss
+        term: pressure
+      - type: text
+        text: Mutual means on both sides. The buyer agrees and so does the seller. To test a yes, ask two questions. Could this person say no, or ask for time? Did they know the things that would matter to their choice, such as the price, what is included and any fault?
+      - type: text
+        text: Not every time limit is pressure. "The stall closes at five" may be a plain fact. Pushing someone so that they cannot think is different.
+      - type: example
+        title: A worked example
+        setup: A buyer agrees to "a box of pens for 3 coins". The seller knows that half of them do not write and says nothing.
+        moves:
+          - label: The yes
+            text: The buyer agreed to pay 3 coins.
+          - label: What was missing
+            text: Half the pens do not write.
+          - label: Repair
+            text: Say so before the sale, and let the buyer choose again.
+  - id: try
+    title: Try it
+    minutes: 3
+    blocks:
+      - type: sort
+        id: spoil
+        evidence: guided
+        prompt: Sort each moment at the stall.
+        categories:
+          - id: pressure
+            label: Pressure
+          - id: missing
+            label: Missing information
+          - id: neither
+            label: Neither of these
+        items:
+          - id: block
+            text: The seller stands in the way until the buyer agrees.
+            category: pressure
+            feedback: Being unable to leave makes saying no very hard.
+          - id: mock
+            text: '"Only a baby would need to think about it!"'
+            category: pressure
+            feedback: Mocking someone pushes them to agree so as to stop feeling small.
+          - id: crack
+            text: The cup has a crack that the seller knows about and does not mention.
+            category: missing
+            feedback: The crack would matter to the buyer's choice.
+          - id: extra
+            text: The buyer learns after paying that the lid costs extra, though the card showed one price.
+            category: missing
+            feedback: The full price was not clear before the yes.
+          - id: time
+            text: '"Look as long as you like. You can say no."'
+            category: neither
+            feedback: This leaves room to think and refuse.
+        hint: "Ask of each: is the person being pushed, or is something being left out?"
+  - id: repair
+    title: Repair the mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: A likely mistake is to think, "They agreed, so that settles it." Here a better seller gives Nia time, says that a battery is needed and asks again. Now her answer, yes or no, means something. Consent is needed, but it is not the only condition. Some kinds of exchange are not allowed even if both agree. A teacher or scholar can explain.
+      - type: safety
+        title: If you feel pushed or afraid
+        text: If someone frightens you, will not let you leave or presses you to give money, move towards other people if you can and tell a trusted adult straight away. You do not have to prove anything first.
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: At a club swap, Ben says to a younger pupil, "Swap now or I won't let you join our game." The pupil says, "Fine." What repairs this?
+        options:
+          - id: free
+            text: Drop the threat and ask again, making clear no is allowed.
+            feedback: Yes. The threat was the pressure. Without it, the pupil can really choose.
+            correct: true
+          - id: twice
+            text: Ask the pupil to say "Fine" again in front of the others.
+            feedback: Saying it twice with the threat still there changes nothing, and an audience may add pressure.
+          - id: sweet
+            text: Keep the threat but add a sticker to make the swap better.
+            feedback: A better offer does not remove the threat. The pupil still cannot safely refuse.
+        unsure: What would have to change for "no" to be a safe answer?
+        hint: Ask what made the pupil say yes.
+        retry:
+          prompt: Another one. A pupil agrees to swap for a puzzle. The owner knows that pieces are missing and keeps quiet. What repairs this?
+          options:
+            - id: tell
+              text: Say that pieces are missing, then ask again.
+              feedback: Yes. The pupil now knows what the choice is about.
+              correct: true
+            - id: after
+              text: Mention the pieces next week if the pupil complains.
+              feedback: By then the choice has been made without the fact it needed.
+            - id: loud
+              text: Ask the pupil to promise not to change their mind.
+              feedback: A promise does not supply the missing fact.
+recall:
+  - id: is-g08.u6.l22.r1
+    q: What two questions help to test a yes in a trade?
+    a: Could the person freely say no or take time? Did they know what would matter to their choice?
+  - id: is-g08.u6.l22.r2
+    q: What does Qur'an 4:29 say about trade?
+    a: "Believers are not to use up one another's wealth wrongly, but trade by mutual consent is different: it is agreed by both sides."
+paper:
+  title: Without a screen
+  text: 'Make three headings: "Pressure", "Missing information" and "Room to choose". Write one made-up stall sentence under each. Then rewrite the first two so that the buyer can truly say yes or no.'
