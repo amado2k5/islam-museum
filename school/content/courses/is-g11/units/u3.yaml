@@ -17,13 +17,13 @@ key_visual: is-g11-u3-same-measure
 handout:
   title: A one-page complaints card
   task: |
-    Design a card for a fictional neighbourhood. Write four lines: how a complaint is made, how both sides are heard, what standard is used, and how a person who is left out or worried can get help from a responsible adult. Under each line, name a source and one thing it does not decide.
+    Design a card for a fictional neighbourhood. First say that abuse, threats or danger do not wait for this process: tell a trusted adult or emergency services. Then write how a complaint is made, how both sides are heard, what standard is used and how a left-out person joins in. Under each line, name a source and a limit, or write our own design.
   needs: Paper and a pen.
 investigation:
   id: is-g11.u3.inv
   title: Fair complaints on Willow Row
   minutes: 30
-  brief: "Willow Row is a fictional street with a shared courtyard. Residents have complaints about noise and blocked paths. Design a fair way to hear them and record what your design cannot decide."
+  brief: "Willow Row is a fictional street with a shared courtyard. Residents have ordinary complaints about noise and blocked paths. Design a fair way to hear them and record what your design cannot decide."
   steps:
     - id: who
       title: Who is a neighbour here?
@@ -63,6 +63,9 @@ investigation:
       title: Write the procedure
       minutes: 15
       blocks:
+        - type: text
+          text: |
+            Screen for safety first. This procedure is for ordinary disagreements. A report of abuse, harassment, threats or serious danger does not wait for a meeting, and nobody has to face the other person. Tell a trusted adult, another if the first does not help, and contact emergency services when it is safe if danger is immediate.
         - type: example
           title: One step of a procedure
           setup: "A fictional club writes a step for hearing a complaint."
@@ -72,12 +75,12 @@ investigation:
             - { label: Limit, text: "The verses do not set how long each side may speak." }
         - type: teachback
           id: write
-          prompt: "Write four steps for Willow Row. For each, name a source and one limit."
+          prompt: "Write a safety screen, then four steps for Willow Row. For each step, name a source and one limit, or mark it as your own design."
           model: |
-            1. Say what happened and who was troubled (4:135; it sets no form). 2. Hear both sides with one standard (5:8; it gives no timetable). 3. Agree a clear action about the harm (Bukhari 6018; it names no rule about gates). 4. Ask a responsible adult for help if anyone feels unsafe (our own safeguard).
+            First, a safety screen (our own design): abuse, threats or danger skip these steps and go straight to adult or emergency help. 1. Say what happened and who was troubled (4:135; it sets no form). 2. Hear both sides with one standard (5:8; no timetable). 3. Agree a clear action (Bukhari 6018; no rule about gates). 4. Check later that it worked (our own design).
           criteria:
             - "Each step is an action that someone could check."
-            - "At least two steps name a source and a limit."
+            - "Each step names a source and a limit, or is marked as our own design."
             - "The same steps apply to friends and to people others dislike."
         - type: choice
           id: test
@@ -95,12 +98,12 @@ investigation:
               - { id: same, text: "The same steps, with the same standard of proof.", correct: true, feedback: "Yes. It works both ways." }
               - { id: faster, text: "A shorter process, since people trust the popular neighbour.", feedback: "Trust is not evidence about this case." }
               - { id: none, text: "No process; the group already knows who is right.", feedback: "Knowing people is not knowing what happened." }
-  product: "A four-step complaints procedure with a source and a limit for each step."
+  product: "A safety screen and a four-step complaints procedure, each step sourced or marked as your own."
   self_check:
     - "Each step can be checked by someone else."
     - "The same steps work for people others like and dislike."
     - "I wrote what each source does not decide."
-    - "I included how a worried person can get help from a responsible adult."
+    - "Safety reports skip the procedure and go straight to help."
   paper: "Draw four boxes in a row on paper, one per step. Write the step inside, the source above and the limit below."
 checks:
   a:
@@ -128,7 +131,7 @@ checks:
         options:
           - { id: avoid, text: "To avoid troubling them, including by noise, obstruction or intrusion.", correct: true, feedback: "Yes. Harm is more than injury; these are applications of the reports." }
           - { id: never, text: "Only to avoid injuring their body.", feedback: "Injury is one harm. A neighbour can lose rest or privacy too." }
-          - { id: friends, text: "To become close friends with them.", feedback: "Friendship is good but it is not what safety from harm means." }
+          - { id: friends, text: "To make sure they never have any reason to complain.", feedback: "Nobody can promise that. The reports speak of not doing harm." }
         unsure: "What can be taken from a neighbour besides health?"
         hint: "Think of harm as anything that troubles or damages."
       - id: is-g11.u3.ca.3
@@ -164,8 +167,8 @@ checks:
         prompt: "A rival wins a fictional poster prize fairly. You are asked to check the count. What is just?"
         options:
           - { id: count, text: "Count carefully and report the result as it is.", correct: true, feedback: "Yes. The rival's result gets the same care as a friend's." }
-          - { id: recheck, text: "Recount only the rival's votes, several times, until a mistake appears.", feedback: "That applies a harsher standard to someone you dislike." }
-          - { id: skip, text: "Decline to report, since you do not want them to win.", feedback: "Holding back a true result because of dislike is unfair." }
+          - { id: recheck, text: "Report it, but recount one more time than you would for a friend.", feedback: "An extra check only for someone you dislike is a second standard." }
+          - { id: skip, text: "Ask someone else to announce it, without checking the count yourself.", feedback: "You were asked to check. Passing it on unchecked does not do that." }
         unsure: "How would you count if a friend had won?"
         hint: "Compare with what you would do for someone you like."
   b:
@@ -192,8 +195,8 @@ checks:
         prompt: "A report says Prophet Muhammad thought neighbours would be given a share of inheritance, after repeated urging from Jibril. What does it show?"
         options:
           - { id: strong, text: "How strongly good treatment of neighbours was urged.", correct: true, feedback: "Yes. It does not say neighbours do inherit." }
-          - { id: share, text: "That neighbours now inherit a fixed part of an estate.", feedback: "The report speaks of what was thought, not of a rule given." }
-          - { id: only, text: "That neighbours matter only where there are no relatives.", feedback: "The report does not rank neighbours below in that way." }
+          - { id: share, text: "That neighbours stand equal to relatives in every matter of care and money.", feedback: "The report shows strong urging. It does not make them equal in every matter." }
+          - { id: only, text: "That the urging was mainly about money owed to neighbours.", feedback: "Inheritance shows how strong the urging seemed. The subject was good treatment." }
         unsure: "What does the thought itself tell you about the urging?"
         hint: "Ask what the report says happened, and what it says was only thought."
       - id: is-g11.u3.cb.3
@@ -205,8 +208,8 @@ checks:
         prompt: "Which action fits the report shown?"
         options:
           - { id: silent, text: "Holding back a mocking remark about a neighbour.", correct: true, feedback: "Yes. The report asks for good words or silence, and no harm to neighbours." }
-          - { id: win, text: "Winning an argument with a neighbour by saying something sharp.", feedback: "Sharp words are not what the report asks for." }
-          - { id: guest, text: "Telling guests to bring their own food.", feedback: "The report asks for generosity to a guest." }
+          - { id: win, text: "Correcting a neighbour sharply in public because what you say is true.", feedback: "The report asks for good words or silence. True words can still be said harmfully." }
+          - { id: guest, text: "Welcoming a guest with loud music late into the night.", feedback: "Generosity to a guest does not permit harm to a neighbour." }
         unsure: "Check each part of the report against each action."
         hint: "The report has three parts. Test each action against them."
       - id: is-g11.u3.cb.4
@@ -217,8 +220,8 @@ checks:
         prompt: "A fictional group pledges to help any member who is wronged. Which extra line best keeps it within good help?"
         options:
           - { id: check, text: "We check the facts first and will not help anyone do wrong.", correct: true, feedback: "Yes. It keeps the aim on restoring a right." }
-          - { id: always, text: "We always take our member's side.", feedback: "A member can be mistaken or at fault." }
-          - { id: secret, text: "We keep our help secret even from those responsible.", feedback: "Hiding it can let wrong go unnoticed; it adds no limit." }
+          - { id: always, text: "We take our member's side unless the other person proves them wrong.", feedback: "That decides first and checks later, and puts the burden on one side." }
+          - { id: secret, text: "We act quickly to help, and look into the facts afterwards.", feedback: "By then the help may already have supported a wrong." }
         unsure: "Which line stops the group helping in something unfair?"
         hint: "Think about what could go wrong with a promise made in advance."
       - id: is-g11.u3.cb.5

@@ -12,7 +12,7 @@ summary_points:
   - "The sources join seeking a living with remembering Allah and praise earning by one's own work."
   - "Deals are unfair when something that matters is hidden, even if no false word is said."
   - "Trade rests on consent, and 2:282 asks for debts with a term to be written down."
-  - "Being easy in dealings can include giving a debtor in difficulty more time, or letting a debt go."
+  - "2:280 calls for giving a debtor in real hardship time until things ease, and calls forgiving the debt as charity better."
 key_visual: is-g11-u4-seen-and-hidden
 handout:
   title: A fair-stall card
@@ -23,7 +23,7 @@ investigation:
   id: is-g11.u4.inv
   title: The Fair-Day Code
   minutes: 30
-  brief: "A fictional school fair has stalls selling used goods and food. Write a fair-dealing code that keeps the truth visible, records agreements and leaves room for someone who cannot pay yet."
+  brief: "A fictional school fair has stalls selling used goods and crafts. Write a fair-dealing code that keeps the truth visible, records agreements and leaves room for someone who cannot pay yet."
   steps:
     - id: work
       title: What work deserves
@@ -55,7 +55,7 @@ investigation:
             - { id: out, label: Breaks the code }
           items:
             - { id: a, text: "Faults are written on a card where buyers can see them.", category: in, feedback: "The buyer can decide knowingly." }
-            - { id: b, text: "Older food is placed under newer food without saying so.", category: out, feedback: "It hides what the buyer needs." }
+            - { id: b, text: "Scratched games are placed under unmarked ones without saying so.", category: out, feedback: "It hides what the buyer needs." }
             - { id: c, text: "Weights are checked with the scale in view.", category: in, feedback: "It helps give full measure." }
             - { id: d, text: "A seller answers about faults only when asked twice.", category: out, feedback: "The fault stays hidden from most buyers." }
           hint: "Ask whether the buyer knows enough before agreeing."
@@ -74,7 +74,7 @@ investigation:
           id: write
           prompt: "Write four rules for the fair: about truth, measure, records and someone who cannot pay. Give a source and a limit for each."
           model: |
-            1. Show faults (Muslim 102; no list of faults). 2. Give full measure (17:35; no rule on scales). 3. Write down any payment left for later (2:282; scholars discuss its application). 4. Give time to someone in difficulty (2:280; it does not say how long).
+            1. Show faults (Muslim 102; no list of faults). 2. Give full measure (17:35; no rule on scales). 3. Write down any payment left for later (2:282; scholars discuss its application). 4. Give time to someone in real hardship (2:280; it sets no number of days).
           criteria:
             - "Each rule is an action someone can check."
             - "Each rule names a source and what that source leaves open."
@@ -112,11 +112,11 @@ checks:
         kind: recall
         rationale: "Recall of 62:10, from lesson 13."
         type: choice
-        prompt: "According to 62:10, what do people do when the prayer is ended?"
+        prompt: "According to 62:10, what may people do when the Friday prayer is ended?"
         options:
           - { id: seek, text: "Spread out in the land, seek Allah's bounty and remember Allah much.", correct: true, feedback: "Yes. Seeking and remembering go together." }
-          - { id: stay, text: "Stay and pray again until the evening.", feedback: "The verse speaks of spreading out, not staying." }
-          - { id: stop, text: "Stop thinking about Allah while they work.", feedback: "The verse asks for much remembrance." }
+          - { id: stay, text: "Remember Allah in the mosque and leave seeking provision for another day.", feedback: "The verse joins remembrance with going out to seek." }
+          - { id: stop, text: "Seek their living, and leave remembering Allah for the next prayer.", feedback: "The verse asks for much remembrance alongside the seeking." }
         unsure: "Think of two things the verse asks for."
         hint: "It names an action in the land and an action of the heart and tongue."
       - id: is-g11.u4.ca.2
@@ -127,7 +127,7 @@ checks:
         prompt: "What makes a sale deceitful?"
         options:
           - { id: hide, text: "Keeping hidden something that matters to the buyer.", correct: true, feedback: "Yes. Words may be true while the fault stays hidden." }
-          - { id: price, text: "Any price higher than what the seller paid.", feedback: "Making a gain is not itself hiding." }
+          - { id: price, text: "A price much higher than the buyer expected to see.", feedback: "A visible price is not hidden. The question is what the buyer cannot see." }
           - { id: words, text: "Only saying something that is false.", feedback: "Hiding a fault can deceive without a false word." }
         unsure: "What does the buyer need to know to choose well?"
         hint: "Think about what can be true yet misleading."
@@ -140,8 +140,8 @@ checks:
         prompt: "Which condition does the verse shown place on trade?"
         options:
           - { id: consent, text: "That it is by mutual consent.", correct: true, feedback: "Yes. The verse says trade by mutual consent." }
-          - { id: place, text: "That it takes place in a market.", feedback: "The verse says nothing about the place." }
-          - { id: cash, text: "That payment is made at once.", feedback: "The verse shown does not ask this." }
+          - { id: place, text: "That both sides sign a written note.", feedback: "Writing is asked for debts with a term, in another verse." }
+          - { id: cash, text: "That the seller makes only a small gain.", feedback: "The verse names no limit on gain." }
         unsure: "Find the words about trade."
         hint: "Find the phrase that comes right after the word trade."
       - id: is-g11.u4.ca.4
@@ -152,8 +152,8 @@ checks:
         prompt: "A fictional club member owes a fee and is in real difficulty. Which response follows the verse's idea of ease?"
         options:
           - { id: wait, text: "Postpone payment until an easier time; letting it go as charity is better.", correct: true, feedback: "Yes. These are the two things the verse speaks of." }
-          - { id: double, text: "Add a charge for being late.", feedback: "It makes the difficulty worse." }
-          - { id: force, text: "Require the club to cancel the fee by rule.", feedback: "The verse calls remitting better; we do not make it forced." }
+          - { id: double, text: "Keep the date and the fee as agreed, since a promise is a promise.", feedback: "The verse speaks to exactly this case and asks for time in real difficulty." }
+          - { id: force, text: "Cancel the fee, since the verse requires every such debt to be forgiven.", feedback: "The verse calls for time, and calls forgiving better. It does not require forgiving." }
         unsure: "What does the verse say for a person in difficulty?"
         hint: "Two responses are named; one is called better."
       - id: is-g11.u4.ca.5
@@ -161,11 +161,11 @@ checks:
         kind: apply
         rationale: "Transfer: consent needs truth, the unit's likely error."
         type: choice
-        prompt: "Two fictional neighbours sign a swap of bikes. One knows a tyre leaks and says nothing. What is the best judgement?"
+        prompt: "Two fictional neighbours sign a swap of jackets. One knows a zip is broken and says nothing. What is the best judgement?"
         options:
           - { id: unfair, text: "Signing does not make it fair, because the other did not know what was agreed.", correct: true, feedback: "Yes. The hidden fault spoils the consent." }
-          - { id: fair, text: "It is fair, because both signed freely.", feedback: "One side did not know a fact that matters." }
-          - { id: law, text: "It is fair unless a written rule names tyres.", feedback: "The sources shown do not limit hiding to listed things." }
+          - { id: fair, text: "It is fair, because the other could have checked the zip before signing.", feedback: "Being able to check does not excuse keeping quiet about a known fault." }
+          - { id: law, text: "It is fair if the two jackets are worth about the same.", feedback: "Equal value does not tell the other person what they are getting." }
         unsure: "Did both know what they were trading?"
         hint: "Ask what each side knew."
   b:
@@ -180,8 +180,8 @@ checks:
         prompt: "What does 2:282 ask believers to do when they make a debt for a fixed term?"
         options:
           - { id: write, text: "Record it in writing.", correct: true, feedback: "Yes. The verse asks for writing, with fairness." }
-          - { id: secret, text: "Keep it secret between the two of them.", feedback: "The verse asks for writing and witnesses." }
-          - { id: memory, text: "Rely on each person's memory.", feedback: "The verse gives avoiding doubt as one reason to write." }
+          - { id: secret, text: "Have a witness remember it, with nothing written down.", feedback: "The verse asks for writing as well as witnesses." }
+          - { id: memory, text: "Write it down only when the sum is large.", feedback: "The verse says small and great debts alike." }
         unsure: "What helps two people avoid doubt later?"
         hint: "Think about what survives forgetting."
       - id: is-g11.u4.cb.2
@@ -192,8 +192,8 @@ checks:
         prompt: "What does it mean to be easy when asking for what is owed?"
         options:
           - { id: gentle, text: "Asking gently and allowing for difficulty while staying truthful.", correct: true, feedback: "Yes. Ease and truth go together." }
-          - { id: false, text: "Pretending nothing is owed when it is.", feedback: "That hides the truth." }
-          - { id: harsh, text: "Insisting on payment at once however the person is placed.", feedback: "That is the opposite of easy." }
+          - { id: false, text: "Letting the matter drop without a word, to avoid awkwardness.", feedback: "Forgiving is a clear choice. Silence leaves both sides unsure." }
+          - { id: harsh, text: "Giving more time only if a small charge is added.", feedback: "A charge adds to the difficulty." }
         unsure: "Can you be gentle and truthful at once?"
         hint: "Look for what keeps both kindness and truth."
       - id: is-g11.u4.cb.3
@@ -205,8 +205,8 @@ checks:
         prompt: "Which statement does the report shown support?"
         options:
           - { id: hands, text: "Food earned by the work of one's own hands is praised.", correct: true, feedback: "Yes. It also gives a prophet as an example." }
-          - { id: ban, text: "Eating food that someone else gives is forbidden.", feedback: "Praise of one way is not a ban on others." }
-          - { id: rank, text: "Craft work is ranked above all study.", feedback: "The report does not compare work with study." }
+          - { id: ban, text: "A person should never accept food that someone else earned.", feedback: "Praise of one way is not a ban on others." }
+          - { id: rank, text: "Selling goods earns less reward than making things by hand.", feedback: "The report praises earning by one's own work. It does not rank trade below craft." }
         unsure: "What does the report praise?"
         hint: "Find the praise and ask if it also forbids anything."
       - id: is-g11.u4.cb.4
@@ -214,9 +214,9 @@ checks:
         kind: apply
         rationale: "Spotting concealment in a new sale, from lesson 14."
         type: choice
-        prompt: "A fictional stall sells a jar of honey with a price card. The seller knows the jar is half water. What should happen?"
+        prompt: "A fictional stall sells a boxed puzzle marked complete. The seller knows many pieces are missing. What should happen?"
         options:
-          - { id: tell, text: "Say clearly on the card that water has been added, or sell it as something else.", correct: true, feedback: "Yes. The buyer must know what is being bought." }
+          - { id: tell, text: "Say clearly on the card which pieces are missing, or sell it as spare pieces.", correct: true, feedback: "Yes. The buyer must know what is being bought." }
           - { id: low, text: "Lower the price a little and say nothing.", feedback: "A lower price does not tell the buyer the truth." }
           - { id: sign, text: "Ask the buyer to sign the receipt.", feedback: "A signature does not reveal what was hidden." }
         unsure: "What would the buyer believe they are paying for?"
@@ -229,8 +229,8 @@ checks:
         prompt: "A written agreement for a fictional borrowed guitar is signed. The lender knew a string peg was broken and left it out. What is true?"
         options:
           - { id: note, text: "The record is real, but a fact that matters was hidden from the borrower.", correct: true, feedback: "Yes. Writing does not replace honesty." }
-          - { id: cover, text: "The writing makes the broken peg the borrower's fault.", feedback: "The borrower was not told about it." }
-          - { id: fine, text: "Nothing is wrong, since the agreement was kept in writing.", feedback: "The omission matters even with a record." }
+          - { id: cover, text: "The borrower accepted the guitar, so the peg is now their concern.", feedback: "They accepted without knowing about it." }
+          - { id: fine, text: "The lender did nothing wrong, since nobody asked about the peg.", feedback: "Waiting to be asked still hides a fact that matters." }
         unsure: "What did the borrower know when signing?"
         hint: "Compare what was written with what was known."
 updated: "2026-12-16"

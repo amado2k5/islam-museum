@@ -14,7 +14,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: sign, term: sign, plain: "something that points people to think about Allah" }
   - { id: ranking, term: ranking, plain: "putting people in order from higher to lower" }
-  - { id: conduct, term: conduct, plain: "how a person behaves" }
+  - { id: taqwa, term: taqwa, plain: "being mindful of Allah and living by it" }
 sources: ["q:49:13", "q:30:21-22"]
 
 steps:
@@ -51,11 +51,11 @@ steps:
         ref: "q:49:13"
         teach_heading: What this verse says
         teach: |
-          The verse speaks to all people. Allah created them male and female and made them nations and tribes so that they may know one another. The noblest in His sight is the best in *conduct*, and Allah knows and is aware.
+          The verse speaks to all people. Allah created them male and female and made them nations and tribes so that they may know one another. The noblest in His sight is, in Pickthall's words, the best in conduct. The Arabic speaks of *taqwa*, which commentators explain as the measure, not family line. Allah knows and is aware.
         applies: |
-          Difference is given a purpose: knowing one another. Nobility is tied to conduct, not to nation or tribe.
+          Difference is given a purpose: knowing one another. Honour with Allah goes by taqwa, not by nation, tribe, language or appearance.
       - type: gloss
-        term: conduct
+        term: taqwa
       - type: source
         ref: "q:30:21-22"
         teach_heading: What these verses say
@@ -77,7 +77,7 @@ steps:
         setup: "Tariq hears a pupil say that people who speak differently are less clever."
         moves:
           - { label: Source says, text: "30:22 names different languages among the signs." }
-          - { label: Also, text: "49:13 ties nobility to conduct." }
+          - { label: Also, text: "49:13 ties honour with Allah to taqwa." }
           - { label: So, text: "The verses give no support to judging cleverness or worth by language." }
 
   - id: try
@@ -95,7 +95,7 @@ steps:
           - { id: c1, text: "People were made nations and tribes so that they may know one another.", category: verse, feedback: "This is in 49:13." }
           - { id: c2, text: "The difference of languages and colours is among the signs.", category: verse, feedback: "This is in 30:22." }
           - { id: c3, text: "One language is nobler than all others.", category: added, feedback: "Neither passage says this." }
-          - { id: c4, text: "The noblest in Allah's sight is the best in conduct.", category: verse, feedback: "This is in 49:13." }
+          - { id: c4, text: "The noblest in Allah's sight is the one with most taqwa.", category: verse, feedback: "This is in 49:13." }
           - { id: c5, text: "I can tell who is noblest by looking at them.", category: added, feedback: "The verse puts nobility in Allah's sight. It does not let an onlooker judge." }
         hint: "Point to the words. If you cannot, a reader has added it."
 
@@ -109,7 +109,7 @@ steps:
       - type: safety
         title: If someone is being hurt
         text: |
-          If someone is mocked, threatened or feels unsafe, talk to a trusted adult straight away. You do not need proof.
+          If you or someone else is mocked, threatened or unsafe, tell a trusted adult as soon as you can. If they do not help, tell another. In immediate danger, contact local emergency services when it is safe. You do not need proof.
       - type: choice
         id: proud
         evidence: guided
@@ -157,11 +157,11 @@ steps:
           options:
             - { id: kind, text: "Stand by the pupil and ask about their words with real interest.", correct: true, feedback: "Yes. It honours the difference and helps people know one another." }
             - { id: copy, text: "Tell the pupil to lose the accent quickly to stop the mocking.", feedback: "That puts the burden on the pupil. The fault is in the mocking." }
-            - { id: silent, text: "Say nothing, since accents are not something the verses mention.", feedback: "The verses speak of languages and of conduct. Staying silent leaves the mocking to continue." }
+            - { id: silent, text: "Say nothing, since accents are not something the verses mention.", feedback: "The verses speak of languages and of how people stand before Allah. Silence leaves the mocking to continue." }
 
 recall:
   - { id: is-g11.u6.l21.r1, q: "What purpose does 49:13 give for nations and tribes?", a: "That people may know one another." }
-  - { id: is-g11.u6.l21.r2, q: "What does 49:13 connect with nobility in Allah's sight?", a: "The best conduct, not nation, tribe or language." }
+  - { id: is-g11.u6.l21.r2, q: "What does 49:13 connect with nobility in Allah's sight?", a: "Taqwa, being mindful of Allah and living by it, not nation, tribe or language." }
 
 paper:
   title: Without a screen

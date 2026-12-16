@@ -75,7 +75,7 @@ investigation:
       blocks:
         - type: text
           text: |
-            On paper, write the clause again with any change you want. Under it write a note of three parts: when and where the old document was made, one way the two differ, and one thing the old document cannot decide for Larch Yard.
+            The clause is for ordinary disagreements only. Abuse, threats or serious danger must not wait for a talk or require anyone to face the other person: they go to a trusted adult, or to emergency services when it is safe if danger is immediate. On paper, write the clause again with any change you want. Under it write a note of three parts: when and where the old document was made, one way the two differ, and one thing the old document cannot decide for Larch Yard.
         - type: teachback
           id: note-model
           prompt: "Write your note, then compare it with this model."
@@ -105,8 +105,8 @@ checks:
         prompt: "About the Constitution of Medina, what do the museum's records say historians discuss?"
         options:
           - { id: one, text: "Whether it was one agreement or several.", correct: true, feedback: "Yes. That is exactly the question the museum records." }
-          - { id: exist, text: "Whether there was any city called Medina.", feedback: "The record is about relations in Medina. The discussion is about the form of the document." }
-          - { id: today, text: "Which modern countries must follow it.", feedback: "The record makes no such claim." }
+          - { id: exist, text: "Whether it applied only to the believers.", feedback: "The account itself speaks of other communities, and this is not the debate it records." }
+          - { id: today, text: "Whether it was written in Makkah or in Madinah.", feedback: "The record places it in Medina." }
         unsure: "Think about the form of the text: was it a single piece?"
         hint: "The question concerns how the text was put together."
       - id: is-g11.u7.ca.2
@@ -117,8 +117,8 @@ checks:
         prompt: "A group says a promise to help hide a wrong must be kept because it was promised. What does verse 5:2 add?"
         options:
           - { id: no, text: "Help one another in goodness, not in sin and aggression.", correct: true, feedback: "Yes. A promise cannot turn wrongdoing into help in goodness." }
-          - { id: keep, text: "Any promise between friends counts as goodness.", feedback: "The verse distinguishes what the help is for." }
-          - { id: silent, text: "Help is only for people you like.", feedback: "The verse speaks of goodness and piety, not liking. It also warns against letting hatred push you too far." }
+          - { id: keep, text: "The promise stands, but a member may simply stay quiet about the wrong.", feedback: "Quietly keeping it still helps the wrong along." }
+          - { id: silent, text: "Only promises that were written down have to be kept.", feedback: "The verse says nothing about writing. It asks what the help is for." }
         unsure: "Which kinds of help does the verse name, and which does it forbid?"
         hint: "Ask what the help would be for."
       - id: is-g11.u7.ca.3
@@ -129,9 +129,9 @@ checks:
         type: choice
         prompt: "Which plan best follows the concern this report describes?"
         options:
-          - { id: wish, text: "Ask what help you would wish for in their place, then offer it.", correct: true, feedback: "Yes. It begins with wishing for another what you wish for yourself." }
-          - { id: self, text: "Offer only what you no longer want yourself.", feedback: "The report speaks of wishing for others what one wishes for oneself." }
-          - { id: wait, text: "Wait until the other person has helped you first.", feedback: "The report names no condition of being repaid." }
+          - { id: wish, text: "Ask yourself what you would wish for in their place, then ask them what help they welcome.", correct: true, feedback: "Yes. Your own wish starts the concern, and their answer shapes the help." }
+          - { id: self, text: "Offer exactly what you would like, without asking whether they want it.", feedback: "Your wishes may not be theirs. Care includes finding out what helps them." }
+          - { id: wait, text: "Offer help to the people who have helped you before.", feedback: "The report names no condition of being repaid." }
         unsure: "Put yourself in the other person's place. What would you want?"
         hint: "Look for the plan that begins with your own wish for yourself."
       - id: is-g11.u7.ca.4
@@ -196,7 +196,7 @@ checks:
         options:
           - { id: both, text: "Care with an orphan's property, and keeping the covenant.", correct: true, feedback: "Yes. Both are in the verse." }
           - { id: trade, text: "Fair measures in trade, and writing debts down.", feedback: "Other verses speak of measures and writing. This one speaks of an orphan's property and the covenant." }
-          - { id: only, text: "Keeping promises only to friends and relatives.", feedback: "The verse does not limit the covenant to friends." }
+          - { id: only, text: "Keeping a promise only when it costs nothing.", feedback: "The verse says people will be asked about the covenant." }
         unsure: "Read the English once more and count the commands."
         hint: "Look for who is protected, and what is to be kept."
       - id: is-g11.u7.cb.4
@@ -207,8 +207,8 @@ checks:
         prompt: "A made-up team plans a free repair table. Which rule serves the common good?"
         options:
           - { id: all, text: "Anyone may bring an item, and no group's slogan is shown.", correct: true, feedback: "Yes. It helps anyone who needs it and joins no side." }
-          - { id: ours, text: "Only friends of the organisers may bring items.", feedback: "That leaves people out." }
-          - { id: cause, text: "Each item is mended if the owner signs up to a campaign.", feedback: "That turns help into recruiting for a side." }
+          - { id: ours, text: "Free repairs for all, with members of the organising group served first.", feedback: "Putting your own group first turns a common service into a benefit for members." }
+          - { id: cause, text: "Free repairs for anyone who lets their photo be used in publicity.", feedback: "That puts a price on the help and may expose a person's need." }
         unsure: "Who could be turned away by each rule?"
         hint: "Look for the rule with no hidden price."
       - id: is-g11.u7.cb.5
@@ -219,8 +219,8 @@ checks:
         prompt: "A made-up garden group reads a very old agreement about sharing water. What should it say in its own plan?"
         options:
           - { id: learn, text: "It suggests writing shares down; our own shares are ours to agree.", correct: true, feedback: "Yes. It borrows an idea and keeps the decision." }
-          - { id: copy, text: "It fixes our shares exactly, so no one may discuss them.", feedback: "The old agreement was made for other people." }
-          - { id: none, text: "It can say nothing to us because it is old.", feedback: "It can still suggest a question to ask." }
+          - { id: copy, text: "We adopt its shares, since they worked for that group.", feedback: "What worked for them may not fit us. The decision is ours." }
+          - { id: none, text: "We use it only if its authors share our faith.", feedback: "An idea about writing shares down can be weighed wherever it comes from." }
         unsure: "Which option learns from it without being ruled by it?"
         hint: "Ask what idea can travel and what decision stays with the group."
 updated: "2026-12-16"

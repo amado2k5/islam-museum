@@ -12,12 +12,12 @@ summary_points:
   - "Qur'an 57:7 asks people to spend from what they have been made trustees of. A trust brings duties; it does not let others take what is held."
   - "Qur'an 9:60 names the headings zakat is for. The list does not decide whether one particular person is owed it."
   - "Qur'an 2:188 forbids consuming others' property wrongly. 2:275 permits trade and forbids usury; applying this to a modern product needs a qualified scholar."
-  - "Giving can help once or keep helping. A waqf keeps the property and gives its yield, and good giving protects dignity."
+  - "Giving can help once or keep helping. A waqf, in its common form, keeps the property and gives its yield. Good giving protects dignity."
 key_visual: is-g11-u5-held-in-care
 handout:
   title: A plan for a fair fund
   task: |
-    Invent a fund in a made-up town. On one page write: what it is for; where each kind of money goes; one way it protects the dignity of the people helped; one thing that keeps helping; and two questions it does not decide, with who should be asked.
+    Invent a fund in a made-up town. On one page write: what it is for; where each kind of money goes; one way it protects the dignity of the people helped; one thing that keeps helping; and at least one thing it does not decide, with who should be asked.
   needs: Paper and a pen.
 investigation:
   id: is-g11.u5.inv
@@ -76,7 +76,7 @@ investigation:
           id: plan
           prompt: "Now write or say your plan in a few sentences: what the fund is for, how the two kinds of money are kept, one lasting help, how names are handled and one thing you do not decide."
           model: |
-            The fund keeps zakat money apart and uses it only for the headings of 9:60, with each case checked by a qualified scholar. Ordinary gifts help with other needs. The committee asks a qualified person about setting the room aside as a waqf, so that its rent keeps helping. Reports show totals and no names. The plan does not decide who owes zakat.
+            The fund keeps zakat money apart and uses it only for the headings of 9:60, with each case checked by a qualified scholar. Ordinary gifts help with other needs. The committee asks a qualified person about setting the room aside as a waqf, so that its rent keeps helping. Reports show broad totals that identify nobody, and no names. The plan does not decide who owes zakat.
           criteria:
             - "It keeps zakat apart and names a source for that."
             - "It protects the dignity of those helped."
@@ -86,7 +86,7 @@ investigation:
           evidence: independent
           prompt: "The member asks again to post names, to prove the fund is honest. What is the fairest way to show honesty?"
           options:
-            - { id: totals, text: "Publish totals by heading and let a trusted checker see the records.", correct: true, feedback: "Yes. It can be checked and nobody is exposed." }
+            - { id: totals, text: "Publish broad totals that cannot point to anyone, and let a trusted checker see the records.", correct: true, feedback: "Yes. It can be checked and nobody is exposed." }
             - { id: names, text: "Publish the names, because honesty means that everything is shown.", feedback: "Honesty can be shown without exposing people. Ask what the person helped would want known." }
             - { id: trust, text: "Publish nothing, because people should simply trust the committee.", feedback: "A trust is something to answer for. A record that someone can check helps to do that." }
           unsure: "Who needs to see details, and who only needs to know that the money went where it should?"
@@ -117,8 +117,8 @@ checks:
         prompt: "Which of these is named among the headings in Qur'an 9:60?"
         options:
           - { id: debt, text: "People who are in debt.", correct: true, feedback: "Yes. Debtors are named in the verse." }
-          - { id: build, text: "Builders of a new hall.", feedback: "No heading in the verse names builders. Think of people described by a need, task or situation." }
-          - { id: gifts, text: "People who have given before.", feedback: "Having given before is not a heading in the verse." }
+          - { id: build, text: "Anyone who runs a useful project.", feedback: "Usefulness alone is not one of the headings." }
+          - { id: gifts, text: "The neighbours of those who give.", feedback: "Neighbours are not a heading in this verse." }
         unsure: "Try saying the headings from memory."
         hint: "Which one describes a need or situation the verse mentions?"
       - id: is-g11.u5.ca.2
@@ -130,7 +130,7 @@ checks:
         options:
           - { id: duty, text: "It is in my care, and I have duties about how I use it.", correct: true, feedback: "Yes. A trust brings something to answer for." }
           - { id: any, text: "It is in my care, so anyone may take it when they need it.", feedback: "Duties on the holder do not give others a right to take." }
-          - { id: free, text: "It is mine, so there is nothing about its use to answer for.", feedback: "Calling something a trust means there is something to answer for." }
+          - { id: free, text: "It is mine once I have paid what is due, with nothing else to answer for.", feedback: "A trust is wider than one payment: how it is used still matters." }
         unsure: "Who has the duty in a trust?"
         hint: "Ask who must answer for it."
       - id: is-g11.u5.ca.3
@@ -141,9 +141,9 @@ checks:
         type: choice
         prompt: "Read the verse shown. Which act does it forbid?"
         options:
-          - { id: judge, text: "Using property to reach judges so as to take from others.", correct: true, feedback: "Yes. The verse names this." }
+          - { id: judge, text: "Using property to reach judges so as to knowingly take others' property wrongfully.", correct: true, feedback: "Yes. The verse names wrongful taking, done knowingly." }
           - { id: ask, text: "Taking a dispute about property to any judge at all.", feedback: "The verse is about reaching judges with property in order to take from others knowingly, not about every dispute." }
-          - { id: sell, text: "Selling goods for more than the seller paid for them.", feedback: "Trade is not mentioned in this verse." }
+          - { id: sell, text: "Going to a judge to recover what is rightly your own.", feedback: "The verse forbids taking what belongs to others, not recovering your own." }
         unsure: "Find the second part of the verse. What is the judge being used for?"
         hint: "Read the whole verse, including why the judges are approached."
       - id: is-g11.u5.ca.4
@@ -154,7 +154,7 @@ checks:
         prompt: "A family sets aside a small field so that its crop goes to a school every year and the field is never sold. Which description fits?"
         options:
           - { id: lasting, text: "Lasting giving, in which the property is kept and its yield helps.", correct: true, feedback: "Yes. That matches the museum's description of a waqf. Legal details need a qualified person." }
-          - { id: once, text: "A one-off gift, because the school receives a crop each time.", feedback: "Repeated yield from kept property is not a single gift." }
+          - { id: once, text: "A one-off gift each year, since the family may stop whenever it likes.", feedback: "The case says the field is set aside and never sold, not offered year by year." }
           - { id: loan, text: "A loan to the school, which the family may recall at any time.", feedback: "Nothing says it can be recalled; the field is set aside." }
         unsure: "What happens to the field, and what happens to the crop?"
         hint: "Separate the thing kept from what it brings in."
@@ -182,8 +182,8 @@ checks:
         prompt: "According to Qur'an 57:7, what are people asked to do with what they are made trustees of?"
         options:
           - { id: spend, text: "Spend from it.", correct: true, feedback: "Yes. The verse asks for spending, with belief." }
-          - { id: hoard, text: "Store all of it.", feedback: "The verse asks for spending, not storing." }
-          - { id: share, text: "Divide it equally.", feedback: "The verse gives no rule of equal division." }
+          - { id: hoard, text: "Keep all of it until a need appears.", feedback: "The verse asks for spending from it." }
+          - { id: share, text: "Give all of it away.", feedback: "The verse says to spend from it. It does not ask for all." }
         unsure: "Try to recall the verb in the verse."
         hint: "Is it about keeping, dividing or spending?"
       - id: is-g11.u5.cb.2
@@ -207,8 +207,8 @@ checks:
         prompt: "Read the report shown. Which statement keeps to what it says?"
         options:
           - { id: begin, text: "It asks the giver to begin with those they support.", correct: true, feedback: "Yes. That is in the report." }
-          - { id: shame, text: "It says anyone who receives help should feel ashamed.", feedback: "The report prefers giving and praises restraint in asking; it does not tell anyone to be shamed." }
-          - { id: all, text: "It asks the giver to give away everything they own.", feedback: "It praises giving from what remains after one's needs." }
+          - { id: shame, text: "It says giving is better than receiving, so receiving is wrong.", feedback: "Preferring one does not make the other wrong." }
+          - { id: all, text: "It asks the giver to help strangers before those they support.", feedback: "The report says the opposite: begin with those you support." }
         unsure: "Check each statement against the report one part at a time."
         hint: "Which statement can you point to in the report?"
       - id: is-g11.u5.cb.4

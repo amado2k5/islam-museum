@@ -6,7 +6,7 @@ title: What the page can settle
 question: What can a verse or a report show, and what can it not settle?
 outcome:
   id: is-g11.u1.o1
-  can: separate what a verse or report says from a scholar's conclusion and a reader's assumption
+  can: separate what a verse or report says from a reasoned conclusion and an unsupported assumption
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
@@ -62,7 +62,7 @@ steps:
         term: assumption
       - type: text
         text: |
-          Keep three things apart. First, what the source says. Second, what a scholar concludes, by comparing many texts and giving reasons. Third, what a reader assumes, often without noticing. A scholar's conclusion can be weighed. An assumption has not yet been tested at all.
+          Keep three things apart. First, what the source says. Second, what someone concludes from it by giving reasons: say whether that is a named scholar or your own reasoning. Third, what a reader assumes, often without noticing. Reasons can be weighed. An assumption has not been tested.
       - type: example
         title: A worked example
         setup: "A claim: \"Cousins who have stopped speaking can be ignored for good.\""
@@ -83,11 +83,11 @@ steps:
         prompt: Where does each sentence belong?
         categories:
           - { id: says, label: "The source says this" }
-          - { id: scholar, label: "A scholar's conclusion" }
+          - { id: scholar, label: "A conclusion with reasons" }
           - { id: reader, label: "A reader's assumption" }
         items:
           - { id: i1, text: "People were created from a single soul (4:1).", category: says, feedback: "These words are in the verse." }
-          - { id: i2, text: "\"Having compared several texts, I conclude that ties can be kept in more than one way, and here are my reasons.\"", category: scholar, feedback: "Reasons are given from several texts, so a reader can weigh them." }
+          - { id: i2, text: "\"4:1 asks care for family ties and Bukhari 5991 praises keeping a cut tie, so I conclude that one side's silence does not end the other's care.\"", category: scholar, feedback: "Two texts and a step of reasoning are shown, so a reader can weigh them." }
           - { id: i3, text: "Keeping a tie goes beyond repaying good (Bukhari 5991).", category: says, feedback: "This is the point of the report." }
           - { id: i4, text: "Of course this means a weekly phone call.", category: reader, feedback: "\"Of course\" hides a step that nobody has shown." }
         hint: "Ask of each sentence: is it in the source, argued from sources, or just taken for granted?"
@@ -109,7 +109,7 @@ steps:
       - type: safety
         title: Ties and safety
         text: |
-          Keeping ties never means staying silent about harm. If you are unsafe or worried at home, talk to a trusted adult straight away. You do not need proof.
+          Keeping ties never means staying silent about harm. If you are unsafe, frightened or being hurt, tell a trusted adult as soon as you can. If they do not help, tell another. In immediate danger, contact local emergency services when it is safe. You do not need proof.
 
   - id: transfer
     title: Try somewhere new
@@ -142,7 +142,7 @@ steps:
             - { id: drop, text: "The word is unclear, so the verse should not be used about family at all.", feedback: "The verse plainly asks for care here. Say what it asks and stop there." }
 
 recall:
-  - { id: is-g11.u1.l1.r1, q: "What are the three things to keep apart when reading a source?", a: "What the source says, what a scholar concludes with reasons, and what a reader assumes without showing it." }
+  - { id: is-g11.u1.l1.r1, q: "What are the three things to keep apart when reading a source?", a: "What the source says, what someone concludes with reasons, and what a reader assumes without showing it." }
   - { id: is-g11.u1.l1.r2, q: "What does Bukhari 5991 add about family ties, and what does it leave open?", a: "Keeping a tie includes holding on to relatives who cut it, not only repaying good. It does not say how often or in what form." }
 
 explore:
@@ -154,4 +154,4 @@ explore:
 paper:
   title: Without a screen
   text: |
-    Fold a page into three columns: Source says, Scholar concludes, Reader assumes. Sort these: "People were created from a single soul." "After comparing several texts, I conclude there are several ways to keep ties." "Keeping a tie goes beyond repaying good." "Of course this means a weekly call." Then write one card for 4:1 with its claim and its limit.
+    Fold a page into three columns: Source says, Reasoned conclusion, Reader assumes. Sort these: "People were created from a single soul." "4:1 asks care for ties and Bukhari 5991 praises keeping a cut tie, so one side's silence does not end the other's care." "Keeping a tie goes beyond repaying good." "Of course this means a weekly call." Then write one card for 4:1 with its claim and its limit.

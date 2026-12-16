@@ -15,7 +15,7 @@ terms:
   - { id: orphan, term: orphan, plain: "a child who has lost a parent" }
   - { id: needy, term: needy, plain: "people who lack what they need" }
   - { id: dignity, term: dignity, plain: "the worth of a person, which help should respect" }
-sources: ["h:bukhari-6005", "q:17:23-24", "q:4:36"]
+sources: ["h:bukhari-6005", "q:17:23-24", "q:4:36", "w:museum-records"]
 
 steps:
   - id: open
@@ -51,14 +51,19 @@ steps:
         ref: "q:17:23-24"
         teach_heading: Parents in old age
         teach: |
-          The passage asks kindness to parents, especially when one or both reach old age: no word of contempt, no pushing away, gracious words, humble mercy and a prayer for them.
+          The passage asks kindness to parents, especially when one or both reach old age: no word of contempt, no harsh rebuff, gracious words, humble mercy and a prayer for them.
       - type: source
         ref: "q:4:36"
         teach_heading: A wide list
         teach: |
-          This verse asks kindness to parents, relatives, orphans, the needy, neighbours near and not kin, the fellow traveller, the wayfarer and those the translation calls slaves, people held in bondage then.
+          This verse asks kindness to parents, relatives, orphans, the needy, neighbours near and not kin, the fellow traveller, the wayfarer and those the translation calls slaves. It describes bondage as it then existed, and approves of holding no one today.
       - type: gloss
         term: orphan
+      - type: more
+        title: A narrower meaning in fiqh
+        source: "w:museum-records"
+        text: |
+          The museum's page on the orphan in fiqh, drawing on the Kuwaiti Encyclopaedia of Jurisprudence, says that in legal usage an orphan is a child whose father died before the child reached puberty. Everyday English also uses the word for a child who lost either parent. Every bereaved child deserves care.
       - type: gloss
         term: needy
       - type: gloss
@@ -109,7 +114,7 @@ steps:
       - type: safety
         title: When help is about safety
         text: |
-          If a child or an adult seems unsafe, hurt or frightened, tell a trusted adult straight away. Do not investigate by yourself. You do not need proof.
+          If a child or an adult seems unsafe, hurt or frightened, tell a trusted adult as soon as you can. If they do not act, tell another. In immediate danger, contact local emergency services when it is safe. Do not investigate by yourself. You do not need proof.
 
   - id: transfer
     title: Try somewhere new

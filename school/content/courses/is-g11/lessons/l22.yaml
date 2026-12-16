@@ -14,7 +14,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: compulsion, term: compulsion, plain: "forcing someone to do or accept something" }
   - { id: conviction, term: conviction, plain: "what a person firmly believes" }
-  - { id: retell, term: retelling, plain: "saying again in your words, without adding or cutting" }
+  - { id: retell, term: retelling, plain: "saying again in your words without adding, and saying what you leave out" }
 sources: ["q:2:256", "q:5:48", "q:109:1-6"]
 
 steps:
@@ -57,6 +57,9 @@ steps:
         teach_heading: What this verse says
         teach: |
           To Prophet Muhammad it says: the Scripture confirms and watches over what came before; judge by what Allah revealed, not leaving the truth for their wishes. Each was given a law and a way. Allah could have made one community, but tests you. So compete in good works; all return to Him, who will explain your differences.
+      - type: text
+        text: |
+          Commentators such as Ibn Kathir read "a law and a way" in 5:48 as the laws given with earlier revelations, and the Qur'an as a witness over earlier scripture. Using the verse about differences among neighbours today is this course's application.
       - type: source
         ref: "q:109:1-6"
         teach_heading: What this surah says
@@ -77,7 +80,7 @@ steps:
         moves:
           - { label: Source says, text: "No compulsion, and the right way is clear from error." }
           - { label: Compare, text: "The verse says there is a right way. It does not say belief is unimportant." }
-          - { label: Retell, text: "Nobody is to be forced, and the verse still says which way is right." }
+          - { label: Summarise, text: "Its opening: nobody is to be forced, and the right way is clear. The rest of the verse is left out here." }
 
   - id: try
     title: Which verse?
@@ -105,11 +108,11 @@ steps:
     blocks:
       - type: text
         text: |
-          A good retelling keeps both parts: no one is forced, and the verse still speaks of a right way. Cutting either half changes it.
+          A good summary of the opening keeps both parts: no one is forced, and there is still a right way. The verse goes on, about belief in Allah and a firm handhold, so call it a summary, not the whole verse.
       - type: choice
         id: half
         evidence: guided
-        prompt: "Which is the most careful retelling of 2:256?"
+        prompt: "Which is the most careful short summary of the opening of 2:256?"
         options:
           - id: both
             text: No one is to be forced in religion; the right way is clear from error.
@@ -162,4 +165,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Write a one-line retelling of each passage. Then, for each, write one thing it does not say. Check your retellings against the passages and cut anything you added.
+    Write a one-line summary of each passage. For each, write one thing you left out and one thing it does not say. Check them against the passages and cut anything you added.

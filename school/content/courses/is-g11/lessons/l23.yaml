@@ -15,7 +15,7 @@ terms:
   - { id: justice, term: justice, plain: "giving each person what is fair" }
   - { id: condition, term: condition, plain: "a limit that says when something applies" }
   - { id: companion, term: Companion, plain: "a person who met Prophet Muhammad and believed in him" }
-sources: ["q:60:8", "h:bukhari-1312"]
+sources: ["q:60:8", "q:5:8", "h:bukhari-1312", "h:muslim-962"]
 
 steps:
   - id: open
@@ -53,20 +53,30 @@ steps:
         teach: |
           Allah does not forbid believers from showing kindness and dealing justly with those who have not fought them over religion and have not driven them from their homes. Allah loves those who deal justly.
         applies: |
-          The verse sets a *condition* about who it describes. It allows kindness and *justice* for such people. This lesson does not discuss others.
+          The verse sets a *condition* about who it describes. It expressly permits kindness and just dealing toward them. It does not take away anyone else's right to *justice*: 5:8 asks for it even toward people one hates.
       - type: gloss
         term: justice
       - type: gloss
         term: condition
+      - type: more
+        title: Justice toward everyone
+        source: "q:5:8"
+        text: |
+          This verse tells believers not to let hatred of any people lead them to be unjust. It is why the limit in this lesson is never a permission to treat anyone unfairly.
       - type: source
         ref: "h:bukhari-1312"
         teach_heading: What this report teaches
         teach: |
-          Two Companions stood as a funeral passed, although they were told the dead person was not a Muslim. They explained that Prophet Muhammad had stood for the funeral of a Jew and asked whether it was not a living soul.
+          Abd al-Rahman ibn Abi Layla tells that two Companions, Sahl ibn Hunayf and Qays ibn Sad, stood as a funeral passed, although they were told the dead person was not a Muslim. They explained that Prophet Muhammad had stood for the funeral of a Jew and asked whether it was not a living soul.
         applies: |
           The report shows respect for a human life at a funeral. It does not tell us every custom a visitor may take part in.
       - type: gloss
         term: companion
+      - type: more
+        title: Must people stand for a funeral?
+        source: "h:muslim-962"
+        text: |
+          This lesson does not say so. A report in Sahih Muslim (number 962), narrated by Ali ibn Abi Talib, says that Prophet Muhammad stood and later remained seated. The course takes an ethical example from the incident, respect for a human being, and sets no practice to follow.
       - type: text
         text: |
           The verse allows something and praises justice; the report shows respect in one setting. Neither asks a person to change belief in order to be kind.

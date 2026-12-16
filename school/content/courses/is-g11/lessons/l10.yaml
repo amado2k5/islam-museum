@@ -76,7 +76,7 @@ steps:
       - type: safety
         title: When something is unsafe
         text: |
-          If anyone is frightened, hurt or unsafe at home or nearby, talk to a trusted adult straight away. You do not need proof.
+          If you are unsafe, frightened or being hurt, tell a trusted adult as soon as you can. If they do not help, tell another. In immediate danger, contact local emergency services when it is safe. You do not need proof.
 
   - id: try
     title: Harm or protection
@@ -92,8 +92,8 @@ steps:
         items:
           - { id: a, text: "Playing loud music after others have gone to bed.", category: harm, feedback: "It takes away rest." }
           - { id: b, text: "Agreeing quiet hours together and keeping them.", category: guard, feedback: "It guards rest and tells everyone what to expect." }
-          - { id: c, text: "Telling others what you saw through a neighbour's window.", category: harm, feedback: "It troubles privacy, and it is speech that is not good." }
-          - { id: d, text: "Leaving the stairs clear so a wheelchair can pass.", category: guard, feedback: "It keeps the way open for everyone." }
+          - { id: c, text: "Gossiping about what you saw through a neighbour's window.", category: harm, feedback: "It troubles privacy. Telling a trusted adult that someone may be in danger is a different thing, and is right." }
+          - { id: d, text: "Leaving the corridor clear so a wheelchair can pass.", category: guard, feedback: "It keeps the way open for everyone." }
         hint: "Ask whether a neighbour gains or loses rest, access or peace."
 
   - id: use

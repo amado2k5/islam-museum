@@ -72,7 +72,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Note for this task: in this group's plan, members are told the question first, then speak, then the reasons are weighed, then the choice is announced.
+          This group has three rules. Nobody can give a view on a question they have not heard. A reason can be weighed only after it has been given. The group announces a choice together with why, so the weighing must already be done.
       - type: order
         id: steps
         evidence: guided
@@ -84,8 +84,8 @@ steps:
           - { id: tell, text: "Announce the choice and say why." }
         orders:
           - [ask, speak, weigh, tell]
-        why: "The note says the question is told first, then people speak, then reasons are weighed, and the choice is announced last."
-        hint: "Follow the order set out in the note above."
+        why: "Views need a question first, weighing needs reasons that were given, and the announcement explains a weighing already done."
+        hint: "For each step, ask what must already have happened before it can be done."
 
   - id: repair
     title: Repair the quick vote
@@ -104,7 +104,7 @@ steps:
       - type: safety
         title: Speaking up safely
         text: |
-          A fair meeting never forces anyone to share private matters. If something at home or elsewhere makes you unsafe or worried, do not raise it in a group vote. Tell a trusted adult straight away. You do not need proof.
+          A fair meeting never forces anyone to share private matters. Safety worries do not belong in a group vote. If you are unsafe, frightened or being hurt, tell a trusted adult as soon as you can. If they do not help, tell another. In immediate danger, contact local emergency services when it is safe. You do not need proof.
 
   - id: transfer
     title: Try somewhere new

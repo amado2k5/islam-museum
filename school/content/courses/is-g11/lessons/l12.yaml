@@ -48,13 +48,18 @@ steps:
       - type: source
         ref: "q:5:2"
         teach: |
-          This verse speaks to believers. It tells them not to treat sacred things of the pilgrimage lightly, nor those going to the Sacred House, and it allows hunting after leaving the sacred territory. It says hatred of a people who once barred them must not push them to wrong. They are to help one another in goodness and piety, not in sin and wrongdoing, and to keep their duty to Allah, who is severe in punishment.
+          This verse speaks to believers. It tells them not to treat sacred things of the pilgrimage lightly, nor those going to the Sacred House, and it allows hunting once the pilgrim has left the state of ihram, the special state of pilgrimage (Pickthall writes of leaving the sacred territory). It says hatred of a people who once barred them must not push them to wrong. They are to help one another in goodness and piety, not in sin and wrongdoing, and to keep their duty to Allah, who is severe in punishment.
       - type: text
         text: |
           The museum records an earlier pact, Hilf al-Fudul, at about 586 CE, a date marked as tradition. Clans in Mecca gathered in the house of Abdullah ibn Jud'an and pledged to stand with anyone wronged in Mecca, local or not, until their right was returned. Young Muhammad witnessed it, and the record says Prophet Muhammad praised it after his prophethood.
       - type: text
         text: |
           A group can give a lone person courage, but it can also gather strength against someone who has no one. So two checks help. First, is the aim to restore what is right, or to get even? Second, are the means fair to everyone, including the person complained about? A group should be ready to stop if the facts turn out differently from what it first believed.
+      - type: more
+        title: Which record is this?
+        source: "w:museum-records"
+        text: |
+          This is the museum's event record "Hilf al-Fudul". For the pact it cites al-Mubarakpuri's The Sealed Nectar, Ibn Hisham's life of Prophet Muhammad and Mukhtasar Sirat al-Rasul. The date 586 is the record's own, marked as tradition.
       - type: gloss
         term: pact
       - type: example
@@ -72,7 +77,7 @@ steps:
       - type: order
         id: steps
         evidence: guided
-        prompt: A fictional group wants to protect the new pupil. Follow the plan on the noticeboard, which says to find out first, then check the aim, then choose a fair way, then act and review.
+        prompt: "A fictional group wants to protect the new pupil. Its noticeboard says: an aim is checked against what really happened; a way is chosen only for an aim that passed the check; nothing can be reviewed before it is done."
         items:
           - { id: act, text: "Offer to share the work, and check later that it has helped." }
           - { id: facts, text: "Ask what has actually happened and who is affected." }
@@ -80,8 +85,8 @@ steps:
           - { id: means, text: "Choose a way that wrongs no one, such as speaking with the teacher." }
         orders:
           - [facts, aim, means, act]
-        why: "The noticeboard sets the order. Facts come first, so the aim rests on them; then the means; then action and review."
-        hint: "Follow the noticeboard words one by one."
+        why: "The aim is checked against facts, the way serves a checked aim, and review needs something already done."
+        hint: "Ask which step needs nothing before it, then what each later step depends on."
 
   - id: use
     title: A harder case

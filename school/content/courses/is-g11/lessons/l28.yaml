@@ -31,9 +31,9 @@ steps:
         prompt: What would make the repair serve everyone?
         options:
           - id: open
-            text: A bench anyone may sit on, made for those who need it, with no club's flag.
+            text: A bench anyone may sit on, whose use does not depend on joining or backing a club.
             correct: true
-            feedback: "Yes. The help is for whoever needs it, and no club claims the people who use it."
+            feedback: "Yes. The help is for whoever needs it. A short thank-you to volunteers is fine, so long as nobody must join anything."
           - id: flag
             text: A bench carrying the flag of the club whose members do most of the work.
             feedback: "Work is good, but a flag can make others feel the bench is not for them."
@@ -52,7 +52,7 @@ steps:
         teach: |
           A report in Sahih Muslim (number 45), narrated by Anas ibn Malik, says that a person does not truly believe until they love for their brother, or it may be their neighbour, what they love for themselves.
         applies: |
-          The narrator is unsure whether the word was brother or neighbour, and the report keeps both. It invites a person to ask, "What would I wish for here?"
+          The report keeps both words, brother or neighbour. It invites a person to ask, "What would I wish for here?" Using it for everyone in a shared place is this lesson's application, not the report's wording.
       - type: source
         ref: "h:bukhari-13"
         teach: |
@@ -117,9 +117,9 @@ steps:
         prompt: A made-up village library lets in little light, and two groups argue about who should get credit for fixing it. What is the best start?
         options:
           - id: users
-            text: Ask the readers what makes reading hard, then fix that with no group's name on it.
+            text: Ask the readers what makes reading hard, then fix it together, with no conditions on who may use it.
             correct: true
-            feedback: "Yes. The need comes first, and credit does not divide the helpers."
+            feedback: "Yes. The need comes first. Thanking all who helped is fine; making help depend on allegiance is not."
           - id: credit
             text: Decide which group gets the credit before anyone touches a lamp.
             feedback: "Credit is not the need. Readers may wait while the groups argue."
@@ -136,7 +136,7 @@ steps:
             - { id: avoid, text: "Tell those who cannot use it to find another way in alone.", feedback: "That leaves them to carry the problem." }
 
 recall:
-  - { id: is-g11.u7.l28.r1, q: "What do the two reports ask a person to wish for others?", a: "What they wish for themselves. One report says it may be the word brother or neighbour." }
+  - { id: is-g11.u7.l28.r1, q: "What do the two reports ask a person to wish, and for whom?", a: "What they wish for themselves: for their brother, and in one report brother or neighbour. Applying it to everyone is this lesson's step." }
   - { id: is-g11.u7.l28.r2, q: "What makes a service action fair to everyone?", a: "It helps whoever needs it, takes no party side and is open to helpers and users." }
 
 paper:

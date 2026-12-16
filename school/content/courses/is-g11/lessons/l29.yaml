@@ -50,13 +50,13 @@ steps:
       - type: source
         ref: "q:4:135"
         teach: |
-          This verse speaks to believers. They are to stand firmly for justice as witnesses for Allah, even against themselves, their parents or relatives, whether the person is rich or poor. They are not to follow their own desires and so turn aside.
+          This verse speaks to believers. They are to stand firmly for justice as witnesses for Allah, even against themselves, their parents or relatives, whether the person is rich or poor, for Allah is nearer to both than they are. They are not to follow their own desires and so turn aside.
         applies: |
           A charter might rest a value of fairness here. The verse does not write any community's rules.
       - type: source
         ref: "q:49:13"
         teach: |
-          This verse speaks to all people. It says Allah created them male and female, and made them nations and tribes so that they may know one another. It says the noblest of them in Allah's sight is the best in conduct.
+          This verse speaks to all people. It says Allah created them male and female, and made them nations and tribes so that they may know one another. It says the noblest of them in Allah's sight is the one with most taqwa, being mindful of Allah and living by it (Pickthall: the best in conduct).
         applies: |
           A charter might rest a value of getting to know one another here. It gives no rank by family or nation.
       - type: source
@@ -105,6 +105,8 @@ steps:
         text: |
           Two mistakes are common: a value with no evidence, and evidence that does not support it. Check each line against its source, then add the limit. Some choices, such as opening times, are the community's own. Say so.
 
+          In a charter line, the value is what you claim, the source is your evidence and the limit is what the evidence does not show.
+
           Neighbours who do not accept these sources can still ask what a value means and whether a clause is fair. You can give them your reasons without asking them to believe.
 
   - id: transfer
@@ -137,7 +139,7 @@ steps:
 
 recall:
   - { id: is-g11.u8.l29.r1, q: "What are the three parts of a charter line in this lesson?", a: "The value, the source and the limit." }
-  - { id: is-g11.u8.l29.r2, q: "What does verse 49:13 say about who is noblest?", a: "In Allah's sight, the noblest is the best in conduct." }
+  - { id: is-g11.u8.l29.r2, q: "What does verse 49:13 say about who is noblest?", a: "In Allah's sight, the noblest is the one with most taqwa, mindfulness of Him lived out." }
 
 paper:
   title: Without a screen

@@ -4,12 +4,12 @@ slug: unit-1
 title: Ties of family
 question: What do the sources ask of family ties, and how far does a tie reach?
 intro: |
-  Family ties come up in many confident sentences. In this unit you read verses and reports on ties, parents, difference of faith and marriage. Each time you ask what the words say, what a scholar might conclude, and what a reader has simply assumed.
+  Family ties come up in many confident sentences. In this unit you read verses and reports on ties, parents, difference of faith and marriage. Each time you ask what the words say, what can be concluded from them with reasons, and what a reader has simply assumed.
 lessons: [is-g11.u1.l1, is-g11.u1.l2, is-g11.u1.l3, is-g11.u1.l4]
 likely_error: "Turning a general verse into a ruling about one particular family."
 repair: "Say what the source says and where it stops. A question about a real family needs a scholar or a trusted adult who knows the situation."
 summary_points:
-  - "Keep apart what a source says, what a scholar concludes with reasons, and what a reader assumes."
+  - "Keep apart what a source says, what someone concludes with reasons, and what a reader assumes."
   - "17:23-24 asks kindness to parents, especially in old age. Bukhari 5971 stresses the mother three times, then names the father."
   - "31:14-15 refuses obedience in giving God a partner and still asks kind company. Bukhari 2620 tells of a daughter told to keep good ties."
   - "30:21 names rest, love and mercy in marriage. It does not set out rules."
@@ -122,9 +122,9 @@ checks:
         type: choice
         prompt: "Which list matches what 17:23-24 asks toward parents in old age?"
         options:
-          - { id: right, text: "No word of contempt, no pushing away, gracious speech, humility and prayer.", correct: true, feedback: "Yes. These are in the two verses." }
-          - { id: money, text: "A fixed share of income, a shared home and a visit on each rest day.", feedback: "The verses name no income, home or timetable." }
-          - { id: obey, text: "Agreement with each of their opinions and silence whenever they speak.", feedback: "Gracious speech is asked, not silence or agreement with everything." }
+          - { id: right, text: "No word of contempt, no harsh rebuff, gracious speech, humility and prayer.", correct: true, feedback: "Yes. These are in the two verses." }
+          - { id: money, text: "Gentle speech and prayer, together with doing whatever they ask.", feedback: "Gentle speech and prayer are there, but the two verses do not ask for every request to be obeyed." }
+          - { id: obey, text: "No word of contempt, and a shared home with them once they are old.", feedback: "The first part is in the verses. They say nothing about where anyone lives." }
         unsure: "Think of how the verses describe speaking and behaving."
         hint: "Which list is about manner more than money or plans?"
       - id: is-g11.u1.ca.2
@@ -135,8 +135,8 @@ checks:
         prompt: "What does it mean to say that 30:21 describes a purpose and not a rulebook?"
         options:
           - { id: purpose, text: "It names rest, love and mercy, and does not list the steps or duties.", correct: true, feedback: "Yes. It tells what the bond holds, not how every detail works." }
-          - { id: free, text: "It means that no rules of marriage can be found in any source.", feedback: "Only this verse is silent on them. Other texts and scholars deal with rules." }
-          - { id: fail, text: "It means that each marriage is tested against the three words weekly.", feedback: "The verse sets no test and no timetable." }
+          - { id: free, text: "It names the purpose, so each couple may make whatever rules it likes.", feedback: "Silence in one verse does not hand over the rules. Other texts and scholars deal with them." }
+          - { id: fail, text: "Its three words replace the detailed rules found in other texts.", feedback: "The verse does not cancel or replace anything. It names what the bond holds." }
         unsure: "Read the three words and ask what kind of thing they are."
         hint: "A purpose tells what something is for. A rulebook tells what to do step by step."
       - id: is-g11.u1.ca.3
@@ -148,8 +148,8 @@ checks:
         prompt: "A speaker says, \"This verse tells us to respect family ties, so every uncle must be invited to every meal.\" Which part comes from the verse?"
         options:
           - { id: first, text: "The care for family ties. The part about meals is the speaker's addition.", correct: true, feedback: "Yes. The verse names ties and says nothing about meals." }
-          - { id: both, text: "Both parts, because a verse number would make both parts certain.", feedback: "A number only tells where to look. Read what is there." }
-          - { id: neither, text: "Neither part, because the verse does not mention ties at all.", feedback: "Look at the words about the wombs: they point to family ties." }
+          - { id: both, text: "Both parts, since inviting relatives is a usual way of respecting ties.", feedback: "A usual custom is still not in the words. The verse names no meals." }
+          - { id: neither, text: "Neither part, because the verse speaks only of duty toward Allah.", feedback: "It does speak of duty to Allah, and also of the wombs, which points to family ties." }
         unsure: "Find the word in the verse that points to ties, then look for meals."
         hint: "Which words would you find if you read the verse?"
       - id: is-g11.u1.ca.4
@@ -172,8 +172,8 @@ checks:
         prompt: "A person writes, \"4:1 says to care for ties, so this invented family must hold one gathering each month.\" What is the best reply?"
         options:
           - { id: care, text: "The verse asks care for ties. The monthly plan is a decision it does not give.", correct: true, feedback: "Yes. A family may choose a plan, but the verse does not require it." }
-          - { id: agree, text: "A monthly plan must be right, since care needs some fixed schedule.", feedback: "The verse fixes no schedule." }
-          - { id: drop, text: "The verse says nothing that could guide this family at all.", feedback: "It does guide: it asks care for ties." }
+          - { id: agree, text: "A monthly gathering is good care, so the verse can be said to require it.", feedback: "A plan can be good without being required. The verse fixes no schedule." }
+          - { id: drop, text: "The verse speaks generally, so it has no bearing on any family's plan.", feedback: "It does bear on it: a plan can serve the care the verse asks for." }
         unsure: "Which part is general and which part is one family's plan?"
         hint: "Ask whether the verse gives the plan or only the value behind it."
   b:
@@ -188,7 +188,7 @@ checks:
         prompt: "Which three words did the unit draw from 30:21?"
         options:
           - { id: rlm, text: "Rest, love and mercy.", correct: true, feedback: "Yes. These are the three." }
-          - { id: other, text: "Duty, wealth and honour.", feedback: "Those are not the words of this verse." }
+          - { id: other, text: "Rest, love and obedience.", feedback: "Obedience is not one of the three words drawn from this verse." }
           - { id: near, text: "Patience, truth and obedience.", feedback: "Good values, but not the verse's three words." }
         unsure: "Think of what the verse says people find, and what God set between them."
         hint: "One word is about finding calm."
@@ -213,8 +213,8 @@ checks:
         prompt: "Which statement does this report support?"
         options:
           - { id: ties, text: "A daughter was told to keep good ties with a mother of another faith.", correct: true, feedback: "Yes. That is what is described." }
-          - { id: faith, text: "A daughter was told to share her mother's beliefs in order to keep ties.", feedback: "The report is about ties, not about changing belief." }
-          - { id: gift, text: "A daughter was told to give her mother a fixed sum every month.", feedback: "No sum or timetable appears in the report." }
+          - { id: faith, text: "A daughter could keep ties only if belief was never mentioned again.", feedback: "The report sets no such condition." }
+          - { id: gift, text: "A daughter was told that keeping ties meant supporting her mother with money.", feedback: "The report speaks of keeping good ties. It names no sum or rule about money." }
         unsure: "What was the question asked, and what was the answer?"
         hint: "Keep to the question and the yes."
       - id: is-g11.u1.cb.4
@@ -225,7 +225,7 @@ checks:
         prompt: "Which answer gives a claim, its evidence and its limit about speaking to parents?"
         options:
           - { id: full, text: "Speak graciously: 17:23 asks it. It does not say how to handle every disagreement.", correct: true, feedback: "Yes. All three parts are there." }
-          - { id: noev, text: "Speak graciously, because everyone knows that is what parents like.", feedback: "No source is given and no limit is marked." }
+          - { id: noev, text: "Speak graciously, since customs differ and this is all anyone can say.", feedback: "A source can be given here, and a limit can be named more precisely." }
           - { id: nolim, text: "17:23 asks gracious speech, so it settles every quarrel about money.", feedback: "The evidence is there but the limit is missing, and a claim about money is added." }
         unsure: "Check for a source and a sentence about what it does not say."
         hint: "Look for all three parts."
@@ -236,7 +236,7 @@ checks:
         type: choice
         prompt: "In an invented story, a neighbour says, \"Ties must be kept, so this woman has no right to protect herself from a relative who frightens her.\" What is the best reply?"
         options:
-          - { id: safe, text: "A call to keep ties does not ask anyone to bear harm. She should get help.", correct: true, feedback: "Yes. A trusted adult or someone who can help should be told. No proof is needed first." }
+          - { id: safe, text: "A call to keep ties does not ask anyone to bear harm. She should get help.", correct: true, feedback: "Yes. She should tell a trusted adult, or another if the first does not help, and emergency services in immediate danger. No proof is needed." }
           - { id: stay, text: "The call to keep ties comes first, so she must accept whatever happens.", feedback: "No source in this unit asks a person to accept harm." }
           - { id: wait, text: "She should wait and say nothing until she can prove the relative's intention.", feedback: "Nobody needs proof or knowledge of intentions before asking for help." }
         unsure: "What should someone do who is frightened or unsafe?"

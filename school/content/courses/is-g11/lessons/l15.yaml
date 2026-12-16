@@ -14,7 +14,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: consent, term: consent, plain: "a free agreement given by someone who knows what they are agreeing to" }
   - { id: record, term: record, plain: "a written note that can be checked later" }
-sources: ["q:4:29", "q:2:282", "h:bukhari-2079"]
+sources: ["q:4:29", "q:2:282", "h:bukhari-2079", "w:museum-records"]
 
 steps:
   - id: open
@@ -49,17 +49,22 @@ steps:
       - type: source
         ref: "q:4:29"
         teach: |
-          Believers are told not to squander their wealth among themselves in vanity, except in a trade by mutual consent. The verse goes on to forbid killing one another, and says Allah is ever Merciful.
+          Believers are told not to take one another's wealth by wrongful means; trade by mutual consent is different and allowed. The verse goes on to forbid killing, which commentators read to cover killing oneself and others, and says Allah is ever Merciful.
       - type: source
         ref: "q:2:282"
         teach: |
           A debt for a fixed term is to be written down fairly, the debtor dictating, or a guardian if he cannot. There are two men as witnesses, or a man and two women, so one can remind the other. Small and great debts are written: it is more equitable, surer as evidence and avoids doubt. Goods passed hand to hand need no writing, but sales have witnesses. Scribes and witnesses must not be harmed.
         applies: |
-          Scholars discuss how these rules apply. This lesson tests no single view and gives no advice on a real contract.
+          Scholars have differed on whether writing and witnesses are required or recommended; Ibn Kathir records both views. This lesson tests no single view and gives no advice on a real contract.
       - type: source
         ref: "h:bukhari-2079"
         teach: |
           A report in Sahih al-Bukhari (number 2079), narrated by Hakim ibn Hizam, says buyer and seller may cancel while they have not parted; if both are truthful and make defects clear their deal is blessed, and if they lie or hide, the blessing is lost.
+      - type: more
+        title: Do the schools agree on cancelling?
+        source: "w:museum-records"
+        text: |
+          Not on this point. The museum's page on the option of the session, from the Kuwaiti Encyclopaedia of Jurisprudence, says that the Shafii and Hanbali schools affirm a right to cancel before the two part, and the Hanafi and Maliki schools deny it. Truthfulness about faults is the part this lesson uses.
       - type: text
         text: |
           Memory changes, and people who meant no harm can still remember a promise differently. A written note gives both sides the same thing to look at. It should name the item, its condition, the date and what was agreed. A note cannot repair a hidden fault, so the truth comes before the signature, not after it.
@@ -82,7 +87,7 @@ steps:
       - type: order
         id: draft
         evidence: guided
-        prompt: Put the steps in order. The fictional club's rule says to state faults first, then agree terms, then write them, then read and sign.
+        prompt: "Put the steps in order. The fictional club's rules: nobody agrees to terms about an item whose faults they have not heard; only agreed points go into the note; nobody signs a blank page."
         items:
           - { id: sign, text: "Both read the note and sign it." }
           - { id: fault, text: "The lender says the camera strap is torn." }
@@ -90,8 +95,8 @@ steps:
           - { id: write, text: "The agreed points are written down." }
         orders:
           - [fault, terms, write, sign]
-        why: "The club rule fixes the order. Faults are told before terms, so consent is informed."
-        hint: "Follow the club rule word by word."
+        why: "Faults come before agreement, so consent is informed; agreement comes before the note; the note comes before signing."
+        hint: "For each step, ask what it needs to exist already."
 
   - id: use
     title: Is it consent?
@@ -122,7 +127,7 @@ steps:
             - { id: extra, text: "The record replaces any need to speak about the crack.", feedback: "Writing records what was agreed; the truth still has to be told." }
 
 recall:
-  - { id: is-g11.u4.l15.r1, q: "What does 4:29 allow, and what does it forbid?", a: "It allows trade by mutual consent. It forbids squandering wealth among one another in vanity, and also forbids killing one another." }
+  - { id: is-g11.u4.l15.r1, q: "What does 4:29 allow, and what does it forbid?", a: "It allows trade by mutual consent. It forbids taking one another's wealth wrongfully, and also forbids killing, oneself included." }
   - { id: is-g11.u4.l15.r2, q: "Name one reason 2:282 gives for writing a debt down.", a: "Any one of these: it is more equitable, surer for evidence, or the best way of avoiding doubt." }
 paper:
   title: Without a screen

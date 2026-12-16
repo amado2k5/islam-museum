@@ -44,7 +44,7 @@ steps:
         ref: "q:17:23-24"
         teach_heading: What the passage asks
         teach: |
-          The passage says that the Lord has decreed that people worship none but Him, and show kindness to parents. If one or both reach old age with you, do not say "Fie" to them or push them away. Speak to them graciously. Lower to them the wing of humility out of mercy, and pray that your Lord has mercy on them, as they cared for you when you were small.
+          The passage says that the Lord has decreed that people worship none but Him, and show kindness to parents. If one or both reach old age with you, do not say "Fie" to them or repulse them, meaning no harsh rebuke. Speak to them graciously. Lower to them the wing of humility out of mercy, and pray that your Lord has mercy on them, as they cared for you when you were small.
         applies: |
           Old age gets special mention. The passage does not say where parents should live or who pays for what.
       - type: source
@@ -83,7 +83,7 @@ steps:
           - { id: yes, label: "Supported" }
           - { id: no, label: "Goes further than these sources" }
         items:
-          - { id: i1, text: "Pushing an elderly parent away is rejected.", category: yes, feedback: "The passage says not to repulse them." }
+          - { id: i1, text: "Harshly rebuffing an elderly parent is rejected.", category: yes, feedback: "The passage says not to repulse them." }
           - { id: i2, text: "The report mentions the mother three times before the father.", category: yes, feedback: "That is what the report describes." }
           - { id: i3, text: "Parents must live in the same house as their grown children.", category: no, feedback: "Neither source settles living arrangements." }
           - { id: i4, text: "A father's company does not matter.", category: no, feedback: "The report names him as the fourth answer. Emphasis on one is not a denial of the other." }
@@ -107,7 +107,7 @@ steps:
       - type: safety
         title: Kindness and safety
         text: |
-          Kindness to parents never means hiding harm. If you are unsafe or worried at home, talk to a trusted adult straight away. You do not need proof.
+          The words concern how one speaks and behaves. They do not tell anyone to stay close to harm. Kindness to parents never means hiding harm. If you are unsafe, frightened or being hurt, tell a trusted adult as soon as you can. If they do not help, tell another. In immediate danger, contact local emergency services when it is safe. You do not need proof.
 
   - id: transfer
     title: Try somewhere new
@@ -123,7 +123,7 @@ steps:
         options:
           - { id: care, text: "It asks kindness and gracious speech in old age. It does not say studies must stop.", correct: true, feedback: "Yes. It states the claim the passage supports and marks its limit. A real family's choice needs the people involved and someone they trust." }
           - { id: agree, text: "The magazine is right, since the passage says parents in old age are very important.", feedback: "Importance is not the same as one fixed action. The passage names no such step." }
-          - { id: never, text: "The passage gives only feelings, so it asks nothing at all of a grown child.", feedback: "It asks real things: no harsh word, no pushing away, gracious speech, humility and prayer." }
+          - { id: never, text: "The passage gives only feelings, so it asks nothing at all of a grown child.", feedback: "It asks real things: no contempt, no harsh rebuff, gracious speech, humility and prayer." }
         reason:
           prompt: Where does the magazine go wrong?
           options:
@@ -140,7 +140,7 @@ steps:
             - { id: skip, text: "The report is only about mothers, so fathers are outside its subject.", feedback: "The fourth answer is the father. He is in the report." }
 
 recall:
-  - { id: is-g11.u1.l2.r1, q: "What does 17:23-24 ask toward parents who reach old age?", a: "No word of contempt and no pushing away; gracious speech; humility out of mercy; and a prayer for mercy on them." }
+  - { id: is-g11.u1.l2.r1, q: "What does 17:23-24 ask toward parents who reach old age?", a: "No word of contempt and no harsh rebuff; gracious speech; humility out of mercy; and a prayer for mercy on them." }
   - { id: is-g11.u1.l2.r2, q: "What are the three parts of a careful answer?", a: "A claim, the evidence for it and its limit." }
 
 paper:

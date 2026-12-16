@@ -15,7 +15,7 @@ terms:
   - { id: dignity, term: dignity, plain: "being treated as a person who deserves respect" }
   - { id: waqf, term: waqf, plain: "property set aside for good, so that what it yields keeps helping" }
   - { id: yield, term: yield, plain: "what a property brings in, such as rent or fruit" }
-sources: ["h:bukhari-1427", "h:muslim-1631", "q:2:261", "w:museum-records"]
+sources: ["h:bukhari-1427", "h:muslim-1631", "q:2:261", "q:9:60", "w:museum-records"]
 
 steps:
   - id: open
@@ -53,9 +53,14 @@ steps:
         teach: |
           The report prefers the hand that gives to the hand that receives, and asks the giver to start with those they support. It praises giving from what remains after one's needs.
         applies: |
-          It also honours a person who holds back from asking. It does not tell anyone to look down on someone who receives. *Dignity* matters on both sides.
+          It also honours a person who holds back from asking. That is no reason for someone in real need to go without: 9:60 itself gives the poor and needy a share. Nobody should look down on a person who receives. *Dignity* matters on both sides.
       - type: gloss
         term: dignity
+      - type: more
+        title: The poor have a share
+        source: "q:9:60"
+        text: |
+          This verse names the poor and the needy first among those the alms are for. Receiving what is meant for you is nothing to be ashamed of.
       - type: source
         ref: "h:muslim-1631"
         teach_heading: What this report teaches
@@ -70,12 +75,12 @@ steps:
           The verse does not promise a giver a set amount of money back.
       - type: text
         text: |
-          The museum's record describes a *waqf*. A person, intending a good deed, declares that part of their property will not be sold, given away or inherited, and names who benefits from its *yield*. Beneficiaries can be people or public services such as schools or fountains. The schools of law differ on several details.
+          The museum's record describes a *waqf*. In its common form, a person, intending a good deed, declares that part of their property will not be sold, given away or inherited, and names who benefits from its *yield*. Beneficiaries can be people or public services such as schools or fountains. The schools of law differ, for example on whether an endowment can be temporary and when its property may be exchanged.
       - type: more
         title: Where this account comes from
         source: "w:museum-records"
         text: |
-          The museum's page on waqf draws on the Encyclopaedia of Islam. It says the word waqf is not in the Qur'an, and that the practice rests mainly on reports.
+          The museum's page on the concept of waqf draws on the article on waqf in the Encyclopaedia of Islam, second edition, volume 11. It says that the Maliki school kept a form of temporary endowment, and that some schools allow exchanging damaged or useless property under conditions. It says the word waqf is not in the Qur'an, and that the practice rests mainly on reports.
       - type: gloss
         term: waqf
       - type: gloss
@@ -119,7 +124,7 @@ steps:
         prompt: A group plans to post a list of everyone who receives its help, to show what it does. What is the best change?
         options:
           - id: private
-            text: Report totals without names, so that donors can see the work and no one is exposed.
+            text: Report totals without names, grouped widely enough that nobody can be picked out.
             correct: true
             feedback: "Yes. It keeps the report honest and protects the dignity of those helped."
           - id: photos
@@ -163,7 +168,7 @@ steps:
             - { id: mine, text: "He keeps the rent and gives only when someone happens to ask him.", feedback: "No property is set aside and no beneficiaries are named." }
 
 recall:
-  - { id: is-g11.u5.l20.r1, q: "What does a waqf keep, and what does it give?", a: "It keeps the property, which is not sold, given away or inherited, and gives its yield to named people or public services. Details differ between schools." }
+  - { id: is-g11.u5.l20.r1, q: "What does a waqf keep, and what does it give?", a: "In its common form it keeps the property, which is not sold, given away or inherited, and gives its yield to named people or public services. Details differ between schools." }
   - { id: is-g11.u5.l20.r2, q: "Name one way to protect dignity when giving.", a: "Share totals and not names, and let help be used without announcing who needs it." }
 
 paper:

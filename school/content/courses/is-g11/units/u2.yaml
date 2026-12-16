@@ -123,8 +123,8 @@ checks:
         prompt: "In Bukhari 893, what is each guardian said to have?"
         options:
           - { id: resp, text: "Responsibility for those in their care.", correct: true, feedback: "Yes. That is the point of the report." }
-          - { id: power, text: "Power to command whomever they choose.", feedback: "The report speaks of responsibility, not a free power." }
-          - { id: reward, text: "A share of what those in their care earn.", feedback: "Nothing about earnings is in the report." }
+          - { id: power, text: "Authority to decide for those in their care as they think best.", feedback: "Some roles carry limited authority, but the report's point is what a guardian must answer for." }
+          - { id: reward, text: "Responsibility for people, though not for property.", feedback: "The report's last example is a servant and the property entrusted to them." }
         unsure: "Think about what a guardian must answer for."
         hint: "Is the report's word about duty or about power?"
       - id: is-g11.u2.ca.2
@@ -135,7 +135,7 @@ checks:
         prompt: "As this unit uses it, what is a right?"
         options:
           - { id: expect, text: "What someone may fairly expect from another's duty.", correct: true, feedback: "Yes. It looks from the receiving end." }
-          - { id: claim, text: "Whatever a person says they want from others.", feedback: "Wanting something does not make it fair to expect." }
+          - { id: claim, text: "What a person may expect only after doing every duty of their own.", feedback: "The verses read here set no such condition." }
           - { id: same, text: "Another word for a duty that a person has to do.", feedback: "A duty is what one does; a right is what the other may expect." }
         unsure: "Look at the duty from the other person's side."
         hint: "Who receives when a duty is done?"
@@ -148,8 +148,8 @@ checks:
         prompt: "Which statement is supported by this verse?"
         options:
           - { id: counsel, text: "Counsel is praised among the qualities of faithful people.", correct: true, feedback: "Yes. It is listed with worship and spending." }
-          - { id: number, text: "At least five people must be asked before any choice.", feedback: "No number appears." }
-          - { id: vote, text: "A majority vote is required to settle every question.", feedback: "No voting rule appears." }
+          - { id: number, text: "Everyone affected must agree before a choice is made.", feedback: "The verse praises counsel. It does not require agreement by all." }
+          - { id: vote, text: "A majority vote settles every shared question.", feedback: "No voting rule appears." }
         unsure: "Which words are about shared affairs?"
         hint: "Point to the words before choosing."
       - id: is-g11.u2.ca.4
@@ -160,8 +160,8 @@ checks:
         prompt: "A fictional sports club helps members who cannot afford kit. Which way keeps their dignity best?"
         options:
           - { id: private, text: "Offer it privately, and let each person accept or refuse.", correct: true, feedback: "Yes. Help without show, with a choice." }
-          - { id: board, text: "Post the names on the noticeboard so donors can see them.", feedback: "Posting names puts people on show." }
-          - { id: cheer, text: "Hand out the kit in front of the whole club with applause.", feedback: "Even kind applause can expose a need." }
+          - { id: board, text: "Offer it privately, but ask each person to explain their money matters to the committee.", feedback: "Privacy from others helps, but demanding a full account still strips dignity." }
+          - { id: cheer, text: "Hand it over quietly at practice, in front of teammates.", feedback: "Quiet is not the same as private. Teammates would still see who needs it." }
         unsure: "Who sees the person receive help?"
         hint: "Would the person choose to be seen?"
       - id: is-g11.u2.ca.5
@@ -172,8 +172,8 @@ checks:
         prompt: "A fictional lift-share organiser says, \"I look after this group, so members must tell me where they spend their evenings.\" What is the best reply?"
         options:
           - { id: limit, text: "Looking after the group covers its safety and fairness, not members' private lives.", correct: true, feedback: "Yes. A role covers what is in its care and no more." }
-          - { id: yes, text: "A person in charge should know whatever they wish about members.", feedback: "Responsibility does not give a right to pry." }
-          - { id: no, text: "An organiser has no duties at all toward the people in the group.", feedback: "There are duties; the mistake is the claim to private information." }
+          - { id: yes, text: "It is fine to ask, so long as the organiser means it for members' safety.", feedback: "A good aim does not stretch a role to cover people's private evenings." }
+          - { id: no, text: "A lift share is informal, so the organiser owes the members no duty.", feedback: "Informal roles still carry responsibility for what is in their care." }
         unsure: "What is in the organiser's care, and what is not?"
         hint: "Separate looking after from prying."
   b:
@@ -188,8 +188,8 @@ checks:
         prompt: "Which of these is listed with counsel in 42:38?"
         options:
           - { id: worship, text: "Establishing worship.", correct: true, feedback: "Yes. It is in the same verse." }
-          - { id: travel, text: "Travelling to new lands.", feedback: "Travel is not named in that verse." }
-          - { id: trade, text: "Writing down every sale.", feedback: "Records of trade are not named there." }
+          - { id: travel, text: "Honouring promises.", feedback: "A good quality named elsewhere, but not in this verse." }
+          - { id: trade, text: "Caring for parents.", feedback: "Other verses ask this. It is not listed in 42:38." }
         unsure: "Think of the other qualities the verse lists."
         hint: "One is about what people do toward God."
       - id: is-g11.u2.cb.2
@@ -200,8 +200,8 @@ checks:
         prompt: "What does it mean for help to keep a person's dignity?"
         options:
           - { id: worth, text: "It respects their worth, without putting their need on show.", correct: true, feedback: "Yes. Help and respect go together." }
-          - { id: large, text: "It gives the biggest amount that anyone can give.", feedback: "Size does not decide whether a person is respected." }
-          - { id: thanks, text: "It asks them to thank the givers in front of others.", feedback: "Public thanks can put a need on show." }
+          - { id: large, text: "It gives help only to those who ask openly, so that it is fair to all.", feedback: "Asking openly can expose a need. Fairness can be checked without that." }
+          - { id: thanks, text: "It gives the help and lets donors meet the people who receive it.", feedback: "Being shown to donors can put a person's need on display." }
         unsure: "Think of how you would want to be helped."
         hint: "Look for respect, not size or display."
       - id: is-g11.u2.cb.3
@@ -213,7 +213,7 @@ checks:
         prompt: "Which conclusion is fair from this report for a person holding a small job, such as looking after tools?"
         options:
           - { id: tools, text: "They are responsible for what is in their charge.", correct: true, feedback: "Yes. The report includes a servant and property." }
-          - { id: none, text: "Small jobs are outside the report, as only rulers are meant.", feedback: "The report names several roles, small ones too." }
+          - { id: none, text: "They answer only to the owner, so the people using the tools are not their concern.", feedback: "The report ties care to what is in one's charge, and using tools well affects people." }
           - { id: order, text: "They may give orders to anyone who wishes to use a tool.", feedback: "Responsibility for tools is not power over people." }
         unsure: "Does the report start with everyone or with a few?"
         hint: "Think about the last example in the report."
@@ -225,8 +225,8 @@ checks:
         prompt: "Which pair matches a duty with what it protects?"
         options:
           - { id: speech, text: "Gracious speech to an old parent protects them from contempt.", correct: true, feedback: "Yes. The duty and its effect on the parent fit." }
-          - { id: wrong, text: "Gracious speech to an old parent protects the child's savings.", feedback: "Savings are not what that duty is about." }
-          - { id: none, text: "Gracious speech protects nobody, as it is only a feeling.", feedback: "It affects how a person is treated." }
+          - { id: wrong, text: "Gracious speech to an old parent mainly protects the family's good name.", feedback: "A family's name is not what the verse speaks of. It concerns how the parent is treated." }
+          - { id: none, text: "Gracious speech to an old parent protects only those parents who ask for it.", feedback: "The verse sets no such condition." }
         unsure: "Who is affected by how you speak to someone?"
         hint: "Ask what the duty guards against."
       - id: is-g11.u2.cb.5
@@ -237,8 +237,8 @@ checks:
         prompt: "An invented older pupil looks after a homework group and says, \"Guardians may punish anyone who disagrees with them.\" What is the best reply?"
         options:
           - { id: duty, text: "A guardian looks after the group. Disagreement is not a reason to be harsh.", correct: true, feedback: "Yes. The role is care. Anyone being frightened should tell a trusted adult." }
-          - { id: punish, text: "A guardian may do so when the group is small and informal.", feedback: "No size of group turns responsibility into a licence to hurt." }
-          - { id: never, text: "A pupil should never take responsibility for any group.", feedback: "Taking responsibility is fine. The problem is the claim to be harsh." }
+          - { id: punish, text: "A guardian may shut out anyone who disagrees, to keep the group calm.", feedback: "Calm is not care if a person loses their place for disagreeing." }
+          - { id: never, text: "A guardian should set no rules for the group at all.", feedback: "Looking after a group can include fair rules." }
         unsure: "What is a guardian responsible for?"
         hint: "Is being harsh part of looking after someone?"
 updated: "2026-12-16"

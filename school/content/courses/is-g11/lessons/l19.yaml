@@ -13,9 +13,9 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: wrongful, term: wrongful gain, plain: "getting property by a way that is not right" }
-  - { id: riba, term: riba, plain: "the Arabic word for usury, a kind of gain on a debt or exchange that is forbidden" }
+  - { id: riba, term: riba, plain: "usury: in the jurists' use, an extra on one side of certain exchanges, or on a debt for delay" }
   - { id: scholar, term: qualified scholar, plain: "a person trained to study these questions, who can check the facts" }
-sources: ["q:2:188", "q:2:275"]
+sources: ["q:2:188", "q:2:275", "w:museum-records"]
 
 steps:
   - id: open
@@ -60,14 +60,19 @@ steps:
         ref: "q:2:275"
         teach_heading: What this verse says
         teach: |
-          The verse rejects the claim that trade is just like usury: Allah permits trade and forbids usury. It speaks very seriously about those who take usury. One who is warned and stops keeps what is past, and their matter rests with Allah. It warns those who return to it in the strongest terms.
+          The verse rejects the claim that trade is just like usury: Allah permits trade and forbids usury. It says those who take usury will not rise except like one struck down by the devil's touch. One who is warned and stops keeps what is past, and their matter rests with Allah. Those who return to it are people of the Fire, to remain in it.
         applies: |
           The verse sets trade apart from *riba*. It does not describe any particular modern product.
       - type: gloss
         term: riba
+      - type: more
+        title: What jurists mean by riba
+        source: "w:museum-records"
+        text: |
+          The museum's page on riba in fiqh, from the Kuwaiti Encyclopaedia of Jurisprudence, describes two things: an extra on one of the two sides of certain exchanges, and an extra on a debt in return for delay. The schools word and apply this differently.
       - type: text
         text: |
-          Today there are many kinds of accounts, loans and payment plans. Whether a particular one involves riba depends on its exact terms. This course does not decide that. It is a question for a *qualified scholar*.
+          Today there are many kinds of accounts, loans and payment plans. Whether a particular one involves riba depends on its exact terms. This course does not decide that. It is a question for a *qualified scholar*; its legal terms also need a qualified legal or financial professional.
       - type: gloss
         term: scholar
       - type: example
