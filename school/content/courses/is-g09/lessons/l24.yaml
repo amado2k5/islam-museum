@@ -1,0 +1,165 @@
+id: is-g09.u6.l24
+unit: is-g09.u6
+number: 24
+slug: cover-or-tell
+title: Cover it, or tell someone?
+question: When should a fault be covered, and when must harm be told?
+outcome:
+  id: is-g09.u6.o24
+  can: separate covering a person's fault from hiding a danger, and know to take danger to a trusted adult
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }
+terms:
+  - { id: fault, term: fault, plain: "something a person has done badly or wrongly" }
+  - { id: cover, term: cover a fault, plain: "not to expose or spread someone's mistake" }
+  - { id: danger, term: danger, plain: "a real chance that someone will be hurt, or is being hurt" }
+sources: ["h:bukhari-2442"]
+
+steps:
+  - id: open
+    title: Two secrets
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two friends ask Sami to keep quiet. Lina says she forgot her lines at rehearsal and does not want people to know. Tariq says an adult he met online keeps asking him to meet alone and to tell nobody.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Should Sami treat both requests the same way?
+        options:
+          - id: differ
+            text: No. One is a small slip, the other may be a danger.
+            correct: true
+            feedback: "Yes. Tariq needs help from a trusted adult now, even though he asked for silence."
+          - id: both
+            text: Yes. A friend who asks for silence should be given it.
+            feedback: "Silence can protect someone's dignity, but it can also leave them in harm. Ask what the silence would protect."
+          - id: tell
+            text: Yes. Sami should tell others about both to be safe.
+            feedback: "Lina's forgotten lines hurt nobody. Telling them would only expose her."
+        unsure: "Who could be hurt if Sami says nothing?"
+        hint: "Ask what could happen to each friend if nothing is said."
+
+  - id: read
+    title: Read the report
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-2442"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 2442), narrated by Abd Allah ibn Umar, says that a Muslim is a Muslim's brother: he does not wrong him or hand him to an oppressor. Allah meets the need of whoever meets a brother's need. Whoever relieves a Muslim's distress, Allah relieves of a distress on the Day of Resurrection, and whoever covers a Muslim is covered that Day.
+        applies: |
+          The report speaks of fellow Muslims. Helping anyone in need is our own wider step, and so is this: covering should never leave someone to be harmed.
+      - type: gloss
+        term: fault
+      - type: gloss
+        term: cover
+      - type: gloss
+        term: danger
+      - type: text
+        text: |
+          Ask two questions, our own tool. First, would telling others only shame the person? If so, keep it to yourself. Second, is someone being hurt, or likely to be? If so, take it to a trusted adult who can act, and tell only what they need.
+
+          When unsure whether something is dangerous, ask a trusted adult.
+      - type: example
+        title: A worked example
+        setup: "Hana sees that a member handed in work late and also hears the member say they are too frightened to go home."
+        moves:
+          - { label: The late work, text: "A fault that harms nobody else here. Hana does not spread it." }
+          - { label: The fear, text: "A sign of possible danger. Hana tells a trusted adult." }
+          - { label: How she tells, text: "Privately, only what is needed. If that adult does not help, she tells another." }
+
+  - id: try
+    title: Choose a path
+    minutes: 4
+    blocks:
+      - type: case
+        id: paths
+        evidence: guided
+        prompt: A member of an invented group tells you that someone is taking their lunch money every day and warns you not to say. What do you do?
+        note: Open each path and read where it leads.
+        branches:
+          - id: adult
+            label: Tell a trusted adult
+            outcome: "An adult can help stop the harm. If it is safe, tell your friend what you are doing. If nothing changes, tell another adult."
+          - id: quiet
+            label: Keep the secret as asked
+            outcome: "The taking goes on. Silence has not covered a fault of your friend's. It has left your friend being harmed."
+          - id: post
+            label: Name the person in the group chat
+            outcome: "Many people now hear a charge. Your friend may be targeted, and no one with power to help has necessarily been told."
+      - type: choice
+        id: why
+        evidence: guided
+        prompt: Why is the first path different from talebearing?
+        options:
+          - id: protect
+            text: It tells only what is needed, to someone who can stop harm.
+            correct: true
+            feedback: "Yes. Purpose, person and amount all matter."
+          - id: true
+            text: It is different because the things that you say are true.
+            feedback: "True words can still be carried to stir trouble. Ask who hears it and why."
+          - id: secret
+            text: It is different because you do not tell your friend you are doing it.
+            feedback: "Hiding it from your friend is not what makes it right. You can tell them if it is safe."
+        unsure: "Who receives the news, and what can they do with it?"
+        hint: "Ask what the telling is for."
+
+  - id: repair
+    title: Repair a mistake
+    minutes: 3
+    blocks:
+      - type: safety
+        title: Danger is not a fault to cover
+        text: |
+          If you or someone else may be unsafe, being hurt, threatened or asked to keep a frightening secret, tell a trusted adult at once. You do not need proof. A promise to keep quiet does not come before safety. If the first adult does not listen, tell another. If someone is in immediate danger, call your local emergency number. Do not try to handle it alone.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          On an invented study app, a classmate posts a message that they plan to do something that could hurt themselves, then asks readers not to tell any adult.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What should a reader do?
+        options:
+          - id: now
+            text: Tell a trusted adult straight away, even though they asked you not to.
+            correct: true
+            feedback: "Yes. This is danger, and getting help is not exposing a fault. If it is immediate and no adult is there, call your local emergency number."
+          - id: talk
+            text: Promise to keep it secret and chat with them until they feel better.
+            feedback: "Kindness matters, but you cannot keep them safe alone. An adult who can act is needed now."
+          - id: wait
+            text: Wait a day to see if they post again before deciding.
+            feedback: "Danger may not wait. You do not need to be sure before asking for help."
+        reason:
+          prompt: Why is this not a fault to cover?
+          options:
+            - { id: risk, text: "Someone may be seriously hurt.", correct: true, feedback: "Yes. Safety comes first here." }
+            - { id: public, text: "It was posted in an app, so it is already public.", feedback: "Where it was posted does not decide this. The risk does." }
+            - { id: blame, text: "The person should be shown to have done wrong.", feedback: "The aim is help, not blame." }
+        unsure: "What could happen if nobody tells an adult?"
+        hint: "Ask what silence would protect, and what it would risk."
+        retry:
+          prompt: "Another one. A classmate mispronounced a word in a presentation and asks you not to mention it. What fits?"
+          options:
+            - { id: keep, text: "Keep it to yourself.", correct: true, feedback: "Yes. It harms nobody, so covering it protects their dignity." }
+            - { id: adult, text: "Tell a teacher, because secrets are risky things.", feedback: "Not every secret is danger. Ask whether anyone could be hurt." }
+            - { id: joke, text: "Mention it in the chat as a friendly joke.", feedback: "Even a joke puts their mistake before others." }
+
+recall:
+  - { id: is-g09.u6.l24.r1, q: "What does the report in Bukhari 2442 say about covering a fault and helping others?", a: "That a Muslim does not wrong a fellow Muslim or hand him to an oppressor; that Allah meets the need of one who meets a brother's need, relieves one who relieves a Muslim's distress, and covers one who covers a Muslim." }
+  - { id: is-g09.u6.l24.r2, q: "What should you do when a secret involves danger?", a: "Tell a trusted adult at once, even if asked to keep quiet. Say what you saw or heard." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two headings: Cover, and Tell a trusted adult. Place these invented cases: a friend forgot a line; a friend is being threatened; a friend got a low mark and hides it; a friend says someone is hurting them. Under each case in the second column, write the kind of adult who could help.

@@ -1,0 +1,39 @@
+# Unit 1 pictures of Islamic Studies 9. Same fields as assets/register.yaml. Both were drawn for this course.
+assets:
+  - id: is-g09-u1-four-sources
+    kind: diagram
+    file: is-g09-u1-four-sources.svg
+    status: original
+    title: Four sources, and what rests on what
+    concept: "The usual Sunni list of sources: the Qur'an and the Sunnah as revelation, with consensus and analogy resting on a basis."
+    alt_before: "A teaching diagram of four stacked cards. Under the heading Revelation are two solid cards: 1 Qur'an and 2 Sunnah. An arrow points up to them from the lower group, headed These rest on a basis, which has two dashed cards: 3 Consensus and 4 Analogy."
+    text_equivalent:
+      - "The heading Revelation stands over two cards, numbered 1 Qur'an and 2 Sunnah."
+      - "A second group is headed: These rest on a basis. It holds 3 Consensus and 4 Analogy."
+      - "An arrow points from the second group up to the first."
+      - "A note says it is a teaching diagram, not a ruling."
+    caption: "A teaching diagram of the list of four. It is a simplification and gives no ruling."
+    misconception: "That the numbers are scores, or that consensus and analogy may be used without any basis."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a subject scholar to confirm the grouping; a teacher to confirm it can be read at phone width."
+    needs_human: "The grouping into revelation and what rests on a basis is a simplification drawn from the museum's records on consensus and analogy."
+    used_in: [is-g09.u1, is-g09.u1.l1]
+  - id: is-g09-u1-analogy
+    kind: diagram
+    file: is-g09-u1-analogy.svg
+    status: original
+    title: The four parts of an analogy
+    concept: "An analogy carries a ruling from a root case to a new case through a shared reason."
+    alt_before: "A teaching diagram. A card reads Root case, food by maps. A card beside it reads New case, syrup by maps. Both are joined by lines to a gold pill reading Shared reason, draws insects. An arrow leads down to a card reading Ruling, not allowed."
+    text_equivalent:
+      - "Root case: food by maps."
+      - "New case: syrup by maps."
+      - "Both are joined to one shared reason: draws insects."
+      - "An arrow leads from the shared reason to the ruling: not allowed."
+    caption: "A teaching diagram using an invented library rule, not a religious ruling."
+    misconception: "That looking alike is enough, or that a drawing like this lets anyone issue a religious ruling."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher to confirm the four parts can be read at phone width."
+    used_in: [is-g09.u1.l4]

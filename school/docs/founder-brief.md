@@ -3,11 +3,21 @@
 Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
 uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 
+## Islamic Studies 9, 16 December 2026
+
+The first Grade 9 course (`is-g09`, "Sources, schools and the things we share", 32 lessons of 20 minutes) is released in
+the repository on the same route: ChatGPT ("6.2 Sol High") and Gemini ("Hydrogen") read all of it, every medium or
+worse finding is fixed or rejected with a reason, and Claude Sonnet 5.5 signed it off as an AI. No teacher or scholar
+has reviewed it. A person should look first at lesson 17 (the Ibadi, Ja'fari and Zaydi traditions, described from the
+museum's draft records, not their own books), lessons 1 to 4 (the sources of law), lessons 14 and 15 (the founders'
+dates and stories), and the safety wording in unit 6. It goes live only at your next school deploy.
+
 ## Islamic History 6, 16 December 2026
 
 `ih-g06` (32 lessons) is released in the repository: reviewed by ChatGPT and Gemini, 113 findings settled or
 deferred, signed off by the AI. No teacher, scholar or historian has reviewed it. A historian should look first at
 the succession unit, the Elephant year and the treaty lessons.
+
 ## Hadith 7, 16 December 2026
 
 `ih-g07` ("Cities that connected", 32 lessons) is released in the repository on the same route. Deployment is yours.
