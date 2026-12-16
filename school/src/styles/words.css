@@ -1,0 +1,18 @@
+/* Arabic vocabulary and words of a verse (decision D28). Linked only from pages that show one. */
+.w-ar { font-family: var(--arabic); font-size: 1.3em; line-height: 1.9; }
+.w-q > .quran { font-size: 1.4em; line-height: 2.2; }
+.vocab td, .vocab th { vertical-align: top; }
+.vocab .w-ar { font-size: 1.6em; }
+.vocab .quran { font-size: 1.4em; margin-block: 0; }
+.vocab td p { margin-block: 0.25rem 0; }
+
+/* A marked word is underlined as well as tinted, and carries the letter of its mark. */
+mark.qw { background: var(--gold-tint); color: inherit; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.4em; }
+.qw[data-tag]::after, .q-numbered .qw::after { content: attr(data-tag); display: inline-block; direction: ltr; unicode-bidi: isolate; vertical-align: sub; margin-inline-start: 0.2em; font-family: var(--body); font-size: max(0.75rem, 0.4em); font-weight: 700; line-height: 1; color: var(--teal-ink); }
+.q-numbered .qw::after { content: attr(data-w); font-weight: 400; }
+.q-numbered .qw[data-tag]::after { content: attr(data-w) " " attr(data-tag); font-weight: 700; }
+.mark-list { margin-block: 0.75rem; }
+
+@media print {
+  mark.qw { background: none; }
+}

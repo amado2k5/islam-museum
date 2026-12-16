@@ -2,6 +2,7 @@
 // its feedback and answer through native <details>, and the browser scripts only add to that.
 import { esc, expandVerses } from "../util.mjs";
 import { inline, prose } from "../text.mjs";
+import { verseSpans } from "../words.mjs";
 
 export const domId = (id) => String(id).replace(/[^a-zA-Z0-9_-]+/g, "-");
 
@@ -138,6 +139,46 @@ ${state === "after" && a.note ? `<aside class="paper-note"><p class="paper-note-
 <tbody>${b.rows.map((r) => `<tr><th scope="row">${inline(r.label)}</th>${r.cells.map((c) => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`,
   sequence: (b, ctx) => `<section class="sequence">${b.title ? `<${H(ctx)}>${inline(b.title)}</${H(ctx)}>` : ""}
 <ol>${b.items.map((it) => `<li>${it.label ? `<strong>${inline(it.label)}</strong> ` : ""}${inline(it.text)}</li>`).join("")}</ol>${b.note ? `<p class="note">${inline(b.note)}</p>` : ""}</section>`,
+  verse: (b, ctx) => {
+    const { U } = ctx;
+    const { verses: [v], label, sura } = verseList(b.ref, ctx);
+    const id = `src-${domId(b.ref)}-${ctx.seq()}`;
+    const marks = (b.marks ?? []).map((m, i) => ({ ...m, tag: String.fromCharCode(65 + i) }));
+    const marked = new Map();
+    for (const m of marks) for (const n of m.words) marked.set(n, [...(marked.get(n) ?? []), m.tag]);
+    // Colour is never the only cue: each marked word is underlined and lettered, and listed below by number.
+    const list = marks.map((m) => `<li><strong>${U("vocab.mark", { tag: m.tag })}</strong>, ${m.words.length > 1 ? U("vocab.wordsList", { n: m.words.join(", ") }) : U("vocab.word", { n: m.words[0] })}: ${inline(m.label)}</li>`).join("");
+    return `<figure class="source source-quran verse-words${b.numbered ? " q-numbered" : ""}" aria-labelledby="${id}">
+<figcaption id="${id}"><span class="source-ref">${esc(label)}</span> <span class="source-sura">${U("source.surah")} ${esc(sura)}</span></figcaption>
+<p class="ayah-n">${v.sura}:${v.aya}</p>
+<p class="ar quran" lang="ar" dir="rtl">${verseSpans(v, ctx.site.quran, marked)}</p>
+${openingNote(v, ctx)}<p class="tr">${esc(v.en)}</p>
+${list ? `<ul class="mark-list">${list}</ul>` : ""}
+<p class="credit">${U("source.arabicCredit")} <a href="https://tanzil.net" rel="noopener external">tanzil.net</a>. ${U("source.translationCredit")}</p>
+${b.teach ? `<div class="teach">${prose(b.teach)}</div>` : ""}
+<p class="recite-note">${U("source.noRecitation")}</p>
+</figure>`;
+  },
+  words: (b, ctx) => {
+    const { U } = ctx;
+    const q = ctx.site.quran;
+    let ofVerse = false;
+    const rows = b.entries.map((id) => {
+      // The build has qualified tokens by course; an entry listed by id is looked up in this course.
+      const e = ctx.words.get(`${ctx.course.id}/${id}`);
+      let arabic;
+      if (e.quran) {
+        ofVerse = true;
+        const v = q.verses[e.quran];
+        arabic = `<p class="ar quran" lang="ar" dir="rtl">${verseSpans(v, q, new Map([[e.word, []]]))}</p>${openingNote(v, ctx)}<p class="tr">${esc(v.en)}</p><p class="note">${U("vocab.inVerse", { n: e.word, ref: e.quran })}</p>`;
+      } else arabic = `<bdi class="w-ar" lang="ar" dir="rtl">${esc(e.ar)}</bdi>`;
+      return `<tr><td>${arabic}</td><th scope="row">${esc(e.translit)}</th><td>${inline(e.meaning)}${e.note ? `<p class="note">${inline(e.note)}</p>` : ""}</td></tr>`;
+    }).join("");
+    return `<div class="table-wrap" tabindex="0" role="group" aria-label="${esc(b.title ?? ctx.text("vocab.words"))}"><table class="compare vocab">${b.title ? `<caption>${inline(b.title)}</caption>` : ""}
+<thead><tr><th scope="col">${U("vocab.arabic")}</th><th scope="col">${U("vocab.translit")}</th><th scope="col">${U("vocab.meaning")}</th></tr></thead>
+<tbody>${rows}</tbody></table></div>${ofVerse ? `
+<p class="credit">${U("source.arabicCredit")} <a href="https://tanzil.net" rel="noopener external">tanzil.net</a>. ${U("source.translationCredit")}</p>` : ""}`;
+  },
   safety: (b, ctx) => `<aside class="safety" role="note"><${H(ctx)}>${inline(b.title)}</${H(ctx)}>${prose(b.text)}</aside>`,
 
   choice: (b, ctx) => {

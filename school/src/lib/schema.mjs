@@ -3,9 +3,10 @@
 // the field. An unknown block type, an unknown field or a question without feedback is an
 // error: nothing is skipped quietly.
 import { expandVerses, words } from "./util.mjs";
+import { TOKEN, arabicProblems, verseRunIn, vocabularyOf, wordCount } from "./words.mjs";
 import { AI_REVIEWERS, releaseBasis, releasedBlockProblems, reviewLogProblems, reviewedRecords } from "./release.mjs";
 
-export const BLOCK_TYPES = ["story", "text", "more", "source", "gloss", "figure", "example", "compare", "sequence", "safety", "choice", "sort", "order", "case", "inspect", "listen", "teachback", "selfcheck"];
+export const BLOCK_TYPES = ["story", "text", "more", "source", "gloss", "figure", "example", "compare", "sequence", "safety", "verse", "words", "choice", "sort", "order", "case", "inspect", "listen", "teachback", "selfcheck"];
 export const ACTIVITY_TYPES = ["choice", "sort", "order", "case", "inspect", "listen", "teachback", "selfcheck"];
 export const EVIDENCE = ["predict", "guided", "independent"];
 export const CHECK_KINDS = ["recall", "meaning", "source", "apply"];
@@ -42,6 +43,27 @@ export function checkSite(site, opts = {}) {
   // A snapshot that cannot say so is not shown: run tools/snapshot-quran.mjs to write it again.
   if (Object.keys(site.quran.verses ?? {}).length && !/^[0-9a-f]{40}$/.test(String(site.quran.source?.commit ?? ""))) E("sources/quran.snapshot.json", "does not record the commit of the museum's records it was copied from (source.commit): run tools/snapshot-quran.mjs");
 
+  // The vocabulary `{w:id}` may cite while one course's lessons, units, bridges, exhibition and episode are
+  // read, and null everywhere else. `cited` collects the verses a lesson shows through it.
+  let vocab = null, cited = null;
+  const entryShown = (e) => { if (e?.quran && cited) cited.add(`q:${e.quran}`); };
+  function tokens(value, where) {
+    if (!value.includes("{w:")) return;
+    if (!vocab) return E(where, "uses a vocabulary token {w:...}: only lessons, units, bridges, the exhibition and the podcast of a course with a vocabulary.yaml may");
+    if ((value.match(TOKEN) ?? []).length !== value.split("{w:").length - 1) E(where, "holds a badly written vocabulary token (write {w:entry-id})");
+    for (const m of value.matchAll(TOKEN)) { const e = vocab.get(m[1]); if (e) entryShown(e); else E(where, `"{w:${m[1]}}" is not an entry of this course's vocabulary.yaml`); }
+    // Words set side by side read as one run, so they are checked as one.
+    for (const chain of value.match(new RegExp(`(?:${TOKEN.source}(?:(?!\\{w:)[\\s\\p{P}])*){2,}`, "gu")) ?? []) arabicRun([...chain.matchAll(TOKEN)].map((m) => vocab.get(m[1])), where);
+  }
+  function arabicRun(entries, where) {
+    const joined = entries.map((e) => (typeof e?.ar === "string" ? e.ar : "|")).join(" ");
+    for (const piece of joined.split("|")) { const ref = piece.trim() && runOf(piece, where); if (ref) return E(where, `sets vocabulary words side by side that repeat three words in a row of Qur'an ${ref}. Show the verse from the snapshot instead`); }
+  }
+  // Without the full Tanzil text nothing can be compared, so a vocabulary then fails the check.
+  function runOf(text_, where) {
+    try { return verseRunIn(text_); } catch (e) { E(where, `cannot be compared with the Qur'an text (${e instanceof Error ? e.message : e})`); return null; }
+  }
+
   // ---- text rules -------------------------------------------------------------------------
   function text(value, where, { required = true, max = 1200 } = {}) {
     if (value === undefined || value === null || value === "") { if (required) E(where, "is missing"); return; }
@@ -54,6 +76,7 @@ export function checkSite(site, opts = {}) {
     if (URLISH.test(value)) E(where, "contains a web address. Link a source record instead");
     if (/\\["'nt]/.test(value)) E(where, "contains a backslash escape that was not read as one. Put the whole value in double quotes");
     if (BARE_PROPHET.test(value)) E(where, "says \"the Prophet\" without a name. Write \"Prophet Muhammad\" (or the prophet meant) in full");
+    tokens(value, where);
   }
   function shape(obj, where, fields) {
     if (!obj || typeof obj !== "object" || Array.isArray(obj)) { E(where, "must be a record"); return false; }
@@ -179,6 +202,11 @@ export function checkSite(site, opts = {}) {
         shape(b, w, { type: {}, title: opt(T({ max: 100 })), note: opt(T({ max: 320 })), items: list((it, ww) => shape(it, ww, { label: opt(T({ max: 80 })), text: T({ max: 260 }) }), { min: 2, max: 8 }) });
         break;
       case "safety": shape(b, w, { type: {}, title: T({ max: 80 }), text: T({ max: 600 }) }); ctx.core += words(b.text); break;
+      case "verse": verseBlock(b, w); ctx.core += words(b.teach); ctx.usedSources.add(b.ref); break;
+      case "words":
+        shape(b, w, { type: {}, title: opt(T({ max: 80 })), entries: list((id, ww) => { const e = vocab?.get(id); if (e) entryShown(e); else E(ww, `"${id}" is not an entry of this course's vocabulary.yaml`); }, { min: 1, max: 20 }) });
+        if (vocab && Array.isArray(b.entries)) arabicRun(b.entries.map((id) => vocab.get(id)), `${w}.entries`);
+        break;
       case "choice": shape(b, w, choiceFields(b, ctx)); break;
       case "sort": shape(b, w, sortFields(ctx.inner)); break;
       case "order": shape(b, w, orderFields(ctx.inner)); break;
@@ -217,6 +245,28 @@ export function checkSite(site, opts = {}) {
       }
     }
   }
+  // The whole verse with words pointed at by number: nothing of the verse is typed.
+  function verseBlock(b, w) {
+    let count = 0;
+    shape(b, w, {
+      type: {},
+      ref: { check: (v, ww) => {
+        sourceRef(v, ww);
+        if (!/^q:\d{1,3}:\d{1,3}$/.test(String(v))) return E(ww, "is one Qur'an verse, q:sura:aya");
+        const verse = site.quran.verses?.[String(v).slice(2)];
+        if (verse) count = wordCount(verse, site.quran);
+      } },
+      numbered: opt({ check: (v, ww) => { if (v !== true) E(ww, "is either true or left out"); } }),
+      marks: opt(list((m, ww) => shape(m, ww, {
+        words: list((n, www) => { if (!Number.isInteger(n) || n < 1 || (count && n > count)) E(www, `word ${n} is not in this verse, which has words 1 to ${count}`); }, { min: 1, max: 40 }),
+        label: T({ max: 160 }),
+      }), { min: 1, max: 8 })),
+      teach: opt(T({ max: 600 })),
+    });
+    for (const [i, m] of (Array.isArray(b.marks) ? b.marks : []).entries()) if (Array.isArray(m?.words) && new Set(m.words).size !== m.words.length) E(`${w}.marks[${i}].words`, "names a word twice");
+    if (b.numbered === undefined && b.marks === undefined) E(w, "needs marks or numbered: true (to show a verse alone, use a source block)");
+  }
+
   const newCtx = (terms = []) => ({ core: 0, terms: new Set(terms.map((t) => t?.id)), usedSources: new Set(), usedAssets: new Set(), activities: [], activityIds: new Set(), hasExample: false, inner: false });
   function steps(v, where, ctx, { min = 2, max = 7 } = {}) {
     list((s, w) => {
@@ -234,6 +284,7 @@ export function checkSite(site, opts = {}) {
     const where = l.file ?? `lesson ${l.id}`;
     claimId(l.id, where);
     const ctx = newCtx(l.terms ?? []);
+    cited = ctx.usedSources;
     shape(l, where, {
       id: {}, unit: { check: (v, w) => { if (!unitIds.has(v)) soft(w, `unit "${v}" does not exist in this course`); } },
       number: num(1, 400), slug: { check: (v, w) => { if (!SLUG.test(String(v)) || RESERVED_SLUGS.test(String(v))) E(w, "must be a lower-case slug that is not a reserved page name"); } },
@@ -259,6 +310,7 @@ export function checkSite(site, opts = {}) {
     else if (ctx.core < 250 || ctx.core > 400) W(where, `core reading is ${ctx.core} words (target 250 to 400)`);
     Object.defineProperty(l, "coreWords", { value: ctx.core, enumerable: false, configurable: true, writable: true });
     stats.lessons++; stats.recall += (l.recall ?? []).length;
+    cited = null;
   }
   function covers(listed, shown) { try { const a = new Set(expandVerses(listed.slice(2))); return expandVerses(shown.slice(2)).every((v) => a.has(v)); } catch { return false; } }
 
@@ -333,10 +385,13 @@ export function checkSite(site, opts = {}) {
       time: T({ max: 600 }), units: list((id, w) => { if (!unitIds.has(id)) soft(w, `unit "${id}" has not been written`); }, { min: 1, max: 12 }),
       connections: list((cn, w) => shape(cn, w, { kind: oneOf(["builds-on", "alongside", "leads-to"]), course: {}, lesson: {}, skill: T({ max: 160 }), reason: T({ max: 240 }), from: opt({}) }), { min: 0, max: 20 }),
       licence: T({ max: 320 }), review, band: opt(oneOf(["1-2", "3-5", "6-8", "9-12"])),
-      dir: opt({}), fixture: opt({}), unitRecords: opt({}), lessonRecords: opt({}), bridges: opt({}), exhibition: opt({}), podcast: opt({}), adults: opt({}),
+      vocabulary: opt({}), dir: opt({}), fixture: opt({}), unitRecords: opt({}), lessonRecords: opt({}), bridges: opt({}), exhibition: opt({}), podcast: opt({}), adults: opt({}),
     });
+    if (c.vocabulary !== undefined) vocabulary(c);
+    vocab = c.vocabulary === undefined ? null : vocabularyOf(c);
     for (const u of c.unitRecords) unit(u, c, lessonsById);
     for (const l of c.lessonRecords) lesson(l, c, unitIds);
+    vocab = null;
     // A connection may point only at a published course on this site, never at itself.
     for (const [i, cn] of (c.connections ?? []).entries()) {
       const target = site.courses.find((x) => x.id === cn?.course);
@@ -351,14 +406,48 @@ export function checkSite(site, opts = {}) {
     for (const u of c.unitRecords) for (const id of u.lessons ?? []) { const l = lessonsById.get(id); if (l && l.unit !== u.id) E(u.file, `lists ${id}, which says it belongs to ${l.unit}`); }
 
     if (!c.fixture) {
+      vocab = c.vocabulary === undefined ? null : vocabularyOf(c);
       if (c.unitRecords.length !== 8) soft(where, `has ${c.unitRecords.length} units written (the course is eight)`);
       if (c.lessonRecords.length !== 32) soft(where, `has ${c.lessonRecords.length} lessons written (the course is thirty-two)`);
       if (!c.bridges) soft(where, "has no bridges.yaml (four refresher cards)"); else bridges(c.bridges);
       if (!c.exhibition) soft(where, "has no exhibition.yaml"); else exhibition(c.exhibition);
       if (!c.podcast) soft(where, "has no podcast.yaml"); else podcast(c.podcast, c, lessonsById);
+      vocab = null;
       if (!c.adults) soft(where, "has no adults.yaml (facilitator guide)"); else adults(c.adults);
     }
     stats.courses++;
+  }
+
+  // The one place typed Arabic script is allowed (decision D28).
+  function vocabulary(c) {
+    const v = c.vocabulary, where = v?.file ?? `${c.dir}/vocabulary.yaml`;
+    const latin = (o) => ({ check: (s, w) => { text(s, w, o); if (typeof s === "string" && !/^[\p{Script=Latin}\p{M}\s'’‘ʿʾ.,?!:-]+$/u.test(s)) E(w, "is written in Latin letters, with no quotation marks or other signs"); } });
+    const entry = (e, w) => {
+      const ofVerse = e?.quran !== undefined || e?.word !== undefined;
+      shape(e, w, {
+        id: { check: (s, ww) => { if (!SLUG.test(String(s))) E(ww, "must be a short id"); } },
+        ar: opt({ check: (s, ww) => {
+          if (typeof s !== "string" || !s.trim()) return E(ww, "must be text");
+          if (s.length > 160) E(ww, `is ${s.length} characters long (limit 160): entries are words and short sentences`);
+          for (const problem of arabicProblems(s)) E(ww, problem);
+          const ref = runOf(s, ww);
+          if (ref) E(ww, `repeats three words in a row of Qur'an ${ref}. Qur'an text is never typed: point at the words of the verse with quran and word`);
+        } }),
+        quran: opt({ check: (s, ww) => { if (!/^\d{1,3}:\d{1,3}$/.test(String(s))) return E(ww, 'is one verse, "sura:aya", in quotation marks'); sourceRef(`q:${s}`, ww); } }),
+        word: opt({ check: (n, ww) => {
+          const verse = site.quran.verses?.[e.quran];
+          const count = verse ? wordCount(verse, site.quran) : 0;
+          if (!Number.isInteger(n) || n < 1 || (count && n > count)) E(ww, `word ${n} is not in that verse, which has words 1 to ${count}`);
+        } }),
+        translit: latin({ max: 160 }), meaning: T({ max: 200 }), note: opt(T({ max: 320 })), verified: T({ max: 420 }),
+      });
+      if (ofVerse ? e.ar !== undefined || e.quran === undefined || e.word === undefined : e?.ar === undefined) E(w, "has either ar (typed Arabic) or both quran and word (a word of a verse), never a mix");
+    };
+    shape(v, where, { id: {}, updated: { check: (s, w) => { if (!DATE.test(String(s))) E(w, "must be a date, YYYY-MM-DD"); } }, review, entries: list(entry, { min: 1, max: 600 }) });
+    if (v?.id !== `${c.id}.vocabulary`) E(`${where}.id`, `must be "${c.id}.vocabulary"`);
+    else claimId(v.id, where);
+    const ids = (Array.isArray(v?.entries) ? v.entries : []).map((e) => e?.id);
+    ids.filter((id, i) => ids.indexOf(id) !== i).forEach((id) => E(where, `two entries share the id "${id}"`));
   }
 
   function bridges(b) {

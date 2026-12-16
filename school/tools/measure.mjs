@@ -58,7 +58,8 @@ const pages = walk(dir).filter((f) => f.endsWith(".html")).map((file) => {
   const core = parts.reduce((n, p) => n + p.gz, 0);
   const coreBr = parts.reduce((n, p) => n + p.br, 0);
   const hasVerse = /class="[^"]*\bq-ar\b|lang="ar"/.test(html.replace(/<header[\s\S]*?<\/header>/, ""));
-  const view = core + latin + (hasVerse ? quran : 0);
+  // Vocabulary words are set in the Arabic text face.
+  const view = core + latin + (hasVerse ? quran : 0) + (/class="w-ar\b/.test(html) ? naskh : 0);
   return { page: `/${file.replace(/index\.html$/, "")}`, html: parts[0].gz, core, coreBr, view, hasVerse, figures: (html.match(/<svg[^>]*class="[^"]*\bfig-svg\b/g) ?? []).length };
 }).sort((a, b) => b.core - a.core);
 

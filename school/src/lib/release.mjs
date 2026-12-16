@@ -23,7 +23,7 @@ export function reviewables(site) {
   const out = [];
   const add = (kind, id, rec, title) => rec && out.push({ kind, id, title: title ?? rec.title ?? id, hash: contentHash(rec) });
   for (const c of site.courses.filter((x) => !x.fixture)) {
-    const { unitRecords, lessonRecords, bridges, exhibition, podcast, adults, dir, fixture, ...courseOnly } = c;
+    const { unitRecords, lessonRecords, bridges, exhibition, podcast, adults, vocabulary, dir, fixture, ...courseOnly } = c;
     add("course", c.id, courseOnly, c.title);
     for (const u of unitRecords) add("unit", u.id, u);
     for (const l of lessonRecords) add("lesson", l.id, l);
@@ -31,6 +31,7 @@ export function reviewables(site) {
     add("exhibition", `${c.id}.exhibition`, exhibition);
     add("podcast", `${c.id}.podcast`, podcast);
     add("adults", `${c.id}.adults`, adults);
+    add("vocabulary", `${c.id}.vocabulary`, vocabulary, "Arabic vocabulary");
   }
   for (const [key, pg] of Object.entries(site.pages ?? {})) add("page", `page.${key}`, pg);
   add("sources", "sources.hadith", site.hadith, "Hadith register");
@@ -56,7 +57,7 @@ export const SEVERITIES = ["low", "medium", "high", "critical"];
 export const SERIOUS = ["medium", "high", "critical"];
 export const reviewLogPath = (courseId) => `reviews/${courseId}/review-log.json`;
 /** The records of a course that carry a review block of their own. */
-export const reviewedRecords = (c) => [c, ...c.unitRecords, ...c.lessonRecords, c.exhibition, c.podcast].filter(Boolean);
+export const reviewedRecords = (c) => [c, ...c.unitRecords, ...c.lessonRecords, c.exhibition, c.podcast, c.vocabulary].filter(Boolean);
 
 /** The policy's release block, read strictly: a decision that does not say who, when and in what words decides nothing. */
 export function releaseBasis(site) {
