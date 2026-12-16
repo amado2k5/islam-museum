@@ -21,7 +21,9 @@ To test and promote the same bytes, run **Build quick files (podcasts and discov
 
 ## First use and cache behaviour
 
-Podcast files already use the museum’s R2 bucket. The old Worker can serve a cached copy for a day and stale content during revalidation. Roll out the revised site Worker and shared files once per environment from this revision or newer. Use the regular shared-parts release or the next complete fast release. The Worker bypasses caching for these paths and sends `X-Museum-Quick-File: r2`. Published discovery files move to R2 with a static fallback during migration. The quick job refuses root updates until this route is live. Podcast-only updates can write earlier, but public verification may fail on the old cache. A zone purge does not clear Workers Caching. Do not repeatedly upload a verified object to fix a stale edge.
+Podcast files already use the museum’s R2 bucket. The old Worker can serve a cached copy for a day and stale content during revalidation. Roll out the revised site Worker and shared files once per environment from this revision or newer. Use the regular shared-parts release or the next complete fast release. The Worker bypasses caching for these paths and sends `X-Museum-Quick-File: r2`. Published discovery files move to R2 with a static fallback during migration. Before writing anything, the quick job checks the Worker marker on the selected public paths. A new podcast path returning 404 uses an existing podcast feed to check the route. A missing marker stops the whole bundle before publication.
+
+For an old Worker, run **Build islam.museum by language** on current main with **Parts to build** set to `shared`. Use that run ID in **Deploy shared parts to production** or its UAT equivalent. Verify the ordinary feed URL returns the marker, `Cache-Control: no-store` and the expected episodes. A query string can bypass a stale copy and is not proof that subscribers see the update. A zone purge does not clear Workers Caching. Do not repeatedly upload a verified object to fix a stale edge.
 
 ## Scope and recovery
 

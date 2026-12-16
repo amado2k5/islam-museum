@@ -1,4 +1,5 @@
 """python3 -B scripts/test_quick_files.py"""
+from io import BytesIO
 from pathlib import Path
 import json
 import tempfile
@@ -38,6 +39,50 @@ class QuickFiles(unittest.TestCase):
         with patch.dict(q.os.environ, TARGET="uat", BUCKET="islam-museum-search", SITE_URL="https://uat.islam.museum"):
             with self.assertRaises(ValueError):
                 q.deploy({})
+
+    def deploy_with_responses(self, files, responses):
+        bucket, site = q.SITES["production"]
+        with patch.dict(q.os.environ, TARGET="production", BUCKET=bucket, SITE_URL=site, ACCOUNT_ID="a"*32), \
+                patch.object(q, "urlopen", side_effect=responses) as opened, \
+                patch.object(q, "publish") as publish:
+            self.opened = opened
+            self.publish = publish
+            q.deploy(files)
+
+    def response(self, body=b"", marker="r2"):
+        page = BytesIO(body)
+        page.status = 200
+        page.headers = {"x-museum-quick-file": marker} if marker else {"cf-cache-status": "HIT"}
+        return page
+
+    def test_stale_podcast_blocks_entire_bundle_before_writes(self):
+        files = {"robots.txt": b"ok", "podcast/university-feed.xml": b"new"}
+        with self.assertRaisesRegex(ValueError, "No R2 writes"):
+            self.deploy_with_responses(files, [self.response(), self.response(marker=None)])
+        self.publish.assert_not_called()
+        self.assertEqual([c.args[0].method for c in self.opened.call_args_list], ["HEAD", "HEAD"])
+
+    def test_new_podcast_checks_sibling_and_verifies_ordinary_url(self):
+        key = "podcast/new.xml"
+        missing = q.HTTPError(key, 404, "missing", {}, None)
+        self.deploy_with_responses({key: b"new"}, [missing, self.response(), self.response(b"new")])
+        self.publish.assert_called_once()
+        calls = self.opened.call_args_list
+        self.assertEqual(calls[1].args[0].full_url, "https://islam.museum/podcast/feed.xml")
+        self.assertEqual(calls[2].args[0], "https://islam.museum/" + key)
+
+    def test_missing_root_and_service_errors_are_not_new_podcasts(self):
+        for key, code in [("robots.txt", 404), ("podcast/feed.xml", 503)]:
+            with self.assertRaises(q.HTTPError):
+                self.deploy_with_responses({key: b"x"}, [q.HTTPError(key, code, "error", {}, None)])
+            self.publish.assert_not_called()
+
+    def test_post_publish_still_requires_exact_bytes_and_marker(self):
+        for page, message in [(self.response(b"extra"), "public bytes differ"),
+                              (self.response(b"ex", marker=None), "marker missing")]:
+            with self.assertRaisesRegex(ValueError, message):
+                self.deploy_with_responses({"podcast/feed.xml": b"ex"}, [self.response(), page])
+            self.publish.assert_called_once()
 
     def test_publish_recovery(self):
         state = {"commit": "old", "langs": {"fr": "stable"}, "files": {"en/index.html": "keep"}}

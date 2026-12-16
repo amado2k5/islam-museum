@@ -19,6 +19,8 @@ open a new block on top with the new version and today's date.
 - The Open Islamic Education podcast feed now carries all 48 published course episodes, up from 37, adding the Year 4 courses through ASP410 and linking each episode to its free course page.
 
 ### Fixed
+- Quick podcast releases now check that the site can serve fresh feeds before uploading changes, so a cached feed is detected before publication.
+
 - University lesson comparisons, timelines, chains and passage notes now link their citations to lesson sources. ISL101 and QUR101 correct a sentence fragment, foreword references, a verse-count range and a date that rendered as a list. QUR101 also distinguishes verse-counting traditions and corrects the explanation of two readings in al-Jalalayn.
 
 - Seven shared Arabic hadith excerpts remove stray characters left by an earlier text-cleaning step, preserving the source wording used by the museum and university.
