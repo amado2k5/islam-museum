@@ -1,0 +1,128 @@
+id: hd-g07.u7.l25
+unit: hd-g07.u7
+number: 25
+slug: the-neighbour-with-another-belief
+title: A different belief next door
+question: How do you treat a neighbour who believes differently?
+outcome:
+  id: hd-g07.u7.o1
+  can: be kind and fair to a neighbour who believes differently, and stay clear about your own belief
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: just, term: deal justly, plain: "give a person what is fair and do them no wrong, whether or not you agree with them" }
+  - { id: belief, term: belief, plain: "what a person holds to be true about God and life" }
+sources: ["q:60:8", "q:4:36"]
+
+steps:
+  - id: open
+    title: A parcel next door
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Idris and his mother find a parcel for Mr Danso, their friendly next-door neighbour, on their own step. Mr Danso does not share their religion. He is away until evening. It is starting to rain.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect a good neighbour to do about the parcel?
+        options:
+          - { id: keep, text: "Take it in out of the rain and hand it over when Mr Danso is home.", correct: true, feedback: "Yes. It looks after him and what is his. A difference of belief does not change whose parcel it is." }
+          - { id: leave, text: "Leave it where it is, since looking after it is for people who share a religion.", feedback: "The rain would spoil what is his. Test the idea about religion against the two verses you are about to read." }
+          - { id: deal, text: "Take it in, and give it back once he agrees to think as they do about God.", feedback: "That turns a kindness into a bargain over belief, and holds back something that is his." }
+        unsure: "Ask whose parcel it is, and what will happen to it in the rain."
+        hint: "Ask what would look after the person and his belongings."
+
+  - id: read
+    title: Read two verses
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:60:8"
+        teach_heading: What this verse says
+        teach: |
+          This verse says that Allah does not forbid you to show kindness to, and deal justly with, those who did not fight you because of religion and did not drive you out of your homes. It ends by saying that Allah loves those who deal justly.
+        applies: |
+          Mr Danso has done neither of those things. So in this lesson's story, the verse leaves the way open to kindness and fairness towards him.
+      - type: source
+        ref: "q:4:36"
+        teach_heading: Neighbours in a list of kindness
+        teach: |
+          This verse says to serve Allah and join no partner with Him. It asks kindness to parents, relatives, orphans, the needy, the neighbour who is kin and the neighbour who is not, the companion on a journey, the traveller, and those who were held as slaves at that time. It warns against pride and boasting. A teacher can explain these parts.
+      - type: gloss
+        term: just
+      - type: gloss
+        term: belief
+      - type: text
+        text: |
+          Kindness is not the same as agreeing. You can carry a parcel and still say calmly, if asked, what you believe. Your neighbour can do the same.
+      - type: example
+        title: A worked example
+        setup: "A neighbour of another religion asks Sara, \"Why are you not eating today? Are you ill?\""
+        moves:
+          - { label: Stay clear, text: "Sara says, \"I am well. I am fasting, as Muslims do.\"" }
+          - { label: Stay kind, text: "She thanks the neighbour for asking." }
+          - { label: Stay fair, text: "She does not mock what the neighbour does or believes." }
+
+  - id: try
+    title: Sort the replies
+    minutes: 3
+    blocks:
+      - type: sort
+        id: replies
+        evidence: guided
+        prompt: A neighbour who believes differently lives next door. Sort each act.
+        categories:
+          - { id: yes, label: Kind and fair }
+          - { id: no, label: Unkind or unfair }
+        items:
+          - { id: hold, text: Holding the gate while the neighbour carries heavy bags, category: yes, feedback: "A plain act of help. It asks nothing of either person's belief." }
+          - { id: mock, text: Laughing with friends at the way the neighbour prays, category: no, feedback: "Mocking is unkind. You can disagree without it." }
+          - { id: blame, text: Saying the neighbour broke a lamp only because of their religion, category: no, feedback: "Blaming someone with no sign that they did it is unfair." }
+          - { id: answer, text: "Answering a question about your own belief truthfully and politely", category: yes, feedback: "You stay clear about what you believe and stay respectful." }
+        hint: "Ask: does it help or respect the person, or does it wrong them?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone may think, "To be kind, I must hide what I believe, or join in everything." Kindness does not ask you to say what you do not believe. If you are unsure whether to join a neighbour's celebration or meal, ask a parent or a teacher you trust. You can stay friendly while you ask.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In a shared garden, a neighbour of another religion asks Yunus to help water her plants, and says kindly, \"Do you think my beliefs are right too?\" What is a good reply?"
+        options:
+          - { id: both, text: "Offer to water the plants, and say politely that he believes something different.", correct: true, feedback: "Yes. He helps her and stays truthful about his own belief." }
+          - { id: pretend, text: "Offer to water the plants, and say he agrees with her so that she feels welcome.", feedback: "The help is kind, but saying what he does not believe is not being clear or truthful." }
+          - { id: refuse, text: "Refuse to water the plants, so that nobody thinks he shares what she believes.", feedback: "Watering plants says nothing about what he believes. Qur'an 60:8 does not forbid this kindness." }
+        reason:
+          prompt: Why is that reply a good one?
+          options:
+            - { id: two, text: "It is kind to her and honest about what he believes, and needs neither to be given up.", correct: true, feedback: "Yes. Kindness and clear belief go together here." }
+            - { id: smooth, text: "A neighbour stays friendly only when the other person is never told of a difference.", feedback: "People can know they differ and still help each other." }
+            - { id: trade, text: "Helping with the plants earns him the right to tell her that she must change.", feedback: "Help is not a payment that buys anything from her." }
+        unsure: "There are two things to look after: her need and his honesty."
+        hint: "Ask whether the reply helps her and also says only what he believes."
+        retry:
+          prompt: "Another one. A new family of a different religion moves in and cannot find the bin day. What is a good move?"
+          options:
+            - { id: tell, text: "With a parent, greet them and tell them which day the bins go out.", correct: true, feedback: "Yes. A simple, useful kindness." }
+            - { id: wait, text: "Wait until they ask someone who shares their own religion about it.", feedback: "Nothing needs to wait. Knowing the day helps them now." }
+            - { id: test, text: "Ask what they believe first, and tell them the day if you agree.", feedback: "Bin day has nothing to do with agreeing." }
+
+recall:
+  - { id: hd-g07.u7.l25.r1, q: "What does Qur'an 60:8 say about people who did not fight you because of religion and did not drive you from your homes?", a: "Allah does not forbid you to show them kindness and deal justly with them, and Allah loves those who deal justly." }
+  - { id: hd-g07.u7.l25.r2, q: "Which two kinds of neighbour does Qur'an 4:36 name?", a: "The neighbour who is kin and the neighbour who is not." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent two neighbours who believe different things. Write three lines: one kind act, one fair act, and one polite, truthful sentence one could say if asked about belief. Check that no line mocks and no line pretends.

@@ -1,0 +1,148 @@
+id: hd-g07.u8.l32
+unit: hd-g07.u8
+number: 32
+slug: a-reports-road-to-next-door
+title: A report's road to next door
+question: Can you explain a report's journey and use?
+outcome:
+  id: hd-g07.u8.o4
+  can: trace a report's attribution and give a practical example of it
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: attribution, term: attribution, plain: "saying who said something, who passed it on and where it is recorded" }
+  - { id: trace, term: trace, plain: "to follow something back, step by step, to where it is recorded" }
+sources: ["h:bukhari-6019", "w:sahih-al-bukhari"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          For a class showing, Hana must explain one report about neighbours: how it reached her and what a person could do with it. Her first card says only: "Be generous to neighbours. It is a famous saying."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does Hana's card still need before she can explain the report's journey?
+        options:
+          - id: trail
+            text: Who is said to have said it, who narrated it, and where it is recorded.
+            correct: true
+            feedback: "Yes. Those let a listener follow the report back."
+          - id: fame
+            text: A note of how many people she has heard repeating it in the same way.
+            feedback: "Being repeated often does not show where a saying comes from."
+          - id: example
+            text: A longer list of kind acts, so that listeners can see it is a good saying.
+            feedback: "Acts show a use. They do not show where the words are recorded."
+        unsure: "Think of a listener who asks: \"How do you know it was said?\""
+        hint: "Ask what a listener would need in order to check."
+
+  - id: read
+    title: Follow the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-6019"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6019), narrated by Abu Shurayh, gives words of Prophet Muhammad: whoever believes in Allah and the Last Day should treat the neighbour generously, honour the guest, and say what is good or stay silent. It says more about hosting a guest too.
+      - type: gloss
+        term: attribution
+      - type: gloss
+        term: trace
+      - type: text
+        text: |
+          Al-Bukhari (810-870 CE) collected reports into his Sahih, arranged by topics. He lived long after Abu Shurayh heard these words, so other narrators stood between them. This lesson does not name them.
+
+          So a trace has three questions. Who are the words attributed to, which means who is said to have spoken them? Who narrated them? Where are they recorded, with what number? Answer each one separately, and only from what your source tells you.
+      - type: more
+        title: The collection
+        text: "A collection is a book in which a compiler gathers reports. Sahih al-Bukhari is one; its compiler is al-Bukhari."
+        source: "w:sahih-al-bukhari"
+      - type: figure
+        asset: hd-g07-u8-road
+      - type: example
+        title: A worked example on the road
+        setup: "Read the road backwards, from the card in your hand."
+        moves:
+          - { label: Recorded, text: "Sahih al-Bukhari, number 6019." }
+          - { label: Narrated, text: "By Abu Shurayh, with other narrators after him." }
+          - { label: Attributed, text: "To Prophet Muhammad." }
+
+  - id: try
+    title: Put the road in order
+    minutes: 3
+    blocks:
+      - type: order
+        id: road
+        evidence: guided
+        prompt: "Put the report's road in order, from the first words to Hana's card."
+        items:
+          - { id: hana, text: "Hana writes the reference on her card." }
+          - { id: collected, text: "Al-Bukhari records the report in his Sahih." }
+          - { id: spoken, text: "Prophet Muhammad speaks the words." }
+          - { id: narrated, text: "Abu Shurayh passes on what he heard." }
+        orders: [[spoken, narrated, collected, hana]]
+        why: "The words come first, then the narrator who heard them, then the compiler who lived long afterwards, then a reader today."
+        hint: "Ask of each step: what must already have happened?"
+
+  - id: apply
+    title: Put it to work
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Now add a use, on its own labelled line. **My example:** with a parent's agreement, a pupil offers to carry a neighbour's shopping from the gate. The report does not mention shopping. A second use: before speaking about the family next door, the pupil asks, "Is this good to say?" If not, the pupil stays silent.
+      - type: safety
+        title: Care comes first
+        text: "Staying silent is never for hiding hurt or danger. Tell a trusted adult straight away, at home or outside it, such as a teacher. If the danger is now, call emergency help."
+
+  - id: transfer
+    title: Trace and apply
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Sami sees a new card: \"Narrated by Abu Shurayh, Sahih al-Bukhari 6019. It says to honour the guest.\" Which explanation traces it and applies it without adding?"
+        options:
+          - id: full
+            text: "Abu Shurayh narrated Prophet Muhammad's words; al-Bukhari recorded them. My example: offer a visitor a seat."
+            correct: true
+            feedback: "Yes. Speaker, narrator and compiler are each in place, and the seat is labelled as your own."
+          - id: compiler
+            text: "Al-Bukhari heard Prophet Muhammad's words and Abu Shurayh recorded them. My example: offer a visitor a seat."
+            feedback: "The two roles are swapped. Al-Bukhari lived long afterwards and collected the report."
+          - id: added
+            text: "Abu Shurayh narrated Prophet Muhammad's words; al-Bukhari recorded them. The report says to offer a visitor a seat."
+            feedback: "The road is right, but the seat has been placed inside the report."
+        reason:
+          prompt: What makes the best explanation complete?
+          options:
+            - { id: roles, text: "It gives each role to the right person and keeps the example labelled as its own.", correct: true, feedback: "Yes. A listener can check the first part and judge the second." }
+            - { id: name, text: "It uses a well-known compiler's name, which settles what any sentence near it says.", feedback: "A famous name does not show what a report says. The reference lets you check." }
+            - { id: act, text: "It ends with something to do, which matters more than where the words came from.", feedback: "Both matter. An act without a trail leaves the listener unable to check." }
+        unsure: "Check two things in turn: who did what, and which words are the report's."
+        hint: "Ask who collected, who narrated, and whose idea the act is."
+        retry:
+          prompt: "Another one. For the words about saying good or staying silent, which explanation traces and applies them without adding?"
+          options:
+            - { id: ok, text: "Bukhari 6019, from Abu Shurayh, of Prophet Muhammad's words. My example: hold back an unkind remark.", correct: true, feedback: "Yes. It gives the trail and marks the act as your own." }
+            - { id: over, text: "Bukhari 6019, from Abu Shurayh, of Prophet Muhammad's words. It says never to speak of a neighbour.", feedback: "The report says to say what is good or stay silent. It does not forbid all talk of a neighbour." }
+            - { id: lost, text: "A saying of Prophet Muhammad that many people repeat. My example: hold back an unkind remark.", feedback: "The act is labelled, but the narrator, collection and number are gone." }
+
+recall:
+  - { id: hd-g07.u8.l32.r1, q: "Trace the report about generosity to the neighbour: who is it attributed to, who narrated it, and where is it recorded?", a: "Words of Prophet Muhammad, narrated by Abu Shurayh, recorded in Sahih al-Bukhari, number 6019." }
+  - { id: hd-g07.u8.l32.r2, q: "Name the three things that report asks of one who believes in Allah and the Last Day, as taught here.", a: "Treat the neighbour generously, honour the guest, and say what is good or stay silent." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw four boxes joined by arrows: Prophet Muhammad, Abu Shurayh, other narrators, al-Bukhari. Under them write "Sahih al-Bukhari 6019" and what it says. Draw a line, then write "My example" and one small act for a made-up pupil. Say the whole trail aloud.
+
+explore:
+  - { title: "Trace another", text: "Trace Sahih al-Bukhari (number 6014), narrated by Aishah, in the same way. Write down one open question about it." }

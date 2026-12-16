@@ -1,0 +1,146 @@
+id: hd-g07.u6.l24
+unit: hd-g07.u6
+number: 24
+slug: the-peg-in-the-wall
+title: The peg in the wall
+question: Can a neighbour use your wall?
+outcome:
+  id: hd-g07.u6.o4
+  can: weigh a neighbour's request fairly and pass it to the adult who decides
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: peg, term: peg, plain: "a small piece of wood fixed into a wall, for example to hang things on" }
+  - { id: weigh, term: weigh, plain: "look at the facts on each side before you answer" }
+  - { id: request, term: request, plain: "something a person asks for" }
+sources: ["h:bukhari-2463"]
+
+steps:
+  - id: open
+    title: A knock about a wall
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A neighbour asks Sami's mother whether he may fix a small wooden peg in the wall of her house, on the side facing his yard. Sami says, "It is our wall, so of course we can just say no."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Is "it is our wall" enough to settle the matter?
+        options:
+          - id: more
+            text: No. The neighbour's request deserves a fair hearing as well.
+            correct: true
+            feedback: "Yes. You will now read a report about a request very like this one."
+          - id: own
+            text: Yes. Whoever owns a wall need not think about anyone else.
+            feedback: "Owning the wall matters. Still, a report speaks about a neighbour's peg, so read it before you decide."
+          - id: any
+            text: No. A neighbour may do whatever he likes to any wall nearby.
+            feedback: "That goes much too far. The case here is one small peg, and he asked first."
+        unsure: "Think about both people: the one with the wall and the one who needs the peg."
+        hint: "Ask who else is affected by the answer."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-2463"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 2463), narrated by Abu Hurayrah, says that a person should not stop a neighbour from fixing a wooden peg in their wall.
+        applies: |
+          The report names a wooden peg. This course does not give a ruling on whether allowing it is a duty, or on bigger changes to a wall. Adults can ask a scholar they trust.
+      - type: gloss
+        term: peg
+      - type: gloss
+        term: request
+      - type: gloss
+        term: weigh
+      - type: text
+        text: |
+          The report leans towards helping the neighbour. To weigh a request, find out what exactly is asked, what the neighbour needs it for, who looks after the wall and what the report speaks about.
+
+          A pupil does not give permission for a family wall. You can listen, then pass the request to the adult who decides.
+      - type: example
+        title: A worked example
+        setup: "A neighbour asks to fix one peg for a light bag."
+        moves:
+          - { label: Asked, text: "One wooden peg in the family's wall." }
+          - { label: Report, text: "It says a person should not stop a neighbour from doing this." }
+          - { label: Who decides, text: "The adult who looks after the wall, told all the facts." }
+      - type: safety
+        title: Tools and homes
+        text: |
+          Leave tools to adults. Do not let anyone in, and do not go into a neighbour's home or yard, unless a parent or carer knows.
+
+  - id: try
+    title: Weigh it
+    minutes: 4
+    blocks:
+      - type: sort
+        id: weigh-facts
+        evidence: guided
+        prompt: "The neighbour asks again about his peg. Which questions help the family weigh the request, and which do not?"
+        categories:
+          - { id: helps, label: Helps to weigh it }
+          - { id: not, label: Does not help }
+        items:
+          - { id: what, text: "What exactly do you want to fix, and where?", category: helps, feedback: "The family needs to know what is being asked." }
+          - { id: why, text: "What do you need it for?", category: helps, feedback: "It shows the neighbour's need." }
+          - { id: favour, text: "What will you give us if we say yes?", category: not, feedback: "The report does not make the neighbour's peg depend on a payment or a favour." }
+          - { id: liked, text: "Are you our favourite of all the neighbours?", category: not, feedback: "The report speaks of a neighbour, not only a favourite one." }
+        hint: "Ask whether the answer tells you about the request or about something else."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "It is ours, so the answer is no" leaves the neighbour out. "He is a neighbour, so anything goes" leaves out what was actually asked. Keep to the case: hear what is wanted, remember what the report says about a peg and tell the adult.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "While Dana's father is indoors, the woman next door asks Dana whether she may fix a wooden peg in their garden wall to tie up a vine. What should Dana do?"
+        options:
+          - id: pass
+            text: Tell her father what is asked and why, and that a report speaks about a neighbour's peg.
+            correct: true
+            feedback: "Yes. He decides, and he has the facts and the report in front of him."
+          - id: yes
+            text: Say yes at once, because the report says a person should not stop a neighbour's peg.
+            feedback: "The report matters, but Dana does not look after the wall. Her father should hear the request."
+          - id: no
+            text: Say no at once, because a wall belongs to the family and nobody else may touch it.
+            feedback: "That ignores the report, and it is not Dana's decision either."
+        reason:
+          prompt: Why is that right?
+          options:
+            - { id: both, text: "It gives the neighbour a fair hearing and leaves the decision to the right adult.", correct: true, feedback: "Yes. Both the request and the person who decides are respected." }
+            - { id: slow, text: "It puts the neighbour off until she probably forgets about the whole idea.", feedback: "The aim is not to put her off. Dana passes the request on so it can be answered." }
+            - { id: free, text: "It shows that the report has nothing to say about a garden wall.", feedback: "The report speaks of a neighbour's peg in a wall, so it is well worth telling him." }
+        unsure: "Who looks after the wall, and what does that person need to know?"
+        hint: "Ask who can rightly answer."
+        retry:
+          prompt: "Another one. A neighbour asks Noor whether he may build a large shed against her family's wall. Her aunt, who looks after the home, is upstairs. What should Noor do?"
+          options:
+            - { id: tell, text: "Tell her aunt, who can find out more and ask for advice.", correct: true, feedback: "Yes. A shed is far more than a peg, and the decision is her aunt's." }
+            - { id: peg, text: "Agree, since the report about a peg covers a shed too.", feedback: "The report names a wooden peg. It does not mention a shed." }
+            - { id: shut, text: "Refuse, since only a peg may ever touch a wall.", feedback: "The report does not say that. It speaks about not stopping a peg." }
+
+recall:
+  - { id: hd-g07.u6.l24.r1, q: "What does the report in Sahih al-Bukhari (number 2463) say a person should not do?", a: "Stop a neighbour from fixing a wooden peg in their wall." }
+  - { id: hd-g07.u6.l24.r2, q: "When a neighbour asks you about your family's wall, what do you do?", a: "Listen, find out what is asked, and tell the adult who decides." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make up a neighbour's request about a wall. Write four lines: what is asked, what it is for, what the report in Sahih al-Bukhari (number 2463) says, and who decides.

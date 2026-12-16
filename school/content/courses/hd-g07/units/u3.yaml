@@ -1,0 +1,251 @@
+id: hd-g07.u3
+number: 3
+slug: unit-3
+title: The collections
+question: What is a hadith collection, and how do they differ?
+intro: |
+  A card says "narrated by" one person and names a book by another. Some books are sorted by subject, some by name. In this unit you sort out who did what, how collections are arranged, what the Six Books are and what other collections there are.
+lessons: [hd-g07.u3.l9, hd-g07.u3.l10, hd-g07.u3.l11, hd-g07.u3.l12]
+likely_error: "Thinking that every report in every collection is equally strong."
+repair: "Collections differ in how they are arranged and what they include. Grading a report is the work of scholars."
+summary_points:
+  - "A compiler gathers reports into a book. A narrator passes a report on."
+  - "A book may be arranged by topic, like al-Bukhari's Sahih, or by first narrator, like Ahmad's al-Musnad."
+  - "The Six Books are those of al-Bukhari, Muslim, Abu Dawud, al-Tirmidhi, al-Nasai and Ibn Majah."
+  - "Al-Muwatta is an early book of reports and law; Riyad al-Salihin is a later topic book drawing on earlier collections."
+  - "Being in a collection does not by itself settle how strong a report is. That is scholars' work."
+key_visual: hd-g07-u3-shelves
+handout:
+  title: My shelf of collections
+  task: |
+    Draw two shelves. On the top one, label six books with the compilers of the Six Books. On the lower one, label al-Muwatta, al-Musnad and Riyad al-Salihin. Beside each of the nine, write one fact. Underline any fact that is about how the book is arranged.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g07.u3.inv
+  title: The class library of made-up cards
+  minutes: 20
+  brief: "A made-up class has collected advice cards and wants to turn them into books. Decide who does which job, try two ways of arranging them, then write a label that claims no more than you know."
+  steps:
+    - id: jobs
+      title: Who did what?
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Card 1: "Sweep before you mop", told by Hana, subject: tidying. Card 2: "Offer the first slice to a guest", told by Omar, subject: sharing. Card 3: "Put tools back the same day", told by Hana, subject: sharing. Card 4: "Label your jars", told by Omar, subject: tidying. Mrs Diaz gathered the four cards into one booklet.
+        - type: sort
+          id: jobs-sort
+          evidence: guided
+          prompt: Sort the three people by their job in this booklet.
+          categories:
+            - { id: compiler, label: Like a compiler }
+            - { id: narrator, label: Like a narrator }
+          items:
+            - { id: diaz, text: Mrs Diaz, category: compiler, feedback: "She gathered the cards into a booklet." }
+            - { id: hana, text: Hana, category: narrator, feedback: "The cards say she told them." }
+            - { id: omar, text: Omar, category: narrator, feedback: "The cards say he told them." }
+          hint: "Ask: did this person tell a card, or gather the cards?"
+    - id: arrange
+      title: Arrange two ways
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A different set has two cards: one about books told by Sam, one about books told by Lee."
+          moves:
+            - { label: By subject, text: "Both cards sit in one section, \"books\"." }
+            - { label: By teller, text: "One sits under Sam and the other under Lee." }
+        - type: sort
+          id: by-teller
+          evidence: guided
+          prompt: "Now make a booklet arranged by who told each card. Put cards 1 to 4 in their sections."
+          categories:
+            - { id: hana, label: Hana's section }
+            - { id: omar, label: Omar's section }
+          items:
+            - { id: one, text: "Card 1: sweep before you mop", category: hana, feedback: "Card 1 was told by Hana." }
+            - { id: two, text: "Card 2: offer the first slice to a guest", category: omar, feedback: "Card 2 was told by Omar." }
+            - { id: three, text: "Card 3: put tools back the same day", category: hana, feedback: "Card 3 was told by Hana." }
+            - { id: four, text: "Card 4: label your jars", category: omar, feedback: "Card 4 was told by Omar." }
+          hint: "Ask who told the card, not what it is about."
+        - type: choice
+          id: find-sharing
+          evidence: guided
+          prompt: "In the booklet arranged by teller, where do you find both cards about sharing?"
+          options:
+            - { id: both, text: "In two sections: one card under Omar and one under Hana.", correct: true, feedback: "Yes. A subject can be spread across sections when names set the order." }
+            - { id: hana, text: "Both in Hana's section, since card 3 is about sharing.", feedback: "Card 3 is there, but card 2 is also about sharing and was told by Omar." }
+            - { id: own, text: "In a sharing section, since the two cards share a subject.", feedback: "This booklet is arranged by teller, so it has no subject sections." }
+          unsure: "Who told card 2, and who told card 3?"
+          hint: "Ask which two cards are about sharing, then who told each."
+    - id: label
+      title: Write an honest label
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: label-report
+          prompt: "Write a shelf label for the booklet: who gathered it, how it is arranged, and what a place in it does not prove. Then add one sentence on why the real collections are not all alike."
+          model: |
+            Gathered by Mrs Diaz. Arranged by who told each card. A card being in this booklet does not show that its advice is the best. Real collections also differ: some are arranged by topic, some by first narrator, and some readers criticise Ibn Majah's book for including weak reports.
+          criteria:
+            - "It names the gatherer and the way of arranging."
+            - "It says what being in the booklet does not prove."
+            - "It gives one real difference between collections without judging a report."
+        - type: choice
+          id: check-label
+          evidence: independent
+          prompt: "Which label would mislead a reader about a shelf of real collections?"
+          options:
+            - { id: equal, text: "\"All of these are collections, so every report here is equally strong.\"", correct: true, feedback: "Yes. Sharing the name collection does not make reports equal." }
+            - { id: arrange, text: "\"These collections are arranged in more than one way; check before searching.\"", feedback: "This is accurate and helpful." }
+            - { id: grade, text: "\"For the strength of a report, see what scholars have said about it.\"", feedback: "This is accurate: grading is scholars' work." }
+          unsure: "Which label goes further than the facts?"
+          hint: "Look for a claim about every report at once."
+          retry:
+            prompt: "Another one. Which note on a shelf would mislead?"
+            options:
+              - { id: newer, text: "\"The later a book was made, the stronger all of its reports are.\"", correct: true, feedback: "Yes. Date alone does not settle strength." }
+              - { id: draws, text: "\"Riyad al-Salihin draws on earlier collections.\"", feedback: "This is what the unit says about it." }
+              - { id: early, text: "\"Al-Muwatta is an early book of reports and law.\"", feedback: "This is what the unit says about it." }
+  product: "A shelf label that says who gathered a booklet, how it is arranged and what being in it does not prove."
+  self_check:
+    - "I kept the gatherer apart from the tellers."
+    - "I said how the booklet is arranged."
+    - "I did not claim that being in a book proves a report strong."
+  paper: "Copy the four cards onto slips. Lay them out by subject, then by teller. Write the shelf label under the second layout."
+checks:
+  a:
+    id: hd-g07.u3.ca
+    title: Check A
+    items:
+      - id: hd-g07.u3.ca.1
+        goal: hd-g07.u3.o3
+        kind: recall
+        rationale: "Recall of the Six Books, from lesson 11."
+        type: choice
+        prompt: "Which list names only compilers of the Six Books?"
+        options:
+          - { id: six, text: "Muslim, al-Tirmidhi and Ibn Majah.", correct: true, feedback: "Yes. All three compiled one of the six." }
+          - { id: malik, text: "Muslim, al-Tirmidhi and Malik.", feedback: "Malik compiled al-Muwatta, which is not counted among the six." }
+          - { id: ahmad, text: "Muslim, Ahmad ibn Hanbal and Ibn Majah.", feedback: "Ahmad compiled al-Musnad, which is not counted among the six." }
+        unsure: "Count the six: two Sahihs and four more."
+        hint: "Ask of each name: which book did this person compile?"
+      - id: hd-g07.u3.ca.2
+        goal: hd-g07.u3.o2
+        kind: meaning
+        rationale: "Meaning of arrangement by first narrator, from lesson 10."
+        type: choice
+        prompt: "What does it mean that a collection is arranged by the name of the first narrator?"
+        options:
+          - { id: name, text: "Reports are grouped by the person who passed them on from Prophet Muhammad.", correct: true, feedback: "Yes. The name at the start of the chain sets the place." }
+          - { id: subject, text: "Reports are grouped by the subject that each one first mentions.", feedback: "That would be arrangement by subject, not by a person's name." }
+          - { id: comp, text: "Reports are grouped by the person who later gathered them into a book.", feedback: "The person who gathers them is the compiler, not the first narrator." }
+        unsure: "Think about whose name you would look for."
+        hint: "Ask what sets a report's place: a subject, or a person, and which person."
+      - id: hd-g07.u3.ca.3
+        goal: hd-g07.u3.o1
+        kind: source
+        show: "h:bukhari-6019"
+        rationale: "Telling compiler from narrator on a shown report, from lesson 9."
+        type: choice
+        prompt: "Look at the reference at the top of this report. Which statement is right about its two names?"
+        options:
+          - { id: right, text: "Al-Bukhari compiled the collection, and Abu Shurayh is the narrator named.", correct: true, feedback: "Yes. The book's title carries the compiler, and \"narrated by\" marks the narrator." }
+          - { id: swap, text: "Abu Shurayh compiled the collection, and al-Bukhari is the narrator named.", feedback: "The two jobs are swapped. Read the words next to each name." }
+          - { id: same, text: "Al-Bukhari compiled the collection, and he is also the narrator named.", feedback: "The narrator named here is Abu Shurayh." }
+        unsure: "Find the words \"narrated by\" and the name of the book."
+        hint: "Ask which name is part of a title and which follows \"narrated by\"."
+      - id: hd-g07.u3.ca.4
+        goal: hd-g07.u3.o4
+        kind: apply
+        rationale: "Choosing among al-Muwatta, al-Musnad and Riyad al-Salihin, from lesson 12."
+        type: sort
+        prompt: "Three pupils say what they want. Which book fits each?"
+        categories:
+          - { id: muwatta, label: Al-Muwatta }
+          - { id: musnad, label: Al-Musnad }
+          - { id: riyad, label: Riyad al-Salihin }
+        items:
+          - { id: early, text: "\"I want to see an early book that has both reports and law.\"", category: muwatta, feedback: "Malik's book is described that way." }
+          - { id: name, text: "\"I want to search under the name of a first narrator.\"", category: musnad, feedback: "Al-Musnad is arranged by first narrator." }
+          - { id: topic, text: "\"I want a topic book that draws on earlier collections.\"", category: riyad, feedback: "That describes al-Nawawi's book." }
+        hint: "Ask whether each wish is about age and content, names, or topics."
+      - id: hd-g07.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: treating every report in every collection as equally strong."
+        type: choice
+        prompt: "A made-up website lists a saying as \"from a famous hadith collection\" and adds \"so no one needs to check it\". What is fair?"
+        options:
+          - { id: ask, text: "Ask which collection and number, and what scholars have said about that report.", correct: true, feedback: "Yes. Fame of a collection does not answer a question about one report." }
+          - { id: accept, text: "Accept it, since reports in famous collections are all of the same strength.", feedback: "Collections differ, and one book may hold reports that are criticised." }
+          - { id: reject, text: "Reject it as made up, since a website is not itself a hadith collection.", feedback: "Where you read it does not show it is made up. You still need the reference." }
+        unsure: "What would you need to find the report again?"
+        hint: "Ask what is missing before anyone could check it."
+  b:
+    id: hd-g07.u3.cb
+    title: Check B
+    items:
+      - id: hd-g07.u3.cb.1
+        goal: hd-g07.u3.o4
+        kind: recall
+        rationale: "Recall of who compiled the other collections, from lesson 12."
+        type: choice
+        prompt: "Who compiled Riyad al-Salihin?"
+        options:
+          - { id: nawawi, text: "Al-Nawawi.", correct: true, feedback: "Yes. It is arranged by topic and draws on earlier collections." }
+          - { id: malik, text: "Malik.", feedback: "Malik compiled al-Muwatta." }
+          - { id: nasai, text: "Al-Nasai.", feedback: "Al-Nasai compiled one of the Six Books." }
+        unsure: "His book draws on earlier collections."
+        hint: "Ask which compiler came centuries after the others."
+      - id: hd-g07.u3.cb.2
+        goal: hd-g07.u3.o1
+        kind: meaning
+        rationale: "Meaning of compiler, from lesson 9."
+        type: choice
+        prompt: "Which sentence shows someone doing a compiler's work?"
+        options:
+          - { id: gather, text: "Rana gathers sayings from many people and arranges them in a book.", correct: true, feedback: "Yes. Gathering and putting into a book is a compiler's work." }
+          - { id: tell, text: "Rana tells her brother a saying that she heard from their aunt.", feedback: "That is passing a saying on, like a narrator." }
+          - { id: read, text: "Rana reads a book of sayings and copies the one she likes best.", feedback: "Copying one saying for yourself is not making a collection." }
+        unsure: "Which person ends up with a book made from many reports?"
+        hint: "Ask who gathered, who told and who only read."
+      - id: hd-g07.u3.cb.3
+        goal: hd-g07.u3.o2
+        kind: source
+        show: "h:bukhari-6015"
+        rationale: "Applying the two arrangements to a shown report, from lesson 10."
+        type: choice
+        prompt: "Suppose a book arranged by first narrator held this report with the narrator shown. Under which name would you look?"
+        options:
+          - { id: umar, text: "Under Ibn Umar.", correct: true, feedback: "Yes. He is the narrator named at the top." }
+          - { id: bukhari, text: "Under al-Bukhari.", feedback: "Al-Bukhari compiled the book you are reading. He is not the first narrator." }
+          - { id: neighbour, text: "Under \"neighbours\".", feedback: "That is a subject. This book is arranged by names." }
+        unsure: "Which name on the card is the narrator's?"
+        hint: "Ask whether the book is sorted by subject, compiler or narrator."
+      - id: hd-g07.u3.cb.4
+        goal: hd-g07.u3.o3
+        kind: apply
+        rationale: "Using one fact about each of the Sunan compilers, from lesson 11."
+        type: choice
+        prompt: "A reader wants a compiler who explains the words he uses for grading. Whom should she look at?"
+        options:
+          - { id: tirmidhi, text: "Al-Tirmidhi.", correct: true, feedback: "Yes. He explains his grading terms." }
+          - { id: nasai, text: "Al-Nasai.", feedback: "The fact given for him here is when he died, not an explanation of terms." }
+          - { id: majah, text: "Ibn Majah.", feedback: "The fact given for him is that some criticise his book for weak reports." }
+        unsure: "Recall one fact about each of these three."
+        hint: "Ask which fact is about the words used for grading."
+      - id: hd-g07.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "A made-up club has two books of tips. One marks which tips were tested; the other has no marks. A member says, \"Both are tip books, so all tips are equally reliable.\" What is fair?"
+        options:
+          - { id: differ, text: "The books differ, so check what is known about the particular tip.", correct: true, feedback: "Yes. One name for two books does not make their contents equal." }
+          - { id: marked, text: "Every tip in the marked book is reliable, since that book has marks.", feedback: "A mark can say different things. You have to read what each mark says." }
+          - { id: unmarked, text: "Every tip in the unmarked book is wrong, since it has no marks.", feedback: "No mark does not show a tip is wrong. It shows you have less information." }
+        unsure: "Does a shared title tell you anything about one tip?"
+        hint: "Ask what you know about the tip itself."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

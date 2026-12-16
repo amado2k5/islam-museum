@@ -1,0 +1,153 @@
+id: hd-g07.u8.l29
+unit: hd-g07.u8
+number: 29
+slug: four-marks-on-a-report
+title: Four marks on a report
+question: How do you annotate a report about neighbours?
+outcome:
+  id: hd-g07.u8.o1
+  can: mark the reference, narrator, main point and one open question on a report about neighbours
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: annotate, term: annotate, plain: "to write short labelled notes beside something so that its parts are clear" }
+  - { id: heir, term: heir, plain: "a person who receives a share of what someone leaves when they die" }
+  - { id: open-question, term: open question, plain: "something the words in front of you do not answer, written down so that you can find out" }
+sources: ["h:bukhari-6014", "h:bukhari-6017"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami wants to remember a report about neighbours. In his notebook he writes one line: "Be good to neighbours. I read it somewhere."
+
+          A week later his partner asks, "Where is it from, and what exactly does it say?" Sami cannot tell.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which note would help Sami most when someone asks where the report is from?
+        options:
+          - id: reference
+            text: The name of the collection and the number of the report in it.
+            correct: true
+            feedback: "Yes. With these, another person can look up the same report."
+          - id: feeling
+            text: A sentence saying that the report is important and worth remembering.
+            feedback: "That says how Sami sees it. It does not help anyone find the report."
+          - id: longer
+            text: A longer retelling of the report, written from memory with more detail.
+            feedback: "More words from memory may add things that were never there, and still give no place to check."
+        unsure: "Think about what a second reader would need in order to see the same report."
+        hint: "Ask what would let another person check the note."
+
+  - id: read
+    title: Read and mark
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-6014"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6014), narrated by Aishah, says that Jibril kept urging Prophet Muhammad to treat the neighbour well, until he thought that Jibril would make the neighbour an heir.
+        applies: |
+          The report uses that thought to show how much Jibril urged. It does not say that a neighbour was made an heir. The description here lists no particular deeds.
+      - type: gloss
+        term: heir
+      - type: gloss
+        term: annotate
+      - type: gloss
+        term: open-question
+      - type: text
+        text: |
+          Four marks make a clear note. The **reference** is the collection and number. The **narrator** is the person named as passing the report on. The **main point** is what the report says, in your own words. The **open question** is what you still want to find out.
+      - type: source
+        ref: "h:bukhari-6017"
+        teach_heading: A second report, for the example
+        teach: |
+          A report in Sahih al-Bukhari (number 6017), narrated by Abu Hurayrah, says that Prophet Muhammad told Muslim women that no neighbour should think little of giving to a neighbour, even if it is only a sheep's trotter.
+      - type: example
+        title: A worked example on another report
+        setup: "Here are the four marks on a report about small gifts."
+        moves:
+          - { label: Reference, text: "Sahih al-Bukhari, number 6017." }
+          - { label: Narrator, text: "Abu Hurayrah." }
+          - { label: Main point, text: "Muslim women were told not to think little of giving to a neighbour, even a sheep's trotter, which is a foot." }
+          - { label: Open question, text: "Which small gifts would be welcome next door today?" }
+
+  - id: try
+    title: Sort the notes
+    minutes: 3
+    blocks:
+      - type: sort
+        id: four-marks
+        evidence: guided
+        prompt: "These notes are about the report in Sahih al-Bukhari (number 6014). Put each under its mark."
+        categories:
+          - { id: ref, label: Reference }
+          - { id: nar, label: Narrator }
+          - { id: main, label: Main point }
+          - { id: open, label: Open question }
+        items:
+          - { id: number, text: "Sahih al-Bukhari, 6014", category: ref, feedback: "Collection and number tell a reader where to look." }
+          - { id: aishah, text: "Passed on by Aishah", category: nar, feedback: "She is the narrator named for this report." }
+          - { id: urging, text: "Jibril urged good treatment of the neighbour very strongly.", category: main, feedback: "This states what the report says." }
+          - { id: daily, text: "What would treating a neighbour well look like on a school day?", category: open, feedback: "The report's description does not answer this, so it stays a question to explore." }
+          - { id: heirq, text: "What does an heir usually receive, and why is that a strong comparison?", category: open, feedback: "The report mentions an heir but does not explain it. A teacher can help." }
+        hint: "Ask of each note: does it tell where, who, what is said, or what is still unknown?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common slip is to write your own idea as the main point. "Take your neighbour's post to their door" may be a kind idea, but the report does not say it. Put such ideas on a separate line and label it *my idea*.
+
+          Before writing the main point, ask: can I find this in the report?
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Noor's note on Sahih al-Bukhari (number 6014) reads: \"Narrator: Aishah. Main point: a neighbour inherits from the people next door.\" What is the best correction?"
+        options:
+          - id: urged
+            text: "Say that Jibril kept urging good treatment until Prophet Muhammad thought the neighbour would be made an heir."
+            correct: true
+            feedback: "Yes. It keeps the thought as a thought and does not turn it into an inheritance."
+          - id: may
+            text: "Say that a neighbour may inherit if the people next door have treated that neighbour well enough."
+            feedback: "The report gives no such condition. It does not say that a neighbour inherits at all."
+          - id: kind
+            text: "Say that the report asks people to share their food with the neighbour and visit the neighbour often."
+            feedback: "Those may be kind acts, but this report's description names neither."
+        reason:
+          prompt: Why is that correction the right one?
+          options:
+            - { id: thought, text: "The report speaks of what he thought Jibril would do, not of an heir being made.", correct: true, feedback: "Yes. The words about an heir show how strong the urging was." }
+            - { id: short, text: "A main point should always be the shortest sentence that mentions the neighbour.", feedback: "Short is helpful, but the sentence must first be true to the report." }
+            - { id: narrator, text: "A main point should repeat the narrator's name so that nobody can doubt it.", feedback: "The narrator has a separate mark. Repeating it does not fix the content." }
+        unsure: "Compare Noor's sentence with the report, word by word. What did she change?"
+        hint: "Ask whether the report says something happened, or that someone thought it might."
+        retry:
+          prompt: "Another one. Tariq writes: \"Reference: Aishah. Narrator: al-Bukhari.\" for the same report. What should he fix?"
+          options:
+            - { id: swap, text: "Put the collection and number under reference, and Aishah under narrator.", correct: true, feedback: "Yes. Al-Bukhari collected the report; Aishah is named as narrating it." }
+            - { id: onlynum, text: "Put only the number 6014 under reference, and leave al-Bukhari as narrator.", feedback: "A number needs its collection, and al-Bukhari is the compiler, not the narrator here." }
+            - { id: both, text: "Put both names under narrator, and write Jibril as the reference.", feedback: "Jibril appears in the report's content. He is not the place to look it up." }
+
+recall:
+  - { id: hd-g07.u8.l29.r1, q: "What are the four marks for annotating a report?", a: "Reference (collection and number), narrator, main point and open question." }
+  - { id: hd-g07.u8.l29.r2, q: "What does the report in Sahih al-Bukhari (number 6014) say about Jibril and the neighbour?", a: "Jibril kept urging good treatment of the neighbour until Prophet Muhammad thought the neighbour would be made an heir." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a page with four rows: reference, narrator, main point, open question. Fill them for Sahih al-Bukhari (number 6014), narrated by Aishah, about Jibril urging good treatment of the neighbour. Under the page, write one idea of your own and label it "my idea".

@@ -1,0 +1,245 @@
+id: hd-g07.u7
+number: 7
+slug: unit-7
+title: When it is harder
+question: What about neighbours who differ, annoy or need help?
+intro: |
+  A neighbour with another belief, a sharp word on the path, an open front door, smoke next door. In this unit you choose what is kind, fair and safe when being a good neighbour is not simple.
+lessons: [hd-g07.u7.l25, hd-g07.u7.l26, hd-g07.u7.l27, hd-g07.u7.l28]
+likely_error: "They started it, so I may answer the same way."
+repair: "Qur'an 41:34 says to repel the evil deed with one which is better. When there is harm, get help from a trusted adult."
+summary_points:
+  - "Qur'an 60:8 says Allah does not forbid kindness and justice towards those who did not fight you over religion and did not drive you from your homes."
+  - "Answer an unkind act with something better, not with a copy of it. This never means putting up with harm."
+  - "Qur'an 24:27 says to announce yourself and greet with peace before entering a house that is not yours."
+  - "If someone may be hurt or in danger, tell a trusted adult straight away, and call the emergency number if it is happening now."
+key_visual: hd-g07-u7-better-answer
+handout:
+  title: A better-answer card
+  task: |
+    Invent a small quarrel between two neighbours. Write: what happened, the answer that would copy it, a better answer, and the point at which an adult must be told. Draw arrows to show which choice keeps the quarrel going.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g07.u7.inv
+  title: The cracked pot
+  minutes: 20
+  brief: "Two fictional neighbours are in a quarrel that each could make worse. Sort what happened, plan a repair, and decide what would change if anyone were in danger."
+  steps:
+    - id: notes
+      title: Read what happened
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            Dana and Omar live in next-door flats. Their families believe different things. On Monday Dana's ball cracked a pot by Omar's door. On Tuesday Omar hid the ball. On Wednesday Dana says, "He started it, so I will tip his other pot over." Nobody has been hurt.
+        - type: sort
+          id: acts
+          evidence: guided
+          prompt: Would each act add to the quarrel or help repair it?
+          categories:
+            - { id: add, label: Adds to the quarrel }
+            - { id: mend, label: Helps repair it }
+          items:
+            - { id: tip, text: Dana tips over Omar's other pot, category: add, feedback: "This copies a wrong and damages something that is his." }
+            - { id: own, text: Dana says that her ball cracked the pot, category: mend, feedback: "Owning her own part is truthful and fair." }
+            - { id: mock, text: "Dana makes fun of what Omar's family believes", category: add, feedback: "The quarrel is about a pot and a ball. Mocking belief is a new wrong." }
+            - { id: ask, text: "Dana asks politely, with a parent, for her ball back", category: mend, feedback: "A calm request is a better answer than tipping a pot." }
+          hint: "Ask what each act gives Omar to answer."
+    - id: plan
+      title: Plan the visit
+      minutes: 8
+      blocks:
+        - type: order
+          id: visit-plan
+          evidence: guided
+          prompt: Dana will try to put things right. Order her plan.
+          items:
+            - { id: stop, text: "Before doing anything else, she drops the idea of tipping the pot." }
+            - { id: parent, text: "She then tells her mother what happened and asks her to come next door." }
+            - { id: knock, text: "With her mother, she knocks on Omar's closed door and says who they are, with a greeting of peace." }
+            - { id: say, text: "When the door is opened to them, she says that her ball cracked the pot." }
+            - { id: agree, text: "After Omar answers what she said about the pot, they agree how to put it right." }
+          orders:
+            - [stop, parent, knock, say, agree]
+          why: "Each line follows from the one before: she stops, gets help, announces herself, speaks once the door is open, and they agree after he has answered."
+          hint: "Look for words such as then, when and after."
+        - type: choice
+          id: ball-reply
+          evidence: guided
+          prompt: "Omar says, \"You broke my pot, so I am keeping your ball.\" Which reply fits Qur'an 41:34?"
+          options:
+            - { id: better, text: "\"I did crack it, and I am sorry. Can we ask our parents how to mend this?\"", correct: true, feedback: "Yes. It answers with something better and brings adults into it." }
+            - { id: trade, text: "\"Then I will keep something of yours until you give the ball back to me.\"", feedback: "That returns the same kind of act and keeps the quarrel going." }
+            - { id: deny, text: "\"It was already cracked, so you have no reason at all to keep my ball.\"", feedback: "The story says her ball cracked it. An answer that is not true is not better." }
+          unsure: "Think about what each reply would lead to next."
+          hint: "Ask which reply is true and copies nothing."
+    - id: change
+      title: What if it changes?
+      minutes: 5
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A different pair: a neighbour's child keeps pulling Jon's bag and calling him names."
+          moves:
+            - { label: Better answer, text: "Jon says calmly, \"Stop, please,\" and does not call names back." }
+            - { label: Harm, text: "The pulling goes on and Jon is frightened. This needs an adult." }
+            - { label: Tell, text: "He tells his father or a teacher what he saw and heard." }
+        - type: choice
+          id: danger
+          evidence: independent
+          prompt: "While Dana and her mother are at the door, they hear a shelf crash inside and Omar's small sister screaming. What matters most now?"
+          options:
+            - { id: help, text: "Her mother calls to them to offer help, and calls emergency services if anyone is hurt.", correct: true, feedback: "Yes. A possible injury comes before the quarrel, and an adult takes the lead." }
+            - { id: finish, text: "Dana finishes her sorry first, so that the quarrel is settled before anything else.", feedback: "The apology can wait. Someone may be hurt now." }
+            - { id: alone, text: "Dana runs inside on her own to find the child and lift the shelf off herself.", feedback: "She could be hurt too. The adult should act and call for help." }
+          unsure: "Which could get worse if it waits?"
+          hint: "Ask who may be hurt and who can safely act."
+          retry:
+            prompt: "Another one. During a quarrel about a parking space, a neighbour starts shouting and raising a fist at Dana's uncle. Dana sees it. What should she do?"
+            options:
+              - { id: tell, text: "Stay well away, tell another adult at once, and ask them to call emergency help.", correct: true, feedback: "Yes. She keeps safe and gets people who can act." }
+              - { id: between, text: "Step between the two men and ask them calmly to repel evil with something better.", feedback: "A child must not step into a fight. A better answer is never a reason to stand in harm's way." }
+              - { id: wait, text: "Watch quietly and tell an adult in the evening if the argument has not ended.", feedback: "The danger is now, so help is needed now." }
+  product: "A repair plan for Dana: her own part, a better reply, the steps of the visit, and the sign that would send her to an adult first."
+  self_check:
+    - "My plan answers with something better, not a copy of the wrong."
+    - "Dana says only what is true about her own part."
+    - "She makes herself known and greets before entering."
+    - "I named what would make her get an adult at once."
+  paper: "Write the five parts of the plan on five slips and lay them in order. Add a sixth slip that says when to stop and get an adult, and place it beside the row, because it can happen at any point."
+checks:
+  a:
+    id: hd-g07.u7.ca
+    title: Check A
+    items:
+      - id: hd-g07.u7.ca.1
+        goal: hd-g07.u7.o2
+        kind: recall
+        rationale: "Recall of what Qur'an 41:34 says to answer with, from lesson 26."
+        type: choice
+        prompt: "What does Qur'an 41:34 say to repel the evil deed with?"
+        options:
+          - { id: better, text: "With a deed that is better than it.", correct: true, feedback: "Yes. The verse says to repel it with one which is better." }
+          - { id: equal, text: "With a deed of the same size as it.", feedback: "The verse asks for something better, not something equal." }
+          - { id: none, text: "With no deed at all, so as to wait.", feedback: "The verse tells you to repel it with a deed, one which is better." }
+        unsure: "The verse compares the good deed with the evil one."
+        hint: "Ask how the answer compares with what was done."
+      - id: hd-g07.u7.ca.2
+        goal: hd-g07.u7.o4
+        kind: meaning
+        rationale: "Meaning of a neighbour not being safe from harm, from lesson 28."
+        type: choice
+        prompt: "Which shows a neighbour who is not safe from someone's harm?"
+        options:
+          - { id: dump, text: "Someone keeps throwing rubbish into the neighbour's yard.", correct: true, feedback: "Yes. The neighbour is being harmed by what that person does." }
+          - { id: quiet, text: "Someone rarely stops to chat when passing the neighbour.", feedback: "Being quiet is not in itself harm done to the neighbour." }
+          - { id: other, text: "Someone holds a different belief from the neighbour's own.", feedback: "Believing differently does not by itself harm anyone." }
+        unsure: "Look for something done that hurts or damages."
+        hint: "Ask what is being done to the neighbour in each case."
+      - id: hd-g07.u7.ca.3
+        goal: hd-g07.u7.o1
+        kind: source
+        show: "q:60:8"
+        rationale: "Reading Qur'an 60:8 for what it says, from lesson 25."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: open, text: "Allah does not forbid kindness and justice to those who did not fight you over religion and did not drive you out.", correct: true, feedback: "Yes. It keeps both the permission and the condition." }
+          - { id: all, text: "Allah does not forbid kindness and justice to anyone at all, whatever they have done to you.", feedback: "The verse names a condition: those who did not fight you over religion and did not drive you from your homes." }
+          - { id: same, text: "Allah forbids kindness and justice to those whose religion is different from your own religion.", feedback: "The verse does not say that. It speaks of those who did not fight you or drive you out." }
+        unsure: "Find the words that describe which people the verse means."
+        hint: "Ask which people the verse describes, and what it says about them."
+      - id: hd-g07.u7.ca.4
+        goal: hd-g07.u7.o3
+        kind: apply
+        rationale: "Applying lesson 27's steps at an open door."
+        type: choice
+        prompt: "Asha brings soup next door with her father watching. The door is ajar and nobody is in sight. What should she do?"
+        options:
+          - { id: call, text: "Knock, say who she is with a greeting, and wait for an answer.", correct: true, feedback: "Yes. She makes herself known and does not go in without being asked." }
+          - { id: in, text: "Call a greeting while walking in, and set the soup in the kitchen.", feedback: "Greeting as she goes in is too late: the announcement comes before entering." }
+          - { id: look, text: "Look through the window first, to see whether anyone is inside.", feedback: "Looking in without permission takes something private from them." }
+        unsure: "Do the people inside know she is there, and have they asked her in?"
+        hint: "Ask what comes before going in."
+      - id: hd-g07.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, answering a wrong in the same way."
+        type: choice
+        prompt: "On an allotment, a neighbour moved Bilal's family's watering can without asking. Bilal says, \"So I'll move her tools.\" What is best?"
+        options:
+          - { id: ask, text: "Ask her politely where the can is, with a parent if it helps.", correct: true, feedback: "Yes. A better answer than copying what she did." }
+          - { id: move, text: "Move only one small tool, so that it is fair and no worse.", feedback: "A smaller copy of the wrong is still a copy of it." }
+          - { id: give, text: "Say nothing, and let her move their things whenever she likes.", feedback: "Answering better does not mean giving up a calm, fair request." }
+        unsure: "Which choice adds no new wrong and still sorts out the can?"
+        hint: "Ask whether the choice copies what was done."
+  b:
+    id: hd-g07.u7.cb
+    title: Check B
+    items:
+      - id: hd-g07.u7.cb.1
+        goal: hd-g07.u7.o3
+        kind: recall
+        rationale: "Recall of Qur'an 24:27, from lesson 27."
+        type: choice
+        prompt: "What does Qur'an 24:27 say to do before entering a house other than your own?"
+        options:
+          - { id: announce, text: "Announce your presence and greet its people with peace.", correct: true, feedback: "Yes. Both are named in the verse." }
+          - { id: open, text: "Check that the door is open and that the house is lit.", feedback: "An open door or a light is not named. The verse speaks of announcing and greeting." }
+          - { id: gift, text: "Bring a present for its people and greet them inside.", feedback: "The verse does not ask for a present, and it places the greeting before entering." }
+        unsure: "The verse names things done before going in."
+        hint: "Ask what lets the people know who has come."
+      - id: hd-g07.u7.cb.2
+        goal: hd-g07.u7.o1
+        kind: meaning
+        rationale: "Meaning of dealing justly with a neighbour who believes differently, from lesson 25."
+        type: choice
+        prompt: "A neighbour of another religion shares a fence with Hamza's family. Which shows dealing justly?"
+        options:
+          - { id: fair, text: "Admitting that the family's own dog damaged the fence.", correct: true, feedback: "Yes. It is fair and truthful, whatever each side believes." }
+          - { id: ours, text: "Siding with their own family in every dispute about the fence.", feedback: "Justice looks at what happened, not at whose side someone is on." }
+          - { id: agree, text: "Agreeing with all the neighbour's beliefs to keep the peace.", feedback: "Fairness does not ask anyone to say what they do not believe." }
+        unsure: "Which choice gives the neighbour what is fair?"
+        hint: "Ask which choice follows the facts."
+      - id: hd-g07.u7.cb.3
+        goal: hd-g07.u7.o4
+        kind: source
+        show: "h:bukhari-6019"
+        rationale: "Keeping to what Sahih al-Bukhari 6019 says, and keeping the lesson's application apart, from lesson 28."
+        type: choice
+        prompt: "Which statement keeps to what this report says, without adding to it?"
+        options:
+          - { id: three, text: "A believer should be generous to the neighbour, honour the guest, and speak good or stay silent.", correct: true, feedback: "Yes. These are the three things it names." }
+          - { id: alarm, text: "A believer should be generous to the neighbour, and call an adult when the neighbour is in danger.", feedback: "Calling an adult is this unit's application. The report does not mention it." }
+          - { id: mute, text: "A believer should be generous to the neighbour, and stay silent about whatever happens next door.", feedback: "The report says to say what is good or stay silent. It does not say to keep silent about everything." }
+        unsure: "Count the things the report names."
+        hint: "Check each part of a statement against the report."
+      - id: hd-g07.u7.cb.4
+        goal: hd-g07.u7.o2
+        kind: apply
+        rationale: "A better answer and the limit of putting up with harm, from lesson 26."
+        type: sort
+        prompt: "Sort each response to an unkind neighbour."
+        categories:
+          - { id: better, label: A better and safe answer }
+          - { id: not, label: Not a good answer }
+        items:
+          - { id: calm, text: "Asking calmly, with a parent, for the noise to stop at night", category: better, feedback: "It deals with the problem without returning a wrong." }
+          - { id: louder, text: "Making more noise the next night to answer theirs", category: not, feedback: "This copies the wrong." }
+          - { id: tell, text: "Telling a teacher that a neighbour has threatened you", category: better, feedback: "A threat is harm. Telling a trusted adult is right." }
+          - { id: hush, text: "Keeping a threat secret so as not to seem unkind", category: not, feedback: "Being kind never means keeping harm secret." }
+        hint: "Ask whether it copies a wrong, or leaves someone in harm."
+      - id: hd-g07.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error in a new setting."
+        type: choice
+        prompt: "A neighbour's child tells others an untrue story about Maryam. Maryam thinks, \"I'll invent one about him.\" What is best?"
+        options:
+          - { id: truth, text: "Say calmly what is true, and tell a parent if the story goes on.", correct: true, feedback: "Yes. It answers with something better and gets help if needed." }
+          - { id: same, text: "Invent only a mild story, so that he sees how his one felt to her.", feedback: "A mild untrue story is still untrue. It copies what he did." }
+          - { id: fine, text: "Let everyone believe his story, since answering at all is unkind.", feedback: "Saying the truth calmly is not unkind, and she does not have to accept a false story." }
+        unsure: "Which answer is true, and which adds another untrue story?"
+        hint: "Ask whether the answer copies what was done to her."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

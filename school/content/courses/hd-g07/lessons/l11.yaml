@@ -1,0 +1,171 @@
+id: hd-g07.u3.l11
+unit: hd-g07.u3
+number: 11
+slug: the-six-books-fact-cards
+title: Six on one shelf
+question: "What are the Six Books?"
+outcome:
+  id: hd-g07.u3.o3
+  can: name the Six Books and give one fact about each
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: six, term: the Six Books, plain: "a name for six hadith collections: those of al-Bukhari and Muslim and four more" }
+  - { id: grading, term: grading, plain: "saying how strong scholars judge a report to be" }
+  - { id: weak, term: weak report, plain: "a report graded as not strong enough to be counted as sound" }
+sources: ["w:sahih-al-bukhari", "w:sahih-muslim", "w:sunan-abi-dawud", "w:jami-al-tirmidhi", "w:sunan-al-nasai", "w:sunan-ibn-majah"]
+
+steps:
+  - id: open
+    title: A claim about six
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil hears that there are "Six Books" of hadith. She says, "Six famous books, so every report in all six must be equally strong."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What would you want to know before agreeing with her?"
+        options:
+          - id: each
+            text: Whether the six books are alike in what they include and how they mark it.
+            correct: true
+            feedback: "Yes. Sharing one name does not show that six books are the same inside."
+          - id: fame
+            text: Whether all six books are equally well known to people today.
+            feedback: "Being well known does not show how strong a report is."
+          - id: size
+            text: Whether the six books each have about the same number of pages.
+            feedback: "Length does not tell you how strong the reports are."
+        unsure: "Six things can share one name. Does that make them the same inside?"
+        hint: "Ask what the claim is about: the books' name, or what is in them."
+
+  - id: read
+    title: Meet the six
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          The *Six Books* are two Sahihs and four more collections.
+
+          **Al-Bukhari** (194 to 256 AH, 810 to 870 CE): his Sahih is arranged by topics. **Muslim** (died 261 AH, 875 CE): his Sahih is arranged by chapters.
+
+          **Abu Dawud** (died 275 AH, 889 CE): his book, the *Sunan*, adds notes on the value of its reports. **Al-Tirmidhi** (died 279 AH, 892 CE): he explains his grading terms.
+
+          **Al-Nasai** died in 303 AH (915 CE). **Ibn Majah** died in 273 AH (887 CE). Some criticise his book for including weak reports.
+
+          Each name comes with a different kind of fact. One tells how a book is arranged, one what it adds, one when the compiler died. A fact about a whole book does not tell you the strength of one report in it.
+      - type: gloss
+        term: six
+      - type: gloss
+        term: grading
+      - type: gloss
+        term: weak
+      - type: more
+        title: The two Sahihs
+        source: "w:sahih-al-bukhari"
+        text: "Al-Bukhari's Sahih is arranged by topics."
+      - type: more
+        title: Muslim's Sahih
+        source: "w:sahih-muslim"
+        text: "Muslim's Sahih is arranged by chapters."
+      - type: more
+        title: Abu Dawud
+        source: "w:sunan-abi-dawud"
+        text: "Abu Dawud's Sunan adds notes on the value of its reports."
+      - type: more
+        title: Al-Tirmidhi
+        source: "w:jami-al-tirmidhi"
+        text: "Al-Tirmidhi explains the terms he uses for grading."
+      - type: more
+        title: Al-Nasai
+        source: "w:sunan-al-nasai"
+        text: "Al-Nasai, the compiler of this Sunan, died in 303 AH (915 CE)."
+      - type: more
+        title: Ibn Majah
+        source: "w:sunan-ibn-majah"
+        text: "Ibn Majah died in 273 AH (887 CE). Some criticise his book for including weak reports."
+      - type: figure
+        asset: hd-g07-u3-shelves
+      - type: example
+        title: A worked example
+        setup: "Make a fact card for al-Tirmidhi."
+        moves:
+          - { label: Name, text: "Al-Tirmidhi, one of the compilers of the Six Books." }
+          - { label: One fact, text: "He explains his grading terms." }
+          - { label: Not claimed, text: "The card does not say how strong any one report is." }
+
+  - id: try
+    title: Match the fact
+    minutes: 3
+    blocks:
+      - type: sort
+        id: facts
+        evidence: guided
+        prompt: "Which compiler does each fact belong to? Look back at the text if you need to."
+        categories:
+          - { id: dawud, label: Abu Dawud }
+          - { id: tirmidhi, label: Al-Tirmidhi }
+          - { id: nasai, label: Al-Nasai }
+          - { id: majah, label: Ibn Majah }
+        items:
+          - { id: notes, text: His Sunan adds notes on the value of its reports., category: dawud, feedback: "This is Abu Dawud's Sunan." }
+          - { id: terms, text: He explains his grading terms., category: tirmidhi, feedback: "This is al-Tirmidhi." }
+          - { id: year, text: He died in 303 AH., category: nasai, feedback: "This is al-Nasai." }
+          - { id: weak, text: Some criticise his book for including weak reports., category: majah, feedback: "This is Ibn Majah." }
+        hint: "Say each name aloud with its fact, then check the text."
+
+  - id: repair
+    title: One name, different books
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          To remember them, think of the two Sahihs first, then the four others, each with its one fact. When you meet a reference to any of the six, name the compiler, then find out what you can about that report.
+
+          "Six Books" is one name for six different works. They are not arranged or marked in one identical way. Grading a report is the work of scholars. You can say which book a report is in, and you can report what a scholar noted, without deciding it yourself.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up poster says, \"This report is in Ibn Majah's book, so it is certainly sound.\" What is the careful reply?"
+        options:
+          - id: check
+            text: "\"Some criticise that book for weak reports, so check what scholars say about this one.\""
+            correct: true
+            feedback: "Yes. Being in the book does not settle it. You ask for the scholars' grading."
+          - id: false
+            text: "\"Some criticise that book for weak reports, so this report must be a weak one.\""
+            feedback: "That some reports are criticised does not show that this one is weak. You do not yet know either way."
+          - id: six
+            text: "\"It is one of the Six Books, so the poster is right and nothing needs checking.\""
+            feedback: "Being one of the six does not make every report equally strong."
+        reason:
+          prompt: Why is that reply careful?
+          options:
+            - { id: limit, text: "It claims neither sound nor weak before the report itself is checked.", correct: true, feedback: "Yes. It keeps to what you know and says who can answer the rest." }
+            - { id: doubt, text: "It is safer to doubt any report that comes from a famous book.", feedback: "Doubting everything is also a judgement made without checking." }
+            - { id: self, text: "It lets the reader decide the grade by how sensible the words sound.", feedback: "Grading is scholars' work, not a matter of how words sound to us." }
+        unsure: "What do you know about the book, and what do you not yet know about this one report?"
+        hint: "Ask whether a fact about a whole book answers a question about one report."
+        retry:
+          prompt: "Another one. A leaflet says, \"Abu Dawud's book has notes on the value of reports, so every report in it is strong.\" What is the best reply?"
+          options:
+            - { id: read, text: "Notes on value are there to be read; they do not make every report strong.", correct: true, feedback: "Yes. A note can say different things about different reports, so read the note." }
+            - { id: all, text: "Any report near a note must be strong, because the compiler looked at it.", feedback: "Looking at a report and noting its value does not mean the value is high." }
+            - { id: skip, text: "The notes mean that the whole book should be left aside as doubtful.", feedback: "Nothing in the lesson says that. The notes help a careful reader." }
+
+recall:
+  - { id: hd-g07.u3.l11.r1, q: "Name the Six Books by their compilers.", a: "Al-Bukhari, Muslim, Abu Dawud, al-Tirmidhi, al-Nasai and Ibn Majah." }
+  - { id: hd-g07.u3.l11.r2, q: "Among the Six Books, which compiler explains his grading terms, and whose book do some criticise for weak reports?", a: "Al-Tirmidhi explains his grading terms. Some criticise Ibn Majah's book for including weak reports." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make six cards, one for each compiler. On the front write the name. On the back write one fact from this lesson. Shuffle them and test yourself, then put the two Sahihs in one row and the other four in another.

@@ -1,0 +1,238 @@
+id: hd-g07.u8
+number: 8
+slug: unit-8
+title: Trace and apply
+question: Can you trace a report and put it to work?
+intro: |
+  A card with no source, two reports blended into one, a kind idea written as if a report said it. In this last unit you mark up reports about neighbours, keep two of them apart, label your own examples and trace one report from its words to your page.
+lessons: [hd-g07.u8.l29, hd-g07.u8.l30, hd-g07.u8.l31, hd-g07.u8.l32]
+likely_error: "Presenting one's own example as part of the report."
+repair: "Label what the report says and what you add."
+summary_points:
+  - "Annotate a report with its reference, narrator, main point and one open question."
+  - "Two reports on one subject stay two reports. Do not move details from one to the other."
+  - "Keep \"The report says\" apart from \"My example\"."
+  - "To trace a report, follow it from the collection and number to the narrator and the one the words are attributed to."
+key_visual: hd-g07-u8-two-labels
+handout:
+  title: The trace and apply sheet
+  task: |
+    Make five rows: reference, narrator, main point, open question, my example. Fill them for one report from this unit. Draw a thick line above "my example". Read the sheet to a partner and ask them to find any detail of yours that has slipped above the line.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g07.u8.inv
+  title: The trace and apply sheet
+  minutes: 20
+  brief: "A fictional pupil has left a muddled card about a report on neighbours. Sort it out, then make a clean sheet that another reader could check."
+  steps:
+    - id: card
+      title: Read the muddled card
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "h:bukhari-6017"
+          teach_heading: The report
+          teach: |
+            A report in Sahih al-Bukhari (number 6017), narrated by Abu Hurayrah, says that Prophet Muhammad told Muslim women that no neighbour should think little of giving to a neighbour, even if it is only a sheep's trotter.
+        - type: story
+          text: |
+            Tariq's card reads: "6017. Abu Hurayrah. Give your neighbour fruit on Fridays. Is a very small gift still welcome today?"
+        - type: sort
+          id: card-sort
+          evidence: guided
+          prompt: "Compare each line of the card with the report. What kind of line is it?"
+          categories:
+            - { id: ok, label: Matches the report or its trail }
+            - { id: added, label: Added by Tariq }
+            - { id: ask, label: A question to explore }
+          items:
+            - { id: narr, text: "Abu Hurayrah", category: ok, feedback: "He is the narrator named for this report." }
+            - { id: num, text: "6017", category: ok, feedback: "It is the number, though the card also needs the collection's name." }
+            - { id: fruit, text: "Give fruit on Fridays.", category: added, feedback: "The report names neither fruit nor a day." }
+            - { id: q, text: "Is a very small gift still welcome today?", category: ask, feedback: "It asks something. It does not claim that the report answers it." }
+          hint: "For each line ask: is it in the report, is it new, or is it asking?"
+    - id: rebuild
+      title: Rebuild the sheet
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example on another report
+          setup: "A clean sheet for Sahih al-Bukhari, number 6014."
+          moves:
+            - { label: Reference and narrator, text: "Sahih al-Bukhari 6014, narrated by Aishah." }
+            - { label: Main point, text: "Jibril kept urging good treatment of the neighbour, until Prophet Muhammad thought the neighbour would be made an heir." }
+            - { label: Open question, text: "Why is an heir such a strong comparison?" }
+        - type: teachback
+          id: clean-sheet
+          prompt: "On paper, make a clean sheet for the report in Sahih al-Bukhari (number 6017): reference, narrator, main point and one open question."
+          model: |
+            Reference: Sahih al-Bukhari, 6017. Narrator: Abu Hurayrah. Main point: Prophet Muhammad told Muslim women that no neighbour should think little of giving to a neighbour, even a sheep's trotter. Open question: What small gift would be welcome today?
+          criteria:
+            - "The reference has both the collection and the number."
+            - "The main point has no detail that the report does not name."
+            - "The question is one the report does not answer."
+    - id: apply
+      title: Add an example below the line
+      minutes: 5
+      blocks:
+        - type: choice
+          id: line
+          evidence: independent
+          prompt: "Tariq's example is to offer a neighbour a few pieces of fruit, after asking a parent. How should it go on the sheet?"
+          options:
+            - { id: below, text: "Below a line, headed \"My example\", apart from the report's main point.", correct: true, feedback: "Yes. A reader can see that the fruit is Tariq's idea." }
+            - { id: merged, text: "At the end of the main point, so that the report sounds useful today.", feedback: "Then a reader would think the report names fruit." }
+            - { id: ref, text: "Beside the reference, so that the number shows the idea is reliable.", feedback: "A number points to the report's words. It does not cover an idea added later." }
+          unsure: "Ask where a reader would look to learn what the report itself says."
+          hint: "Ask whose idea the fruit is."
+          retry:
+            prompt: "Another one. Hana's example is to share a little of a meal with a neighbour, after asking a parent. Where does it go?"
+            options:
+              - { id: mine, text: "Under \"My example\", with the report's own point left as it was.", correct: true, feedback: "Yes. The report is unchanged and the example is clearly hers." }
+              - { id: swap, text: "In place of the main point, since a meal is easier to picture.", feedback: "That removes what the report says." }
+              - { id: narr, text: "Under the narrator's name, as something he also passed on.", feedback: "Nothing shows that the narrator passed on Hana's idea." }
+  product: "A sheet with reference, narrator, main point and open question, and below a line one example labelled as your own."
+  self_check:
+    - "My reference gives the collection and the number."
+    - "My main point adds no gift, day or number of times."
+    - "My example sits below the line with its own label."
+  paper: "Copy the card's four lines on four slips. Sort them into matches, added and question. Then write the clean sheet on a page."
+checks:
+  a:
+    id: hd-g07.u8.ca
+    title: Check A
+    items:
+      - id: hd-g07.u8.ca.1
+        goal: hd-g07.u8.o1
+        kind: recall
+        rationale: "Recall of the four marks, from lesson 29."
+        type: choice
+        prompt: "Which set names the four marks used to annotate a report in this unit?"
+        options:
+          - { id: four, text: "Reference, narrator, main point and open question.", correct: true, feedback: "Yes. Where, who passed it on, what it says, and what is still to find out." }
+          - { id: mine, text: "Reference, narrator, main point and my own ruling.", feedback: "A note is not a place for a ruling. The fourth mark asks a question." }
+          - { id: fame, text: "Compiler, number of pages, main point and opinion.", feedback: "Pages and opinion do not tell a reader how to check the report or what is unknown." }
+        unsure: "Think of what a second reader needs, and what you still do not know."
+        hint: "Ask which set tells where to look, who passed it on, what is said and what is unknown."
+      - id: hd-g07.u8.ca.2
+        goal: hd-g07.u8.o2
+        kind: meaning
+        rationale: "Meaning of comparing without merging, from lesson 30."
+        type: choice
+        prompt: "What does it mean to compare two reports without merging them?"
+        options:
+          - { id: apart, text: "Say what is alike and different while each detail stays with its report.", correct: true, feedback: "Yes. A reader can still check every detail." }
+          - { id: one, text: "Write one smooth sentence that holds the details of both together.", feedback: "That is merging: the reader cannot tell which detail came from where." }
+          - { id: pick, text: "Choose the clearer report and leave the other out of the comparison.", feedback: "A comparison needs both." }
+        unsure: "Think about two columns on a page."
+        hint: "Ask whether a reader can still tell which report said what."
+      - id: hd-g07.u8.ca.3
+        goal: hd-g07.u8.o3
+        kind: source
+        show: "h:bukhari-6017"
+        rationale: "Reading 6017 and keeping an example apart, from lesson 31."
+        type: choice
+        prompt: "Which entry keeps to this report and labels the reader's idea?"
+        options:
+          - { id: ok, text: "Report: do not think little of giving, even something very small. My example: a few figs.", correct: true, feedback: "Yes. The figs are clearly the reader's own." }
+          - { id: figs, text: "Report: give a neighbour a few figs or some other very small thing. My example: on Monday.", feedback: "The report does not name figs. Only the day has been labelled." }
+          - { id: big, text: "Report: a gift counts only when it is small and costs the giver very little. My example: figs.", feedback: "The report says not to think little of a small gift. It does not say larger gifts fail to count." }
+        unsure: "Check the words after \"Report\" against the report shown."
+        hint: "Ask whether everything labelled as the report is found in it."
+      - id: hd-g07.u8.ca.4
+        goal: hd-g07.u8.o4
+        kind: apply
+        rationale: "Tracing and applying, from lesson 32."
+        type: order
+        prompt: "Put the road of the report in Sahih al-Bukhari (number 6019), narrated by Abu Shurayh, in order, ending with its use."
+        items:
+          - { id: use, text: "A reader today adds an example of generosity." }
+          - { id: book, text: "Al-Bukhari records the report in his collection." }
+          - { id: words, text: "Prophet Muhammad speaks the words." }
+          - { id: heard, text: "Abu Shurayh passes on what he heard." }
+        orders: [[words, heard, book, use]]
+        why: "Words, then narrator, then the compiler who lived long afterwards, then a reader's use."
+        unsure: "Start with what had to happen before anyone could pass it on."
+        hint: "For each step, ask what it depends on."
+      - id: hd-g07.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: an example presented as part of the report."
+        type: choice
+        prompt: "A speaker at a pupils' meeting says: \"Sahih al-Bukhari 6019 tells us to shovel our neighbours' snow.\" What is the best reply?"
+        options:
+          - { id: split, text: "It asks for generosity to the neighbour; clearing snow is one example you can label.", correct: true, feedback: "Yes. The act stays, and it is marked as an example." }
+          - { id: agree, text: "That is right, since clearing snow is generous and the report asks for generosity.", feedback: "It is an example of generosity, but the report does not name snow." }
+          - { id: deny, text: "The report cannot apply to snow, because it names only the guest and speech.", feedback: "It also names the neighbour, and a generous act can be offered as an example." }
+        unsure: "What does the report name, and what did the speaker supply?"
+        hint: "Ask whether the act is in the report or is one way of carrying it out."
+  b:
+    id: hd-g07.u8.cb
+    title: Check B
+    items:
+      - id: hd-g07.u8.cb.1
+        goal: hd-g07.u8.o2
+        kind: recall
+        rationale: "Recall of Muslim 2625, from lesson 30."
+        type: choice
+        prompt: "What does the report in Sahih Muslim (number 2625), narrated by Abu Dharr, advise?"
+        options:
+          - { id: broth, text: "Add water to a broth and give some of it to your neighbours.", correct: true, feedback: "Yes. It also asks for this to be done with kindness." }
+          - { id: meat, text: "Keep the best part of a meal and give it to your neighbours.", feedback: "The report speaks of adding water so that there is some to give. It does not name a best part." }
+          - { id: invite, text: "Cook a meal each week and invite your neighbours to eat it.", feedback: "It names no weekly meal and no invitation." }
+        unsure: "The report is about something cooked with water."
+        hint: "Ask what the report says to do while cooking."
+      - id: hd-g07.u8.cb.2
+        goal: hd-g07.u8.o1
+        kind: meaning
+        rationale: "Meaning of 'open question', from lesson 29."
+        type: choice
+        prompt: "Which is an open question about the report in Sahih al-Bukhari (number 6014), about Jibril and the neighbour?"
+        options:
+          - { id: open, text: "What would good treatment of a neighbour look like at a school gate?", correct: true, feedback: "Yes. The report's description does not answer it, so there is something to explore." }
+          - { id: who, text: "Who is named as urging Prophet Muhammad to treat the neighbour well?", feedback: "The report answers this: Jibril." }
+          - { id: claim, text: "Is it not clear that every neighbour was in fact made an heir by Jibril?", feedback: "This is a claim shaped like a question, and the report does not support it." }
+        unsure: "Which one could you not answer by reading the report again?"
+        hint: "Ask whether the report already answers it, and whether it slips in a claim."
+      - id: hd-g07.u8.cb.3
+        goal: hd-g07.u8.o3
+        kind: source
+        show: "h:bukhari-6019"
+        rationale: "Reading 6019 and keeping an example apart, from lesson 31."
+        type: choice
+        prompt: "Which entry keeps to this report and labels the reader's idea?"
+        options:
+          - { id: ok, text: "Report: honour the guest. My example: offer a visitor a glass of water.", correct: true, feedback: "Yes. The report's point and the reader's act are kept apart." }
+          - { id: water, text: "Report: honour the guest with a glass of water. My example: smile as well.", feedback: "The water has been placed in the report, which does not name it here." }
+          - { id: only, text: "Report: honour only guests who live next door. My example: offer water.", feedback: "The report does not limit the guest to a neighbour." }
+        unsure: "Check the words after \"Report\" against the report shown."
+        hint: "Ask whether the report part adds or limits anything."
+      - id: hd-g07.u8.cb.4
+        goal: hd-g07.u8.o4
+        kind: apply
+        rationale: "Tracing attribution in a new card, from lesson 32."
+        type: sort
+        prompt: "A card concerns the report in Sahih al-Bukhari (number 6017). Give each entry its role."
+        categories:
+          - { id: nar, label: Narrator }
+          - { id: comp, label: Compiler }
+          - { id: ex, label: Reader's example }
+        items:
+          - { id: abu, text: "Abu Hurayrah", category: nar, feedback: "He is named as narrating the report." }
+          - { id: buk, text: "Al-Bukhari", category: comp, feedback: "He collected reports into his Sahih." }
+          - { id: plum, text: "Taking a few plums next door after asking a parent", category: ex, feedback: "The report does not name plums. It is a reader's way of using it." }
+        hint: "Ask who passed it on, who gathered it, and what was added later."
+      - id: hd-g07.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, in a shared task."
+        type: choice
+        prompt: "A group poster reads: \"Sahih Muslim 2625: share your toys with the children next door.\" What fix is best?"
+        options:
+          - { id: fix, text: "State the broth advice under the reference, and label toy sharing as the group's example.", correct: true, feedback: "Yes. The report is restored and the group keeps its idea." }
+          - { id: cut, text: "Remove the reference and keep the line, so that nothing false is said about the report.", feedback: "Then the reader loses the trail, and the report they meant to teach is gone." }
+          - { id: stretch, text: "Add that broth stands for anything, so the report itself asks for toys to be shared.", feedback: "That still puts the group's idea into the report." }
+        unsure: "What does the report name, and what did the group supply?"
+        hint: "Ask what belongs under the reference and what belongs under another heading."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

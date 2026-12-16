@@ -1,0 +1,243 @@
+id: hd-g07.u4
+number: 4
+slug: unit-4
+title: Tracing attribution
+question: How do you trace where a saying comes from?
+intro: |
+  A poster, a card, a message: each may carry a saying with a name on it. In this unit you read the parts of a reference, set two references side by side, tell a narrator from a compiler, and plan how to check a saying that arrives with nothing to check.
+lessons: [hd-g07.u4.l13, hd-g07.u4.l14, hd-g07.u4.l15, hd-g07.u4.l16]
+likely_error: "Thinking that a famous name on a saying means the saying is real."
+repair: "Ask for the collection and the number, then check that the report there says what the saying claims. If you cannot trace it, say so."
+summary_points:
+  - "A reference names the collection and the number, and often the narrator, so that someone can find the report."
+  - "Aishah and Abdullah ibn Umar both narrate the teaching about Jibril and the neighbour, in Sahih al-Bukhari 6014 and 6015."
+  - "A narrator passes a report on. A compiler, such as al-Bukhari, gathers reports into a collection."
+  - "A name alone is not a source. Ask for collection and number, check, and stop honestly if you cannot find it."
+key_visual: hd-g07-u4-tracing-path
+handout:
+  title: A tracing slip
+  task: |
+    Make a slip with five lines: What the saying says. Whose name is on it. Collection and number. What the report there says. What I will do. Fill it in for a made-up poster about kindness that gives a name and nothing else. Leave a line empty if you do not know.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g07.u4.inv
+  title: The hallway poster
+  minutes: 20
+  brief: "A made-up poster has two lines, each with a name or a claim under it. Build an attribution file that says what can be traced, what cannot, and what the poster should change."
+  steps:
+    - id: poster
+      title: Read the poster
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The hallway poster reads:
+
+            Line 1: "Treat your neighbour well." Under it: Aishah.
+            Line 2: "Share your umbrella and your day will be bright." Under it: A great leader said this.
+        - type: sort
+          id: given
+          evidence: guided
+          prompt: Look only at the poster. What does it give, and what is missing?
+          categories:
+            - { id: given, label: The poster gives it }
+            - { id: missing, label: The poster does not give it }
+          items:
+            - { id: name, text: "A name under line 1", category: given, feedback: "Aishah is written there." }
+            - { id: coll, text: "A collection for line 1", category: missing, feedback: "No work is named." }
+            - { id: num, text: "A report number for line 1", category: missing, feedback: "No number appears." }
+            - { id: claim, text: "A claim that someone said line 2", category: given, feedback: "It says a great leader said it, without saying who." }
+            - { id: where, text: "A place to check line 2", category: missing, feedback: "Nothing tells a reader where to look." }
+          hint: "Ask whether you can point to the words on the poster."
+    - id: search
+      title: Follow the librarian's note
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The librarian's note says: "For line 1 I opened Sahih al-Bukhari, number 6014, narrated by Aishah. It says that Jibril kept urging Prophet Muhammad to treat the neighbour well, until he thought that Jibril would make the neighbour an heir. For line 2 I found no source."
+        - type: choice
+          id: match
+          evidence: guided
+          prompt: How should the file describe line 1 and report 6014?
+          options:
+            - { id: close, text: "Line 1 is a short slogan on the report's theme, not the report itself.", correct: true, feedback: "Yes. The report tells of Jibril's urging. The poster should not present its slogan as the report." }
+            - { id: exact, text: "Line 1 is the report's own wording, so the poster can stay as it is.", feedback: "The note describes something longer, about Jibril's urging. It does not give the slogan as the report's wording." }
+            - { id: wrong, text: "Line 1 has no link with the report, so Aishah should be crossed out.", feedback: "Both concern treating the neighbour well. The link is real, but it needs to be stated carefully." }
+          unsure: "Read line 1 and then the note. What does the note add?"
+          hint: "Ask what is in the report that the slogan leaves out."
+        - type: choice
+          id: second
+          evidence: guided
+          prompt: What should the file say about line 2?
+          options:
+            - { id: untraced, text: "Not traced: remove the claim that a great leader said it.", correct: true, feedback: "Yes. A claim with no place to check should not stay, and nothing here shows who said it." }
+            - { id: lie, text: "False: nobody at any time has ever said these words.", feedback: "Finding no source does not show that nobody said them." }
+            - { id: fine, text: "Accepted: it is a kind thought, so the claim can stay.", feedback: "A kind thought can stay as the poster's own words. The claim about who said it cannot." }
+          unsure: "What did the librarian find for line 2?"
+          hint: "Ask what finding nothing allows you to say."
+    - id: file
+      title: Build the attribution file
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A different poster says \"Be generous next door\" with only \"al-Bukhari\" under it."
+          moves:
+            - { label: Given, text: "A compiler's name, no number, no narrator." }
+            - { label: Found, text: "Suppose a helper shows report 6019 of Sahih al-Bukhari, narrated by Abu Shurayh, which includes treating the neighbour generously." }
+            - { label: Fix, text: "Say the slogan is our own summary of part of that report, and give collection, number and narrator." }
+        - type: teachback
+          id: file-report
+          prompt: "Write the file for the hallway poster. For each line, say what was claimed, what was found and what the poster should change."
+          model: |
+            Line 1: claimed Aishah. Found: Sahih al-Bukhari 6014, narrated by Aishah, on Jibril urging good treatment of the neighbour. Change: mark the slogan as our own short summary and add the collection and number. Line 2: claimed a great leader. Found: no source. Change: remove the claim.
+          criteria:
+            - "Line 1 gives the collection, number and narrator."
+            - "The slogan is kept apart from what the report says."
+            - "Line 2 says it was not traced, without calling it false."
+  product: "A one-page attribution file for the two poster lines, with what was claimed, what was found and what should change."
+  self_check:
+    - "My file gives collection, number and narrator for line 1."
+    - "I kept the poster's slogan apart from what the report says."
+    - "I wrote \"not traced\" for line 2 and did not call it false."
+  paper: "Copy the two lines and the librarian's note onto three slips. On a sheet, make two columns, one for each line, with rows for claimed, found and change."
+checks:
+  a:
+    id: hd-g07.u4.ca
+    title: Check A
+    items:
+      - id: hd-g07.u4.ca.1
+        goal: hd-g07.u4.o1
+        kind: recall
+        rationale: "Recall of the parts of a reference, from lesson 13."
+        type: choice
+        prompt: "Which list gives the three parts of a reference that you practised?"
+        options:
+          - { id: right, text: "Collection, number and narrator.", correct: true, feedback: "Yes. These say which work, which report and who passed it on." }
+          - { id: topic, text: "Collection, topic and summary.", feedback: "A topic and a summary tell what a report is about, not where to find it." }
+          - { id: date, text: "Narrator, place and date.", feedback: "These do not say which collection to open or which report to read." }
+        unsure: "Think of the details you would write under a report so that a friend could find it."
+        hint: "Ask which details lead a reader to the place."
+      - id: hd-g07.u4.ca.2
+        goal: hd-g07.u4.o3
+        kind: meaning
+        rationale: "Meaning of compiler, from lesson 15."
+        type: choice
+        prompt: "What does it mean that al-Bukhari compiled his collection?"
+        options:
+          - { id: gather, text: "He gathered reports together into one collection.", correct: true, feedback: "Yes. That is the compiler's job." }
+          - { id: speak, text: "He was the first to speak the words in every report.", feedback: "A compiler gathers reports. He is not their first speaker." }
+          - { id: narr, text: "He is the narrator named after each report in it.", feedback: "Each report has its own named narrator, such as Aishah or Abu Shurayh." }
+        unsure: "What do you do when you make a collection of anything?"
+        hint: "Ask what \"compile\" means someone did with many reports."
+      - id: hd-g07.u4.ca.3
+        goal: hd-g07.u4.o2
+        kind: source
+        show: "h:bukhari-6015"
+        rationale: "Reading the report's reference and teaching and comparing them with 6014, from lesson 14."
+        type: choice
+        prompt: "Report 6014 gives this teaching from Aishah. Which statement about report 6015 is right?"
+        options:
+          - { id: same, text: "It gives the same teaching, narrated by Abdullah ibn Umar.", correct: true, feedback: "Yes. Same teaching, another narrator and number." }
+          - { id: aish, text: "It gives the same teaching, narrated again by Aishah.", feedback: "Look at the narrator of this report." }
+          - { id: new, text: "It gives a different teaching, about the rights of guests.", feedback: "This report is about Jibril urging good treatment of the neighbour." }
+        unsure: "Read the narrator's name, then what the report is about."
+        hint: "Check the narrator and the subject separately."
+      - id: hd-g07.u4.ca.4
+        goal: hd-g07.u4.o4
+        kind: apply
+        rationale: "Applying the tracing steps of lesson 16 to a new message."
+        type: order
+        prompt: "A card with a saying and no source reaches Sami. Put his steps in order."
+        items:
+          - { id: share, text: "Compare the report with the card and decide whether to share it." }
+          - { id: hold, text: "Keep the card to himself for now." }
+          - { id: read, text: "Read the report at the place he was given." }
+          - { id: ask, text: "Ask someone for the collection and number." }
+        orders:
+          - [hold, ask, read, share]
+        why: "He holds it back, gets a place to look, reads that place, and only then compares and decides."
+        hint: "Ask what he needs in hand before each step."
+      - id: hd-g07.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a famous name taken as proof."
+        type: choice
+        prompt: "A shop sign quotes a line and names a famous poet, with no book. Hana wants to put it in a school talk as his words. What is fair?"
+        options:
+          - { id: find, text: "Look for where he wrote it, and if she cannot, not call it his.", correct: true, feedback: "Yes. The name is a lead to follow, not proof." }
+          - { id: fame, text: "Use it as his, since a shop would not risk naming a famous poet.", feedback: "A sign with a name is not a place where the words can be checked." }
+          - { id: bin, text: "Tell the class the sign is lying, since it does not name a book.", feedback: "A missing book leaves the question open. It does not show the sign is wrong." }
+        unsure: "What does the sign let her check?"
+        hint: "Ask where someone could go to see the words for themselves."
+  b:
+    id: hd-g07.u4.cb
+    title: Check B
+    items:
+      - id: hd-g07.u4.cb.1
+        goal: hd-g07.u4.o3
+        kind: recall
+        rationale: "Recall of the narrator of report 6019, from lesson 15."
+        type: choice
+        prompt: "Who is named as the narrator of Sahih al-Bukhari, number 6019?"
+        options:
+          - { id: shurayh, text: "Abu Shurayh.", correct: true, feedback: "Yes. Al-Bukhari is the compiler of the collection." }
+          - { id: aish, text: "Aishah.", feedback: "Aishah is the narrator of report 6014." }
+          - { id: bukh, text: "Al-Bukhari.", feedback: "He compiled the collection. That is a different job." }
+        unsure: "It is the report about the neighbour, the guest and good words or silence."
+        hint: "Ask who passed it on, not who gathered it."
+      - id: hd-g07.u4.cb.2
+        goal: hd-g07.u4.o1
+        kind: meaning
+        rationale: "Meaning of the number in a reference, from lesson 13."
+        type: choice
+        prompt: "What does the number do in a reference such as Sahih al-Bukhari, number 6015?"
+        options:
+          - { id: place, text: "It picks out one report inside the collection.", correct: true, feedback: "Yes. It tells a reader where to look." }
+          - { id: rank, text: "It shows how strong the report is beside the others.", feedback: "The number finds a report. It is not a mark or a rank." }
+          - { id: count, text: "It counts the people who have passed the report on.", feedback: "The number is about a place in the work, not a count of narrators." }
+        unsure: "Think of a house number. What does it help you to do?"
+        hint: "Ask whether it points, ranks or counts."
+      - id: hd-g07.u4.cb.3
+        goal: hd-g07.u4.o4
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says, from lesson 16."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It keeps to both parts of the verse." }
+          - { id: silent, text: "Do not speak about anything you heard, because only what you saw will be asked about.", feedback: "The verse names hearing as well as sight, and the heart." }
+          - { id: scholar, text: "Do not learn anything new unless a scholar has first checked it with his own eyes.", feedback: "The verse says nothing about that. Keep to its words." }
+        unsure: "Find what the verse tells a person not to do, and what will be asked about."
+        hint: "Check each statement against the verse, part by part."
+      - id: hd-g07.u4.cb.4
+        goal: hd-g07.u4.o2
+        kind: apply
+        rationale: "Comparing two records of one message, as in lesson 14."
+        type: sort
+        prompt: "A class log has entry 2 from Bilal and entry 3 from Zara. Both say the trip is on Friday. Sort these statements."
+        categories:
+          - { id: shown, label: The log shows it }
+          - { id: not, label: The log does not show it }
+        items:
+          - { id: two, text: "Two people recorded the same message.", category: shown, feedback: "Two names stand beside the same news." }
+          - { id: first, text: "Bilal heard the news before Zara.", category: not, feedback: "An entry number shows the place in the log, not the time of hearing." }
+          - { id: names, text: "The two entries carry different names.", category: shown, feedback: "One says Bilal and one says Zara." }
+          - { id: from, text: "Zara learned the news from Bilal.", category: not, feedback: "Nothing says where either of them learned it." }
+        hint: "Ask whether you can point to it in the two entries."
+      - id: hd-g07.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, using a reference that does not match."
+        type: choice
+        prompt: "A leaflet says \"Never borrow tools\" and gives Sahih al-Bukhari, number 6019. That report is about treating the neighbour generously, honouring the guest, and good words or silence. What is fair?"
+        options:
+          - { id: nomatch, text: "The reference does not support the line, so do not pass it on with it.", correct: true, feedback: "Yes. A famous collection and a number help only when the report there says what is claimed." }
+          - { id: trust, text: "The line is supported, since the leaflet names a well-known collection.", feedback: "A well-known name does not help if the report says something else." }
+          - { id: hidden, text: "The line is supported, since good treatment could include not borrowing.", feedback: "That adds something the report does not say." }
+        unsure: "Compare the leaflet's line with what the report is about."
+        hint: "Ask whether the report says what the leaflet says."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

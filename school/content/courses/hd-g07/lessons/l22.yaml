@@ -1,0 +1,153 @@
+id: hd-g07.u6.l22
+unit: hd-g07.u6
+number: 22
+slug: a-longer-pot-of-soup
+title: A longer pot of soup
+question: What if there is only a little to share?
+outcome:
+  id: hd-g07.u6.o2
+  can: stretch a meal or another resource so that a neighbour can have some
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: broth, term: broth, plain: "a thin soup, made by cooking food in water" }
+  - { id: stretch, term: stretch, plain: "make something go further, so that more people can use it" }
+sources: ["h:muslim-2625"]
+
+steps:
+  - id: open
+    title: One pot
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Samira's grandfather is making a pot of soup for supper. There is enough for the family and not much more. Samira says, "I wish we could give some to the family next door, but we have so little."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Is there anything the family could do?
+        options:
+          - id: water
+            text: Perhaps make the pot go a little further and share some of it.
+            correct: true
+            feedback: "Yes. You will now read a report that speaks about exactly this kind of pot."
+          - id: wait
+            text: Nothing now; sharing has to wait for a day when there is plenty.
+            feedback: "A day with plenty may be a good day to share too. But read what can be done with a pot today."
+          - id: all
+            text: Give the neighbours the whole pot, since sharing matters most.
+            feedback: "That is generous, but the question was about sharing some. The family also needs supper."
+        unsure: "Think about what can be added to a pot of soup."
+        hint: "Ask whether the amount in the pot is fixed."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:muslim-2625"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih Muslim (number 2625), narrated by Abu Dharr, says that when you make a broth, you should add water to it and give some of it to your neighbours, with kindness.
+        applies: |
+          The report speaks about broth. Using the same idea for other things, such as time or tools, is this lesson's own example and not part of the report.
+      - type: gloss
+        term: broth
+      - type: gloss
+        term: stretch
+      - type: text
+        text: |
+          Adding water costs very little. It gives the family more to pour, so that some can go next door. The broth may be thinner, and it can still be shared.
+
+          The report also says *with kindness*. How you offer matters: politely, and without making the neighbour feel small.
+      - type: example
+        title: A worked example
+        setup: "A lesson's own example, not from the report: Yusra has one hour free and a few spare flower pots."
+        moves:
+          - { label: What there is, text: "A little time and a few pots, not money." }
+          - { label: Stretch it, text: "Lend the pots and, with her mother, spend part of the hour helping to fill them." }
+          - { label: With kindness, text: "Ask whether the neighbour would like it, and accept a no politely." }
+      - type: safety
+        title: Food and visits
+        text: |
+          An adult cooks, carries hot food and decides what is safe to give, after asking what the neighbour cannot eat. Give nothing and visit no home unless a parent or carer knows.
+
+  - id: try
+    title: Make it go further
+    minutes: 4
+    blocks:
+      - type: case
+        id: soup
+        evidence: guided
+        prompt: "Samira's grandfather agrees to share. Choose what the family does next and see where it leads."
+        branches:
+          - id: water
+            label: Add some water, warm the pot through and set a bowl aside for next door.
+            outcome: "There is now more to go round. This follows the report's two steps: add water, then give some to neighbours."
+          - id: ask
+            label: First ask next door, politely, whether they would like some and what they cannot eat.
+            outcome: "This is a kind start. Then nobody is handed food they cannot eat. After that the pot can be stretched and a bowl taken over by an adult."
+          - id: later
+            label: Keep the pot as it is and promise a larger meal some other month.
+            outcome: "A later meal may be lovely, but tonight nothing is shared. Look again at what the report says to do while making the broth."
+            follow:
+              type: choice
+              id: later-next
+              prompt: What could still be done tonight?
+              options:
+                - { id: add, text: "Add water and share a little, if the neighbours would like it.", correct: true, feedback: "Yes. A small share tonight is possible." }
+                - { id: never, text: "Nothing, since a thin broth is not worth offering.", feedback: "The report itself tells the cook to add water and share." }
+              unsure: "What did the report say to add?"
+              hint: "Go back to the two steps in the report."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "We have too little to give anything" can feel true. Look first at whether what you have can be stretched. Some days it cannot, and a family may need all of its food. A kind word at the door costs nothing.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Rayan's family has one bag of soil, more than enough for their two pots. Next door wants to plant a bulb and has no soil. Rayan's mother agrees to share. What best follows the idea of making a little go further?"
+        options:
+          - id: share
+            text: Fill the family's two pots, then take the neighbours a share of what is left.
+            correct: true
+            feedback: "Yes. One bag now serves two homes, and the family still has what it needs."
+          - id: buy
+            text: Keep the bag as it is until the family can buy a second whole bag to give.
+            feedback: "A second bag is not needed. The first one already holds more than the family's pots need."
+          - id: whole
+            text: Hand over the whole bag and leave the family's own two pots empty today.
+            feedback: "That is giving it all away, not making it serve both homes. There was enough for both."
+        reason:
+          prompt: Why does that fit?
+          options:
+            - { id: both, text: "What is already there is made to serve a neighbour as well.", correct: true, feedback: "Yes. This is the idea the lesson drew from the broth." }
+            - { id: rule, text: "The report in Sahih Muslim says that soil must be shared out.", feedback: "The report speaks about broth. Soil is our own example." }
+            - { id: none, text: "A gift only counts when the giver is left with nothing.", feedback: "The report speaks of giving some of the broth, not all of it." }
+        unsure: "How much do the family's two pots need, and how much is in the bag?"
+        hint: "Ask who can be served by what is already there."
+        retry:
+          prompt: "Another one. Zara's family has a long roll of string. A neighbour needs a length to tie up a plant. Zara's father agrees. What fits best?"
+          options:
+            - { id: cut, text: "Cut the neighbour a length from the roll with Zara's father.", correct: true, feedback: "Yes. The roll serves both homes." }
+            - { id: new, text: "Wait until they can give the neighbour a new roll.", feedback: "The neighbour needs one length, and the family has it now." }
+            - { id: no, text: "Say a short length is too little to be worth offering.", feedback: "A length that does the job is useful, however short." }
+
+recall:
+  - { id: hd-g07.u6.l22.r1, q: "What does the report in Sahih Muslim (number 2625) tell someone making a broth to do?", a: "To add water to it and give some to the neighbours, with kindness." }
+  - { id: hd-g07.u6.l22.r2, q: "What does it mean to stretch something?", a: "To make it go further, so that more people can use it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a pot for a made-up family. Write what an adult could add, and who next door might receive a bowl. Then name one other thing the family could stretch, and label it "my own example".

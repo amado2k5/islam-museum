@@ -1,0 +1,143 @@
+id: hd-g07.u4.l15
+unit: hd-g07.u4
+number: 15
+slug: narrator-or-compiler-on-a-label
+title: Passed on or gathered?
+question: 'What is the difference between "narrated by" and "collected by"?'
+outcome:
+  id: hd-g07.u4.o3
+  can: sort names into narrator and compiler and say what each one did
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: narrator, term: narrator, plain: "a person who passes a report on" }
+  - { id: compiler, term: compiler, plain: "the scholar who gathered reports into a collection" }
+sources: ["h:bukhari-6019", "w:sahih-al-bukhari"]
+
+steps:
+  - id: open
+    title: Two names on one label
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          On a class card Tariq reads two names beside one report: "Narrated by Abu Shurayh" and "Collected by al-Bukhari". He asks, "Did both of them do the same thing?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect the two labels to mean?
+        options:
+          - id: two
+            text: One person passed the report on; the other put it into a collection.
+            correct: true
+            feedback: "Yes. They are two different jobs. Now see who did which."
+          - id: same
+            text: Both people passed the report on, and the labels are two ways to say it.
+            feedback: "If the jobs were the same, one label would do. Think about what \"collected\" suggests."
+          - id: author
+            text: One person first said the words, and the other one corrected them.
+            feedback: "Neither label says that anyone wrote new words or corrected them. Think about passing on and gathering."
+        unsure: "What does it mean to collect things? What does it mean to tell something on?"
+        hint: "Ask what each verb describes someone doing."
+
+  - id: read
+    title: A report and its two names
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-6019"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6019), narrated by Abu Shurayh, says that whoever believes in Allah and the Last Day should treat the neighbour generously, honour the guest, and say what is good or stay silent.
+        applies: |
+          Here the report shows us the two jobs. Later lessons return to what it asks of a neighbour.
+      - type: gloss
+        term: narrator
+      - type: gloss
+        term: compiler
+      - type: more
+        title: About the compiler
+        source: "w:sahih-al-bukhari"
+        text: |
+          Muhammad ibn Ismail al-Bukhari, who died in 256 AH (870 CE), compiled the collection called Sahih al-Bukhari.
+      - type: text
+        text: |
+          Abu Shurayh is the *narrator* named for this report: it is passed on from him. Al-Bukhari is its *compiler*: he gathered it, with many others, into his collection. So "narrated by" points to someone who passed it on, and "collected by" points to the person who gathered it into a book. A compiler is not the first speaker of the report.
+
+          Why does this matter to you? If you mix the jobs, a reader cannot tell who passed the report on and which book to open. When you meet a name, ask what that person did: did they pass the report on, or gather it into a collection? If a label does not tell you, do not guess. Check the reference.
+      - type: example
+        title: A worked example
+        setup: "Label: Sahih al-Bukhari, number 6014, narrated by Aishah."
+        moves:
+          - { label: Who passed it on, text: "Aishah, the narrator." }
+          - { label: Who gathered it, text: "Al-Bukhari. The collection's name tells you whose collection it is." }
+
+  - id: try
+    title: Sort the names
+    minutes: 3
+    blocks:
+      - type: sort
+        id: roles
+        evidence: guided
+        prompt: "All three reports are in Sahih al-Bukhari: 6014 narrated by Aishah, 6015 by Abdullah ibn Umar, and 6019 by Abu Shurayh. What is each person's job here?"
+        categories:
+          - { id: nar, label: Narrator }
+          - { id: comp, label: Compiler }
+        items:
+          - { id: umar, text: "Abdullah ibn Umar", category: nar, feedback: "Report 6015 is narrated by him." }
+          - { id: bukhari, text: "Al-Bukhari", category: comp, feedback: "The collection is his: he gathered these reports into it." }
+          - { id: shurayh, text: "Abu Shurayh", category: nar, feedback: "Report 6019 is narrated by him." }
+          - { id: aishah, text: "Aishah", category: nar, feedback: "Report 6014 is narrated by her." }
+        hint: "Ask whose name follows \"narrated by\", and whose name is in the title of the work."
+
+  - id: repair
+    title: Not the first speaker
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common slip is to write "al-Bukhari said" above a report. That makes a compiler sound like the speaker. Write instead: "Reported in Sahih al-Bukhari", then give the number and narrator. A famous compiler's name tells you which collection to check. It is not enough by itself.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Maya gathered pupils' memories of a school garden into a booklet. In it, Rayan tells how the pond was dug. Which label fits?"
+        options:
+          - id: right
+            text: Told by Rayan; collected by Maya.
+            correct: true
+            feedback: "Yes. Rayan passes on the account, and Maya gathers it with others."
+          - id: swap
+            text: Told by Maya; collected by Rayan.
+            feedback: "This swaps the jobs. Ask who gives the account and who puts the booklet together."
+          - id: single
+            text: Told and collected by Maya alone.
+            feedback: "Maya made the booklet, but the account of the pond is Rayan's telling."
+        reason:
+          prompt: What shows which name goes where?
+          options:
+            - { id: deed, text: "Rayan gives the account, and Maya puts the accounts into one booklet.", correct: true, feedback: "Yes. The job each did settles the label." }
+            - { id: cover, text: "The person who made the booklet counts as the teller of all in it.", feedback: "Gathering an account does not make you its teller." }
+            - { id: more, text: "The person with the most work to do is always the one who tells.", feedback: "The amount of work does not decide. Look at what each did." }
+        unsure: "Who spoke about the pond? Who made the booklet?"
+        hint: "Ask what each pupil did."
+        retry:
+          prompt: "Another one. Zara tells a story about a lost kite. Idris puts it, with other stories, into a class folder. Who is like the compiler?"
+          options:
+            - { id: idris, text: "Idris.", correct: true, feedback: "Yes. He gathers the stories into one folder." }
+            - { id: zara, text: "Zara.", feedback: "Zara tells the story. That is like a narrator." }
+            - { id: kite, text: "Neither of them.", feedback: "One of them gathers stories into a folder. That is the compiler's kind of job." }
+
+recall:
+  - { id: hd-g07.u4.l15.r1, q: "What does a narrator do, and what does a compiler do?", a: "A narrator passes a report on. A compiler gathers reports into a collection." }
+  - { id: hd-g07.u4.l15.r2, q: "Who narrated report 6019 of Sahih al-Bukhari, and who compiled that collection?", a: "Abu Shurayh is the narrator. Al-Bukhari is the compiler." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into two columns, "Passed on" and "Gathered". Put these names in the right column: Aishah, Abu Shurayh, al-Bukhari, Abdullah ibn Umar. Then invent a class booklet with one teller and one collector, and label them.

@@ -1,0 +1,165 @@
+id: hd-g07.u1.l4
+unit: hd-g07.u1
+number: 4
+slug: the-message-that-shifted
+title: The message that shifted
+question: What can change as a message is passed on?
+outcome:
+  id: hd-g07.u1.o4
+  can: spot an addition or a loss in a passed-on message and decide what to check before passing it on
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: addition, term: addition, plain: "something put into a message that was not in it before" }
+  - { id: loss, term: loss, plain: "something that dropped out of a message" }
+  - { id: verify, term: verify, plain: "to find out whether something is true before relying on it" }
+sources: ["q:17:36", "q:49:6"]
+
+steps:
+  - id: open
+    title: A note on its way
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          The first message says, "Chess club meets Tuesday in room 4." After two tellings it arrives as, "Chess club meets Tuesday in room 4, and you must bring money."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What happened to the message on the way?
+        options:
+          - id: added
+            text: Something was put in that the first message did not say.
+            correct: true
+            feedback: "Yes. The part about money appears only at the end of the line."
+          - id: lost
+            text: Something dropped out that the first message did say.
+            feedback: "Compare them: the day and the room are both still there."
+          - id: same
+            text: Nothing changed, because the day and the room are still right.
+            feedback: "Those parts match, but the whole message must be compared, including what is new."
+        unsure: "Read the two messages side by side, one part at a time."
+        hint: "Ask which words in the second message have no partner in the first."
+
+  - id: read
+    title: Two verses about care
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What this verse says
+        teach: |
+          This verse says not to follow what you have no knowledge of. It says that the hearing, the sight and the heart will each be asked about.
+        applies: |
+          This lesson applies it to passing on messages: before passing something on, ask what you actually know.
+      - type: source
+        ref: "q:49:6"
+        teach_heading: What this verse says
+        teach: |
+          This verse tells believers that if a wrongdoer brings news, they should verify it, so that they do not harm people without knowing and later regret what they did.
+        applies: |
+          The verse speaks about news brought by a wrongdoer. This lesson borrows the habit of checking before acting. It does not call anyone who gives you a message a wrongdoer.
+      - type: gloss
+        term: addition
+      - type: gloss
+        term: loss
+      - type: gloss
+        term: verify
+      - type: figure
+        asset: hd-g07-u1-shifting-message
+      - type: text
+        text: |
+          To find a change, put the first message beside the one you received and compare one part at a time. If you cannot see the first message, ask the person who sent it.
+      - type: example
+        title: A worked example
+        setup: "First: \"Bring a pencil.\" Later you hear: \"Bring a pencil, or you cannot join.\""
+        moves:
+          - { label: Compare, text: "The part about not joining was not in the first message, so it is an addition." }
+          - { label: Notice, text: "You did not see who added it, and you need not guess." }
+          - { label: Verify, text: "Ask the person who sent the first message before passing on the new part." }
+
+  - id: try
+    title: What should you do?
+    minutes: 3
+    blocks:
+      - type: case
+        id: relay
+        evidence: guided
+        prompt: "You are next in line. The message is about a class picnic. Choose a case."
+        branches:
+          - id: missing
+            label: The time has gone
+            outcome: "You heard, \"Picnic on Friday by the big tree.\" The person who told you adds, \"There was a time too, but I have forgotten it.\""
+            follow:
+              type: choice
+              id: fix-missing
+              prompt: What is the careful step?
+              options:
+                - { id: ask, text: "Ask the sender for the time before passing it on.", correct: true, feedback: "Yes. The gap is filled from the source, not from a guess." }
+                - { id: fill, text: "Add the time that picnics usually start.", feedback: "That would put a guess into the message as if it were said." }
+              unsure: "Where could the true time be found?"
+              hint: "Ask who knows the part you do not."
+          - id: extra
+            label: A new detail appears
+            outcome: "You hear, \"Picnic on Friday, and the tree is closed.\" The first message said nothing about the tree being closed."
+            follow:
+              type: choice
+              id: fix-extra
+              prompt: What can you fairly pass on now?
+              options:
+                - { id: check, text: "Friday, and that the tree detail needs checking.", correct: true, feedback: "Yes. It keeps what is known and marks what is not." }
+                - { id: all, text: "The whole message, just as you heard it.", feedback: "Hearing it does not show it is true. The new part has not been checked." }
+              unsure: "Which part was in the first message?"
+              hint: "Ask which part you can trace back to the first message."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A tempting thought is, "I heard it, so I may pass it on as it sounded to me." But hearing it shows only that someone said it. Keep to what you heard, and if you are unsure of a part, verify it or say that you are unsure.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "The coach said, \"Practice moves to Monday.\" A friend tells you, \"Practice is cancelled.\" What do you do?"
+        options:
+          - id: verify
+            text: Check with the coach before telling anyone that practice is off.
+            correct: true
+            feedback: "Yes. Moved and cancelled are different, so go to the one who knows."
+          - id: pass
+            text: Tell the team it is cancelled, since a friend told you so directly.
+            feedback: "A friend can lose or change a part. The words no longer match what the coach said."
+          - id: mix
+            text: Tell the team it may be cancelled, or moved, and they can choose.
+            feedback: "Saying you are unsure is honest, but the team still needs the true answer, and you can get it."
+        reason:
+          prompt: What changed in the message?
+          options:
+            - { id: swap, text: "Moving to Monday was lost, and being cancelled was put in.", correct: true, feedback: "Yes. One part dropped out and another was added." }
+            - { id: only, text: "Only a word changed, so the meaning for the team is the same.", feedback: "A moved practice still happens; a cancelled one does not." }
+            - { id: lossonly, text: "Something was lost, and nothing new at all was put in its place.", feedback: "Cancelled is a new claim that the coach did not make." }
+        unsure: "Say each sentence aloud. Would a team member do the same thing after hearing each?"
+        hint: "Ask who said the first words and whether the new ones match."
+        retry:
+          prompt: "Another one. A sign says, \"The hall is shut today.\" You hear, \"The hall is shut all week.\" What is careful?"
+          options:
+            - { id: ask, text: "Pass on that it is shut today, and check about the rest of the week.", correct: true, feedback: "Yes. It keeps to what you know and checks the addition." }
+            - { id: week, text: "Pass on that it is shut all week, to be on the safe side.", feedback: "The sign says today. All week is an addition that needs checking." }
+            - { id: skip, text: "Pass on nothing about the hall, since the two do not agree.", feedback: "You can still pass on what the sign says, and check the rest." }
+
+recall:
+  - { id: hd-g07.u1.l4.r1, q: "What are an addition and a loss in a passed-on message?", a: "An addition is something put in that was not there before. A loss is something that dropped out." }
+  - { id: hd-g07.u1.l4.r2, q: "What does Qur'an 49:6 ask believers to do when a wrongdoer brings news?", a: "To verify it, so that they do not harm people without knowing and later regret it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a two-part message about a made-up club. Copy it once and leave one part out. Copy it again and put a new part in. Circle the loss and underline the addition. Write whom you would ask to verify each.

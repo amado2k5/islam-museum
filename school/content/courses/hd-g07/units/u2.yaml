@@ -1,0 +1,233 @@
+id: hd-g07.u2
+number: 2
+slug: unit-2
+title: Memory, writing and the chain
+question: How can a report be carried with care?
+intro: |
+  A half-heard instruction, a notebook, a row of names. In this unit you ask clear questions, read what is said about writing and remembering, put a chain in order and say what a list of names cannot settle.
+lessons: [hd-g07.u2.l5, hd-g07.u2.l6, hd-g07.u2.l7, hd-g07.u2.l8]
+likely_error: "A list of names proves it."
+repair: "A list shows who is said to have passed a report to whom. Scholars study each person and each link."
+summary_points:
+  - "Sahih al-Bukhari (number 103) says Aishah asked again until she understood what she heard."
+  - "Sahih al-Bukhari (number 113) speaks of Abdullah ibn Amr writing reports down, and of Abu Hurayrah narrating without writing them."
+  - "A chain records who passed a report to whom. It may be told from the collector backwards."
+  - "Names alone do not settle whether a report is sound: scholars study each person and each link."
+key_visual: hd-g07-u2-carried
+handout:
+  title: Carrying a message with care
+  task: |
+    Invent a short message and three made-up people who pass it on. Write who had it from whom. Add one clear question the second person could ask, one thing to write down, and one thing your row of names does not settle.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g07.u2.inv
+  title: The book swap relay
+  minutes: 20
+  brief: "A made-up message about a book swap passed through several pupils. Work out what the record states, ask a clear question where it is unsure, then draw its chain."
+  steps:
+    - id: record
+      title: Read the relay record
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            The relay record says: "Ms Ortiz told Hadi that the book swap is in Room 2 or Room 12; Hadi was not sure which. Hadi wrote 'Room 2 or 12' on a slip and told Bea. Bea did not write it down. Bea told Chen."
+        - type: sort
+          id: stated
+          evidence: guided
+          prompt: What does the record state?
+          categories:
+            - { id: yes, label: The record states it }
+            - { id: no, label: The record does not state it }
+          items:
+            - { id: slip, text: Hadi wrote something on a slip., category: yes, feedback: "The record says he wrote the two rooms." }
+            - { id: bea, text: Bea did not write the message down., category: yes, feedback: "The record says so." }
+            - { id: forgot, text: Bea forgot part of the message., category: no, feedback: "Not writing it down does not show she forgot." }
+            - { id: room, text: The book swap is in Room 12., category: no, feedback: "The record keeps both rooms. Nothing settles it." }
+          hint: "For each sentence ask: where in the record does it say so?"
+    - id: question
+      title: Ask a clear question
+      minutes: 8
+      blocks:
+        - type: choice
+          id: ask-clear
+          evidence: guided
+          prompt: Hadi can still speak to Ms Ortiz. What should he ask?
+          options:
+            - { id: room, text: "\"Is the book swap in Room 2 or in Room 12?\"", correct: true, feedback: "Yes. It names the two things he cannot choose between." }
+            - { id: day, text: "\"Could you say again what the event is called?\"", feedback: "The record shows no doubt about the event. It shows doubt about the room." }
+            - { id: any, text: "\"Is there anything else that I ought to know?\"", feedback: "This may bring news, but it does not settle the doubt he has." }
+          unsure: "Which part of the message has two possible readings?"
+          hint: "Ask which detail the record leaves open."
+        - type: teachback
+          id: notes
+          prompt: "Write three lines: your question to Ms Ortiz, what you would write down after the answer, and one sentence on how Hadi and Bea each kept the message."
+          model: |
+            Question: Is the book swap in Room 2 or Room 12? Note: the book swap, the room she names, and that I asked her. Hadi wrote the message on a slip. Bea passed it on without writing it.
+          criteria:
+            - "The question names both rooms."
+            - "The note does not pick a room before the answer."
+            - "It keeps to what the record says about Hadi and Bea."
+    - id: chain
+      title: Draw the chain
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            A chain lists who passed a message to whom. In "Bea had it from Hadi", Hadi is the giver and Bea is the receiver.
+        - type: order
+          id: relay-order
+          evidence: independent
+          prompt: Put the names in the order the message was passed on, earliest first.
+          items:
+            - { id: bea, text: Bea }
+            - { id: chen, text: Chen }
+            - { id: ortiz, text: Ms Ortiz }
+            - { id: hadi, text: Hadi }
+          orders:
+            - [ortiz, hadi, bea, chen]
+          why: "The record says Ms Ortiz told Hadi, Hadi told Bea and Bea told Chen."
+          hint: "For each pair ask: who told whom?"
+  product: "A relay sheet with a clear question, a short note and the chain drawn with arrows, plus one thing the chain does not settle."
+  self_check:
+    - "My question names the exact part in doubt."
+    - "I did not add anything the record does not state."
+    - "My arrows point from giver to receiver."
+    - "I wrote one thing the row of names does not settle."
+  paper: "Write the four names on slips and the record on a page. Lay the slips in order, draw arrows, and write your question, note and one open point underneath."
+checks:
+  a:
+    id: hd-g07.u2.ca
+    title: Check A
+    items:
+      - id: hd-g07.u2.ca.1
+        goal: hd-g07.u2.o2
+        kind: recall
+        rationale: "Recall of who wrote reports down, from lesson 6."
+        type: choice
+        prompt: "In Sahih al-Bukhari (number 113), who is said to have written reports down?"
+        options:
+          - { id: amr, text: "Abdullah ibn Amr.", correct: true, feedback: "Yes. Abu Hurayrah says Abdullah used to write and he did not." }
+          - { id: hurayrah, text: "Abu Hurayrah.", feedback: "Abu Hurayrah is the one speaking, and he says he did not write them." }
+          - { id: aishah, text: "Aishah.", feedback: "Aishah appears in another report, about asking again." }
+        unsure: "Think of the two people the report compares."
+        hint: "Ask who the speaker compares himself with."
+      - id: hd-g07.u2.ca.2
+        goal: hd-g07.u2.o3
+        kind: meaning
+        rationale: "Meaning of a link, from lesson 7."
+        type: choice
+        prompt: "What is one link in a chain?"
+        options:
+          - { id: step, text: "One step where a person passes a report to the next.", correct: true, feedback: "Yes. A chain is made of these steps." }
+          - { id: book, text: "One book in which a collector has placed the report.", feedback: "A book is where a report may be kept. A link joins two people." }
+          - { id: topic, text: "One topic that the words of the report are about.", feedback: "The topic belongs to the words, not to the path of people." }
+        unsure: "Think of the words had it from."
+        hint: "Ask what is joined to what."
+      - id: hd-g07.u2.ca.3
+        goal: hd-g07.u2.o1
+        kind: source
+        show: "h:bukhari-103"
+        rationale: "Reading report 103 for what it says, from lesson 5."
+        type: choice
+        prompt: "Which statement keeps to this report?"
+        options:
+          - { id: until, text: "When Aishah did not understand what she heard, she asked until she did.", correct: true, feedback: "Yes. This is what the report says." }
+          - { id: once, text: "When Aishah did not understand what she heard, she asked only once.", feedback: "The report says she asked again until she understood." }
+          - { id: every, text: "Aishah asked again about everything she heard, clear to her or not.", feedback: "The report speaks of things she did not understand." }
+        unsure: "When did she ask again, and when did she stop?"
+        hint: "Check each statement for when she asked and how long she went on."
+      - id: hd-g07.u2.ca.4
+        goal: hd-g07.u2.o4
+        kind: apply
+        rationale: "Separating what a list shows from what needs study, from lesson 8."
+        type: choice
+        prompt: "A note says, \"Pia had it from Gus, who had it from the nurse.\" Which question do the names alone answer?"
+        options:
+          - { id: from, text: "From whom is Pia said to have had the news?", correct: true, feedback: "Yes. The note names Gus." }
+          - { id: exact, text: "Did Gus repeat the nurse's words exactly?", feedback: "The names do not show how the words were kept." }
+          - { id: true, text: "Is the news that was passed on correct?", feedback: "That needs checking beyond the list." }
+        unsure: "Which answer can you read straight off the note?"
+        hint: "Ask which question needs no one to be asked."
+      - id: hd-g07.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a list of names proves it."
+        type: choice
+        prompt: "A leaflet says a fountain grants wishes, and lists five people who passed the story on. What is a careful reply?"
+        options:
+          - { id: path, text: "\"The list shows a path. It does not show the story is true.\"", correct: true, feedback: "Yes. It reads the names and claims no more." }
+          - { id: five, text: "\"Five people are listed, so the story has been shown to be true.\"", feedback: "Counting names does not test what was said." }
+          - { id: ignore, text: "\"The names are no use at all, so nothing here can be looked into.\"", feedback: "The names give a place to start asking." }
+        unsure: "What did the five names add, and what did they not?"
+        hint: "Ask who has tested the story itself."
+  b:
+    id: hd-g07.u2.cb
+    title: Check B
+    items:
+      - id: hd-g07.u2.cb.1
+        goal: hd-g07.u2.o1
+        kind: recall
+        rationale: "Recall of Aishah asking again, from lesson 5."
+        type: choice
+        prompt: "In Sahih al-Bukhari (number 103), what did Aishah do when she heard something she did not understand?"
+        options:
+          - { id: ask, text: "She asked again until she understood it.", correct: true, feedback: "Yes. The report says this." }
+          - { id: write, text: "She wrote it down to think about later.", feedback: "The report about writing is a different one and speaks of another person." }
+          - { id: wait, text: "She waited for another person to ask it.", feedback: "The report says she asked." }
+        unsure: "The lesson was about not stopping while something was unclear."
+        hint: "Ask what she did herself."
+      - id: hd-g07.u2.cb.2
+        goal: hd-g07.u2.o4
+        kind: meaning
+        rationale: "Meaning of studying a chain, from lesson 8."
+        type: choice
+        prompt: "What is still to be studied after a chain has been read?"
+        options:
+          - { id: each, text: "Each person in it and whether each step holds.", correct: true, feedback: "Yes. The names show whom and what to study." }
+          - { id: count, text: "Only how many names there are from end to end.", feedback: "Counting them tells nothing about the people or steps." }
+          - { id: order, text: "Only the order in which the names were printed.", feedback: "Order can be read from the list. More is needed." }
+        unsure: "What would you want to know about each name?"
+        hint: "Ask what a name by itself does not tell you."
+      - id: hd-g07.u2.cb.3
+        goal: hd-g07.u2.o2
+        kind: source
+        show: "h:bukhari-113"
+        rationale: "Reading report 113 without adding to it, from lesson 6."
+        type: choice
+        prompt: "Which statement keeps to this report?"
+        options:
+          - { id: two, text: "Abdullah ibn Amr used to write reports; Abu Hurayrah did not.", correct: true, feedback: "Yes. Both parts are in the report." }
+          - { id: nobody, text: "Abdullah ibn Amr was the only person who ever wrote reports.", feedback: "The report does not speak about everyone else." }
+          - { id: fewer, text: "Abu Hurayrah narrated few reports because he did not write.", feedback: "The report says no Companion narrated more than he did, with one exception." }
+        unsure: "Look at what each of the two people did."
+        hint: "Check every part of a statement against the report."
+      - id: hd-g07.u2.cb.4
+        goal: hd-g07.u2.o3
+        kind: apply
+        rationale: "Ordering links in a new chain, from lesson 7."
+        type: order
+        prompt: "A label says: \"Tom had this from Ana. Ana had it from Luis. Luis had it from Mei.\" Order the names, earliest first."
+        items:
+          - { id: ana, text: Ana }
+          - { id: mei, text: Mei }
+          - { id: tom, text: Tom }
+          - { id: luis, text: Luis }
+        orders:
+          - [mei, luis, ana, tom]
+        why: "The person after \"from\" had it first, so the path runs from Mei to Tom."
+        hint: "For each sentence ask: who gave, and who received?"
+      - id: hd-g07.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with a new list."
+        type: choice
+        prompt: "Ben says a rumour about a new timetable is certain because he can name everyone it passed through. What is fair?"
+        options:
+          - { id: check, text: "Naming them helps to check it, but the checking is still to be done.", correct: true, feedback: "Yes. Ask the office or a teacher who would know." }
+          - { id: certain, text: "He is right, since a rumour with every name in it has been tested.", feedback: "Being able to name people is not testing what each one heard." }
+          - { id: false, text: "It must be false, since news passed between pupils is never right.", feedback: "Nothing shows that either. It is simply not checked yet." }
+        unsure: "Has anyone asked the person who would really know?"
+        hint: "Ask what has been listed and what has been checked."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

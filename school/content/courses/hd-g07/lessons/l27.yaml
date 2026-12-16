@@ -1,0 +1,128 @@
+id: hd-g07.u7.l27
+unit: hd-g07.u7
+number: 27
+slug: at-the-neighbours-door
+title: At the door
+question: How do you respect a neighbour's home?
+outcome:
+  id: hd-g07.u7.o3
+  can: make yourself known and greet before entering a neighbour's home, and guard what is private there
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: announce, term: announce yourself, plain: "let the people inside know that you are there and who you are" }
+  - { id: private, term: private, plain: "meant only for the people it belongs to, not to be looked at or passed on" }
+sources: ["q:24:27"]
+
+steps:
+  - id: open
+    title: The open door
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Musa's father asks him to return a cake tin to the flat next door while he watches from their own doorway. The neighbour's door is standing open. Musa can see a table with letters on it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The door is open. What should Musa do?
+        options:
+          - { id: call, text: "Knock, say who he is, greet them and wait to be asked in.", correct: true, feedback: "Yes. An open door is not the same as an invitation." }
+          - { id: walk, text: "Walk in quietly and put the tin on the table, since it is open.", feedback: "The people inside may not know he is there. Keep this in mind as you read the verse." }
+          - { id: peep, text: "Lean in to look round first, so he knows who is at home.", feedback: "Looking round a home uninvited takes something private from the people there." }
+        unsure: "Ask whether the people inside know he is there."
+        hint: "Ask what lets the people choose who comes in."
+
+  - id: read
+    title: Read the verse
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:24:27"
+        teach_heading: What this verse says
+        teach: |
+          This verse tells believers not to enter houses other than their own without first announcing their presence and greeting the people there with peace. It says that this is better for them, so that they may be heedful.
+        applies: |
+          In this lesson we also wait to be let in, and we do not look round or repeat what we see. Those steps are our application of respect for a home.
+      - type: gloss
+        term: announce
+      - type: gloss
+        term: private
+      - type: figure
+        asset: hd-g07-u7-front-door
+      - type: example
+        title: A worked example
+        setup: "Hiba is sent to the next house with a note. Her aunt stands at the gate."
+        moves:
+          - { label: Announce, text: "She knocks and says, \"It is Hiba from next door.\"" }
+          - { label: Greet, text: "She greets whoever answers with peace." }
+          - { label: Wait, text: "She stays on the step until she is asked in, or hands over the note there." }
+          - { label: Guard, text: "She does not tell others what she could see inside." }
+
+  - id: try
+    title: Put the visit in order
+    minutes: 3
+    blocks:
+      - type: order
+        id: visit
+        evidence: guided
+        prompt: Put this visit in order, from first to last.
+        items:
+          - { id: knock, text: "Kabir knocks while the door is still closed." }
+          - { id: name, text: "A voice asks through the closed door, \"Who is it?\", and Kabir gives his name and a greeting of peace." }
+          - { id: invite, text: "Having heard who it is, the neighbour opens the door and asks him in." }
+          - { id: enter, text: "Kabir steps inside." }
+          - { id: leave, text: "Back at home afterwards, he keeps to himself what he saw in the rooms." }
+        orders:
+          - [knock, name, invite, enter, leave]
+        why: "The voice answers the knock. The door opens after he says who he is. He enters only after being asked, and can only guard what he saw once he has been inside."
+        hint: "Start with what makes the neighbour notice that someone is there."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "We are close neighbours, so I can walk straight in." Closeness does not cancel the need to announce yourself. And go into another home only when your parent or carer knows where you are.
+      - type: safety
+        title: If something is wrong inside
+        text: |
+          If you smell smoke, hear someone calling for help or think someone is hurt, do not go in by yourself. Shout for an adult nearby, or go to a trusted adult straight away. If the danger is now, call the emergency number. If anyone's home, or anyone in it, makes you feel unsafe, leave and tell a trusted adult, at home or outside it.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Sana is invited into a neighbour's flat. She sees a medical letter on the sofa with the neighbour's name. Later a friend asks, \"What's their place like?\" What respects the home?"
+        options:
+          - { id: guard, text: "Say they were welcoming, and say nothing about the letter.", correct: true, feedback: "Yes. A kind, true answer that keeps private things private." }
+          - { id: share, text: "Mention the letter, but only to this one friend she trusts.", feedback: "Telling one person still passes on something that was not hers to share." }
+          - { id: read, text: "Read the letter first, so she can say whether anyone is ill.", feedback: "Reading it takes something private. It was not meant for her." }
+        reason:
+          prompt: Why?
+          options:
+            - { id: trust, text: "Being let in does not give her a right to pass on what she saw there.", correct: true, feedback: "Yes. The welcome was to the room, not to the neighbour's private matters." }
+            - { id: proof, text: "She cannot share it because she has not read enough of it to be sure.", feedback: "Even if she were sure, it would still be private." }
+            - { id: close, text: "A friend of hers counts as part of the same home as the neighbour.", feedback: "Her friend is outside that home." }
+        unsure: "Whose letter is it, and who chose to show it?"
+        hint: "Ask who the letter belongs to."
+        retry:
+          prompt: "Another one. Tomas needs to fetch a toy from a neighbour's porch, inside their front door. Nobody answers his knock. What should he do?"
+          options:
+            - { id: later, text: "Leave it, and come back later or ask his parent to help.", correct: true, feedback: "Yes. Without an answer, he has not been let in." }
+            - { id: reach, text: "Open the door a little and reach in, since it is his toy.", feedback: "The toy is his, but the home is theirs." }
+            - { id: call, text: "Call out once, then step in if he hears no reply at all.", feedback: "Silence does not let him in." }
+
+recall:
+  - { id: hd-g07.u7.l27.r1, q: "What does Qur'an 24:27 say to do before entering a house other than your own?", a: "Announce your presence and greet the people there with peace." }
+  - { id: hd-g07.u7.l27.r2, q: "What should you do if you think someone inside a home is in danger?", a: "Do not go in alone. Tell an adult straight away, and call the emergency number if the danger is now." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a front door. Beside it, write the steps of a made-up visit in order: what the visitor does outside, what lets them in, and one thing they keep private afterwards.

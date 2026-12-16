@@ -1,0 +1,223 @@
+id: hd-g07.u6
+number: 6
+slug: unit-6
+title: Small acts
+question: Do small things count between neighbours?
+intro: |
+  A few tomatoes, a pot of soup, one plate and two doors, a peg in a wall. In this unit you meet four reports about neighbours and use them to plan help that is small, fitting and agreed with an adult at home.
+lessons: [hd-g07.u6.l21, hd-g07.u6.l22, hd-g07.u6.l23, hd-g07.u6.l24]
+likely_error: "Thinking that only big gifts matter."
+repair: "The reports praise what is small: a neighbour's gift is not to be looked down on even if it is a sheep's trotter, and a broth can be watered and shared."
+summary_points:
+  - "A report in Sahih al-Bukhari (number 6017) tells Muslim women that no neighbour should think little of giving to a neighbour, even a sheep's trotter."
+  - "A report in Sahih Muslim (number 2625) says to add water to a broth and give some to neighbours, with kindness."
+  - "Aishah was told to send a gift to the neighbour whose door was nearer (Sahih al-Bukhari, number 6020)."
+  - "A report in Sahih al-Bukhari (number 2463) says not to stop a neighbour fixing a wooden peg in your wall."
+  - "Give nothing and visit no home unless a parent or carer knows."
+key_visual: hd-g07-u6-four-acts
+handout:
+  title: A small-help card
+  task: |
+    Make up a neighbour and a small budget of up to six coins. Write one small act you would offer, why it suits the neighbour, and the adult you would ask first. On the back, write one report from this unit in your own words with its collection and number, and label your act "my example".
+  needs: Paper and a pen.
+investigation:
+  id: hd-g07.u6.inv
+  title: Six coins and a street
+  minutes: 20
+  brief: "A fictional pupil, Bilal, has six coins and wants to help a neighbour. His father has agreed to help. Work out which ideas fit, then make a small plan."
+  steps:
+    - id: notes
+      title: Read the notes
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Bilal has six coins. His father says anything must be agreed with him. Next door is Mr Haddad, who has said that he cannot eat nuts and that his window box is empty. A packet of seeds costs two coins. A tin of nut biscuits costs five coins. A large hamper costs forty coins. At home there is a pot of lentil soup that his father is cooking.
+        - type: choice
+          id: budget
+          evidence: predict
+          prompt: With six coins, can Bilal do something worth doing?
+          options:
+            - { id: yes, text: "Yes. A small thing that suits Mr Haddad is worth offering.", correct: true, feedback: "Yes. Now test each idea against the notes." }
+            - { id: hamper, text: "Not yet. He should save until he can buy the large hamper.", feedback: "That leaves Mr Haddad with nothing for a long time. The reports in this unit do not ask for a big gift." }
+            - { id: spend, text: "Yes, but only if he spends all six coins on one thing.", feedback: "Nothing in the notes or the reports asks him to spend everything." }
+          unsure: "What could two coins buy, and would Mr Haddad use it?"
+          hint: "Ask whether a gift has to be large to be used."
+    - id: ideas
+      title: Test the ideas
+      minutes: 8
+      blocks:
+        - type: sort
+          id: idea-sort
+          evidence: guided
+          prompt: "An idea fits if it costs six coins or less, suits what Mr Haddad has said and is agreed with Bilal's father. Sort the ideas."
+          categories:
+            - { id: fits, label: Fits }
+            - { id: not, label: Does not fit }
+          items:
+            - { id: seeds, text: "Buy a packet of seeds, after his father agrees.", category: fits, feedback: "Two coins, it suits the empty window box and his father agreed." }
+            - { id: nuts, text: "Buy the tin of nut biscuits, after his father agrees.", category: not, feedback: "Mr Haddad cannot eat nuts." }
+            - { id: hamper, text: "Buy the large hamper, after his father agrees.", category: not, feedback: "It costs forty coins and Bilal has six." }
+            - { id: soup, text: "His father adds water to the soup and takes a bowl over, if Mr Haddad would like it.", category: fits, feedback: "It uses no coins, it follows the idea of the broth report and his father does it. His father also checks that Mr Haddad can eat what is in it." }
+            - { id: secret, text: "Buy seeds and leave them at the door without telling his father.", category: not, feedback: "His father has not agreed." }
+          hint: "Test each idea on three points: coins, Mr Haddad and father."
+    - id: plan
+      title: Write the plan
+      minutes: 7
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A different pupil, Amira, has three coins and an aunt who agrees."
+          moves:
+            - { label: Act, text: "Offer a neighbour a cutting from the family's mint pot, with her aunt." }
+            - { label: Why it suits, text: "The neighbour said she likes mint." }
+            - { label: Report, text: "Sahih al-Bukhari 6017: a gift to a neighbour is not to be thought little of." }
+            - { label: My example, text: "The mint is my idea, not part of the report." }
+        - type: teachback
+          id: plan-report
+          prompt: "Write Bilal's plan: the act, why it suits Mr Haddad, who agrees, and one report from this unit with its number. Label your idea as your own example."
+          model: |
+            Act: with his father, Bilal buys the seeds for two coins and offers them for the empty window box. It suits Mr Haddad and his father agrees. Report: Sahih al-Bukhari 6017 says no neighbour should think little of giving to a neighbour, even a sheep's trotter. The seeds are my example, not part of the report.
+          criteria:
+            - "The act fits the coins and what Mr Haddad said, and his father agrees."
+            - "A report is given with its collection and number and nothing added to it."
+            - "The pupil's own idea is marked as an example."
+  product: "A small-help plan with the act, the reason, the adult who agrees, one report and a line marked as your own example."
+  self_check:
+    - "My act fits six coins and what Mr Haddad said."
+    - "His father knows and agrees."
+    - "I kept the report's words apart from my own idea."
+  paper: "Copy the notes and the five ideas onto slips. Make two piles, Fits and Does not fit, then write the plan on a card."
+checks:
+  a:
+    id: hd-g07.u6.ca
+    title: Check A
+    items:
+      - id: hd-g07.u6.ca.1
+        goal: hd-g07.u6.o1
+        kind: recall
+        rationale: "Recall of the small thing named in Sahih al-Bukhari 6017, from lesson 21."
+        type: choice
+        prompt: "The report in Sahih al-Bukhari (number 6017) says not to think little of giving to a neighbour, even if the gift is which of these?"
+        options:
+          - { id: trotter, text: "A sheep's trotter.", correct: true, feedback: "Yes. A very modest piece of food is the example." }
+          - { id: bowl, text: "A bowl of broth.", feedback: "Broth appears in a different report, in Sahih Muslim." }
+          - { id: peg, text: "A wooden peg.", feedback: "The peg belongs to a report about a neighbour's wall." }
+        unsure: "Which report is about watering a soup, and which is about a wall?"
+        hint: "Ask which item belongs to the report about not thinking little of a gift."
+      - id: hd-g07.u6.ca.2
+        goal: hd-g07.u6.o2
+        kind: meaning
+        rationale: "Meaning of stretching, from lesson 22."
+        type: choice
+        prompt: "Which of these is an example of stretching something so that a neighbour can have some?"
+        options:
+          - { id: water, text: "An adult adds water to a soup so there is a bowl for next door.", correct: true, feedback: "Yes. What is there now goes further." }
+          - { id: buy, text: "An adult buys a second pot of soup and gives all of it next door.", feedback: "That is a kind gift, but nothing has been made to go further." }
+          - { id: save, text: "An adult stores the soup so the family can eat it again tomorrow.", feedback: "It lasts longer for the family, but no neighbour has any." }
+        unsure: "Look for the one where the same food reaches more people."
+        hint: "Ask who can now have some that could not before."
+      - id: hd-g07.u6.ca.3
+        goal: hd-g07.u6.o3
+        kind: source
+        show: "h:bukhari-6020"
+        rationale: "Reading Sahih al-Bukhari 6020 for what it says, from lesson 23."
+        type: choice
+        prompt: "Which statement keeps to what this report says?"
+        options:
+          - { id: nearer, text: "Asked about two neighbours and a gift, the answer was the one with the nearer door.", correct: true, feedback: "Yes. It keeps the question and the answer." }
+          - { id: only, text: "Asked about two neighbours and a gift, the answer was that only near ones count.", feedback: "The report does not say that farther neighbours do not count." }
+          - { id: both, text: "Asked about two neighbours and a gift, the answer was to divide it between them.", feedback: "The answer picks one, by the door." }
+        unsure: "Read the answer again. How many neighbours does it choose?"
+        hint: "Check each statement against the answer in the report."
+      - id: hd-g07.u6.ca.4
+        goal: hd-g07.u6.o4
+        kind: apply
+        rationale: "Weighing a request about a wall in a new scene, from lesson 24."
+        type: choice
+        prompt: "A neighbour asks to fix a wooden peg in the wall of Yusra's home, and tells her why. Her mother looks after the home. What is a fair next step?"
+        options:
+          - { id: pass, text: "Yusra tells her mother the request and the reason, and mentions the report.", correct: true, feedback: "Yes. The request gets a fair hearing from the person who decides." }
+          - { id: allow, text: "Yusra gives him permission herself, so that he does not have to wait.", feedback: "The wall is not hers to decide about. Her mother should hear it." }
+          - { id: drop, text: "Yusra keeps it to herself, so that nobody at home has to think about it.", feedback: "Then the neighbour gets no answer and the report is never weighed." }
+        unsure: "Who decides, and how will that person find out?"
+        hint: "Ask what must happen before a fair answer can be given."
+      - id: hd-g07.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error that only big gifts matter."
+        type: choice
+        prompt: "Hana's class makes cards for people nearby, with adults helping. Hana says, \"Mine is only one card, so it is not worth sending.\" The person next door enjoys post. What is a good reply?"
+        options:
+          - { id: send, text: "One card is worth offering, since a small gift is not to be looked down on.", correct: true, feedback: "Yes. It suits the person, and size is not the test." }
+          - { id: many, text: "Wait until you have made ten cards, so that the gift is large enough to count.", feedback: "Nothing says a gift has to reach a certain size." }
+          - { id: skip, text: "You are right, because neighbours only notice the gifts that are expensive.", feedback: "Nothing shows that, and the report about a trotter points the other way." }
+        unsure: "Does the person enjoy post, and does the number of cards change that?"
+        hint: "Ask what a small gift can still do."
+  b:
+    id: hd-g07.u6.cb
+    title: Check B
+    items:
+      - id: hd-g07.u6.cb.1
+        goal: hd-g07.u6.o3
+        kind: recall
+        rationale: "Recall of the answer in Sahih al-Bukhari 6020, from lesson 23."
+        type: choice
+        prompt: "In Sahih al-Bukhari (number 6020), which neighbour is Aishah told to send a gift to?"
+        options:
+          - { id: door, text: "The one whose door is nearer to her.", correct: true, feedback: "Yes. The door is the measure." }
+          - { id: need, text: "The one whose need is greater than hers.", feedback: "Need matters in many places, but it is not this report's answer." }
+          - { id: first, text: "The one who asked her for something first.", feedback: "No asking by a neighbour is mentioned." }
+        unsure: "Think of the thing you knock on."
+        hint: "Ask what the answer measures."
+      - id: hd-g07.u6.cb.2
+        goal: hd-g07.u6.o4
+        kind: meaning
+        rationale: "Meaning of weighing a request, from lesson 24."
+        type: choice
+        prompt: "What does it mean to weigh a neighbour's request?"
+        options:
+          - { id: facts, text: "To look at what is asked, why, who decides and what a report says.", correct: true, feedback: "Yes. Facts come before the answer." }
+          - { id: price, text: "To work out what the neighbour should pay before anyone says yes.", feedback: "The report about the peg does not set a price." }
+          - { id: mood, text: "To answer according to how friendly the neighbour has been this week.", feedback: "That judges the person's manner and leaves out the request." }
+        unsure: "What would you want to know before answering?"
+        hint: "Ask which answer is about finding things out."
+      - id: hd-g07.u6.cb.3
+        goal: hd-g07.u6.o2
+        kind: source
+        show: "h:muslim-2625"
+        rationale: "Reading Sahih Muslim 2625 for what it says, from lesson 22."
+        type: choice
+        prompt: "Which statement keeps to what this report says?"
+        options:
+          - { id: keep, text: "Someone making broth should add water and give some to neighbours, with kindness.", correct: true, feedback: "Yes. It keeps the broth, the water, the neighbours and the kindness." }
+          - { id: all, text: "Someone making broth should add water and give the neighbours all of it, with kindness.", feedback: "The report speaks of giving some of it." }
+          - { id: ask, text: "Someone making broth should add water only when neighbours come to ask for some.", feedback: "The report does not wait for the neighbours to ask." }
+        unsure: "Check how much is given, and when."
+        hint: "Compare each statement with the report, part by part."
+      - id: hd-g07.u6.cb.4
+        goal: hd-g07.u6.o1
+        kind: apply
+        rationale: "Choosing a small, fitting act in a new scene, from lesson 21."
+        type: choice
+        prompt: "The man next door has said he likes to read the family's old garden magazines. Omar's mother agrees to share. Which act is small and fits him?"
+        options:
+          - { id: mag, text: "Take him one old garden magazine, together with his mother.", correct: true, feedback: "Yes. It is small, it suits him and she knows." }
+          - { id: toy, text: "Take him one of Omar's old toy cars, together with his mother.", feedback: "It is small and agreed, but nothing says he would use it." }
+          - { id: alone, text: "Take him one old garden magazine while his mother is not told.", feedback: "It suits him, but she should know about every gift and visit." }
+        unsure: "Check three things: size, fit and who knows."
+        hint: "Ask what he said he likes."
+      - id: hd-g07.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with help rather than an object."
+        type: choice
+        prompt: "Sami's father agrees that they can water the neighbour's one plant while she is away, as she asked. Sami says, \"That is too small to count.\" What is a good reply?"
+        options:
+          - { id: counts, text: "A small act can still serve a neighbour, and she has asked for this one.", correct: true, feedback: "Yes. It meets a real need, however small." }
+          - { id: bigger, text: "It would count only if you also bought her a much larger plant to go with it.", feedback: "She asked for watering. A bigger thing is not required to make it matter." }
+          - { id: report, text: "It counts because the report in Sahih al-Bukhari says to water neighbours' plants.", feedback: "No report in this unit speaks of plants. Keep your example apart from the reports." }
+        unsure: "What did she ask for, and does it help her?"
+        hint: "Ask what the neighbour needs."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

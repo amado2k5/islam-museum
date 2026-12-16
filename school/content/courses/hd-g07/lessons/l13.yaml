@@ -1,0 +1,146 @@
+id: hd-g07.u4.l13
+unit: hd-g07.u4
+number: 13
+slug: three-parts-of-a-reference
+title: Finding the very report
+question: What are the parts of a reference?
+outcome:
+  id: hd-g07.u4.o1
+  can: pick out the collection, number and narrator in a reference and say what each is for
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: reference, term: reference, plain: "the details that tell a reader where to find something" }
+  - { id: collection, term: collection, plain: "a book, or set of books, in which a scholar gathered reports" }
+  - { id: narrator, term: narrator, plain: "a person who passes a report on" }
+sources: ["h:bukhari-6014"]
+
+steps:
+  - id: open
+    title: A report somewhere in a big book
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Idris hears that there is a report about neighbours. His friend says, "It is in one of the big books. It is a well-known one." Idris wants to read that same report for himself, not just a similar one.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which detail would help Idris most to open that very report?
+        options:
+          - id: place
+            text: The name of the collection and the number of the report in it.
+            correct: true
+            feedback: "Yes. One says which work to open, and the other says where in it to look."
+          - id: book
+            text: The name of the big book that his friend has in mind, and nothing more.
+            feedback: "That helps with where to start, but a big collection holds very many reports. What would pick out one of them?"
+          - id: topic
+            text: A careful summary, in his friend's own words, of what the report teaches.
+            feedback: "A summary helps him know what to expect. It does not say where to look, and different reports can be about similar things."
+        unsure: "Think about finding one house on a very long road. What two things would you need?"
+        hint: "Ask which detail points to one place."
+
+  - id: read
+    title: Read a report and its reference
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-6014"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6014), narrated by Aishah, says that Jibril kept urging Prophet Muhammad to treat the neighbour well, until he thought that Jibril would make the neighbour an heir. An heir is someone who receives a share of what a person leaves when they die.
+        applies: |
+          This lesson uses the report to practise reading its reference. A later unit returns to what it asks of neighbours.
+      - type: gloss
+        term: reference
+      - type: gloss
+        term: collection
+      - type: gloss
+        term: narrator
+      - type: figure
+        asset: hd-g07-u4-reference-tag
+      - type: text
+        text: |
+          The *collection* tells you which work to open. The *number* tells you which report in that work. The *narrator* named here tells you who the report is passed on from. What the report says is not part of the reference: it is what you find when you follow it.
+
+          Think of the three as directions. Without them, you may find a report that sounds alike and believe it is the same one. With them, you and a friend can open the same place and read the same words. A reference does not tell you that you have understood the report. It only helps you reach it, so that you can read with care.
+      - type: example
+        title: A worked example
+        setup: "Read: Sahih al-Bukhari, number 6014, narrated by Aishah."
+        moves:
+          - { label: Collection, text: "Sahih al-Bukhari. Open this work." }
+          - { label: Number, text: "6014. Go to this report." }
+          - { label: Narrator, text: "Aishah. She is the narrator named for it." }
+
+  - id: try
+    title: Sort the pieces
+    minutes: 3
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: A pupil's card holds four pieces of writing about one report. Put each where it belongs.
+        categories:
+          - { id: coll, label: Collection }
+          - { id: num, label: Number }
+          - { id: nar, label: Narrator }
+          - { id: says, label: What the report says }
+        items:
+          - { id: urge, text: "Jibril kept urging that the neighbour be treated well.", category: says, feedback: "This is what you find in the report. It does not tell a reader where to look." }
+          - { id: sahih, text: "Sahih al-Bukhari", category: coll, feedback: "This names the work to open." }
+          - { id: aishah, text: "Aishah", category: nar, feedback: "She is the person the report is passed on from here." }
+          - { id: digits, text: "6014", category: num, feedback: "This picks out one report inside the work." }
+        hint: "For each piece, ask: does it say which work, which place, who passed it on, or what was said?"
+
+  - id: repair
+    title: A name is not a whole reference
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone may say, "Aishah narrated it," and stop there. That gives a narrator, but it does not say which work to open or which report to read. A famous name alone does not let anyone check. Give the collection and the number too.
+
+  - id: transfer
+    title: What is missing?
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Yusra writes on a poster: \"In Sahih al-Bukhari, narrated by Aishah.\" What does a reader most need in order to open the one report she means?"
+        options:
+          - id: number
+            text: The number of the report in Sahih al-Bukhari.
+            correct: true
+            feedback: "Yes. She has named the work and the narrator. The number picks out the report."
+          - id: more
+            text: A second narrator who passed on the same teaching.
+            feedback: "Another narrator may be worth knowing about, but it does not say which report she means."
+          - id: title
+            text: A short title of her own that says what it is about.
+            feedback: "Her own title can help a reader, but it is not a place to look inside the collection."
+        reason:
+          prompt: Why does that detail matter most here?
+          options:
+            - { id: pick, text: "It picks out one report among the many in the work she named.", correct: true, feedback: "Yes. Without it the reader has to search." }
+            - { id: trust, text: "It makes the poster look as if it has been carefully researched.", feedback: "How a poster looks is not the point. A reference is there so that someone can find the report." }
+            - { id: who, text: "It tells the reader which person first passed the report on.", feedback: "The narrator's name does that job. Ask what a number does." }
+        unsure: "Read what she wrote. Which of collection, number and narrator is not there?"
+        hint: "Check her words for each of the three parts."
+        retry:
+          prompt: "Another one. A note says: \"Number 6014, narrated by Aishah.\" What does a reader most need to add in order to find it?"
+          options:
+            - { id: coll, text: "The name of the collection the number belongs to.", correct: true, feedback: "Yes. A number only points to a place once you know which work it counts in." }
+            - { id: page, text: "A short account of what the writer thinks it means.", feedback: "That is the writer's explanation. It does not say which work to open." }
+            - { id: other, text: "The names of friends who have also heard the report.", feedback: "Friends who have heard it are not part of a reference." }
+
+recall:
+  - { id: hd-g07.u4.l13.r1, q: "What three parts of a reference did you practise?", a: "The collection, the number and the narrator." }
+  - { id: hd-g07.u4.l13.r2, q: "Why is a narrator's name alone not enough to find a report?", a: "It does not say which collection to open or which numbered report to read." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy this on a card: Sahih al-Bukhari, number 6014, narrated by Aishah. Draw a box round each part and label it collection, number or narrator. Under the card, write one sentence in your own words about what the report says, and label it "Not part of the reference".

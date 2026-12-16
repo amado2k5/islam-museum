@@ -1,0 +1,146 @@
+id: hd-g07.u6.l21
+unit: hd-g07.u6
+number: 21
+slug: a-few-tomatoes
+title: A few tomatoes
+question: Is a small gift worth giving?
+outcome:
+  id: hd-g07.u6.o1
+  can: choose a small, thoughtful act for a neighbour
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: trotter, term: trotter, plain: "the foot of a sheep, which can be cooked as food" }
+  - { id: little, term: think little of, plain: "treat something as not worth much" }
+  - { id: thoughtful, term: thoughtful, plain: "chosen with the other person in mind" }
+sources: ["h:bukhari-6017"]
+
+steps:
+  - id: open
+    title: Is it enough?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Idris has picked three ripe tomatoes from the family's pot on the balcony. His mother says he may offer them to the family next door. Idris looks at them and hesitates. Three tomatoes seem a very small thing to carry to someone's door.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think about offering the three tomatoes?
+        options:
+          - id: offer
+            text: They are worth offering, although there are only a few of them.
+            correct: true
+            feedback: "Yes. You will now read a report about not thinking little of a small gift to a neighbour."
+          - id: wait
+            text: It is better to wait until there is enough to fill a whole basket.
+            feedback: "A basket would be generous too. But waiting may mean that nothing is given at all. Read what the report says about small things."
+          - id: match
+            text: They are worth offering only if the neighbours once gave as much.
+            feedback: "That turns a gift into a trade. The story says nothing about owing anything back."
+        unsure: "Ask yourself whether a gift has to be large to show that you thought of someone."
+        hint: "Ask what makes something a gift at all."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-6017"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6017), narrated by Abu Hurayrah, says that Prophet Muhammad told Muslim women that no neighbour should think little of giving to a neighbour, even if it is only a sheep's trotter.
+        applies: |
+          The report speaks to Muslim women and names giving between neighbours. This lesson takes its point about small gifts and uses it for a pupil too. Choosing a gift that suits the person is the lesson's own advice.
+      - type: gloss
+        term: trotter
+      - type: gloss
+        term: little
+      - type: gloss
+        term: thoughtful
+      - type: text
+        text: |
+          A trotter is a very modest piece of food. The report names something that small, so a gift that looks poor need not be held back.
+
+          A small act can still be chosen with care. Ask what the neighbour can use, and ask an adult at home before you offer anything.
+      - type: example
+        title: A worked example
+        setup: "Salma's family has one extra lemon. Their neighbour said last week that he had run out."
+        moves:
+          - { label: Small, text: "It is one lemon. That is no reason to hold it back." }
+          - { label: Thoughtful, text: "He said he had none, so he can use it." }
+          - { label: Agreed, text: "Salma asks her father first, and they offer it together." }
+      - type: safety
+        title: Before you give or visit
+        text: |
+          Give nothing to a neighbour, and go to no one's home, unless a parent or carer knows. If anyone makes you feel unsafe, tell a trusted adult straight away, at home or outside it. If there is danger now, get emergency help.
+
+  - id: try
+    title: Choose well
+    minutes: 4
+    blocks:
+      - type: sort
+        id: choose
+        evidence: guided
+        prompt: "Mrs Amal next door has said that she cannot eat sugar and that she likes fresh herbs. A good act here is small, suits what she said and is agreed with a parent. Sort the ideas."
+        categories:
+          - { id: fits, label: Fits all three }
+          - { id: not, label: Misses something }
+        items:
+          - { id: herbs, text: "A few herbs from the family's pot, after a parent says yes.", category: fits, feedback: "It is small, she likes herbs and a parent agreed." }
+          - { id: cake, text: "A slice of sweet cake, after a parent says yes.", category: not, feedback: "She said she cannot eat sugar, so it does not suit her." }
+          - { id: alone, text: "A sprig of mint, carried over while no one at home knows.", category: not, feedback: "No parent knows. A kind aim does not replace that." }
+          - { id: door, text: "Holding the front gate for her while your parent stands with you.", category: fits, feedback: "A small act can be help as well as a thing. It suits her and your parent is there." }
+        hint: "Check each idea three times: size, what she said, and who knows."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone may think, "Only a big gift counts." The report points the other way: it names a sheep's trotter. This does not mean that a large gift is wrong. It means that a small one is not something to look down on.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Karim's family has one spare seedling. The woman next door has an empty pot and wants something to grow. Karim's father agrees. Karim says, \"One seedling is hardly anything.\" What is a good choice?"
+        options:
+          - id: offer
+            text: Offer the one seedling with his father, since she can use it in her pot.
+            correct: true
+            feedback: "Yes. It is small, it suits what she wants and his father knows."
+          - id: tray
+            text: Hold it back until the family can give her a full tray of seedlings.
+            feedback: "A tray would be welcome, but she wants something to grow now. The report does not ask for a gift to be big first."
+          - id: other
+            text: Offer her a large box of sweets, so that the gift does not look poor.
+            feedback: "It is bigger, but it does not suit what the story says she wants."
+        reason:
+          prompt: Why is that a good choice?
+          options:
+            - { id: use, text: "A small gift is not to be looked down on, and this one suits her.", correct: true, feedback: "Yes. It joins the report's point with care for the person." }
+            - { id: best, text: "A small gift is always better than a large one between neighbours.", feedback: "The report does not say that. It says not to think little of a small one." }
+            - { id: back, text: "A seedling is likely to bring the family a gift back from her later.", feedback: "Nothing promises that, and the report does not speak of getting something back." }
+        unsure: "What does she want, and does the size of the gift change whether she can use it?"
+        hint: "Ask what she can do with each thing."
+        retry:
+          prompt: "Another one. Lina has two spare envelopes. The elderly man next door has a card to post and no envelope. Her aunt, who looks after her, agrees. What is a good choice?"
+          options:
+            - { id: one, text: "Take him an envelope together with her aunt.", correct: true, feedback: "Yes. It is very small and it is what he needs." }
+            - { id: set, text: "Wait until she can give him a whole writing set.", feedback: "He has a card to post now. A small thing is enough for that." }
+            - { id: none, text: "Say nothing, since an envelope is too small to offer.", feedback: "That is thinking little of a gift. He can use it." }
+
+recall:
+  - { id: hd-g07.u6.l21.r1, q: "What does the report in Sahih al-Bukhari (number 6017) tell neighbours not to think little of?", a: "Giving to a neighbour, even if the gift is only a sheep's trotter." }
+  - { id: hd-g07.u6.l21.r2, q: "What three checks did the lesson use for a small act?", a: "It is small enough to do now, it suits the neighbour and a parent or carer knows." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a neighbour and write two facts about what they can use or enjoy. List three small acts. Cross out any that do not suit the two facts. Circle one, and write who at home you would ask first.

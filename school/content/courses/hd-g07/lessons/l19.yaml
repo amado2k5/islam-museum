@@ -1,0 +1,154 @@
+id: hd-g07.u5.l19
+unit: hd-g07.u5
+number: 19
+slug: safe-from-harm-next-door
+title: Safe from harm next door
+question: What makes a neighbour unsafe?
+outcome:
+  id: hd-g07.u5.o3
+  can: spot harm to a neighbour, including harm by noise, words and waste
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: harm, term: harm, plain: "hurt, damage or trouble done to someone" }
+  - { id: infer, term: infer, plain: "to work something out from clues, without having seen it" }
+sources: ["h:bukhari-6016"]
+
+steps:
+  - id: open
+    title: Three things by the fence
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a made-up street, a bag of rubbish lies against a neighbour's gate. Sami's family has just had a party. Someone says, "No one was hit, so no one was harmed."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Can a neighbour be harmed when nobody has touched them?
+        options:
+          - id: yes
+            text: Yes. Things like noise, words or waste can trouble a neighbour too.
+            correct: true
+            feedback: "Yes. Trouble can reach a person in many ways."
+          - id: body
+            text: No. Harm means hurting someone's body, and the rest is only annoying.
+            feedback: "Think of someone kept awake night after night, or mocked at their own gate. Is that no trouble to them?"
+          - id: meant
+            text: Only if it was meant, because an accident cannot harm a neighbour.
+            feedback: "A careless act can still trouble someone. Whether it was meant is a different question."
+        unsure: "Think about what a person next door can see and hear."
+        hint: "Ask what could reach the neighbour across the fence."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-6016"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6016), narrated by Abu Shurayh, says that Prophet Muhammad swore three times that a person does not truly believe. When asked who, he said it was one whose neighbour is not safe from their harm.
+        applies: |
+          This is a strong warning about harm. It does not ask you to decide what is in anyone's heart. The report does not list kinds of harm, so noise, words and waste are this lesson's examples.
+      - type: gloss
+        term: harm
+      - type: gloss
+        term: infer
+      - type: text
+        text: |
+          Before you act, keep two things apart. What did you *observe*, meaning see or hear yourself? What did you *infer*?
+
+          "There is a bag by the gate" can be observed. "Sami left it there to annoy them" is inferred. A careful check asks, without blaming: "Do you know whose bag this is?"
+      - type: example
+        title: A worked example
+        setup: "A made-up pupil, Hala, hears her own ball hit the neighbour's wall again and again in the evening."
+        moves:
+          - { label: Observed, text: "The ball is hitting the wall, and she is the one kicking it." }
+          - { label: Possible harm, text: "The noise may trouble the people inside." }
+          - { label: Safe next step, text: "Stop, and ask a parent to check with the neighbour about a good time and place." }
+
+  - id: try
+    title: Follow each choice
+    minutes: 4
+    blocks:
+      - type: case
+        id: bag-case
+        evidence: guided
+        prompt: "After the party, Sami sees the bag against the neighbour's gate. He did not see how it got there. What should he do?"
+        note: You can open every choice. Nothing is marked against you.
+        branches:
+          - id: ask
+            label: Tell a parent what he saw and ask whose bag it is
+            outcome: "His parent checks. The bag was from the party and was put down by mistake. It is moved, and the parent says sorry to the neighbour."
+            follow:
+              type: choice
+              id: ask-next
+              prompt: Which sentence of Sami's kept to what he observed?
+              options:
+                - { id: saw, text: "A bag is against their gate, and I did not see who put it there.", correct: true, feedback: "Yes. It says what he saw and where his knowledge stops." }
+                - { id: guest, text: "One of our guests was careless and left our bag against their gate.", feedback: "This may turn out to be close, but at first he had not seen it." }
+              unsure: "Which sentence has only what his eyes told him?"
+              hint: "Ask which parts he saw."
+          - id: walk
+            label: Walk past, since he did not put it there
+            outcome: "The bag stays. The neighbour finds it blocking the gate and is troubled, though Sami could have told someone."
+          - id: blame
+            label: Shout over the fence that the neighbour should move it
+            outcome: "The neighbour is hurt by the words. The bag may even have come from Sami's own party. Now there are two troubles."
+
+  - id: repair
+    title: Meet a mistake, and stay safe
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "I only said it as a joke" or "It was only one bag" can hide harm. Ask how it reaches the neighbour. Then stop, say sorry, or put it right, with an adult's help if needed.
+      - type: safety
+        title: When it is more than a nuisance
+        text: |
+          If someone is being hurt, threatened or frightened, do not check it yourself. Tell a trusted adult straight away, at home or outside it, such as a teacher. If the danger is happening now, get emergency help. You do not need proof.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Made-up pupils in a club next to a flat joke loudly about the way a neighbour talks, with the window open. Nobody touches anyone. Which judgement is best?"
+        options:
+          - id: words
+            text: These words can harm the neighbour, so the joking should stop and be put right.
+            correct: true
+            feedback: "Yes. Harm can come through words, and there is something to do about it."
+          - id: touch
+            text: These words cannot harm the neighbour, because the pupils stay on their own side.
+            feedback: "Words travel through an open window. Where the speakers stand does not decide it."
+          - id: heart
+            text: These words show that the pupils do not believe, and someone should tell them so.
+            feedback: "The report warns about harm, but it does not hand you a verdict on a person's heart. Deal with the act."
+        reason:
+          prompt: How does the report help here?
+          options:
+            - { id: safe, text: "It warns against leaving a neighbour unsafe from harm, so ask what reaches them.", correct: true, feedback: "Yes. You used the report's point and then looked at this case." }
+            - { id: list, text: "It lists joking as one of the harms, so the answer is written in the report itself.", feedback: "The report gives no list. Applying it to words is this lesson's step." }
+            - { id: three, text: "It was sworn three times, so only harm done three times or more is meant.", feedback: "The three times are about the swearing, not about how often harm is done." }
+        unsure: "What can the neighbour hear?"
+        hint: "Ask who is affected and how it reaches them."
+        retry:
+          prompt: "Another one. A made-up family sweeps dust and peelings onto the shared step beside the next door. What is the best judgement?"
+          options:
+            - { id: waste, text: "The waste can trouble the neighbour, so it should be cleared and put in a proper place.", correct: true, feedback: "Yes. It names the trouble and a way to put it right." }
+            - { id: shared, text: "The step is shared, so what one side leaves there cannot count as harm to the other.", feedback: "Sharing a step means both have to use it. The waste reaches the neighbour." }
+            - { id: wait, text: "It counts only once the neighbour has complained, so nothing needs to be done yet.", feedback: "The report speaks of the neighbour being safe from harm. It does not wait for a complaint." }
+
+recall:
+  - { id: hd-g07.u5.l19.r1, q: "What does the report in Sahih al-Bukhari (number 6016) warn about?", a: "Prophet Muhammad swore three times that one whose neighbour is not safe from their harm does not truly believe." }
+  - { id: hd-g07.u5.l19.r2, q: "What is the difference between observing and inferring?", a: "Observing is what you see or hear yourself. Inferring is what you work out from clues." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make up a street scene with one trouble of noise, one of words and one of waste. For each, write what could be observed, what someone might infer, and one safe next step.

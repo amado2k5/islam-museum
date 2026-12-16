@@ -1,0 +1,140 @@
+id: hd-g07.u2.l7
+unit: hd-g07.u2
+number: 7
+slug: seven-names-in-a-row
+title: Seven names in a row
+question: What does a chain record?
+outcome:
+  id: hd-g07.u2.o3
+  can: put the named links of one chain in order
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: chain, term: chain, plain: "the list of people who passed a report on, one to the next" }
+  - { id: link, term: link, plain: "one step in a chain, from one person to the next" }
+sources: ["h:bukhari-1"]
+
+steps:
+  - id: open
+    title: A note with names
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A note on the club board says, "Bring gloves on Saturday." Under it someone has written, "Kofi had this from Lena. Lena had it from Mr Adeyemi." A pupil who reads the board wants to know where the message came from before telling a friend.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do the two sentences under the note record?
+        options:
+          - id: path
+            text: Who is said to have passed the message to whom, step by step.
+            correct: true
+            feedback: "Yes. They record a path for the message."
+          - id: why
+            text: The reason that gloves will be needed on Saturday morning.
+            feedback: "No reason is given. Look at what the names are doing."
+          - id: who
+            text: Which people will be coming along to the club on Saturday.
+            feedback: "Being named here does not say who will attend."
+        unsure: "Read the word from in each sentence. What moves from one person to another?"
+        hint: "Ask what the names are joined by."
+
+  - id: read
+    title: Read one chain
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-1"
+        teach_heading: The report and its chain
+        teach: |
+          Sahih al-Bukhari, number 1, narrated by Umar ibn al-Khattab, says that actions are judged by the intentions behind them, and each person receives according to what they intended. It goes on to an example about what a person migrated for.
+        applies: |
+          Here we follow the chain, the names that stand with these words. Following the names is a skill you can use without judging the report.
+      - type: text
+        text: |
+          Al-Bukhari, who collected the book, had it from al-Humaydi. Al-Humaydi had it from Sufyan. Sufyan had it from Yahya ibn Sa'id. Yahya had it from Muhammad ibn Ibrahim. Muhammad had it from Alqamah ibn Waqqas. Alqamah had it from Umar, who reports it from Prophet Muhammad.
+      - type: gloss
+        term: chain
+      - type: gloss
+        term: link
+      - type: example
+        title: A worked example
+        setup: "Take one link: \"Sufyan had it from Yahya.\""
+        moves:
+          - { label: Who gave, text: "The name after \"from\" is the giver: Yahya." }
+          - { label: Who received, text: "The other name is the receiver: Sufyan." }
+          - { label: Which came first, text: "Yahya had it before Sufyan did." }
+
+  - id: try
+    title: Turn it around
+    minutes: 4
+    blocks:
+      - type: order
+        id: chain-order
+        evidence: guided
+        prompt: The text above starts with al-Bukhari. Now put the names the other way, in the order the report was passed on, earliest first.
+        items:
+          - { id: yahya, text: "Yahya ibn Sa'id" }
+          - { id: bukhari, text: "Al-Bukhari" }
+          - { id: alqamah, text: "Alqamah ibn Waqqas" }
+          - { id: humaydi, text: "Al-Humaydi" }
+          - { id: umar, text: "Umar ibn al-Khattab" }
+          - { id: sufyan, text: "Sufyan" }
+          - { id: ibrahim, text: "Muhammad ibn Ibrahim" }
+        orders:
+          - [umar, alqamah, ibrahim, yahya, sufyan, humaydi, bukhari]
+        why: "Each person must have the report before passing it on. So a receiver in one link is the giver in the next, from Umar down to al-Bukhari."
+        hint: "For any two names, ask: who had it from whom?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          Someone may think, "The first name I read must be the first person who had it." That is not always so. A chain can be told from the collector backwards, as in the text you read. Follow each "from", not the position on the page. Then check your row: does every person have the report before passing it on? If one does not, find the sentence you read the wrong way.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A card reads: \"Noor had this game rule from Ben. Ben had it from Iris. Iris had it from the coach.\" Which list runs from earliest to latest?"
+        options:
+          - id: right
+            text: Coach, Iris, Ben, Noor.
+            correct: true
+            feedback: "Yes. Each giver has the rule before the receiver."
+          - id: page
+            text: Noor, Ben, Iris, coach.
+            feedback: "This is the order on the card. It runs from the latest back to the earliest."
+          - id: mix
+            text: Coach, Ben, Iris, Noor.
+            feedback: "Ben had it from Iris, so Iris comes before Ben."
+        reason:
+          prompt: What settles the order?
+          options:
+            - { id: from, text: "In each sentence, the person after \"from\" had the rule first.", correct: true, feedback: "Yes. You read each link and join them." }
+            - { id: line, text: "The person written first on a card always had the thing first.", feedback: "Noor is written first, yet she received it from Ben." }
+            - { id: rank, text: "A coach knows the most, so a coach must stand at the start.", feedback: "Knowing a lot does not fix a place. The sentences do." }
+        unsure: "Take one sentence at a time and draw an arrow from the giver to the receiver."
+        hint: "Ask of each name: from whom did this person have it?"
+        retry:
+          prompt: "Another one. \"The baker heard it from Ola. Ola heard it from Sam.\" Which list runs from earliest to latest?"
+          options:
+            - { id: sam, text: "Sam, Ola, the baker.", correct: true, feedback: "Yes. Sam told Ola, and Ola told the baker." }
+            - { id: baker, text: "The baker, Ola, Sam.", feedback: "That starts with the last person to hear it." }
+            - { id: ola, text: "Ola, Sam, the baker.", feedback: "Ola heard it from Sam, so Sam comes before Ola." }
+
+recall:
+  - { id: hd-g07.u2.l7.r1, q: "What does a chain record?", a: "The people named as passing a report on, one to the next." }
+  - { id: hd-g07.u2.l7.r2, q: "In the chain of Sahih al-Bukhari, number 1, who had it from Umar?", a: "Alqamah ibn Waqqas." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write these names on seven slips: al-Bukhari, al-Humaydi, Sufyan, Yahya ibn Sa'id, Muhammad ibn Ibrahim, Alqamah ibn Waqqas and Umar ibn al-Khattab. Shuffle them. Lay them in the order the report was passed on, with an arrow between each pair. Check your row against the answer page.

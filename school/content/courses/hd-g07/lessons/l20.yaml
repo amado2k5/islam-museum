@@ -1,0 +1,152 @@
+id: hd-g07.u5.l20
+unit: hd-g07.u5
+number: 20
+slug: a-generous-knock
+title: A generous knock
+question: What does generosity next door look like?
+outcome:
+  id: hd-g07.u5.o4
+  can: give a practical example of generosity to a neighbour and keep it apart from the report
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: generous, term: generous, plain: "ready to give time, help or things freely" }
+  - { id: guest, term: guest, plain: "a person who is visiting and being welcomed" }
+sources: ["h:bukhari-6019"]
+
+steps:
+  - id: open
+    title: The parcel on the step
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a made-up street, Mrs Okoro's shopping bags are on her step and her arm is in a sling. Maryam and her father are walking past. Maryam says, "We should be generous."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which step is the best place to begin?
+        options:
+          - id: ask
+            text: With her father there, ask Mrs Okoro whether she would like the bags carried.
+            correct: true
+            feedback: "Yes. Asking finds out what she wants, and her father is there."
+          - id: take
+            text: Pick up the bags and carry them straight into her kitchen as a surprise.
+            feedback: "It is kindly meant, but it is her home and her shopping. Find out what she wants first."
+          - id: big
+            text: Plan a much larger present for later, since carrying bags is too small.
+            feedback: "A later present does not help with the bags now. A small act can fit the need."
+        unsure: "What would you need to know before touching someone's things?"
+        hint: "Ask what Mrs Okoro has said she wants."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-6019"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6019), narrated by Abu Shurayh, says that whoever believes in Allah and the Last Day should treat the neighbour generously, honour the guest, and say what is good or stay silent.
+        applies: |
+          The report asks for generosity to the neighbour but does not name bags or meals. Those are our examples of how it might look.
+      - type: gloss
+        term: generous
+      - type: gloss
+        term: guest
+      - type: figure
+        asset: hd-g07-u5-report-and-example
+      - type: text
+        text: |
+          The report names three things: the neighbour, the guest and speech. This lesson looks mostly at the neighbour. The other two are part of the same report.
+
+          A good example fits a real need. Notice what you can observe. Ask before you act. Check that it is safe and that you are allowed. Speaking kindly, or not telling others about someone's difficulty, can go with the help. If someone may be in danger, tell a trusted adult straight away.
+      - type: example
+        title: A worked example
+        setup: "A made-up neighbour, Mr Haddad, has a heavy bin to move."
+        moves:
+          - { label: The report, text: "Treat the neighbour generously." }
+          - { label: What is observed, text: "The bin is full, and he is pushing it slowly." }
+          - { label: My example, text: "Ask my aunt to come, then offer to help push it to the kerb." }
+
+  - id: try
+    title: Plan the help
+    minutes: 4
+    blocks:
+      - type: case
+        id: meal-case
+        evidence: guided
+        prompt: "A made-up new family is moving in next door. Omar's mother has time to cook, and Omar wants to help. What should they do first?"
+        note: Open each choice and compare.
+        branches:
+          - id: ask
+            label: Go together, greet them and ask what would help
+            outcome: "The family says they have food already, but their kettle is still in a box. Omar's mother offers theirs for the day."
+            follow:
+              type: choice
+              id: ask-next
+              prompt: What did asking do here?
+              options:
+                - { id: fit, text: "It showed what was needed, so the help could fit.", correct: true, feedback: "Yes. The need was not the one they might have guessed." }
+                - { id: free, text: "It meant they no longer needed to be generous.", feedback: "Lending the kettle is still giving. The help just changed." }
+              unsure: "Compare what Omar's family guessed with what was needed."
+              hint: "Ask what they learned."
+          - id: cook
+            label: Cook a large meal and leave it on the step
+            outcome: "The gift is kindly meant. The family has food, does not know who left it, and is not sure it is safe to eat."
+          - id: wait
+            label: Wait until the family comes to ask for something
+            outcome: "The family does not like to ask strangers. The evening passes without a welcome."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "The report says to take a meal to new neighbours" mixes an example into the report. Say instead: the report says to treat the neighbour generously, and *one example* is offering a meal. And if a neighbour says no, accept it politely. A parent or trusted adult should know before you visit or give.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up neighbour is working for exams, and Dina's little brothers play drums in the next room. Which is the best example of generosity here, kept apart from the report?"
+        options:
+          - id: quiet
+            text: "The report asks for generosity to neighbours. My example: ask a parent to agree quiet hours with them."
+            correct: true
+            feedback: "Yes. It fits the need, goes through an adult and says which part is the example."
+          - id: says
+            text: "The report says that drums must stop during a neighbour's exams, so we will put them away."
+            feedback: "Quiet may well be kind, but the report does not speak of drums or exams."
+          - id: sweets
+            text: "The report asks for generosity to neighbours. My example: send sweets and carry on drumming."
+            feedback: "It labels the example, but sweets do not meet the need you can see."
+        reason:
+          prompt: Why is that the best?
+          options:
+            - { id: need, text: "It meets the need in the story and does not put new words into the report.", correct: true, feedback: "Yes. Both tests matter." }
+            - { id: cost, text: "It costs nothing, and the cheapest help is the kind the report asks for.", feedback: "The report does not ask for the cheapest help. Look at the need." }
+            - { id: parent, text: "It involves a parent, and that makes the example part of the report.", feedback: "Involving a parent is wise, but the example is still ours." }
+        unsure: "What does the neighbour need, and which words belong to the report?"
+        hint: "Test each one twice: does it help, and does it add to the report?"
+        retry:
+          prompt: "Another one. A made-up neighbour's garden hose has burst, and her relative is visiting to help. Which answer is best?"
+          options:
+            - { id: offer, text: "Report: treat the neighbour generously. My example: ask my grandfather to offer our bucket.", correct: true, feedback: "Yes. The help fits, an adult is involved and the example is labelled." }
+            - { id: none, text: "Report: treat the neighbour generously. My example: do nothing, as a relative is with her.", feedback: "Offering is still possible. She can say no." }
+            - { id: merge, text: "Report: lend a bucket when a hose bursts. My example: ask my grandfather to take it over.", feedback: "The bucket has slipped into the report. The report does not mention it." }
+
+recall:
+  - { id: hd-g07.u5.l20.r1, q: "What three things does the report in Sahih al-Bukhari (number 6019) ask of whoever believes in Allah and the Last Day?", a: "To treat the neighbour generously, honour the guest, and say what is good or stay silent." }
+  - { id: hd-g07.u5.l20.r2, q: "How do you keep an example apart from a report?", a: "Say what the report says first. Then say, My example is, and give it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a neighbour and one need you could see. Draw two boxes. In the first, write what the report in Sahih al-Bukhari (number 6019) says about neighbours. In the second, write your example, including who you would ask before acting.

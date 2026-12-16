@@ -1,0 +1,138 @@
+id: hd-g07.u5.l18
+unit: hd-g07.u5
+number: 18
+slug: the-neighbours-the-verse-names
+title: The neighbours the verse names
+question: Who counts as a neighbour?
+outcome:
+  id: hd-g07.u5.o2
+  can: name the two kinds of neighbour the verse lists and apply them to a fictional street
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: kin, term: kin, plain: "your relatives, the people in your wider family" }
+  - { id: wayfarer, term: wayfarer, plain: "a traveller who is on the road, away from home" }
+sources: ["q:4:36"]
+
+steps:
+  - id: open
+    title: A list on a fridge
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a made-up town, Karim writes a list headed My Neighbours. He writes down the two families on his street whose children he plays with. He leaves out the old man next door, whom he has never spoken to, and his aunt who lives across the road.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who is missing from a fair list of Karim's neighbours?
+        options:
+          - id: both
+            text: Both his aunt across the road and the old man next door.
+            correct: true
+            feedback: "Yes. Both live close by. The verse you are about to read names a neighbour who is kin and one who is not."
+          - id: aunt
+            text: Only his aunt, because family who live near count and strangers do not.
+            feedback: "His aunt counts. Keep her, and think again about someone near who is not family."
+          - id: none
+            text: Nobody, because a neighbour is a person nearby whom you know well.
+            feedback: "Knowing someone well makes a friendship. Ask whether it is what makes a neighbour."
+        unsure: "Ask who lives close, whatever Karim feels about them."
+        hint: "Ask what each missing person has in common with the people on the list."
+
+  - id: read
+    title: Read the verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:4:36"
+        teach_heading: What the verse says
+        teach: |
+          The verse tells people to serve Allah and join nothing with Him. It asks kindness to parents, near relatives, orphans, the needy, the neighbour who is kin, the neighbour who is not kin, the fellow-traveller, the wayfarer and people who were held as slaves at that time. It ends by saying that Allah does not love the proud and boastful.
+        applies: |
+          This lesson looks closely at the neighbours. The part about people held as slaves, and the warning against pride, matter too, and a teacher can explain them. The verse gives no distance in steps or doors.
+      - type: gloss
+        term: kin
+      - type: gloss
+        term: wayfarer
+      - type: figure
+        asset: hd-g07-u5-street
+      - type: example
+        title: A worked example
+        setup: "A made-up pupil, Lina, lives between two homes. Her uncle is in one. A family she is not related to is in the other."
+        moves:
+          - { label: Her uncle, text: "A neighbour who is kin." }
+          - { label: The family, text: "A neighbour who is not kin." }
+          - { label: What the verse asks, text: "Kindness to both. It does not leave the second one out." }
+
+  - id: try
+    title: Sort the street
+    minutes: 4
+    blocks:
+      - type: sort
+        id: street-sort
+        evidence: guided
+        prompt: "Yusra is a made-up pupil. Her cousin and a new family live beside her. Her closest friend lives in another town. Use the verse's two kinds of neighbour."
+        categories:
+          - { id: kin, label: Neighbour who is kin }
+          - { id: notkin, label: Neighbour who is not kin }
+          - { id: other, label: Not shown to be a neighbour }
+        items:
+          - { id: cousin, text: "Her cousin, who lives beside her", category: kin, feedback: "A relative who lives beside her." }
+          - { id: family, text: "The new family beside her, whom she has not met", category: notkin, feedback: "They live beside her. Not knowing them yet does not change that." }
+          - { id: friend, text: "Her closest friend, who lives in another town", category: other, feedback: "A friend is precious, but nothing here shows that this friend lives near." }
+        hint: "Ask two questions of each person: do they live near, and are they family?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "Neighbour means my friends" sounds natural, because friends are the people we notice. The verse does not say friends. It names the neighbour who is kin and the neighbour who is not. So someone you hardly know can still be your neighbour, and is still owed kindness.
+
+          Being kind does not mean going into a stranger's home. A greeting with a parent or trusted adult nearby is a safe way to start.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In a made-up block of flats, Tariq holds a door and helps only the neighbours he is related to. He says the others are not really neighbours. What does the verse show?"
+        options:
+          - id: two
+            text: It names neighbours who are not kin as well, so the others are owed kindness too.
+            correct: true
+            feedback: "Yes. The second kind is named in the same verse."
+          - id: first
+            text: It names kin first, so kindness to the others is only for when his family has no needs.
+            feedback: "Both kinds are named. The verse sets no rule that one waits until the other has nothing left to need."
+          - id: liked
+            text: It names neighbours, so he owes kindness to the others once they have become his friends.
+            feedback: "The verse names a neighbour who is not kin. It does not add that they must first be a friend."
+        reason:
+          prompt: Which part of the verse answers him?
+          options:
+            - { id: notkin, text: "The words about the neighbour who is not of kin, placed beside the neighbour who is.", correct: true, feedback: "Yes. This meets his claim exactly." }
+            - { id: orphan, text: "The words about orphans and the needy, which show that only people in need count.", feedback: "Those are further people to be kind to. They do not limit who is a neighbour." }
+            - { id: pride, text: "The words about pride, which show that relatives should never be helped before others.", feedback: "The warning is against being proud and boastful. It does not say that." }
+        unsure: "Look for the two kinds of neighbour in the verse."
+        hint: "Ask which words of the verse speak to the people he leaves out."
+        retry:
+          prompt: "Another one. Rana says, \"My grandmother next door is family, so she does not count as a neighbour.\" What does the verse show?"
+          options:
+            - { id: both, text: "It names a neighbour who is kin, so her grandmother is both family and neighbour.", correct: true, feedback: "Yes. One person can be both." }
+            - { id: kinonly, text: "It lists kin separately, so a relative next door is owed only what any relative is owed.", feedback: "It lists near relatives, and it also names the neighbour who is kin." }
+            - { id: far, text: "It speaks of neighbours as strangers, so the word cannot be used for a grandmother.", feedback: "The verse names one neighbour who is kin, so the word covers relatives too." }
+
+recall:
+  - { id: hd-g07.u5.l18.r1, q: "Which two kinds of neighbour does Qur'an 4:36 name?", a: "The neighbour who is kin and the neighbour who is not kin." }
+  - { id: hd-g07.u5.l18.r2, q: "Does the verse give a number of doors or steps for who is a neighbour?", a: "No. It names kinds of neighbour and gives no distance." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a made-up street with five homes. Give each a made-up family. Mark one family as related to the home in the middle. Label the others round it as neighbour who is kin or neighbour who is not kin. Write one kind greeting that a pupil could give with an adult nearby.

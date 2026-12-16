@@ -1,0 +1,129 @@
+id: hd-g07.u7.l28
+unit: hd-g07.u7
+number: 28
+slug: smoke-over-the-fence
+title: When to get an adult
+question: When does a neighbour's need call for an adult?
+outcome:
+  id: hd-g07.u7.o4
+  can: tell a trusted adult when a neighbour's need involves danger or is more than you can safely do
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: trusted, term: trusted adult, plain: "a grown-up who is safe to tell and can act, at home or outside it" }
+  - { id: infer, term: inference, plain: "something you work out from what you noticed, but did not see for yourself" }
+sources: ["h:bukhari-6016", "h:bukhari-6019"]
+
+steps:
+  - id: open
+    title: A thin line of smoke
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          From her window, Noor sees grey smoke coming out of the neighbour's kitchen window and hears a beeping alarm. The neighbour, an older man, lives alone. Noor's aunt is downstairs.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Noor do first?
+        options:
+          - { id: aunt, text: "Tell her aunt straight away what she sees and hears.", correct: true, feedback: "Yes. There may be danger, and an adult can act and call for help." }
+          - { id: go, text: "Go next door herself and look inside to find the cause.", feedback: "That could put Noor in danger, and finding the cause takes time that matters." }
+          - { id: sure, text: "Keep watching until she is certain there is a real fire.", feedback: "Waiting to be sure can use up the time when help is needed." }
+        unsure: "Ask what could happen while she waits, and who can act."
+        hint: "Ask whether this is something a child should handle alone."
+
+  - id: read
+    title: Read two reports
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-6016"
+        teach_heading: A warning about harm
+        teach: |
+          A report in Sahih al-Bukhari (number 6016), narrated by Abu Shurayh, says that Prophet Muhammad swore three times that a person does not truly believe. Asked who, he said it was the one whose neighbour is not safe from their harm.
+      - type: source
+        ref: "h:bukhari-6019"
+        teach_heading: A call to generosity
+        teach: |
+          A report in Sahih al-Bukhari (number 6019), narrated by Abu Shurayh, says that whoever believes in Allah and the Last Day should treat the neighbour generously, honour the guest, and say what is good or stay silent.
+        applies: |
+          Neither report mentions smoke or calling an adult. Our application: caring for a neighbour can mean getting someone who can do what you cannot. Telling an adult about danger, to get help, is a good thing to say, so do not stay silent. These reports are not for judging anyone's faith.
+      - type: gloss
+        term: trusted
+      - type: gloss
+        term: infer
+      - type: example
+        title: A worked example
+        setup: "Eli has not seen the neighbour today, and two days of post are sticking out of her door."
+        moves:
+          - { label: Observed, text: "The post is there. He has not seen her." }
+          - { label: Inference, text: "She may be unwell, or she may be away. He does not know." }
+          - { label: Check safely, text: "He tells his father what he saw and what he does not know. His father can knock or phone." }
+
+  - id: try
+    title: Who acts
+    minutes: 3
+    blocks:
+      - type: sort
+        id: who-acts
+        evidence: guided
+        prompt: A pupil notices each thing next door. Which needs an adult now?
+        categories:
+          - { id: now, label: Tell an adult now }
+          - { id: ok, label: A small help the pupil can offer }
+        items:
+          - { id: child, text: A very small child is alone near a busy road, category: now, feedback: "The child is in danger. Shout for an adult at once." }
+          - { id: fall, text: "The neighbour has fallen and is not answering", category: now, feedback: "Someone may be badly hurt. An adult and emergency help are needed." }
+          - { id: shout, text: Loud shouting and things breaking inside, category: now, feedback: "Someone could be hurt. Do not go to the door; tell an adult." }
+          - { id: paper, text: "The neighbour drops a newspaper on the path and asks for it", category: ok, feedback: "Nothing here is dangerous. Picking it up is a small help." }
+        hint: "Ask: could someone be hurt?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "It is not my business, and telling would be gossip." Gossip passes private things around for no good reason. Telling an adult who can help about a danger is different. Say what you saw or heard, say what you only guess, and do not add to it.
+      - type: safety
+        title: Danger now
+        text: |
+          Tell a trusted adult straight away, and call the emergency number if the danger is happening now. Do not go in or step between people. If the adult you tell does not act, or is part of the problem, tell another: a teacher, a school counsellor or another adult outside the home.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Through the wall, Rami hears a neighbour's child crying for a long time and a loud thud. He sees nothing. His mother is at home. What is best?"
+        options:
+          - { id: tell, text: "Tell his mother now what he heard, and that he saw nothing.", correct: true, feedback: "Yes. It passes on what he knows, no more, to someone who can act." }
+          - { id: name, text: "Tell his mother the neighbour is hurting the child, so she acts.", feedback: "He did not see that. It states a guess as a fact about a person." }
+          - { id: hold, text: "Say nothing unless he hears it again on another day or two.", feedback: "If a child is hurt or unsafe, help is needed now, not after more days." }
+        reason:
+          prompt: Why is that best?
+          options:
+            - { id: care, text: "An adult can check safely, and he keeps what he heard apart from guesses.", correct: true, feedback: "Yes. Acting early and speaking truthfully go together." }
+            - { id: silent, text: "The report says to stay silent whenever he is not certain of a thing.", feedback: "The report says to say what is good or stay silent. Asking for help for a child who may be hurt is good to say." }
+            - { id: proof, text: "He should speak only about things he has seen with his own eyes.", feedback: "What he heard matters too. He can say that he heard it and did not see it." }
+        unsure: "What did he hear, and what is he only guessing?"
+        hint: "Look for the reply that acts now and adds nothing."
+        retry:
+          prompt: "Another one. Leila sees an older neighbour struggling to carry a heavy box down steep steps. What is best?"
+          options:
+            - { id: get, text: "Call to him to wait, and fetch an adult to carry it with him.", correct: true, feedback: "Yes. It helps him without putting either of them at more risk." }
+            - { id: lift, text: "Run up and take the whole box from him on the steps.", feedback: "Taking a heavy box on steep steps could make both of them fall." }
+            - { id: watch, text: "Keep quiet and watch, since he did not ask her for help.", feedback: "He may fall. Offering help by getting an adult is a kind act." }
+
+recall:
+  - { id: hd-g07.u7.l28.r1, q: "What does Sahih al-Bukhari (number 6016) warn about?", a: "In it, Prophet Muhammad swore three times that someone does not truly believe: the one whose neighbour is not safe from their harm." }
+  - { id: hd-g07.u7.l28.r2, q: "What do you tell an adult when you are worried about a neighbour?", a: "What you saw or heard, and which part is only your guess. Call the emergency number if the danger is now." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns: "I saw or heard" and "I only guess". Invent a worrying moment next door and fill both. Under them, write who a pupil would tell, one person at home and one outside it, and when to call the emergency number.
