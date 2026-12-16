@@ -141,7 +141,7 @@ class PackError extends Error {
  *   - a page whose canonical address is not on https://school.islam.museum;
  *   - a page with an inline script, a style attribute, a <style> element or an event-handler attribute;
  *   - a release that carries the draft band, a page built as a preview, a noindex on a page meant to be indexed,
- *     a robots.txt that closes the site, or a build that does not say it was approved;
+ *     a robots.txt that closes the site, or a build whose release gate was not open (build.json "releasable");
  *   - a preview with a page that does not say noindex.
  */
 export function pack(builtDir, outDir, { target, commit, commitDate, run = null, dirty = false, node = process.version }) {
@@ -176,7 +176,9 @@ export function pack(builtDir, outDir, { target, commit, commitDate, run = null,
   if (built?.host !== PRODUCTION_HOST) problems.push(`build.json names the host "${built?.host}", not ${PRODUCTION_HOST}`);
   if (built?.target !== target) problems.push(`the build is a ${built?.target} build, not a ${target} build`);
   if (built?.commit !== commit) problems.push(`the build was made from commit ${built?.commit}, not from ${commit}`);
-  if (target === "release" && built?.approved !== true) problems.push("build.json does not say this edition is approved: a release is packed only from an approved build");
+  // The school's build decides whether an edition may be released (named approvals, or the founder's recorded
+  // authorization: school/docs/decisions.md D10 and D20) and says so here. "approved" alone is not asked for.
+  if (target === "release" && built?.releasable !== true) problems.push("build.json does not say this edition may be released: a release is packed only from a build whose release gate was open");
   // Which pages the build means to offer to search engines. In a preview, none.
   const indexable = new Set((Array.isArray(built?.pages) ? built.pages : []).filter((p) => p?.index === true).map((p) => fileOfPage(p.path)));
 

@@ -5,8 +5,10 @@ pilot: **Islamic Studies for Grade 6, "Faith in everyday life"** (32 lessons in 
 menus in seven languages).
 
 **Status, 16 December 2026: an unreviewed draft. Nothing is published.** Every lesson was drafted with AI help.
-No teacher, scholar, safeguarding lead or native-language reviewer has approved anything yet, no audio has
-been recorded, and the release gate is closed. See `docs/requirements.md` for what is done and what is not.
+No teacher, scholar, safeguarding lead or native-language reviewer has approved anything, and no audio has
+been recorded. The founder decided that day that a course is released on its AI review, with no human approver
+(`docs/decisions.md` D20, `docs/reviews/ai-review.md`): the release gate opens for a course once ChatGPT and
+Gemini have reviewed all of it and every finding rated medium or worse is settled and signed off. See `docs/requirements.md` for what is done and what is not.
 
 This folder is a workspace of its own. It shares nothing with the museum's site at build time: its own
 `package.json`, its own tests, its own Worker (`../workers/school/`) and its own workflows
@@ -31,7 +33,7 @@ npm run serve      # http://localhost:4321/
 | `npm run e2e` | Browser tests (Playwright): the learner's journey, languages, offline use, accessibility, links. `SCHOOL_E2E_CHANNEL=chrome` uses the Chrome already installed. |
 | `npm run coverage` | Counts what the course really contains, and its review status. |
 | `npm run measure` | Weighs every built page against the budgets. |
-| `npm run build:release` | Builds a public edition. **Refuses** until every record has its named reviewers' approvals. |
+| `npm run build:release` | Builds a public edition. **Refuses** until every course has a signed-off AI review (`docs/reviews/ai-review.md`), or, where the policy requires approvals, until every record has its named reviewers' approvals. |
 | `npm run snapshot:verify` | Confirms the Qur'an text is unchanged from the museum's records. |
 | `node tools/screens.mjs` | Takes evidence pictures of a built school. |
 

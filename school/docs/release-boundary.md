@@ -96,7 +96,7 @@ What is not in the pack: the Worker's code (the deploy takes it from the same co
 
 ## 5. Why a release build stops with exit code 2
 
-`node src/build.mjs --target release` builds only an edition whose records are covered by named human approvals for every role the policy requires (`school/reviews/policy.yaml`, `school/reviews/approvals.yaml`; `decisions.md` D10; `reviews/how-to-approve.md`). With no approvals it prints what is missing, writes nothing and exits with code 2. "Build School" then fails, says "The release gate is closed" in its summary and keeps no pack.
+`node src/build.mjs --target release` builds an edition only when the release gate is open (`src/lib/release.mjs`). Since the founder's decision of 16 December 2026 (`decisions.md` D20) the gate asks, for every course, for a signed-off AI review: `reviews/<course id>/review-log.json` with a review of the whole course by ChatGPT and by Gemini, every finding rated medium, high or critical fixed or rejected with a reason, the AI's sign-off, and every record of the course marked `released` (`reviews/ai-review.md`). It no longer asks for approvals by named people; where `reviews/policy.yaml` says `approvals: required` it asks for those instead (D10, `reviews/how-to-approve.md`). A picture with unsettled rights stops a release on either route. While a condition is unmet the build prints each one, writes nothing and exits with code 2. "Build School" then fails, says "The release gate is closed" in its summary and keeps no pack.
 
 That is the state on 16 December 2026: every lesson is an AI-written draft and no person has approved any of it. Only a preview can be built, and a preview can be published only with `allow_preview`, with the draft band on every page and closed to search engines. Agents never write approvals.
 
@@ -214,7 +214,7 @@ Plainly: no part of this has run anywhere but one developer machine.
 
 **The release path**
 
-- No approved edition exists, so the school's build has never produced a release tree. The packer's and the checker's release rules (the sitemap rules above all) were tested on a small tree written for the tests, never on a real release build. A real preview build was packed, checked, published into a stand-in bucket and served through the Worker's code (`real-tree.test.mjs`, on the 52-file Unit 1 snapshot).
+- No released edition exists yet (no course has a signed-off AI review, and no edition is approved by named people), so the school's build has never produced a release tree from the real course. The packer's and the checker's release rules (the sitemap rules above all) were tested on a small tree written for the tests, never on a real release build. A real preview build was packed, checked, published into a stand-in bucket and served through the Worker's code (`real-tree.test.mjs`, on the 52-file Unit 1 snapshot).
 - Builds are assumed reproducible when an old release is released again after its artifact expired. Not tested.
 
 **Known gaps**

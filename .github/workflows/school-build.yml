@@ -14,9 +14,10 @@ name: Build School
 # Two kinds of build, chosen when started by hand:
 #   preview  (the default, and what a push to main builds) every lesson that passes the checks, each page carrying
 #            the draft band and closed to search engines.
-#   release  only an edition whose records are approved (school/docs/decisions.md D10). While the release gate is
-#            closed the build stops with exit code 2 and writes nothing; this job then fails and says so. That is
-#            the state on 16 December 2026: every lesson is an unreviewed draft.
+#   release  the public edition. It is built only while the school's release gate is open: since the founder's
+#            decision of 16 December 2026 (school/docs/decisions.md D20) that needs a signed-off AI review of every
+#            course (school/docs/reviews/ai-review.md), not approvals by named people. While the gate is closed the
+#            build stops with exit code 2 and writes nothing; this job then fails and says so.
 # The third kind the school's build knows, fixture (fictional courses for tests), is never built or packed here.
 on:
   push:
@@ -29,7 +30,7 @@ on:
   workflow_dispatch:
     inputs:
       target:
-        description: "preview: every lesson, labelled as unreviewed drafts. release: an approved edition only (stops with exit code 2 while none is approved)."
+        description: "preview: every lesson, with the draft band, closed to search engines. release: the public edition (stops with exit code 2 while the release gate is closed)."
         required: true
         type: choice
         options: [preview, release]
@@ -93,13 +94,13 @@ jobs:
           code=0
           node src/build.mjs --target "$TARGET" || code=$?
           if [ "$code" = "2" ]; then
-            echo "::error::The release gate is closed (exit code 2): this edition of the school is not approved for publication, so there is nothing to release. Nothing was built, packed or kept."
+            echo "::error::The release gate is closed (exit code 2): a condition of release is unmet, so there is nothing to release. Nothing was built, packed or kept."
             {
               echo "## School: the release build stopped at the release gate"
               echo
-              echo "Exit code 2: the edition is not approved (school/docs/decisions.md D10; approvals are recorded in school/reviews/approvals.yaml by the named reviewers). The build wrote nothing, and this run packed and kept nothing."
+              echo "Exit code 2: a condition of release is unmet; the build step's output lists each one. A course is released when its AI review is signed off (school/docs/decisions.md D20, school/docs/reviews/ai-review.md). The build wrote nothing, and this run packed and kept nothing."
               echo
-              echo "This is the expected result while every lesson is an unreviewed draft. To look at the drafts on UAT, build a **preview**."
+              echo "To look at the lessons on UAT meanwhile, build a **preview**."
             } >> "$GITHUB_STEP_SUMMARY"
           fi
           exit "$code"

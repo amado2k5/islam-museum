@@ -9,7 +9,7 @@ import { buildSite } from "../src/build.mjs";
 import { loadSite } from "../src/lib/load.mjs";
 import { checkSite } from "../src/lib/schema.mjs";
 import { checkRelease } from "../src/lib/release.mjs";
-import { makeRoot, tempDir, approveEverything, editYaml, standInRecording } from "./helpers.mjs";
+import { makeRoot, tempDir, approveEverything, aiRelease, editYaml, standInRecording } from "./helpers.mjs";
 
 const PODCAST = "content/courses/is-g06/podcast.yaml";
 const PAGE = "en/grades/6/islamic-studies/podcast/index.html";
@@ -30,7 +30,21 @@ test("with no recording the page says so: no player, no download, no feed", asyn
   for (const f of ["llms.txt", "index.html"]) if (existsSync(join(out, f))) assert.ok(!/feed\.xml/.test(readFileSync(join(out, f), "utf8")), `${f} points at a feed that does not exist`);
 });
 
-test("an approved script alone does not open the release gate", async () => {
+test("in a course released on its AI review an unrecorded episode is released as its script, and says so: no player, no feed", async () => {
+  const root = makeRoot({ extras: true });
+  aiRelease(root);
+  const out = outDir();
+  const res = await build(root, "release", out);
+  assert.equal(res.ok, true, (res.errors ?? []).join("\n"));
+  assert.ok(res.gate.unreviewed.includes("is-g06.podcast: the episode has no approved recording"), "the missing recording is still counted");
+  const html = readFileSync(join(out, PAGE), "utf8");
+  assert.match(html, /has not been recorded yet/);
+  assert.ok(!/<audio/.test(html), "a player without a recording");
+  assert.ok(!existsSync(join(out, "media")), "a media folder without a recording");
+  assert.ok(!existsSync(join(out, "podcasts/feed.xml")), "a feed without an episode");
+});
+
+test("where approvals are required, an approved script alone does not open the release gate", async () => {
   const root = makeRoot({ extras: true });
   approveEverything(root);
   const gate = checkRelease(loadSite({ root }));

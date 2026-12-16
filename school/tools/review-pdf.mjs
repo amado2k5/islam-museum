@@ -1,0 +1,139 @@
+#!/usr/bin/env node
+// Build one PDF of a whole course for an AI review (docs/reviews/ai-review.md), as the open-learning programme
+// does with university/tools/review-pdf.mjs.
+//
+//   node tools/review-pdf.mjs [course id] --out <folder outside the repository>
+//
+// It builds a preview of the school into a temporary folder, takes the content of every page of the course in
+// teaching order (course page, adults' guide, each unit with its four lessons, investigation, two checks and
+// summary, then the refreshers, the exhibition, the podcast script and the source list), opens every hint, answer
+// and feedback panel, marks the correct options in words, and prints the lot to <id>-review.pdf with the Chrome
+// that Playwright drives. It also writes <id>-review.html beside it.
+//
+// The review copy is what a learner can read, plus a locator line above each page (record id and file) so that a
+// finding can be traced to its record. It is never committed and never published: --out must be outside the
+// repository. The course is in English, so the copy is in English.
+import { mkdirSync, readFileSync, writeFileSync, statSync, mkdtempSync } from "node:fs";
+import { join, resolve, relative, isAbsolute } from "node:path";
+import { tmpdir } from "node:os";
+import { pathToFileURL } from "node:url";
+import { chromium } from "@playwright/test";
+import { SCHOOL, REPO } from "../src/lib/util.mjs";
+import { loadSite } from "../src/lib/load.mjs";
+import { makeRoutes } from "../src/lib/routes.mjs";
+import { buildSite } from "../src/build.mjs";
+
+const args = process.argv.slice(2);
+const oi = args.indexOf("--out");
+const out = oi >= 0 ? resolve(args[oi + 1] || "") : "";
+const id = args.find((a, i) => !a.startsWith("--") && i !== oi + 1) || "is-g06";
+if (!out) { console.error("usage: node tools/review-pdf.mjs [course id] --out <folder outside the repository>"); process.exit(1); }
+const rel = relative(REPO, out);
+if (!rel.startsWith("..") && !isAbsolute(rel)) { console.error("--out must be outside the repository: a review copy is never committed"); process.exit(1); }
+
+const site = loadSite({ root: SCHOOL });
+const course = site.courses.find((c) => c.id === id && !c.fixture);
+if (!course) { console.error(`no course "${id}" in content/catalog.yaml`); process.exit(1); }
+const routes = makeRoutes(site);
+
+const built = mkdtempSync(join(tmpdir(), "school-review-"));
+const result = await buildSite({ root: SCHOOL, out: built, target: "preview", quiet: true });
+if (!result.ok) { console.error("the preview did not build:\n" + (result.errors ?? []).join("\n")); process.exit(1); }
+
+const esc = (s) => String(s).replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]);
+const dir = `content/courses/${course.id}`;
+const lessonFile = (l) => `${dir}/lessons/l${String(l.number).padStart(2, "0")}.yaml`;
+const unitFile = (u) => `${dir}/units/u${u.number}.yaml`;
+
+/** The pages of the review copy, in teaching order: [heading, address, record id, file]. */
+const pages = [
+  [`Course page: ${course.title}`, routes.course(course), course.id, `${dir}/course.yaml`],
+  ["For parents and teachers", routes.adults(), `${course.id} adults' guide`, `${dir}/adults.yaml`],
+];
+for (const u of course.unitRecords) {
+  pages.push([`Unit ${u.number}: ${u.title}`, routes.unit(course, u), u.id, unitFile(u)]);
+  for (const l of course.lessonRecords.filter((x) => x.unit === u.id).sort((a, b) => a.number - b.number)) {
+    pages.push([`Unit ${u.number}, Lesson ${l.number}: ${l.title}`, routes.lesson(course, l), l.id, lessonFile(l)]);
+  }
+  pages.push([`Unit ${u.number} investigation`, routes.investigation(course, u), `${u.id} investigation`, unitFile(u)]);
+  pages.push([`Unit ${u.number} check, form A`, routes.check(course, u, "a"), `${u.id} check A`, unitFile(u)]);
+  pages.push([`Unit ${u.number} check, form B`, routes.check(course, u, "b"), `${u.id} check B`, unitFile(u)]);
+  pages.push([`Unit ${u.number} summary`, routes.summary(course, u), `${u.id} summary`, unitFile(u)]);
+}
+pages.push(["Quick refreshers", routes.refreshers(course), `${course.id} refreshers`, `${dir}/bridges.yaml`]);
+pages.push(["Final exhibition and self-review rubric", routes.exhibition(course), `${course.id} exhibition`, `${dir}/exhibition.yaml`]);
+pages.push(["Podcast: draft script (no recording exists)", routes.podcast(course), `${course.id} podcast`, `${dir}/podcast.yaml`]);
+pages.push(["Sources used in the course", routes.sources(), "source registers", "sources/"]);
+
+/** The content of one built page, made readable on paper: every panel open, correct options named, no controls. */
+function contentOf(address) {
+  const html = readFileSync(join(built, address, "index.html"), "utf8");
+  let main = html.match(/<main\b[^>]*>([\s\S]*)<\/main>/)?.[1];
+  if (!main) throw new Error(`${address}: no <main>`);
+  main = main
+    .replace(/<script\b[\s\S]*?<\/script>/g, "")
+    .replace(/<details\b(?![^>]*\bopen\b)/g, "<details open")
+    // Buttons and other controls that only work with the page's script say nothing a reviewer needs.
+    .replace(/<p class="act-btns[^"]*">[\s\S]*?<\/p>/g, "")
+    .replace(/<button\b[\s\S]*?<\/button>/g, "")
+    .replace(/<input\b[^>]*>/g, "")
+    // Pictures and fonts are fetched from the temporary build.
+    .replace(/(\s(?:src|href))="\/(?!\/)/g, (m, attr) => `${attr}="${pathToFileURL(built).href}/`);
+  // Name the correct option in words, so the mark survives text extraction.
+  main = main.split(/(?=<div class="opt\b)/).map((chunk) => {
+    const tag = chunk.match(/^<div class="opt\b[^>]*>/)?.[0] ?? "";
+    return /\bdata-correct\b/.test(tag) ? chunk.replace('<span class="opt-t">', '<span class="opt-t"><strong>[Correct answer]</strong> ') : chunk;
+  }).join("");
+  return main;
+}
+
+const today = new Date().toISOString().slice(0, 10);
+let toc = "", body = "";
+pages.forEach(([heading, address, record, file], i) => {
+  toc += `<li><a href="#p${i}">${esc(heading)}</a></li>`;
+  body += `<section class="page" id="p${i}"><p class="loc"><strong>${esc(heading)}</strong><br>Address: ${esc(address)} | Record: ${esc(record)} | File: school/${esc(file)}</p>${contentOf(address)}</section>`;
+});
+
+const lessons = course.lessonRecords.length, units = course.unitRecords.length;
+const cover = `<section class="cover"><h1>${esc(course.title)}</h1>
+<p><strong>Review copy, built ${today}. Not published.</strong> Islam Museum School (school.islam.museum), the free school of islam.museum.
+Grade 6 (ages 11 to 12). Edition ${esc(course.edition)}.</p>
+<p>This is the whole course as a learner can read it: ${units} units, ${lessons} lessons of about 15 minutes, one investigation and two
+check forms per unit, four refreshers, a final exhibition and a podcast script. Every hint, model answer and feedback panel is shown
+open. In a multiple-choice question the right option is marked "[Correct answer]" and each option is followed by the feedback a
+learner gets for choosing it. Sorting and ordering tasks show their model answer. Qur'an verses are shown from the frozen Tanzil
+text with the Pickthall (1930) translation; reports are cited by collection and number.</p>
+<p>The lessons were drafted by an AI model (Claude) and have had an AI pre-review only. No teacher, scholar or other person has
+reviewed them. The line above each page gives its address, its record id and its file, so a finding can name its place exactly.</p>
+<h2>Contents</h2><ol>${toc}</ol></section>`;
+
+const css = `@page{size:A4;margin:1.4cm}
+body{font:10.5pt/1.45 "Helvetica Neue",Arial,sans-serif;color:#111;margin:0}
+h1{font-size:15pt;margin:.2em 0 .3em}h2{font-size:12.5pt;margin:1em 0 .3em}h3{font-size:11pt;margin:.8em 0 .2em}h4{font-size:10.5pt;margin:.6em 0 .2em}
+.page{page-break-before:always}.loc{font-size:8.5pt;color:#333;background:#eee;border:1px solid #bbb;padding:.35em .5em;margin:0 0 .8em}
+details{border-left:2px solid #999;margin:.3em 0 .5em;padding-left:.6em}summary{font-weight:bold;font-size:9.5pt;color:#333;list-style:none}
+.opt{margin:.35em 0 .35em 1em}.opt .fb{margin-left:1em}fieldset{border:0;padding:0;margin:0}
+table{border-collapse:collapse;margin:.4em 0}td,th{border:1px solid #bbb;padding:2px 5px;font-size:9.5pt;vertical-align:top;text-align:left}
+blockquote{border-left:3px solid #999;margin:.4em 0;padding-left:.8em}
+[lang=ar]{font-family:"Geeza Pro","Al Bayan","Traditional Arabic",serif;font-size:13pt;line-height:1.9}
+img,svg{max-width:11cm;max-height:8cm;height:auto}figure{margin:.5em 0}figcaption{font-size:9pt;color:#333}
+.vh,.js-only,[hidden],nav,.pager,.next-choices,.step-go,.lesson-steps{display:none}a{color:inherit;text-decoration:none}
+li a>*{margin-right:.5em}
+ul,ol{margin:.3em 0 .3em 1.3em;padding:0}`;
+const doc = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>${esc(course.id)} review copy</title><style>${css}</style></head><body>${cover}${body}</body></html>`;
+
+mkdirSync(out, { recursive: true });
+const htmlFile = join(out, `${course.id}-review.html`), pdfFile = join(out, `${course.id}-review.pdf`);
+writeFileSync(htmlFile, doc);
+
+const channel = process.env.SCHOOL_E2E_CHANNEL || undefined;
+const browser = await chromium.launch({ channel });
+const page = await browser.newPage();
+await page.goto(pathToFileURL(htmlFile).href, { waitUntil: "load" });
+await page.pdf({ path: pdfFile, format: "A4", printBackground: true });
+const pageCount = await page.evaluate(() => document.querySelectorAll("section.page").length);
+await browser.close();
+
+const words = doc.replace(/<style[\s\S]*?<\/style>/g, "").replace(/<svg[\s\S]*?<\/svg>/g, "").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
+console.log(`${course.id}: ${pageCount} site pages (${units} units, ${lessons} lessons), about ${words} words`);
+console.log(`wrote ${pdfFile} (${(statSync(pdfFile).size / 1048576).toFixed(1)} MB) and ${htmlFile}`);
