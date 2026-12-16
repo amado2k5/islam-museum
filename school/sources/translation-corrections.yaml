@@ -26,6 +26,7 @@ also_checked:
   - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI). No person has repeated this check.", verses: "2:285, 4:148, 17:36, 33:21, 33:70-71, 50:18, 76:3, 98:5", how: "Compared word by word with the text layer of the same scan. 2:285 differed and was then read on the page image." }
   - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI). No person has repeated this check.", verses: "2:286, 99:7-8, 31:16-17, 4:101, 4:110, 39:53, 22:78, 9:71, 17:70, 11:118, 16:125, 60:8, 5:48, 109:1-6", how: "Compared word by word with the text layer of the same scan: no word differs (only page headers and hyphenation)." }
   - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI). No person has repeated this check.", verses: "5:8", how: "Compared with the text layer of the scan, then read on the page image (page 120): the book prints stedfast." }
+  - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI), Grade 12. No person has repeated this check.", verses: "2:42, 2:256, 4:58, 5:2, 6:38, 16:43, 20:114, 29:46, 30:41, 39:17-18, 42:38, 55:7-9, 76:8-9", how: "Compared word by word with the text layer of the same scan. 4:58, 5:2 and 29:46 differed and were read on the page images; 4:58 matches the print (the text layer was wrong), 5:2 and 29:46 are corrected below." }
 corrections:
   - { ref: "1:4", file: "Master of the Day", print: "Owner of the Day", page: 21, leaf: 33 }
   - { ref: "2:125", file: "(at Makka) a resort for mankind and sanctuary", print: "(at Mecca) a resort for mankind and a sanctuary", page: 39, leaf: 51 }
@@ -42,3 +43,5 @@ not_changed:
   - { ref: "2:129", page: 40, note: "The printed page repeats \"the\" across a line break (\"art the / the Mighty, Wise\"), a slip of the printer. The digital file's single \"the\" is kept." }
   - { ref: "28:8", page: 394, note: "The printed page has a full stop after \"sorrow\" where the digital file has a comma. Punctuation is not corrected." }
   - { ref: "5:8", file: "Be steadfast witnesses", print: "Be stedfast witnesses", page: 120, leaf: 132 }
+  - { ref: "5:2", file: "grace and pleasure of their Lord", print: "grace and pleasure of Allah", page: 118, leaf: 130 }
+  - { ref: "29:46", file: "our Allah and your Allah", print: "our God and your God", page: 408, leaf: 420 }
