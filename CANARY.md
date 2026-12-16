@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.9.2 — 2026-12-16
 
 ### Added
+- Islam Museum School, Grade 11 Arabic has begun: a syllabus on conditional sentences, register and short speeches, with a checked base vocabulary and two grammar sources. No lesson is published yet.
 - Islam Museum School has a fourth Grade 7 course in the repository: Qur'an 7 (32 lessons reading al-Mulk 15 to 30, tagging the four rules of nun sakinah and tanwin and explaining the passage; no recording). It was written by an AI and reviewed by two other AI systems; no teacher or reciter has reviewed it. It goes live at the founder's next school deploy.
 - CANARY
 - Islam Museum School has its Grade 9 Islamic History course in the repository: "Many clocks, many places" (32 lessons on dates and calendars, Seljuks, Mamluks, Mongols, South and Southeast Asia, and a layered timeline). It was written by an AI from the museum's records, reviewed by ChatGPT and Gemini, corrected and released; no teacher or historian has reviewed it. It is not live until the founder deploys the school.
