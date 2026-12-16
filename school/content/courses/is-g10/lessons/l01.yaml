@@ -9,7 +9,7 @@ outcome:
   can: sort statements by whether they rest on revelation, on observation and reasoning, or on neither
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: faith, term: faith, plain: "believing and trusting in God and in what Muslims hold God has revealed (in Arabic, iman)" }
   - { id: revelation, term: revelation, plain: "guidance that Muslims hold God sent to prophets; the Qur'an is revelation" }
@@ -63,7 +63,7 @@ steps:
         term: reason
       - type: text
         text: |
-          These words name different things. *Faith* is a believing and trusting. *Revelation* is something received. *Reason* is something you do. So a person can use reason while holding faith, for example by asking what a verse says and what it does not say.
+          These words name different things. *Faith* is a believing and trusting. *Revelation* is something received. *Reason* is something you do. These are working definitions; scholars' definitions are fuller and differ in wording. So a person can use reason while holding faith, for example by asking what a verse says and what it does not say.
       - type: source
         ref: "q:17:36"
         teach_heading: A question to carry
@@ -73,10 +73,10 @@ steps:
           For this course it supports a habit: before repeating a claim, ask how you know it. The verse does not list which methods count as knowledge.
       - type: example
         title: A worked example
-        setup: "A statement: \"Maryam says the days are getting shorter, because she noted the time of sunset for two weeks.\""
+        setup: "A statement: \"Maryam says the sun is setting earlier, because she noted the time of sunset every day for two weeks.\""
         moves:
-          - { label: What is claimed, text: "The days are getting shorter." }
-          - { label: What it rests on, text: "Her own notes of sunset times, and reasoning from them." }
+          - { label: What is claimed, text: "The sun is setting earlier." }
+          - { label: What it rests on, text: "Her notes and reasoning. To say the days are shorter, she would need sunrise times too." }
           - { label: What it does not rest on, text: "Revelation. She has not cited a verse or a report." }
 
   - id: try
@@ -154,7 +154,7 @@ steps:
             - { id: none, text: "Neither sentence rests on anything that could be checked.", feedback: "Both can be checked: one in the text, one by counting again." }
 
 recall:
-  - { id: is-g10.u1.l1.r1, q: "How do faith, revelation and reason differ?", a: "Faith is believing and trusting in God and in what He revealed. Revelation is guidance Muslims hold God sent to prophets. Reason is the ability to think, compare and check." }
+  - { id: is-g10.u1.l1.r1, q: "How do faith, revelation and reason differ?", a: "Faith is believing and trusting in God and in what He revealed. Revelation is guidance Muslims hold God sent to prophets. Reason is the ability to think, compare and check. These are working definitions." }
   - { id: is-g10.u1.l1.r2, q: "What do the verses 3:190-191 put together?", a: "Signs in the heavens, the earth, night and day; people of understanding who remember Allah and consider the creation; and their praise and prayer." }
 
 paper:

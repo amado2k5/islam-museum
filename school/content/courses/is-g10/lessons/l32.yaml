@@ -9,7 +9,7 @@ outcome:
   can: write a precise question for a qualified scholar and revise a claim that says too much
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: qualified, term: qualified scholar, plain: "a person trained in religious learning whom you have good reason to trust for this kind of question" }
   - { id: precise, term: precise question, plain: "a question with the facts needed to answer it and one clear thing being asked" }
@@ -23,7 +23,7 @@ steps:
     blocks:
       - type: story
         text: |
-          At an invented reading room, a good umbrella has sat by the door for two months. Nobody has claimed it. A volunteer, Yara, wants to give it to a visitor who has none and writes, "It is charity, so it is fine."
+          At an invented reading room, a good umbrella has sat by the door for two months. Nobody has claimed it, and no notice has been put up. A volunteer, Yara, wants to give it to a visitor who has none and writes, "It is charity, so it is fine."
       - type: choice
         id: predict
         evidence: predict

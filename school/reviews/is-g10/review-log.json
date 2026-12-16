@@ -1,0 +1,776 @@
+{
+  "format": "im.school.ai-review/1",
+  "course": "is-g10",
+  "scope": "en",
+  "human_review": "none",
+  "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026). ChatGPT's six unresolved doubts (D01 to D06), about page numbers in the classical editions and the history of particular pasture reserves, are not counted by it as findings and were not acted on; the pages were read by the writing AI in OpenITI digital texts, not in the printed books.",
+  "how_it_was_settled": "The signing AI read both reviews, decided each finding, read for itself the Arabic passages a fix rests on (al-Mustasfa, Fasl al-Maqal, Kitab al-Tawhid, Tafsir Ibn Kathir), had one AI worker of the same model apply the decided fixes, and sent the changed text back to both reviewers in the same chats. Gemini raised one further point and ChatGPT eleven (C2); all but one were fixed. The last fixes were not sent back again. The checker and the tests were then run.",
+  "pdf": {
+    "built": "2026-12-16",
+    "tool": "school/tools/review-pdf.mjs",
+    "pages": 336,
+    "committed": false
+  },
+  "request": "Course is-g10. You are reviewing a draft school course before it is published. Please be strict. Background: Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Islamic Studies for Grade 10 (ages 15 to 16), \"Reasons, purposes and what is held in trust\": faith and reason, the purposes of the law, and stewardship, ending in a bounded ethical analysis. It has 8 units and 32 lessons of about 20 minutes, with a 30-minute project done alone and two check forms per unit, four refresher cards, a final exhibition, a podcast script and a guide for adults. It is free, self-paced, asks for no account, awards no certificate or credit, and is in English. It teaches from within mainstream Sunni Islam and says so; it gives no ruling, ranks no theological or legal school, argues against no faith, and uses the purposes of law to settle no present-day question. The lessons were drafted by an AI model from the sources each lesson cites (Qur'an verses with Pickthall 1930, hadith by collection and number, and classical works by al-Ghazali, al-Maturidi, Ibn Rushd, Ibn Taymiyya and al-Shatibi cited by volume and page and restated, not quoted). No teacher or scholar has reviewed them. The attached PDF is the whole course as a learner can read it (336 pages). Every hint, model answer and feedback panel is shown open. In a multiple-choice question the right option is marked [Correct answer] and each option is followed by the feedback a learner gets. The grey line above each page gives its address, record id and file. Please read every one of the 336 pages in full and list every issue you find, in particular: (1) Qur'an and hadith: wrong or unverifiable collection, number, narrator, surah or verse; retellings that add to, narrow or soften a report or verse; misattributions. (2) The classical works: whether each statement about al-Ghazali, al-Maturidi, Ibn Rushd, Ibn Taymiyya, al-Shatibi and about theology, hima and waqf is accurate, fair in that scholar's own terms, and supported by the page cited. (3) Sunni scholarship: positions misrepresented, a recognised difference presented as the only view, rulings in the school's own voice, sectarian slant, anything a mainstream Sunni teacher would object to. (4) Facts: names, dates, terms. (5) Suitability for ages 15 to 16: reading level, clarity, tone, safeguarding; no task may ask for private details. (6) Teaching and assessment: wrong answer keys; keys the stimulus does not settle; questions with two defensible answers or none; unhelpful feedback; hints or implausible options that give the answer away; tasks that test something other than the stated goal; repetition; gaps. (7) Internal consistency. For each finding give: an ID (such as C-H01, C-M01, C-L01); a severity (critical, high, medium or low); the location (page heading and record id from the grey line, and the question or sentence); what is wrong, quoting the words; your evidence (cite the primary source where you can, and say when you are unsure); and a proposed fix. Severity: critical = serious harm to a young person, or a fundamental misrepresentation of Islam. High = a substantial error of fact, doctrine or safeguarding, or a wrong answer key. Medium = a meaningful defect of accuracy, attribution, balance, age-fit or pedagogy. Low = a local precision or presentation improvement. Separate confirmed problems from doubts. Do not approve the course, and do not confirm religious accuracy on anyone's behalf. Start with a short table of counts by severity, then state plainly how many of the 336 pages you read in full (\"N of 336 pages\"). If you could not read all of it, say which pages remain so that I can send them again.",
+  "reviews": [
+    {
+      "by": "ChatGPT",
+      "model": "as shown in the chat window: \"6.2 Sol High\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/is-g10/chatgpt-review-2026-12-16.md",
+      "passes": "One pass over the whole PDF (it said 336 of 336 pages), then the changed text as one file, which it said it read in full.",
+      "said_it_did_not": "approve the course, confirm religious accuracy, check every cited page in the named editions or every Arabic character, or test the live pages",
+      "verdict_on_the_draft_it_read": "\"corrections required\" (before the changes recorded here)",
+      "findings": {
+        "critical": 0,
+        "high": 2,
+        "medium": 43,
+        "low": 10
+      },
+      "decisions": {
+        "fixed": 44,
+        "rejected": 1,
+        "deferred-low": 10
+      }
+    },
+    {
+      "by": "Gemini",
+      "model": "as shown in the chat window: \"Hydrogen\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/is-g10/gemini-review-2026-12-16.md",
+      "passes": "The course in three PDF parts in one chat (111, 110 and 119 pages, 340 in all; the same text printed in parts); it said it read all 340. Then the changed text as one file, which it said it read in full.",
+      "said_it_did_not": "approve the course",
+      "findings": {
+        "critical": 0,
+        "high": 2,
+        "medium": 8,
+        "low": 17
+      },
+      "decisions": {
+        "fixed": 7,
+        "rejected": 3,
+        "deferred-low": 17
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "C-H01",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Reserved pasture and lasting gifts — is-g10.u7.l28, pp. 260–263. Unit 7 check, form A — is-g10.u7 check A, p. 269, Question 2. Unit 7 summary — is-g10.u7 summary, p. 278.",
+      "summary": "The definition of waqf incorrectly makes its inalienability absolute",
+      "decision": "fixed",
+      "change": "Waqf is now 'ordinarily' preserved, and the schools are said to differ on conditions, ending and exchange (l28, u7)."
+    },
+    {
+      "id": "C-H02",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "Ask well, then revise — is-g10.u8.l32, pp. 297–298.",
+      "summary": "An assessment's correct answer introduces an invented fact",
+      "decision": "fixed",
+      "change": "The umbrella case now states that no notice was put up, so the marked answer adds nothing (l32)."
+    },
+    {
+      "id": "C-M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Three words to start with — is-g10.u1.l1, p. 11; Bring your proof — is-g10.u1.l3, p. 26.",
+      "summary": "An example of reasoning does not establish its conclusion",
+      "decision": "fixed",
+      "change": "The sunset, bus and plant examples now give evidence that bears on the claim and say what more is needed (l01, l03)."
+    },
+    {
+      "id": "C-M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Three words to start with — is-g10.u1.l1, pp. 10–11.",
+      "summary": "Faith and reason are defined too narrowly",
+      "decision": "fixed",
+      "change": "The definitions are marked as working definitions, fuller in scholarship (l01, u1)."
+    },
+    {
+      "id": "C-M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Arguing about belief — is-g10.u2.l5, pp. 55–58. Unit 2 check, form A — is-g10.u2 check A, p. 78. Unit 2 summary — is-g10.u2 summary, pp. 86–87. Cite it, then say where it stops — is-g10.u8.l30, p. 289.",
+      "summary": "Hanbalis are linguistically separated from Sunnis",
+      "decision": "fixed",
+      "change": "Now 'some Sunni scholars, many Hanbalis among them, criticised kalam; others used it' (l05, l30, u2)."
+    },
+    {
+      "id": "C-M04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Reason, then acceptance — is-g10.u2.l6, pp. 59–63; Unit 2 introductory diagram, p. 52.",
+      "summary": "Al-Ghazali's account omits an important part of the progression",
+      "decision": "fixed",
+      "change": "The earlier stages (a maker, the maker's qualities, the possibility and fact of messengers) are added (l06, u2)."
+    },
+    {
+      "id": "C-M05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Why copying was not enough — is-g10.u2.l7, pp. 65–68. Unit 2 investigation — is-g10.u2 investigation, p. 74. Unit 2 summary — is-g10.u2 summary, p. 86.",
+      "summary": "Al-Maturidi's argument against taqlid is overstated",
+      "decision": "fixed",
+      "change": "The exception for one followed with a rational proof is added, and the argument is said to concern the foundations of belief (l07, u2, u3, podcast)."
+    },
+    {
+      "id": "C-M06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 2 investigation — is-g10.u2 investigation, p. 74.",
+      "summary": "The investigation requires information not adequately supplied on its scholar cards",
+      "decision": "fixed",
+      "change": "The example about the next life is now on al-Ghazali's card (u2)."
+    },
+    {
+      "id": "C-M07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "A claimed clash — is-g10.u2.l8, pp. 69–73; Unit 2 checks.",
+      "summary": "Ibn Taymiyya's distinction between reason and revelation needs greater precision",
+      "decision": "fixed",
+      "change": "A report and someone's reading of it are now distinguished, as the course's own explanation (l08)."
+    },
+    {
+      "id": "C-M08",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Ibn Rushd puts a question to the law — is-g10.u3.l9, pp. 91–96. Unit 3 summary — is-g10.u3 summary, pp. 123–124. Podcast — is-g10 podcast, p. 325.",
+      "summary": "Ibn Rushd's justification and qualifications are compressed misleadingly",
+      "decision": "fixed",
+      "change": "The two arguments are kept apart and Ibn Rushd's limit on who may interpret is added from Fasl al-Maqal p. 58 (l09, u3, podcast)."
+    },
+    {
+      "id": "C-M09",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Al-Ghazali and the proofs of mathematics — is-g10.u3.l10, pp. 97–101.",
+      "summary": "Al-Ghazali's criticism of philosophy loses part of its religious meaning",
+      "decision": "fixed",
+      "change": "'Theology' is now metaphysics (l10)."
+    },
+    {
+      "id": "C-M10",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "The rule and what it is for — is-g10.u4.l13, pp. 128–132.",
+      "summary": "The description of ritual washing omits essential distinctions",
+      "decision": "fixed",
+      "change": "Washing is said to be for one not already in a state of purity, as scholars explain, and the clean-earth conditions are kept (l13)."
+    },
+    {
+      "id": "C-M11",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "The rule and what it is for — is-g10.u4.l13, p. 129. Ease, and what it is attached to — is-g10.u5.l18, pp. 171–175. Unit 5 investigation, checks and summary — pp. 187–200.",
+      "summary": "The conditions of the fasting concession are not consistently preserved",
+      "decision": "fixed",
+      "change": "Each retelling of the concession now says scholars set conditions and distinguish cases; nobody's case is decided (l13, l18, u5)."
+    },
+    {
+      "id": "C-M12",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "In the verse's own words — is-g10.u4.l14, pp. 134–138.",
+      "summary": "Qur'an 57:25 requires an explanatory qualification",
+      "decision": "fixed",
+      "change": "'Right measure' is explained as justice and the clause about Allah coming to know is no longer restated (l14)."
+    },
+    {
+      "id": "C-M13",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Five things to protect — is-g10.u4.l15, pp. 139–143.",
+      "summary": "The account of al-Ghazali's five protections is incomplete",
+      "decision": "fixed",
+      "change": "Lineage and property are now asked apart and the classical aim is said to be wider than a simple example (l15, u4)."
+    },
+    {
+      "id": "C-M14",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 4 diagram — is-g10.u4, p. 126. How much depends on it? — is-g10.u4.l16, pp. 144–148. Unit 4 summary — is-g10.u4 summary, pp. 161–162.",
+      "summary": "Al-Shatibi's refinements are reduced to good manners",
+      "decision": "fixed",
+      "change": "The three levels are called necessities, needs and refinements with their Arabic names, and are said not to be the same as obligatory, recommended and optional (l16, u4, podcast, picture)."
+    },
+    {
+      "id": "C-M15",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 4 investigation — is-g10.u4 investigation, pp. 149–151.",
+      "summary": "The staircase model draws an insufficiently safe conclusion",
+      "decision": "fixed",
+      "change": "The model now says there is not enough evidence to sort, and that a responsible adult should check a real obstruction (u4)."
+    },
+    {
+      "id": "C-M16",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "It helps. Is that enough? — is-g10.u5.l17, pp. 165–169. The paragraph that says stop — is-g10.u8.l31, pp. 292–296. Podcast — is-g10 podcast, p. 326.",
+      "summary": "Al-Ghazali's treatment of benefit needs a clearer explanation",
+      "decision": "fixed",
+      "change": "Benefit is restated from al-Mustasfa pp. 173 to 179: three kinds, and a benefit that returns to a purpose known from the sources is not outside them (l17, l31, u5, podcast)."
+    },
+    {
+      "id": "C-M17",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 5 investigation — is-g10.u5 investigation, pp. 189–190.",
+      "summary": "The investigation model does not fulfil its own self-check",
+      "decision": "fixed",
+      "change": "The model now gives both the restriction and the place benefit has under conditions (u5)."
+    },
+    {
+      "id": "C-M18",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 5 check, form B — is-g10.u5 check B, p. 198, Question 5.",
+      "summary": "Feedback understates deliberate commercial deception",
+      "decision": "fixed",
+      "change": "The feedback now says the label is deliberately false (u5 check B)."
+    },
+    {
+      "id": "C-M19",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Three eager plans — is-g10.u5.l19, pp. 176–180. Unit 5 check, form B — pp. 195–197. Unit 5 summary and podcast — pp. 199–200, 326.",
+      "summary": "The account of the three worshippers requires its original context",
+      "decision": "fixed",
+      "change": "The three men's reason and their lasting vows are added, and the limit of what the report says about not marrying (l19, podcast, report entry)."
+    },
+    {
+      "id": "C-M20",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Held for someone else — is-g10.u6.l21, pp. 204–208.",
+      "summary": "Amanah is presented without enough of its wider meaning",
+      "decision": "fixed",
+      "change": "Ibn Kathir's explanation of the trust in 33:72 is added, and that the verse is not a verdict on one person (l21, u6)."
+    },
+    {
+      "id": "C-M21",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "One word, more than one reading — is-g10.u6.l22, pp. 209–214. Unit 6 check, form A — p. 231. Unit 6 summary — pp. 238–239.",
+      "summary": "A lesson on differing interpretations supplies no actual attributed interpretations",
+      "decision": "fixed",
+      "change": "Ibn Kathir's explanation of 2:30 is added, with the reading he records and rejects (l22, u6)."
+    },
+    {
+      "id": "C-M22",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Who is in your care? — is-g10.u6.l23, pp. 215–219. Cite it, then say where it stops — p. 288. Unit 8 check, form B — p. 311.",
+      "summary": "The shepherd hadith is too abbreviated for the assessment",
+      "decision": "fixed",
+      "change": "The four charges the report names are now given (l23, l30, report entry)."
+    },
+    {
+      "id": "C-M23",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Mine, and still limited — is-g10.u6.l24, pp. 220–225; Unit 6 check, form B, p. 234.",
+      "summary": "Qur'an 4:29 is vulnerable to an overly narrow reading",
+      "decision": "fixed",
+      "change": "Ibn Kathir's gloss on 4:29 is added, and the verse is said not to list every allowed transfer (l24, u6)."
+    },
+    {
+      "id": "C-M24",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "The measure and the balance — is-g10.u7.l25, pp. 243–247. Unit 7 check, form A — is-g10.u7 check A, p. 269, Question 1.",
+      "summary": "The treatment of just measurement risks condemning generosity",
+      "decision": "fixed",
+      "change": "The wrong option is now dishonest weighing, not generosity (u7 check A)."
+    },
+    {
+      "id": "C-M25",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Reserved pasture and lasting gifts — is-g10.u7.l28, pp. 259–264.",
+      "summary": "The description of hima oversimplifies the juristic conditions",
+      "decision": "fixed",
+      "change": "The reserve is said to be limited so that it does not crowd others out, for a public purpose (l28, u7)."
+    },
+    {
+      "id": "C-M26",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Quick refreshers — is-g10 refreshers, p. 318.",
+      "summary": "The refresher definitions of ijma and qiyas are insufficient",
+      "decision": "fixed",
+      "change": "Consensus and analogy are redefined (refresher cards)."
+    },
+    {
+      "id": "C-M27",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Final exhibition and self-review rubric — is-g10 exhibition, pp. 322–323.",
+      "summary": "The final exhibition's Strong model fails its own standards",
+      "decision": "fixed",
+      "change": "Both models are rewritten: permission stays unknown, no invented disagreement, and what would change the view is stated (exhibition)."
+    },
+    {
+      "id": "C-M28",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Final exhibition and self-review rubric — is-g10 exhibition, p. 322.",
+      "summary": "The final exhibition needs explicit safeguarding boundaries for two cases",
+      "decision": "fixed",
+      "change": "Safeguarding lines are added to the dog and food cases (exhibition)."
+    },
+    {
+      "id": "C-M29",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Unit 8 investigation — is-g10.u8 investigation, pp. 303–304.",
+      "summary": "An undated past rule is treated as necessarily resolving a present question",
+      "decision": "fixed",
+      "change": "The key rule is now a current standing instruction (u8)."
+    },
+    {
+      "id": "C-M30",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Podcast: draft script — is-g10 podcast, pp. 324–328.",
+      "summary": "The podcast's source list is incomplete",
+      "decision": "fixed",
+      "change": "Qur'an 55:7-9 and al-Munqidh are added to the episode's sources, now at the engine's limit of 16; the other passages are cited by the lessons each chapter names."
+    },
+    {
+      "id": "C-M31",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Course-wide. Representative examples include: Ibn Rushd puts a question to the law — is-g10.u3.l9, pp. 91–96. In the verse's own words — is-g10.u4.l14, pp. 133–138. Unit 5 check, form B — is-g10.u5 check B, p. 198. Unit 8 check, form B — is-g10.u8 check B, pp. 310–313.",
+      "summary": "The assessment distractors too often reveal the intended answer",
+      "decision": "fixed",
+      "change": "Distractors rewritten in the examples named (l09, l14, u5 check B, u8 check B). Not every question in the course was rewritten."
+    },
+    {
+      "id": "C-M32",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Final exhibition and self-review rubric — is-g10 exhibition, pp. 321–323.",
+      "summary": "The exhibition rubric does not adequately assess the central course goal",
+      "decision": "fixed",
+      "change": "The rubric's four rows are now facts, source, reasons and consequences, and limits (exhibition)."
+    },
+    {
+      "id": "C-L01",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Contents, p. 1",
+      "summary": "Rendering defect: leading digits of some numbered contents entries are clipped, including entries within the 10–33 range. Widen the numbering column and regenerate the PDF.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L02",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Course page, is-g10, pp. 3–5; adult guide, p. 6",
+      "summary": "The time estimate of 16 hours 45 minutes corresponds approximately to completing one check form per unit. Completing both forms takes about 18 hours 5 minutes before refreshers and podcast listening. Distinguish the core and extended estimates.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L03",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Bring your proof, is-g10.u1.l3, p. 24",
+      "summary": "The discussion of Qur'an 2:111 could more clearly distinguish the separate claims attributed to the respective groups in the verse. Avoid language implying a single shared assertion or generalising the claim to all Jews and Christians.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L04",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Ease, and what it is attached to, is-g10.u5.l18, pp. 172–174",
+      "summary": "The retelling of al-Bukhari 39 omits its closing imagery about the appropriate times for sustained effort. Mark the account as a selected portion or include the omitted teaching.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L05",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "The date palms of Madinah, is-g10.u3.l11, p. 103",
+      "summary": "Muslim 2362 includes a narrator's qualification concerning the exact wording. Preserve that qualification when discussing the precision of the reported distinction between religious instruction and human opinion.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L06",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "A tree and a thirsty dog, is-g10.u7.l27, p. 255; Unit 7 summary, p. 277",
+      "summary": "Defining charity as good given freely to others is slightly too narrow for the example in al-Bukhari 2320, where others consuming a planter's produce can count as charity. Broaden the working definition accordingly.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L07",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "A tree and a thirsty dog, is-g10.u7.l27, pp. 255–256",
+      "summary": "The account of al-Bukhari 2363 would benefit from retaining the man's recognition of the animal's thirst through his experience of thirst himself. That is an important feature of the original account and supports the lesson's educational purpose.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L08",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Podcast, is-g10 podcast, p. 325",
+      "summary": "One exercise asks the learner to take a claim heard during the current week, whereas the wider course favours invented cases. No private disclosure is required, but an explicitly fictional example would be more consistent. Also align the section title referring to a doctor's question with its actual",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L09",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Source registers, p. 332",
+      "summary": "The reference to an item concerning Sahih Muslim 8 “on this page” appears stale within the supplied course extract. Correct the internal reference or remove it from this course-specific register.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "C-L10",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "Quick refreshers, is-g10 refreshers, p. 317",
+      "summary": "Explain that hadith numbering may differ between editions and numbering systems. This is a useful qualification for a course encouraging independent source checking.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-H01",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "is-g10.u3.l12, PDF page 108 of part 1",
+      "summary": "Arabic of Qur'an 16:43 and 17:36 extracts as scrambled text",
+      "decision": "rejected",
+      "reason": "The rendered page shows both verses correctly; only the PDF's extracted text layer is jumbled. The verses come unchanged from the frozen Tanzil snapshot, which the build compares with the museum's records."
+    },
+    {
+      "id": "G-M01",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "is-g10.u2.l5",
+      "summary": "Dating kalam to the early Abbasid period, and 'do not guess' wording",
+      "decision": "fixed",
+      "change": "It now says kalam took shape as a discipline in that period out of earlier study of creed; the sentence is removed."
+    },
+    {
+      "id": "G-M02",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "is-g10.u2.l5",
+      "summary": "'Some Sunnis and Hanbalis' reads as if Hanbalis were not Sunni",
+      "decision": "fixed",
+      "change": "Now 'some Sunni scholars, many Hanbalis among them, criticised kalam; others used it' (l05, l30, u2)."
+    },
+    {
+      "id": "G-M03",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "is-g10.u2.l7",
+      "summary": "Copying in creed and following a scholar in practice are not distinguished",
+      "decision": "fixed",
+      "change": "The exception for one followed with a rational proof is added, and the argument is said to concern the foundations of belief (l07, u2, u3, podcast)."
+    },
+    {
+      "id": "G-M04",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "is-g10.u3.l9",
+      "summary": "Ibn Rushd's limit on who may interpret is missing",
+      "decision": "fixed",
+      "change": "The two arguments are kept apart and Ibn Rushd's limit on who may interpret is added from Fasl al-Maqal p. 58 (l09, u3, podcast)."
+    },
+    {
+      "id": "G-M05",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "is-g10.u3.l11",
+      "summary": "Wording of Sahih Muslim 2362 and a sentence said to be in 2363",
+      "decision": "fixed",
+      "change": "2362 now says what he tells them from his own opinion. The sentence said to be in 2363 is not in the report as read in the dataset, so nothing was added for it."
+    },
+    {
+      "id": "P2-01",
+      "by": "Gemini",
+      "severity": "high",
+      "location": "is-g10.u6.l22",
+      "summary": "Arabic of Qur'an 2:30 and 6:165 extracts as scrambled text",
+      "decision": "rejected",
+      "reason": "The rendered page shows both verses correctly; only the PDF's extracted text layer is jumbled. The verses come unchanged from the frozen Tanzil snapshot, which the build compares with the museum's records."
+    },
+    {
+      "id": "P2-02",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "is-g10.u4.l15",
+      "summary": "Lineage and property are one sorting option",
+      "decision": "fixed",
+      "change": "Lineage and property are now asked apart and the classical aim is said to be wider than a simple example (l15, u4)."
+    },
+    {
+      "id": "G3-01",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "Sources page of the review copy",
+      "summary": "The source list carries notes that mention other courses and Sahih Muslim 8",
+      "decision": "rejected",
+      "reason": "The entries are the school-wide register of works, shared by every course; each note says which course it is about, so it is accurate. Changing the shared entries belongs to their courses."
+    },
+    {
+      "id": "G-L01",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Part 1 header lines",
+      "summary": "Lesson ids extract with 1 for l",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-L02",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "is-g10.u1.l2",
+      "summary": "'sky' and 'heaven' in 88:18",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-L03",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "is-g10.u1.l3",
+      "summary": "Line wrapping around a verse note",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-L04",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "is-g10.u1.l4",
+      "summary": "Line wrapping around a verse note",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-L05",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "is-g10.u1.l3",
+      "summary": "Right-edge clipping in the PDF",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-L06",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "is-g10.u2.l6 to u3.l10",
+      "summary": "Edition not named in every lesson",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "P2-03",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Contents",
+      "summary": "Clipped list numbers in the PDF",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "P2-04",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "is-g10.u4 check B",
+      "summary": "'say says' typo",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "P2-05",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "is-g10.u5 summary",
+      "summary": "'excess' defined twice",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "P2-06",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Lessons 13 to 23",
+      "summary": "'Without a screen' heading repeated",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "P2-07",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "is-g10.u4.l16, u5.l17",
+      "summary": "CE year missing",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "P2-08",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "is-g10.u3 sources",
+      "summary": "Comma in a narrator list",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G3-02",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Contents",
+      "summary": "Clipped list numbers in the PDF",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G3-03",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "Lessons 24 to 32",
+      "summary": "'Without a screen' heading repeated",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G3-04",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "is-g10.u8.l31",
+      "summary": "CE year missing",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G3-05",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "PDF text layer",
+      "summary": "Lesson ids and a replacement character",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G3-06",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "is-g10.u8 and podcast",
+      "summary": "Comma and date style",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-R01",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "is-g10.u6.l22, worked example",
+      "summary": "On the changed text: a leftover sentence said no commentator is named, against the sentence naming Ibn Kathir",
+      "decision": "fixed",
+      "change": "The sentence is removed."
+    },
+    {
+      "id": "C2-M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g10.u2.l5, u8.l30",
+      "summary": "Criticism of kalam reads as rejection of reason",
+      "decision": "fixed",
+      "change": "Both lessons now say that criticising the method is not rejecting reason."
+    },
+    {
+      "id": "C2-M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g10.u3.l10",
+      "summary": "al-Ghazali's warning about taking over religious views is missing",
+      "decision": "fixed",
+      "change": "Added: they may take over the unbelief by copying, without examining it."
+    },
+    {
+      "id": "C2-M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g10.u4.l13",
+      "summary": "Major ritual impurity is not mentioned",
+      "decision": "fixed",
+      "change": "A sentence on full washing for major impurity is added."
+    },
+    {
+      "id": "C2-M04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g10.u5.l18, u5",
+      "summary": "The fasting concession still sounds unconditional",
+      "decision": "fixed",
+      "change": "The statements now speak of days that are missed under the concession."
+    },
+    {
+      "id": "C2-M05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g10.u4.l15",
+      "summary": "A lineage item reads as a ruling",
+      "decision": "fixed",
+      "change": "Now a descriptive record that names the wrong father by descent and is corrected."
+    },
+    {
+      "id": "C2-M06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g10.u5.l17",
+      "summary": "maslaha mursala needs a qualification",
+      "decision": "fixed",
+      "change": "Now where many pieces of evidence, not one text for analogy, show the purpose."
+    },
+    {
+      "id": "C2-M07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g10.u6.l21, u6",
+      "summary": "The wider meaning of 4:58 is unexplained",
+      "decision": "fixed",
+      "change": "Ibn Kathir's reading of the trusts in 4:58 (vol. 2, p. 338, read in Arabic) is added."
+    },
+    {
+      "id": "C2-M08",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g10 exhibition",
+      "summary": "The model question is not precise",
+      "decision": "fixed",
+      "change": "The question now asks what must be known when nobody said the notes may be copied."
+    },
+    {
+      "id": "C2-M09",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g10 exhibition",
+      "summary": "The paper version does not match the rubric",
+      "decision": "fixed",
+      "change": "Its four headings now match."
+    },
+    {
+      "id": "C2-M10",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g10 podcast",
+      "summary": "Some passages alluded to are not in the episode's source list",
+      "decision": "rejected",
+      "reason": "The list is at the engine's limit of 16. The episode quotes only listed verses, and every chapter names the lessons that show the other passages."
+    },
+    {
+      "id": "C2-M11",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "Sources page",
+      "summary": "The Ibn Kathir entry is not traceable",
+      "decision": "fixed",
+      "change": "The entry now links the exact text file, names the edition and says an AI read it."
+    }
+  ],
+  "sign_off": {
+    "date": "2026-12-16",
+    "signed_off_by": "Claude Sonnet 5.5 (AI)",
+    "status": "released",
+    "human_review": "none",
+    "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+  }
+}

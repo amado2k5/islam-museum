@@ -1,6 +1,6 @@
 id: is-g10.podcast
 episode: IS-G10-EN-01
-course_edition: 2026.12-draft.1
+course_edition: 2026.12-ai.1
 title: What can you honestly claim?
 language: en
 target_minutes: 12
@@ -60,7 +60,7 @@ chapters:
   - who: guide
     text: Three Sunni scholars show why that is too simple. Al-Ghazali, who died in 1111, wrote that reason shows that Prophet Muhammad is truthful, and then steps back and accepts from him what it could not reach alone and does not judge impossible.
   - who: guide
-    text: 'Al-Maturidi, who died about two centuries earlier, began from a plain observation. Every group has forebears it follows. So copying them cannot settle who is right. He named two roots by which religion is known: transmitted report and reason.'
+    text: 'Al-Maturidi, who died about two centuries earlier, began from a plain observation. Every group has forebears it follows. So copying them cannot settle who is right, unless the one followed has proof. He was writing about belief, not about asking a scholar how to act. He named two roots by which religion is known: transmitted report and reason.'
   - who: guide
     text: Ibn Taymiyya, who died in 1328, held that whoever goes against sound report has also gone against clear reason. He wrote that the messengers do not report what reason knows to be impossible, though they report things reason could not discover.
   - who: learner
@@ -70,7 +70,7 @@ chapters:
   - who: learner
     text: And the philosophers?
   - who: guide
-    text: Ibn Rushd asked whether the law permits, forbids or commands the study of philosophy. He argued that the law urges it, because truth does not contradict truth. Others, al-Ghazali among them, disputed philosophers on some questions. Al-Ghazali also wrote that someone who defends religion by denying proven mathematics harms it.
+    text: Ibn Rushd asked whether the law permits, forbids or commands the study of philosophy. He argued that the law urges it, citing verses that call for reflection. Separately, he held that proof does not oppose the law, and that only those able to reason that way should interpret wording that seems to differ, not for the general public. Others, al-Ghazali among them, disputed philosophers on some questions. Al-Ghazali also wrote that someone who defends religion by denying proven mathematics harms it.
 - id: is-g10.podcast.c3
   start: '4:15'
   title: Date palms and a doctor's question
@@ -82,7 +82,7 @@ chapters:
   - who: learner
     text: Is there anything from the time of Prophet Muhammad about practical skills?
   - who: guide
-    text: Yes. In Sahih Muslim a report says that in Madinah, after a remark of Prophet Muhammad led people to stop pollinating their palms, the harvest fell. He then said that he is a human being. What he commands about their religion, they should take. What he says from his own opinion is a human opinion.
+    text: Yes. In Sahih Muslim a report says that in Madinah, after a remark of Prophet Muhammad led people to stop pollinating their palms, the harvest fell. He then said that he is a human being. What he commands about their religion, they should take. What he tells them from his own opinion is a human opinion.
   - who: learner
     text: So farming questions go to farmers?
   - who: guide
@@ -101,17 +101,17 @@ chapters:
   - who: learner
     text: I keep hearing about the purposes of the law. What are they?
   - who: guide
-    text: 'Scholars such as al-Ghazali wrote that the law aims to protect five things for people: religion, life, intellect, lineage and property. Al-Shatibi, who died in 790 of the Hijra, sorted what people need by weight: necessities, without which affairs would not stand; needs, which remove hardship; and refinements, which concern good manners.'
+    text: 'Scholars such as al-Ghazali wrote that the law aims to protect five things for people: religion, life, intellect, lineage and property. Al-Shatibi, who died in 790 of the Hijra, sorted what people need by weight: necessities, without which affairs would not stand; needs, which remove hardship; and refinements of conduct. These three are not the same as obligatory, recommended and optional.'
   - who: learner
     text: Then anything that protects health is a duty.
   - who: guide
-    text: That is the jump to watch. Al-Ghazali warned that whoever derives a ruling from benefit alone has made law of his own. A purpose helps a qualified scholar understand. It does not replace texts and method.
+    text: That is the jump to watch. Al-Ghazali warned that whoever derives a ruling from benefit alone has made law of his own. He did give benefit a place, when it returns to a purpose known from the Qur'an, the Sunnah and consensus. A purpose helps a qualified scholar understand. It does not replace texts and method.
   - who: guide
     text: 'Pause. Think of the sentence: it helps, so it is allowed. What would have to stand between those two halves?'
   - who: learner
     text: And the religion being ease?
   - who: guide
-    text: A report in Sahih al-Bukhari says the religion is ease and that whoever makes it too hard on himself is overcome. Another tells of three men who planned to pray all night, fast every day and never marry. Prophet Muhammad told them that he fasts and also eats, prays and also sleeps, and marries. Ease is not a licence to pick whatever is easiest.
+    text: A report in Sahih al-Bukhari says the religion is ease and that whoever makes it too hard on himself is overcome. Another tells of three men who thought his worship, as described to them, too little for themselves, since he had been forgiven. They vowed for always to pray all night, fast every day and never marry. Prophet Muhammad told them that he fasts and also eats, prays and also sleeps, and marries. The report is about such vows, not about people who do not marry or cannot. Ease is not a licence to pick whatever is easiest.
 - id: is-g10.podcast.c5
   start: '7:45'
   title: Things held in trust
@@ -180,6 +180,7 @@ sources:
 - q:17:36
 - q:2:111
 - q:4:58
+- q:55:7-9
 - h:muslim-2362
 - h:bukhari-39
 - h:bukhari-5063
@@ -190,10 +191,8 @@ sources:
 - w:ibn-taymiyya-dar-taarud
 - w:ibn-rushd-fasl-al-maqal
 - w:shatibi-muwafaqat
+- w:ghazali-munqidh
 - w:museum-records
 disclosure: This script was drafted with AI help and has not been reviewed by a teacher or a scholar. No recording exists yet. When one is made, this page will say who performed it, whether any voice is synthetic, and who reviewed the final audio against the transcript.
 updated: '2026-12-16'
-review:
-  status: draft
-  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
-  human_review: none
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }

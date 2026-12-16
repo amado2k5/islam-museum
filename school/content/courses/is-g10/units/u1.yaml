@@ -9,7 +9,7 @@ lessons: [is-g10.u1.l1, is-g10.u1.l2, is-g10.u1.l3, is-g10.u1.l4]
 likely_error: "Reason and faith are two rivals, so one must lose."
 repair: "Ask what each question is asking for. A measurement, a value and a report of what was seen need different support, and one person may use several."
 summary_points:
-  - "Faith, revelation and reason name different things: trusting, something received, and a way of thinking and checking."
+  - "Faith, revelation and reason name different things: trusting, something received, and a way of thinking and checking (working definitions)."
   - "Some verses ask readers to regard creation and to consider it. What a verse names is kept apart from what a reader adds."
   - "A claim can be asked for its proof. Repeating what others say or did does not, on its own, show that it is true."
   - "An honest \"we do not know\" says what kind of gap it is, and does not fill it with a guess."
@@ -238,4 +238,4 @@ checks:
         unsure: "What does the recipe question ask for?"
         hint: "Ask what kind of answer the question needs."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }

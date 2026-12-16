@@ -9,7 +9,7 @@ outcome:
   can: sort questions by the kind of answer they need before trying to answer them
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: measurement, term: measurement, plain: "a count, size or amount found by checking the thing itself" }
   - { id: text-question, term: question about a text, plain: "a question about what a passage says and how far it goes" }

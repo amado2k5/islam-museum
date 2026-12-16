@@ -9,7 +9,7 @@ outcome:
   can: say what Ibn Taymiyya held about reason and report, and what he said of claimed clashes
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: sound, term: sound report, plain: "a report that is soundly established" }
   - { id: clear, term: clear reason, plain: "what reason knows plainly" }
@@ -60,6 +60,8 @@ steps:
           About the questions that people claimed set reason against revelation, he said that they are not among the things plainly known by clear reason. So, in his view, a claimed clash is not a clash with what reason knows plainly.
       - type: text
         text: |
+          As this course's own explanation, keep a report apart from someone's reading of it: showing that a report is sound does not by itself show that every reading offered for it is right.
+
           Report him in his own terms. It would be wrong to turn this into "Ibn Taymiyya was against reason". It would be just as wrong to say he put reason above report.
       - type: example
         title: A worked example

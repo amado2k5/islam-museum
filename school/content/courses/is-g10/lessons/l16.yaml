@@ -9,11 +9,11 @@ outcome:
   can: sort items into necessity, need and refinement by asking what would be lost without each
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: necessity, term: necessity, plain: "what religion and worldly life cannot stand properly without" }
   - { id: need, term: need, plain: "what gives room and removes hardship; without it life is hard but not ruined" }
-  - { id: refinement, term: refinement, plain: "good manners and seemliness that make conduct better" }
+  - { id: refinement, term: refinement, plain: "what makes conduct fitting and seemly" }
 sources: ["w:shatibi-muwafaqat"]
 
 steps:
@@ -54,14 +54,14 @@ steps:
         term: refinement
       - type: text
         text: |
-          Al-Shatibi (died 790 AH) wrote al-Muwafaqat. He explained that the duties of the law go back to preserving its aims for people, and that these aims are of three kinds.
+          Al-Shatibi (died 790 AH) wrote al-Muwafaqat. He explained that the duties of the law go back to preserving its aims for people, and that these aims are of three kinds: daruriyyat (necessities), hajiyyat (needs) and tahsiniyyat (refinements). These are not the same as obligatory, recommended and optional.
 
           Necessities: without them the affairs of religion and of this world would not stand upright. He wrote that they are kept by what builds them up and by what keeps harm away. He named five: religion, life, lineage, property and intellect, and reported that it has been said every religious community kept them.
       - type: text
         text: |
           Needs give room and remove the hardship that usually leads to difficulty. His examples include concessions in worship for a sick person. Without them people face hardship, but not ruin.
 
-          Refinements take up the best of good manners and avoid what sound minds find unworthy. His examples include cleanliness, covering oneself, manners of eating, and avoiding waste and stinginess.
+          Refinements take up the best of conduct and avoid what sound minds find unworthy. His examples include cleanliness, covering oneself, manners of eating, and avoiding waste and stinginess.
       - type: more
         title: Where this is written
         source: "w:shatibi-muwafaqat"
@@ -75,7 +75,7 @@ steps:
         moves:
           - { label: Is there ruin without it, text: "No. The walkers live and can still do what they must." }
           - { label: Is there real hardship without it, text: "No. The meal is no harder to eat." }
-          - { label: What is left, text: "It makes the meal cleaner and more mannerly: a refinement." }
+          - { label: What is left, text: "It makes the meal cleaner and more fitting: a refinement." }
       - type: text
         text: |
           The test asks how much depends on a thing. It does not by itself say what is a religious duty for anyone.

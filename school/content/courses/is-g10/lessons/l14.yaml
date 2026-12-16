@@ -9,7 +9,7 @@ outcome:
   can: report the aim a verse states, keeping it apart from its commands and from aims you add yourself
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: stated-aim, term: stated aim, plain: "a goal that the text itself names, for example after the words so that" }
   - { id: inference, term: inference, plain: "something a reader works out that the text does not say outright" }
@@ -56,7 +56,7 @@ steps:
       - type: source
         ref: "q:57:25"
         teach: |
-          Allah says He sent His messengers with clear proofs and revealed with them the Scripture and the Balance, so that people may observe right measure. The verse also speaks of iron, its power and uses, and says that Allah may know who helps Him and His messengers, though unseen.
+          Allah says He sent His messengers with clear proofs and revealed with them the Scripture and the Balance, so that people may observe right measure. The word translated as right measure concerns justice. The verse also speaks of iron, its power and uses.
       - type: source
         ref: "q:16:90"
         teach: |
@@ -110,27 +110,27 @@ steps:
         prompt: Which sentence reports a stated aim of 57:25 without adding one?
         options:
           - id: measure
-            text: The verse gives people observing right measure as an aim of what was revealed.
+            text: It names people upholding justice as an aim of the Scripture and the Balance.
             correct: true
             feedback: "Yes. It keeps to the aim the verse names and claims nothing further."
-          - id: wealth
-            text: The verse gives people growing richer from iron as an aim of what was revealed.
-            feedback: "The verse says iron has uses for people. It does not say the aim is that they grow richer."
-          - id: peace
-            text: The verse gives an end to every quarrel as an aim of what was revealed.
-            feedback: "Ending quarrels is not named. It might be someone's inference, and should be labelled so."
+          - id: iron
+            text: It names the use of iron as the aim for which the messengers were sent.
+            feedback: "The verse speaks of iron and its uses, but the so that about right measure follows the Scripture and the Balance."
+          - id: only
+            text: It names justice as the one aim of the whole law, as all scholars agree.
+            feedback: "This goes beyond the verse: it does not speak of the whole law, of one only aim or of what scholars agree."
         unsure: "Read the verse again and find each place where it says that something may happen. Compare the options with those."
         hint: "For each sentence, ask: where exactly does the verse say this?"
         retry:
           prompt: "Now 21:107. Which sentence adds nothing to what the verse says?"
           options:
             - { id: mercy, text: "The verse says Prophet Muhammad was sent only as a mercy for the peoples.", correct: true, feedback: "Yes. This is what it says, no more." }
-            - { id: easy, text: "The verse says Prophet Muhammad was sent only to make every duty easy.", feedback: "Mercy is named; making every duty easy is not." }
-            - { id: one, text: "The verse says Prophet Muhammad was sent as a mercy for one city alone.", feedback: "The verse says for the peoples. This narrows it." }
+            - { id: easy, text: "The verse says mercy, so a ruling that feels hard may be set aside.", feedback: "Mercy is named. Setting rulings aside is not said there." }
+            - { id: one, text: "The verse names mercy as the first of five aims of the law.", feedback: "The verse gives no list. A list of five comes from a scholar's book." }
 
 recall:
   - { id: is-g10.u4.l14.r1, q: "How does a stated aim differ from an inference?", a: "A stated aim is named by the text itself. An inference is worked out by a reader, and should be labelled as the reader's." }
-  - { id: is-g10.u4.l14.r2, q: "What aim does Qur'an 57:25 give for revealing the Scripture and the Balance with the messengers?", a: "That people may observe right measure." }
+  - { id: is-g10.u4.l14.r2, q: "What aim does Qur'an 57:25 give for revealing the Scripture and the Balance with the messengers?", a: "That people may observe right measure, that is, act justly." }
 
 paper:
   title: Without a screen

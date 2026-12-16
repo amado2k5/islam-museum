@@ -71,12 +71,12 @@ investigation:
             - { label: Cannot tell, text: "I have no paper saying why the librarian made it, or how often books are late." }
         - type: teachback
           id: map
-          prompt: "Write or say four sentences about the stairs rule: its likely purpose with your support; which of al-Ghazali's five it touches; which level you would give it and why; and what you cannot tell."
+          prompt: "Write or say four sentences about the stairs rule: its likely purpose with your support; which of al-Ghazali's five it touches; which level you would give it and why, or why you cannot yet sort it; and what you cannot tell."
           model: |
-            The minutes suggest the rule is meant to stop people tripping on the stairs, because the meeting asked for it after such a report. It touches the keeping of life. I would place it as a need, because these papers show a trip with no injury, though a worse fall could put it higher. I cannot tell from the papers what the head teacher intended or whether the rule works; this is my own analysis and not a religious ruling.
+            The minutes suggest the rule is meant to stop people tripping on the stairs, because the meeting asked for it after such a report. It touches the keeping of life. I cannot sort it into a level yet: one trip with no injury is not enough evidence. A responsible adult should check a real obstruction at once, and I would not test it myself. I cannot tell from the papers what the head teacher intended or whether the rule works; this is my own analysis and not a religious ruling.
           criteria:
             - "It gives a purpose and points to the paper that supports it."
-            - "It names the aim and level as your own reasoning, using al-Ghazali's and al-Shatibi's terms."
+            - "It names the aim, and a level or why one cannot yet be chosen, as your own reasoning, using al-Ghazali's and al-Shatibi's terms."
             - "It says at least one thing you cannot tell."
         - type: choice
           id: change
@@ -105,7 +105,7 @@ investigation:
   self_check:
     - "I kept what the papers state apart from what I suppose."
     - "I said whose list of aims and whose levels I used."
-    - "I gave a reason for the level I chose."
+    - "I gave a reason for the level I chose, or for not choosing one yet."
     - "I wrote at least one thing I cannot tell."
     - "I did not present my analysis as a ruling."
   paper: "Copy the notice, the minutes and the pupil's comment onto three slips. Make two piles, stated and supposed, then write the four sentences. Afterwards, add the head teacher's fire note and revise in another colour."
@@ -191,7 +191,7 @@ checks:
         options:
           - { id: need, text: "Needs.", correct: true, feedback: "Yes. Needs give room and remove hardship." }
           - { id: nec, text: "Necessities.", feedback: "Without necessities the affairs of religion and this world would not stand upright, which is more than hardship." }
-          - { id: ref, text: "Refinements.", feedback: "Refinements concern good manners and seemliness, not the removal of hardship." }
+          - { id: ref, text: "Refinements.", feedback: "Refinements concern fitting conduct, not the removal of hardship." }
         unsure: "Recall the three kinds, then ask which is about removing difficulty."
         hint: "Recall each kind's effect before choosing."
       - id: is-g10.u4.cb.2
@@ -201,7 +201,7 @@ checks:
         type: choice
         prompt: "When al-Ghazali's list speaks of preserving lineage, what is meant?"
         options:
-          - { id: family, text: "Keeping family descent: who comes from whom.", correct: true, feedback: "Yes. Lineage is the family line." }
+          - { id: family, text: "Keeping family descent: who comes from whom.", correct: true, feedback: "Yes. Lineage is the family line. The classical aim, keeping it and protecting it from harm, is wider than one example." }
           - { id: goods, text: "Keeping family wealth: who owns which things.", feedback: "That belongs under property." }
           - { id: mind, text: "Keeping family learning: who knows which skill.", feedback: "Lineage is about descent, not what people know." }
         unsure: "Think of the word line in family line."
@@ -247,4 +247,4 @@ checks:
         unsure: "What does 21:107 actually say? Who gave a list?"
         hint: "Check each half of the sentence against its own source."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }

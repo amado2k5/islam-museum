@@ -9,7 +9,7 @@ outcome:
   can: spot the step from "this helps" to "so it is allowed" and name what is missing from it
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: benefit, term: benefit, plain: "for al-Ghazali, what keeps the aims of the law" }
   - { id: ruling, term: ruling, plain: "a statement of what a person must, may or must not do" }
@@ -56,12 +56,12 @@ steps:
         text: |
           Al-Ghazali (died 505 AH) wrote al-Mustasfa, a book on the principles of law. In it, a *benefit* means keeping the aim of the law. He named five things the law aims to preserve for people: religion, life, intellect, lineage and property.
 
-          Someone might think this is enough to decide anything: find the benefit, then announce the ruling. Al-Ghazali did not say that. He wrote that, with certain conditions, following benefits is allowed. He also wrote that deciding from benefit alone is not a fifth source of law beside the ones he had already set out. A person who derives a ruling from benefit alone, he wrote, has made law of his own.
+          Someone might think this is enough to decide anything: find the benefit, then announce the ruling. Al-Ghazali did not say that. He sorted benefits by the law's witness: supported by it (these come back to analogy), rejected by it, or neither. A supposed benefit that does not return to preserving a purpose understood from the Qur'an, the Sunnah and consensus is rejected, and whoever follows it has made law of his own. One that does return to such a purpose is not outside those sources. Where many pieces of evidence, not one text for analogy, show the purpose, he calls it maslaha mursala. So he gave benefit a real place, under conditions.
       - type: more
         title: Where this is written
         source: "w:ghazali-mustasfa"
         text: |
-          The five are in volume 1, page 174, and the warning is on page 180, of the edition listed on the Sources page. The words here are the school's restatement, not a translation. This lesson does not go through his conditions.
+          Volume 1, pages 173 to 180, of the edition on the Sources page. Restated, not translated.
       - type: figure
         asset: is-g10-u5-three-asks
       - type: text
@@ -118,7 +118,7 @@ steps:
             feedback: "This is the step itself: a good end is treated as if it were permission."
           - id: none
             text: It may help us learn, but a benefit can play no part in any question of law.
-            feedback: "Al-Ghazali did give benefit a part, with conditions. What he rejected was deciding from benefit alone."
+            feedback: "Al-Ghazali did give benefit a part, where it returns to a purpose known from the Qur'an, the Sunnah and consensus. He rejected benefit alone."
         unsure: "Does the reply say what else would be needed besides the good result?"
         hint: "Ask whether the reply lets the good result decide by itself, or throws it away."
         retry:
@@ -129,7 +129,7 @@ steps:
             - { id: none, text: "It saves a trip, and anything that saves effort is always forbidden.", feedback: "Nothing shows that saving effort is forbidden. The problem is only the unsupported step." }
 
 recall:
-  - { id: is-g10.u5.l17.r1, q: "What did al-Ghazali write about deciding from benefit alone?", a: "That it is not a fifth source of law of its own, and that someone who derives a ruling from benefit alone has made law of his own. He also wrote that following benefits is allowed with certain conditions." }
+  - { id: is-g10.u5.l17.r1, q: "What did al-Ghazali write about deciding from benefit alone?", a: "That a benefit not returning to a purpose known from the Qur'an, the Sunnah and consensus is rejected. One that does return to such a purpose has a place." }
   - { id: is-g10.u5.l17.r2, q: "Which three questions test the step from a good aim to a ruling?", a: "Who derives it, from what, and by what method? These are this course's study questions." }
 
 paper:

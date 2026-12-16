@@ -9,10 +9,10 @@ outcome:
   can: describe hima and waqf and their conditions as the sources report them
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: hima, term: hima, plain: "unused land that a ruler keeps for particular herds" }
-  - { id: waqf, term: waqf, plain: "property set aside so that it cannot be sold, given or inherited, while its yield benefits those named" }
+  - { id: waqf, term: waqf, plain: "property dedicated to a named benefit, ordinarily kept and not sold or inherited as private property" }
   - { id: yield, term: yield, plain: "what a property brings in, such as crops or rent" }
 sources: ["h:bukhari-2370", "w:museum-records"]
 
@@ -61,10 +61,10 @@ steps:
         term: yield
       - type: text
         text: |
-          The museum's records, drawing on a Kuwaiti encyclopaedia of jurisprudence, say that most jurists allow a ruler to keep a *hima*, for example for camels given as zakat and for weak herds. The conditions they report: the ruler sets it, it serves Muslims, it is not private property and it is small. The ruler may not keep it for himself. A later ruler's reserve may be lifted when the public interest needs it.
+          The museum's records, drawing on a Kuwaiti encyclopaedia of jurisprudence, say that most jurists allow a ruler to keep a *hima*, for example for camels given as zakat and for weak herds. The conditions they report: the ruler sets it, it serves Muslims as a public purpose, it is not private property, and it is small, so that it does not crowd others out. The ruler may not keep it for himself. A later ruler's reserve may be lifted when the public interest needs it.
       - type: text
         text: |
-          A *waqf* is different. A person who intends a good deed sets property aside and names who benefits from its yield. It cannot be sold, given away or inherited. The schools of law differ on details.
+          A *waqf* is different. A person who intends a good deed sets property aside and names who benefits from its yield. Ordinarily the property is preserved, not sold or inherited as private property. The schools of law differ on conditions, on ending it and on exchanging the property.
       - type: more
         title: Examples the records give
         source: "w:museum-records"
@@ -76,7 +76,7 @@ steps:
         title: A worked example
         setup: "An invented merchant says a shop is waqf and its rent pays for a well."
         moves:
-          - { label: What is held, text: "The shop: it is not to be sold, given or inherited." }
+          - { label: What is held, text: "The shop: ordinarily kept, not sold or inherited as private property." }
           - { label: What is used, text: "The rent, which is the yield." }
           - { label: Who benefits, text: "Those the founder named, here the users of the well." }
 
@@ -95,7 +95,7 @@ steps:
           - { id: i1, text: "A ruler keeps a small piece of unused land for weak herds.", category: hima, feedback: "A ruler setting aside unused land for herds is a hima." }
           - { id: i2, text: "A person names who benefits from the rent of a house held for good.", category: waqf, feedback: "Holding property and naming who benefits from its yield is waqf." }
           - { id: i3, text: "A reserve may be lifted when the public interest needs it.", category: hima, feedback: "This is said of a later ruler and a reserve." }
-          - { id: i4, text: "The property cannot be inherited.", category: waqf, feedback: "This is part of how waqf holds property." }
+          - { id: i4, text: "The property is ordinarily not inherited as private property.", category: waqf, feedback: "This is part of how waqf holds property." }
         hint: "Ask: is it land kept for herds, or property held so that its yield is given?"
 
   - id: transfer
@@ -125,13 +125,13 @@ steps:
         retry:
           prompt: "An invented family says: we have set aside our mill as waqf, but we will sell it next year. What is the careful reply?"
           options:
-            - { id: clash, text: "Selling does not fit waqf as reported; ask a scholar about details.", correct: true, feedback: "Yes. The reported waqf cannot be sold, and the schools differ on details." }
-            - { id: fine, text: "Selling fits waqf, since the founders own the mill and may decide.", feedback: "The account you read says waqf property cannot be sold." }
+            - { id: clash, text: "An ordinary sale does not fit waqf; ask a scholar about exceptions.", correct: true, feedback: "Yes. A waqf is ordinarily kept, and the schools differ on ending and exchanging it." }
+            - { id: fine, text: "Selling fits waqf, since the founders own the mill and may decide.", feedback: "The account you read says waqf property is ordinarily not sold as private property." }
             - { id: hima, text: "It is a hima, since the family has set the mill aside for now.", feedback: "A hima in this lesson is land a ruler keeps for herds." }
 
 recall:
-  - { id: is-g10.u7.l28.r1, q: "What conditions do the museum's records report for a ruler's hima?", a: "Set by the ruler, serving Muslims, not private property, small, and not kept by the ruler for himself. A later ruler's reserve may be lifted when the public interest needs it." }
-  - { id: is-g10.u7.l28.r2, q: "What is a waqf?", a: "Property a person sets aside as a good deed so that it cannot be sold, given or inherited, with the yield going to those named." }
+  - { id: is-g10.u7.l28.r1, q: "What conditions do the museum's records report for a ruler's hima?", a: "Set by the ruler, serving Muslims, not private property, small so as not to crowd others out, and not kept by the ruler for himself. A later ruler's reserve may be lifted when the public interest needs it." }
+  - { id: is-g10.u7.l28.r2, q: "What is a waqf?", a: "Property a person sets aside as a good deed, ordinarily kept and not sold or inherited as private property, with the yield going to those named. Schools differ on conditions, ending and exchange." }
 
 paper:
   title: Without a screen

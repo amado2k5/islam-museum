@@ -79,7 +79,7 @@ investigation:
         - type: choice
           id: revise
           evidence: independent
-          prompt: "A new paper: the keeper once wrote that keys must not be lent. What should your analysis do?"
+          prompt: "A new paper: the keeper's current standing instruction says keys must not be lent. What should your analysis do?"
           options:
             - id: update
               text: Add the keeper's rule as a known fact and revise what you called open.
@@ -185,8 +185,8 @@ checks:
         prompt: "Which three kinds of limit can a limits paragraph name?"
         options:
           - { id: fsr, text: "Gaps in facts, what a source leaves out, and my standing to decide.", correct: true, feedback: "Yes. These are facts, source and role." }
-          - { id: tme, text: "Shortage of time, shortage of space and shortage of any interest.", feedback: "These describe the writer's working conditions, not what the analysis can settle." }
-          - { id: wlp, text: "Weak spelling, long sentences and a poor plan for the pages.", feedback: "These are about writing quality, not about what can be settled." }
+          - { id: tme, text: "Gaps in facts, what a source leaves out, and the ruling I would give.", feedback: "A ruling is what a limits paragraph holds back from." }
+          - { id: wlp, text: "Gaps in facts, views I disagree with, and what most people think.", feedback: "Disagreement and numbers are not limits of your facts, source or role." }
         unsure: "Think of the case, the text you cite and yourself."
         hint: "Recall the worked example's three labels."
       - id: is-g10.u8.cb.2
@@ -197,8 +197,8 @@ checks:
         prompt: "When is a sentence in an analysis a guess?"
         options:
           - { id: supplied, text: "When the writer supplies what the case does not show.", correct: true, feedback: "Yes. It comes from the writer, not the case." }
-          - { id: unliked, text: "When the writer does not like what the case shows.", feedback: "Disliking a fact does not make it a guess." }
-          - { id: short, text: "When the writer states it briefly, without any detail.", feedback: "Length has nothing to do with support." }
+          - { id: unliked, text: "When the case states it but nobody has checked it.", feedback: "That is a reported claim to be checked, not something the writer supplied." }
+          - { id: short, text: "When the source cited does not mention the case.", feedback: "That is a limit of the source. A guess is about what the writer adds to the facts." }
         unsure: "Where does the sentence come from?"
         hint: "Ask whether you can point to it in the case."
       - id: is-g10.u8.cb.3
@@ -209,9 +209,9 @@ checks:
         type: choice
         prompt: "Read the report. Which statement about it is accurate?"
         options:
-          - { id: care, text: "It speaks of responsibility for those in one's care.", correct: true, feedback: "Yes. That is its point, with examples of charges." }
-          - { id: coach, text: "It names a coach and gives the rules a coach follows.", feedback: "No coach is named. Keep to the four examples." }
-          - { id: ruler, text: "It says that only a ruler is responsible for others.", feedback: "It names others besides the ruler." }
+          - { id: care, text: "It speaks of responsibility for what is in one's care, with examples.", correct: true, feedback: "Yes. That is its point, with four examples of charges." }
+          - { id: coach, text: "It fixes the tasks of men and women in every home and time.", feedback: "The four are examples of charges, not a full allocation of roles." }
+          - { id: ruler, text: "It ranks the ruler's charge above the others, as all agree.", feedback: "The report as given ranks none, and reports no agreement about ranking." }
         unsure: "Who does it name, and what does it say of them?"
         hint: "Test each statement against the report's examples."
       - id: is-g10.u8.cb.4
@@ -221,9 +221,9 @@ checks:
         type: choice
         prompt: "An invented writer says: Everyone knows the absent member did not care. Which revision is best?"
         options:
-          - { id: unknown, text: "I do not know why the member was absent.", correct: true, feedback: "Yes. It states only what the writer knows." }
-          - { id: maybe, text: "Probably the member did not care very much.", feedback: "This is the same guess in softer words." }
-          - { id: cared, text: "I am sure the member cared a great deal.", feedback: "This swaps one unsupported claim for another." }
+          - { id: unknown, text: "The member was absent; I do not know why.", correct: true, feedback: "Yes. It states only what the writer knows." }
+          - { id: maybe, text: "The member stayed away, which shows a lack of care.", feedback: "Absence does not show the reason for it." }
+          - { id: cared, text: "Most of us think they did not care, so it is known.", feedback: "Shared opinion does not turn a guess into a fact." }
         unsure: "Which part of the sentence claims to know a mind?"
         hint: "Ask what the writer can actually know about another person."
       - id: is-g10.u8.cb.5
@@ -242,4 +242,4 @@ checks:
           - { id: d, text: "Posting it was forbidden for any believer.", category: ruling, feedback: "It gives a religious verdict." }
         hint: "Ask whether the line leaves the question open or decides it."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }

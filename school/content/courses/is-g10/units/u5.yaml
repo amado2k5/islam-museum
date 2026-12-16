@@ -10,7 +10,7 @@ likely_error: "Thinking that if something has a good aim, it is permitted."
 repair: "Ask who derives the ruling, from what, and by what method. A good aim is one thing to weigh, not the answer."
 summary_points:
   - "A purpose says what something serves. A ruling says what a person must, may or must not do."
-  - "Al-Ghazali wrote that deciding from benefit alone is not a source of law of its own."
+  - "Al-Ghazali gave benefit a place where it returns to a purpose known from the Qur'an, the Sunnah and consensus, and rejected benefit alone."
   - "The verses and the report on ease speak of it beside things to be done."
   - "In the report of the three men, Prophet Muhammad described worship that leaves room for sleep, food and marriage."
   - "A fair question gives facts, gaps, the good, the harm and what you are asking."
@@ -35,11 +35,11 @@ investigation:
             This post is invented. It says: "The Qur'an lists five purposes of the law, and ease is one of them. So whatever makes life easier serves a purpose, and whatever serves a purpose is allowed. Nobody needs to ask a scholar."
         - type: text
           text: |
-            Your notes: Al-Ghazali, a scholar, wrote that the law aims to preserve religion, life, intellect, lineage and property. He also wrote that deciding from benefit alone is not a source of law of its own, though following benefits is allowed with conditions.
+            Your notes: Al-Ghazali, a scholar, wrote that the law aims to preserve religion, life, intellect, lineage and property. He rejected making law from a benefit that does not return to a purpose known from the Qur'an, the Sunnah and consensus, and gave a place to one that does.
         - type: source
           ref: "q:2:185"
           teach: |
-            The verse gives the sick and the traveller other days to fast, and says Allah desires ease, not hardship, for you.
+            The verse gives the sick and the traveller other days to fast, and says Allah desires ease, not hardship, for you. Scholars set out the conditions and distinguish cases, such as lasting illness.
         - type: source
           ref: "q:16:43"
           teach: |
@@ -59,7 +59,7 @@ investigation:
           items:
             - { id: c1, text: "The list of five aims is al-Ghazali's.", category: fits, feedback: "Your notes say so." }
             - { id: c2, text: "Ease is one of al-Ghazali's five.", category: clashes, feedback: "His five are religion, life, intellect, lineage and property. Ease is not among them." }
-            - { id: c3, text: "Benefit alone is enough to make something allowed.", category: clashes, feedback: "He wrote that it is not a source of law of its own." }
+            - { id: c3, text: "Benefit alone is enough to make something allowed.", category: clashes, feedback: "He rejected benefit alone. It must return to a purpose known from the Qur'an, the Sunnah and consensus." }
             - { id: c4, text: "Verse 2:185 speaks of ease.", category: fits, feedback: "The verse says Allah desires ease for you." }
             - { id: c5, text: "Every scholar today agrees about this post.", category: absent, feedback: "Nothing in your material says what scholars today think of it." }
           hint: "Find the words in your material before you choose."
@@ -78,7 +78,7 @@ investigation:
           id: rewrite
           prompt: "Rewrite the whole post in four to six sentences. Say whose list of five it is, what a verse says about ease, what al-Ghazali wrote about benefit alone, what you cannot tell, and whom to ask."
           model: |
-            Al-Ghazali, not a verse of the Qur'an, gives this list of five aims: religion, life, intellect, lineage and property. Verse 2:185 says that Allah desires ease for you, and there it gives the sick and the traveller other days to fast. That does not show that whatever is easier is allowed. Al-Ghazali wrote that benefit alone is not a source of law of its own. I cannot tell from this material what the ruling is in any new case, so ask a qualified scholar and give the facts, the good, the harm and the gaps.
+            Al-Ghazali, not the Qur'an, lists five aims: religion, life, intellect, lineage and property. Verse 2:185 says that Allah desires ease for you, and gives the sick and the traveller other days, under conditions scholars set out. That does not make whatever is easier allowed. Al-Ghazali rejected making law from benefit alone, but gave benefit a place when it returns to a purpose known from the Qur'an, the Sunnah and consensus. I cannot tell from this material what the ruling is in any new case, so ask a qualified scholar and give the facts, the good, the harm and the gaps.
           criteria:
             - "It names al-Ghazali as the source of the list and does not put the list in the Qur'an."
             - "It reports ease without stretching it to every easy choice, and says benefit alone settles no ruling."
@@ -151,7 +151,7 @@ checks:
         type: choice
         prompt: "Read 2:185. What does it give to someone who is on a journey during the month?"
         options:
-          - { id: days, text: "To fast the same number of other days.", correct: true, feedback: "Yes. The days move to another time." }
+          - { id: days, text: "If days are missed, to fast the same number of other days.", correct: true, feedback: "Yes. The days move. Scholars set out the conditions and distinguish cases, such as lasting illness." }
           - { id: none, text: "To be free of those days for good.", feedback: "The verse speaks of the same number of other days and of completing the period." }
           - { id: choose, text: "To replace them with any easy deed.", feedback: "No other deed is named here. Look at what is said about other days." }
         unsure: "Find the words about sickness and journeys."
@@ -194,7 +194,7 @@ checks:
         type: choice
         prompt: "What did al-Ghazali write about deciding from benefit alone?"
         options:
-          - { id: notsource, text: "It is not a source of law of its own beside the others.", correct: true, feedback: "Yes. He also allowed following benefits with conditions." }
+          - { id: notsource, text: "It is not a source of law of its own beside the others.", correct: true, feedback: "Yes. He also gave a place to benefit that returns to a purpose known from the Qur'an, the Sunnah and consensus." }
           - { id: enough, text: "It is enough by itself whenever the benefit is large.", feedback: "He did not let the size of a benefit decide by itself." }
           - { id: never, text: "It shows that benefit has no place in any legal thought.", feedback: "He wrote that following benefits is allowed with certain conditions." }
         unsure: "Recall his warning and his allowance."
@@ -246,10 +246,10 @@ checks:
         type: choice
         prompt: "An invented shopkeeper says: Lower prices help poorer buyers, so I may mislabel cheap goods as better ones to sell more. What is the soundest comment?"
         options:
-          - { id: method, text: "Helping buyers does not by itself show that this way of doing it is allowed.", correct: true, feedback: "Yes. The good aim and the means are separate questions, and the harm to the buyer has not been weighed." }
-          - { id: aim, text: "Helping buyers is a good aim, so any way of reaching it is allowed for him.", feedback: "This lets the aim decide everything. Look at what the label does to the buyer." }
-          - { id: none, text: "Helping buyers is never a real aim, so the question need not be looked at.", feedback: "Helping poorer buyers can be a real aim. The question is what else must be weighed." }
+          - { id: method, text: "The aim may be real, but the false label gets buyers to agree to something else.", correct: true, feedback: "Yes. The label is deliberately false, so the buyer agrees to something other than what is sold. A good aim does not change that." }
+          - { id: aim, text: "Verse 4:29 names trade by consent, and each buyer freely agrees to pay.", feedback: "The agreement was to better goods, which are not what is sold." }
+          - { id: none, text: "Al-Ghazali named property as an aim, so saving buyers money permits it.", feedback: "This turns a purpose into a ruling, and passes over what the buyer is told." }
         unsure: "What would the buyer believe, and is it true?"
         hint: "Look at the aim and the means one at a time."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }

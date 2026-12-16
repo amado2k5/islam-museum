@@ -9,7 +9,7 @@ outcome:
   can: explain why, for al-Maturidi, following others without proof was not enough
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: taqlid, term: taqlid, plain: "following others in a belief without proof of your own" }
   - { id: proof, term: proof, plain: "reasoning and evidence that show what is true" }
@@ -55,8 +55,10 @@ steps:
 
           People differ about religion. Yet each group says that it is right and that others are wrong. Each also has forebears whom it follows.
 
-          From this he concluded that following others, or taqlid, does not excuse a person. The reason is simple to test: someone holding the opposite view can follow others in exactly the same way. What counts, he wrote, is a proof from reason and evidence that shows the truth.
+          From this he concluded that following others, or taqlid, does not excuse a person, unless the one followed has a proof of reason by which his truth is known. His subject is the foundations of religion, that is, belief, not following a qualified scholar on a question of practice. The reason is simple to test: someone holding the opposite view can follow others in exactly the same way. What counts, he wrote, is a proof from reason and evidence that shows the truth.
 
+      - type: text
+        text: |
           He also said that there are two roots by which religion is known. One is hearing, meaning report that has been passed on. The other is reason. So he was not setting report aside.
       - type: example
         title: A worked example
@@ -133,7 +135,7 @@ steps:
             - { id: elder, text: "Asking whichever neighbour speaks with more confidence.", feedback: "Confidence does not show which date is right." }
 
 recall:
-  - { id: is-g10.u2.l7.r1, q: "Why did al-Maturidi say following others does not excuse a person?", a: "Because people holding opposite views can follow their forebears in the same way. What counts is a proof of reason and evidence that shows truth." }
+  - { id: is-g10.u2.l7.r1, q: "Why did al-Maturidi say following others does not excuse a person?", a: "Because people holding opposite views can follow their forebears in the same way, unless the one followed has a proof of reason. This concerns the foundations of belief." }
   - { id: is-g10.u2.l7.r2, q: "Which two roots of knowing religion did he name?", a: "Hearing, meaning report passed on, and reason." }
 
 paper:

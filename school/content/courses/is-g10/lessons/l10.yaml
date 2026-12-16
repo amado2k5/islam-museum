@@ -9,7 +9,7 @@ outcome:
   can: tell what al-Ghazali accepted in mathematics from the two harms he warned could follow from it
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: proof, term: proof, plain: "reasoning that shows a thing must be so, once you follow its steps" }
   - { id: religious-matter, term: religious matter, plain: "a point that religion itself affirms or denies" }
@@ -46,7 +46,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Al-Ghazali, who died in 1111 CE, wrote a book called *al-Munqidh min al-Dalal*, the Deliverer from Error. In it he lists the philosophers' sciences: mathematics, logic, natural science, theology (the part that deals with God and what lies beyond nature), politics and ethics.
+          Al-Ghazali, who died in 1111 CE, wrote a book called *al-Munqidh min al-Dalal*, the Deliverer from Error. In it he lists the philosophers' sciences: mathematics, logic, natural science, metaphysics (the part about God and what lies beyond nature), politics and ethics.
 
           Mathematics, which for him included arithmetic, geometry and astronomy, he treated first. He wrote that it contains no *religious matter*, either way: religion neither affirms nor denies it. Its *proofs* cannot be denied once they are understood.
       - type: gloss
@@ -57,7 +57,7 @@ steps:
         text: |
           But he warned of two harms that can come from it.
 
-          The first: a person impressed by the precision of mathematics may suppose that all the views of the philosophers are proved just as firmly.
+          The first: a person impressed by the precision of mathematics may suppose that all the views of the philosophers are proved just as firmly, and so take over their unbelief about religion by copying them, without examining it.
 
           The second: a friend of Islam who is ignorant may suppose that religion is helped by denying every science linked to the philosophers, even their account of eclipses. Someone who knows the proof then concludes that Islam rests on ignorance. Al-Ghazali wrote that whoever denies these sciences in this way harms religion greatly.
       - type: example

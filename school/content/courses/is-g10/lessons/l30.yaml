@@ -9,7 +9,7 @@ outcome:
   can: cite a source with what it does not say, and report a difference fairly
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: cite, term: cite, plain: "to name where a claim comes from, so that another person can check it" }
   - { id: limit, term: limit of a source, plain: "what a source does not say about your case" }
@@ -55,7 +55,7 @@ steps:
       - type: source
         ref: "h:bukhari-893"
         teach: |
-          A report in Sahih al-Bukhari (number 893), narrated by Abdullah ibn Umar, says that each person is a shepherd and is responsible for those in their care. It names a ruler, a man, a woman and a servant, each with a charge.
+          A report in Sahih al-Bukhari (number 893), narrated by Abdullah ibn Umar, says that each person is a shepherd and is responsible for those in their care. It names a ruler for those he rules, a man for his family, a woman for her husband's house and a servant for his master's property.
         applies: |
           It supports asking what charge Hana holds. It does not name a circle leader, so applying it to her is her own reasoning, and she should say so.
       - type: gloss
@@ -73,12 +73,12 @@ steps:
         title: A real difference, reported
         source: "w:museum-records"
         text: |
-          The museum's records say that some Sunnis and Hanbalis regarded rational argument about creed as a blameworthy innovation. Others, among them the scholar al-Maturidi, used reasoned proof in matters of belief. This difference is about theology, not about Hana's circle.
+          The museum's records say that some Sunni scholars, many Hanbalis among them, criticised kalam, a method of arguing, as a blameworthy innovation. Others, among them the scholar al-Maturidi, used reasoned proof in matters of belief. Criticising that method is not the same as rejecting reason. This difference is about theology, not about Hana's circle.
       - type: example
         title: A worked example
         setup: "Report the difference above in two fair sentences."
         moves:
-          - { label: One view, text: "Some Sunnis and Hanbalis held that rational argument about creed was a blameworthy innovation." }
+          - { label: One view, text: "Some Sunni scholars, many Hanbalis among them, criticised the method of kalam as a blameworthy innovation." }
           - { label: Another view, text: "Others, such as al-Maturidi, held that proof by reason had a place." }
           - { label: Left out, text: "Any word such as narrow-minded or daring, and any verdict." }
 

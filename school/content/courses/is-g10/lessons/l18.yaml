@@ -9,7 +9,7 @@ outcome:
   can: explain what two verses and a report say about ease, and what they leave to rules
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: ease, term: ease, plain: "the removal of undue difficulty" }
   - { id: concession, term: concession, plain: "a lighter way that is given for a stated case" }
@@ -55,7 +55,7 @@ steps:
       - type: source
         ref: "q:2:185"
         teach: |
-          Speaking of Ramadan, this verse says that whoever is present fasts the month, and whoever is sick or on a journey fasts the same number of other days. It says Allah desires ease for you, not hardship, and that you should complete the period.
+          Speaking of Ramadan, this verse says that whoever is present fasts the month, and whoever is sick or on a journey, and misses days, fasts the same number of other days. It says Allah desires ease for you, not hardship, and that you should complete the period.
       - type: source
         ref: "q:22:78"
         teach: |
@@ -66,14 +66,14 @@ steps:
           A report in Sahih al-Bukhari (number 39), narrated by Abu Hurayrah, says that the religion is ease, and that whoever makes it too hard on himself is overcome by it. So people should aim for what is right, come close to it and take heart.
       - type: text
         text: |
-          Read together, these speak of ease and of things to do. The fast in 2:185 is not dropped: for the sick or the traveller, the days move. That *concession* names its cases. The verses do not say that each person may make a new concession whenever a task feels heavy. Which other cases count, and how, is a matter of rules that qualified scholars work out.
+          Read together, these speak of ease and of things to do. The fast in 2:185 is not dropped: when a sick person or a traveller uses this concession, the days move. That *concession* names its cases, and scholars set out its conditions and distinguish others, such as lasting illness; this decides nobody's case. The verses do not say that each person may make a new concession whenever a task feels heavy. Which other cases count, and how, is a matter of rules that qualified scholars work out.
       - type: example
         title: A worked example
         setup: "Test the claim: \"2:185 mentions ease, so a traveller may forget the fast altogether.\""
         moves:
           - { label: What is said, text: "Ease is desired, and a traveller fasts other days." }
           - { label: What the claim adds, text: "That the days need not be fasted at all. The verse does not say so." }
-          - { label: Careful version, text: "For a journey, the verse gives a lighter way: the same number of other days." }
+          - { label: Careful version, text: "For a journey, the verse gives a lighter way: other days. Scholars set out its conditions." }
 
   - id: try
     title: Said, or added?
@@ -90,7 +90,7 @@ steps:
           - { id: i1, text: "Allah desires ease for you, not hardship.", category: said, feedback: "Verse 2:185 says this." }
           - { id: i2, text: "Whoever makes the religion too hard on himself is overcome by it.", category: said, feedback: "The report says this." }
           - { id: i3, text: "Whatever takes less effort is always the right choice.", category: added, feedback: "None of the three says this. Both verses name things to do." }
-          - { id: i4, text: "A sick person fasts the same number of other days.", category: said, feedback: "Verse 2:185 says this." }
+          - { id: i4, text: "Someone who misses days through sickness fasts the same number of other days.", category: said, feedback: "Verse 2:185 says this. Scholars set out conditions and distinguish cases, such as lasting illness." }
           - { id: i5, text: "Anyone who feels busy may skip the poor-due.", category: added, feedback: "Verse 22:78 tells its hearers to pay it and says nothing of the kind about being busy." }
         hint: "For each line, try to point to words in one of the three sources."
       - type: safety
@@ -130,10 +130,10 @@ steps:
             - { id: stretch, text: "The report ranks people by effort, so the one who does least is the best.", feedback: "The report ranks no one. It gives advice about how to go on." }
 
 recall:
-  - { id: is-g10.u5.l18.r1, q: "What does verse 2:185 give to someone who is sick or on a journey?", a: "To fast the same number of other days. It also says Allah desires ease, not hardship." }
+  - { id: is-g10.u5.l18.r1, q: "What does verse 2:185 give to someone who is sick or on a journey?", a: "If days are missed, to fast the same number of other days. It also says Allah desires ease, not hardship. Scholars set out the conditions and distinguish cases, such as lasting illness." }
   - { id: is-g10.u5.l18.r2, q: "What two things does the report numbered 39 hold together?", a: "It warns against making the religion too hard on oneself, and it says to aim for what is right, come close to it and take heart." }
 
 paper:
   title: Without a screen
   text: |
-    Make two columns headed Said and Added. Put these under one: ease is desired; sick people fast other days; do whatever is least tiring; aim for what is right; busy people may skip the poor-due. Answers: the first, second and fourth are said; the third and fifth are added.
+    Make two columns headed Said and Added. Put these under one: ease is desired; sick people fast other days; do whatever is least tiring; aim for what is right; busy people may skip the poor-due. Answers: the first, second and fourth are said; the third and fifth are added. Scholars set out the conditions of the sick person's lighter way and distinguish cases.

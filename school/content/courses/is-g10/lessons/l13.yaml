@@ -9,7 +9,7 @@ outcome:
   can: tell a ruling apart from the purpose it is said to serve, and say who names that purpose
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: ruling, term: ruling, plain: "a statement of what a person must, may or must not do" }
   - { id: purpose, term: purpose, plain: "what a ruling is for: the good it is said to serve" }
@@ -53,7 +53,7 @@ steps:
         ref: "q:5:6"
         teach_heading: What the verse says
         teach: |
-          The verse tells believers to wash before prayer: the face, the hands up to the elbows, a light rubbing of the head, and the feet up to the ankles. It gives directions for cases such as illness, travel and finding no water, where clean ground is used. It then says Allah would not place a burden on them, but would purify them and perfect His grace upon them, so that they may give thanks.
+          For prayer, the verse says to wash face, hands to the elbows and feet to the ankles, and lightly rub the head; scholars explain this is for one not already in a state of purity. Major impurity needs a full washing. In cases it names, such as illness or travel, without water, clean ground is used. Allah would not burden them but would purify them and perfect His grace, so they may give thanks.
         applies: |
           The directions about what to do are rulings. The words about purifying, grace and thanks say what is intended. Here the verse itself names them.
       - type: source
@@ -62,17 +62,17 @@ steps:
         teach: |
           The verse speaks of Ramadan, the month in which the Qur'an was revealed. Whoever is present fasts the month, and whoever is sick or travelling fasts the same number of other days. It says Allah desires ease for them, not hardship, and that they should complete the period, magnify Allah for His guidance, and perhaps be thankful.
         applies: |
-          Fasting the month, and making up days, are what is to be done. Ease, completing the period and thankfulness tell us what is wanted through it.
+          Fasting the month, and making up days, are what is to be done. Scholars set conditions and distinguish cases, such as lasting illness; this decides nobody's case. Ease, completing the period and thankfulness tell us what is wanted through it.
       - type: example
         title: A worked example
-        setup: "Take one line of 5:6: where no water is found, clean ground is used."
+        setup: "Take one line of 5:6: in the cases it names, where no water is found, clean ground is used."
         moves:
           - { label: Find the action, text: "Using clean ground to rub the face and hands. That is the ruling." }
           - { label: Find the stated aim, text: "The verse says Allah would not place a burden on them but would purify them." }
           - { label: Say who says it, text: "The verse says it. If a scholar suggests a further purpose, name the scholar." }
       - type: text
         text: |
-          Al-Ghazali and al-Shatibi, whom you meet in this unit, wrote about the aims of the law. A purpose answers what something serves. It does not replace the ruling that says what to do.
+          A purpose says what something serves. It does not replace the ruling.
 
   - id: try
     title: Sort what you read
@@ -86,9 +86,9 @@ steps:
           - { id: ruling, label: "What is to be done" }
           - { id: aim, label: "What it is for" }
         items:
-          - { id: i1, text: "Wash the face before prayer.", category: ruling, feedback: "This directs an action." }
+          - { id: i1, text: "Wash the face for prayer when not already in a state of purity.", category: ruling, feedback: "This directs an action." }
           - { id: i2, text: "That believers may be purified.", category: aim, feedback: "The verse says Allah would purify them. It names something intended." }
-          - { id: i3, text: "A traveller who does not fast then fasts other days.", category: ruling, feedback: "This says what is done about the days." }
+          - { id: i3, text: "A traveller who does not fast then fasts other days.", category: ruling, feedback: "This says what is done about the days. Scholars set conditions and distinguish cases, such as lasting illness." }
           - { id: i4, text: "Ease, and not hardship, is desired for you.", category: aim, feedback: "This says what Allah desires for them. It is not itself an action they are told to do." }
           - { id: i5, text: "That you may give thanks.", category: aim, feedback: "The verse gives it as a hoped result: so that they may give thanks." }
         hint: "Ask: could a person carry this out as an instruction, or does it say what the instruction serves?"
@@ -135,4 +135,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Draw two columns headed To do and For. Put these under the right heading: wash before prayer; be purified; fast other days after illness; ease; give thanks. Then write one rule you invent for a fictional club, and under it: its purpose, and who states that purpose. The answers for the five lines are: first and third are to do; the other three are what it is for.
+    Draw two columns headed To do and For. Put these under the right heading: wash for prayer when not already pure; be purified; fast other days after illness (scholars set conditions and distinguish cases); ease; give thanks. Then write one rule you invent for a fictional club, and under it: its purpose, and who states that purpose. The answers for the five lines are: first and third are to do; the other three are what it is for.

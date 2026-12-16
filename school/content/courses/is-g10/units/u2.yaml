@@ -9,9 +9,9 @@ lessons: [is-g10.u2.l5, is-g10.u2.l6, is-g10.u2.l7, is-g10.u2.l8]
 likely_error: "Ranking the three scholars, or turning their words into \"Sunnis are against reason\" or \"reason comes first\"."
 repair: "Report what each one said, in his own terms. Name the scholar, keep his conditions, and do not speak for all Sunnis or add a winner."
 summary_points:
-  - "Kalam studies creed with reasoned argument. Some Sunnis and Hanbalis regarded such argument as a blameworthy innovation."
-  - "al-Maturidi wrote that following others does not excuse, since opposite views can be followed too; he named hearing and reason as two roots."
-  - "al-Ghazali described reason showing a messenger truthful, then stepping back and accepting what it could not reach and does not judge impossible."
+  - "Kalam studies creed with reasoned argument. Some Sunni scholars, many Hanbalis among them, criticised it; others used it."
+  - "al-Maturidi wrote that in belief, following others does not excuse without proof, since opposite views can be followed too; he named hearing and reason as two roots."
+  - "al-Ghazali described reason showing that there is a maker and that a messenger is truthful, then stepping back and accepting what it could not reach and does not judge impossible."
   - "Ibn Taymiyya held that going against sound report is going against clear reason, and that messengers do not report what reason knows to be impossible."
 key_visual: is-g10-u2-three-scholars
 handout:
@@ -36,8 +36,8 @@ investigation:
           id: notes
           prompt: Open each card and read it slowly.
           clues:
-            - { id: maturidi, label: "al-Maturidi, died 333 AH", reveal: "Opposite views can each be followed from forebears, so following does not excuse. Proof counts. Religion is known by two roots: hearing and reason." }
-            - { id: ghazali, label: "al-Ghazali, died 505 AH", reveal: "Reason shows the messenger truthful, then steps back and accepts what he says about God and the Last Day that it could not reach and does not judge impossible." }
+            - { id: maturidi, label: "al-Maturidi, died 333 AH", reveal: "Opposite views can each be followed from forebears, so in matters of belief following does not excuse, unless the one followed has a proof of reason. Religion is known by two roots: hearing and reason." }
+            - { id: ghazali, label: "al-Ghazali, died 505 AH", reveal: "Reason shows that the world has a maker and that the messenger is truthful, then steps back and accepts what he says about God and the Last Day that it could not reach and does not judge impossible. Example: reason alone cannot know that obedience leads to happiness in the next life." }
             - { id: taymiyya, label: "Ibn Taymiyya, died 728 AH", reveal: "Whoever goes against sound report goes against clear reason. Messengers do not report what reason knows to be impossible." }
     - id: match
       title: Who said it?
@@ -52,7 +52,7 @@ investigation:
             - { id: g, label: "al-Ghazali" }
             - { id: t, label: "Ibn Taymiyya" }
           items:
-            - { id: s1, text: "People who disagree can each follow their forebears, so following does not excuse.", category: m, feedback: "This is al-Maturidi's observation." }
+            - { id: s1, text: "People who disagree can each follow their forebears, so following in belief does not excuse without proof.", category: m, feedback: "This is al-Maturidi's observation." }
             - { id: s2, text: "Reason steps back after it has shown the messenger truthful.", category: g, feedback: "This is al-Ghazali's turning point." }
             - { id: s3, text: "Going against sound report is going against clear reason.", category: t, feedback: "This is one of Ibn Taymiyya's statements." }
             - { id: s4, text: "Religion is known by two roots, hearing and reason.", category: m, feedback: "al-Maturidi named these two roots." }
@@ -78,14 +78,14 @@ investigation:
           title: A fair sentence and an unfair one
           setup: "Compare two ways of writing about one scholar."
           moves:
-            - { label: Fair, text: "al-Maturidi wrote that following others does not excuse, because opposite views can be followed too." }
+            - { label: Fair, text: "al-Maturidi wrote that in belief, following others without proof does not excuse, because opposite views can be followed too." }
             - { label: Unfair, text: "Sunnis believe reason comes first." }
             - { label: Why, text: "The first names a scholar and keeps his reason. The second speaks for all Sunnis and adds a ranking." }
         - type: teachback
           id: chart
           prompt: "Make your three-column chart: one column for each scholar, with what he said about reason and about report or messengers. Under the chart, write two sentences comparing what they talk about, without ranking them."
           model: |
-            al-Maturidi: following others does not excuse; proof counts; hearing and reason are two roots. al-Ghazali: reason shows the messenger truthful, then accepts what it could not reach and does not judge impossible. Ibn Taymiyya: going against sound report goes against clear reason. All three speak of reason and of what comes by report or a messenger. Each asks about it in his own way, and the chart does not decide between them.
+            al-Maturidi: in belief, following others without proof does not excuse; hearing and reason are two roots. al-Ghazali: reason shows a maker and a truthful messenger, then accepts what it could not reach and does not judge impossible. Ibn Taymiyya: going against sound report goes against clear reason. All three speak of reason and of what comes by report or a messenger. Each asks about it in his own way, and the chart does not decide between them.
           criteria:
             - "Each column names one scholar and keeps to what his card says."
             - "No sentence speaks for all Sunnis or puts one scholar above another."
@@ -130,7 +130,7 @@ checks:
         kind: recall
         rationale: "Recall from lesson 5 of why some scholars distrusted kalam."
         type: choice
-        prompt: "Why did some Sunnis and Hanbalis distrust kalam, according to the museum's records?"
+        prompt: "Why did some Sunni scholars distrust kalam, according to the museum's records?"
         options:
           - { id: new, text: "They saw reasoned argument on creed as a blameworthy innovation.", correct: true, feedback: "Yes. This is the reason the records report, and only for some of them." }
           - { id: law, text: "They saw it as taking time that was owed to the study of trade law.", feedback: "The records give no reason about trade law. The worry was about the kind of argument itself." }
@@ -252,4 +252,4 @@ checks:
         unsure: "What can a chart of two accounts show, and what would need a judge?"
         hint: "Ask whether the title reports what was said or decides who was right."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }

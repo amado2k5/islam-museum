@@ -9,10 +9,10 @@ lessons: [is-g10.u6.l21, is-g10.u6.l22, is-g10.u6.l23, is-g10.u6.l24]
 likely_error: "Thinking that trust means only returning borrowed things."
 repair: "A charge can be a role, a secret or a living thing. Ask what was placed in your care, who it concerns and what it asks of you."
 summary_points:
-  - "Qur'an 4:58 names restoring deposits to their owners and judging justly. 33:72 speaks of a trust that man took on."
-  - "2:30 and 6:165 speak of viceroys in the earth. Commentators differ on the word, and this course does not choose."
+  - "Qur'an 4:58 names returning deposits and judging justly; Ibn Kathir reads trusts there as duties to God and people. 33:72 speaks of a trust that man took on, which Ibn Abbas, in Ibn Kathir, calls obedience or duties."
+  - "2:30 and 6:165 speak of viceroys in the earth. Commentators differ on the word; Ibn Kathir reads it in 2:30 as successive generations. This course does not choose."
   - "A report in Sahih al-Bukhari (number 893) calls each person a shepherd, responsible for those in their care."
-  - "Verses warn against squandering and excess, and name trade by mutual consent. They give no sums."
+  - "Verses warn against squandering and excess, and name trade by mutual consent, without listing every allowed transfer. They give no sums."
   - "When you apply a source to your own case, label the application as your reasoning."
 key_visual: is-g10-u6-kinds-of-charge
 handout:
@@ -134,11 +134,11 @@ checks:
         type: choice
         prompt: "Someone asks what viceroy means in 2:30. Which answer does what this course did?"
         options:
-          - { id: differ, text: "Say that commentators differ on it.", correct: true, feedback: "Yes. It reports the difference and claims no verdict." }
+          - { id: differ, text: "Say they differ, and name whose reading you give.", correct: true, feedback: "Yes. It reports the difference, attributes a reading and claims no verdict." }
           - { id: clear, text: "Say that the English makes it plain.", feedback: "The English word is one translator's choice. It does not settle the question." }
-          - { id: pick, text: "Say which reading sounds the best.", feedback: "Liking a reading is not support for it, and no commentary was opened." }
-        unsure: "What did the lesson say it had not read?"
-        hint: "Ask what has been shown about each answer."
+          - { id: pick, text: "Say Ibn Kathir's reading is what all held.", feedback: "He himself records another view. One commentator is not all of them." }
+        unsure: "Did the lesson report one view or agreement of all?"
+        hint: "Ask whose view each answer reports."
       - id: is-g10.u6.ca.3
         goal: is-g10.u6.o1
         kind: source
@@ -188,7 +188,7 @@ checks:
         prompt: "What does 4:29 set apart when it speaks of wealth among believers?"
         options:
           - { id: trade, text: "Trade by mutual consent.", correct: true, feedback: "Yes. This is the exception the verse names." }
-          - { id: gift, text: "Gifts to one's family.", feedback: "Family gifts are not the exception named in that verse." }
+          - { id: gift, text: "Gifts to one's family.", feedback: "Gifts are not the exception named there, though the verse does not exclude them." }
           - { id: feast, text: "Food for a festival.", feedback: "The verse names no festival." }
         unsure: "Recall the words that follow except."
         hint: "Think about what happens between two people in that verse."
@@ -244,4 +244,4 @@ checks:
         unsure: "Which case asks for more than a hand-back?"
         hint: "Ask what would go wrong if the thing were only returned at the end."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }

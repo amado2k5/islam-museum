@@ -12,7 +12,7 @@ summary_points:
   - "Verses 55:7-9 ask people not to exceed the measure and not to fall short of it."
   - "Verses 6:141 and 7:31 allow eating and drinking and warn against being prodigal."
   - "Two reports speak of charity when others eat from what a Muslim plants, and of reward for care of living creatures."
-  - "A hima reserves pasture under reported conditions; a waqf holds property while its yield benefits those named."
+  - "A hima reserves pasture under reported conditions; a waqf ordinarily keeps property while its yield benefits those named."
   - "A source can give a value. A number about a place needs data."
 key_visual: is-g10-u7-value-and-measure
 handout:
@@ -122,7 +122,7 @@ checks:
         options:
           - { id: keep, text: "Neither exceed it nor fall short of it.", correct: true, feedback: "Yes. Both limits are named." }
           - { id: raise, text: "Raise it a little each year in turn.", feedback: "The verses speak of not exceeding it. Nothing is said about raising it." }
-          - { id: spare, text: "Give more than it, to be generous.", feedback: "Going beyond the measure is what the second verse warns against." }
+          - { id: spare, text: "Weigh a little short when unwatched.", feedback: "Dishonest weighing falls short of the measure, which the third verse tells people not to do." }
         unsure: "Recall the two warnings in the three verses."
         hint: "There are two directions a person can go wrong. Which answer covers both?"
       - id: is-g10.u7.ca.2
@@ -134,7 +134,7 @@ checks:
         options:
           - { id: held, text: "It is held, and its yield serves those named.", correct: true, feedback: "Yes. The property stays and the yield is used." }
           - { id: ruler, text: "It is pasture that a ruler keeps for herds.", feedback: "That describes a hima." }
-          - { id: share, text: "It is sold in turn and the price given away.", feedback: "A waqf as reported cannot be sold." }
+          - { id: share, text: "It is sold in turn and the price given away.", feedback: "A waqf is ordinarily kept, not sold; on exchanging or ending one, the schools differ." }
         unsure: "What stays, and what is given out?"
         hint: "Ask what happens to the property itself and to what it brings in."
       - id: is-g10.u7.ca.3
@@ -187,7 +187,7 @@ checks:
         options:
           - { id: small, text: "It is small and not private property.", correct: true, feedback: "Yes. Both are reported conditions." }
           - { id: own, text: "It is the ruler's own private grazing.", feedback: "The records say it is not private property and the ruler may not keep it for himself." }
-          - { id: wide, text: "It is as wide as the ruler wishes it.", feedback: "The records report that it is small." }
+          - { id: wide, text: "It is as wide as the ruler wishes it.", feedback: "The records report that it is small, so that it does not crowd others out." }
         unsure: "Recall who it serves and how large it may be."
         hint: "Recall the list of conditions before reading the options."
       - id: is-g10.u7.cb.2
@@ -240,4 +240,4 @@ checks:
         unsure: "What does the club know, and what has it not counted?"
         hint: "Separate the rule of conduct from the size of the problem."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }

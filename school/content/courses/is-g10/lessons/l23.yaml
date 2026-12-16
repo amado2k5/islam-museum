@@ -9,7 +9,7 @@ outcome:
   can: list the charges a person in a fictional case holds and say who or what each one concerns
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: shepherd, term: shepherd, plain: "one who looks after a flock; in the report, each person, who is responsible for those in their care" }
   - { id: charge, term: charge, plain: "someone or something you are responsible for looking after" }
@@ -53,12 +53,13 @@ steps:
         ref: "h:bukhari-893"
         teach_heading: What the report says
         teach: |
-          A report in Sahih al-Bukhari (number 893), narrated by Abdullah ibn Umar, says that each of you is a shepherd and each of you is responsible for those in your care. It names a ruler, a man, a woman and a servant, each with a charge.
+          A report in Sahih al-Bukhari (number 893), narrated by Abdullah ibn Umar, says that each of you is a shepherd and each of you is responsible for those in your care. It names a ruler, responsible for those he rules; a man, for his family; a woman, for her husband's house; and a servant, for his master's property.
         applies: |
+          These are the report's examples, not a full map of family roles today, nor duties that children must take on.
           The people named stand in very different positions, yet each is called responsible. Responsibility here is not only for the powerful. The report does not mention students, note-takers or pets, so applying it to Rafi is our own reasoning.
       - type: text
         text: |
-          A shepherd does not treat the flock as a thing to use and forget. The picture suggests watching, protecting and answering for what is in your care. That is a reading of the picture, and you can test it: does it fit each person the report names?
+          The picture suggests watching, protecting and answering for what is in your care. That is a reading of the picture, and you can test it: does it fit each person the report names?
 
           Holding a charge also has edges. Rafi answers for the hour he agreed to mind his cousin. He does not answer for everything in his aunt's life. Naming a charge well means saying what it covers, and who gave it.
 
@@ -127,7 +128,7 @@ steps:
             - { id: home, text: "Looking after the post, the whole house and the neighbour's family.", feedback: "He was not asked to look after the house or the family." }
 
 recall:
-  - { id: is-g10.u6.l23.r1, q: "What does the report in Bukhari 893 say about shepherds?", a: "Each of you is a shepherd and responsible for those in your care. It names a ruler, a man, a woman and a servant, each with a charge." }
+  - { id: is-g10.u6.l23.r1, q: "What does the report in Bukhari 893 say about shepherds?", a: "Each of you is a shepherd and responsible for those in your care. It names a ruler for those he rules, a man for his family, a woman for her husband's house and a servant for his master's property." }
   - { id: is-g10.u6.l23.r2, q: "What should you say when you list a person's charge?", a: "What is in their care, who it concerns, what it covers and who gave it." }
 
 paper:

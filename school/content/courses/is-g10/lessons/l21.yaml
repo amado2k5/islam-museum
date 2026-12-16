@@ -9,11 +9,11 @@ outcome:
   can: name the thing held, its owner and the duty owed in a fictional case of trust
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: trust, term: trust, plain: "something placed in your care that you must treat as owed to someone" }
   - { id: owner, term: owner, plain: "the person the thing belongs to" }
-sources: ["q:4:58", "q:33:72"]
+sources: ["q:4:58", "q:33:72", "w:tafsir-ibn-kathir-arabic"]
 
 steps:
   - id: open
@@ -55,14 +55,18 @@ steps:
         teach: |
           The verse says that Allah commands you to restore deposits to their owners, and, if you judge between people, to judge justly. It calls this admonition comely, which means good and fitting, and says that Allah hears and sees.
         applies: |
-          The verse names two duties: give back what was deposited with you, and judge justly. A deposit is something left with someone to keep. In our case the key was left with Sami, so it is owed back to Mrs. Orla.
+          Ibn Kathir reads trusts here as duties to God as well as to people. A deposit is something left to be kept: Sami owes the key back to Mrs. Orla.
       - type: source
         ref: "q:33:72"
         teach_heading: What the verse says
         teach: |
           The verse says that the trust was offered to the heavens, the earth and the hills. They shrank from bearing it and were afraid of it. Man took it on. The verse ends by saying that man has proved a tyrant and a fool.
         applies: |
-          This verse presents a trust as something weighty to bear. It does not list here what the trust contains, so this lesson does not say. Do not read it as a verse about keys or parcels only.
+          Verse 33:72 presents a trust as something weighty to bear. The commentator Ibn Kathir reports from Ibn Abbas that the trust means obedience, or the obligatory duties. It is not a verdict on anyone.
+      - type: more
+        title: Where this explanation is
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: "Volume 2, page 338, on 4:58, and volume 6, page 488, on 33:72. Restated, not quoted."
       - type: example
         title: A worked example
         setup: "An invented neighbour leaves a bicycle in your shed while he moves house."

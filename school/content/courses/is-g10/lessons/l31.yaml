@@ -9,7 +9,7 @@ outcome:
   can: write a limits paragraph that names what facts, sources and your own role cannot settle
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: settle, term: settle, plain: "to decide a question so that it is no longer open" }
   - { id: limits, term: limits paragraph, plain: "the part of an analysis that says what it cannot decide, and why" }
@@ -60,12 +60,12 @@ steps:
         term: benefit
       - type: text
         text: |
-          Al-Ghazali (died 505 AH) wrote in al-Mustasfa that following a benefit is allowed under certain conditions. He also wrote that deciding from benefit alone is not a fifth source of law of its own, and that whoever derives a ruling from benefit alone has legislated.
+          Al-Ghazali (died 505 AH) wrote in al-Mustasfa that a benefit returning to a purpose known from the Qur'an, the Sunnah and consensus is not outside those sources. A supposed benefit that does not so return is rejected, and whoever follows it has legislated. So benefit has a place, under conditions.
       - type: more
         title: Where this is written
         source: "w:ghazali-mustasfa"
         text: |
-          This is volume 1, page 180, of the edition listed on the Sources page. The words above are the school's restatement, not a translation.
+          Volume 1, pages 173 to 180, of the edition on the Sources page. Restated, not translated.
       - type: text
         text: |
           A limits paragraph has three kinds of line. *Facts:* what I do not know. *Sources:* what mine does not say. *Role:* what I am not qualified to decide. Write each as a plain sentence, and leave it open.
@@ -126,7 +126,7 @@ steps:
 
 recall:
   - { id: is-g10.u8.l31.r1, q: "What three kinds of line can a limits paragraph have?", a: "What I do not know about the facts, what my source does not say, and what I am not qualified to decide." }
-  - { id: is-g10.u8.l31.r2, q: "What did al-Ghazali write about deciding a ruling from benefit alone?", a: "That it is not a fifth source of its own, and that whoever does so has legislated. He allowed following benefit under certain conditions." }
+  - { id: is-g10.u8.l31.r2, q: "What did al-Ghazali write about deciding a ruling from benefit alone?", a: "That a benefit not returning to a purpose known from the Qur'an, the Sunnah and consensus is rejected, and following it is legislating. One that returns to such a purpose has a place." }
 
 paper:
   title: Without a screen

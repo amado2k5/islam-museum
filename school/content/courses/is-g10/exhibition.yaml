@@ -13,7 +13,7 @@ steps:
   - title: Say what the source says.
     text: "Restate your source in your own words with its reference. Add one sentence on what it does not say about your case. About 10 minutes."
   - title: Weigh with care.
-    text: "Name the goods and harms you see and who they touch. Where you know that scholars differ, say so. Do not decide what anyone must do. About 10 minutes."
+    text: "Name who is affected, the aim and the means, and the goods and harms. Keep a claimed purpose apart from a shown one, and say why your source is relevant. Where you know that scholars differ, say so. Do not decide what anyone must do. About 10 minutes."
   - title: Write the limits and the question.
     text: "Write what your analysis cannot settle, and one precise question for a qualified scholar, with the facts that scholar would need. About 7 minutes."
   - title: Revise one claim.
@@ -36,9 +36,9 @@ cards:
   cases:
     - { id: case-garden, label: "The leaking tap", prompt: "In a shared garden, one tap drips all night. Some members say it is nobody's job; one says the person who last used it must pay." }
     - { id: case-notes, label: "The shared notes", prompt: "A pupil was lent a friend's study notes and has been asked by a third pupil for a copy." }
-    - { id: case-dog, label: "The dog by the gate", prompt: "A stray dog waits by a sports ground on a hot day. Members disagree about whether giving it water will keep it there." }
+    - { id: case-dog, label: "The dog by the gate", prompt: "A stray dog waits by a sports ground on a hot day. Members disagree about whether giving it water will keep it there. This is a case on paper: with a real animal, do not approach it; tell a responsible adult or an animal service." }
     - { id: case-post, label: "The confident post", prompt: "A post says that because a thing is good for the community, it is now a religious duty. It names no source." }
-    - { id: case-food, label: "The leftover trays", prompt: "After a club supper, full trays of food are about to be thrown out. Nobody knows how long they stood." }
+    - { id: case-food, label: "The leftover trays", prompt: "After a club supper, full trays of food are about to be thrown out. Nobody knows how long they stood. This is a case on paper: do not judge real food safety yourself; ask a responsible adult." }
     - { id: case-plot, label: "The fenced patch", prompt: "A neighbour fences part of a shared patch of grass and says it is now kept for their own use." }
 example:
   theme: "What does holding something for others ask of me?"
@@ -48,11 +48,11 @@ example:
   link: "The verse names returning trusts. The case tests whether lending includes copying, which the verse does not say. I would ask the friend first, and if a question of religious duty remains, ask a qualified scholar with those facts."
 models:
   - level: clear
-    label: "Qur'an 4:58 commands returning trusts to those they are owed to. The notes are the friend's. Known: one pupil was lent them. Missing: whether a copy was allowed. I would not copy them without asking."
-    comment: "Clear. The source is restated, facts and missing facts are kept apart, and the action stays inside what is known. To make it strong, say where the verse stops, name another view and write the question you would take to someone qualified."
+    label: "Qur'an 4:58 commands returning trusts to those they are owed to. Known: the friend's notes were lent to one pupil. Missing: whether a copy was allowed. A copy might help the third pupil; it might also go against what the friend wanted. I cannot settle whether copying is allowed."
+    comment: "Clear. The source is restated, known and missing facts are apart, a good and a harm are named and the limit is stated. To make it strong, say why the source is relevant, say where it stops, mark guesses and write the question."
   - level: strong
-    label: "Source: Qur'an 4:58 commands returning trusts and judging justly. It does not mention copying. Known: notes were lent to one pupil. Guessed: the friend would not mind. Missing: what was agreed. Some might say sharing helps learning; others that the owner decides. I cannot settle this from the verse. I first wrote \"copying is stealing\". I changed it to \"I do not have the owner's permission\". My question for a qualified scholar, if it still matters: when something is lent for one use, what may the borrower do with it, given that nothing was said about copying?"
-    comment: "Strong. It restates the source, marks where it stops, keeps known, guessed and missing apart, names two views without choosing for others, revises an overclaim and asks a precise question."
+    label: "Qur'an 4:58 commands returning trusts; it does not mention copying. It matters because notes were lent. Known: one pupil has them. Guessed: the friend would not mind. Missing: whether copying was allowed. Affected: the friend and two pupils. Helping is the aim; copying is the means and could cost trust. That it helps is my claim, not shown. I found no attributed scholarly disagreement. I changed \"copying is stealing\" to \"I do not know if I may\". The friend's answer would change my view. Question: if nobody said lent notes may be copied, what must be known before sharing a copy?"
+    comment: "Strong. It marks where the source stops and why it matters, keeps guesses marked, weighs aim against means without ruling, says honestly what was not found, revises an overclaim and asks a precise question."
 rubric:
   - criterion: The facts
     look: "Facts and guesses are mixed together."
@@ -62,14 +62,14 @@ rubric:
     look: "I say what \"Islam says\" without a reference."
     clear: "I restate the source with its reference and add nothing."
     strong: "I also say what the source does not say about this case."
-  - criterion: The differences
-    look: "I present one view as the only one."
-    clear: "I say that others may see it differently."
-    strong: "I describe the other view fairly, in words its holder would accept."
+  - criterion: Reasons and consequences
+    look: "I give an opinion without reasons."
+    clear: "I name who is affected, the aim and the means, and a good and a harm."
+    strong: "I also keep a claimed purpose apart from a shown one and say why my source is relevant."
   - criterion: The limits
-    look: "I end with a ruling."
-    clear: "I say what I cannot settle."
-    strong: "I revised one claim and ask a precise question a qualified person could answer."
-paper: "Fold a sheet into four parts headed Known and missing, Source, Differences and Limits. Fill them for one case. On the back, copy the four lines of the checklist, mark where you stand on each, rewrite one claim and keep the sheet somewhere of your own."
+    look: "I end with a ruling, or give one view as the only one."
+    clear: "I say what I cannot settle, and any difference I know of or that I found none."
+    strong: "I report differences fairly, revise one claim and ask a precise question."
+paper: "Fold a sheet into four parts headed Known and missing, Source, Reasons and consequences, and Differences and limits. Fill them for one case. On the back, copy the four lines of the checklist, mark where you stand on each, rewrite one claim and keep the sheet somewhere of your own."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }

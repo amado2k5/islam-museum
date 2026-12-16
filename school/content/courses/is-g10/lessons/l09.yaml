@@ -9,7 +9,7 @@ outcome:
   can: restate the question Ibn Rushd asked about philosophy and the answer he argued for
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: philosophy, term: philosophy, plain: "as Ibn Rushd used it here: looking at what exists and reflecting on how it points to its Maker" }
   - { id: demonstration, term: demonstration, plain: "a strict proof that goes step by step from sure starting points to a conclusion" }
@@ -64,7 +64,7 @@ steps:
           These two verses ask whether people will not look at how the camels are created and how the sky is raised.
       - type: text
         text: |
-          Then comes a second step. He held that *demonstration* does not lead to opposing what the law brings, because truth does not contradict truth; it agrees with it and bears witness to it. Where the outward wording of a text seems to differ from what has been demonstrated, he held that it should be given a *figurative interpretation*, within the rules of the Arabic language.
+          Then comes a second step. A separate argument concerns proof and wording. He held that *demonstration* does not lead to opposing what the law brings, because truth does not contradict truth; it agrees with it and bears witness to it. Where the outward wording of a text seems to differ from what has been demonstrated, he held that it should be given a *figurative interpretation*, within the rules of the Arabic language. He held that only people able to reason by demonstration should undertake such interpretation, and that it should not be declared to the general public or written in books meant for them.
       - type: gloss
         term: demonstration
       - type: gloss
@@ -95,7 +95,7 @@ steps:
           - { id: ask, text: "He asks what the law says about studying philosophy." }
           - { id: urge, text: "He argues that the law urges this study, citing verses on reflection." }
           - { id: agree, text: "He holds that demonstration does not oppose what the law brings." }
-          - { id: read, text: "Where wording seems to differ, he reads it figuratively within Arabic rules." }
+          - { id: read, text: "Where wording seems to differ, those able to demonstrate read it figuratively, within Arabic rules." }
         orders:
           - [ask, urge, agree, read]
         why: "The question comes first, then the answer with its verses. The claim that truth does not contradict truth supports the last step, which says what to do when wording seems to differ."
@@ -110,27 +110,27 @@ steps:
         prompt: An invented poster says Ibn Rushd held that any clear wording must be dropped whenever someone has a new idea. Which correction is fair?
         options:
           - id: proof
-            text: He spoke of demonstration, a strict proof, and kept within the rules of Arabic.
+            text: He required a strict proof, kept to the rules of Arabic and left the reading to those able.
             correct: true
             feedback: "Yes. The trigger he named is demonstration, not any new idea, and the reading stays inside the rules of the language."
-          - id: never
-            text: He held that the wording of a text is never read in any other sense.
-            feedback: "He did allow figurative interpretation in one situation. Look again at what brings it in."
-          - id: popular
-            text: He held that the sense most people prefer should decide the reading.
-            feedback: "Nothing in his argument as given here turns on what most people prefer. Ask what kind of support he required."
+          - id: anyone
+            text: He required a strict proof and Arabic rules, so any reader may then reread the wording.
+            feedback: "This drops a condition. Look at who he said should undertake the interpretation."
+          - id: agreed
+            text: He required all scholars to agree that the wording differs before it is reread.
+            feedback: "That makes his position a matter of consensus. What he named was demonstration."
         unsure: "What had to be present before he read a wording figuratively?"
         hint: "Ask what kind of support he required, and what limit the reading had to stay within."
         retry:
           prompt: "Another one. A speaker says Ibn Rushd thought the study was open to anyone, with no condition. Which reply fits what the lesson reports?"
           options:
             - { id: able, text: "He argued it was obligatory for those able to do it.", correct: true, feedback: "Yes. The condition of ability is part of what he argued." }
-            - { id: nobody, text: "He argued that nobody at all should take it up.", feedback: "He argued the opposite: the law urges it. The question is about who is able." }
-            - { id: scholars, text: "He argued it was only permitted, never encouraged.", feedback: "He said it was at least recommended, which is more than merely permitted." }
+            - { id: nobody, text: "He argued it was obligatory for every believer alike.", feedback: "This drops the condition of ability." }
+            - { id: scholars, text: "All scholars, al-Ghazali too, agreed it was required of the able.", feedback: "This turns one scholar's argument into agreement. Others disputed philosophers on some questions." }
 
 recall:
   - { id: is-g10.u3.l9.r1, q: "What question did Ibn Rushd ask at the start of Fasl al-Maqal?", a: "From the standpoint of the law, is the study of philosophy and logic permitted, forbidden or commanded (recommended or obligatory)?" }
-  - { id: is-g10.u3.l9.r2, q: "What did he hold about demonstration and the law?", a: "That demonstration does not lead to opposing what the law brings, because truth does not contradict truth. Where outward wording seems to differ, it is read figuratively within the rules of Arabic." }
+  - { id: is-g10.u3.l9.r2, q: "What did he hold about demonstration and the law?", a: "That demonstration does not lead to opposing what the law brings, because truth does not contradict truth. Where outward wording seems to differ, those able to demonstrate read it figuratively, within the rules of Arabic, and do not declare this to the general public." }
 
 paper:
   title: Without a screen

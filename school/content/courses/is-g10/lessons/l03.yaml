@@ -9,7 +9,7 @@ outcome:
   can: tell a claim that comes with support from a claim that only repeats what others say
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: claim, term: claim, plain: "something a person says is true" }
   - { id: proof, term: proof, plain: "support that gives a real reason to accept a claim" }
@@ -93,9 +93,9 @@ steps:
           - { id: check, label: "Gives support that can be checked" }
           - { id: copy, label: "Only repeats what others say or do" }
         items:
-          - { id: a, text: "\"The bus was late; the driver's log shows 8:20.\"", category: check, feedback: "A record that another person can open and read." }
+          - { id: a, text: "\"The bus was late: due 8:05, and the driver's log shows 8:20.\"", category: check, feedback: "A record that another person can open and read." }
           - { id: b, text: "\"The new rule is bad; my whole table thinks so.\"", category: copy, feedback: "Agreement of a group is not a reason about the rule." }
-          - { id: c, text: "\"The plant needs shade; I moved one pot and compared both.\"", category: check, feedback: "A comparison that someone else could repeat." }
+          - { id: c, text: "\"This plant may like shade; I moved one of two pots and compared them for a week.\"", category: check, feedback: "A comparison someone could repeat. More pots and time would be needed to be sure." }
           - { id: d, text: "\"That recipe is best because we have always made it.\"", category: copy, feedback: "Long habit says what was done, not why it is best." }
           - { id: e, text: "\"Water boiled in my test after six minutes; I timed it.\"", category: check, feedback: "A timed observation, and someone can time it again." }
           - { id: f, text: "\"The park is closed, I heard it somewhere.\"", category: copy, feedback: "No one is named who checked, and nothing to look at." }

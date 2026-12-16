@@ -9,7 +9,7 @@ outcome:
   can: sort reasons given for the rise of kalam by kind, and say why some scholars distrusted it
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: creed, term: creed, plain: "what a person holds to be true about God and related matters of belief" }
   - { id: kalam, term: kalam, plain: "theology that studies creed and argues about it with reasons" }
@@ -52,18 +52,16 @@ steps:
         term: kalam
       - type: text
         text: |
-          The museum's records, following the historian Ahmad Amin, say that kalam arose in the early Abbasid period out of the study of creed. They name causes from inside the Muslim community and causes from outside it. This lesson lists two inner ones.
+          The museum's records, following the historian Ahmad Amin, say that kalam took shape as a discipline in the early Abbasid period, out of earlier study of creed. They name causes from inside the Muslim community and causes from outside it. This lesson lists two inner ones.
 
           The first comes from the text itself: the Qur'an answers rival beliefs. A scholar who studies those answers is already looking at how a belief can be defended.
 
           The second comes from history: Muslims reflected further after the conquests.
-
-          The records name outer causes too. This lesson does not list them, so do not guess what they were.
       - type: gloss
         term: innovation
       - type: text
         text: |
-          Not everyone welcomed this. The records report that some Sunnis and Hanbalis regarded rational argument about creed as a blameworthy innovation. Say "some": this is not a claim about all of them.
+          Not everyone welcomed this. The records report that some Sunni scholars, many Hanbalis among them, criticised kalam, this way of arguing, as a blameworthy innovation; others used it. Criticising kalam is not the same as rejecting reasoning. Say "some": this is not a claim about all of them.
 
           Schools also took shape. The Ash'ari school is named after Abu al-Hasan al-Ash'ari, who died in 324 AH. The Maturidi school is named after al-Maturidi, who died in 333 AH. An early school, the Mu'tazila, gave reason a large part. The Mu'tazila are not counted as Sunni.
       - type: example
@@ -107,7 +105,7 @@ steps:
         prompt: An invented student writes, "Sunni scholars took up kalam because they all agreed reason was needed." Which rewrite keeps to what you read?
         options:
           - id: some
-            text: Kalam grew for several reasons, and some Sunnis and Hanbalis objected to it.
+            text: Kalam grew for several reasons, and some Sunni scholars objected to it.
             correct: true
             feedback: "Yes. It keeps both halves: there were causes for its rise, and there was also distrust from some."
           - id: none
@@ -140,7 +138,7 @@ steps:
 
 recall:
   - { id: is-g10.u2.l5.r1, q: "Name two inner causes the museum's records give for the rise of kalam.", a: "The Qur'an itself answers rival beliefs, and Muslims reflected further after the conquests." }
-  - { id: is-g10.u2.l5.r2, q: "Why did some Sunnis and Hanbalis distrust kalam?", a: "They regarded rational argument about creed as a blameworthy innovation. It is some of them, not all." }
+  - { id: is-g10.u2.l5.r2, q: "Why did some Sunni scholars distrust kalam?", a: "Some, many Hanbalis among them, regarded the method of kalam as a blameworthy innovation. Others used it. That is not the same as rejecting all reasoning." }
 
 paper:
   title: Without a screen

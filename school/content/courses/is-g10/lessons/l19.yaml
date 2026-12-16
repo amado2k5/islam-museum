@@ -9,7 +9,7 @@ outcome:
   can: say how a report limits excess, even in worship, and mark which part is your own reading
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: excess, term: excess, plain: "going further than is right, so that other goods are pushed out" }
   - { id: practice, term: practice, plain: "what a person regularly does" }
@@ -55,12 +55,12 @@ steps:
       - type: source
         ref: "h:bukhari-5063"
         teach: |
-          A report in Sahih al-Bukhari (number 5063), narrated by Anas ibn Malik, tells of three men. They planned to pray all night, to fast every day and never to marry. Prophet Muhammad said that he fasts and also breaks his fast, prays and also sleeps, and marries. The report ends with him naming his own way as the measure: whoever turns away from it is not of him.
+          A report in Sahih al-Bukhari (number 5063), narrated by Anas ibn Malik, tells of three men who thought Prophet Muhammad's worship, as described to them, little for themselves, reasoning that he had been forgiven and they had not. Each vowed something for always: to pray all night, to fast every day, never to marry. Prophet Muhammad said that he fasts and also breaks his fast, prays and also sleeps, and marries. The report ends with him naming his own way as the measure: whoever turns away from it is not of him.
       - type: text
         text: |
           Each plan took something good and left no room beside it. His answer set a partner next to each: fasting and eating, prayer and sleep, and a life of worship that includes marriage.
 
-          Why answer with his own *practice*? Here is a *reading*, which goes beyond the summary above: for Muslims his example shows how to worship, so describing it shows that devotion does not require the most extreme plan. The report limits excess even in worship, which is good in itself.
+          Why answer with his own *practice*? Here is a *reading*, which goes beyond the summary above: for Muslims his example shows how to worship, so describing it shows that devotion does not require the most extreme plan. The report limits excess even in worship, which is good in itself. It is about such vows, not about people who do not marry or cannot.
 
           The summary does not say that worship should be small, or give a number of hours or days. It also does not tell any particular person how much is right for them.
       - type: example
@@ -127,7 +127,7 @@ steps:
             - { id: rule, text: "Reading is good, so the report has nothing at all to say about how far it goes.", feedback: "The report's point is that even worship can be taken to excess." }
 
 recall:
-  - { id: is-g10.u5.l19.r1, q: "What had the three men planned, and what did Prophet Muhammad say he does?", a: "To pray all night, fast every day and never marry. He said that he fasts and breaks his fast, prays and sleeps, and marries." }
+  - { id: is-g10.u5.l19.r1, q: "What had the three men planned, and what did Prophet Muhammad say he does?", a: "Thinking his worship, as described, little for themselves, each vowed for always: to pray all night, fast every day or never marry. He said that he fasts and breaks his fast, prays and sleeps, and marries." }
   - { id: is-g10.u5.l19.r2, q: "What does the report not give?", a: "In the summary used here, it gives no number of hours or days and no ruling on how much is right for a particular person." }
 
 paper:

@@ -9,7 +9,7 @@ outcome:
   can: state what reason establishes first in al-Ghazali's account, and what it then accepts
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: theologian, term: theologian, plain: "a scholar who studies creed and argues about it with reasons" }
   - { id: miracle, term: miracle, plain: "an event beyond the ordinary, given as a sign for a messenger" }
@@ -53,8 +53,9 @@ steps:
         text: |
           Abu Hamid al-Ghazali, who died in 505 AH (1111 CE), wrote about theology near the start of a book on the principles of law, al-Mustasfa. He described a path with a turning point.
 
-          First, the theologian shows that miracles prove a messenger truthful. This is work for reason.
-
+          First, by reasoning, the theologian shows that the world needs a maker, and what must be true of that maker. He shows that sending messengers is possible and has happened, shown by miracles. This is work for reason.
+      - type: text
+        text: |
           Second, reason reaches the end of its own work here. It has shown that Prophet Muhammad is truthful, and then it steps back. al-Ghazali says, in effect, that it dismisses itself.
 
           Third, it accepts from him what he says about God and the Last Day. These are things reason could not reach on its own, and does not judge impossible.
@@ -84,11 +85,12 @@ steps:
         evidence: guided
         prompt: In al-Ghazali's account, what comes first, next and last?
         items:
-          - { id: shows, text: "Miracles are shown to prove the messenger truthful." }
+          - { id: maker, text: "Reasoning shows that the world needs a maker." }
+          - { id: shows, text: "Sending messengers is shown to be possible, and miracles show it has happened." }
           - { id: steps, text: "Reason, having reached that conclusion, steps back." }
           - { id: accepts, text: "What the messenger says about God and the Last Day is accepted." }
         orders:
-          - [shows, steps, accepts]
+          - [maker, shows, steps, accepts]
         why: "Reason does its own work first. It then steps back, and after that it accepts what it could not reach on its own and does not judge impossible."
         hint: "Which step would have no ground if the others had not happened?"
         unsure: "Ask what must already be settled before anyone accepts a report on trust."
@@ -135,10 +137,10 @@ steps:
             - { id: silent, text: "Reason has no role before or after any report arrives.", feedback: "Reason does the work of showing the messenger truthful." }
 
 recall:
-  - { id: is-g10.u2.l6.r1, q: "In al-Ghazali's account, what does reason establish first?", a: "That the messenger, Prophet Muhammad, is truthful; miracles are shown to prove it. Then reason steps back." }
+  - { id: is-g10.u2.l6.r1, q: "In al-Ghazali's account, what does reason establish first?", a: "That the world needs a maker, what must be true of the maker, and that messengers can be and have been sent, shown by miracles. So Prophet Muhammad is truthful; then reason steps back." }
   - { id: is-g10.u2.l6.r2, q: "What kind of things does reason then accept from him?", a: "What he says about God and the Last Day that reason could not reach on its own and does not judge impossible." }
 
 paper:
   title: Without a screen
   text: |
-    Draw three boxes in a row joined by arrows. Write in them: what reason shows; what reason then does; what is accepted. Then write two sentences, one beginning "I cannot find out" and one beginning "It is impossible", about an invented locked box. Check: your boxes read truthfulness, stepping back, what he says about God and the Last Day. Your two sentences should not mean the same.
+    Draw three boxes in a row joined by arrows. Write in them: what reason shows; what reason then does; what is accepted. Then write two sentences, one beginning "I cannot find out" and one beginning "It is impossible", about an invented locked box. Check: your boxes read a maker and a truthful messenger, stepping back, what he says about God and the Last Day. Your two sentences should not mean the same.

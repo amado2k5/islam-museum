@@ -9,11 +9,11 @@ outcome:
   can: report what two verses say about viceroys and that commentators differ on the word, without choosing
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: viceroy, term: viceroy, plain: "in everyday English, someone who governs on behalf of a king or queen" }
   - { id: commentator, term: commentator, plain: "a scholar who explains the Qur'an, passage by passage" }
-sources: ["q:2:30", "q:6:165"]
+sources: ["q:2:30", "q:6:165", "w:tafsir-ibn-kathir-arabic"]
 
 steps:
   - id: open
@@ -65,14 +65,18 @@ steps:
           Here what people have been given is a test. That helps when you think about trust, though the verse does not use the word trust.
       - type: text
         text: |
-          Commentators differ on what the word translated as viceroy means. This course has not opened their commentaries, so it does not report which scholar held which reading, and it does not choose one. Pickthall's English word is his choice of translation. It does not settle the question.
+          Commentators differ on the word translated as viceroy. Ibn Kathir explains it in 2:30 as people who succeed one another, generation after generation. He records and rejects the view, held by some commentators, that Adam alone is meant. This course gives no verdict of its own. Pickthall's English word is his translation; it should not be read as saying that God needs anyone to stand in for Him.
+      - type: more
+        title: Where this explanation is
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: "Volume 1, page 216, on 2:30, in the text on the Sources page. Restated, not quoted."
       - type: example
         title: A worked example
         setup: "Someone writes: \"Scholars agree that viceroy means owner of the earth.\""
         moves:
           - { label: Check the verses, text: "2:30 and 6:165 use the word viceroy. Neither says that people own the earth." }
-          - { label: Check the scholars, text: "No commentator is named, and commentators differ on the word." }
-          - { label: Rewrite, text: "\"Two verses speak of a viceroy in the earth. Commentators differ on what the word means.\"" }
+          - { label: Check the scholars, text: "Ibn Kathir reads it as generations, and commentators differ." }
+          - { label: Rewrite, text: "\"Two verses speak of a viceroy in the earth. Commentators differ; Ibn Kathir reads it as successive generations.\"" }
 
   - id: try
     title: What kind of claim?
@@ -89,7 +93,7 @@ steps:
           - { id: i1, text: "The angels asked about harm and bloodshed.", category: verse, feedback: "2:30 reports their question." }
           - { id: i2, text: "People were raised in rank, some above others, and are tried by what they were given.", category: verse, feedback: "6:165 says this." }
           - { id: i3, text: "Those of higher rank are better people.", category: more, feedback: "6:165 speaks of rank and of a test. It does not say the higher rank is the better person." }
-          - { id: i4, text: "One commentator's reading of viceroy is the only right one.", category: more, feedback: "No commentator has been read here, and they differ on the word." }
+          - { id: i4, text: "One commentator's reading of viceroy is the only right one.", category: more, feedback: "Commentators differ on the word, and this course gives no verdict." }
           - { id: i5, text: "The answer to the angels was that He knows what they do not.", category: verse, feedback: "2:30 ends with this answer." }
         hint: "For each line, ask whether you can point to it in what the verses say."
 
@@ -126,7 +130,7 @@ steps:
 
 recall:
   - { id: is-g10.u6.l22.r1, q: "What do 2:30 and 6:165 say about viceroys?", a: "In 2:30 the angels are told of a viceroy to be placed in the earth and ask about harm and bloodshed. In 6:165 people are placed as viceroys, raised in rank, and tried by what they are given." }
-  - { id: is-g10.u6.l22.r2, q: "How should you report the meaning of the word viceroy?", a: "Say that commentators differ on the word, and do not choose a reading or name a scholar's view you have not read." }
+  - { id: is-g10.u6.l22.r2, q: "How should you report the meaning of the word viceroy?", a: "Say that commentators differ, give a reading only with its holder, such as Ibn Kathir's successive generations, and do not choose." }
 
 paper:
   title: Without a screen

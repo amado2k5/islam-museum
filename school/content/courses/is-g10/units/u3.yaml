@@ -9,7 +9,7 @@ lessons: [is-g10.u3.l9, is-g10.u3.l10, is-g10.u3.l11, is-g10.u3.l12]
 likely_error: "Treating a verse as a science textbook, or thinking that science answers what to do."
 repair: "Name the kind of question first: what is the case, what a text says, or what ought to be done. Each needs its own support."
 summary_points:
-  - "Ibn Rushd argued that the law urges philosophy for those able, and that demonstration does not oppose what the law brings."
+  - "Ibn Rushd argued that the law urges philosophy for those able, and, separately, that demonstration does not oppose what the law brings; only those able should interpret where wording seems to differ, not for the general public."
   - "Al-Ghazali held that mathematics carries no religious matter either way, and warned against stretching it or denying it."
   - "A report in Sahih Muslim tells a command about religion from an opinion of Prophet Muhammad's own on a practical matter."
   - "A measurement, a reading of a text and a decision are different kinds of answer."
@@ -38,7 +38,7 @@ investigation:
           prompt: Open each card and note the date.
           clues:
             - { id: rushd, label: "Ibn Rushd", reveal: "Died 595 AH (1198 CE). Argued that the law urges philosophy for those able, and that demonstration does not oppose what the law brings." }
-            - { id: maturidi, label: "al-Maturidi", reveal: "Died 333 AH (944 CE). Following others without proof excuses nobody. Religion is known by two roots, transmitted report and reason." }
+            - { id: maturidi, label: "al-Maturidi", reveal: "Died 333 AH (944 CE). In belief, following others does not excuse, unless the one followed has a proof of reason. Religion is known by two roots, transmitted report and reason." }
             - { id: taymiyya, label: "Ibn Taymiyya", reveal: "Died 728 AH (1328 CE). Whoever goes against sound report has also gone against clear reason. Messengers report what reason cannot find alone, not what it knows to be impossible." }
             - { id: ghazali, label: "al-Ghazali", reveal: "Died 505 AH (1111 CE). Mathematics has no religious matter either way and its proofs cannot be denied once understood; he warned of two harms." }
     - id: order
@@ -73,7 +73,7 @@ investigation:
           id: chronology
           prompt: "Write your chronology: four dated lines with one sentence each on what the scholar argued, then one sentence on what the dates do not show."
           model: |
-            944 CE: al-Maturidi argued that following others without proof excuses nobody. 1111 CE: al-Ghazali accepted the proofs of mathematics and warned of two harms. 1198 CE: Ibn Rushd argued that the law urges philosophy for those able. 1328 CE: Ibn Taymiyya held that sound report and clear reason do not oppose each other. The dates do not show who influenced whom, or which argument is right.
+            944 CE: al-Maturidi argued that in belief, following others without proof does not excuse. 1111 CE: al-Ghazali accepted the proofs of mathematics and warned of two harms. 1198 CE: Ibn Rushd argued that the law urges philosophy for those able. 1328 CE: Ibn Taymiyya held that sound report and clear reason do not oppose each other. The dates do not show who influenced whom, or which argument is right.
           criteria:
             - "The four are in date order, each with a year."
             - "Each sentence reports the scholar's own claim and does not rank him."
@@ -243,4 +243,4 @@ checks:
         unsure: "Where did the number ten come from?"
         hint: "Separate the value from the figure, and ask what supports each one."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }

@@ -9,11 +9,11 @@ outcome:
   can: apply the limits that three verses name on spending, dealing and consuming to a fictional case
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: squander, term: squander, plain: "to waste or throw away what you have" }
   - { id: prodigal, term: prodigal, plain: "using up far more than is fitting" }
-sources: ["q:17:26-27", "q:7:31", "q:4:29"]
+sources: ["q:17:26-27", "q:7:31", "q:4:29", "w:tafsir-ibn-kathir-arabic"]
 
 steps:
   - id: open
@@ -69,7 +69,11 @@ steps:
         teach: |
           The verse tells believers not to squander their wealth among themselves in vanity, except it be a trade by mutual consent, and not to kill one another. It says that Allah is ever Merciful to them.
         applies: |
-          Dealings between people matter too: the verse sets apart trade that both sides agree to.
+          Ibn Kathir explains in vanity as unlawful ways of gaining others' property, such as usury and gambling. The verse sets apart agreed trade; its words are not a full list of allowed transfers, and gifts are not excluded.
+      - type: more
+        title: Where this explanation is
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: "Volume 2, page 268, on 4:29, in the text on the Sources page. Restated, not quoted."
       - type: example
         title: A worked example
         setup: "An invented girl plans to buy five notebooks she will never use, only because they are on offer."

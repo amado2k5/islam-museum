@@ -9,7 +9,7 @@ outcome:
   can: match examples to al-Ghazali's five and say where the list comes from
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: maslaha, term: maslaha, plain: "benefit; for al-Ghazali here, keeping what the law aims to keep" }
   - { id: intellect, term: intellect, plain: "the power to think and understand" }
@@ -56,7 +56,7 @@ steps:
         text: |
           Al-Ghazali (died 505 AH / 1111 CE) wrote a book on the principles of law called al-Mustasfa. There he explained that by maslaha, or benefit, he meant keeping the aim of the law. He wrote that the law's aim for people is five: to preserve their religion, their lives, their intellect, their lineage and their property.
 
-          Whatever preserves these five, he wrote, is a benefit, and whatever loses them is a harm. He placed keeping them at the level of necessities, the strongest level.
+          Whatever preserves these five, he wrote, is a benefit, and whatever loses them is a harm. So each aim means keeping and protecting from harm, and is wider than a simple example. He placed keeping them at the level of necessities, the strongest level.
       - type: text
         text: |
           So the list is a scholar's statement about the law's aim. It is found in his book, and it is not a verse of the Qur'an. When you use it, say whose list it is. When you place an example under one of the five, that step is your own reasoning. Later in this unit you will see that al-Shatibi also wrote of five necessities.
@@ -82,19 +82,28 @@ steps:
       - type: sort
         id: sort
         evidence: guided
-        prompt: These invented examples are ours, not al-Ghazali's. Which of his five does each most directly keep?
+        prompt: These invented examples are ours, not al-Ghazali's. Which aim does each most directly keep?
         categories:
           - { id: religion, label: "Religion" }
           - { id: life, label: "Life" }
           - { id: intellect, label: "Intellect" }
-          - { id: other, label: "Lineage or property" }
         items:
           - { id: i1, text: "A man is pulled from a river before he drowns.", category: life, feedback: "What is at stake is that he stays alive." }
-          - { id: i2, text: "A worker is free to stop and pray at the time of prayer.", category: religion, feedback: "What is kept is the worker's practice of religion." }
-          - { id: i3, text: "A student refuses something that would leave him unable to think clearly.", category: intellect, feedback: "What is kept is the power to think." }
-          - { id: i4, text: "A family record keeps clear who a child's parents are.", category: other, feedback: "This is lineage: who descends from whom." }
-          - { id: i5, text: "A borrowed bicycle is returned to its owner undamaged.", category: other, feedback: "This is property: what a person owns." }
+          - { id: i2, text: "A worker is free to stop and pray at the time of prayer.", category: religion, feedback: "One small part of keeping religion: the worker's practice." }
+          - { id: i3, text: "A student refuses something that would leave him unable to think clearly.", category: intellect, feedback: "What is kept is the power to think, here by keeping harm away." }
         hint: "Ask of each example: what would be lost if this had not happened?"
+      - type: sort
+        id: sort2
+        evidence: guided
+        prompt: Now the other two. Lineage or property?
+        categories:
+          - { id: lineage, label: "Lineage" }
+          - { id: property, label: "Property" }
+        items:
+          - { id: i4, text: "A family record keeps clear who a child's parents are.", category: lineage, feedback: "This is one small example of keeping lineage: who descends from whom." }
+          - { id: i6, text: "A record that names the wrong father by descent is corrected.", category: lineage, feedback: "Here lineage is kept by keeping harm away." }
+          - { id: i5, text: "A borrowed bicycle is returned to its owner undamaged.", category: property, feedback: "This is property: what a person owns." }
+        hint: "Ask whether it concerns family descent or something owned."
       - type: safety
         title: When someone is in danger
         text: |

@@ -9,7 +9,7 @@ outcome:
   can: separate a command about religion from an opinion on a practical skill, as the report of the date palms does
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
 terms:
   - { id: pollinate, term: pollinate, plain: "to move pollen to a flower so that fruit can grow; growers of date palms can do it by hand" }
   - { id: command, term: command, plain: "an instruction that is to be followed" }
@@ -48,7 +48,7 @@ steps:
       - type: source
         ref: "h:muslim-2362"
         teach: |
-          A report in Sahih Muslim (number 2362), narrated by Rafi ibn Khadij, says that at Madinah, after a remark of Prophet Muhammad led people to stop pollinating their palms, the harvest fell. He then said that he is a human being: what he commands them about their religion they should take, and what he says from his own opinion is a human opinion.
+          A report in Sahih Muslim (number 2362), narrated by Rafi ibn Khadij, says that at Madinah, after a remark of Prophet Muhammad led people to stop pollinating their palms, the harvest fell. He then said that he is a human being: what he commands them about their religion they should take, and what he tells them from his own opinion is a human opinion.
       - type: source
         ref: "h:muslim-2363"
         teach: |
@@ -124,7 +124,7 @@ steps:
             - { id: only, text: "It is wrong only because the report was about animals.", feedback: "The report is about date palms. The trouble is how far the friend stretches it." }
 
 recall:
-  - { id: is-g10.u3.l11.r1, q: "What two kinds of saying does the report in Sahih Muslim 2362 tell apart?", a: "What Prophet Muhammad commands about religion, which is to be taken, and what he says from his own opinion, which is a human opinion." }
+  - { id: is-g10.u3.l11.r1, q: "What two kinds of saying does the report in Sahih Muslim 2362 tell apart?", a: "What Prophet Muhammad commands about religion, which is to be taken, and what he tells them from his own opinion, which is a human opinion." }
   - { id: is-g10.u3.l11.r2, q: "What does the other account (number 2363) add?", a: "That the people know the affairs of their world better." }
 
 paper:
