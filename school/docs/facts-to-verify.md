@@ -382,3 +382,18 @@ No person has checked any of these.
    Islam article the school has not opened.
 5. The House of Wisdom's part in translation is given as Ahmad Amin's account; other historians judge it differently.
 6. ChatGPT's findings file lists five further doubts for specialists.
+
+## Islamic Studies 11 (`is-g11`), 16 December 2026
+
+Written by AI workers (Claude Sonnet 5.5). Nothing below is word for word in a cited source; no person has checked
+any of it.
+
+- **Course framing:** "what the source says, what someone concludes with reasons, what a reader assumes"; "right"
+  as the other side of a duty; the consultation steps; the testing of charter clauses.
+- **Readings the course makes its own:** applying 2:30 beside 57:7 to wealth; 9:60 read as the zakat list;
+  "riba", waqf and standing for a funeral as described from the museum's records and the reports.
+- **Differences between the schools** (cancelling a sale, waqf, riba, witnessing a debt) come from museum records
+  of the Kuwaiti Encyclopaedia and Ibn Kathir, not from the works themselves.
+- **History:** the 586 date for Hilf al-Fudul, twelve men and four women to Abyssinia, and the summary of the
+  Constitution of Medina are the museum's records; the books they cite were not opened.
+- **Fictional cases and safety advice** are the course's own.

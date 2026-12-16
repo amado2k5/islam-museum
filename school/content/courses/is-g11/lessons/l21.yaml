@@ -1,0 +1,169 @@
+id: is-g11.u6.l21
+unit: is-g11.u6
+number: 21
+slug: nations-and-tribes
+title: Many peoples, one question
+question: What does the Qur'an say about human difference?
+outcome:
+  id: is-g11.u6.o21
+  can: explain 49:13 and 30:22 on difference without turning difference into a ranking of peoples
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
+terms:
+  - { id: sign, term: sign, plain: "something that points people to think about Allah" }
+  - { id: ranking, term: ranking, plain: "putting people in order from higher to lower" }
+  - { id: taqwa, term: taqwa, plain: "being mindful of Allah and living by it" }
+sources: ["q:49:13", "q:30:21-22"]
+
+steps:
+  - id: open
+    title: A club poster
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a made-up language club in Cresswell, a poster says, "Our language is the best, so our members matter most." Some pupils feel uneasy but cannot say why.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect the Qur'an to say about differences of language and people?
+        options:
+          - id: purpose
+            text: Difference is part of creation and can lead people to know one another.
+            correct: true
+            feedback: "You will test this against two verses."
+          - id: erase
+            text: Difference is a mistake that believers should try to remove.
+            feedback: "Look at how the verses speak of languages and peoples before deciding."
+          - id: order
+            text: Some nations are set above others by their birth.
+            feedback: "Read what makes a person noble in the first verse."
+        unsure: "Think of a gathering where many languages are spoken. What could people gain from it?"
+        hint: "Ask whether difference is presented as a problem or as something to learn from."
+
+  - id: read
+    title: Two passages
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:49:13"
+        teach_heading: What this verse says
+        teach: |
+          The verse speaks to all people. Allah created them male and female and made them nations and tribes so that they may know one another. The noblest in His sight is, in Pickthall's words, the best in conduct. The Arabic speaks of *taqwa*, which commentators explain as the measure, not family line. Allah knows and is aware.
+        applies: |
+          Difference is given a purpose: knowing one another. Honour with Allah goes by taqwa, not by nation, tribe, language or appearance.
+      - type: gloss
+        term: taqwa
+      - type: source
+        ref: "q:30:21-22"
+        teach_heading: What these verses say
+        teach: |
+          Among Allah's signs, one verse names mates created so that people find rest, with love and mercy between them. The next names the creation of the heavens and the earth, and the difference of languages and colours, as *signs* for people who know.
+        applies: |
+          For this lesson the second verse matters: languages and colours are named as signs, not as defects.
+      - type: gloss
+        term: sign
+      - type: text
+        text: |
+          Neither passage lists any nation or language as higher. A *ranking* by birth or speech would be a reader's addition. The verse also places the judging of nobility in Allah's sight, so a person cannot read another's standing off a face or an accent.
+      - type: gloss
+        term: ranking
+      - type: figure
+        asset: is-g11-u6-belief-and-courtesy
+      - type: example
+        title: A worked example
+        setup: "Tariq hears a pupil say that people who speak differently are less clever."
+        moves:
+          - { label: Source says, text: "30:22 names different languages among the signs." }
+          - { label: Also, text: "49:13 ties honour with Allah to taqwa." }
+          - { label: So, text: "The verses give no support to judging cleverness or worth by language." }
+
+  - id: try
+    title: Sort the claims
+    minutes: 4
+    blocks:
+      - type: sort
+        id: claims
+        evidence: guided
+        prompt: Does the sentence come from the verses, or does a reader add it?
+        categories:
+          - { id: verse, label: "The verses say it" }
+          - { id: added, label: "A reader adds it" }
+        items:
+          - { id: c1, text: "People were made nations and tribes so that they may know one another.", category: verse, feedback: "This is in 49:13." }
+          - { id: c2, text: "The difference of languages and colours is among the signs.", category: verse, feedback: "This is in 30:22." }
+          - { id: c3, text: "One language is nobler than all others.", category: added, feedback: "Neither passage says this." }
+          - { id: c4, text: "The noblest in Allah's sight is the one with most taqwa.", category: verse, feedback: "This is in 49:13." }
+          - { id: c5, text: "I can tell who is noblest by looking at them.", category: added, feedback: "The verse puts nobility in Allah's sight. It does not let an onlooker judge." }
+        hint: "Point to the words. If you cannot, a reader has added it."
+
+  - id: repair
+    title: Knowing one another
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A person may like their own language and family and still say nothing that lowers others. Knowing one another takes questions and listening, not only tolerating from a distance.
+      - type: safety
+        title: If someone is being hurt
+        text: |
+          If you or someone else is mocked, threatened or unsafe, tell a trusted adult as soon as you can. If they do not help, tell another. In immediate danger, contact local emergency services when it is safe. You do not need proof.
+      - type: choice
+        id: proud
+        evidence: guided
+        prompt: A pupil says, "I love my language, so I must think it is better." Which reply fits the verses best?
+        options:
+          - id: love
+            text: You can love your language without ranking other people below you.
+            correct: true
+            feedback: "Yes. Loving your own language and honouring others can go together."
+          - id: hide
+            text: Then you should stop using your language, so that no one feels different.
+            feedback: "30:22 names languages among the signs. Difference is not treated as something to hide."
+          - id: agree
+            text: That is true, because a person can only love one thing by placing it above.
+            feedback: "Neither passage says that. Loving something is not the same as ranking people."
+        unsure: "Can two people each love their own home town without one being better?"
+        hint: "Separate liking something from judging people."
+
+  - id: transfer
+    title: A new setting
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          The made-up Orchard Hill choir welcomes singers from many places. A member says new singers should sing only in the older members' language, because it shows they belong.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which proposal best fits the idea of knowing one another?
+        options:
+          - id: share
+            text: Sing in several languages over the year, with members teaching one another.
+            correct: true
+            feedback: "Yes. It treats difference as something to learn from and lowers no one."
+          - id: only
+            text: Keep one language only, so that everyone sounds the same and fits in.
+            feedback: "Sharing a language can help, but making one a test of belonging treats others as lesser."
+          - id: apart
+            text: Give each language its own choir, so that the groups never need to meet.
+            feedback: "Kept apart, people have little chance to know one another."
+        unsure: "Which plan helps members learn something about each other?"
+        hint: "Ask which plan puts people in contact without ranking them."
+        retry:
+          prompt: "Another one. A new pupil in a made-up school is mocked for an accent. What best reflects the verses?"
+          options:
+            - { id: kind, text: "Stand by the pupil and ask about their words with real interest.", correct: true, feedback: "Yes. It honours the difference and helps people know one another." }
+            - { id: copy, text: "Tell the pupil to lose the accent quickly to stop the mocking.", feedback: "That puts the burden on the pupil. The fault is in the mocking." }
+            - { id: silent, text: "Say nothing, since accents are not something the verses mention.", feedback: "The verses speak of languages and of how people stand before Allah. Silence leaves the mocking to continue." }
+
+recall:
+  - { id: is-g11.u6.l21.r1, q: "What purpose does 49:13 give for nations and tribes?", a: "That people may know one another." }
+  - { id: is-g11.u6.l21.r2, q: "What does 49:13 connect with nobility in Allah's sight?", a: "Taqwa, being mindful of Allah and living by it, not nation, tribe or language." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns. In one, write what the verses say about difference. In the other, write one ranking idea that a reader might add. Then cross out the added idea and say why, in one line.

@@ -1,0 +1,146 @@
+id: is-g11.u2.l6
+unit: is-g11.u2
+number: 6
+slug: matters-by-counsel
+title: Matters by counsel
+question: Why does the Qur'an praise consultation?
+outcome:
+  id: is-g11.u2.o6
+  can: say what 42:38 praises and design a fair way for a group to consult
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
+terms:
+  - { id: consult, term: consultation, plain: "asking people for their views before deciding something that touches them" }
+  - { id: counsel, term: counsel, plain: "advice and views shared to reach a decision" }
+  - { id: method, term: method, plain: "the steps used to do something" }
+sources: ["q:42:38"]
+
+steps:
+  - id: open
+    title: A quick vote
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional study group must choose a day to meet. One member says, "Let the loudest voice decide. It saves time, and the Qur'an only asks that somebody talk about it."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you test in that remark?
+        options:
+          - { id: praise, text: "What the verse really praises about deciding things together.", correct: true, feedback: "Yes. Look for how the verse speaks of shared matters." }
+          - { id: fast, text: "Whether a loud voice can be heard at the back of the room.", feedback: "Hearing matters, but it does not show what the verse says." }
+          - { id: day, text: "Whether most members happen to be free on the day chosen.", feedback: "That is worth knowing later. First find what the verse praises." }
+        unsure: "The speaker says the Qur'an asks only for talk. How could you check that?"
+        hint: "Read the words about shared affairs."
+
+  - id: read
+    title: Read the verse
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:42:38"
+        teach_heading: What the verse says
+        teach: |
+          The verse describes people who answer the call of their Lord, establish worship, have their affairs as a matter of counsel, and spend from what God has given them. Counsel is listed among these marks of faithful people.
+        applies: |
+          The verse praises consulting. It does not set out who must be asked, how votes are counted or who has the last word.
+      - type: gloss
+        term: consult
+      - type: gloss
+        term: counsel
+      - type: gloss
+        term: method
+      - type: text
+        text: |
+          Consulting is more than letting people talk. A fair method can ask who is affected, give each a real chance to speak, listen to reasons and say how the decision was made. These steps are this lesson's suggestion, not words of the verse.
+
+          Scholars discuss how consultation should work in particular settings. This lesson tests no single system.
+      - type: example
+        title: A worked example
+        setup: "A fictional reading circle chooses its next book."
+        moves:
+          - { label: Who is affected, text: "Every member who will read it." }
+          - { label: How they speak, text: "Each names one book and a reason; written notes are welcome." }
+          - { label: How it is decided, text: "The reasons are compared, then a choice is announced with why." }
+
+  - id: try
+    title: Put the steps in order
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          This group has three rules. Nobody can give a view on a question they have not heard. A reason can be weighed only after it has been given. The group announces a choice together with why, so the weighing must already be done.
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: Put the group's plan in order.
+        items:
+          - { id: ask, text: "Tell every member the question." }
+          - { id: speak, text: "Each member has a chance to speak." }
+          - { id: weigh, text: "Weigh the reasons given." }
+          - { id: tell, text: "Announce the choice and say why." }
+        orders:
+          - [ask, speak, weigh, tell]
+        why: "Views need a question first, weighing needs reasons that were given, and the announcement explains a weighing already done."
+        hint: "For each step, ask what must already have happened before it can be done."
+
+  - id: repair
+    title: Repair the quick vote
+    minutes: 3
+    blocks:
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: Which change makes the group's consultation fairer?
+        options:
+          - { id: each, text: "Give every member a turn, including a written way for quieter ones.", correct: true, feedback: "Yes. It lets views be heard that a loud voice would cover." }
+          - { id: loud, text: "Keep the loudest voice first, so the group moves on quickly.", feedback: "Speed is not the same as counsel. Others may have good reasons." }
+          - { id: after, text: "Ask members for views after the day is already fixed.", feedback: "Views asked too late cannot shape the decision." }
+        unsure: "Who might not speak in the old way, and why would their views count?"
+        hint: "Look for a change that widens who is heard."
+      - type: safety
+        title: Speaking up safely
+        text: |
+          A fair meeting never forces anyone to share private matters. Safety worries do not belong in a group vote. If you are unsafe, frightened or being hurt, tell a trusted adult as soon as you can. If they do not help, tell another. In immediate danger, contact local emergency services when it is safe. You do not need proof.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional youth centre will change its opening hours. The organiser says, "I will ask two close friends and announce the result. That is consultation."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best comment?
+        options:
+          - { id: affected, text: "Ask a range of those affected, and explain how their views shaped the choice.", correct: true, feedback: "Yes. It brings in the people whose lives the change touches. This is the course's design, not a rule in the verse." }
+          - { id: enough, text: "Two friends are enough, since the verse does not give a number.", feedback: "Silence about a number does not make a narrow group a fair one." }
+          - { id: never, text: "The verse forbids any organiser from making a final decision.", feedback: "The verse praises counsel. It says nothing about who decides at the end." }
+        reason:
+          prompt: What does the verse itself not tell you?
+          options:
+            - { id: rules, text: "How many people to ask and how to count views.", correct: true, feedback: "Yes. Those are design choices." }
+            - { id: praise, text: "That affairs are a matter of counsel.", feedback: "The verse does say that." }
+            - { id: list, text: "That counsel appears among qualities of faithful people.", feedback: "It is listed in the same verse." }
+        unsure: "Which people will feel the new hours, and have they been heard?"
+        hint: "Separate what the verse praises from the method you design."
+        retry:
+          prompt: "Another one. A club says, \"We asked everyone, but we had already decided, so their answers did not matter.\" What is the best comment?"
+          options:
+            - { id: late, text: "Asking when nothing can change is not real counsel. Say what is still open.", correct: true, feedback: "Yes. Honest consultation says what can still be decided." }
+            - { id: fine, text: "It is counsel, because every person was asked a question.", feedback: "Asking is one part. Views that cannot matter are not being taken seriously." }
+            - { id: skip, text: "It would be better never to ask anyone about anything again.", feedback: "The verse praises counsel. The repair is to ask honestly." }
+
+recall:
+  - { id: is-g11.u2.l6.r1, q: "What does 42:38 list beside consultation?", a: "Answering the call of the Lord, establishing worship and spending from what God has given." }
+  - { id: is-g11.u2.l6.r2, q: "What does the verse leave to be designed?", a: "Who is asked, how views are heard and how the choice is made." }
+
+paper:
+  title: Without a screen
+  text: |
+    Choose an invented group and a decision. Write who is affected, how each can speak, and how the choice will be explained. Mark which parts come from 42:38 (only the praise of counsel) and which are your design.

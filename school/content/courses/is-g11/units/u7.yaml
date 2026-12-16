@@ -1,0 +1,227 @@
+id: is-g11.u7
+number: 7
+slug: unit-7
+title: Promises and public life
+question: What keeps a shared public life honest?
+intro: |
+  A shared life runs on promises, written rules and help given in good faith. In this unit you read verses about keeping your word, two old accounts from the museum and reports about wishing others well. Each time you ask what the source says, when and where it was made, and what it cannot decide.
+lessons: [is-g11.u7.l25, is-g11.u7.l26, is-g11.u7.l27, is-g11.u7.l28]
+likely_error: "Treating a historical document as a law for today."
+repair: "Say when and where it was made, what it says and what it cannot decide. An old example can raise a question; it does not by itself make the decision."
+summary_points:
+  - "Verses 5:1 and 17:34 ask believers to keep undertakings and covenants, and 5:2 forbids helping one another in sin and aggression."
+  - "The museum dates the Constitution of Medina to about 622 CE, marked debated, and historians discuss whether it was one agreement or several."
+  - "The museum tells that early Muslims found refuge with a Christian king in Abyssinia who was described as just. One account does not decide every later case."
+  - "Serving the common good starts with those who need help, and takes no party side."
+key_visual: is-g11-u7-three-questions
+handout:
+  title: One old example, one new clause
+  task: |
+    Write one clause for a made-up community. Under it, write one historical example you have studied, then answer three questions: When and where was it made? What does it say? What can it not decide for your community? Finally change your clause if the answers show it needs to change.
+  needs: Paper and a pen.
+investigation:
+  id: is-g11.u7.inv
+  title: A clause beside an old example
+  minutes: 30
+  brief: "The made-up Larch Yard court wants a rule about disputes. You compare its draft with what the museum records about Medina, find what differs and write an honest note."
+  steps:
+    - id: draft
+      title: Read the draft
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            The Larch Yard residents drafted this clause: "If two neighbours disagree, they will talk it over with a chosen neighbour, and everyone will keep what is agreed." A resident says, "It is just like the Constitution of Medina."
+        - type: choice
+          id: promise
+          evidence: guided
+          prompt: "Verse 5:2 forbids helping one another in sin and aggression. What should the court add about agreements?"
+          options:
+            - id: fair
+              text: That no agreement may ask anyone to wrong another person.
+              correct: true
+              feedback: "Yes. Keeping a word has a limit: it cannot be a way to harm."
+            - id: all
+              text: That every agreement must be kept, whatever it asks of people.
+              feedback: "Verse 5:2 forbids helping one another in wrong."
+            - id: none
+              text: That agreements need not be kept, because people change.
+              feedback: "Verses 5:1 and 17:34 ask believers to keep undertakings and covenants."
+          unsure: "Which option keeps the promise but protects a person who could be harmed?"
+          hint: "Think about what the promise is for."
+    - id: compare
+      title: Compare with the old example
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            The museum records a document about Medina, dated about 622 CE and marked debated. As summarised from the early sources, it said disputes were to be referred to God and to Prophet Muhammad. Historians discuss whether it was one agreement or several.
+        - type: sort
+          id: differs
+          evidence: guided
+          prompt: Where do these sentences belong?
+          categories:
+            - { id: old, label: "About the old document" }
+            - { id: new, label: "About the new clause" }
+          items:
+            - { id: s1, text: "It was made for the communities of Medina.", category: old, feedback: "The museum's record is about Medina." }
+            - { id: s2, text: "It is for the neighbours of a made-up court.", category: new, feedback: "This is the Larch Yard draft." }
+            - { id: s3, text: "Disputes go to God and to Prophet Muhammad.", category: old, feedback: "That is the summary of the old document." }
+            - { id: s4, text: "A chosen neighbour helps people talk.", category: new, feedback: "That is the draft's own idea." }
+          hint: "Ask who each sentence is about."
+    - id: note
+      title: Write the note
+      minutes: 15
+      blocks:
+        - type: text
+          text: |
+            The clause is for ordinary disagreements only. Abuse, threats or serious danger must not wait for a talk or require anyone to face the other person: they go to a trusted adult, or to emergency services when it is safe if danger is immediate. On paper, write the clause again with any change you want. Under it write a note of three parts: when and where the old document was made, one way the two differ, and one thing the old document cannot decide for Larch Yard.
+        - type: teachback
+          id: note-model
+          prompt: "Write your note, then compare it with this model."
+          model: |
+            The museum dates the Medina document to about 622 CE and marks the date debated. It sent disputes to God and to Prophet Muhammad; our clause uses a chosen neighbour. The old document cannot decide who our court should choose or what our rules should be.
+          criteria:
+            - "It says when and where the old document was made, or that the date is debated."
+            - "It names one real difference between the two."
+            - "It says one thing the old document cannot decide."
+  product: "A clause with a three-part comparison note."
+  self_check:
+    - "I said when and where the old document was made."
+    - "I named at least one way it differs from my clause."
+    - "I did not treat the old document as a law for my community."
+    - "My clause does not ask anyone to wrong another."
+  paper: "Copy the draft clause on a card. Write the old example on a second card and the note on a third. Lay them side by side and circle one difference."
+checks:
+  a:
+    id: is-g11.u7.ca
+    title: Check A
+    items:
+      - id: is-g11.u7.ca.1
+        goal: is-g11.u7.o26
+        kind: recall
+        rationale: "Recall of what historians discuss about the Medina document, taught in lesson 26."
+        type: choice
+        prompt: "About the Constitution of Medina, what do the museum's records say historians discuss?"
+        options:
+          - { id: one, text: "Whether it was one agreement or several.", correct: true, feedback: "Yes. That is exactly the question the museum records." }
+          - { id: exist, text: "Whether it applied only to the believers.", feedback: "The account itself speaks of other communities, and this is not the debate it records." }
+          - { id: today, text: "Whether it was written in Makkah or in Madinah.", feedback: "The record places it in Medina." }
+        unsure: "Think about the form of the text: was it a single piece?"
+        hint: "The question concerns how the text was put together."
+      - id: is-g11.u7.ca.2
+        goal: is-g11.u7.o25
+        kind: meaning
+        rationale: "Meaning of the limit in verse 5:2, taught in lesson 25."
+        type: choice
+        prompt: "A group says a promise to help hide a wrong must be kept because it was promised. What does verse 5:2 add?"
+        options:
+          - { id: no, text: "Help one another in goodness, not in sin and aggression.", correct: true, feedback: "Yes. A promise cannot turn wrongdoing into help in goodness." }
+          - { id: keep, text: "The promise stands, but a member may simply stay quiet about the wrong.", feedback: "Quietly keeping it still helps the wrong along." }
+          - { id: silent, text: "Only promises that were written down have to be kept.", feedback: "The verse says nothing about writing. It asks what the help is for." }
+        unsure: "Which kinds of help does the verse name, and which does it forbid?"
+        hint: "Ask what the help would be for."
+      - id: is-g11.u7.ca.3
+        goal: is-g11.u7.o28
+        kind: source
+        show: "h:bukhari-13"
+        rationale: "Reading a report about wishing others well, taught in lesson 28."
+        type: choice
+        prompt: "Which plan best follows the concern this report describes?"
+        options:
+          - { id: wish, text: "Ask yourself what you would wish for in their place, then ask them what help they welcome.", correct: true, feedback: "Yes. Your own wish starts the concern, and their answer shapes the help." }
+          - { id: self, text: "Offer exactly what you would like, without asking whether they want it.", feedback: "Your wishes may not be theirs. Care includes finding out what helps them." }
+          - { id: wait, text: "Offer help to the people who have helped you before.", feedback: "The report names no condition of being repaid." }
+        unsure: "Put yourself in the other person's place. What would you want?"
+        hint: "Look for the plan that begins with your own wish for yourself."
+      - id: is-g11.u7.ca.4
+        goal: is-g11.u7.o27
+        kind: apply
+        rationale: "Saying how far one account reaches, taught in lesson 27."
+        type: choice
+        prompt: "A talk says one king of another faith was just to early Muslims, so every ruler will be just. What is wrong?"
+        options:
+          - { id: one, text: "One account about one king cannot show what every ruler will do.", correct: true, feedback: "Yes. It is one case in one time and place." }
+          - { id: faith, text: "A king of another faith can never be just.", feedback: "The account praises such a king." }
+          - { id: false, text: "The account tells of no king at all.", feedback: "The museum's account names the Negus." }
+        unsure: "Count the cases. How many kings does one story describe?"
+        hint: "Watch for the word every."
+      - id: is-g11.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer of the likely error to a new setting."
+        type: choice
+        prompt: "A made-up chess club finds rules written by members long ago. What should it do before treating them as binding?"
+        options:
+          - { id: ask, text: "Ask when and for whom they were written, and decide what still fits.", correct: true, feedback: "Yes. The rules may inform the decision without making it." }
+          - { id: bind, text: "Follow them all, since old rules always apply to later members.", feedback: "Age alone does not make them apply." }
+          - { id: burn, text: "Ignore them, since nothing old can help a new group.", feedback: "They may raise useful questions." }
+        unsure: "What would you want to know about their setting?"
+        hint: "Start with who the rules were for."
+  b:
+    id: is-g11.u7.cb
+    title: Check B
+    items:
+      - id: is-g11.u7.cb.1
+        goal: is-g11.u7.o27
+        kind: recall
+        rationale: "Recall of the museum's account of the first migration, taught in lesson 27."
+        type: choice
+        prompt: "According to the museum, where did the early Muslims in this account go, and how was its king described?"
+        options:
+          - { id: aby, text: "To Abyssinia, to a king described as just.", correct: true, feedback: "Yes. The king, the Negus, was a Christian." }
+          - { id: med, text: "To Medina, to a king who ruled there.", feedback: "The first migration of this account went across the sea, to Abyssinia." }
+          - { id: syr, text: "To Syria, to a king who refused them.", feedback: "The account names Abyssinia and a king who sheltered them." }
+        unsure: "Think of the ships and the land they reached."
+        hint: "The country lies across the sea."
+      - id: is-g11.u7.cb.2
+        goal: is-g11.u7.o26
+        kind: meaning
+        rationale: "Meaning of a date marked debated, taught in lesson 26."
+        type: choice
+        prompt: "The museum marks a date as debated. What does this tell a reader?"
+        options:
+          - { id: open, text: "It is discussed, so say it with care and the mark.", correct: true, feedback: "Yes. Report the date together with its uncertainty." }
+          - { id: false, text: "It is certainly false, so leave the whole text out.", feedback: "Debated is not the same as false." }
+          - { id: proven, text: "It has been proved beyond doubt by every historian.", feedback: "Debated means there is no single agreed answer." }
+        unsure: "Think of a question that people still argue about."
+        hint: "What does debating mean?"
+      - id: is-g11.u7.cb.3
+        goal: is-g11.u7.o25
+        kind: source
+        show: "q:17:34"
+        rationale: "Reading a verse about keeping the covenant, taught in lesson 25."
+        type: choice
+        prompt: "Which two things does this verse ask?"
+        options:
+          - { id: both, text: "Care with an orphan's property, and keeping the covenant.", correct: true, feedback: "Yes. Both are in the verse." }
+          - { id: trade, text: "Fair measures in trade, and writing debts down.", feedback: "Other verses speak of measures and writing. This one speaks of an orphan's property and the covenant." }
+          - { id: only, text: "Keeping a promise only when it costs nothing.", feedback: "The verse says people will be asked about the covenant." }
+        unsure: "Read the English once more and count the commands."
+        hint: "Look for who is protected, and what is to be kept."
+      - id: is-g11.u7.cb.4
+        goal: is-g11.u7.o28
+        kind: apply
+        rationale: "Planning help that serves everyone, taught in lesson 28."
+        type: choice
+        prompt: "A made-up team plans a free repair table. Which rule serves the common good?"
+        options:
+          - { id: all, text: "Anyone may bring an item, and no group's slogan is shown.", correct: true, feedback: "Yes. It helps anyone who needs it and joins no side." }
+          - { id: ours, text: "Free repairs for all, with members of the organising group served first.", feedback: "Putting your own group first turns a common service into a benefit for members." }
+          - { id: cause, text: "Free repairs for anyone who lets their photo be used in publicity.", feedback: "That puts a price on the help and may expose a person's need." }
+        unsure: "Who could be turned away by each rule?"
+        hint: "Look for the rule with no hidden price."
+      - id: is-g11.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer of the likely error to a new setting."
+        type: choice
+        prompt: "A made-up garden group reads a very old agreement about sharing water. What should it say in its own plan?"
+        options:
+          - { id: learn, text: "It suggests writing shares down; our own shares are ours to agree.", correct: true, feedback: "Yes. It borrows an idea and keeps the decision." }
+          - { id: copy, text: "We adopt its shares, since they worked for that group.", feedback: "What worked for them may not fit us. The decision is ours." }
+          - { id: none, text: "We use it only if its authors share our faith.", feedback: "An idea about writing shares down can be weighed wherever it comes from." }
+        unsure: "Which option learns from it without being ruled by it?"
+        hint: "Ask what idea can travel and what decision stays with the group."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
