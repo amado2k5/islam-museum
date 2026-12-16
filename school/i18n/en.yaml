@@ -110,7 +110,7 @@ unit:
   check: Unit check
   checkOther: a second set of questions
   summary: Unit summary
-  time: "About 90 minutes: four lessons, an investigation and a check."
+  time: "About {n} minutes: four lessons, an investigation and a check."
   lessonsHead: Lessons
   anyOrder: Take them in any order. Nothing is locked.
   thenHead: Then
@@ -422,3 +422,13 @@ many:
   wayOne: "One course"
   wayRegular: "Regular study"
   wayFull: "Full programme"
+# Used only when a course shows Arabic words or points at words of a verse (not sent to the browser before then).
+vocab:
+  arabic: "Arabic"
+  translit: "In Latin letters"
+  meaning: "Meaning"
+  words: "Words"
+  mark: "Mark {tag}"
+  word: "word {n}"
+  wordsList: "words {n}"
+  inVerse: "word {n} of Qur’an {ref}, marked"

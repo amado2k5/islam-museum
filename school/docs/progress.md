@@ -96,3 +96,9 @@ for the Grade 6 session's mechanisms on `main`.
 As of 16 December 2026: the founder starts "Build School" with the target `release` and then "Deploy School"
 (UAT first, then production), by hand. The next course follows `reviews/ai-review.md` from step 1. The human
 reviews are still wanted (`reviews/how-to-approve.md`); none is recorded.
+
+## Grade 9 (session of 16 December 2026, Claude Sonnet 5.5)
+
+- 16 Dec: the teaching band 9 to 12 needs no engine or checker change beyond amado2k5/islam-museum#11666 (lesson and unit lengths from the records), which is merged. See decision D29. Grade 10 can write with `main` as it is, apart from two-digit grades.
+- 16 Dec: `is-g09` syllabus, sources and verses are on branch `school/grade9-islamic-studies`; units are being written.
+

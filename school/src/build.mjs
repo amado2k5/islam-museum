@@ -18,6 +18,7 @@ import { checkRelease, reviewedLocales } from "./lib/release.mjs";
 import { arrangeSite } from "./lib/arrange.mjs";
 import { robots, sitemaps, llms, webManifest, podcastFeed } from "./lib/discovery.mjs";
 import { searchIndex, ALIASES } from "./lib/search.mjs";
+import { expandHtml, qualifyTokens, translitText } from "./lib/words.mjs";
 import { emblem, LOCALE_NAMES, HOST } from "./lib/render/shell.mjs";
 import * as P from "./lib/render/pages.mjs";
 
@@ -48,6 +49,7 @@ export async function buildSite(opts = {}) {
   if (target === "release" && !gate.ok) return { ok: false, stage: "release-gate", errors: gate.missing, warnings: report.warnings };
   // Records are hashed as written (above). From here on, lists are in their fixed display order.
   arrangeSite(site);
+  const vocabularyWords = qualifyTokens(site);
 
   rmSync(out, { recursive: true, force: true });
   const emitted = new Map();
@@ -56,15 +58,19 @@ export async function buildSite(opts = {}) {
 
   const ui = makeUi(site.i18n);
   // The browser is not sent the messages only a school with several courses shows.
-  const shipped = (flat) => (many ? flat : Object.fromEntries(Object.entries(flat).filter(([k]) => !k.startsWith("many."))));
+  const shipped = (flat) => Object.fromEntries(Object.entries(flat).filter(([k]) => (many || !k.startsWith("many.")) && (hasWords || !k.startsWith("vocab."))));
   const routes = makeRoutes(site);
-  const publicCourses = site.courses.filter((c) => !c.fixture);
+  // Courses are shown by grade number (10 after 9, never after 1), and within a grade in the catalogue's order.
+  const gradeNumber = (c) => site.catalog.grades.find((g) => g.id === c.grade)?.number ?? 0;
+  const publicCourses = site.courses.filter((c) => !c.fixture).sort((a, b) => gradeNumber(a) - gradeNumber(b));
   const courses = target === "fixture" ? site.courses : publicCourses;
   const primary = publicCourses[0] ?? courses[0];
   if (!primary) return { ok: false, stage: "check", errors: ["content/catalog.yaml lists no course"], warnings: [] };
   // Fixture courses never change what the school's own pages do: only released courses are counted.
   const listed = publicCourses.length ? publicCourses : courses;
   const many = publicCourses.length > 1;
+  // Only a school with a vocabulary or a verse pointed at is sent their messages and styles.
+  const hasWords = courses.some((c) => c.vocabulary || JSON.stringify([c.lessonRecords, c.unitRecords]).includes('"type":"verse"'));
   const hasAdults = listed.some((c) => c.adults);
   // The edition of the school as a whole (school-wide pages, offline pack, build record): the newest of its courses'.
   const edition = listed.map((c) => c.edition).sort().pop();
@@ -112,17 +118,19 @@ export async function buildSite(opts = {}) {
       svgCache.set(id, svg); return svg;
     },
     pngIcons: [],
+    words: vocabularyWords,
+    latin: (s) => translitText(s, vocabularyWords),
     // Where "Courses" leads: the grade's list while every course is of one grade, else the home page's cards.
     coursesUrl: new Set(listed.map((c) => c.grade)).size === 1 ? routes.grade(primary) : routes.home(),
     seq: () => ++ctx._n, _n: 0,
   };
   const search = hashed("search", "json", JSON.stringify({ items: searchIndex(ctx, courses, routes), aliases: ALIASES }));
-  const outlineUrl = hashed("outline", "json", JSON.stringify(outline));
+  const outlineUrl = hashed("outline", "json", ctx.latin(JSON.stringify(outline)));
 
   // 4. Styles and scripts: bundled, minified, named by content hash. Fonts are copied by the same step.
   const client = { locales: offered, reviewed, rtl: [...RTL], names: LOCALE_NAMES, dicts, search, outline: outlineUrl, offline: "/offline/manifest.json", edition, target, work: routes.work(), practice: routes.practice(), help: routes.help() };
   const bundle = await esbuild({
-    absWorkingDir: SCHOOL, entryPoints: { site: "src/styles/site.css", ui: "src/client/ui.js", app: "src/client/app.js" },
+    absWorkingDir: SCHOOL, entryPoints: { site: "src/styles/site.css", ui: "src/client/ui.js", app: "src/client/app.js", ...(hasWords ? { words: "src/styles/words.css" } : {}) },
     outdir: join(out, "assets"), bundle: true, minify: true, format: "iife", target: ["es2020", "chrome100", "firefox100", "safari15"],
     entryNames: "[name].[hash]", assetNames: "fonts/[name].[hash]", loader: { ".woff2": "file" }, metafile: true, legalComments: "none", logLevel: "silent", charset: "utf8",
     define: { __SCHOOL__: JSON.stringify(client), __EN__: JSON.stringify(en), __MANY__: String(many) },
@@ -133,7 +141,7 @@ export async function buildSite(opts = {}) {
     emitted.set(rel, true);
     if (meta.entryPoint) built[meta.entryPoint.split("/").pop()] = `/${rel}`;
   }
-  ctx.assets = { css: built["site.css"], ui: built["ui.js"], app: built["app.js"] };
+  ctx.assets = { css: built["site.css"], wordsCss: built["words.css"], ui: built["ui.js"], app: built["app.js"] };
   await esbuild({ absWorkingDir: SCHOOL, entryPoints: ["src/client/sw.js"], outfile: join(out, "sw.js"), bundle: true, minify: true, format: "iife", target: ["es2020"], legalComments: "none", logLevel: "silent", define: { __SCHOOL__: JSON.stringify({ offline: client.offline }) } });
   emitted.set("sw.js", true);
 
@@ -155,9 +163,14 @@ export async function buildSite(opts = {}) {
 
   // 6. Pages.
   const pages = [];
-  const page = (pg, updated, { index = true } = {}) => {
+  const untold = [];
+  const page = (pg, updated, { index = true, latin = false } = {}) => {
     const file = pg.file ?? `${pg.path.replace(/^\//, "")}index.html`;
-    emit(file, pg.html); pages.push({ path: pg.path, file, updated, index }); ctx._n = 0;
+    let html = expandHtml(pg.html, ctx, { latin });
+    if (html.includes("{w:")) untold.push(`${pg.path} still holds a vocabulary token`);
+    // The words' own styles go only to the pages that show them.
+    if (ctx.assets.wordsCss && /class="(?:w-ar|qw)\b/.test(html)) html = html.replace(`<link rel="stylesheet" href="${ctx.assets.css}">`, (link) => `${link}\n<link rel="stylesheet" href="${ctx.assets.wordsCss}">`);
+    emit(file, html); pages.push({ path: pg.path, file, updated, index }); ctx._n = 0;
   };
   const newest = (...dates) => dates.flat().filter(Boolean).sort().pop();
   const siteDate = newest(courses.flatMap((c) => [c.updated, ...c.unitRecords.map((u) => u.updated), ...c.lessonRecords.map((l) => l.updated)]));
@@ -189,7 +202,8 @@ export async function buildSite(opts = {}) {
         if (data.length !== a.bytes || sha256(data) !== a.sha256) return fail([`${c.podcast.id}: media/${a.file} does not match the size and SHA-256 that were reviewed (${data.length} bytes, ${sha256(data)})`]);
         emit(`media/${a.file}`, data);
       }
-      page(P.podcastPage(ctx, c), c.podcast.updated);
+      // The script is read aloud, so it takes the words in Latin letters.
+      page(P.podcastPage(ctx, c), c.podcast.updated, { latin: true });
     }
     page(P.answersPage(ctx, c), cDate);
     page(P.printPage(ctx, c), cDate);
@@ -214,13 +228,15 @@ export async function buildSite(opts = {}) {
 
   // 7. Discovery.
   emit("robots.txt", robots(target));
-  emit("llms.txt", llms(ctx, primary, pages, routes));
+  emit("llms.txt", ctx.latin(llms(ctx, primary, pages, routes)));
   emit("site.webmanifest", webManifest(ctx));
   const indexable = pages.filter((p) => p.index);
   if (target === "release") for (const [file, data] of Object.entries(sitemaps(indexable))) emit(file, data);
   // A feed exists only when there is an approved episode to list: no empty feeds.
   const episodes = publicCourses.filter((c) => c.podcast?.audio?.status === "approved");
-  if (target === "release" && episodes.length) emit("podcasts/feed.xml", podcastFeed(episodes, routes));
+  if (target === "release" && episodes.length) emit("podcasts/feed.xml", ctx.latin(podcastFeed(episodes, routes)));
+
+  if (untold.length) return fail(untold);
 
   // Every internal link must lead to something this build wrote. A dead link stops the build.
   const dead = [];
@@ -237,7 +253,7 @@ export async function buildSite(opts = {}) {
   //    before a file replaces a working copy.
   const files = [...emitted.keys()].sort();
   const offlineFiles = files.filter((f) => /\.html$|^assets\/[^/]+\.(css|js|json)$|^favicon\.svg$|^site\.webmanifest$|^icons\//.test(f) && f !== "index.html" || /^assets\/fonts\//.test(f))
-    .map((f) => { const data = readFileSync(join(out, f)); return { path: `/${f.replace(/index\.html$/, "")}`, bytes: data.length, sha256: sha256(data), group: /nastaliq/.test(f) ? "ui-ur" : /noto-naskh/.test(f) ? "ui-ar" : /i18n\.(\w+)\./.test(f) ? `ui-${f.match(/i18n\.(\w+)\./)[1]}` : "core" }; });
+    .map((f) => { const data = readFileSync(join(out, f)); return { path: `/${f.replace(/index\.html$/, "")}`, bytes: data.length, sha256: sha256(data), group: /nastaliq/.test(f) ? "ui-ur" : /noto-naskh/.test(f) && !hasWords ? "ui-ar" : /i18n\.(\w+)\./.test(f) ? `ui-${f.match(/i18n\.(\w+)\./)[1]}` : "core" }; });
   const packDigest = sha256(stableJson(offlineFiles));
   emit("offline/manifest.json", JSON.stringify({ format: "im.school.offline/1", edition, language: "en", digest: packDigest, audio: "not-included", bytes: offlineFiles.filter((f) => f.group === "core").reduce((n, f) => n + f.bytes, 0), files: offlineFiles }));
 
@@ -270,8 +286,8 @@ export async function buildSite(opts = {}) {
 function ownSources(ctx, course) {
   const { site } = ctx;
   if (ctx.listed.length < 2) return ctx;
-  const { unitRecords, lessonRecords, bridges, exhibition, podcast, adults } = course;
-  const text = JSON.stringify([course, unitRecords, lessonRecords, bridges, exhibition, podcast, adults]);
+  const { unitRecords, lessonRecords, bridges, exhibition, podcast, adults, vocabulary } = course;
+  const text = JSON.stringify([course, unitRecords, lessonRecords, bridges, exhibition, podcast, adults, vocabulary]);
   const reports = site.hadith.reports.filter((r) => text.includes(`"h:${r.id}"`));
   const uncited = new Set(site.hadith.reports.filter((r) => !reports.some((x) => x.collection === r.collection)).map((r) => r.collection));
   const works = site.register.works.filter((w) => !uncited.has(w.title) || text.includes(`"w:${w.id}"`));
