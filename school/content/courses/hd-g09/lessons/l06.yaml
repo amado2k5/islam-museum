@@ -9,10 +9,10 @@ outcome:
   can: spot a gap in a dated chain and say what the dates do and do not show
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: link, term: link, plain: "the step in a chain where one person receives a report from another" }
-  - { id: broken, term: broken chain, plain: "a chain that is not connected, because someone is missing between two names" }
+  - { id: broken, term: broken chain, plain: "a chain that is not connected, because a step of passing on is missing" }
   - { id: mursal, term: mursal, plain: "as Ibn Hajar uses it, a report where a Successor cites Prophet Muhammad without naming who told him" }
 sources: ["w:museum-records"]
 
@@ -30,8 +30,8 @@ steps:
         prompt: What can you tell from the two dates?
         options:
           - { id: gap, text: "Cato did not hear this from Aren in person.", correct: true, feedback: "Yes. Aren died before Cato was born. Something or someone stands between them." }
-          - { id: false, text: "The bridge was not painted green at any time.", feedback: "A gap in the chain does not show what colour the bridge was." }
-          - { id: lie, text: "Cato made the story up and then used Aren's name.", feedback: "Cato may have had it from someone else. The dates do not show intent." }
+          - { id: false, text: "Cato must have read it in something Aren wrote.", feedback: "That is possible, but the dates do not show it. They rule out only a meeting." }
+          - { id: lie, text: "Aren's words have probably been changed on the way.", feedback: "Dates cannot show whether any wording changed." }
         unsure: "Put the two lives on one line. Do they meet?"
         hint: "Ask whether the two people were ever alive at the same time."
 
@@ -41,7 +41,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A chain names who received a report from whom. Each step is a *link*. When someone is missing between two names, the chain is *broken*. One Arabic term for this is munqati'.
+          A chain names who received a report from whom. Each step is a *link*. When a step of passing on is missing, for instance someone left out between two names, the chain is *broken*. One Arabic term for this is munqati'.
 
           Scholars have defined this term in more than one way. The museum's record quotes Ibn al-Salah, who found closest the view that it covers any chain that is not connected.
       - type: gloss
@@ -61,7 +61,7 @@ steps:
         term: mursal
       - type: more
         title: Why a mursal report raises a question
-        text: "The museum's record, quoting Ibn Hajar, says the missing person is unknown: it could be a companion or another Successor, and a Successor could be weak or trustworthy. Sunni scholars differ on whether, and when, such a report may be used as proof. This course does not choose between them."
+        text: "The museum's record, quoting Ibn Hajar, says the missing person is unknown: it could be a companion or another Successor, and a Successor could be weak or trustworthy. Sunni scholars differ on whether, and when, such a report may be used as proof. This course does not choose between them. The record cites Ibn Hajar's Nuzhat al-Nazar, pages 78 and 79, and for munqati' Ibn al-Salah's Muqaddima, pages 56 to 59. The school has opened neither."
         source: "w:museum-records"
       - type: example
         title: "A worked example: read the dates"
@@ -103,8 +103,8 @@ steps:
         prompt: An invented chain joins two well-known poets, one of whom died before the other was born. What should you say?
         options:
           - { id: gap, text: "There is a gap between them, famous or not.", correct: true, feedback: "Yes. The dates rule out a direct hearing." }
-          - { id: sound, text: "The link holds, since careful poets would not misquote.", feedback: "Care cannot make two people meet. Who passed it on in between?" }
-          - { id: forged, text: "The later poet invented the words and lied about them.", feedback: "A gap does not show intent. The words may have come through others." }
+          - { id: sound, text: "It may hold, as the later poet knew the earlier one's work.", feedback: "Knowing someone's work is not hearing from them." }
+          - { id: forged, text: "The line should be removed, as its first hearer is unknown.", feedback: "A gap is something to mark and check. It does not require removing the line." }
         unsure: "What would have to be true for one to hear the other?"
         hint: "Set the names aside and look at the years."
 
@@ -136,10 +136,10 @@ steps:
           options:
             - { id: gap, text: "No direct hearing, so a step is missing.", correct: true, feedback: "Yes. The dates show a gap." }
             - { id: could, text: "A meeting is possible, though the note does not prove it.", feedback: "Check the years: Dr. Quill had died ten years before Mr. Sol was born." }
-            - { id: false, text: "The recipe is wrong, so the club should not record the note.", feedback: "A gap does not test the recipe. The note can be recorded with the gap marked." }
+            - { id: false, text: "It cannot be told, as a short note says too little.", feedback: "Two years are enough here: one man died before the other was born." }
 
 recall:
-  - { id: hd-g09.u2.l6.r1, q: "What is a broken chain?", a: "A chain that is not connected, because someone is missing between two names. Scholars have defined the Arabic term munqati' in more than one way." }
+  - { id: hd-g09.u2.l6.r1, q: "What is a broken chain?", a: "A chain that is not connected, because a step of passing on is missing, for instance a person between two names. Scholars have defined the Arabic term munqati' in more than one way." }
   - { id: hd-g09.u2.l6.r2, q: "What can birth and death years show about a link, and what can they not show?", a: "They can show whether two people could have met. Overlapping lives do not show that they did, or that this report passed between them." }
 
 explore:

@@ -4,14 +4,14 @@ slug: unit-5
 title: The text itself
 question: What changes when a text is retold?
 intro: |
-  A short line can travel a long way. In this unit you compare two numbers of one report, find the setting of an instruction, put back a dropped condition, and mark where a report stops and someone's own words begin.
+  A short line can travel a long way. In this unit you compare two numbers of one report, find the setting of an instruction, put back a dropped opening, and mark where a report stops and someone's own words begin.
 lessons: [hd-g09.u5.l17, hd-g09.u5.l18, hd-g09.u5.l19, hd-g09.u5.l20]
 likely_error: "Thinking that close enough is the same."
 repair: "A dropped condition changes the claim. Compare what was kept, what was lost and what was added before you pass a text on."
 summary_points:
   - "Sahih al-Bukhari 1 and 54 give the report on intentions at different lengths; a description in our words does not show the Arabic wording."
   - "Ask who was spoken to, when and where before stretching an instruction, as with the journey in Sahih al-Bukhari 946."
-  - "A short quotation can drop a condition, such as the opening of Sahih al-Bukhari 6018. Say when you give only a part."
+  - "A short quotation can drop words that matter, such as the opening about belief in Sahih al-Bukhari 6018. Say when you give only a part."
   - "Keep the report, an explanation of it and your own step visibly apart."
 key_visual: hd-g09-u5-two-numbers
 handout:
@@ -120,23 +120,23 @@ checks:
         type: choice
         prompt: "What makes an instruction a particular one?"
         options:
-          - { id: tied, text: "It is tied to certain people, a time or a place.", correct: true, feedback: "Yes. Its words or setting point to one occasion." }
+          - { id: tied-a, text: "It is tied to certain people, a time or a place.", correct: true, feedback: "Yes. Its words or setting point to one occasion." }
           - { id: less, text: "It matters less than other instructions that are longer.", feedback: "Particular is about how far it reaches, not how much it matters." }
-          - { id: false, text: "It comes from a source that nobody is able to check.", feedback: "Whether something can be checked is a separate question." }
+          - { id: false, text: "It is worded so that anyone who fits may follow it.", feedback: "That is a general statement, worded widely." }
         unsure: "Think of the journey and its destination."
         hint: "Ask what the lesson's four questions were about."
       - id: hd-g09.u5.ca.3
         goal: hd-g09.u5.o19
         kind: source
         show: "h:bukhari-6018"
-        rationale: "Keeping the opening condition of Sahih al-Bukhari 6018, from lesson 19."
+        rationale: "Keeping the opening of Sahih al-Bukhari 6018, from lesson 19."
         type: choice
-        prompt: "Which short version keeps the report's opening condition?"
+        prompt: "Which short version keeps the report's opening about belief?"
         options:
-          - { id: keep, text: "Part of it: a believer in Allah and the Last Day speaks well or is silent.", correct: true, feedback: "Yes. It keeps whom the report speaks about and says it is only a part." }
-          - { id: drop, text: "Part of it: everyone, whatever they believe, should speak well or else be silent.", feedback: "The report opens by naming a believer. This removes it and adds its own widening." }
+          - { id: keep, text: "Part of it: a believer in Allah and the Last Day speaks well or is silent.", correct: true, feedback: "Yes. It keeps the tie to belief and says it is only a part." }
+          - { id: drop, text: "Part of it: everyone, whatever they believe, should speak well or else be silent.", feedback: "The report opens by speaking of belief. This removes that opening and puts its own claim there." }
           - { id: whole, text: "The whole report: speak well or be silent, and nothing else is asked.", feedback: "The report also speaks of a neighbour and a guest." }
-        unsure: "Find the words at the start of the report that say whom it is about."
+        unsure: "Find the words at the start of the report about belief."
         hint: "Compare each version with the report's first words."
       - id: hd-g09.u5.ca.4
         goal: hd-g09.u5.o20
@@ -175,7 +175,7 @@ checks:
         options:
           - { id: intend, text: "Each person has what they intended.", correct: true, feedback: "Yes. It is shared by both numbers." }
           - { id: neigh, text: "A person should not harm a neighbour.", feedback: "That belongs to number 6018." }
-          - { id: tongue, text: "Others should be safe from a Muslim's tongue.", feedback: "That belongs to number 10." }
+          - { id: tongue, text: "Other Muslims should be safe from a Muslim's tongue.", feedback: "That belongs to number 10." }
         unsure: "Which report was the lesson comparing?"
         hint: "Recall the subject of the report compared."
       - id: hd-g09.u5.cb.2
@@ -185,10 +185,10 @@ checks:
         type: choice
         prompt: "In a sentence, what does a condition do?"
         options:
-          - { id: who, text: "It says whom it covers, or when it applies.", correct: true, feedback: "Yes. Drop it and the claim may reach further." }
-          - { id: deco, text: "It makes a sentence sound more formal to its readers.", feedback: "A condition changes what is claimed, not only how it sounds." }
+          - { id: who-a, text: "It says whom it covers, or when it applies.", correct: true, feedback: "Yes. Drop it and the claim may reach further." }
+          - { id: deco, text: "It gives the reason why the sentence was first said.", feedback: "A reason explains. A condition limits whom or when." }
           - { id: src, text: "It names the book where the sentence can be found.", feedback: "That is a reference, not a condition." }
-        unsure: "Think of the words that opened the report on neighbours."
+        unsure: "Think of a rule that lets in people with a ticket."
         hint: "Ask what would change if those words were removed."
       - id: hd-g09.u5.cb.3
         goal: hd-g09.u5.o18
@@ -198,7 +198,7 @@ checks:
         type: choice
         prompt: "Which statement keeps to the report shown?"
         options:
-          - { id: keep, text: "On that return, some prayed and some waited; none was blamed.", correct: true, feedback: "Yes. It stays with that journey and what followed." }
+          - { id: keep-c, text: "On that return, some prayed and some waited; none was blamed.", correct: true, feedback: "Yes. It stays with that journey and what followed." }
           - { id: rule, text: "Anyone travelling anywhere should wait for a destination before praying.", feedback: "The instruction was given for one journey. A question about your own prayer goes to a teacher or a qualified scholar." }
           - { id: any, text: "Whatever any person understands from any text, nobody may be told otherwise.", feedback: "The report is about one instruction and how its hearers took it. It does not say this." }
         unsure: "Who was spoken to, and on which journey?"
@@ -231,4 +231,4 @@ checks:
         unsure: "Put the two sentences side by side. Which words are new?"
         hint: "Look for words that one version has and the other does not."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }

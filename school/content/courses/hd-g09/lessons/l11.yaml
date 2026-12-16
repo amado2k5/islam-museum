@@ -9,7 +9,7 @@ outcome:
   can: attribute a grading to a named scholar and book, and say what was not checked
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: grading, term: grading, plain: "a scholar's judgement of how reliable a report is" }
   - { id: attribute, term: attribute, plain: "to say whose judgement or words something is" }
@@ -30,8 +30,8 @@ steps:
         prompt: What is missing that Sami would most need?
         options:
           - { id: who, text: "Who judged it sound, and where that can be read.", correct: true, feedback: "Yes. Without these, nobody can check the word." }
-          - { id: size, text: "How large the word \"Sound\" is printed.", feedback: "Size changes nothing about who made the judgement." }
-          - { id: likes, text: "How many of the other readers of the card agree with it.", feedback: "Agreement by readers does not show which scholar graded it." }
+          - { id: size, text: "A longer summary of what the report says.", feedback: "A summary does not show who made the judgement." }
+          - { id: likes, text: "Whether other readers of the app agree with it.", feedback: "Agreement by readers does not show which scholar graded it." }
         unsure: "If a friend asked, \"Says who?\", what could Sami answer?"
         hint: "What would you need in order to check the word yourself?"
 
@@ -43,16 +43,16 @@ steps:
         ref: "h:bukhari-6018"
         teach_heading: A report in a collection
         teach: |
-          Abu Hurayrah narrates that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent. Al-Bukhari placed it in his Sahih, a book whose name means sound.
+          Abu Hurayrah narrates that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent. Al-Bukhari included it in his Sahih, so the judgement that it is sound is his.
         applies: |
           Here an honest label names the book, the number and the narrator. It does not turn into a claim that you checked the chain yourself. That is a different and much larger task.
       - type: source
         ref: "h:abudawud-4398"
         teach_heading: A report with named gradings
         teach: |
-          Aishah narrates that the pen is lifted from three, meaning nothing is written against them: a sleeper until they wake, someone who has lost the use of reason until they recover, and a child until they grow up.
+          Aishah narrates that the pen is lifted from three: a sleeper until waking, someone without the use of reason until recovering, and a child until they reach puberty (sunnah.com's wording). The school's gloss, not the report's words, is that nothing is written against them.
         applies: |
-          Here the gradings come with names. A website we checked shows al-Albani's grading, sound. A dataset we checked lists Muhammad Muhyi al-Din Abd al-Hamid and Shuayb al-Arnaut as also grading it sound, and Zubayr Ali Zai as grading it weak.
+          Here the gradings come with names. The website sunnah.com shows al-Albani's grade, sahih (sound). The open dataset hadith-api labels it sound for al-Albani, Muhammad Muhyi al-Din Abd al-Hamid and Shuayb al-Arnaut, and weak for Zubayr Ali Zai. We have not seen their books, so we do not know whether a label means the chain or the whole report. Other listings may differ.
       - type: gloss
         term: grading
       - type: gloss
@@ -67,8 +67,8 @@ steps:
         setup: "A note on Abu Dawud 4398."
         moves:
           - { label: Book and number, text: "Sunan Abi Dawud 4398, narrated by Aishah." }
-          - { label: Who graded it, text: "Al-Albani: sound, as shown on a website. Zubayr Ali Zai: weak, as listed in a dataset." }
-          - { label: Not checked, text: "The books where these scholars gave their judgements." }
+          - { label: Who graded it, text: "Al-Albani: sahih, on sunnah.com. Zubayr Ali Zai: weak, in the hadith-api dataset, entry Abu Dawud 4398. Both seen by the school on 16 December 2026." }
+          - { label: Not checked, text: "The scholars' own publications, and whether each label covers the chain or the report." }
       - type: more
         title: Why name a disagreement
         text: |
@@ -86,10 +86,10 @@ steps:
           - { id: ok, label: Shown here }
           - { id: not, label: Says more than is shown }
         items:
-          - { id: albani, text: "A website shows that al-Albani graded it sound.", category: ok, feedback: "This gives a name, a grade and where we saw it." }
-          - { id: zai, text: "A dataset lists Zubayr Ali Zai as grading it weak.", category: ok, feedback: "This is attributed and matches what was checked." }
+          - { id: albani, text: "Sunnah.com shows al-Albani's grade as sahih.", category: ok, feedback: "This gives a name, a grade and where we saw it." }
+          - { id: zai, text: "The hadith-api dataset lists Zubayr Ali Zai's label as weak.", category: ok, feedback: "This is attributed and matches what was checked." }
           - { id: all, text: "All scholars agree that it is sound.", category: not, feedback: "One grading listed here says weak, and we did not check all scholars." }
-          - { id: read, text: "I read al-Albani's book and saw the grading there.", category: not, feedback: "The lesson read a website and a dataset, not his book." }
+          - { id: read, text: "I read al-Albani's book and saw the grading there.", category: not, feedback: "The lesson reports a website and a dataset, not his book." }
         after: "An attributed line can be checked. A bare label cannot."
         hint: "Ask of each line: who is named, and what did we actually open?"
 
@@ -103,8 +103,8 @@ steps:
         prompt: "A note says, \"Sound, Abu Dawud 4398.\" Which change helps most?"
         options:
           - { id: name, text: "Add whose grading it is and where it was seen.", correct: true, feedback: "Yes. The book and number find the report; a name makes the grade checkable." }
-          - { id: bold, text: "Write the word sound in capital letters.", feedback: "Stronger type gives no more information." }
-          - { id: drop, text: "Remove the number so the note reads more simply.", feedback: "Then a reader cannot even find the report." }
+          - { id: bold, text: "Add a plain summary of what the report says.", feedback: "A summary helps a reader but does not show whose grade it is." }
+          - { id: drop, text: "Replace the number with the name of the narrator.", feedback: "Then the report is harder to find, and the grade is still unnamed." }
         unsure: "What does the number identify, and what does it leave open?"
         hint: "A number finds a report. What finds the judgement?"
 
@@ -122,7 +122,7 @@ steps:
         options:
           - { id: via, text: "\"A leaflet says Dr Rashid graded it weak; I have not seen his book.\"", correct: true, feedback: "Yes. It shows the path the information took." }
           - { id: direct, text: "\"Dr Rashid graded it weak in his book, which I used.\"", feedback: "Noor did not see the book, so this claims a check she did not make." }
-          - { id: bare, text: "\"The report is definitely weak, and nothing more needs to be said about where that comes from.\"", feedback: "This drops both the name and the fact that Noor relies on a leaflet." }
+          - { id: bare, text: "\"Dr Rashid, a scholar, graded this report weak.\"", feedback: "This drops the fact that Noor relies on a leaflet." }
         reason:
           prompt: Why mention the leaflet?
           options:
@@ -134,12 +134,12 @@ steps:
           prompt: "Invented case. Bilal hears a talk in which the speaker says a named scholar graded a report sound. What should his note say?"
           options:
             - { id: talk, text: "\"A speaker said the scholar graded it sound; I have not checked.\"", correct: true, feedback: "Yes. It names the path and the limit." }
-            - { id: fact, text: "\"I have fully confirmed for myself that the named scholar graded this report sound.\"", feedback: "Hearing it in a talk is not confirming it." }
-            - { id: none, text: "\"It is sound.\"", feedback: "This loses the scholar, the speaker and the limit." }
+            - { id: fact, text: "\"The named scholar graded this report sound.\"", feedback: "This states as checked what was only heard in a talk." }
+            - { id: none, text: "\"A speaker said it is sound; I have not checked.\"", feedback: "This keeps the path but loses the scholar's name." }
 
 recall:
   - { id: hd-g09.u3.l11.r1, q: "What should travel with a grading when you quote it?", a: "Who gave it, the report's book and number, where you saw the grading, and what you did not check." }
-  - { id: hd-g09.u3.l11.r2, q: "For Abu Dawud 4398, do the gradings listed in this lesson all agree?", a: "No. Three names are listed as grading it sound and one, Zubayr Ali Zai, as grading it weak." }
+  - { id: hd-g09.u3.l11.r2, q: "For Abu Dawud 4398, do the gradings listed in this lesson all agree?", a: "No. The dataset labels it sound for three names and weak for Zubayr Ali Zai. We have not checked what each label covers." }
 
 paper:
   title: Without a screen

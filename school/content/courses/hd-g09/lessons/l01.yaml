@@ -9,7 +9,7 @@ outcome:
   can: separate the chain of a named report from its text and say what each tells you
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: isnad, term: isnad, plain: "the chain: the list of people who passed a report on" }
   - { id: matn, term: matn, plain: "the text: what the report says" }
@@ -92,7 +92,7 @@ steps:
         items:
           - { id: i1, text: "Sufyan passed it to al-Humaydi.", category: chain, feedback: "This records who received the report from whom." }
           - { id: i2, text: "Each person receives according to what they intended.", category: text, feedback: "This is part of what the report says." }
-          - { id: i3, text: "Alqamah ibn Waqqas had it from Umar.", category: chain, feedback: "This is one link in the route." }
+          - { id: i3, text: "Alqamah ibn Waqqas had it from Umar.", category: chain, feedback: "This records one step in the route." }
           - { id: i4, text: "Someone who migrated to marry migrated for that.", category: text, feedback: "This is the report's example. It belongs to the content, even though it mentions a person." }
         after: "A name inside an example is still content. The chain is the route by which the content was passed on."
         hint: "For each card, ask: does it tell me who handed the report on, or what the report says?"
@@ -144,16 +144,16 @@ steps:
             text: "Chain: the whole card. Text: nothing, since it quotes no book."
             feedback: "The card passes on a statement about a library. That statement is its text, whether or not a book is quoted."
           - id: swap
-            text: "Chain: the old library and Friday. Text: Samira and also Yusuf."
-            feedback: "A library and a day passed nothing on. The people did."
+            text: "Chain: Samira only. Text: Yusuf, and the library opening on Fridays."
+            feedback: "Yusuf passed the statement to Samira, so he belongs to the route."
         unsure: "Find the people who passed something on, then find what they passed on."
         hint: "Ask who handed something on, and what it was they handed on."
         retry:
           prompt: "Another card reads: \"Omar said that Hana said that the well was repaired in spring.\" Which split is right?"
           options:
             - { id: split, text: "Chain: Omar and Hana. Text: the well was repaired in spring.", correct: true, feedback: "Yes. Route first, content second." }
-            - { id: all, text: "Chain: the well and spring. Text: Omar and Hana.", feedback: "A well and a season did not pass anything on." }
-            - { id: swap, text: "Chain: Omar only. Text: everything that Hana said, including her name.", feedback: "Hana is a link too, so her name belongs to the route." }
+            - { id: all, text: "Chain: the whole card. Text: nothing, as no book is named.", feedback: "The card passes on a statement about a well. That is its text, with or without a book." }
+            - { id: swap, text: "Chain: Omar only. Text: everything that Hana said, including her name.", feedback: "Hana is a narrator too, so her name belongs to the route." }
 
 recall:
   - { id: hd-g09.u1.l1.r1, q: "What are the isnad and the matn of a report?", a: "The isnad is the chain of people who passed the report on. The matn is its text, what the report says." }

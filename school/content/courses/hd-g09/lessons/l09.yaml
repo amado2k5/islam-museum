@@ -9,11 +9,11 @@ outcome:
   can: match the conditions in Ibn Hajar's definition to what each one guards against
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: upright, term: upright, plain: "for Ibn Hajar, settled in a character that holds a narrator to piety and decent conduct" }
   - { id: hidden, term: hidden defect, plain: "a concealed flaw that damages a report" }
-  - { id: anomaly, term: anomaly, plain: "a narrator contradicting someone who carries more weight" }
+  - { id: anomaly, term: anomaly, plain: "in Arabic shadhdh; in the record's short wording, a narrator contradicting someone who carries more weight" }
 sources: ["w:museum-records"]
 
 steps:
@@ -52,7 +52,9 @@ steps:
         term: anomaly
       - type: text
         text: |
-          The record explains two more words. Accuracy covers memory, so that a narrator can recall what was heard. It also covers a written copy kept safe until it is passed on. A connected chain has no gap: each narrator heard the report from his teacher.
+          The record explains two more words. Accuracy covers memory, so that a narrator can recall what was heard. It also covers a written copy kept safe until it is passed on. A connected chain has no missing link. The record words this as each narrator having heard the report from his teacher. Yet another museum record lists other recognised ways of receiving too, such as reciting to a teacher or a licence, so do not read "connected" as "spoken aloud" every time.
+
+          The record's wording for anomaly is short. It does not say everything about the narrator who differs, so do not use it to label a real report.
       - type: figure
         asset: hd-g09-u3-five-conditions
         state: before
@@ -70,6 +72,8 @@ steps:
         source: "w:museum-records"
         text: |
           The same record says that sound reports differ in rank, because the qualities behind them differ in strength. It also separates a report sound in itself from one declared sound through another route. The next lesson meets that second idea.
+
+          Where this comes from: the record cites Ibn Hajar's Nuzhat al-Nazar, the edition by Nur al-Din 'Itr (2011), pages 52 to 54. The school has not opened that book.
 
   - id: try
     title: Match the trouble
@@ -129,7 +133,7 @@ steps:
           prompt: What in the case points to that condition?
           options:
             - { id: clash, text: "A weightier keeper gives another version.", correct: true, feedback: "Yes. That disagreement is the sign." }
-            - { id: club, text: "The rule belongs to a club and not to a book.", feedback: "Where the rule is kept is not one of the conditions." }
+            - { id: club, text: "Each person heard it from the one before.", feedback: "That speaks to the chain having no gap, not to the difference between versions." }
         unsure: "Which fact in the story is different from what you would hope for?"
         hint: "Set aside everything that goes well in the story. What is left?"
         retry:

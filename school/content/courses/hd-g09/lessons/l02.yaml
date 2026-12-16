@@ -9,10 +9,10 @@ outcome:
   can: compare two numbers of one report and say what each chain and text adds
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: route, term: route, plain: "one chain by which a report reached the person who collected it" }
-  - { id: shared, term: shared link, plain: "a narrator who appears in both routes being compared" }
+  - { id: shared, term: shared narrator, plain: "a narrator who appears in both routes being compared" }
 sources: ["h:bukhari-1", "h:bukhari-54"]
 
 steps:
@@ -146,7 +146,7 @@ steps:
           prompt: What shows where the two paths join?
           options:
             - { id: salma, text: "Salma is the first name found in both.", correct: true, feedback: "Right. From there upward the names match." }
-            - { id: length, text: "Both copies have four links.", feedback: "Equal length says nothing about which people are shared." }
+            - { id: length, text: "Both copies have four names.", feedback: "Equal length says nothing about which people are shared." }
             - { id: key, text: "Both copies mention the same lost key story.", feedback: "A shared topic is about the text, not about the chain." }
         unsure: "Write the two chains one under the other."
         hint: "Compare name by name, starting from the newest end."
@@ -163,7 +163,7 @@ recall:
 
 explore:
   - title: Where do yours meet?
-    text: "Invent two chains for one made-up announcement that share exactly one link. Draw them and circle where they meet."
+    text: "Invent two chains for one made-up announcement that share exactly one narrator. Draw them and circle where they meet."
     answer: "A good answer has two different lower ends and one clearly circled shared name."
 
 paper:

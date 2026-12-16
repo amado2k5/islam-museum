@@ -9,7 +9,7 @@ outcome:
   can: say what was searched and that a report was not found by you, without calling it false
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: search, term: search record, plain: "a short note of where you looked, what you looked for and when" }
   - { id: limit, term: limit, plain: "what your check could not reach or did not cover" }
@@ -78,7 +78,7 @@ steps:
       - type: sort
         id: sentences
         evidence: guided
-        prompt: Kareem searched one website for an invented saying and did not find it. Sort each sentence he might write.
+        prompt: "Today Kareem searched one website for an invented saying, using the words bread and table, and did not find it. He opened no printed book. Sort each sentence he might write."
         categories:
           - { id: fair, label: "Stays within what he did" }
           - { id: beyond, label: "Goes beyond what he did" }
@@ -107,7 +107,7 @@ steps:
             correct: true
             feedback: "Yes. It gives the reach of the search and a next step."
           - id: fake
-            text: "It is not in the index, so it is not a real saying and the poster should come down."
+            text: "It is not in the index of that book, so it is not a real saying and the poster should come down."
             feedback: "An index of one book, searched with one word, cannot show that. Ask before judging."
           - id: silent
             text: "I cannot say anything at all about it until every collection has been searched."
@@ -118,7 +118,7 @@ steps:
           prompt: "Another one. A classmate says a saying is fabricated because a search of one app of reports showed nothing. (The app is invented.) What do you suggest?"
           options:
             - { id: record, text: "Say what was searched and that it was not found there, then ask a teacher.", correct: true, feedback: "Yes. This keeps the finding and drops the verdict." }
-            - { id: agree, text: "Agree, since an app of reports would surely hold every saying there is.", feedback: "We do not know what it holds. It may be a selection or use other wording." }
+            - { id: agree, text: "Agree, since an app made for reports would surely hold every saying that there is.", feedback: "We do not know what it holds. It may be a selection or use other wording." }
             - { id: opposite, text: "Say it is probably sound, since the app may simply have left it out.", feedback: "A possible gap is not evidence that the saying is sound. It is still unchecked." }
 
 recall:

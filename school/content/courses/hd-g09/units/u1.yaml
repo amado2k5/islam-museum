@@ -89,7 +89,7 @@ investigation:
             options:
               - { id: limit, text: "I can say it adds a case; that alone settles nothing.", correct: true, feedback: "Yes. Report the difference without ruling on it." }
               - { id: yes, text: "Yes, the longer text is the accurate one.", feedback: "Length alone does not show accuracy." }
-              - { id: no, text: "No, the shorter text shows the longer one was made up.", feedback: "A difference in length does not show that anything was made up." }
+              - { id: no, text: "No, the shorter text is older, so it is the better one.", feedback: "Nothing shown here says which wording is older or better." }
   product: "One diagram of both chains with the shared and differing names marked, and three or four sentences."
   self_check:
     - "I drew the shared names once and the differing names separately."
@@ -177,7 +177,7 @@ checks:
         prompt: "Which did scholars study, according to the museum's record on the isnad?"
         options:
           - { id: both, text: "Narrators' honesty and accuracy, and breaks in chains.", correct: true, feedback: "Yes. They asked about people and about links." }
-          - { id: size, text: "The number of pages in the book that holds the report.", feedback: "A page count says nothing about people or links." }
+          - { id: size, text: "Whether each report's wording sounded wise and fitting.", feedback: "A wise sound does not show who passed a report on." }
           - { id: fame, text: "Which narrators' names were most often repeated by the public.", feedback: "Popularity was not the test named in the record." }
         unsure: "Think of the person and link questions."
         hint: "Recall the two things studied: people, and the joins between them."
@@ -226,9 +226,9 @@ checks:
         prompt: "An invented sports club shows a list of past captains who \"all passed on\" a club rule. What would you check before relying on the list?"
         options:
           - { id: check, text: "Whether each could have met the next and recalled it well.", correct: true, feedback: "Yes. It looks at both the links and the memory." }
-          - { id: count, text: "Whether the list is long enough to convince most of the members.", feedback: "Length is not a check of anything." }
+          - { id: count, text: "Whether the list shows a captain for every single season played.", feedback: "A full list still does not show what each captain passed to the next." }
           - { id: stars, text: "Whether the captains are popular with today's members.", feedback: "Popularity now says nothing about the handovers then." }
         unsure: "If one captain left before the next joined, what would that mean?"
         hint: "Ask what each step in the list would need in order to work."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }

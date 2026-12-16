@@ -9,7 +9,7 @@ outcome:
   can: compare two numbers of one report and mark what is shared and what only one gives
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: narration, term: narration, plain: "one passing-on of a report, with its own chain and its own text" }
   - { id: wording, term: wording, plain: "the exact words a text uses, which a description in other words does not show" }
@@ -128,7 +128,7 @@ steps:
         reason:
           prompt: Why is it a good comparison?
           options:
-            - { id: rows, text: "It separates what is shared from what only one gives.", correct: true, feedback: "Yes. A reader can check each part." }
+            - { id: rows-d, text: "It separates what is shared from what only one gives.", correct: true, feedback: "Yes. A reader can check each part." }
             - { id: guess, text: "It explains who wrote each copy, and why they did so.", feedback: "It does not, and the notices give no way to know." }
             - { id: long, text: "It prefers the longer copy because it says more.", feedback: "Comparing is not choosing a winner." }
         unsure: "List what one copy says that the other does not."

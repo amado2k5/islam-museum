@@ -9,7 +9,7 @@ outcome:
   can: split a post that quotes a report into separate claims that can each be checked
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: claim, term: claim, plain: "a statement that something is so, which may or may not have been checked" }
   - { id: attribution, term: attribution, plain: "saying who said or recorded something" }
@@ -49,7 +49,7 @@ steps:
         ref: "h:bukhari-107"
         teach_heading: A reason for care
         teach: |
-          A report in Sahih al-Bukhari (number 107) comes from al-Zubayr ibn al-Awwam, reported by his son Abdullah. Al-Zubayr explains why he did not often narrate, although he was close to Prophet Muhammad: he had heard him warn that whoever tells lies about him should expect a place in the Fire.
+          A report in Sahih al-Bukhari (number 107) tells how Abdullah ibn al-Zubayr asked his father, al-Zubayr ibn al-Awwam, why he did not narrate as others did. Al-Zubayr answered that he had not been apart from Prophet Muhammad, but had heard his severe warning: whoever lies about him is to take a seat in the Fire.
         applies: |
           The warning is about telling lies about him. It does not say that every mistaken message is a lie, and we judge nobody's heart. Our own step is this: words given in his name deserve careful checking before we pass them on.
       - type: gloss
@@ -101,7 +101,7 @@ steps:
         asset: hd-g09-u7-claims
       - type: story
         text: |
-          A new invented case. A poster in a club room retells a report about not harming others with tongue and hand, adds "Sahih al-Bukhari" with no number, and ends: "So our club must meet at six."
+          A new invented case. A poster in a club room retells a report about Muslims being safe from a Muslim's tongue and hand, adds "Sahih al-Bukhari" with no number, and ends: "So our club must meet at six."
       - type: choice
         id: transfer
         evidence: independent
@@ -112,7 +112,7 @@ steps:
             correct: true
             feedback: "Yes. The last is an added conclusion, and it needs support of its own."
           - id: two
-            text: Not harming others is praised; al-Bukhari is a well-known book of reports.
+            text: Keeping Muslims safe is praised; al-Bukhari is a well-known book of reports.
             feedback: "The fame of a book is not a claim the poster needs checked. The speaker and the club rule are left out."
           - id: whole
             text: The whole poster is one claim, so checking the book settles all of it.
@@ -122,13 +122,13 @@ steps:
         retry:
           prompt: "Another one. A card says a named companion reported a saying about water, gives no book, and adds that drinking this way cures tiredness. What are the claims?"
           options:
-            - { id: three, text: "Who reported it, what was said, and that it cures tiredness.", correct: true, feedback: "Yes. The health promise is a separate claim, and a report check would not test it by itself." }
+            - { id: three-a, text: "Who reported it, what was said, and that it cures tiredness.", correct: true, feedback: "Yes. The health promise is a separate claim, and a report check would not test it by itself." }
             - { id: one, text: "Only that the companion can be trusted to have said it.", feedback: "This leaves out the saying itself and the health promise." }
-            - { id: book, text: "That a book records it and that the book is a sound one.", feedback: "The card names no book, so it makes no claim about one." }
+            - { id: book, text: "That some book records the saying, and that the book is a sound one.", feedback: "The card names no book, so it makes no claim about one." }
 
 recall:
   - { id: hd-g09.u7.l25.r1, q: "Name four things a post quoting a report may claim.", a: "Who said it, where it is recorded, how it is graded, and what it means you should do. A request to share is a push to act, not evidence." }
-  - { id: hd-g09.u7.l25.r2, q: "In Sahih al-Bukhari 107, why did al-Zubayr not often narrate?", a: "He had heard Prophet Muhammad warn that whoever tells lies about him should expect a place in the Fire." }
+  - { id: hd-g09.u7.l25.r2, q: "In Sahih al-Bukhari 107, why did al-Zubayr not often narrate?", a: "He had heard Prophet Muhammad's severe warning of the Fire for whoever lies about him." }
 
 paper:
   title: Without a screen

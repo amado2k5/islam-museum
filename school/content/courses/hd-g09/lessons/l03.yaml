@@ -9,7 +9,7 @@ outcome:
   can: read transmission words as claims about how a report was received
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: transmission, term: transmission word, plain: "a word in a chain that says something about how a report was passed on, such as \"told us\"" }
   - { id: shaykh, term: shaykh, plain: "here, the teacher from whom a narrator received a report" }
@@ -54,7 +54,7 @@ steps:
         term: transmission
       - type: text
         text: |
-          Scholars did not all use the words alike. The record says views from the second and third Islamic centuries suggest no general agreement on how the words ranked. It then gives the more exact use of one scholar, al-Hakim.
+          Scholars did not all use the words alike. The record says views from the second and third Islamic centuries suggest no general agreement on how the words ranked. It then gives the more exact use of one scholar, al-Hakim al-Nisaburi.
       - type: gloss
         term: shaykh
       - type: example
@@ -63,16 +63,16 @@ steps:
         moves:
           - { label: "Told me", text: "Haddathani: the narrator hears a shaykh with no one else present." }
           - { label: "Told us", text: "Haddathana: the narrator hears a shaykh with others present." }
-          - { label: "Informed me", text: "Akhbarani: the narrator reads to a shaykh, alone." }
+          - { label: "Informed me", text: "Akhbarani: the narrator himself reads to a shaykh." }
           - { label: "Informed us", text: "Akhbarana: the narrator hears someone else read to the shaykh." }
       - type: text
         text: |
-          What about "from"? The record says it is generally agreed to be allowable when the transmitter is reliable. A scholar named al-Khatib al-Baghdadi defended it, especially for long chains, because it saves tedious detail.
+          What about "from"? The record says it is generally agreed to be allowable when the transmitter is reliable. That alone does not show that a particular link is connected, which scholars check too. A scholar named al-Khatib al-Baghdadi defended it, especially for long chains, because it saves tedious detail.
 
           So "from" is not a warning sign by itself. Our own reading: it just does not tell you the manner as clearly as "I heard".
       - type: more
         title: More than hearing
-        text: "Following the scholar Ibn al-Salah, the record lists seven recognised ways of receiving: hearing from the shaykh, reciting to the shaykh, a licence, handing over, correspondence, bequest and finding a shaykh's handwriting."
+        text: "The museum's record, following the scholar Ibn al-Salah, names ways of receiving. Among them are hearing from the shaykh, reciting to the shaykh, a licence, handing over, correspondence, bequest and finding a shaykh's handwriting. This is not offered as a complete list. For this and the words above, the record cites the Encyclopaedia of Islam, volume 3, pages 36 and 37, which the school has not opened."
         source: "w:museum-records"
 
   - id: try
@@ -88,7 +88,7 @@ steps:
           - { id: read, label: Reading to the shaykh }
         items:
           - { id: i1, text: "Haddathana: others were there while the shaykh spoke.", category: hear, feedback: "The narrator hears the shaykh, with others present." }
-          - { id: i2, text: "Akhbarani: the narrator, alone, reads to the shaykh.", category: read, feedback: "The words are read to the shaykh by the narrator." }
+          - { id: i2, text: "Akhbarani: the narrator himself reads to the shaykh.", category: read, feedback: "The words are read to the shaykh by the narrator." }
           - { id: i3, text: "Haddathani: the narrator is the only one with the shaykh.", category: hear, feedback: "The narrator hears the shaykh, alone." }
           - { id: i4, text: "Akhbarana: the narrator listens as another reads to the shaykh.", category: read, feedback: "Here the reading is done by someone else, to the shaykh." }
         after: "These are al-Hakim's distinctions. Do not assume every chain uses the words this way."
@@ -104,7 +104,7 @@ steps:
       - type: choice
         id: claim
         evidence: guided
-        prompt: "A chain has \"he told us\" at every link. What follows?"
+        prompt: "Read the words as al-Hakim used them. A chain has \"he told us\" at every link. What follows?"
         options:
           - id: ask
             text: Each link claims a hearing, and can still be checked.
@@ -139,8 +139,8 @@ steps:
             text: It shows that the writer heard Bilal say it in person.
             feedback: "Nothing in the entry says the writer heard him."
           - id: doubt
-            text: It shows that the writer never once spoke with Bilal at all.
-            feedback: "The entry does not say that either. It leaves the manner open."
+            text: "It shows that Bilal wrote the news down himself for the writer."
+            feedback: "\"From\" does not say whether he wrote or spoke. That would be adding to the entry."
         unsure: "Which words in the entry tell you about speaking or hearing?"
         hint: "Ask what the words state, and what you would be adding."
         retry:
@@ -152,7 +152,7 @@ steps:
 
 recall:
   - { id: hd-g09.u1.l3.r1, q: "In al-Hakim's use, what is the difference between haddathani and haddathana?", a: "Haddathani, he told me: the narrator hears a shaykh with no one else there. Haddathana, he told us: others are present." }
-  - { id: hd-g09.u1.l3.r2, q: "What does the record say about using \"from\" ('an) in a chain?", a: "It is generally agreed to be allowable when the transmitter is reliable. Al-Khatib al-Baghdadi defended it, especially for long chains." }
+  - { id: hd-g09.u1.l3.r2, q: "What does the record say about using \"from\" ('an) in a chain?", a: "It is generally agreed to be allowable when the transmitter is reliable, though scholars also check that the link is connected. Al-Khatib al-Baghdadi defended it, especially for long chains." }
 
 explore:
   - title: Write it two ways

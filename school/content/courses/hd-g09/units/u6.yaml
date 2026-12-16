@@ -86,8 +86,8 @@ investigation:
           prompt: "A second reader has only your card. Which gap would stop them from repeating your check?"
           options:
             - { id: version, text: "No edition or website is named.", correct: true, feedback: "Yes. They could not tell which list or page to open." }
-            - { id: colour, text: "The card is written in blue ink.", feedback: "Ink colour changes nothing a reader needs." }
-            - { id: opinion, text: "The card does not say you agree with the report.", feedback: "Your opinion is not needed to find the report again." }
+            - { id: colour, text: "The narrator is written after the number.", feedback: "The order of the fields does not stop a reader finding the place." }
+            - { id: opinion, text: "No grading is copied onto the card.", feedback: "A grading helps in other ways, but it is not needed to open the same place." }
           unsure: "Which gap leaves a reader unable to find the place?"
           hint: "Ask what a reader needs to go where you went."
   product: "A reference card with six fields for one report, plus one sentence on how the post differs."
@@ -121,7 +121,7 @@ checks:
         type: choice
         prompt: "What does it mean that an English sentence is a description of a report?"
         options:
-          - { id: own, text: "The writer restates the content in the writer's own words.", correct: true, feedback: "Yes. It does not claim to be exact words." }
+          - { id: own-a, text: "The writer restates the content in the writer's own words.", correct: true, feedback: "Yes. It does not claim to be exact words." }
           - { id: exact, text: "The writer gives the exact words of the original, unchanged.", feedback: "Exact words would be a quotation of a text, not a restatement." }
           - { id: grade, text: "The writer states how reliable the report is.", feedback: "That would be a grading, which needs a named scholar." }
         unsure: "Think about who chose the words."
@@ -134,7 +134,7 @@ checks:
         type: choice
         prompt: "A card says it matches this report. Which card does?"
         options:
-          - { id: branch, text: "Abu Hurayrah: iman has many branches, and modesty is one.", correct: true, feedback: "Yes. Narrator and content both appear in what is shown." }
+          - { id: branch-b, text: "Abu Hurayrah: iman has many branches, and modesty is one.", correct: true, feedback: "Yes. Narrator and content both appear in what is shown." }
           - { id: stranger, text: "Umar: a stranger asks about islam, iman, ihsan and the Hour.", feedback: "That is the report of the questions, not this one." }
           - { id: neighbour, text: "Abu Hurayrah: a believer should not harm a neighbour.", feedback: "The narrator matches, but the content shown is about branches of iman." }
         unsure: "Compare the narrator and then the content."
@@ -158,9 +158,9 @@ checks:
         type: choice
         prompt: "An invented post says: see number 77. No collection is named. What do you reply?"
         options:
-          - { id: ask, text: "Which collection and edition is number 77 from?", correct: true, feedback: "Yes. A number needs a work and a version before it can be followed." }
+          - { id: ask-c, text: "Which collection and edition is number 77 from?", correct: true, feedback: "Yes. A number needs a work and a version before it can be followed." }
           - { id: open, text: "I will open number 77 in the first book I find.", feedback: "The first book may not be the one meant, so the result could be wrong." }
-          - { id: wrong, text: "Numbers cannot be used to cite reports.", feedback: "Numbers are useful when the collection and version are given." }
+          - { id: wrong, text: "Who narrated it, so no collection is needed?", feedback: "A narrator helps, but the number still needs its collection and version." }
         unsure: "Which part of the reference is missing?"
         hint: "Ask what a number needs before it can point anywhere."
   b:
@@ -176,7 +176,7 @@ checks:
         options:
           - { id: full, text: "Collection, number, narrator, version and date.", correct: true, feedback: "Yes. These let another reader follow you." }
           - { id: partial, text: "Collection, topic, length and your opinion of it.", feedback: "Topic helps, but number, narrator and version are what let a reader find it." }
-          - { id: name, text: "Narrator, your name and the colour of the book.", feedback: "Your name and a colour do not identify a place in a work." }
+          - { id: name, text: "Narrator, subject and the grading you found.", feedback: "These describe the report, but leave out which work, number and version you opened." }
         unsure: "Think of what a second reader needs."
         hint: "Ask which details lead back to one place."
       - id: hd-g09.u6.cb.2
@@ -186,7 +186,7 @@ checks:
         type: choice
         prompt: "What does it mean to state a limit in a note?"
         options:
-          - { id: not, text: "Saying plainly what you did not check.", correct: true, feedback: "Yes. It keeps the reader from assuming more than you did." }
+          - { id: not-a, text: "Saying plainly what you did not check.", correct: true, feedback: "Yes. It keeps the reader from assuming more than you did." }
           - { id: stop, text: "Saying that the report should not be discussed.", feedback: "A limit is about your checking, not a ban on talk." }
           - { id: doubt, text: "Saying the report is probably false.", feedback: "Not checking is different from judging a report false." }
         unsure: "What is limited: the report, or what you did?"
@@ -199,7 +199,7 @@ checks:
         type: choice
         prompt: "The school describes this report. Which sentence uses it honestly?"
         options:
-          - { id: desc, text: "In the school's words, it speaks of others being safe from one's tongue and hand.", correct: true, feedback: "Yes. It says whose words these are and stays within the content." }
+          - { id: desc-a, text: "In the school's words, other Muslims are safe from a Muslim's tongue and hand.", correct: true, feedback: "Yes. It says whose words these are and keeps the report's scope. It gives nobody leave to harm others." }
           - { id: quote, text: "These are the exact English words that Prophet Muhammad said.", feedback: "The school's English is a description, and the report comes in Arabic." }
           - { id: add, text: "It says that safety from tongue and hand is the whole of being a Muslim, and nothing else is asked.", feedback: "That adds a claim the description does not make." }
         unsure: "Whose words are shown to you?"
@@ -227,9 +227,9 @@ checks:
         prompt: "An invented shop sign says: the saying on this poster is number 5. What would you need before checking it?"
         options:
           - { id: work, text: "The collection and version of it.", correct: true, feedback: "Yes. Without them the number points to many places." }
-          - { id: price, text: "The price of the poster.", feedback: "A price has nothing to do with finding a source." }
-          - { id: size, text: "The size and style of the lettering.", feedback: "How large the words are does not say where they came from." }
+          - { id: price, text: "The name of who put up the sign.", feedback: "That may help you ask, but it does not say which list the number is in." }
+          - { id: size, text: "Another poster that gives number 5.", feedback: "A repeated number still belongs to no named list." }
         unsure: "Which list is number 5 in?"
         hint: "Ask what the number is counting within."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }

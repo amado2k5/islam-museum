@@ -9,7 +9,7 @@ outcome:
   can: use good and weak without treating weak as another word for false
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: good, term: good (hasan), plain: "for Ibn Hajar, a report that is accepted but stands below the sound" }
   - { id: weak, term: weak (da'if), plain: "graded as not meeting the standard for acceptance" }
@@ -30,7 +30,7 @@ steps:
         prompt: Before reading on, what would you say to the classmate?
         options:
           - { id: check, text: "We should find out what scholars mean by weak before saying that.", correct: true, feedback: "Yes. A scholarly term may mean less, or something other, than its everyday sound." }
-          - { id: same, text: "Yes, weak and made up are simply two different ways of saying the very same thing.", feedback: "That is the idea to test. Nothing in the guide, as described, says it." }
+          - { id: same, text: "Yes, a weak report is one that scholars think was made up.", feedback: "That is the idea to test. Nothing in the guide, as described, says it." }
           - { id: fine, text: "No, weak means only a little less certain than sound.", feedback: "That is also a guess. The word needs its meaning checked." }
         unsure: "What has the pupil actually read, and what has she added?"
         hint: "Which would you trust: how a word sounds, or how it is defined?"
@@ -41,7 +41,7 @@ steps:
     blocks:
       - type: text
         text: |
-          The museum's record, quoting Ibn Hajar, begins from the sound report. If a narrator's accuracy is lighter, while the other conditions still hold, the report is *good* in itself. It can still serve as proof, below the sound. He also says that with several chains it is declared sound through another. A second kind, good through another, gains its standing from support.
+          The museum's record, quoting Ibn Hajar, begins from the sound report. If a narrator's accuracy is lighter, while the other conditions still hold, the report is *good* in itself. It can still serve as proof, below the sound. He also says that such a report with several chains can be declared sound through another, because together they make up for the lighter accuracy. More chains do not raise every report. A second kind, good through another, gains its standing from support.
       - type: gloss
         term: good
       - type: text
@@ -69,7 +69,9 @@ steps:
         title: Scholars differ on the loose report
         source: "w:museum-records"
         text: |
-          The record on the mursal reports that Sunni scholars differed where the reporter is known to leave out only reliable people. Some held judgement back, some accepted it, and al-Shafi'i accepted it when another route supported it.
+          The record on the mursal reports that Sunni scholars differed where the reporter is known to leave out only reliable people. Some held judgement back, some accepted it, and al-Shafi'i accepted it only conditionally. The condition the record names is support from another, distinct route. The school has not read al-Shafi'i's own book, so this may not be all of his conditions.
+
+          Where this comes from: the record cites Nuzhat al-Nazar ('Itr edition, 2011), pages 53, 60 to 61 and 78 to 79, and the Encyclopaedia of Islam, volume 3, pages 34 to 35, for the grades. The school has opened neither.
 
   - id: try
     title: Sort the sentences
@@ -100,7 +102,7 @@ steps:
         prompt: "A summary says, \"Good means nearly false.\" What is wrong with it?"
         options:
           - { id: proof, text: "In Ibn Hajar's account, a good report is accepted and can serve as proof.", correct: true, feedback: "Yes. It stands below the sound, but on the accepted side." }
-          - { id: same, text: "In Ibn Hajar's account, good and sound are two names for one and the same grade of report.", feedback: "He separates them: the accuracy behind a good report is lighter." }
+          - { id: same, text: "In Ibn Hajar's account, good and sound are one grade with two names.", feedback: "He separates them: the accuracy behind a good report is lighter." }
           - { id: order, text: "In Ibn Hajar's account, good ranks above sound.", feedback: "It is the other way: good stands below sound." }
         unsure: "Is a good report on the accepted side or the rejected side?"
         hint: "What can a good report still be used for?"
@@ -119,12 +121,12 @@ steps:
         options:
           - { id: careful, text: "\"This scholar graded it weak; that is not a finding that it was invented.\"", correct: true, feedback: "Yes. It keeps the name and does not stretch the grade." }
           - { id: fake, text: "\"This report is fake, as a scholar has now shown.\"", feedback: "The card says weak. Fake claims more than that." }
-          - { id: fine, text: "\"Weakness is only a small matter here, so the report can be treated as being as good as sound.\"", feedback: "Weak reports are not in the accepted class that Ibn Hajar calls sound." }
+          - { id: fine, text: "\"This scholar graded it weak, so it stands only a little below sound.\"", feedback: "Weak reports are not in the accepted class that Ibn Hajar calls sound." }
         reason:
           prompt: Why keep the scholar's name in the line?
           options:
             - { id: judge, text: "A grading is a judgement that someone gave.", correct: true, feedback: "Yes. A reader can then see whose it is and check it." }
-            - { id: long, text: "A longer line looks more learned to a reader.", feedback: "Length adds nothing to what was checked." }
+            - { id: long, text: "The name shows that other scholars agree.", feedback: "One name shows one judgement, not agreement." }
         unsure: "Which words are on the card, and which would be new?"
         hint: "Compare each line with the card, word by word."
         retry:

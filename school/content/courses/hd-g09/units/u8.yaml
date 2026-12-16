@@ -1,7 +1,7 @@
 id: hd-g09.u8
 number: 8
 slug: unit-8
-title: Verify against a named edition
+title: Verify against a named source
 question: Can you check a quotation and report the result honestly?
 intro: |
   This unit joins the course's skills into one piece of work. You choose what to check against, compare a quotation with a report, write a note that states its limits, and draft a correction that attacks nobody.
@@ -68,11 +68,11 @@ investigation:
         - type: teachback
           id: inv-teach
           prompt: Revise one sentence of your note, then compare it with the model.
-          model: "Claim: a post attributes to Bukhari 6018 a saying about guests and a reward for forwarding. Opened: the school's description of 6018 today; no printed edition. Differences: the forwarding reward is not in it; the Last Day, the neighbour and speech are left out. Not checked: a printed text, or other collections. Reply: I compared this with a description of 6018 and found it differs. Could you check too?"
+          model: "Claim: a post gives Bukhari 6018 for a saying about guests and a reward for forwarding. Opened: the school's description of 6018, read 16 December 2026; no printed edition. Differences: no forwarding reward there; the post drops the Last Day, the neighbour and speech. Not checked: exact wording; next, a named edition or a teacher. Reply: The description of 6018 has no reward for forwarding, and also speaks of the Last Day, a neighbour and good speech or silence. Could you check too?"
           criteria:
             - "It names exactly what was opened and when."
             - "It lists differences without calling the added line false everywhere."
-            - "The reply says what differs or invites a check, and blames nobody."
+            - "The reply says what differs, invites a check and blames nobody."
   product: "A one-page verification note with a short kind reply, revised once."
   self_check:
     - "Did I name only what I really opened?"
@@ -94,7 +94,7 @@ checks:
         options:
           - { id: repeat, text: "So others can open the same thing.", correct: true, feedback: "Yes. Then your check can be tested." }
           - { id: prove, text: "So the report is shown to be sound.", feedback: "Naming a version records where you looked; it does not grade the report." }
-          - { id: long, text: "So the note looks complete and serious.", feedback: "How a note looks does not help anyone repeat the check." }
+          - { id: long, text: "So readers know which version is best.", feedback: "Naming a version does not rank it. It shows where to look." }
         unsure: "Who might need to look where you looked?"
         hint: "Ask what a second reader can do with the name."
       - id: hd-g09.u8.ca.2
@@ -104,7 +104,7 @@ checks:
         type: choice
         prompt: In a comparison, what does it mean that something was lost?
         options:
-          - { id: gone, text: "The source has it; the quotation does not.", correct: true, feedback: "Yes. The quotation dropped it." }
+          - { id: gone-b, text: "The source has it; the quotation does not.", correct: true, feedback: "Yes. The quotation dropped it." }
           - { id: extra, text: "The quotation has it and the source does not.", feedback: "That is something added." }
           - { id: nowhere, text: "Neither text can be found by the checker.", feedback: "Failing to find a text is a limit of the check, not a difference between two texts." }
         unsure: "Which of the two texts is missing the part?"
@@ -117,7 +117,7 @@ checks:
         type: choice
         prompt: You have read only this description. Which line belongs under Found?
         options:
-          - { id: mig, text: "Migrating for Allah and His Messenger.", correct: true, feedback: "Yes. That can be read in the description." }
+          - { id: mig-h, text: "Migrating for Allah and His Messenger.", correct: true, feedback: "Yes. That can be read in the description." }
           - { id: guest, text: "It mentions being generous to a guest.", feedback: "That belongs to a different report; it is not here." }
           - { id: print, text: "A printed edition words it the same way.", feedback: "You have not opened a printed edition, so this was not found." }
         unsure: "Which line can you point to on the page?"
@@ -171,7 +171,7 @@ checks:
         options:
           - { id: reach, text: "How far your check went, so they can take it further.", correct: true, feedback: "Yes. It is honest about what was read." }
           - { id: false, text: "That the quotation you checked is probably not genuine.", feedback: "The line is about your reading, not about whether the quotation is genuine." }
-          - { id: none, text: "That nothing in your note can be relied on at all.", feedback: "What you did read can still be reported accurately." }
+          - { id: none, text: "That your note should wait until a printing is found.", feedback: "What you did read can be reported now, with its limit." }
         unsure: "Is the sentence about the report or about your checking?"
         hint: "Ask who or what the sentence describes."
       - id: hd-g09.u8.cb.3
@@ -182,9 +182,9 @@ checks:
         type: choice
         prompt: An invented member wants to forward a claim at once. Which advice draws on this verse, using it as our lesson did?
         options:
-          - { id: verify, text: "Check it first, so nobody is harmed through not knowing.", correct: true, feedback: "Yes. The verse asks for checking in the case it names, and we take the habit from it." }
-          - { id: label, text: "Call the person who sent it an evil-liver in your reply.", feedback: "The lesson did not apply that description to a member who shared a claim." }
-          - { id: ignore, text: "Treat every piece of news as false and do not look into it.", feedback: "The verse asks for checking, not for dismissing without looking." }
+          - { id: verify-e, text: "Check it first, so nobody is harmed through not knowing.", correct: true, feedback: "Yes. The verse asks for checking in the case it names, and we take the habit from it." }
+          - { id: label, text: "Ask who sent it first, and trust it if you like them.", feedback: "Liking the sender is not checking the news." }
+          - { id: ignore, text: "Set it aside as untrue, since it came to them in a hurry.", feedback: "The verse asks for checking, not for dismissing without looking." }
         unsure: "What does the verse ask someone to do with the news?"
         hint: "Ask what comes before acting."
       - id: hd-g09.u8.cb.4
@@ -208,8 +208,8 @@ checks:
         options:
           - { id: honest, text: "\"I remember reading it, but have not rechecked or noted the printing.\"", correct: true, feedback: "Yes. It separates memory from a check and states the gap." }
           - { id: newest, text: "\"Checked in the newest printing of the atlas, as the newest is best.\"", feedback: "This names a printing you did not open." }
-          - { id: firm, text: "\"The atlas says so, and I am certain, so no date or printing is needed.\"", feedback: "Feeling certain does not let a reader repeat the check." }
+          - { id: firm, text: "\"The atlas says so. I remember the page well, so this counts as checked.\"", feedback: "A good memory does not let a reader repeat the check." }
         unsure: "What can you truthfully say you did today?"
         hint: "Ask which sentence claims only what happened."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }

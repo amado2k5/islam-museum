@@ -7,10 +7,10 @@ intro: |
   From within mainstream Sunni Islam, you look at the questions scholars asked about narrators and links: honesty, accuracy, gaps that show and gaps that are hidden. You then connect this care with the warning against lying about Prophet Muhammad. You grade no report.
 lessons: [hd-g09.u2.l5, hd-g09.u2.l6, hd-g09.u2.l7, hd-g09.u2.l8]
 likely_error: "If the names are famous, the link is sound."
-repair: "A link needs at least a real meeting and a careful memory, and the narrator's honesty matters too. Fame answers none of these."
+repair: "A link needs a sound way of receiving the report, and honesty and care in the person, and the narrator's honesty matters too. Fame answers none of these."
 summary_points:
   - "Hadith scholars studied narrators for integrity and accuracy, and checked whether the chain was connected."
-  - "A chain is broken when someone is missing between two names. Overlapping lives make a meeting possible but do not prove it."
+  - "A chain is broken when a step of passing on is missing, for instance a person between two names. Overlapping lives make a meeting possible but do not prove it."
   - "Concealment (tadlis) can hide a step in a chain or disguise who a teacher was."
   - "Reports warn against lying about Prophet Muhammad. Checking before attributing words is a careful step."
 key_visual: hd-g09-u2-two-checks
@@ -70,7 +70,7 @@ investigation:
           title: A worked example from another archive
           setup: "Card: \"Ula heard it from Bram.\" A club list shows both attended in 1999."
           moves:
-            - { label: Meeting, text: "Shown: both attended the same club that year." }
+            - { label: Meeting, text: "Possible, not shown: a list puts both in the same club that year." }
             - { label: Still open, text: "Whether Bram told her this, and how well she kept it." }
         - type: teachback
           id: explain
@@ -88,13 +88,13 @@ investigation:
           options:
             - { id: gap, text: "Direct hearing ruled out: mark a gap and keep the card.", correct: true, feedback: "Yes. He died in 1975. The card may still pass on something that reached the author through others." }
             - { id: fame, text: "Meeting shown: a well-known author would be careful about names.", feedback: "No care makes a meeting possible across these years." }
-            - { id: burn, text: "Story disproved: remove the card and mark the bell story false.", feedback: "The gap concerns this route. It does not decide what happened at the bell." }
+            - { id: burn, text: "Possible but not shown: no record puts the two together.", feedback: "Look at the years: a meeting is not possible at all." }
           unsure: "Put the author's birth year beside Oren Vasil's last year."
           hint: "Check the years before you think about the author's name."
           retry:
             prompt: "Another card says \"From Juno Hale\", written by a pupil who shared a class list with Juno. How do you file it?"
             options:
-              - { id: shown, text: "Meeting shown; telling still to check.", correct: true, feedback: "Yes. The list shows they were together, and no more." }
+              - { id: shown, text: "Possible but not shown: check meeting and telling.", correct: true, feedback: "Yes. A shared list shows a chance to meet, and no more." }
               - { id: sound, text: "Link proved sound, since they appear on one class list.", feedback: "A list shows a chance to hear, not what was said or how well it was kept." }
               - { id: gap, text: "Direct hearing ruled out, since a list is not a letter.", feedback: "A shared class list makes hearing possible." }
   product: "A diagram of the archive's chains with each link labelled, and three or four sentences on Tessa's link."
@@ -118,7 +118,7 @@ checks:
         options:
           - { id: both, text: "Their integrity and their accuracy.", correct: true, feedback: "Yes. They also checked whether the chain was connected." }
           - { id: fame, text: "Their fame and the size of their following.", feedback: "Being widely known does not show that someone kept a report correctly." }
-          - { id: heart, text: "Their private feelings and secret hopes.", feedback: "These cannot be inspected. The study concerned what could be known about narrators." }
+          - { id: heart, text: "Their family line and their home town.", feedback: "Such details may be noted, but the record names integrity and accuracy." }
         unsure: "Think of the two different ways an account can go wrong."
         hint: "Recall the two qualities that lesson 5 kept apart."
       - id: hd-g09.u2.ca.2
@@ -128,7 +128,7 @@ checks:
         type: choice
         prompt: "What does it mean to say that a chain is broken?"
         options:
-          - { id: missing, text: "It is not connected: someone is missing between two names.", correct: true, feedback: "Yes. It describes the route, not the content." }
+          - { id: missing, text: "It is not connected: a step of passing on is missing.", correct: true, feedback: "Yes. It describes the route, not the content." }
           - { id: false, text: "Its text has been shown to state something that is not true.", feedback: "A gap concerns how the report travelled. It does not test the content." }
           - { id: liar, text: "One person named in it has been shown to have told a lie.", feedback: "That would concern a narrator's honesty. A gap can occur with honest people." }
         unsure: "Picture the names joined by arrows. What is wrong with one arrow?"
@@ -167,7 +167,7 @@ checks:
         options:
           - { id: gap, text: "The painter did not learn it from him in person.", correct: true, feedback: "Yes. The idea may have come through others, but the direct link fails." }
           - { id: sound, text: "The link is likely, as both were leading artists of their craft.", feedback: "Their standing does not put them in the same years." }
-          - { id: none, text: "The painter cannot have known the trick by any route at all.", feedback: "Writings or pupils might have carried it. The dates rule out only a meeting." }
+          - { id: none, text: "The painter must have read it in the sculptor's own notes.", feedback: "Possible, but nothing shows it. The dates rule out only a meeting." }
         unsure: "Draw the two lives on one line."
         hint: "Ask which evidence bears on whether two people could meet."
   b:
@@ -233,9 +233,9 @@ checks:
         prompt: "An invented cookery blog says a recipe is certain because it passed between two celebrated chefs. What would you ask first?"
         options:
           - { id: met, text: "Did they meet, and how well was the recipe kept?", correct: true, feedback: "Yes. Fame does not answer either question. Honesty matters too." }
-          - { id: star, text: "Which of the two chefs was the more celebrated one?", feedback: "Ranking their fame still says nothing about the link." }
+          - { id: star, text: "Were both chefs known for cooking very well?", feedback: "Skill at cooking does not show that this recipe passed between them." }
           - { id: fans, text: "How many readers of the blog trust both of the chefs?", feedback: "Readers' trust does not show that anything passed between the two." }
         unsure: "If both names were unknown, what would you want to know about the link?"
         hint: "Ask what a link needs, whoever the people are."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }

@@ -9,7 +9,7 @@ outcome:
   can: tell a report traced to Prophet Muhammad from a companion's or a later person's own saying
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
 - id: marfu
   term: marfu'
@@ -19,7 +19,7 @@ terms:
   plain: a report that goes back to a companion and stops there
 - id: maqtu
   term: maqtu'
-  plain: a saying or deed traced to a Successor, one of the generation after the companions
+  plain: a saying or deed traced to a Successor (someone of the generation that followed the companions)
 sources:
 - h:bukhari-1
 - w:museum-records
@@ -69,8 +69,12 @@ steps:
       The Islam Museum's records give these names from an encyclopaedia article. A *prophetic hadith* covers what is reported from Prophet Muhammad in word, deed, silent approval or description.
 
       A companion's own saying is a different thing. So is a Successor's. None of the three names says whether the chain is sound.
+
+      This is the simple form. Scholars' fuller definitions, of a Successor and of these names, have conditions and wider uses that this lesson does not cover.
   - type: text
     text: As our own method, read to where the report stops. Then ask whose word, deed or approval it gives. A narrator can pass on someone else's saying, so the first name you see may not be the speaker.
+
+      We only name what a line expressly shows. Whether a line that does not mention Prophet Muhammad still traces back to him can need more knowledge than we have here.
   - type: example
     title: A worked example
     setup: Our own example of reading the report above.
@@ -83,7 +87,7 @@ steps:
       text: Traced to him, so marfu'.
   - type: more
     title: Why scholars watched for this
-    text: The Islam Museum's records quote al-Hakim's list of kinds of discredited narrators. One kind is those who raised companions' words to Prophet Muhammad, that is, passed them on as his.
+    text: The Islam Museum's records quote al-Hakim's list of kinds of discredited narrators. One kind is those who raised companions' words to Prophet Muhammad, that is, passed them on as his. The record cites for the three names the Encyclopaedia of Islam, volume 3, page 34, and for al-Hakim's list al-Suyuti's Tadrib al-Rawi, volume 5, page 552. The school has opened neither.
     source: w:museum-records
 - id: try
   title: Which name fits?
@@ -176,8 +180,8 @@ steps:
         text: Good advice is likely to have come from Prophet Muhammad.
         feedback: That a sentence is good does not show who said it.
       - id: web
-        text: Headings on websites are wrong by nature.
-        feedback: Check the heading against the line, whatever the place.
+        text: Website headings are often added by someone else.
+        feedback: That may be so, but the answer comes from checking the heading against the line.
     retry:
       prompt: 'Another one. An invented card says a companion reported that Prophet Muhammad approved something by staying silent. Under which name does it fall?'
       options:
@@ -200,4 +204,4 @@ recall:
   a: Not necessarily. The name says whom it is traced to, not whether the chain is complete or sound.
 paper:
   title: Without a screen
-  text: Make three cards labelled marfu', mawquf and maqtu'. On the back of each, write who the report is traced to. Invent one plain example for each, mark it "invented", and test yourself by shuffling them.
+  text: Make three cards labelled marfu', mawquf and maqtu'. On the back of each, write who the report is traced to. For each, add one invented description of where a chain stops, with no words put in anyone's mouth. Mark it "invented" and test yourself by shuffling them.

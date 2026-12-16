@@ -9,7 +9,7 @@ outcome:
   can: draft a correction that states what differs and attacks nobody
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: correction, term: correction, plain: "a reply that says what differs and what the source says" }
   - { id: tone, term: tone, plain: "the attitude your words carry towards the reader" }
@@ -22,13 +22,13 @@ steps:
     blocks:
       - type: story
         text: |
-          On the invented app Lantern, a member called Ziad shares a shortened quotation. A pupil, Mariam, has checked it and found that part is missing. She wants to reply.
+          On the invented app Lantern, a member called Ziad, whom Mariam knows from school, shares a shortened quotation. A pupil, Mariam, has checked it and found that part is missing. She wants to reply.
       - type: choice
         id: predict
         evidence: predict
         prompt: Which opening is most likely to help Ziad look at the source?
         options:
-          - { id: part, text: "\"I checked, and part of the report seems missing.\"", correct: true, feedback: "Yes. It names the problem and leaves room for an honest mistake." }
+          - { id: part-f, text: "\"I checked, and part of the report seems missing.\"", correct: true, feedback: "Yes. It names the problem and leaves room for an honest mistake." }
           - { id: blame, text: "\"You clearly changed this to fool people, so stop it now.\"", feedback: "It accuses him of a purpose that nobody can see." }
           - { id: vague, text: "\"Hmm, some people should be more careful about things.\"", feedback: "It hints at blame and does not say what differs." }
         unsure: "Which reply tells Ziad what to look at?"
@@ -59,7 +59,7 @@ steps:
         setup: "Mariam's draft, in our own wording."
         moves:
           - { label: Claim, text: "The post says the report tells people to stay silent." }
-          - { label: Source, text: "Sahih al-Bukhari 6018, narrated by Abu Hurayrah, includes saying what is good or staying silent." }
+          - { label: Source, text: "Sahih al-Bukhari 6018, narrated by Abu Hurayrah, ties to belief in Allah and the Last Day, among other acts, saying what is good or staying silent." }
           - { label: Kindness, text: "Short versions travel easily. Would you like the fuller one?" }
 
   - id: try
@@ -87,7 +87,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A likely mistake is to make a correction so soft that the point disappears. Kindness is in the manner. The difference still has to be stated. A private message may suit some cases better than a public reply.
+          A likely mistake is to make a correction so soft that the point disappears. Kindness is in the manner. The difference still has to be stated. A private message may suit some cases better than a public reply, but only to someone you know and trust, within your family's safety rules. Do not contact an unknown account. Tell a trusted adult instead.
       - type: safety
         title: If it turns unkind
         text: |
@@ -115,7 +115,7 @@ steps:
           options:
             - { id: slip, text: "\"My loan slip says two weeks. Is yours different?\"", correct: true, feedback: "Yes. It states what you saw and leaves room for another case." }
             - { id: careless, text: "\"Please read properly before you confuse everybody else.\"", feedback: "It blames the writer and does not give what the slip says." }
-            - { id: hint, text: "\"Some slips are interesting to read, if anyone ever does.\"", feedback: "A hint does not correct anything and may sting." }
+            - { id: hint, text: "\"Loan times can be easy to mix up, so take care.\"", feedback: "A hint does not correct anything and may sting." }
 
 recall:
   - { id: hd-g09.u8.l32.r1, q: "What habit does the lesson take from the verse 49:6?", a: "To verify news before acting on it or repeating it." }

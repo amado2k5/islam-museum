@@ -9,7 +9,7 @@ outcome:
   can: list questions about a narrator's honesty and accuracy without judging anyone's heart
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: narrator, term: narrator, plain: "a person who passes on a report in a chain" }
   - { id: critic, term: critic, plain: "here, a hadith scholar who studied narrators and recorded what was found" }
@@ -54,12 +54,12 @@ steps:
         asset: hd-g09-u2-two-checks
       - type: text
         text: |
-          Another record, on the study of narrators, gives a list for an accepted narrator: trustworthy, accurate, understanding, of sound mind, adult, and free of sin and of lapses of honour. It says that if one condition failed, the narration was rejected.
+          Another record, on the study of narrators, names qualities of an accepted narrator, among them: trustworthy, accurate, understanding, of sound mind and adult, with conduct that does not spoil his good standing. It says that if a condition failed, the narration was rejected. Our own note: do not read this as saying a narrator had to be without any fault. Hearing a report and later passing it on are different moments, and this list is about the narrator whose report is accepted.
 
           Critics relied on evidence about people. Their questions were not a licence to guess at hearts. That last sentence is our own guidance for you.
       - type: more
         title: Critics could be wrong too
-        text: "The museum's record reports that al-Nawawi asked critics to check carefully, because more than one had faulted people for things that do not discredit them. One example given is al-Nasa'i's harsh verdict on Ahmad ibn Salih al-Misri, although al-Bukhari relied on him."
+        text: "The museum's record reports that al-Nawawi asked critics to check carefully, because more than one had faulted people for things that do not discredit them. One example given is al-Nasa'i's harsh verdict on Ahmad ibn Salih al-Misri, although al-Bukhari relied on him. The record cites al-Suyuti's Tadrib al-Rawi, volume 5, page 546, for this, and Manhaj tawthiq al-sunna, pages 43 and 44, in the passage with the list of qualities. The school has opened neither."
         source: "w:museum-records"
       - type: example
         title: "A worked example: two kinds of question"
@@ -126,8 +126,8 @@ steps:
           prompt: Why is his generosity not enough?
           options:
             - { id: other, text: "It is not evidence about whether this detail was kept correctly.", correct: true, feedback: "Right. The claim is about a year." }
-            - { id: bad, text: "Generous people are less reliable than other people about dates.", feedback: "Nothing supports that. Generosity points neither way here." }
-            - { id: post, text: "Anything written on a board is false until a scholar approves it.", feedback: "A posted claim can be true. It needs support that fits the claim." }
+            - { id: bad, text: "His generosity would matter only if the clock had been his gift.", feedback: "Even then, being generous would not show which year the repair was made." }
+            - { id: post, text: "Because the claim was posted on a board and not said aloud.", feedback: "Where it was written does not show whether the year was kept correctly." }
         unsure: "What would you want to see to be confident about the year?"
         hint: "Ask which question the praise answers, and which one the year needs."
         retry:
@@ -135,7 +135,7 @@ steps:
           options:
             - { id: honesty, text: "Whether there is evidence about her truthfulness.", correct: true, feedback: "Yes. A good memory is a point about accuracy. Honesty is a separate question." }
             - { id: nothing, text: "Nothing, because a good memory settles both questions.", feedback: "Someone can remember well and still tell something untrue." }
-            - { id: heart, text: "What she privately hopes people will think about her.", feedback: "That cannot be inspected. Ask about evidence of what she has said and done." }
+            - { id: heart, text: "How many other volunteers have repeated her story.", feedback: "Repeating shows that a story spread, not that the first telling was true." }
 
 recall:
   - { id: hd-g09.u2.l5.r1, q: "What two things, according to the museum's record on the chain, did hadith scholars study in narrators?", a: "Their integrity and their accuracy. The scholars also checked whether the chain was connected." }

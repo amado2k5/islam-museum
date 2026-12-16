@@ -9,7 +9,7 @@ outcome:
   can: describe a disagreement over a grading without picking a winner
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: critic, term: critic, plain: "a scholar who examines narrators and reports" }
   - { id: route, term: route, plain: "one chain by which a report has come down" }
@@ -31,7 +31,7 @@ steps:
         options:
           - { id: why, text: "The cards do not say why the two judged differently.", correct: true, feedback: "Yes. A difference alone tells nothing about anyone's care or motives." }
           - { id: care, text: "The one who said weak was probably more careful.", feedback: "A stricter answer is not shown to be a more careful one." }
-          - { id: half, text: "The report must really be half sound and half weak, somewhere in between.", feedback: "Two judgements are not added into a middle grade." }
+          - { id: half, text: "The two were probably grading different reports.", feedback: "The story says both cards are about one report." }
         unsure: "What do the cards tell you, and what do they leave out?"
         hint: "Do the cards give any reasons?"
 
@@ -43,9 +43,9 @@ steps:
         ref: "h:abudawud-4398"
         teach_heading: One report, two answers
         teach: |
-          Aishah narrates that the pen is lifted from three, meaning nothing is written against them: a sleeper until waking, a person without the use of reason until recovering, and a child until grown. Al-Albani, Abd al-Hamid and al-Arnaut are listed as grading it sound, and Zubayr Ali Zai as grading it weak.
+          Aishah narrates that the pen is lifted from three: a sleeper until waking, a person without the use of reason until recovering, and a child until puberty. Sunnah.com shows al-Albani's grade, sahih. The hadith-api dataset labels it sound for al-Albani, Abd al-Hamid and al-Arnaut, and weak for Zubayr Ali Zai.
         applies: |
-          We have not read these scholars' reasons, so we cannot say why they differ here. The causes below are general ones from the museum's records. Treat each as possible for this report, not as shown.
+          We have not read these scholars' books or reasons. So we do not know whether each label means the chain or the whole report, or why they differ. Other listings may differ. The causes below are general ones from the museum's records. Treat each as possible for this report, not as shown.
       - type: gloss
         term: critic
       - type: gloss
@@ -54,19 +54,21 @@ steps:
         term: possible
       - type: text
         text: |
-          The museum's records point to some general causes. Critics did not always judge a narrator alike. Al-Nasa'i criticised one narrator, Ahmad ibn Salih al-Misri, on whom al-Bukhari relied. Ibn Hajar also says that extra chains can raise a good report to sound, so it matters which routes are being weighed. And scholars have differed over rules, such as when a report with a missing link may be accepted.
+          The museum's records point to some general causes. Critics did not always judge a narrator alike. Al-Nasa'i criticised one narrator, Ahmad ibn Salih al-Misri, on whom al-Bukhari relied. Ibn Hajar also says that a good report with several chains can be declared sound when together they make up for lighter accuracy, so it matters which routes are being weighed. And scholars have differed over rules, such as when a report with a missing link may be accepted.
       - type: example
         title: A worked example, using our own steps
         setup: "Describe the difference over Abu Dawud 4398."
         moves:
-          - { label: State both, text: "Three scholars are listed as saying sound, one as saying weak." }
-          - { label: State the limit, text: "I have not read their reasons." }
+          - { label: State both, text: "A listing puts sound beside three names and weak beside one." }
+          - { label: State the limit, text: "I have not read their reasons, or checked what each label covers." }
           - { label: Keep causes general, text: "Differences about narrators, routes or rules are possible causes." }
       - type: more
         title: Care when criticising
         source: "w:museum-records"
         text: |
           The museum's record on criticism of narrators reports al-Nawawi saying that a critic must verify, because more than one had erred by faulting people for things that do not discredit them.
+
+          Where this comes from: the record cites al-Suyuti's Tadrib al-Rawi, Awwama edition, volume 5, pages 546 to 549, which also holds the Ahmad ibn Salih example. The school has not opened it.
 
   - id: try
     title: Sort what is known
@@ -95,10 +97,10 @@ steps:
       - type: choice
         id: count
         evidence: guided
-        prompt: "Someone says, \"Three against one, so I have proved it sound.\" What is wrong?"
+        prompt: "Someone sees sound beside three names and weak beside one, and says, \"Three against one, so I have proved it sound.\" What is wrong?"
         options:
           - { id: count, text: "Counting names is not the same as weighing their reasons.", correct: true, feedback: "Yes. You can report the count, but it is not your proof." }
-          - { id: one, text: "A single scholar who disagrees must be the one in the right.", feedback: "Being alone does not show who is right either." }
+          - { id: one, text: "The one who differs has probably seen more, so he is right.", feedback: "Being alone does not show who is right either." }
           - { id: drop, text: "The three should be left out, since there is a disagreement.", feedback: "Both sides belong in an honest report." }
         unsure: "Has the speaker looked at any reasons?"
         hint: "What did the speaker do to reach the word \"proved\"?"
@@ -116,13 +118,13 @@ steps:
         prompt: Which sentence reports the difference fairly?
         options:
           - { id: fair, text: "\"Salma grades it good and Idris weak; their reasons are not given here.\"", correct: true, feedback: "Yes. Both are named and the limit is stated." }
-          - { id: win, text: "\"Salma clearly shows that the report is good, though Idris still goes on doubting it.\"", feedback: "\"Shows\" and \"still doubts\" make Salma the winner." }
+          - { id: win, text: "\"Salma grades it good, although Idris still doubts it.\"", feedback: "\"Shows\" and \"still doubts\" make Salma the winner." }
           - { id: mix, text: "\"The two agree that it is roughly in the middle.\"", feedback: "They do not agree. This invents a shared view." }
         reason:
           prompt: Why leave out a winner?
           options:
             - { id: reasons, text: "Nothing given lets the class weigh the two.", correct: true, feedback: "Yes. Deciding between them is work for trained scholars with the evidence." }
-            - { id: polite, text: "Naming a difference is rude, so it is best hidden.", feedback: "The sentence does name it. Hiding it would mislead." }
+            - { id: polite, text: "A newsletter should pick the more cautious grade.", feedback: "Picking the cautious grade still chooses a winner without evidence." }
         unsure: "Does your sentence treat both names in the same way?"
         hint: "Read each verb aloud. Does it lean to one side?"
         retry:
@@ -130,7 +132,7 @@ steps:
           options:
             - { id: ok, text: "\"Two critics judge his memory or reliability differently.\"", correct: true, feedback: "Yes. It reports the difference and adds no verdict." }
             - { id: liar, text: "\"One critic found out that he lied.\"", feedback: "Poor memory is not lying." }
-            - { id: fine, text: "\"He is reliable, and the critic who spoke about his memory was simply mistaken.\"", feedback: "Nothing given shows which critic was mistaken." }
+            - { id: fine, text: "\"He is reliable, though one critic had doubts.\"", feedback: "Nothing given shows which critic was mistaken." }
 
 recall:
   - { id: hd-g09.u3.l12.r1, q: "Name two general causes that can lead scholars to grade reports differently.", a: "They may judge a narrator differently, weigh different routes, or follow different rules, such as on a missing link." }

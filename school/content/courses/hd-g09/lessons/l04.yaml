@@ -9,7 +9,7 @@ outcome:
   can: state what else scholars must ask about each narrator and link in a chain
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: probity, term: probity, plain: "honesty and good character, as far as it can be judged from conduct" }
   - { id: precision, term: precision, plain: "care and accuracy in remembering and passing something on" }
@@ -34,8 +34,8 @@ steps:
             correct: true
             feedback: "Yes. A list can name people who never met. This asks about the link."
           - id: count
-            text: Are there eight names, or perhaps nine?
-            feedback: "Counting names says nothing about who they were or whether they met."
+            text: "Is each name spelled the same way in every copy?"
+            feedback: "Spelling may help to tell who is meant, but it does not ask whether they met."
           - id: sound
             text: Do all of the names sound important and well known?
             feedback: "Fame does not show that someone heard this report or remembered it well."
@@ -60,7 +60,7 @@ steps:
           Dates matter too. The record says birth and death years show whether narrators could have met those they are said to quote.
       - type: more
         title: Where this comes from
-        text: "This lesson draws on the museum's record on the isnad. It reports what scholars studied and what al-Hakim held about some chains; it does not grade any report."
+        text: "This lesson draws on the museum's record on the isnad. It reports what scholars studied and what al-Hakim held about some chains; it does not grade any report. The record cites Sahih Muslim, and the Encyclopaedia of Islam, volume 3, pages 34 and 37. The school has not opened the encyclopaedia."
         source: "w:museum-records"
       - type: gloss
         term: probity
@@ -117,8 +117,8 @@ steps:
             correct: true
             feedback: "Yes. It points to the link and the memory, and asks for a named judgement."
           - id: distrust
-            text: "\"Such famous names are usually a sign that it was all made up.\""
-            feedback: "Fame does not show that either. It settles nothing in either direction."
+            text: "\"Famous names are easy to borrow, so it is probably false.\""
+            feedback: "A name being famous does not show the chain is false either. It needs checking."
           - id: accept
             text: "\"Fine, if they are famous we can stop there.\""
             feedback: "A famous name still needs a link to the next one and an accurate memory."
@@ -142,18 +142,18 @@ steps:
             correct: true
             feedback: "Yes. The dates raise the question of a missing step, though they might have met elsewhere."
           - id: fame
-            text: Which of the three is best known at school?
-            feedback: "Being known does not show how the speech travelled."
+            text: "Was Mr Sami a careful speaker?"
+            feedback: "That is worth asking later. The dates first raise a question about how it reached him."
           - id: reject
-            text: Why did the newsletter make up the whole speech?
-            feedback: "A gap in a chain does not show anything was made up."
+            text: "Did Mr Noor use the same words each time?"
+            feedback: "This may matter, but it leaves the step the date card puts in doubt."
         unsure: "Which two people may not have had a chance to meet?"
         hint: "Check each handover against the date card."
         retry:
           prompt: "An invented recipe note says it passed from Grandpa Idris to Maya to Leo. Nothing shows whether Maya remembered it well. What do you ask?"
           options:
             - { id: gap, text: "Was Maya careful and accurate in passing it on?", correct: true, feedback: "Yes. A link can exist and the memory still need checking." }
-            - { id: fame, text: "Is Idris the most senior person in the family?", feedback: "Age or rank does not show what was remembered." }
+            - { id: fame, text: "Is Maya known to be a truthful person?", feedback: "Truthfulness is a separate question. What is unknown here is how well she remembered." }
             - { id: reject, text: "Should it be thrown out, since one thing is unknown?", feedback: "An open question is something to check, not a verdict." }
 
 recall:

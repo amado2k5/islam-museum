@@ -7,7 +7,7 @@ language: en
 target_minutes: 8
 question: How do you check a quotation and say only what you found?
 summary: |
-  Two voices walk through the course in about eight minutes: chain and text, how scholars studied narrators, the words they grade with, editions and numbers, and how to verify a quotation against a named edition without claiming more than you checked. You are asked to pause and answer out loud or in your head.
+  Two voices walk through the course in about eight minutes: chain and text, how scholars studied narrators, the words they grade with, editions and numbers, and how to check a quotation against a named description or edition without claiming more than you checked. You are asked to pause and answer out loud or in your head.
 key_ideas:
   - A report has a chain and a text, and each can show only some things.
   - A grading belongs to a named scholar or collection. You quote it; you do not make it.
@@ -114,11 +114,11 @@ chapters:
       - who: guide
         text: Compare it with the report. Sahih al-Bukhari 6018, narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent. These are our words.
       - who: learner
-        text: The poster dropped say what is good, and dropped the neighbour and the guest.
+        text: The poster dropped belief in Allah and the Last Day, saying what is good, the neighbour and the guest.
       - who: guide
         text: Yes. Write that as lost. Do not say the writer lied. Say the poster is shorter than the report.
       - who: guide
-        text: Pause. Write your own note with one line for what you did not check.
+        text: Pause. Write your own note. Name what you opened and the date, and add one line for what you did not check.
   - id: hd-g09.podcast.c7
     start: "6:50"
     title: Correct kindly
@@ -128,11 +128,11 @@ chapters:
       - who: learner
         text: How do I tell my friend without embarrassing them?
       - who: guide
-        text: The Qur'an asks those who call to God's way to do it with wisdom and fair speech. Taking that manner into a small correction is our own step. State the difference plainly and kindly, and consider a private message. Then stop. You have done what you can.
+        text: The Qur'an asks those who call to God's way to do it with wisdom and fair speech. Taking that manner into a small correction is our own step. State the difference plainly and kindly. Message privately only someone you know and trust, within your family's rules, and never an unknown account. Then stop. You have done what you can.
       - who: learner
         text: And the final exhibition?
       - who: guide
-        text: You verify one invented post against an edition you name, and present your note with its limits. The course has thirty-two lessons in eight units. Start wherever you like. Thank you for listening.
+        text: You check one invented post against a named description or edition, and write your note with its limits. The course has thirty-two lessons in eight units. Start wherever you like. Thank you for listening.
 pronunciation:
   - { term: "isnad", say: "iss-NAAD" }
   - { term: "matn", say: "MAT-n" }
@@ -146,4 +146,4 @@ prohibited:
 sources: ["h:bukhari-1", "h:abudawud-4398", "q:17:36", "h:bukhari-6018"]
 disclosure: This script was written by an AI (Claude) and reviewed by other AI systems. No teacher or scholar has reviewed it. Voices, when recorded, will be disclosed.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }

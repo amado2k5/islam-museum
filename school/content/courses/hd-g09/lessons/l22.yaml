@@ -9,7 +9,7 @@ outcome:
   can: use the narrator and the subject to check whether a number leads to the report meant
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: numbering, term: numbering system, plain: "the way one edition or website counts and labels its reports" }
   - { id: subject, term: subject, plain: "what a report is about, said briefly" }
@@ -28,7 +28,7 @@ steps:
         evidence: predict
         prompt: What can you say before you look further?
         options:
-          - { id: check, text: "The labels differ, so compare narrator and subject, and then the wording.", correct: true, feedback: "Yes. Different labels do not by themselves show different reports." }
+          - { id: check-c, text: "The labels differ, so compare narrator and subject, and then the wording.", correct: true, feedback: "Yes. Different labels do not by themselves show different reports." }
           - { id: diff, text: "The labels differ, so the two cards must be about two quite different reports.", feedback: "Ask where each label came from. Two lists may count in two ways." }
           - { id: same, text: "Both start with 35, so the two reports must be identical.", feedback: "A shared start is a clue, not a proof. Ask what else the cards agree on." }
         unsure: "What else is on a card besides its number?"
@@ -95,7 +95,7 @@ steps:
         evidence: guided
         prompt: "An invented card says Sahih Muslim 35, narrated by Umar, about a stranger's questions. What do you write?"
         options:
-          - { id: flag, text: "The number and the report do not match here; check the card.", correct: true, feedback: "Yes. Narrator and subject point to number 8, so say the card needs checking." }
+          - { id: flag-a, text: "The number and the report do not match here; check the card.", correct: true, feedback: "Yes. Narrator and subject point to number 8, so say the card needs checking." }
           - { id: trust, text: "Number 35 is right, because a number is more exact than a topic.", feedback: "A number can be copied wrongly. Narrator and subject are how you catch it." }
           - { id: fake, text: "The whole report is invented, since the number is wrong.", feedback: "A wrong number is a slip in the reference, not proof about the report." }
         unsure: "What do narrator and subject point to?"
@@ -129,7 +129,7 @@ steps:
           options:
             - { id: ask, text: "Check which edition each card used before matching them.", correct: true, feedback: "Yes. The same number can lead to different reports in different lists." }
             - { id: merge, text: "Treat them as one report, since both cards give the number 40 exactly.", feedback: "Narrator and subject differ, so equal numbers do not settle it." }
-            - { id: drop, text: "Throw both cards away, since one must be wrong.", feedback: "Both may be right in their own lists. Find out which list each used." }
+            - { id: drop, text: "Keep the card with more detail, as it is likelier.", feedback: "Both may be right in their own lists. Find out which list each used." }
 
 recall:
   - { id: hd-g09.u6.l22.r1, q: "What can you use to check that a number leads to the report you meant?", a: "The narrator and the subject, and then the wording. These help you find a report; they do not grade it." }

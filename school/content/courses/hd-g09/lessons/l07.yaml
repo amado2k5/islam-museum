@@ -9,9 +9,9 @@ outcome:
   can: say what concealment in a chain means and why critics watched for it
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
-  - { id: tadlis, term: concealment (tadlis), plain: "passing on a report in a way that hides a weakness in how it was received" }
+  - { id: tadlis, term: concealment (tadlis), plain: "using words or a name that hide how a report was received, or from whom" }
   - { id: ambiguous, term: ambiguous wording, plain: "words, such as \"from\", that do not say whether the person heard it directly" }
 sources: ["w:museum-records"]
 
@@ -56,7 +56,7 @@ steps:
           Critics watched for both, because a hidden step or a hidden person cannot easily be studied. The word "from" alone does not prove concealment.
       - type: more
         title: A question and an honest answer
-        text: "The museum's record tells, from Ibn al-Salah, that the scholar Ibn Uyayna once said \"al-Zuhri\". Asked whether al-Zuhri had told him, he fell silent and repeated the name. Asked whether he had heard it from al-Zuhri, he said no, and named two people in between."
+        text: "The museum's record tells, from Ibn al-Salah, that the scholar Ibn Uyayna once said \"al-Zuhri\". Asked whether al-Zuhri had told him, he fell silent and repeated the name. Asked whether he had heard it from al-Zuhri, he said no, and named two people in between. For Ibn al-Salah's account the record cites his Muqaddima, pages 73 to 76, which the school has not opened."
         source: "w:museum-records"
       - type: example
         title: "A worked example: open the line"
@@ -91,14 +91,14 @@ steps:
     blocks:
       - type: text
         text: |
-          Ibn al-Salah did not count tadlis as lying, but as a way of creating an impression. Scholars also differ about its effect. Ibn al-Salah holds that a report worded clearly, such as "he told us", by such a narrator is accepted, while ambiguous wording is treated like a broken report. A group of others rejected everything from a narrator known for it.
+          Ibn al-Salah did not count tadlis as lying, but as a way of creating an impression. Scholars also differ about its effect. Ibn al-Salah holds that clear wording, such as "he told us", answers this concern, so such a report can be accepted if the other conditions are met. He treats ambiguous wording like a broken report. A group of others rejected everything from a narrator known for it.
       - type: choice
         id: judge
         evidence: guided
         prompt: "A classmate says that every chain with the word 'from' is hiding something. What is the best reply?"
         options:
           - { id: check, text: "The word leaves hearing unstated, so more must be known.", correct: true, feedback: "Yes. What matters includes who the narrator is and whether he is known for concealment." }
-          - { id: yes, text: "Agreed, since an honest person would write \"he told me\".", feedback: "The word is common. The museum's record says it is generally allowed from a reliable narrator." }
+          - { id: yes, text: "Agreed, since an honest person would write \"he told me\".", feedback: "The word is common. The museum's record says it is generally allowed from a reliable narrator, and the link is still checked." }
           - { id: no, text: "It means the same as \"he told me\" in every chain there is.", feedback: "Then concealment of the first kind could not work. The word does not state hearing." }
         unsure: "What does \"from\" tell you, and what does it leave unsaid?"
         hint: "Ask whether one word can show what a person intended or did."
@@ -116,8 +116,8 @@ steps:
         prompt: Why should an editor change this line?
         options:
           - { id: route, text: "It suggests a direct interview and leaves out the friend.", correct: true, feedback: "Yes. Readers cannot check a step they do not know about." }
-          - { id: false, text: "It shows that the pond will not in fact reopen in spring.", feedback: "The remark may be right. The problem is how its route is presented." }
-          - { id: meet, text: "It is impossible, since the writer has not met Mr. Pike.", feedback: "The writer often interviews him. That is why readers would assume direct hearing." }
+          - { id: false, text: "It names Mr. Pike, who should be hidden from readers.", feedback: "Naming the speaker helps readers check. The trouble is the missing friend." }
+          - { id: meet, text: "It is too short to show what else Mr. Pike may have said.", feedback: "More of the remark would not show who passed it to the writer." }
         reason:
           prompt: What makes this gap hard to notice?
           options:

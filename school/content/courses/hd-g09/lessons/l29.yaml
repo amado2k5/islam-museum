@@ -6,10 +6,10 @@ title: Choose what you check against
 question: Which edition will you check against, and why?
 outcome:
   id: hd-g09.u8.o29
-  can: choose a named edition, give a reason for the choice and record it
+  can: choose a named edition or description, give a reason for the choice and record it
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: edition, term: edition, plain: "one particular published version of a book or website collection" }
   - { id: record, term: check record, plain: "a short line saying what you opened, where and when" }
@@ -53,14 +53,14 @@ steps:
         term: record
       - type: text
         text: |
-          Choose by asking: Can I open it? Can I name it, with its publisher or website? Can another person find it? If you can open only a description, that is allowed, as long as you say so.
+          Choose by asking: Can I open it? Can I name it, with its publisher or website? Can another person find it? If you can open only a description, say so: it can show differences in meaning, not exact wording. With an adult, you may open sunnah.com, which shows each report with its number.
       - type: example
         title: A worked example
         setup: "Hana has no printed copy. She records her choice. The wording of the record is our own example."
         moves:
           - { label: Opened, text: "The school's Sources page entry for Sahih al-Bukhari 6018, narrated by Abu Hurayrah." }
           - { label: Why, text: "It is what I can open today, and a reader can find it." }
-          - { label: Limit, text: "It is a description, read today's date. I opened no printed edition." }
+          - { label: Limit, text: "It is a description, read on 16 December 2026. I opened no printed edition." }
       - type: figure
         asset: hd-g09-u8-note-parts
         caption: A teaching diagram. The parts of a verification note.
@@ -114,7 +114,7 @@ steps:
         evidence: independent
         prompt: Which choice and reason fit best?
         options:
-          - { id: library, text: "The library copy, because he can name it and others can find it.", correct: true, feedback: "Yes. The reason is about naming and repeating the check." }
+          - { id: library-b, text: "The library copy, because he can name it and others can find it.", correct: true, feedback: "Yes. The reason is about naming and repeating the check." }
           - { id: quick, text: "The nameless page, because it is faster to open than going to a library.", feedback: "Speed helps, but he could not tell a reader what it was or find it again." }
           - { id: both, text: "Either one, because a report has the same number in every version of a book.", feedback: "Numbers can differ between versions, so the version needs naming." }
         unsure: "Which one could Omar write down so that you could open it too?"
@@ -122,7 +122,7 @@ steps:
         retry:
           prompt: "Another one. Lina can open a named website collection, or repeat what a group chat on the invented app Lantern said the book says. Which is better to check against?"
           options:
-            - { id: web, text: "The named website collection, with the date she reads it.", correct: true, feedback: "Yes. It can be named and opened again, with its date." }
+            - { id: web-h, text: "The named website collection, with the date she reads it.", correct: true, feedback: "Yes. It can be named and opened again, with its date." }
             - { id: chat, text: "The chat message, since several members of the group agreed on it.", feedback: "Agreement in a chat does not show what any edition says." }
             - { id: wait, text: "Neither, since only a printed book may ever be recorded in a note.", feedback: "A named website can be recorded honestly, as long as she says it was a website." }
 

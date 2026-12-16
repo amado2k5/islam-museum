@@ -9,14 +9,14 @@ outcome:
   can: say what a hadith term does and does not tell you, and name whose use of it you are following
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
 - id: term
   term: technical term
   plain: a word that a field of study uses in a set meaning
 - id: mashhur
   term: mashhur
-  plain: a name for some reports carried by several routes; scholars use it in more than one way
+  plain: a name for some reports with several routes, more than two in one account; scholars use it in more than one way
 sources:
 - w:museum-records
 steps:
@@ -42,7 +42,7 @@ steps:
       text: Accept Daud's meaning, since he wrote it with confidence.
       feedback: Confidence does not show what a term means.
     - id: skip
-      text: Treat technical words as far too hard for anyone but scholars to read about at all.
+      text: Leave the word alone, since only scholars may look into it.
       feedback: You can read what a term means. Grading reports is a different, trained task.
     unsure: What would tell you whether a word is a verdict?
     hint: Ask what question the word answers.
@@ -61,7 +61,9 @@ steps:
     term: mashhur
   - type: text
     text: |-
-      Some words are used in more than one way. For Ibn Hajar, if a report with many chains does not give that level of knowledge, it is only *mashhur*. An editor of his book notes that the Hanafis use it for a report that was solitary at first and later became widely transmitted.
+      Some words are used in more than one way. Below *mutawatir*, Ibn Hajar names *mashhur*, *'aziz* and *gharib*, all solitary reports. An encyclopaedia article says a mashhur report has more than two transmitters. Ibn Hajar also says that a report with many chains that does not give the knowledge a mutawatir gives is only mashhur. None of these names is a grade.
+
+      Words can also shift between scholars. An editor of his book notes that the Hanafis use it for a report that was solitary at first and later became widely transmitted.
 
       An encyclopaedia article says most terms gained a settled meaning, though authorities differed on some.
   - type: text
@@ -78,7 +80,7 @@ steps:
       text: As Ibn Hajar uses it, gharib describes the routes.
   - type: more
     title: A term with several uses
-    text: For the word munqati', a broken chain, Ibn al-Salah reports several views among scholars on what it covers. He finds one closest and adds that in practice the word mostly describes one particular kind of break. So a reader may need to ask which scholar is writing.
+    text: For the word munqati', a broken chain, Ibn al-Salah reports several views among scholars on what it covers. He finds one closest and adds that in practice the word mostly describes one particular kind of break. So a reader may need to ask which scholar is writing. The museum's records cite, for this lesson, Ibn al-Salah's Muqaddima ('Itr edition), pages 7 to 8 and 56 to 58, and Nuzhat al-Nazar, pages 39 to 46. The school has opened neither.
     source: w:museum-records
 - id: try
   title: Tells or does not tell
@@ -131,8 +133,8 @@ steps:
       feedback: Yes. It says what the word tells and points to what is still needed.
       correct: true
     - id: ban
-      text: Please do not use technical words here unless you are a scholar.
-      feedback: That does not correct the claim or help anyone understand it.
+      text: Gharib means unusual, so ask how many people know the report.
+      feedback: The everyday sense is not the technical one, and fame is not a grade.
     unsure: What question does gharib answer?
     hint: Ask what else a reader needs to learn about this report.
 - id: transfer
@@ -166,11 +168,11 @@ steps:
         feedback: Right. Ibn Hajar's use and the Hanafi use differ.
         correct: true
       - id: easy
-        text: A word that is easy to translate needs no checking at all.
-        feedback: An easy translation can hide a technical meaning.
+        text: The everyday meaning of the word is well known.
+        feedback: An everyday meaning can hide a technical one.
       - id: app
-        text: Quiz apps cannot use technical words.
-        feedback: They can, if they say what the words mean.
+        text: Short quiz answers usually leave out too much.
+        feedback: Shortness is not the fault here. The word is read in its everyday sense.
     retry:
       prompt: 'Another one. A note says: "The report is mawquf, so it is weak." What is the best reply?'
       options:

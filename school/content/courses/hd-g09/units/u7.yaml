@@ -42,7 +42,7 @@ investigation:
             - { id: apart, label: "Set apart as pressure" }
           items:
             - { id: p1, text: "The statement that hosts must serve a feast.", category: compare, feedback: "Compare it with what the report at that number says." }
-            - { id: p2, text: "The label sahih, as applied to these words.", category: trace, also: [compare], feedback: "A grading needs a grader and place, for the same words." }
+            - { id: p2, text: "The label sahih, as applied to these words.", category: trace, feedback: "A grading needs a grader and a place, for the same words. Ask for those first." }
             - { id: p3, text: "The request to share so that the week goes well.", category: apart, feedback: "It pushes you to act and promises something the post does not show." }
           hint: "Ask which part a book could answer and which only urges you."
     - id: compare
@@ -114,7 +114,7 @@ checks:
         type: choice
         prompt: "What does \"not found by me\" mean?"
         options:
-          - { id: reach, text: "My own search did not turn it up.", correct: true, feedback: "Yes. It reports one search and leaves other places open." }
+          - { id: reach-b, text: "My own search did not turn it up.", correct: true, feedback: "Yes. It reports one search and leaves other places open." }
           - { id: none, text: "No book anywhere records these words.", feedback: "That would need far more than one person's search." }
           - { id: weak, text: "Scholars have graded the report as weak.", feedback: "A grading is made by a named scholar. A failed search gives none." }
         unsure: "Who did the looking, and how far?"
@@ -139,8 +139,8 @@ checks:
         type: choice
         prompt: "Rania finds two different gradings of a report on two invented pages. What should she send her teacher?"
         options:
-          - { id: both, text: "The report, both gradings with who gave them, and her question.", correct: true, feedback: "Yes. The teacher can see the disagreement and where each came from." }
-          - { id: one, text: "The grading she prefers, so that the question stays simple.", feedback: "Leaving one out hides the problem she needs help with." }
+          - { id: both-a, text: "The report, both gradings with who gave them, and her question.", correct: true, feedback: "Yes. The teacher can see the disagreement and where each came from." }
+          - { id: one, text: "The grading she finds more convincing, so that her question stays short and simple.", feedback: "Leaving one out hides the problem she needs help with." }
           - { id: none, text: "A request for the right answer, without the pages or names.", feedback: "Without the report and gradings the teacher cannot start." }
         unsure: "What is it that Rania cannot settle?"
         hint: "Ask what the reader needs in order to see the difficulty."
@@ -151,7 +151,7 @@ checks:
         type: choice
         prompt: "A museum label (invented) quotes an old proverb. You cannot find it in the one dictionary you have. What is fair to say?"
         options:
-          - { id: mine, text: "I did not find it in the dictionary I used.", correct: true, feedback: "Yes. It matches what you did." }
+          - { id: mine-b, text: "I did not find it in the dictionary I used.", correct: true, feedback: "Yes. It matches what you did." }
           - { id: fake, text: "The museum made the proverb up.", feedback: "One dictionary cannot show that, and it accuses someone." }
           - { id: true, text: "It is genuine, because a museum printed it.", feedback: "The label is the claim. Your search did not confirm it." }
         unsure: "What did you do, and what did you see?"
@@ -180,7 +180,7 @@ checks:
         prompt: "What is a grading of a report?"
         options:
           - { id: judge, text: "A named scholar's or collection's judgement of its strength.", correct: true, feedback: "Yes. It comes from someone and can be traced to a place." }
-          - { id: count, text: "A count of how many people have shared the report online.", feedback: "Sharing measures spread, not strength." }
+          - { id: count, text: "A count of how many people have shared or repeated the report online.", feedback: "Sharing measures spread, not strength." }
           - { id: mark, text: "The quotation marks that are placed around the wording.", feedback: "Marks only present words as a quotation." }
         unsure: "Who gives a grading?"
         hint: "Ask where a grading comes from."
@@ -225,4 +225,4 @@ checks:
         unsure: "Who would know for sure?"
         hint: "Ask what your one check could and could not show."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }

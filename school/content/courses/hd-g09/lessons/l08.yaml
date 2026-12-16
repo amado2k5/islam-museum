@@ -9,7 +9,7 @@ outcome:
   can: connect care in reporting with the warning against lying about Prophet Muhammad
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: attribute, term: attribute, plain: "to say that words or an act came from a particular person" }
   - { id: deliberately, term: deliberately, plain: "on purpose, knowing what one is doing" }
@@ -42,12 +42,15 @@ steps:
         ref: "h:bukhari-107"
         teach_heading: A careful companion
         teach: |
-          Al-Zubayr explains why he does not often narrate, although he was close to Prophet Muhammad. He had heard him warn that whoever tells lies about him should expect a place in the Fire.
+          Abdullah ibn al-Zubayr asks his father, al-Zubayr, why he does not hear him narrate as others do. Al-Zubayr answers that he had not been apart from Prophet Muhammad, but had heard his severe warning: whoever lies about him is to take a seat in the Fire.
       - type: source
         ref: "h:bukhari-3461"
         teach_heading: Pass on, and do not lie
         teach: |
-          This report tells hearers to pass on from Prophet Muhammad even one verse, and permits relating from the Children of Israel. It warns that whoever deliberately lies about him should expect a place in the Fire.
+          This report tells hearers to pass on from Prophet Muhammad even one verse, and permits relating from the Children of Israel. It gives a severe warning: whoever deliberately lies about him is to take a seat in the Fire.
+      - type: text
+        text: |
+          "The Children of Israel" names an earlier people. How scholars treat accounts from them is a separate subject. Our own caution: this is no permission to give such an account as words of Prophet Muhammad.
       - type: gloss
         term: attribute
       - type: gloss
@@ -66,7 +69,7 @@ steps:
           The warning speaks of lies. An honest mistake is not the same as a deliberate lie, and we do not judge what anyone intended. Still, care helps to stop a mistake from travelling.
       - type: more
         title: A critic's answer
-        text: "The museum's record tells that Yahya ibn Sa'id al-Qattan was asked whether he feared that people whose reports he had left aside would stand against him before God. He answered that he preferred that to having Prophet Muhammad against him for not defending his reports from lies."
+        text: "The museum's record tells that Yahya ibn Sa'id al-Qattan was asked whether he feared that people whose reports he had left aside would stand against him before God. He answered that he preferred that to having Prophet Muhammad against him for not defending his reports from lies. The record cites al-Suyuti's Tadrib al-Rawi, volume 5, page 544, which the school has not opened."
         source: "w:museum-records"
       - type: example
         title: "A worked example: join source and step"
@@ -132,8 +135,8 @@ steps:
           prompt: Which point from this lesson supports your choice?
           options:
             - { id: know, text: "We should not follow what we have no knowledge of.", correct: true, feedback: "Right. That is the point of 17:36, applied here by our own step." }
-            - { id: none, text: "Nothing about Prophet Muhammad should be passed on.", feedback: "Bukhari 3461 asks for passing on. The care is about truth." }
-            - { id: short, text: "A saying with no number is shown to be a lie.", feedback: "A missing number leaves the claim unchecked. It does not settle it." }
+            - { id: none, text: "Only a scholar may repeat any saying of Prophet Muhammad.", feedback: "Bukhari 3461 asks hearers to pass on. The care is about truth." }
+            - { id: short, text: "Passing on is encouraged, so a likely saying may be sent.", feedback: "Encouragement to pass on comes with a warning about lies. Likely is not known." }
         unsure: "What does Idris know, and what does he not know?"
         hint: "Think about what he would be claiming if he sent it."
         retry:
@@ -141,11 +144,11 @@ steps:
           options:
             - { id: hold, text: "Treat it as unchecked and not repeat it as fact.", correct: true, feedback: "Yes. \"Surely\" gives confidence but no support." }
             - { id: keep, text: "Keep it, since it sounds confident and fits the saying.", feedback: "Confidence and fit do not show that he said it." }
-            - { id: false, text: "Report that he is known to have said the opposite.", feedback: "That is a new claim about him, also with no support." }
+            - { id: false, text: "Keep it, and add the word perhaps in front of it.", feedback: "Perhaps still suggests that he may have said it, and nothing shows that." }
 
 recall:
-  - { id: hd-g09.u2.l8.r1, q: "What does the report in Bukhari 3461 ask and what does it warn against?", a: "It asks hearers to pass on from Prophet Muhammad even one verse, permits relating from the Children of Israel, and warns whoever deliberately lies about him." }
-  - { id: hd-g09.u2.l8.r2, q: "Why, according to Bukhari 107, did al-Zubayr not often narrate?", a: "He had heard Prophet Muhammad warn that whoever tells lies about him should expect a place in the Fire." }
+  - { id: hd-g09.u2.l8.r1, q: "What does the report in Bukhari 3461 ask and what does it warn against?", a: "It asks hearers to pass on from Prophet Muhammad even one verse, permits relating from the Children of Israel, and severely warns of the Fire whoever deliberately lies about him." }
+  - { id: hd-g09.u2.l8.r2, q: "Why, according to Bukhari 107, did al-Zubayr not often narrate?", a: "He had heard Prophet Muhammad's severe warning of the Fire for whoever lies about him." }
 
 explore:
   - title: A label of honesty

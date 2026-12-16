@@ -9,7 +9,7 @@ outcome:
   can: choose whom to ask about a report and write a clear message of what to send them
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: qualified, term: qualified scholar, plain: "a person who has studied the subject under recognised teaching and can explain the basis of an answer" }
   - { id: question, term: clear question, plain: "one question that says what you want to know and what you already checked" }
@@ -99,30 +99,30 @@ steps:
     blocks:
       - type: story
         text: |
-          A new invented case. Dina cannot trace a saying on an event flyer. She searched one book and found no match.
+          A new invented case. An event flyer says that a kind word opens a door, and calls this a hadith. It is an invented line. Dina searched one book for the words kind and door and found no match.
       - type: choice
         id: transfer
         evidence: independent
         prompt: Which message to her teacher is most useful?
         options:
           - id: full
-            text: "A flyer gives this saying. I tried two words in one book and found none. Where next?"
+            text: "A flyer calls this a hadith: a kind word opens a door. One book had no match for kind or door. Next?"
             correct: true
-            feedback: "Yes. It gives the claim, the check, the result and one question."
+            feedback: "Yes. It gives the exact claim and where it was seen, the words searched, the result and one question."
           - id: vague
             text: "Is that thing on the flyer true? I have been looking at it for a while and I am very confused."
             feedback: "The teacher cannot tell which words, which flyer or what was tried."
           - id: verdict
-            text: "I have proved the flyer is false because my book lacks it. Please tell the organisers today."
+            text: "I have proved that the line on the flyer is false, because my book lacks it. Please tell the organisers today."
             feedback: "One book with no match does not prove that, and the request skips the question."
         unsure: "What would the teacher need in order to start?"
         hint: "Ask which message lets the reader repeat the check."
         retry:
           prompt: "Another one. A card gives a report number that does not match in Imran's edition. What should he send?"
           options:
-            - { id: detail, text: "The card's words, the number, the edition he opened and what is there.", correct: true, feedback: "Yes. Editions can number differently, so naming his edition matters." }
+            - { id: detail-a, text: "The card's words, the number, the edition he opened and what is there.", correct: true, feedback: "Yes. Editions can number differently, so naming his edition matters." }
             - { id: short, text: "Only the number, so that the teacher is not influenced by the card.", feedback: "Without the words the teacher cannot find the intended report." }
-            - { id: photo, text: "A list of the friends who sent him the card and what each one said.", feedback: "Other people's names and messages are not needed to check a number." }
+            - { id: photo, text: "A list of all the friends who sent him the card, and what each one of them said.", feedback: "Other people's names and messages are not needed to check a number." }
 
 recall:
   - { id: hd-g09.u7.l28.r1, q: "Name three signs that it is time to stop and ask.", a: "Gradings differ, the source cannot be reached, the meaning is unclear, or someone may act on it. Possible harm goes to a trusted adult at once." }

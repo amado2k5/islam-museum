@@ -9,7 +9,7 @@ outcome:
   can: report what was checked, how, and what was not, without claiming more
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: check, term: check, plain: "something you actually did to test a detail, such as reading a number on a named page" }
   - { id: limit, term: limit, plain: "a plain statement of what you did not check" }
@@ -64,7 +64,7 @@ steps:
       - type: more
         title: Naming how you got something
         text: |
-          The museum's record on the chain of transmission lists seven ways of receiving reports, following Ibn al-Salah. One is a find: coming upon a teacher's handwriting and explaining how you got it. That was a matter for hadith scholars. Our habit of saying how we know something is a small step of our own.
+          The museum's record on the chain of transmission names ways of receiving reports, following Ibn al-Salah. Among them is a find: coming upon a teacher's handwriting and explaining how you got it. That was a matter for hadith scholars. Our habit of saying how we know something is a small step of our own.
         source: "w:museum-records"
 
   - id: try
@@ -94,7 +94,7 @@ steps:
         evidence: guided
         prompt: "An invented note says: I searched and found nothing, so it is fake. How should it be rewritten?"
         options:
-          - { id: not, text: "I did not find it in the places I searched, which were these.", correct: true, feedback: "Yes. It reports your search and leaves room for places you did not look." }
+          - { id: not-c, text: "I did not find it in the places I searched, which were these.", correct: true, feedback: "Yes. It reports your search and leaves room for places you did not look." }
           - { id: fake, text: "It is very likely fake, although I only had time to look briefly for it.", feedback: "A brief search does not support that. Say where you looked and stop there." }
           - { id: fine, text: "It is probably genuine, since nobody has complained.", feedback: "Silence is not a check either way." }
         unsure: "What did the search actually show?"
@@ -112,23 +112,23 @@ steps:
         evidence: independent
         prompt: Which note is honest?
         options:
-          - { id: saved, text: "I saw a saved screenshot; I have not opened the book it names.", correct: true, feedback: "Yes. It names what was seen and what was not." }
+          - { id: saved-e, text: "I saw a saved screenshot; I have not opened the book it names.", correct: true, feedback: "Yes. It names what was seen and what was not." }
           - { id: book, text: "The book confirms the number, as the screenshot shows.", feedback: "A screenshot shows what someone displayed, not what the book says." }
           - { id: false, text: "The number must be wrong, since I cannot open the book it names right now.", feedback: "Being unable to check leaves it open. It does not make it wrong." }
         reason:
           prompt: Why separate the screenshot from the book?
           options:
             - { id: copy, text: "A copy of a claim is a different thing from the source it names.", correct: true, feedback: "Yes. You checked the copy, not the source." }
-            - { id: banned, text: "Screenshots are never allowed to be mentioned in any verification note.", feedback: "You may mention one. Just say that it is what you saw." }
-            - { id: old, text: "Printed books are older, so they are always right.", feedback: "Age is not the point. The point is which thing you looked at." }
+            - { id: banned, text: "A screenshot may be blurred, so it is better left out of the note.", feedback: "You may mention it. Say that it is what you saw, and how clear it was." }
+            - { id: old, text: "A printed book is older than an app, so it carries more weight.", feedback: "Age is not the point. The point is which thing you looked at." }
         unsure: "What did you actually look at?"
         hint: "Ask which thing was in front of you."
         retry:
           prompt: "Another one. An invented friend reads a report aloud from memory and gives a number. You cannot open any book. What do you write?"
           options:
-            - { id: heard, text: "I heard this from a friend; I have not checked the number.", correct: true, feedback: "Yes. It names the route and the limit." }
+            - { id: heard-a, text: "I heard this from a friend; I have not checked the number.", correct: true, feedback: "Yes. It names the route and the limit." }
             - { id: sure, text: "This number is correct, since my friend has a very good memory for reports.", feedback: "A good memory is not your check. Say you heard it." }
-            - { id: skip, text: "Nothing, because a memory is certainly wrong.", feedback: "It may be right. Record it as heard and unchecked." }
+            - { id: skip, text: "Nothing yet, as a memory is too weak to put in a note.", feedback: "It may be right. Record it as heard and unchecked." }
 
 recall:
   - { id: hd-g09.u6.l24.r1, q: "What three lines can a note use when you cannot open the book?", a: "Checked, not checked, and next step. The three lines are our own tool." }

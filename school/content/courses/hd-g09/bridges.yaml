@@ -38,11 +38,11 @@ cards:
           correct: true
           feedback: "Yes. The other half may hold a condition that changes the meaning."
         - id: popular
-          text: "How many people shared it."
-          feedback: "Sharing shows interest, not what the report says."
+          text: "Who first shared the half sentence."
+          feedback: "That may help, but it does not show what the report says."
         - id: length
-          text: "Whether it is long enough to be a hadith."
-          feedback: "Length does not tell you anything about what is in a report."
+          text: "Whether it sounds like other sayings."
+          feedback: "Sounding familiar does not show what was left out."
       unsure: "What might a missing half of a sentence contain?"
       hint: "Ask what could have been cut off."
     example: |
@@ -65,8 +65,8 @@ cards:
           text: "Say it is in Bukhari, since it sounds like it."
           feedback: "Naming a collection you have not checked makes a claim that may be false."
         - id: certain
-          text: "State it as a hadith so people take it seriously."
-          feedback: "The wish to be taken seriously is not a source."
+          text: "Say many people know it, so it is likely right."
+          feedback: "Being widely known is not a source."
       unsure: "What do you actually know about where it comes from?"
       hint: "Ask what you would be claiming by naming a book."
     example: |

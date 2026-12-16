@@ -116,7 +116,7 @@ enough". **Repair:** name collection, number, narrator and edition.
 **Project:** a fact file on one invented post. **Likely error:** "if I cannot find it, it is fake". **Repair:** say
 what you searched and ask someone qualified.
 
-## Unit 8. Verify against a named edition
+## Unit 8. Verify and say what you checked
 **Unit question:** Can you check a quotation and report the result honestly?
 
 | Lesson | Question | Activity and outcome | Source anchors |
@@ -126,5 +126,5 @@ what you searched and ask someone qualified.
 | 31 | How do you write a verification note? | Say what you checked, found and did not check | B54, B1 |
 | 32 | How do you correct a mistake kindly? | Draft a correction that attacks nobody | 16:125, 49:6 |
 
-**Final exhibition (60 minutes):** verify one invented post that quotes a registered report against a named edition,
+**Final exhibition (60 minutes):** verify one invented post that quotes a registered report against a named description or an edition you can open, saying which,
 and present the verification note with its limits. This is the plan's demonstration of learning.

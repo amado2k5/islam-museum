@@ -8,11 +8,11 @@ status: published
 language: en
 edition: "2026.12-ai.1"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 headline: A post quotes a hadith. How would you check it?
-lede: Read a report's chain and text, learn what scholars mean by their words, and verify a quotation against a named edition without claiming more than you found.
+lede: Read a report's chain and text, learn what scholars mean by their words, and check a quotation against a named description or edition without claiming more than you found.
 about: |
-  Eight units, each built around one question: chain and text, how scholars studied narrators, the words they grade with, how reports travel, what changes when a text is retold, editions and numbers, claims online, and verifying a quotation against a named edition.
+  Eight units, each built around one question: chain and text, how scholars studied narrators, the words they grade with, how reports travel, what changes when a text is retold, editions and numbers, claims online, and checking a quotation against a named description or an edition you can open, saying which. A description can show differences in meaning, not exact wording.
 
   The course is written for learners of about 14 and open to anyone. Every term is explained the first time it appears. You do not need to read Arabic, and you can start with any lesson.
 perspective: |

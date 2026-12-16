@@ -9,7 +9,7 @@ outcome:
   can: write a full reference to a report, including the edition or website used and the date
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: edition, term: edition, plain: "one particular prepared version of a book, for example a printing made by a named editor" }
   - { id: reference, term: reference, plain: "the details that let another person find the same place you used" }
@@ -97,7 +97,7 @@ steps:
         evidence: guided
         prompt: An invented card says only 6018. What is the best next step?
         options:
-          - { id: ask, text: "Ask which collection and edition or website were used.", correct: true, feedback: "Yes. You fill the gap by asking the person who saw it." }
+          - { id: ask-a, text: "Ask which collection and edition or website were used.", correct: true, feedback: "Yes. You fill the gap by asking the person who saw it." }
           - { id: assume, text: "Assume it means Sahih al-Bukhari, since many people cite that one.", feedback: "A guess may be right, but then your note would claim something you did not check." }
           - { id: false, text: "Call the card false, since it is missing details.", feedback: "Missing details do not show a claim is false. They show you cannot yet check it." }
         unsure: "Which choice finds out, and which fills the gap by guessing?"
@@ -131,7 +131,7 @@ steps:
           options:
             - { id: site, text: "Which website, and the date it was viewed.", correct: true, feedback: "Yes. The work and number are there; the version and the day are not." }
             - { id: work, text: "The name of the collection that the number belongs to.", feedback: "The collection is already given: the Sunan of Abu Dawud." }
-            - { id: feeling, text: "Whether the sender liked the report.", feedback: "A liking adds nothing a second reader could check." }
+            - { id: feeling, text: "The narrator, without whom no number can be found.", feedback: "A narrator helps to confirm, but the version and date are what is missing here." }
 
 recall:
   - { id: hd-g09.u6.l21.r1, q: "What is an edition, and why name it?", a: "One particular prepared version of a book. Naming it tells a reader which version you opened, since numbers and pages can differ." }

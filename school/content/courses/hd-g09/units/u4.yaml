@@ -19,13 +19,13 @@ summary_points:
 key_visual: hd-g09-u4-routes
 handout:
   title: My six-term glossary
-  task: Write six terms (mutawatir, gharib, marfu', mawquf, maqtu', hadith qudsi). For each, give the meaning in your own words, an example you invented and marked "invented", and one thing the term does not tell you.
+  task: Write six terms (mutawatir, gharib, marfu', mawquf, maqtu', hadith qudsi). For each, give the meaning in your own words and one thing the term does not tell you. For the first five, add an invented description of a chain, marked "invented". Never invent words and put them in the mouth of God, Prophet Muhammad or a companion. For hadith qudsi, write only the outline "Prophet Muhammad related from his Lord [words], [collection and number]".
   needs: Paper and a pencil.
 investigation:
   id: hd-g09.u4.inv
   title: A glossary with limits
   minutes: 30
-  brief: Make a glossary of six terms in your own words. Give each an example that is clearly invented and one limit. Work alone, on paper.
+  brief: Make a glossary of six terms in your own words. Give each one limit and an example (an invented description of a chain, or for hadith qudsi a blank outline). Invent no sayings. Work alone, on paper.
   steps:
   - id: gather
     title: Read the term cards
@@ -51,7 +51,7 @@ investigation:
         reveal: Goes back to a companion and stops there.
       - id: mu
         label: Maqtu'
-        reveal: A saying or deed traced to a Successor, of the generation after the companions.
+        reveal: A saying or deed traced to a Successor, someone of the generation that followed the companions.
       - id: qd
         label: Hadith qudsi
         reveal: A saying Prophet Muhammad passed on from his Lord. It is not part of the Qur'an.
@@ -71,11 +71,11 @@ investigation:
         text: It does not tell me whether the report is sound.
     - type: teachback
       id: entry
-      prompt: Write an entry for hadith qudsi with a meaning, an invented example and a limit.
-      model: A hadith qudsi is a saying that Prophet Muhammad passed on from his Lord. Invented example, a card that says "related from his Lord" above an imagined saying. Limit, the name does not make it a part of the Qur'an and does not grade its chain.
+      prompt: Write an entry for hadith qudsi with a meaning, a blank outline of how it is introduced (no invented words) and a limit.
+      model: A hadith qudsi is a saying that Prophet Muhammad passed on from his Lord. Outline, "Prophet Muhammad related from his Lord [words], [collection and number]". Limit, the name does not make it a part of the Qur'an and does not grade its chain.
       criteria:
       - The meaning says it is related from God by Prophet Muhammad.
-      - The example is marked invented.
+      - The outline leaves the words blank and invents nothing.
       - The limit separates it from the Qur'an.
   - id: check
     title: Test your limits
@@ -94,8 +94,8 @@ investigation:
         feedback: Yes. Your glossary tells what the word means, not a verdict.
         correct: true
       - id: change
-        text: No, and gharib and mutawatir mean the same thing anyway.
-        feedback: They describe opposite ends of the number of routes.
+        text: No, since a report with one carrier is always accepted.
+        feedback: Solitary reports include accepted and rejected ones.
       unsure: What does your glossary say gharib tells you?
       hint: Ask what you wrote under the limit for that term.
       retry:
@@ -109,21 +109,21 @@ investigation:
           text: Yes, a report traced to Prophet Muhammad has a full chain.
           feedback: The tracing and the completeness of the chain are separate.
         - id: qur
-          text: Yes, and it is as certain as a verse of the Qur'an.
-          feedback: A term about tracing gives no certainty of that kind.
+          text: Yes, since marfu' is the name for reports graded sound.
+          feedback: A term about tracing is not a grade.
     - type: selfcheck
       id: last
       prompt: Check your glossary.
       criteria:
-      - Each of the six terms has a meaning, an invented example and a limit.
-      - No example could be mistaken for a real report.
-  product: A six-term glossary with a meaning, an invented example and a limit for each.
+      - Each of the six terms has a meaning, an example or outline, and a limit.
+      - I invented no words for God, Prophet Muhammad or a companion.
+  product: A six-term glossary with a meaning, an example or blank outline and a limit for each.
   self_check:
   - I wrote each meaning in my own words.
-  - Each example is marked invented.
+  - Each invented description is marked invented, and no sayings are invented.
   - Each entry says one thing the term does not tell me.
   - My entry for hadith qudsi keeps it apart from the Qur'an.
-  paper: Copy the six cards by hand, one term to a slip. On the back of each, write your invented example and its limit. Shuffle the slips and say each entry aloud from the front.
+  paper: Copy the six cards by hand, one term to a slip. On the back of each, write your invented description or blank outline, and its limit. Shuffle the slips and say each entry aloud from the front.
 checks:
   a:
     id: hd-g09.u4.ca
@@ -238,22 +238,22 @@ checks:
     - id: hd-g09.u4.cb.1
       goal: hd-g09.u4.o15
       kind: recall
-      rationale: Recall of the difference in wording, lesson 15.
+      rationale: Recall of a difference between the Qur'an and a sacred hadith, lesson 15.
       type: choice
-      prompt: How does the lesson's article describe the wording of a sacred hadith?
+      prompt: Which difference between the Qur'an and a sacred hadith do the lesson's sources give?
       options:
       - id: a
-        text: God's exact words, recited like the Qur'an in the prayer
-        feedback: That is not what is reported of a sacred hadith.
+        text: A sacred hadith is recited in the prayer just as a verse is
+        feedback: The article says a sacred hadith is not used in the prayer.
       - id: b
-        text: God's meaning, in words that are not His exact ones
-        feedback: Yes. This is what the article reports.
+        text: The Qur'an is recited in the prayer and a sacred hadith is not
+        feedback: Yes. The article gives this among the differences.
         correct: true
       - id: c
-        text: A companion's meaning, set in words of the narrators
-        feedback: The meaning is related from God.
-      unsure: Which part is said to come from God, the meaning or the wording?
-      hint: Ask what the article says about meaning and words.
+        text: A sacred hadith is a companion's view and is not related from God
+        feedback: A sacred hadith is what Prophet Muhammad related from his Lord.
+      unsure: Which of the two is recited as worship in the prayer?
+      hint: Think of what is said aloud in the prayer.
     - id: hd-g09.u4.cb.2
       goal: hd-g09.u4.o16
       kind: meaning
@@ -266,8 +266,8 @@ checks:
         feedback: Yes. Ibn Hajar's use and the Hanafi use differ.
         correct: true
       - id: b
-        text: The word has no agreed spelling in English
-        feedback: The point is meaning, not spelling.
+        text: The word is Arabic, and some readers may not know it
+        feedback: Translating it helps, but does not say which use is meant.
       - id: c
         text: The word is a grade that each scholar awards
         feedback: It describes how a report travelled, not a grade.
@@ -338,4 +338,4 @@ checks:
       unsure: What does the title "Book of God" tell a visitor?
       hint: Ask what kind of text the frame holds.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }

@@ -9,7 +9,7 @@ outcome:
   can: keep the Qur'an and a sacred hadith apart when describing or quoting them
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
 - id: qudsi
   term: hadith qudsi
@@ -39,7 +39,7 @@ steps:
       text: It is a part of the Qur'an that happens to be kept in hadith books.
       feedback: Keep this guess and test it against the differences below.
     - id: report
-      text: It is a report of God's words, not a part of the Qur'an.
+      text: It is a report that relates from God, not a part of the Qur'an.
       feedback: Keep this guess. The reading explains how the two differ.
       correct: true
     - id: opinion
@@ -64,7 +64,7 @@ steps:
     text: |-
       The differences are usually stated like this. An encyclopaedia article in the Islam Museum's records says the Qur'an came through the angel Jibril, is inimitable and is recited in the prayer. A sacred hadith did not necessarily come through Jibril, and is not used in the prayer.
 
-      On the wording, the article reports that a sacred hadith gives the meaning, not God's exact words.
+      On the wording, the article reports that a sacred hadith gives God's meaning, not His exact words, and al-Sha'rawi puts it as from God in meaning. We read only these two on this point and have not checked what other scholars hold, so we do not treat it as settled or test you on it.
   - type: text
     text: So a sacred hadith is a report. It reaches us through narrators, and calling it sacred is not a grading of its chain. That last point is our own step.
   - type: example
@@ -79,7 +79,7 @@ steps:
       text: The listener should know which one they are hearing.
   - type: more
     title: A scholar's summary
-    text: The Islam Museum's records report that al-Sha'rawi summed it up like this. The Qur'an is from God in wording and meaning. A sacred hadith is from God in meaning. A prophetic hadith is from Prophet Muhammad.
+    text: The Islam Museum's records report that al-Sha'rawi summed it up like this. The Qur'an is from God in wording and meaning. A sacred hadith is from God in meaning. A prophetic hadith is from Prophet Muhammad. The record cites the first episode of al-Sha'rawi's programme on the sacred hadith, and the comparison above cites the Encyclopaedia of Islam, volume 3, page 37. The school has checked neither.
     source: w:museum-records
 - id: try
   title: Qur'an or sacred hadith?
@@ -104,9 +104,9 @@ steps:
       category: s
       feedback: The article says it did not necessarily come through Jibril.
     - id: c
-      text: Its words are reported to carry God's meaning, not His exact words.
+      text: It is quoted as what Prophet Muhammad related from his Lord.
       category: s
-      feedback: This is what the article reports about sacred hadith.
+      feedback: The article gives this as an accepted way to quote a sacred hadith.
     - id: d
       text: It is inimitable.
       category: q
@@ -169,8 +169,8 @@ steps:
         text: Short texts are not part of the Qur'an.
         feedback: Length does not decide it.
       - id: card
-        text: A greeting card may not carry words about God.
-        feedback: The lesson gives no ruling of that kind. A scholar answers such questions.
+        text: A card has too little room to explain both kinds.
+        feedback: A short label can still name the kind.
     retry:
       prompt: 'Another one. An invented app lists a sacred hadith under "Verses of the day". What is the best fix?'
       options:
@@ -179,18 +179,18 @@ steps:
         feedback: Yes. The heading then matches what the text is.
         correct: true
       - id: star
-        text: Keep it under verses and add a small star beside it.
-        feedback: A star does not tell the reader that it is not a verse.
+        text: Keep it under verses and add the narrator's name.
+        feedback: A name does not tell the reader that it is not a verse.
       - id: drop
-        text: Delete it, since a sacred hadith is not from God at all.
-        feedback: The lesson says its meaning is related from God. It is not a verse.
+        text: Rename the list "Words from God" and keep it there.
+        feedback: The new name still does not say which texts are verses.
 recall:
 - id: hd-g09.u4.l15.r1
   q: What is a hadith qudsi?
   a: A sacred hadith, a saying that Prophet Muhammad passed on from his Lord. It is a report, not part of the Qur'an.
 - id: hd-g09.u4.l15.r2
   q: Name two differences usually stated between the Qur'an and a sacred hadith.
-  a: The Qur'an is recited in the prayer and is inimitable. A sacred hadith is not used in the prayer, and its wording is reported not to be God's exact words.
+  a: The Qur'an is recited in the prayer and is inimitable. A sacred hadith is not used in the prayer and did not necessarily come through Jibril.
 paper:
   title: Without a screen
   text: Draw a two-column table headed Qur'an and Sacred hadith. Fill in how each is introduced, and two differences. Cover one column and say it from memory.

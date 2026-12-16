@@ -9,7 +9,7 @@ outcome:
   can: say where invented routes narrow to one person, and why a high count alone does not make a report widely transmitted
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
 - id: mutawatir
   term: mutawatir
@@ -45,7 +45,7 @@ steps:
       feedback: Keep this guess. The reading shows how scholars named this shape.
       correct: true
     - id: none
-      text: Chains cannot be counted, so the drawing tells Rania nothing at all.
+      text: The length of each chain matters more than where they meet.
       feedback: Scholars did count routes. The question is where to count.
     unsure: Think about what every one of the five chains has in common.
     hint: Ask how many people carry the report at its narrowest point.
@@ -59,7 +59,7 @@ steps:
     text: |-
       Scholars sorted reports partly by how many routes carried them. This course speaks from within mainstream Sunni Islam. In the Islam Museum's record, Ibn Hajar puts the *mutawatir* first: a report with many chains, with no fixed number.
 
-      He gathers four conditions. The number is so large that custom rules out their agreeing, or coinciding, on a lie. The number never falls at any stage. What they pass on rests on something seen or heard. And the report gives the hearer knowledge.
+      He gathers four conditions. The number is so large that custom rules out their agreeing, or coinciding, on a lie. They take it from others like them from beginning to end, so no stage shrinks to a few. What they pass on rests on something seen or heard. And the report gives the hearer knowledge.
   - type: gloss
     term: solitary
   - type: gloss
@@ -83,7 +83,7 @@ steps:
       text: The shape does not say whether the report is sound or weak.
   - type: more
     title: An example the record gives
-    text: The Islam Museum's record says Ibn Hajar rejected the idea that several narrators are a condition of soundness. He pointed out that the report "actions are by intentions", the first in al-Bukhari's collection, has a single narrator at several levels.
+    text: The Islam Museum's record says Ibn Hajar rejected the idea that several narrators are a condition of soundness. He pointed out that the report "actions are by intentions", the first in al-Bukhari's collection, has a single narrator at several levels. The record cites, for this, Nuzhat al-Nazar ('Itr edition, 2011), pages 37 to 40 for the conditions and 44 to 46 for gharib. The school has not opened the book.
     source: w:museum-records
 - id: try
   title: Sort the shapes
@@ -156,7 +156,7 @@ steps:
       feedback: Forty at a later stage does not undo the single person earlier.
     - id: single
       text: The label is wrong, since early stages have one person.
-      feedback: Yes. The number must not fall at any stage, and here it is one at the start.
+      feedback: Yes. The number must be large at every stage, and here it is one at the start.
       correct: true
     - id: false
       text: The label is wrong, and so the report itself must have been invented.
@@ -174,8 +174,8 @@ steps:
         text: Later narrators are less careful than earlier ones.
         feedback: The lesson says nothing of the kind.
       - id: book
-        text: A museum screen cannot report a number of narrators.
-        feedback: It can report a number. The trouble is what it concludes.
+        text: Museum labels are often too short to be exact.
+        feedback: Length is not the trouble here. The trouble is what it concludes.
     retry:
       prompt: 'Another one. An invented chart shows three people at the start, then five, then one person, then twenty. What can you say?'
       options:

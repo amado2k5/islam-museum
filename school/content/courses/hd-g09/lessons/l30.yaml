@@ -9,7 +9,7 @@ outcome:
   can: list what a quotation added, lost or changed when set beside a report
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
 terms:
   - { id: quotation, term: quotation, plain: "words that someone presents as taken from a source" }
   - { id: condition, term: condition, plain: "a part that says when or to whom a statement applies" }
@@ -55,9 +55,9 @@ steps:
         title: A worked example
         setup: "Comparing the invented post with the description. This method is our own step."
         moves:
-          - { label: Lost, text: "The condition about believing in Allah and the Last Day, the neighbour and the guest." }
+          - { label: Lost, text: "The opening about belief in Allah and the Last Day, the neighbour and the guest." }
           - { label: Changed, text: "A choice between saying good and keeping silent has become silence only." }
-          - { label: Added, text: "The word everyone, in place of whoever believes. It widens who is spoken about." }
+          - { label: Added, text: "The word everyone, where the report as described opens by tying these acts to belief. We draw no conclusion about other people." }
       - type: figure
         asset: hd-g09-u8-three-columns
         caption: A teaching diagram. A way to list differences, not a grading of any report.
@@ -78,7 +78,7 @@ steps:
           - { id: share, text: "A reward for sharing the post.", category: added, feedback: "Nothing in the description speaks of sharing." }
           - { id: neighbour, text: "Not harming a neighbour.", category: lost, feedback: "The description has it and the post does not." }
           - { id: speech, text: "Saying what is good or staying silent.", category: lost, feedback: "This part is missing from the post." }
-          - { id: belief, text: "Addressing whoever believes in Allah and the Last Day.", category: kept, feedback: "The post keeps this condition." }
+          - { id: belief, text: "Addressing whoever believes in Allah and the Last Day.", category: kept, feedback: "The post keeps this opening." }
           - { id: guest, text: "Treating a guest well.", category: kept, feedback: "Kind to a guest and generous to a guest are close in meaning, though not the same words." }
         hint: "Ask of each item: is it in the post, in the description, or in both?"
 
