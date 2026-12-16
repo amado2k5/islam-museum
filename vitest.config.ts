@@ -24,7 +24,8 @@ export default defineConfig({
     testTimeout: 300_000,
     hookTimeout: 60_000,
     // university/ is a workspace of its own with its own vitest config and CI (see university/README.md).
-    exclude: [...configDefaults.exclude, "workers/**/test/**", "university/**"],
+    // school/ is a workspace of its own too; its tests run with node:test and Playwright (school-ci.yml).
+    exclude: [...configDefaults.exclude, "workers/**/test/**", "university/**", "school/**"],
     // Gives the event loop a turn before every test, so long synchronous tests cannot starve vitest's own messages
     // ("Timeout calling onTaskUpdate"). See scripts/vitest-setup.ts.
     setupFiles: ["./scripts/vitest-setup.ts"],

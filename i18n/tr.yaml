@@ -5,6 +5,7 @@ lang_name: Arapça
 switch_to: العربية
 nav:
   university: Açık İslam Eğitimi
+  school: Okul
   wings_menu: Süitler
   explore_menu: Keşfet
   more: Daha Fazla
@@ -13180,6 +13181,15 @@ university:
   lede: "Beş yıllık olarak planlanmış bir İslami ilimler programı: sırayla ilerleyen dersler ve belirtilen kaynakları. Ücret yok, hesap yok."
   go: "Programı görün"
   note: "islam.museum’un bağımsız ve açık bir öğrenim programı. Diploma veya akademik kredi vermez. Ön izleme: dersler yapay zekâ tarafından yazılmış taslaklardır ve henüz alanında yetkin bir uzman tarafından incelenmemiştir."
+
+# The "Explore Islam at school" banner on the landing page (SchoolFront.astro) and nothing else. The school is a
+# separate site, school.islam.museum; the banner is shown only when its switch in Landing.astro is on.
+school:
+  eyebrow: "Ücretsiz · Herkese açık · Kendi hızınızda"
+  title: "İslam’ı okulda keşfedin"
+  lede: "Bir ipucunu izleyin, bulduklarınızı tartın ve 6. sınıf İslam Bilgisi dersinde fikirlerinizi sınayın. Ders İngilizcedir."
+  go: "Okulu keşfedin"
+  note: "islam.museum’un müzeden ayrı kurulan açık okulu. Şimdilik tek ders var: 6. sınıf İslam Bilgisi, İngilizce. Sertifika ya da okul kredisi vermez, hesap istemez."
 
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are

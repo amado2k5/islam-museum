@@ -40,7 +40,11 @@ describe("the university banner on the landing page", () => {
 
   it("keeps one localized programme link in the shared header", () => {
     const layout = read("site/src/layouts/BaseLayout.astro");
-    expect(layout.match(/university\.islam\.museum/g)).toHaveLength(1);
+    // One in the header. A second stands in the footer beside the School link, behind the school's switch
+    // (scripts/school-front.test.ts), so header and footer each name the programme exactly once.
+    const [head, foot] = layout.split('<footer class="site foot">');
+    expect(head.match(/university\.islam\.museum/g)).toHaveLength(1);
+    expect(foot.match(/university\.islam\.museum/g) ?? []).toHaveLength(1);
     expect(layout).toMatch(/<a\b[^>]*href=\{`https:\/\/university\.islam\.museum\/\$\{lang\}\/`\}[^>]*>\s*\{T\.nav\.university\}\s*<\/a>/);
   });
 

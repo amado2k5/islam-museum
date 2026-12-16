@@ -1,0 +1,100 @@
+---
+// "Explore Islam at school": the second full-width banner on the landing page, right below the university's
+// (founder's brief for school.islam.museum, December 2026, and Section 21 of its plan).
+// It leads to the museum's open school, which is built, tested and deployed apart from the website (the school/
+// workspace and its own workflows) and has a host of its own, school.islam.museum.
+//
+// A plain link, usable without a script. The picture is drawn here (a pop-up book at morning: a courtyard rises from
+// its open pages, with a turquoise arch, a wall of shuttered windows, two orange trees, a path of tiles from the fold
+// to the arch, a loose page and a gold bookmark), so the banner never needs a file and nothing is fetched from
+// another host. Nobody is portrayed and nothing is written in the drawing: no lettering to mirror, no sacred text as
+// decoration. The drawing is mirrored for the right-to-left languages, and on a phone it is cut from the top and the
+// far side, never from the book.
+// Under the pointer or the keyboard's focus the banner answers once and settles in about half a second: the
+// bookmark rises, the loose page lifts, and the tiles light row by row from the book to the arch. It is all CSS, and
+// a reader who has asked for no motion gets the colours without the movement.
+// The styles are written into the landing page only (the shared stylesheet is inlined into every page of the site),
+// and the strings are the `school` block of i18n/<lang>.yaml, which no component of the page shell reads.
+// The address has no language in it on purpose: the school chooses its menu language from the visitor's own browser
+// and never inherits the museum's (its plan, Section 20). The lede says the course is in English.
+// Nothing here imports from the school's workspace, and the school imports nothing from here.
+import css from "./school-front.css?raw";
+import { ui, type Lang } from "../lib/i18n";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const S = ui(lang).school;
+// The one place the address is written.
+const HOST = "https://school.islam.museum";
+const min = css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "").replace(/\s*([{};,>])\s*/g, "$1").replace(/;}/g, "}");
+---
+<section class="scf" aria-labelledby="scf-t">
+  <style is:inline set:html={min}></style>
+  <a class="scf-box" href={`${HOST}/`} rel="noopener">
+    <svg class="scf-scene" viewBox="0 0 1200 270" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="scf-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9e2de" /><stop offset=".5" stop-color="#e9f0da" /><stop offset=".86" stop-color="#fbf3df" /></linearGradient>
+        <radialGradient id="scf-sun" cx="1086" cy="62" r="230" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff6cf" stop-opacity=".95" /><stop offset=".35" stop-color="#ffe9a6" stop-opacity=".4" /><stop offset="1" stop-color="#ffe9a6" stop-opacity="0" /></radialGradient>
+        <linearGradient id="scf-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7e9c8" /><stop offset="1" stop-color="#e4c990" /></linearGradient>
+        <linearGradient id="scf-arch" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#48bdb1" /><stop offset="1" stop-color="#147078" /></linearGradient>
+        <linearGradient id="scf-beyond" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffbe6" /><stop offset="1" stop-color="#c9ecdf" /></linearGradient>
+        <linearGradient id="scf-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f9dc7e" /><stop offset="1" stop-color="#d49f33" /></linearGradient>
+        <linearGradient id="scf-page" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf5" /><stop offset="1" stop-color="#f3e6c6" /></linearGradient>
+        <path id="scf-w" d="M0 34V12Q0 3 11 0Q22 3 22 12V34Z" />
+        <path id="scf-d" d="M0-1L1.7 0 0 1-1.7 0Z" />
+      </defs>
+      {/* 1. The morning: sky, sun and two clouds */}
+      <rect width="1200" height="270" fill="url(#scf-sky)" />
+      <rect width="1200" height="270" fill="url(#scf-sun)" />
+      <circle cx="1086" cy="62" r="21" fill="#ffe08a" />
+      <g fill="#fff" opacity=".7"><ellipse cx="760" cy="58" rx="46" ry="9" /><ellipse cx="792" cy="50" rx="28" ry="8" /><ellipse cx="980" cy="96" rx="34" ry="7" /></g>
+      {/* Everything below stands 14 units higher than it is drawn, so that the book has room to show its thickness. */}
+      <g transform="translate(0 -14)">
+        {/* 2. The far wall of the courtyard, with its shuttered windows */}
+        <rect x="606" y="146" width="610" height="7" fill="#cfa96a" />
+        <rect x="610" y="152" width="606" height="84" fill="url(#scf-wall)" />
+        <path d="M612 190H1216" stroke="#d6b57a" stroke-width="2" opacity=".7" />
+        <g fill="#2a8c8a"><use href="#scf-w" x="640" y="180" /><use href="#scf-w" x="690" y="180" /><use href="#scf-w" x="790" y="180" /><use href="#scf-w" x="1008" y="180" /><use href="#scf-w" x="1104" y="180" /><use href="#scf-w" x="1182" y="180" /></g>
+        <g fill="#f7e9c8" opacity=".55"><rect x="650" y="188" width="2" height="26" /><rect x="700" y="188" width="2" height="26" /><rect x="800" y="188" width="2" height="26" /><rect x="1018" y="188" width="2" height="26" /><rect x="1114" y="188" width="2" height="26" /><rect x="1192" y="188" width="2" height="26" /></g>
+        {/* 3. The gate and its turquoise arch */}
+        <rect x="838" y="90" width="144" height="9" rx="2" fill="#cfa96a" />
+        <rect x="846" y="98" width="128" height="138" fill="#fbf0d6" stroke="#cfa96a" stroke-width="2" />
+        <rect x="858" y="107" width="104" height="11" fill="#1f8a8a" />
+        <g fill="#f2c85a"><use href="#scf-d" transform="translate(870 112.5) scale(3.4)" /><use href="#scf-d" transform="translate(890 112.5) scale(3.4)" /><use href="#scf-d" transform="translate(910 112.5) scale(3.4)" /><use href="#scf-d" transform="translate(930 112.5) scale(3.4)" /><use href="#scf-d" transform="translate(950 112.5) scale(3.4)" /></g>
+        <path d="M862 236V170Q862 134 910 122Q958 134 958 170V236Z" fill="url(#scf-arch)" />
+        <path class="scf-light" d="M876 236V172Q876 147 910 136Q944 147 944 172V236Z" fill="url(#scf-beyond)" />
+        <path d="M876 236V172Q876 147 910 136Q944 147 944 172V236Z" fill="none" stroke="#f2c85a" stroke-width="1.6" />
+        <path d="M910 90V78" stroke="#d49f33" stroke-width="2" /><circle cx="910" cy="75" r="3.4" fill="#f2c85a" />
+        {/* 4. Two orange trees and two pots by the gate */}
+        <g><rect x="739" y="206" width="6" height="30" fill="#8a6a3c" /><circle cx="742" cy="190" r="25" fill="#3f9a74" /><circle cx="733" cy="181" r="13" fill="#5ab58b" opacity=".75" /><g fill="#f2a33a"><circle cx="730" cy="198" r="3" /><circle cx="751" cy="184" r="3" /><circle cx="757" cy="201" r="3" /><circle cx="741" cy="173" r="3" /></g></g>
+        <g><rect x="1053" y="212" width="5" height="24" fill="#8a6a3c" /><circle cx="1055.5" cy="198" r="20" fill="#3f9a74" /><circle cx="1048" cy="191" r="10" fill="#5ab58b" opacity=".75" /><g fill="#f2a33a"><circle cx="1047" cy="205" r="2.6" /><circle cx="1063" cy="193" r="2.6" /><circle cx="1066" cy="208" r="2.6" /></g></g>
+        <g><path d="M828 236l2-12h12l2 12Z" fill="#1f8a8a" /><path d="M836 224q-8-12 0-20q8 8 0 20Z" fill="#3f9a74" /><path d="M976 236l2-12h12l2 12Z" fill="#1f8a8a" /><path d="M984 224q-8-12 0-20q8 8 0 20Z" fill="#3f9a74" /></g>
+        {/* 5. The gold bookmark, a ribbon standing out of the pages: it rises under the pointer */}
+        <g transform="rotate(4 1148 250)"><path class="scf-mark" d="M1137 252V166l11 10 11-10V252Z" fill="url(#scf-gold)" stroke="#b9872a" stroke-width="1" /></g>
+        {/* 6. The open book: its cover, the edges of its pages, and the two pages the courtyard stands on */}
+        <path d="M590 258Q770 246 910 268Q1050 246 1230 258V286H590Z" fill="#147078" />
+        <path d="M604 246V270Q770 260 910 278Q1050 260 1216 270V246Z" fill="#e9dab4" stroke="#cdb684" stroke-width="1" />
+        <g fill="none" stroke="#cdb684" stroke-width="1" opacity=".8"><path d="M604 265Q770 255 910 273Q1050 255 1216 265" /><path d="M604 268Q770 258 910 276Q1050 258 1216 268" /></g>
+        <rect x="604" y="234" width="612" height="14" fill="#efdcae" />
+        <path d="M910 244Q770 228 604 238V262Q770 252 910 270Z" fill="url(#scf-page)" stroke="#d8c294" stroke-width="1.5" />
+        <path d="M910 244Q1050 228 1216 238V262Q1050 252 910 270Z" fill="#f1e4c2" stroke="#d8c294" stroke-width="1.5" />
+        <g fill="none" stroke="#d8c294" stroke-width="1" opacity=".7"><path d="M640 246Q760 238 840 247" /><path d="M632 254Q750 246 836 256" /><path d="M1040 247Q1100 242 1190 247" /></g>
+        {/* 7. The path of tiles, from the fold of the book to the arch: its rows light one after another */}
+        <path d="M886 236H934L974 267Q910 272 846 267Z" fill="#f8ecd0" stroke="#d8c294" stroke-width="1.2" />
+        <g class="scf-t1"><use href="#scf-d" transform="translate(872 260) scale(8)" /><use href="#scf-d" transform="translate(910 261) scale(8)" /><use href="#scf-d" transform="translate(948 260) scale(8)" /></g>
+        <g fill="#2a9d98"><use href="#scf-d" transform="translate(891 260.5) scale(5)" /><use href="#scf-d" transform="translate(929 260.5) scale(5)" /></g>
+        <g class="scf-t2"><use href="#scf-d" transform="translate(886 250) scale(6.2)" /><use href="#scf-d" transform="translate(910 250) scale(6.2)" /><use href="#scf-d" transform="translate(934 250) scale(6.2)" /></g>
+        <g class="scf-t3"><use href="#scf-d" transform="translate(897 241) scale(4.2)" /><use href="#scf-d" transform="translate(910 241) scale(4.2)" /><use href="#scf-d" transform="translate(923 241) scale(4.2)" /></g>
+        {/* 8. The loose page: it lifts under the pointer */}
+        <path class="scf-leaf" d="M996 236.7Q1100 231 1216 238V262Q1100 255 996 261.7Z" fill="url(#scf-page)" stroke="#d8c294" stroke-width="1.5" />
+      </g>
+    </svg>
+    <span class="scf-text">
+      <span class="scf-eyebrow ui">{S.eyebrow}</span>
+      <h2 id="scf-t" class="scf-title display">{S.title}</h2>
+      <span class="scf-lede">{S.lede}</span>
+      <span class="scf-go ui">{S.go} <span class="flip" aria-hidden="true">→</span></span>
+    </span>
+  </a>
+  <p class="scf-note ui">{S.note}</p>
+</section>

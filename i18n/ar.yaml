@@ -5,6 +5,7 @@ lang_name: العربية
 switch_to: English
 nav:
   university: التعليم الإسلامي المفتوح
+  school: المدرسة
   wings_menu: الأجنحة
   explore_menu: استكشف
   more: المزيد
@@ -12093,6 +12094,15 @@ university:
   lede: "برنامج مخطط لدراسة العلوم الإسلامية في خمس سنوات: مقررات مرتبة، مع ذكر مصادرها. بلا رسوم ولا حساب."
   go: "اطّلع على البرنامج"
   note: "برنامج تعليمي مفتوح ومستقل من islam.museum. لا يمنح درجة جامعية ولا ساعات معتمدة. معاينة: المقررات مسودات كتبها الذكاء الاصطناعي، ولم يراجعها أي مراجع مؤهل بعد."
+
+# The "Explore Islam at school" banner on the landing page (SchoolFront.astro) and nothing else. The school is a
+# separate site, school.islam.museum; the banner is shown only when its switch in Landing.astro is on.
+school:
+  eyebrow: "مجانًا · للجميع · بحسب وقتك"
+  title: "اكتشف الإسلام في المدرسة"
+  lede: "تتبّع خيطًا، ووازن ما تجده، واختبر أفكارك في مقرر الدراسات الإسلامية للصف السادس. المقرر باللغة الإنجليزية."
+  go: "اكتشف المدرسة"
+  note: "مدرسة مفتوحة من islam.museum، تُبنى مستقلةً عن المتحف. فيها مقرر واحد حتى الآن: الدراسات الإسلامية للصف السادس، بالإنجليزية. لا تمنح شهادة ولا درجات مدرسية، ولا تطلب حسابًا."
 
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are

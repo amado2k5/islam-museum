@@ -27,6 +27,7 @@ import { isCourseLang, homePath } from "../lib/courses";
 import FestivityFront from "./FestivityFront.astro";
 import DiveFront from "./DiveFront.astro";
 import UniversityFront from "./UniversityFront.astro";
+import SchoolFront from "./SchoolFront.astro";
 import { festRegistry, festPath } from "../../../scripts/festivities";
 const { lang, path } = Astro.props as { lang: Lang; path: string };
 // The "Dive in" banner (DiveFront) is shown only once DIVE's own host answers. DIVE is deployed apart from the
@@ -42,6 +43,13 @@ const DIVE_IS_LIVE = true;
 // languages that the programme grants no degree and that the courses are AI-written drafts no qualified reviewer has
 // checked. Until the programme's first release the host still serves its holding page (university/hosting/README.md).
 const UNIVERSITY_IS_LIVE = true;
+// The "Explore Islam at school" banner (SchoolFront), right below the university's. The school is built and deployed
+// apart from the website, by its own workflows (school-build.yml, school-deploy-uat.yml, school-deploy.yml), on a
+// host of its own, school.islam.museum. Off: no edition of the school has been released, and the landing page must
+// not offer a door to an address that is not there. The founder sets this to true once https://school.islam.museum/
+// answers with a released edition (school/docs/cloudflare-runbook.md). The School link in the header and footer of
+// every page has a switch of its own in BaseLayout.astro.
+const SCHOOL_IS_LIVE = false;
 const T = ui(lang);
 const intro = byId.get(INTRO)!;
 const publisher = {
@@ -96,6 +104,7 @@ const stats = fmt(T.landing.stats, { items: N.records, pages: N.pages, pathways:
       {DIVE_IS_LIVE && <DiveFront lang={lang} />}
       <ViewpointArcade lang={lang} />
       {UNIVERSITY_IS_LIVE && <UniversityFront lang={lang} />}
+      {SCHOOL_IS_LIVE && <SchoolFront lang={lang} />}
       <TodayCards lang={lang} />
     </div>
   </section>
