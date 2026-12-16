@@ -1,0 +1,206 @@
+id: is-g06.u6.l24
+unit: is-g06.u6
+number: 24
+slug: the-hard-agreement
+title: The hard agreement
+question: Can an agreement create an opening?
+outcome:
+  id: is-g06.u6.o24
+  can: tell apart how people reacted to the agreement at al-Hudaybiyyah at the time from what it led to later
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: agreement, term: agreement, plain: "a promise that two sides make to each other, often written down" }
+  - { id: reaction, term: reaction, plain: "what people feel or say straight away, when something has just happened" }
+  - { id: outcome, term: outcome, plain: "what an event leads to later, once time has passed" }
+sources: ["q:48:1", "h:bukhari-2731", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two schools share one sports field, and both want it on Saturday mornings. After a long meeting they sign an agreement. This year East School has Saturdays and West School has Sundays. Next year they swap.
+
+          West School's team is furious. "We gave in! We wanted Saturdays!"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: It is the day of the signing. Can anyone know yet whether the agreement is good for West School?
+        options:
+          - id: not-yet
+            text: Not yet. You can see how people feel today, but not what the agreement will lead to.
+            correct: true
+            feedback: "Yes. Today you can observe reactions. What the agreement leads to needs time. Keep those two apart as you read on."
+          - id: bad
+            text: Yes. The team is furious, so it is a bad agreement.
+            feedback: "The anger is real, and it tells you the terms feel hard. It cannot tell you what the coming months will bring. A feeling is about today."
+          - id: good
+            text: Yes. Any agreement is a good thing.
+            feedback: "Some agreements turn out badly. On the first day you cannot know which kind this is. What would you have to wait for?"
+        unsure: "That is fine. Ask yourself what you can see on the day of the signing, and what nobody can see until later."
+        hint: "Feelings arrive at once. Results take longer."
+
+  - id: read
+    title: Read the account
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Here is a short account of a real agreement, as historians tell it. In year 6 after the Hijrah (628 CE), Prophet Muhammad and the Muslims set out from Madinah. They intended to visit the Ka'bah in Makkah. At a place called al-Hudaybiyyah an *agreement* was made with the leaders of Makkah instead. Some of the Muslims found its terms (what each side had to do) hard at the time.
+
+          Later, the peace that followed allowed many more people to hear the message of Islam.
+      - type: gloss
+        term: agreement
+      - type: figure
+        asset: u6-four-marks
+        caption: "Find the fourth mark: al-Hudaybiyyah, year 6."
+      - type: source
+        ref: "h:bukhari-2731"
+        teach: |
+          A report in Sahih al-Bukhari (numbers 2731 and 2732), narrated by al-Miswar ibn Makhramah and Marwan, gives the long account of the journey to al-Hudaybiyyah and the agreement made there.
+        applies: |
+          The report is long and this lesson does not retell it. We take from it only that there was a journey and that it ended in an agreement.
+      - type: source
+        ref: "q:48:1"
+        teach: |
+          This verse tells Prophet Muhammad that Allah has given him a clear victory. The Arabic word for victory here can also mean an opening.
+        applies: |
+          Many scholars explain that this verse is about the agreement at al-Hudaybiyyah. The verse itself does not name the place. We are using it to ask how a day that felt hard could be called an opening.
+      - type: gloss
+        term: reaction
+      - type: gloss
+        term: outcome
+      - type: example
+        title: A worked example
+        setup: "Go back to the two schools. Look at the same agreement twice: on the day, and a year later."
+        moves:
+          - { label: "Reaction, on the day", text: "West School's team is angry. They wanted Saturdays." }
+          - { label: "Outcome, a year later", text: "The arguing has stopped. Both teams train every week, and the schools hold a tournament together." }
+          - { label: What changed, text: "The agreement stayed the same. Time passed, and its results could be seen." }
+      - type: more
+        title: Where the date comes from
+        text: |
+          The year of the agreement (628 CE, year 6 after the Hijrah) is taken from the Islam Museum's records.
+        source: "w:museum-records"
+
+  - id: try
+    title: At the time, or later?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: when
+        evidence: guided
+        prompt: Sort these sentences about al-Hudaybiyyah and about the two schools.
+        categories:
+          - { id: then, label: "Reaction at the time" }
+          - { id: later, label: "Outcome later" }
+        items:
+          - { id: w1, text: "Some of the Muslims found the terms hard.", category: then, feedback: "This is how the agreement felt when it was made. It is a reaction." }
+          - { id: w2, text: "A time of peace followed the agreement.", category: later, feedback: "Peace that follows can only be seen once time has passed. It is an outcome." }
+          - { id: w3, text: "Many more people were able to hear the message.", category: later, feedback: "The account places this later, in the peace that followed. It is an outcome." }
+          - { id: w4, text: "West School's team shouts, \"We gave in!\"", category: then, feedback: "A shout on the day of the signing is a reaction." }
+          - { id: w5, text: "The two schools hold a tournament together.", category: later, feedback: "Nobody could have seen this on the day of the signing. It is an outcome." }
+        after: "Reactions belong to the day. Outcomes need time before anyone can see them."
+        hint: "Ask of each sentence: could someone have seen this on the very first day?"
+      - type: choice
+        id: both
+        evidence: guided
+        prompt: How can the same agreement feel hard on the day and be called an opening later?
+        options:
+          - id: time
+            text: Its results could only be seen after time had passed.
+            correct: true
+            feedback: "Yes. On the day people could only see the terms. What the agreement made possible could be seen only later."
+          - id: rewritten
+            text: The agreement was rewritten afterwards.
+            feedback: "Nothing in the account says that. The agreement stayed as it was. What changed was how much of its result could be seen."
+          - id: wrong-people
+            text: The people who found it hard at first were simply bad people.
+            feedback: "The account does not say that, and neither should we. Finding something hard is an honest reaction. The lesson is about time, not about blaming anyone."
+        unsure: "Think of the two schools. Did their agreement change during the year, or did something else change?"
+        hint: "Think about what people could see on the day, and what nobody could see yet."
+
+  - id: repair
+    title: Repair the sentence
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Now be careful in the other direction. The peace came *after* the agreement. Does "after" prove "because"?
+      - type: choice
+        id: only
+        evidence: guided
+        prompt: "A pupil writes: \"More people heard the message after the agreement, so the agreement was the only reason.\" What is a careful correction?"
+        options:
+          - id: link
+            text: "\"The account links the peace to the agreement, and says the peace allowed more people to hear. It does not say this was the only reason.\""
+            correct: true
+            feedback: "Yes. You may say \"because\" as far as a source makes the link, and no further. The word \"only\" goes beyond the account."
+          - id: never
+            text: "\"Nobody can ever say why anything happened.\""
+            feedback: "Sometimes you can, when a source connects two events. Here the account does connect the peace with the agreement. The trouble lies in one word of the pupil's sentence."
+          - id: after
+            text: "\"It came afterwards, so of course it was the reason.\""
+            feedback: "Many things come after other things. Coming later shows the order. To claim a cause you need a source that links the two."
+        unsure: "Which single word in the pupil's sentence claims more than the short account says?"
+        hint: "Look at the last three words of the pupil's sentence."
+      - type: text
+        text: |
+          "After" gives the order. "Because" needs a link that a source supports.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A village and a bus company argue about the route. In March they sign an agreement: the bus will stop at the edge of the village, not in the square. Many villagers are annoyed about the extra walk, and some say the bus company has won. By October a small market has started around the new stop.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence describes an outcome, not a reaction?
+        options:
+          - id: market
+            text: A small market started around the new stop.
+            correct: true
+            feedback: "Yes. It could only be seen months after the signing. That is what makes it an outcome."
+          - id: annoyed
+            text: Many villagers were annoyed about the extra walk.
+            feedback: "This is how people felt when the agreement was made. It is real, and it is a reaction. Look for something that needed months."
+          - id: won
+            text: People said the bus company had won.
+            feedback: "That is what people said at the time, before anyone could see the results. It is a reaction."
+        reason:
+          prompt: How can you tell that it is an outcome?
+          options:
+            - id: later
+              text: It could only be seen after time had passed.
+              correct: true
+              feedback: "Right. Timing is the test. A reaction arrives with the event. An outcome shows itself later."
+            - id: happy
+              text: It is good news, and outcomes are always good news.
+              feedback: "Outcomes can be good or bad. What makes something an outcome is when it can be seen, not whether people like it."
+            - id: many
+              text: It is about more people than the other sentences.
+              feedback: "The annoyed villagers were many too. Numbers do not decide it. Ask when each thing could first be seen."
+        unsure: "Put a month next to each sentence: March or October?"
+        hint: "The story gives two months. One of them is the day of the signing."
+        retry:
+          prompt: "Another one. Two brothers agree to share a desk: one uses it before supper, the other after. On the first evening both complain. A month later both have finished their homework every day. Which sentence is the reaction?"
+          options:
+            - { id: complain, text: "Both complain on the first evening.", correct: true, feedback: "Yes. It happened straight away, while the agreement was new. That makes it a reaction." }
+            - { id: finished, text: "Both finish their homework every day.", feedback: "This could only be seen after a month. It is an outcome." }
+            - { id: share, text: "They agree to share the desk.", feedback: "That is the agreement itself. The reaction is what they felt and said straight afterwards." }
+
+recall:
+  - { id: is-g06.u6.l24.r1, q: "In which year after the Hijrah was the agreement at al-Hudaybiyyah made, and what had the Muslims set out to do?", a: "In year 6 (628 CE). They had set out intending to visit the Ka'bah in Makkah, and an agreement was made instead." }
+  - { id: is-g06.u6.l24.r2, q: "What is the difference between a reaction and an outcome?", a: "A reaction is what people feel or say straight away. An outcome is what the event leads to later, once time has passed." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in half. Write "At the time" on the left and "Later" on the right. Copy the five sentences from the sorting task onto slips of paper and place each on the correct side. At the bottom, write one sentence that uses "after" and one that uses "because". Under the "because" sentence, name the source that supports the link.

@@ -1,0 +1,44 @@
+# Unit 8 pictures. Same fields as assets/register.yaml. Both were drawn for this course.
+assets:
+  - id: u8-tap-and-seedling
+    kind: illustration
+    file: u8-tap-and-seedling.svg
+    status: original
+    title: The dripping tap and the seedling
+    concept: "Water is being lost in one place while a planted seedling a few steps away is dry. Two small problems can answer each other once someone joins them up."
+    alt_before: "A yard beside a wall. A tap on the wall drips into a drain in the ground. Next to the drain an empty bucket lies upside down. A few steps away a seedling droops in cracked, dry soil. A small label beside it reads: Class 6."
+    alt_after: "The same yard. A dotted gold arrow now runs from the falling drops, over the bucket, to the dry soil around the seedling. It shows where the water could go. Under the picture is the caretaker's note, which is also written out below."
+    note:
+      heading: Caretaker's note
+      text: "Tap to be mended on Thursday. Until then the bucket may stand under it, and the water may be used for the seedling."
+      signed: Signed by the caretaker
+    text_equivalent:
+      - "A tap on a wall is dripping. Three drops are falling from it."
+      - "Under the tap is a drain. The drops fall straight into it."
+      - "An empty bucket lies upside down on the ground between the drain and the seedling."
+      - "A seedling stands in dry, cracked soil. Its stem bends over and its two leaves hang down."
+      - "A label on a stick beside the seedling reads: Class 6."
+    caption: "The yard behind the hall."
+    misconception: "That the picture shows who is to blame for the dry soil, or that one drop is too small to matter."
+    rights: "Original drawing for this course. CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Fable 5.2), 16 December 2026. No third-party material. No people or animals are shown."
+    reviewer: "Pending: a teacher to confirm an eleven-year-old can find the four clues at phone width."
+    used_in: [is-g06.u8, is-g06.u8.l31]
+  - id: u8-stall-sign
+    kind: diagram
+    file: u8-stall-sign.svg
+    status: original
+    title: The popcorn stall
+    concept: "A sign makes a promise and a measure keeps it or breaks it. A label with no amount leaves the buyer unable to check."
+    alt_before: "A stall under an awning. A hanging sign reads: FULL CUP, 2 tokens. On the counter stands a cup of popcorn. A dotted line at the rim of the cup is marked full, and the popcorn stops well below the line. Beside the cup is a bag labelled: BIG BAG, special price!"
+    text_equivalent:
+      - "The sign over the stall reads: FULL CUP, 2 tokens."
+      - "A cup of popcorn stands on the counter. A dotted line at the rim is marked: full."
+      - "The popcorn stops well below the dotted line. About a quarter of the cup is empty."
+      - "A bag on the counter is labelled: BIG BAG, special price! The label gives no amount and no price."
+    caption: "A made-up stall at a school fair. A teaching picture, not to scale."
+    misconception: "That the picture shows what kind of person the seller is. It shows a sign, a cup and a bag."
+    rights: "Original drawing for this course. CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Fable 5.2), 16 December 2026. No third-party material. No real stall, product, brand or currency is shown."
+    reviewer: "Pending: a teacher to confirm the labels can be read and the gap in the cup can be seen at phone width."
+    used_in: [is-g06.u8.l30]

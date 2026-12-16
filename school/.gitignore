@@ -1,0 +1,13 @@
+# Everything the school builds or installs stays out of git.
+node_modules/
+dist/
+pack/
+.cache/
+test-results/
+playwright-report/
+# Evidence screenshots are kept; raw traces and videos are not.
+docs/evidence/**/*.zip
+docs/evidence/**/*.webm
+# Artwork masters, recording sessions and notebooks never enter the repository.
+assets/masters/*
+!assets/masters/README.md

@@ -1,0 +1,293 @@
+id: is-g06.u3
+number: 3
+slug: unit-3
+title: Before the prayer begins
+question: How do we prepare for prayer?
+intro: |
+  Prayer starts before its first word. In this unit you find out why people in different towns face different ways, how getting a place and yourself ready helps, what the opening surah of the Qur'an says, and how to make room for someone who needs support.
+lessons: [is-g06.u3.l9, is-g06.u3.l10, is-g06.u3.l11, is-g06.u3.l12]
+likely_error: "Thinking that Muslims worship the Ka'bah because they face it when they pray."
+repair: "Keep two things apart. The Ka'bah is the direction: every Muslim turns toward it in prayer. Allah alone is the One worshipped. Nobody prays to the building."
+summary_points:
+  - "The qiblah is the direction of the Ka'bah in the Sacred Mosque in Makkah. The place is the same for everyone, so the compass direction depends on where you stand."
+  - "Muslims face the Ka'bah and worship Allah alone. The direction is not the One worshipped."
+  - "Qur'an 5:6 names four parts for washing before prayer: the face, the hands and arms to the elbows, the head, and the feet to the ankles. Schools of law describe some details differently."
+  - "Surah al-Fatihah praises Allah, says that He alone is worshipped and asked for help, and asks for guidance on the straight path."
+  - "Prayer is fitted to what a person is able to do. Make space quietly, ask no personal questions, and take questions about your own situation to a trusted adult."
+key_visual: u3-three-towns
+handout:
+  title: A welcome guide for a prayer space
+  task: |
+    Draw a plan of a room on a sheet of paper: four walls and a door. Mark a place for shoes, a sign to the washing area, an arrow for the direction of prayer, a few chairs at the side and a quiet area in one corner. Draw a dotted line for a clear path from the door. Under the plan write three guide lines: one about the path, one about the quiet area and one about who to ask. Under the arrow write one sentence that keeps the direction apart from the One worshipped. Last, check that nothing on the sheet asks a visitor a personal question.
+  needs: Paper, a pencil and a ruler.
+investigation:
+  id: is-g06.u3.inv
+  title: The welcome guide
+  minutes: 20
+  brief: "A community room is about to welcome visitors for prayer, some of them for the first time. Walk through the room, sort what helps from what gets in the way, and design a one-page welcome guide with a clear path and a quiet area."
+  steps:
+    - id: walk
+      title: Walk through the room
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Next week the community room opens its doors to visitors, and some of them have never been in the building. The organiser asks your group for a one-page welcome guide to pin up by the door.
+
+            First, walk through the room as a visitor would.
+        - type: figure
+          asset: u3-prayer-room
+          state: before
+        - type: inspect
+          id: walk
+          prompt: Go round the room. What does a visitor meet?
+          clues:
+            - { id: door, label: At the door, reveal: "A shoe shelf stands just inside. Two bags lie on the floor beside it." }
+            - { id: path, label: The dotted line, reveal: "It shows the way from the door to the mats. At the moment the bags are lying across it." }
+            - { id: sign, label: The sign, reveal: "It hangs on the wall near the door and reads: \"Washing area: along the corridor.\"" }
+            - { id: wall, label: The far wall, reveal: "A small arrow marks the direction of prayer. The rows of mats face it." }
+            - { id: corner, label: The far corner, reveal: "A rug and a low shelf make a quiet area, away from the door." }
+            - { id: chairs, label: The side wall, reveal: "Three chairs stand where anyone can reach them." }
+        - type: sort
+          id: helps
+          evidence: guided
+          prompt: Which things help a visitor, and which get in the way?
+          categories:
+            - { id: helps, label: "Helps a visitor" }
+            - { id: blocks, label: "Gets in the way" }
+          items:
+            - { id: h1, text: "A sign to the washing area that can be read from the door.", category: helps, feedback: "A new visitor does not have to ask where to wash." }
+            - { id: h2, text: "Bags left lying on the path.", category: blocks, feedback: "People must step over them, and someone with a walking stick or a pushchair may not manage." }
+            - { id: h3, text: "An arrow that shows the direction of prayer.", category: helps, feedback: "Nobody has to guess which way to face." }
+            - { id: h4, text: "Chairs kept in a locked cupboard.", category: blocks, feedback: "Someone who needs a chair would have to ask, and perhaps explain. Chairs within reach need no asking." }
+            - { id: h5, text: "A quiet area away from the door.", category: helps, feedback: "It gives a calm place to sit, read or wait." }
+          hint: "Ask of each one: does a new visitor have to ask for help because of it, or not?"
+    - id: route
+      title: Plan the route
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            A good guide leads a visitor through the room in the order they will need things.
+        - type: order
+          id: route
+          evidence: guided
+          prompt: Put the visitor's route in order for this room.
+          items:
+            - { id: path, text: "Walk along the clear path." }
+            - { id: wash, text: "Follow the sign to the washing area in the corridor." }
+            - { id: place, text: "Find a place on the mats, or take a chair from the side." }
+            - { id: shoes, text: "Come in and leave shoes on the shelf by the door." }
+          orders:
+            - [wash, shoes, path, place]
+          why: "In this room the washing area is out in the corridor, so a visitor reaches it before coming in. The shoe shelf is just inside the door, the path leads on from it, and the mats and chairs are at the end of the path. Another building might need a different order."
+          hint: "Which of the four is outside the room?"
+        - type: choice
+          id: arrow
+          evidence: guided
+          prompt: The arrow on the far wall has faded. How should the group make sure that a new one points the right way?
+          options:
+            - id: ask
+              text: Ask the organiser, or another adult who knows the direction for this building.
+              correct: true
+              feedback: "Yes. The direction belongs to this place. Someone who knows it for this building is the person to ask."
+            - id: copy
+              text: Copy the direction from the arrow in a different building.
+              feedback: "A different building may face a different way, and it may be in a different place. The arrow has to lead toward the same destination, not sit on the same kind of wall."
+            - id: guess
+              text: Point it at the wall opposite the door, because that looks natural.
+              feedback: "Rooms are built in all directions. Where the door is tells you nothing about where the Ka'bah lies."
+          unsure: "Does the direction of prayer depend on how a room is built, or on where the room is?"
+          hint: "Think of who already knows the answer for this building."
+    - id: guide
+      title: Write the guide
+      minutes: 7
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Here is the guide that one group wrote for a different place: a library reading corner."
+          moves:
+            - { label: A clear path, text: "\"Bags go on the hooks, so the way to the shelves stays clear.\"" }
+            - { label: A quiet area, text: "\"The cushions by the window are for quiet reading.\"" }
+            - { label: Where to ask, text: "\"Not sure where something is? Ask at the desk.\"" }
+        - type: teachback
+          id: guide
+          prompt: "Now write or say your own three-line guide for the community room, and sketch a plan to go with it. Include a clear path, a quiet area and where to ask."
+          model: |
+            Welcome. Please leave shoes on the shelf and keep bags off the dotted path, so that everyone can reach the mats. The corner with the rug is a quiet area: sit there to read, rest or wait. The washing area is along the corridor, and chairs are at the side for anyone who needs one. If you are unsure about anything, ask the organiser.
+          criteria:
+            - "It names a clear path and says how the path is kept clear."
+            - "It points out a quiet area."
+            - "It tells a visitor who to ask, and it asks the visitor nothing personal."
+    - id: under-arrow
+      title: One line under the arrow
+      minutes: 3
+      blocks:
+        - type: choice
+          id: caption
+          evidence: independent
+          prompt: "A visitor reads your guide, looks at the arrow on the wall and asks, \"Is that pointing at what you worship?\" Which line could you add under the arrow?"
+          options:
+            - id: direction
+              text: "\"This arrow shows the direction of the Ka'bah. Muslims face it in prayer and worship Allah alone.\""
+              correct: true
+              feedback: "Yes. One short line keeps the two things apart: the direction that is faced, and the One who is worshipped."
+            - id: worship
+              text: "\"This arrow points to the Ka'bah, the building that Muslims worship in prayer.\""
+              feedback: "That is the mix-up the visitor is asking about. The arrow points to a direction. Worship is for Allah alone."
+            - id: remove
+              text: Take the arrow down and leave the wall bare, so that nobody is confused.
+              feedback: "Then nobody would know which way to face. A clear line of explanation removes the confusion and keeps the arrow."
+          unsure: "What is the arrow for? And who do Muslims worship?"
+          hint: "The best line says two things: what the arrow is for, and who is worshipped."
+          retry:
+            prompt: "Another one. A child visiting with her family points at the chairs and asks loudly, \"Why is that man sitting down to pray?\" What is a good answer?"
+            options:
+              - { id: able, text: "\"People pray in the way they are able to. The chairs are there for anyone who needs one.\"", correct: true, feedback: "Yes. It answers the child truthfully and says nothing about the man's health." }
+              - { id: ill, text: "\"He must be ill, or perhaps there is something wrong with his legs.\"", feedback: "That is a guess about a stranger's health, said out loud. His reason is his own." }
+              - { id: hush, text: "\"Shh. Don't look at him, and don't ask questions about other people.\"", feedback: "The child asked an honest question. A short, true answer helps more than hushing her." }
+  product: "A one-page welcome guide: a sketch plan that shows a clear path and a quiet area, with three guide lines."
+  self_check:
+    - "My plan shows a clear path from the door."
+    - "My plan shows a quiet area."
+    - "My guide tells visitors where to wash, where the chairs are and who to ask."
+    - "Nothing in my guide asks a visitor a personal question."
+    - "The line under my arrow keeps the direction apart from the One worshipped."
+  paper: "Draw the room on a sheet of paper from the description in the first step. Mark the path, the quiet area, the chairs and the arrow. Write your three guide lines underneath. The unit handout sets out the same task for printing."
+checks:
+  a:
+    id: is-g06.u3.ca
+    title: Check A
+    items:
+      - id: is-g06.u3.ca.1
+        goal: is-g06.u3.o9
+        kind: recall
+        rationale: "Recall of what the qiblah is, as taught in lesson 9, set against a fixed compass point and against the unit's likely error."
+        type: choice
+        prompt: "What is the qiblah?"
+        options:
+          - { id: direction, text: "The direction Muslims face in prayer: toward the Ka'bah in Makkah.", correct: true, feedback: "Yes. It is a direction toward one place, the same place for everyone." }
+          - { id: east, text: "The east: the one compass direction that Muslims face in every town.", feedback: "East is the direction from some places. From others it is north, west or something in between. The qiblah is toward a place, not a fixed compass point." }
+          - { id: worship, text: "The building in Makkah that Muslims worship when they pray.", feedback: "Muslims worship Allah alone. The qiblah is a direction to face, not something that is worshipped." }
+        unsure: "Is the qiblah a compass point, a thing, or a direction toward a place?"
+        hint: "Think of the three towns in lesson 9. Did they all face the same compass direction?"
+      - id: is-g06.u3.ca.2
+        goal: is-g06.u3.o11
+        kind: meaning
+        rationale: "Meaning of verse 5 of Surah al-Fatihah from lesson 11: worship and help, before the request."
+        type: choice
+        prompt: "Verse 5 of Surah al-Fatihah speaks to Allah and says that He alone is worshipped and He alone is asked for help. What is that verse doing?"
+        options:
+          - { id: devotion, text: "Saying whom the reader worships and relies on, before the request is made.", correct: true, feedback: "Yes. Verse 5 comes after the praise and just before the request for guidance." }
+          - { id: request, text: "Making the surah's request: to be guided on the straight path.", feedback: "That request comes next, in verse 6. Verse 5 comes just before it." }
+          - { id: story, text: "Telling the story of people who lived long before us.", feedback: "No story is told in this verse. It is the reader speaking directly to Allah." }
+        unsure: "Is the verse about Allah, spoken to Allah, or a request?"
+        hint: "The verse uses the word \"alone\" twice."
+      - id: is-g06.u3.ca.3
+        goal: is-g06.u3.o10
+        kind: source
+        rationale: "Source use from lesson 10: what Qur'an 5:6 says the washing is for, without adding to the verse."
+        type: choice
+        prompt: "Near its end, Qur'an 5:6 says what the washing before prayer is for. Which answer keeps to the verse?"
+        options:
+          - { id: purify, text: "Not to burden people, but to purify them and complete Allah's favour to them, so that they give thanks.", correct: true, feedback: "Yes. That is how the verse ends: no burden, purifying, favour and thanks." }
+          - { id: burden, text: "To set people a hard task that they must finish before they are allowed to pray.", feedback: "The verse says the opposite: Allah does not want to place a burden on people." }
+          - { id: visitors, text: "To keep the prayer room looking clean and tidy for the people who visit it.", feedback: "A tidy room is useful, but the verse is speaking about the person: being purified and giving thanks." }
+        unsure: "Does the verse describe the washing as a weight, or as something good for the person?"
+        hint: "Read the last sentence of the verse again. Is it about a room or about people?"
+      - id: is-g06.u3.ca.4
+        goal: is-g06.u3.o12
+        kind: apply
+        rationale: "Application of lesson 12: a considerate accommodation offered without personal questions, in a new place."
+        type: choice
+        prompt: "At a school event a prayer space is set up in the gym. A parent arrives using a walking frame. What is the considerate thing for a helper to do?"
+        options:
+          - { id: chair, text: "Put a chair in a clear spot nearby and say that it is there if it is wanted.", correct: true, feedback: "Yes. The help is offered, the choice stays with the parent, and nobody is asked to explain anything." }
+          - { id: ask, text: "Ask the parent what their medical condition is, to decide whether a chair is allowed.", feedback: "A helper has no need to know, and no right to decide. The report makes ability the deciding factor, and the person knows their own." }
+          - { id: wait, text: "Wait to see whether the parent asks for help in front of everyone.", feedback: "That makes the parent ask in public. A chair placed quietly within reach means nobody has to ask." }
+        unsure: "Which choice helps without making the parent explain anything?"
+        hint: "An offer can be made without a question."
+      - id: is-g06.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error: facing the Ka'bah mistaken for worshipping it, in a new setting."
+        type: choice
+        prompt: "A label in a museum, beside a photograph of people praying, says: \"Muslims pray to the Ka'bah.\" You are asked to suggest a correction. Which is best?"
+        options:
+          - { id: face, text: "\"Muslims face the Ka'bah when they pray. They worship Allah alone.\"", correct: true, feedback: "Yes. It keeps the direction and corrects what is worshipped." }
+          - { id: holy, text: "\"Muslims pray to the Ka'bah because it is their most honoured building.\"", feedback: "This keeps the mistake and adds a reason for it. The Ka'bah is honoured, but nobody prays to it." }
+          - { id: any, text: "\"Muslims can face any direction, so the Ka'bah is not important.\"", feedback: "The direction does matter: Qur'an 2:144 tells the Muslims to turn toward the Sacred Mosque wherever they are. The correction is about what is worshipped, not about dropping the direction." }
+        unsure: "What is wrong with the label: the direction, or what it says is worshipped?"
+        hint: "Keep what the label gets right. Change only what it gets wrong."
+  b:
+    id: is-g06.u3.cb
+    title: Check B
+    items:
+      - id: is-g06.u3.cb.1
+        goal: is-g06.u3.o10
+        kind: recall
+        rationale: "Recall of the four parts named in Qur'an 5:6, with the two limits the verse gives, from lesson 10. It does not test any detail on which schools of law differ."
+        type: choice
+        prompt: "Which list gives the four parts that Qur'an 5:6 names for washing before prayer?"
+        options:
+          - { id: four, text: "The face, the hands and arms up to the elbows, the head, and the feet up to the ankles.", correct: true, feedback: "Yes. Those are the four parts the verse names. Schools of law describe some other details differently." }
+          - { id: hands, text: "The face, the hands up to the wrists, the head, and the feet all the way up to the knees.", feedback: "The four parts are right, but the two limits are not. Read the verse again: where does the washing of the arms stop, and where does the washing of the feet stop?" }
+          - { id: knees, text: "The face, the knees, the shoulders and the feet.", feedback: "Knees and shoulders are not named in the verse. Two of these four are right. Look for the other two." }
+        unsure: "Which parts does the verse name, and where does it say the washing stops?"
+        hint: "The verse gives two limits for the washing: one on the arm and one on the leg."
+      - id: is-g06.u3.cb.2
+        goal: is-g06.u3.o9
+        kind: meaning
+        rationale: "Meaning of 'wherever you are' in Qur'an 2:144 from lesson 9: one place, different compass directions."
+        type: choice
+        prompt: "Qur'an 2:144 tells the Muslims to turn toward the Sacred Mosque wherever they are. What does that mean for two families who live on opposite sides of Makkah?"
+        options:
+          - { id: opposite, text: "They face opposite compass directions, and the same place.", correct: true, feedback: "Yes. One place, faced from two sides, gives two opposite directions." }
+          - { id: same, text: "They must both face the same compass direction.", feedback: "If they did, one family would be facing away from the Sacred Mosque. The verse names a place, not a compass point." }
+          - { id: one, text: "Only one of the families can be facing correctly.", feedback: "Both can be correct. Each faces the same place from where it stands." }
+        unsure: "Picture two people on opposite sides of a tree, both pointing at it."
+        hint: "Does the verse name a compass direction, or a place?"
+      - id: is-g06.u3.cb.3
+        goal: is-g06.u3.o12
+        kind: source
+        rationale: "Source use from lesson 12: the order of the three positions in the report cited as Bukhari 1117."
+        type: order
+        prompt: "A report in Sahih al-Bukhari (number 1117) names three positions for prayer. Put them in the order the report gives, beginning with the one asked of a person who is able."
+        items:
+          - { id: side, text: "Lying on the side." }
+          - { id: stand, text: "Standing." }
+          - { id: sit, text: "Sitting." }
+        orders:
+          - [stand, sit, side]
+        why: "The report begins with standing. It moves on only when a person is not able: first to sitting, then to lying on the side. Ability decides."
+        hint: "Each position comes in only when the one before it is not possible."
+      - id: is-g06.u3.cb.4
+        goal: is-g06.u3.o11
+        kind: apply
+        rationale: "Application of lesson 11: matching a new retelling of al-Fatihah to its three themes."
+        type: sort
+        prompt: "A pupil is explaining Surah al-Fatihah to a friend. Sort her sentences by theme."
+        categories:
+          - { id: praise, label: "Praise: about Allah" }
+          - { id: worship, label: "Worship and help: Allah alone" }
+          - { id: guide, label: "A request for guidance" }
+        items:
+          - { id: f1, text: "\"It calls Allah the Lord of all the worlds.\"", category: praise, feedback: "Verse 2. It says something about Allah and asks for nothing." }
+          - { id: f2, text: "\"It asks to be guided on the straight path.\"", category: guide, feedback: "Verse 6. This is the request." }
+          - { id: f3, text: "\"It says that we worship Allah alone.\"", category: worship, feedback: "Verse 5. The reader speaks to Allah directly." }
+          - { id: f4, text: "\"It names Allah's mercy more than once.\"", category: praise, feedback: "Verses 1 and 3. Naming Allah's mercy is praise." }
+        hint: "Ask of each sentence: is it about Allah, about who is worshipped, or a request?"
+      - id: is-g06.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, with a different object and speaker."
+        type: choice
+        prompt: "A prayer mat in a shop has a small picture of the Ka'bah woven into it. A shopper says, \"That's what they pray to.\" What is the accurate thing to say?"
+        options:
+          - { id: face, text: "\"It shows the direction they face. They pray to Allah alone, not to a building or a picture.\"", correct: true, feedback: "Yes. The picture stands for a direction. Worship is for Allah alone." }
+          - { id: home, text: "\"Yes. The picture lets them pray to the Ka'bah when they are at home and far away from Makkah.\"", feedback: "Nobody prays to the Ka'bah, in a picture or in Makkah. It is the direction that is faced." }
+          - { id: visit, text: "\"Not quite. They pray to the Ka'bah only when they visit Makkah.\"", feedback: "Not there either. In Makkah or anywhere else, the Ka'bah is the direction and Allah alone is worshipped." }
+        unsure: "Is facing something the same as praying to it?"
+        hint: "Think about what the picture on the mat is for."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }

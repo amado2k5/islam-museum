@@ -1,0 +1,213 @@
+id: is-g06.u7.l25
+unit: is-g06.u7
+number: 25
+slug: words-that-steady
+title: Words that steady
+question: Who gave reassurance?
+outcome:
+  id: is-g06.u7.o25
+  can: identify the evidence Khadijah used to reassure Prophet Muhammad, and tell reassurance with evidence apart from kind words alone
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: revelation, term: revelation, plain: "a message from Allah given to a prophet" }
+  - { id: reassure, term: reassure, plain: "to help someone feel steady again when they are worried or afraid" }
+  - { id: character, term: character, plain: "the way a person usually acts, shown by what they do again and again" }
+sources: ["h:bukhari-3"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Tomorrow Dina has to speak for her class at the town library. Tonight she is sure she will fail. Two friends send her a message.
+
+          Friend A: "Don't be silly, you'll be fine!"
+
+          Friend B: "You practised every day this week. You helped me with my lines on Tuesday. You have never let the class down."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which message is more likely to steady Dina, and why?
+        options:
+          - id: friend-b
+            text: Friend B's, because it points to things Dina has really done.
+            correct: true
+            feedback: "Yes. Friend B gives Dina something she can check: she did practise, and she did help. Reassurance that rests on evidence is hard to doubt."
+          - id: friend-a
+            text: Friend A's, because it is short and cheerful.
+            feedback: "It is cheerful and kindly meant. But \"you'll be fine\" gives Dina nothing to hold on to, and \"don't be silly\" tells her that her worry is foolish. What does the other message give her?"
+          - id: same
+            text: They are the same. Both are kind.
+            feedback: "Both are kind, but they are not the same. One is a wish about tomorrow. The other lists things that have already happened. Which can Dina check?"
+        unsure: "That is fine. Read each message and ask: is this about tomorrow, or about things that have already happened?"
+        hint: "One of the messages could be checked by looking back over the week."
+
+  - id: read
+    title: Read the source
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          This lesson looks at a well-known moment of reassurance. It comes from the report about how *revelation* began.
+      - type: gloss
+        term: revelation
+      - type: source
+        ref: "h:bukhari-3"
+        teach: |
+          A report in Sahih al-Bukhari (number 3), narrated by Aishah, tells how revelation first came to Prophet Muhammad. It then tells how his wife Khadijah reassured him. She did it by reminding him of his own good character.
+        applies: |
+          The report is long. We are looking at one part of it: what Khadijah pointed to. This lesson does not describe the first revelation itself.
+      - type: gloss
+        term: reassure
+      - type: gloss
+        term: character
+      - type: sequence
+        title: What Khadijah pointed to, according to the report
+        items:
+          - { text: "He kept good ties with his relatives." }
+          - { text: "He helped the weak and the poor." }
+          - { text: "He was generous to guests." }
+          - { text: "He helped people who had been struck by hardship." }
+        note: "These are given in our own words and grouped into four points. The report is not quoted here."
+      - type: text
+        text: |
+          Notice what kind of things these are. None of them is a wish or a promise. Each is something he did, again and again, for other people. That is evidence of character.
+      - type: example
+        title: A worked example
+        setup: "A friend is afraid she will be a poor team captain. Turn a kind wish into reassurance with evidence."
+        moves:
+          - { label: Kind words only, text: "\"You'll be great!\"" }
+          - { label: Find the evidence, text: "What has she really done? She shares the ball. She stayed behind to help a new player." }
+          - { label: Say it, text: "\"You share the ball, and you stayed to help the new player. That is what a good captain does.\"" }
+          - { label: Check it, text: "Is every part true, and already done? Then it is evidence." }
+
+  - id: try
+    title: Find the evidence
+    minutes: 4
+    blocks:
+      - type: sort
+        id: pointed
+        evidence: guided
+        prompt: Which of these did Khadijah point to, according to the report?
+        categories:
+          - { id: in, label: "The report describes this" }
+          - { id: out, label: "Not in the report" }
+        items:
+          - { id: e1, text: "He kept good ties with his relatives.", category: in, feedback: "Yes. This is one of the four things she reminded him of." }
+          - { id: e2, text: "He was wealthy and powerful.", category: out, feedback: "She did not point to wealth or power. Her evidence was about how he treated people." }
+          - { id: e3, text: "He helped the weak and the poor.", category: in, feedback: "Yes. It is something he did for others, again and again." }
+          - { id: e4, text: "Nothing difficult would ever happen to him.", category: out, feedback: "That would be a promise about the future, and nobody can check a promise in advance. Her evidence was about what he had already done." }
+          - { id: e5, text: "He was generous to guests.", category: in, feedback: "Yes. This is another of the four." }
+          - { id: e6, text: "He helped people who had been struck by hardship.", category: in, feedback: "Yes. This completes the four." }
+        after: "All four pieces of evidence are about how he treated other people."
+        hint: "Her evidence looked back at things he had already done."
+      - type: choice
+        id: common
+        evidence: guided
+        prompt: What do the four things have in common?
+        options:
+          - id: done
+            text: They are things he had really done, again and again, for other people.
+            correct: true
+            feedback: "Yes. That is what makes them evidence of character. They look back at what was done. They do not guess at what is to come."
+          - id: future
+            text: They are promises about what would happen next.
+            feedback: "Not one of them is about the future. Read the list again and look at the verbs: kept, helped, was generous."
+          - id: status
+            text: They show that he was important in his city.
+            feedback: "The four things are not about rank. They are about kindness to relatives, the poor, guests and people in trouble."
+        unsure: "Look at the verbs in the list. Are they about the past or the future? About himself or about others?"
+        hint: "Each one names a group of people he was good to."
+
+  - id: repair
+    title: Repair the idea
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common mistake is to think that reassuring someone means telling them their fear is silly, or only promising that all will be well. The report says Khadijah reminded Prophet Muhammad of his own good character. That is an answer with evidence.
+      - type: choice
+        id: neither
+        evidence: guided
+        prompt: "A friend says, \"I'm scared I'll let the team down.\" Which reply makes the common mistake?"
+        options:
+          - id: silly
+            text: "\"That's silly. Stop thinking about it.\""
+            correct: true
+            feedback: "Yes, this is the mistake. It tells your friend the fear is foolish and gives no reason to feel steadier. The worry is still there, and now your friend feels silly too."
+          - id: evidence
+            text: "\"You came to every practice, and you passed to me when I was free.\""
+            feedback: "This is not the mistake. It takes the worry seriously and answers it with two things your friend really did."
+          - id: listen
+            text: "\"That sounds hard. Tell me what worries you most.\""
+            feedback: "This is not the mistake. Listening takes the worry seriously. Evidence can come next."
+        unsure: "Which reply treats the fear as if it did not deserve an answer?"
+        hint: "Look for the reply that gives no evidence and does not listen."
+      - type: safety
+        title: When comfort is not enough
+        text: |
+          Kind, true words help with worry. They do not fix danger. If someone is frightened because they are being hurt or are not safe, tell a trusted adult straight away. You do not need proof first.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Karim is moving to a new school next week. He writes to a friend: "Nobody will want to sit with me."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reply reassures Karim with evidence?
+        options:
+          - id: evidence
+            text: "\"At the summer club you asked the new boy to join your game, and by Friday you had a whole team. You are good at making room for people.\""
+            correct: true
+            feedback: "Yes. It names things Karim really did, which he can remember and check. It answers his worry and takes it seriously."
+          - id: wish
+            text: "\"Of course they will! Everyone will love you, and you will have lots of friends by the end of the first day.\""
+            feedback: "It is warm, and it is a guess about next week. Karim cannot check it, so it is easy for him to doubt. What has he already done that speaks to his worry?"
+          - id: silly
+            text: "\"That's a silly thing to worry about. Schools are all the same, so stop thinking about it and get some sleep.\""
+            feedback: "This tells Karim his fear is foolish. It gives him no reason to feel better. Look for the reply that points back to something real."
+        reason:
+          prompt: What makes that reply evidence?
+          options:
+            - id: happened
+              text: It names things Karim really did, which can be checked.
+              correct: true
+              feedback: "Right. Evidence looks back at what happened. That is why it still helps when the worry comes back."
+            - id: long
+              text: It is the longest reply.
+              feedback: "Length is not what steadies someone. A long reply full of wishes would still be wishes. Look at what the reply is made of."
+            - id: promise
+              text: It promises that next week will go well.
+              feedback: "It promises nothing about next week, and that is its strength. It keeps to what has already happened."
+        unsure: "Which reply could Karim check against his own memory?"
+        hint: "Evidence is about what has been done, not what might happen."
+        retry:
+          prompt: "Another one. A classmate who works hard at maths is afraid of tomorrow's test. Which message uses evidence?"
+          options:
+            - { id: sheets, text: "\"You finished all the practice sheets, and you explained fractions to me on Monday.\"", correct: true, feedback: "Yes. Both parts are things your classmate really did. They show that the work has been done." }
+            - { id: marks, text: "\"You will get full marks tomorrow, I promise. I just know that everything will go well.\"", feedback: "Nobody can promise a result. If the promise fails, the comfort fails with it. Point to what has already been done." }
+            - { id: stop, text: "\"Stop worrying. It's only a test, and one test does not matter anyway.\"", feedback: "This tells your classmate the worry does not matter. It gives no reason to feel steadier." }
+
+recall:
+  - { id: is-g06.u7.l25.r1, q: "In the report about the beginning of revelation, who reassured Prophet Muhammad, and who narrated the report?", a: "His wife Khadijah reassured him. The report is narrated by Aishah. It is number 3 in Sahih al-Bukhari." }
+  - { id: is-g06.u7.l25.r2, q: "What evidence did Khadijah point to?", a: "His own good character: he kept ties with his relatives, helped the weak and the poor, was generous to guests, and helped people struck by hardship." }
+
+explore:
+  - title: Two names, two jobs
+    text: |
+      Look at the top of the source box again. One name comes after the words "narrated by". Another name is in the description of the report. Which person gave the reassurance, and which person passed the report on?
+    source: "h:bukhari-3"
+    answer: "Khadijah gave the reassurance. Aishah narrated the report. The person who narrates a report is not always the person whose words are in it."
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in half. On the left write "Kind words only" and on the right write "Evidence". Copy Friend A's message and Friend B's message into the correct halves. Under "Evidence", list the four things Khadijah pointed to. Then invent a friend who is nervous before a race, and write one reassuring sentence that uses two things the friend has really done in your story.

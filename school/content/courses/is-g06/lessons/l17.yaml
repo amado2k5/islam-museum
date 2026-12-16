@@ -1,0 +1,214 @@
+id: is-g06.u5.l17
+unit: is-g06.u5
+number: 17
+slug: the-postcard-and-the-passage
+title: The postcard and the passage
+question: Who raised the foundations?
+outcome:
+  id: is-g06.u5.o17
+  can: say what Qur'an 2:125 to 129 reports about the House, and tell it apart from what a present-day photograph shows
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: passage, term: passage, plain: "a short part of a longer text, read closely" }
+  - { id: foundations, term: foundations, plain: "the lowest part of a building, which the rest stands on" }
+  - { id: kabah, term: Ka'bah, plain: "the House of worship in Makkah, which this passage calls the House" }
+sources: ["q:2:125-129"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hana's uncle has sent a postcard from Makkah. It is a present-day photograph of the Ka'bah. Hana pins it up for the class display and writes a caption underneath: "The House, just as Prophet Ibrahim and Prophet Isma'il built it."
+
+          Her teacher smiles. "Before you keep that caption, look closely at the photo. Then we will read the passage."
+      - type: inspect
+        id: photo
+        prompt: The photograph is described here in words. Open each part.
+        clues:
+          - { id: cloth, label: The building, reveal: "A tall building shaped like a cube, covered with a black cloth. A band of gold lettering runs round the cloth." }
+          - { id: floor, label: The ground, reveal: "A wide courtyard of pale marble, shining under electric lights." }
+          - { id: around, label: Around it, reveal: "A great crowd is walking round the building. Behind the crowd are large modern buildings." }
+          - { id: back, label: The back of the card, reveal: "A printed line says that the photo was taken this year." }
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can this photograph prove?
+        options:
+          - id: today
+            text: What the Ka'bah looks like today.
+            correct: true
+            feedback: "Yes. A photo shows one place at one moment, and the card says that the moment is this year. Read on to see what the passage adds."
+          - id: built
+            text: What the House looked like when its foundations were raised.
+            feedback: "The card says the photo was taken this year. Cloth, marble and lights can all be changed or added over time. Think again about when the camera was there."
+          - id: who
+            text: Who raised its foundations.
+            feedback: "Look at each part of the photo again. Is any builder in it? A photo can show a building. Can it show who raised its foundations?"
+        unsure: "Turn the card over in your mind. When was the photo taken?"
+        hint: "A camera can only record the day it was used."
+
+  - id: read
+    title: Read the passage
+    minutes: 5
+    blocks:
+      - type: listen
+        id: verses
+        ref: "q:2:125-129"
+        intro: "Now the passage: five verses. The English is from 1930. It writes Abraham for Prophet Ibrahim and Ishmael for Prophet Isma'il, and \"We\" is how Allah speaks in these verses. Words in round brackets were added by the translator to help the reader. Under each part is its idea in plain words."
+        phrases:
+          - { ref: "q:2:125", gist: "Allah made the House a place people return to and a place of safety. The place where Ibrahim stood is to be a place of prayer. Ibrahim and Isma'il are told to keep the House pure for those who walk round it, stay there and bow down in worship." }
+          - { ref: "q:2:126", gist: "Ibrahim prays that the land will be safe and that those of its people who believe will be given fruits. Allah's answer also speaks of what awaits those who disbelieve." }
+          - { ref: "q:2:127", gist: "Ibrahim and Isma'il are raising the foundations of the House. The prayer asks: our Lord, accept this from us." }
+          - { ref: "q:2:128-129", gist: "The prayer goes on. It asks Allah to make them, and a people descended from them, submit to Him, to show them how to worship and to turn to them in mercy. It asks for a messenger from among those people, to recite Allah's revelations and teach them." }
+      - type: gloss
+        term: passage
+      - type: gloss
+        term: foundations
+      - type: gloss
+        term: kabah
+      - type: text
+        text: |
+          Muslims know this House as the Ka'bah, in Makkah. The passage itself simply calls it *the House*.
+
+          Put the postcard beside the passage. The passage tells you things no camera could record: who raised the foundations, what was prayed as they were raised, and what the House is for. The postcard shows things the passage never mentions: a black cloth, gold lettering, marble, electric lights.
+
+          Neither is wrong. They answer different questions. The photo answers "What does it look like today?" The passage answers "Who raised it, and why?"
+      - type: example
+        title: A worked example
+        setup: "Test Hana's caption: \"The House, just as Prophet Ibrahim and Prophet Isma'il built it.\""
+        moves:
+          - { label: The passage says, text: "Ibrahim and Isma'il raised the foundations of the House, with a prayer that Allah would accept it (verse 127)." }
+          - { label: The photo shows, text: "The building as it is this year, with its cloth, marble and lights." }
+          - { label: Nobody has shown, text: "That it looked like this when the foundations were raised. The passage does not describe how it looked." }
+          - { label: A caption that keeps to both, text: "\"The Ka'bah today. The Qur'an says that Ibrahim and Isma'il raised its foundations (2:127).\"" }
+
+  - id: try
+    title: Passage or photo?
+    minutes: 3
+    blocks:
+      - type: choice
+        id: raised
+        evidence: guided
+        prompt: According to verse 127, who was raising the foundations of the House?
+        options:
+          - id: two
+            text: Ibrahim and Isma'il.
+            correct: true
+            feedback: "Yes. The verse names them both, and gives the prayer that went with the work."
+          - id: one
+            text: Ibrahim, working alone.
+            feedback: "Read the opening of verse 127 again. It names two people, and the prayer says \"Accept from us\"."
+          - id: silent
+            text: The passage does not say.
+            feedback: "It is right to check for that, because passages often leave things out. This time the answer is there, at the start of verse 127."
+        unsure: "Find verse 127. Whose names come before the words about the foundations?"
+        hint: "Look at the very first words of verse 127."
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: Where does each detail come from?
+        categories:
+          - { id: passage, label: The passage says this }
+          - { id: photo, label: Only the photo shows this }
+        items:
+          - { id: d1, text: "The House is a place of safety that people return to.", category: passage, feedback: "Verse 125 says this." }
+          - { id: d2, text: "The building is covered with a black cloth.", category: photo, feedback: "The passage never mentions a cloth. This is what the camera saw this year." }
+          - { id: d3, text: "A prayer was made that Allah would accept the work.", category: passage, feedback: "Verse 127. A prayer is something a text can report and a photo cannot." }
+          - { id: d4, text: "The courtyard is paved with pale marble.", category: photo, feedback: "The passage says nothing about the ground around the House." }
+          - { id: d5, text: "A messenger was asked for, from among their descendants.", category: passage, feedback: "Verse 129." }
+          - { id: d6, text: "Electric lights shine on the courtyard.", category: photo, feedback: "A detail of today, recorded by the camera." }
+        after: "One thing is in both. Verse 125 speaks of those who go round the House, and the photo shows a crowd doing so today."
+        hint: "Ask two things: could a camera have recorded this? Is it written in the five verses?"
+
+  - id: repair
+    title: Mind the gaps
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A likely mistake is to let a picture fill the gaps in a text. The passage does not say how tall the House was, what it was built of or how long the work took. A drawing or a film has to show *something*, so the artist decides. Those choices are the artist's. They are not in the passage.
+
+          When a detail comes into your mind, ask: "Where did I get that? From the verses, or from a picture?"
+      - type: choice
+        id: gap
+        evidence: guided
+        prompt: "A classmate asks, \"What were the foundations made of?\" Going only by this passage, what is the honest answer?"
+        options:
+          - id: silent
+            text: "\"The passage does not say.\""
+            correct: true
+            feedback: "Yes. That is not a weak answer. It is an accurate one. The passage reports who raised the foundations and what was prayed."
+          - id: marble
+            text: "\"Marble, like the courtyard on the postcard.\""
+            feedback: "The marble is in a photo taken this year. It cannot tell us what lay in the foundations when they were raised, and the passage does not say."
+          - id: film
+            text: "\"Mud bricks. I saw it in a film.\""
+            feedback: "A film-maker has to choose something to show. That choice is not in these verses. If a detail matters to you, ask a teacher where it comes from."
+        unsure: "Read verse 127 again. Does it describe any material?"
+        hint: "Two of the answers borrow a detail from a photo or a film. Check each answer against verse 127."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a small town stands an old school. A stone above the door is carved with the words: "Built by the people of this town for their children." Beside the door hangs a new photograph of the school, with a bright blue roof and a row of solar panels.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A visitor asks two questions: \"Who built it?\" and \"What does it look like now?\" Which source answers which?"
+        options:
+          - id: split
+            text: The carved stone answers who built it. The photograph answers what it looks like now.
+            correct: true
+            feedback: "Yes. A text can report who made something and who it was for. A photo records how it looks on the day it was taken."
+          - id: photo
+            text: The photograph answers both questions, because you can see everything about the school in it.
+            feedback: "Look for the builders in the photo. They are not there. It shows a roof and panels, as they are now."
+          - id: stone
+            text: The carved stone answers both, because it is older.
+            feedback: "The stone says who built the school and for whom. It says nothing about a blue roof or solar panels. Being older does not make it a picture of today."
+        reason:
+          prompt: What can the photograph not prove?
+          options:
+            - id: first
+              text: What the school looked like when it was first built.
+              correct: true
+              feedback: "Right. Roofs get replaced and panels get added. The photo is evidence for now, not for then."
+            - id: roof
+              text: That the roof is blue today.
+              feedback: "That is exactly what a photo taken now can show."
+            - id: stands
+              text: That the school is still standing.
+              feedback: "The photo does show that. Think about what may have changed since the stone was carved."
+        unsure: "What is in the carved words? What is in the picture? Match each question to one of them."
+        hint: "One question is about the past and one is about today."
+        retry:
+          prompt: "Another one. A family keeps an old letter: \"I planted this orchard the year my son was born, so that he would never go hungry.\" They also have a new photo of the orchard with a metal fence round it. Which sentence is supported?"
+          options:
+            - { id: letter, text: "The orchard was planted so that a son would not go hungry. The letter says so.", correct: true, feedback: "Yes. Who planted it and why are in the letter. No photo could show a reason." }
+            - { id: fence, text: "The writer of the letter also built the metal fence. The new photo shows it clearly.", feedback: "The photo shows a fence today. It does not show who put it up, or when. The letter never mentions one." }
+            - { id: same, text: "The orchard looks the same now as on the day it was planted.", feedback: "Neither source says that. Trees grow, and fences are added. The photo is of today." }
+
+recall:
+  - { id: is-g06.u5.l17.r1, q: "According to Qur'an 2:127, who raised the foundations of the House, and what prayer went with the work?", a: "Ibrahim and Isma'il. The prayer asked Allah to accept it from them." }
+  - { id: is-g06.u5.l17.r2, q: "Name one thing a present-day photo of the Ka'bah shows that the passage does not mention, and one thing the passage says that no photo can show.", a: "The photo shows the black cloth, the marble and the lights. The passage says who raised the foundations and what was prayed. A photo shows today. It cannot show who built something, or why." }
+
+explore:
+  - title: The translator's brackets
+    text: |
+      In this English translation some words are in round brackets, like "(at Makka)" in verse 125. The translator added them to help the reader follow the meaning.
+
+      Read verse 127 again and find two more sets of brackets. What does each one add?
+    answer: "Verse 127 has \"(Abraham prayed)\" and \"(this duty)\". They make the English easier to follow. The translator set them apart in brackets so that a reader can tell which words are his help."
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in half. Head one side "The passage says" and the other "The photo shows". Under the first, write who raised the foundations, what was prayed and what the House is for. Under the second, write a black cloth with gold lettering, a marble courtyard and electric lights. Draw an arrow joining the one detail that belongs on both sides: people going round the House. Then write a caption for the postcard that keeps to both sources. The answers are on the answer page for this lesson.

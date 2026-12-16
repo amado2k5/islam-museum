@@ -5,6 +5,7 @@ lang_name: Arab
 switch_to: العربية
 nav:
   university: Pendidikan Islam Terbuka
+  school: Sekolah
   wings_menu: Suite
   explore_menu: Jelajahi
   more: Selengkapnya
@@ -13715,6 +13716,15 @@ university:
   lede: "Program studi Islam yang direncanakan selama lima tahun: mata kuliah berurutan, dengan sumber yang dikutip. Tanpa biaya, tanpa akun."
   go: "Lihat programnya"
   note: "Program belajar terbuka dan mandiri dari islam.museum. Tidak memberikan gelar atau kredit akademik. Pratinjau: mata kuliah ini adalah draf yang ditulis AI dan belum diperiksa oleh peninjau yang berkualifikasi."
+
+# The "Explore Islam at school" banner on the landing page (SchoolFront.astro) and nothing else. The school is a
+# separate site, school.islam.museum; the banner is shown only when its switch in Landing.astro is on.
+school:
+  eyebrow: "Gratis · Terbuka untuk semua · Sesuai tempo Anda"
+  title: "Jelajahi Islam di sekolah"
+  lede: "Ikuti petunjuk, timbang apa yang Anda temukan, dan uji gagasan Anda dalam Studi Islam Kelas 6. Kursus ini berbahasa Inggris."
+  go: "Jelajahi sekolah"
+  note: "Sekolah terbuka dari islam.museum, dibangun terpisah dari museum. Saat ini ada satu kursus: Studi Islam Kelas 6, dalam bahasa Inggris. Sekolah ini tidak memberikan sertifikat atau kredit sekolah dan tidak meminta akun."
 
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are

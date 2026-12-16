@@ -1,0 +1,36 @@
+# Works and rights the course rests on. One record per work. Verse and report records are in
+# quran.snapshot.json and hadith.yaml.
+works:
+  - id: tanzil-quran
+    title: "Tanzil Quran Text (Uthmani, version 1.1)"
+    holder: Tanzil Project
+    link: "https://tanzil.net"
+    use: "The Arabic text of every verse shown, copied unchanged from the museum's frozen records."
+    rights: "Creative Commons Attribution 3.0 with Tanzil's terms: verbatim copies only, the source named, a link to tanzil.net, and the notice kept. The notice is reproduced on the Sources page."
+    status: "In use. Whether showing one verse of a passage at a time is within the terms was left open in the university lane's rights notes; this course shows whole verses only and never slices a verse."
+  - id: pickthall-1930
+    title: "The Meaning of the Glorious Koran"
+    holder: "Marmaduke Pickthall (1875-1936)"
+    use: "The English translation shown beside each verse, credited on every passage."
+    rights: "First published 1930. Public domain in the United States since 1 January 2026 and in life-plus-70 countries."
+    status: "In use, taken from the museum's passage records."
+    open_question: "At 103:2 the museum's record reads \"man is a state of loss\". The printed text is expected to read \"man is in a state of loss\". The record is shown unchanged and the difference is reported to the museum's editors; a reviewer should confirm against a printed copy."
+  - id: sahih-al-bukhari
+    title: "Sahih al-Bukhari"
+    holder: "Muhammad ibn Ismail al-Bukhari (d. 256 AH / 870 CE)"
+    use: "Reports cited by number and described in the school's own words."
+    rights: "The Arabic collection is in the public domain. No modern translation is reproduced."
+    status: "Numbering follows the widely used continuous numbering. A scholar is to confirm each report in a named printed edition before release."
+  - id: sahih-muslim
+    title: "Sahih Muslim"
+    holder: "Muslim ibn al-Hajjaj (d. 261 AH / 875 CE)"
+    use: "One report cited by number and described in the school's own words."
+    rights: "The Arabic collection is in the public domain. No modern translation is reproduced."
+    status: "See the open question on report 8 in hadith.yaml."
+  - id: museum-records
+    title: "Islam Museum knowledge graph"
+    holder: "Islam Museum"
+    link: "https://islam.museum"
+    use: "Dates and places of events named in the history lessons, where a lesson says so."
+    rights: "Data released by the museum under CC0."
+    status: "Every date taken from it is listed in docs/facts-to-verify.md for a historian to confirm before release."

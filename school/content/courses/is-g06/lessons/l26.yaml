@@ -1,0 +1,215 @@
+id: is-g06.u7.l26
+unit: is-g06.u7
+number: 26
+slug: three-links
+title: Three links
+question: How do we know who reported this?
+outcome:
+  id: is-g06.u7.o26
+  can: mark the reported words, the narrator and the collection in a report, and explain that a narrator can describe somebody else's words
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: narrator, term: narrator, plain: "a person who passes a report on to others" }
+  - { id: compiler, term: compiler, plain: "a scholar who gathers many reports into one collection" }
+  - { id: chain, term: chain, plain: "the list of a report's narrators, each one naming the person they heard it from" }
+sources: ["h:bukhari-3", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          The school newsletter prints one line about Saturday's match:
+
+          > "We won because we practised every day," said the captain.
+
+          Under it, in small letters: *As told to us by Noor, the goalkeeper. Newsletter put together by Mr Okafor.*
+
+          Three people are connected to that one sentence.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Whose words are \"We won because we practised every day\"?"
+        options:
+          - id: captain
+            text: The captain's.
+            correct: true
+            feedback: "Yes. The words belong to the captain. Noor passed them on, and Mr Okafor printed them. Three people, three different jobs."
+          - id: noor
+            text: Noor's, because she told the newsletter.
+            feedback: "Noor told the newsletter what the captain said. Passing words on is a real job, but it does not make the words hers. Which name is attached to the word \"said\"?"
+          - id: okafor
+            text: Mr Okafor's, because he made the newsletter.
+            feedback: "Mr Okafor gathered the stories and printed them. He was not the one speaking after the match. Whose name comes straight after \"said\"?"
+        unsure: "That is fine. Read the line again slowly. One name follows \"said\", one follows \"told to us by\", and one follows \"put together by\"."
+        hint: "Three people did three different jobs. Which job is speaking?"
+
+  - id: read
+    title: Read the source
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Reports from the time of Prophet Muhammad reached later generations through people too. The scholars who gathered them recorded who had passed each one on. Three roles matter.
+      - type: figure
+        asset: u7-three-links
+        state: before
+      - type: gloss
+        term: narrator
+      - type: gloss
+        term: compiler
+      - type: source
+        ref: "h:bukhari-3"
+        teach: |
+          A report in Sahih al-Bukhari (number 3), narrated by Aishah, tells how revelation began and how Khadijah reassured Prophet Muhammad by reminding him of his own good character.
+        applies: |
+          Here we are not studying the reassurance. We are using this report to practise one skill: finding the three roles.
+      - type: text
+        text: |
+          *Whose words?* The words of reassurance in the report are Khadijah's. She was the wife of Prophet Muhammad.
+
+          *Who narrated?* Aishah, a wife of Prophet Muhammad, who narrated many reports. She was not present when these events happened. She passed on what she had learned about them.
+
+          *Who compiled?* Al-Bukhari, a scholar who died in 870 CE. He gathered his collection more than two centuries after the events. That is why the *chain* matters: each narrator names the person they heard the report from, link by link.
+      - type: gloss
+        term: chain
+      - type: example
+        title: A worked example
+        setup: "Mark up this line: \"Sahih al-Bukhari, number 3, narrated by Aishah: how Khadijah reassured Prophet Muhammad.\""
+        moves:
+          - { label: The collection, text: "Sahih al-Bukhari. Its compiler is al-Bukhari." }
+          - { label: The number, text: "3. With it, anyone can find the same report." }
+          - { label: The narrator, text: "Aishah. Her name follows the words \"narrated by\"." }
+          - { label: The reported words, text: "Khadijah's reassurance. She is the one speaking inside the report." }
+      - type: more
+        title: Where the date comes from
+        text: |
+          The year of al-Bukhari's death (870 CE) is taken from the Islam Museum's records.
+        source: "w:museum-records"
+
+  - id: try
+    title: Follow the report
+    minutes: 4
+    blocks:
+      - type: order
+        id: journey
+        evidence: guided
+        prompt: Put the journey of this report in order, from the moment to the page.
+        items:
+          - { id: read, text: "A pupil today reads a description of report number 3." }
+          - { id: speak, text: "Khadijah speaks words of reassurance." }
+          - { id: compile, text: "Al-Bukhari gathers the report into his collection." }
+          - { id: narrate, text: "Aishah narrates the report." }
+          - { id: pass, text: "Later narrators pass it on, each naming the person they heard it from." }
+        orders:
+          - [speak, narrate, pass, compile, read]
+        why: "The words come first. Then the narrator passes them on. More narrators carry the report, each naming the one before. More than two centuries later the compiler gathers it into a collection, and that is where a reader finds it today."
+        hint: "Start with the person who is speaking inside the report."
+      - type: sort
+        id: roles
+        evidence: guided
+        prompt: Match each person to a role. Use both the report and the newsletter.
+        categories:
+          - { id: words, label: "Whose words" }
+          - { id: narr, label: "Narrator" }
+          - { id: comp, label: "Compiler" }
+        items:
+          - { id: r1, text: "Khadijah, in report number 3.", category: words, feedback: "The reassurance in the report is hers." }
+          - { id: r2, text: "Noor, the goalkeeper.", category: narr, feedback: "She passed on what the captain said. That is a narrator's job." }
+          - { id: r3, text: "Al-Bukhari.", category: comp, feedback: "He gathered many reports into one collection, long after the events." }
+          - { id: r4, text: "The captain.", category: words, feedback: "The sentence about practising is the captain's own." }
+          - { id: r5, text: "Aishah, in report number 3.", category: narr, feedback: "Her name follows \"narrated by\". She passed the report on." }
+          - { id: r6, text: "Mr Okafor.", category: comp, feedback: "He put the newsletter together, as a compiler puts a collection together." }
+        after: "The same three roles appear in a newsletter line and in a report from long ago."
+        hint: "Ask of each person: did they say it, pass it on, or gather it?"
+      - type: figure
+        asset: u7-three-links
+        state: after
+
+  - id: repair
+    title: Repair the note
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common mistake is to think the narrator must be the person who spoke. A pupil's notebook says:
+
+          > "Aishah reassured Prophet Muhammad, because the report is narrated by Aishah."
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: What should the pupil change?
+        options:
+          - id: roles
+            text: The reassurance was Khadijah's. Aishah narrated the report about it.
+            correct: true
+            feedback: "Yes. A narrator can describe somebody else's words. \"Narrated by\" tells you who passed the report on. To find the speaker, read what the report is about."
+          - id: book
+            text: Al-Bukhari gave the reassurance, because the report is in his collection.
+            feedback: "Al-Bukhari lived more than two centuries later. He gathered the report. He is neither the speaker nor its first narrator."
+          - id: nothing
+            text: Nothing. The narrator is always the speaker.
+            feedback: "Sometimes a narrator does report their own words. Often they report someone else's, as Noor did for the captain. Check what the report is about before you decide."
+        unsure: "Think of Noor and the captain. Did telling the newsletter make the captain's words Noor's?"
+        hint: "\"Narrated by\" answers one question only: who passed it on?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A label in a town museum reads:
+
+          > "This loom fed our family for forty years," said the weaver.
+
+          Below it: *Told to the museum by her grandson, Idris. From the museum guide, edited by Dr Lim.*
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Who is the narrator on this label?
+        options:
+          - id: idris
+            text: Idris, the grandson.
+            correct: true
+            feedback: "Yes. Idris passed on what his grandmother said. The words are hers, and the telling is his."
+          - id: weaver
+            text: The weaver.
+            feedback: "The weaver is the speaker: the words about the loom are hers. Someone else carried them to the museum. Who?"
+          - id: lim
+            text: Dr Lim.
+            feedback: "Dr Lim edited the guide, which is a compiler's job. Look for the person who told the museum what was said."
+        reason:
+          prompt: How do you know?
+          options:
+            - id: passed
+              text: He passed on words that somebody else had said.
+              correct: true
+              feedback: "Right. That is what a narrator does. The words stay the speaker's, however many people pass them on."
+            - id: last
+              text: His name comes after the weaver's on the label.
+              feedback: "Position on the label does not decide it. Dr Lim's name comes later still. Ask what each person did."
+            - id: family
+              text: He is a member of the weaver's family.
+              feedback: "Being family is how he came to hear the words. It is not what makes him the narrator. Passing the words on does."
+        unsure: "Three people, three verbs: said, told, edited. Which verb belongs to a narrator?"
+        hint: "A narrator is someone who passes another person's words on."
+        retry:
+          prompt: "Another one. A radio host reads out a letter: \"Our listener Sara writes that her teacher once told the class, 'Mistakes are how we learn.'\" Whose words are 'Mistakes are how we learn'?"
+          options:
+            - { id: teacher, text: "The teacher's.", correct: true, feedback: "Yes. The teacher said them. Sara passed them on in her letter, and the host read the letter out." }
+            - { id: sara, text: "Sara's, because she wrote the letter.", feedback: "Sara wrote down what her teacher had said. She is the narrator here. The words began with someone else." }
+            - { id: host, text: "The radio host's, because he said them on air.", feedback: "The host read out Sara's letter. The words reached him through Sara's letter. Go back to the person who first said them." }
+
+recall:
+  - { id: is-g06.u7.l26.r1, q: "In Sahih al-Bukhari number 3, who is the narrator, whose words of reassurance are reported, and who is the compiler?", a: "Aishah is the narrator. The words of reassurance are Khadijah's. Al-Bukhari is the compiler of the collection." }
+  - { id: is-g06.u7.l26.r2, q: "What is a chain of narrators, and why does it matter for a collection like al-Bukhari's?", a: "It is the list of a report's narrators, each naming the person they heard it from. Al-Bukhari lived more than two centuries after the events, so the chain shows how each report reached him." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three linked rings in a row. Label them "Whose words", "Narrator" and "Compiler". Under the rings, write the three names for report number 3: Khadijah, Aishah and al-Bukhari. Do the same for the newsletter line: the captain, Noor and Mr Okafor. Then finish this sentence in your own words: "A narrator can…"

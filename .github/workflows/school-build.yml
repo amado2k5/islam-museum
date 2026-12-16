@@ -1,0 +1,142 @@
+name: Build School
+
+# The school's own build for deployment (school.islam.museum). It is separate from the website's build and deploy,
+# from the games', from DIVE's and from the open-learning programme's: none of them builds, tests or deploys school/,
+# and this one touches nothing of theirs. "School checks" (school-ci.yml) checks every pull request.
+#
+# What it does: installs the school's pinned dependencies; runs the content checks, the snapshot check, the type
+# check and the unit tests; builds the site; packs it with a deploy manifest (every file's type, size and SHA-256,
+# the commit, the edition, the kind of build, this run's id); verifies the pack; runs the host's tests. On main it
+# keeps the pack as one artifact named school-release; the deploy workflows (school-deploy-uat.yml,
+# school-deploy.yml) publish that very artifact and never build anything themselves. It deploys nothing, on a push
+# or ever, and needs no secret.
+#
+# Two kinds of build, chosen when started by hand:
+#   preview  (the default, and what a push to main builds) every lesson that passes the checks, each page carrying
+#            the draft band and closed to search engines.
+#   release  only an edition whose records are approved (school/docs/decisions.md D10). While the release gate is
+#            closed the build stops with exit code 2 and writes nothing; this job then fails and says so. That is
+#            the state on 16 December 2026: every lesson is an unreviewed draft.
+# The third kind the school's build knows, fixture (fictional courses for tests), is never built or packed here.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "school/**"
+      - "!school/docs/**"
+      - "workers/school/**"
+      - ".github/workflows/school-*.yml"
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "preview: every lesson, labelled as unreviewed drafts. release: an approved edition only (stops with exit code 2 while none is approved)."
+        required: true
+        type: choice
+        options: [preview, release]
+        default: preview
+
+permissions:
+  contents: read
+
+# A running build is never cancelled: a new one waits for it. Release and preview builds queue apart, so a push to
+# main (a preview) never touches a release build started by hand. The group is the school's own.
+concurrency:
+  group: school-build-${{ github.ref }}-${{ inputs.target || 'preview' }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Test, build and pack (${{ inputs.target || 'preview' }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TARGET: ${{ inputs.target || 'preview' }}
+    steps:
+      - name: Only a preview or a release is built for deployment
+        run: |
+          case "$TARGET" in
+            preview|release) echo "building a $TARGET" ;;
+            *) echo "::error::\"$TARGET\" is not a kind of build this workflow makes: preview or release. A fixture build is for tests only and is never packed."; exit 1 ;;
+          esac
+      # Only the school's own folders, the two museum folders its Qur'an snapshot is verified against, and the
+      # workflow files the host's tests read. Nothing later in the job talks to GitHub with git, so the token is
+      # not kept.
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            school
+            workers/school
+            data/passage
+            data/work/quran-source
+            .github/workflows
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: school/package-lock.json
+      - name: Install the school's own dependencies
+        working-directory: school
+        run: npm ci --no-audit --no-fund
+      - name: Content checks, snapshot check, types and unit tests
+        working-directory: school
+        run: |
+          set -euo pipefail
+          npm run check
+          npm run snapshot:verify
+          npm run typecheck
+          npm test
+      - name: Build (${{ env.TARGET }})
+        working-directory: school
+        run: |
+          set -uo pipefail
+          code=0
+          node src/build.mjs --target "$TARGET" || code=$?
+          if [ "$code" = "2" ]; then
+            echo "::error::The release gate is closed (exit code 2): this edition of the school is not approved for publication, so there is nothing to release. Nothing was built, packed or kept."
+            {
+              echo "## School: the release build stopped at the release gate"
+              echo
+              echo "Exit code 2: the edition is not approved (school/docs/decisions.md D10; approvals are recorded in school/reviews/approvals.yaml by the named reviewers). The build wrote nothing, and this run packed and kept nothing."
+              echo
+              echo "This is the expected result while every lesson is an unreviewed draft. To look at the drafts on UAT, build a **preview**."
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+          exit "$code"
+      - name: Pack with its deploy manifest, and verify the pack
+        env:
+          SHA: ${{ github.sha }}
+          RUN: ${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          node workers/school/tools/pack.mjs "school/dist/$TARGET" pack --target "$TARGET" --run "$RUN"
+          node workers/school/tools/check-release.mjs pack --expect-commit "$SHA" --expect-target "$TARGET"
+      # A stand-in bucket and a mock server on the runner; with SCHOOL_BUILT_TREE the tests also serve the tree just
+      # built through the Worker's code.
+      - name: Tests of the host, the packer, the publisher and the IndexNow tool
+        env:
+          SCHOOL_BUILT_TREE: school/dist/${{ env.TARGET }}
+        run: node --test workers/school/test/*.test.mjs
+      - name: Say what was built
+        run: |
+          {
+            echo "## School: $TARGET build"
+            echo
+            echo '```'
+            node workers/school/tools/check-release.mjs pack
+            echo '```'
+            echo
+            if [ "$TARGET" = "preview" ]; then
+              echo "A preview: every page carries the draft band and is closed to search engines. Publishing it needs allow_preview."
+              echo
+            fi
+            echo "To publish this build, give the deploy workflow build_run_id **$GITHUB_RUN_ID**. Nothing was deployed."
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep the pack for the deploy workflows
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v7
+        with:
+          name: school-release
+          path: pack
+          if-no-files-found: error
+          retention-days: 90

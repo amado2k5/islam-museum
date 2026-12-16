@@ -1,0 +1,241 @@
+id: is-g06.u3.l10
+unit: is-g06.u3
+number: 10
+slug: ten-minutes-to-get-ready
+title: Ten minutes to get ready
+question: How does preparation help?
+outcome:
+  id: is-g06.u3.o10
+  can: explain how getting a place and yourself ready helps prayer, and put the four parts of washing named in Qur'an 5:6 in the order the verse lists them
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none, note: "Sensitive topic. The step called Three cards you may open needs a safeguarding lead, a competent health educator and a subject scholar before release. The card A fuller explanation is a placeholder on purpose: no medical or legal detail was written by the author." }
+terms:
+  - { id: wudu, term: wudu, plain: "the washing a Muslim does to get ready for prayer" }
+  - { id: purify, term: purify, plain: "to make clean" }
+  - { id: school-of-law, term: school of law, plain: "one of the recognised traditions of scholars who explain the details of how Islam is practised" }
+sources: ["q:5:6"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          The lunch club uses the community room until one o'clock. At ten past one it is needed for the midday prayer. Dana and Kareem have ten minutes to get it ready.
+
+          Dana shrugs. "Why bother? Prayer is about the heart, not the floor."
+      - type: figure
+        asset: u3-prayer-room
+        state: before
+      - type: inspect
+        id: room
+        prompt: Look round the room. What do you notice?
+        clues:
+          - { id: door, label: By the door, reveal: "A shelf for shoes stands just inside. Two bags have been dropped on the floor beside it, right across the path." }
+          - { id: sign, label: The sign on the wall, reveal: "It reads: \"Washing area: along the corridor.\"" }
+          - { id: floor, label: The middle of the floor, reveal: "Prayer mats are laid in two rows. Crumbs from the lunch club are scattered behind the back row." }
+          - { id: marker, label: The arrow on the far wall, reveal: "A small arrow marks the direction of prayer. The rows of mats face it." }
+          - { id: side, label: The side wall and the corner, reveal: "Three chairs stand ready for anyone who needs one. In the far corner is a quiet area with a rug and a low shelf." }
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Dana asks why they should bother. What do you think getting ready is for?
+        options:
+          - id: ready
+            text: It gets the place and the person ready, so that attention can go to the prayer.
+            correct: true
+            feedback: "Keep that in mind. The verse you are about to read joins getting ready to being made clean and to being thankful."
+          - id: show
+            text: It is mainly to make the room look good for visitors.
+            feedback: "A tidy room does look good. But would the bags and the crumbs matter if no visitor ever saw them? Read the verse and look for the reason it gives."
+          - id: nothing
+            text: Nothing. If your heart is right, nothing else matters.
+            feedback: "The heart matters a great deal. But the verse you are about to read asks for something to be done with water before prayer. So getting ready is part of it. Read on."
+        unsure: "Think of sitting down to work at a desk covered in someone else's mess. Does clearing it first change how you begin?"
+        hint: "Getting ready can help the person as well as the room."
+
+  - id: read
+    title: Read and listen
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:5:6"
+        teach: |
+          This verse speaks to the believers. When they get up to pray, they are to wash their faces, wash their hands and arms up to the elbows, wipe their heads, and wash their feet up to the ankles. Near its end the verse says that Allah does not want to place a burden on them. He wants to purify them and to complete His favour to them, so that they may give thanks.
+        applies: |
+          The verse also covers illness, travel and having no water. *The closet* is an old word for the toilet. A parent, carer or teacher can explain those parts. Schools of law describe some details of wudu differently: follow what you are taught. This lesson asks only what the verse lists and what the washing is for.
+      - type: gloss
+        term: wudu
+      - type: gloss
+        term: purify
+      - type: gloss
+        term: school-of-law
+      - type: text
+        text: |
+          The verse links getting ready with being purified, with Allah's favour and with giving thanks.
+
+          Getting ready has two sides. One is the *person*: wudu. The other is the *place*: clean, clear and easy to enter.
+      - type: example
+        title: A worked example
+        setup: "Before he makes a card for the washing area, Kareem asks the verse four questions."
+        moves:
+          - { label: "How many parts are named?", text: "Four. Kareem underlines each one." }
+          - { label: "Where does the washing stop?", text: "The verse gives two limits: up to the elbows, and up to the ankles." }
+          - { label: "Which part is wiped?", text: "The head. The verse uses a different word for it." }
+          - { label: "What is it all for?", text: "Not to burden people, but to purify them, so that they give thanks." }
+
+  - id: try
+    title: Get ready
+    minutes: 4
+    blocks:
+      - type: order
+        id: sequence
+        evidence: guided
+        prompt: Now make Kareem's card. Put the four parts in the order the verse lists them.
+        items:
+          - { id: head, text: "Wipe the head." }
+          - { id: feet, text: "Wash the feet up to the ankles." }
+          - { id: face, text: "Wash the face." }
+          - { id: arms, text: "Wash the hands and arms up to the elbows." }
+        orders:
+          - [face, arms, head, feet]
+        why: "This is the order in which Qur'an 5:6 names the four parts: the face, the hands and arms up to the elbows, the head, and the feet up to the ankles. The way you were taught may have more steps than these four. Schools of law describe some details of wudu differently, so Kareem adds a line to his card: \"Follow what your family or teacher teaches you.\""
+        hint: "Read the verse again from the word \"wash\". The parts come one after another."
+      - type: sort
+        id: sides
+        evidence: guided
+        prompt: "Ten minutes are left. Sort the jobs: which get the place ready, and which get the person ready?"
+        categories:
+          - { id: place, label: "The place" }
+          - { id: person, label: "The person" }
+        items:
+          - { id: j1, text: "Move the two bags off the path and onto the shelf.", category: place, feedback: "A clear path lets everyone come in without stepping over things." }
+          - { id: j2, text: "Sweep up the crumbs behind the mats.", category: place, feedback: "A clean floor is part of a place being ready." }
+          - { id: j3, text: "Wash before praying, as the verse describes.", category: person, feedback: "This is wudu: getting yourself ready." }
+          - { id: j4, text: "Check that the sign to the washing area can be seen from the door.", category: place, feedback: "A clear sign helps visitors who do not know the building." }
+          - { id: j5, text: "Arrive a few minutes early instead of rushing in.", category: person, feedback: "Coming in unhurried is a way of getting yourself ready too." }
+        after: "Both columns are preparation. Neither is the prayer itself, and both help it."
+        hint: "Ask of each job: is it done to the room, or does a person do it to themselves?"
+      - type: figure
+        asset: u3-prayer-room
+        state: after
+        caption: "The community room at ten past one."
+
+  - id: cards
+    title: Three cards you may open
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          People learn more about getting ready for prayer as they grow up. Open any of these three cards, or none. Nothing here asks you a question.
+      - type: more
+        title: A brief note about growing up
+        text: |
+          As children grow, their bodies change. This happens to everyone, at different ages, and it is a normal part of growing up.
+
+          These changes are private. You do not have to talk about them with classmates, and nobody should make you talk about them.
+
+          Islam teaches particular kinds of cleanliness that are connected with growing up. The right person to explain them is a parent, a carer or a teacher you trust. It is always all right to ask.
+      - type: more
+        title: A fuller explanation
+        text: |
+          This card has not been written yet. It will be added only after a health educator and a scholar have written it and checked it.
+
+          Until then, the best person to ask is a parent, a carer or another adult you trust. You are not behind if nobody has explained these things to you yet.
+      - type: more
+        title: "Or: getting a clean space ready"
+        text: |
+          If you would rather think about the room, here is a short list for getting any clean space ready.
+
+          Clear the floor and sweep it. Lay down a clean mat or cloth. Leave shoes at the door. Keep a clear path from the door, so that nobody has to step over things. Put up a sign to the nearest place for washing. Keep voices low near anyone who is already praying.
+      - type: safety
+        title: Your body is private
+        text: |
+          If anything about your body worries you, or anyone asks about it or touches you in a way that feels wrong, tell a parent, a carer or another trusted adult. You need not explain everything first, and you will not be in trouble for telling.
+
+  - id: repair
+    title: Repair a mistake
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At the washing area a visitor is making wudu. Dana sees her do one small thing differently from the way her grandmother taught her. She whispers to Kareem, "She's doing it wrong."
+      - type: choice
+        id: differ
+        evidence: guided
+        prompt: What is the fairest thing for Dana to think?
+        options:
+          - id: schools
+            text: "\"Recognised schools of law describe some details differently. I will keep to what I was taught, and ask my teacher if I want to understand.\""
+            correct: true
+            feedback: "Yes. A difference in a detail is not the same as a mistake. Dana keeps her own practice, judges nobody, and knows who to ask."
+          - id: correct-him
+            text: "\"I should correct her, so that she does it my grandmother's way.\""
+            feedback: "Dana knows one way well. She does not yet know the ways that other recognised schools describe. Correcting a stranger could be both unkind and mistaken."
+          - id: anything
+            text: "\"So the details can't matter. I can do whatever I like.\""
+            feedback: "Scholars differ on some details because they take them seriously, not because anything goes. Dana still follows what her family or teacher teaches."
+        unsure: "Is there only one recognised way to describe every detail of wudu? What did the lesson say?"
+        hint: "Look for the answer in which Dana neither corrects the visitor nor gives up her own way."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          On a class trip the teacher stops at a visitor centre at midday. She points to a quiet corner that pupils who wish to pray may use. They have five minutes.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best use of the five minutes?
+        options:
+          - id: prepare
+            text: Find where to wash, check that the corner is clean and out of people's way, and ask the teacher which way to face.
+            correct: true
+            feedback: "Yes. The person and the place both get ready, and the question about direction goes to an adult who can find out. Five minutes is enough for that."
+          - id: rush
+            text: Begin at once in the middle of the walkway. Getting ready wastes time.
+            feedback: "Starting fast feels efficient. But the verse asks for washing first, and a walkway is neither clear nor calm. A little preparation makes the prayer easier, not later."
+          - id: give-up
+            text: Decide not to bother, because the corner is not a proper prayer room.
+            feedback: "Dana's room was a lunch room ten minutes before the prayer. An ordinary place can be made ready. Think about what five minutes could do."
+        reason:
+          prompt: How does that preparation help?
+          options:
+            - id: attention
+              text: It settles the place and the person first, so that attention can go to the prayer.
+              correct: true
+              feedback: "Right. Preparation clears away small obstacles before the prayer begins."
+            - id: look
+              text: It makes the group look organised to other visitors.
+              feedback: "That may happen, but it is not the reason. The preparation would be worth doing if nobody were watching."
+            - id: rule
+              text: It does not help. It is only a rule to get through.
+              feedback: "The verse says the washing is not meant as a burden. It links it with being purified and with giving thanks."
+        unsure: "What might get in the way of praying calmly in that corner? What could be dealt with in five minutes?"
+        hint: "Think of the two sides of getting ready: the place and the person."
+        retry:
+          prompt: "Another one. Kareem's grandmother is expecting guests who will want to pray at her home. Which preparation helps them most?"
+          options:
+            - { id: ready, text: "A clean cloth or mat in a quiet spot, a towel by the washbasin, and a clear way through.", correct: true, feedback: "Yes. The place and the person are both thought of, and the guests do not have to ask for anything." }
+            - { id: food, text: "A larger meal, served earlier, so that nobody is hungry when the time for prayer comes.", feedback: "Generous, but it does not help with prayer. Think about what the guests will need for washing and for a place." }
+            - { id: nothing, text: "Nothing. Guests should sort it out for themselves.", feedback: "They could. But a little preparation by the host removes small obstacles before they appear. That is what preparation is for." }
+
+recall:
+  - { id: is-g06.u3.l10.r1, q: "Which four parts does Qur'an 5:6 name for washing before prayer, in the order the verse lists them?", a: "The face, the hands and arms up to the elbows, the head (which is wiped) and the feet up to the ankles. Schools of law describe some other details differently, so follow what your family or teacher teaches." }
+  - { id: is-g06.u3.l10.r2, q: "What does the end of Qur'an 5:6 say the washing is for?", a: "Not to place a burden on people. Allah wants to purify them and to complete His favour to them, so that they give thanks." }
+
+explore:
+  - title: Getting ready elsewhere
+    text: |
+      Think of something else that people prepare for: a match, a meal or a journey.
+
+      List two things they get ready in the place, and two things they get ready in themselves. Does the preparing change how the thing itself goes?
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the four parts onto four cards: wipe the head; wash the feet up to the ankles; wash the face; wash the hands and arms up to the elbows. Then put the cards in the order Qur'an 5:6 lists them. On the back of the last card write: "Details differ between schools of law. Follow what your family or teacher teaches." Then draw a simple plan of a room and mark a clear path from the door, a place for shoes and a sign to the washing area. The order is on the answer page for this lesson.

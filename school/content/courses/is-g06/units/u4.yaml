@@ -1,0 +1,314 @@
+id: is-g06.u4
+number: 4
+slug: unit-4
+title: The month and the gift
+question: What do fasting and giving change?
+intro: |
+  Ramadan arrives a little earlier every year, and no two homes spend it in quite the same way. In this unit you find out why the month moves and what the Qur'an says fasting is for. You see how one verse makes room for people who are ill or travelling. Then you look at giving: the required share called zakat, the free gift called sadaqah, and how the words that follow a gift can protect a person's dignity or take it away.
+lessons: [is-g06.u4.l13, is-g06.u4.l14, is-g06.u4.l15, is-g06.u4.l16]
+likely_error: "Thinking that anyone who gives where others can see must be showing off."
+repair: "A public contribution is not automatically wrong. Qur'an 2:271 calls open giving good and quiet giving to the poor better. Ask whether anyone could be hurt or embarrassed, and check your own reason for giving. Nobody can see into another person's heart."
+summary_points:
+  - "A lunar year is about 354 days, about 11 days shorter than a solar year. So Ramadan comes earlier each year and passes through every season in about 33 years."
+  - "Qur'an 2:183 gives the purpose of fasting: to guard against wrong and become mindful of Allah."
+  - "Qur'an 2:185 names people who are ill or on a journey and gives the reason: Allah wants ease, not hardship. The days are moved, not dropped."
+  - "Zakat is a required share for the groups the Qur'an names (9:60). Sadaqah is a free gift of anything good. One does not replace the other."
+  - "Reminders of a favour and hurtful words can undo a gift (2:262 to 264). Giving openly is good, and giving quietly to the poor is better (2:271)."
+key_visual: u4-two-years
+handout:
+  title: The quiet collection plan
+  task: |
+    Plan a class collection that keeps two rules: nobody is put on show, and everybody can trust what happened to the money.
+
+    Draw a record sheet with four headings: Date, Total, Counted by, Handed to. Fill in two made-up rows. Write the six steps of the collection in order, from sealing the box to the notice. Then write a notice of three sentences: what was collected, where it went, and thanks. Check that no giver and no receiver is named anywhere on your page.
+  needs: Paper, a ruler and a pen.
+investigation:
+  id: is-g06.u4.inv
+  title: The quiet collection
+  minutes: 20
+  brief: "Class 6B wants to collect money in Ramadan for food parcels. Plan a collection in which nobody is embarrassed and everybody can trust what happened to the money. You finish with a one-page plan."
+  steps:
+    - id: rules
+      title: Read the two rules
+      minutes: 4
+      blocks:
+        - type: story
+          text: |
+            Class 6B has decided to collect money during Ramadan for food parcels. The school office will pass the parcels on to families nearby.
+
+            The teacher writes two rules on the board. Rule one: *nobody is put on show*. That covers pupils who give a lot, a little or nothing, and families who receive a parcel. Rule two: *everybody can trust what happened to the money*.
+
+            Three pupils each suggest a plan.
+        - type: inspect
+          id: plans
+          prompt: Open each plan and read it.
+          clues:
+            - { id: wall, label: "Plan 1 · the wall chart", reveal: "\"Put a chart on the wall with every pupil's name. Each time someone gives, write the amount beside their name.\"" }
+            - { id: box, label: "Plan 2 · the sealed box", reveal: "\"Use a sealed box with a slot. Anyone can put something in at break, when the room is quiet. On Friday two pupils open it with the teacher, count the money and write the total on a record sheet.\"" }
+            - { id: pocket, label: "Plan 3 · the pocket", reveal: "\"One pupil collects the coins in a pocket and hands them over at the end. There is no need to write anything down.\"" }
+        - type: choice
+          id: both-rules
+          evidence: guided
+          prompt: Which plan keeps both rules?
+          options:
+            - id: box
+              text: Plan 2. Nobody sees who gave what, and the count is done together and written down.
+              correct: true
+              feedback: "Yes. The box protects the people. The record protects the money. You need both."
+            - id: wall
+              text: Plan 1. Everyone can see exactly where all the money came from, so nothing is hidden.
+              feedback: "It is very open, so it keeps rule two. But a pupil who can give little or nothing is on show every day. Rule one is broken."
+            - id: pocket
+              text: Plan 3. Nobody is embarrassed, because nothing is written.
+              feedback: "It keeps rule one. But with one collector and no record, nobody can show what happened to the money. That is unfair to the collector too."
+          unsure: "Take the rules one at a time. Which plans put a person on show? Which plans leave the money unrecorded?"
+          hint: "One plan fails rule one. Another fails rule two."
+    - id: record
+      title: Design the record sheet
+      minutes: 6
+      blocks:
+        - type: text
+          text: |
+            A record can be open about the *money* and silent about the *people*. Decide what belongs on the sheet that hangs beside the box.
+        - type: figure
+          asset: u4-record-sheet
+        - type: sort
+          id: sheet
+          evidence: guided
+          prompt: Does it go on the record sheet?
+          categories:
+            - { id: onsheet, label: On the sheet }
+            - { id: offsheet, label: Leave it off }
+          items:
+            - { id: r1, text: "The date of each count.", category: onsheet, feedback: "Dates let anyone follow what happened and when." }
+            - { id: r2, text: "The total counted each time.", category: onsheet, feedback: "The total is about the money, not about any one person." }
+            - { id: r3, text: "Who counted the money, with their signatures.", category: onsheet, feedback: "The counters are doing a job for the class. Naming them shows that the count was checked. It says nothing about who gave." }
+            - { id: r4, text: "Each pupil's name and how much they gave.", category: offsheet, feedback: "This puts every giver on show, and those who could not give most of all." }
+            - { id: r5, text: "The names of the families who will receive parcels.", category: offsheet, feedback: "Their need is private. The office passes the parcels on quietly." }
+            - { id: r6, text: "Where the money went, with the office's receipt.", category: onsheet, feedback: "This finishes the story of the money: collected, counted, handed over." }
+          after: "Everything on the sheet is about money, dates and jobs. Nothing on it says who gave or who received."
+          hint: "Ask of each line: is this about the money, or about one person's giving or need?"
+    - id: day
+      title: Put the collection in order
+      minutes: 5
+      blocks:
+        - type: order
+          id: steps
+          evidence: guided
+          prompt: Put the steps of the collection in a sensible order.
+          items:
+            - { id: seal, text: "The teacher seals the empty box and puts it in a quiet corner." }
+            - { id: give, text: "During the week, pupils put in what they wish when nobody is watching." }
+            - { id: count, text: "On Friday two pupils and the teacher open the box and count together." }
+            - { id: write, text: "The total is written on the record sheet and the counters sign." }
+            - { id: hand, text: "The money goes to the school office, which gives a receipt." }
+            - { id: thank, text: "A short notice gives the total and thanks everyone, with no names." }
+          orders:
+            - [seal, give, count, write, hand, thank]
+          why: "The box is sealed before anything goes in, so the count can be trusted. Counting is done together, and the total is written down straight away, before the money moves. The notice comes last, when there is a checked total to report."
+          hint: "Nothing can be counted before it is given, and nothing should move before it is written down."
+        - type: choice
+          id: walked-past
+          evidence: guided
+          prompt: On Wednesday a pupil notices that a classmate walked past the box without putting anything in. What should the pupil do?
+          options:
+            - id: leave
+              text: Nothing. Whether someone gives, and what they give, is their own business.
+              correct: true
+              feedback: "Yes. The box is there so that nobody has to explain. A family may be giving in another way, or may not be able to give at all."
+            - id: ask
+              text: Ask the classmate, kindly, why they did not give.
+              feedback: "Even a kind question makes the classmate feel that they must explain. The plan was built so that nobody has to answer it."
+            - id: report
+              text: Tell the teacher, so that the record is complete.
+              feedback: "The record is about the money, not about who gave. There is nothing to report."
+          unsure: "Which of the teacher's two rules is this about?"
+          hint: "Read rule one again."
+    - id: words
+      title: Label it and announce it
+      minutes: 5
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A different class collected tins of food. Here is how they wrote their notice."
+          moves:
+            - { label: What was collected, text: "\"Our class collected 84 tins.\"" }
+            - { label: Where it went, text: "\"They were handed to the school office on Friday.\"" }
+            - { label: Thanks, text: "\"Thank you to everyone who took part.\"" }
+            - { label: Left out on purpose, text: "Any name of a giver or a receiver, and any reminder of the favour." }
+        - type: teachback
+          id: notice
+          prompt: "Write or say a three-sentence notice for Class 6B's collection: what was collected, where it went, and thanks."
+          model: |
+            Class 6B collected enough for twelve food parcels. The money was counted by two pupils and our teacher and handed to the school office, and the record sheet is by the door. Thank you to everyone who took part, in whatever way you could.
+          criteria:
+            - "It gives a total and says where it went."
+            - "It names no giver and no receiver."
+            - "It thanks people without ranking them or reminding anyone of a favour."
+        - type: choice
+          id: label
+          evidence: independent
+          prompt: "A classmate wants to write \"Class 6B zakat box\" on the lid. What do you suggest?"
+          options:
+            - id: gift
+              text: "Write \"Class 6B collection\". Free gifts are sadaqah. Zakat is a required share that adults work out."
+              correct: true
+              feedback: "Yes. The gifts are just as welcome. They simply carry the right name, and nobody is given the idea that a pupil owes zakat."
+            - id: zakat
+              text: "Keep \"zakat box\". Every gift given in Ramadan is zakat."
+              feedback: "Zakat is narrower than that: a required share, for the groups the Qur'an names. Coins dropped freely into a class box are sadaqah."
+            - id: blank
+              text: Do not label the box at all, because any label is showing off.
+              feedback: "A plain label tells people what the box is for. Being open about the collection is not showing off. It is the people who stay private."
+          unsure: "Does anyone have to put money in this box? What is a free gift called?"
+          hint: "Think of the two kinds of giving: one required, one free."
+          retry:
+            prompt: "Another one. A visitor reads the notice and says, \"You put up a notice, so you are all showing off.\" What is a fair reply?"
+            options:
+              - { id: open, text: "\"The notice says what happened to the money and names nobody. Giving openly is not wrong in itself.\"", correct: true, feedback: "Yes. Qur'an 2:271 calls open giving good. The test is whether anyone is hurt or embarrassed." }
+              - { id: hide, text: "\"You're right. We will take it down and throw the record away.\"", feedback: "Then nobody could trust what happened to the money. The record harms no one." }
+              - { id: back, text: "\"You only say that because you gave nothing.\"", feedback: "That guesses at the visitor's heart and tries to embarrass them. It breaks rule one." }
+  product: "A one-page plan for a class collection: the box, the record sheet with its headings, the six steps in order and a three-sentence notice."
+  self_check:
+    - "My plan lets people give without anyone seeing who gave what."
+    - "My record sheet shows dates, totals, who counted and where the money went."
+    - "No giver and no receiver is named anywhere."
+    - "My notice thanks people without ranking them."
+  paper: "Rule a sheet into four boxes: \"The box\", \"The record sheet\", \"The steps\" and \"The notice\". Fill in each box from the investigation. The unit handout sets out the same plan for printing."
+checks:
+  a:
+    id: is-g06.u4.ca
+    title: Check A
+    items:
+      - id: is-g06.u4.ca.1
+        goal: is-g06.u4.o13
+        kind: recall
+        rationale: "Recall of both halves of lesson 13: the calendar facts, and the purpose of fasting stated in Qur'an 2:183."
+        type: sort
+        prompt: "Is each sentence right, or not right?"
+        categories:
+          - { id: right, label: Right }
+          - { id: wrong, label: Not right }
+        items:
+          - { id: c1, text: "A lunar year is about 11 days shorter than a solar year.", category: right, feedback: "About 354 days against about 365. That gap is why Ramadan comes earlier each year." }
+          - { id: c2, text: "Ramadan changes its place among the lunar months.", category: wrong, feedback: "It is always the ninth lunar month. It is the solar calendar that it moves across." }
+          - { id: c3, text: "Qur'an 2:183 gives the purpose of fasting: to guard against wrong and become mindful of Allah.", category: right, feedback: "The verse states its purpose in its last words." }
+          - { id: c4, text: "Qur'an 2:183 says that the purpose of fasting is to feel hungry.", category: wrong, feedback: "Hunger is part of the fast. The verse does not name it as the purpose." }
+        hint: "Two sentences are about the calendar and two are about the verse."
+      - id: is-g06.u4.ca.2
+        goal: is-g06.u4.o15
+        kind: meaning
+        rationale: "Meaning of zakat and sadaqah from lesson 15: a required share against a free gift."
+        type: choice
+        prompt: "What is the difference between zakat and sadaqah?"
+        options:
+          - { id: duty, text: "Zakat is a required share for the groups the Qur'an names. Sadaqah is a free gift of anything good.", correct: true, feedback: "Yes. One is a duty with named receivers. The other is open to anyone, at any time, in any form." }
+          - { id: size, text: "Zakat is a big gift of money, and sadaqah is a small gift of anything.", feedback: "Size is not the difference. A large free gift is still sadaqah. Ask which of the two is required." }
+          - { id: same, text: "There is no real difference. They are two words for the same giving.", feedback: "Both are giving, but they are not the same. One of them is a duty, and the Qur'an lists who receives it." }
+        unsure: "Which of the two does a person have to give?"
+        hint: "One word goes with duty. The other goes with free choice."
+      - id: is-g06.u4.ca.3
+        goal: is-g06.u4.o14
+        kind: source
+        rationale: "Source reading from lesson 14: what Qur'an 2:185 says for the two cases it names, and the reason it gives."
+        type: choice
+        prompt: "Qur'an 2:185 names someone who is ill and someone on a journey. What does the verse say for them, and why?"
+        options:
+          - { id: other, text: "They fast the same number of other days, because Allah wants ease for people and not hardship.", correct: true, feedback: "Yes. Both parts are in the verse: the other days, and the reason." }
+          - { id: dropped, text: "Their fast is dropped, because fasting does not matter much.", feedback: "The verse speaks of other days and of completing the number. The days are moved, not dropped." }
+          - { id: double, text: "They fast twice as many days later, to make up for the delay.", feedback: "The verse speaks of the same number. Nothing is added as a penalty." }
+        unsure: "Two things to find: what happens to the days, and what Allah wants for people."
+        hint: "Nothing is taken away and nothing is added."
+      - id: is-g06.u4.ca.4
+        goal: is-g06.u4.o16
+        kind: apply
+        rationale: "Application of lesson 16: choosing the announcement that protects the dignity of receivers and givers."
+        type: choice
+        prompt: "A youth club collected money for school bags. Which announcement protects everyone's dignity?"
+        options:
+          - { id: plain, text: "\"We collected enough for fifteen school bags. They will be given out privately. Thank you all.\"", correct: true, feedback: "Yes. It says what was done and names nobody who gave or received." }
+          - { id: street, text: "\"Fifteen bags for the children on Mill Lane whose parents can't afford them.\"", feedback: "It points at a street of families and tells everyone about their need." }
+          - { id: grateful, text: "\"Fifteen school bags bought. We hope the children who get them will always be grateful to our club.\"", feedback: "It names nobody, but it follows the gift with a reminder of the favour, which Qur'an 2:262 and 2:264 warn about." }
+        unsure: "In each one, look for a person who might wish they had not been mentioned, or a reminder of the favour."
+        hint: "A reminder of the favour can hide inside a polite sentence."
+      - id: is-g06.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error: giving in public is not proof of showing off."
+        type: choice
+        prompt: "A shopkeeper pays for new goalposts for the children's football pitch. The club puts a small sign on the fence: \"Goalposts given by the corner shop.\" A teammate says, \"He only did it to show off.\" What is a fair answer?"
+        options:
+          - { id: cannot, text: "\"We can't see why he gave. Giving openly can be good, and the sign hurts nobody.\"", correct: true, feedback: "Yes. Qur'an 2:271 calls open giving good. The fair test is harm, not a guess about someone's heart." }
+          - { id: secret, text: "\"True. Real giving is always done in secret, so a gift with a sign on it doesn't count.\"", feedback: "The verse does not say that. It calls open giving good and quiet giving to the poor better. And nobody here can know his reasons." }
+          - { id: defend, text: "\"No, he definitely did it for the right reasons.\"", feedback: "That is kinder, but it is still a claim about what is in his heart. Nobody can see that either way. Look for the answer that does not guess." }
+        unsure: "Can anyone on the team see into the shopkeeper's heart? Is anyone hurt by the sign?"
+        hint: "The fair answer does not guess his reasons in either direction."
+  b:
+    id: is-g06.u4.cb
+    title: Check B
+    items:
+      - id: is-g06.u4.cb.1
+        goal: is-g06.u4.o14
+        kind: recall
+        rationale: "Recall of the reason stated in Qur'an 2:185, as taught in lesson 14."
+        type: choice
+        prompt: "Qur'an 2:185 gives a reason for moving the days of someone who is ill or travelling. What is the reason?"
+        options:
+          - { id: ease, text: "Allah wants ease for people and does not want hardship for them.", correct: true, feedback: "Yes. That sentence is the principle behind the two cases the verse names." }
+          - { id: weak, text: "People who are ill or travelling are not as good at fasting as others.", feedback: "The verse makes no judgement of them. Its reason is about what Allah wants for people." }
+          - { id: long, text: "Ramadan is too long for most people.", feedback: "The verse asks people to complete the number of days. Its reason is about ease, not about the length of the month." }
+        unsure: "The reason is about what Allah wants for people, and what He does not want for them."
+        hint: "The reason has two opposite words in it."
+      - id: is-g06.u4.cb.2
+        goal: is-g06.u4.o13
+        kind: meaning
+        rationale: "Meaning of both halves of lesson 13: the month moves through the seasons, and the purpose stated in Qur'an 2:183 does not move with it."
+        type: choice
+        prompt: "In a story, Ramadan falls in winter this year where Samir lives, and the days are short. He asks, \"When it comes in winter, is fasting still for the same thing?\" What is the best answer?"
+        options:
+          - { id: same, text: "Yes. The season changes, but the purpose in Qur'an 2:183 does not: to guard against wrong and be mindful of Allah.", correct: true, feedback: "Yes. The month moves across the solar calendar. The purpose the verse gives does not move with it." }
+          - { id: hungry, text: "No. Fasting is for feeling as hungry as possible, so a short day has less purpose.", feedback: "The verse does not name hunger as the purpose, and nothing in it ranks one day above another. Read the end of 2:183 again." }
+          - { id: broken, text: "No. Ramadan belongs in summer, so the calendar must have gone wrong.", feedback: "Nothing has gone wrong. A lunar year is about 11 days shorter than a solar year, so the month passes through every season." }
+        unsure: "What does verse 183 name as the purpose? Is it a number of hours?"
+        hint: "The season changes from year to year. Ask whether the purpose does."
+      - id: is-g06.u4.cb.3
+        goal: is-g06.u4.o16
+        kind: source
+        rationale: "Source reading from lesson 16: what Qur'an 2:263 calls better."
+        type: choice
+        prompt: "Qur'an 2:263 compares two things. According to the verse, which is better?"
+        options:
+          - { id: kind, text: "A kind word with forgiveness is better than charity followed by hurt.", correct: true, feedback: "Yes. The verse puts a kind word above a gift that is followed by hurt." }
+          - { id: big, text: "A large gift is better than a small one.", feedback: "The verse does not compare sizes. It compares what comes with the gift: kindness, or hurt." }
+          - { id: hidden, text: "A secret gift is better than a kind word.", feedback: "Quiet giving is praised in another verse, 2:271. This verse sets a kind word beside a gift that goes wrong afterwards." }
+        unsure: "The verse sets a kind word beside a certain kind of charity. What spoils that charity?"
+        hint: "One side of the comparison is a gift that goes wrong afterwards."
+      - id: is-g06.u4.cb.4
+        goal: is-g06.u4.o15
+        kind: apply
+        rationale: "Application of lesson 15: sorting clear fictional cases into the required share and free gifts."
+        type: sort
+        prompt: "Mr Osei is a shopkeeper in a story. Sort what he does this month."
+        categories:
+          - { id: zakat, label: "Zakat: the required share" }
+          - { id: sadaqah, label: "Sadaqah: a free gift" }
+        items:
+          - { id: z1, text: "He works out the required share of his wealth with a scholar and hands it to a zakat committee for people in need.", category: zakat, feedback: "It is the required share, and it goes to people the Qur'an names." }
+          - { id: z2, text: "He gives a customer a free loaf at closing time.", category: sadaqah, feedback: "Nobody required it. It is a free gift." }
+          - { id: z3, text: "He spends an afternoon mending a neighbour's fence.", category: sadaqah, feedback: "Time and help are giving too, and he chose to do it." }
+          - { id: z4, text: "He drops coins into a collection for a new playground.", category: sadaqah, feedback: "A free gift to a good cause." }
+        hint: "Ask of each one: did he have to, and does the Qur'an name who receives it?"
+      - id: is-g06.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, in a different setting: a name on a gift does not show what is in a heart."
+        type: choice
+        prompt: "A neighbour pays for a bench in the park. A small plate on it carries her name. Your cousin says, \"The plate proves she only wanted praise.\" What is the fairest reply?"
+        options:
+          - { id: noproof, text: "\"A name on a bench doesn't show what is in her heart. Open giving can be good, and the bench harms nobody.\"", correct: true, feedback: "Yes. The plate is something you can see. Her reason is not. Qur'an 2:271 calls open giving good." }
+          - { id: proof, text: "\"You're right. Anyone who lets their name be shown is showing off.\"", feedback: "That treats every open gift as proof of a bad reason. The verse does not, and nobody can see her reason." }
+          - { id: remove, text: "\"We should take the plate off for her, so that her gift counts.\"", feedback: "That decides for her what her gift is worth and why she gave. It is not ours to judge. Ask instead whether the plate hurts anyone." }
+        unsure: "What can you actually see: the plate, or the reason?"
+        hint: "Separate what is visible from what is guessed."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }

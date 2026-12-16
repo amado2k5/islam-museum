@@ -1,0 +1,43 @@
+# Unit 5 pictures. Same fields as assets/register.yaml. Both were drawn for this course.
+# No prophet and no person from any account is shown or described.
+assets:
+  - id: u5-says-infer
+    kind: diagram
+    file: u5-says-infer.svg
+    status: original
+    title: The two-panel display
+    concept: "A display keeps two things apart: what the passage says, with a verse number on every card, and what the reader infers, with a clue on every card."
+    alt_before: "A display board with two panels. The left panel is headed: The passage says. It holds four cards, each with a small tag for a verse number. The right panel is headed: I infer. It holds two cards with dashed edges, each with a tag marked clue. Dotted lines join each card on the right to a card on the left. Below the board is a tray labelled: Take it off, holding one crossed-out card."
+    text_equivalent:
+      - "A display board is divided into two panels."
+      - "The left panel is headed: The passage says. It holds four cards. Each card has a tag with a verse number: 7, 9, 11 and 13."
+      - "The right panel is headed: I infer. It holds two cards with dashed edges. Each has a tag marked: clue."
+      - "A dotted line runs from each card on the right to a card on the left: one to the card for verse 11 and one to the card for verse 13. It shows which words of the passage the inference rests on."
+      - "Below the board is a tray labelled: Take it off. One card lies in it, crossed out."
+    caption: "The two-panel display. A teaching diagram."
+    misconception: "That the right-hand panel is for anything a reader likes. Every card there needs a clue from the passage."
+    rights: "Original drawing for this course. CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Fable 5.2), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher to confirm the two headings and the tags can be read at phone width."
+    used_in: [is-g06.u5, is-g06.u5.inv]
+  - id: u5-river-drawing
+    kind: illustration
+    file: u5-river-drawing.svg
+    status: original
+    title: A classmate's drawing of the river
+    concept: "A drawing has to fill the page, so the artist adds details. Here the river is in the passage. The basket and the reeds are the artist's choices."
+    alt_before: "A pupil's drawing pinned to a board. Wavy lines show a river. A closed, woven basket with a lid floats on the water. Tall reeds stand on the left and on the right. No person is in the drawing."
+    alt_after: "The same drawing with four labels added. The river is labelled: in the passage. The basket is labelled: artist's choice. The reeds on the left and the reeds on the right are each labelled: artist's choice."
+    text_equivalent:
+      - "The drawing is pinned to a board, like a pupil's work."
+      - "Wavy lines across the lower half show a river."
+      - "A closed, woven basket with a lid floats in the middle of the water."
+      - "Tall reeds stand at the left edge and at the right edge."
+      - "Nothing else is in the drawing: no people, no buildings and no words."
+    caption: "A classmate's drawing. It is an artist's idea, not a record."
+    misconception: "That the basket and the reeds are in the passage. Qur'an 28:7 to 13 mentions the river and does not describe the scene."
+    rights: "Original drawing for this course. CC BY-SA 4.0."
+    provenance: "Drawn as layered SVG by the authoring agent (Claude Fable 5.2), 16 December 2026. No third-party material. No person is shown."
+    reviewer: "Pending: a subject scholar to confirm that a closed basket on water is acceptable for this account; a teacher to check it at phone width."
+    needs_human: "Qur'an 20:39 mentions a chest in this account. That verse is not among the course's passages, so the lesson says only that 28:7 to 13 does not say what he was placed in. A scholar should confirm the wording."
+    used_in: [is-g06.u5.l18]

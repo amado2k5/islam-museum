@@ -1,0 +1,284 @@
+id: is-g06.u1.l1
+unit: is-g06.u1
+number: 1
+slug: the-missing-box
+title: The missing box
+question: Can a message be true and still mislead?
+outcome:
+  id: is-g06.u1.o1
+  can: tell what a message shows apart from what someone guessed, and choose a safe way to check
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: evidence, term: evidence, plain: "what you can see, hear or read for yourself" }
+  - { id: guess, term: guess, plain: "an idea about what happened that nobody has checked yet" }
+  - { id: verify, term: verify, plain: "to check whether something is true" }
+sources: ["q:49:6", "h:bukhari-6018"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          The blue donation box has gone from the hall. A friend sends you a picture of the empty table and writes, "Someone took the money!"
+
+          You know your friend well. You also know the picture was taken this morning.
+      - type: figure
+        asset: u1-empty-table
+        state: before
+      - type: inspect
+        id: clues
+        prompt: Look closely. What can you find in the picture?
+        clues:
+          - { id: time, label: The time in the corner, reveal: "The photo was taken at 8:05 this morning." }
+          - { id: mark, label: The pale shape on the table, reveal: "A pale rectangle on the cloth shows where something stood for a long time." }
+          - { id: words, label: The words under the photo, reveal: "Your friend wrote: \"Someone took the money!\" Those words are not in the photo. Your friend added them." }
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does the picture actually prove?
+        options:
+          - id: gone
+            text: The box isn't on the table.
+            correct: true
+            feedback: "Yes. That is what the photo shows, and it is all the photo shows. Everything else is someone's idea about why."
+          - id: stolen
+            text: Someone stole the box.
+            feedback: "The photo shows one place at one moment. It cannot show what happened before it was taken. \"Stolen\" is a guess. Take a second look."
+          - id: never
+            text: There was never a box on the table.
+            feedback: "Look at the table again. The pale rectangle shows that something stood there. The photo does not tell us where it went."
+        unsure: "That is fine. Ask yourself one thing: if you only had the photo and no message, what could you say for certain?"
+        hint: "Cover the message with your hand. What is left?"
+
+  - id: read
+    title: Read and listen
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:49:6"
+        teach_heading: What this can teach us
+        teach: |
+          This verse speaks to believers. If someone who cannot be trusted brings them news, they are to check it before they act on it. If they do not check, they might hurt people by mistake and feel sorry afterwards.
+        applies: |
+          Nobody in our case is like the person in the verse. Your friend may be completely honest. We are using one idea from the verse here: check first, because acting on a mistake can hurt someone.
+      - type: gloss
+        term: verify
+      - type: gloss
+        term: evidence
+      - type: gloss
+        term: guess
+      - type: text
+        text: |
+          Your friend may be telling you exactly what they saw. The empty table is *evidence*. The part about the money is still a *guess*. A guess that is passed from person to person is called a rumour.
+      - type: example
+        title: A worked example
+        setup: "A message says: \"The library is closed for ever. The door was locked at lunch.\""
+        moves:
+          - { label: What was seen, text: "The door was locked at lunch." }
+          - { label: What was guessed, text: "The library is closed for ever." }
+          - { label: How to check, text: "Read the notice on the library door, or ask the librarian." }
+
+  - id: choose
+    title: Choose what to do
+    minutes: 4
+    blocks:
+      - type: case
+        id: case
+        evidence: guided
+        prompt: The message is on your screen. What do you do?
+        note: You can open every choice and change your mind. Nothing is marked against you.
+        branches:
+          - id: forward
+            label: Forward the message to everyone
+            outcome: "A second chat now treats the guess as a fact. By lunchtime, people are saying one pupil's name. That pupil has done nothing."
+            follow:
+              type: choice
+              id: retract
+              prompt: You want to put it right. Which message helps most?
+              options:
+                - id: clear
+                  text: "\"I passed on a guess. Nobody knows that anything was stolen. Please don't share my earlier message.\""
+                  correct: true
+                  feedback: "This takes the claim back clearly and does not repeat anyone's name. Repeating a name, even to defend someone, keeps the rumour moving. If the name is still being passed on, tell a trusted adult."
+                - id: name
+                  text: "\"Stop saying it was Sam. It probably wasn't Sam, and I never said it was. Please leave Sam out of this.\""
+                  feedback: "It means well, but it says the name three more times. People who had not heard the name have heard it now."
+                - id: delete
+                  text: Delete your message, say nothing, and hope that people soon forget about it.
+                  feedback: "Deleting helps a little. The people who already read it still believe it. They need to hear that it was only a guess."
+              unsure: "Think about who was hurt. Which message takes the claim back without pointing at anyone again?"
+              hint: "Think about someone who has not heard any name yet. What would each message tell them?"
+          - id: ask
+            label: Ask the adult responsible for the collection
+            outcome: "The organiser shows you a dated note: \"Sealed donation box moved to the office at 7:40 a.m., before the hall opened.\" It is signed."
+            follow:
+              type: choice
+              id: note
+              prompt: Which sentence does the note support?
+              options:
+                - id: moved
+                  text: The box was moved to the office before the photo was taken.
+                  correct: true
+                  feedback: "Yes. 7:40 is before 8:05. The table was already empty when your friend took the photo. The photo was real. The table was empty for a different reason."
+                - id: safe
+                  text: Every coin is still inside the box, so nothing at all is missing.
+                  feedback: "The note says the sealed box was moved. It does not say anyone counted what is inside. Keep to what the note tells you."
+                - id: lied
+                  text: Your friend lied about the photo and made up the empty table.
+                  feedback: "The photo was real: the table was empty at 8:05. Your friend reported what they saw and then added a guess. That is a mistake, not a lie."
+              unsure: "Compare the two times: 7:40 on the note and 8:05 on the photo. Which came first?"
+              hint: "The note tells you one thing happened. Pick the sentence that says only that."
+          - id: silent
+            label: Say nothing and forget it
+            outcome: "You stay out of it. The message keeps travelling without you, and the accusation grows."
+            follow:
+              type: choice
+              id: tell
+              prompt: You decide to do one quiet, useful thing. Which is it?
+              options:
+                - id: adult
+                  text: "Tell the organiser quietly: \"A message says the donation money was taken. I don't know if it is true. Can you check?\""
+                  correct: true
+                  feedback: "This tells the person who can find out, says honestly what you do not know, and accuses nobody."
+                - id: detective
+                  text: Ask your classmates one by one where they were this morning, and write down what each of them says.
+                  feedback: "Questioning classmates treats them as suspects and can frighten or shame someone. Finding out is the organiser's job, not yours."
+                - id: post
+                  text: "Post in the class chat: \"Does anyone know who took it? Tell me if you saw anything this morning.\""
+                  feedback: "This repeats the guess to everyone as if a theft were certain. It spreads the rumour further."
+              unsure: "Who is able to find out what happened to the box? Who should not be questioned about it?"
+              hint: "A quiet step reaches very few people. Count who would hear each one."
+          - id: unsure
+            label: I am unsure
+            outcome: "That is an honest place to start. Sort the two parts of the message first."
+            follow:
+              type: sort
+              id: sawguess
+              prompt: Put each sentence where it belongs.
+              categories:
+                - { id: saw, label: "I saw…" }
+                - { id: guessed, label: "I guessed…" }
+              items:
+                - { id: i1, text: "The table was empty at 8:05.", category: saw, feedback: "This is in the photo. Anyone can look and agree." }
+                - { id: i2, text: "Someone took the money.", category: guessed, feedback: "Nobody saw this. It is one possible explanation." }
+                - { id: i3, text: "There is a pale mark on the tablecloth.", category: saw, feedback: "This is in the photo too." }
+                - { id: i4, text: "The box must have been stolen in the night.", category: guessed, feedback: "\"Must have\" is a clue that someone is guessing." }
+              after: "Now go back to the choices. Which one would help you find out?"
+              hint: "Ask of each sentence: could anyone see this in the photo?"
+
+  - id: repair
+    title: Repair the story
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Here is a correction someone might send:
+
+          > "I shared a guess as if it were a fact. The organiser confirmed the box was moved. Please don't pass on the earlier message."
+      - type: choice
+        id: why-correct
+        evidence: guided
+        prompt: Why is this correction useful?
+        options:
+          - id: stops
+            text: It tells people what is known now and asks them to stop the earlier message.
+            correct: true
+            feedback: "Right. It replaces the guess with what was checked, and it does not blame the friend who sent the photo."
+          - id: blame
+            text: It shows everyone whose fault the rumour was, so that it does not happen again.
+            feedback: "It does not name anyone, and that is on purpose. The aim is to stop the harm, not to find someone new to blame."
+          - id: proves
+            text: It proves that nothing at all went wrong and that all the money is safe.
+            feedback: "It only says what was confirmed: the box was moved. A careful correction does not claim more than that."
+        unsure: "Read the correction once more. What does it ask the reader to do?"
+        hint: "Read the correction one sentence at a time. What is each sentence for?"
+      - type: figure
+        asset: u1-empty-table
+        state: after
+      - type: text
+        text: |
+          The photo was genuine. The table really was empty. Only the explanation changed.
+      - type: choice
+        id: limit
+        evidence: guided
+        prompt: Does the organiser's note prove that every coin is still in the box?
+        options:
+          - id: "no"
+            text: No. It confirms the box was moved. It says nothing about what is inside.
+            correct: true
+            feedback: "Exactly. If you now told everyone \"all the money is safe\", you would be swapping one unchecked claim for another."
+          - id: "yes"
+            text: Yes. If the sealed box was moved by the organiser, the money must be fine.
+            feedback: "\"Must be\" is the sound of a guess. The note is about where the box went. Only a count could tell us about the coins."
+        unsure: "Read the note again: \"Sealed donation box moved to the office at 7:40 a.m.\" Does it mention counting?"
+        hint: "Ask what the note says, and what it leaves out."
+      - type: safety
+        title: One rule comes first
+        text: |
+          If someone might be in danger or is being hurt, tell a trusted adult straight away. You do not have to prove anything first. Checking is for rumours. Safety does not wait.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Many pupils are sharing a picture. It shows a notice: "Art club is CANCELLED tomorrow." The top of the notice, where the date should be, has been cropped off.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best thing to do before you tell anyone?
+        options:
+          - id: official
+            text: Check this week's official notice, or ask the teacher who runs the club.
+            correct: true
+            feedback: "Yes. The date is the missing piece, and the person who runs the club is the one who knows."
+          - id: count
+            text: Count how many friends have shared the picture, and trust it if there are many.
+            feedback: "Ten people can share the same mistake. Sharing shows that a message is popular. It does not show that it is true."
+          - id: assume
+            text: Assume it means tomorrow, because that is what the picture says.
+            feedback: "\"Tomorrow\" depends on the day the notice was written, and that part is cropped. It could be last week's notice."
+        reason:
+          prompt: What is the unknown that you need to find out?
+          options:
+            - id: date
+              text: When the notice was written.
+              correct: true
+              feedback: "Right. Without the date, \"tomorrow\" could be any day."
+            - id: who
+              text: Who shared the picture first.
+              feedback: "That will not tell you whether the club is on. The notice's date will."
+            - id: colour
+              text: Whether the notice is real paper.
+              feedback: "The notice may well be real. A real notice from last week can still mislead today."
+        unsure: "Look for what has been cut off. What would you need to see to be sure about \"tomorrow\"?"
+        hint: "Something is missing from the top of the picture."
+        retry:
+          prompt: "Another one. A voice message says, \"The trip money is due TODAY, tell everyone!\" You do not know when it was recorded. What do you do first?"
+          options:
+            - { id: letter, text: "Look at the trip letter from school, or ask the teacher.", correct: true, feedback: "Yes. The letter has the real date. A voice message with no date cannot tell you which day \"today\" was." }
+            - { id: rush, text: "Tell everyone quickly, in case it is true and somebody misses the date.", feedback: "If it is old, you will have worried everyone for nothing. One check takes a minute." }
+            - { id: ignore, text: "Ignore it, because voice messages are always wrong.", feedback: "They are not always wrong. This one might be right. You simply do not know yet, so check." }
+
+recall:
+  - { id: is-g06.u1.l1.r1, q: "A friend sends a photo and an explanation. Which of the two is evidence?", a: "The photo. It shows one place at one moment. The explanation is a guess until someone checks it." }
+  - { id: is-g06.u1.l1.r2, q: "What does it mean to verify a message, and who should you ask?", a: "To check whether it is true. Ask the person responsible, or look at the official source, before passing it on." }
+
+explore:
+  - title: Two sources, two jobs
+    text: |
+      A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should say what is good or stay silent.
+
+      Compare it with the verse you read. One of these two sources is about *checking* news. The other helps you choose your *words*. Which is which?
+    source: "h:bukhari-6018"
+    answer: "The verse (49:6) is about checking a report before acting. The report (Bukhari 6018) is about choosing good words or staying silent. In the missing-box case you needed both."
+
+paper:
+  title: Without a screen
+  text: |
+    Cut or copy three clue cards: the photo ("empty table, 8:05"), the message ("Someone took the money!") and the note ("box moved to the office, 7:40, signed"). Lay them in time order. Fold a sheet in half: write "I saw" on one side and "I guessed" on the other. Then sort these four sentences: "The table was empty at 8:05." "Someone took the money." "There is a pale mark on the tablecloth." "The box must have been stolen in the night." The answers are on the answer page for this lesson.

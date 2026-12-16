@@ -1,0 +1,264 @@
+id: is-g06.u4.l14
+unit: is-g06.u4
+number: 14
+slug: three-homes-one-evening
+title: Three homes, one evening
+question: Does everyone's day look alike?
+outcome:
+  id: is-g06.u4.o14
+  can: find the principle of ease in Qur'an 2:185 and point to it in clear cases about fictional people
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: ease, term: ease, plain: "making a load lighter, so that a person can carry it without being harmed" }
+  - { id: hardship, term: hardship, plain: "a load that is too heavy for the person carrying it" }
+  - { id: principle, term: principle, plain: "a main idea that stands behind many separate rules" }
+sources: ["q:2:185", "h:bukhari-1117"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          It is the same evening in Ramadan, in three homes.
+
+          Elif lives far in the north, where it is summer and the fasting day is very long. Budi lives near the equator, where day and night are almost equal all year. Kofi lives far in the south, where it is winter and the day is short.
+
+          Elif's grandmother is ill in bed. Budi's uncle left this morning on a two-day journey.
+      - type: compare
+        title: One evening, three homes
+        columns: ["Where and when", "The fasting day", "Someone at home"]
+        rows:
+          - { label: "Elif's home", cells: ["Far north, in summer", "Very long", "Her grandmother is ill in bed"] }
+          - { label: "Budi's home", cells: ["Near the equator", "About the same all year", "His uncle is away on a two-day journey"] }
+          - { label: "Kofi's home", cells: ["Far south, in winter", "Short", "Everyone is at home and well"] }
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Before you read the verse: which sentence do you expect to find in it?"
+        options:
+          - id: ease
+            text: Allah wants ease for you. He does not want hardship for you.
+            correct: true
+            feedback: "It is there, almost word for word. Keep it in mind as you read. It is the reason the verse gives."
+          - id: harder
+            text: The harder a fast is, the better it is.
+            feedback: "Many people expect this. The verse does not say it. Read it and look for what Allah wants for people."
+          - id: same
+            text: Every person's fast must look exactly the same, wherever they live.
+            feedback: "The verse itself names two people whose month looks different: someone who is ill and someone on a journey. Read on and find them."
+        unsure: "Think of the grandmother and the uncle. Would you expect the verse to mention people like them?"
+        hint: "One of the three sentences is about what Allah wants for people."
+
+  - id: read
+    title: Read the verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:2:185"
+        teach_heading: What this verse says
+        teach: |
+          This verse names Ramadan as the month in which the Qur'an was sent down. It tells whoever is present to fast the month. Then it names two people: someone who is ill and someone on a journey. They fast the same number of other days. It gives the reason: Allah wants ease for people, not hardship.
+        applies: |
+          We use the verse for one *principle*: ease, not hardship. It names two cases. Other cases, and the details of these two, are for scholars to work out. This lesson cannot tell any real person what they must do.
+      - type: gloss
+        term: ease
+      - type: gloss
+        term: hardship
+      - type: gloss
+        term: principle
+      - type: text
+        text: |
+          The verse gives a rule, names people whose days are moved, and gives the reason. The days are moved, not thrown away.
+
+          Day length differs too. A fasting day, with no food or drink, runs from dawn to sunset. So Elif's is long this year and Kofi's is short. Ramadan moves through the seasons, so in a later year it will be the other way round.
+      - type: example
+        title: A worked example
+        setup: "Read the verse for Budi's uncle, who is on a two-day journey."
+        moves:
+          - { label: "Is his case named?", text: "Yes. The verse names someone on a journey." }
+          - { label: "What does it say?", text: "The same number of other days." }
+          - { label: "What reason does it give?", text: "Allah wants ease for people, not hardship." }
+          - { label: Where we stop, text: "How he uses this is for him to settle. It is not for his nephew's classmates to decide." }
+
+  - id: try
+    title: Three things said at break
+    minutes: 4
+    blocks:
+      - type: case
+        id: break
+        evidence: guided
+        prompt: At break, three pupils say three different things. Open each one and choose a fair reply.
+        note: You can open every one and change your mind. Nothing is marked against you.
+        branches:
+          - id: cheating
+            label: "\"Budi's uncle isn't fasting today. That's cheating.\""
+            outcome: "The pupil sounds very sure. But the verse you have just read names this very case."
+            follow:
+              type: choice
+              id: reply
+              prompt: Which reply keeps to the verse?
+              options:
+                - id: named
+                  text: "\"The verse names someone on a journey and speaks of other days. That isn't cheating.\""
+                  correct: true
+                  feedback: "Yes. You pointed to what the verse says, and you did not judge the uncle."
+                - id: weak
+                  text: "\"He is probably just not strong enough to fast.\""
+                  feedback: "That guesses at something nobody here knows. The verse does not make strength the test. It names the journey."
+                - id: never
+                  text: "\"The verse says that travellers never have to fast at all.\""
+                  feedback: "The verse says *other days*. The days are moved, not dropped. Look for the reply that uses those words."
+              unsure: "Go back to the verse. Is someone on a journey mentioned? What comes straight after?"
+              hint: "Find the reply that uses the verse's own words."
+          - id: longer
+            label: "\"Elif's day is longer than Kofi's, so her fast counts for more.\""
+            outcome: "It sounds fair at first. But nothing in the verse ranks one person's day above another's."
+            follow:
+              type: choice
+              id: score
+              prompt: Which reply is fair?
+              options:
+                - id: noscore
+                  text: "\"The verse doesn't rank anyone's day. It says Allah wants ease, not hardship.\""
+                  correct: true
+                  feedback: "Yes. The verse gives no score for a longer day or a shorter one, and only Allah knows what a fast is worth. In a later year the long days will be somewhere else."
+                - id: hurts
+                  text: "\"Yes. The more it hurts, the more it counts.\""
+                  feedback: "The verse says Allah does not want hardship for people. Pain is not the aim. Look again at the reason the verse gives."
+                - id: extra
+                  text: "\"Then it's unfair, and Kofi should fast some extra hours to make it equal with hers.\""
+                  feedback: "The verse asks nobody to add hours to match another town, and the long days move from year to year. Look for the reply that does not rank anyone."
+              unsure: "Does the verse say that one fast scores more than another? What does it say Allah wants?"
+              hint: "Look for the reply that does not turn fasting into a competition."
+          - id: ill
+            label: "\"Elif's grandmother should try harder. Lots of ill people fast.\""
+            outcome: "This pupil is deciding for someone else's grandmother, about her health."
+            follow:
+              type: choice
+              id: health
+              prompt: Which reply is fair?
+              options:
+                - id: notours
+                  text: "\"The verse names people who are ill. What she does isn't ours to decide.\""
+                  correct: true
+                  feedback: "Yes. The verse shows that illness is taken seriously. The details of one person's illness belong to that person, her doctor and the adults who look after her."
+                - id: agree
+                  text: "\"You're right. Being ill is no excuse for missing even one day of the fast.\""
+                  feedback: "The verse says otherwise. It names someone who is ill and speaks of other days. Read that part once more."
+                - id: decide
+                  text: "\"I'll help by telling her which days she can manage.\""
+                  feedback: "That is meant kindly, but a classmate cannot know that. Questions about her health are for her, her doctor and the adults who care for her."
+              unsure: "Who knows about the grandmother's illness? Is it the pupils at break?"
+              hint: "The fair reply points to the verse and leaves the decision with the right people."
+          - id: unsure
+            label: I am unsure
+            outcome: "That is an honest place to start. Sort what the verse says from what people sometimes add to it."
+            follow:
+              type: sort
+              id: says
+              prompt: Is each sentence in the verse, or added by someone?
+              categories:
+                - { id: verse, label: In the verse }
+                - { id: added, label: Added by someone }
+              items:
+                - { id: s1, text: "Someone who is ill fasts the same number of other days.", category: verse, feedback: "The verse says this." }
+                - { id: s2, text: "Allah wants ease for you, not hardship.", category: verse, feedback: "This is the reason the verse gives." }
+                - { id: s3, text: "A longer fast earns a higher score.", category: added, feedback: "Nothing in the verse ranks one fast above another." }
+                - { id: s4, text: "A traveller who waits for other days is cheating.", category: added, feedback: "The verse itself gives the traveller other days." }
+              after: "Now go back and open the other choices."
+              hint: "Read the verse's words about illness, travel and ease again. Is the sentence there, in other words?"
+
+  - id: repair
+    title: What ease means
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A likely mistake is to read *ease* as *it does not matter*. Look again: the verse asks people to complete the number of days. Ease moves the load. It does not throw it away.
+      - type: choice
+        id: meaning
+        evidence: guided
+        prompt: Which sentence explains the principle of ease best?
+        options:
+          - id: moved
+            text: For someone who is ill or travelling, the days are moved, because Allah wants ease.
+            correct: true
+            feedback: "Yes. Moved, not dropped, for the two people the verse names, and the reason comes from the verse."
+          - id: nothing
+            text: Fasting is not important, so anyone can skip it when they like.
+            feedback: "The verse tells whoever is present to fast the month and to complete the days. Ease does not mean that it does not matter."
+          - id: hardest
+            text: The best fast is always the one that hurts a person most.
+            feedback: "The verse says Allah does not want hardship for people. Look for the sentence that matches the verse's reason."
+        unsure: "The verse speaks of ease, and it speaks of completing the days. Which sentence keeps both?"
+        hint: "Ask of each sentence: does it keep the days, and does it keep the ease?"
+      - type: safety
+        title: A question about you
+        text: |
+          You may be asking, "So what about me?" This lesson cannot answer that. Ask a parent, a carer or a teacher you trust. Anything about your health is for them and a doctor. Never keep eating or fasting a secret from them. If you feel unwell, tell an adult you trust straight away.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a story book, a sailor called Mr Tomas is at sea for three weeks when Ramadan begins. A reader says, "A good person would never miss a day."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which answer uses the verse fairly?
+        options:
+          - id: journey
+            text: The verse names someone on a journey and speaks of other days. That does not make him a bad person.
+            correct: true
+            feedback: "Yes. You found his case in the verse, and you did not judge him."
+          - id: must
+            text: He is a strong, grown man, so he has no excuse for missing a day.
+            feedback: "The verse does not make strength the test. It names the journey. Whether he fasts at sea or later is his to settle, not the reader's."
+          - id: free
+            text: The verse excuses travellers, so he can forget about Ramadan this year.
+            feedback: "The verse speaks of *other days*. The days are moved, not dropped."
+        reason:
+          prompt: Which words of the verse give the reason?
+          options:
+            - id: ease
+              text: Allah wants ease for you, not hardship.
+              correct: true
+              feedback: "Right. That is the principle behind the two cases the verse names."
+            - id: month
+              text: Ramadan is the month in which the Qur'an was sent down.
+              feedback: "That is in the verse, and it tells us why the month matters. It is not the reason for moving the days."
+            - id: thanks
+              text: So that you may be thankful.
+              feedback: "That is how the verse ends. The reason for moving the days comes earlier, straight after the words about other days."
+        unsure: "Is Mr Tomas ill, on a journey, or neither? What does the verse say for that case?"
+        hint: "The verse names two cases. Which of them fits a sailor at sea?"
+        retry:
+          prompt: "Another one. In the same book, a nurse called Ines has a high fever in Ramadan and stays in bed. A character says, \"She is just being lazy.\" Which answer uses the verse fairly?"
+          options:
+            - { id: ill, text: "The verse names someone who is ill and speaks of other days. That is not laziness.", correct: true, feedback: "Yes. Illness is one of the two cases the verse names." }
+            - { id: lazy, text: "If she really wanted to fast, she would find a way.", feedback: "That judges what is inside her, which no reader can see. The verse takes illness seriously." }
+            - { id: gone, text: "The verse names illness, so Ramadan is over for her for good.", feedback: "The verse speaks of the same number of other days. What happens in a long illness is a question for a scholar, not for this lesson." }
+
+recall:
+  - { id: is-g06.u4.l14.r1, q: "Which two people does Qur'an 2:185 name, and what does it say for them?", a: "Someone who is ill and someone on a journey. They fast the same number of other days." }
+  - { id: is-g06.u4.l14.r2, q: "What reason does Qur'an 2:185 give, and what does ease do to the days?", a: "Allah wants ease for people and does not want hardship for them. Ease moves the days to another time. It does not drop them." }
+
+explore:
+  - title: Ease in another place
+    text: |
+      A report in Sahih al-Bukhari (number 1117), narrated by Imran ibn Husayn, says that a man who was ill asked about prayer. He was told to pray standing, or sitting if he could not stand, or lying on his side if he could not sit.
+
+      Set this report beside the verse you read. What is the same in both?
+    source: "h:bukhari-1117"
+    answer: "In both, the act of worship stays, and its time or its form is fitted to what the person can manage. That is the principle of ease: the load is fitted to the person. It is not thrown away."
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into three columns and head them "Who", "What the verse says" and "The reason". Write the two people the verse names in the first column, then fill in the other two columns from the verse. Underneath, draw three windows at sunset: one far in the north in summer, one near the equator and one far in the south in winter. Write "long", "middle" or "short" under each. Then finish this sentence: "Ease means the days are…" The answers are on the answer page for this lesson.

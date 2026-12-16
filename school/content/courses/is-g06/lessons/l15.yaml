@@ -1,0 +1,214 @@
+id: is-g06.u4.l15
+unit: is-g06.u4
+number: 15
+slug: the-giving-page
+title: The giving page
+question: Is every gift zakat?
+outcome:
+  id: is-g06.u4.o15
+  can: tell zakat, a required share, apart from sadaqah, a free gift, and say what the likeness of the grain in Qur'an 2:261 is for
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: zakat, term: zakat, plain: "a required share of wealth, given by Muslims who own more than a set amount, to the groups the Qur'an names" }
+  - { id: sadaqah, term: sadaqah, plain: "anything good that is given freely for Allah's sake: money, food, time or help" }
+  - { id: obligatory, term: obligatory, plain: "required: a duty, not a choice" }
+sources: ["q:9:60", "q:2:261", "h:bukhari-2320"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Dina's class is collecting coins for new library books. Dina drops in two coins from her pocket money.
+
+          At home her aunt Samira is writing in a notebook. "I have set aside my zakat," she says, "and I put something in your class box as well."
+
+          Dina is puzzled. "Aren't those the same thing? Giving is giving."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think? Is every gift zakat?
+        options:
+          - id: particular
+            text: No. Zakat is one particular required share. Most gifts are something else.
+            correct: true
+            feedback: "That is where this lesson is going. Read on to find what makes zakat different, and what the other gifts are called."
+          - id: every
+            text: Yes. Anything you give to anyone is zakat.
+            feedback: "Many people use the word that way. The Qur'an is more exact: it names who the required share is for. Read on and see."
+          - id: money
+            text: Only gifts of money are zakat. Other gifts are not.
+            feedback: "You have noticed that zakat is something particular, and that is a good start. It is not the coin that makes it zakat, though. Read on to find what does."
+        unsure: "Aunt Samira spoke of two things: \"my zakat\" and \"something as well\". Why might she keep them apart?"
+        hint: "Ask whether Aunt Samira had to give both."
+
+  - id: read
+    title: Read and compare
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:9:60"
+        teach_heading: What this verse says
+        teach: |
+          This verse lists who the alms, or charity, are for. It names eight groups: the poor, the needy, those who collect the alms, those whose hearts are to be reconciled (brought close), the freeing of captives, debtors (people in debt), the cause of Allah, and the wayfarer (a traveller). It calls this a duty set by Allah.
+        applies: |
+          Muslim scholars read this verse as the list of who may receive *zakat*. We use it for one point: zakat is not for just anyone. This lesson does not teach how much zakat is or who must pay it. Those are questions for a teacher or scholar.
+      - type: gloss
+        term: zakat
+      - type: gloss
+        term: obligatory
+      - type: gloss
+        term: sadaqah
+      - type: text
+        text: |
+          Zakat is *obligatory*, and the Qur'an names who receives it. Sadaqah is different. Nobody has to give it. It can be large or tiny, and it need not be money.
+
+          Dina's two coins were sadaqah: a free gift. Nothing here says that Dina owes zakat. Whether zakat is due on anyone's wealth is worked out by adults.
+      - type: example
+        title: A worked example
+        setup: "In one week Aunt Samira hands over her zakat, and she carries soup to a neighbour who is ill. Ask two questions about each."
+        moves:
+          - { label: "Did she have to?", text: "The zakat: yes, it is a duty. The soup: no, she chose to." }
+          - { label: "Who is it for?", text: "The zakat: the groups named in Qur'an 9:60. The soup: anyone she wishes to help." }
+          - { label: "So", text: "The first is zakat and the second is sadaqah. Both are good. One does not replace the other." }
+
+  - id: try
+    title: Inspect the giving page
+    minutes: 4
+    blocks:
+      - type: inspect
+        id: page
+        prompt: Here is Aunt Samira's giving page for this month. Open each line.
+        clues:
+          - { id: share, label: "Line 1 · \"My zakat\"", reveal: "\"My zakat, worked out with a scholar's help. Handed to the mosque's zakat committee for families in need.\"" }
+          - { id: soup, label: "Line 2 · \"Soup\"", reveal: "\"Soup for the neighbour upstairs while she is ill.\"" }
+          - { id: box, label: "Line 3 · \"Class box\"", reveal: "\"Some coins for the library collection in Dina's class.\"" }
+          - { id: hour, label: "Line 4 · \"Saturday\"", reveal: "\"One hour helping to clear litter from the park.\"" }
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: Sort the four lines and the two clue cards.
+        categories:
+          - { id: zakat, label: "Zakat: the required share" }
+          - { id: sadaqah, label: "Sadaqah: a free gift" }
+        items:
+          - { id: g1, text: "Line 1: her zakat, handed to the committee for families in need.", category: zakat, feedback: "She calls it her zakat, it was worked out as a share, and it goes to people the verse names: the poor and the needy." }
+          - { id: g2, text: "Line 2: soup for a neighbour who is ill.", category: sadaqah, feedback: "Nobody required it, and it is not a set share. It is a free, kind gift." }
+          - { id: g3, text: "Line 3: coins for the class library collection.", category: sadaqah, feedback: "A free gift. She chose to add it." }
+          - { id: g4, text: "Line 4: an hour clearing litter from the park.", category: sadaqah, feedback: "Sadaqah need not be money. Time and help are giving too." }
+          - { id: g5, text: "Clue card: \"It is a duty for those who own more than a set amount.\"", category: zakat, feedback: "Being required is one of the marks of zakat." }
+          - { id: g6, text: "Clue card: \"Anyone can give it, at any time, in any amount.\"", category: sadaqah, feedback: "That freedom is the mark of sadaqah." }
+        after: "Three of the four lines on the page are sadaqah. Only one is zakat."
+        hint: "Ask two things of each card: did she have to, and does the Qur'an name who receives it?"
+
+  - id: repair
+    title: A grain, not a sum
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "q:2:261"
+        teach_heading: What this verse says
+        teach: |
+          This verse gives a likeness, a picture in words. People who spend their wealth in Allah's way are like a grain that grows seven ears, with a hundred grains in every ear. Allah gives increase many times over to whom He wills.
+        applies: |
+          We use the likeness for one idea: what is given for Allah's sake is not lost. It grows, in a way that Allah measures. The verse is not a sum, and it is not a promise that money comes back as money.
+      - type: choice
+        id: grain
+        evidence: guided
+        prompt: "A pupil says, \"So if I give one coin, I will get seven hundred coins back.\" What is the best answer?"
+        options:
+          - id: likeness
+            text: The verse is a likeness. It shows that giving for Allah's sake grows. It does not promise coins.
+            correct: true
+            feedback: "Yes. A likeness helps you picture something. The increase is Allah's to give, in the way He wills."
+          - id: sum
+            text: "Yes. Seven ears times a hundred grains is seven hundred, so that is the payment for every coin."
+            feedback: "The multiplying is correct, but the verse is not a price list. It says Allah gives increase to whom He wills. Ask what the picture of the grain is for."
+          - id: farming
+            text: The verse is only about farmers and seeds.
+            feedback: "The grain is the picture, not the subject. The verse begins with people who spend their wealth in Allah's way."
+        unsure: "When someone says \"as brave as a lion\", are they talking about lions? What is a likeness for?"
+        hint: "Look at how the verse begins."
+      - type: choice
+        id: replace
+        evidence: guided
+        prompt: "Aunt Samira's neighbour says, \"You gave so much soup this month. Surely that can count as your zakat.\" What is the careful answer?"
+        options:
+          - id: two
+            text: The soup is sadaqah, and it is good. It does not take the place of zakat.
+            correct: true
+            feedback: "Yes. They are two different things. Zakat is a separate, required share, and a generous free gift stays a free gift."
+          - id: swap
+            text: "Yes. A big enough gift can be called zakat afterwards, because it is so generous."
+            feedback: "Size does not turn one into the other. Zakat is the required share for the groups the Qur'an names. How it is worked out is for adults and scholars."
+          - id: waste
+            text: Then the soup was a waste, because it was not zakat.
+            feedback: "Sadaqah is never a waste. Look at the grain in Qur'an 2:261 again. The soup simply has a different name."
+        unsure: "Use the two questions from the worked example: did she have to, and who is it for?"
+        hint: "One of the two is a duty. Can a free choice stand in for a duty?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A children's football club holds a picnic. Afterwards the club newsletter says: "Thank you for your zakat! Every snack you shared at the picnic was zakat."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: The editor asks you to check that sentence. What do you tell her?
+        options:
+          - id: fix
+            text: "Sharing snacks is a generous free gift. Zakat is a required share, so it is not the right word here."
+            correct: true
+            feedback: "Yes. You kept the thanks and mended the word. \"Thank you for your generosity\" would fit."
+          - id: fine
+            text: It is fine. Zakat is just another word for giving of any kind.
+            feedback: "Zakat is narrower than that. It is a required share, and the Qur'an names who receives it. Snacks at a picnic are a free gift."
+          - id: bad
+            text: Sharing snacks was not real giving, so there is nothing to thank anyone for.
+            feedback: "It was real giving: free, kind and welcome. It simply has a different name. Look for the answer that keeps the thanks."
+        reason:
+          prompt: What is the test for calling something zakat?
+          options:
+            - id: required
+              text: It is the required share, for the groups the Qur'an names.
+              correct: true
+              feedback: "Right. Two marks together: it is a duty, and its receivers are named."
+            - id: size
+              text: It is a large amount of money or food.
+              feedback: "Size is not the test. A large free gift is still sadaqah."
+            - id: place
+              text: It is handed over at a mosque, or to a committee that collects it.
+              feedback: "Where it is handed over is not the test. Ask whether it is the required share, and who it is for."
+        unsure: "Did anyone have to bring snacks? Does Qur'an 9:60 name picnic guests?"
+        hint: "Check the two marks of zakat."
+        retry:
+          prompt: "Another one. A pupil lends a classmate a pen for the whole week and says, \"That was my zakat.\" What is the fairest thing to say?"
+          options:
+            - { id: kind, text: "\"That was kind, and it was a free gift. Zakat is a required share that adults work out.\"", correct: true, feedback: "Yes. The kindness is real. It is the word that needs mending, and nobody is saying that the pupil owes zakat." }
+            - { id: paid, text: "\"Good. Now you have paid your zakat for this year.\"", feedback: "Lending a pen is not the required share, and nothing here says this pupil owes zakat at all. Look for the answer that keeps the kindness and mends the word." }
+            - { id: small, text: "\"A pen is too small to count as any kind of giving.\"", feedback: "Small gifts are still gifts. Sadaqah can be tiny. The size is not the problem. The word is." }
+
+recall:
+  - { id: is-g06.u4.l15.r1, q: "What two things mark zakat out from other giving?", a: "It is obligatory for Muslims who own more than a set amount, and the Qur'an names who receives it (9:60). Sadaqah is a free gift of anything good." }
+  - { id: is-g06.u4.l15.r2, q: "What is the likeness of the grain in Qur'an 2:261 for?", a: "It pictures how giving for Allah's sake grows: one grain, seven ears, a hundred grains in each. It is a likeness. It is not a sum, and not a promise of money." }
+
+explore:
+  - title: Charity you can plant
+    text: |
+      A report in Sahih al-Bukhari (number 2320), narrated by Anas ibn Malik, says that when a Muslim plants a tree or sows a crop, and a bird, a person or an animal eats from it, it counts as charity for the one who planted.
+
+      Is the charity in this report more like zakat or more like sadaqah? Give one reason.
+    source: "h:bukhari-2320"
+    answer: "More like sadaqah. Nothing in the report is a set share or a named group of receivers. It also shows that charity can be something other than money."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a notebook page with four lines: "My zakat, handed to the committee for families in need", "Soup for a neighbour who is ill", "Coins for the class library box" and "An hour clearing litter". Beside each line write Z for zakat or S for sadaqah, and one reason. Then draw one grain with seven ears and write underneath, in your own words, what the likeness in Qur'an 2:261 is for. The answers are on the answer page for this lesson.

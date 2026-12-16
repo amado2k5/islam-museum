@@ -1,0 +1,66 @@
+# Islam Museum School
+
+`school.islam.museum`: a free, open school of Islamic learning from Islam Museum. One course so far, as a
+pilot: **Islamic Studies for Grade 6, "Faith in everyday life"** (32 lessons in eight units, in English, with
+menus in seven languages).
+
+**Status, 16 December 2026: an unreviewed draft. Nothing is published.** Every lesson was drafted with AI help.
+No teacher, scholar, safeguarding lead or native-language reviewer has approved anything yet, no audio has
+been recorded, and the release gate is closed. See `docs/requirements.md` for what is done and what is not.
+
+This folder is a workspace of its own. It shares nothing with the museum's site at build time: its own
+`package.json`, its own tests, its own Worker (`../workers/school/`) and its own workflows
+(`../.github/workflows/school-*.yml`).
+
+## Open it on your machine
+
+```bash
+cd school
+npm ci
+npm run build      # a draft preview in dist/preview (every page says "Draft")
+npm run serve      # http://localhost:4321/
+```
+
+## Commands
+
+| Command | What it does |
+| --- | --- |
+| `npm run check` | Checks every record: structure, sources, word counts, ids. Must end "No errors". |
+| `npm test` | Unit tests of the build, the release gate, the evidence model, the podcast and the plan. |
+| `npm run typecheck` | Type check of the build and tools. |
+| `npm run e2e` | Browser tests (Playwright): the learner's journey, languages, offline use, accessibility, links. `SCHOOL_E2E_CHANNEL=chrome` uses the Chrome already installed. |
+| `npm run coverage` | Counts what the course really contains, and its review status. |
+| `npm run measure` | Weighs every built page against the budgets. |
+| `npm run build:release` | Builds a public edition. **Refuses** until every record has its named reviewers' approvals. |
+| `npm run snapshot:verify` | Confirms the Qur'an text is unchanged from the museum's records. |
+| `node tools/screens.mjs` | Takes evidence pictures of a built school. |
+
+## Where things are
+
+| Path | What |
+| --- | --- |
+| `content/` | The course: `catalog.yaml`, fixed pages, and `courses/is-g06/` (units, lessons, exhibition, podcast script, adults' guide). |
+| `sources/` | The frozen Qur'an snapshot, the hadith register, the works register. Qur'an text is never typed. |
+| `assets/` | Original drawings and their register (alt text, text equivalents, status). |
+| `i18n/` | Menu dictionaries: English (source) and six translations, all unreviewed. |
+| `reviews/` | `policy.yaml` (who must approve what) and `approvals.yaml` (empty). |
+| `planning/` | Private plan for future courses. Never read by the build. |
+| `src/` | The generator (`build.mjs`, `lib/`) and the browser scripts (`client/`). |
+| `test/` | Unit tests (`*.stest.mjs`) and browser tests (`e2e/`). |
+| `docs/` | Decisions, authoring guide, requirements table, reviews, runbooks, evidence. |
+
+## Read next
+
+- `docs/founder-brief.md`: what only the founder can do, and the order to do it in.
+- `docs/requirements.md`: every requirement, where it lives, how it is tested, and its status.
+- `docs/reviews/how-to-approve.md`: how a human reviewer approves a lesson.
+- `docs/reviews/ai-pre-review.md` and `docs/facts-to-verify.md`: where the reviewers should look first.
+- `docs/release-boundary.md` and `docs/cloudflare-runbook.md`: how a release is built, checked and published.
+- `docs/museum-integration.md`: the banner and links on the museum, and how to turn them on.
+
+## Rules that do not bend
+
+- No account, no cookie, no analytics, no advert. Nothing about a learner leaves the browser.
+- No AI review is ever shown as a human one. A draft says "Draft".
+- No agent deploys anything. Publishing is the founder's, by hand (`../AGENTS.md`).
+- A release check is never weakened to get a green build.

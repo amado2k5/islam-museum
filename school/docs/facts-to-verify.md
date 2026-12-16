@@ -1,0 +1,282 @@
+# Facts to verify before any lesson is taught
+
+Every lesson in this edition is an AI draft. The checker proves that each verse shown is the
+unchanged text of the frozen snapshot and that each report cited is in the register. It cannot
+prove that a lesson's own sentences are right. This file lists every statement the writers made
+that is **not word for word in a cited source**, so that the reviewing scholar and teacher can
+confirm, correct or remove each one. Nothing here has been confirmed by a person.
+
+How to use it: work through one unit at a time with the lesson open. When a statement is
+confirmed, strike it through and add your initials and the edition you checked. When it is
+wrong, correct the lesson; the lesson's hash changes and its approval reopens by itself.
+
+Dates marked "museum" were looked up in the museum's knowledge graph (`w:museum-records`) on
+16 December 2026. That is a consistency check against the museum's own records, not a scholar's
+confirmation.
+
+## Sources and snapshot
+
+- **Qur'an 28:26, English.** The frozen record of Pickthall's wording reads "the best (man) that
+  thou canst hire **in** the strong, the trustworthy". Printed editions read "**is** the strong".
+  This looks like a slip in the museum's record. The school shows the record unchanged, as its
+  rule requires. Fix it in the museum's record first, then refresh the snapshot.
+- **Qur'an 103:2, English.** The record reads "man is a state of loss" (printed editions: "man is
+  **in** a state of loss"). Recorded as an open question in `sources/register.yaml`.
+- **Sahih Muslim 8.** The museum's record mixes wording from the shorter version (Abu Hurayrah)
+  with a summary of the longer one (Umar). A scholar must fix which version and numbering
+  Lesson 5 follows. Recorded as an open question in `sources/hadith.yaml`.
+- **Hadith numbering.** Each Sahih al-Bukhari number was checked against an open dataset for
+  number, narrator and subject only. Wording and attribution need a printed scholarly edition.
+
+## Unit 1 · Would you pass it on? (lessons 1 to 4)
+
+- L3: al-Bukhari gathered his collection "about two hundred years" after the events it reports.
+- L3: the three roles in a report (the one whose words are reported, the narrator, the collector) as applied to Bukhari 1, narrated by Umar ibn al-Khattab.
+- L4: the reading of Surah al-Asr as linking four things (faith, good deeds, encouraging truth, encouraging patience), and "by time" as an oath.
+- L2: the plain-words explanations of 49:11 and 49:12 (mocking, nicknames, suspicion, backbiting).
+- L1: the plain-words explanation of 49:6 ("check news before acting on it").
+
+## Unit 6 · How did a community take shape? (lessons 21 to 24)
+
+**L21**
+- Makkah and Madinah are cities in the west of the Arabian Peninsula; Madinah lies to the north, several days' journey by camel (removed after the AI pre-review; the lesson now says only that Madinah lies to the north of Makkah); it was once called Yathrib.
+- The Hijrah was in 622 CE (museum); the early Muslims left Makkah and settled in Madinah; the Islamic calendar counts from it.
+- Qur'an 9:40 is read as being about Prophet Muhammad leaving Makkah at the Hijrah. The verse names neither.
+- The companion in the cave was Abu Bakr (marked in the lesson as commentary).
+- The diagram draws Madinah almost due north of Makkah.
+- Bukhari 3905 is described only at the level of the register's one-line summary, so the "sourced overview" is thin. A scholar may want a fuller, checked paraphrase.
+
+**L22**
+- Muhajirun means "emigrants" (Muslims who migrated from Makkah); Ansar means "helpers" (Muslims of Madinah who received them).
+- The people praised in 59:9 are the Ansar, and "the city" is Madinah (marked "scholars explain").
+- "No envy" is the writer's gloss for Pickthall's "no need in their breasts".
+
+**L23**
+- Badr and Uhud were battles fought by the Muslim community in its early years at Madinah, named after places.
+- Badr was in year 2 (624 CE, museum); Uhud in year 3 (625 CE, museum).
+- Qur'an 3:152–159 is about the day of Uhud (marked "scholars explain"); the ordering task places 3:159 after Uhud.
+- "Patience" is taught as the gentleness of 3:159. The passage does not use that word.
+- Only 3:152 and 3:159 are shown in full; 153–158 are summarised in one sentence.
+
+**L24**
+- The agreement at al-Hudaybiyyah was in year 6 (628 CE, museum).
+- The Muslims set out from Madinah intending to visit the Ka'bah in Makkah.
+- The agreement was made "with the leaders of Makkah".
+- Some Muslims found its terms hard at the time.
+- The peace that followed allowed many more people to hear the message.
+- The Arabic word for victory in 48:1 can also mean an opening.
+- Many scholars connect 48:1 with al-Hudaybiyyah (stated as such). No terms of the agreement are given.
+
+## Unit 7 · Who carries knowledge forward? (lessons 25 to 28)
+
+**L25**
+- Khadijah was the wife of Prophet Muhammad.
+- The four things she pointed to when she reassured him (keeping ties with relatives, helping the weak and poor, generosity to guests, helping those struck by hardship). These follow the well-known wording of Bukhari 3 but were not copied from a checked edition.
+- The sorting task says she did not point to wealth, power or a promise about the future.
+
+**L26**
+- Aishah was a wife of Prophet Muhammad and narrated many reports.
+- Al-Bukhari died in 870 CE (museum) and compiled his collection more than two centuries after the events.
+- Scholars who gathered reports recorded who had passed each one on; each narrator names the person they heard it from; later narrators stand between Aishah and al-Bukhari.
+
+**L27**
+- Qur'an 49:13: the Arabic reads "from a male and a female"; Pickthall's displayed English reads "male and female". After the AI pre-review the lesson follows the displayed English.
+- "Mindful of Allah" as a gloss on Pickthall's "best in conduct".
+- "Every person is owed the same dignity" is an inference from 49:13.
+
+**L28**
+- Hajj is the pilgrimage to Makkah at a set time of year.
+- The place names Makkah, Mina, Arafat, Muzdalifah.
+- The ancient House of 22:29 is the Ka'bah in Makkah.
+- The sacred monument of 2:198 is at Muzdalifah (marked "scholars explain").
+- Mina is a place near Makkah connected to Hajj, and is not named in the two passages.
+- Paraphrases: "complete their rites" for Pickthall's "make an end of their unkemptness and pay their vows"; "from every deep valley" for "every deep ravine".
+- Sorting the lines into two purposes (remembering Allah; benefit for people) is the writer's classification.
+- The diagram shows a small plain cube for the ancient House and one arrow, from Arafat to Muzdalifah, labelled "Qur'an 2:198". The lesson does not teach an order of days or rites.
+
+## Unit 8 · What would you leave better? (lessons 29 to 32)
+
+**L29**
+- Qur'an 4:135 names yourselves, parents and relatives. The lesson extends it to a close friend and says that this is "our step".
+- The "swap test" is a teaching device, not from a source.
+- "Being fair to someone you hardly know takes nothing from a friend", and (in the retry) fairness to people you find difficult, are the course's own statements.
+
+**L30**
+- Pickthall's "defrauders" (83:1) is restated as "people who cheat when they measure".
+- "An exchange is fair when both sides can answer yes" is the course's own definition.
+- Arithmetic: four quarter-short cups make one whole cup; a quarter of 40 is 10.
+
+**L31**
+- The gloss of sadaqah: "charity: something good given or done for others, hoping for reward from Allah".
+- "Dress well" stands for Pickthall's "look to your adornment" (7:31).
+- The lesson says that 7:31 and Bukhari 2320 "do not mention" taps, buckets, clubs, schools, rotas, recycling or plastic. For the report this rests only on the register's one-line summary; the full text was not seen.
+- Drip arithmetic (60, 3,600, 21,600), and that recycling bins, water meters and plastic bottles are modern.
+
+**L32**
+- "Many translators write 'the Judgement' here" for 107:1; the Pickthall text on the page says "religion". A scholar should confirm that note.
+- "107th surah", "seven short ayahs", "the English meaning was written in 1930".
+- "An oath by time" stands for Pickthall's "By the declining day".
+- The framing that the surah "is not a tool for deciding what is in another person's heart", and that "being seen is not the problem by itself".
+- "Time passes in small pieces" is marked in the lesson as the course's own link.
+
+**Unit 8 record**
+- One-sentence summaries of the five sources in the investigation.
+- Safety guidance such as "a small kindness never needs a risk".
+- The caretaker's note in the picture is fictional.
+
+## Refresher cards (bridges)
+
+- Card 1: there are 114 surahs; surah means chapter and ayah means verse; surah 49 is named al-Hujurat; Surah al-Asr has three ayahs; pages and lines differ between printed copies.
+- Card 2: the whole list of the five pillars and its one-line descriptions. No report for the five pillars is in `sources/hadith.yaml`, so none is cited. One wrong option names beliefs (Allah, angels, books, messengers, Last Day) as "things Muslims believe in".
+- Card 3: the four position names of the prayer; prostration described as "kneeling with the forehead on the ground"; positions "come round more than once"; schools of law differ on some details.
+- Card 4: the definitions of Qur'an and hadith; reports "passed on by narrators and gathered in collections".
+- The syllabus asks for an example "after an uncertain response". The page offers "Show me an example" to everyone instead.
+
+## Final exhibition
+
+- The short titles on the source cards (for example "Putting newcomers first" for 59:9) and the example and model labels are paraphrases.
+- All place and object cards are generic. None refers to a real artefact, so no claim is made about a museum object.
+
+## Unit 2 · What connects faith and action? (lessons 5 to 8)
+
+**L5 (Sahih Muslim 8: all wording needs a scholar; the edition question above is open)**
+- The summary of the report: a stranger asked Prophet Muhammad about islam, iman and ihsan; afterwards the Companions were told the questioner was Jibril, who had come to teach them their religion. The lesson adds "the angel" before Jibril and explains Companions as "the Muslims who were with him".
+- The three definitions, which come from the well-known wording and not from the register's summary:
+  - islam: the outward practices (testimony of faith, prayer, zakat, fasting in Ramadan, pilgrimage for those able);
+  - iman: belief in Allah, His angels, His books, His messengers, the Last Day and the divine decree;
+  - ihsan: worshipping Allah as though you see Him, knowing that He sees you.
+- "In this report the word islam has a narrow meaning… The whole religion is also called Islam."
+- The clue cards: the islam answer is things done that others can often see; the iman answer is things believed, in the heart and unseen; the ihsan answer is how a person worships, also unseen. "Only Allah knows" what is in a heart.
+- The folded card "The words in the two lists": the testimony of faith (no god but Allah, and Prophet Muhammad is His messenger); zakat (a set share of wealth that Muslims who have enough give each year, mainly to people in need); fasting in Ramadan (no eating or drinking from dawn until sunset); pilgrimage (the Hajj to Makkah); Last Day (every person answers to Allah); divine decree (nothing happens outside Allah's knowledge and will).
+- The writer's own application of the labels: prayer (washing, standing, bowing, forehead to the floor); fasting "with care, even alone" as ihsan; zakat given quietly as ihsan; booking the pilgrimage as practice. The investigation adds the pre-dawn meal as practice, and guarding temper and tongue while fasting as ihsan.
+- "The questions were asked for the listeners' sake" (an inference).
+
+**L6**
+- 112:2 restated as "All depend on Allah, and Allah depends on no one"; 112:3 as "has no child and was not born".
+- "Any picture, shape or likeness that someone imagines is not Allah."
+- "What can be said? What Allah has told us."
+- "This surah states what Muslims believe… never needs an unkind word about what someone else believes."
+
+**L7**
+- Restatements: "all rule belongs to Allah"; "best in what they do"; eyes "come back tired, having found none"; "lamps that beautify the nearest heaven" (Pickthall: "the world's heaven").
+- "Scholars explain that verse with care" (67:5).
+- The framing is the writer's: observing answers what, how many and how it moves; the passage answers who made it and what we are here for; "the two columns are not rivals".
+- The gloss of revelation: "what Allah has made known through His messengers; the Qur'an is revelation".
+- The sky, bee and tide observations are invented examples.
+
+**L8**
+- The classroom order "consult, decide, rely"; "trust comes with the decision"; doing your job and relying are accepted in either order after deciding.
+- "The verse does not say a plan will turn out as people hope"; a disappointing result "does not measure anyone's trust" (an argument from the verse's silence).
+- 67:12–14 restated: "fear their Lord when no one sees them" (Pickthall: "in secret"); "keep their words secret or say them aloud" (Pickthall: "opinion"); "He created, so He knows" (a question in the verse).
+- "Each person is accountable to Allah for their own part, even the part nobody else checks." "Asking Allah is good."
+
+## Unit 3 · How do we prepare for prayer? (lessons 9 to 12)
+
+**L9**
+- "Sacred Mosque" for Pickthall's "Inviolable Place of Worship"; it is in Makkah; the Ka'bah is a cube-shaped building inside it.
+- "Muslims face the Ka'bah and worship Allah alone. Nobody prays to it"; "honoured, but not worshipped"; "Muslims do not believe that Allah lives in the Ka'bah or in any building".
+- On the round Earth the direction needs careful measuring; ask the local mosque or a trusted adult.
+- All towns and directions in the diagram are invented. The syllabus asked for a globe to rotate; the lesson uses a flat diagram and says it must not be used to find a real direction.
+
+**L10 (sensitive-topic review needed: safeguarding lead, health educator, scholar)**
+- "Hands and arms up to the elbows" (Pickthall: "hands"); "wash the feet" (Pickthall brackets "(wash)"); "wipe" for "lightly rub"; "the verse uses a different word for it"; "complete His favour".
+- The word wudu; "schools of law describe some details differently: follow what your family or teacher teaches". No specific difference is listed or tested.
+- That a clean, clear place is part of getting ready is not in 5:6.
+- **The source block displays the whole of 5:6**, including clauses the lesson does not teach (illness, travel, "cometh from the closet", "contact with women"). Reviewers must decide whether showing the whole verse is right at this age, or whether the lesson should show a shorter passage. The school's rule is that a verse is shown unchanged and whole.
+- The private growing-up card: the short version and the neutral "clean space" version are written. **The fuller version is a deliberate placeholder** and says so; it must be written and reviewed by qualified people, not by an AI.
+
+**L11**
+- All seven one-line gists of al-Fatihah are paraphrases: for example "the Most Gracious, the Most Merciful" for Pickthall's "the Beneficent, the Merciful", and "guide us" for "Show us".
+- Verse numbering follows the snapshot, with the basmalah as verse 1.
+- "Recited in the daily prayers"; a person may recite it alone; a visitor hears it more than once.
+- The three-part structure (1–4 praise, 5 worship and help, 6–7 guidance) and the "we/us" observation are the writer's.
+- No recording exists. The syllabus says "listen"; the lesson shows each verse to read.
+
+**L12**
+- The lesson says the man "asked Prophet Muhammad"; the register's summary of Bukhari 1117 names no one.
+- "Prayer is fitted to what a person is able to do"; "people know their own ability best"; nobody should ask the reason; chairs within reach; "many older people stand to pray".
+
+## Unit 4 · What do fasting and giving change? (lessons 13 to 16)
+
+**L13**
+- A lunar month is 29 or 30 days; a lunar year is about 354 days; a solar year is about 365; the gap is about 11 days; Ramadan passes through every season in about 33 years; sixteen years is about half a year's drift.
+- Ramadan is the ninth lunar month, and a lunar month begins with the new crescent.
+- The fast means no food or drink from dawn to sunset.
+- Communities confirm the new moon by local sighting, by a sighting elsewhere, or by calculation. The lesson prefers none of them.
+- "Mindful of Allah" is the writer's plain rendering of Pickthall's "that ye may ward off (evil)" (2:183); the sentence "many teachers explain" is the writer's.
+- The gist of 2:184 mentions feeding a person in need and defers the detail to a teacher.
+- The calendar dates in the drawing are invented. They are used in the lesson's inspect task and are labelled as made up only inside the optional "more" card. The explore task says crescent to full Moon takes about two weeks.
+
+**L14**
+- Day length varies with latitude and season, and is nearly equal all year near the equator.
+- "The days are moved, not dropped" is the writer's summary of "other days" (2:184–185).
+- "Each person fasts the day where they are" was removed after the AI pre-review. The lesson now says nothing about what communities do where the day is very long.
+- The safety block was rewritten after the AI pre-review: "Ask a parent, a carer or a teacher you trust. Anything about your health is for them and a doctor. Never keep eating or fasting a secret from them. If you feel unwell, tell an adult you trust straight away." It needs a safeguarding lead's approval.
+- The explore paraphrase of Bukhari 1117 follows the register's summary.
+
+**L15**
+- "Muslim scholars read 9:60 as the list of who may receive zakat" (Pickthall's verse says "alms").
+- The lesson now gives three of the eight groups as "reconciled (brought close)", "debtors (people in debt)" and "the wayfarer (a traveller)". The bracketed glosses are the course's.
+- Zakat is defined as a required share for Muslims who own more than a set amount, with no figure; sadaqah as free, of any size, not only money; one does not replace the other.
+- "Not a promise that money comes back as money" for 2:261.
+- The explore paraphrase of Bukhari 2320 follows the register; calling planting "more like sadaqah" is the writer's judgement.
+
+**L16**
+- Glosses of Pickthall's "almsgiving", "reproach" (reminding someone of a favour) and "injury".
+- "Makes up for some of your wrong deeds" for "atone" (2:271).
+- That quiet giving "also protects their dignity" is the writer's application of 2:271.
+- "Only Allah knows who spends only to be seen."
+
+**Unit 4 record**
+- The summary and the drawing `u4-two-years` repeat the figures 365, 354 and 11.
+- Class 6B, its totals and the record-sheet rows are invented.
+
+## Unit 5 · What can a story teach us? (lessons 17 to 20)
+
+**L17**
+- The House of 2:125–127 is the Ka'bah in Makkah.
+- The present-day description: cube shape, black cloth with a band of gold lettering, pale marble courtyard, electric lights, a crowd walking round, large modern buildings. It is given in words only; there is no drawing of the Ka'bah.
+- Round brackets in the English are the translator's additions, and "We" is how Allah speaks in the Qur'an.
+- The passage does not give the building's height, material or how long the work took (a claim about what the text leaves out).
+
+**L18**
+- "Pharaoh is a ruler"; "hosts" means armies; "inspired" is glossed as guided by Allah.
+- 28:7–13 does not say what the child was placed in, name any plant, or name his mother or sister. **Qur'an 20:39 mentions a chest**, but that verse is not among the course's passages, so the lesson says "this passage does not say" and, after the AI pre-review, adds "Another passage of the Qur'an (20:39) says more. Ask a teacher about it." A scholar should decide whether to add 20:39 to the course's passages or reword. The drawing `u5-river-drawing` shows a closed woven basket and reeds and labels them the artist's choice; a scholar should confirm that this is acceptable.
+- "The passage presents every step as part of Allah's plan."
+- Haman is named once, in the plain-words gist of 28:8. The only violence mentioned is "asks that he should not be killed" (28:9).
+- The explore answer counts three human speakers.
+
+**L19**
+- "Eight pilgrimages" (28:27) is rendered as eight years, and "Surety" as witness.
+- The lesson says that a heavy stone and "the well" come from retellings and are not in these verses. No source is cited for those retellings. Pickthall's 28:23 says "the water of Midian", so the lesson says "water".
+- The explanation of "strong, trustworthy" as ability and reliability is the writer's.
+- "No request to the women for anything in return" is a claim about what the text leaves out (his prayer in verse 24 is addressed to Allah).
+- The cited range puts 28:27–28 (the marriage agreement) on the page; it gets one neutral sentence.
+
+**L20**
+- "Earlier in the same surah the brothers wronged him" lies outside 12:89–92.
+- "Many other translators give: no blame on you today" (12:92).
+- The definitions of revenge, accountability and forgiveness, and the reading of verses 89 and 91 as accountability and 92 as forgiveness, are the writer's.
+- "Revenge is not there" is a claim about what the text leaves out.
+- The lesson must not suggest that a child has to reconcile with someone who is unsafe. Check that this is clear enough.
+
+## Added by the AI pre-review
+
+Each AI reviewer listed statements that are not word for word in a cited source and were not yet
+in this file. They are in section 3 of each report (section 4 for Unit 1), in
+`docs/reviews/ai-pre-review/`:
+
+- `unit-1-podcast-adults.md`: Lessons 1 to 4, the Unit 1 checks and the whole podcast script,
+  including every pronunciation entry.
+- `units-2-3.md`: Lessons 5 to 12 and both unit records.
+- `units-4-5.md`: Lessons 13 to 20 and both unit records.
+- `units-6-7.md`: Lessons 21 to 28 and both unit records.
+- `unit-8-bridges-exhibition.md`: Lessons 29 to 32, Unit 8, the four refresher cards and the
+  exhibition.
+
+A scholar should read those lists together with the sections above. A few of the quoted wordings
+were changed after the review; the lesson file has the current text.
+
+One thing found in the frozen source itself: the English of Qur'an 5:6 in the snapshot reads
+"wash you faces". It is displayed as the source has it. If the source is corrected, the snapshot
+must be refreshed from it, never edited by hand.

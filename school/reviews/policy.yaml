@@ -1,0 +1,30 @@
+# Who must approve what before a release build will run (decision D10).
+# An approval names a role, a person, a date, the record and the exact SHA-256 of that record.
+# Print the current hashes with: node tools/review-hashes.mjs
+# Agents and scripts never add approvals. Only the named reviewers do.
+format: im.school.review-policy/1
+roles:
+  - id: teacher
+    title: Qualified classroom teacher
+    scope: record
+    kinds: [course, unit, lesson, bridges, exhibition, podcast, adults, page]
+  - id: scholar
+    title: Scholar qualified in the tradition the course teaches
+    scope: record
+    kinds: [unit, lesson, bridges, exhibition, podcast, sources]
+  - id: safeguarding
+    title: Principal or safeguarding lead
+    scope: release
+  - id: accessibility
+    title: Accessibility lead, after testing with assistive technology
+    scope: release
+  - id: privacy-operations
+    title: Privacy and operations lead, after the host retention review
+    scope: release
+  - id: founder
+    title: Founder and publisher
+    scope: release
+# A menu language whose dictionary has no "language-reviewer" approval is either shipped with a
+# visible note that it has not been checked by a native speaker (label), or left out (withhold).
+interface_languages:
+  unreviewed: label

@@ -1,0 +1,327 @@
+id: is-g06.u8
+number: 8
+slug: unit-8
+title: What would you leave better?
+question: How can fairness and care leave a shared place better than you found it?
+intro: |
+  This last unit is about what you leave behind you. You weigh a playground dispute in which a close friend is involved. You look hard at a stall's labels and measures. You follow wasted water to a thirsty seedling, and tell a modern project apart from the teaching that inspired it. Then you ask whether two quiet minutes can matter, and you go back to the very first case of the course with everything you know now.
+lessons: [is-g06.u8.l29, is-g06.u8.l30, is-g06.u8.l31, is-g06.u8.l32]
+likely_error: "Thinking that only big, visible actions count, or that you understand an idea only if you can carry it out in the real world."
+repair: "A plan can show understanding even when real-world action is not possible. A small, quiet act helps real people. A careful plan on paper, with a reason from a source and a clear line about who benefits, already shows what you know."
+summary_points:
+  - "Fair treatment is owed to everyone by the same rule. Qur'an 4:135 says to stand for justice even against yourself, your parents or your relatives. Being fair to someone you hardly know is not disloyal to a friend."
+  - "An exchange is fair when the buyer gets what was promised. Qur'an 83:1-3 warns those who demand full measure for themselves and give others less. An unclear label and a short measure both leave the buyer unable to check."
+  - "Qur'an 7:31 says to eat and drink but not to be wasteful. A report in Sahih al-Bukhari (2320) says that when a Muslim plants and a bird, a person or an animal eats from it, that counts as charity."
+  - "A recycling club or a watering rota is a modern project inspired by a teaching. Say what the source says first, and then what people have added."
+  - "Surah al-Ma'un warns about holding back small kindnesses. A small, safe, quiet act counts, and so does a careful plan on paper."
+key_visual: u8-tap-and-seedling
+handout:
+  title: The improvement plan sheet
+  task: |
+    Fold a sheet of paper so that it has six boxes. Label them: 1 The shared space. 2 One small, safe improvement. 3 Who benefits. 4 What is needed. 5 Who to ask for permission. 6 How I will know it helped. Fill in each box in a few words, for the swap shelf in the investigation or for a shared space you can imagine.
+
+    Under the boxes, write one sentence that begins "I chose this because…" and gives a reason from one source in this unit, with its reference.
+
+    This is a plan on paper. Do not start a real project unless a trusted adult has said yes. A careful plan already shows that you understand.
+  needs: Paper and a pen.
+investigation:
+  id: is-g06.u8.inv
+  title: The swap shelf plan
+  minutes: 20
+  brief: "A shelf that a whole school shares is not working well. Look at it closely, choose one small, safe improvement, and write a plan on paper that says who benefits and gives a reason from a source. You plan it. You do not have to carry it out."
+  steps:
+    - id: look
+      title: Look at the shared space
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            In the corridor of a school there is a shelf that everybody shares. Pupils leave books and pencils they have finished with, and take ones they need. A card on it says only "SWAP SHELF". Lately the shelf is not working well, and nobody is in charge of it.
+        - type: inspect
+          id: shelf
+          prompt: Open each clue and read it slowly.
+          clues:
+            - { id: card, label: "Clue A · the card", reveal: "\"SWAP SHELF.\" Nothing says what may be left, what may be taken, or whether you must leave something when you take something." }
+            - { id: top, label: "Clue B · the top shelf", reveal: "The picture books for the youngest pupils are on the top shelf. A six-year-old cannot reach them." }
+            - { id: box, label: "Clue C · the pencil box", reveal: "A box is marked \"12 sharp pencils\". Inside are five pencils. Two of them are broken." }
+            - { id: plant, label: "Clue D · the plant", reveal: "A small plant in a pot stands at one end. Its soil is dry. A sticker on the pot says \"For everyone\"." }
+        - type: sort
+          id: problems
+          evidence: guided
+          prompt: What kind of problem does each clue show?
+          categories:
+            - { id: label, label: "An unclear or untrue label" }
+            - { id: fair, label: "Not fair to everyone" }
+            - { id: care, label: "Something needs looking after" }
+          items:
+            - { id: p1, text: "The card says only \"SWAP SHELF\".", category: label, feedback: "A user cannot tell what the deal is. In a fair exchange, both sides know what is being given and taken." }
+            - { id: p2, text: "The box says \"12 sharp pencils\" and holds five.", category: label, feedback: "The label promises more than is inside, like a short measure at a stall." }
+            - { id: p3, text: "The youngest pupils cannot reach their own books.", category: fair, feedback: "The shelf is meant for everyone, but it works only for the tall. A shelf is fair when the people it is meant for can use it." }
+            - { id: p4, text: "The plant's soil is dry.", category: care, feedback: "The sticker says the plant is for everyone, so nobody in particular waters it." }
+            - { id: p5, text: "Two of the pencils are broken.", category: care, also: [label], feedback: "They need sharpening or taking out. They also make the word \"sharp\" on the box untrue, so either answer is fair." }
+          after: "Four clues, three kinds of problem. You are going to choose just one thing to improve."
+          hint: "Ask of each clue: is a promise unclear, is someone left out, or is something being neglected?"
+    - id: choose
+      title: Choose one small, safe improvement
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            You cannot fix everything, and you do not need to. Choose **one** improvement that is *small* (a few minutes and a few things), *safe* (nothing sharp, heavy, electrical or risky) and *allowed* (someone responsible can say yes).
+        - type: sort
+          id: size
+          evidence: guided
+          prompt: "Which ideas fit a small, safe plan, and which are too big or are jobs for adults?"
+          categories:
+            - { id: small, label: "Small and safe to plan" }
+            - { id: big, label: "Too big, or a job for adults" }
+          items:
+            - { id: z1, text: "Write a clear card: \"Take one, leave one. Books and pencils only.\"", category: small, feedback: "Paper and a pen. It answers the user's question: what is the deal here?" }
+            - { id: z2, text: "Move the picture books to the lowest shelf.", category: small, feedback: "Light work, and the youngest pupils are the ones who benefit." }
+            - { id: z3, text: "Build a second, taller bookcase with a saw and screws.", category: big, feedback: "Tools and building are for adults. It is also far more than the problem needs." }
+            - { id: z4, text: "Correct the label on the pencil box to say what is really inside.", category: small, feedback: "One honest label. The box now matches its promise." }
+            - { id: z5, text: "Collect money from every class to buy new books.", category: big, feedback: "Handling other people's money needs adults and clear records. It is not a small first step." }
+            - { id: z6, text: "Hang a tag on the plant: \"Water me on Mondays\".", category: small, feedback: "A tiny reminder that shares out a job nobody owned." }
+          hint: "Ask of each idea: could a pupil plan this with paper, a pen and a few minutes, and with no risk?"
+        - type: choice
+          id: permission
+          evidence: guided
+          prompt: You have chosen your improvement. Who should be asked before anything on a real shelf is changed?
+          options:
+            - id: adult
+              text: A trusted adult who is responsible for the corridor, such as a teacher or the librarian.
+              correct: true
+              feedback: "Yes. The shelf belongs to the whole school. A responsible adult can say yes, say no, or tell you something about the shelf that you did not know."
+            - id: nobody
+              text: Nobody. A small change that is clearly a good idea does not need anyone's permission.
+              feedback: "Even a good idea can get in someone's way. The books may be on the top shelf for a reason you have not heard. Asking is part of the plan, not an obstacle to it."
+            - id: friends
+              text: Your friends and classmates. If most of the pupils who use the shelf agree with the plan, go ahead.
+              feedback: "Your friends can improve the idea, but they are not responsible for the shelf. A vote among pupils is not permission."
+          unsure: "Who would be asked about it if something went wrong with the shelf?"
+          hint: "Think about who looks after the corridor."
+    - id: plan
+      title: Write the plan
+      minutes: 6
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Here is one pupil's plan for a different shared space: the coat pegs by a classroom door."
+          moves:
+            - { label: The improvement, text: "Put picture cards on the lowest pegs, so that the youngest pupils know those pegs are theirs." }
+            - { label: Who benefits, text: "The youngest pupils, who cannot reach the high pegs, and everyone who trips over coats on the floor." }
+            - { label: What is needed, text: "Card, a pen and sticky tape." }
+            - { label: Who to ask, text: "The class teacher." }
+            - { label: How I will know, text: "After one week, count the coats on the floor at home time and compare with today." }
+        - type: teachback
+          id: plan
+          prompt: "Now write or say your own plan for the swap shelf in five lines: the improvement, who benefits, what is needed, who to ask, and how you will know it helped."
+          model: |
+            The improvement: move the picture books to the lowest shelf. Who benefits: the youngest pupils, who can now reach their books. What is needed: nothing but ten minutes. Who to ask: the librarian. How I will know: after two weeks, ask the librarian whether younger pupils are using the shelf more.
+          criteria:
+            - "It names one small, safe improvement and who benefits."
+            - "It says what is needed and which adult to ask."
+            - "It gives a way to find out whether it helped."
+        - type: safety
+          title: A plan first
+          text: |
+            This is a plan on paper. Do not change a real shared space, move furniture, put up signs or collect anything unless a trusted adult has said yes. A careful plan already shows that you understand.
+    - id: reason
+      title: Give your reason
+      minutes: 4
+      blocks:
+        - type: sequence
+          title: Five sources from this unit, one sentence each
+          items:
+            - { label: "Qur'an 4:135.", text: "Stand firmly for justice, even against yourself, your parents or your relatives." }
+            - { label: "Qur'an 83:1-3.", text: "A warning to those who take full measure for themselves and give others less." }
+            - { label: "Qur'an 7:31.", text: "Eat and drink, but do not be wasteful." }
+            - { label: "Sahih al-Bukhari 2320.", text: "When a Muslim plants and a bird, a person or an animal eats from it, that counts as charity." }
+            - { label: "Qur'an 107:1-7.", text: "A warning that includes holding back small kindnesses." }
+          note: "Choose the one that fits your improvement. Say what the source says first, and then say what you are adding."
+        - type: choice
+          id: justify
+          evidence: guided
+          prompt: "A pupil plans to move the picture books to the lowest shelf. Which reason fits that choice best and keeps to what the source says?"
+          options:
+            - id: justice
+              text: "\"Qur'an 4:135 says to stand firmly for justice. A shelf that only tall pupils can use is not fair to the youngest. Moving the books is my own way of acting on that.\""
+              correct: true
+              feedback: "Yes. It names the source, keeps to what the verse says, shows who benefits, and admits that the shelf plan is the pupil's own step."
+            - id: orders
+              text: "\"Qur'an 4:135 tells schools to put picture books on low shelves. The youngest pupils cannot reach the top shelf, so the verse says that the books must be moved lower.\""
+              feedback: "The verse says nothing about shelves or schools. This turns the pupil's plan into the verse's words. Say what the source says first, then what you are adding."
+            - id: waste
+              text: "\"Qur'an 7:31 says to eat and drink but not to be wasteful. Books on a high shelf are wasted, so the verse means they must go lower.\""
+              feedback: "Not wasting is a real teaching, but the verse speaks about eating and drinking and does not say where books go. The problem with the top shelf is fairness: some pupils cannot reach."
+          unsure: "First ask what the problem with the top shelf is. Then look for the source whose one-sentence summary speaks to that problem."
+          hint: "The best reason has two parts: what the source says, and what the pupil adds."
+        - type: text
+          text: |
+            Now add one line to your own plan. Begin with the words "I chose this because". Name one source, say what it says, and then say what you are adding.
+        - type: choice
+          id: paper-plan
+          evidence: independent
+          prompt: "A friend reads your plan and says: \"What is the point? We are not allowed to change the shelf, so this is just paper.\" What is the best reply?"
+          options:
+            - id: shows
+              text: "\"The plan shows who would benefit, why, and who must say yes. That is real understanding, and it is ready if an adult ever agrees.\""
+              correct: true
+              feedback: "Yes. Understanding shows in the thinking: the benefit, the reason and the permission. Carrying it out is a separate step that may or may not be possible."
+            - id: sneak
+              text: "\"You are right. A plan only counts once it is done, so let's change the shelf after school, when nobody is looking.\""
+              feedback: "That skips the permission the plan itself said was needed. A plan carried out against the rules has stopped being a careful plan."
+            - id: bigger
+              text: "\"You are right. Small plans on paper are pointless. If we are going to plan at all, we should plan a whole new library instead.\""
+              feedback: "Bigger is not better. A plan that nobody could carry out helps no one, and the small problems on the shelf would still be there."
+          unsure: "What does the plan show about the person who wrote it, even if the shelf never changes?"
+          hint: "Think about what a plan proves, apart from the result."
+          retry:
+            prompt: "Another one. A pupil who is unwell and at home for a month writes a plan for the class coat pegs, but cannot be there to try it. Has that pupil shown understanding?"
+            options:
+              - { id: shown, text: "Yes. The plan says who benefits, gives a reason from a source and names who to ask.", correct: true, feedback: "Right. All three can be judged on paper. Being unable to act in person takes nothing away from them." }
+              - { id: doing, text: "No. You only really understand something once you have done it yourself, in the real place.", feedback: "Doing can teach a great deal. But a clear plan with a reason and a named benefit already shows understanding, and someone else could carry it out." }
+              - { id: later, text: "Nobody can tell until the pupil comes back to school and tries the plan out.", feedback: "You can tell now, by reading the plan. Is the benefit clear? Is the reason true to its source? Is the permission named?" }
+  product: "A one-page plan for one small, safe improvement to a shared space: five lines, and one sentence that gives a reason from a source and says who benefits."
+  self_check:
+    - "My improvement is small and safe, and I chose only one."
+    - "My plan says who benefits."
+    - "My plan names the adult to ask before anything real is changed."
+    - "My reason names a source and keeps to what the source says."
+    - "My plan says how I would know that it helped."
+  paper: "Copy the four clues about the swap shelf onto a sheet. Choose one improvement and write the five lines of the plan underneath: the improvement, who benefits, what is needed, who to ask, and how you will know. Add one sentence with a reason from a source. The unit handout sets the same plan out as six boxes. It is a paper plan: nothing real is changed without a trusted adult's permission."
+checks:
+  a:
+    id: is-g06.u8.ca
+    title: Check A
+    items:
+      - id: is-g06.u8.ca.1
+        goal: is-g06.u8.o31
+        kind: recall
+        rationale: "Recall of what Qur'an 7:31 says about eating, drinking and waste, as read in lesson 31."
+        type: choice
+        prompt: "Qur'an 7:31 tells people to eat and drink. What does it add?"
+        options:
+          - { id: waste, text: "But do not be wasteful.", correct: true, feedback: "Yes. The verse allows eating and drinking and sets one limit: no waste. It ends by saying that Allah does not love those who waste." }
+          - { id: little, text: "But eat and drink as little as you possibly can.", feedback: "The verse does not ask people to go without. It says to eat and drink, and not to waste. Look again at the limit it sets." }
+          - { id: recycle, text: "But recycle everything you use.", feedback: "Recycling is a modern way to waste less. The verse itself speaks of not being wasteful and does not mention recycling." }
+        unsure: "The verse gives a permission and then one limit. What is the limit about?"
+        hint: "Think of the dripping tap."
+      - id: is-g06.u8.ca.2
+        goal: is-g06.u8.o30
+        kind: meaning
+        rationale: "Meaning of 'short measure' from lesson 30, told apart from a high price and from an unclear label."
+        type: choice
+        prompt: "Which of these is a short measure?"
+        options:
+          - { id: short, text: "A sign says \"1 full jug\", and the jug is handed over three-quarters full.", correct: true, feedback: "Yes. The promise was clear and less was given. That gap is a short measure." }
+          - { id: dear, text: "A sign says \"1 full jug: 5 tokens\", which you think is a lot.", feedback: "A high price that is clearly written is not a short measure. You know what you would get, and you can decide not to buy." }
+          - { id: vague, text: "A sign says \"Some juice: 1 token\", and each buyer is given a different amount.", feedback: "This is an unclear label. Nobody promised a set amount, so you cannot tell whether a promise was kept. It is a different problem from a short measure." }
+        unsure: "Look for the case where an amount was promised and then not given."
+        hint: "A short measure needs two things: a clear promise, and less than the promise."
+      - id: is-g06.u8.ca.3
+        goal: is-g06.u8.o32
+        kind: source
+        rationale: "Source use from lesson 32: what Surah al-Ma'un itself names, without adding to it and without judging anyone's heart."
+        type: choice
+        prompt: "Surah al-Ma'un (Qur'an 107) warns people who pray but are careless about their prayer, and who want to be seen. What does its last ayah say they hold back?"
+        options:
+          - { id: small, text: "Small kindnesses.", correct: true, feedback: "Yes. The surah ends with something little: the everyday help that people refuse to give." }
+          - { id: money, text: "Large sums of money.", feedback: "The surah mentions feeding the needy earlier on, but its last ayah is about small kindnesses. Look again at how it ends." }
+          - { id: secrets, text: "Their secret thoughts.", feedback: "The surah does not ask anyone to reveal their thoughts, and it gives nobody a way to read another person's heart. Its last ayah is about small acts of help." }
+        unsure: "The surah ends with the smallest thing in it. What kind of help costs almost nothing?"
+        hint: "Think of lending a pencil."
+      - id: is-g06.u8.ca.4
+        goal: is-g06.u8.o29
+        kind: apply
+        rationale: "Application of lesson 29 to a new dispute: judging by what happened when a close friend is one of the people involved."
+        type: choice
+        prompt: "Two pupils both say they were first in the lunch queue. One is your best friend. You were behind them and saw the other pupil arrive first. A helper asks you what you saw. What do you say?"
+        options:
+          - { id: saw, text: "\"The other pupil was there first.\"", correct: true, feedback: "Yes. You were asked what you saw, and you say it by the same rule you would use for anyone. That is fair to both of them, and it is not disloyal." }
+          - { id: friend, text: "\"My friend was first.\"", feedback: "It helps your friend for one lunchtime and costs the other pupil their place. It also makes your word worth less the next time." }
+          - { id: dunno, text: "\"I wasn't looking, so I can't say.\"", feedback: "You were looking. Saying you were not leaves the pupil who was first without the one witness they had." }
+        unsure: "Swap the two pupils in your mind. Would your answer change?"
+        hint: "The helper asked what you saw, not whom you like."
+      - id: is-g06.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error: a small, quiet action counts even without a big, visible result."
+        type: choice
+        prompt: "A sports club wants to leave its changing room better than it found it. One member says, \"Unless we repaint the whole room and put photos of it online, it does not count.\" Which reply is best?"
+        options:
+          - { id: small, text: "\"Hanging up clothes and wiping the benches after each session counts. The next team benefits, even if nobody posts a photo.\"", correct: true, feedback: "Yes. The test is who benefits, not how big the action looks or who sees it. A small job done every time can matter more than one big job done once." }
+          - { id: agree, text: "\"True. The point is to show that the club cares. If nobody outside the club ever sees what we did, there is no reason to do it.\"", feedback: "The next team will sit on a clean bench whether or not anyone posts a photo. The benefit is real without an audience." }
+          - { id: nothing, text: "\"Then we should leave the changing room as it is, since we are not able to repaint the whole of it.\"", feedback: "Being unable to do the big thing is not a reason to skip the small one. Look for what is safe, allowed and within reach." }
+        unsure: "Ask who uses the changing room next, and what would make it better for them."
+        hint: "Count who benefits, not who watches."
+  b:
+    id: is-g06.u8.cb
+    title: Check B
+    items:
+      - id: is-g06.u8.cb.1
+        goal: is-g06.u8.o29
+        kind: recall
+        rationale: "Recall of the people named in Qur'an 4:135, as read in lesson 29."
+        type: choice
+        prompt: "Qur'an 4:135 tells believers to stand firmly for justice even when it goes against certain people. Which list matches the verse?"
+        options:
+          - { id: self, text: "Themselves, their parents and their relatives.", correct: true, feedback: "Yes. The verse begins with yourselves and then names parents and relatives. It adds: whether the person is rich or poor." }
+          - { id: enemies, text: "Their enemies, and the people they most dislike.", feedback: "Being fair to people you dislike matters too. But this verse names the opposite case: the people you would most want to protect." }
+          - { id: strangers, text: "Strangers and travellers only.", feedback: "The verse names those nearest to you. That is where fairness is hardest to keep." }
+        unsure: "The verse names the people it is hardest to be fair against. Who are they?"
+        hint: "The list starts with you."
+      - id: is-g06.u8.cb.2
+        goal: is-g06.u8.o32
+        kind: meaning
+        rationale: "Meaning of 'small kindness' from lesson 32: little, useful, safe, and not in need of an audience."
+        type: choice
+        prompt: "Which of these is the best example of a small kindness, as lesson 32 uses the words?"
+        options:
+          - { id: lend, text: "Lending a ruler to the person next to you, and saying nothing more about it.", correct: true, feedback: "Yes. It costs you almost nothing, it helps someone straight away, and it does not need an audience." }
+          - { id: risk, text: "Climbing onto a high cupboard to fetch a ball for a younger pupil who is upset.", feedback: "The wish to help is good, but a small kindness never needs a risk. Here the kind act is to fetch an adult." }
+          - { id: show, text: "Giving the largest present at a party.", feedback: "A present can be kind, but it is not small, and being the largest is not what makes an act of help count." }
+        unsure: "Look for the act that is little, safe and useful."
+        hint: "It costs almost nothing."
+      - id: is-g06.u8.cb.3
+        goal: is-g06.u8.o30
+        kind: source
+        rationale: "Source use from lesson 30: recognising the two-sided pattern in Qur'an 83:1-3 without stretching it to prices or to trade in general."
+        type: choice
+        prompt: "Qur'an 83:1-3 describes people who do two things. Which pair is in the verses?"
+        options:
+          - { id: pair, text: "They demand full measure when they receive, and give less when they measure for others.", correct: true, feedback: "Yes. The verses put the two side by side: full for themselves, short for other people." }
+          - { id: price, text: "They charge high prices when they sell, and they refuse to give a discount to anyone who asks.", feedback: "The verses speak about measuring and weighing, not about the price. A clear price is a different matter." }
+          - { id: sell, text: "They sell in the market on some days, and they buy in the market on others.", feedback: "Buying and selling are ordinary. The verses warn about using one measure for yourself and another for others." }
+        unsure: "The verses describe a person at two moments: taking and giving. What changes between the two?"
+        hint: "One measure is full. The other is not."
+      - id: is-g06.u8.cb.4
+        goal: is-g06.u8.o31
+        kind: apply
+        rationale: "Application of lesson 31: separating the original teaching from a modern project, with new examples."
+        type: sort
+        prompt: "A school newsletter has a page about its garden. Sort each line."
+        categories:
+          - { id: source, label: "What a source says" }
+          - { id: project, label: "A modern project" }
+        items:
+          - { id: n1, text: "Do not be wasteful when you eat and drink.", category: source, feedback: "This is the teaching of Qur'an 7:31." }
+          - { id: n2, text: "Our compost bin turns fruit peel into soil.", category: project, feedback: "A practical idea from today. Neither source mentions compost bins." }
+          - { id: n3, text: "When a Muslim plants and a bird, a person or an animal eats from it, that counts as charity.", category: source, feedback: "This is the report in Sahih al-Bukhari (2320)." }
+          - { id: n4, text: "Each class waters the beans for one week.", category: project, feedback: "A fair plan made by the school. The report speaks about planting, not about taking turns to water." }
+          - { id: n5, text: "We measure our water use every month.", category: project, feedback: "Measuring helps people waste less. It is a modern way of acting on the teaching, not the teaching's own words." }
+        hint: "Ask of each line: could I point to this in the verse or the report?"
+      - id: is-g06.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error from its other side: a plan can show understanding when real action is not available."
+        type: choice
+        prompt: "Two pupils are asked how they would improve the school bike shed. No changes are allowed this term. Ali writes a careful plan: who benefits, the reason, and who to ask. Bea paints a wall of the shed without asking anyone. Who has shown understanding of this unit?"
+        options:
+          - { id: ali, text: "Ali. The plan shows the benefit, the reason and the permission, though nothing was changed.", correct: true, feedback: "Yes. A plan can show understanding when real action is not possible. Acting without asking, as Bea did, leaves out a part of the unit." }
+          - { id: bea, text: "Bea. A wall really was painted, and only real action shows that you have understood the unit.", feedback: "Bea did something visible, but skipped the permission and may have caused a problem for others. Doing is not the only way to show understanding." }
+          - { id: neither, text: "Neither. Bea did not ask anyone, and Ali's plan has not made the shed any better.", feedback: "Look at Ali's plan again. Ali changed nothing in the shed, but the thinking is all there: who benefits, why, and who must say yes." }
+        unsure: "What were the pupils asked to show: a changed shed, or that they understand how to leave a place better?"
+        hint: "No changes are allowed this term. What does each pupil's work show about that?"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }

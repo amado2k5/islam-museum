@@ -1,0 +1,48 @@
+# Unit 3 pictures. Same fields as assets/register.yaml. Both are teaching diagrams drawn for this course.
+assets:
+  - id: u3-three-towns
+    kind: diagram
+    file: u3-three-towns.svg
+    status: original
+    title: Three towns, one direction
+    concept: "People in different places face different compass directions in prayer, because they all turn toward one place."
+    alt_before: "A diagram with a compass in one corner showing north at the top. In the middle is a small dark cube with a gold band, labelled Ka'bah. Three dots stand for three made-up towns: River Town to the west, Hill Town to the north-east and Harbour Town to the south. An arrow runs from each town to the cube. A note says: Not a map. Not to scale."
+    text_equivalent:
+      - "A compass in the corner shows north at the top of the diagram, east on the right, south at the bottom and west on the left."
+      - "A small cube in the middle is labelled Ka'bah."
+      - "River Town is to the west of the cube. Its arrow points east."
+      - "Hill Town is to the north-east of the cube. Its arrow points south-west."
+      - "Harbour Town is to the south of the cube. Its arrow points north."
+      - "All three arrows end at the cube: three directions, one place."
+      - "A note in the corner says: Not a map. Not to scale."
+      - "The three towns are made up. The diagram cannot be used to find a real direction."
+    caption: "A teaching diagram with made-up towns. Not a map and not to scale."
+    misconception: "That the diagram gives real directions for real places, or that the cube in the middle is what Muslims worship."
+    rights: "Original drawing for this course. CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Fable 5.2), 16 December 2026. No third-party material. No coastline, border, real city or real bearing is shown."
+    reviewer: "Pending: a subject scholar to confirm the schematic of the Ka'bah is acceptable; a teacher to confirm the labels can be read at phone width."
+    needs_human: "The diagram is flat and illustrative. A reviewer should confirm that the caption and the lesson make clear it cannot be used to find a real direction of prayer."
+    used_in: [is-g06.u3, is-g06.u3.l9]
+  - id: u3-prayer-room
+    kind: diagram
+    file: u3-prayer-room.svg
+    status: original
+    title: The community room
+    concept: "A place is ready for prayer when it is clean, the way in is clear, and a visitor can find the washing area, the direction, a chair and a quiet corner without asking."
+    alt_before: "A plan of a made-up community room seen from above. A door is in the bottom wall with a shoe shelf beside it. A dotted path runs from the door to two rows of prayer mats, and two bags lie across it. Crumbs are scattered behind the mats. A sign for the washing area is on the left wall, an arrow on the far wall marks the direction of prayer, three chairs stand by the right wall and a quiet area is in one corner."
+    alt_after: "The same room ten minutes later. The two bags are now on the shoe shelf and the crumbs have been swept up, so the dotted path from the door to the mats is clear. The sign, the arrow on the far wall, the three chairs and the quiet area are where they were."
+    text_equivalent:
+      - "The room is seen from above. The door is in the bottom wall."
+      - "A shelf for shoes stands just inside the door."
+      - "A dotted line marks the path from the door to the prayer mats. Two bags lie across it."
+      - "Eight prayer mats are laid in two rows. Crumbs are scattered on the floor behind the back row."
+      - "A sign on the left wall points the way to the washing area, which is along the corridor outside."
+      - "An arrow on the far wall marks the direction of prayer. The rows of mats face it."
+      - "Three chairs stand by the right wall, where anyone can reach them."
+      - "In the far left corner is a quiet area with a rug and a low shelf."
+    caption: "A made-up community room, seen from above. A teaching plan. Not to scale."
+    misconception: "That every prayer space must be laid out like this one, or that the plan gives rulings about where things must go."
+    rights: "Original drawing for this course. CC BY-SA 4.0."
+    provenance: "Drawn as layered SVG by the authoring agent (Claude Fable 5.2), 16 December 2026. No third-party material. No real building is shown."
+    reviewer: "Pending: a teacher to confirm the labels can be read at phone width; a safeguarding lead to confirm the room shows nothing that singles anyone out."
+    used_in: [is-g06.u3.l10, is-g06.u3.inv]

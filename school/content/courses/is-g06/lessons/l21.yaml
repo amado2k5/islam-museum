@@ -1,0 +1,216 @@
+id: is-g06.u6.l21
+unit: is-g06.u6
+number: 21
+slug: two-dots-on-a-map
+title: Two dots on a map
+question: Why leave home?
+outcome:
+  id: is-g06.u6.o21
+  can: find Makkah and Madinah on a simple diagram, and use a source, not the map, to say why Prophet Muhammad left Makkah
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: hijrah, term: Hijrah, plain: "the migration of Prophet Muhammad and the early Muslims from Makkah to Madinah in 622 CE" }
+  - { id: migrate, term: migrate, plain: "to leave the place where you live and settle somewhere else" }
+  - { id: commentary, term: commentary, plain: "a scholar's explanation of a verse, which is not part of the verse itself" }
+sources: ["q:9:40", "h:bukhari-3905", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami has a history question to answer: why did the first Muslim community leave Makkah for Madinah? He opens a map, finds two dots and smiles. "Madinah is north of Makkah. Done!"
+
+          His sister looks over his shoulder. "Is that an answer to your question?"
+      - type: figure
+        asset: u6-two-cities
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can the two dots tell Sami?
+        options:
+          - id: where
+            text: Where the two cities are, and which one lies further north.
+            correct: true
+            feedback: "Yes. Place and direction are what a map is for. Sami's sister was right to ask: nothing on the diagram gives a reason. For that he will need something else."
+          - id: why
+            text: Why people left one city for the other.
+            feedback: "Look at the diagram again. It has two names, a dotted line and an arrow for north. A reason would need words from someone who knew. Where could those come from?"
+          - id: how
+            text: Who travelled, and how the journey went.
+            feedback: "The dotted line shows that a journey was made. It does not show who made it or what happened on the way. A drawing cannot report events."
+        unsure: "That is fine. Try this: point to something on the diagram, then say what it tells you. Can you point to a reason?"
+        hint: "A map answers questions that begin with one particular word."
+
+  - id: read
+    title: Read the sources
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Makkah and Madinah are two cities in the west of the Arabian Peninsula. Madinah lies to the north of Makkah. It was once called Yathrib.
+
+          In 622 CE Prophet Muhammad and the early Muslims left Makkah and settled in Madinah. This is the *Hijrah*. The Islamic calendar counts its years from it.
+      - type: gloss
+        term: hijrah
+      - type: gloss
+        term: migrate
+      - type: source
+        ref: "q:9:40"
+        teach: |
+          Scholars explain that this verse is about Prophet Muhammad. It says that Allah helped him when those who disbelieved drove him out. He was one of two in a cave. He told his companion not to grieve, because Allah was with them. Then Allah sent down calm and supported him with forces that people could not see.
+        applies: |
+          The verse gives no name and no place. Scholars who explain the Qur'an say he was leaving Makkah, and that the companion was Abu Bakr. That is commentary, so we keep it apart from the verse's own words. The verse answers *why*: he was driven out.
+      - type: gloss
+        term: commentary
+      - type: source
+        ref: "h:bukhari-3905"
+        teach: |
+          A report in Sahih al-Bukhari (number 3905), narrated by Aishah, gives the long account of the migration from Makkah to Madinah. This lesson does not retell it.
+        applies: |
+          We are using it to see what kind of source answers *how*. A map has no narrator. This report has one, and a number, so anyone can find it.
+      - type: example
+        title: A worked example
+        setup: "The question is: why did Prophet Muhammad leave Makkah? Ask each tool for what it can give."
+        moves:
+          - { label: The map, text: "Two cities and a direction. No reason." }
+          - { label: The verse, text: "Qur'an 9:40 says those who disbelieved drove him out. That is a reason." }
+          - { label: The report, text: "Bukhari 3905, narrated by Aishah, is the long account of how the migration happened." }
+          - { label: The answer, text: "Use the map for *where*. Name a source for *why* and *how*." }
+      - type: more
+        title: Where the date comes from
+        text: |
+          The year 622 CE is taken from the Islam Museum's records.
+        source: "w:museum-records"
+
+  - id: try
+    title: Map or source?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: tools
+        evidence: guided
+        prompt: Sami has written six questions. Which tool can answer each one?
+        categories:
+          - { id: map, label: "The map can show this" }
+          - { id: source, label: "You need a source" }
+        items:
+          - { id: q1, text: "Which of the two cities lies further north?", category: map, feedback: "Direction is exactly what a map shows. Madinah is above Makkah, and the arrow says north is up." }
+          - { id: q2, text: "Why did Prophet Muhammad leave Makkah?", category: source, feedback: "A map holds no reasons. Qur'an 9:40 gives one: those who disbelieved drove him out." }
+          - { id: q3, text: "Which city does the dotted line start from?", category: map, feedback: "You can put your finger on it. The dotted line starts at Makkah, and its arrowhead points to Madinah." }
+          - { id: q4, text: "Who narrated the long account of the migration?", category: source, feedback: "The source tells you: Aishah, in Sahih al-Bukhari, number 3905." }
+          - { id: q5, text: "What did he say to his companion in the cave?", category: source, feedback: "Only a source can report words. The verse says he told his companion not to grieve, because Allah was with them." }
+          - { id: q6, text: "Who was the companion in the cave?", category: source, feedback: "Not the map, and not the verse's own words either. Commentary names Abu Bakr. A careful answer says where each detail comes from." }
+        after: "A map answers *where*. Sources answer *why*, *how* and *who said so*."
+        hint: "Could you put your finger on the answer in the diagram? If not, you need a source."
+
+  - id: repair
+    title: Repair the sentence
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Here is a sentence from Sami's first draft:
+
+          > "They moved because Madinah is north of Makkah."
+      - type: choice
+        id: because
+        evidence: guided
+        prompt: What is wrong with Sami's sentence?
+        options:
+          - id: mixes
+            text: It uses a fact from the map as if it were a reason.
+            correct: true
+            feedback: "Yes. \"North\" tells you where. It cannot explain a decision to leave home. The reason has to come from a source, and Qur'an 9:40 gives one."
+          - id: north
+            text: Madinah is not really north of Makkah.
+            feedback: "It is. The fact is correct. The trouble starts at the word \"because\". Look at what kind of fact follows it."
+          - id: short
+            text: It is too short to be a good answer.
+            feedback: "A short sentence can be true and complete. Length is not the problem. Ask whether a direction can ever be a reason."
+        unsure: "Read the sentence aloud and stop after \"because\". What kind of thing should come next: a place, or a reason?"
+        hint: "One half of the sentence comes from the map. Should the other half come from there too?"
+      - type: text
+        text: |
+          A better sentence: "The map shows where they went. Qur'an 9:40 says why Prophet Muhammad left: those who disbelieved drove him out."
+      - type: choice
+        id: scale
+        evidence: guided
+        prompt: "The diagram says \"Not to scale\". What does that warn you about?"
+        options:
+          - id: distance
+            text: You cannot measure the real distance on it.
+            correct: true
+            feedback: "Right. The gap between the markers was chosen to fit the page. The diagram teaches direction and names. It was never meant for planning a journey."
+          - id: unreal
+            text: The two cities are not real places.
+            feedback: "Both are real cities. \"Not to scale\" is about sizes and distances in the drawing, not about whether the places exist."
+          - id: wrong-way
+            text: The arrow for north might be pointing the wrong way.
+            feedback: "The arrow for north can be trusted. Scale is a different thing: it is about how far apart things are drawn."
+        unsure: "Think of a toy car. It looks like a car, but is it the size of one? What does that mean for the gap between the two markers?"
+        hint: "Think about the gap between the two markers. Who chose how wide to draw it, and why?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A museum shows an old suitcase. Beside it is a small map with two towns and a line between them. A card says: "The owner left her town because the great flood damaged her home. Her daughter told us the story."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A visitor asks, \"Why did she leave?\" Where is the answer?"
+        options:
+          - id: card
+            text: On the card. It gives a reason and says who told the story.
+            correct: true
+            feedback: "Yes. The card is the source here. It gives the flood as the reason, and it tells you the story came from the owner's daughter."
+          - id: line
+            text: On the map. The line between the two towns explains why she went.
+            feedback: "The line shows that she went from one town to the other. It cannot say what made her go. Look for the part of the display that uses words."
+          - id: case
+            text: In the suitcase. Its size shows why she left.
+            feedback: "A suitcase can hint at how much she carried. That would still be a guess about why. One part of the display states a reason plainly."
+        reason:
+          prompt: What does the card give you that the map cannot?
+          options:
+            - id: teller
+              text: A reason, and the person who reported it.
+              correct: true
+              feedback: "Right. A source says something and tells you where it comes from. That is what lets you check it."
+            - id: scale
+              text: A way to measure the distance.
+              feedback: "Measuring distance is a job for a map with a scale. The card does a different job. What does it tell you about the flood?"
+            - id: picture
+              text: A clearer picture of what the two towns look like.
+              feedback: "The card has no picture at all. Its strength is in its words: one reason, and the person who told it."
+        unsure: "Which part of the display could you copy into a sentence that begins \"She left because…\"?"
+        hint: "Look for the part with a reason and a teller."
+        retry:
+          prompt: "Another one. A school display shows a bus route between two villages. A note under it says: \"The old school closed, so pupils now travel to Hill School. Source: the head teacher's letter.\" Which part tells you why the pupils travel?"
+          options:
+            - { id: note, text: "The note, which gives a reason and names the letter it comes from.", correct: true, feedback: "Yes. The route shows where the bus goes. The note says why, and points to its source." }
+            - { id: route, text: "The route, because it joins the two villages.", feedback: "The route shows where pupils travel. Joining two places is not a reason for going. Read the note again." }
+            - { id: stops, text: "The bus stops, because there are so many of them.", feedback: "The number of stops tells you about the journey, not about why it is made. One part of the display uses the word \"so\"." }
+
+recall:
+  - { id: is-g06.u6.l21.r1, q: "A map shows two cities. Which kind of question can it answer, and which kind can it not?", a: "It can answer where the cities are and in which direction. It cannot answer why people moved, or how. For that you need a source." }
+  - { id: is-g06.u6.l21.r2, q: "What reason does Qur'an 9:40 give for Prophet Muhammad leaving Makkah?", a: "Those who disbelieved drove him out. The verse adds that Allah helped him and sent down calm." }
+
+explore:
+  - title: Verse or commentary?
+    text: |
+      Read the English of Qur'an 9:40 once more and look for a name. Is the companion in the cave named? Then decide where the name Abu Bakr comes from, and how you would say so in one careful sentence.
+    source: "q:9:40"
+    answer: "The verse names no one. Scholars who explain the Qur'an identify the companion as Abu Bakr. A careful sentence keeps the two apart: the verse speaks of a companion in the cave, and commentary says he was Abu Bakr."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two markers on a sheet. Label the lower one Makkah and the upper one Madinah. Add an arrow marked N that points up, and write "Not to scale". Fold a second sheet in half. Write "The map can show" on one side and "A source tells" on the other. Copy Sami's six questions and sort them into the two halves. The answers are on the answer page for this lesson.

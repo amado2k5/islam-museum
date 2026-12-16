@@ -1,0 +1,196 @@
+id: is-g06.u1.l3
+unit: is-g06.u1
+number: 3
+slug: the-assembly-talk
+title: The assembly talk
+question: What did the storyteller add?
+outcome:
+  id: is-g06.u1.o3
+  can: tell which words come from a source and which were added by the person retelling it
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: source, term: source, plain: "the place where words or information first come from" }
+  - { id: narrator, term: narrator, plain: "a person who passes on what someone else said or did" }
+  - { id: intention, term: intention, plain: "what a person means to do, and why" }
+sources: ["h:bukhari-1"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At assembly, an older pupil gives a short talk. She says three sentences:
+
+          > "A report in Sahih al-Bukhari teaches that actions are judged by intentions."
+
+          > "That is why our team lost on Saturday. Some players only wanted to show off."
+
+          > "So if you help someone to win a point for your team, you get no reward at all."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of her sentences comes from the report?
+        options:
+          - id: first
+            text: Only the first.
+            correct: true
+            feedback: "Yes. The first sentence passes on what the report teaches. The other two are hers."
+          - id: all
+            text: All three of them.
+            feedback: "She named the book at the start, but naming a book covers only the words that come from it. Read the second and third sentences again. Could a book written long ago mention Saturday's match?"
+          - id: second
+            text: Only the second.
+            feedback: "The second sentence is about a real match, so it may sound like proof. But the speaker chose to say that herself. The report says nothing about her team."
+        unsure: "Could each sentence have been written long before last Saturday? Try them one by one."
+        hint: "Two of the sentences are about this school, this week."
+
+  - id: read
+    title: Read and listen
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: source
+      - type: source
+        ref: "h:bukhari-1"
+        teach_heading: What this can teach us
+        teach: |
+          This is the first report in the collection. It teaches that what a person means to do matters, and that each person receives according to what they intended.
+        applies: |
+          We take the report as a reminder to look at our own intentions. It gives nobody a way to see inside someone else. Here we also use it to practise one skill: keeping a source apart from what people add to it.
+      - type: gloss
+        term: intention
+      - type: gloss
+        term: narrator
+      - type: text
+        text: |
+          When someone retells a source, three kinds of sentence get mixed together: what the *source* says, an *example* the speaker chose, and the speaker's own *conclusion*. An example can be useful. A conclusion can be right or wrong. Neither one is the source.
+      - type: example
+        title: A worked example
+        setup: "A poster says: \"Wash your hands before lunch.\" A pupil tells a friend: \"The poster says to wash your hands. Like after football. So anyone who forgets is disgusting.\""
+        moves:
+          - { label: From the source, text: "Wash your hands before lunch." }
+          - { label: The pupil's example, text: "Like after football." }
+          - { label: The pupil's conclusion, text: "Anyone who forgets is disgusting. The poster never said that." }
+      - type: more
+        title: What about translations?
+        text: |
+          The report was first told in Arabic. When you read it in English, a translator has chosen the English words. Two careful translators might write "intentions" or "what a person means to do". The source is the same.
+
+          That is why this course gives a reference for every report, so that anyone can look it up, and describes the report in the course's own words instead of copying one translation.
+
+  - id: sort
+    title: Sort the talk
+    minutes: 4
+    blocks:
+      - type: sort
+        id: three-kinds
+        evidence: guided
+        prompt: Here are sentences from the talk and around it. Where does each belong?
+        categories:
+          - { id: report, label: "From the report" }
+          - { id: example, label: "The speaker's example" }
+          - { id: conclusion, label: "The speaker's conclusion" }
+        items:
+          - { id: i1, text: "Actions are judged by intentions.", category: report, feedback: "This is what the report teaches." }
+          - { id: i2, text: "Each person receives what they intended.", category: report, feedback: "This is also part of the report." }
+          - { id: i3, text: "\"It is like tidying a room because you care about it, not because you are being watched.\"", category: example, feedback: "A fair example, and a helpful one. It is still the speaker's, not the report's." }
+          - { id: i4, text: "\"Our team lost because some players wanted to show off.\"", category: conclusion, feedback: "This is a guess about what was inside other people. The report gives nobody a way to see that." }
+          - { id: i5, text: "\"If you help for a team point, you get no reward at all.\"", category: conclusion, feedback: "The report does not say this. She has drawn a conclusion of her own and attached it to the report." }
+        after: "Two sentences were the report. One was an example. Two were her own conclusions, and one of those judged other people."
+        hint: "Words such as \"so\", \"that is why\" and \"like\" usually belong to the person retelling."
+
+  - id: repair
+    title: Repair the idea
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A listener says afterwards: "She named Sahih al-Bukhari, so everything she said must be from Sahih al-Bukhari."
+      - type: choice
+        id: covers
+        evidence: guided
+        prompt: What does naming a book actually cover?
+        options:
+          - id: only
+            text: Only the words that come from the book. The rest is the speaker's.
+            correct: true
+            feedback: "Right. A reference is a promise about some of the words, not all of them. The listener's job is to ask which."
+          - id: everything
+            text: Everything the speaker says after naming it, until the end of the talk.
+            feedback: "If that were so, anyone could name a book and then say anything. Think of the poster and the word \"disgusting\"."
+          - id: nothing
+            text: Nothing at all. Naming a book is only a way of sounding more serious.
+            feedback: "A reference is useful. It lets you look the source up and check. What it does not do is cover the speaker's own additions."
+        unsure: "In the worked example, the pupil named the poster. Did the poster say everything the pupil said?"
+        hint: "Think about which words you would find if you opened the book."
+      - type: text
+        text: |
+          A fair way to retell a source keeps the three kinds apart: "The report says… An example might be… I think this means…". Then a listener can agree with the source and still question the conclusion.
+
+          One more thing. The speaker said some players "only wanted to show off". Nobody can see another person's intention. Use the report as a mirror for yourself, not as a window into other people.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At a book club, Idris says: "The author writes that the fox waited by the gate all night. That shows foxes are the most patient animals. My uncle says so too."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence belongs to the author?
+        options:
+          - id: fox
+            text: The fox waited by the gate all night.
+            correct: true
+            feedback: "Yes. Idris introduces it with \"the author writes\". It is the only part he says comes from the book."
+          - id: patient
+            text: Foxes are the most patient animals.
+            feedback: "Idris begins this with \"That shows\". He is drawing his own conclusion from the story."
+          - id: everything
+            text: All of it, because Idris has read the book.
+            feedback: "Reading a book does not turn your own ideas into the author's. Listen for where Idris stops reporting and starts explaining."
+        reason:
+          prompt: How can you tell?
+          options:
+            - id: signal
+              text: He says "the author writes" before it, and "That shows" before his own idea.
+              correct: true
+              feedback: "Those little signals mark the join between a source and a reteller."
+            - id: longest
+              text: It is the longest of his three sentences, so it must come from the book itself.
+              feedback: "Length tells you nothing about where words come from."
+            - id: serious
+              text: It sounds more serious and more like a book than his other sentences.
+              feedback: "Anyone can sound serious. Look for words that show who is speaking."
+        unsure: "Find the words Idris uses just before each sentence. Which ones point to the book?"
+        hint: "Idris tells you once where his words come from. Find that place."
+        retry:
+          prompt: "Another one. A friend says: \"The notice says the pool is closed on Monday. They must be fixing a leak. So swimming is cancelled all month.\" Which part is from the notice?"
+          options:
+            - { id: monday, text: "The pool is closed on Monday.", correct: true, feedback: "Yes. That is the only part your friend says the notice says." }
+            - { id: leak, text: "They are fixing a leak.", feedback: "\"They must be\" is your friend guessing at a reason." }
+            - { id: month, text: "Swimming is cancelled all month.", feedback: "\"So\" starts a conclusion. The notice mentions one Monday." }
+
+recall:
+  - { id: is-g06.u1.l3.r1, q: "When someone retells a source, what three kinds of sentence can get mixed together?", a: "What the source says, an example the speaker chose, and the speaker's own conclusion." }
+  - { id: is-g06.u1.l3.r2, q: "A report teaches that actions are judged by intentions. Whose intention can you know?", a: "Your own. The report gives nobody a way to see inside another person." }
+
+explore:
+  - title: Who is who in a report?
+    text: |
+      The report in this lesson is introduced with the name Umar ibn al-Khattab. He is its narrator: he passed on what he heard Prophet Muhammad say. Al-Bukhari, who gathered the collection, lived about two hundred years later.
+
+      So a report involves at least three people: the one whose words are reported, the narrator, and the collector. Which of the three is Umar ibn al-Khattab?
+    source: "h:bukhari-1"
+    answer: "The narrator. Prophet Muhammad is the one whose words are reported, and al-Bukhari is the collector."
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the three sentences of the assembly talk onto paper. Add a fourth: "It is like tidying a room because you care about it, not because you are being watched." With three colours, underline what comes from the report, what is the speaker's example and what is her own conclusion. Then rewrite the talk fairly, beginning: "The report says… I think this means…".

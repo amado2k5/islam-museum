@@ -1,0 +1,232 @@
+name: Deploy School to production
+
+# Production for the school: https://school.islam.museum. Manual only, and the founder's alone: no agent or session
+# starts it, and no push, schedule or other workflow does. It publishes a pack already built and tested by "Build
+# School", the one just reviewed on UAT (give its build_run_id), into the GitHub Environment school-production: bucket
+# islam-museum-school (under school/), Worker islam-museum-school. It touches no page, asset, Worker, bucket or
+# workflow of another product.
+#
+# The Worker and its Custom Domain do not exist until the first release run creates them
+# (school/docs/cloudflare-runbook.md lists what the founder creates first). Start with action "check": it writes
+# nothing.
+#
+# Search engines: the Worker is deployed with ROBOTS = "noindex" (workers/school/wrangler.production.toml), so every
+# page is closed to them, until the founder releases an approved edition and changes that one line to "allow". Only
+# then, and only for a release build, does the last job tell IndexNow which pages changed.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "check: verify the pack and say what would happen, writing nothing. release: publish it and make it live. rollback: make the release before the live one live again."
+        required: true
+        type: choice
+        options: [check, release, rollback]
+        default: check
+      build_run_id:
+        description: "Run id of \"Build School\" to deploy, normally the one just reviewed on UAT. Needed by check and release; ignored by rollback."
+        required: false
+        type: string
+      allow_preview:
+        description: "Publish a preview build: every page labelled as an unreviewed draft, closed to search engines."
+        required: false
+        type: boolean
+        default: false
+      urgent:
+        description: "Founder only: release although another production release of the school started less than an hour ago (a broken host). Default: refused within the hour."
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  deployments: write
+  # Read another run's artifact.
+  actions: read
+
+concurrency:
+  group: school-deploy-production
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  # At most one production release of the school an hour (the repository's R2 cost rule of 28 November 2026). A
+  # "check" writes nothing and is not spaced; a release or rollback is refused when another one started less than an
+  # hour ago. Only runs of this workflow are counted: no other product's release delays the school's, or the reverse.
+  spacing:
+    name: Hourly spacing
+    if: inputs.action != 'check'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Refuse a production release within an hour of the last one
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN: ${{ github.run_id }}
+          URGENT: ${{ inputs.urgent == true }}
+          MINUTES: "60"
+        run: |
+          set -euo pipefail
+          since=$(( $(date -u +%s) - MINUTES * 60 ))
+          blocker=""
+          while read -r id started status url; do
+            [ -n "$id" ] || continue
+            jobs=$(gh api "repos/$REPO/actions/runs/$id/jobs?per_page=100" --jq '[.jobs[] | {name, conclusion}]')
+            [ "$(jq '[.[] | select(.name | contains("check ("))] | length' <<<"$jobs")" = "0" ] || continue
+            [ "$(jq '[.[] | select((.name | startswith("Hourly spacing")) and .conclusion == "failure")] | length' <<<"$jobs")" = "0" ] || continue
+            blocker="run $id started $started ($url)"
+            break
+          done < <(gh api "repos/$REPO/actions/workflows/school-deploy.yml/runs?per_page=30" --jq \
+            ".workflow_runs[] | select(.id != $RUN and .run_started_at != null and .status != \"queued\" and .status != \"pending\" and .status != \"waiting\")
+             | select((.run_started_at | fromdateiso8601) >= $since)
+             | \"\(.id) \(.run_started_at) \(.status) \(.html_url)\"")
+          if [ -z "$blocker" ]; then
+            echo "No production release of the school in the last $MINUTES minutes: this one may go ahead."
+            exit 0
+          fi
+          if [ "$URGENT" = "true" ]; then
+            echo "::warning::urgent: releasing although $blocker"
+            echo "Hourly spacing: **urgent override** used; $blocker." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          echo "::error::The school is released to production at most once an hour (R2 cost rule, 28 November 2026): $blocker."
+          echo "Hourly spacing: **refused**; $blocker. Nothing was published." >> "$GITHUB_STEP_SUMMARY"
+          exit 1
+
+  production:
+    needs: [spacing]
+    if: ${{ !cancelled() && (needs.spacing.result == 'success' || needs.spacing.result == 'skipped') }}
+    uses: ./.github/workflows/school-deploy-env.yml
+    with:
+      environment: production
+      action: ${{ inputs.action }}
+      build_run_id: ${{ inputs.build_run_id }}
+      allow_preview: ${{ inputs.allow_preview }}
+    secrets: inherit
+
+  # After a production release of a reviewed edition only: tell IndexNow (Bing, Yandex and others) which pages of
+  # school.islam.museum were added, changed or removed since the last announcement. The school's own tool
+  # (workers/school/tools/indexnow.mjs); it announces no other host.
+  #
+  # It does not run after a check or a rollback, after a preview was published (its pages are drafts, closed to search
+  # engines), while the Worker is deployed with ROBOTS = "noindex" (a closed host is not announced), when the
+  # repository variable INDEXNOW is "off", or when the release or its smoke test failed. Without the repository secret
+  # SCHOOL_INDEXNOW_KEY it says so and sends nothing.
+  #
+  # It can never undo or fail a release: the release is finished before this job starts, the job may fail without
+  # failing the run (continue-on-error), and nothing here can write to the bucket or the Worker (it has no Cloudflare
+  # or R2 secret and only read access to the repository). "Received" is all it reports: whether and when a search
+  # engine reads a page is the search engine's decision.
+  notify-indexnow:
+    name: Notify IndexNow (school.islam.museum)
+    needs: [production]
+    if: ${{ !cancelled() && needs.production.result == 'success' && inputs.action == 'release' && needs.production.outputs.target == 'release' && needs.production.outputs.robots == 'allow' && vars.INDEXNOW != 'off' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    continue-on-error: true
+    permissions:
+      contents: read
+      # Read the build's artifact and the record of the last announcement.
+      actions: read
+    steps:
+      - name: Is there a key?
+        id: key
+        env:
+          HAS_KEY: ${{ secrets.SCHOOL_INDEXNOW_KEY != '' }}
+        run: |
+          if [ "$HAS_KEY" = "true" ]; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::The repository has no SCHOOL_INDEXNOW_KEY secret: IndexNow was not told about this release."
+            echo "IndexNow: **skipped**, no key is set (SCHOOL_INDEXNOW_KEY). The release is live and is not affected." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/checkout@v7
+        if: steps.key.outputs.present == 'true'
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            workers/school
+      - uses: actions/setup-node@v7
+        if: steps.key.outputs.present == 'true'
+        with:
+          node-version: 22
+      - name: The manifest of the release that is now live
+        if: steps.key.outputs.present == 'true'
+        uses: actions/download-artifact@v8
+        with:
+          name: school-release
+          path: pack
+          run-id: ${{ inputs.build_run_id }}
+          github-token: ${{ github.token }}
+      # The last release that IndexNow received is remembered as an artifact of this workflow (school-indexnow-state:
+      # that release's deploy manifest). It is taken only from a run of this very workflow on main.
+      - name: Find the manifest of the release last announced
+        id: last
+        if: steps.key.outputs.present == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN: ${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          workflow=$(gh api "repos/$REPO/actions/workflows/school-deploy.yml" --jq .id)
+          found=""
+          while read -r run; do
+            [ -n "$run" ] || continue
+            [ "$run" != "$RUN" ] || continue
+            info=$(gh api "repos/$REPO/actions/runs/$run" --jq '"\(.workflow_id) \(.head_branch) \(.event)"')
+            [ "$info" = "$workflow main workflow_dispatch" ] || continue
+            found="$run"
+            break
+          done < <(gh api "repos/$REPO/actions/artifacts?name=school-indexnow-state&per_page=100" --jq \
+            '[.artifacts[] | select(.expired == false)] | sort_by(.created_at) | reverse | .[] | .workflow_run.id')
+          echo "run_id=$found" >> "$GITHUB_OUTPUT"
+          if [ -n "$found" ]; then echo "last announcement: run $found"; else echo "no earlier announcement is on record: every page of this release is new to IndexNow"; fi
+      - name: Download it
+        if: steps.key.outputs.present == 'true' && steps.last.outputs.run_id != ''
+        uses: actions/download-artifact@v8
+        with:
+          name: school-indexnow-state
+          path: last
+          run-id: ${{ steps.last.outputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: Tell IndexNow which pages changed
+        id: notify
+        if: steps.key.outputs.present == 'true'
+        env:
+          INDEXNOW_KEY: ${{ secrets.SCHOOL_INDEXNOW_KEY }}
+          INDEXNOW: ${{ vars.INDEXNOW }}
+          RELEASE_ID: ${{ needs.production.outputs.release_id }}
+        run: |
+          set -uo pipefail
+          previous=()
+          if [ -f last/deploy-manifest.json ]; then previous=(--previous last/deploy-manifest.json); fi
+          code=0
+          node workers/school/tools/indexnow.mjs --current pack/deploy-manifest.json "${previous[@]}" --expect-release "$RELEASE_ID" --result indexnow-result.json --submit | tee indexnow.log || code=$?
+          outcome=$(jq -r '.outcome // "unknown"' indexnow-result.json 2>/dev/null || echo unknown)
+          echo "outcome=$outcome" >> "$GITHUB_OUTPUT"
+          {
+            echo "### IndexNow: $outcome"
+            echo
+            echo '```'
+            cat indexnow.log
+            echo '```'
+            echo
+            echo "Received is not indexed: whether and when a search engine reads or lists a page is its own decision."
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$code" != "0" ]; then echo "::warning::IndexNow was not told about this release (outcome: $outcome). The release itself is live and is not affected; the next release announces what this one did not."; fi
+          exit "$code"
+      - name: Remember what was announced
+        if: steps.notify.outputs.outcome == 'received' || steps.notify.outputs.outcome == 'nothing-to-send'
+        run: |
+          set -euo pipefail
+          mkdir state
+          cp pack/deploy-manifest.json indexnow-result.json state/
+      - uses: actions/upload-artifact@v7
+        if: steps.notify.outputs.outcome == 'received' || steps.notify.outputs.outcome == 'nothing-to-send'
+        with:
+          name: school-indexnow-state
+          path: state
+          if-no-files-found: error
+          retention-days: 90

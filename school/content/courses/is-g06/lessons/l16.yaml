@@ -1,0 +1,265 @@
+id: is-g06.u4.l16
+unit: is-g06.u4
+number: 16
+slug: two-notices
+title: Two notices
+question: Can help embarrass someone?
+outcome:
+  id: is-g06.u4.o16
+  can: choose and rewrite a donation announcement so that it protects the dignity of the people who gave and the people who received
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: dignity, term: dignity, plain: "a person's worth and self-respect, which nobody should be made to lose" }
+  - { id: favour, term: reminder of a favour, plain: "telling someone again what you did for them, so that they feel they owe you" }
+  - { id: discreet, term: discreet, plain: "done quietly and with care, so that nobody is put on show" }
+sources: ["q:2:262-264", "q:2:271"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class has collected money for winter coats. The coats are for two families in the school who need them this year. Now someone has to write a notice for the corridor. Two drafts are on the teacher's desk.
+      - type: inspect
+        id: drafts
+        prompt: Open each draft and read it.
+        clues:
+          - { id: a, label: Draft A, reveal: "\"We raised enough for six coats for Rami's family and Lina's family, who cannot afford any. Top giver: Karim! Rami and Lina, don't forget who helped you.\"" }
+          - { id: b, label: Draft B, reveal: "\"Our class collected enough for six winter coats. The school office will pass them on privately. Two pupils counted the money, and the total is on the record sheet. Thank you to everyone who took part.\"" }
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The class gave real help. Can a notice about that help still hurt someone?
+        options:
+          - id: words
+            text: Yes. The gift is good, but the words that follow it can embarrass the people who were helped.
+            correct: true
+            feedback: "That is what this lesson looks at. Keep Draft A in mind as you read the verses."
+          - id: gift
+            text: No. If the gift is good, nothing said afterwards can spoil it.
+            feedback: "Many people think so. The verses you are about to read speak about exactly this: what comes after a gift."
+          - id: never
+            text: Yes. So nobody should ever mention giving in public at all.
+            feedback: "You have seen that words can hurt, and that matters. But is every public word about giving harmful? Look at Draft B again, and read on."
+        unsure: "Imagine being one of the pupils named in Draft A. How would the corridor feel that morning?"
+        hint: "Read Draft A again and ask whose names are in it, and why."
+
+  - id: read
+    title: Read what follows a gift
+    minutes: 4
+    blocks:
+      - type: listen
+        id: verses
+        ref: "q:2:262-264"
+        intro: "These three verses are about what happens after someone gives. The English is from 1930. In it, \"almsgiving\" means giving charity, \"reproach\" means reminding a person of the favour you did them, and \"injury\" means hurting them."
+        phrases:
+          - { ref: "q:2:262", gist: "People who give for Allah's sake, and do not follow their gift with reminders of the favour or with hurt, have their reward with their Lord. They will have nothing to fear, and they will not grieve." }
+          - { ref: "q:2:263", gist: "A kind word and forgiveness are better than charity that is followed by hurt." }
+          - { ref: "q:2:264", gist: "Believers are told not to cancel their charity with reminders and hurt. That would be like a person who spends only to be seen. The verse pictures a rock with a little soil on it: heavy rain washes the soil away and leaves the rock bare." }
+        note: "Only Allah knows who spends only to be seen. We never use verse 264 to point at anyone."
+      - type: gloss
+        term: favour
+      - type: source
+        ref: "q:2:271"
+        teach_heading: What this verse says
+        teach: |
+          This verse says that if you give charity openly, that is good. If you keep it hidden and give it to the poor, that is better for you, and it makes up for some of your wrong deeds. Allah knows what you do.
+        applies: |
+          We use the verse for two points. Giving that others can see is not wrong in itself: the verse calls it good. And quiet giving to people in need is better, which also protects their *dignity*. The verse does not ask us to judge why someone else gave openly.
+      - type: gloss
+        term: dignity
+      - type: gloss
+        term: discreet
+      - type: text
+        text: |
+          Put the two passages together. The gift is one thing. What follows the gift is another. A reminder of the favour, or a hurtful word, can undo the good.
+
+          So a careful notice is *discreet*. It asks one question of every sentence: could this embarrass someone? That means the people who received, the people who gave a little, and the people who could give nothing.
+      - type: example
+        title: A worked example
+        setup: "Test one sentence from Draft A: \"Rami and Lina, don't forget who helped you.\""
+        moves:
+          - { label: "Who could be hurt?", text: "Rami and Lina. The whole corridor now knows that their families needed coats." }
+          - { label: "What do the verses say?", text: "Do not follow charity with reminders of the favour (2:262 and 2:264)." }
+          - { label: What to do, text: "Take the sentence out. Thank the givers without naming the receivers." }
+
+  - id: try
+    title: Choose a notice
+    minutes: 4
+    blocks:
+      - type: case
+        id: notice
+        evidence: guided
+        prompt: The teacher asks which notice should go on the wall. What do you say?
+        note: You can open every choice and change your mind. Nothing is marked against you.
+        branches:
+          - id: a
+            label: Put up Draft A
+            outcome: "By lunchtime everyone knows which two families needed coats. Rami stays in the classroom at break. Some pupils who gave a few coins feel that their gift did not matter beside the \"top giver\"."
+            follow:
+              type: choice
+              id: mend
+              prompt: You want to mend Draft A. Which change matters most?
+              options:
+                - id: names
+                  text: Take out the names of the two families, and the line telling them not to forget.
+                  correct: true
+                  feedback: "Yes. Those lines put the receivers on show and remind them of the favour. That is what the verses warn about."
+                - id: amounts
+                  text: Add the exact amount each pupil gave beside each name, so that it is fair to everyone.
+                  feedback: "That would rank the whole class. Pupils who could give little or nothing would be put on show as well."
+                - id: shorter
+                  text: Make the notice much shorter, but keep every name in it.
+                  feedback: "Length is not the problem. The names of the people who were helped would still be there for everyone to read."
+              unsure: "Who is embarrassed by Draft A? Which words do it?"
+              hint: "Find the lines that are about the people who received."
+          - id: b
+            label: Put up Draft B
+            outcome: "The corridor reads that six coats were bought and that the money was counted and recorded. Nobody learns who received them. The office passes them on quietly."
+            follow:
+              type: choice
+              id: public
+              prompt: "A classmate says, \"Draft B is still public. Isn't public giving showing off?\" What do you answer?"
+              options:
+                - id: well
+                  text: "\"Qur'an 2:271 calls open giving good. Draft B tells people what was done, and it embarrasses nobody.\""
+                  correct: true
+                  feedback: "Yes. Being public is not the fault. Hurting or shaming someone is. And nobody can see why another person gave."
+                - id: hide
+                  text: "\"You're right. We should hide the whole collection and keep no record.\""
+                  feedback: "Then nobody could trust what happened to the money. A total and a record protect everyone, and they name no one."
+                - id: judge
+                  text: "\"Only people who want praise put up notices.\""
+                  feedback: "That claims to know what is in people's hearts. Nobody can see that. Look at what the notice does: does it hurt anyone?"
+              unsure: "What does verse 2:271 say about giving openly? Does it call it bad?"
+              hint: "The verse has two parts: one about open giving and one about hidden giving."
+          - id: none
+            label: Put up no notice at all
+            outcome: "Nobody is embarrassed. But pupils start asking where the money went, and a rumour begins that some of it is missing."
+            follow:
+              type: choice
+              id: record
+              prompt: What would have prevented the rumour without naming anyone?
+              options:
+                - id: total
+                  text: A short notice with the total and where it went, naming no giver or receiver.
+                  correct: true
+                  feedback: "Yes. That is being open about the money and discreet about the people."
+                - id: list
+                  text: A list of every giver and the amount each one gave.
+                  feedback: "That answers the question about the money, but it puts every pupil's gift on show, including those who could give little."
+                - id: stop
+                  text: Telling everyone to stop asking questions about the money.
+                  feedback: "Asking where shared money went is fair. A clear record answers the question kindly."
+              unsure: "Which facts about the money can be shared without pointing at any person?"
+              hint: "Think of numbers and steps, not names."
+          - id: unsure
+            label: I am unsure
+            outcome: "That is an honest place to start. Go through Draft A one sentence at a time."
+            follow:
+              type: sort
+              id: keep
+              prompt: Keep the sentence, or take it out?
+              categories:
+                - { id: keep, label: Keep it }
+                - { id: out, label: Take it out }
+              items:
+                - { id: k1, text: "\"We raised enough for six coats.\"", category: keep, feedback: "It says what was done and names nobody." }
+                - { id: k2, text: "\"For Rami's family and Lina's family, who cannot afford any.\"", category: out, feedback: "It tells the whole school who needed help." }
+                - { id: k3, text: "\"Top giver: Karim!\"", category: out, feedback: "Thanking people openly can be fine. Ranking them is the trouble: it can make those who gave little feel that their gift did not matter." }
+                - { id: k4, text: "\"Rami and Lina, don't forget who helped you.\"", category: out, feedback: "This is a reminder of the favour, the very thing verses 2:262 and 2:264 warn about." }
+              after: "Now go back and open the other choices."
+              hint: "Ask of each sentence: could it embarrass someone who was helped, or someone who gave less?"
+
+  - id: repair
+    title: Rewrite it
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Here is a likely mistake: deciding that any giving people can see must be showing off. Verse 2:271 does not say that. It calls open giving good and quiet giving to the poor better. And nobody can look into another person's heart.
+
+          So do not ask, "Why did they really give?" Ask, "Could this hurt or embarrass anyone?"
+      - type: teachback
+        id: rewrite
+        prompt: "Rewrite Draft A on paper, or say it aloud, so that it protects everyone's dignity. Use no more than three sentences."
+        model: |
+          Our class collected enough for six winter coats. The school office will pass them on privately. Thank you to everyone who took part, in whatever way you could.
+        criteria:
+          - "It says what was collected or bought."
+          - "It does not name or hint at who received the help."
+          - "It thanks people without ranking them or reminding anyone of a favour."
+      - type: choice
+        id: thanks
+        evidence: guided
+        prompt: "A baker, Mr Jamal, baked forty loaves for the school fair, and he is happy to be thanked. Is it wrong to write \"Thank you to Mr Jamal for the bread\" in the fair programme?"
+        options:
+          - id: fine
+            text: No. He agreed, nobody is embarrassed by it, and open giving can be good.
+            correct: true
+            feedback: "Yes. A public thank-you is not automatically wrong. Use the same test as before: could it hurt or embarrass anyone? Here it does not."
+          - id: showoff
+            text: Yes. Being thanked in public means he was showing off.
+            feedback: "That guesses at what is in his heart, which nobody can see. Verse 2:271 calls open giving good. Ask whether the thank-you hurts anyone."
+          - id: always
+            text: Yes. Givers must never be named, whatever happens.
+            feedback: "The trouble in Draft A was naming the people who needed help and ranking the givers. A thank-you that a giver is glad to have harms nobody."
+        unsure: "Run the test: is anyone hurt or embarrassed by this sentence? Did he agree to it?"
+        hint: "Compare it with Draft A. Who was put on show there, and who is here?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A chess club has bought new boards with gifts from its members. One family also paid the club fee for a member, Sari, whose family could not pay. The club secretary drafts a message to all the members.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which message protects dignity?
+        options:
+          - id: quiet
+            text: "\"Thanks to members' gifts we have six new boards. The accounts are on the club table for anyone to see.\""
+            correct: true
+            feedback: "Yes. It is open about the money, and it says nothing about who could not pay. The help with the fee stays private."
+          - id: named
+            text: "\"Thanks to the Hadi family, who paid Sari's fee because her family could not.\""
+            feedback: "It thanks one family by telling everyone about another family's need. Sari is put on show."
+          - id: remind
+            text: "\"Sari, remember to thank the family that paid for you at every meeting.\""
+            feedback: "This reminds her of the favour in front of everyone, again and again. That is what verses 2:262 and 2:264 warn about."
+        reason:
+          prompt: What test did you use?
+          options:
+            - id: hurt
+              text: Whether any sentence could embarrass or hurt someone.
+              correct: true
+              feedback: "Right. That test looks at what the words do. It needs no guess about anyone's heart."
+            - id: secret
+              text: Whether everything is kept secret.
+              feedback: "Not everything should be secret. The accounts are open, and that is good. It is a person's need that stays private."
+            - id: praise
+              text: Whether the givers get enough praise.
+              feedback: "Thanks are fine. The test is the effect on the people who were helped and on those who gave little."
+        unsure: "In each message, look for a person who might wish they had not been mentioned."
+        hint: "A message can be open about money and still say nothing about a person's need."
+        retry:
+          prompt: "Another one. After a flood, a street collects blankets. Which notice on the street board protects dignity?"
+          options:
+            - { id: count, text: "\"Forty blankets were collected and handed to the families who asked. Thank you, everyone.\"", correct: true, feedback: "Yes. It reports what was done and names nobody who needed a blanket." }
+            - { id: door, text: "\"Blankets went to numbers 4, 9 and 12, who lost everything.\"", feedback: "House numbers point at families as surely as names do." }
+            - { id: owe, text: "\"We hope the families we helped will remember this street's kindness.\"", feedback: "It names nobody, but it follows the gift with a reminder of the favour. Thanks to the givers would be enough." }
+
+recall:
+  - { id: is-g06.u4.l16.r1, q: "According to Qur'an 2:262 to 264, what can undo the good of a gift?", a: "Following it with reminders of the favour, or with hurtful words. A kind word and forgiveness are better than charity followed by hurt." }
+  - { id: is-g06.u4.l16.r2, q: "Does Qur'an 2:271 say that giving openly is wrong?", a: "No. It calls giving openly good, and giving quietly to the poor better. So ask whether anyone could be hurt, and do not guess at another person's reasons." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy Draft A onto paper: "We raised enough for six coats for Rami's family and Lina's family, who cannot afford any. Top giver: Karim! Rami and Lina, don't forget who helped you." Underline in one colour every word that names or points at someone who received help. Underline in another colour any reminder of the favour. Then write a new notice of no more than three sentences that keeps the good news and protects everyone. Tick three checks: it says what was done, it names no receiver, it ranks nobody. The answers are on the answer page for this lesson.

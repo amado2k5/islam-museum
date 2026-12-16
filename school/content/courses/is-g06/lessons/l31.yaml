@@ -1,0 +1,201 @@
+id: is-g06.u8.l31
+unit: is-g06.u8
+number: 31
+slug: the-dripping-tap
+title: The dripping tap
+question: What is worth saving?
+outcome:
+  id: is-g06.u8.o31
+  can: say what two sources teach about not wasting and about planting, and tell a modern project apart from the original teaching
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: waste, term: waste, plain: "using more than is needed, or letting something useful be lost" }
+  - { id: sadaqah, term: sadaqah, plain: "charity: something good given or done for others, hoping for reward from Allah" }
+  - { id: original, term: original teaching, plain: "what a source itself says, before anyone builds a plan on it" }
+sources: ["q:7:31", "h:bukhari-2320"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Behind the school hall is a small yard. A tap on the wall drips, one drop every second, straight into a drain. An empty bucket lies upside down nearby. A few steps away stands a seedling with a label: "Class 6". Its leaves are hanging down.
+      - type: figure
+        asset: u8-tap-and-seedling
+        state: before
+      - type: inspect
+        id: yard
+        prompt: Look closely at the yard. What can you find?
+        clues:
+          - { id: tap, label: The tap, reveal: "It drips about once a second. Nobody has turned it tighter or reported it." }
+          - { id: drain, label: The drain, reveal: "Every drop falls straight into the drain and is gone." }
+          - { id: bucket, label: The bucket, reveal: "It is empty and upside down. Nobody is using it." }
+          - { id: seedling, label: The seedling, reveal: "The soil around it is cracked and dry, and the leaves hang down. The label says \"Class 6\", so somebody planted it on purpose." }
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Put the clues together. What is going wrong in this yard?
+        options:
+          - id: both
+            text: Water is being lost in one place while a plant a few steps away needs it.
+            correct: true
+            feedback: "Yes. Neither problem is big, and each could help with the other. Nobody has joined them up yet."
+          - id: lazy
+            text: Class 6 are lazy and do not care about their plant, so they have let it dry out.
+            feedback: "The picture shows dry soil and a label. It does not show why the soil is dry. Class 6 may be away, or may not know. Keep to what you can see."
+          - id: fine
+            text: Nothing. One drop of water is far too small to matter to anyone.
+            feedback: "One drop is small. But one drop a second is 60 a minute and 3,600 an hour, all day and all night. Small things add up."
+        unsure: "Follow one drop from the tap. Where does it end up? Then look at what the seedling is missing."
+        hint: "Two of the clues are about water. One place has too much and one has too little."
+
+  - id: read
+    title: Read two sources
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:7:31"
+        teach_heading: What this can teach us
+        teach: |
+          This verse speaks to all people, the Children of Adam. It tells them to dress well at every place of worship, and to eat and drink, but not to be wasteful. It says that Allah does not love those who waste.
+        applies: |
+          This lesson uses one part of the verse: *do not be wasteful*. The verse speaks about dress, eating and drinking. It does not mention taps or buckets. Using it for a dripping tap is our step.
+      - type: gloss
+        term: waste
+      - type: source
+        ref: "h:bukhari-2320"
+        teach_heading: What this can teach us
+        teach: |
+          A report in Sahih al-Bukhari (number 2320), narrated by Anas ibn Malik, says that when a Muslim plants a tree or sows a crop, and a bird, a person or an animal eats from it, it counts as charity (*sadaqah*) for the planter. Notice the list. It is not only people.
+        applies: |
+          The report is about planting and who eats from it. It does not mention schools or watering rotas. Caring for a seedling that somebody else planted is our step.
+      - type: gloss
+        term: sadaqah
+      - type: text
+        text: |
+          So what is worth saving? The verse points to what we eat and drink. The report points to a planting that feeds others. Both are easy to overlook: each looks small.
+
+  - id: plan
+    title: Plan the fix
+    minutes: 2
+    blocks:
+      - type: order
+        id: fix
+        evidence: guided
+        prompt: You want to help. Put these steps in a sensible order.
+        items:
+          - { id: water, text: "Pour the caught water onto the seedling's dry soil." }
+          - { id: tell, text: "Tell the caretaker about the dripping tap, and ask whether you may use the bucket." }
+          - { id: look, text: "Come back in a week. Is the tap mended? Is the soil damp?" }
+          - { id: catch, text: "Stand the bucket under the tap to catch the drips." }
+        orders:
+          - [tell, catch, water, look]
+        why: "Asking comes first. The tap and the bucket belong to the school, and the caretaker is the person who can get the tap mended. Then the water has to be caught before it can be used. Looking again after a week is how you find out whether the plan helped."
+        hint: "Which step needs an adult's yes before anything else can happen?"
+      - type: figure
+        asset: u8-tap-and-seedling
+        state: after
+        caption: "The same yard, with the caretaker's answer."
+
+  - id: repair
+    title: Source or project?
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A week later a poster appears:
+
+          > "GREEN CLUB. The Qur'an tells us to recycle and to fit water meters. Join today!"
+
+          The club is a good idea. But read the poster carefully. The verse says not to be wasteful. Recycling bins and water meters are *modern* ways people have chosen to act on that. They are not in the source's own words.
+      - type: gloss
+        term: original
+      - type: example
+        title: A worked example
+        setup: "A sign by the wash basins says: \"Qur'an 7:31 tells us to turn off the tap while we soap our hands.\""
+        moves:
+          - { label: What the source says, text: "Eat and drink, but do not be wasteful." }
+          - { label: What the sign added, text: "The tap and the soap. The verse mentions neither." }
+          - { label: Is the idea good?, text: "Yes. Turning off the tap is a sensible way to waste less." }
+          - { label: A more careful sign, text: "\"Qur'an 7:31 says not to be wasteful. One way to act on that: turn off the tap while you soap your hands.\"" }
+      - type: sort
+        id: origin
+        evidence: guided
+        prompt: "Sort each line. Is it what a source says, or a modern project inspired by it?"
+        categories:
+          - { id: source, label: "The original teaching" }
+          - { id: project, label: "A modern project" }
+        items:
+          - { id: o1, text: "Eat and drink, but do not be wasteful.", category: source, feedback: "This is what Qur'an 7:31 says." }
+          - { id: o2, text: "A water-saving club that puts buckets under dripping taps.", category: project, feedback: "A good plan made by people today. The verse does not mention clubs or buckets." }
+          - { id: o3, text: "When a Muslim plants and a bird, a person or an animal eats from it, that counts as charity.", category: source, feedback: "This is what the report in Sahih al-Bukhari (2320) says." }
+          - { id: o4, text: "A rota (a list of turns), so that each class waters the seedling for one week.", category: project, feedback: "A fair, practical plan. The report speaks about planting. The rota is a way of caring for what was planted." }
+          - { id: o5, text: "A recycling bin for paper in every classroom.", category: project, feedback: "Recycling bins are a modern way to waste less. Neither source mentions them." }
+          - { id: o6, text: "Allah does not love those who waste.", category: source, feedback: "This is how Qur'an 7:31 ends." }
+        after: "A modern project can be excellent. It goes wrong only when someone says that the source itself commands it."
+        hint: "Ask of each line: could I point to this in the verse or the report?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A leaflet is handed out at a community hall. It says: "Sahih al-Bukhari says every school must have a vegetable garden." You remember the report in Sahih al-Bukhari about planting.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence is the most accurate?
+        options:
+          - id: careful
+            text: The report says that when a Muslim plants and a bird, a person or an animal eats from it, that counts as charity. A school garden is one modern way to act on it.
+            correct: true
+            feedback: "Yes. This keeps the report's own teaching and the modern project apart, and it is fair to both."
+          - id: must
+            text: The leaflet is right. The report is about planting things that people, birds and animals can eat, so it orders every school to have a garden of its own.
+            feedback: "The report mentions no schools and gives no order about them. It says that planting which others eat from counts as charity for the Muslim who planted. The leaflet added \"every school must\"."
+          - id: nothing
+            text: The leaflet is wrong. The report does not mention schools at all, so a school garden has nothing to do with what the report teaches.
+            feedback: "A garden is a fine way to act on the report. The leaflet's only mistake is saying that the report itself demands one."
+        reason:
+          prompt: What did the leaflet add to the report?
+          options:
+            - id: must
+              text: "The words \"every school must\"."
+              correct: true
+              feedback: "Right. The report describes a good deed and how it counts. It does not turn it into a rule for schools."
+            - id: good
+              text: The idea that planting is a good deed.
+              feedback: "That idea is in the report itself. Look for the part you could not point to in the source."
+            - id: eats
+              text: The mention of a bird, a person or an animal.
+              feedback: "Those three are named in the report. The leaflet did not add them. It did not even mention them."
+        unsure: "Say what the report says in one sentence. Then compare it with the leaflet, word by word."
+        hint: "Look for a word in the leaflet that gives an order."
+        retry:
+          prompt: "Another one. A sign beside a park pond says: \"The Qur'an forbids plastic bottles.\" Which response is the most careful?"
+          options:
+            - { id: careful, text: "\"Qur'an 7:31 says not to be wasteful. One way to act on that here: bring a bottle you can refill.\"", correct: true, feedback: "Yes. It says what the verse teaches, and then offers the modern idea as one way to act on it." }
+            - { id: same, text: "The sign is fine. Plastic bottles are a kind of waste, so the verse is really about plastic.", feedback: "The verse says not to be wasteful when eating and drinking. It does not mention plastic. Linking the two is a step taken by people today, and the sign should say so." }
+            - { id: remove, text: "Take the sign down. A verse of the Qur'an should never be linked to anything modern.", feedback: "People often link a teaching to a modern idea, and that can help. What matters is saying honestly which part is the verse and which part is our plan." }
+
+recall:
+  - { id: is-g06.u8.l31.r1, q: "What does Qur'an 7:31 say about eating and drinking?", a: "Eat and drink, but do not be wasteful. It adds that Allah does not love those who waste." }
+  - { id: is-g06.u8.l31.r2, q: "A poster says that a report in Sahih al-Bukhari orders every class to run a recycling club. What is the careful way to put it?", a: "Say what the source says, then what people added. The report in Sahih al-Bukhari (2320) says that when a Muslim plants and a bird, a person or an animal eats from it, that counts as charity. A club is a modern project inspired by teachings like this. It is not in the source's words." }
+
+explore:
+  - title: Count the drops
+    text: |
+      The tap in the story drips once a second. Work out how many drops fall in one minute, in one hour, and in a school day of six hours.
+
+      This is arithmetic about a made-up tap, not a measurement of a real one. Real taps drip at different speeds. If a tap is dripping where you are, the useful thing is to tell the adult who looks after the building.
+    answer: "60 drops in a minute. 3,600 in an hour. 21,600 in six hours."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw the yard: a tap on a wall, a drain under it, an upturned bucket and a drooping seedling with a label. In one colour, draw an arrow to show where the water goes now. In another colour, draw where it could go. Write the four steps of the fix in order. Then fold a second sheet in half. Write "The source says" on one half and "People added a plan" on the other, and sort the six lines from the lesson. The answers are on the answer page for this lesson.

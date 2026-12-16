@@ -1,0 +1,191 @@
+id: is-g06.u7.l28
+unit: is-g06.u7
+number: 28
+slug: four-boxes-in-a-row
+title: Four boxes in a row
+question: Why are so many places connected to Hajj?
+outcome:
+  id: is-g06.u7.o28
+  can: follow a teaching diagram of places connected to Hajj, give two purposes of gathering from the Qur'an, and say why the diagram is not a travel guide
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: hajj, term: Hajj, plain: "the pilgrimage to Makkah, a journey of worship made at a set time of the year" }
+  - { id: pilgrim, term: pilgrim, plain: "a person who travels to a holy place as an act of worship" }
+  - { id: diagram, term: teaching diagram, plain: "a simple drawing that helps you learn an idea and leaves out real sizes and distances" }
+sources: ["q:22:27-29", "q:2:198-200"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hana's aunt has come back from Hajj and keeps mentioning names: Makkah, Mina, Arafat, Muzdalifah. Hana is puzzled. "I thought Hajj was one place. Why so many?"
+
+          Her brother draws four boxes in a row and writes a name in each. "Now you could find your way."
+      - type: figure
+        asset: u7-hajj-route
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What are the four boxes good for?
+        options:
+          - id: names
+            text: Learning the names of places connected to Hajj, and seeing that pilgrims move between them.
+            correct: true
+            feedback: "Yes. The drawing teaches names and one idea: Hajj is not a single spot. That is a real help to Hana. It is also all the drawing can do."
+          - id: travel
+            text: Planning a real journey, with how far to go and when.
+            feedback: "Look at the boxes. They are all the same size and sit in a neat row. There are no distances, no times and no directions. Was this drawing made for travelling?"
+          - id: nothing
+            text: Nothing. A drawing cannot teach anything about Hajj.
+            feedback: "It can teach something: the names, and the idea that pilgrims move from place to place. It simply cannot do the job of a guide."
+        unsure: "That is fine. List what you can read in the drawing. Then list what a traveller would need to know. Do the lists match?"
+        hint: "The note under the boxes tells you what kind of drawing this is."
+
+  - id: read
+    title: Read the sources
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: hajj
+      - type: gloss
+        term: pilgrim
+      - type: source
+        ref: "q:22:27-29"
+        teach: |
+          These verses tell of a call to all people to make the pilgrimage. People will come on foot and on lean camels, from every deep valley. They come to witness things that benefit them, and to mention Allah's name on appointed days. They are to eat and to feed the poor, then complete their rites, the acts of the pilgrimage, and go round the ancient House.
+        applies: |
+          Scholars explain that the ancient House is the Ka'bah in Makkah. We are looking for reasons for gathering, not for the steps of Hajj. The passage gives two: remembering Allah together, and benefit for people, including food for the poor.
+      - type: source
+        ref: "q:2:198-200"
+        teach: |
+          These verses say there is no blame in seeking the bounty of your Lord. When the crowd moves on from Arafat, they are to remember Allah at the sacred monument. Then they are to move on from where the people move on, and ask Allah's forgiveness. When the rites are complete, they are to remember Allah as they remember their fathers, or more.
+        applies: |
+          Here the Qur'an names a place, Arafat, and a landmark, the sacred monument. Scholars explain that this landmark is at Muzdalifah. Notice the pattern: people move together and keep remembering Allah.
+      - type: text
+        text: |
+          So why so many places? Because Hajj is a gathering that moves. People come from far away and go from place to place together. On the way they remember Allah, and people benefit.
+      - type: gloss
+        term: diagram
+      - type: example
+        title: A worked example
+        setup: "Take one box from the diagram and ask three questions about it."
+        moves:
+          - { label: The box, text: "Arafat." }
+          - { label: "Is it named in today's passages?", text: "Yes. Qur'an 2:198 speaks of the people moving on from Arafat." }
+          - { label: "What happens next?", text: "They are to remember Allah at the sacred monument." }
+          - { label: What the box cannot tell you, text: "How far, how long or which way." }
+
+  - id: try
+    title: Follow the boxes
+    minutes: 4
+    blocks:
+      - type: inspect
+        id: boxes
+        prompt: Open each box. What do today's passages say about it?
+        clues:
+          - { id: makkah, label: Makkah, reveal: "Qur'an 22:29 speaks of going round the ancient House. Scholars explain that this is the Ka'bah, which is here." }
+          - { id: mina, label: Mina, reveal: "A place near Makkah that is connected to Hajj. It is not named in the two passages you read today." }
+          - { id: arafat, label: Arafat, reveal: "Named in Qur'an 2:198, which speaks of the people moving on from it together." }
+          - { id: muzdalifah, label: Muzdalifah, reveal: "Scholars explain that the sacred monument of Qur'an 2:198 is here. Pilgrims are told to remember Allah at it." }
+      - type: sort
+        id: purposes
+        evidence: guided
+        prompt: The two passages give reasons for gathering. Sort each line by its purpose.
+        categories:
+          - { id: remember, label: "Remembering Allah together" }
+          - { id: benefit, label: "Benefit and care for people" }
+        items:
+          - { id: p1, text: "Mentioning Allah's name on appointed days.", category: remember, feedback: "This is remembering Allah, and the passage ties it to set days that everyone shares." }
+          - { id: p2, text: "Feeding the poor.", category: benefit, feedback: "Qur'an 22:28 tells the pilgrims to eat and to feed the poor. The gathering reaches people in need." }
+          - { id: p3, text: "Remembering Allah at the sacred monument.", category: remember, feedback: "Qur'an 2:198 names the place where the people are to remember Him." }
+          - { id: p4, text: "Witnessing things that benefit them.", category: benefit, feedback: "Qur'an 22:28 gives benefit as a reason for coming." }
+          - { id: p5, text: "Seeking the bounty of your Lord.", category: benefit, feedback: "Qur'an 2:198 says there is no blame in this. The translator adds \"by trading\" in brackets to explain it." }
+          - { id: p6, text: "Asking Allah's forgiveness.", category: remember, feedback: "Qur'an 2:199 tells the people to ask forgiveness as they move on together. It is part of turning to Allah." }
+        after: "Two purposes run through both passages: remembering Allah together, and benefit for people."
+        hint: "Ask of each line: is it mainly about turning to Allah, or about good reaching people?"
+
+  - id: repair
+    title: Repair the idea
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Hana's brother said, "Now you could find your way." That is the mistake to repair.
+      - type: choice
+        id: borrow
+        evidence: guided
+        prompt: Next year a neighbour is going on Hajj and asks to borrow the four-box drawing to plan the trip. What is the best answer?
+        options:
+          - id: guide
+            text: "\"This drawing only teaches the names. For the real journey, follow your Hajj group's guidance and ask a scholar you trust.\""
+            correct: true
+            feedback: "Yes. The diagram is not to scale and gives no times, distances or instructions. Travel plans and the details of the rites come from people whose job that is."
+          - id: follow
+            text: "\"Of course. Just follow the boxes from left to right.\""
+            feedback: "The boxes show names in a tidy row. They do not show the days, the distances or what to do. As a plan, they could send someone badly wrong."
+          - id: add
+            text: "\"I'll add the distances from memory, and then it will be a map.\""
+            feedback: "Guessed numbers would make the drawing look more exact than it is. A neat drawing with wrong distances is riskier than one that says \"not to scale\"."
+        unsure: "What does a traveller need that the four boxes do not have?"
+        hint: "Read the note under the boxes once more."
+      - type: text
+        text: |
+          A teaching diagram gives names and an idea. Travel guidance says what to do, where and when. Those are different jobs.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A poster about the town's food festival shows three labelled boxes: the square, the riverside and the old hall. A visitor asks two things. "Is the festival all in one place?" And: "Which bus do I take to the old hall on Saturday?"
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which question can the poster help with?
+        options:
+          - id: why
+            text: The first. It shows that one festival is spread across several places.
+            correct: true
+            feedback: "Yes. The poster teaches an idea: one event, several places. That is the job of a teaching diagram."
+          - id: bus
+            text: The second. The boxes show the way to the old hall.
+            feedback: "The boxes show that the old hall is part of the festival. They show no roads, stops or times. Which question is about an idea, not a journey?"
+          - id: both
+            text: Both. Any poster with places on it is a map.
+            feedback: "Places on a poster do not make it a map. A map has scale and routes. Check what this poster actually shows."
+        reason:
+          prompt: Why can the poster not answer the other question?
+          options:
+            - id: no-routes
+              text: It has no routes, times or distances. It was made to explain, not to guide.
+              correct: true
+              feedback: "Right. The visitor needs current travel information, from a timetable or from someone who knows."
+            - id: old
+              text: Posters are always out of date, so nothing written on them can ever be trusted.
+              feedback: "This poster may be quite new. Its age is not the problem. Ask what kind of information it holds."
+            - id: small
+              text: The boxes are too small to hold the name of the bus stop.
+              feedback: "Bigger boxes would still hold no bus numbers. The poster was made for a different job."
+        unsure: "One question is about an idea. The other is about getting somewhere on a certain day. Which one does a row of boxes suit?"
+        hint: "The poster is the festival's version of the four boxes."
+        retry:
+          prompt: "Another one. A pupil sums up today's passages like this: \"People gather for Hajj only to trade.\" Which correction fits the passages?"
+          options:
+            - { id: two, text: "\"The passage says seeking bounty is no sin. But the passages also name remembering Allah together, and feeding the poor.\"", correct: true, feedback: "Yes. Qur'an 2:198 says there is no blame in seeking bounty. Both passages return again and again to remembering Allah, and 22:28 adds feeding the poor." }
+            - { id: forbid, text: "\"No. The passages forbid all trade, so nobody may buy or sell anything on the journey.\"", feedback: "Qur'an 2:198 says there is no blame in seeking the bounty of your Lord. Keep to what the passage says." }
+            - { id: only, text: "\"Yes. Trade is the only purpose the passages name, so that must be why people gather.\"", feedback: "Read the passages again. Remembering Allah is named several times, and feeding the poor is named too." }
+
+recall:
+  - { id: is-g06.u7.l28.r1, q: "Name two purposes of gathering that the Qur'an passages give for Hajj.", a: "Remembering Allah together, on appointed days and at named places. And benefit for people, including feeding the poor." }
+  - { id: is-g06.u7.l28.r2, q: "Why is the four-box drawing not a travel guide?", a: "It is a teaching diagram. It shows names and one idea, and it is not to scale. It gives no distances, times or instructions. A real journey needs proper guidance." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw four boxes in a row and label them Makkah, Mina, Arafat and Muzdalifah. Under the row write: "A teaching diagram. Not to scale and not a guide for travel." Beside each box, note whether today's passages name it. On the back, write the two purposes of gathering as two headings. Under each heading, put one line from the passages in your own words.

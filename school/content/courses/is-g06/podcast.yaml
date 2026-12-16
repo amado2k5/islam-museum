@@ -1,0 +1,235 @@
+# The companion episode for Islamic Studies 6: one episode for the whole course (plan section 16).
+# This is an episode PACKET and a DRAFT SCRIPT. No audio exists yet. The page says so, and the
+# release gate stays closed until a recording has been made, checked line by line against this
+# script, and approved (audio.status: approved, with the file's size and SHA-256).
+#
+# A line with `quote:` is not typed here: the build takes the exact English wording from the
+# frozen snapshot. Qur'an recitation is never given to a machine voice.
+id: is-g06.podcast
+episode: IS-G06-EN-01
+course_edition: "2026.12-draft.1"
+title: "The missing box: what do we really know?"
+language: en
+target_minutes: 12
+question: What should happen between hearing something and passing it on?
+summary: |
+  A donation box has gone from the hall, and a message says the money was taken. Two voices walk through the whole course in twelve minutes: checking news, choosing words, intention, getting ready for prayer, fasting and giving, stories and the people who carried them, and fairness. You are asked to pause and answer seven times.
+key_ideas:
+  - A picture or a message shows one moment. The explanation that travels with it is a guess until someone checks.
+  - What you can choose is your own next step and your own reason. You cannot see into another person's heart.
+  - A source says one thing. The person retelling it, and the use we make of it today, are something else. Ask which is which.
+pause_questions:
+  - What does the photograph show, and what does it not show?
+  - What would a fair correction sound like, and who should hear it?
+voices:
+  - id: guide
+    role: Guide
+  - id: learner
+    role: Learner
+  - id: reciter
+    role: Reciter
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by two adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such; no real pupil's voice. Recitation of Qur'an 49:6: a human reciter, under a written licence that allows free redistribution; not yet chosen. Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: is-g06.podcast.c1
+    start: "0:00"
+    title: The empty table
+    action: Pause and say one thing the photograph shows.
+    lessons: [is-g06.u1.l1]
+    lines:
+      - who: guide
+        text: Welcome to Islam Museum School. This is the companion to Islamic Studies 6, Faith in everyday life. It lasts about twelve minutes. The course teaches from within mainstream Sunni Islam. It explains ideas and gives no personal rulings. Seven times I will ask you to pause and answer out loud, or in your head. There are no marks, and nobody is listening to you.
+      - who: learner
+        text: I have a message here. Can I read it?
+      - who: guide
+        text: Go ahead. But first, describe the picture that came with it, for someone who cannot see it.
+      - who: learner
+        text: It is a school hall. There is a table with a cloth on it. Yesterday a blue donation box stood on that table. In the photograph the table is empty, and a pale rectangle on the cloth shows where something used to stand. The time on the picture says five past eight this morning.
+      - who: guide
+        text: And the message?
+      - who: learner
+        text: "It says: \"Someone took the money!\""
+      - who: guide
+        text: Here is your first pause. Say one thing the photograph shows. Only what it shows.
+      - who: guide
+        text: You might have said that the table is empty, or that the picture was taken at five past eight. Both are things you can see. We call that evidence. "Someone took the money" is not in the photograph at all. It is a guess.
+  - id: is-g06.podcast.c2
+    start: "1:30"
+    title: Check first, then choose your words
+    action: Name the part of the message that nobody has checked.
+    lessons: [is-g06.u1.l1, is-g06.u1.l2]
+    lines:
+      - who: learner
+        text: But the message is from my friend. She would not lie to me.
+      - who: guide
+        text: She may be telling you exactly what she saw. An honest person can still pass on a guess. The Qur'an has a verse about checking news before acting on it. Listen to the verse, and then to its meaning in English.
+      - who: reciter
+        text: Recitation of Surah al-Hujurat, verse 6, by a human reciter.
+      - who: guide
+        quote: "q:49:6"
+      - who: guide
+        text: That translation is nearly a hundred years old, so the English sounds old. In plain words, if someone who cannot be trusted brings you news, find out whether it is true before you act on it, so that you do not hurt people by mistake and then feel sorry for what you did. Your friend is not like that person. She may be completely honest. We are taking one idea from the verse. Check first.
+      - who: learner
+        text: So I check. And while I am checking, what do I say to the six people who have already asked me about it?
+      - who: guide
+        text: There is a report in Sahih al-Bukhari, number 6018, narrated by Abu Hurayrah. It says that whoever believes in Allah and the Last Day should say what is good, or stay silent. So you have two choices. "I don't know yet" is a good thing to say.
+      - who: guide
+        text: Pause here. In the message, which part has nobody checked?
+      - who: learner
+        text: That someone took it. And that money is missing at all.
+  - id: is-g06.podcast.c3
+    start: "3:15"
+    title: The part you can choose
+    action: Give a reason for one choice of your own, without guessing what is in someone else's heart.
+    lessons: [is-g06.u1.l3, is-g06.u2.l5, is-g06.u2.l8]
+    lines:
+      - who: learner
+        text: Somebody in my class already said who did it. They said, "He only helps with the collection so that people will think he is good."
+      - who: guide
+        text: Nobody has shown that anything was taken, so no name belongs in this story. And that sentence claims to know why a person does something. A report narrated by Umar ibn al-Khattab, the first one in Sahih al-Bukhari, teaches that actions are judged by the intentions behind them. Your intention is yours to look after. Another person's intention is hidden from you.
+      - who: learner
+        text: So I can ask myself why I want to forward the message. I cannot announce why he helps with the collection.
+      - who: guide
+        text: Exactly. In the course you meet three words that fit together. They come from a well-known report in which a visitor asks Prophet Muhammad about islam, iman and ihsan. Set side by side like this, islam means what a Muslim does, such as prayer and fasting. Iman means what a Muslim believes. Ihsan means doing it with care, remembering that Allah sees you.
+      - who: learner
+        text: And if I trust Allah, do I still have to do the checking myself?
+      - who: guide
+        text: The course looks at a verse that speaks to Prophet Muhammad about leading his community. It puts the steps in order. Ask the people with you for their ideas, decide, and then put your trust in Allah. The course borrows that order. Trust does not replace the plan. It comes with it.
+      - who: guide
+        text: Pause. Think of one choice you could make about this message. Give your own reason for it. Do not give a reason on behalf of anyone else.
+  - id: is-g06.podcast.c4
+    start: "5:00"
+    title: Getting ready, fasting and giving
+    action: Explain one way a gift can protect the dignity of the person who receives it.
+    lessons: [is-g06.u3.l10, is-g06.u4.l13, is-g06.u4.l16]
+    lines:
+      - who: learner
+        text: What was the box for?
+      - who: guide
+        text: It was a class collection in Ramadan. That brings in three more parts of the course. The first is getting ready. Before the prayer a Muslim washes and finds the direction of the Ka'bah in Makkah. The course also asks how to make room for someone who needs support, such as a chair for a person who cannot stand for long. Getting ready is part of the act.
+      - who: guide
+        text: The second is fasting. In the month of Ramadan, Muslims who are able to fast go without food and drink during the day. The passage about it gives fasting a purpose, and it makes things easier for people who are ill or travelling. Communities can begin the month a day apart. The course explains why, and it does not decide anyone's own case.
+      - who: learner
+        text: Is the third one giving?
+      - who: guide
+        text: Yes. Some giving is a duty with rules, called zakat. Some is a free gift, called sadaqah. Here is a verse about how a gift is given.
+      - who: guide
+        quote: "q:2:271"
+      - who: guide
+        text: In plain words, giving openly is good, and giving quietly to someone in need is better for you. A nearby verse warns against spoiling a gift by reminding the person of it or by hurting them.
+      - who: guide
+        text: Pause. How could a class collect money in a way that protects the dignity of the families it helps?
+      - who: learner
+        text: Nobody reads out names. And nobody finds out which family received it.
+  - id: is-g06.podcast.c5
+    start: "6:45"
+    title: Stories, a welcome, and who is speaking
+    action: Separate one detail the source reports from one use we make of it today.
+    lessons: [is-g06.u5.l19, is-g06.u6.l22, is-g06.u7.l26]
+    lines:
+      - who: guide
+        text: Much of what we know arrives as a story, so the course practises reading stories carefully. Here is one from the Qur'an. Prophet Musa arrives at the water of a place called Midian. A crowd of men is watering their flocks. Two women stand apart, holding their flock back. He waters the flock for them, and then he turns aside into the shade. Later, one of the women tells her father to hire him. She says the best person to hire is the strong, the trustworthy.
+      - who: learner
+        text: Does it say what the place looked like?
+      - who: guide
+        text: No. A drawing of that place would be an artist's idea. The passage gives the people, what they did and those two qualities. Keep the two apart. One column is for "the passage says" and the other is for "I imagine".
+      - who: guide
+        text: Here is a second story. When Prophet Muhammad and the Muslims of Makkah migrated to Madinah, the Muslims of Madinah received them. A verse of the Qur'an praises people who love those who came to them for refuge, and who put them before themselves even when they were in need. Scholars explain that these people are those hosts.
+      - who: learner
+        text: How do we know that things like that were said and done?
+      - who: guide
+        text: Much of it reaches us in reports. A report has a narrator, and you can ask who that is. The account of the first revelation is narrated by Aishah. Inside her account are words of comfort that Khadijah said. Long afterwards, al-Bukhari gathered the report into his collection. That makes three people and three different jobs. One spoke, one narrated and one collected.
+      - who: guide
+        text: Pause. From the story at the water of Midian, name one detail the passage reports. Then name one way a person might use it today.
+      - who: learner
+        text: It reports that he watered the flock for the two women and then turned aside into the shade. Today, I might help carry the collection without needing anyone to notice. The second part is mine. It is not in the text.
+  - id: is-g06.podcast.c6
+    start: "8:45"
+    title: The dated note
+    action: Say a fair correction out loud. Then name one time you would go straight to a trusted adult.
+    lessons: [is-g06.u1.l1, is-g06.u8.l29]
+    lines:
+      - who: learner
+        text: I asked the adult who organises the collection, and I was shown a dated note. Can I read it?
+      - who: guide
+        text: Please.
+      - who: learner
+        text: "\"Sealed donation box moved to the office at 7:40 a.m., before the hall opened.\" And it is signed."
+      - who: guide
+        text: So what do we know now?
+      - who: learner
+        text: The box was moved, and it was sealed when it was moved. That happened twenty-five minutes before the photograph. The photograph was real. The table really was empty.
+      - who: guide
+        text: And what do we still not know?
+      - who: learner
+        text: Whether everything is still inside. The note says nothing about counting. So I will not say "all the money is safe" either. That would be another guess.
+      - who: guide
+        text: Well noticed. Now comes the hard part. The first message is still travelling. The last unit of the course opens with a verse about justice. It tells believers to stand firmly for justice, even against themselves, their parents or their relatives. The course takes that idea one step further, to a friend. Your friend sent the guess. A fair correction does not shame her, and it does not hide the mistake.
+      - who: guide
+        text: Pause, and say a correction out loud. Then name one time you would not stop to check anything, and would go straight to a trusted adult.
+      - who: learner
+        text: "I would write: \"The organiser's note says the sealed box was moved to the office at 7:40. Please don't pass on the earlier message.\" And I would go straight to a trusted adult if someone might be in danger or was being hurt. Checking is for rumours. Safety does not wait."
+  - id: is-g06.podcast.c7
+    start: "10:30"
+    title: Your turn
+    action: Answer the new case aloud, compare it with the model, then open any unit you like.
+    lessons: [is-g06.u8.l32]
+    lines:
+      - who: guide
+        text: Here is a different case, and it is all yours. A photograph shows the class plant with its leaves hanging down. The message says, "Nobody watered it all week!" What does the picture show? What is the guess? Where would you check? Pause now and answer.
+      - who: guide
+        text: Here is one model answer. The picture shows a drooping plant on one day. "Nobody watered it all week" is a guess. To check, I would look at the watering chart or ask the teacher who keeps it. Until then, I could water the plant. Yours may be different and still be good.
+      - who: learner
+        text: Is that the whole course?
+      - who: guide
+        text: It is the doorway. The course has eight units. Each one asks a single question, and you can start with any of them. At the end there is an exhibition called "Three things I can explain". You choose one source, one place or object and one new case, and you link them with a question of your own. You can do it on paper. Nobody collects it.
+      - who: learner
+        text: I think I know where I am starting.
+      - who: guide
+        text: Then go and open it. Thank you for listening, and for pausing.
+pronunciation:
+  - { term: "Qur'an", say: "kur-AAN" }
+  - { term: "Surah al-Hujurat", say: "SOO-rah al-hoo-joo-RAAT" }
+  - { term: "Sahih al-Bukhari", say: "sa-HEEH al-boo-KHAA-ree" }
+  - { term: "Abu Hurayrah", say: "a-boo hoo-RAY-rah" }
+  - { term: "Umar ibn al-Khattab", say: "OO-mar ibn al-khat-TAAB" }
+  - { term: "iman", say: "ee-MAAN" }
+  - { term: "ihsan", say: "ih-SAAN" }
+  - { term: "zakat", say: "za-KAAT" }
+  - { term: "sadaqah", say: "SA-da-kah" }
+  - { term: "Ramadan", say: "ra-ma-DAAN" }
+  - { term: "Ka'bah", say: "KAA-bah" }
+  - { term: "Makkah", say: "MAK-kah" }
+  - { term: "Madinah", say: "ma-DEE-nah" }
+  - { term: "Musa", say: "MOO-saa" }
+  - { term: "Aishah", say: "AA-i-shah" }
+  - { term: "Khadijah", say: "kha-DEE-jah" }
+prohibited:
+  - No machine voice recites the Qur'an, in Arabic or in imitation of recitation. The recitation is a licensed human recording or it is left out.
+  - No voice plays Prophet Muhammad, any prophet, a Companion or a scholar. Their words are reported by the guide and never acted.
+  - The learner is played by an adult or a disclosed synthetic voice. No real pupil is recorded or imitated.
+  - After the name of Prophet Muhammad the guide says the salutation as the reviewing scholar directs. It is not shortened.
+  - No sentence says who took the box, that money is missing, or that all the money is safe. The note supports only what it says.
+  - No ruling is given on anyone's own fasting, prayer, purification or zakat. The episode explains ideas and points to a trusted adult or teacher.
+  - No date, distance, number of years or place detail is added that the lessons do not source.
+  - No request to comment, subscribe, sign in or send anything. No music or sound taken from a service without a written licence.
+sources:
+  - "q:49:6"
+  - "h:bukhari-6018"
+  - "h:bukhari-1"
+  - "h:muslim-8"
+  - "q:3:159"
+  - "q:5:6"
+  - "q:2:144"
+  - "q:2:183-185"
+  - "q:2:261-264"
+  - "q:2:271"
+  - "q:28:22-28"
+  - "q:59:9"
+  - "h:bukhari-3"
+  - "q:4:135"
+disclosure: This script was drafted with AI help and has not been reviewed by a teacher or a scholar. No recording exists yet. When one is made, this page will say who performed it, whether any voice is synthetic, and who reviewed the final audio against the transcript.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }

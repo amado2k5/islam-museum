@@ -12,6 +12,11 @@ on:
       # DIVE likewise: its own suite (dive-build.yml), its own Worker and its own deploy (founder, 8 December 2026).
       - "workers/dive/**"
       - ".github/workflows/dive-*.yml"
+      # The school likewise: its own suite (school-ci.yml, school-build.yml), its own Worker and its own deploy. A change
+      # to a lesson starts no website work (founder's brief for school.islam.museum, December 2026).
+      - "school/**"
+      - "workers/school/**"
+      - ".github/workflows/school-*.yml"
 
 permissions:
   contents: read

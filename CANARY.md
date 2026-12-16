@@ -17,9 +17,16 @@ open a new block on top with the new version and today's date.
 
 ### Added
 - A factual record for Jamia Baitul Ateeq, the Karachi Islamic educational and student-welfare institution founded in 2004, sourced from its official website with a clickable source link.
+- The museum is ready to open a door to its school, Islam Museum School, at school.islam.museum: a second banner on the landing page, "Explore Islam at school", right below the university's, and a School link beside University in the header and the footer, in all seven languages. Both are switched off, so no page changes yet. The founder turns them on once the school's first reviewed edition is released. The banner says plainly that the one course so far, Grade 6 Islamic Studies, is in English, awards no certificate or school credit and asks for no account.
+- The school itself is a new workspace (`school/`) with its own Worker (`workers/school/`) and its own test, build and deploy workflows. Its first course, Islamic Studies for Grade 6 (32 lessons in eight units), is a draft written with AI help. No teacher or scholar has reviewed it yet, no audio has been recorded, and the school's release gate stays closed until named reviewers approve each lesson. Nothing of the school is published.
 
 ### Changed
 - The Open Islamic Education podcast feed now carries 55 published course episodes, up from 48, adding the Year 4 specialization electives CSP410 through QSP410 and linking each episode to its free course page.
+- A change that touches only the school's files no longer starts the website's test and build workflows, as with the games.
+- In UAT, links from the museum to the school lead to the school's UAT host.
+
+### Tests
+- A new guard (`scripts/school-front.test.ts`) checks that the School banner and links stand behind their switches, fetch nothing, carry no tracking, say the course is in English in every language, and that the website and the school import nothing from each other. The university banner's guard now counts the university link once in the header and once in the footer.
 
 ## v3.9.1 — 2026-12-15
 

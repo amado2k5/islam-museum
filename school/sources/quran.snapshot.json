@@ -1,0 +1,830 @@
+{
+ "format": "im.school.quran-snapshot/1",
+ "source": {
+  "repository": "amado2k5/islam-museum",
+  "records": "data/passage/quran-<sura>-<aya>.yaml",
+  "text": "Tanzil Project, Uthmani text v1.1, unchanged",
+  "link": "https://tanzil.net",
+  "notice_file": "data/work/quran-source/tanzil-uthmani-v1.1.txt",
+  "notice": "PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n====================================================================\n\n Tanzil Quran Text (Uthmani, Version 1.1)\n Copyright (C) 2007-2026 Tanzil Project\n License: Creative Commons Attribution 3.0\n\n This copy of the Quran text is carefully produced, highly \n verified and continuously monitored by a group of specialists \n at Tanzil Project.\n\n TERMS OF USE:\n\n - Permission is granted to copy and distribute verbatim copies \n   of this text, but CHANGING IT IS NOT ALLOWED.\n\n - This Quran text can be used in any website or application, \n   provided that its source (Tanzil Project) is clearly indicated, \n   and a link is made to tanzil.net to enable users to keep\n   track of changes.\n\n - This copyright notice shall be included in all verbatim copies \n   of the text, and shall be reproduced appropriately in all files \n   derived from or containing substantial portion of this text.\n\n Please check updates at: http://tanzil.net/updates/\n\n===================================================================="
+ },
+ "translation": {
+  "language": "en",
+  "translator": "Marmaduke Pickthall",
+  "work": "The Meaning of the Glorious Koran",
+  "year": 1930,
+  "license": "Public domain"
+ },
+ "verses": {
+  "1:1": {
+   "sura": 1,
+   "aya": 1,
+   "sura_name": "Al-Fatiha",
+   "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+   "text_sha256": "1ad501ee473ec3953c6d669513e2ae2550ad333577aef0f156926b52f6972b61",
+   "en": "In the name of Allah, the Beneficent, the Merciful.",
+   "record_blob": "03fa28c3c18a49143e257fff6d019ee10e8d59ae"
+  },
+  "1:2": {
+   "sura": 1,
+   "aya": 2,
+   "sura_name": "Al-Fatiha",
+   "text": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ",
+   "text_sha256": "463f13295bc7d90e0ea221942d7b39359a137da8686420b58f63d0774eebda09",
+   "en": "Praise be to Allah, Lord of the Worlds,",
+   "record_blob": "e7a42481f58a026937d98621eb89a90ca5fa8d5d"
+  },
+  "1:3": {
+   "sura": 1,
+   "aya": 3,
+   "sura_name": "Al-Fatiha",
+   "text": "ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+   "text_sha256": "29fdcd850fbbaf0e4b6bb93077b4fb2c6cdbcc2d8d1826a3b8f24131bc7621c5",
+   "en": "The Beneficent, the Merciful.",
+   "record_blob": "42d1f6d873bcfc7eadd59c6f1267261e180a66c6"
+  },
+  "1:4": {
+   "sura": 1,
+   "aya": 4,
+   "sura_name": "Al-Fatiha",
+   "text": "مَـٰلِكِ يَوْمِ ٱلدِّينِ",
+   "text_sha256": "f19e0a517a68a043e08be6066abc107fff347f785c2ec1efe8b7364663923ee2",
+   "en": "Master of the Day of Judgment,",
+   "record_blob": "67df750bab48ffed25023cb584aefd2eb88845ff"
+  },
+  "1:5": {
+   "sura": 1,
+   "aya": 5,
+   "sura_name": "Al-Fatiha",
+   "text": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+   "text_sha256": "c44ba775d0ba7689a0d97e83a27cd9b5d917cb569f98013518018b591b42c015",
+   "en": "Thee (alone) we worship; Thee (alone) we ask for help.",
+   "record_blob": "008828f63e0cc98b539cf5b0f956f17b183ab79d"
+  },
+  "1:6": {
+   "sura": 1,
+   "aya": 6,
+   "sura_name": "Al-Fatiha",
+   "text": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+   "text_sha256": "e257cf2a178fab0948da4af9d74b8b6152ba03a5d8c0e7179f46203cd3864c39",
+   "en": "Show us the straight path,",
+   "record_blob": "4e393f661acf2711a179585dee40942eefc4fa37"
+  },
+  "1:7": {
+   "sura": 1,
+   "aya": 7,
+   "sura_name": "Al-Fatiha",
+   "text": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+   "text_sha256": "4a564d7b057f073d907a3faad63bd2b01eeee4c509d505e5ecf03ec803397eea",
+   "en": "The path of those whom Thou hast favoured; Not the (path) of those who earn Thine anger nor of those who go astray.",
+   "record_blob": "91e764ee21d3d90ac1949654015af933c5f46fb3"
+  },
+  "2:125": {
+   "sura": 2,
+   "aya": 125,
+   "sura_name": "Al-Baqara",
+   "text": "وَإِذْ جَعَلْنَا ٱلْبَيْتَ مَثَابَةً لِّلنَّاسِ وَأَمْنًا وَٱتَّخِذُوا۟ مِن مَّقَامِ إِبْرَٰهِـۧمَ مُصَلًّى ۖ وَعَهِدْنَآ إِلَىٰٓ إِبْرَٰهِـۧمَ وَإِسْمَـٰعِيلَ أَن طَهِّرَا بَيْتِىَ لِلطَّآئِفِينَ وَٱلْعَـٰكِفِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ",
+   "text_sha256": "efdf484781c7f22935432130860195184e32b10b7779531cbb0ae56f27e4f607",
+   "en": "And when We made the House (at Makka) a resort for mankind and sanctuary, (saying): Take as your place of worship the place where Abraham stood (to pray). And We imposed a duty upon Abraham and Ishmael, (saying): Purify My house for those who go around and those who meditate therein and those who bow down and prostrate themselves (in worship).",
+   "record_blob": "c02d4565445d6545156f9ef29adf55bb3e92dc54"
+  },
+  "2:126": {
+   "sura": 2,
+   "aya": 126,
+   "sura_name": "Al-Baqara",
+   "text": "وَإِذْ قَالَ إِبْرَٰهِـۧمُ رَبِّ ٱجْعَلْ هَـٰذَا بَلَدًا ءَامِنًا وَٱرْزُقْ أَهْلَهُۥ مِنَ ٱلثَّمَرَٰتِ مَنْ ءَامَنَ مِنْهُم بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ ۖ قَالَ وَمَن كَفَرَ فَأُمَتِّعُهُۥ قَلِيلًا ثُمَّ أَضْطَرُّهُۥٓ إِلَىٰ عَذَابِ ٱلنَّارِ ۖ وَبِئْسَ ٱلْمَصِيرُ",
+   "text_sha256": "68744b121ca6d94840409ab6e5a013145eecd56d03c2beb7642f90bf7deb1c26",
+   "en": "And when Abraham prayed: My Lord! Make this a region of security and bestow upon its people fruits, such of them as believe in Allah and the Last Day, He answered: As for him who disbelieveth, I shall leave him in contentment for a while, then I shall compel him to the doom of Fire - a hapless journey's end!",
+   "record_blob": "a34c08eb1b4d14b2849007ae7c5acf293f277648"
+  },
+  "2:127": {
+   "sura": 2,
+   "aya": 127,
+   "sura_name": "Al-Baqara",
+   "text": "وَإِذْ يَرْفَعُ إِبْرَٰهِـۧمُ ٱلْقَوَاعِدَ مِنَ ٱلْبَيْتِ وَإِسْمَـٰعِيلُ رَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+   "text_sha256": "e728b89ba5452e68f861cbc673ab0e94072049568bab5ceeb99e77ab3184b24d",
+   "en": "And when Abraham and Ishmael were raising the foundations of the House, (Abraham prayed): Our Lord! Accept from us (this duty). Lo! Thou, only Thou, art the Hearer, the Knower.",
+   "record_blob": "7b7b35a283937e1a071e17a1f5141c7d400da9de"
+  },
+  "2:128": {
+   "sura": 2,
+   "aya": 128,
+   "sura_name": "Al-Baqara",
+   "text": "رَبَّنَا وَٱجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَآ ۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+   "text_sha256": "4477dd09f4ae64cc92c9eaed4b0dc831431f42cab0143e01c06fd5e36572857a",
+   "en": "Our Lord! And make us submissive unto Thee and of our seed a nation submissive unto Thee, and show us our ways of worship, and relent toward us. Lo! Thou, only Thou, art the Relenting, the Merciful.",
+   "record_blob": "0b99a8c027e3eccc0aefe6d90dcc1203b5881316"
+  },
+  "2:129": {
+   "sura": 2,
+   "aya": 129,
+   "sura_name": "Al-Baqara",
+   "text": "رَبَّنَا وَٱبْعَثْ فِيهِمْ رَسُولًا مِّنْهُمْ يَتْلُوا۟ عَلَيْهِمْ ءَايَـٰتِكَ وَيُعَلِّمُهُمُ ٱلْكِتَـٰبَ وَٱلْحِكْمَةَ وَيُزَكِّيهِمْ ۚ إِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+   "text_sha256": "b4e9189f57999352b9c524cdc29fe25ba2c6f804e77829bc929c2d44ad58e74c",
+   "en": "Our Lord! And raise up in their midst a messenger from among them who shall recite unto them Thy revelations, and shall instruct them in the Scripture and in wisdom and shall make them grow. Lo! Thou, only Thou, art the Mighty, Wise.",
+   "record_blob": "f03efa3dc015da618e51139e9066615ff808e9dd"
+  },
+  "2:144": {
+   "sura": 2,
+   "aya": 144,
+   "sura_name": "Al-Baqara",
+   "text": "قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِى ٱلسَّمَآءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَىٰهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا۟ وُجُوهَكُمْ شَطْرَهُۥ ۗ وَإِنَّ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ لَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۗ وَمَا ٱللَّهُ بِغَـٰفِلٍ عَمَّا يَعْمَلُونَ",
+   "text_sha256": "b167a2c51a620dac5d7b0c5a5cdc5dcc98cd27a27e8258143bb0894865f6efbb",
+   "en": "We have seen the turning of thy face to heaven (for guidance, O Muhammad). And now verily We shall make thee turn (in prayer) toward a qiblah which is dear to thee. So turn thy face toward the Inviolable Place of Worship, and ye (O Muslims), wheresoever ye may be, turn your faces (when ye pray) toward it. Lo! Those who have received the Scripture know that (this revelation) is the Truth from their Lord. And Allah is not unaware of what they do.",
+   "record_blob": "19aaa96391ff3d25ad6704e40f406093f922b991"
+  },
+  "2:183": {
+   "sura": 2,
+   "aya": 183,
+   "sura_name": "Al-Baqara",
+   "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى ٱلَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
+   "text_sha256": "0e8c71a4e9c6430cb122301f52c2367e3889725bbe546d843387856275918c6d",
+   "en": "O ye who believe! Fasting is prescribed for you, even as it was prescribed for those before you, that ye may ward off (evil);",
+   "record_blob": "ca260321d6a197af613969d5aaab9e1c2f808937"
+  },
+  "2:184": {
+   "sura": 2,
+   "aya": 184,
+   "sura_name": "Al-Baqara",
+   "text": "أَيَّامًا مَّعْدُودَٰتٍ ۚ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ۚ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌ طَعَامُ مِسْكِينٍ ۖ فَمَن تَطَوَّعَ خَيْرًا فَهُوَ خَيْرٌ لَّهُۥ ۚ وَأَن تَصُومُوا۟ خَيْرٌ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+   "text_sha256": "36c1cfd1b84bc990059b5059d44f4cc084b9f83bd4bb484c3e873324a18d1ea2",
+   "en": "(Fast) a certain number of days; and (for) him who is sick among you, or on a journey, (the same) number of other days; and for those who can afford it there is a ransom: the feeding of a man in need - but whoso doeth good of his own accord, it is better for him: and that ye fast is better for you if ye did but know -",
+   "record_blob": "ddd795462d0b8d4fbed354489f7342b27aaa2800"
+  },
+  "2:185": {
+   "sura": 2,
+   "aya": 185,
+   "sura_name": "Al-Baqara",
+   "text": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًى لِّلنَّاسِ وَبَيِّنَـٰتٍ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ",
+   "text_sha256": "2a98097f3209b8f5f9e7afe56c0a707784ee0a7f22bba9b828dc440b0e73fcb5",
+   "en": "The month of Ramadan in which was revealed the Qur'an, a guidance for mankind, and clear proofs of the guidance, and the Criterion (of right and wrong). And whosoever of you is present, let him fast the month, and whosoever of you is sick or on a journey, (let him fast the same) number of other days. Allah desireth for you ease; He desireth not hardship for you; and (He desireth) that ye should complete the period, and that ye should magnify Allah for having guided you, and that peradventure ye may be thankful.",
+   "record_blob": "61ab5f09213204c5a76a5920efd70a73348d615b"
+  },
+  "2:198": {
+   "sura": 2,
+   "aya": 198,
+   "sura_name": "Al-Baqara",
+   "text": "لَيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَبْتَغُوا۟ فَضْلًا مِّن رَّبِّكُمْ ۚ فَإِذَآ أَفَضْتُم مِّنْ عَرَفَـٰتٍ فَٱذْكُرُوا۟ ٱللَّهَ عِندَ ٱلْمَشْعَرِ ٱلْحَرَامِ ۖ وَٱذْكُرُوهُ كَمَا هَدَىٰكُمْ وَإِن كُنتُم مِّن قَبْلِهِۦ لَمِنَ ٱلضَّآلِّينَ",
+   "text_sha256": "5e710da504b7daa69710eaf64b9a51cb401186df8d158c2f45d82663c17c7f0c",
+   "en": "It is no sin for you that ye seek the bounty of your Lord (by trading). But, when ye press on in the multitude from 'Arafat, remember Allah by the sacred monument. Remember Him as He hath guided you, although before ye were of those astray.",
+   "record_blob": "263ce59b97e1f4e9aa97ea6af88a7bb51bed644c"
+  },
+  "2:199": {
+   "sura": 2,
+   "aya": 199,
+   "sura_name": "Al-Baqara",
+   "text": "ثُمَّ أَفِيضُوا۟ مِنْ حَيْثُ أَفَاضَ ٱلنَّاسُ وَٱسْتَغْفِرُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+   "text_sha256": "5cb07b445c6f036c122c071b524a774fa5b0d5d034b3b4ef8bf00ada8b25cda3",
+   "en": "Then hasten onward from the place whence the multitude hasteneth onward, and ask forgiveness of Allah. Lo! Allah is Forgiving, Merciful.",
+   "record_blob": "412ecd7a883881ee443dada8e375c6d91444cd09"
+  },
+  "2:200": {
+   "sura": 2,
+   "aya": 200,
+   "sura_name": "Al-Baqara",
+   "text": "فَإِذَا قَضَيْتُم مَّنَـٰسِكَكُمْ فَٱذْكُرُوا۟ ٱللَّهَ كَذِكْرِكُمْ ءَابَآءَكُمْ أَوْ أَشَدَّ ذِكْرًا ۗ فَمِنَ ٱلنَّاسِ مَن يَقُولُ رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا وَمَا لَهُۥ فِى ٱلْـَٔاخِرَةِ مِنْ خَلَـٰقٍ",
+   "text_sha256": "79e6b02b3d55e3ef4d35285f10f2f046e7cc1a99ac7042df4186663e443c51a6",
+   "en": "And when ye have completed your devotions, then remember Allah as ye remember your fathers or with a more lively remembrance. But of mankind is he who saith: \"Our Lord! Give unto us in the world,\" and he hath no portion in the Hereafter.",
+   "record_blob": "55e5a3021589d9a0e977335cd3313626a6e6e553"
+  },
+  "2:261": {
+   "sura": 2,
+   "aya": 261,
+   "sura_name": "Al-Baqara",
+   "text": "مَّثَلُ ٱلَّذِينَ يُنفِقُونَ أَمْوَٰلَهُمْ فِى سَبِيلِ ٱللَّهِ كَمَثَلِ حَبَّةٍ أَنۢبَتَتْ سَبْعَ سَنَابِلَ فِى كُلِّ سُنۢبُلَةٍ مِّا۟ئَةُ حَبَّةٍ ۗ وَٱللَّهُ يُضَـٰعِفُ لِمَن يَشَآءُ ۗ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ",
+   "text_sha256": "8c0e58d2812764ad4c69f3f178ca74150a3a04d48c49db84945a824bd3bb10c1",
+   "en": "The likeness of those who spend their wealth in Allah's way is as the likeness of a grain which groweth seven ears, in every ear a hundred grains. Allah giveth increase manifold to whom He will. Allah is All-Embracing, All-Knowing.",
+   "record_blob": "b45c0c2d135e5006a8225b783b22ac0a560dad2c"
+  },
+  "2:262": {
+   "sura": 2,
+   "aya": 262,
+   "sura_name": "Al-Baqara",
+   "text": "ٱلَّذِينَ يُنفِقُونَ أَمْوَٰلَهُمْ فِى سَبِيلِ ٱللَّهِ ثُمَّ لَا يُتْبِعُونَ مَآ أَنفَقُوا۟ مَنًّا وَلَآ أَذًى ۙ لَّهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+   "text_sha256": "4546756c1409d3ecd7ec11e6ad52e3c2c701288849f6632b608c8cf11f3bd98f",
+   "en": "Those who spend their wealth for the cause of Allah and afterward make not reproach and injury to follow that which they have spent; their reward is with their Lord, and there shall no fear come upon them, neither shall they grieve.",
+   "record_blob": "ef030ddae44773428ed1762fac75a67499c8505c"
+  },
+  "2:263": {
+   "sura": 2,
+   "aya": 263,
+   "sura_name": "Al-Baqara",
+   "text": "۞ قَوْلٌ مَّعْرُوفٌ وَمَغْفِرَةٌ خَيْرٌ مِّن صَدَقَةٍ يَتْبَعُهَآ أَذًى ۗ وَٱللَّهُ غَنِىٌّ حَلِيمٌ",
+   "text_sha256": "2d04768449b80bf6fcd70c9e3dd1c11594fda8c8245231fbff9b62105516eddc",
+   "en": "A kind word with forgiveness is better than almsgiving followed by injury. Allah is Absolute, Clement.",
+   "record_blob": "11d462cba615fcd2aed7566b0b179738a0d4c2c0"
+  },
+  "2:264": {
+   "sura": 2,
+   "aya": 264,
+   "sura_name": "Al-Baqara",
+   "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُبْطِلُوا۟ صَدَقَـٰتِكُم بِٱلْمَنِّ وَٱلْأَذَىٰ كَٱلَّذِى يُنفِقُ مَالَهُۥ رِئَآءَ ٱلنَّاسِ وَلَا يُؤْمِنُ بِٱللَّهِ وَٱلْيَوْمِ ٱلْـَٔاخِرِ ۖ فَمَثَلُهُۥ كَمَثَلِ صَفْوَانٍ عَلَيْهِ تُرَابٌ فَأَصَابَهُۥ وَابِلٌ فَتَرَكَهُۥ صَلْدًا ۖ لَّا يَقْدِرُونَ عَلَىٰ شَىْءٍ مِّمَّا كَسَبُوا۟ ۗ وَٱللَّهُ لَا يَهْدِى ٱلْقَوْمَ ٱلْكَـٰفِرِينَ",
+   "text_sha256": "e87226d8ee88d6ae5f6d292f7a76119f392e3a23a32b4c3bbdd9f665faf25e9a",
+   "en": "O ye who believe! Render not vain your almsgiving by reproach and injury, like him who spendeth his wealth only to be seen of men and believeth not in Allah and the Last Day. His likeness is as the likeness of a rock whereon is dust of earth; a rainstorm smiteth it, leaving it smooth and bare. They have no control of aught of that which they have gained. Allah guideth not the disbelieving folk.",
+   "record_blob": "46358d6918756b55bb3b933afb3e6d3031cb3640"
+  },
+  "2:271": {
+   "sura": 2,
+   "aya": 271,
+   "sura_name": "Al-Baqara",
+   "text": "إِن تُبْدُوا۟ ٱلصَّدَقَـٰتِ فَنِعِمَّا هِىَ ۖ وَإِن تُخْفُوهَا وَتُؤْتُوهَا ٱلْفُقَرَآءَ فَهُوَ خَيْرٌ لَّكُمْ ۚ وَيُكَفِّرُ عَنكُم مِّن سَيِّـَٔاتِكُمْ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ",
+   "text_sha256": "7849d846e46db309b1eb08cbe5b58add2e88fb9a0dae399831e3aaf851605fcf",
+   "en": "If ye publish your almsgiving, it is well, but if ye hide it and give it to the poor, it will be better for you, and will atone for some of your ill-deeds. Allah is Informed of what ye do.",
+   "record_blob": "75bce91e358a36ebf8a3464210632b7b5da53396"
+  },
+  "3:123": {
+   "sura": 3,
+   "aya": 123,
+   "sura_name": "Al Imran",
+   "text": "وَلَقَدْ نَصَرَكُمُ ٱللَّهُ بِبَدْرٍ وَأَنتُمْ أَذِلَّةٌ ۖ فَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تَشْكُرُونَ",
+   "text_sha256": "dc631bb33ba94470c6f6241027c22fe49c31a0b94b850d977802a989a6c901af",
+   "en": "Allah had already given you the victory at Badr, when ye were contemptible. So observe your duty to Allah in order that ye may be thankful.",
+   "record_blob": "60e6954cd9c709cf6b4317e46241828630857d29"
+  },
+  "3:152": {
+   "sura": 3,
+   "aya": 152,
+   "sura_name": "Al Imran",
+   "text": "وَلَقَدْ صَدَقَكُمُ ٱللَّهُ وَعْدَهُۥٓ إِذْ تَحُسُّونَهُم بِإِذْنِهِۦ ۖ حَتَّىٰٓ إِذَا فَشِلْتُمْ وَتَنَـٰزَعْتُمْ فِى ٱلْأَمْرِ وَعَصَيْتُم مِّنۢ بَعْدِ مَآ أَرَىٰكُم مَّا تُحِبُّونَ ۚ مِنكُم مَّن يُرِيدُ ٱلدُّنْيَا وَمِنكُم مَّن يُرِيدُ ٱلْـَٔاخِرَةَ ۚ ثُمَّ صَرَفَكُمْ عَنْهُمْ لِيَبْتَلِيَكُمْ ۖ وَلَقَدْ عَفَا عَنكُمْ ۗ وَٱللَّهُ ذُو فَضْلٍ عَلَى ٱلْمُؤْمِنِينَ",
+   "text_sha256": "c0382ea805a570700db2491f1eedc9560b46302f64e5acda128793abfa083116",
+   "en": "Allah verily made good His promise unto you when ye routed them by His leave, until (the moment) when your courage failed you, and ye disagreed about the order and ye disobeyed, after He had shown you that for which ye long. Some of you desired the world, and some of you desired the Hereafter. Therefore He made you flee from them, that He might try you. Yet now He hath forgiven you. Allah is a Lord of Kindness to believers.",
+   "record_blob": "f39ddd57b2f04d65810b98018e4cc238dcbbe8f0"
+  },
+  "3:153": {
+   "sura": 3,
+   "aya": 153,
+   "sura_name": "Al Imran",
+   "text": "۞ إِذْ تُصْعِدُونَ وَلَا تَلْوُۥنَ عَلَىٰٓ أَحَدٍ وَٱلرَّسُولُ يَدْعُوكُمْ فِىٓ أُخْرَىٰكُمْ فَأَثَـٰبَكُمْ غَمًّۢا بِغَمٍّ لِّكَيْلَا تَحْزَنُوا۟ عَلَىٰ مَا فَاتَكُمْ وَلَا مَآ أَصَـٰبَكُمْ ۗ وَٱللَّهُ خَبِيرٌۢ بِمَا تَعْمَلُونَ",
+   "text_sha256": "ff1082913611bb4fae11a5c91a6a5ed2eba637f4bae195666b079d41ed8ce9fb",
+   "en": "When ye climbed (the hill) and paid no heed to anyone, while the messenger, in your rear, was calling you (to fight). Therefor He rewarded you grief for (his) grief, that (He might teach) you not to sorrow either for that which ye missed or for that which befell you. Allah is Informed of what ye do.",
+   "record_blob": "a9ff328e8a37539234c183792d699f4a0ccfd54e"
+  },
+  "3:154": {
+   "sura": 3,
+   "aya": 154,
+   "sura_name": "Al Imran",
+   "text": "ثُمَّ أَنزَلَ عَلَيْكُم مِّنۢ بَعْدِ ٱلْغَمِّ أَمَنَةً نُّعَاسًا يَغْشَىٰ طَآئِفَةً مِّنكُمْ ۖ وَطَآئِفَةٌ قَدْ أَهَمَّتْهُمْ أَنفُسُهُمْ يَظُنُّونَ بِٱللَّهِ غَيْرَ ٱلْحَقِّ ظَنَّ ٱلْجَـٰهِلِيَّةِ ۖ يَقُولُونَ هَل لَّنَا مِنَ ٱلْأَمْرِ مِن شَىْءٍ ۗ قُلْ إِنَّ ٱلْأَمْرَ كُلَّهُۥ لِلَّهِ ۗ يُخْفُونَ فِىٓ أَنفُسِهِم مَّا لَا يُبْدُونَ لَكَ ۖ يَقُولُونَ لَوْ كَانَ لَنَا مِنَ ٱلْأَمْرِ شَىْءٌ مَّا قُتِلْنَا هَـٰهُنَا ۗ قُل لَّوْ كُنتُمْ فِى بُيُوتِكُمْ لَبَرَزَ ٱلَّذِينَ كُتِبَ عَلَيْهِمُ ٱلْقَتْلُ إِلَىٰ مَضَاجِعِهِمْ ۖ وَلِيَبْتَلِىَ ٱللَّهُ مَا فِى صُدُورِكُمْ وَلِيُمَحِّصَ مَا فِى قُلُوبِكُمْ ۗ وَٱللَّهُ عَلِيمٌۢ بِذَاتِ ٱلصُّدُورِ",
+   "text_sha256": "0c7f6cafa2ed32590bf620ab4a1653631180ea706add6f9680efa4764bf8ecb7",
+   "en": "Then, after grief, He sent down security for you. As slumber did it overcome a party of you, while (the other) party, who were anxious on their own account, thought wrongly of Allah, the thought of ignorance. They said: Have we any part in the cause? Say (O Muhammad): The cause belongeth wholly to Allah. They hide within themselves (a thought) which they reveal not unto thee, saying: Had we had any part in the cause we should not have been slain here. Say: Even though ye had been in your houses, those appointed to be slain would have gone forth to the places where they were to lie. (All this hath been) in order that Allah might try what is in your breasts and prove what is in your hearts. Allah is Aware of what is hidden in the breasts (of men).",
+   "record_blob": "7916645358d04150a1b7736161d2a75ca495f7c0"
+  },
+  "3:155": {
+   "sura": 3,
+   "aya": 155,
+   "sura_name": "Al Imran",
+   "text": "إِنَّ ٱلَّذِينَ تَوَلَّوْا۟ مِنكُمْ يَوْمَ ٱلْتَقَى ٱلْجَمْعَانِ إِنَّمَا ٱسْتَزَلَّهُمُ ٱلشَّيْطَـٰنُ بِبَعْضِ مَا كَسَبُوا۟ ۖ وَلَقَدْ عَفَا ٱللَّهُ عَنْهُمْ ۗ إِنَّ ٱللَّهَ غَفُورٌ حَلِيمٌ",
+   "text_sha256": "b8dc2523a8f0a3c7f992a74cfb77d12fce1b1efe87ca1e33f86dd49c78d8751b",
+   "en": "Lo! those of you who turned back on the day when the two hosts met, Satan alone it was who caused them to backslide, because of some of that which they have earned. Now Allah hath forgiven them. Lo! Allah is Forgiving, Clement.",
+   "record_blob": "d70fa6ecd7117c624a89307d3e8b0d6e316e4a22"
+  },
+  "3:156": {
+   "sura": 3,
+   "aya": 156,
+   "sura_name": "Al Imran",
+   "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَكُونُوا۟ كَٱلَّذِينَ كَفَرُوا۟ وَقَالُوا۟ لِإِخْوَٰنِهِمْ إِذَا ضَرَبُوا۟ فِى ٱلْأَرْضِ أَوْ كَانُوا۟ غُزًّى لَّوْ كَانُوا۟ عِندَنَا مَا مَاتُوا۟ وَمَا قُتِلُوا۟ لِيَجْعَلَ ٱللَّهُ ذَٰلِكَ حَسْرَةً فِى قُلُوبِهِمْ ۗ وَٱللَّهُ يُحْىِۦ وَيُمِيتُ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ",
+   "text_sha256": "13f310e758c416e15703928109b7fcefb31d6636e010f085831dc505052f9aca",
+   "en": "O ye who believe! Be not as those who disbelieved and said of their brethren who went abroad in the land or were fighting in the field: If they had been (here) with us they would not have died or been killed: that Allah may make it anguish in their hearts. Allah giveth life and causeth death; and Allah is Seer of what ye do.",
+   "record_blob": "9624798da8d285fb2fd52c2ea99056c4ab501394"
+  },
+  "3:157": {
+   "sura": 3,
+   "aya": 157,
+   "sura_name": "Al Imran",
+   "text": "وَلَئِن قُتِلْتُمْ فِى سَبِيلِ ٱللَّهِ أَوْ مُتُّمْ لَمَغْفِرَةٌ مِّنَ ٱللَّهِ وَرَحْمَةٌ خَيْرٌ مِّمَّا يَجْمَعُونَ",
+   "text_sha256": "d0efb463f12a0ee9896c782510e395902425c367cb815929c700be9797c7e798",
+   "en": "And what though ye be slain in Allah's way or die therein? Surely pardon from Allah and mercy are better than all that they amass.",
+   "record_blob": "6b5c8b5f4f7bc3a485245a098570654e6acb4771"
+  },
+  "3:158": {
+   "sura": 3,
+   "aya": 158,
+   "sura_name": "Al Imran",
+   "text": "وَلَئِن مُّتُّمْ أَوْ قُتِلْتُمْ لَإِلَى ٱللَّهِ تُحْشَرُونَ",
+   "text_sha256": "f887f4d3521ef40e001294c820158df45037123d94b3de93e74c348ef7ae15f7",
+   "en": "What though ye be slain or die, when unto Allah ye are gathered?",
+   "record_blob": "71f2bacd79e1b4aea317d9b708305ca1268edf44"
+  },
+  "3:159": {
+   "sura": 3,
+   "aya": 159,
+   "sura_name": "Al Imran",
+   "text": "فَبِمَا رَحْمَةٍ مِّنَ ٱللَّهِ لِنتَ لَهُمْ ۖ وَلَوْ كُنتَ فَظًّا غَلِيظَ ٱلْقَلْبِ لَٱنفَضُّوا۟ مِنْ حَوْلِكَ ۖ فَٱعْفُ عَنْهُمْ وَٱسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِى ٱلْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى ٱللَّهِ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُتَوَكِّلِينَ",
+   "text_sha256": "ee8242de033279250083431f82e4b63da8a00066a723e409574404f6e64dfa27",
+   "en": "It was by the mercy of Allah that thou wast lenient with them (O Muhammad), for if thou hadst been stern and fierce of heart they would have dispersed from round about thee. So pardon them and ask forgiveness for them and consult with them upon the conduct of affairs. And when thou art resolved, then put thy trust in Allah. Lo! Allah loveth those who put their trust (in Him).",
+   "record_blob": "74d2a7fcff16f6808db27de54e4405eb2431916b"
+  },
+  "4:135": {
+   "sura": 4,
+   "aya": 135,
+   "sura_name": "An-Nisa",
+   "text": "۞ يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ بِٱلْقِسْطِ شُهَدَآءَ لِلَّهِ وَلَوْ عَلَىٰٓ أَنفُسِكُمْ أَوِ ٱلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ ۚ إِن يَكُنْ غَنِيًّا أَوْ فَقِيرًا فَٱللَّهُ أَوْلَىٰ بِهِمَا ۖ فَلَا تَتَّبِعُوا۟ ٱلْهَوَىٰٓ أَن تَعْدِلُوا۟ ۚ وَإِن تَلْوُۥٓا۟ أَوْ تُعْرِضُوا۟ فَإِنَّ ٱللَّهَ كَانَ بِمَا تَعْمَلُونَ خَبِيرًا",
+   "text_sha256": "19fa1496ed7f6e06e5f5ce80c5fb08085c9fc270a212873a3b88c02afe4a52aa",
+   "en": "O ye who believe! Be ye staunch in justice, witnesses for Allah, even though it be against yourselves or (your) parents or (your) kindred, whether (the case be of) a rich man or a poor man, for Allah is nearer unto both (them ye are). So follow not passion lest ye lapse (from truth) and if ye lapse or fall away, then lo! Allah is ever Informed of what ye do.",
+   "record_blob": "59a6c73d024b04fbc43fe017b10735cae066f43d"
+  },
+  "5:6": {
+   "sura": 5,
+   "aya": 6,
+   "sura_name": "Al-Ma'ida",
+   "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا قُمْتُمْ إِلَى ٱلصَّلَوٰةِ فَٱغْسِلُوا۟ وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى ٱلْمَرَافِقِ وَٱمْسَحُوا۟ بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى ٱلْكَعْبَيْنِ ۚ وَإِن كُنتُمْ جُنُبًا فَٱطَّهَّرُوا۟ ۚ وَإِن كُنتُم مَّرْضَىٰٓ أَوْ عَلَىٰ سَفَرٍ أَوْ جَآءَ أَحَدٌ مِّنكُم مِّنَ ٱلْغَآئِطِ أَوْ لَـٰمَسْتُمُ ٱلنِّسَآءَ فَلَمْ تَجِدُوا۟ مَآءً فَتَيَمَّمُوا۟ صَعِيدًا طَيِّبًا فَٱمْسَحُوا۟ بِوُجُوهِكُمْ وَأَيْدِيكُم مِّنْهُ ۚ مَا يُرِيدُ ٱللَّهُ لِيَجْعَلَ عَلَيْكُم مِّنْ حَرَجٍ وَلَـٰكِن يُرِيدُ لِيُطَهِّرَكُمْ وَلِيُتِمَّ نِعْمَتَهُۥ عَلَيْكُمْ لَعَلَّكُمْ تَشْكُرُونَ",
+   "text_sha256": "e15d6d5aaf6c25e876f3c9fab64f29d7a25546cd792960beebd7d5cbd0099dde",
+   "en": "O ye who believe! When ye rise up for prayer, wash you faces, and your hands up to the elbows, and lightly rub your heads and (wash) your feet up to the ankles. And if ye are unclean, purify yourselves. And if ye are sick or on a journey, or one of you cometh from the closet, or ye have had contact with women, and ye find not water, then go to clean, high ground and rub your faces and your hands with some of it. Allah would not place a burden on you, but He would purify you and would perfect His grace upon you, that ye may give thanks.",
+   "record_blob": "b12921f79fa002cdf617d194554a14979f45959e"
+  },
+  "7:31": {
+   "sura": 7,
+   "aya": 31,
+   "sura_name": "Al-A'raf",
+   "text": "۞ يَـٰبَنِىٓ ءَادَمَ خُذُوا۟ زِينَتَكُمْ عِندَ كُلِّ مَسْجِدٍ وَكُلُوا۟ وَٱشْرَبُوا۟ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ",
+   "text_sha256": "6f9475b322b4ca81f7f1ee41ed2a87c629cfdabf3255ad73c54254e00ebb46a5",
+   "en": "O Children of Adam! Look to your adornment at every place of worship, and eat and drink, but be not prodigal. Lo! He loveth not the prodigals.",
+   "record_blob": "620f8ae1f49786e47fcc087e62008041b587aecd"
+  },
+  "9:40": {
+   "sura": 9,
+   "aya": 40,
+   "sura_name": "At-Tawba",
+   "text": "إِلَّا تَنصُرُوهُ فَقَدْ نَصَرَهُ ٱللَّهُ إِذْ أَخْرَجَهُ ٱلَّذِينَ كَفَرُوا۟ ثَانِىَ ٱثْنَيْنِ إِذْ هُمَا فِى ٱلْغَارِ إِذْ يَقُولُ لِصَـٰحِبِهِۦ لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا ۖ فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيْهِ وَأَيَّدَهُۥ بِجُنُودٍ لَّمْ تَرَوْهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُوا۟ ٱلسُّفْلَىٰ ۗ وَكَلِمَةُ ٱللَّهِ هِىَ ٱلْعُلْيَا ۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ",
+   "text_sha256": "ba9f1916c5855565db40346c0ea4ef1a883e9542c2e91168bcc3fd166dc69357",
+   "en": "If ye help him not, still Allah helped him when those who disbelieve drove him forth, the second of two; when they two were in the cave, when he said unto his comrade: Grieve not. Lo! Allah is with us. Then Allah caused His peace of reassurance to descend upon him and supported him with hosts ye cannot see, and made the word of those who disbelieved the nethermost, while Allah's Word it was that became the uppermost. Allah is Mighty, Wise.",
+   "record_blob": "b3d399c8304c3e69447e7a16ad5e4a23ae4f47ff"
+  },
+  "9:60": {
+   "sura": 9,
+   "aya": 60,
+   "sura_name": "At-Tawba",
+   "text": "۞ إِنَّمَا ٱلصَّدَقَـٰتُ لِلْفُقَرَآءِ وَٱلْمَسَـٰكِينِ وَٱلْعَـٰمِلِينَ عَلَيْهَا وَٱلْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِى ٱلرِّقَابِ وَٱلْغَـٰرِمِينَ وَفِى سَبِيلِ ٱللَّهِ وَٱبْنِ ٱلسَّبِيلِ ۖ فَرِيضَةً مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌ",
+   "text_sha256": "36fd9868816e646c2832f0fcf9a000a388d5ead975b9b2039107a0c920dbf276",
+   "en": "The alms are only for the poor and the needy, and those who collect them, and those whose hearts are to be reconciled, and to free the captives and the debtors, and for the cause of Allah, and (for) the wayfarer; a duty imposed by Allah. Allah is Knower, Wise.",
+   "record_blob": "ed88f48e4422ffd2d469419da4463b4940b3e34e"
+  },
+  "12:89": {
+   "sura": 12,
+   "aya": 89,
+   "sura_name": "Yusuf",
+   "text": "قَالَ هَلْ عَلِمْتُم مَّا فَعَلْتُم بِيُوسُفَ وَأَخِيهِ إِذْ أَنتُمْ جَـٰهِلُونَ",
+   "text_sha256": "4433085571c16a8458fb6a5b2ab3f9164bf7cfe6af0dc81c20d1d04448de7bcb",
+   "en": "He said: Know ye what ye did unto Joseph and his brother in your ignorance?",
+   "record_blob": "f01a565a9a2eebe3ab5cf961f233a0713afd8cf2"
+  },
+  "12:90": {
+   "sura": 12,
+   "aya": 90,
+   "sura_name": "Yusuf",
+   "text": "قَالُوٓا۟ أَءِنَّكَ لَأَنتَ يُوسُفُ ۖ قَالَ أَنَا۠ يُوسُفُ وَهَـٰذَآ أَخِى ۖ قَدْ مَنَّ ٱللَّهُ عَلَيْنَآ ۖ إِنَّهُۥ مَن يَتَّقِ وَيَصْبِرْ فَإِنَّ ٱللَّهَ لَا يُضِيعُ أَجْرَ ٱلْمُحْسِنِينَ",
+   "text_sha256": "1242dca4bf4d063576f67341baa875b1721644546726634617ebd6941caec376",
+   "en": "They said: Is it indeed thou who art Joseph? He said: I am Joseph and this is my brother. Allah hath shown us favour. Lo! he who wardeth off (evil) and endureth (findeth favour); for lo! Allah loseth not the wages of the kindly.",
+   "record_blob": "256f9cfc63f08e6b6381aafc071ccfeb0e9e643b"
+  },
+  "12:91": {
+   "sura": 12,
+   "aya": 91,
+   "sura_name": "Yusuf",
+   "text": "قَالُوا۟ تَٱللَّهِ لَقَدْ ءَاثَرَكَ ٱللَّهُ عَلَيْنَا وَإِن كُنَّا لَخَـٰطِـِٔينَ",
+   "text_sha256": "9a0828f4af0f45c9fce4c9ade1e51669fcd95418bc84e747ec34bfca1400ba77",
+   "en": "They said: By Allah, verily Allah hath preferred thee above us, and we were indeed sinful.",
+   "record_blob": "b99522218f61c0dbe926e930db1f3b6d73fa1943"
+  },
+  "12:92": {
+   "sura": 12,
+   "aya": 92,
+   "sura_name": "Yusuf",
+   "text": "قَالَ لَا تَثْرِيبَ عَلَيْكُمُ ٱلْيَوْمَ ۖ يَغْفِرُ ٱللَّهُ لَكُمْ ۖ وَهُوَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+   "text_sha256": "62bad5ca9cbf6fad24e515e6b1e8c0f273cd8c130676d9d97c3d0e82ac31ac77",
+   "en": "He said: Have no fear this day! May Allah forgive you, and He is the Most Merciful of those who show mercy.",
+   "record_blob": "5edc62aa15be48dff10fadcc1bf712fa27e2005c"
+  },
+  "22:27": {
+   "sura": 22,
+   "aya": 27,
+   "sura_name": "Al-Hajj",
+   "text": "وَأَذِّن فِى ٱلنَّاسِ بِٱلْحَجِّ يَأْتُوكَ رِجَالًا وَعَلَىٰ كُلِّ ضَامِرٍ يَأْتِينَ مِن كُلِّ فَجٍّ عَمِيقٍ",
+   "text_sha256": "26fa004dd7b9d0bde8940693eaba88abad35ad1a848ae12c44ff2b06921cf287",
+   "en": "And proclaim unto mankind the pilgrimage. They will come unto thee on foot and on every lean camel; they will come from every deep ravine,",
+   "record_blob": "0cf00fab740354867adcb71ba8e8d97427f2edbb"
+  },
+  "22:28": {
+   "sura": 22,
+   "aya": 28,
+   "sura_name": "Al-Hajj",
+   "text": "لِّيَشْهَدُوا۟ مَنَـٰفِعَ لَهُمْ وَيَذْكُرُوا۟ ٱسْمَ ٱللَّهِ فِىٓ أَيَّامٍ مَّعْلُومَـٰتٍ عَلَىٰ مَا رَزَقَهُم مِّنۢ بَهِيمَةِ ٱلْأَنْعَـٰمِ ۖ فَكُلُوا۟ مِنْهَا وَأَطْعِمُوا۟ ٱلْبَآئِسَ ٱلْفَقِيرَ",
+   "text_sha256": "7e9a3d225e2d14a79bebd67b4db3184504bac1a1036153e82890963d0afb17fd",
+   "en": "That they may witness things that are of benefit to them, and mention the name of Allah on appointed days over the beast of cattle that He hath bestowed upon them. Then eat thereof and feed therewith the poor unfortunate.",
+   "record_blob": "baa511eef31680197c91486ce08cf2953f7d8d4a"
+  },
+  "22:29": {
+   "sura": 22,
+   "aya": 29,
+   "sura_name": "Al-Hajj",
+   "text": "ثُمَّ لْيَقْضُوا۟ تَفَثَهُمْ وَلْيُوفُوا۟ نُذُورَهُمْ وَلْيَطَّوَّفُوا۟ بِٱلْبَيْتِ ٱلْعَتِيقِ",
+   "text_sha256": "3d1c532ded1aa83e00849675c5c6800658bcdaae30d7d7369805a36acfa45e5a",
+   "en": "Then let them make an end of their unkemptness and pay their vows and go around the ancient House.",
+   "record_blob": "414bdd14b9bbb00fdafadb224f62e13297a831a7"
+  },
+  "28:7": {
+   "sura": 28,
+   "aya": 7,
+   "sura_name": "Al-Qasas",
+   "text": "وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ",
+   "text_sha256": "c58d236e842bcb6be46953a324fb4a86fb4d3601aba763178e61198ab0951435",
+   "en": "And We inspired the mother of Moses, saying: Suckle him and, when thou fearest for him, then cast him into the river and fear not nor grieve. Lo! We shall bring him back unto thee and shall make him (one) of Our messengers.",
+   "record_blob": "34cc05cf872d083b154d7d685ee952be3c339fb6"
+  },
+  "28:8": {
+   "sura": 28,
+   "aya": 8,
+   "sura_name": "Al-Qasas",
+   "text": "فَٱلْتَقَطَهُۥٓ ءَالُ فِرْعَوْنَ لِيَكُونَ لَهُمْ عَدُوًّا وَحَزَنًا ۗ إِنَّ فِرْعَوْنَ وَهَـٰمَـٰنَ وَجُنُودَهُمَا كَانُوا۟ خَـٰطِـِٔينَ",
+   "text_sha256": "ec74f46b95847c94b66ab1832912c99d5d1a19122ebebd22f256fc81fffed3bb",
+   "en": "And the family of Pharaoh took him up, that he might become for them an enemy and a sorrow, Lo! Pharaoh and Haman and their hosts were ever sinning.",
+   "record_blob": "f0e5a9b1d10a37426c8e5eb3c3370e25365a2449"
+  },
+  "28:9": {
+   "sura": 28,
+   "aya": 9,
+   "sura_name": "Al-Qasas",
+   "text": "وَقَالَتِ ٱمْرَأَتُ فِرْعَوْنَ قُرَّتُ عَيْنٍ لِّى وَلَكَ ۖ لَا تَقْتُلُوهُ عَسَىٰٓ أَن يَنفَعَنَآ أَوْ نَتَّخِذَهُۥ وَلَدًا وَهُمْ لَا يَشْعُرُونَ",
+   "text_sha256": "046450c7bfd1d26ad383daa107643ef30330a396e613038fd8a36c9957b40176",
+   "en": "And the wife of Pharaoh said: (He will be) a consolation for me and for thee. Kill him not. Peradventure he may be of use to us, or we may choose him for a son. And they perceived not.",
+   "record_blob": "b2fbfbada4f4237474809ee7419b045c54d6101e"
+  },
+  "28:10": {
+   "sura": 28,
+   "aya": 10,
+   "sura_name": "Al-Qasas",
+   "text": "وَأَصْبَحَ فُؤَادُ أُمِّ مُوسَىٰ فَـٰرِغًا ۖ إِن كَادَتْ لَتُبْدِى بِهِۦ لَوْلَآ أَن رَّبَطْنَا عَلَىٰ قَلْبِهَا لِتَكُونَ مِنَ ٱلْمُؤْمِنِينَ",
+   "text_sha256": "f7c2fd30db6c03d026f05652825fdea18d5e1a5e971b07b8c65a34e2d8ce5184",
+   "en": "And the heart of the mother of Moses became void, and she would have betrayed him if We had not fortified her heart, that she might be of the believers.",
+   "record_blob": "b8b69a6aef476848183f222100f352e72ae38d5c"
+  },
+  "28:11": {
+   "sura": 28,
+   "aya": 11,
+   "sura_name": "Al-Qasas",
+   "text": "وَقَالَتْ لِأُخْتِهِۦ قُصِّيهِ ۖ فَبَصُرَتْ بِهِۦ عَن جُنُبٍ وَهُمْ لَا يَشْعُرُونَ",
+   "text_sha256": "4a5f96259db2e463c149e172a0363d60a302b4628b2fbe9812622f43ff3669cb",
+   "en": "And she said unto his sister: Trace him. So she observed him from afar, and they perceived not.",
+   "record_blob": "ad121bc1033d8c3150d780da9a02cbe79be1b135"
+  },
+  "28:12": {
+   "sura": 28,
+   "aya": 12,
+   "sura_name": "Al-Qasas",
+   "text": "۞ وَحَرَّمْنَا عَلَيْهِ ٱلْمَرَاضِعَ مِن قَبْلُ فَقَالَتْ هَلْ أَدُلُّكُمْ عَلَىٰٓ أَهْلِ بَيْتٍ يَكْفُلُونَهُۥ لَكُمْ وَهُمْ لَهُۥ نَـٰصِحُونَ",
+   "text_sha256": "3ad10f85a9c6db420e6327f5a0a9780b10718583c0e23236539a96537a27ed50",
+   "en": "And We had before forbidden foster-mothers for him, so she said: Shall I show you a household who will rear him for you and take care of him?",
+   "record_blob": "d38ea616144d6c713fbef97694f078cfc74111d4"
+  },
+  "28:13": {
+   "sura": 28,
+   "aya": 13,
+   "sura_name": "Al-Qasas",
+   "text": "فَرَدَدْنَـٰهُ إِلَىٰٓ أُمِّهِۦ كَىْ تَقَرَّ عَيْنُهَا وَلَا تَحْزَنَ وَلِتَعْلَمَ أَنَّ وَعْدَ ٱللَّهِ حَقٌّ وَلَـٰكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ",
+   "text_sha256": "cb458059d40cd4cf5e3a3f2183d31319db6aeb4ae7cf9aa2999fead5c1a52671",
+   "en": "So We restored him to his mother that she might be comforted and not grieve, and that she might know that the promise of Allah is true. But most of them know not.",
+   "record_blob": "7a9d42aac973225b8335acb65f40a507112459ac"
+  },
+  "28:22": {
+   "sura": 28,
+   "aya": 22,
+   "sura_name": "Al-Qasas",
+   "text": "وَلَمَّا تَوَجَّهَ تِلْقَآءَ مَدْيَنَ قَالَ عَسَىٰ رَبِّىٓ أَن يَهْدِيَنِى سَوَآءَ ٱلسَّبِيلِ",
+   "text_sha256": "bcdbe1d91a0ac976d2093865ece97829f0c21d494f24ecb02aadc438c2459d75",
+   "en": "And when he turned his face toward Midian, he said: Peradventure my Lord will guide me in the right road.",
+   "record_blob": "dde6b758554bcc7b6d5b54684afe813a3a96c645"
+  },
+  "28:23": {
+   "sura": 28,
+   "aya": 23,
+   "sura_name": "Al-Qasas",
+   "text": "وَلَمَّا وَرَدَ مَآءَ مَدْيَنَ وَجَدَ عَلَيْهِ أُمَّةً مِّنَ ٱلنَّاسِ يَسْقُونَ وَوَجَدَ مِن دُونِهِمُ ٱمْرَأَتَيْنِ تَذُودَانِ ۖ قَالَ مَا خَطْبُكُمَا ۖ قَالَتَا لَا نَسْقِى حَتَّىٰ يُصْدِرَ ٱلرِّعَآءُ ۖ وَأَبُونَا شَيْخٌ كَبِيرٌ",
+   "text_sha256": "5d22f87b951b581132d5f9ea59605f06ae4eb5979a28df48c2c8e4eee914427f",
+   "en": "And when he came unto the water of Midian he found there a whole tribe of men, watering. And he found apart from them two women keeping back (their flocks). He said: What aileth you? The two said: We cannot give (our flocks) to drink till the shepherds return from the water; and our father is a very old man.",
+   "record_blob": "e76ca47073b536a6971d435d3d3e99a4a4ba5fde"
+  },
+  "28:24": {
+   "sura": 28,
+   "aya": 24,
+   "sura_name": "Al-Qasas",
+   "text": "فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّى لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍ فَقِيرٌ",
+   "text_sha256": "d978eb342396464feb50e75fda3f8c5636bad71f8e3ca60dba21d3d8824697c3",
+   "en": "So he watered (their flock) for them. Then he turned aside into the shade, and said: My Lord! I am needy of whatever good Thou sendest down for me.",
+   "record_blob": "a9e64872c1b3f0d5ad8f9eb5a7c48a783e516385"
+  },
+  "28:25": {
+   "sura": 28,
+   "aya": 25,
+   "sura_name": "Al-Qasas",
+   "text": "فَجَآءَتْهُ إِحْدَىٰهُمَا تَمْشِى عَلَى ٱسْتِحْيَآءٍ قَالَتْ إِنَّ أَبِى يَدْعُوكَ لِيَجْزِيَكَ أَجْرَ مَا سَقَيْتَ لَنَا ۚ فَلَمَّا جَآءَهُۥ وَقَصَّ عَلَيْهِ ٱلْقَصَصَ قَالَ لَا تَخَفْ ۖ نَجَوْتَ مِنَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+   "text_sha256": "2e10b95cad7ef2cbe6a31412222ea2816c9a70db8d791f3b0e182f6cbcb17f09",
+   "en": "Then there came unto him one of the two women, walking shyly. She said: Lo! my father biddeth thee, that he may reward thee with a payment for that thou didst water (the flock) for us. Then, when he came unto him and told him the (whole) story, he said: Fear not! Thou hast escaped from the wrongdoing folk.",
+   "record_blob": "1a4b61ddb3a48beac705227ff3978904c1cced43"
+  },
+  "28:26": {
+   "sura": 28,
+   "aya": 26,
+   "sura_name": "Al-Qasas",
+   "text": "قَالَتْ إِحْدَىٰهُمَا يَـٰٓأَبَتِ ٱسْتَـْٔجِرْهُ ۖ إِنَّ خَيْرَ مَنِ ٱسْتَـْٔجَرْتَ ٱلْقَوِىُّ ٱلْأَمِينُ",
+   "text_sha256": "1fd49e5a892a74be0390c35abbec1f18700f6703b6ccbee4076e5d46b422249e",
+   "en": "One of the two women said: O my father! Hire him! For the best (man) that thou canst hire in the strong, the trustworthy.",
+   "record_blob": "3b8d7941ae6de130a9af235ebda1776b249300e2"
+  },
+  "28:27": {
+   "sura": 28,
+   "aya": 27,
+   "sura_name": "Al-Qasas",
+   "text": "قَالَ إِنِّىٓ أُرِيدُ أَنْ أُنكِحَكَ إِحْدَى ٱبْنَتَىَّ هَـٰتَيْنِ عَلَىٰٓ أَن تَأْجُرَنِى ثَمَـٰنِىَ حِجَجٍ ۖ فَإِنْ أَتْمَمْتَ عَشْرًا فَمِنْ عِندِكَ ۖ وَمَآ أُرِيدُ أَنْ أَشُقَّ عَلَيْكَ ۚ سَتَجِدُنِىٓ إِن شَآءَ ٱللَّهُ مِنَ ٱلصَّـٰلِحِينَ",
+   "text_sha256": "2f87e7d2043eaaf6fc593d453eae03df4dcb2ddae0a89773fd8b339e156f7318",
+   "en": "He said: Lo! I fain would marry thee to one of these two daughters of mine on condition that thou hirest thyself to me for (the term of) eight pilgrimages. Then if thou completest ten it will be of thine own accord, for I would not make it hard for thee. Allah willing, thou wilt find me of the righteous.",
+   "record_blob": "0e173cdbf736beb417c49ae78f5c986abf362ecc"
+  },
+  "28:28": {
+   "sura": 28,
+   "aya": 28,
+   "sura_name": "Al-Qasas",
+   "text": "قَالَ ذَٰلِكَ بَيْنِى وَبَيْنَكَ ۖ أَيَّمَا ٱلْأَجَلَيْنِ قَضَيْتُ فَلَا عُدْوَٰنَ عَلَىَّ ۖ وَٱللَّهُ عَلَىٰ مَا نَقُولُ وَكِيلٌ",
+   "text_sha256": "54a1cbf0430b76e5ad5462a53c037c78afb0bf83a54cdfda38e733f63dad6607",
+   "en": "He said: That (is settled) between thee and me. Whichever of the two terms I fulfil, there will be no injustice to me, and Allah is Surety over what we say.",
+   "record_blob": "fd8241cafc94555086eabd6117859b23068f6255"
+  },
+  "48:1": {
+   "sura": 48,
+   "aya": 1,
+   "sura_name": "Al-Fath",
+   "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ إِنَّا فَتَحْنَا لَكَ فَتْحًا مُّبِينًا",
+   "text_sha256": "2804c8515fb1e8549fc36d7f2e7b2a2e9f9c713c2ef339d7a401f067c3fad86e",
+   "en": "Lo! We have given thee (O Muhammad) a signal victory,",
+   "record_blob": "9dfe8988fe1a32212ef87f2e7c3de00a60fd3e58"
+  },
+  "49:6": {
+   "sura": 49,
+   "aya": 6,
+   "sura_name": "Al-Hujurat",
+   "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن جَآءَكُمْ فَاسِقٌۢ بِنَبَإٍ فَتَبَيَّنُوٓا۟ أَن تُصِيبُوا۟ قَوْمًۢا بِجَهَـٰلَةٍ فَتُصْبِحُوا۟ عَلَىٰ مَا فَعَلْتُمْ نَـٰدِمِينَ",
+   "text_sha256": "008ef7410d1cf9d4dcd8aba12f2f925c786856ff707cf36e3931e648743b5cf4",
+   "en": "O ye who believe! If an evil-liver bring you tidings, verify it, lest ye smite some folk in ignorance and afterward repent of what ye did.",
+   "record_blob": "1c4dd6c7ffba648d4998c022cc9cb7b71417f941"
+  },
+  "49:11": {
+   "sura": 49,
+   "aya": 11,
+   "sura_name": "Al-Hujurat",
+   "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا يَسْخَرْ قَوْمٌ مِّن قَوْمٍ عَسَىٰٓ أَن يَكُونُوا۟ خَيْرًا مِّنْهُمْ وَلَا نِسَآءٌ مِّن نِّسَآءٍ عَسَىٰٓ أَن يَكُنَّ خَيْرًا مِّنْهُنَّ ۖ وَلَا تَلْمِزُوٓا۟ أَنفُسَكُمْ وَلَا تَنَابَزُوا۟ بِٱلْأَلْقَـٰبِ ۖ بِئْسَ ٱلِٱسْمُ ٱلْفُسُوقُ بَعْدَ ٱلْإِيمَـٰنِ ۚ وَمَن لَّمْ يَتُبْ فَأُو۟لَـٰٓئِكَ هُمُ ٱلظَّـٰلِمُونَ",
+   "text_sha256": "ba3e734607df1a6482717f96734e1a67f17d9aa956db231274df0612adad2483",
+   "en": "O ye who believe! Let not a folk deride a folk who may be better than they (are), not let women (deride) women who may be better than they are; neither defame one another, nor insult one another by nicknames. Bad is the name of lewdness after faith. And whoso turneth not in repentance, such are evil-doers.",
+   "record_blob": "193111f610a8d2e763045f12ea094854ab0f0d3e"
+  },
+  "49:12": {
+   "sura": 49,
+   "aya": 12,
+   "sura_name": "Al-Hujurat",
+   "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱجْتَنِبُوا۟ كَثِيرًا مِّنَ ٱلظَّنِّ إِنَّ بَعْضَ ٱلظَّنِّ إِثْمٌ ۖ وَلَا تَجَسَّسُوا۟ وَلَا يَغْتَب بَّعْضُكُم بَعْضًا ۚ أَيُحِبُّ أَحَدُكُمْ أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًا فَكَرِهْتُمُوهُ ۚ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ تَوَّابٌ رَّحِيمٌ",
+   "text_sha256": "6a3472196fd9cbc525e9e7b84aca3c99ec0ad1f1ce849087980a8f0b767fe004",
+   "en": "O ye who believe! Shun much suspicion; for lo! some suspicion is a crime. And spy not, neither backbite one another. Would one of you love to eat the flesh of his dead brother? Ye abhor that (so abhor the other)! And keep your duty (to Allah). Lo! Allah is Relenting, Merciful.",
+   "record_blob": "33d4512a71ec9014e6cc2be1115db4ba3cd6d9a5"
+  },
+  "49:13": {
+   "sura": 49,
+   "aya": 13,
+   "sura_name": "Al-Hujurat",
+   "text": "يَـٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَـٰكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَـٰكُمْ شُعُوبًا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌ",
+   "text_sha256": "f2bac1388976aea218d38975297ee34955efd3785ddd0bb6d761c2b37710eb13",
+   "en": "O mankind! Lo! We have created you male and female, and have made you nations and tribes that ye may know one another. Lo! the noblest of you, in the sight of Allah, is the best in conduct. Lo! Allah is Knower, Aware.",
+   "record_blob": "97b8f5fd7b2eee5170644fc7c64c541aca5b1406"
+  },
+  "59:9": {
+   "sura": 59,
+   "aya": 9,
+   "sura_name": "Al-Hashr",
+   "text": "وَٱلَّذِينَ تَبَوَّءُو ٱلدَّارَ وَٱلْإِيمَـٰنَ مِن قَبْلِهِمْ يُحِبُّونَ مَنْ هَاجَرَ إِلَيْهِمْ وَلَا يَجِدُونَ فِى صُدُورِهِمْ حَاجَةً مِّمَّآ أُوتُوا۟ وَيُؤْثِرُونَ عَلَىٰٓ أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ ۚ وَمَن يُوقَ شُحَّ نَفْسِهِۦ فَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+   "text_sha256": "c6d6bdc5f15140e289e6bd189978db5d15c49e536a14ce63e23ef97e24b811e2",
+   "en": "Those who entered the city and the faith before them love those who flee unto them for refuge, and find in their breasts no need for that which hath been given them, but prefer (the fugitives) above themselves though poverty become their lot. And whoso is saved from his own avarice - such are they who are successful.",
+   "record_blob": "32bd1aa91237f84cc5ff48f47d9a7be21c3fd18e"
+  },
+  "67:1": {
+   "sura": 67,
+   "aya": 1,
+   "sura_name": "Al-Mulk",
+   "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ تَبَـٰرَكَ ٱلَّذِى بِيَدِهِ ٱلْمُلْكُ وَهُوَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ",
+   "text_sha256": "cf09ebbc4c7947bd92ebee1adca59e4aecdcfabb61bcecb2e4d2e7e0ee2fb52d",
+   "en": "Blessed is He in Whose hand is the Sovereignty, and, He is Able to do all things.",
+   "record_blob": "63f22ac66730045ea352f62ed20c64bf95ed7fe9"
+  },
+  "67:2": {
+   "sura": 67,
+   "aya": 2,
+   "sura_name": "Al-Mulk",
+   "text": "ٱلَّذِى خَلَقَ ٱلْمَوْتَ وَٱلْحَيَوٰةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا ۚ وَهُوَ ٱلْعَزِيزُ ٱلْغَفُورُ",
+   "text_sha256": "4d04cd5edc8df8610615a0a4184a590f305efa509bc9a0906f6495d84194adcd",
+   "en": "Who hath created life and death that He may try you which of you is best in conduct; and He is the Mighty, the Forgiving,",
+   "record_blob": "019d4004d1af17f8791202558e591ef9568720b6"
+  },
+  "67:3": {
+   "sura": 67,
+   "aya": 3,
+   "sura_name": "Al-Mulk",
+   "text": "ٱلَّذِى خَلَقَ سَبْعَ سَمَـٰوَٰتٍ طِبَاقًا ۖ مَّا تَرَىٰ فِى خَلْقِ ٱلرَّحْمَـٰنِ مِن تَفَـٰوُتٍ ۖ فَٱرْجِعِ ٱلْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍ",
+   "text_sha256": "f1cc92dc5532577ff67baa7edc9de779011ca729ceb2267939492a63801cfd56",
+   "en": "Who hath created seven heavens in harmony. Thou (Muhammad) canst see no fault in the Beneficent One's creation; then look again: Canst thou see any rifts?",
+   "record_blob": "1c5a5ce41a1d84a09de3c3b7f1bc3a03452375e6"
+  },
+  "67:4": {
+   "sura": 67,
+   "aya": 4,
+   "sura_name": "Al-Mulk",
+   "text": "ثُمَّ ٱرْجِعِ ٱلْبَصَرَ كَرَّتَيْنِ يَنقَلِبْ إِلَيْكَ ٱلْبَصَرُ خَاسِئًا وَهُوَ حَسِيرٌ",
+   "text_sha256": "cd5ae64429c8c1de21706b48596f6ce86c64644ab8c61aab116ee74072b6d8cd",
+   "en": "Then look again and yet again, thy sight will return unto thee weakened and made dim.",
+   "record_blob": "a8c23110ff97ac458e52fc082090f18eacf0ec42"
+  },
+  "67:5": {
+   "sura": 67,
+   "aya": 5,
+   "sura_name": "Al-Mulk",
+   "text": "وَلَقَدْ زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنْيَا بِمَصَـٰبِيحَ وَجَعَلْنَـٰهَا رُجُومًا لِّلشَّيَـٰطِينِ ۖ وَأَعْتَدْنَا لَهُمْ عَذَابَ ٱلسَّعِيرِ",
+   "text_sha256": "7aba2ec0e58d0b25d9a6a76c6c969647308ac6cd9c5cd895bc4d5beb567416f7",
+   "en": "And verily We have beautified the world's heaven with lamps, and We have made them missiles for the devils, and for them We have prepared the doom of flame.",
+   "record_blob": "e07a39304fa9d6bf6b42f9c0a601ad20cdf873b1"
+  },
+  "67:12": {
+   "sura": 67,
+   "aya": 12,
+   "sura_name": "Al-Mulk",
+   "text": "إِنَّ ٱلَّذِينَ يَخْشَوْنَ رَبَّهُم بِٱلْغَيْبِ لَهُم مَّغْفِرَةٌ وَأَجْرٌ كَبِيرٌ",
+   "text_sha256": "c83ed278ccc9c6a2fe8a045ac732029b183e5331102e9650715de3c05979ac42",
+   "en": "Lo! those who fear their Lord in secret, theirs will be forgiveness and a great reward.",
+   "record_blob": "ddb273555ff4a232f84c31d9cea2ca5fc34a8061"
+  },
+  "67:13": {
+   "sura": 67,
+   "aya": 13,
+   "sura_name": "Al-Mulk",
+   "text": "وَأَسِرُّوا۟ قَوْلَكُمْ أَوِ ٱجْهَرُوا۟ بِهِۦٓ ۖ إِنَّهُۥ عَلِيمٌۢ بِذَاتِ ٱلصُّدُورِ",
+   "text_sha256": "d479cd648416079d2a8d03aacd0a7f3ab53d42f399c3fd42f059c884ac304e15",
+   "en": "And keep your opinion secret or proclaim it, lo! He is Knower of all that is in the breasts (of men).",
+   "record_blob": "094b5e38609420884ea422f56859dc36aa220ca1"
+  },
+  "67:14": {
+   "sura": 67,
+   "aya": 14,
+   "sura_name": "Al-Mulk",
+   "text": "أَلَا يَعْلَمُ مَنْ خَلَقَ وَهُوَ ٱللَّطِيفُ ٱلْخَبِيرُ",
+   "text_sha256": "b2ce9be1537c94657dcb6546ced93573383a7dabc013e6fc2f64fda819cea043",
+   "en": "Should He not know what He created? And He is the Subtile, the Aware.",
+   "record_blob": "3cbb504ef84ad92aed5a486893b6d4f3570657ba"
+  },
+  "83:1": {
+   "sura": 83,
+   "aya": 1,
+   "sura_name": "Al-Mutaffifin",
+   "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ وَيْلٌ لِّلْمُطَفِّفِينَ",
+   "text_sha256": "8dda4cc8604f7c31cf31c63f29a6df70695ee5f4459a9ba812a8d4e27325bac2",
+   "en": "Woe unto the defrauders:",
+   "record_blob": "c8159d732156c66e846eda6516414db22b5d7b3a"
+  },
+  "83:2": {
+   "sura": 83,
+   "aya": 2,
+   "sura_name": "Al-Mutaffifin",
+   "text": "ٱلَّذِينَ إِذَا ٱكْتَالُوا۟ عَلَى ٱلنَّاسِ يَسْتَوْفُونَ",
+   "text_sha256": "2970be01ae04b7daa28c0572bc8696807b4840d0d0703f388d9060bb34220a85",
+   "en": "Those who when they take the measure from mankind demand it full,",
+   "record_blob": "d482a131bbb76cafd557ee0f0dec2376ce3ea226"
+  },
+  "83:3": {
+   "sura": 83,
+   "aya": 3,
+   "sura_name": "Al-Mutaffifin",
+   "text": "وَإِذَا كَالُوهُمْ أَو وَّزَنُوهُمْ يُخْسِرُونَ",
+   "text_sha256": "f3b6fd37a5f31996911aaed2c7141c56054a0847aec9f78067a43370fea23b59",
+   "en": "But if they measure unto them or weight for them, they cause them loss.",
+   "record_blob": "ad95fa3220b4e62a1a35ce70fc81a4f9ccc8c294"
+  },
+  "103:1": {
+   "sura": 103,
+   "aya": 1,
+   "sura_name": "Al-Asr",
+   "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ وَٱلْعَصْرِ",
+   "text_sha256": "399d76c2d8b31d0b5702777527ffb770d4f0d675eadadf7fbf8d8863dc01eb8f",
+   "en": "By the declining day,",
+   "record_blob": "45e1cd1996e711641f42086aedc5e45cffb08beb"
+  },
+  "103:2": {
+   "sura": 103,
+   "aya": 2,
+   "sura_name": "Al-Asr",
+   "text": "إِنَّ ٱلْإِنسَـٰنَ لَفِى خُسْرٍ",
+   "text_sha256": "517da9610f5f41ef7e24c4b1597a348ea3df322bc1fc55444dc0b40341eb6e4f",
+   "en": "Lo! man is a state of loss,",
+   "record_blob": "0acae26a9d10c2cc6b75ce90154dae3eae42b1a3"
+  },
+  "103:3": {
+   "sura": 103,
+   "aya": 3,
+   "sura_name": "Al-Asr",
+   "text": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ",
+   "text_sha256": "80a0e66b33072202fed4926e542158483943ef21987f1345f9427267a432b68b",
+   "en": "Save those who believe and do good works, and exhort one another to truth and exhort one another to endurance.",
+   "record_blob": "f6a7e58d6a8371ee3badce865f28097bb2cdec0d"
+  },
+  "107:1": {
+   "sura": 107,
+   "aya": 1,
+   "sura_name": "Al-Ma'un",
+   "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ",
+   "text_sha256": "4de8d07d728f57783f1b56ee37c3bb6e960849e5031545191ae5430b27fea551",
+   "en": "Hast thou observed him who belieth religion?",
+   "record_blob": "36c82ddfcf8c1ede97232a6c1984fe3d347b03ef"
+  },
+  "107:2": {
+   "sura": 107,
+   "aya": 2,
+   "sura_name": "Al-Ma'un",
+   "text": "فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ",
+   "text_sha256": "7e46bfe48b04b7bcd86dcb9f81d2e6ae5e18aa2fea765a0d02db52991064853f",
+   "en": "That is he who repelleth the orphan,",
+   "record_blob": "a287b311f88a3db0ee15239d394481a89ef49549"
+  },
+  "107:3": {
+   "sura": 107,
+   "aya": 3,
+   "sura_name": "Al-Ma'un",
+   "text": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ",
+   "text_sha256": "76266445b558e0ef21f07ff794febd27b280fe88c651dabcc780dbeea864ff22",
+   "en": "And urgeth not the feeding of the needy.",
+   "record_blob": "cef742a489f60d9314937772e9006baea201d3d3"
+  },
+  "107:4": {
+   "sura": 107,
+   "aya": 4,
+   "sura_name": "Al-Ma'un",
+   "text": "فَوَيْلٌ لِّلْمُصَلِّينَ",
+   "text_sha256": "0e9db5ef27be5a80f840f0925b5682eaee5cebfcb86a8736ab4fa1fc00686a6a",
+   "en": "Ah, woe unto worshippers",
+   "record_blob": "9a6ec8d13b4e3744fa6048354dba418b7f7e8add"
+  },
+  "107:5": {
+   "sura": 107,
+   "aya": 5,
+   "sura_name": "Al-Ma'un",
+   "text": "ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ",
+   "text_sha256": "2562873d55c99e6a7b714deb72b702a888b9d3f36c74f751fc70a9a5c81bd7f0",
+   "en": "Who are heedless of their prayer;",
+   "record_blob": "2aecdd4cf1899e15b4b86691abd72825e8941029"
+  },
+  "107:6": {
+   "sura": 107,
+   "aya": 6,
+   "sura_name": "Al-Ma'un",
+   "text": "ٱلَّذِينَ هُمْ يُرَآءُونَ",
+   "text_sha256": "178348ed9c18955d706a692dcfb0d8d54e6514fff38c96ac8505b0f48970483d",
+   "en": "Who would be seen (at worship)",
+   "record_blob": "d7fa38cd72c6710c117a5f4443e5acd963a6a025"
+  },
+  "107:7": {
+   "sura": 107,
+   "aya": 7,
+   "sura_name": "Al-Ma'un",
+   "text": "وَيَمْنَعُونَ ٱلْمَاعُونَ",
+   "text_sha256": "7a22dadd502076b5eebd15200e11fc054c18f7483b621dc306e0bd861c146326",
+   "en": "Yet refuse small kindnesses!",
+   "record_blob": "ab9dc51264dbb002801c4c707e7a2e91db3762f7"
+  },
+  "112:1": {
+   "sura": 112,
+   "aya": 1,
+   "sura_name": "Al-Ikhlas",
+   "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+   "text_sha256": "a1ac7c46b18d4e2b925e4b05d602eef518e3ccddb4e4d00c3f668f0fda05a7a5",
+   "en": "Say: He is Allah, the One!",
+   "record_blob": "2d5063676c2a0677bf9b33fa46620d8db2cec610"
+  },
+  "112:2": {
+   "sura": 112,
+   "aya": 2,
+   "sura_name": "Al-Ikhlas",
+   "text": "ٱللَّهُ ٱلصَّمَدُ",
+   "text_sha256": "a30b680c0f56ff9a29c1384eac94f728f9cfd0e8f1d3798a2e4916d91e57f57e",
+   "en": "Allah, the eternally Besought of all!",
+   "record_blob": "74e08c721722e3f95d32a8c38ea607e0df7b61b1"
+  },
+  "112:3": {
+   "sura": 112,
+   "aya": 3,
+   "sura_name": "Al-Ikhlas",
+   "text": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+   "text_sha256": "fe38e7c9006a6b6032988cba2fbf80978274b83513edc6338bd33cdf8cda5e30",
+   "en": "He begetteth not nor was begotten.",
+   "record_blob": "a7fafa030df88fe57debedea330d5250d91175a3"
+  },
+  "112:4": {
+   "sura": 112,
+   "aya": 4,
+   "sura_name": "Al-Ikhlas",
+   "text": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+   "text_sha256": "501757e7e551d18bc11deafa6e6fc4e5290fc31931b59ac5d12d89716efe273d",
+   "en": "And there is none comparable unto Him.",
+   "record_blob": "e49442a8e18d06da51b9a24a5f05f6489efbb151"
+  }
+ }
+}

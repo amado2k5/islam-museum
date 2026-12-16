@@ -1,0 +1,67 @@
+# Reports the course cites. A report is cited by collection and number, with its narrator, and
+# described in the school's own words. No translation is reproduced.
+#
+# `verified` says exactly what was checked and when. On 16 December 2026 each Sahih al-Bukhari
+# number below was looked up in the open hadith dataset the museum registers as a source
+# (fawazahmed0/hadith-api, edition eng-bukhari / ara-bukhari): the number resolves to a report
+# with this narrator on this subject. That is a check of numbering and subject only. The Arabic
+# wording, the attribution and any teaching drawn from the report still need a subject scholar
+# with a printed scholarly edition. sunnah.com could not be read by an automated client that day.
+reports:
+  - id: bukhari-1
+    collection: Sahih al-Bukhari
+    number: "1"
+    in_book: "Book 1 (Revelation), report 1"
+    narrator: "Umar ibn al-Khattab"
+    about: "Actions are judged by the intentions behind them, and each person receives what they intended."
+    verified: "Number, narrator and subject checked in the open dataset, 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-3
+    collection: Sahih al-Bukhari
+    number: "3"
+    in_book: "Book 1 (Revelation), report 3"
+    narrator: "Aishah"
+    about: "The beginning of revelation, and how Khadijah reassured Prophet Muhammad by reminding him of his own good character."
+    verified: "Number, narrator and subject checked in the open dataset and against the museum record passage/bukhari-api-3, 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-1117
+    collection: Sahih al-Bukhari
+    number: "1117"
+    in_book: "Book 18 (Shortening the Prayers), report 37"
+    narrator: "Imran ibn Husayn"
+    about: "A man who was ill asked about prayer and was told to pray standing, or sitting if he could not stand, or lying on his side if he could not sit."
+    verified: "Number, narrator and subject checked in the open dataset and against the museum record passage/bukhari-api-1117, 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-2320
+    collection: Sahih al-Bukhari
+    number: "2320"
+    in_book: "Book 41 (Agriculture), report 1"
+    narrator: "Anas ibn Malik"
+    about: "When a Muslim plants a tree or sows a crop and a bird, a person or an animal eats from it, it counts as charity for the one who planted."
+    verified: "Number, narrator and subject checked in the open dataset, 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-2731
+    collection: Sahih al-Bukhari
+    number: "2731-2732"
+    in_book: "Book 54 (Conditions), report 19"
+    narrator: "al-Miswar ibn Makhramah and Marwan"
+    about: "The long account of the journey to al-Hudaybiyyah and the agreement made there."
+    verified: "Numbers, narrators and subject checked in the open dataset and against the museum records passage/bukhari-api-2731 and -2732, 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-3905
+    collection: Sahih al-Bukhari
+    number: "3905"
+    in_book: "Book 63 (Merits of the Helpers in Madinah), report 130"
+    narrator: "Aishah"
+    about: "The long account of the migration from Makkah to Madinah."
+    verified: "Number, narrator and subject checked in the open dataset, 16 Dec 2026. Edition check by a scholar: pending."
+  - id: bukhari-6018
+    collection: Sahih al-Bukhari
+    number: "6018"
+    in_book: "Book 78 (Good Manners), report 49"
+    narrator: "Abu Hurayrah"
+    about: "Whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent."
+    verified: "Number, narrator and subject checked in the open dataset, 16 Dec 2026. Edition check by a scholar: pending."
+  - id: muslim-8
+    collection: Sahih Muslim
+    number: "8"
+    in_book: "Book of Faith, opening report"
+    narrator: "Umar ibn al-Khattab"
+    about: "A stranger asks Prophet Muhammad about islam, iman and ihsan; afterwards the Companions are told that the questioner was Jibril, who came to teach them their religion."
+    verified: "Subject checked against the museum record passage/muslim-0008, 16 Dec 2026. Not checked in the open dataset: its numbering of Sahih Muslim differs. Edition check by a scholar: pending."
+    open_question: "The museum's own record for Muslim 8 shows wording that belongs to the shorter version narrated by Abu Hurayrah, beside a summary of the longer version narrated by Umar. Before release a scholar should fix which version and which numbering the lesson follows, and the lesson wording should be checked against it."

@@ -1,0 +1,296 @@
+id: is-g06.u2
+number: 2
+slug: unit-2
+title: Believe, do, do it well
+question: What connects faith and action?
+intro: |
+  A person believes some things and does some things. In this unit you look at how the two meet. You follow three questions about the religion, read four lines about Allah, keep a two-column sky notebook, and work out why someone who trusts Allah still makes a plan.
+lessons: [is-g06.u2.l5, is-g06.u2.l6, is-g06.u2.l7, is-g06.u2.l8]
+likely_error: "Thinking that trusting Allah means you should not plan."
+repair: "\"Plan or trust\" is a false choice. Qur'an 3:159 puts consulting and deciding first, and then relying on Allah. Do your part, which you answer for, and trust Allah with the result, which no plan can guarantee."
+summary_points:
+  - "In the report of Jibril's questions, islam covers five practices, iman covers belief, and ihsan is excellence: to worship Allah as though you see Him, for though you do not see Him, He sees you."
+  - "One action can carry all three. Other people can see only the practice, so nobody can grade another person's iman or ihsan."
+  - "Surah al-Ikhlas affirms four things: Allah is One, all depend on Him, He has no child and was not born, and nothing is comparable to Him. Any picture that someone imagines is not Allah."
+  - "Observing tells us what is there and how it moves. The opening of Surah al-Mulk tells us who made it, and that life is a test of who does best. They answer different questions."
+  - "Qur'an 3:159 gives an order: consult, decide, then rely on Allah. Planning and trust belong together."
+key_visual: u2-three-labels
+handout:
+  title: The three-label card
+  task: |
+    Fold a sheet of paper into three columns. Head them: Islam (what is done), Iman (what is believed), Ihsan (how well it is done). Choose one made-up person and one action from this list: a shopkeeper paying zakat, a pupil praying before school, a grandfather saving for the pilgrimage, an older sister fasting in Ramadan. Write one line in each column. Under the columns draw a box labelled "Left off". In it, write one kind of sentence that does not belong on the card, and say why. Last, turn the sheet over and write one sentence that begins: "Plan and trust go together because…"
+  needs: A sheet of paper and a pen.
+investigation:
+  id: is-g06.u2.inv
+  title: The three-label card
+  minutes: 20
+  brief: "One person has written honest notes about one action. Label the notes with the three words from Jibril's questions, leave off what nobody can see, and make a three-label card of your own for a made-up person."
+  steps:
+    - id: notes
+      title: Read the notes
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Yara's older brother Samir is seventeen. This year he is fasting in Ramadan, and he keeps a small notebook. He has given Yara one page of it for her class project, "One action, three labels".
+
+            Everything on the page is in Samir's own words, about himself.
+        - type: figure
+          asset: u2-three-labels
+        - type: inspect
+          id: page
+          prompt: Read Samir's page, one note at a time.
+          clues:
+            - { id: n1, label: Note 1, reveal: "\"I do not eat or drink from dawn until sunset.\"" }
+            - { id: n2, label: Note 2, reveal: "\"I believe in Allah, and that I will meet Him on the Last Day.\"" }
+            - { id: n3, label: Note 3, reveal: "\"I try to stay calm and to be careful what I say while I fast, even when I am alone, because Allah sees me.\"" }
+            - { id: n4, label: Note 4, reveal: "\"I get up before dawn to eat with the family.\"" }
+            - { id: n5, label: Note 5, reveal: "\"I believe the Qur'an, which we read more of this month, is from Allah.\"" }
+        - type: sort
+          id: label
+          evidence: guided
+          prompt: Label each of Samir's notes.
+          categories:
+            - { id: islam, label: "Islam: what is done" }
+            - { id: iman, label: "Iman: what is believed" }
+            - { id: ihsan, label: "Ihsan: how well it is done" }
+          items:
+            - { id: k1, text: "Not eating or drinking from dawn until sunset.", category: islam, feedback: "Fasting in Ramadan is one of the practices. It is something done." }
+            - { id: k2, text: "Believing in Allah, and in meeting Him on the Last Day.", category: iman, feedback: "Belief in Allah and in the Last Day are both in the list under iman." }
+            - { id: k3, text: "Staying calm and being careful what he says while fasting, even alone, because Allah sees.", category: ihsan, feedback: "This is about how the fast is kept: with care, aware that Allah sees. That is ihsan." }
+            - { id: k4, text: "Getting up before dawn to eat.", category: islam, feedback: "Getting up and eating before dawn is something done. It says nothing yet about how well." }
+            - { id: k5, text: "Believing that the Qur'an is from Allah.", category: iman, feedback: "Belief in Allah's books is in the list under iman." }
+          after: "Every label rests on something Samir wrote about himself. Nobody had to guess."
+          hint: "Ask of each note: is it something done, something believed, or a way of doing it?"
+    - id: unseen
+      title: What stays off the card
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            Yara shows the page to two classmates. They want to add some sentences of their own *about* Samir.
+        - type: sort
+          id: belongs
+          evidence: guided
+          prompt: Which sentences can go on the card, and which must be left off?
+          categories:
+            - { id: keep, label: "Can go on the card" }
+            - { id: leave, label: "Leave it off: nobody can see this" }
+          items:
+            - { id: b1, text: "\"Samir wrote that he believes in the Last Day.\"", category: keep, feedback: "This reports what Samir himself wrote. It does not claim to see more than the page shows." }
+            - { id: b2, text: "\"Samir's iman is stronger than his sister's.\"", category: leave, feedback: "Nobody can weigh one person's belief against another's. Only Allah knows what is in a heart." }
+            - { id: b3, text: "\"Samir does not eat or drink from dawn until sunset.\"", category: keep, feedback: "This is the practice, and it is what Samir says he does." }
+            - { id: b4, text: "\"Samir only fasts because his friends do.\"", category: leave, feedback: "This is a guess about his reasons, and an unkind one. Reasons are in the heart." }
+            - { id: b5, text: "\"Samir has perfect ihsan.\"", category: leave, feedback: "It sounds generous, but it is still a verdict on something unseen. Samir himself wrote only that he tries." }
+          after: "The card holds what a person does and what they say about themselves. It never holds a verdict on their heart, kind or unkind."
+          hint: "Ask of each sentence: could you check it on Samir's page, or is it about something nobody can see?"
+        - type: choice
+          id: praise
+          evidence: guided
+          prompt: "A classmate objects: \"But 'perfect ihsan' is a compliment. Why leave off a compliment?\" What is the best answer?"
+          options:
+            - id: unseen
+              text: Because it claims to know something that only Allah knows. We can praise what we can see, such as the care in his notes.
+              correct: true
+              feedback: "Yes. Kind words are welcome. A measurement of someone's heart is not ours to give, even a flattering one."
+            - id: rude
+              text: Because compliments are bad manners.
+              feedback: "Kind words are good manners. The trouble is not kindness. It is claiming to measure what cannot be seen."
+            - id: likely
+              text: It should stay on, because it is probably true.
+              feedback: "\"Probably\" is the sound of a guess. A guess about someone's heart, even a kind one, does not belong on the card."
+          unsure: "What can the classmates actually see: Samir's notes, or Samir's heart?"
+          hint: "A compliment can be about the work instead of the heart."
+    - id: card
+      title: Make your own card
+      minutes: 7
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Here is a card one pupil made for a made-up person: a shopkeeper who pays her zakat."
+          moves:
+            - { label: "Islam: what is done", text: "She works out the amount and pays it." }
+            - { label: "Iman: what is believed", text: "She believes she will answer to Allah for what she was given." }
+            - { label: "Ihsan: how well it is done", text: "She gives it quietly and carefully, knowing that Allah sees." }
+            - { label: Left off, text: "Any guess about how sincere she is. The card cannot know that." }
+        - type: teachback
+          id: card
+          prompt: "Now make your own card for a made-up person who prays the dawn prayer before school. Write or say three lines: what is done, what is believed, and what doing it with excellence would look like."
+          model: |
+            Islam: she washes and prays the dawn prayer before she leaves for school. Iman: she believes in Allah and in the Last Day. Ihsan: she tries to pray without rushing, in the same way whether or not anyone else is awake to see, knowing that Allah sees her.
+          criteria:
+            - "It has three lines, one for each label."
+            - "The ihsan line is about how the action is done, not a new action."
+            - "It gives no verdict on the person's heart."
+    - id: verdict
+      title: One last check
+      minutes: 3
+      blocks:
+        - type: choice
+          id: score
+          evidence: independent
+          prompt: "A friend looks at your card and says, \"Add a score out of ten for her ihsan.\" What do you do?"
+          options:
+            - id: none
+              text: Add no score. The card describes the action. Nobody can measure another person's ihsan.
+              correct: true
+              feedback: "Yes. The three labels help us to understand an action. They are not a mark scheme for people."
+            - id: high
+              text: Give ten out of ten, to be kind. A high score cannot hurt anyone.
+              feedback: "Kind, but it is still a measurement of something unseen. The card is fairer with no score at all."
+            - id: low
+              text: Give a low score, such as four out of ten, so that she tries harder.
+              feedback: "No score can be fair when the thing it measures is hidden. The habit of scoring hearts is the real problem."
+          unsure: "Who is able to see how a person worships when they are alone?"
+          hint: "Think about which parts of the card other people could check."
+          retry:
+            prompt: "Another one. Someone adds a line to Samir's page: \"He was grumpy on Tuesday, so his fast did not count.\" What do you do with that line?"
+            options:
+              - { id: remove, text: "Take it off. Whether a fast counts is not for a classmate to rule on, and the line judges Samir.", correct: true, feedback: "Yes. It is a ruling and a verdict at once, and the card is for neither. A question like that goes to a teacher or scholar." }
+              - { id: stay, text: "Leave it on, because it mentions something that was seen.", feedback: "A grumpy moment may have been seen. \"His fast did not count\" was not seen. It is a ruling that nobody in the class can make." }
+              - { id: soften, text: "Change it to: \"His fast probably counted a bit less.\"", feedback: "Softer words, same problem. It is still a verdict on his worship." }
+  product: "A three-label card for one action, with nothing on it that judges a person's heart."
+  self_check:
+    - "My card has one line each for islam, iman and ihsan."
+    - "My ihsan line says how the action is done."
+    - "Everything on the card is something done, or something the person says about themselves."
+    - "There is no score and no verdict on anyone's heart."
+  paper: "Copy Samir's five notes onto slips and sort them under three headings. Then fold a sheet into three and make a label card for a made-up person. The unit handout sets out the same task for printing."
+checks:
+  a:
+    id: is-g06.u2.ca
+    title: Check A
+    items:
+      - id: is-g06.u2.ca.1
+        goal: is-g06.u2.o5
+        kind: recall
+        rationale: "Recall of which of the three words covers belief, as taught in lesson 5."
+        type: choice
+        prompt: "In the report of Jibril's questions, which word is used for belief: in Allah, His angels, His books, His messengers, the Last Day and the divine decree?"
+        options:
+          - { id: iman, text: "Iman", correct: true, feedback: "Yes. Iman is the word for what is believed." }
+          - { id: islam, text: "Islam", feedback: "In this report islam covers five practices, such as prayer and fasting. The list in the question is a list of beliefs." }
+          - { id: ihsan, text: "Ihsan", feedback: "Ihsan is about how worship is done: as though you see Allah, for though you do not see Him, He sees you. The list in the question is a list of beliefs." }
+        unsure: "Is the list made of things a person does, things a person believes, or a way of doing them?"
+        hint: "Every item in the list is something held to be true."
+      - id: is-g06.u2.ca.2
+        goal: is-g06.u2.o6
+        kind: source
+        rationale: "Source use from lesson 6: what Surah al-Ikhlas affirms, set against an imagined comparison and against saying nothing."
+        type: choice
+        prompt: "The last line of Surah al-Ikhlas says that nothing is comparable to Allah. Which sentence keeps to the surah?"
+        options:
+          - { id: keep, text: "\"Allah is One, and all depend on Him.\"", correct: true, feedback: "Yes. Both halves are affirmed in the surah's first two lines, and no comparison has been added." }
+          - { id: like, text: "\"Allah is like the sky, only wider.\"", feedback: "This is a comparison that someone imagined. The surah's last line rules out every comparison, grand ones included." }
+          - { id: none, text: "\"Nothing at all can be said about Allah.\"", feedback: "The surah itself says four things about Allah. Ruling out comparisons is not the same as saying nothing." }
+        unsure: "Which sentence could you find in the surah's own lines?"
+        hint: "Watch for the word \"like\"."
+      - id: is-g06.u2.ca.3
+        goal: is-g06.u2.o7
+        kind: meaning
+        rationale: "Meaning of 'observe' from lesson 7, set against agreement and against the passage's message."
+        type: choice
+        prompt: "In a sky notebook, what makes a sentence an observation?"
+        options:
+          - { id: check, text: "Someone noticed it with their senses or an instrument, and others could check it.", correct: true, feedback: "Yes. An observation is something noticed carefully that others can look at too." }
+          - { id: agree, text: "Everyone in the class agrees that it is true, so nobody needs to look again or check it.", feedback: "Agreement is not the test. A whole class can agree about something that nobody looked at." }
+          - { id: quran, text: "It is written in the passage that the class read from the Qur'an.", feedback: "What the passage says goes in the other column. It is learned from revelation, not from looking at tonight's sky." }
+        unsure: "How did the sentence get onto the page: by looking, or by reading?"
+        hint: "Think of the heading of the first column."
+      - id: is-g06.u2.ca.4
+        goal: is-g06.u2.o8
+        kind: apply
+        rationale: "Application of lesson 8: consult, decide, then rely, in a new shared task."
+        type: order
+        prompt: "Four pupils must plan the class assembly. Put their steps in an order that follows Qur'an 3:159."
+        items:
+          - { id: act, text: "Each pupil learns their own part." }
+          - { id: rely, text: "Trust Allah with how the assembly goes on the day." }
+          - { id: consult, text: "Ask all four pupils for their ideas." }
+          - { id: decide, text: "Agree on one plan and share out the parts." }
+        orders:
+          - [consult, decide, act, rely]
+          - [consult, decide, rely, act]
+        why: "The verse puts consulting before the decision, and trust in Allah with it. Learning your part and trusting Allah go on together after the decision, so either may come third."
+        hint: "Which step has to happen before there is any plan at all?"
+      - id: is-g06.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error: trust offered as a reason not to prepare, in a new setting."
+        type: choice
+        prompt: "Your cousin is going on a hill walk with a youth group. He says, \"We trust Allah, so we don't need a map, water or a weather check.\" What is the best reply?"
+        options:
+          - { id: both, text: "\"Trust Allah, and pack the map and the water. Checking the weather is your part. What happens on the hill is not in your hands.\"", correct: true, feedback: "Yes. Preparing is the part the group answers for. Trust is for the part that no preparation can control. The two sit together." }
+          - { id: agree, text: "\"You're right. Packing a map and checking the weather would show that your trust is weak.\"", feedback: "Qur'an 3:159 puts consulting and deciding before trust. Preparing does not show weak trust. It is the part that is yours to do." }
+          - { id: plan-only, text: "\"Trust has nothing to do with it. A good enough plan makes the walk completely safe.\"", feedback: "A good plan makes the walk safer. It cannot make it certain. This swaps one half of the false choice for the other." }
+        unsure: "Which things can the group do before the walk? Which things can no group control?"
+        hint: "Does trusting Allah take away the group's own part?"
+  b:
+    id: is-g06.u2.cb
+    title: Check B
+    items:
+      - id: is-g06.u2.cb.1
+        goal: is-g06.u2.o8
+        kind: recall
+        rationale: "Recall of the order in Qur'an 3:159 from lesson 8."
+        type: choice
+        prompt: "In Qur'an 3:159, Prophet Muhammad is told to consult the people around him. What is he told to do once he has decided?"
+        options:
+          - { id: trust, text: "Put his trust in Allah.", correct: true, feedback: "Yes. Consulting comes before the decision, and trust in Allah comes with it." }
+          - { id: sure, text: "Make certain that the plan cannot fail.", feedback: "The verse does not ask for certainty about results. No plan can give that. Look for what it says after the decision." }
+          - { id: cancel, text: "Give up the plan and wait.", feedback: "The verse does not tell him to drop the decision. It tells him what to do once he has made it." }
+        unsure: "The verse ends by saying whom Allah loves. Which people are they?"
+        hint: "Think of the three steps in lesson 8: consult, decide, and then what?"
+      - id: is-g06.u2.cb.2
+        goal: is-g06.u2.o5
+        kind: meaning
+        rationale: "Meaning of ihsan from lesson 5, set against a practice and a belief."
+        type: choice
+        prompt: "Which sentence shows what ihsan means?"
+        options:
+          - { id: how, text: "Praying with care, whether or not anyone is watching, knowing that Allah sees.", correct: true, feedback: "Yes. Ihsan is about how worship is done: with excellence, aware that Allah sees." }
+          - { id: what, text: "Praying the midday prayer in the school prayer room with the rest of the class.", feedback: "That is the practice itself, which the report places under islam. Ihsan is about how it is done." }
+          - { id: belief, text: "Believing that the angels and the Last Day are real.", feedback: "That is a belief, and it is listed under iman. Ihsan is about the quality of worship." }
+        unsure: "Which sentence answers the question \"how?\""
+        hint: "One sentence is a thing done, one is a thing believed, and one is a way of doing."
+      - id: is-g06.u2.cb.3
+        goal: is-g06.u2.o7
+        kind: source
+        rationale: "Source use from lesson 7: what Surah al-Mulk, verses 3 and 4, say, without adding an observation to the passage."
+        type: choice
+        prompt: "Verses 3 and 4 of Surah al-Mulk speak about looking at what Allah created. What do they tell the reader to do?"
+        options:
+          - { id: again, text: "Look, and look again, for any flaw. The eyes will come back tired without finding one.", correct: true, feedback: "Yes. That is what the two verses say. They invite careful looking." }
+          - { id: count, text: "Count the stars one by one and write the number in a notebook.", feedback: "Counting is good observing, but the passage does not ask for a count. Keep to what the verses say." }
+          - { id: stop, text: "Stop looking, because people cannot understand the sky however long and hard they look.", feedback: "The verses say the opposite: look, and then look again." }
+        unsure: "Do the verses invite looking, or forbid it?"
+        hint: "The verses repeat one instruction more than once."
+      - id: is-g06.u2.cb.4
+        goal: is-g06.u2.o6
+        kind: apply
+        rationale: "Application of lesson 6: sorting new sentences into what the surah affirms and what someone imagined."
+        type: sort
+        prompt: "A pupil has drafted four sentences for a poster about Surah al-Ikhlas. Sort them."
+        categories:
+          - { id: affirms, label: "The surah affirms this" }
+          - { id: imagined, label: "Someone imagined this" }
+        items:
+          - { id: p1, text: "\"Allah was not born.\"", category: affirms, feedback: "This is in the surah's third line." }
+          - { id: p2, text: "\"Allah is like a mountain that never wears away.\"", category: imagined, feedback: "A comparison. The surah's last line says nothing is comparable to Allah." }
+          - { id: p3, text: "\"All depend on Allah.\"", category: affirms, feedback: "This is the second line." }
+          - { id: p4, text: "\"Allah must be a huge shape, too big to see.\"", category: imagined, feedback: "This describes a picture in someone's mind. Any picture or shape that a person imagines is not Allah." }
+        hint: "Watch for the word \"like\", and for any sentence that describes a picture."
+      - id: is-g06.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, with a different person and a different task."
+        type: choice
+        prompt: "Your friend has a part in the school play. She says, \"I've asked Allah to help me remember my lines, so I won't rehearse.\" What is the best reply?"
+        options:
+          - { id: both, text: "\"It's good that you asked. Now rehearse as well. Learning the lines is your part, and how the night goes is with Allah.\"", correct: true, feedback: "Yes. Asking and rehearsing belong together. One is trust, the other is the part she answers for." }
+          - { id: agree, text: "\"That's real trust. Rehearsing now would show that you doubt Allah's help.\"", feedback: "Trust does not replace the work. Qur'an 3:159 puts consulting and deciding before trust, not instead of it." }
+          - { id: only, text: "\"Asking makes no difference. Just rehearse until nothing can go wrong.\"", feedback: "Rehearsing is her part, but no amount of it makes a performance certain. This drops the trust and keeps a promise that no plan can make." }
+        unsure: "What is your friend's part in the play going well? What is not hers to control?"
+        hint: "Look for the reply with two halves."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }

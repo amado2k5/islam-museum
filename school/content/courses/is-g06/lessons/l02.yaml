@@ -1,0 +1,263 @@
+id: is-g06.u1.l2
+unit: is-g06.u1
+number: 2
+slug: the-nickname
+title: The nickname
+question: What makes words helpful?
+outcome:
+  id: is-g06.u1.o2
+  can: choose words that help someone without embarrassing them, and explain the choice
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+terms:
+  - { id: mock, term: mock, plain: "to make fun of someone in a way that hurts them" }
+  - { id: backbite, term: backbite, plain: "to say something about a person behind their back that they would hate to hear" }
+  - { id: dignity, term: dignity, plain: "the respect that every person deserves" }
+sources: ["q:49:11-12", "h:bukhari-6018"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In reading time, Dani reads the word "island" aloud as "is-land". Two people laugh. By break, someone has posted a new nickname for Dani in the class chat.
+
+          You know how the word is said. Dani has to read aloud again tomorrow.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of these would actually help Dani?
+        options:
+          - id: quiet
+            text: Tell Dani quietly at break how the word is said.
+            correct: true
+            feedback: "Yes. Dani gets what is needed for tomorrow, and nobody else is watching."
+          - id: loud
+            text: Correct Dani out loud next time, so that everyone hears the right way.
+            feedback: "The correction would be true. But the whole class would be looking at Dani's mistake a second time. Is there a way to give the same help without the audience?"
+          - id: joke
+            text: Use the nickname too, as a joke, so it feels friendly.
+            feedback: "It may feel friendly to the person saying it. To Dani it is one more voice using a name Dani did not choose. Look again."
+        unsure: "Ask yourself what Dani needs before tomorrow, and who needs to be there when Dani gets it."
+        hint: "Think about tomorrow's reading, and about who would be watching."
+
+  - id: read
+    title: Read and listen
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:49:11-12"
+        teach_heading: What this can teach us
+        teach: |
+          These two verses speak to believers about how they treat one another. The first says not to make fun of other people, who may be better than those laughing, and not to insult each other or use hurtful nicknames. The second says to avoid a lot of suspicion, not to spy, and not to speak badly of people behind their backs. It uses a strong picture to show how serious that is.
+        applies: |
+          We are using the verses for one everyday question: how to speak to a classmate, and about one. They do not say you must stay silent when something needs putting right. Asking how to put it right kindly is this lesson's own step.
+      - type: gloss
+        term: mock
+      - type: gloss
+        term: backbite
+      - type: source
+        ref: "h:bukhari-6018"
+        teach: |
+          We can take a simple test from this report to use before speaking. Is what I am about to say good? If it is not, silence is better.
+      - type: example
+        title: A worked example
+        setup: "Just before the class photo, a classmate has something green stuck in their teeth."
+        moves:
+          - { label: What is true, text: "There is something in their teeth." }
+          - { label: A way that embarrasses, text: "Calling it out across the room, so that everyone turns to look." }
+          - { label: A way that helps, text: "Telling them quietly, so they can fix it before the photo." }
+      - type: text
+        text: |
+          The example shows three things that make words helpful. They are *true*. They are *kind* in the way they are said. And they are said *to the right person*, not to an audience.
+
+  - id: choose
+    title: Choose what to do
+    minutes: 4
+    blocks:
+      - type: case
+        id: case
+        evidence: guided
+        prompt: The nickname is in the class chat. What do you do?
+        note: You can open every choice and change your mind. Nothing is marked against you.
+        branches:
+          - id: laugh
+            label: Add a laughing face
+            outcome: "Now it looks as if you agree. When Dani opens the chat, there are twelve laughing faces under the nickname."
+            follow:
+              type: choice
+              id: undo
+              prompt: You want to put it right. Which helps most?
+              options:
+                - id: sorry
+                  text: "Remove your reaction and message Dani privately: \"That was unkind of me. I'm sorry.\""
+                  correct: true
+                  feedback: "This takes back your part and speaks to the person who was hurt, without drawing more attention to the nickname in the chat."
+                - id: onlyjoke
+                  text: "Post in the chat: \"Relax, everyone. It was only a joke, and Dani knows we are friends.\""
+                  feedback: "This defends the laughing and puts the nickname back at the top of the chat. Dani is the one who decides whether it felt like a joke."
+                - id: nothing
+                  text: Leave it as it is. People will have forgotten all about the nickname by tomorrow.
+                  feedback: "They might. Dani will not, and Dani reads aloud again tomorrow. One private sentence costs you very little."
+              unsure: "Who was hurt? What could you say to that one person?"
+              hint: "Think about where each reply would be seen, and by whom."
+          - id: public
+            label: Post the right way to say the word in the chat
+            outcome: "The fact is correct. But the whole class is now looking at Dani's mistake again, this time in writing."
+            follow:
+              type: choice
+              id: same-fact
+              prompt: How could the same true information reach Dani without an audience?
+              options:
+                - id: private
+                  text: Send it to Dani alone, or say it quietly in person.
+                  correct: true
+                  feedback: "Yes. The information is the same. Only the audience has changed, and that changes everything for Dani."
+                - id: smiley
+                  text: Post it in the chat with a friendly smiley.
+                  feedback: "A smiley softens the tone but not the audience. Everyone still sees who made the mistake."
+                - id: teacher
+                  text: Ask the teacher to explain the word to the whole class tomorrow, naming Dani.
+                  feedback: "Naming Dani makes it public again. A teacher could teach the word without naming anyone, which is a different thing."
+              unsure: "The words are fine. What else about the message could change?"
+              hint: "Think about who receives it."
+          - id: private
+            label: Message Dani privately
+            outcome: "Dani replies: \"Thanks. I was worried about tomorrow.\""
+            follow:
+              type: choice
+              id: which-message
+              prompt: Which private message is the most useful?
+              options:
+                - id: practise
+                  text: "\"Lots of people get that word wrong. You say eye-land. Want to practise before tomorrow?\""
+                  correct: true
+                  feedback: "It is true, it is kind, and it gives Dani something to use tomorrow."
+                - id: noticed
+                  text: "\"You said island wrong, you know. Everyone noticed, and they are all still talking about it.\""
+                  feedback: "The first part is true. The rest only adds hurt, and no part of it tells Dani how the word is said."
+                - id: nobody
+                  text: "\"Don't worry about it. Nobody noticed anything, and nobody will remember it tomorrow.\""
+                  feedback: "It is kind, but it is not true, and Dani will find that out. It also leaves Dani unprepared for tomorrow."
+              unsure: "Ask of each message: is it true? Is it kind? Does it give Dani something to use tomorrow?"
+              hint: "A helpful message has to be true as well as kind."
+          - id: unsure
+            label: I am unsure
+            outcome: "Then start by sorting. Some replies help Dani and some hurt, even when they are true."
+            follow:
+              type: sort
+              id: helphurt
+              prompt: Put each reply where it belongs.
+              categories:
+                - { id: helps, label: "Helps Dani" }
+                - { id: hurts, label: "Hurts Dani" }
+              items:
+                - { id: i1, text: "A quiet word at break: \"It's said eye-land.\"", category: helps, feedback: "True, private, and useful for tomorrow." }
+                - { id: i2, text: "Using the nickname \"just once\".", category: hurts, feedback: "Every use keeps the nickname alive." }
+                - { id: i3, text: "Telling a friend, when Dani is not there, how badly Dani reads.", category: hurts, feedback: "This is speaking about someone behind their back. It helps nobody read better." }
+                - { id: i4, text: "Asking Dani, \"Want to go through the page together?\"", category: helps, feedback: "An offer, not a judgement. Dani can say yes or no." }
+              after: "Now go back to the choices. Which one gives Dani help without an audience?"
+              hint: "Ask of each reply: is it true, is it kind, and who hears it?"
+
+  - id: repair
+    title: Repair the idea
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Someone in the chat defends the nickname: "I only said what was true. Dani did say it wrong."
+      - type: choice
+        id: only-true
+        evidence: guided
+        prompt: What is missing from that defence?
+        options:
+          - id: how
+            text: Being true is not enough. How the words are said, and who hears them, matter too.
+            correct: true
+            feedback: "Right. The same true sentence can help in private and hurt in public."
+          - id: fine
+            text: Nothing is missing. If the words are true, they cannot really hurt anyone.
+            feedback: "They can. \"You said it wrong\" is true. Posted to the whole class, it hurts. Think about the worked example and the photo."
+          - id: never
+            text: A true thing should never be said at all if it might upset the person who hears it.
+            feedback: "That goes too far the other way. Dani needs to know how the word is said. The question is how to say it."
+        unsure: "Think of the classmate before the photo. The fact was the same both times. What was different?"
+        hint: "Think of a true sentence said in private. Then think of the same sentence posted to the whole class."
+      - type: compare
+        title: The same fact, two ways
+        columns: ["A useful correction", "Public embarrassment"]
+        rows:
+          - { label: Who hears it, cells: ["The person who needs it", "Everybody"] }
+          - { label: What it gives, cells: ["A way to fix the mistake", "A reason to feel small"] }
+          - { label: What happens next, cells: ["They try again", "They stop wanting to try"] }
+      - type: gloss
+        term: dignity
+      - type: safety
+        title: If the name-calling goes on
+        text: |
+          If someone is called names again and again, or is afraid to come to class, tell a trusted adult. Telling is not disloyal or unkind. It is getting help for someone who needs it.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At a weekend club, a younger child called Noor has buttoned a coat wrongly, one side higher than the other. The group photo is in two minutes. An older child points and starts to laugh.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the most helpful thing to say, and to whom?
+        options:
+          - id: quiet
+            text: "Quietly, to Noor: \"Your buttons have slipped. This one goes here.\""
+            correct: true
+            feedback: "Yes. It is true, Noor can fix it in time, and nobody else needs to hear."
+          - id: all
+            text: "To everyone: \"Look, Noor's coat is done up all wrong!\""
+            feedback: "True, and it gets the coat fixed. It also turns a small slip into something the whole group watches."
+          - id: none
+            text: Say nothing at all. It is not your business, and Noor may not want any help.
+            feedback: "Then Noor goes into the photo with the coat wrong and the laughing carries on. A quiet word would have helped."
+        reason:
+          prompt: Why is that the most helpful choice?
+          options:
+            - id: three
+              text: It is true, it lets Noor fix the problem, and it protects Noor's dignity.
+              correct: true
+              feedback: "Yes. True, kindly said, and said only to the person who needs to hear it."
+            - id: older
+              text: Older children should always be the ones who correct the mistakes of younger ones.
+              feedback: "Age is not the reason. A younger child could help an older one in exactly the same way."
+            - id: seen
+              text: It makes you look kind and helpful in front of the others in the group.
+              feedback: "The quiet choice is the one almost nobody sees. That is part of why it works."
+        unsure: "Ask three things. Is it true? Is it kind? Who hears it?"
+        hint: "The best reply has the smallest audience."
+        retry:
+          prompt: "Another one. Ten minutes before a group presentation, you notice a wrong number on your teammate's slide. What do you do?"
+          options:
+            - { id: now, text: "Tell your teammate quietly now, and show where the right number is.", correct: true, feedback: "Yes. There is still time to fix it, and your teammate hears it from you and not from the audience." }
+            - { id: during, text: "Wait, and correct the number out loud during the presentation itself.", feedback: "The number gets fixed, but in front of everyone, when it could have been fixed in private ten minutes earlier." }
+            - { id: quiet, text: "Say nothing about it, so that nobody is embarrassed before the presentation.", feedback: "The wrong number then goes in front of the whole class. Staying silent is not kinder here. It only moves the embarrassment to a later moment." }
+
+recall:
+  - { id: is-g06.u1.l2.r1, q: "Besides being true, what two things make words helpful?", a: "They are said kindly, and they are said to the right person, where that person is not embarrassed." }
+  - { id: is-g06.u1.l2.r2, q: "Name two things that Qur'an 49:11-12 tell believers not to do to one another.", a: "Any two of these: mocking, insulting, hurtful nicknames, too much suspicion, spying, and speaking badly of someone behind their back." }
+
+explore:
+  - title: Is silence always the kind choice?
+    text: |
+      The report you read says to say what is good or stay silent. Sometimes what is good is to speak: to give a quiet correction, or to tell an adult that someone is being hurt.
+
+      Think of one moment when staying silent is the helpful choice, and one moment when it is not.
+    source: "h:bukhari-6018"
+    answer: "One possible answer. Helpful silence: not repeating a nickname or a rumour. Unhelpful silence: saying nothing when a friend is about to present a wrong number, or when someone is being bullied."
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into three columns and head them: True? Kind? To the right person? Down the side, write three things someone could say to Dani. Tick the columns for each one. Only a reply with three ticks is a helpful one.

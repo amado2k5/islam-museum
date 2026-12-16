@@ -1,0 +1,85 @@
+# Private planning record. NOT read by the build, the checker or any page: nothing here is published.
+#
+# The founder's plan is one course for each grade from 1 to 12 in five core subjects: 60 grade-course pairs,
+# plus optional electives. Only one of them exists: is-g06, the Grade 6 Islamic Studies pilot. Every other row
+# is a reserved identifier and nothing more. No row here is a promise, a date or a count that the site may show.
+#
+# Rules:
+#   - An id, once given, is never reused for another course (a renamed course keeps its id).
+#   - A course appears on the site only when it is listed under `courses:` in content/catalog.yaml, has passed
+#     the checker and, for a release, has its reviewers' approvals. Until then the site shows no card, no count
+#     and no "coming soon" for it.
+#   - General school subjects (mathematics, science, languages other than Arabic) are out of scope.
+#   - test/planning.stest.mjs checks this file's shape and that no planned course leaks into a build.
+status_values: [planned, pilot]
+address: "/en/grades/{grade number}/{subject slug}/"
+courses:
+  # Islamic Studies
+  - { id: is-g01, grade: g01, subject: islamic-studies, status: planned }
+  - { id: is-g02, grade: g02, subject: islamic-studies, status: planned }
+  - { id: is-g03, grade: g03, subject: islamic-studies, status: planned }
+  - { id: is-g04, grade: g04, subject: islamic-studies, status: planned }
+  - { id: is-g05, grade: g05, subject: islamic-studies, status: planned }
+  - { id: is-g06, grade: g06, subject: islamic-studies, status: pilot }
+  - { id: is-g07, grade: g07, subject: islamic-studies, status: planned }
+  - { id: is-g08, grade: g08, subject: islamic-studies, status: planned }
+  - { id: is-g09, grade: g09, subject: islamic-studies, status: planned }
+  - { id: is-g10, grade: g10, subject: islamic-studies, status: planned }
+  - { id: is-g11, grade: g11, subject: islamic-studies, status: planned }
+  - { id: is-g12, grade: g12, subject: islamic-studies, status: planned }
+  # Qur'an
+  - { id: qr-g01, grade: g01, subject: quran, status: planned }
+  - { id: qr-g02, grade: g02, subject: quran, status: planned }
+  - { id: qr-g03, grade: g03, subject: quran, status: planned }
+  - { id: qr-g04, grade: g04, subject: quran, status: planned }
+  - { id: qr-g05, grade: g05, subject: quran, status: planned }
+  - { id: qr-g06, grade: g06, subject: quran, status: planned }
+  - { id: qr-g07, grade: g07, subject: quran, status: planned }
+  - { id: qr-g08, grade: g08, subject: quran, status: planned }
+  - { id: qr-g09, grade: g09, subject: quran, status: planned }
+  - { id: qr-g10, grade: g10, subject: quran, status: planned }
+  - { id: qr-g11, grade: g11, subject: quran, status: planned }
+  - { id: qr-g12, grade: g12, subject: quran, status: planned }
+  # Arabic
+  - { id: ar-g01, grade: g01, subject: arabic, status: planned }
+  - { id: ar-g02, grade: g02, subject: arabic, status: planned }
+  - { id: ar-g03, grade: g03, subject: arabic, status: planned }
+  - { id: ar-g04, grade: g04, subject: arabic, status: planned }
+  - { id: ar-g05, grade: g05, subject: arabic, status: planned }
+  - { id: ar-g06, grade: g06, subject: arabic, status: planned }
+  - { id: ar-g07, grade: g07, subject: arabic, status: planned }
+  - { id: ar-g08, grade: g08, subject: arabic, status: planned }
+  - { id: ar-g09, grade: g09, subject: arabic, status: planned }
+  - { id: ar-g10, grade: g10, subject: arabic, status: planned }
+  - { id: ar-g11, grade: g11, subject: arabic, status: planned }
+  - { id: ar-g12, grade: g12, subject: arabic, status: planned }
+  # Islamic History
+  - { id: ih-g01, grade: g01, subject: islamic-history, status: planned }
+  - { id: ih-g02, grade: g02, subject: islamic-history, status: planned }
+  - { id: ih-g03, grade: g03, subject: islamic-history, status: planned }
+  - { id: ih-g04, grade: g04, subject: islamic-history, status: planned }
+  - { id: ih-g05, grade: g05, subject: islamic-history, status: planned }
+  - { id: ih-g06, grade: g06, subject: islamic-history, status: planned }
+  - { id: ih-g07, grade: g07, subject: islamic-history, status: planned }
+  - { id: ih-g08, grade: g08, subject: islamic-history, status: planned }
+  - { id: ih-g09, grade: g09, subject: islamic-history, status: planned }
+  - { id: ih-g10, grade: g10, subject: islamic-history, status: planned }
+  - { id: ih-g11, grade: g11, subject: islamic-history, status: planned }
+  - { id: ih-g12, grade: g12, subject: islamic-history, status: planned }
+  # Hadith
+  - { id: hd-g01, grade: g01, subject: hadith, status: planned }
+  - { id: hd-g02, grade: g02, subject: hadith, status: planned }
+  - { id: hd-g03, grade: g03, subject: hadith, status: planned }
+  - { id: hd-g04, grade: g04, subject: hadith, status: planned }
+  - { id: hd-g05, grade: g05, subject: hadith, status: planned }
+  - { id: hd-g06, grade: g06, subject: hadith, status: planned }
+  - { id: hd-g07, grade: g07, subject: hadith, status: planned }
+  - { id: hd-g08, grade: g08, subject: hadith, status: planned }
+  - { id: hd-g09, grade: g09, subject: hadith, status: planned }
+  - { id: hd-g10, grade: g10, subject: hadith, status: planned }
+  - { id: hd-g11, grade: g11, subject: hadith, status: planned }
+  - { id: hd-g12, grade: g12, subject: hadith, status: planned }
+# Electives ("specialities"): optional short courses outside the grade grid, under the subject `topics`.
+# Named in the founder's plan as examples only. None is designed or scheduled.
+electives:
+  - { id: tp-geography, subject: topics, working_title: "Islamic geography", status: planned }

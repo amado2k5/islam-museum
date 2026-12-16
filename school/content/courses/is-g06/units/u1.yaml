@@ -1,0 +1,278 @@
+id: is-g06.u1
+number: 1
+slug: unit-1
+title: Would you pass it on?
+question: What should happen between hearing something and passing it on?
+intro: |
+  Messages travel fast. In this unit you slow one down. You separate what was seen from what was guessed, choose words that help instead of hurt, tell a source apart from the person retelling it, and see how one short surah connects truth with patience.
+lessons: [is-g06.u1.l1, is-g06.u1.l2, is-g06.u1.l3, is-g06.u1.l4]
+likely_error: "Thinking that a message must be true because a friend you trust sent it."
+repair: "Two honest people can each hold a different piece of the story. Trusting your friend is about your friend's honesty. Checking is about the claim. You can do both."
+summary_points:
+  - "A photo or a notice shows one place at one moment. The explanation that comes with it is a guess until someone checks."
+  - "To check a claim, go to the person responsible or the official source. Counting how many people shared it tells you nothing."
+  - "Helpful words are true, kind in the way they are said, and said to the right person. A correction in private often helps more than one in public."
+  - "When someone retells a source, some sentences belong to the source and some to the person retelling it. Ask which is which."
+  - "Surah al-Asr links four things: faith, good deeds, encouraging truth and encouraging patience."
+key_visual: u1-empty-table
+handout:
+  title: The three-clue timeline
+  task: |
+    Draw a line across a sheet of paper and mark three times on it: Tuesday 4:10 p.m., Wednesday 7:40 a.m. and Wednesday 8:05 a.m. Under each time, write what the clue from the investigation shows. Use a different colour to add one thing that nobody has shown yet. Then write a three-sentence report: what is known, what is not known, and who can find out.
+  needs: Paper, a pen and one coloured pencil.
+investigation:
+  id: is-g06.u1.inv
+  title: The donation box file
+  minutes: 20
+  brief: "Three dated clues are on the desk. Put the morning back together, mark what is still unknown, and write a fair report that accuses nobody."
+  steps:
+    - id: clues
+      title: Read the three clues
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The organiser has opened the file for the missing donation box. It holds three things. Each one has a date and a time.
+        - type: inspect
+          id: file
+          prompt: Open each clue and read it slowly.
+          clues:
+            - { id: sheet, label: "Clue A · the counting sheet", reveal: "\"Tuesday, 4:10 p.m. Box counted by two helpers and sealed. Seal number 214.\" Both helpers have signed." }
+            - { id: note, label: "Clue B · the office note", reveal: "\"Wednesday, 7:40 a.m. Sealed donation box moved to the office, before the hall opened.\" Signed by the organiser." }
+            - { id: photo, label: "Clue C · the photo", reveal: "A photo of the empty table, taken inside the hall. The time on it is Wednesday, 8:05 a.m." }
+        - type: order
+          id: timeline
+          evidence: guided
+          prompt: Put the events in the order they happened.
+          items:
+            - { id: sealed, text: "Two helpers count the money and seal the box." }
+            - { id: moved, text: "The organiser moves the sealed box to the office." }
+            - { id: opened, text: "The hall opens for the day." }
+            - { id: photo, text: "A pupil photographs the empty table." }
+          orders:
+            - [sealed, moved, opened, photo]
+          why: "Tuesday 4:10 p.m. comes first. On Wednesday the box was moved at 7:40, and the note says that was before the hall opened. The photo was taken inside the hall at 8:05, so the hall was open by then. It comes last."
+          hint: "Start with the only clue from Tuesday."
+    - id: known
+      title: Known, or not shown yet?
+      minutes: 5
+      blocks:
+        - type: text
+          text: |
+            A clue can only tell you what is written or pictured in it. Anything more is somebody's idea. Sort these sentences honestly.
+        - type: sort
+          id: shown
+          evidence: guided
+          prompt: Which sentences does a clue show, and which has nobody shown yet?
+          categories:
+            - { id: clue, label: "A clue shows this" }
+            - { id: open, label: "Nobody has shown this yet" }
+          items:
+            - { id: s1, text: "The box was sealed on Tuesday afternoon.", category: clue, feedback: "Clue A says so, and two people signed it." }
+            - { id: s2, text: "The table was empty at 8:05 on Wednesday.", category: clue, feedback: "That is exactly what the photo shows." }
+            - { id: s3, text: "The seal on the box is still unbroken.", category: open, feedback: "No clue mentions the seal after Tuesday. Someone would need to look at it." }
+            - { id: s4, text: "A pupil took the money.", category: open, feedback: "No clue shows this at all. It is a guess, and a harmful one." }
+            - { id: s5, text: "The box was in the office before the hall opened.", category: clue, feedback: "Clue B says this, with a time and a signature." }
+          after: "Two things are still open. One of them could hurt someone if it were passed on."
+          hint: "Look for the clue that says it. If no clue does, nobody has shown it yet."
+        - type: choice
+          id: next
+          evidence: guided
+          prompt: One question is still open. Is the seal unbroken? What is the fair way to find out?
+          options:
+            - id: organiser
+              text: Ask the organiser to check seal number 214 with a helper who signed.
+              correct: true
+              feedback: "Yes. The people who sealed the box can tell whether it is the same seal. That is their job, and it settles the question without accusing anyone."
+            - id: search
+              text: Go to the office and open the box yourself, so that you can count the money.
+              feedback: "Opening the box would break the seal. Then nobody could tell what happened before you opened it. Leave it to the people responsible."
+            - id: ask-class
+              text: Ask everyone in the class who was near the hall early on Wednesday morning.
+              feedback: "That turns classmates into suspects when no clue points at anyone. Ask about the seal, not about people."
+          unsure: "Who put the seal on? They are the ones who can recognise it."
+          hint: "Look at clue A again. It tells you who knows the seal."
+    - id: report
+      title: Write a fair report
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Here is how one pupil reported a different problem: a missing library book."
+          moves:
+            - { label: What is known, text: "The book was signed out on Monday. It was not on the shelf on Thursday." }
+            - { label: What is not known, text: "Whether it was returned to a different shelf." }
+            - { label: Who can find out, text: "The librarian, who can check the returns box and the other shelves." }
+        - type: teachback
+          id: report
+          prompt: "Now write or say your own three-sentence report about the donation box: what is known, what is not known, and who can find out."
+          model: |
+            The box was counted and sealed on Tuesday at 4:10 p.m., and the organiser moved it to the office on Wednesday at 7:40 a.m., before the photo of the empty table was taken. No clue says whether the seal is still unbroken. The organiser and the two helpers can check seal number 214.
+          criteria:
+            - "It says what is known, with at least one time from a clue."
+            - "It says honestly what is not known."
+            - "It names who can find out, and it accuses nobody."
+        - type: choice
+          id: second-hand
+          evidence: independent
+          prompt: "At 8:30 a new message arrives: \"I heard it was Sam.\" Where does that sentence belong in your report?"
+          options:
+            - id: nowhere
+              text: Nowhere. No clue points to any person, so the name stays out.
+              correct: true
+              feedback: "Right. \"I heard\" means the sender did not see anything. A fair report keeps to the clues and repeats no name. If the name keeps being passed on, tell the organiser or another trusted adult."
+            - id: unknown
+              text: "Under \"not known\", written as \"It might have been Sam.\""
+              feedback: "Writing the name, even with \"might\", passes the accusation on. What is unknown is whether the seal is intact, not who to blame."
+            - id: known
+              text: "Under \"known\", because somebody said it and even gave a name."
+              feedback: "Someone saying a thing does not make it known. Ask what they saw. Here the answer is nothing."
+          unsure: "Does any of the three clues mention a person who did something wrong?"
+          hint: "\"I heard\" is not the same as \"I saw\"."
+          retry:
+            prompt: "Another one. A classmate says, \"Everybody knows the helpers counted it wrong.\" Where does that belong in the report?"
+            options:
+              - { id: out, text: "Nowhere. Clue A shows a signed count. Nothing shows a mistake.", correct: true, feedback: "Yes. \"Everybody knows\" is not a clue. If someone doubts the count, the organiser can count again." }
+              - { id: in, text: "Under \"known\", because everybody knows it and so many people cannot be wrong.", feedback: "\"Everybody knows\" usually means nobody has checked. A report needs a clue, not a crowd." }
+              - { id: maybe, text: "Under \"not known\", naming the two helpers as the likely cause.", feedback: "That points at two people with nothing to support it. Keep people out of the unknowns unless a clue puts them there." }
+  product: "A timeline with three dated clues and a three-sentence report."
+  self_check:
+    - "My timeline uses the times written on the clues."
+    - "I marked at least one thing that nobody has shown yet."
+    - "My report names who can find out."
+    - "My report does not name or hint at anyone as guilty."
+  paper: "Copy the three clues onto cards. Lay them on a paper timeline, then write the three-sentence report underneath. The unit handout has the same task set out for printing."
+checks:
+  a:
+    id: is-g06.u1.ca
+    title: Check A
+    items:
+      - id: is-g06.u1.ca.1
+        goal: is-g06.u1.o4
+        kind: recall
+        rationale: "Recall of the four linked ideas in Surah al-Asr, as taught in lesson 4."
+        type: choice
+        prompt: "Surah al-Asr says people are in loss, except those who do four things. Which list matches the surah?"
+        options:
+          - { id: four, text: "Believe, do good deeds, encourage one another to truth, and encourage one another to patience.", correct: true, feedback: "Yes. Two of the four are about yourself, and two are about how people help each other." }
+          - { id: speed, text: "Believe, work quickly, race one another to finish first, and rest when the work is done.", feedback: "The surah does not measure time by speed or by finishing first. Look again at what it says people do for one another." }
+          - { id: alone, text: "Believe, do good deeds, keep away from other people, and wait quietly for problems to pass.", feedback: "The first two are in the surah. The rest is not. The surah speaks of people encouraging *one another*, and its patience is more than waiting." }
+        unsure: "Try to say the surah's last verse in your own words before you read the lists again. What does it say people do?"
+        hint: "Two of the four are about yourself. The other two need other people."
+      - id: is-g06.u1.ca.2
+        goal: is-g06.u1.o2
+        kind: meaning
+        rationale: "Meaning of 'helpful words' from lesson 2: true, kindly put, to the right person."
+        type: choice
+        prompt: "A classmate has written the wrong date on a poster. What makes a correction helpful?"
+        options:
+          - { id: private, text: "Telling them quietly, saying exactly what needs changing.", correct: true, feedback: "Yes. It is true, it is specific, and it lets them fix the poster without an audience." }
+          - { id: public, text: "Pointing it out loudly so everyone learns from the mistake.", feedback: "The date gets fixed, but the classmate is embarrassed in front of others. The same true words can be said without that cost." }
+          - { id: silent, text: "Saying nothing, so nobody feels bad.", feedback: "Kind, but the wrong date stays up and people will miss the event. Helpful words are sometimes needed." }
+        unsure: "Ask two things: is it true, and can they fix it without being shamed?"
+        hint: "Think about who needs to hear the correction."
+      - id: is-g06.u1.ca.3
+        goal: is-g06.u1.o3
+        kind: source
+        rationale: "Source use from lesson 3: separating the reported teaching from the reteller's addition."
+        type: choice
+        prompt: "A speaker says: \"A report in Sahih al-Bukhari teaches that actions are judged by intentions. So anyone who helps for a prize gets no reward at all.\" Which part belongs to the report?"
+        options:
+          - { id: first, text: "Only the first sentence. The second is the speaker's own conclusion.", correct: true, feedback: "Yes. The report is about intentions. The sentence about prizes is something the speaker added, and it claims more than the report says." }
+          - { id: both, text: "Both sentences, because the speaker named the book before saying them.", feedback: "Naming a book covers only the words that come from it. The word \"So\" is a sign that the speaker has started drawing a conclusion." }
+          - { id: neither, text: "Neither sentence. Once a speaker adds something, none of their words can be trusted.", feedback: "The first sentence is a fair summary of the report. Checking does not mean doubting everything. It means asking which words come from where." }
+        unsure: "Look for the word that shows the speaker is starting to draw a conclusion of their own."
+        hint: "Ask which words you would find if you opened the book."
+      - id: is-g06.u1.ca.4
+        goal: is-g06.u1.o1
+        kind: apply
+        rationale: "Application of lesson 1 to a new claim: evidence against guess, and a safe check."
+        type: choice
+        prompt: "A photo shows the school gate locked. The message says, \"School is closed all week!\" What is the safe next step?"
+        options:
+          - { id: office, text: "Look at the school's own notice, or ask a parent or teacher to check.", correct: true, feedback: "Yes. The photo shows a locked gate at one moment. Only the school can say how long it is closed." }
+          - { id: share, text: "Share it quickly with everyone, so that nobody travels in to school for nothing.", feedback: "If it is wrong, you have told everyone to stay at home on a school day. One check first takes a minute." }
+          - { id: zoom, text: "Zoom in on the photo to work out how long the gate will stay locked.", feedback: "A photo cannot show the future. The length of the closure is not in the picture at all." }
+        unsure: "What does the photo show, and what did the sender add?"
+        hint: "\"All week\" is not something a camera can see."
+      - id: is-g06.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error: a trusted sender does not prove the claim."
+        type: choice
+        prompt: "Your cousin, who never lies, forwards a message: \"The new pupil was expelled from her last school.\" Your cousin did not write it. What do you do?"
+        options:
+          - { id: stop, text: "Do not pass it on. Your cousin is honest, but is only repeating someone else's message.", correct: true, feedback: "Right. Trusting your cousin tells you your cousin believes it. It does not tell you the claim is true, and it could harm someone who has only just arrived. If the message keeps spreading, tell a teacher or another trusted adult." }
+          - { id: trust, text: "Pass it on to your friends, because your cousin never lies and must have checked.", feedback: "Your cousin is not lying. Your cousin is repeating. An honest person can carry a false message without knowing." }
+          - { id: ask-her, text: "Ask the new pupil in front of the class whether the message about her is true.", feedback: "That makes her answer for a rumour in front of everyone. If anything needs asking, it is for a teacher, in private." }
+        unsure: "Who actually saw or knows the thing in the message? Is it your cousin?"
+        hint: "An honest sender and a true message are two different things."
+  b:
+    id: is-g06.u1.cb
+    title: Check B
+    items:
+      - id: is-g06.u1.cb.1
+        goal: is-g06.u1.o1
+        kind: recall
+        rationale: "Recall of lesson 1's key distinction between evidence and a guess."
+        type: choice
+        prompt: "Which of these is evidence?"
+        options:
+          - { id: seen, text: "\"The classroom lights were off at 3:15. I saw them.\"", correct: true, feedback: "Yes. It says what was seen and when. Someone else could have looked and agreed." }
+          - { id: must, text: "\"The teacher must have gone home early today. I am sure of it.\"", feedback: "\"Must have\" marks a guess. The lights being off is evidence. The reason for it is not." }
+          - { id: heard, text: "\"Everyone in my class says that the lesson is cancelled.\"", feedback: "\"Everyone says\" tells you a message is popular. It does not tell you anyone checked." }
+        unsure: "Which sentence could another person have seen for themselves?"
+        hint: "Evidence is what someone saw, heard or read for themselves."
+      - id: is-g06.u1.cb.2
+        goal: is-g06.u1.o4
+        kind: meaning
+        rationale: "Meaning of 'encouraging one another to patience' from lesson 4, in a child's words."
+        type: choice
+        prompt: "In Surah al-Asr, people encourage one another to patience. Which example fits that best?"
+        options:
+          - { id: stay, text: "Telling a friend who wants to give up a hard but fair task: \"Keep going. I'll stay with you.\"", correct: true, feedback: "Yes. Patience here means staying steady in doing what is right, and helping someone else to stay steady too." }
+          - { id: wait, text: "Telling a friend who is being treated badly to wait quietly and never ask for help.", feedback: "Patience is not the same as silence. Someone who is being hurt should tell a trusted adult, not simply wait." }
+          - { id: slow, text: "Telling a friend that the slowest worker is always the most patient one.", feedback: "Patience is about staying steady, not about being slow." }
+        unsure: "Patience in the surah goes with truth and good deeds. Which example keeps someone doing good?"
+        hint: "Rule out the example that leaves someone without help."
+      - id: is-g06.u1.cb.3
+        goal: is-g06.u1.o2
+        kind: source
+        rationale: "Source use from lesson 2: what Qur'an 49:11 names, without adding to it."
+        type: choice
+        prompt: "Qur'an 49:11 speaks to believers about how they treat one another. Which of these behaviours does that verse name directly?"
+        options:
+          - { id: nickname, text: "Calling a classmate by a nickname they hate.", correct: true, feedback: "Yes. Insulting nicknames are named in the verse itself." }
+          - { id: disagree, text: "Disagreeing politely with a classmate's answer.", feedback: "The verse is about mocking and insulting. Polite disagreement is not mockery." }
+          - { id: late, text: "Leaving a classmate out of a game.", feedback: "That can be unkind, but this verse does not name it. Keep to what the passage says." }
+        unsure: "Think back to the two verses in lesson 2. What did the first one tell believers not to do?"
+        hint: "The verse is about mocking and insulting. It is not about every kind of disagreement."
+      - id: is-g06.u1.cb.4
+        goal: is-g06.u1.o3
+        kind: apply
+        rationale: "Application of lesson 3: spotting the reteller's addition in a new retelling."
+        type: sort
+        prompt: "A recycling poster says: \"Paper goes in the blue bin. Bins are emptied on Fridays.\" A pupil retells it in four sentences. Sort each one."
+        categories:
+          - { id: poster, label: "On the poster" }
+          - { id: added, label: "Added by the pupil" }
+        items:
+          - { id: p1, text: "\"Paper goes in the blue bin.\"", category: poster, feedback: "This is the poster's own instruction." }
+          - { id: p2, text: "\"So anyone who uses the wrong bin doesn't care about the school.\"", category: added, feedback: "The poster says where paper goes. It makes no judgement about people. The pupil added that." }
+          - { id: p3, text: "\"Bins are emptied on Fridays.\"", category: poster, feedback: "This is information printed on the poster." }
+          - { id: p4, text: "\"I think the bins should be bigger.\"", category: added, feedback: "\"I think\" shows this is the pupil's opinion." }
+        hint: "Words like \"So\" and \"I think\" usually belong to the person retelling."
+      - id: is-g06.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, with a different trusted sender and claim."
+        type: choice
+        prompt: "Your best friend sends a voice message: \"The coach says the match is off.\" Your friend was not at practice. What is the safest reply?"
+        options:
+          - { id: who, text: "\"Thanks. Did you hear the coach say it? I'll check the team notice before I tell anyone.\"", correct: true, feedback: "Yes. It is friendly, it asks where the claim came from, and it checks the official source before passing anything on." }
+          - { id: pass, text: "\"OK, thanks for telling me. I'll let the whole team know straight away.\"", feedback: "Your friend was not there, so this is second-hand. If it is wrong, the whole team stays at home." }
+          - { id: accuse, text: "\"You weren't even at practice. I think you're making that up.\"", feedback: "Your friend is probably repeating honestly what they heard. Checking the claim does not need an accusation." }
+        unsure: "Was your friend there when the coach spoke? Where would the real answer be written?"
+        hint: "Being a good friend and checking a claim can happen in the same message."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }

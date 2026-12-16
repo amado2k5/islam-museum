@@ -5,6 +5,7 @@ lang_name: English
 switch_to: العربية
 nav:
   university: Open Islamic Education
+  school: School
   wings_menu: Wings
   explore_menu: Explore
   more: More
@@ -13396,6 +13397,15 @@ university:
   lede: "A planned five-year programme of Islamic studies: courses in order, with their sources cited. No fees, no account."
   go: "See the programme"
   note: "An independent open-learning programme of islam.museum. It grants no degree or academic credit. Preview: the courses are AI-written drafts that no qualified reviewer has checked yet."
+
+# The "Explore Islam at school" banner on the landing page (SchoolFront.astro) and nothing else. The school is a
+# separate site, school.islam.museum; the banner is shown only when its switch in Landing.astro is on.
+school:
+  eyebrow: "Free · Open to everyone · At your own pace"
+  title: "Explore Islam at school"
+  lede: "Follow a clue, weigh what you find and test your ideas in Grade 6 Islamic Studies. The course is in English."
+  go: "Explore the school"
+  note: "An open school from islam.museum, built apart from the museum. One course so far: Grade 6 Islamic Studies, in English. It awards no certificate or school credit and asks for no account."
 
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are

@@ -1,0 +1,333 @@
+name: Deploy School (reusable, one environment)
+
+# Called by school-deploy-uat.yml and school-deploy.yml; never started on its own. It follows the house pattern for
+# a product's deploy step for step and shares none of it with another product: its own build artifact
+# (school-release, made by "Build School"), its own Worker (workers/school), its own buckets, its own GitHub
+# Environments, its own queues (one per environment, held by the two workflows that call this one; this file takes no
+# lock of its own, since a second lock here could deadlock the caller). No other product's workflow deploys the
+# school, and this one deploys nothing but the school.
+#
+# The environment decides everything it touches. The names are fixed, in workers/school/tools/environment.mjs:
+#                         production                 uat
+#   GitHub Environment    school-production          school-uat
+#   variable R2_BUCKET    islam-museum-school        islam-museum-school-uat
+#   variable WRANGLER_ENV (empty: top level)         uat
+#   Worker                islam-museum-school        islam-museum-school-uat
+#   host                  school.islam.museum        uat-school.islam.museum
+# The Environment's variables are checked against those names before anything is read, and again, with the Worker's
+# configuration of the commit being deployed, after the checkout: a UAT run that names a production resource, or a
+# production run that names a UAT one, stops there.
+#
+# What a "release" run does, in order: checks who started it; resolves the environment; finds the named build of
+# main; checks out that commit; downloads its pack; verifies every file against the deploy manifest; runs the host's
+# tests; uploads the pack under school/r/<id>/ (never over an existing release); reads it back and verifies it again;
+# moves the pointer school/channel.json; deploys the Worker; and asks the host a handful of questions (smoke test).
+# A "rollback" run moves the pointer back and nothing else. A "check" run writes nothing. No run rebuilds anything,
+# deletes an object, or reads or writes outside school/ in the environment's own bucket.
+on:
+  workflow_call:
+    inputs:
+      environment:
+        description: "production or uat (the GitHub Environments school-production and school-uat)"
+        required: true
+        type: string
+      action:
+        description: "check, release or rollback"
+        required: true
+        type: string
+      build_run_id:
+        description: "Run id of \"Build School\" to deploy. Needed by check and release; ignored by rollback."
+        required: false
+        type: string
+        default: ""
+      allow_preview:
+        description: "Allow a preview build (every page labelled as an unreviewed draft, closed to search engines)."
+        required: false
+        type: boolean
+        default: false
+    outputs:
+      target:
+        description: "The kind of build that was checked or released: preview or release. Empty after a rollback."
+        value: ${{ jobs.deploy.outputs.target }}
+      release_id:
+        description: "The release that is live after a release or a rollback."
+        value: ${{ jobs.deploy.outputs.release_id }}
+      site_url:
+        description: "The address of the environment's host."
+        value: ${{ jobs.deploy.outputs.site_url }}
+      robots:
+        description: "The Worker's ROBOTS setting in the commit that was deployed: noindex or allow."
+        value: ${{ jobs.deploy.outputs.robots }}
+
+jobs:
+  deploy:
+    # The production workflow's spacing rule recognises a check by this name: keep "<action> (<environment>)".
+    name: ${{ inputs.action }} (${{ inputs.environment }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    # Any value but "production" maps to the UAT Environment, so a mistyped name can never reach production's
+    # secrets (the first steps then refuse it).
+    environment: ${{ inputs.environment == 'production' && 'school-production' || 'school-uat' }}
+    permissions:
+      contents: read
+      deployments: write
+      # Read another run's artifact.
+      actions: read
+    outputs:
+      target: ${{ steps.verify.outputs.target }}
+      release_id: ${{ steps.publish.outputs.release_id }}
+      site_url: ${{ steps.config.outputs.site_url }}
+      robots: ${{ steps.config.outputs.robots }}
+    steps:
+      - name: Only the repository owner or an admin may start this workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ACTOR: ${{ github.actor }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          [ "$ACTOR" = "$OWNER" ] && { echo "started by the owner ($ACTOR)"; exit 0; }
+          perm=$(gh api "repos/$GH_REPO/collaborators/$ACTOR/permission" --jq .permission 2>/dev/null || echo unknown)
+          [ "$perm" = "admin" ] && { echo "started by an admin ($ACTOR)"; exit 0; }
+          echo "::error::$ACTOR ($perm) may not start this workflow: only the repository owner or an admin may."
+          exit 1
+      - name: Resolve the environment (and refuse a run aimed at the other environment's resources)
+        id: env
+        env:
+          ENVIRONMENT: ${{ inputs.environment }}
+          ACTION: ${{ inputs.action }}
+          REF: ${{ github.ref }}
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+          WRANGLER_ENV: ${{ vars.WRANGLER_ENV }}
+          HAS_R2_KEYS: ${{ secrets.R2_ACCESS_KEY_ID != '' && secrets.R2_SECRET_ACCESS_KEY != '' }}
+          HAS_CLOUDFLARE: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+        run: |
+          set -euo pipefail
+          fail() { echo "::error::$1"; exit 1; }
+          case "$ENVIRONMENT" in production|uat) ;; *) fail "unknown environment \"$ENVIRONMENT\": the school has production and uat." ;; esac
+          case "$ACTION" in check|release|rollback) ;; *) fail "unknown action \"$ACTION\": check, release or rollback." ;; esac
+          [ -n "$R2_BUCKET" ] || fail "Environment \"school-$ENVIRONMENT\" has no variable R2_BUCKET."
+          [ "$HAS_R2_KEYS" = "true" ] || fail "Environment \"school-$ENVIRONMENT\" has no R2_ACCESS_KEY_ID / R2_SECRET_ACCESS_KEY."
+          [ "$HAS_CLOUDFLARE" = "true" ] || fail "Environment \"school-$ENVIRONMENT\" has no CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID."
+          if [ "$ENVIRONMENT" = "production" ]; then
+            # Production is deployed by the workflow as it stands on main, never by a copy on another branch.
+            [ "$REF" = "refs/heads/main" ] || fail "production is deployed from main only; this run was started on $REF."
+            [ -z "$WRANGLER_ENV" ] || fail "production deploys the top-level wrangler environment; WRANGLER_ENV must be empty, got \"$WRANGLER_ENV\"."
+            [ "$R2_BUCKET" = "islam-museum-school" ] || fail "production publishes to islam-museum-school, not \"$R2_BUCKET\"."
+          else
+            [ "$WRANGLER_ENV" = "uat" ] || fail "WRANGLER_ENV must be \"uat\" for a uat run, got \"$WRANGLER_ENV\" (the Worker is named after it)."
+            [ "$R2_BUCKET" = "islam-museum-school-uat" ] || fail "a uat run publishes to islam-museum-school-uat, not \"$R2_BUCKET\"."
+          fi
+          {
+            echo "bucket=$R2_BUCKET"
+            echo "wrangler_env=$WRANGLER_ENV"
+          } >> "$GITHUB_OUTPUT"
+      - name: Find the build to deploy
+        id: build
+        if: inputs.action != 'rollback'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          REQUESTED: ${{ inputs.build_run_id }}
+        run: |
+          set -euo pipefail
+          fail() { echo "::error::$1"; exit 1; }
+          [ -n "$REQUESTED" ] || fail "build_run_id is needed: the run id of the \"Build School\" run to deploy (shown in that run's summary). The school never deploys \"the latest build\" by guesswork."
+          [[ "$REQUESTED" =~ ^[0-9]+$ ]] || fail "build_run_id must be a run number, got \"$REQUESTED\"."
+          # The run must be a run of the school's own build workflow, identified by the workflow file, not by a name
+          # another workflow could also carry.
+          builder=$(gh api "repos/$GH_REPO/actions/workflows/school-build.yml" --jq .id)
+          run=$(gh api "repos/$GH_REPO/actions/runs/$REQUESTED")
+          id=$(jq -r .id <<<"$run")
+          sha=$(jq -r .head_sha <<<"$run")
+          branch=$(jq -r .head_branch <<<"$run")
+          event=$(jq -r .event <<<"$run")
+          conclusion=$(jq -r .conclusion <<<"$run")
+          created=$(jq -r .created_at <<<"$run")
+          title=$(jq -r .display_title <<<"$run")
+          url=$(jq -r .html_url <<<"$run")
+          from=$(jq -r .head_repository.full_name <<<"$run")
+          [ "$(jq -r .workflow_id <<<"$run")" = "$builder" ] || fail "Run $id is \"$(jq -r .name <<<"$run")\", not a run of \"Build School\" (school-build.yml)."
+          [ "$conclusion" = "success" ] || fail "Build $id ended with \"$conclusion\", not success: it is not deployable."
+          [ "$branch" = "main" ] || fail "Build $id built $branch, not main."
+          [ "$from" = "$GH_REPO" ] || fail "Build $id was built from $from, not from this repository."
+          case "$event" in push|workflow_dispatch) ;; *) fail "Build $id was started by \"$event\": only a push to main or a build started by hand is deployable." ;; esac
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]] || fail "Build $id names no commit."
+          live=$(gh api "repos/$GH_REPO/actions/runs/$id/artifacts" --jq '[.artifacts[] | select(.expired == false and .name == "school-release")] | length')
+          [ "$live" = "1" ] || fail "Build $id has $live live school-release artifacts, not exactly one (expired, or not a build of main). Run \"Build School\" on main again."
+          {
+            echo "run_id=$id"
+            echo "sha=$sha"
+          } >> "$GITHUB_OUTPUT"
+          {
+            echo "## School build $id"
+            echo
+            echo "- Build run: [$id]($url), built $created"
+            echo "- Commit: \`$sha\` ($title)"
+          } >> "$GITHUB_STEP_SUMMARY"
+      # The Worker, the publisher and their tests of the same commit as the pack; the one pinned wrangler of the
+      # repository (workers/r2-sync); the local server whose headers the Worker's are held to (school/tools); and the
+      # workflow files the tests read. Nothing of the school is built here, and no other product is checked out.
+      - name: Checkout the built commit (the Worker and the publisher of the same build)
+        if: inputs.action != 'rollback'
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ steps.build.outputs.sha }}
+          sparse-checkout: |
+            workers/school
+            workers/r2-sync
+            school/tools
+            .github/workflows
+      - name: Checkout (a rollback needs only the publisher)
+        if: inputs.action == 'rollback'
+        uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            workers/school
+            workers/r2-sync
+            school/tools
+            .github/workflows
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          # The one pinned wrangler of the repository.
+          cache-dependency-path: workers/r2-sync/package-lock.json
+      - name: The commit must describe this environment, and agree with it
+        id: config
+        env:
+          ENVIRONMENT: ${{ inputs.environment }}
+          R2_BUCKET: ${{ steps.env.outputs.bucket }}
+          WRANGLER_ENV: ${{ steps.env.outputs.wrangler_env }}
+        run: |
+          set -euo pipefail
+          test -f workers/school/tools/environment.mjs || { echo "::error::This commit has no workers/school/tools/environment.mjs: it predates the school's host."; exit 1; }
+          # Prints bucket, wrangler_env, worker, host, site_url and robots, or names every disagreement and stops.
+          node workers/school/tools/environment.mjs "$ENVIRONMENT" --bucket "$R2_BUCKET" --wrangler-env "$WRANGLER_ENV" > environment.out
+          cat environment.out >> "$GITHUB_OUTPUT"
+          {
+            echo "## Environment: $ENVIRONMENT"
+            echo
+            echo "- Host: $(sed -n 's/^site_url=//p' environment.out) (Worker \`$(sed -n 's/^worker=//p' environment.out)\`)"
+            echo "- R2 bucket: \`$R2_BUCKET\`, folder \`school/\`"
+            echo "- Search engines: \`$(sed -n 's/^robots=//p' environment.out)\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Download the pack
+        if: inputs.action != 'rollback'
+        uses: actions/download-artifact@v8
+        with:
+          name: school-release
+          path: pack
+          run-id: ${{ steps.build.outputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: Verify the pack against its manifest, and run the host's tests
+        id: verify
+        if: inputs.action != 'rollback'
+        env:
+          SHA: ${{ steps.build.outputs.sha }}
+          BUILD_RUN: ${{ steps.build.outputs.run_id }}
+          ALLOW_PREVIEW: ${{ inputs.allow_preview }}
+        run: |
+          set -euo pipefail
+          node workers/school/tools/check-release.mjs pack --expect-commit "$SHA"
+          target=$(jq -r .target pack/deploy-manifest.json)
+          built_by=$(jq -r .run pack/deploy-manifest.json)
+          [ "$built_by" = "$BUILD_RUN" ] || { echo "::error::The pack says it was built by run $built_by, not by run $BUILD_RUN."; exit 1; }
+          if [ "$target" = "preview" ] && [ "$ALLOW_PREVIEW" != "true" ]; then
+            echo "::error::Build $BUILD_RUN is a preview (unreviewed drafts). Start again with allow_preview ticked to publish it as a labelled preview, or build with target release."
+            exit 1
+          fi
+          echo "target=$target" >> "$GITHUB_OUTPUT"
+          echo "- Kind of build: **$target**" >> "$GITHUB_STEP_SUMMARY"
+          node --test workers/school/test/*.test.mjs
+      - name: ${{ inputs.action == 'check' && 'Say what a release would do (writes nothing)' || inputs.action == 'rollback' && 'Move the pointer back to the release before' || 'Upload the release, verify it in the bucket, then make it live' }}
+        id: publish
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          # R2 does not take the newer default checksums of the AWS CLI on every call.
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+          ENDPOINT: https://${{ secrets.CLOUDFLARE_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          BUCKET: ${{ steps.config.outputs.bucket }}
+          ACTION: ${{ inputs.action }}
+          TARGET: ${{ steps.verify.outputs.target }}
+          SHA: ${{ steps.build.outputs.sha }}
+          RUN: ${{ github.run_id }}
+          ALLOW_PREVIEW: ${{ inputs.allow_preview }}
+        run: |
+          set -euo pipefail
+          # A preview goes live, by a release or by a rollback to one, only with allow_preview.
+          preview=()
+          if [ "$ALLOW_PREVIEW" = "true" ]; then preview=(--allow-preview); fi
+          case "$ACTION" in
+            check)    node workers/school/publish.mjs release  --bucket "$BUCKET" --endpoint "$ENDPOINT" --release pack --target "$TARGET" --expect-commit "$SHA" "${preview[@]}" --run "$RUN" --dry-run | tee publish.log ;;
+            release)  node workers/school/publish.mjs release  --bucket "$BUCKET" --endpoint "$ENDPOINT" --release pack --target "$TARGET" --expect-commit "$SHA" "${preview[@]}" --run "$RUN" | tee publish.log ;;
+            rollback) node workers/school/publish.mjs rollback --bucket "$BUCKET" --endpoint "$ENDPOINT" "${preview[@]}" --run "$RUN" | tee publish.log ;;
+          esac
+          {
+            echo "### $ACTION"
+            echo
+            echo '```'
+            cat publish.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Deploy the school's Worker (this environment's bucket)
+        if: inputs.action == 'release'
+        working-directory: workers/school
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_ENV: ${{ steps.config.outputs.wrangler_env }}
+          ENVIRONMENT: ${{ inputs.environment }}
+          # Public by design (the host serves it at /<key>.txt). Production only: UAT is never announced.
+          INDEXNOW_KEY: ${{ inputs.environment == 'production' && secrets.SCHOOL_INDEXNOW_KEY || '' }}
+        # The Custom Domain is in the configuration, so the first deploy of an environment creates its DNS record
+        # and certificate. The release is already in the bucket and the pointer already names it.
+        run: |
+          set -euo pipefail
+          npm ci --prefix ../r2-sync
+          key=()
+          if [ "$ENVIRONMENT" = "production" ] && [ -n "$INDEXNOW_KEY" ]; then key=(--var "INDEXNOW_KEY:$INDEXNOW_KEY"); fi
+          ../r2-sync/node_modules/.bin/wrangler deploy -c wrangler.production.toml --env="$WRANGLER_ENV" "${key[@]}"
+      # Unlike a build that is only looked at, a host that answers without its security headers, or a UAT that is open
+      # to search engines, is a failed release: the step fails, the run is red, and IndexNow is not told.
+      - name: Smoke test the host
+        if: inputs.action != 'check'
+        env:
+          SITE_URL: ${{ steps.config.outputs.site_url }}
+          ROBOTS: ${{ steps.config.outputs.robots }}
+          RELEASE_ID: ${{ steps.publish.outputs.release_id }}
+        run: |
+          set -uo pipefail
+          code=0
+          # A new Custom Domain's DNS record and certificate take a few minutes on the first deploy, and a running
+          # copy of the Worker trusts the pointer for thirty seconds: the test waits for the host to name the release.
+          node workers/school/tools/smoke.mjs --site "$SITE_URL" --robots "$ROBOTS" --release-id "$RELEASE_ID" --wait-seconds 600 | tee smoke.log || code=$?
+          {
+            echo "### Smoke test: $SITE_URL"
+            echo
+            echo '```'
+            cat smoke.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$code"
+      - name: Record what was done
+        env:
+          ACTION: ${{ inputs.action }}
+          ENVIRONMENT: ${{ inputs.environment }}
+          RUN_ID: ${{ steps.build.outputs.run_id }}
+          SHA: ${{ steps.build.outputs.sha }}
+          TARGET: ${{ steps.verify.outputs.target }}
+          SITE_URL: ${{ steps.config.outputs.site_url }}
+          RELEASE_ID: ${{ steps.publish.outputs.release_id }}
+        run: |
+          {
+            echo
+            case "$ACTION" in
+              check)    echo "Checked $TARGET build **$RUN_ID** (commit \`$SHA\`) against **$ENVIRONMENT**. Nothing was written." ;;
+              release)  echo "Released $TARGET build **$RUN_ID** (commit \`$SHA\`) to **$ENVIRONMENT** ($SITE_URL) as release \`$RELEASE_ID\`. To publish the same build elsewhere, give build_run_id **$RUN_ID**." ;;
+              rollback) echo "Rolled **$ENVIRONMENT** ($SITE_URL) back to release \`$RELEASE_ID\`. No file was uploaded or removed." ;;
+            esac
+          } >> "$GITHUB_STEP_SUMMARY"

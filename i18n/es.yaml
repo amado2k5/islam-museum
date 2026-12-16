@@ -5,6 +5,7 @@ lang_name: Español
 switch_to: العربية
 nav:
   university: Educación islámica abierta
+  school: Escuela
   wings_menu: Alas
   explore_menu: Explorar
   more: Más
@@ -13811,6 +13812,15 @@ university:
   lede: "Un programa de estudios islámicos previsto en cinco años: cursos en orden, con sus fuentes citadas. Sin cuotas ni cuenta."
   go: "Ver el programa"
   note: "Un programa de aprendizaje abierto e independiente de islam.museum. No otorga títulos universitarios ni créditos académicos. Versión preliminar: los cursos son borradores escritos por IA que ningún revisor cualificado ha comprobado todavía."
+
+# The "Explore Islam at school" banner on the landing page (SchoolFront.astro) and nothing else. The school is a
+# separate site, school.islam.museum; the banner is shown only when its switch in Landing.astro is on.
+school:
+  eyebrow: "Gratis · Abierta a todos · A tu ritmo"
+  title: "Explora el islam en la escuela"
+  lede: "Sigue una pista, sopesa lo que encuentras y pon a prueba tus ideas en Estudios Islámicos de 6.º grado. El curso está en inglés."
+  go: "Explorar la escuela"
+  note: "Una escuela abierta de islam.museum, construida aparte del museo. Por ahora hay un solo curso: Estudios Islámicos de 6.º grado, en inglés. No otorga certificados ni créditos escolares y no pide ninguna cuenta."
 
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are
