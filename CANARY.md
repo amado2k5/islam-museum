@@ -16,6 +16,8 @@ open a new block on top with the new version and today's date.
 ## v3.9.2 — 2026-12-16
 
 ### Added
+- CANARY
+- Islam Museum School has its Grade 9 Islamic History course in the repository: "Many clocks, many places" (32 lessons on dates and calendars, Seljuks, Mamluks, Mongols, South and Southeast Asia, and a layered timeline). It was written by an AI from the museum's records, reviewed by ChatGPT and Gemini, corrected and released; no teacher or historian has reviewed it. It is not live until the founder deploys the school.
 - Islam Museum School has Qur'an for Grade 6 in the repository: "Listen, follow, understand" (32 lessons on al-Asr, al-Humazah, al-Mulk 1 to 14 and three tajwid patterns, with no recording). Written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no teacher, scholar or reciter has reviewed it. A surah's opening line now stands on its own line above verse 1 in every school course. Not live until the founder deploys the school.
 - Islam Museum School has its second Grade 11 course in the repository: Hadith (32 lessons on commentaries, reports that seem to disagree, and applying study with care). It was written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no teacher or scholar has reviewed it. It is not live until the founder deploys the school.
 - Islam Museum School, Grade 11 Hadith has begun: a syllabus on commentaries and reports that seem to disagree, and the reports and two commentaries it rests on. No lesson is published yet.

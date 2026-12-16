@@ -1,0 +1,138 @@
+id: ih-g09.u5.l3
+unit: ih-g09.u5
+number: 19
+slug: steppe-and-nile
+title: The steppe and the Nile
+question: Who else ruled the steppe and the west?
+outcome:
+  id: ih-g09.u5.o19
+  can: compare the Golden Horde and the Mamluk sultanate by rulers, seat and ties
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
+terms:
+  - { id: steppe, term: steppe, plain: "a wide, open grassland" }
+  - { id: golden, term: Golden Horde, plain: "the state of the house of Jochi, a son of Genghis Khan, on the western steppe" }
+  - { id: mamluk, term: Mamluk sultanate, plain: "the state that ruled Egypt, Syria and the Hijaz from about 1250, centred on Cairo" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: One map in the mind
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A pupil says, "After the conquests, the Mongols were one team against everyone else."
+
+          Another pupil has a card that says one Mongol ruler wrote to the sultan in Cairo about fighting another Mongol ruler.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: If the card is right, what does it suggest?
+        options:
+          - { id: split, text: "Mongol rulers could be enemies of each other.", correct: true, feedback: "Yes. Belonging to one great family did not keep them on one side." }
+          - { id: same, text: "All Mongol states shared one plan and one ruler.", feedback: "A request for help against a relative points the other way." }
+          - { id: cairo, text: "The sultan in Cairo was himself a Mongol ruler.", feedback: "The card only says a letter went to him. It does not make him Mongol." }
+        unsure: "Why would someone ask an outsider for help?"
+        hint: "Think about who the letter was aimed against."
+
+  - id: read
+    title: Two powers beside the Ilkhanate
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: steppe
+      - type: text
+        text: |
+          Besides the Ilkhanate stood the *Golden Horde*. Ibn Khaldun, as the museum's record reports, says it was the state of the house of Jochi in the Qipchaq steppe, with its seat at Saray. He also says that Islam appeared among them, and that they married into the family of the kings of Egypt.
+
+          Further west was the *Mamluk sultanate*, centred on Cairo. It ruled Egypt, Syria and the Hijaz from about 1250 until 1517. Its sultan Baybars, who had been a slave soldier, took the throne in 658 AH (about 1260), after the sultan before him was killed.
+
+          Berke of the Golden Horde sent an envoy to Baybars proposing that they struggle together against Hulagu. Berke and Hulagu, who were cousins, also fought a great battle, and Hulagu was routed. The record dates it only roughly, around 661 to 663 AH.
+      - type: gloss
+        term: golden
+      - type: gloss
+        term: mamluk
+      - type: figure
+        asset: ih-g09-u5-powers
+      - type: more
+        title: Where these facts come from
+        source: "w:museum-records"
+        text: "The museum's records on the Golden Horde, the Mamluk sultanate and Berke give these facts. They are drafts. The record on the Golden Horde gives no date for its founding or end."
+      - type: example
+        title: "A worked example: comparing fairly"
+        setup: "Compare the two states on one point at a time, starting with the rulers."
+        moves:
+          - { label: Golden Horde, text: "Descendants of Jochi, a son of Genghis Khan." }
+          - { label: Mamluks, text: "Rulers who came first from the Bahri Mamluks, then from the Burji Mamluks." }
+          - { label: Then, text: "Do the same for the seat and the ties. Keep each point side by side." }
+
+  - id: try
+    title: Sort the clues
+    minutes: 4
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: Which state does each clue describe?
+        categories:
+          - { id: horde, label: Golden Horde }
+          - { id: mamluk, label: Mamluk sultanate }
+        items:
+          - { id: i1, text: "Its seat was at Saray.", category: horde, feedback: "Ibn Khaldun places its seat there." }
+          - { id: i2, text: "Its centre was Cairo.", category: mamluk, feedback: "The record centres the Mamluk state on Cairo." }
+          - { id: i3, text: "Berke was one of its rulers.", category: horde, feedback: "Berke ruled the Golden Horde." }
+          - { id: i4, text: "Baybars was one of its sultans.", category: mamluk, feedback: "Baybars took the Mamluk throne in 658 AH." }
+        hint: "Ask where each person or city belongs in the text above."
+
+  - id: repair
+    title: Not one side
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "Mongol" names a people and a family of rulers, not a single team. Their states could quarrel, and one could reach out to a ruler outside the family. Say which state you mean, and when.
+      - type: choice
+        id: team
+        evidence: guided
+        prompt: Which sentence repairs "the Mongols were one team"?
+        options:
+          - { id: two, text: "The Golden Horde and Hulagu's side fought each other.", correct: true, feedback: "Yes. The record tells of a battle between the cousins." }
+          - { id: none, text: "No Mongol ruler ever wrote to a ruler in Egypt.", feedback: "Berke sent an envoy to Baybars." }
+          - { id: one, text: "Berke and Hulagu ruled one state together.", feedback: "They led different states and fought." }
+        unsure: "Which sentence matches what happened between the cousins?"
+        hint: "Think about the battle the lesson described."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two invented kingdoms, Narin and Tolan, are ruled by cousins. A record says the ruler of Narin asked a third kingdom for help against Tolan.
+      - type: choice
+        id: cousins
+        evidence: independent
+        prompt: What can you fairly say?
+        options:
+          - { id: quarrel, text: "Family ties did not put the two kingdoms on one side.", correct: true, feedback: "Yes. The request shows a quarrel, even between relatives." }
+          - { id: third, text: "The third kingdom must have been ruled by another cousin.", feedback: "The record says nothing about the third ruler's family." }
+          - { id: won, text: "Narin must have won the war that followed.", feedback: "Asking for help does not tell us who won." }
+        unsure: "What does a request for help against someone tell you?"
+        hint: "Ask what the record shows, and stop there."
+        retry:
+          prompt: "Another invented case: two towns are run by relatives, and one asks a stranger to help it against the other. What can you say?"
+          options:
+            - { id: split, text: "The relatives were not acting as one group.", correct: true, feedback: "Yes. That is as far as the clue goes." }
+            - { id: peace, text: "The relatives were secretly at peace all along.", feedback: "Nothing in the clue shows a secret peace." }
+            - { id: stranger, text: "The stranger then took over both towns.", feedback: "The clue says nothing of that." }
+
+recall:
+  - { id: ih-g09.u5.l3.r1, q: "Name the two states compared here and one city of each.", a: "The Golden Horde, with its seat at Saray, and the Mamluk sultanate, centred on Cairo." }
+  - { id: ih-g09.u5.l3.r2, q: "What did Berke propose to Baybars?", a: "That they struggle together against Hulagu." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a table with two columns, Golden Horde and Mamluks, and three rows: ruling line, seat or centre, one ruler. Fill it from these facts. The Golden Horde was the house of Jochi, with its seat at Saray; Berke was a ruler. The Mamluks had Bahri and then Burji lines, centred on Cairo; Baybars was a sultan. Under the table, write one sentence about a tie between the two.

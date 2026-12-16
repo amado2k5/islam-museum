@@ -1,0 +1,140 @@
+id: ih-g09.u7.l25
+unit: ih-g09.u7
+number: 25
+slug: samudra-pasai
+title: A port kingdom in stone and report
+question: What was Samudra Pasai?
+outcome:
+  id: ih-g09.u7.o25
+  can: describe Samudra Pasai and say whether each detail comes from a stone, a traveller or a tradition
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
+terms:
+  - { id: inscription, term: inscription, plain: "words cut or written on something hard, such as stone" }
+  - { id: tradition, term: tradition, plain: "an account handed down among people over time" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A kingdom and a name
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A pupil reads that the name of a large island, Sumatra, comes from the name of one town, Samudra. She asks, "What was there, and how would anyone know?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which clue would you most want for a kingdom that ended centuries ago?
+        options:
+          - { id: several, text: "Several kinds of clue that can be set side by side.", correct: true, feedback: "That is a strong start. Each kind can show something the others miss." }
+          - { id: newest, text: "The newest retelling, since its writer has read the earlier ones.", feedback: "A late retelling may repeat older claims. Ask where it got them." }
+          - { id: one, text: "One famous story, told in full detail.", feedback: "Detail is welcome, but one story cannot check itself." }
+        unsure: "What can a stone show that a story cannot, and the other way round?"
+        hint: "Think about how you would check one clue."
+
+  - id: read
+    title: The record of Pasai
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          The museum's record follows the Encyclopaedia of Islam. Samudra Pasai was a kingdom on the north coast of Sumatra, in the district of Aceh. That coast lay on the sea route between India and China.
+
+          In the 7th Islamic century (the 13th century CE) there were already Muslim rulers there. One was Malik al-Salih, who died in 1297. According to local *tradition*, he founded the state and made the country Muslim.
+
+          His tomb has been found beside the Pase river. The record does not say when the tomb stone was made.
+      - type: gloss
+        term: tradition
+      - type: text
+        text: |
+          The first capital is said to have been on the Pase river. A second capital, Samudra, lay further west. The traveller Ibn Battuta found the ruler living there when he visited twice, in the middle of the 14th century CE.
+
+          Another tomb, of a queen or princess, carries an Arabic *inscription*. The record gives its date as 791 AH; 1389 CE is a converted year. Below it is writing in an old Javanese script, much worn. We have not checked the reading against the stone.
+      - type: gloss
+        term: inscription
+      - type: figure
+        asset: ih-g09-u7-port-dates
+      - type: more
+        title: More from the record
+        source: "w:museum-records"
+        text: |
+          The record says the article tells of leaden coins made in the country and Chinese crude gold used to pay, and of rice as the chief food. In 1524 the sultan of Aceh drove the Portuguese out of Pase, and from then on Pase depended on Aceh.
+      - type: example
+        title: A worked example
+        setup: "Claim: Malik al-Salih made the country Muslim."
+        moves:
+          - { label: Who says it, text: "The record calls it local tradition." }
+          - { label: What the tomb adds, text: "A ruler of that name was buried by the Pase river." }
+          - { label: What stays open, text: "A tomb alone cannot show how a whole country changed its faith." }
+
+  - id: try
+    title: Stone, traveller or tradition
+    minutes: 4
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Where does each detail come from, as the record tells it?
+        categories:
+          - { id: stone, label: "Seen on a tomb" }
+          - { id: traveller, label: "A traveller's visit" }
+          - { id: tradition, label: "Local tradition" }
+        items:
+          - { id: i1, text: "Malik al-Salih has a tomb beside the Pase river.", category: stone, feedback: "This rests on a tomb that was found." }
+          - { id: i2, text: "Malik al-Salih made the country Muslim.", category: tradition, feedback: "The record gives this as what local tradition says." }
+          - { id: i3, text: "The ruler lived at Samudra when the visitor came.", category: traveller, feedback: "The record ties this to Ibn Battuta's two visits." }
+          - { id: i4, text: "A queen or princess has an inscription dated 791 AH.", category: stone, feedback: "The record reads this year from her tomb. About 1389 CE is a conversion." }
+        hint: "Ask who or what carries the detail to us."
+
+  - id: repair
+    title: A date is not a beginning
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might say, "Malik al-Salih died in 1297, so Islam reached this coast in 1297." The record does not say that. It says Muslim rulers were already there in the 13th century. A death date marks one life, not a first arrival.
+      - type: choice
+        id: first
+        evidence: guided
+        prompt: What can the year 1297 safely tell you?
+        options:
+          - { id: death, text: "When the record says Malik al-Salih died.", correct: true, feedback: "Yes. It dates one death." }
+          - { id: arrive, text: "When the first Muslim reached Sumatra.", feedback: "The record gives no first person and no first day." }
+          - { id: end, text: "When the kingdom of Pasai came to an end.", feedback: "The kingdom went on long after. The record has Ibn Battuta visiting later." }
+        unsure: "What happened in that year, according to the record?"
+        hint: "Ask what the year is attached to."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          In an invented harbour town, a tomb carries a merchant's name and a year. A local tradition says the merchant built the town's first mosque.
+      - type: choice
+        id: harbour
+        evidence: independent
+        prompt: Which sentence is the most careful?
+        options:
+          - { id: split, text: "The tomb gives a name and year; the mosque story is tradition.", correct: true, feedback: "Yes. Each part is tied to what carries it." }
+          - { id: both, text: "The tomb shows that he built the first mosque in that year.", feedback: "A name and a year on a tomb say nothing about a mosque." }
+          - { id: none, text: "The mosque story is false, because no tomb mentions it.", feedback: "Silence on a tomb does not disprove a story. It leaves it unchecked." }
+        unsure: "What is written on the tomb, and what is only told?"
+        hint: "Separate the two sources before you join them."
+        retry:
+          prompt: "Another one. An old stone by an invented river names a ruler and a year. People say he was the first ruler. Which is best?"
+          options:
+            - { id: split, text: "The stone names him; that he was first is what people say.", correct: true, feedback: "Yes. The stone and the saying are kept apart." }
+            - { id: proof, text: "The stone proves that no ruler came before the one named.", feedback: "A stone that names one ruler does not rule out earlier ones." }
+            - { id: drop, text: "The saying should be removed, since it is not on stone.", feedback: "Keep it, and label it as what people say." }
+
+recall:
+  - { id: ih-g09.u7.l25.r1, q: "Where was Samudra Pasai, and which sea route passed its coast?", a: "On the north coast of Sumatra, in the district of Aceh, on the route between India and China." }
+  - { id: ih-g09.u7.l25.r2, q: "Name one detail from a tomb and one from local tradition.", a: "Tomb: Malik al-Salih's tomb beside the Pase river, or an inscription dated 791 AH (about 1389 CE, converted). Tradition: Malik al-Salih made the country Muslim." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three columns: Seen on a tomb, A traveller's visit, Local tradition. Write in them: a tomb beside the Pase river; an inscription dated 791 AH (about 1389 CE); the ruler living at Samudra; Malik al-Salih made the country Muslim. Under the columns, write one thing none of them tells you.
