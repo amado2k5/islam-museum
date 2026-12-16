@@ -1,0 +1,27 @@
+id: ar-g12
+grade: g12
+subject: arabic
+slug: arabic
+title: "Arabic 12: Reading at length and saying it in English"
+short: Reading at length
+status: published
+language: en
+edition: "2026.12-draft.1"
+updated: "2026-12-16"
+band: "9-12"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+headline: Can you read a whole passage and explain your choices?
+lede: Read short Arabic passages from start to finish, weigh two renderings, write a short argument and present it in two languages.
+about: |
+  Eight units, each built around one question. You read eight short passages in Modern Standard Arabic, see how sentences and word families work, compare renderings, meet a few words of the Qur'an inside their verses, and finish with an annotated bilingual essay or talk.
+
+  You need to read the Arabic script with its vowel marks. Lesson 1 gives an honest self-check. Every Arabic word comes with a transliteration and an English meaning.
+perspective: |
+  This course teaches from within mainstream Sunni Islam, as the museum does, and says so. It gives no translation of its own of any verse and no rulings. The Arabic passages were written by an AI and have not been checked by a teacher of Arabic. The school cannot hear you: a teacher checks pronunciation and writing.
+time: |
+  Each unit has four 20-minute lessons, a 30-minute investigation and a 10-minute check: about two hours. Eight units and a final exhibition of about 90 minutes or more, over several sittings, come to about 17 and a half hours.
+units: [ar-g12.u1, ar-g12.u2, ar-g12.u3, ar-g12.u4, ar-g12.u5, ar-g12.u6, ar-g12.u7, ar-g12.u8]
+connections:
+  - { kind: builds-on, course: qr-g06, lesson: qr-g06.u1.l1, skill: Finding a surah and verse, reason: Unit 5 reads single words inside verses found by surah and verse. }
+  - { kind: alongside, course: is-g12, lesson: is-g12.u1.l2, skill: "Quotation, paraphrase and comment kept apart", reason: The same care keeps a translation apart from your comment on it. }
+licence: "The school's own text and pictures: Creative Commons Attribution-ShareAlike 4.0. Qur'an text: Tanzil Project, shown unchanged, under its own terms. English meaning: Pickthall, 1930. The Sources page gives the terms of each."
