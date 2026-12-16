@@ -1,0 +1,143 @@
+id: ih-g07.u7.l25
+unit: ih-g07.u7
+number: 25
+slug: what-a-sketch-leaves-out
+title: The missing library
+question: What does a map leave out?
+outcome:
+  id: ih-g07.u7.o1
+  can: say what a sketch map chose to show, and why a missing thing is not proof that it never existed
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }
+terms:
+  - { id: sketch, term: sketch map, plain: "a simple drawing that shows a few chosen places and how they sit beside each other" }
+  - { id: scale, term: to scale, plain: "drawn so that sizes and distances on paper match the real ones" }
+  - { id: feature, term: feature, plain: "one thing marked on a map, such as a river, a gate or a market" }
+sources: [ "w:museum-baghdad", "w:museum-bayt-al-hikma" ]
+
+steps:
+  - id: open
+    title: A map with a gap
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil opens a sketch map of Baghdad in the year 800. She has read that the city had a library called the House of Wisdom. She looks everywhere on the sketch. There is no library.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The library is not on the sketch. What would you say first?
+        options:
+          - id: chosen
+            text: The sketch may have left it out. I need to read its notes and sources.
+            correct: true
+            feedback: "Yes. A sketch shows what its maker chose and could place. A gap starts a question."
+          - id: none
+            text: The library did not exist yet, or the maker would surely have drawn it.
+            feedback: "A maker can leave something out for many reasons, such as not knowing where it stood."
+          - id: wrong
+            text: The sketch is wrong from top to bottom, so none of it can be used.
+            feedback: "One thing left out does not make the other features wrong. Check what each one rests on."
+        unsure: "Ask yourself: could you draw something if you did not know where it stood?"
+        hint: "Ask what a map maker has to know before marking a place."
+
+  - id: read
+    title: Read the record
+    minutes: 4
+    blocks:
+      - type: text
+        text: The museum's record says that the House of Wisdom was a library in Baghdad. Harun al-Rashid, caliph from 786 to 809, laid its foundation, though no year is given, so this does not by itself show that it stood in 800; al-Mamun, caliph from 813 to 833, developed it. Its system and exact place are uncertain.
+      - type: more
+        title: What the record says about the library
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-bayt-al-hikma
+      - type: gloss
+        term: sketch
+      - type: figure
+        asset: ih-g07-u7-baghdad-800
+      - type: gloss
+        term: scale
+      - type: text
+        text: |
+          A *sketch map* is not to scale. It picks a few *features* and shows how they sit beside each other. Everything else is left off: most streets and houses, sizes and distances, and anything the maker cannot place.
+
+          So a gap on a sketch is not evidence that nothing was there.
+
+          When you meet a gap, ask three things. What was this sketch made to show? Does a note say what was left out? Is there a source that speaks of the missing thing? Only then say what you know.
+      - type: gloss
+        term: feature
+      - type: example
+        title: A worked example
+        setup: "Should the House of Wisdom be marked on the sketch?"
+        moves:
+          - { label: Was it there, text: "The record links its foundation to Harun al-Rashid, who was caliph in 800." }
+          - { label: Where, text: "The record says its exact place is uncertain." }
+          - { label: Decide, text: "Do not put it on a spot. Write a note beside the map instead." }
+      - type: more
+        title: Why the city was drawn round
+        source: "w:museum-baghdad"
+        text: |
+          The museum's record of Baghdad describes a round city with a ditch, walls and four gates, with the caliph's palace and the great mosque at the centre. The sketch keeps those features.
+
+  - id: try
+    title: On the sketch or not
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-shows
+        evidence: guided
+        prompt: "Look at the sketch of Baghdad or read its description. Can the sketch tell you each of these?"
+        categories:
+          - { id: yes, label: The sketch shows this }
+          - { id: no, label: The sketch does not show this }
+        items:
+          - { id: gates, text: Which gate is on the north-east side, category: yes, feedback: "The Khurasan Gate is marked and labelled north-east." }
+          - { id: karkh, text: "Which side of the Round City al-Karkh is on", category: yes, feedback: "Al-Karkh is drawn south of the Round City." }
+          - { id: far, text: How long the walk from one gate to the next was, category: no, feedback: "The sketch is not to scale, so no distance can be read from it." }
+          - { id: homes, text: How many homes stood in al-Karkh, category: no, feedback: "No homes are drawn or counted." }
+        hint: "For each one, ask: is it drawn or written there, or would I have to guess?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might think, "A map shows everything as it was." A sketch shows chosen features from sources. It can be careful and still leave much out. It can also show something in a simpler shape than it had. Good sketches say what they are and where their limits lie.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A pupil's sketch of a made-up town park shows a pond, two gates and a path. It says \"not to scale\". No benches are drawn. What can you fairly say?"
+        options:
+          - { id: open, text: "The sketch does not tell us about benches, either way.", correct: true, feedback: "Yes. Benches were not marked, and the note gives no reason to read a gap as a fact." }
+          - { id: nobench, text: "The park has no benches, since a map marks what is there.", feedback: "A sketch marks chosen things. It does not list everything." }
+          - { id: many, text: "The park must have benches, since parks always have some.", feedback: "That is an idea about parks in general. This sketch gives no clue about this one." }
+        reason:
+          prompt: Why is that fair?
+          options:
+            - { id: chosen, text: "A sketch shows only chosen features, so a gap settles nothing.", correct: true, feedback: "Yes. You would need another source or a visit with a trusted adult." }
+            - { id: scale, text: "A sketch that is not to scale cannot show anything truthfully.", feedback: "It can still truthfully show which things are beside which." }
+            - { id: maker, text: "A pupil made it, so every part of the sketch is only a guess.", feedback: "Who made it does not make every part a guess. Ask what each feature rests on." }
+        unsure: "Which things did the maker choose to draw? What did the maker say about the drawing?"
+        hint: "Ask whether the sketch says anything at all about the missing thing."
+        retry:
+          prompt: "Another one. A sketch of a made-up school shows the hall and the gate. It does not show a water tap. What can you fairly say?"
+          options:
+            - { id: open, text: "We cannot tell from this sketch whether there is a tap.", correct: true, feedback: "Yes. The sketch is silent about it." }
+            - { id: none, text: "There is no tap anywhere in the school or its yard.", feedback: "Not being drawn is different from not being there." }
+            - { id: behind, text: "The tap is behind the hall, where a sketch cannot reach.", feedback: "Nothing puts a tap anywhere. That would be inventing a place." }
+
+recall:
+  - { id: ih-g07.u7.l25.r1, q: "What does a gap on a sketch map show?", a: "By itself, very little. The maker chose what to draw, so a missing thing is not proof that it was not there." }
+  - { id: ih-g07.u7.l25.r2, q: "Why is the House of Wisdom not marked on a spot on the sketch of Baghdad?", a: "The record says its exact place is uncertain, so a note is better than a mark." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a sketch of a made-up garden with four features. Under it, write "Not to scale". Then list three things your sketch leaves out. Swap with someone, or look again tomorrow: which of the three could a reader wrongly think were not there?

@@ -1,0 +1,140 @@
+id: is-g10.u5.l20
+unit: is-g10.u5
+number: 20
+slug: who-weighs-benefit-and-harm
+title: A question worth asking
+question: Who weighs a benefit against a harm?
+outcome:
+  id: is-g10.u5.o4
+  can: say what a fair question to a qualified person includes
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
+terms:
+  - { id: harm, term: harm, plain: "damage or loss to someone or something" }
+  - { id: qualified, term: qualified person, plain: "someone with the training that a question needs" }
+  - { id: refer, term: refer, plain: "to pass a question to someone able to deal with it" }
+sources: ["q:16:43", "q:4:83"]
+
+steps:
+  - id: open
+    title: Both sides at once
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented town, a plan would open a path through a shared orchard. It would shorten the walk to school. It might also damage the trees. Lina has read one page about it and is ready to announce the answer.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Lina do first with what she has?
+        options:
+          - id: set
+            text: Set out the good, the possible harm and what she does not know.
+            correct: true
+            feedback: "Yes. A question is easier to weigh when both sides and the gaps can be seen."
+          - id: good
+            text: Announce that the path is right, since a shorter walk is a good.
+            feedback: "That counts one side only. The possible damage to the trees has not been weighed."
+          - id: bad
+            text: Announce that the path is wrong, since trees might be damaged.
+            feedback: "That also counts one side only, and might is not yet will."
+        unsure: "What would someone who disagreed say she had left out?"
+        hint: "Count how many sides of the matter each choice looks at."
+
+  - id: read
+    title: Ask, and refer
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: harm
+      - type: gloss
+        term: qualified
+      - type: gloss
+        term: refer
+      - type: source
+        ref: "q:16:43"
+        teach: |
+          This verse says that the messengers sent before were men whom God inspired, and tells hearers to ask the followers of the Remembrance if they do not know.
+        applies: The lesson borrows one idea, asking someone who knows. The verse's own setting is earlier messengers.
+      - type: source
+        ref: "q:4:83"
+        teach: |
+          This verse speaks of people who spread news of safety or fear as soon as it reached them. Had they referred it to the messenger and to those among them in authority, those able to think out the matter would have known it.
+        applies: The lesson borrows the idea of referring a weighty matter to people able to work it out. The verse speaks of news in its own setting, and the lesson does not settle who holds that place today.
+      - type: text
+        text: |
+          Weighing a *benefit* against a *harm* can need two kinds of knowledge: facts about the case and knowledge of the sources and methods. One person may not have both.
+
+          A fair question to a *qualified* person, as this course suggests it, has five parts: the facts you know; what you do not know; the good you expect and for whom; the harm you fear and for whom; and what you are actually asking.
+      - type: example
+        title: A worked example
+        setup: "Turn \"Is the orchard path allowed?\" into a fuller question."
+        moves:
+          - { label: Facts and gaps, text: "The path crosses a shared orchard. I do not know who must agree, or how many trees are affected." }
+          - { label: Good and harm, text: "Pupils would walk less. Trees, and those who share the fruit, might lose." }
+          - { label: The ask, text: "What should be weighed here, and whom else should we consult?" }
+
+  - id: try
+    title: Put the parts in place
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: An invented class wants to move its garden beds nearer a wall. Which part of a question is each line?
+        categories:
+          - { id: fact, label: "Known fact" }
+          - { id: gap, label: "Not known" }
+          - { id: good, label: "Expected good" }
+          - { id: harm, label: "Feared harm" }
+        items:
+          - { id: i1, text: "The beds now stand in the middle of the yard.", category: fact, feedback: "This describes how things are." }
+          - { id: i2, text: "We have not found out how much sun reaches the wall.", category: gap, feedback: "It names something still to be learned." }
+          - { id: i3, text: "Moving them would leave more room for younger pupils to play.", category: good, feedback: "It is a benefit hoped for, and it says for whom." }
+          - { id: i4, text: "The roots might weaken the foot of the wall.", category: harm, feedback: "It is damage that is feared, though not yet shown." }
+        hint: "Ask: is it so, is it missing, is it hoped for or is it feared?"
+
+  - id: transfer
+    title: A new setting
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          An invented family business could sell through a new stall. It may earn more, and the longer days may tire an older relative. They want to ask a qualified person.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which question gives that person the most to work with?
+        options:
+          - id: full
+            text: We expect more income and fear tiring a relative; hours are unfixed. What should we weigh?
+            correct: true
+            feedback: "Yes. It gives a good, a harm, a gap and a clear request. The person can also ask for what is still missing."
+          - id: onesided
+            text: The stall will surely earn us much more money. Please confirm that it is permitted to open it.
+            feedback: "It hides the feared harm and asks only for agreement. The answer can be no better than what was told."
+          - id: bare
+            text: We are thinking about something for our family business. Is it allowed or not allowed?
+            feedback: "No one can weigh what has not been described. Give the facts, both sides and the gaps."
+        unsure: "Which question could you answer better if it were put to you?"
+        hint: "Look for both sides, a gap and a clear request."
+        retry:
+          prompt: "Another one. An invented club wants to hold meetings late, so more members can come. Some would walk home after dark. Which question is fair?"
+          options:
+            - { id: full, text: "More could come, but some walk home in the dark; we lack numbers. What should we weigh?", correct: true, feedback: "Yes. Both sides and the gap are on the table. Safety at night is also something to take to a responsible adult." }
+            - { id: onesided, text: "More members could come to a late meeting. Surely that good makes the plan right?", feedback: "The walk home has vanished from the question, and it asks for agreement rather than weighing." }
+            - { id: bare, text: "Our club has an idea about timing. Can you say whether it is a good thing?", feedback: "The person has no facts, good or harm to consider." }
+      - type: safety
+        title: Safety comes first
+        text: |
+          Do not wait for a worked-out question if someone is in danger or being harmed. Tell a trusted adult straight away.
+
+recall:
+  - { id: is-g10.u5.l20.r1, q: "What five parts did this lesson suggest for a fair question?", a: "Known facts, what is not known, the good expected and for whom, the harm feared and for whom, and what is being asked." }
+  - { id: is-g10.u5.l20.r2, q: "What does verse 4:83 say should have been done with news of safety or fear?", a: "It should have been referred to the messenger and to those among them in authority, so that those able to think it out would have known it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a small plan for a garden or a club. Write five short lines headed Known, Not known, Good for whom, Harm to whom, My question. Check yourself: your question should not already contain the answer you hope for.

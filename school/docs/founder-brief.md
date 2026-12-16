@@ -29,6 +29,10 @@ the succession unit, the Elephant year and the treaty lessons.
 
 ## Hadith 7, 16 December 2026
 
+`ih-g07` ("Cities that connected", 32 lessons) is released in the repository on the same route. Deployment is yours.
+One thing to fix outside the school: the museum's English Baghdad page gives the Basra and Kufa gates the other way
+round from Le Strange.
+
 `hd-g07` ("How did it reach us?", 32 lessons) is released in the repository on the same route: ChatGPT and Gemini
 reviewed all of it, every medium or worse finding is fixed or rejected with a reason, and Claude Sonnet 5.5 signed
 it off as an AI. No teacher or scholar has reviewed it. A person should look first at lesson 24 (the report about
@@ -45,6 +49,11 @@ it. A person should look first at Unit 2 (becoming answerable), Unit 3 (the cond
 wording in lessons 24 and 27. It goes live only at your next school deploy.
 
 ## Islamic Studies 8, 16 December 2026
+
+Islamic Studies for Grade 10 (`is-g10`, "Reasons, purposes and what is held in trust", 32 lessons on faith and reason,
+the purposes of the law and stewardship) is also released in the repository on its AI review. No teacher or scholar
+has reviewed it; the classical Arabic passages it restates were read in digital texts, not in the printed books, and
+ChatGPT could not confirm six of the page references. It goes live at your next school deploy.
 
 The third course in the repository, Islamic Studies for Grade 8 (`is-g08`, 32 lessons on divine guidance,
 community duties and honest exchange, ending with the review of a made-up market), is released on the AI-review
@@ -146,3 +155,12 @@ Each step is yours. An agent runs none of them.
 Nothing has been deployed, to UAT or to production. No workflow has been run. No DNS record, bucket, Worker,
 token, secret or Environment has been created or changed. IndexNow has not been contacted. No audio exists, so
 none was uploaded. No message was sent to any outside service or person.
+
+## Islamic Studies 11, 16 December 2026
+
+The first Grade 11 course, Islamic Studies 11 (`is-g11`, 32 lessons on family and society, work and wealth, and
+living among people of many faiths, ending with a community charter with evidence), is released on the AI-review
+route: written by an AI, reviewed by ChatGPT and Gemini over the whole course, revised and signed off by the AI.
+No teacher or scholar has reviewed it. It gives no ruling on any family, financial or legal matter. A scholar
+should look first at the lessons on parents and marriage, the debt, riba and waqf lessons, the school differences
+and the lessons on other faiths. Going live is your deploy.
