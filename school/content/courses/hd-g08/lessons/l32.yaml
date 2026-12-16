@@ -1,0 +1,144 @@
+id: hd-g08.u8.l32
+unit: hd-g08.u8
+number: 32
+slug: explain-without-ranking
+title: Explain, do not rank
+question: How do you explain a difference without ranking?
+outcome:
+  id: hd-g08.u8.o4
+  can: explain a difference between two reports without ranking them, and say what is not known
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
+terms:
+  - { id: rank, term: rank, plain: "to put one thing above another as better or more correct" }
+  - { id: describe, term: describe, plain: "to say what is there, without judging which is better" }
+sources: ["h:muslim-2593", "h:muslim-2594", "h:bukhari-10", "h:bukhari-11"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Kareem has to explain two reports to his group. A classmate asks, "Just tell us: which one is the better one?" Kareem wants to be helpful and honest.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the most useful thing Kareem can offer?
+        options:
+          - id: both
+            text: What each says, what they share, and what he does not know.
+            correct: true
+            feedback: "Yes. That answers what the group can learn from the two, without inventing a winner."
+          - id: longer
+            text: A vote for the longer one, because it tells the group more.
+            feedback: "Length does not make a report better. A report says what it says."
+          - id: feel
+            text: A vote for the one he likes more, said as his own opinion.
+            feedback: "Even as an opinion, it turns the talk to ranking and away from what the reports say."
+        unsure: "What does the group need in order to understand both reports?"
+        hint: "Think about what Kareem can point to on the page."
+
+  - id: read
+    title: Four parts of a fair explanation
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:muslim-2593"
+        teach: |
+          A report in Sahih Muslim (number 2593), narrated by Aishah, says that Allah is gentle and loves gentleness, and gives for gentleness what He does not give for harshness or for anything else.
+      - type: source
+        ref: "h:muslim-2594"
+        teach: |
+          A report in Sahih Muslim (number 2594), narrated by Aishah, says that gentleness beautifies whatever it is in, and that taking it away spoils a thing. A further telling adds that Aishah, turning a difficult camel back and forth, was told to be gentle.
+      - type: text
+        text: |
+          A fair explanation has four parts. First, give the references and narrators. Second, say what is shared. Third, say what each report says of its own. Fourth, say what you do not know. Leave out any winner. In these exercises do not invent a reason. A reason from another reliable source, named, may be added, saying how sure it is.
+      - type: gloss
+        term: rank
+      - type: gloss
+        term: describe
+      - type: figure
+        asset: hd-g08-u8-compare-card
+      - type: example
+        title: A worked example
+        setup: "Two notices about a museum visit. Notice A: Bring a pencil; the visit starts at ten. Notice B: Bring a pencil and a drawing pad."
+        moves:
+          - { label: Sources, text: "Notice A and Notice B." }
+          - { label: Shared and own, text: "Both ask for a pencil. A gives a start time. B also asks for a drawing pad." }
+          - { label: Not known, text: "Neither notice says why the two are worded differently." }
+
+  - id: try
+    title: Describe, rank or add?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: What is each sentence doing?
+        categories:
+          - { id: describe, label: Describes }
+          - { id: rank, label: Ranks }
+          - { id: reason, label: Gives a reason with no source }
+        items:
+          - { id: s1, text: "Report 2593 speaks about Allah and what He gives.", category: describe, feedback: "You can point to this in the report." }
+          - { id: s2, text: "Report 2594 is the stronger way to say it.", category: rank, feedback: "\"Stronger\" places one above the other." }
+          - { id: s3, text: "The two differ because Aishah forgot part of one.", category: reason, feedback: "Neither report says anything of the kind." }
+          - { id: s4, text: "Report 2593 is the one that really matters.", category: rank, feedback: "This picks a winner." }
+          - { id: s5, text: "Report 2594 speaks about what gentleness does to a thing.", category: describe, feedback: "This stays with the report's words." }
+        hint: "Ask two questions: does it pick a winner, and does it say why, with no source for it?"
+      - type: teachback
+        id: own
+        prompt: "Explain the difference between Muslim 2593 and 2594 to your group in three or four sentences."
+        model: |
+          Both are narrated by Aishah and both speak of gentleness as good. Report 2593 says Allah is gentle, loves gentleness and gives for it what He does not give for harshness. Report 2594 says gentleness beautifies what it is in and its loss spoils a thing. From these two I do not know whether they were said at the same time.
+        criteria:
+          - "It gives both numbers and says what each report says."
+          - "It names what is shared and ranks neither report."
+          - "It says something honest that is not known."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-10"
+        teach: |
+          A report in Sahih al-Bukhari (number 10), narrated by Abdullah ibn Amr, says that a Muslim is one from whose tongue and hand other Muslims are safe, and an emigrant is one who leaves what Allah has forbidden.
+      - type: source
+        ref: "h:bukhari-11"
+        teach: |
+          A report in Sahih al-Bukhari (number 11), narrated by Abu Musa, says that people asked whose Islam is best, and Prophet Muhammad answered: the one from whose tongue and hand Muslims are safe.
+      - type: choice
+        id: final
+        evidence: independent
+        prompt: Which explanation of the difference is fair?
+        options:
+          - { id: fair, text: "Both speak of safety from tongue and hand. Report 11 answers a question; report 10 also speaks of the emigrant.", correct: true, feedback: "Yes. It says what is shared and what each has, and claims no more." }
+          - { id: fuller, text: "Both speak of safety from tongue and hand. Report 10 is the better one, since it also speaks of the emigrant.", feedback: "Saying more is not being better. This ranks them." }
+          - { id: why, text: "Both speak of safety from tongue and hand. Report 11 is shorter because the people asking were in a hurry.", feedback: "The report says people asked. It says nothing about hurry, or why the wordings differ." }
+        reason:
+          prompt: What makes a sentence about a reason acceptable here?
+          options:
+            - { id: said, text: "A report, or another reliable source that you name, gives it, and you say how sure it is.", correct: true, feedback: "Yes. With no source, do not invent one: say the reason is not known from these two." }
+            - { id: likely, text: "The reason sounds likely to most listeners.", feedback: "Sounding likely is not the same as being reported." }
+            - { id: kind, text: "The reason is kind to both narrators.", feedback: "A kind guess is still a guess." }
+        unsure: "Check each option for a winner, then for a reason nobody reported."
+        hint: "Read past the first sentence of each option. What does the second one add?"
+        retry:
+          prompt: "Another pair, from two notes. Note 1: Meet at the gate. Note 2: Meet at the gate at nine. Which explanation is fair?"
+          options:
+            - { id: time, text: "Both give the gate. Only Note 2 gives a time.", correct: true, feedback: "Yes. Shared and own points, with no winner and no guessed reason." }
+            - { id: better, text: "Both give the gate. Note 2 is the proper note.", feedback: "Calling one the proper note ranks them." }
+            - { id: rushed, text: "Both give the gate. Note 1 was written in a rush.", feedback: "Nothing in the notes says how either was written." }
+
+recall:
+  - { id: hd-g08.u8.l32.r1, q: "What four parts does a fair explanation have?", a: "The references and narrators, what is shared, what each has of its own, and what is not known." }
+  - { id: hd-g08.u8.l32.r2, q: "When may you say why two wordings differ?", a: "When a report says why, or another reliable source that you name does, saying how sure it is. Do not invent a reason." }
+
+paper:
+  title: Without a screen
+  text: |
+    On one sheet write four headings: References and narrators, Shared, Each one's own, Not known. Fill them in for Sahih Muslim 2593 and 2594. Read it through and cross out any word that picks a winner or gives a reason with no named source.

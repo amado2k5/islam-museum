@@ -1,0 +1,160 @@
+id: hd-g08.u5.l19
+unit: hd-g08.u5
+number: 19
+slug: which-comes-first
+title: Which comes first?
+question: Does the order of the words matter?
+outcome:
+  id: hd-g08.u5.o3
+  can: notice that two reports give the two halves in a different order, record it, and not invent a reason
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
+terms:
+  - { id: order, term: order, plain: "which part comes first and which comes after" }
+  - { id: observation, term: observation, plain: "something you can see for yourself in the text" }
+sources: ["h:bukhari-69", "h:muslim-1732"]
+
+steps:
+  - id: open
+    title: Two cards, side by side
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          On one card a pupil has written: "easy first, then good news." On another: "good news first, then easy." His friend says, "One of you has made a mistake."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading the two reports, what can be said?
+        options:
+          - id: check
+            text: Each card may follow a different report, so check both references.
+            correct: true
+            feedback: "Yes. A difference between cards does not yet show a mistake. The references can settle what each report says."
+          - id: first
+            text: The card written first is the right one, and the other was changed.
+            feedback: "When a card was written tells nothing about what either report says."
+          - id: same
+            text: The cards say the same ideas, so one of them may simply be thrown away.
+            feedback: "The ideas may match and the order still differ. Throwing one away loses what a report may say."
+        unsure: "What would you need to see before calling either card wrong?"
+        hint: "Think about what could be behind each card."
+
+  - id: read
+    title: Read both reports
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-69"
+        teach: |
+          Sahih al-Bukhari 69, narrated by Anas ibn Malik: make things easy and do not make them hard, give good news and do not drive people away.
+        applies: |
+          Here the half about ease comes first.
+      - type: source
+        ref: "h:muslim-1732"
+        teach: |
+          Sahih Muslim 1732, narrated by Abu Musa: when sending a Companion on a task, Prophet Muhammad would say to give good news and not drive people away, and to make things easy and not hard.
+        applies: |
+          Here the half about good news comes first.
+      - type: gloss
+        term: order
+      - type: gloss
+        term: observation
+      - type: figure
+        asset: hd-g08-u5-two-orders
+      - type: text
+        text: |
+          The *order* of the halves differs. That is an *observation*: anyone can check it.
+
+          Neither report says why. From these two we do not know the reason, and we should not make one up. We also should not say that one order is better.
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: \"Good news comes first in Muslim 1732 because it is more important.\""
+        moves:
+          - { label: Observation, text: "Good news does come first in Muslim 1732." }
+          - { label: Unsupported, text: "The word \"because\" adds a reason that neither report gives." }
+          - { label: Repair, text: "Muslim 1732 puts good news first; Bukhari 69 puts ease first. These two do not say why." }
+
+  - id: try
+    title: Build each order
+    minutes: 3
+    blocks:
+      - type: order
+        id: muslim-order
+        evidence: guided
+        prompt: Put the four parts in the order of Sahih Muslim 1732, shown above.
+        items:
+          - { id: news, text: "Give good news." }
+          - { id: away, text: "Do not drive people away." }
+          - { id: easy, text: "Make things easy." }
+          - { id: hard, text: "Do not make things hard." }
+        orders:
+          - [news, away, easy, hard]
+        why: "Muslim 1732 begins with good news and not driving people away, and then turns to ease and hardship. Bukhari 69 has the two halves the other way round."
+        hint: "Read the Muslim restatement again and watch which idea it starts with."
+
+  - id: repair
+    title: Keep the reference with the order
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Does the order matter? For quoting, yes: if you name a report, give its order. For choosing a winner, no: these two give no ground for that. That is this course's own advice; neither report says it.
+      - type: choice
+        id: mislabel
+        evidence: guided
+        prompt: "A slide says: \"Sahih Muslim 1732: make things easy, then give good news.\" What is the fair repair?"
+        options:
+          - id: swap
+            text: Put good news first, since the slide names the Muslim report.
+            correct: true
+            feedback: "Yes. The order now matches the reference beside it. Nothing about the other report is changed."
+          - id: correct-muslim
+            text: Leave the order, since ease first is the proper way to say it.
+            feedback: "Ease first is how Bukhari 69 gives it. That does not make it the proper order for a slide naming Muslim 1732."
+          - id: blend
+            text: Name both numbers and keep one order to cover the pair.
+            feedback: "One order cannot describe both reports, because their orders differ. A reader would think both say it that way."
+        unsure: "Which report does the slide name? In what order does that report speak?"
+        hint: "Let the reference decide what the words beside it should follow."
+
+  - id: somewhere-new
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two made-up club leaflets, not reports. Leaflet A says: "Welcome newcomers and share your tools." Leaflet B says: "Share your tools and welcome newcomers." Neither explains its order.
+      - type: choice
+        id: leaflets
+        evidence: independent
+        prompt: Which note compares them fairly?
+        options:
+          - id: fair
+            text: "Same two ideas, in a different order. Neither leaflet says why."
+            correct: true
+            feedback: "Yes. It reports what can be seen and says what is not known."
+          - id: rank
+            text: "Same two ideas. Leaflet A cares more about people than leaflet B does."
+            feedback: "That reads a ranking into the order. Neither leaflet says what matters more."
+          - id: story
+            text: "Same two ideas. The second writer must have remembered them the wrong way."
+            feedback: "Neither leaflet is shown to copy the other, and nothing shows a memory slip."
+        unsure: "What can you see on the leaflets, and what would you have to guess?"
+        hint: "Test each sentence of a note: could you point to it on a leaflet?"
+        retry:
+          prompt: "Another pair of made-up notes: \"Tidy up, then sign out\" and \"Sign out, then tidy up.\" Here \"then\" is written in both. What can you say?"
+          options:
+            - { id: then, text: "The two give a different sequence; the notes do not say why.", correct: true, feedback: "Yes. With \"then\", each note asks for its own sequence, so the difference is worth checking with whoever runs the room." }
+            - { id: nothing, text: "The difference is no matter, because the words are the same.", feedback: "With \"then\", the order is part of the instruction. The same words can ask for a different sequence." }
+            - { id: newer, text: "The second note is newer, so its sequence replaces the first.", feedback: "Neither note has a date, so you cannot tell which is newer." }
+
+recall:
+  - { id: hd-g08.u5.l19.r1, q: "Which half comes first in Bukhari 69, and which in Muslim 1732?", a: "Bukhari 69 begins with ease and hardship. Muslim 1732 begins with good news and not driving people away." }
+  - { id: hd-g08.u5.l19.r2, q: "Why are the two orders different, according to these two reports?", a: "Neither report says, so from these two it is not known." }
+
+paper:
+  title: Without a screen
+  text: |
+    Cut four strips: "give good news", "do not drive people away", "make things easy", "do not make things hard". Lay them in the order of Bukhari 69 (ease first) and copy it under that reference. Then lay them in the order of Muslim 1732 (good news first) and copy that. Under both, write one sentence about what you do not know.

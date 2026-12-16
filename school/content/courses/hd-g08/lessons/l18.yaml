@@ -1,0 +1,156 @@
+id: hd-g08.u5.l18
+unit: hd-g08.u5
+number: 18
+slug: when-someone-was-sent
+title: When someone was sent
+question: What setting does Abu Musa give?
+outcome:
+  id: hd-g08.u5.o2
+  can: say when the words were said according to the report of Abu Musa, and what that setting leaves unsaid
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
+terms:
+  - { id: setting, term: setting, plain: "what a report itself tells about when or to whom words were said" }
+  - { id: inference, term: inference, plain: "a step you reason out from what you read, which the text does not state" }
+sources: ["h:muslim-1732"]
+
+steps:
+  - id: open
+    title: A scene nobody wrote
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A group is preparing a short talk about words on ease and good news. One pupil says, "I can picture it: a big crowd, a hot day, everyone worried." Another asks, "Does the report say that?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Where should the group look to learn when the words were said?
+        options:
+          - id: report
+            text: In the report itself, and take only the details it gives.
+            correct: true
+            feedback: "Yes. A setting in this lesson is what the report tells, not what we can picture."
+          - id: picture
+            text: In their own picture of the scene, if it fits the words well.
+            feedback: "A scene can fit the words and still be invented. Fitting is not the same as being reported."
+          - id: vote
+            text: In whatever most of the group think is likely to have happened.
+            feedback: "Agreement in the group does not put anything into the report."
+        unsure: "Which of these could another reader check?"
+        hint: "Think about which answer another reader could check for themselves."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:muslim-1732"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih Muslim (number 1732), narrated by Abu Musa, says that when Prophet Muhammad sent one of his Companions on a task, he would say: give good news and do not drive people away, make things easy and do not make them hard.
+        applies: |
+          The report gives a setting: a Companion was being sent on a task. "Would say" shows something he used to say on such occasions, not only once.
+      - type: gloss
+        term: setting
+      - type: gloss
+        term: inference
+      - type: text
+        text: |
+          The report tells us *when*: at the sending of a Companion on a task. It does not say which task, which place, which year or what happened afterwards.
+
+          We may still think further. A person sent on a task might well deal with others. That is an *inference*: reasonable, but ours. Say "I think" or "it seems to me" when you give one.
+      - type: example
+        title: A worked example
+        setup: "A talk begins: \"Prophet Muhammad told a new teacher this on the first day of school.\""
+        moves:
+          - { label: In the report, text: "He would say the words when he sent one of his Companions on a task." }
+          - { label: Added by the talk, text: "A teacher, a school and a first day." }
+          - { label: Repair, text: "Say that the report places the words at the sending of a Companion on a task, and stop there." }
+
+  - id: try
+    title: Stated or not
+    minutes: 3
+    blocks:
+      - type: sort
+        id: stated
+        evidence: guided
+        prompt: Read the report's restatement again. Where does each sentence belong?
+        categories:
+          - { id: stated, label: "Stated in the report" }
+          - { id: infer, label: "A reasonable but unconfirmed inference" }
+          - { id: not, label: "An unsupported guess" }
+        items:
+          - { id: i1, text: "The words were said when a Companion was sent on a task.", category: stated, feedback: "This is the setting the report gives." }
+          - { id: i2, text: "He used to say them on such occasions.", category: stated, feedback: "\"He would say\" reports something repeated at these sendings." }
+          - { id: i3, text: "The person sent would probably meet people while doing the task.", category: infer, feedback: "It is likely, and the words mention people, but the report does not describe the task." }
+          - { id: i4, text: "The task was to collect money in a town.", category: not, feedback: "No task is named, and nothing points to this one." }
+          - { id: i5, text: "It happened in the last year of his life.", category: not, feedback: "No date or year is given, and nothing points to this one." }
+        after: "Only the first pile can be said without \"I think\"."
+        hint: "For each sentence, try to put your finger on words in the restatement."
+
+  - id: repair
+    title: Repair the talk
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common slip is to decorate a setting so that a talk sounds alive. The listener cannot tell which parts came from the report. Keep the reported setting and your inference in separate sentences.
+      - type: choice
+        id: separate
+        evidence: guided
+        prompt: Which version keeps the report and the inference apart?
+        options:
+          - id: apart
+            text: "The report places the words at a sending. I think the person sent would deal with people."
+            correct: true
+            feedback: "Yes. The first sentence is reported. The second is marked as the speaker's own thought."
+          - id: blended
+            text: "When a Companion was sent to deal with people's quarrels, he would hear these words."
+            feedback: "Quarrels are not in the report, and the sentence presents them as part of the setting."
+          - id: dropped
+            text: "These words were said to everyone at all times, so the sending is not worth mentioning."
+            feedback: "The report gives a setting, so leaving it out loses something it says. It also does not say \"everyone at all times\"."
+        unsure: "Find the sentence that tells the listener which part is the speaker's own."
+        hint: "Listen for a signal that the speaker has moved from reading to thinking."
+
+  - id: somewhere-new
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Here is a made-up note, not a report: "When a new helper started at the garden club, the leader would say: close the gate and water gently." A pupil is asked to explain its setting.
+      - type: choice
+        id: garden
+        evidence: independent
+        prompt: Which explanation says only what the note gives?
+        options:
+          - id: start
+            text: The leader used to say it when a new helper started at the club.
+            correct: true
+            feedback: "Yes. It gives the occasion and that it was repeated, and adds nothing."
+          - id: first
+            text: The leader said it once, on a hot morning, to one worried new helper.
+            feedback: "\"Would say\" points to something repeated, and the note mentions no heat or worry."
+          - id: rule
+            text: The leader said it because an earlier helper had left the gate open.
+            feedback: "That gives a reason. The note gives an occasion and no reason."
+        unsure: "What does the note say about when? Does it say why?"
+        hint: "Separate the question \"when?\" from the question \"why?\"."
+        retry:
+          prompt: "Another made-up note: \"Whenever the team set out for a match, the coach would say: stay together.\" Which explanation says only what it gives?"
+          options:
+            - { id: when, text: "It was something the coach used to say as the team set out.", correct: true, feedback: "Yes. Occasion and repetition, nothing more." }
+            - { id: lost, text: "The coach said it because a player had once become lost.", feedback: "No lost player and no reason appear in the note." }
+            - { id: bus, text: "The coach said it on the bus before one very important match.", feedback: "The note mentions neither a bus nor a single match." }
+
+recall:
+  - { id: hd-g08.u5.l18.r1, q: "What setting does the report in Muslim 1732 give?", a: "Prophet Muhammad would say the words when he sent one of his Companions on a task." }
+  - { id: hd-g08.u5.l18.r2, q: "Name one thing that setting does not tell you.", a: "Any one of these: which task, which place, which year, which Companion, or what happened afterwards." }
+
+paper:
+  title: Without a screen
+  text: |
+    Divide a page into three columns: "Stated in the report", "A reasonable but unconfirmed inference" and "An unsupported guess". Use Sahih Muslim 1732, narrated by Abu Musa: when Prophet Muhammad sent one of his Companions on a task, he would say words about good news and ease. Write at least one line in each column.
