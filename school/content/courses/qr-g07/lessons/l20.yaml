@@ -9,7 +9,7 @@ outcome:
   can: find and tag the izhar cases in verses 20 to 22 and give the next letter as the reason
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g07/review-log.json" }
 terms:
   - { id: tag, term: tag, plain: "to label a place in the text with the name of its rule" }
   - { id: reason, term: reason, plain: "what shows that your tag is right" }

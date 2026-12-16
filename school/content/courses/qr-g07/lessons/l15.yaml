@@ -9,7 +9,7 @@ outcome:
   can: decide whether a nun or tanwin merges, from the next letter, the word break and whether the reader stops
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g07/review-log.json" }
 terms:
   - { id: inside, term: inside one word, plain: "when the nun and the letter after it belong to the same word" }
   - { id: stop, term: a stop, plain: "a pause at which the reader does not carry on into the next sound" }

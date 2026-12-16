@@ -9,7 +9,7 @@ outcome:
   can: find and tag the ikhfa cases in verses 67:15 to 67:18 and say which next letter decides each
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g07/review-log.json" }
 terms:
   - { id: tag, term: tag, plain: "a short note that says where a case is, what it is, the next letter and the rule" }
   - { id: inside, term: inside one word, plain: "the nun and its next letter are both in the same word" }

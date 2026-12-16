@@ -137,3 +137,10 @@ are the museum's frozen Tanzil records; no recording is used and no picture of a
   wa-al-Naql, al-Muwafaqat, Tafsir Ibn Kathir): public domain works, read as OpenITI digital texts of named
   editions and restated; no editor's note, translation or verbatim passage is reproduced.
 - **Museum records:** facts on theology, pasture reserves and endowments, CC0.
+
+## Qur'an 7 (`qr-g07`), 16 December 2026
+
+Text and drawings are the school's own (CC BY-SA 4.0). Verses 67:15 to 30 are the museum's frozen Tanzil records,
+shown unchanged, with Pickthall's 1930 English (67:22 restored from the printed page). The four rules are restated
+from al-Jamzuri's Tuhfat al-Atfal (public domain); Ibn Kathir's abridged commentary was read and nothing quoted. No
+recording is used or made.

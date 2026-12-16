@@ -352,3 +352,11 @@ The priority is to correct C-H01–C-H03, clarify the scope of the tajwid rules,
 The course's repeated acknowledgement that a printed page cannot verify a learner's recitation is appropriate and should be retained.
 
 This is an AI pre-review, with the coverage limitations stated above. I do not approve the course or certify its religious accuracy.
+
+---
+
+## Answer to the summary of changes (same chat)
+
+It said none of the eight described changes introduces a confirmed new problem of medium severity or worse, and
+corrected one row of its own reference table (67:20, the case before sad is inside word 7, as the course's key has
+it). It said it had reviewed the descriptions, not the revised course, and did not approve it.
