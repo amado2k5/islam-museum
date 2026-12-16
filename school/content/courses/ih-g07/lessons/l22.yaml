@@ -1,0 +1,164 @@
+id: ih-g07.u6.l22
+unit: ih-g07.u6
+number: 22
+slug: a-capital-moves-to-cordoba
+title: A capital on the move
+question: How did Córdoba become the capital?
+outcome:
+  id: ih-g07.u6.o2
+  can: say how and roughly when Córdoba became the capital of al-Andalus, and name what the record leaves out
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: capital, term: capital, plain: "the city from which a land is governed" }
+  - { id: governor, term: governor, plain: "a person placed in charge of a land or region under a higher ruler" }
+  - { id: range, term: date range, plain: "two years that an event falls between, when the exact year is not given" }
+sources: ["w:museum-cordoba-mosque", "w:museum-cordoba"]
+
+steps:
+  - id: open
+    title: Two cities on a card
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami has two cards, "Seville" and "Córdoba", and a sticker that says "capital". He knows that at some point Córdoba became the capital of al-Andalus. He wonders what could move the sticker from one card to the other.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you predict the record says happened?
+        options:
+          - id: moved
+            text: Someone in charge moved the centre of government to Córdoba.
+            correct: true
+            feedback: "Yes. The record says a governor moved the capital there. Read on to see what else it says."
+          - id: built
+            text: Córdoba was built as a new city to be the capital from its first day.
+            feedback: "A city can be a capital without being new. The record speaks of moving the capital to it, not of founding it."
+          - id: grew
+            text: Córdoba became the capital on its own once it grew bigger than Seville.
+            feedback: "The record gives no sizes. It speaks of a person moving the capital."
+        unsure: "Think about who decides where a land is governed from."
+        hint: "Ask whether a capital is made by size, by building or by a decision."
+
+  - id: read
+    title: Read the record
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "w:museum-cordoba-mosque"
+        teach_heading: The move
+        teach: |
+          Córdoba lies on the right bank of the Guadalquivir. A governor moved the capital of al-Andalus there from Seville between 716 and 719.
+        applies: |
+          The facts used in this course do not give the governor's name or the reason for the move. They also do not say what Córdoba was like before the move, so do not describe it.
+      - type: gloss
+        term: capital
+      - type: gloss
+        term: governor
+      - type: gloss
+        term: range
+      - type: source
+        ref: "w:museum-cordoba"
+        teach_heading: Later
+        teach: |
+          Córdoba was later the capital of the Umayyads of al-Andalus. An account by the writer al-Maqqari mentions its famous mosque and the bridge over the river.
+        applies: |
+          This does not say that the mosque or the bridge stood when the capital moved. Keep the two times apart.
+      - type: example
+        title: A worked example
+        setup: "A card says: \"Córdoba became the capital in 716.\" Check it against the record."
+        moves:
+          - { label: Read the record, text: "The move was between 716 and 719." }
+          - { label: Compare, text: "The card picks one year, which is more exact than the record." }
+          - { label: Repair, text: "Write: \"between 716 and 719\"." }
+
+  - id: try
+    title: The missing reason
+    minutes: 4
+    blocks:
+      - type: case
+        id: reason-case
+        evidence: guided
+        prompt: "Sami's caption needs to say why the capital moved. The record gives no reason. What should he do? Open a choice to see what follows."
+        branches:
+          - id: guess
+            label: Write the reason that seems most likely to him.
+            outcome: "His guess would look like a fact on the timeline. A reader could not tell that he made it up from clues. He could only keep it if he clearly labelled it as his own idea."
+          - id: gap
+            label: Say that the record he used gives no reason.
+            outcome: "This is true and useful. It shows the reader where knowledge stops, and it leaves room for someone to check another source."
+          - id: look
+            label: Ask a teacher or librarian to help him find a source that may give one.
+            outcome: "This can be a good next step. Until a source is found and named, the caption should still say that no reason is given here."
+      - type: choice
+        id: river
+        evidence: guided
+        prompt: Which sentence about the place of Córdoba matches the record?
+        options:
+          - id: bank
+            text: It lies on the right bank of the Guadalquivir.
+            correct: true
+            feedback: "Yes. The record says this."
+          - id: far
+            text: It lies a long way from the Guadalquivir.
+            feedback: "The record puts the city on the river's bank."
+          - id: sea
+            text: It lies on the sea, where the Guadalquivir ends.
+            feedback: "The record speaks of a river bank and a bridge, not of the sea."
+        unsure: "Look for the word bank in the record."
+        hint: "Ask what the record says is next to the city."
+
+  - id: repair
+    title: Gaps are part of the answer
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "I do not know why" can be a strong sentence when the record does not say. A date range is also honest: it tells the reader that the year is somewhere between two points. Before you share a caption, check its city names, its dates and any word such as "because".
+
+          A caption can read: "A governor moved the capital of al-Andalus from Seville to Córdoba between 716 and 719. The facts used in this course give no reason."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up note says: \"The coach moved training from the old hall to the gym between March and May.\" Which report keeps to it?"
+        options:
+          - id: keep
+            text: Training moved to the gym at some time from March to May, on the coach's decision.
+            correct: true
+            feedback: "Yes. It keeps the range and the person, and adds no reason."
+          - id: march
+            text: The coach moved training to the gym in March, as soon as spring had begun.
+            feedback: "The note gives a range, not March alone."
+          - id: why
+            text: The coach moved training to the gym between March and May because the hall was cold.
+            feedback: "The note gives no reason. A cold hall is a guess."
+        reason:
+          prompt: What makes that report careful?
+          options:
+            - { id: same, text: "It is only as exact as the note, and it adds no cause.", correct: true, feedback: "Yes. Precision and reasons come from the source, not from us." }
+            - { id: detail, text: "It gives more detail than the note, which makes it easier to believe.", feedback: "Extra detail that no source gives makes a report weaker." }
+            - { id: early, text: "It picks the first month, because a change starts at the earliest date.", feedback: "A range does not tell you it was at the start." }
+        unsure: "What does the note say about when, and about why?"
+        hint: "Check the time and the cause, one at a time."
+        retry:
+          prompt: "Another one. A made-up card says: \"The art club moved its shelves to room 2 between the two holidays.\" What may you say about the reason?"
+          options:
+            - { id: none, text: "The card does not give one.", correct: true, feedback: "Yes. Say so, or look for another record." }
+            - { id: space, text: "Room 2 must have had more space than the old room.", feedback: "That may be so, but the card does not say it." }
+            - { id: told, text: "Someone must have asked the club to leave the old room.", feedback: "Nothing on the card shows this." }
+
+recall:
+  - { id: ih-g07.u6.l22.r1, q: "From which city was the capital of al-Andalus moved to Córdoba, and when?", a: "From Seville, between 716 and 719, by a governor." }
+  - { id: ih-g07.u6.l22.r2, q: "What should you write when a record gives no reason?", a: "That the record gives no reason. Do not turn a guess into a fact." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a card for Seville and a card for Córdoba. Draw an arrow between them and label it with who moved the capital and the date range. Under it, write one thing the facts used here do not tell you.

@@ -1,0 +1,142 @@
+id: ih-g07.u7.l27
+unit: ih-g07.u7
+number: 27
+slug: drawing-cordoba-800
+title: Solid lines and dashed lines
+question: How do we draw Córdoba in 800?
+outcome:
+  id: ih-g07.u7.o3
+  can: draw a sketch of Córdoba for 800 that marks apart what is recorded for that date and what is recorded later or undated
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: dashed, term: dashed line, plain: "a line made of short pieces with gaps, used here to say: do not read this as known" }
+  - { id: alcazar, term: Alcázar, plain: "the name in this record for a palace in Córdoba, west of the Great Mosque" }
+sources: ["w:museum-cordoba-mosque", "w:museum-cordoba"]
+
+steps:
+  - id: open
+    title: A palace with a late date
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil is drawing Córdoba in the year 800. A note mentions a palace called the Alcázar, west of the Great Mosque. The note is about the middle of the 800s, after the pupil's date.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is a careful way to treat the palace on a sketch of 800?
+        options:
+          - id: mark
+            text: Draw it dashed and write that it is recorded later in the century.
+            correct: true
+            feedback: "Yes. The reader sees the information and also its limit."
+          - id: solid
+            text: Draw it solid, because a palace cannot appear in only a few years.
+            feedback: "That is a guess about building. The note does not say when the palace was built."
+          - id: never
+            text: Write that there was certainly no palace there in the year 800.
+            feedback: "A later mention does not show that it was missing before. We simply cannot say from this note."
+        unsure: "Does a note about a later time tell you what was there earlier?"
+        hint: "Ask what the note tells you, and what it does not tell you."
+
+  - id: read
+    title: Read the record
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "w:museum-cordoba-mosque"
+        teach_heading: What the record says
+        teach: |
+          The museum's record says Córdoba lies on the right bank of the Guadalquivir. Abd al-Rahman I began the Great Mosque in 787-788 (al-Maqqari says 785). His son Hisham I, who ruled from 788 to 796, completed it and built the minaret.
+
+          When it describes the middle of the 9th century, the record speaks of the Alcázar, a palace west of the mosque.
+      - type: figure
+        asset: ih-g07-u7-cordoba-800
+      - type: gloss
+        term: dashed
+      - type: gloss
+        term: alcazar
+      - type: source
+        ref: "w:museum-cordoba"
+        teach_heading: The bridge and the palace-city
+        teach: |
+          Al-Maqqari's account mentions the famous mosque and the bridge over the river. Our record gives no date for the bridge. Later writers describe a palace-city, Madinat al-Zahra, built in the 10th century.
+      - type: example
+        title: A worked example
+        setup: "Deciding how to draw the Great Mosque."
+        moves:
+          - { label: When, text: "Begun in the 780s and completed under Hisham I, who ruled until 796." }
+          - { label: For 800, text: "So it was there by 800: draw it with a solid line." }
+          - { label: Limit, text: "Later rulers enlarged it, so do not copy a later size." }
+      - type: text
+        text: |
+          On this sketch the river's direction across the page is a drawing choice. So are the sizes of the buildings and the distance between them. The record says that the palace is west of the mosque, so keep them on those sides of each other. Write your notes next to the dashed lines, where a reader will see them.
+
+  - id: try
+    title: Solid, dashed or off
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-lines
+        evidence: guided
+        prompt: "Rule: solid means recorded as there by 800. Dashed means mentioned, but the record does not show it for 800. Off means built after 800. Where does each go?"
+        categories:
+          - { id: solid, label: Solid line }
+          - { id: dashed, label: Dashed line }
+          - { id: off, label: Leave off }
+        items:
+          - { id: mosque, text: "The Great Mosque, completed under Hisham I, who ruled until 796", category: solid, feedback: "It was completed before 800." }
+          - { id: palace, text: "The Alcázar, spoken of for the middle of the 9th century", category: dashed, feedback: "It is mentioned for a later time, so mark it with that note." }
+          - { id: bridge, text: "The bridge in al-Maqqari's account, with no date given here", category: dashed, feedback: "It is mentioned, but this record does not date it." }
+          - { id: zahra, text: "Madinat al-Zahra, built in the 10th century", category: off, feedback: "It was built long after 800." }
+        hint: "For each one, ask: built after 800, shown for 800, or neither shown?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might copy every famous Córdoba place onto one map. That makes a city that may never have looked like that at any one moment. Fix the date first. Then ask of each place what the record says about that date.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "You are drawing a made-up village in 1900. A letter of 1900 mentions its mill. A guidebook of 1950 mentions its well, with no building date. How do you draw them?"
+        options:
+          - { id: mixed, text: "Mill solid; well dashed, noting it is recorded in 1950.", correct: true, feedback: "Yes. The mill is shown for 1900. The well is only shown for later." }
+          - { id: both, text: "Mill solid; well solid, since wells are usually very old.", feedback: "That is an idea about wells in general, not a record about this one." }
+          - { id: drop, text: "Mill solid; well left off, since it did not exist in 1900.", feedback: "Nothing says it did not exist. The record for 1900 is simply silent." }
+        reason:
+          prompt: Why?
+          options:
+            - { id: gap, text: "A later mention leaves the earlier date open, and the mark says so.", correct: true, feedback: "Yes. It neither adds the well to 1900 nor denies it." }
+            - { id: books, text: "A guidebook is a book, so it is always weaker than any letter.", feedback: "The problem here is the date it speaks of, not that it is a book." }
+            - { id: neat, text: "Dashed lines are for small things, and a well is a small thing.", feedback: "Dashes here mean not shown for this date, not small." }
+        unsure: "Which year does each source speak about?"
+        hint: "Compare the year of each mention with the year of your map."
+        retry:
+          prompt: "Another one. For a map of a made-up port in 1800: a plan of 1800 shows the harbour wall; a story written later mentions a tower, with no date. How do you draw them?"
+          options:
+            - { id: mixed, text: "Wall solid; tower dashed, noting that no date is given.", correct: true, feedback: "Yes. The tower is mentioned but not dated." }
+            - { id: both, text: "Wall solid; tower solid, since the story mentions it.", feedback: "A mention with no date does not put it there in 1800." }
+            - { id: swap, text: "Wall dashed; tower solid, since towers are easy to see.", feedback: "The plan of 1800 is what supports the wall. Nothing dates the tower." }
+
+recall:
+  - { id: ih-g07.u7.l27.r1, q: "Why is the Alcázar dashed on a sketch of Córdoba in 800?", a: "Our record speaks of it when describing the middle of the 9th century, so it is recorded later in the century." }
+  - { id: ih-g07.u7.l27.r2, q: "When was the Great Mosque begun and who completed it?", a: "It was begun in 787-788 (al-Maqqari says 785) by Abd al-Rahman I and completed by his son Hisham I." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a river and the city on its right bank. Add the Great Mosque near the river with a solid line. West of it draw the Alcázar with a dashed line and write "recorded later in the century". Add a dashed bridge and write "date not given". Write a key and "Not to scale".
+explore:
+  - title: A later sketch
+    text: "Make a list of what you would need to change to draw Córdoba in a later century. For each change, write what you would have to find in a record first."
+    source: "w:museum-cordoba"

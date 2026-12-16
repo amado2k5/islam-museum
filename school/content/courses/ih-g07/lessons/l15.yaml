@@ -1,0 +1,146 @@
+id: ih-g07.u4.l15
+unit: ih-g07.u4
+number: 15
+slug: markets-on-the-move
+title: Markets on the move
+question: Why did the markets move?
+outcome:
+  id: ih-g07.u4.o3
+  can: say when and where the markets moved, and label any reason you suggest as a guess to be checked
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: market, term: market, plain: "a place where people come to buy and sell" }
+  - { id: karkh, term: al-Karkh, plain: "the area south of the Round City where the markets went" }
+  - { id: guess, term: possible reason, plain: "an idea about why something happened that has not yet been shown" }
+sources: ["w:museum-baghdad"]
+
+steps:
+  - id: open
+    title: The stalls are gone
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a made-up school, the book stall moves from the front hall to the far end of the yard. Hana says at once, "It was too noisy in the hall." Nobody has told her that.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does Hana know for certain from what she has seen?
+        options:
+          - id: moved
+            text: That the stall now stands somewhere else, but not yet why.
+            correct: true
+            feedback: "Yes. The move is in front of her. The reason has not been given."
+          - id: noise
+            text: That the hall was too noisy, since a quieter place was chosen.
+            feedback: "Noise is one possible reason. There could be others, and nothing shows which."
+          - id: nothing
+            text: That no one had any reason, since no reason was announced.
+            feedback: "Not hearing a reason does not mean there was none."
+        unsure: "What can Hana point at? What would she have to ask someone about?"
+        hint: "Separate what changed from why it changed."
+
+  - id: read
+    title: Read what happened
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "w:museum-baghdad"
+        teach_heading: What the record says
+        teach: |
+          The record says that in 773 CE the markets were moved out to al-Karkh, south of the Round City. The Round City had been finished by 766, so this was some years later.
+        applies: |
+          The record as used here says when and where. It does not give a reason. So this lesson does not give one as fact.
+      - type: gloss
+        term: market
+      - type: gloss
+        term: karkh
+      - type: gloss
+        term: guess
+      - type: text
+        text: |
+          A move raises a fair question: why? You may suggest possible reasons. Perhaps there was not enough room. Perhaps those in charge wanted the centre kept apart. These are ideas, not findings. Another work may give a reason. To check, find that work, note who wrote it and when, and say "this writer says".
+      - type: figure
+        asset: ih-g07-u4-two-banks
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: \"The markets moved because there was no room.\""
+        moves:
+          - { label: What is recorded, text: "In 773 the markets moved to al-Karkh." }
+          - { label: What is added, text: "The part about room is the pupil's own idea." }
+          - { label: A better line, text: "\"In 773 the markets moved to al-Karkh. Lack of room is one possible reason, not yet checked.\"" }
+
+  - id: try
+    title: Choose a next step
+    minutes: 4
+    blocks:
+      - type: case
+        id: check-reason
+        evidence: guided
+        prompt: A classmate says, "Everyone knows the markets moved because of the smell." What do you do?
+        branches:
+          - id: ask
+            label: Ask where that comes from.
+            outcome: "A good start. If the classmate can name a work, you can read it and report what it says. If not, the smell stays a guess."
+          - id: copy
+            label: Write it in your notes as the reason.
+            outcome: "Now a guess sits among your facts, and a reader cannot tell them apart. You can still repair it by adding \"a classmate's idea, not checked\"."
+          - id: deny
+            label: Say the smell certainly had nothing to do with it.
+            outcome: "That also goes too far. The record gives no reason, so it cannot rule this one out."
+
+  - id: repair
+    title: Silence about a reason
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "The record gives no reason" does not mean "nobody can ever know", and it does not mean "there was none". It means this much: from what we have read, we cannot yet say. That is an honest answer, and it shows where to look next.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A club diary says only: "In spring the club moved its meetings from Room 2 to Room 7."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which report of the diary is careful?
+        options:
+          - id: careful
+            text: The meetings moved to Room 7 in spring; the diary gives no reason.
+            correct: true
+            feedback: "Yes. It gives the change and the time, and says plainly what is missing."
+          - id: bigger
+            text: The meetings moved to Room 7 in spring, as the club needed more space.
+            feedback: "Room 7 might be bigger, but the diary does not say so or say that space was the reason."
+          - id: random
+            text: The meetings moved to Room 7 in spring for no reason of any kind.
+            feedback: "The diary does not give a reason. That is different from there being none."
+        reason:
+          prompt: What would help most to learn why?
+          options:
+            - { id: source, text: "A note or a person from the club who gives a reason.", correct: true, feedback: "Yes. Then you can report who says it." }
+            - { id: vote, text: "A show of hands on which reason the class finds likeliest.", feedback: "A vote shows what people think now, not why the club moved." }
+            - { id: other, text: "The reason a different club had when it changed its room.", feedback: "Another club's reason does not show this club's reason." }
+        unsure: "Which words are in the diary, and which would you have to add?"
+        hint: "Check each report for anything the diary does not contain."
+        retry:
+          prompt: "Another one. A sign says only, \"The bench is now by the north door.\" Which report is careful?"
+          options:
+            - { id: now, text: "The bench is now by the north door; the sign does not say why.", correct: true, feedback: "Yes. It reports the change and the gap." }
+            - { id: sun, text: "The bench is now by the north door so that people have more shade.", feedback: "Shade is a possible reason that the sign does not give." }
+            - { id: broke, text: "The bench is now by the north door because the old spot was damaged.", feedback: "Nothing on the sign speaks of damage." }
+
+recall:
+  - { id: ih-g07.u4.l15.r1, q: "When were Baghdad's markets moved, and where to?", a: "In 773 CE, out to al-Karkh, south of the Round City." }
+  - { id: ih-g07.u4.l15.r2, q: "What does the record used here say about why the markets moved?", a: "It gives no reason. Any reason we suggest is a guess until a named work is checked." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns: "What moved and when", "Possible reasons" and "How I could check". Fill the first from the record: markets, 773, al-Karkh. Put two ideas of your own in the second, each starting with "Perhaps". In the third, write what kind of work or person you would ask.

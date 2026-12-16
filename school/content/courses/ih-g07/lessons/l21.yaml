@@ -1,0 +1,151 @@
+id: ih-g07.u6.l21
+unit: ih-g07.u6
+number: 21
+slug: rule-arrives-in-al-andalus
+title: A caption for 711
+question: Where is al-Andalus, and when did rule arrive?
+outcome:
+  id: ih-g07.u6.o1
+  can: say where al-Andalus is and when rule arrived, and keep what a record says apart from what you work out
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: al-andalus, term: al-Andalus, plain: "the name used for the land in southern Spain where Córdoba lies" }
+  - { id: observation, term: observation, plain: "something you can point to in the record or see for yourself" }
+  - { id: inference, term: inference, plain: "something you work out from clues, which the record does not say outright" }
+sources: ["w:museum-umayyads", "w:museum-cordoba"]
+
+steps:
+  - id: open
+    title: A draft caption
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Mina is writing a caption for a class timeline. Her draft says: "In 711 rule entered Iberia, and at once everyone there followed Islam and spoke Arabic."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which part of Mina's caption do you expect the record to support?
+        options:
+          - id: rule
+            text: That rule entered in 711. Changes in belief and language are a longer story.
+            correct: true
+            feedback: "Yes. A change of rulers can be dated to a year. Changes in how many people live take much longer."
+          - id: all
+            text: All of it, because new rulers bring their belief and language with them.
+            feedback: "New rulers may have their own belief and language, but that does not show when other people changed theirs."
+          - id: never
+            text: Only that nothing about belief or language changed for anyone there.
+            feedback: "That claims too much in the other direction. Read what the record says about change before deciding."
+        unsure: "Think about which can happen in one year: a new ruler, or a whole people changing how they speak."
+        hint: "Ask how long each change in the caption would take."
+
+  - id: read
+    title: Where and when
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "w:museum-cordoba"
+        teach_heading: Where it is
+        teach: |
+          The museum's record places Córdoba in al-Andalus, in southern Spain, on a river called the Guadalquivir.
+      - type: gloss
+        term: al-andalus
+      - type: source
+        ref: "w:museum-umayyads"
+        teach_heading: When rule arrived
+        teach: |
+          The Umayyad caliphate ruled from 661 to 750, centred in Syria. Rule entered Iberia, where Spain is, in 711. At its widest the state reached from al-Andalus to Central Asia.
+        applies: |
+          The record also says that lands from Central Asia to the Maghrib and al-Andalus are said to have first begun in this period to be significantly Islamised and Arabised. That means more people coming to follow Islam and to use Arabic. It took generations, and was not simply imposed or simply borrowed.
+      - type: gloss
+        term: observation
+      - type: gloss
+        term: inference
+      - type: text
+        text: |
+          To check a sentence safely, ask where it came from. If you can point to it in the record, it is an observation. If you had to compare two years or join two clues, it is an inference, and you should be able to say which clues you used.
+      - type: figure
+        asset: ih-g07-u6-timeline
+      - type: example
+        title: A worked example
+        setup: "Start with two statements: the caliphate ruled from 661 to 750, and rule entered Iberia in 711."
+        moves:
+          - { label: Observation, text: "The record says rule entered Iberia in 711." }
+          - { label: Inference, text: "711 falls between 661 and 750, so this happened while the Umayyad caliphate ruled." }
+          - { label: Limit, text: "Neither statement tells what any one person there believed in 711." }
+
+  - id: try
+    title: Sort the sentences
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-claims
+        evidence: guided
+        prompt: "Use only the statements on this page: the caliphate ruled 661 to 750, rule entered Iberia in 711, and change took generations. Where does each sentence belong?"
+        categories:
+          - { id: said, label: The record says it }
+          - { id: worked, label: Worked out from the record }
+          - { id: unshown, label: Not supported }
+        items:
+          - { id: entered, text: "Rule entered Iberia in 711.", category: said, feedback: "This is stated in the record." }
+          - { id: fifty, text: "Rule entered Iberia 50 years after the Umayyad caliphate began.", category: worked, feedback: "The record gives 661 and 711. The gap of 50 years is your subtraction." }
+          - { id: slow, text: "Change in belief and language took generations.", category: said, feedback: "The record says so." }
+          - { id: atonce, text: "By 712 everyone in al-Andalus spoke Arabic.", category: unshown, feedback: "Nothing shows this, and the record says change took generations." }
+          - { id: before, text: "The caliphate had already begun when rule entered Iberia.", category: worked, feedback: "You work this out by comparing 661 with 711." }
+        hint: "For each one ask: can I point to it, do I have to work it out, or is nothing behind it?"
+
+  - id: repair
+    title: Fix the caption
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Mina's caption mixes a dated event with a slow change. A safer caption is: "Rule entered Iberia in 711. Belief and language there are said to have begun changing significantly in this period, over generations."
+
+          "Significantly" still needs care: the record gives no number, so do not add one. An empire does not mean that everyone in it believed or spoke alike.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up club diary says: \"A new leader started on 3 May. Over the next year, more members learned to repair bicycles.\" Which sentence keeps to the diary?"
+        options:
+          - id: slow
+            text: The leader started on a set day, and the new skill spread more slowly.
+            correct: true
+            feedback: "Yes. It keeps the dated event apart from the change that took time."
+          - id: day
+            text: On 3 May the members learned to repair bicycles from the new leader.
+            feedback: "The diary puts the learning over the next year, not on the day the leader started."
+          - id: every
+            text: By the end of the year every member had learned to repair a bicycle.
+            feedback: "The diary says more members, not every member."
+        reason:
+          prompt: Why is that the careful reading?
+          options:
+            - { id: two, text: "A start date and a slow change are two different things in the diary.", correct: true, feedback: "Yes. Each needs its own words." }
+            - { id: cause, text: "A leader who arrives must be the reason for every change that follows.", feedback: "The diary does not say the leader caused it. Coming after is not the same as being caused by." }
+            - { id: whole, text: "A diary entry about a club always describes all of its members at once.", feedback: "This entry says more members. Read the words it uses." }
+        unsure: "Find the words about one day, and the words about a longer time."
+        hint: "Ask which event has a date and which change has a stretch of time."
+        retry:
+          prompt: "Another one. A made-up notice says: \"The library opened a new shelf in January. Across the spring, more pupils began to borrow poetry.\" What is safe to say?"
+          options:
+            - { id: safe, text: "The shelf opened in January; borrowing of poetry grew over spring.", correct: true, feedback: "Yes. It keeps the event and the slower change apart." }
+            - { id: jan, text: "In January most pupils in the school started borrowing poetry books.", feedback: "The notice says more pupils, across spring. It does not say most, or January." }
+            - { id: only, text: "Pupils read no poetry at all until the new shelf was put up.", feedback: "More borrowing does not show that there was none before." }
+
+recall:
+  - { id: ih-g07.u6.l21.r1, q: "In which year did rule enter Iberia, and where was the caliphate centred then?", a: "In 711. The Umayyad caliphate was centred in Syria." }
+  - { id: ih-g07.u6.l21.r2, q: "What is the difference between an observation and an inference?", a: "An observation is something you can point to in the record. An inference is something you work out from clues." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three columns: "The record says", "I worked out" and "Not supported". Write one sentence of your own about 711 in each. Then fix the sentence in the third column so that it claims no more than the record does.

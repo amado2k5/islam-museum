@@ -1,0 +1,252 @@
+id: ih-g07.u1
+number: 1
+slug: unit-1
+title: One family, a wide land
+question: How did a new centre of rule appear?
+intro: |
+  A display card with no dates, a confident reason nobody gave, a change in record books and a one-word verdict. In this unit you meet the Umayyad caliphate and practise telling what a record says from what someone supposes.
+lessons: [ih-g07.u1.l1, ih-g07.u1.l2, ih-g07.u1.l3, ih-g07.u1.l4]
+likely_error: "Thinking that an empire means everyone there believed and spoke alike."
+repair: "Change took generations. A wide reach, new coins or Arabic records do not show what every person believed or spoke."
+summary_points:
+  - "The Umayyad caliphate ruled from 41 to 132 AH (661 to 750 CE), centred in Syria, with its capital at Damascus."
+  - "Keep what a record says apart from a reason someone supposes. The records used here do not say why Damascus was chosen."
+  - "In the time of Abd al-Malik and al-Walid I, the first properly Islamic coins appeared and government records began to be kept in Arabic."
+  - "The spread of Islam and Arabic took generations. It was not simply imposed or simply borrowed."
+  - "The dynasty's image in Muslim tradition is largely negative, with milder voices; most surviving accounts were written later."
+key_visual: ih-g07-u1-wide-land
+handout:
+  title: One centre, a wide reach
+  task: |
+    In the middle of a page write the name of the capital and its years. Draw a line each way to the two far ends of the state at its widest. Under the drawing, make two lists: two things the record says changed, and two things you cannot tell about the people from those changes. Label your drawing as a sketch, not a map.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g07.u1.inv
+  title: The Damascus display label
+  minutes: 20
+  brief: "A made-up class display needs a label about Damascus and the Umayyads. Test what can go on it, write it, and then check a late addition."
+  steps:
+    - id: cards
+      title: Check the draft lines
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Three fact cards, taken from the museum's records, lie on the table.
+
+            Card one: The Umayyad caliphate ruled from 661 to 750 CE and was centred in Syria.
+
+            Card two: Damascus, a very old city in Syria, was its capital.
+
+            Card three: The Great Mosque of Damascus was built by al-Walid I, who ruled from 705 to 715.
+        - type: sort
+          id: draft-lines
+          evidence: guided
+          prompt: Which draft lines can the label use as stated on the cards?
+          categories:
+            - { id: card, label: A card says it }
+            - { id: not, label: No card says it }
+          items:
+            - { id: capital, text: "Damascus was the Umayyad capital.", category: card, feedback: "Card two, with card one." }
+            - { id: old, text: "Damascus is a very old city.", category: card, feedback: "Card two says this." }
+            - { id: builder, text: "Al-Walid I built its Great Mosque.", category: card, feedback: "Card three says this." }
+            - { id: oldest, text: "Damascus was chosen for being old.", category: not, feedback: "Card two gives its age, not anyone's reason." }
+            - { id: first, text: "The mosque was there when the rule began.", category: not, feedback: "The builder began to rule in 705, after 661." }
+          hint: "Point to the words on a card for each line."
+    - id: order
+      title: Put it in time
+      minutes: 5
+      blocks:
+        - type: order
+          id: time-line
+          evidence: guided
+          prompt: Using the cards, put these from earliest to latest.
+          items:
+            - { id: begin, text: "Umayyad rule begins." }
+            - { id: walid, text: "Al-Walid I begins to rule." }
+            - { id: end, text: "Umayyad rule ends." }
+          orders:
+            - [begin, walid, end]
+          why: "The cards give 661 for the start, 705 for al-Walid I and 750 for the end."
+          hint: "Find the year that goes with each line."
+    - id: write
+      title: Write the label
+      minutes: 5
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A label for a different fact: the founder of the dynasty."
+          moves:
+            - { label: Said, text: "Muawiya founded the caliphate and ruled from 661 to 680." }
+            - { label: Not said, text: "These cards do not tell what he was like." }
+            - { label: Source, text: "The museum's record on the Umayyads." }
+        - type: teachback
+          id: write-label
+          prompt: "Write a label of three or four lines about Damascus: where and when, one more fact from the cards, and one thing the cards do not say."
+          model: |
+            Damascus, a very old city in Syria, was the capital of the Umayyad caliphate from 661 to 750 CE. Al-Walid I built its Great Mosque. These cards do not say why the city was chosen. Source: the museum's records.
+          criteria:
+            - "It gives a place and years that match the cards."
+            - "It states no reason for the choice as if it were known."
+            - "It says one thing the cards do not tell."
+    - id: addition
+      title: A late addition
+      minutes: 5
+      blocks:
+        - type: choice
+          id: late-line
+          evidence: independent
+          prompt: "Someone wants to add: \"So everyone ruled from Damascus spoke Arabic.\" What is the best reply?"
+          options:
+            - { id: no, text: "No card shows that, and a capital does not tell us what people spoke.", correct: true, feedback: "Yes. It asks for evidence about the people themselves." }
+            - { id: yes, text: "Add it, since one capital would give one language to every land it ruled.", feedback: "Sharing a ruler does not show a shared language. Change in speech takes its own evidence." }
+            - { id: near, text: "Add it for the lands near Syria, where the capital's words would arrive first.", feedback: "That is still a guess. No card says anything about speech, near or far." }
+          unsure: "Do any of the three cards mention speaking?"
+          hint: "Look for evidence about the people, not about the city."
+          retry:
+            prompt: "Another one. \"The club has one head office, so all members like the same games.\" What is the best reply?"
+            options:
+              - { id: ask, text: "A shared office does not show what each member likes.", correct: true, feedback: "Yes. Tastes need evidence about the members." }
+              - { id: yes, text: "That follows, as the office decides what members enjoy.", feedback: "Nothing shows that an office can do this." }
+              - { id: most, text: "It is true of most of them, though perhaps not of all.", feedback: "Even most needs evidence, and none is given." }
+  product: "A label of three or four lines about Damascus, with one thing the cards do not say and the name of the source."
+  self_check:
+    - "My years and place match the cards."
+    - "I did not write a supposed reason as a fact."
+    - "I did not claim anything about what everyone spoke or believed."
+  paper: "Copy the three cards and the five draft lines onto slips. Sort the lines, put the three events in order, then write the label by hand."
+checks:
+  a:
+    id: ih-g07.u1.ca
+    title: Check A
+    items:
+      - id: ih-g07.u1.ca.1
+        goal: ih-g07.u1.o1
+        kind: recall
+        rationale: "Recall of the capital and years, from lesson 1."
+        type: choice
+        prompt: "Which line gives the Umayyad capital and the years of the caliphate?"
+        options:
+          - { id: right, text: "Damascus; from 661 to 750 CE.", correct: true, feedback: "Yes. These are 41 to 132 AH in the other count." }
+          - { id: walid, text: "Damascus; from 705 to 715 CE.", feedback: "Those are the years of one ruler, al-Walid I, not of the whole caliphate." }
+          - { id: madinah, text: "Madinah; from 661 to 750 CE.", feedback: "A mosque at Madinah dates from this period, but the capital was in Syria." }
+        unsure: "The caliphate was centred in Syria. Which city there?"
+        hint: "Ask two things: which city ruled, and whether the years cover the whole dynasty."
+      - id: ih-g07.u1.ca.2
+        goal: ih-g07.u1.o3
+        kind: meaning
+        rationale: "Meaning of the word began, from lesson 3."
+        type: choice
+        prompt: "\"Government records began to be kept in Arabic.\" What does began tell you here?"
+        options:
+          - { id: start, text: "A change started then; it may not have been complete at once.", correct: true, feedback: "Yes. It marks a start and leaves room for time." }
+          - { id: done, text: "The change was finished in every office on the first day.", feedback: "That would be a finished change, which the word does not say." }
+          - { id: speech, text: "Everyone in the state started to speak Arabic at home then.", feedback: "The sentence is about government records, not about homes." }
+        unsure: "If you began to tidy a room, is the room tidy yet?"
+        hint: "Ask whether the word speaks of a start, an end or something else."
+      - id: ih-g07.u1.ca.3
+        goal: ih-g07.u1.o2
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says; linked to the habit of lesson 2, not claiming more than is known."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives both the instruction and what will be asked about." }
+          - { id: seen, text: "Follow only what you have seen yourself; nothing that you hear can give knowledge.", feedback: "The verse names hearing beside sight. It does not say that hearing gives no knowledge." }
+          - { id: many, text: "Follow what most people say when you do not know; the many will be asked about it.", feedback: "The verse says nothing about following most people." }
+        unsure: "Read the first sentence, then see what it names afterwards."
+        hint: "Match each part of a statement to words shown in the verse."
+      - id: ih-g07.u1.ca.4
+        goal: ih-g07.u1.o4
+        kind: apply
+        rationale: "Reporting views of a dynasty, from lesson 4."
+        type: choice
+        prompt: "A pupil writes: \"All Muslim tradition praises the Umayyads.\" Which correction keeps to the record?"
+        options:
+          - { id: right, text: "Its image there is largely negative, though there are milder voices.", correct: true, feedback: "Yes. It gives the main weight and the other voices." }
+          - { id: all, text: "Its image there is wholly negative, with no ruler ever praised.", feedback: "The record says Umar II is often praised." }
+          - { id: none, text: "Its image there is unknown, since nothing about the rulers survives.", feedback: "Accounts survive; most were written later." }
+        unsure: "Think of the word largely. What does it leave room for?"
+        hint: "Ask which correction keeps both the weight of the view and its exceptions."
+      - id: ih-g07.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: one rule, so everyone alike."
+        type: choice
+        prompt: "A made-up story: one queen rules two islands, and her officials write in one language. What can you say about the islanders?"
+        options:
+          - { id: unknown, text: "The story does not yet tell what they speak or believe.", correct: true, feedback: "Yes. It tells of the ruler and the officials' writing only." }
+          - { id: speak, text: "They all speak the language that the officials write in.", feedback: "Official writing and everyday speech are different things." }
+          - { id: believe, text: "They all share the beliefs of the queen who rules them.", feedback: "Nothing in the story shows what any islander believes." }
+        unsure: "Which people does the story actually describe?"
+        hint: "Ask whether the story says anything about the islanders themselves."
+  b:
+    id: ih-g07.u1.cb
+    title: Check B
+    items:
+      - id: ih-g07.u1.cb.1
+        goal: ih-g07.u1.o3
+        kind: recall
+        rationale: "Recall of the changes in coins and records, from lesson 3."
+        type: choice
+        prompt: "Which pair does the record put in the time of Abd al-Malik and al-Walid I?"
+        options:
+          - { id: right, text: "First properly Islamic coins, and Arabic government records.", correct: true, feedback: "Yes. Both belong to their time." }
+          - { id: founding, text: "The founding of the caliphate, and the rule of Muawiya.", feedback: "Muawiya founded it and ruled from 661 to 680, before these two." }
+          - { id: end, text: "The first day in Damascus, and the end of the caliphate.", feedback: "The rule from Damascus began in 661 and ended in 750, outside their years." }
+        unsure: "Think of something you could hold and something an office writes."
+        hint: "Ask which events fall between 685 and 715."
+      - id: ih-g07.u1.cb.2
+        goal: ih-g07.u1.o2
+        kind: meaning
+        rationale: "Meaning of inference, from lesson 2."
+        type: choice
+        prompt: "A record says Damascus was a very old city and a capital. Which of these is an inference?"
+        options:
+          - { id: why, text: "It was made the capital because of its great age.", correct: true, feedback: "Yes. The link of cause is supposed; the record does not state it." }
+          - { id: old, text: "Damascus was a city that was already very old.", feedback: "That is what the record says." }
+          - { id: cap, text: "Damascus was a capital in the time described.", feedback: "That is also stated." }
+        unsure: "Which line adds something the record does not say?"
+        hint: "Look for what has been worked out and not read."
+      - id: ih-g07.u1.cb.3
+        goal: ih-g07.u1.o4
+        kind: source
+        show: "q:49:6"
+        rationale: "Reading 49:6 for what it says; linked to the habit of checking before repeating (lesson 4). It is not about the history writers."
+        type: choice
+        prompt: "The verse speaks of news brought by an evil-liver, a wrongdoer. What does it tell the believers to do?"
+        options:
+          - { id: verify, text: "Verify it, so that they do not harm people in ignorance and then regret it.", correct: true, feedback: "Yes. It gives the step and the reason for it." }
+          - { id: reject, text: "Reject it at once, since nothing brought by such a person could be checked.", feedback: "The verse says to verify it, not to reject it unchecked." }
+          - { id: pass, text: "Pass it on with a warning, so that other people can decide what to do about it.", feedback: "The verse tells those who receive it to verify it. It does not tell them to pass it on." }
+        unsure: "Find the two words near the middle that say what to do with the news."
+        hint: "Look for the action the verse asks for, and then its purpose."
+      - id: ih-g07.u1.cb.4
+        goal: ih-g07.u1.o1
+        kind: apply
+        rationale: "Keeping centre and reach apart in a new setting, from lesson 1."
+        type: sort
+        prompt: "A made-up note: \"The post service is run from Reed Town. It delivers as far as the coast and the hills.\" Sort the places."
+        categories:
+          - { id: centre, label: Centre }
+          - { id: reach, label: Reach }
+        items:
+          - { id: town, text: "Reed Town", category: centre, feedback: "The service is run from here." }
+          - { id: coast, text: "The coast", category: reach, feedback: "It delivers as far as here." }
+          - { id: hills, text: "The hills", category: reach, feedback: "This is another far end of its deliveries." }
+        hint: "Ask: is it run from there, or does it go that far?"
+      - id: ih-g07.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a sweeping claim about everyone under one rule."
+        type: choice
+        prompt: "A made-up story: a new school trust took over five schools and began one report form for all. A pupil says, \"Now the five schools are all alike.\" What is fair?"
+        options:
+          - { id: form, text: "They began to share a form; that does not show they are alike otherwise.", correct: true, feedback: "Yes. It keeps to the one change that is told." }
+          - { id: alike, text: "They are alike, because anything run by one trust soon thinks as one.", feedback: "Sharing a manager does not show that people think alike." }
+          - { id: nothing, text: "Nothing at all has changed, because the pupils in them are still the same.", feedback: "The story does tell of one change: the report form." }
+        unsure: "What is the one thing the story says they now share?"
+        hint: "Ask how wide the change in the story really is."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

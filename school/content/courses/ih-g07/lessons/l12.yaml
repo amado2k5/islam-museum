@@ -1,0 +1,145 @@
+id: ih-g07.u3.l12
+unit: ih-g07.u3
+number: 12
+slug: what-one-date-can-say
+title: One year, one clue
+question: What can one date tell you?
+outcome:
+  id: ih-g07.u3.o4
+  can: say what a date and a span of years can show, and what they cannot
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: span, term: span, plain: "the stretch of time from a start year to an end year" }
+sources: ["q:17:36", "w:museum-baghdad", "w:museum-abbasids"]
+
+steps:
+  - id: open
+    title: Just the year 800
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil, Noor, writes "800" at the top of a page. "Now," she says, "this one date will tell me all about Baghdad."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can the year 800 do when it stands alone?
+        options:
+          - id: fix
+            text: It fixes a moment, so that you can ask what was recorded before and after.
+            correct: true
+            feedback: "Yes. A date is a place to stand. The facts have to be brought to it."
+          - id: all
+            text: It tells you what the city looked like and who lived in each street.
+            feedback: "A number holds none of that. You would need sources that describe the city."
+          - id: why
+            text: It explains why the people of the city did the things they did that year.
+            feedback: "A date says when. A reason needs other evidence."
+        unsure: "Cover everything except the number. What could you still say?"
+        hint: "Ask which question a date answers: when, what or why?"
+
+  - id: read
+    title: Bring facts to the date
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A date helps you when you set facts beside it. The year on its own is empty until you do that. Some facts are *spans*, with a start and an end. Harun al-Rashid was caliph from 786 to 809, so the year 800 falls within his rule.
+
+          Other facts are single steps. The Round City was finished by 766, before 800. The caliph rebuilt its mosque in 807, after 800. From 836 the caliphs lived at Samarra, which is also later.
+      - type: gloss
+        term: span
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What the verse says
+        teach: |
+          This verse says not to follow what you have no knowledge of. It says that the hearing, the sight and the heart will each be asked about.
+        applies: |
+          The verse does not speak about any dynasty or city. We link it to one habit: say what you know, and mark where your knowledge stops.
+      - type: more
+        title: Where the history facts come from
+        text: "The dates for the Round City, its mosque and Samarra come from the Islam Museum's record of Baghdad. It also gives Harun al-Rashid's years as caliph."
+        source: "w:museum-baghdad"
+      - type: more
+        title: The family behind the caliphs
+        text: "The record of the Abbasid caliphate gives the years 750 to 1258 for the family's rule."
+        source: "w:museum-abbasids"
+      - type: example
+        title: A worked example
+        setup: "Had the Round City mosque been rebuilt by the year 800?"
+        moves:
+          - { label: Find the fact, text: "Harun al-Rashid rebuilt it in 807." }
+          - { label: Compare, text: "807 is later than 800." }
+          - { label: Answer, text: "No, that rebuilding had not yet happened. This does not tell us what the older mosque looked like." }
+
+  - id: try
+    title: Before or after 800?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: when
+        evidence: guided
+        prompt: "Stand at the year 800. Where does each fact belong?"
+        categories:
+          - { id: earlier, label: Happened before 800 }
+          - { id: during, label: A span that includes 800 }
+          - { id: later, label: Comes after 800 }
+        items:
+          - { id: round, text: "The Round City is finished (by 766).", category: earlier, feedback: "By 766 is earlier than 800." }
+          - { id: harun, text: "Harun al-Rashid is caliph (786 to 809).", category: during, feedback: "800 lies between 786 and 809." }
+          - { id: mosque, text: "The Round City mosque is rebuilt (807).", category: later, feedback: "807 is after 800." }
+          - { id: samarra, text: "The caliphs begin to live at Samarra (836).", category: later, feedback: "836 is after 800." }
+        hint: "For a span, check both ends."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is tempting to treat a date as a full picture, or to think that all changes happen on it. Cities and habits can change over many years. Say what had happened, what was going on and what was still to come. Where you have no clue, write "I do not know". That line is part of a good answer, not a hole in it.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up sign on a bridge says: \"Built in 2005. Painted green in 2019.\" You want to describe the bridge in 2012. What can you say from the sign?"
+        options:
+          - id: built
+            text: It had been built, and the painting of 2019 had not yet taken place.
+            correct: true
+            feedback: "Yes. You placed both facts around 2012 and added nothing."
+          - id: plain
+            text: It had been built and was not green, since it was first painted later.
+            feedback: "The sign does not say that 2019 was the first painting, or what colour it was before."
+          - id: green
+            text: It had been built and was green, since the sign says it was painted.
+            feedback: "That painting is dated 2019, which is after 2012."
+        reason:
+          prompt: Why can you not name the colour in 2012?
+          options:
+            - { id: none, text: "No fact on the sign gives the colour for any time before 2019.", correct: true, feedback: "Yes. A gap stays a gap." }
+            - { id: bare, text: "A bridge has no colour until the day someone first records it.", feedback: "It had some colour. We just have no record of it." }
+            - { id: same, text: "A colour always stays the same from building until a repaint.", feedback: "That is not something the sign says, and it may not be so." }
+        unsure: "Which of the two years comes before 2012, and which after?"
+        hint: "Put 2012 between the two years, then say only what each year allows."
+        retry:
+          prompt: "Another one. \"Club started 2014. Moved to the hall 2020.\" What can you say about 2017?"
+          options:
+            - { id: ok, text: "The club had started, and the move to the hall was still to come.", correct: true, feedback: "Yes. 2017 is between the two dated steps." }
+            - { id: room, text: "The club had started and was meeting in a small classroom.", feedback: "No fact names where it met before the move." }
+            - { id: hall, text: "The club had started and was already meeting in the hall.", feedback: "The note dates the move to the hall as 2020." }
+
+recall:
+  - { id: ih-g07.u3.l12.r1, q: "What can one date do on its own?", a: "It fixes a moment. Facts must then be set beside it to say what came before, what was going on and what came later." }
+  - { id: ih-g07.u3.l12.r2, q: "Who was caliph in the year 800, and how do you know?", a: "Harun al-Rashid: he was caliph from 786 to 809, and 800 falls between those years." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write 800 in the middle of a page. To its left write two facts dated before it, and to its right two dated after it. Under 800 write one span that includes it. At the bottom write one thing about that year you do not know.

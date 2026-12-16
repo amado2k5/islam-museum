@@ -1,0 +1,148 @@
+id: ih-g07.u2.l8
+unit: ih-g07.u2
+number: 8
+slug: far-reach-slow-change
+title: Far reach, slow change
+question: How far did rule reach, and what did that not mean?
+outcome:
+  id: ih-g07.u2.o4
+  can: say how far Umayyad rule reached and why that does not show that everyone changed faith or language at once
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: islamised, term: Islamised, plain: "having Islam become part of the life of a land and its people" }
+  - { id: arabised, term: Arabised, plain: "having the Arabic language and Arab ways become part of life" }
+  - { id: generation, term: generation, plain: "the people of about one age; children are the next generation after their parents" }
+sources: ["w:museum-umayyads"]
+
+steps:
+  - id: open
+    title: One colour on a map
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Maya colours a sketch map one shade, from al-Andalus to Central Asia, and writes beside it, "Everyone here was a Muslim and spoke Arabic."
+
+          Tariq asks, "Does your colour show rule, or what people believed and said at home?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A state rules a very wide land. What does that alone show?
+        options:
+          - id: rule
+            text: That the state's rule reached there, not what each person believed or spoke.
+            correct: true
+            feedback: "Yes. Rule is one thing. Faith and language need their own evidence."
+          - id: faith
+            text: That the people there soon took up the faith of those who were ruling them.
+            feedback: "Reach does not show belief, or how soon anything changed."
+          - id: talk
+            text: That the people there gave up their own languages so as to deal with rulers.
+            feedback: "You would need evidence about how people spoke. A line of rule does not give it."
+        unsure: "If a new head teacher took charge of a school, would every pupil's home language change?"
+        hint: "Ask what a border of rule is a record of."
+
+  - id: read
+    title: Read what the record says
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          The Umayyad caliphate ruled from 41 to 132 AH, which is 661 to 750 CE, with its centre in Syria. At its widest the state reached from al-Andalus to Central Asia. Its rule entered Iberia, the land where al-Andalus lies, in 711.
+
+          The record then adds something more careful. *It is said* that lands from Central Asia to the Maghrib (in north-west Africa) and al-Andalus first began to be significantly Islamised and Arabised in this period.
+
+          That took generations. It was not simply imposed, and it was not simply borrowed.
+
+          Look at the small words. "Began" says this was a start, not a finish. "Significantly" says the change was large enough to matter, not that it was complete. The record does not give a count of people, so you should not supply one.
+      - type: gloss
+        term: islamised
+      - type: gloss
+        term: arabised
+      - type: gloss
+        term: generation
+      - type: figure
+        asset: ih-g07-u2-dates
+      - type: more
+        title: Where this comes from
+        source: "w:museum-umayyads"
+        text: "These facts are from the Islam Museum record on the Umayyad caliphate, told in the school's words. It reports the point about faith and language as something that is said, and gives no numbers of people."
+      - type: example
+        title: A worked example
+        setup: "Take Maya's sentence: \"Everyone here was a Muslim and spoke Arabic.\""
+        moves:
+          - { label: Too wide, text: "\"Everyone\" is more than the record says." }
+          - { label: Too fast, text: "The record says change began in this period and took generations." }
+          - { label: Better, text: "\"Umayyad rule reached these lands. It is said that they began to be significantly Islamised and Arabised then.\"" }
+
+  - id: try
+    title: Sort the claims
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-claims
+        evidence: guided
+        prompt: "Use the record in this lesson. Sort each claim."
+        categories:
+          - { id: yes, label: The record says it }
+          - { id: no, label: The record does not say it }
+        items:
+          - { id: wide, text: The state reached from al-Andalus to Central Asia., category: yes, feedback: "This is its widest reach." }
+          - { id: slow, text: The change in faith and language took generations., category: yes, feedback: "The record says so." }
+          - { id: all, text: Every person there became a Muslim before 750., category: no, feedback: "The record speaks of a beginning, not of every person." }
+          - { id: force, text: The change was simply forced on people., category: no, feedback: "The record says it was not simply imposed." }
+          - { id: copy, text: People simply borrowed it all by choice., category: no, feedback: "The record says it was not simply borrowed either." }
+        hint: "Watch for words that make a claim wider, faster or simpler than the record."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Some people think that a wide state means everyone in it believed and spoke alike. A colour on a map can tempt you to think so. Read the key. If the colour means *ruled by*, then say "ruled by", and no more. To say what people believed or spoke, you would look for evidence about that, from their own time where you can.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up note says: \"Queen Ana's rule reached the hill villages this year.\" A pupil writes, \"The villages now speak her language.\" What is the best reply?"
+        options:
+          - id: separate
+            text: The note shows her rule reached them; how they speak needs other evidence.
+            correct: true
+            feedback: "Yes. You kept rule and language apart and said what you would need."
+          - id: agree
+            text: The reply is fair, since people must speak the language of those who rule.
+            feedback: "That is not something the note says, and it is not true of rule in general."
+          - id: deny
+            text: The reply is false, since villages never change the language they speak.
+            feedback: "Languages can change over time. The note simply does not tell you about this one."
+        reason:
+          prompt: Why?
+          options:
+            - { id: about, text: "The note is about rule. It says nothing about speech.", correct: true, feedback: "Yes. A claim needs support on its own subject." }
+            - { id: year, text: "The note is only this year's, and notes so recent cannot be used.", feedback: "A new note can be useful. It just answers a different question." }
+            - { id: queen, text: "The note names a queen, and a ruler's notes are never to be trusted.", feedback: "Nothing shows the note is wrong about her rule." }
+        unsure: "What is the note about? What is the pupil's sentence about?"
+        hint: "Compare the subject of the note with the subject of the claim."
+        retry:
+          prompt: "Another one. \"A club's new rules apply in three rooms.\" Someone says, \"So everyone in those rooms likes the club.\" What is fair?"
+          options:
+            - { id: ask, text: "Rules applying there does not show what people like; we would have to find out.", correct: true, feedback: "Yes. The reach of a rule is not the same as what people think." }
+            - { id: likes, text: "It is fair, because a rule would not reach a room where the club was disliked.", feedback: "The note gives no such reason. A rule can apply whatever people think." }
+            - { id: hate, text: "It is backwards, because people in rooms with new rules dislike the club.", feedback: "This is just as unsupported. Nothing says what anyone thinks." }
+
+recall:
+  - { id: ih-g07.u2.l8.r1, q: "At its widest, from where to where did the Umayyad state reach?", a: "From al-Andalus to Central Asia." }
+  - { id: ih-g07.u2.l8.r2, q: "What does the record say about how quickly faith and language changed?", a: "It is said that significant change began in this period. It took generations, and was not simply imposed or simply borrowed." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two headings: "What rule shows" and "What needs other evidence". Under them, place these: how far the state reached, what people believed, when rule entered Iberia, what language a family spoke. Then write one careful sentence that uses the words "it is said".

@@ -1,0 +1,241 @@
+id: ih-g07.u8
+number: 8
+slug: unit-8
+title: Two maps, one date
+question: What was alike and different in 800?
+intro: |
+  Baghdad and Córdoba, both in the year 800 CE. In this unit you fix a date, put the right rulers and places on each sketch, test what the two cities shared, and compare the sketches while saying plainly what is uncertain.
+lessons: [ih-g07.u8.l29, ih-g07.u8.l30, ih-g07.u8.l31, ih-g07.u8.l32]
+likely_error: "Thinking that things on two maps drawn for different dates can be compared side by side."
+repair: "Fix the date first. Check that each feature is recorded for that date, and put what the record does not settle in a note."
+summary_points:
+  - "Choose one date, here 800 CE, before comparing. A feature from a later time does not go on the map."
+  - "In 800 Harun al-Rashid was caliph in Baghdad. Córdoba was ruled by Abd al-Rahman I's line, independently of the Abbasids."
+  - "Write \"both\" only when the record shows the thing for each city: each was beside a river and had a great mosque."
+  - "A sketch is not to scale and shows chosen, sourced features. A blank space does not mean nothing was there."
+  - "A note of what is uncertain belongs in the comparison."
+key_visual: ih-g07-u8-two-sketches
+handout:
+  title: Two sketches for 800
+  task: |
+    On one page draw a sketch of Baghdad and a sketch of Córdoba, both for 800 CE. Give each a key. Under the sketches write one likeness, one difference and one thing that is uncertain, and name the source for each. Write "sketch, not to scale" on the page.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g07.u8.inv
+  title: The mixed-up map folder
+  minutes: 20
+  brief: "A made-up folder of notes for a class display mixes up years. Sort what can go on the maps of 800, label the right city, then draw two sketches with a note of what is uncertain."
+  steps:
+    - id: folder
+      title: Open the folder
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            The folder holds cards about Baghdad and Córdoba. Each card gives a fact from the museum's records and, where the facts give one, a date. The display is for the year 800 CE.
+        - type: sort
+          id: card-sort
+          evidence: guided
+          prompt: "What should happen to each card for the display of 800?"
+          categories:
+            - { id: draw, label: Draw it for 800 }
+            - { id: later, label: Leave off as later }
+            - { id: note, label: Put in the uncertain note }
+          items:
+            - { id: rusafa, text: "Al-Rusafa grew on the east bank of the Tigris from 768 to 773.", category: draw, feedback: "These years are before 800." }
+            - { id: minaret, text: "Hisham I, ruler from 788 to 796, built the minaret of Córdoba's Great Mosque.", category: draw, feedback: "His rule ended before 800, so the minaret was built by then." }
+            - { id: rebuild, text: "Harun al-Rashid rebuilt the Round City mosque in 807.", category: later, feedback: "807 is after 800." }
+            - { id: zahra, text: "Madinat al-Zahra was built in the 10th century.", category: later, feedback: "The 10th century is after 800." }
+            - { id: bridge, text: "An account mentions a bridge at Córdoba. The card gives no date.", category: note, feedback: "With no date, the card does not show that the bridge stood in 800, or that it did not." }
+          hint: "For each card ask: is there a date, and is it before or after 800?"
+    - id: labels
+      title: Label the right city
+      minutes: 8
+      blocks:
+        - type: sort
+          id: city-sort
+          evidence: guided
+          prompt: "Which display does each label belong to?"
+          categories:
+            - { id: bag, label: Baghdad }
+            - { id: cor, label: Córdoba }
+          items:
+            - { id: gates, text: "Gates named Khurasan, Basra, Syria and Kufa", category: bag, feedback: "These are the four gates of the Round City." }
+            - { id: seville, text: "The capital of al-Andalus was moved from Seville to this city between 716 and 719", category: cor, feedback: "A governor moved the capital to Córdoba." }
+            - { id: harun, text: "Caliph in 800: Harun al-Rashid", category: bag, feedback: "He was Abbasid caliph from 786 to 809." }
+            - { id: line, text: "Ruled by the line of Abd al-Rahman I", category: cor, feedback: "His line ruled independently of the Abbasids." }
+          hint: "Ask which river and which ruling family each label goes with."
+        - type: choice
+          id: unknown-card
+          evidence: guided
+          prompt: "The House of Wisdom: the record says al-Rashid, caliph from 786 to 809, laid its foundation, but gives no year. Its exact place is uncertain. What goes on the Baghdad sketch for 800?"
+          options:
+            - { id: note, text: "A note that the year of its start and its exact place are not settled here.", correct: true, feedback: "Yes. His years run both before and after 800, and the place is uncertain." }
+            - { id: centre, text: "A building at the centre of the Round City, beside the caliph's palace.", feedback: "The record does not give it that place. It says the exact place is uncertain." }
+            - { id: none, text: "A note that there was certainly no House of Wisdom in the year 800.", feedback: "That goes too far the other way. The foundation may have been before or after 800." }
+          unsure: "Look at the years of al-Rashid. Do they all come before 800?"
+          hint: "Check two things: the year and the place."
+    - id: draw
+      title: Draw and compare
+      minutes: 5
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A first line of a note for the Córdoba sketch."
+          moves:
+            - { label: Feature, text: "The bridge over the river." }
+            - { label: Why not drawn, text: "The facts used give no date for it." }
+            - { label: Source, text: "The museum's record of Córdoba." }
+        - type: teachback
+          id: folder-report
+          prompt: "Draw the two sketches for 800 with a key and an uncertain note. Then write one likeness and one difference, each with its source."
+          model: |
+            Baghdad: Tigris, Round City with four gates, palace and mosque, al-Karkh, al-Rusafa. Córdoba: Guadalquivir, Great Mosque on the right bank. Likeness: each was beside a river. Difference: the rulers of Córdoba were independent of the Abbasid caliphs of Baghdad. Uncertain: the Córdoba bridge in 800; the start and place of the House of Wisdom.
+          criteria:
+            - "Everything drawn is recorded as there by 800."
+            - "The likeness and the difference each name a source."
+            - "Uncertain things are in a note, not drawn as sure."
+  product: "Two sketch maps for 800 CE with keys, a note of what is uncertain, one likeness and one difference, each with its source."
+  self_check:
+    - "Both sketches say 800 CE and \"not to scale\"."
+    - "Nothing later than 800 is drawn."
+    - "My \"both\" sentence is true for each city in the records."
+    - "My note says what I could not settle."
+  paper: "Copy each card onto a slip. Make three piles: draw, later, uncertain. Then draw the two sketches by hand and write the note under them."
+checks:
+  a:
+    id: ih-g07.u8.ca
+    title: Check A
+    items:
+      - id: ih-g07.u8.ca.1
+        goal: ih-g07.u8.o1
+        kind: recall
+        rationale: "Recall of the first step of a comparison, from lesson 29."
+        type: choice
+        prompt: "What do you choose before comparing the sketches of two cities?"
+        options:
+          - { id: date, text: "One date that both sketches are meant to show.", correct: true, feedback: "Yes. Then each feature can be tested against it." }
+          - { id: size, text: "One size of paper that both sketches are drawn on.", feedback: "The same paper does not make the sketches show the same time." }
+          - { id: count, text: "One number of features that both sketches must have.", feedback: "Each sketch shows what its sources support. The numbers may differ." }
+        unsure: "Think about what goes wrong if one sketch shows a much later time."
+        hint: "Ask what has to match for a difference to be about the places."
+      - id: ih-g07.u8.ca.2
+        goal: ih-g07.u8.o2
+        kind: meaning
+        rationale: "Meaning of 'independent of the Abbasids', from lesson 30."
+        type: choice
+        prompt: "What does it mean that Córdoba's rulers were independent of the Abbasids?"
+        options:
+          - { id: own, text: "They ruled without being under the rule of the Abbasid caliphs.", correct: true, feedback: "Yes. Their rule was their own." }
+          - { id: deputy, text: "They ruled on behalf of the Abbasid caliphs from a distant place.", feedback: "Ruling on behalf of someone is the opposite of being independent of them." }
+          - { id: unknown, text: "They ruled a place that the Abbasid caliphs had never heard of.", feedback: "Independent is about who rules whom. It says nothing about who had heard of whom." }
+        unsure: "Think of the word as meaning who takes orders from whom."
+        hint: "Ask who, if anyone, stood over these rulers."
+      - id: ih-g07.u8.ca.3
+        goal: ih-g07.u8.o3
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says, linked to the habit of testing a claim in lesson 31."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will each be asked about.", correct: true, feedback: "Yes. It gives both parts of the verse. In history work, we too try not to claim what we do not know." }
+          - { id: eyes, text: "Follow only what you have seen for yourself; of all your powers, sight alone will be asked about.", feedback: "The verse names hearing and the heart as well, and it speaks of knowledge, not only of seeing." }
+          - { id: heard, text: "Follow what you have heard from others; hearing will be asked about, so it can be relied on.", feedback: "Being asked about hearing does not say that whatever is heard can be relied on." }
+        unsure: "Read the first sentence, then the list in the second."
+        hint: "Check which things the verse names, and what it says not to follow."
+      - id: ih-g07.u8.ca.4
+        goal: ih-g07.u8.o4
+        kind: apply
+        rationale: "Comparing sketches with a gap in one of them, from lesson 32."
+        type: choice
+        prompt: "The Baghdad sketch for 800 shows markets at al-Karkh. The Córdoba sketch shows no markets, and the facts used for it say nothing about markets. What can you write?"
+        options:
+          - { id: gap, text: "Markets are recorded for Baghdad; for Córdoba these facts say nothing about them.", correct: true, feedback: "Yes. It reports each side as far as the facts go." }
+          - { id: none, text: "Baghdad had markets and Córdoba did not, so here the two cities were different.", feedback: "Saying nothing is not the same as saying there were none." }
+          - { id: both, text: "Both cities had markets, since any capital needs them, so here they were alike.", feedback: "That may seem likely, but it is an inference and these facts do not show it." }
+        unsure: "For each city, ask what the facts actually say about markets."
+        hint: "Ask whether silence tells you yes, no or neither."
+      - id: ih-g07.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: comparing drawings of different dates."
+        type: choice
+        prompt: "A made-up poster sets a sketch of a village in its year 2 beside a sketch of another village in its year 40. It says, \"The second village had a mill and the first never did.\" What is wrong?"
+        options:
+          - { id: dates, text: "The years differ, so the first village may have gained a mill after year 2.", correct: true, feedback: "Yes. A year 2 sketch cannot show what never happened afterwards." }
+          - { id: mill, text: "A mill is too small a thing to be used in comparing one village with another.", feedback: "Small features can be compared. The trouble is the two different years." }
+          - { id: order, text: "The older sketch should be placed on the right, so that readers see it second.", feedback: "Moving the sketches does not change which years they show." }
+        unsure: "What could have happened between year 2 and year 40?"
+        hint: "Look at the two years before looking at the features."
+  b:
+    id: ih-g07.u8.cb
+    title: Check B
+    items:
+      - id: ih-g07.u8.cb.1
+        goal: ih-g07.u8.o2
+        kind: recall
+        rationale: "Recall of who was caliph in Baghdad in 800, from lesson 30."
+        type: choice
+        prompt: "Who was the Abbasid caliph in Baghdad in the year 800?"
+        options:
+          - { id: harun, text: "Harun al-Rashid, who was caliph from 786.", correct: true, feedback: "Yes. His years were 786 to 809." }
+          - { id: mansur, text: "Al-Mansur, who founded the city on the Tigris.", feedback: "He founded Baghdad. The caliph in 800 was a later one." }
+          - { id: mamun, text: "Al-Mamun, who developed the House of Wisdom.", feedback: "His years as caliph began in 813, after 800." }
+        unsure: "Think of which of them was caliph from 786 to 809."
+        hint: "Set each person's time beside the year 800."
+      - id: ih-g07.u8.cb.2
+        goal: ih-g07.u8.o1
+        kind: meaning
+        rationale: "Meaning of comparing at one date, from lesson 29."
+        type: choice
+        prompt: "What does it mean to compare two cities \"at one date\"?"
+        options:
+          - { id: same, text: "To set side by side what each city had in the same chosen year.", correct: true, feedback: "Yes. One year, two places." }
+          - { id: born, text: "To set side by side each city as it was in the year it was founded.", feedback: "Founding years can differ, so this would mix two times." }
+          - { id: once, text: "To study both cities on the same day and to finish in one sitting.", feedback: "The date meant is the year the maps show, not the day you do the work." }
+        unsure: "Whose date is it: the maps' or yours?"
+        hint: "Ask what year each sketch is showing."
+      - id: ih-g07.u8.cb.3
+        goal: ih-g07.u8.o3
+        kind: source
+        show: "q:49:6"
+        rationale: "Reading 49:6 for what it says, linked to the habit of checking before claiming in lesson 31."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: verify, text: "Check news a wrongdoer brings, so that you do not harm people in ignorance and then regret it.", correct: true, feedback: "Yes. It names whose news, what to do and why. Checking is a good habit for a map note too." }
+          - { id: reject, text: "Turn away all news a wrongdoer brings, since nothing that such a person says can be true.", feedback: "The verse says to verify it. It does not say that it is always false." }
+          - { id: after, text: "Act on news a wrongdoer brings at once, and then verify it later if anyone is harmed by it.", feedback: "The verse puts checking first, so that harm and regret do not follow." }
+        unsure: "Look for the action the verse asks for, and the reason it gives."
+        hint: "Find what is to be done with the news, and when."
+      - id: ih-g07.u8.cb.4
+        goal: ih-g07.u8.o4
+        kind: apply
+        rationale: "Sorting statements for a comparison of the two sketches, from lessons 31 and 32."
+        type: sort
+        prompt: "Sort these sentences for a report on Baghdad and Córdoba in 800."
+        categories:
+          - { id: like, label: Likeness }
+          - { id: diff, label: Difference }
+          - { id: unsure, label: Uncertain for 800 }
+        items:
+          - { id: river, text: "Each city was beside a river.", category: like, feedback: "This is true of both." }
+          - { id: family, text: "Their rulers came from different families, Abbasid and Umayyad.", category: diff, feedback: "Baghdad's caliph was an Abbasid. Córdoba's line was Umayyad." }
+          - { id: mosque, text: "Each city had a great mosque.", category: like, feedback: "Both mosques stood by 800." }
+          - { id: alc, text: "Córdoba's Alcázar, spoken of for the mid-800s.", category: unsure, feedback: "The mention is for a later time and does not settle 800." }
+        hint: "Ask: shared, not shared, or not settled?"
+      - id: ih-g07.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with two made-up lists of different dates."
+        type: choice
+        prompt: "In a story, a list of one library's shelves was made ten years before a list of another's. Omar wants to say which library had more shelves. What is fair?"
+        options:
+          - { id: match, text: "He needs counts from the same year, or must say that the lists are ten years apart.", correct: true, feedback: "Yes. Either fix the date or tell the reader plainly that it is not fixed." }
+          - { id: now, text: "He can compare them as they are, because shelves are the same things in any year.", feedback: "Shelves are the same kind of thing, but their number can change in ten years." }
+          - { id: add, text: "He can add a few shelves to the older list, to allow for the ten years between them.", feedback: "That invents shelves that no list records." }
+        unsure: "Could either library have changed in ten years?"
+        hint: "Ask whether the two counts are for one time."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,150 @@
+id: ih-g07.u1.l1
+unit: ih-g07.u1
+number: 1
+slug: the-undated-damascus-card
+title: The card with no dates
+question: What did the Umayyad caliphate rule from, and when?
+outcome:
+  id: ih-g07.u1.o1
+  can: say where the Umayyad caliphate was centred and when it ruled, in two calendars
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: caliphate, term: caliphate, plain: "a state led by a caliph, a ruler over the Muslim community" }
+  - { id: dynasty, term: dynasty, plain: "a line of rulers from one family" }
+  - { id: capital, term: capital, plain: "the city a state is ruled from" }
+sources: ["w:museum-umayyads"]
+
+steps:
+  - id: open
+    title: A card with gaps
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Nadia is making a card for a class display. So far it says: "The Umayyads ruled a very wide land a long time ago."
+
+          Her partner reads it and asks, "Ruled from where? And when is a long time ago?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which two additions would help a reader most to place this rule?
+        options:
+          - id: place-time
+            text: The city it was ruled from, and the years when the rule began and ended.
+            correct: true
+            feedback: "Yes. A place and a span of years let a reader put this rule beside other things."
+          - id: praise
+            text: A sentence saying how great the rulers were, and how large the land felt.
+            feedback: "Praise gives an opinion. It does not tell a reader where or when."
+          - id: longer
+            text: More words for long ago, such as very long ago, far back in ancient days.
+            feedback: "These words still give no date. Two readers could picture very different times."
+        unsure: "Imagine reading the card with no other help. What would you still have to ask?"
+        hint: "Ask which details a reader could use to compare this with something else."
+
+  - id: read
+    title: Read the record
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "w:museum-umayyads"
+        teach_heading: What the museum record says
+        teach: |
+          The Umayyad caliphate ruled from 41 to 132 AH, which is 661 to 750 CE. It was centred in Syria, and its capital was Damascus. Its founder was Muawiya, who ruled from 661 to 680. At its widest the state reached from al-Andalus, in Iberia, to Central Asia.
+      - type: gloss
+        term: caliphate
+      - type: gloss
+        term: dynasty
+      - type: gloss
+        term: capital
+      - type: text
+        text: |
+          The record gives each span twice. *AH* years are counted from the Hijrah, the move of Prophet Muhammad to Madinah. *CE* years are the ones on most wall calendars. The two pairs of numbers name the same stretch of time, so do not add them together.
+
+          Keep two ideas apart. The *centre* is where rule came from. The *reach* is how far the state stretched.
+      - type: figure
+        asset: ih-g07-u1-wide-land
+      - type: example
+        title: A worked example
+        setup: "Turn the sentence \"They ruled long ago\" into one a reader can check."
+        moves:
+          - { label: Who, text: "The Umayyad caliphate." }
+          - { label: Centre, text: "Syria, with Damascus as the capital." }
+          - { label: When, text: "41 to 132 AH, which is 661 to 750 CE." }
+          - { label: Check, text: "Name the record used, so someone else can look." }
+
+  - id: try
+    title: Where does each detail go
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-card
+        evidence: guided
+        prompt: Nadia sorts the details for her card. Put each one under the heading it answers.
+        categories:
+          - { id: centre, label: Where rule came from }
+          - { id: reach, label: How far it reached }
+          - { id: when, label: When it ruled }
+        items:
+          - { id: damascus, text: "The capital was Damascus.", category: centre, feedback: "A capital is the city a state is ruled from." }
+          - { id: syria, text: "The caliphate was centred in Syria.", category: centre, feedback: "This says where the middle of rule was." }
+          - { id: ends, text: "At its widest it went from al-Andalus to Central Asia.", category: reach, feedback: "These name the far edges, not the city rule came from." }
+          - { id: ah, text: "From 41 to 132 AH.", category: when, feedback: "These are years in the Hijri count." }
+          - { id: ce, text: "From 661 to 750 CE.", category: when, feedback: "The same span in the common count." }
+        hint: "For each one, ask: does it answer where from, how far, or when?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone may say, "The state reached al-Andalus in 661." The record does not say that. The caliphate began in 661, but its rule entered Iberia in 711. The widest reach came after the start, not on the first day. A date for the whole dynasty is not a date for every place in it.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up club history says: "The Robin Readers met from 2011 to 2019. They were run from the town library. By 2016 members also joined from two villages."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A pupil writes, "Members joined from two villages in 2011." What should be said about this?
+        options:
+          - id: not-shown
+            text: "The note does not show that. It gives 2016 for the villages and 2011 for the start."
+            correct: true
+            feedback: "Yes. The start of the club and the widest reach have different dates."
+          - id: whole
+            text: "It is right, because 2011 to 2019 covers everything the club did in any place."
+            feedback: "The span is for the club. It does not say that every place was part of it from the first year."
+          - id: library
+            text: "It is right, because the club was run from the library from the very beginning."
+            feedback: "Where the club was run from is its centre. It does not tell when the villages joined."
+        reason:
+          prompt: Why?
+          options:
+            - { id: own-date, text: "The start of a whole group is not the date when each place joined it.", correct: true, feedback: "Yes. Read the date that goes with the villages." }
+            - { id: newer, text: "The larger of two years in a note is always the one that matters.", feedback: "Both years matter. Each one belongs to a different fact." }
+            - { id: village, text: "Villages are smaller than towns, so they usually join things later.", feedback: "That is a guess about villages. The note itself gives the year." }
+        unsure: "Which year does the note put next to the villages?"
+        hint: "Find which fact each year belongs to."
+        retry:
+          prompt: "Another one. A note says: \"The bakery opened in 1998. It opened a second shop by 2007.\" A pupil says it had two shops in 1998. What is fair?"
+          options:
+            - { id: no, text: "The note does not show that: the second shop is dated by 2007.", correct: true, feedback: "Yes. The opening year is not the year of every later change." }
+            - { id: yes, text: "That is right: one bakery had both shops, so both date from 1998.", feedback: "Being one business does not give both shops one date." }
+            - { id: never, text: "The second shop cannot have existed at any time before 2007.", feedback: "By 2007 means it was open by then. The note does not say the exact year it opened." }
+
+recall:
+  - { id: ih-g07.u1.l1.r1, q: "Where was the Umayyad caliphate centred, and what was its capital?", a: "It was centred in Syria, and its capital was Damascus." }
+  - { id: ih-g07.u1.l1.r2, q: "When did the Umayyad caliphate rule, in both calendars?", a: "From 41 to 132 AH, which is 661 to 750 CE." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes headed "Where from", "How far" and "When". Without looking back, put one Umayyad fact in each box. Then check your boxes against the lesson. Under them, write one thing that the date 661 does not tell you.

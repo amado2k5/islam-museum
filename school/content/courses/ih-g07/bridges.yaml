@@ -1,0 +1,90 @@
+intro: "Four short cards for anyone who would like a quick reminder. Each takes about two minutes and asks one question. You can skip a card or come back to it. Nothing is marked."
+cards:
+  - id: ih-g07.bridge.dates
+    title: "Two calendars"
+    minutes: 2
+    idea: "Dates here are often given twice. **AH** counts years from the Hijrah, the move of Prophet Muhammad to Madinah. **CE** is the common calendar. The two do not count in step, so a converted year can be off by one."
+    question:
+      id: dates
+      prompt: "What does \"145 AH / 762 CE\" mean?"
+      options:
+        - id: both
+          text: "One time given in two calendars."
+          correct: true
+          feedback: "Yes. The same time, counted two ways."
+        - id: range
+          text: "A period from the year 145 to the year 762."
+          feedback: "The slash joins two calendars, not a start and an end."
+        - id: two
+          text: "Two different events, one in each calendar."
+          feedback: "It is one event dated in two ways."
+      unsure: "What does the slash join?"
+      hint: "Ask how many events are named."
+    example: "Work on the Round City began in 145 AH, 762 CE."
+    used_in: "Every unit with dates."
+  - id: ih-g07.bridge.evidence
+    title: "Kinds of evidence"
+    minutes: 2
+    idea: "A **record** is something written that tells about the past. A **museum record** restates what reference books say. A careful reader asks what the record states and what it leaves unsaid."
+    question:
+      id: evidence
+      prompt: "A record says a palace stood beside a mosque in the 9th century. What does that show about the year 800?"
+      options:
+        - id: unsure
+          text: "It does not say whether the palace stood in 800."
+          correct: true
+          feedback: "Yes. The statement is about a later time."
+        - id: stood
+          text: "The palace must have stood there in 800."
+          feedback: "A later statement does not reach back by itself."
+        - id: none
+          text: "There was no palace in 800."
+          feedback: "Saying nothing about 800 does not show there was none."
+      unsure: "Which year does the statement speak about?"
+      hint: "Compare the year in the question with the year in the record."
+    example: "A map can mark such a palace and add \"recorded later\"."
+    used_in: "Units 7 and 8."
+  - id: ih-g07.bridge.map
+    title: "Reading a sketch map"
+    minutes: 2
+    idea: "A **sketch map** shows chosen features and how they sit in relation to each other. It is not to scale unless it says so. A **key** explains its marks."
+    question:
+      id: map
+      prompt: "A sketch shows a mosque near a river. What can you safely say?"
+      options:
+        - id: near
+          text: "The sketch places the mosque near the river, not an exact distance."
+          correct: true
+          feedback: "Yes. A sketch shows relation, not measurement."
+        - id: metres
+          text: "The mosque is exactly as far as the drawing shows."
+          feedback: "A sketch that is not to scale gives no distance."
+        - id: all
+          text: "The drawing shows everything that was there."
+          feedback: "A sketch chooses what to show."
+      unsure: "Does a sketch give distances?"
+      hint: "Look for the words not to scale."
+    example: "A sketch of Baghdad shows four gates without saying how far apart they are."
+    used_in: "Units 4, 7 and 8."
+  - id: ih-g07.bridge.caliph
+    title: "Caliph and caliphate"
+    minutes: 2
+    idea: "A **caliph** is a leader of the Muslim community who followed Prophet Muhammad in leadership, not as a prophet. A **caliphate** is the rule of caliphs. Different families held it at different times."
+    question:
+      id: caliph
+      prompt: "Which is correct?"
+      options:
+        - id: leader
+          text: "A caliphate is rule by caliphs, and different families held it."
+          correct: true
+          feedback: "Yes. The Umayyads and Abbasids are two such families."
+        - id: prophet
+          text: "A caliph was a prophet who came after Prophet Muhammad."
+          feedback: "A caliph was a leader, not a prophet."
+        - id: city
+          text: "A caliphate is the name of a capital city."
+          feedback: "It is a form of rule, not a city."
+      unsure: "Is it a person, a rule or a place?"
+      hint: "Ask which word means rule."
+    example: "The Abbasid caliphate made Baghdad its capital."
+    used_in: "Units 1 to 5."

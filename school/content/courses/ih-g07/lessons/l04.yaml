@@ -1,0 +1,138 @@
+id: ih-g07.u1.l4
+unit: ih-g07.u1
+number: 4
+slug: the-one-word-verdict
+title: The one-word verdict
+question: How should we judge an old dynasty?
+outcome:
+  id: ih-g07.u1.o4
+  can: report different views of a dynasty and say what to check before repeating a judgement
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: tradition, term: tradition, plain: "what has been handed down and told over a long time" }
+  - { id: account, term: account, plain: "a telling of what happened, spoken or written" }
+  - { id: judgement, term: judgement, plain: "a view about whether something or someone was good or bad" }
+sources: ["w:museum-umayyads"]
+
+steps:
+  - id: open
+    title: Good or bad
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusra has one box left on her display, headed "The Umayyads". Bilal says, "Just write bad. I have heard that." Yusra asks, "Heard from whom? And all of them, in everything?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the most useful thing to put in the box?
+        options:
+          - id: views
+            text: Who holds which view, and what we know about where the accounts come from.
+            correct: true
+            feedback: "Yes. A reader can then see the judgement and weigh what it rests on."
+          - id: word
+            text: The word heard most often, since a view that many repeat must be right.
+            feedback: "Repeating shows that a view is common. It does not show what it rests on."
+          - id: blank
+            text: Nothing at all, since people of today can say nothing about rulers long ago.
+            feedback: "We can say a good deal: what is recorded, who judged what, and what is uncertain."
+        unsure: "If you read only the word bad, what would you not know?"
+        hint: "Ask what a reader needs in order to check a judgement."
+
+  - id: read
+    title: Read the record
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "w:museum-umayyads"
+        teach_heading: What the museum record says
+        teach: |
+          The image of this dynasty in Muslim tradition is largely negative, with milder voices: for example, Umar II, one of its rulers, is often praised. Historians note that most surviving accounts were written later.
+      - type: gloss
+        term: tradition
+      - type: gloss
+        term: account
+      - type: gloss
+        term: judgement
+      - type: text
+        text: |
+          Written later does not mean false. It means asking more: who wrote, how long after, and what did they have to go on?
+
+          Also separate a judgement from a recorded change. That the first properly Islamic coins appeared in this period is one kind of statement. That a ruler was good is another. This lesson gives no verdict on the dynasty.
+      - type: example
+        title: A worked example
+        setup: "Rewrite the sentence \"Everyone agrees the Umayyads were bad.\""
+        moves:
+          - { label: Main view, text: "In Muslim tradition their image is largely negative." }
+          - { label: Other voices, text: "There are milder ones: Umar II is often praised." }
+          - { label: Caution, text: "Historians note that most surviving accounts are later." }
+
+  - id: try
+    title: Choose what to do
+    minutes: 4
+    blocks:
+      - type: case
+        id: finds-a-line
+        evidence: guided
+        prompt: "Yusra finds an unsigned, undated line: \"Every Umayyad ruler was the same.\" What should she do with it? Try each path."
+        branches:
+          - { id: copy, label: Copy it into the box as a fact, outcome: "The box now says more than she can show. It also clashes with the record, which mentions milder voices and praise for Umar II." }
+          - { id: check, label: Ask who wrote it and compare it with the record, outcome: "She finds no name or date to check. The record does not treat all rulers alike, so she does not use the line as a fact." }
+          - { id: flip, label: "Write the opposite, that every one was good", outcome: "This swaps one sweeping claim for another. The record says the image in Muslim tradition is largely negative, so this hides it." }
+
+  - id: repair
+    title: Fair is not the same as silent
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Being fair does not mean hiding criticism or calling every view equal. State the largely negative image plainly. State the milder voices too. Say what historians note about the dates of the accounts. And judge what was done and recorded, not what was in anyone's heart. If two views remain, it is honest to leave both on the page and say what would help a reader look further.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up town has stories about a mayor of long ago. Most stories call her careless. A few praise her for the new well. All the stories were written down many years after her time.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which line is fairest for a town sign?
+        options:
+          - id: all
+            text: "Most later stories call her careless; a few praise her for the new well."
+            correct: true
+            feedback: "Yes. It gives both views, their weight and when the stories come from."
+          - id: careless
+            text: "She was a careless mayor, as the large number of stories about her shows."
+            feedback: "It turns a common view into a settled fact and drops the praise and the late date."
+          - id: half
+            text: "Stories are split half and half on whether she was careless or did well."
+            feedback: "The case says most call her careless and a few praise her. Half and half changes the weight."
+        reason:
+          prompt: What should a fair line keep?
+          options:
+            - { id: weight, text: "Who says what, how common each view is, and when it was written.", correct: true, feedback: "Yes. A reader can then weigh it." }
+            - { id: kind, text: "Only the kinder view, since she is not there to answer for herself.", feedback: "Kind, but it hides what most stories say." }
+            - { id: loud, text: "Only the commoner view, since the few others make a sign confusing.", feedback: "The few voices are part of what is known." }
+        unsure: "Count the views in the case. Are they equal?"
+        hint: "Check each line against every sentence of the case."
+        retry:
+          prompt: "Another one. Most notes about an old coach call him strict; two call him patient. All were written years later. What is fair?"
+          options:
+            - { id: both, text: "Most later notes call him strict, though two call him patient.", correct: true, feedback: "Yes. Both views appear, with their weight and their late date." }
+            - { id: only, text: "He was strict, and the two other notes can simply be dropped.", feedback: "Dropping them hides part of the evidence." }
+            - { id: none, text: "The notes are late, so he was neither strict nor patient at all.", feedback: "A late note is not shown to be false. It is a reason for care." }
+
+recall:
+  - { id: ih-g07.u1.l4.r1, q: "How does the record describe the image of the Umayyads in Muslim tradition?", a: "Largely negative, with milder voices; for example, Umar II is often praised." }
+  - { id: ih-g07.u1.l4.r2, q: "What do historians note about most surviving accounts, and what does that not prove?", a: "They were written later. That does not by itself prove them false; it is a reason to ask what they rest on." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a display box. In it, write three short lines about the Umayyads: the image in Muslim tradition, a milder voice, and what historians note. Read it back and cross out any word, such as all or always, that your lines cannot show.

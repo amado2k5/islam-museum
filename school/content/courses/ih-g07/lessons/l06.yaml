@@ -1,0 +1,155 @@
+id: ih-g07.u2.l6
+unit: ih-g07.u2
+number: 6
+slug: two-camps-in-iraq
+title: Two camps in Iraq
+question: How did Kufa and Basra start?
+outcome:
+  id: ih-g07.u2.o2
+  can: tell the starts of Kufa and Basra apart, using what the record says about each
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: reed, term: reed, plain: "a tall, stiff plant that grows in or beside water" }
+  - { id: branch, term: branch of a river, plain: "one of the streams that a river divides into" }
+sources: ["w:museum-kufa-basra"]
+
+steps:
+  - id: open
+    title: Two cards, one mix-up
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Zara has two cards, one headed Kufa and one headed Basra. Her loose note says, "First houses were reed huts." She is not sure which card it belongs to.
+
+          "They started in the same year," says her partner, "so put it on both."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Two places share a start date. Does that mean a fact about one is true of the other?
+        options:
+          - id: check
+            text: No. Each place needs its own support, even when the start date is the same.
+            correct: true
+            feedback: "Yes. A shared date is one shared fact. It does not pass the others across."
+          - id: copy
+            text: Yes. Places begun in the same year were built in the same way as each other.
+            feedback: "Nothing says so. Two places can begin together and still differ."
+          - id: near
+            text: Yes, if both are in the same land, since neighbours share their building habits.
+            feedback: "That is a guess about neighbours. It is not a record of either place."
+        unsure: "Think of two pupils who joined a club on the same day. What would you know about each?"
+        hint: "Ask what a date can tell you, and what it cannot."
+
+  - id: read
+    title: Read the two starts
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          The museum's record traces both Kufa and Basra to 17 AH, or 638 CE. Both began as camps for soldiers in Iraq.
+
+          *Kufa* was started by Sad ibn Abi Waqqas. It lay on a branch of the river Euphrates, near a place called al-Hira.
+
+          *Basra* was ordered by Umar ibn al-Khattab. It was about 15 kilometres from the Shatt al-Arab, a waterway in Iraq. Its first houses were huts made of reeds. Later, after a fire, they were rebuilt in mud.
+
+          Notice what these lines do and do not give. Each place gets its own person and its own description of where it lay. Only Basra gets a line about its first houses. That tells you what the record mentions, not what Kufa's first homes were like.
+
+          The record adds that Kufa was where Arab and Islamic learning took shape over about three centuries. A camp can become a place with a long life of its own.
+      - type: gloss
+        term: reed
+      - type: gloss
+        term: branch
+      - type: more
+        title: Where this comes from
+        source: "w:museum-kufa-basra"
+        text: "These facts are from the Islam Museum record on Kufa and Basra, told in the school's words. It says more about Basra's first houses than about Kufa's, so do not fill the gap."
+      - type: example
+        title: A worked example
+        setup: "Take the line: \"After a fire, the houses were rebuilt in mud.\""
+        moves:
+          - { label: Which place, text: "Basra, because the record says this about Basra." }
+          - { label: What changed, text: "From reed huts to mud." }
+          - { label: What stays unknown, text: "Whether anything like this happened at Kufa. The record gives no such line." }
+
+  - id: try
+    title: Put each fact on its card
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-cards
+        evidence: guided
+        prompt: "Use the lesson's record. Which card does each fact belong on?"
+        categories:
+          - { id: kufa, label: Kufa only }
+          - { id: basra, label: Basra only }
+          - { id: both, label: Both }
+        items:
+          - { id: date, text: Traced to 638 CE, category: both, feedback: "The record gives this date for both." }
+          - { id: sad, text: Started by Sad ibn Abi Waqqas, category: kufa, feedback: "The record names him for Kufa." }
+          - { id: order, text: Ordered by Umar ibn al-Khattab, category: basra, feedback: "The record says he ordered Basra." }
+          - { id: river, text: On a branch of the Euphrates, category: kufa, feedback: "This is how Kufa's place is described." }
+          - { id: huts, text: First houses were reed huts, category: basra, feedback: "The record says this about Basra." }
+        hint: "For each fact, ask which name the record puts beside it."
+        after: "Zara's loose note goes on the Basra card only."
+
+  - id: repair
+    title: A tempting copy
+    minutes: 2
+    blocks:
+      - type: case
+        id: gap
+        evidence: guided
+        prompt: "The Kufa card has no line about first houses. What should Zara do?"
+        branches:
+          - { id: copy, label: Copy the reed huts across, outcome: "The card now says more than the record does. A reader could not tell that this line was borrowed from Basra." }
+          - { id: blank, label: "Write that the record here does not say", outcome: "The gap is honest. A reader knows what is missing and can look for another source." }
+          - { id: ask, label: Ask where a source about Kufa's houses could be found, outcome: "This is a good next step. A teacher or librarian can help. Until a source is found, the line stays blank." }
+      - type: text
+        text: |
+          Kufa and Basra did not have to be twins. Each grew from a camp, and each needs its own evidence. When you copy a note, copy the name of its place with it.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up note says: \"East Camp and West Camp began in one year. East Camp's first homes were wooden.\" What can you say about West Camp's first homes?"
+        options:
+          - id: unknown
+            text: The note does not say what they were made of, so it is left open.
+            correct: true
+            feedback: "Yes. The wood is reported for East Camp alone."
+          - id: wood
+            text: They were wooden too, since the two camps began in the very same year.
+            feedback: "The shared year does not pass the wood across. Look at which camp the note names."
+          - id: stone
+            text: They were not wooden, or else the note would have named both camps together.
+            feedback: "Silence is not a no. The note simply does not speak about West Camp's homes."
+        reason:
+          prompt: Why?
+          options:
+            - { id: named, text: "The sentence about wood names East Camp only.", correct: true, feedback: "Yes. A fact stays with the place it is told about." }
+            - { id: age, text: "Camps that began long ago cannot be known about at all.", feedback: "Some things are known: the note gives a year and East Camp's homes." }
+            - { id: order, text: "The camp named first in a note is the one that was built first.", feedback: "The note says they began in one year. The order of names shows nothing about building." }
+        unsure: "Which camp is named in the sentence about wood?"
+        hint: "Ask which place each sentence speaks about."
+        retry:
+          prompt: "Another one. \"North Hill and South Hill are both near water. A well is recorded at North Hill.\" What about a well at South Hill?"
+          options:
+            - { id: open, text: "Nothing is recorded here either way, so it is not known from this note.", correct: true, feedback: "Yes. The well is told about one hill only." }
+            - { id: yes, text: "There was a well, because two places near water are likely to share one.", feedback: "That is a guess. The note records a well at North Hill alone." }
+            - { id: no, text: "There was no well, because the note records one only for North Hill.", feedback: "A missing line does not show a missing well." }
+
+recall:
+  - { id: ih-g07.u2.l6.r1, q: "Who does the record connect with the start of Kufa, and with the start of Basra?", a: "Sad ibn Abi Waqqas started Kufa. Umar ibn al-Khattab ordered Basra." }
+  - { id: ih-g07.u2.l6.r2, q: "What were Basra's first houses, and what came later?", a: "Reed huts; later, after a fire, they were rebuilt in mud." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a Kufa card and a Basra card. Write each fact from the lesson on the card it belongs to, and put shared facts across the top of both. On each card, add one line beginning "The record here does not say".

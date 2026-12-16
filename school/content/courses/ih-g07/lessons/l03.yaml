@@ -1,0 +1,150 @@
+id: ih-g07.u1.l3
+unit: ih-g07.u1
+number: 3
+slug: coins-and-record-books
+title: Coins and record books
+question: What changed for money and records?
+outcome:
+  id: ih-g07.u1.o3
+  can: name changes in coins and records in this period and say what they do not show
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: records, term: government records, plain: "the written notes a government keeps to do its work" }
+  - { id: generation, term: generation, plain: "the people of about one age; children belong to the next one" }
+  - { id: change, term: gradual change, plain: "change that happens little by little, over a long time" }
+sources: ["w:museum-umayyads"]
+
+steps:
+  - id: open
+    title: One office, two claims
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sara reads that government records began to be kept in Arabic under the Umayyads. She tells her group, "So from that day, everyone in the whole state spoke Arabic."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Does a change in the language of government records show what everyone spoke at home?
+        options:
+          - id: no
+            text: No. It shows what the government wrote, not what each household spoke.
+            correct: true
+            feedback: "Yes. An office and a home are different places. Each needs its own evidence."
+          - id: yes
+            text: Yes. People must speak whatever language their government writes in.
+            feedback: "People can live under records written in one language and speak another at home."
+          - id: some
+            text: Yes, but only for people who lived in or very near the capital city.
+            feedback: "Living near the capital does not show what a household spoke. That needs evidence about the household."
+        unsure: "Think of a form written in one language. Does it tell you what the family who receives it says at dinner?"
+        hint: "Ask whose activity the sentence is about."
+
+  - id: read
+    title: Read the record
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "w:museum-umayyads"
+        teach_heading: What the museum record says
+        teach: |
+          In the time of Abd al-Malik, who ruled from 685 to 705, and al-Walid I, from 705 to 715, the first properly Islamic coins appeared and government records began to be kept in Arabic. The Dome of the Rock was built in 691 to 692. The mosques of Damascus and Madinah date from this time.
+      - type: gloss
+        term: records
+      - type: text
+        text: |
+          Notice the word *began*. It marks a start, not a finished change.
+
+          The same record adds that, it is said, lands from Central Asia to the Maghrib (north-west Africa) and al-Andalus first began to be significantly Islamised and Arabised in the Umayyad period. That means Islam and Arabic language and ways spread there. It took generations, and it was not simply imposed or simply borrowed.
+      - type: gloss
+        term: generation
+      - type: gloss
+        term: change
+      - type: figure
+        asset: ih-g07-u1-timeline
+      - type: example
+        title: A worked example
+        setup: "Read the line \"Government records began to be kept in Arabic.\""
+        moves:
+          - { label: It shows, text: "A change started in how government work was written." }
+          - { label: It does not show, text: "That every office changed on one day." }
+          - { label: Nor, text: "That everyone spoke Arabic or believed the same." }
+
+  - id: try
+    title: Weigh each sentence
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-change
+        evidence: guided
+        prompt: Sara's group checks five sentences against the record. Which ones does it support, and which go further than it does?
+        categories:
+          - { id: yes, label: The record supports it }
+          - { id: far, label: Goes further than the record }
+        items:
+          - { id: coins, text: "The first properly Islamic coins appeared in this period.", category: yes, feedback: "The record states this." }
+          - { id: arabic, text: "Government records began to be kept in Arabic.", category: yes, feedback: "Stated, with the word began." }
+          - { id: dome, text: "The Dome of the Rock was built in 691 to 692.", category: yes, feedback: "Stated, with these years." }
+          - { id: speak, text: "Everyone in the state now spoke Arabic.", category: far, feedback: "Records are government writing. The record also says change took generations." }
+          - { id: once, text: "The lands became Muslim all at once.", category: far, feedback: "The record speaks of a beginning that took generations." }
+        hint: "Watch for words such as everyone and all at once."
+
+  - id: repair
+    title: A wide state is not one voice
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is easy to picture an empire as one colour on a map, with everyone inside it believing and speaking alike. A coin or an office cannot show that. To say what people spoke or believed, you need evidence about those people, in that place, at that time.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up notice says: "From May, the sports centre began to print its timetable in a new language as well as the old one."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which conclusion does this notice support?
+        options:
+          - id: print
+            text: The centre started a change in its printed timetable in May.
+            correct: true
+            feedback: "Yes. It keeps to who did what, and when it began."
+          - id: members
+            text: By May most members were speaking the new language together.
+            feedback: "The notice is about printing. It says nothing about what members speak."
+          - id: all
+            text: By May every sign and letter from the centre had been changed.
+            feedback: "Only the timetable is mentioned."
+        reason:
+          prompt: Why does it support no more than that?
+          options:
+            - { id: scope, text: "It tells of one thing the centre printed, and only when that began.", correct: true, feedback: "Yes. A claim should be no wider than its evidence." }
+            - { id: false, text: "Notices are often mistaken, so no conclusion can be drawn from one.", feedback: "A notice can be good evidence for what it actually says." }
+            - { id: slow, text: "Members are slow to learn, so they cannot have changed by May.", feedback: "That is a new guess about members, with nothing to show it." }
+        unsure: "Who did something, and to what?"
+        hint: "Match each conclusion to the exact thing the notice names."
+        retry:
+          prompt: "Another one. A note says: \"This year the library began to label new shelves with pictures.\" What does it support?"
+          options:
+            - { id: new, text: "A way of labelling new shelves was started this year.", correct: true, feedback: "Yes. It keeps to new shelves and to a start." }
+            - { id: every, text: "All the shelves in the library now have picture labels.", feedback: "Only new shelves are named, and only a beginning." }
+            - { id: readers, text: "Most readers there now find books by looking at pictures.", feedback: "The note says nothing about how readers search." }
+
+recall:
+  - { id: ih-g07.u1.l3.r1, q: "Name two changes the record puts in the time of Abd al-Malik and al-Walid I.", a: "The first properly Islamic coins appeared, and government records began to be kept in Arabic." }
+  - { id: ih-g07.u1.l3.r2, q: "What does the record say about how Islam and Arabic spread in these lands?", a: "It is said this first began on a significant scale in the Umayyad period. It took generations and was not simply imposed or simply borrowed." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a coin and a record book. Under each, write what changed. Then write one sentence beginning "This does not show that", to say what the coin or the book cannot tell you about the people of the state.
+
+explore:
+  - title: A word that matters
+    text: "Find three sentences in this lesson that use *began* or *first*. Cross out that word in your head. How does each sentence change?"

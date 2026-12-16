@@ -1,0 +1,148 @@
+id: ih-g07.u1.l2
+unit: ih-g07.u1
+number: 2
+slug: why-damascus-guesses
+title: A reason nobody gave
+question: Why was Damascus the capital?
+outcome:
+  id: ih-g07.u1.o2
+  can: separate what a record says about Damascus from a guess about why it was chosen
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: observation, term: observation, plain: "something the record or the evidence in front of you actually says or shows" }
+  - { id: inference, term: inference, plain: "something you work out or suppose from what you have seen" }
+sources: ["w:museum-damascus", "w:museum-umayyads"]
+
+steps:
+  - id: open
+    title: A confident answer
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Omar is asked why Damascus was the Umayyad capital. He knows it was a very old city. He says quickly, "Because it was old. Rulers always choose the oldest city."
+
+          His partner asks, "Did you read that, or did you work it out?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A record says a city was very old and was a capital. Does that show why it was chosen?
+        options:
+          - id: no
+            text: No. Two facts about one city do not show that one caused the other.
+            correct: true
+            feedback: "Yes. The age may or may not have mattered. The two facts alone do not settle it."
+          - id: yes
+            text: Yes. A fact given beside another fact is there to explain that other fact.
+            feedback: "A record can list facts side by side without linking them. Look for words that give a reason."
+          - id: never
+            text: No. Nobody can ever find out why anything happened in the distant past.
+            feedback: "Some reasons can be found when evidence states them. The point is to check, not to give up."
+        unsure: "Think of two facts about your desk: it is wooden, and it is by the door. Does one explain the other?"
+        hint: "Ask whether anything joins the two facts with a reason."
+
+  - id: read
+    title: Read the records
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "w:museum-damascus"
+        teach_heading: What the record on Damascus says
+        teach: |
+          Damascus is a very old city in Syria. It was the Umayyad capital from 661 to 750. The Great Mosque there was built by al-Walid I.
+      - type: source
+        ref: "w:museum-umayyads"
+        teach_heading: What the record on the caliphate says
+        teach: |
+          The Umayyad caliphate was centred in Syria. Its founder, Muawiya, ruled from 661 to 680. Al-Walid I ruled from 705 to 715.
+      - type: gloss
+        term: observation
+      - type: gloss
+        term: inference
+      - type: text
+        text: |
+          These records give *where* and *when*. The record on the caliphate adds a reason why *Syria* became the centre: mainly that Muawiya had already held Syria for more than twenty years before becoming caliph, and that it had a large Arab population. It does not say why the city of Damascus in particular was chosen.
+
+          You may still suggest a reason, if you label it as an idea and say what would test it.
+      - type: example
+        title: A worked example
+        setup: "Test the idea \"Damascus was chosen because of its Great Mosque.\""
+        moves:
+          - { label: Dates, text: "Rule from Damascus began in 661. Al-Walid I, who built the mosque, ruled from 705." }
+          - { label: Order, text: "The mosque came after the city was already the capital." }
+          - { label: Result, text: "This mosque cannot be why the city was chosen in 661." }
+
+  - id: try
+    title: Said or supposed
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-damascus
+        evidence: guided
+        prompt: Omar rewrites his notes. Which lines do the records say, and which are ideas someone supposed?
+        categories:
+          - { id: said, label: The records say it }
+          - { id: supposed, label: "Supposed, not said" }
+        items:
+          - { id: old, text: "Damascus is a very old city.", category: said, feedback: "The record on Damascus says this." }
+          - { id: capital, text: "It was the Umayyad capital from 661 to 750.", category: said, feedback: "The record gives these years." }
+          - { id: walid, text: "Al-Walid I built the Great Mosque there.", category: said, feedback: "This is stated too." }
+          - { id: age, text: "Its great age is why it was chosen.", category: supposed, feedback: "Both facts are about one city, but nothing says one caused the other." }
+          - { id: ready, text: "It already had all the buildings a ruler needed.", category: supposed, feedback: "It may sound likely for an old city, but neither record says it." }
+        hint: "For each line, ask: can I point to words in a record that say this?"
+
+  - id: repair
+    title: When an idea sounds right
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A guess that sounds sensible is easy to repeat as if it were known. Then a reader cannot tell the two apart. Use clear words: "The record says" for what you read, and "Perhaps" for your idea. Then ask where a stated reason might be found, such as a historian's study of the choice, and whether that study shows its evidence.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up school file says: "The hall is the oldest room in the building. Since 2015 the choir has practised in the hall."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Someone asks, "Why does the choir practise in the hall?" Which answer is careful?
+        options:
+          - id: open
+            text: "The file does not say. Perhaps there is space, but I would ask who chose it."
+            correct: true
+            feedback: "Yes. It says what is missing, labels the idea and names a way to check."
+          - id: age
+            text: "The file shows why: it is the oldest room, and old rooms suit singing."
+            feedback: "The age is stated. A link between age and the choir is not."
+          - id: since
+            text: "The file shows why: the choir has been there since 2015, so it belongs."
+            feedback: "The year tells when the practising began, not why the room was chosen."
+        reason:
+          prompt: What makes that answer careful?
+          options:
+            - { id: split, text: "It keeps what the file says apart from what the speaker supposes.", correct: true, feedback: "Yes. A listener can see which part still needs checking." }
+            - { id: short, text: "It avoids giving any idea at all, so it cannot turn out wrong.", feedback: "It does give an idea, about space. What matters is that the idea is labelled." }
+            - { id: polite, text: "It is phrased politely, so the listener is likely to accept it.", feedback: "Manner is good, but it is not what shows the evidence." }
+        unsure: "Look for a word in the file that joins the room to a reason."
+        hint: "Ask what was read, what was supposed, and how to find out."
+        retry:
+          prompt: "Another one. A note says: \"The blue bench is by the gate. Pupils wait at the blue bench.\" Why do they wait there?"
+          options:
+            - { id: ask, text: "The note does not say. It may be the gate, and someone could ask them.", correct: true, feedback: "Yes. The gate idea is labelled and can be checked." }
+            - { id: blue, text: "Because the bench is blue, and pupils are drawn to that colour.", feedback: "The colour is stated, but no link to waiting is given." }
+            - { id: gate, text: "Because it is by the gate, which the note gives as their reason.", feedback: "The note gives the place of the bench. It gives nobody's reason." }
+
+recall:
+  - { id: ih-g07.u1.l2.r1, q: "What is the difference between an observation and an inference?", a: "An observation is what the evidence says or shows. An inference is what you work out or suppose from it." }
+  - { id: ih-g07.u1.l2.r2, q: "What do the records say about why rule was centred in Syria, and about Damascus itself?", a: "Not why the city itself was chosen. The caliphate record says why Syria became the centre: Muawiya had held it for over twenty years, and it had a large Arab population." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a page into two columns: "The record says" and "Perhaps". Put two facts about Damascus in the first. Put one idea about why it was the capital in the second. Under it, write what you would need to read to check that idea.

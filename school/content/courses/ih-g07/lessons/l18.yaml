@@ -1,0 +1,148 @@
+id: ih-g07.u5.l18
+unit: ih-g07.u5
+number: 18
+slug: the-arrivals-notebook
+title: The arrivals notebook
+question: What travelled along the roads to and from Baghdad?
+outcome:
+  id: ih-g07.u5.o2
+  can: say what a record names as arriving or moving, and what it does not say
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: record, term: record, plain: "here, what the museum's page about a subject says" }
+  - { id: observe, term: observation, plain: "something you can point to in the source itself" }
+  - { id: infer, term: inference, plain: "something you work out from clues, which the source does not say outright" }
+sources: ["w:museum-baghdad"]
+
+steps:
+  - id: open
+    title: An empty notebook
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Idris heads a page "What came into Baghdad". He is ready to write a long list: goods, animals, travellers, letters. Then he opens the record and looks for them.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The record of Baghdad names its four gates after places. What can Idris write in his list from those names alone?
+        options:
+          - id: nothing
+            text: No item yet. The names point towards places but do not say what moved.
+            correct: true
+            feedback: "Yes. A gate's name is a clue about direction. It is not a list of what passed through."
+          - id: goods
+            text: The goods that each of the four places was known for making or growing.
+            feedback: "That would come from somewhere else. The names alone give no goods at all."
+          - id: armies
+            text: One group of travellers from each place, since every gate needs users.
+            feedback: "People surely used gates, but the name does not say who came, from where or when."
+        unsure: "Think of a door labelled with a place. What does the label leave out?"
+        hint: "Ask whether a name tells where, or what."
+
+  - id: read
+    title: What the record names
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: record
+      - type: source
+        ref: "w:museum-baghdad"
+        teach_heading: What the record says
+        teach: |
+          The Round City had gates named Khurasan, Basra, Syria and Kufa. Around 770 an Indian astronomical text reached the court. In 773 the markets were moved out to al-Karkh, south of the Round City. Al-Rusafa, a quarter on the east bank, had a palace, a mosque and markets.
+        applies: |
+          Astronomical means about the stars and the sky. The record does not say by which road or gate the text came, or what was sold in the markets. About the site itself it does say more: it names the road to Khurasan and caravan routes meeting there, with monthly fairs.
+      - type: gloss
+        term: observe
+      - type: gloss
+        term: infer
+      - type: example
+        title: A worked example
+        setup: "Sort what can be said about the astronomical text."
+        moves:
+          - { label: Observation, text: "The record says an Indian astronomical text reached the court around 770." }
+          - { label: Inference, text: "So there was some way for it to travel to Baghdad." }
+          - { label: Not said, text: "Who carried it, which road it took and which gate, if any, it passed." }
+      - type: text
+        text: |
+          The question asks what travelled along the roads. A careful learner first asks what the source lets us answer. The record of Baghdad was not written as a list of traffic, so most of that list is missing from it.
+
+          Missing from this record does not mean that nothing moved. It means that this page cannot tell us what did. Keep your observations and your inferences in separate places, so a reader can see which is which.
+
+  - id: try
+    title: Sort the notebook
+    minutes: 4
+    blocks:
+      - type: sort
+        id: notebook
+        evidence: guided
+        prompt: Sort these lines using only the facts you have just read.
+        categories:
+          - { id: stated, label: The record says it }
+          - { id: inferred, label: A fair inference }
+          - { id: unsaid, label: Not said }
+        items:
+          - { id: text, text: "An Indian astronomical text reached the court around 770.", category: stated, feedback: "This is in the record, with its \"around\"." }
+          - { id: way, text: "Some route existed by which that text could arrive.", category: inferred, feedback: "It did arrive, so there was a way. No sentence names that way." }
+          - { id: gate, text: "The text was carried in through the Basra gate.", category: unsaid, feedback: "The record names the gate and the text, but never joins them." }
+          - { id: moved, text: "The markets moved out to al-Karkh in 773.", category: stated, feedback: "This is stated." }
+          - { id: trade, text: "Some people now went to al-Karkh to use markets.", category: inferred, feedback: "Markets are places people use, so this follows. The record gives no numbers or names." }
+          - { id: sold, text: "The al-Karkh markets were famous for fine cloth.", category: unsaid, feedback: "Nothing you read says what was sold." }
+        hint: "For each line ask: can I point to it, work it out, or neither?"
+
+  - id: repair
+    title: Do not fill the gaps
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is tempting to fill an empty list with things that sound right. A careful answer is shorter: one text is named as arriving, the markets are named as moving, and the gates are named for places. The rest is a question to check in another reliable source, with a teacher or librarian if you like.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A club's log says: "Gate name: Orchard Gate. On Monday a parcel arrived at the office."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence goes no further than the log?
+        options:
+          - id: parcel
+            text: A parcel reached the office, but the log does not say which way it came.
+            correct: true
+            feedback: "Yes. It keeps the arrival and names the gap."
+          - id: gate
+            text: A parcel came through the Orchard Gate and was taken on to the office.
+            feedback: "The log has a gate and a parcel in two separate notes. It never joins them."
+          - id: fruit
+            text: A parcel of fruit from the orchard reached the office early on Monday.
+            feedback: "Neither fruit nor the time of day is written. The gate's name does not say what a parcel holds."
+        reason:
+          prompt: Why does that one go no further?
+          options:
+            - { id: join, text: "It adds no link between two facts that the log keeps apart.", correct: true, feedback: "Yes. Two facts on one page are not yet one story." }
+            - { id: short, text: "It is the sentence that sounds the most modest and polite.", feedback: "Tone does not decide it. Check each part against the log." }
+            - { id: day, text: "It leaves out Monday, and fewer words are always safer.", feedback: "Leaving words out is not the test. The test is whether anything has been added." }
+        unsure: "Underline each part of a sentence and look for it in the log."
+        hint: "Ask of every part of the sentence: where does the log say this?"
+        retry:
+          prompt: "Another one. A log says: \"Road sign: To the Mill. A letter reached the school on Friday.\" Which sentence goes no further?"
+          options:
+            - { id: letter, text: "A letter reached the school; the log does not say from where.", correct: true, feedback: "Yes. It reports the letter and names what is missing." }
+            - { id: mill, text: "A letter was sent from the mill and came along that road.", feedback: "The sign and the letter are never joined in the log." }
+            - { id: miller, text: "The miller wrote to the school to ask about the road.", feedback: "No writer and no subject are given." }
+
+recall:
+  - { id: ih-g07.u5.l18.r1, q: "What does the record of Baghdad name as reaching the court around 770?", a: "An Indian astronomical text." }
+  - { id: ih-g07.u5.l18.r2, q: "What does a gate named for a place not tell you by itself?", a: "What moved through it, who used it or when." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns: "Record says", "I infer", "Not said". Put these in them: an Indian astronomical text reached the court around 770; there was some way for it to travel; it came through the Basra gate; the markets moved to al-Karkh in 773. Then write one question you would check in another reliable source.

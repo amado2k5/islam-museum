@@ -1,0 +1,246 @@
+id: ih-g07.u3
+number: 3
+slug: unit-3
+title: A new family
+question: How did the Abbasids come to rule?
+intro: |
+  In the year 750 one ruling family replaced another. Meet the Abbasids, ask what changed and what carried on, follow the story to a new city on the Tigris, and test what a single date can and cannot tell you.
+lessons: [ih-g07.u3.l9, ih-g07.u3.l10, ih-g07.u3.l11, ih-g07.u3.l12]
+likely_error: "Thinking that a new dynasty means everything changed at once."
+repair: "A change of ruling family is one change. Some things carried on: the rulers were still called caliphs, and an Umayyad line ruled in al-Andalus from 756. Ask for evidence about each thing."
+summary_points:
+  - "The Abbasids, descended from al-Abbas, uncle of Prophet Muhammad, ruled as caliphs from 750 to 1258."
+  - "In 750 they replaced the Umayyads. Their movement was directed from Kufa and aimed at Khurasan."
+  - "Not everything changed at once: the title caliph carried on, and an Umayyad ruled in al-Andalus from 756."
+  - "Work on Baghdad began in 762. That it came after 750 does not by itself tell why it was built."
+  - "A date fixes a moment. Set recorded facts beside it, and say what you do not know."
+key_visual: ih-g07-u3-timeline
+handout:
+  title: Before, change, after
+  task: |
+    Draw a line from 661 to 800. Mark 750, 756, 762 and 766 and write what the record says for each. Then make a small table: what changed, what carried on and what is not said.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g07.u3.inv
+  title: A timeline with honest gaps
+  minutes: 20
+  brief: "Five record notes about the years 661 to 766. Put them in order, find what changed and what carried on, then draw a timeline that also shows what the notes do not say."
+  steps:
+    - id: notes
+      title: Read the notes
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Note A: the Umayyad caliphate began in 661, with its capital at Damascus. Note B: in 750 the Abbasids replaced the Umayyads as caliphs. Note C: from 756 Abd al-Rahman I, of the Umayyad family, ruled in al-Andalus. Note D: in 762 work began on Baghdad. Note E: the Round City was finished by 766.
+        - type: order
+          id: notes-order
+          evidence: guided
+          prompt: Put the five events in order, earliest first.
+          items:
+            - { id: bagh, text: Work begins on Baghdad. }
+            - { id: umay, text: The Umayyad caliphate begins. }
+            - { id: round, text: The Round City is finished. }
+            - { id: abbas, text: The Abbasids replace the Umayyads. }
+            - { id: andal, text: Abd al-Rahman I begins to rule in al-Andalus. }
+          orders:
+            - [umay, abbas, andal, bagh, round]
+          why: "The notes give 661, 750, 756, 762 and by 766."
+          hint: "Find the year in the notes for each event first."
+    - id: compare
+      title: Changed, carried on or not said
+      minutes: 10
+      blocks:
+        - type: sort
+          id: compare-sort
+          evidence: guided
+          prompt: "Compare the time before 750 with the time after. Use only the notes."
+          categories:
+            - { id: changed, label: The notes show a change }
+            - { id: carried, label: The notes show it carried on }
+            - { id: unsaid, label: The notes do not say }
+          items:
+            - { id: family, text: The family holding the caliphate, category: changed, feedback: "Note B says the Abbasids replaced the Umayyads." }
+            - { id: caliphs, text: Having caliphs at the head of rule, category: carried, feedback: "Note A speaks of a caliphate and Note B of caliphs." }
+            - { id: line, text: An Umayyad ruling in some land, category: carried, feedback: "Note C: Abd al-Rahman I ruled in al-Andalus from 756." }
+            - { id: speech, text: The language spoken in village homes, category: unsaid, feedback: "No note speaks about homes or language." }
+            - { id: prices, text: The price of bread in the markets, category: unsaid, feedback: "No note speaks about prices." }
+          hint: "Point to the note that speaks of each thing. If none does, say so."
+        - type: example
+          title: A worked example
+          setup: "A different pair of notes: \"2001: a shop opens. 2010: a new owner takes over.\""
+          moves:
+            - { label: Changed, text: "The owner." }
+            - { label: Carried on, text: "There is still a shop with an owner." }
+            - { label: Not said, text: "Whether the things on the shelves changed." }
+    - id: draw
+      title: Draw your timeline
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: timeline-report
+          prompt: "On paper, draw a timeline with the five events. Then write one thing that changed, one that carried on, and one the notes do not say."
+          model: |
+            661 the Umayyad caliphate begins. 750 the Abbasids replace the Umayyads. 756 Abd al-Rahman I rules in al-Andalus. 762 work begins on Baghdad. 766 by now the Round City is finished. Changed: the family holding the caliphate. Carried on: there were still caliphs. Not said: what language people spoke at home.
+          criteria:
+            - "The five events are in time order with their years."
+            - "It names both a change and something that carried on."
+            - "It states at least one thing the notes do not say."
+        - type: choice
+          id: check-line
+          evidence: independent
+          prompt: "A classmate writes under the timeline: \"In 750 everything in these lands became new.\" What is the best reply?"
+          options:
+            - { id: one, text: "The notes show a new ruling family; they do not show that all else changed.", correct: true, feedback: "Yes. It keeps the change that is shown and questions the rest." }
+            - { id: yes, text: "Agreed, since a new family at the top means new ways for everyone below.", feedback: "That is the very thing that needs evidence, and the notes give none for it." }
+            - { id: no, text: "Not so, since the notes show that nothing important was any different.", feedback: "The ruling family did change, and a new city was begun later." }
+          unsure: "Which note speaks about everyone and everything?"
+          hint: "Test the word 'everything' against the notes."
+          retry:
+            prompt: "Another one. Someone says: \"A new coach came, so the whole team changed at once.\" The only note says the coach is new. What is fair?"
+            options:
+              - { id: coach, text: "The coach changed; the note does not show what else did.", correct: true, feedback: "Yes. It goes exactly as far as the note." }
+              - { id: team, text: "A new coach brings a new team, so the claim is a safe one.", feedback: "That may happen over time, but the note does not show it." }
+              - { id: none, text: "The players are surely the same, so only a name is different.", feedback: "The note says nothing about the players either way." }
+  product: "A timeline of five events with one change, one thing that carried on and one gap."
+  self_check:
+    - "My events are in order and each has its year."
+    - "I wrote something that carried on, not only what changed."
+    - "I marked at least one thing the notes do not say."
+  paper: "Copy each note onto a slip. Lay the slips in order, then sort your own statements into changed, carried on and not said."
+checks:
+  a:
+    id: ih-g07.u3.ca
+    title: Check A
+    items:
+      - id: ih-g07.u3.ca.1
+        goal: ih-g07.u3.o1
+        kind: recall
+        rationale: "Recall of the family's descent and office, from lesson 9."
+        type: choice
+        prompt: "Which description of the Abbasids is right?"
+        options:
+          - { id: abbas, text: "A family descended from al-Abbas, an uncle of Prophet Muhammad.", correct: true, feedback: "Yes. The name Abbasid comes from al-Abbas." }
+          - { id: umay, text: "A family descended from the Umayyads, who held the rule before 750.", feedback: "The Abbasids replaced the Umayyads. The two are different families." }
+          - { id: town, text: "A group named after a town in Iraq where their movement was directed.", feedback: "The movement was directed from Kufa, but the family's name comes from a person." }
+        unsure: "Listen to the name itself. Whose name is inside it?"
+        hint: "Ask where the family name comes from."
+      - id: ih-g07.u3.ca.2
+        goal: ih-g07.u3.o2
+        kind: meaning
+        rationale: "Meaning of one dynasty replacing another, from lesson 10."
+        type: choice
+        prompt: "\"In 750 the Abbasids replaced the Umayyads.\" What does \"replaced\" mean here?"
+        options:
+          - { id: place, text: "The Abbasids took the Umayyads' place as the family of caliphs.", correct: true, feedback: "Yes. It is about which family held the rule." }
+          - { id: join, text: "The two families began to share the caliphate between them.", feedback: "Replacing puts one in the other's place. It is not sharing." }
+          - { id: all, text: "Every person, custom and building of earlier times was changed.", feedback: "The word is about the rulers. It says nothing about everything else." }
+        unsure: "Think of one player replacing another. What changes places?"
+        hint: "Ask what was in the old place and what is in it now."
+      - id: ih-g07.u3.ca.3
+        goal: ih-g07.u3.o4
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says, linked to the habit of marking what you know, from lesson 12."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives both parts of the verse and adds nothing." }
+          - { id: ask, text: "Do not speak about anything until every other person has agreed that it is true.", feedback: "The verse speaks of knowledge, not of everyone agreeing." }
+          - { id: seen, text: "Follow only what you have seen with your own eyes, and nothing that you have heard.", feedback: "The verse names hearing together with sight. It does not rule out what is heard." }
+        unsure: "Read the verse again. What is it that you should not follow, and what will be asked about?"
+        hint: "Compare each statement with both sentences of the verse."
+      - id: ih-g07.u3.ca.4
+        goal: ih-g07.u3.o3
+        kind: apply
+        rationale: "Separating order from reason for the founding of Baghdad, from lesson 11."
+        type: choice
+        prompt: "A card says: \"The Abbasids came to rule in 750. Work on Baghdad began in 762.\" Which sentence can you write from the card alone?"
+        options:
+          - { id: after, text: "Work on Baghdad began some years after the Abbasids came to rule.", correct: true, feedback: "Yes. The two years give the order." }
+          - { id: cause, text: "Baghdad was built because the old capital was unsafe for the new rulers.", feedback: "The card gives no reason and says nothing about safety." }
+          - { id: first, text: "Baghdad was the first thing the new rulers did when they came to rule.", feedback: "Twelve years lie between the two dates, and the card does not list what else happened." }
+        unsure: "What do two years on their own let you compare?"
+        hint: "Look for the sentence that needs no clue beyond the two years."
+      - id: ih-g07.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a new ruler or leader means everything changed at once."
+        type: choice
+        prompt: "A made-up notice says: \"A new head of the library starts today. Opening hours stay the same.\" What is fair to say?"
+        options:
+          - { id: part, text: "The head is new and the hours carry on; other things are not mentioned.", correct: true, feedback: "Yes. It states the change, the constant and the gap." }
+          - { id: all, text: "The head is new, so the library's rules and books are new from today too.", feedback: "Nothing is said about rules or books." }
+          - { id: none, text: "The hours are the same, so the library is in every way as it was before.", feedback: "The head is new, and the hours say nothing about other things." }
+        unsure: "Which things does the notice mention?"
+        hint: "Ask what evidence there is for each thing in the sentence."
+  b:
+    id: ih-g07.u3.cb
+    title: Check B
+    items:
+      - id: ih-g07.u3.cb.1
+        goal: ih-g07.u3.o2
+        kind: recall
+        rationale: "Recall of where the Abbasid movement was directed from and aimed, from lesson 10."
+        type: choice
+        prompt: "Which sentence about the Abbasid movement is right?"
+        options:
+          - { id: kufa, text: "It was directed from Kufa and aimed at Khurasan.", correct: true, feedback: "Yes. Both places are named in the record." }
+          - { id: dam, text: "It was directed from Damascus and aimed at Kufa.", feedback: "Damascus was the capital of the Umayyads, the family that was replaced." }
+          - { id: bag, text: "It was directed from Baghdad and aimed at Damascus.", feedback: "Work on Baghdad began after the change of 750." }
+        unsure: "Which city in these sentences was founded after 750?"
+        hint: "Ask where the movement was run from, then where it was aimed."
+      - id: ih-g07.u3.cb.2
+        goal: ih-g07.u3.o4
+        kind: meaning
+        rationale: "Meaning of a span of years, from lesson 12."
+        type: choice
+        prompt: "\"Harun al-Rashid was caliph from 786 to 809.\" What does this span tell you about the year 800?"
+        options:
+          - { id: in, text: "He was caliph in that year, since it lies between the two ends.", correct: true, feedback: "Yes. A year inside a span belongs to it." }
+          - { id: start, text: "He became caliph in that year, since it is a round number.", feedback: "The span gives 786 as the start." }
+          - { id: event, text: "Something important happened to him in that year of his rule.", feedback: "A span gives a start and an end. It names no event inside." }
+        unsure: "Put 786, 800 and 809 on a line."
+        hint: "Ask where the year sits compared with both ends."
+      - id: ih-g07.u3.cb.3
+        goal: ih-g07.u3.o3
+        kind: source
+        show: "q:49:6"
+        rationale: "Reading 49:6 for what it says, linked to checking before accepting a claim, from lesson 11."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: verify, text: "Check news brought by a wrongdoer, so as not to harm people in ignorance.", correct: true, feedback: "Yes. It tells to verify, and gives the reason." }
+          - { id: reject, text: "Reject news brought by a wrongdoer at once, without looking into it.", feedback: "The verse says to verify it, which means looking into it." }
+          - { id: accept, text: "Accept news when many people repeat it, even if a wrongdoer began it.", feedback: "The verse says nothing about how many repeat it. It asks for checking." }
+        unsure: "Find the thing the verse tells believers to do with the news."
+        hint: "Look for the instruction and the reason that follows it."
+      - id: ih-g07.u3.cb.4
+        goal: ih-g07.u3.o1
+        kind: apply
+        rationale: "Applying the two parts of Abbasid rule to a new year, from lesson 9."
+        type: choice
+        prompt: "Abbasid caliphs ruled from 750 to 1258. Up to about 945 their authority slowly declined; after that their power was mostly nominal. What fits the year 1000?"
+        options:
+          - { id: name, text: "There was an Abbasid caliph, with power that was mostly in name.", correct: true, feedback: "Yes. 1000 is inside the span and after about 945." }
+          - { id: full, text: "There was an Abbasid caliph, with all the power of the early years.", feedback: "1000 is after about 945." }
+          - { id: ended, text: "Abbasid rule had ended, because their power had by then declined.", feedback: "Less power is not an end. The span runs to 1258." }
+        unsure: "Compare 1000 with 1258 and then with 945."
+        hint: "Ask who held the title, and how much power went with it."
+      - id: ih-g07.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, in a new setting."
+        type: sort
+        prompt: "A made-up note: \"The school garden has a new gardener. The pond is still there.\" Sort the sentences."
+        categories:
+          - { id: shown, label: The note shows it }
+          - { id: not, label: The note does not show it }
+        items:
+          - { id: gardener, text: The gardener is someone new., category: shown, feedback: "The first sentence says so." }
+          - { id: pond, text: The pond has carried on., category: shown, feedback: "The note says it is still there." }
+          - { id: flowers, text: All the flowers have been changed., category: not, feedback: "Flowers are not mentioned." }
+          - { id: same, text: Everything else is as it was., category: not, feedback: "The note speaks only of the gardener and the pond." }
+        hint: "Find the words in the note that back each sentence."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

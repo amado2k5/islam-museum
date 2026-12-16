@@ -1,0 +1,149 @@
+id: ih-g07.u2.l5
+unit: ih-g07.u2
+number: 5
+slug: a-camp-that-stayed
+title: A camp that stayed
+question: What is a garrison town?
+outcome:
+  id: ih-g07.u2.o1
+  can: say what a garrison camp is and keep a camp's beginning apart from what the town was later
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: garrison, term: garrison, plain: "a group of soldiers kept in a place" }
+  - { id: ramparts, term: ramparts, plain: "thick walls or banks built round a place to defend it" }
+  - { id: qasr, term: qasr, plain: "here, the governor's fortified house" }
+sources: ["w:museum-kufa-basra"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami finds one line in a class fact file: "Kufa began as a garrison camp." He starts to draw it. He draws tall walls, wide streets and a great market, all finished on the first day.
+
+          His partner Lina asks, "Which of those did the line tell you?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does the line "Kufa began as a garrison camp" tell you?
+        options:
+          - id: start
+            text: It started as a place where soldiers were kept, and it may have changed later.
+            correct: true
+            feedback: "Yes. The line is about the beginning. It leaves open what the place became."
+          - id: whole
+            text: It had the buildings of a full town from the first day that soldiers came.
+            feedback: "The line says camp, and says began. It gives no list of buildings for the first day."
+          - id: fort
+            text: It was a strong fort, with thick walls built all round it from the start.
+            feedback: "A garrison is about soldiers being kept there. The line says nothing about walls."
+        unsure: "Look at the word began. What does it tell you about, and what does it leave out?"
+        hint: "Ask which moment in the life of the place the line is about."
+
+  - id: read
+    title: Read the record
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: garrison
+      - type: text
+        text: |
+          The museum's record says that Kufa and Basra, two places in Iraq, both began as garrison camps. It traces both to 17 AH, which is 638 CE. AH counts years from the Hijrah, and CE is the common calendar.
+
+          In this lesson a *garrison town* means a town that grew from such a camp. A camp is where something starts. A town is what may grow there.
+
+          The record also describes Kufa in Umayyad times, after its beginning. It had no ramparts. At its centre were the main mosque where people gathered, the governor's fortified house, an open ground and markets. Homes of different groups spread out from the centre.
+      - type: gloss
+        term: ramparts
+      - type: gloss
+        term: qasr
+      - type: figure
+        asset: ih-g07-u2-kufa-centre
+      - type: more
+        title: Where this comes from
+        source: "w:museum-kufa-basra"
+        text: "The facts here are from the Islam Museum record on Kufa and Basra, told in the school's words. The record describes a later Kufa; it does not give a picture of the camp on its first day."
+      - type: example
+        title: A worked example
+        setup: "Take the line: \"Umayyad Kufa had markets at its centre.\""
+        moves:
+          - { label: Which time, text: "Umayyad times, after the camp had begun." }
+          - { label: What it shows, text: "Markets were part of the centre then." }
+          - { label: What it does not show, text: "That the markets were there on the first day." }
+
+  - id: try
+    title: Keep the times apart
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Lina makes a card from the record: "Kufa began as a garrison camp, traced to 638 CE. In Umayyad times it had no ramparts, and its centre held a mosque, a qasr, open ground and markets."
+      - type: sort
+        id: sort-times
+        evidence: guided
+        prompt: "Use only Lina's card. Where does each sentence belong?"
+        categories:
+          - { id: begin, label: About the beginning }
+          - { id: later, label: About Umayyad times }
+          - { id: none, label: The card does not say }
+        items:
+          - { id: camp, text: Kufa was a garrison camp., category: begin, feedback: "The card says it began as one." }
+          - { id: walls, text: Kufa had no ramparts., category: later, feedback: "The card gives this for Umayyad times." }
+          - { id: market, text: Kufa had markets at its centre., category: later, feedback: "Markets are in the list for Umayyad times." }
+          - { id: first, text: The markets opened on the first day., category: none, feedback: "No line gives a first day for the markets." }
+        hint: "For each one, ask which part of the card it comes from, if any."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is easy to think that a camp was a city from the first day. A place can change a great deal after it starts. So when you read about a town, ask: *which time is this sentence about?* A later description is good evidence for that later time. It is not, on its own, a picture of the start.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up note says: \"Reed Ford began as a garrison camp. A later traveller saw a large market there.\" What can you fairly say?"
+        options:
+          - id: later
+            text: There was a market by the traveller's time. The note does not say when it began.
+            correct: true
+            feedback: "Yes. You keep what was seen at the later time and leave the start open."
+          - id: always
+            text: The market was there from the start, because camps always have large markets.
+            feedback: "The note says nothing like that about camps. The market is reported for a later time."
+          - id: never
+            text: There was no market at the start, because a camp is never a place for trading.
+            feedback: "The note does not tell you this either. You cannot fill the first day with a yes or a no."
+        reason:
+          prompt: Why is that fair?
+          options:
+            - { id: time, text: "The traveller's sight belongs to a later time than the camp's beginning.", correct: true, feedback: "Yes. Each sentence speaks for its own time." }
+            - { id: trust, text: "A traveller's report is weaker than any line about how a place began.", feedback: "Neither line is ranked here. The point is that they speak about different times." }
+            - { id: size, text: "A large market takes so long to grow that it can tell us nothing at all.", feedback: "It does tell you something: a market was there when the traveller saw it." }
+        unsure: "Which sentence in the note is about the start, and which is about later?"
+        hint: "Ask when each thing in the note was true."
+        retry:
+          prompt: "Another one. A made-up note says: \"Hill Camp began as a garrison camp. A later map marks a school there.\" What can you fairly say?"
+          options:
+            - { id: map, text: "The map marks a school there later; the start of the school is not given.", correct: true, feedback: "Yes. The map speaks for its own time." }
+            - { id: early, text: "The soldiers built the school first, since the map shows it in the camp.", feedback: "The map is later, and it names no builder." }
+            - { id: wrong, text: "The map must be mistaken, since a camp could not ever come to have a school.", feedback: "A camp can grow and change. Nothing here shows the map is wrong." }
+
+recall:
+  - { id: ih-g07.u2.l5.r1, q: "What is a garrison?", a: "A group of soldiers kept in a place." }
+  - { id: ih-g07.u2.l5.r2, q: "How does the record describe Kufa in Umayyad times?", a: "No ramparts; at the centre the gathering mosque, the governor's fortified house, an open ground and markets, with homes of groups spreading out." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes: "The beginning" and "Umayyad times". Write what the record says about Kufa in each. Under the boxes, write one thing you would like to know about the first day that the record does not tell you.

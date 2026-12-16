@@ -1,0 +1,69 @@
+id: ih-g07.exhibition
+title: Two cities in the year 800
+minutes: 45
+intro: |
+  This is the last piece of the course. You draw two sketch maps, Baghdad and Córdoba in 800 CE, choose a source for each feature, and write what is alike, what differs and what is uncertain.
+
+  Nobody collects your work and there is nothing to upload. At the end you compare it with two models and improve one claim.
+steps:
+  - title: Choose your cards.
+    text: "Pick one source card, one place card and one case card. About 5 minutes."
+  - title: Draw Baghdad in 800.
+    text: "Draw the river, the Round City with its four gates, the palace and mosque at the centre, al-Karkh and al-Rusafa. Mark it a sketch, not to scale. About 10 minutes."
+  - title: Draw Córdoba in 800.
+    text: "Draw the river and the Great Mosque near it on the right bank. Mark the palace as recorded later. About 10 minutes."
+  - title: Label what is known.
+    text: "Give each feature its source and write what you are unsure of. About 5 minutes."
+  - title: Compare.
+    text: "Write one likeness and one difference, each pointing to a feature and a source. About 10 minutes."
+  - title: Check and revise.
+    text: "Read the models and the checklist. Change one claim that says more than the source. About 5 minutes."
+cards:
+  sources:
+    - { id: src-baghdad, label: "Founding Baghdad", ref: "w:museum-baghdad", prompt: "Work began in 762; the Round City was finished by 766. What does that fix for a map of 800?" }
+    - { id: src-cordoba, label: "The Great Mosque", ref: "w:museum-cordoba-mosque", prompt: "Abd al-Rahman I began it in 787-788; Hisham I completed it. Was it there in 800?" }
+    - { id: src-rulers, label: "Who ruled where", ref: "w:museum-abbasids", prompt: "Córdoba's rulers were independent of the Abbasids. Retell that." }
+    - { id: src-books, label: "A library", ref: "w:museum-bayt-al-hikma", prompt: "What does the record say about the House of Wisdom, and what is uncertain?" }
+  places:
+    - { id: place-gate, label: "A city gate", prompt: "A gate on a road. What can it tell you about where people went?", caution: "Do not invent traffic." }
+    - { id: place-mosque, label: "A congregational mosque", prompt: "A mosque where the community prays on Friday. Where does it sit on each map?", caution: "Do not describe how it looked unless a source says." }
+    - { id: place-river, label: "A river", prompt: "A river beside a city. What is on each side of it?", caution: "Only the sides a source states." }
+    - { id: place-market, label: "A market quarter", prompt: "A market district. Where did Baghdad's move to?", caution: "Say nothing about goods." }
+  cases:
+    - { id: case-friend, label: "A friend's claim", prompt: "A friend says Córdoba was ruled from Baghdad." }
+    - { id: case-poster, label: "A poster", prompt: "A poster shows Baghdad in 800 with a mosque and markets in the middle of the Round City." }
+    - { id: case-later, label: "A later picture", prompt: "A modern picture of Córdoba shows features from the year 1000 as if they were there in 800." }
+    - { id: case-size, label: "The bigger city", prompt: "A classmate asks which city was bigger in 800." }
+example:
+  theme: "How can two cities be compared at one date?"
+  source: "w:museum-baghdad says the Round City was complete by 766, so it belongs on a map of 800."
+  place: "A congregational mosque: at the centre of the Round City, and near the river in Córdoba."
+  case: "A friend says Córdoba was ruled from Baghdad; the record says its rulers were independent."
+  link: "Both cities had a great mosque by 800, while their rulers were different."
+models:
+  - level: clear
+    label: "Both cities had a great mosque by 800. Baghdad's sits at the centre of the Round City; Córdoba's is near the river. My sketches are not to scale. One thing I do not know: how big Córdoba's mosque was in 800 compared with later."
+    comment: "Clear. It names a likeness, places each mosque and admits an unknown. To make it strong, cite a source for each feature."
+  - level: strong
+    label: "Likeness: each city had a great mosque by 800 (Baghdad finished 766; Córdoba's begun 787-788 and completed by Hisham I, who ruled to 796). Difference: Baghdad had a round walled centre with four gates; my records give no round plan for Córdoba. Unsure: the palace west of the Córdoba mosque is recorded later. Sketches not to scale. I removed \"Córdoba was smaller\": no source here says so."
+    comment: "Strong. Each feature has a date and source, unknowns are marked and an unsupported claim was removed."
+rubric:
+  - criterion: One date
+    look: "My maps mix things from different times."
+    clear: "Both maps are for 800 and say so."
+    strong: "I mark anything recorded only later."
+  - criterion: Sources
+    look: "My features have no source."
+    clear: "Each feature has a source."
+    strong: "I say what the source does not say."
+  - criterion: Sketch honesty
+    look: "My map looks measured but is not."
+    clear: "It says it is a sketch, not to scale."
+    strong: "It has a key and a note of unknowns."
+  - criterion: Comparison
+    look: "I list each city with no link."
+    clear: "I give a likeness and a difference."
+    strong: "Each claim points to a feature on both maps."
+paper: "Draw both maps on one sheet side by side, with a key underneath and three lines: alike, different, unsure."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

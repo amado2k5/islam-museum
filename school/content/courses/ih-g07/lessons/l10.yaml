@@ -1,0 +1,156 @@
+id: ih-g07.u3.l10
+unit: ih-g07.u3
+number: 10
+slug: the-change-of-750
+title: One change, not every change
+question: What happened in 750?
+outcome:
+  id: ih-g07.u3.o2
+  can: say what changed in 750 and name something that did not all change at once
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: movement, term: movement, plain: "people working together toward a shared aim" }
+  - { id: continue, term: continue, plain: "to carry on, instead of stopping or being swapped for something else" }
+sources: ["w:museum-abbasids", "w:museum-umayyads", "w:museum-cordoba-mosque", "w:museum-kufa-basra"]
+
+steps:
+  - id: open
+    title: A new name at the top
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil, Maya, reads: "In 750 the Abbasids replaced the Umayyads." She says, "So in that year everything became new."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The sentence says one family replaced another as rulers. What does it tell you for certain?
+        options:
+          - id: rulers
+            text: The family holding the rule changed in that year.
+            correct: true
+            feedback: "Yes. That is what the sentence states. Anything else needs its own evidence."
+          - id: all
+            text: Daily life, language and buildings all changed in that year.
+            feedback: "The sentence is about who ruled. It says nothing about homes, speech or buildings."
+          - id: same
+            text: Nothing at all changed, since there were caliphs before and after.
+            feedback: "Something did change: the family. Ask what stayed and what changed, one at a time."
+        unsure: "Look at the words around 'replaced'. Who replaced whom?"
+        hint: "Ask what the sentence names, and what it does not name."
+
+  - id: read
+    title: Read the record
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          The Umayyad caliphate ruled from 661 to 750. It was centred in Syria, and its capital was Damascus.
+
+          The Abbasid *movement* was directed from the town of Kufa and aimed at Khurasan. In 750, which is 132 in the Hijri calendar, the Abbasids replaced the Umayyads as caliphs. This lesson does not tell the story of how that happened. It asks a different question: what was different afterwards, and what was not?
+      - type: gloss
+        term: movement
+      - type: text
+        text: |
+          Some things did *continue*. The new rulers were also called caliphs. In al-Andalus, in southern Spain, a member of the Umayyad family, Abd al-Rahman I, ruled from 756. His line ruled independently of the Abbasids. So a new family held the caliphate, yet one land went its own way.
+      - type: gloss
+        term: continue
+      - type: figure
+        asset: ih-g07-u3-changed-continued
+      - type: more
+        title: How people have judged the Umayyads
+        text: "In Muslim tradition the image of the Umayyads is largely negative, with milder voices; Umar II, for example, is often praised. Historians note that most surviving accounts were written later. This lesson gives no verdict."
+        source: "w:museum-umayyads"
+      - type: more
+        title: Where the other facts come from
+        text: "The movement and the year come from the Islam Museum's record of the Abbasid caliphate."
+        source: "w:museum-abbasids"
+      - type: more
+        title: The line in al-Andalus
+        text: "The record of the Great Mosque of Córdoba says Abd al-Rahman I ruled from 756 and that his line ruled independently of the Abbasids until the early eleventh century."
+        source: "w:museum-cordoba-mosque"
+      - type: example
+        title: A worked example
+        setup: "Test the claim: \"After 750 there was no Umayyad ruler anywhere.\""
+        moves:
+          - { label: Find a clue, text: "A member of the Umayyad family ruled in al-Andalus from 756." }
+          - { label: Compare, text: "756 is after 750." }
+          - { label: Answer, text: "The claim does not hold. The Umayyads lost the caliphate, but the family still had a ruler in one land." }
+
+  - id: try
+    title: Changed or carried on?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: changed
+        evidence: guided
+        prompt: "Use only the lesson. What does it show about each sentence?"
+        categories:
+          - { id: changed, label: The lesson shows a change }
+          - { id: carried, label: The lesson shows it carried on }
+          - { id: unsaid, label: The lesson does not say }
+        items:
+          - { id: family, text: Which family held the caliphate, category: changed, feedback: "It passed from the Umayyads to the Abbasids." }
+          - { id: title, text: Calling the ruler a caliph, category: carried, feedback: "Umayyad and Abbasid rulers both had this title." }
+          - { id: line, text: An Umayyad ruling somewhere, category: carried, feedback: "Abd al-Rahman I ruled in al-Andalus from 756." }
+          - { id: food, text: What families ate at home, category: unsaid, feedback: "Nothing in the lesson speaks about food, either way." }
+        hint: "Find the sentence that speaks of each thing. If there is none, say so."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Maya thought a new dynasty meant that everything changed at once. A change at the top is one change. Other things may carry on, change slowly or change in one place and not another. To know which, look for evidence about that thing. If you find none, you can say, "I do not know yet." That is a fair answer, and it tells you what to look for next.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up notice says: \"From Monday the reading club has a new leader. Meetings stay in Room 2.\" Which statement keeps to the notice?"
+        options:
+          - id: part
+            text: The leader changes and the room stays; the notice says nothing about the books.
+            correct: true
+            feedback: "Yes. It names the change, the thing that carries on and the gap."
+          - id: books
+            text: The leader changes and the room stays, so the new leader will pick new books.
+            feedback: "A new leader might, or might not. The notice says nothing about books."
+          - id: same
+            text: The room stays, so the club will carry on in every way just as it did before.
+            feedback: "One thing carrying on does not show that all things do. The leader is changing."
+        reason:
+          prompt: Why is that the careful statement?
+          options:
+            - { id: each, text: "Each thing needs its own evidence, and the notice gives it for two things.", correct: true, feedback: "Yes. You do not let one change or one constant speak for the rest." }
+            - { id: lead, text: "When a leader changes, the other things in a club change along with it.", feedback: "That is a guess. The notice itself shows one thing that stays." }
+            - { id: most, text: "When the room stays, most other things can safely be taken as unchanged.", feedback: "The room is evidence about the room only." }
+        unsure: "List what the notice mentions. What is left off the list?"
+        hint: "Ask about the leader, the room and the books one at a time."
+        retry:
+          prompt: "Another one. \"The shop on the corner has a new owner. It still opens at eight.\" Which statement keeps to this?"
+          options:
+            - { id: ok, text: "The owner changed and the opening time did not; prices are not mentioned.", correct: true, feedback: "Yes. You said what changed, what carried on and what is not stated." }
+            - { id: price, text: "The owner changed, so the prices inside will have changed as well.", feedback: "Nothing is said about prices." }
+            - { id: none, text: "It opens at eight as before, so nothing about the shop has changed.", feedback: "The owner is new, so something has changed." }
+
+recall:
+  - { id: ih-g07.u3.l10.r1, q: "What happened in the year 750?", a: "The Abbasids replaced the Umayyads as caliphs. Their movement had been directed from Kufa and aimed at Khurasan." }
+  - { id: ih-g07.u3.l10.r2, q: "Name one thing that shows that not everything changed at once.", a: "A member of the Umayyad family ruled in al-Andalus from 756. Also, the new rulers were still called caliphs." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns: "Changed", "Carried on" and "Not said". Put in: the ruling family; the title caliph; an Umayyad ruler in al-Andalus; the food people ate. Beside each of the first three, write the clue you used.
+
+explore:
+  - title: Kufa again
+    text: "Kufa began as a garrison camp, traced to the year 638, and the Abbasid movement was directed from it. Write one thing this tells you and one thing it does not tell you about the people of Kufa."
+    source: "w:museum-kufa-basra"
+    answer: "It tells you where the movement was directed from. It does not tell you what each person in Kufa thought of it."

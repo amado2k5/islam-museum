@@ -1,0 +1,146 @@
+id: ih-g07.u4.l16
+unit: ih-g07.u4
+number: 16
+slug: baghdad-on-both-banks
+title: Both banks of the river
+question: How does a city grow beyond its walls?
+outcome:
+  id: ih-g07.u4.o4
+  can: show with dated examples that Baghdad spread beyond the Round City and onto both banks
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: bank, term: bank, plain: "the land along one side of a river" }
+  - { id: quarter, term: quarter, plain: "a named part of a city" }
+  - { id: rusafa, term: al-Rusafa, plain: "al-Mahdi's quarter, which grew on the east bank of the Tigris" }
+sources: ["w:museum-baghdad"]
+
+steps:
+  - id: open
+    title: Outside the circle
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Omar draws the Round City, colours it in and writes under it, "Baghdad." His cousin asks, "Is there nothing of Baghdad outside your circle?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would be the best way to find out whether Omar's label is right?
+        options:
+          - id: read
+            text: Look for dated records of building or trade outside the walls.
+            correct: true
+            feedback: "Yes. Such records would show whether the city reached further, and from when."
+          - id: walls
+            text: Accept it, since a city's walls always mark where the city ends.
+            feedback: "Walls mark something, but people may live and trade outside them. This needs checking."
+          - id: today
+            text: Look at how large the city is today and draw it that size.
+            feedback: "A city today does not show its size more than a thousand years ago."
+        unsure: "What could show that something was part of the city, though outside the walls?"
+        hint: "Ask for evidence from that time about places beyond the walls."
+
+  - id: read
+    title: Follow the dates
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "w:museum-baghdad"
+        teach_heading: What the record says
+        teach: |
+          The Round City stood on the west bank of the Tigris and was finished by 766. On the east bank, al-Mahdi's quarter, al-Rusafa, grew from 768 to 773, with a palace, a mosque and markets. In 773 the markets of the Round City moved out to al-Karkh, to the south.
+        applies: |
+          So by 800 a sketch of Baghdad needs more than the circle.
+      - type: gloss
+        term: bank
+      - type: gloss
+        term: quarter
+      - type: gloss
+        term: rusafa
+      - type: text
+        text: |
+          Cities change after their first plan. A later event can add to them. Harun al-Rashid, caliph from 786 to 809, rebuilt the mosque of the Round City in 807. From 836 to 892 the caliphs lived at Samarra instead. Both dates are after 800, so a sketch of the year 800 does not show them as having happened yet.
+      - type: figure
+        asset: ih-g07-u4-two-banks
+      - type: example
+        title: A worked example
+        setup: "Should al-Rusafa appear on a sketch of Baghdad in 800?"
+        moves:
+          - { label: Find the date, text: "It grew from 768 to 773." }
+          - { label: Compare, text: "Those years come before 800." }
+          - { label: Find the place, text: "Draw it on the east bank, across the river from the Round City." }
+
+  - id: try
+    title: Put the changes in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: growth
+        evidence: guided
+        prompt: Put these from earliest to latest.
+        items:
+          - { id: work, text: "Work on Baghdad begins (762)." }
+          - { id: round, text: "The Round City is finished (by 766)." }
+          - { id: karkh, text: "The markets move to al-Karkh (773)." }
+          - { id: mosque, text: "The Round City mosque is rebuilt (807)." }
+          - { id: samarra, text: "The caliphs begin living at Samarra (836)." }
+        orders:
+          - [work, round, karkh, mosque, samarra]
+        why: "A smaller year comes earlier. The first three fall before 800 and the last two after it."
+        hint: "Compare the years, one pair at a time."
+
+  - id: repair
+    title: The circle is one part
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is easy to think that the Round City is all of Baghdad, because its shape is so clear. The record shows more: al-Karkh to the south and al-Rusafa across the river. A better label for Omar's circle is "the Round City, one part of Baghdad".
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Notes on a made-up town: a walled core was finished first. Ten years later a bakery street opened outside the south wall. Twenty years later houses and a hall stood across the stream.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A sketch is to show the town twenty-five years after the core was finished. What goes on it?
+        options:
+          - id: all
+            text: The walled core, the bakery street and the buildings across the stream.
+            correct: true
+            feedback: "Yes. All three had appeared by that time."
+          - id: core
+            text: The walled core alone, because it was the town's first and main part.
+            feedback: "Being first does not make it the whole town. The notes add two more areas before the chosen time."
+          - id: new
+            text: The buildings across the stream alone, because they are the newest.
+            feedback: "The sketch shows what existed at that time, not only the latest addition."
+        reason:
+          prompt: What is the rule you used?
+          options:
+            - { id: by, text: "Include what the notes place there by the sketch's date.", correct: true, feedback: "Yes. Fix the date, then check each part against it." }
+            - { id: inside, text: "Include what the walls surround, and anything joined to them.", feedback: "Walls do not decide what belongs. The buildings across the stream are not joined." }
+            - { id: big, text: "Include everything a town usually gains as it grows larger.", feedback: "Only what the notes report should go on. Usual things are guesses." }
+        unsure: "Compare the number of years for each part with twenty-five."
+        hint: "Test each area against the date of the sketch."
+        retry:
+          prompt: "Another one. A park opened with a pond. Five years later a path was added beyond its fence, and after fifteen years a tea hut. What goes on a plan of year ten?"
+          options:
+            - { id: two, text: "The park with its pond and the path beyond the fence.", correct: true, feedback: "Yes. Both existed by year ten and the hut did not." }
+            - { id: three, text: "The park with its pond, the path and the tea hut as well.", feedback: "The hut came after year ten." }
+            - { id: one, text: "The park with its pond only, since the path is outside the fence.", feedback: "Being outside the fence does not remove it. It existed by year ten." }
+
+recall:
+  - { id: ih-g07.u4.l16.r1, q: "Name two parts of Baghdad beyond the Round City, and where each was.", a: "Al-Karkh, south of the Round City, and al-Rusafa, on the east bank of the Tigris." }
+  - { id: ih-g07.u4.l16.r2, q: "Why should a sketch of 800 not show the mosque as already rebuilt?", a: "Harun al-Rashid rebuilt it in 807, which is after 800." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a river running down the page, with north at the top. On the left draw a circle for the Round City and write al-Karkh below it. On the right write al-Rusafa. Beside each, write its date from this lesson. Add "sketch, not to scale".

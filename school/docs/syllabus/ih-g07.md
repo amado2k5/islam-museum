@@ -43,11 +43,12 @@ Umayyads. Historians divide their rule: to about 945 authority gradually decline
 nominal power.
 **w:museum-baghdad** — Al-Mansur founded Baghdad on the Tigris: work began 762 (145 AH); palace, mosque and offices
 were finished by 763, and the Round City by 766. It was called Madinat al-Salam. Round city: a ditch, walls, four
-equidistant gates: Khurasan (north-east), Basra (south-west), Syria (north-west), Kufa (south-east); caliph's
+equidistant gates: Khurasan (north-east), Basra (south-east), Syria (north-west), Kufa (south-west) (Basra and Kufa follow Le Strange, 1900; the museum record has them swapped); caliph's
 palace and great mosque at the centre. It was built on the west bank, where a village called Baghdad had been. In 773
 the markets were moved out to al-Karkh, south of the Round City. Al-Mahdi's quarter, al-Rusafa, grew on the east
 bank (768–773) with a palace, mosque and markets. Harun al-Rashid (caliph 786–809) rebuilt the Round City mosque in
 807. From 836 to 892 the caliphs lived at Samarra. An Indian astronomical text reached the court around 770.
+Also from the museum records: rule was centred in Syria mainly because Muawiya had held it for over twenty years and it had a large Arab population; al-Mansur chose the site of Baghdad for military, economic and climate reasons (a fertile plain on both sides of the river, the Khurasan road, caravan routes with monthly fairs, canals, a central position, a temperate climate).
 **w:museum-bayt-al-hikma** — The House of Wisdom was a library in Baghdad; al-Rashid laid its foundation and
 al-Mamun (caliph 813–833) developed it. Books on medicine and other subjects were translated, from Greek and Persian;
 scribes copied. Its system and exact place are uncertain.

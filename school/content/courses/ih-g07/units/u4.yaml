@@ -1,0 +1,251 @@
+id: ih-g07.u4
+number: 4
+slug: unit-4
+title: The Round City
+question: What did al-Mansur build?
+intro: |
+  A circle with a ditch, walls and four named gates: al-Mansur's city at Baghdad is easy to picture. In this unit you separate what a record says from what you imagine or infer, and find out why the circle is not the whole of Baghdad.
+lessons: [ih-g07.u4.l13, ih-g07.u4.l14, ih-g07.u4.l15, ih-g07.u4.l16]
+likely_error: "Thinking that the Round City is all of Baghdad."
+repair: "The city spread on both banks of the Tigris: al-Karkh lay south of the Round City and al-Rusafa grew on the east bank."
+summary_points:
+  - "Work on Baghdad began in 762 CE (145 AH) and the Round City was finished by 766, on the west bank of the Tigris."
+  - "It had a ditch, walls and four named gates, with the caliph's palace and great mosque at the centre."
+  - "A gate's name is recorded; where its road went is something we infer."
+  - "The markets moved to al-Karkh in 773. The record used here gives no reason."
+  - "Al-Rusafa grew on the east bank, so the Round City was one part of Baghdad."
+key_visual: ih-g07-u4-round-city
+handout:
+  title: More than a circle
+  task: |
+    Draw a sketch of Baghdad as it was by 800: the river, the Round City, al-Karkh and al-Rusafa. Use a solid line for what the record says. Add one thing you infer with a dashed line, and one question the record leaves open. Write "not to scale".
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g07.u4.inv
+  title: The guidebook check
+  minutes: 20
+  brief: "A made-up pupil has written a page about Baghdad for a class guidebook. Check it against record cards and produce a corrected page with a sketch."
+  steps:
+    - id: cards
+      title: Check the first lines
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Record card 1: Work on Baghdad began in 762. The Round City was finished by 766, on the west bank of the Tigris.
+
+            Record card 2: It had a ditch, walls and four equally spaced gates, named Khurasan, Basra, Syria and Kufa. The caliph's palace and great mosque stood at the centre.
+        - type: sort
+          id: page-sort
+          evidence: guided
+          prompt: These lines are from the pupil's page. Test each against cards 1 and 2.
+          categories:
+            - { id: rec, label: On the cards }
+            - { id: inf, label: Worked out from a gate name }
+            - { id: no, label: Not supported }
+          items:
+            - { id: ditch, text: A ditch and walls went around the city., category: rec, feedback: "Card 2 says so." }
+            - { id: west, text: The Round City was on the west bank., category: rec, feedback: "Card 1 says so." }
+            - { id: syria, text: The road through the Syria gate headed towards Syria., category: inf, feedback: "Likely from the name, but no card describes the road." }
+            - { id: gold, text: The palace had a golden roof., category: no, feedback: "No card mentions a roof or gold." }
+            - { id: day, text: The whole city was built in one year., category: no, feedback: "Card 1 gives work from 762 and completion by 766." }
+          hint: "Ask which card says it. If none, ask whether a gate name points to it."
+    - id: rest
+      title: Read two more cards
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Record card 3: From 768 to 773 al-Mahdi's quarter, al-Rusafa, grew on the east bank, with a palace, mosque and markets.
+
+            Record card 4: In 773 the markets of the Round City were moved out to al-Karkh, to the south.
+        - type: choice
+          id: all-line
+          evidence: guided
+          prompt: The page says, "Everything in Baghdad was inside the circle." Which correction fits cards 3 and 4?
+          options:
+            - { id: both, text: "Parts of the city lay to the south and on the east bank as well.", correct: true, feedback: "Yes. Al-Karkh was south and al-Rusafa was across the river." }
+            - { id: moved, text: "The whole city left the circle and moved to the east bank in 773.", feedback: "Card 4 moves the markets, and they went south. Card 3 is a quarter that grew." }
+            - { id: south, text: "Everything outside the circle lay to the south of it, in al-Karkh.", feedback: "Card 3 places al-Rusafa on the east bank." }
+          unsure: "Where does each card place its part of the city?"
+          hint: "Note the direction on each card."
+    - id: write
+      title: Write the corrected page
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A line to repair: \"The markets moved because they were crowded.\""
+          moves:
+            - { label: Keep, text: "The markets moved to al-Karkh in 773." }
+            - { label: Mark, text: "Crowding is a possible reason. No card gives a reason." }
+        - type: teachback
+          id: guide-page
+          prompt: "Write a short guidebook page on Baghdad by 800 with a sketch. Include the Round City, one inference about a gate and both areas beyond the walls."
+          model: |
+            By 766 al-Mansur's Round City stood on the west bank of the Tigris, with a ditch, walls, four named gates and the palace and great mosque at the centre. The road from the Khurasan gate probably led towards Khurasan. Al-Rusafa grew on the east bank from 768 to 773. In 773 markets moved to al-Karkh, south of the circle; the cards give no reason. (Sketch, not to scale.)
+          criteria:
+            - "The sketch shows the circle, al-Karkh to the south and al-Rusafa on the east bank."
+            - "An inference is marked with a word such as probably."
+            - "No reason or detail is added that the cards do not give."
+        - type: choice
+          id: final-check
+          evidence: independent
+          prompt: "A reader asks, \"Why did the markets move?\" Which answer matches the cards?"
+          options:
+            - { id: gap, text: "The cards say when and where they moved, but give no reason.", correct: true, feedback: "Yes. You can add that another named work would need checking." }
+            - { id: room, text: "The cards show that the circle had grown too small for trading.", feedback: "No card speaks of size or room." }
+            - { id: rus, text: "The cards show that they moved so as to serve al-Rusafa's people.", feedback: "Al-Karkh is to the south; al-Rusafa had its own markets. No card links them." }
+          unsure: "Look at card 4 again. Is there a \"because\"?"
+          hint: "Search the cards for a stated reason."
+          retry:
+            prompt: "Another one. A card says, \"In June the library desk moved upstairs.\" A reader asks why. What matches the card?"
+            options:
+              - { id: nr, text: "The card gives the month and the new place, but no reason.", correct: true, feedback: "Yes. It answers from the card and names the gap." }
+              - { id: quiet, text: "The card shows that upstairs was quieter and better for reading.", feedback: "The card says nothing about noise." }
+              - { id: none, text: "The card proves that the desk was moved without any reason.", feedback: "No reason written is not proof that there was none." }
+  product: "A corrected guidebook page about Baghdad by 800 with a labelled sketch."
+  self_check:
+    - "My sketch shows parts of the city outside the circle."
+    - "I marked my inference so a reader can tell it from a recorded fact."
+    - "I gave no reason for the markets moving as if it were known."
+  paper: "Copy the four cards onto slips. Sort the page's lines under them, then write and draw your corrected page on a clean sheet."
+checks:
+  a:
+    id: ih-g07.u4.ca
+    title: Check A
+    items:
+      - id: ih-g07.u4.ca.1
+        goal: ih-g07.u4.o1
+        kind: recall
+        rationale: "Recall of what stood at the centre of the Round City, from lesson 13."
+        type: choice
+        prompt: "What does the record place at the centre of the Round City?"
+        options:
+          - { id: pm, text: "The caliph's palace and the great mosque.", correct: true, feedback: "Yes. Both stood at the centre." }
+          - { id: mk, text: "The main markets and the storehouses.", feedback: "The record speaks of markets that later moved out to al-Karkh; it does not put them at the centre." }
+          - { id: br, text: "The river crossing and the four gates.", feedback: "The gates were spaced around the city, and the river was beside it." }
+        unsure: "Two buildings stood there: one for the ruler and one for prayer."
+        hint: "Ask what a sketch of the middle of the circle should show."
+      - id: ih-g07.u4.ca.2
+        goal: ih-g07.u4.o2
+        kind: meaning
+        rationale: "Meaning of inference, from lesson 14."
+        type: choice
+        prompt: "What makes a statement an inference?"
+        options:
+          - { id: work, text: "It is worked out from clues and could turn out to be wrong.", correct: true, feedback: "Yes. It goes a step beyond what is written or seen." }
+          - { id: read, text: "It is written in a record, so a reader can point to the words.", feedback: "That describes what is recorded." }
+          - { id: false, text: "It has been shown to be untrue by someone who checked it.", feedback: "An inference may well be right. It is just not yet shown." }
+        unsure: "Think of a gate called River Gate and the road beyond it."
+        hint: "Ask whether it is written, worked out or disproved."
+      - id: ih-g07.u4.ca.3
+        goal: ih-g07.u4.o3
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says and linking it to not stating unchecked reasons, from lesson 15."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It states the instruction and what will be asked about." }
+          - { id: silent, text: "Do not speak about anything from the past, since nobody today saw or heard it happen.", feedback: "The verse speaks of following without knowledge. It does not forbid speaking about the past." }
+          - { id: many, text: "Follow what you hear from many people, since hearing is one way of gaining knowledge.", feedback: "The verse does not say that numbers make something known. It says hearing will be asked about." }
+        unsure: "Read the first part for the instruction and the second for what will be asked about."
+        hint: "Match each part of a statement with words in the verse."
+      - id: ih-g07.u4.ca.4
+        goal: ih-g07.u4.o4
+        kind: apply
+        rationale: "Placing the parts of Baghdad, from lesson 16."
+        type: sort
+        prompt: "Where does each belong on a sketch of Baghdad by 800?"
+        categories:
+          - { id: in, label: In the Round City }
+          - { id: south, label: "South, at al-Karkh" }
+          - { id: east, label: "East bank, at al-Rusafa" }
+        items:
+          - { id: centre, text: "The great mosque of al-Mansur's circle", category: in, feedback: "It stood at the centre of the Round City." }
+          - { id: moved, text: "The markets moved out in 773", category: south, feedback: "They went to al-Karkh." }
+          - { id: mahdi, text: "The palace of al-Mahdi's quarter", category: east, feedback: "Al-Rusafa was on the east bank." }
+        hint: "Ask which part of the city each thing was recorded with."
+      - id: ih-g07.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: taking the walled part for the whole city."
+        type: choice
+        prompt: "A note says a made-up town had a fort, and in the same years a market street outside it and homes over the stream. A label on the fort says \"the whole town\". What is fair?"
+        options:
+          - { id: part, text: "The fort was one part; the street and homes belong to the town too.", correct: true, feedback: "Yes. The note reports town life beyond the fort." }
+          - { id: whole, text: "The label is right, since the walls show clearly where a town stops.", feedback: "The note places a market street and homes outside the walls at the same time." }
+          - { id: fort, text: "The fort was not part of the town, since most life was outside it.", feedback: "Nothing shows that most life was outside, and the fort is still in the town." }
+        unsure: "List everything the note says existed at that time."
+        hint: "Compare the label with each thing in the note."
+  b:
+    id: ih-g07.u4.cb
+    title: Check B
+    items:
+      - id: ih-g07.u4.cb.1
+        goal: ih-g07.u4.o3
+        kind: recall
+        rationale: "Recall of the market move, from lesson 15."
+        type: choice
+        prompt: "What does the record say happened to the markets in 773?"
+        options:
+          - { id: karkh, text: "They were moved out to al-Karkh, south of the Round City.", correct: true, feedback: "Yes. That gives the place and direction." }
+          - { id: rus, text: "They were moved over the river to al-Rusafa, on the east bank.", feedback: "Al-Rusafa had markets of its own; the move of 773 was to al-Karkh." }
+          - { id: centre, text: "They were moved in to the centre, beside the great mosque.", feedback: "The move was outwards, not inwards." }
+        unsure: "Think about the direction: south, east or inwards?"
+        hint: "Recall the name of the area and which side of the circle it was on."
+      - id: ih-g07.u4.cb.2
+        goal: ih-g07.u4.o4
+        kind: meaning
+        rationale: "Meaning of a city growing beyond its walls, from lesson 16."
+        type: choice
+        prompt: "Which best describes a city growing beyond its walls?"
+        options:
+          - { id: spread, text: "New areas of homes or trade appear outside the first walled part.", correct: true, feedback: "Yes. The city takes in more than its first plan." }
+          - { id: rebuild, text: "A building inside the walls is rebuilt larger than it was before.", feedback: "That changes the city, but not beyond its walls." }
+          - { id: leave, text: "The rulers go to live in another city some distance away.", feedback: "Moving away is not the first city spreading." }
+        unsure: "The question asks about what happens outside."
+        hint: "Ask which change takes place outside the walls."
+      - id: ih-g07.u4.cb.3
+        goal: ih-g07.u4.o1
+        kind: source
+        show: "q:49:6"
+        rationale: "Reading 49:6 for what it says, linked to checking an added detail, from lesson 13."
+        type: choice
+        prompt: "What does this verse tell believers to do when an evil-liver (a wrongdoer) brings tidings?"
+        options:
+          - { id: verify, text: "Verify it, so that they do not harm people in ignorance and then repent.", correct: true, feedback: "Yes. It asks for checking and gives the reason." }
+          - { id: reject, text: "Reject it at once, so that no report from that person is ever considered.", feedback: "The verse says to verify, not to reject without looking." }
+          - { id: pass, text: "Pass it on with a warning, so that other people can judge it for themselves.", feedback: "The verse asks those who receive it to verify it. It does not say to pass it on." }
+        unsure: "Look for the instruction and then the reason that follows it."
+        hint: "Find the verb that says what to do with the news."
+      - id: ih-g07.u4.cb.4
+        goal: ih-g07.u4.o2
+        kind: apply
+        rationale: "Recorded against inferred applied to a new name, from lesson 14."
+        type: sort
+        prompt: "A plan of a made-up town shows a door labelled \"Lake Door\" on the north wall, and nothing beyond. Sort the statements."
+        categories:
+          - { id: shown, label: Shown on the plan }
+          - { id: inf, label: Inferred from the name }
+        items:
+          - { id: wall, text: "There is a door on the north wall.", category: shown, feedback: "The plan shows it." }
+          - { id: label, text: "The door is labelled Lake Door.", category: shown, feedback: "The label is on the plan." }
+          - { id: lake, text: "A lake lay somewhere to the north.", category: inf, feedback: "The plan shows nothing beyond the wall." }
+          - { id: road, text: "People used this door to reach the lake.", category: inf, feedback: "Worked out from the name; no road is shown." }
+        hint: "Could you put a finger on it on the plan?"
+      - id: ih-g07.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, using dates."
+        type: choice
+        prompt: "A made-up town's walled core was finished in year 1, and a quarter grew across the river in years 3 to 8. Someone says, \"In year 10 the town was just the core.\" What is a fair reply?"
+        options:
+          - { id: both, text: "By year 10 there was also the quarter across the river.", correct: true, feedback: "Yes. It grew before year 10, so it belongs to the town then." }
+          - { id: yes, text: "Agreed, because the core was built first and had walls.", feedback: "Being first and walled does not make it the only part." }
+          - { id: only, text: "By year 10 the town was only the newer quarter across the river.", feedback: "Nothing says the core was left or removed." }
+        unsure: "Which years come before year 10?"
+        hint: "Check each part against the year asked about."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

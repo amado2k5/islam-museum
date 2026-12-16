@@ -1,0 +1,150 @@
+id: ih-g07.u4.l13
+unit: ih-g07.u4
+number: 13
+slug: a-city-in-a-circle
+title: A city in a circle
+question: What was the Round City like?
+outcome:
+  id: ih-g07.u4.o1
+  can: describe the Round City from a record and keep apart what the record says from what you only picture
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: round-city, term: Round City, plain: "the circular city that al-Mansur built at Baghdad" }
+  - { id: ditch, term: ditch, plain: "a long narrow hollow dug in the ground" }
+  - { id: record, term: record, plain: "here, the written account that our facts are taken from" }
+sources: ["w:museum-baghdad"]
+
+steps:
+  - id: open
+    title: A circle on a blank page
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Nadia hears that a caliph built a city in the shape of a circle. She takes a blank page and starts to draw. She adds a tall blue tower, rows of trees and a wide square with a fountain.
+
+          Her friend asks, "Which of those did you read, and which did you make up?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Nadia wants her drawing to show the city as a record describes it. What should she do first?
+        options:
+          - id: list
+            text: List what the record says is there, then draw only those things as certain.
+            correct: true
+            feedback: "Yes. Start from the record. Anything she adds herself needs to be marked as imagined."
+          - id: usual
+            text: Draw what old cities usually had, since this city was surely much the same.
+            feedback: "What is usual elsewhere does not show what was here. A record about this city is needed."
+          - id: full
+            text: Fill the whole page with detail, so the city looks lived in and believable.
+            feedback: "A full picture can look convincing and still be invented. Detail is not the same as knowledge."
+        unsure: "Think about the blue tower. Where did it come from?"
+        hint: "Ask where each thing on her page came from."
+
+  - id: read
+    title: Read the record
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "w:museum-baghdad"
+        teach_heading: What the record says
+        teach: |
+          Al-Mansur founded Baghdad on the Tigris river. Work began in 762 CE (145 AH). The palace, mosque and offices were finished by 763, and the Round City by 766. It was called Madinat al-Salam. It had a ditch, walls and four gates spaced equally. The caliph's palace and the great mosque stood at the centre.
+        applies: |
+          We use these facts to draw a sketch. The record as used here gives no colours, heights or trees, so the sketch does not claim any.
+      - type: gloss
+        term: round-city
+      - type: gloss
+        term: ditch
+      - type: gloss
+        term: record
+      - type: text
+        text: |
+          The city was built on the west bank of the Tigris, where a village called Baghdad had been. So the place had people and a name before the Round City was built.
+
+          Notice the order of work. The palace, mosque and offices came first, and the whole Round City was complete a few years later. A city is not finished in one day.
+      - type: figure
+        asset: ih-g07-u4-round-city
+      - type: example
+        title: A worked example
+        setup: "Nadia tests the line \"There was a mosque at the centre.\""
+        moves:
+          - { label: Find it, text: "The record says the palace and the great mosque stood at the centre." }
+          - { label: Mark it, text: "So she marks it as recorded." }
+          - { label: Test the next, text: "\"The mosque had a green roof.\" The record says nothing about a roof, so she marks it as imagined." }
+
+  - id: try
+    title: Recorded or imagined
+    minutes: 4
+    blocks:
+      - type: sort
+        id: marks
+        evidence: guided
+        prompt: Use only the record above. Which mark does each line from Nadia's page get?
+        categories:
+          - { id: rec, label: Recorded }
+          - { id: not, label: Not in this record }
+        items:
+          - { id: ditch, text: There was a ditch and there were walls., category: rec, feedback: "The record names both." }
+          - { id: gates, text: There were four gates spaced equally., category: rec, feedback: "The record says so." }
+          - { id: trees, text: Rows of palm trees lined each road., category: not, feedback: "Nothing above mentions trees. They may be a picture in Nadia's head." }
+          - { id: centre, text: The caliph's palace stood at the centre., category: rec, feedback: "The record puts the palace and great mosque at the centre." }
+          - { id: white, text: The outer walls were painted white., category: not, feedback: "The record speaks of walls but gives no colour." }
+        hint: "For each line, try to point at the sentence that says it."
+
+  - id: repair
+    title: Silent is not the same as no
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Nadia might say, "The record does not mention trees, so there were none." That goes too far. A record that is silent does not tell us yes or no. Say instead, "This record does not say." To find out more, she could look for another named work and note who says what.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A note about an old school garden says: "It had a low wall, one gate and a well in the middle."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence keeps to the note?
+        options:
+          - id: well
+            text: The note puts a well in the middle and says nothing about what grew there.
+            correct: true
+            feedback: "Yes. It reports what is written and names one thing the note leaves open."
+          - id: roses
+            text: The garden surely grew roses around the well, as gardens with wells often do.
+            feedback: "That is a guess from other gardens. The note names no plants."
+          - id: bare
+            text: The garden grew nothing at all, because the note does not name a single plant.
+            feedback: "Silence does not show that there was nothing. The note simply does not say."
+        reason:
+          prompt: Why is that the careful sentence?
+          options:
+            - { id: written, text: "It states what is written and does not fill the gap either way.", correct: true, feedback: "Yes. It neither adds plants nor removes them." }
+            - { id: short, text: "It is the one that claims the fewest things could have grown there.", feedback: "It does not claim that few things grew. It leaves the question open." }
+            - { id: likely, text: "It chooses what is most likely for a garden of that sort.", feedback: "It does not choose what is likely. It reports the note." }
+        unsure: "Read the note again. Does it say anything about plants, for or against?"
+        hint: "Ask what the note says, and what it leaves open."
+        retry:
+          prompt: "Another one. A note says, \"The old hall had two doors and a stone floor.\" Which sentence keeps to it?"
+          options:
+            - { id: floor, text: "The floor was stone; the note does not tell us about the roof.", correct: true, feedback: "Yes. It reports one fact and marks one gap." }
+            - { id: wood, text: "The roof was made of wood, as was common for a hall of that kind.", feedback: "This fills a gap from what is common. The note does not say it." }
+            - { id: none, text: "The hall had no roof, since the note describes only doors and floor.", feedback: "A note that leaves something out does not show it was missing." }
+
+recall:
+  - { id: ih-g07.u4.l13.r1, q: "What stood at the centre of the Round City?", a: "The caliph's palace and the great mosque." }
+  - { id: ih-g07.u4.l13.r2, q: "When did work on Baghdad begin, and by when was the Round City finished?", a: "Work began in 762 CE (145 AH). The Round City was finished by 766." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a circle. Put a ring outside it for the ditch. Mark four gates spaced equally and write "palace and mosque" in the middle. Write "sketch, not to scale" under it. Then add one thing you imagine, in a different style of line, and label it "my guess".

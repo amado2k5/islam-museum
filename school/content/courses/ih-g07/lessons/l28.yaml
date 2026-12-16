@@ -1,0 +1,141 @@
+id: ih-g07.u7.l28
+unit: ih-g07.u7
+number: 28
+slug: known-or-guessed-map
+title: Three kinds of knowing
+question: Which things are known and which are guessed?
+outcome:
+  id: ih-g07.u7.o4
+  can: sort parts of a sketch into recorded, worked out and chosen by the drawer, and say how to check one
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: recorded, term: recorded, plain: "written in a source that you can name" }
+  - { id: inferred, term: worked out, plain: "not written directly, but reached by reasoning from what is written" }
+  - { id: choice, term: drawing choice, plain: "something the drawer had to decide, such as a size or a colour, with no record behind it" }
+sources: ["w:museum-baghdad", "w:museum-cordoba-mosque"]
+
+steps:
+  - id: open
+    title: A very neat circle
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A sketch shows Baghdad's Round City as a neat teal and black circle, with a gold box for the palace. A pupil says, "Now I know exactly what it looked like."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which part of that picture is most likely the drawer's own decision?
+        options:
+          - id: colour
+            text: The gold colour that was used for the palace box.
+            correct: true
+            feedback: "Yes. A colour on a sketch is chosen by whoever draws it, unless a source gives it."
+          - id: centre
+            text: The palace being at the centre of the city.
+            feedback: "The record itself puts the palace and great mosque at the centre."
+          - id: gates
+            text: There being four gates in the walls of the city.
+            feedback: "The record itself says there were four gates."
+        unsure: "Which of these could the drawer change without going against a source?"
+        hint: "Ask of each part: did a source say it, or did someone pick it?"
+
+  - id: read
+    title: Three kinds of statement
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "w:museum-baghdad"
+        teach_heading: A record to test
+        teach: |
+          The museum's record says the Round City was finished by 766 and that al-Karkh, where markets moved in 773, lay south of it. It says Harun al-Rashid rebuilt the Round City mosque in 807.
+      - type: gloss
+        term: recorded
+      - type: gloss
+        term: inferred
+      - type: gloss
+        term: choice
+      - type: example
+        title: A worked example
+        setup: "Three statements about the sketch."
+        moves:
+          - { label: Recorded, text: "Markets moved to al-Karkh in 773. The record says so." }
+          - { label: Worked out, text: "In 800 the mosque had not yet had the 807 rebuilding, because 807 comes later." }
+          - { label: Drawing choice, text: "Al-Karkh is drawn as a box. The record gives no shape." }
+      - type: text
+        text: |
+          A worked-out statement can be strong, but show your steps. To check one safely, open the source named on the map, or ask a teacher or librarian to help you find it. A guess should be labelled as a guess, or left out.
+
+          The same sketch can hold all three kinds. A gate's position is recorded. Its size on the page is a drawing choice. A reader who knows which is which will not learn something false from a neat drawing.
+      - type: source
+        ref: "w:museum-cordoba-mosque"
+        teach_heading: One from Córdoba
+        teach: |
+          The record says Córdoba lies on the right bank of the Guadalquivir. It does not tell this course the size of the city in 800, so the outline on the sketch is a drawing choice.
+      - type: figure
+        asset: ih-g07-u7-cordoba-800
+
+  - id: try
+    title: Sort the statements
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-knowing
+        evidence: guided
+        prompt: "The record says: the Great Mosque of Córdoba was completed by Hisham I, who ruled 788-796, and later rulers enlarged it. It gives no shape or size here. Sort these."
+        categories:
+          - { id: rec, label: Recorded }
+          - { id: out, label: Worked out }
+          - { id: cho, label: Drawing choice }
+        items:
+          - { id: son, text: "Hisham I completed the Great Mosque.", category: rec, feedback: "The record says it." }
+          - { id: by800, text: "So the mosque was complete before the year 800.", category: out, feedback: "His rule ended in 796, so you reason that it was finished by then." }
+          - { id: larger, text: "Later rulers made it larger.", category: rec, feedback: "The record says they enlarged it." }
+          - { id: box, text: "The mosque is a wide box, wider than it is tall.", category: cho, feedback: "No shape is given here. The drawer picked one." }
+        hint: "Ask: is it said, does it follow from dates, or did someone pick it?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "If I am not certain, I know nothing." That goes too far. Some things are recorded, such as the four gates. Some follow from dates. Some are open. Say which is which, and each part can be used fairly.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up town's record says: \"The bakery opened in 1920.\" It says nothing about its colour or size. Which statement is worked out rather than recorded?"
+        options:
+          - { id: after, text: "In 1915 the bakery had not yet opened.", correct: true, feedback: "Yes. It follows from the opening year, though the record does not say it in those words." }
+          - { id: open, text: "The bakery opened in the year 1920.", feedback: "That is what the record says." }
+          - { id: red, text: "The bakery had a bright red front door.", feedback: "Nothing gives a colour, and it does not follow from the date." }
+        reason:
+          prompt: Why is it worked out?
+          options:
+            - { id: date, text: "It is reached by comparing 1915 with the recorded 1920.", correct: true, feedback: "Yes. You can show the step." }
+            - { id: likely, text: "It sounds likely, since most bakeries are fairly new.", feedback: "That is a general idea, not a step from this record." }
+            - { id: copied, text: "It is copied word for word from the town's record.", feedback: "The record names 1920, not 1915." }
+        unsure: "Which statement needs one step of thinking from the year given?"
+        hint: "Look for a statement you can reach from the record but cannot read in it."
+        retry:
+          prompt: "Another one. A record says: \"The footbridge was repaired in 1975.\" Which statement is worked out rather than recorded?"
+          options:
+            - { id: before, text: "The footbridge already existed before the repair.", correct: true, feedback: "Yes. Something has to exist before it can be repaired." }
+            - { id: repair, text: "The footbridge was repaired in the year 1975.", feedback: "That is what the record says." }
+            - { id: wood, text: "The footbridge was built out of wooden planks.", feedback: "Nothing says what it was made of." }
+
+recall:
+  - { id: ih-g07.u7.l28.r1, q: "What are the three kinds of statement used for a sketch?", a: "Recorded, worked out and drawing choice." }
+  - { id: ih-g07.u7.l28.r2, q: "Give one safe way to check a statement on a map.", a: "Open the source named for it, or ask a teacher or librarian to help find it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Take your own sketch of Baghdad or Córdoba. Put a small R beside what is recorded, W beside what you worked out and C beside your drawing choices. For one W, write the step that got you there.

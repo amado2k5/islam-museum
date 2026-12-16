@@ -1,0 +1,148 @@
+id: ih-g07.u6.l23
+unit: ih-g07.u6
+number: 23
+slug: abd-al-rahman-rules-from-756
+title: An arrow from Baghdad
+question: Who was Abd al-Rahman I?
+outcome:
+  id: ih-g07.u6.o3
+  can: say who Abd al-Rahman I was and why Córdoba's rulers should not be drawn as ruled by the Abbasids
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: line, term: line, plain: "rulers of one family who follow one another over time" }
+  - { id: independent, term: independent, plain: "ruling on its own, not under another ruler's command" }
+sources: ["w:museum-cordoba-mosque", "w:museum-umayyads", "w:museum-abbasids"]
+
+steps:
+  - id: open
+    title: Jo's arrow
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Jo is making a wall chart. She has read that the Abbasids ruled as caliphs from 750. She draws an arrow from "Abbasids" to "Córdoba" and writes "rules" on it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Should Jo keep the arrow for the years after 756?
+        options:
+          - id: no
+            text: No. Córdoba had its own line of rulers, so the arrow needs checking.
+            correct: true
+            feedback: "Yes. From 756 a line ruled there independently of the Abbasids. Read how."
+          - id: yes
+            text: Yes. A caliph's rule must cover every land that had ever been ruled before.
+            feedback: "A new dynasty does not always hold every place the old one held. Check each place."
+          - id: same
+            text: Yes. The two families were one family, so their lands were also one.
+            feedback: "The Abbasids and Umayyads were different families."
+        unsure: "Does a change of rulers in one place always change them everywhere?"
+        hint: "Ask who held power in Córdoba itself."
+
+  - id: read
+    title: Who he was
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "w:museum-umayyads"
+        teach_heading: Before 756
+        teach: |
+          The Umayyad caliphate ruled from 661 to 750, centred in Syria. Rule entered Iberia in 711.
+      - type: source
+        ref: "w:museum-abbasids"
+        teach_heading: A new family
+        teach: |
+          In 750 the Abbasids, another family, replaced the Umayyads as caliphs.
+      - type: source
+        ref: "w:museum-cordoba-mosque"
+        teach_heading: Abd al-Rahman I
+        teach: |
+          Abd al-Rahman I, a member of the Umayyad family, came to al-Andalus and ruled from 756. His line ruled independently of the Abbasids until the early 11th century. The record gives 1013 or 1031.
+        applies: |
+          This lesson uses it to check Jo's arrow. The facts used here do not tell how he travelled or what he was like, and this course does not judge either family.
+      - type: gloss
+        term: line
+      - type: gloss
+        term: independent
+      - type: example
+        title: A worked example
+        setup: "Read the sentence: \"His line ruled independently of the Abbasids.\""
+        moves:
+          - { label: Who, text: "Abd al-Rahman I and the rulers of his family after him." }
+          - { label: What it rules out, text: "Drawing them as governed by the Abbasids." }
+          - { label: What it leaves open, text: "Whether people, goods or books passed between the two lands. The sentence does not say." }
+
+  - id: try
+    title: Put the events in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: order-events
+        evidence: guided
+        prompt: "Use the years above. Order these events from earliest to latest."
+        items:
+          - { id: abd, text: "Abd al-Rahman I begins to rule in al-Andalus." }
+          - { id: iberia, text: "Rule enters Iberia." }
+          - { id: abbasid, text: "The Abbasids replace the Umayyads as caliphs." }
+          - { id: caliphate, text: "The Umayyad caliphate begins." }
+        orders:
+          - [caliphate, iberia, abbasid, abd]
+        why: "The years are 661, 711, 750 and 756. So an Umayyad family member ruled in al-Andalus six years after the Abbasids replaced his family as caliphs."
+        hint: "Find the year for each event before you move anything."
+
+  - id: repair
+    title: Fix the chart
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Jo can erase the arrow and write: "From 756, Abd al-Rahman I and his line ruled in al-Andalus independently of the Abbasids."
+
+          A new dynasty does not mean that everything changed at once. In al-Andalus a member of the older family came to rule, and his line followed him. When you add an arrow to a chart, ask which record shows one place taking orders from the other.
+
+          Muslims and historians judge dynasties in different ways. A date chart records who ruled where. It does not give that verdict.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up story: one family ran two bakeries. A new family took over the main one. A cousin from the old family then ran the far one on his own. What is true?"
+        options:
+          - id: own
+            text: The far bakery was run on its own, apart from the new owners of the main one.
+            correct: true
+            feedback: "Yes. It was not under the new family, even though it had once shared owners."
+          - id: under
+            text: The far bakery was under the new family, since they had the main one now.
+            feedback: "Holding one place does not show they held the other. The story says the cousin ran it on his own."
+          - id: closed
+            text: The far bakery closed when the old family lost the main one.
+            feedback: "The story says a cousin went on running it."
+        reason:
+          prompt: How does this help with Jo's kind of mistake?
+          options:
+            - { id: each, text: "Ask who ran each place, one at a time, before drawing an arrow.", correct: true, feedback: "Yes. An arrow needs its own evidence." }
+            - { id: size, text: "Draw arrows from the largest place to all of the smaller ones.", feedback: "Size does not show who is in charge." }
+            - { id: old, text: "Keep every old arrow until a new owner says it has ended.", feedback: "An arrow is a claim. It needs support now." }
+        unsure: "Who does the story say ran the far bakery?"
+        hint: "Look at each place separately."
+        retry:
+          prompt: "Another one. A school changed its head. A branch library then said, \"We now choose our own books on our own.\" What may a chart show?"
+          options:
+            - { id: apart, text: "The branch chooses its books apart from the new head.", correct: true, feedback: "Yes. It shows just what was said." }
+            - { id: all, text: "The new head chooses the books for every library.", feedback: "The branch says it chooses its own." }
+            - { id: never, text: "The branch and the school never speak to each other again.", feedback: "Choosing books on their own does not show they stopped speaking." }
+
+recall:
+  - { id: ih-g07.u6.l23.r1, q: "Who was Abd al-Rahman I?", a: "A member of the Umayyad family who came to al-Andalus and ruled from 756." }
+  - { id: ih-g07.u6.l23.r2, q: "Was al-Andalus under his line ruled by the Abbasids?", a: "No. His line ruled independently of the Abbasids until the early 11th century (1013 or 1031)." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a timeline with 661, 711, 750 and 756. Write one event beside each year. Then draw two boxes, "Abbasid caliphs" and "Rulers in al-Andalus from 756", with no command arrow between them. Write one sentence saying why.

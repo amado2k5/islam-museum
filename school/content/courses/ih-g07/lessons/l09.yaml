@@ -1,0 +1,144 @@
+id: ih-g07.u3.l9
+unit: ih-g07.u3
+number: 9
+slug: a-family-named-for-al-abbas
+title: A family and its name
+question: Who were the Abbasids?
+outcome:
+  id: ih-g07.u3.o1
+  can: say who the Abbasids were and how the record describes the length and strength of their rule
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: caliph, term: caliph, plain: "the title of the person who headed the Muslim state" }
+  - { id: dynasty, term: dynasty, plain: "a line of rulers from one family" }
+  - { id: nominal, term: nominal power, plain: "power that is mostly in name, with little control in practice" }
+sources: ["w:museum-abbasids"]
+
+steps:
+  - id: open
+    title: A name on a timeline
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil, Sami, finds a timeline on a classroom wall. One long bar is labelled "Abbasids". It starts at 750 and ends at 1258. Sami wonders what the word means, and whether the bar says they were equally strong all the way along.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A long bar on a timeline shows a family's rule. What might it leave out?
+        options:
+          - id: strength
+            text: How much power the rulers really had at different times.
+            correct: true
+            feedback: "Yes. A bar shows a start and an end. You need another clue to learn how strong the rule was in between."
+          - id: years
+            text: The years in which the rule is said to begin and to end.
+            feedback: "The two ends of the bar show exactly that. Think about what the middle of a plain bar cannot show."
+          - id: nothing
+            text: Nothing important, since one even bar means one even strength.
+            feedback: "A bar is drawn one width by choice. Its shape does not tell you that power stayed the same."
+        unsure: "Think of a bar that shows how long someone was club leader. What would it not tell you?"
+        hint: "Ask what two dates can tell you, and what they cannot."
+
+  - id: read
+    title: Meet the family
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          The Abbasids were a family descended from al-Abbas, an uncle of Prophet Muhammad. Their name comes from him.
+
+          Members of this family ruled as *caliphs* from the year 750 to the year 1258. In the Hijri calendar, which counts from Prophet Muhammad's move to Madinah, those years are 132 and 656. A family line of rulers like this is called a *dynasty*. A span this long holds many different times, so it helps to look inside it.
+      - type: gloss
+        term: caliph
+      - type: gloss
+        term: dynasty
+      - type: text
+        text: |
+          Historians divide this long rule into two parts. Up to about 945, the caliphs' authority gradually declined. After that, the caliphs held mostly *nominal power*.
+      - type: gloss
+        term: nominal
+      - type: figure
+        asset: ih-g07-u3-timeline
+      - type: more
+        title: Where these facts come from
+        text: "They come from the Islam Museum's record of the Abbasid caliphate. The school has not opened the older books that the record cites, and no historian has checked this lesson."
+        source: "w:museum-abbasids"
+      - type: example
+        title: A worked example
+        setup: "Was an Abbasid caliph ruling in the year 900, and what can you say about his power?"
+        moves:
+          - { label: Check the span, text: "900 falls between 750 and 1258, so it is inside Abbasid rule." }
+          - { label: Check the turning point, text: "900 is before about 945, in the part where authority was gradually declining." }
+          - { label: Stop there, text: "These facts do not say what happened in that one year." }
+
+  - id: try
+    title: Place the years
+    minutes: 4
+    blocks:
+      - type: sort
+        id: years
+        evidence: guided
+        prompt: "Use the dates in the lesson. Where does each year fall?"
+        categories:
+          - { id: before, label: Before Abbasid rule }
+          - { id: first, label: "Abbasid rule, before about 945" }
+          - { id: later, label: "Abbasid rule, after about 945" }
+        items:
+          - { id: y700, text: The year 700, category: before, feedback: "700 is earlier than 750." }
+          - { id: y800, text: The year 800, category: first, feedback: "800 is after 750 and before about 945." }
+          - { id: y1100, text: The year 1100, category: later, feedback: "1100 is after about 945 and before 1258. The caliphs then held mostly nominal power." }
+        hint: "Compare each year with 750 first, then with about 945."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is easy to think that a caliph in 1100 ruled just as a caliph in 800 did, because both had the same title and both were Abbasids. The record says otherwise. A title can stay while the power behind it changes. It also says *about* 945, so do not treat that year as a sharp switch from one day to the next.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up card says: \"One family held the post of harbour chief from 1600 to 1800. Until about 1700 its control slowly shrank. After that it had the title and little control.\" What can you say about 1750?"
+        options:
+          - id: title
+            text: The family held the title then, but the card says it had little control.
+            correct: true
+            feedback: "Yes. 1750 is inside the span and after about 1700, so both points apply."
+          - id: full
+            text: The family held the title then, so it controlled the harbour as before.
+            feedback: "The card separates the title from the control. Which part of the card comes after about 1700?"
+          - id: gone
+            text: The family had left the post by then, because its control had shrunk.
+            feedback: "Less control is not the same as leaving. The card gives 1800 as the end of the post."
+        reason:
+          prompt: How do you know?
+          options:
+            - { id: both, text: "1750 is between 1600 and 1800, and also later than about 1700.", correct: true, feedback: "Yes. One clue places the title and the other places the change in control." }
+            - { id: name, text: "A family that keeps a title always keeps the control that goes with it.", feedback: "The card gives a case where the title stayed and control shrank." }
+            - { id: near, text: "1750 is nearer to 1800 than to 1600, so the post was nearly over.", feedback: "Being near the end does not say what happened in 1750. Use the clue about about 1700." }
+        unsure: "Find where 1750 sits: first against the two ends, then against about 1700."
+        hint: "Ask two separate questions: who held the title, and how much control went with it?"
+        retry:
+          prompt: "Another one. A made-up note says: \"Lina's group ran the garden from March to November. From July it kept the name, but others did most of the work.\" What fits September?"
+          options:
+            - { id: name, text: "It was still called Lina's group, but others did most of the work.", correct: true, feedback: "Yes. September is inside the months and after July." }
+            - { id: all, text: "It was still Lina's group, so Lina's group did most of the work.", feedback: "The note says others did most of the work from July." }
+            - { id: end, text: "The group had ended in July, when others began to do the work.", feedback: "The note gives November as the end, and says the name was kept." }
+
+recall:
+  - { id: ih-g07.u3.l9.r1, q: "Who were the Abbasids?", a: "A family descended from al-Abbas, an uncle of Prophet Muhammad, whose members ruled as caliphs from 750 to 1258." }
+  - { id: ih-g07.u3.l9.r2, q: "What happened to the caliphs' power, as historians divide it?", a: "Up to about 945 their authority gradually declined. After that they held mostly nominal power." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line. Mark 750 at one end and 1258 at the other. Mark "about 945" between them. Above each part, write what the record says about the caliphs' power. Below the line, write one thing the line does not tell you.
