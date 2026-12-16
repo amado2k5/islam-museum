@@ -9,7 +9,7 @@ outcome:
   can: explain the two things named in verse 10, listening and thinking, with an everyday example
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: listen, term: listen, plain: "to pay attention to what is said, not just hear the sound" }
   - { id: sense, term: have sense, plain: "to think and understand" }
@@ -38,8 +38,8 @@ steps:
             text: That the warner had never spoken to them.
             feedback: "The verse looks at what they did themselves. Read it and see."
           - id: richer
-            text: That they had owned much more.
-            feedback: "Read the verse and see what it names."
+            text: That the warner had given them more time.
+            feedback: "The verse does not speak of time. See what it names."
         unsure: "Think of Sami. What would he change about himself?"
         hint: "A wish that looks back is often about what we did ourselves."
 
@@ -67,7 +67,7 @@ steps:
         numbered: true
       - type: text
         text: |
-          Following verse 10: in word 3 and again in word 8 there is a nun with a doubling sign. It is held with a hum. In word 11 the word begins with al- before a sun letter, sin, so the l is not heard.
+          Following verse 10: in word 3 and again in word 8 there is a nun with a doubling sign (shaddah). It is held with a hum. In word 11 the word begins with al- before a sun letter, sin, so the lam (l) is not heard.
       - type: more
         title: Where these rules come from
         source: "w:tuhfat-al-atfal"

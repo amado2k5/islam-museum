@@ -9,7 +9,7 @@ outcome:
   can: restate a verse without adding to it, and name a commentary when adding what it explains
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: restate, term: restate, plain: "to say the same thing again in your own words" }
   - { id: commentary, term: commentary, plain: "a book that explains the verses" }
@@ -48,7 +48,7 @@ steps:
       - type: source
         ref: "q:104:2-3"
         teach: |
-          These verses speak of a person who has gathered wealth and arranged it, and who thinks that the wealth will make him live for ever.
+          These verses speak of a person who gathered wealth and counted it, and thought the wealth would make them live for ever.
       - type: gloss
         term: restate
       - type: gloss
@@ -77,8 +77,8 @@ steps:
         title: A worked example
         setup: "Restate verse 2 and then add one explained point."
         moves:
-          - { label: The verse, text: "It speaks of one who has gathered wealth and arranged it." }
-          - { label: Restated, text: "The person collects money and keeps putting it in order." }
+          - { label: The verse, text: "It speaks of one who has gathered wealth and counted it." }
+          - { label: Restated, text: "The person gathers wealth and counts it." }
           - { label: Named addition, text: "Ma'arif al-Qur'an explains that wealth itself is not the fault." }
 
   - id: try
@@ -98,7 +98,7 @@ steps:
           - { id: b, text: "Ma'arif al-Qur'an explains that owning wealth is not itself wrong.", category: named, feedback: "The addition is there, with its name." }
           - { id: c, text: "The person lost all his money the next week.", category: unfair, feedback: "Neither verse says this, and no source is given." }
           - { id: d, text: "Ibn Kathir explains that he thinks he will live for ever in this world.", category: named, feedback: "It adds \"in this world\" and says who explains it." }
-          - { id: e, text: "The person has gathered wealth and arranged it.", category: verse, feedback: "This is verse 2." }
+          - { id: e, text: "The person has gathered wealth and counted it.", category: verse, feedback: "This is verse 2." }
         hint: "Look for two things: whether the verses hold the idea, and whether a name is given for anything more."
 
   - id: transfer
@@ -115,7 +115,7 @@ steps:
         prompt: Which line explains this verse fairly?
         options:
           - id: fair
-            text: "Life and death are a test of who is best in conduct. He is Mighty and Forgiving."
+            text: "Allah created death and life to test which of you is best in conduct. He is the Mighty, the Forgiving."
             correct: true
             feedback: "Yes. It keeps the word best and both names, and adds nothing."
           - id: most
@@ -146,4 +146,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    On your guide sheet, add a strip called Meaning. Restate one verse of surah 103 in two short sentences. Underline any word that is not in the verse. Take it out, or write who explains it.
+    On your guide sheet, add a strip called Meaning. Restate one verse of surah 103 in two short sentences. Underline any idea or claim the verse does not support. Remove it, or say which commentary it comes from.

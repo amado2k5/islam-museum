@@ -9,10 +9,10 @@ outcome:
   can: state plainly and calmly what verses 6 to 8 warn of and whom they speak about
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: warning, term: warning, plain: "words that tell of a danger before it comes, so that a person can take care" }
-  - { id: disbelieve, term: disbelieve, plain: "to refuse to believe" }
+  - { id: disbelieve, term: disbelieve, plain: "not to believe, or to reject belief" }
   - { id: wardens, term: wardens, plain: "keepers: the ones in charge of a place" }
 sources: ["q:67:6-8", "q:67:12"]
 
@@ -53,7 +53,7 @@ steps:
         teach: |
           These verses say that those who *disbelieve* in their Lord will have the punishment of hell, a bad end. When they are thrown into it they hear it roar as it boils. It is as if it would burst with rage. Each time a group is thrown in, its *wardens* ask them whether no warner came to them.
         applies: |
-          We say what the verses say and add nothing. The verses give no list of names, and a learner does not decide which person they are about.
+          We say what the verses say and add nothing. The verses give no list of names, and a learner does not decide which person they are about. In verses 8 to 10 the people say a warner came and they denied him.
       - type: gloss
         term: warning
       - type: gloss
@@ -63,7 +63,7 @@ steps:
       - type: safety
         title: If this worries you
         text: |
-          These are serious verses. The same surah calls Allah the Forgiving (verse 2), and speaks of forgiveness and a great reward (verse 12). If you feel worried or frightened, tell a parent, a teacher or another adult you trust. You do not have to carry it alone.
+          These are serious verses. The same surah calls Allah the Forgiving (verse 2), and speaks of forgiveness and a great reward (verse 12). If you feel worried or frightened, tell a parent, a teacher or another safe adult you trust. You do not have to carry it alone.
       - type: verse
         ref: "q:67:8"
         numbered: true
@@ -125,8 +125,8 @@ steps:
           prompt: "Another one. A pupil writes about verse 7: they hear a quiet, gentle sound. What is the repair?"
           options:
             - { id: roar, text: "The verse says they hear its roaring as it boils.", correct: true, feedback: "Yes. Keep the verse's own idea, and add nothing to it." }
-            - { id: voice, text: "The verse says they hear a friend calling them by name.", feedback: "Nothing in verse 7 speaks of a friend or a name." }
-            - { id: cut, text: "Leave verse 7 out, because serious verses should not be said.", feedback: "A calm, short restatement is better than leaving a verse out. If it worries you, talk to an adult you trust." }
+            - { id: voice, text: "The verse says the wardens shout at them as they fall.", feedback: "The wardens ask a question in verse 8. Verse 7 speaks of the roaring." }
+            - { id: cut, text: "Leave verse 7 out, because serious verses should not be said.", feedback: "A calm, short restatement is better than leaving a verse out. If it worries you, talk to a safe adult you trust." }
 
 recall:
   - { id: qr-g06.u6.l21.r1, q: "Whom does verse 6 speak about, and what does it warn of?", a: "Those who disbelieve in their Lord. It warns of the punishment of hell, a bad end." }

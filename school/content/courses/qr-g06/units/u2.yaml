@@ -4,7 +4,7 @@ slug: unit-2
 title: Surah al-Asr
 question: What does al-'Asr say can save a person from loss?
 intro: |
-  Al-Asr is three short verses. In this unit you read its oath and its warning of loss, name the four things its third verse lists, and notice two patterns in its words: whether the l of al- is heard, and where a nun is held with a hum.
+  Al-Asr is three short verses. In this unit you read its oath and its warning of loss, name the four things its third verse lists, and notice two patterns in its words: whether the lam of al- is heard, and where a nun is held with a hum.
 lessons: [qr-g06.u2.l5, qr-g06.u2.l6, qr-g06.u2.l7, qr-g06.u2.l8]
 likely_error: "Keeping only some of the four things, or adding one the verse does not say."
 repair: "Read verse 3 again and count: believe, do good works, urge one another to truth, urge one another to endurance. All four come together."
@@ -12,13 +12,13 @@ summary_points:
   - "Al-Asr begins with an oath by time, or the declining day, and says people are in a state of loss."
   - "Verse 3 names those not in loss: they believe, do good works, urge one another to truth and to endurance."
   - "Ibn Kathir explains patience as bearing harm from those who dislike being called to good; Ma'arif takes it more widely."
-  - "In this text a moon l has its own small mark; a sun l is bare and the next letter is doubled."
+  - "In this text a moon lam (l) has its own small mark; a sun lam is bare and the next letter is doubled."
   - "A doubled nun or mim is held with a hum."
 key_visual: qr-u2-four-things
 handout:
   title: My al-Asr sheet
   task: |
-    Write the meaning of each of the three verses in your own words. Under verse 3, draw four boxes and name the four things. Then note: word 1 of 103:2 has a doubled nun. Word 2 of 103:2 keeps its l.
+    Write the meaning of each of the three verses in your own words. Under verse 3, draw four boxes and name the four things. Then note: word 1 of 103:2 has a doubled nun. Word 2 of 103:2 keeps its lam (l).
   needs: Paper and a pen.
 investigation:
   id: qr-g06.u2.inv
@@ -96,8 +96,8 @@ checks:
         prompt: What does verse 103:2 say people are in?
         options:
           - { id: loss, text: "A state of loss.", correct: true, feedback: "Yes. Verse 2 says this." }
-          - { id: sleep, text: "A state of sleep.", feedback: "The verse speaks of loss." }
-          - { id: peace, text: "A state of peace.", feedback: "The verse speaks of loss, not peace." }
+          - { id: sleep, text: "A state of losing their wealth.", feedback: "The verse speaks of loss, but it does not say the loss is of wealth." }
+          - { id: peace, text: "A state of loss that no one is left out of.", feedback: "Verse 3, the next verse, names those who are left out." }
         unsure: "Think of the second verse."
         hint: "Ask what verse 2 says about people."
       - id: qr-g06.u2.ca.2
@@ -109,22 +109,22 @@ checks:
         options:
           - { id: patient, text: "Encouraging each other to stay patient.", correct: true, feedback: "Yes. Endurance here means patience." }
           - { id: race, text: "Encouraging each other to work without rest.", feedback: "Endurance here is patience. It is not about never resting." }
-          - { id: silent, text: "Telling each other never to speak of harm.", feedback: "Patience never means staying silent about harm. Tell a trusted adult." }
+          - { id: silent, text: "Telling each other never to speak of harm.", feedback: "Patience never means staying silent about harm. Tell a safe adult you trust, and another if they do not help." }
         unsure: "Endurance is another word for what?"
         hint: "Ask what quality helps someone keep on calmly."
       - id: qr-g06.u2.ca.3
         goal: qr-g06.u2.o7
         kind: source
         show: "q:103:2"
-        rationale: "Using the marks to judge the l of al-, lesson 7."
+        rationale: "Using the marks to judge the lam of al-, lesson 7."
         type: choice
-        prompt: Word 2 of this verse begins with al-. Look at the mark on its l. Is that l heard?
+        prompt: Word 2 of this verse begins with al-. Look at the mark on its lam. Is that lam heard?
         options:
-          - { id: yes, text: "Yes, it is heard.", correct: true, feedback: "Yes. A marked l is a moon case." }
-          - { id: no, text: "No, it merges away.", feedback: "That happens when the l is bare and the next letter is doubled." }
+          - { id: yes, text: "Yes, it is heard.", correct: true, feedback: "Yes. A marked lam is a moon case." }
+          - { id: no, text: "No, it merges away.", feedback: "That happens when the lam is bare and the next letter is doubled." }
           - { id: end, text: "Only at a verse end.", feedback: "The place in the verse does not decide this." }
-        unsure: "What does a mark on the l show?"
-        hint: "Ask whether the l has its own mark."
+        unsure: "What does a mark on the lam show?"
+        hint: "Ask whether the lam has its own mark."
       - id: qr-g06.u2.ca.4
         goal: qr-g06.u2.o8
         kind: apply
@@ -133,7 +133,7 @@ checks:
         prompt: A word has a mim with a doubling sign. What should a reader do with it?
         options:
           - { id: hum, text: "Hold it with a hum.", correct: true, feedback: "Yes. A doubled mim or nun is held with a hum." }
-          - { id: skip, text: "Leave it silent.", feedback: "A doubled letter is heard, strongly." }
+          - { id: skip, text: "Leave it silent.", feedback: "A doubled letter is still heard." }
           - { id: quick, text: "Say it once and quickly.", feedback: "A doubling sign doubles the letter, and a doubled mim hums." }
         unsure: "Which two letters hum when doubled?"
         hint: "Ask what the rule says about mim."
@@ -161,8 +161,8 @@ checks:
         prompt: What does surah al-Asr open with?
         options:
           - { id: oath, text: "An oath by time, or the declining day.", correct: true, feedback: "Yes. Verse 1 is an oath." }
-          - { id: order, text: "A command to stand up and pray.", feedback: "Verse 1 is an oath, not a command." }
-          - { id: story, text: "A story about a long journey.", feedback: "The surah does not tell a journey here." }
+          - { id: order, text: "A plain statement that people are in loss.", feedback: "That is verse 2. Verse 1 is the oath before it." }
+          - { id: story, text: "A warning to those who slander others.", feedback: "That is how al-Humazah, a different surah, opens." }
         unsure: "Recall the first verse."
         hint: "Ask what kind of sentence verse 1 is."
       - id: qr-g06.u2.cb.2
@@ -181,14 +181,14 @@ checks:
         goal: qr-g06.u2.o7
         kind: source
         show: "q:67:13"
-        rationale: "Using the marks to judge the l of al-, lesson 7."
+        rationale: "Using the marks to judge the lam of al-, lesson 7."
         type: choice
-        prompt: Word 9 of this verse starts with al-. Look at its l and at the next letter. Is the l heard?
+        prompt: Word 9 of this verse starts with al-. Look at its lam and at the next letter. Is the lam heard?
         options:
           - { id: no, text: "No, the next letter is doubled.", correct: true, feedback: "Yes. It is a sun case." }
-          - { id: yes, text: "Yes, because every al- has an l.", feedback: "The l is written but not heard here." }
-          - { id: half, text: "Yes, because a doubling sign is there.", feedback: "The doubling sign is what shows the l merges." }
-        unsure: "What happens to the l in a sun case?"
+          - { id: yes, text: "Yes, because every al- has a lam.", feedback: "The lam is written but not heard here." }
+          - { id: half, text: "Yes, because a doubling sign is there.", feedback: "The doubling sign is what shows the lam merges." }
+        unsure: "What happens to the lam in a sun case?"
         hint: "Ask what the mark on the next letter tells you."
       - id: qr-g06.u2.cb.4
         goal: qr-g06.u2.o8
@@ -217,4 +217,4 @@ checks:
         unsure: "Compare the card with the four."
         hint: "Count what the verse names."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }

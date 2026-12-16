@@ -9,7 +9,7 @@ outcome:
   can: restate verse 11 and explain that admitting means saying openly that something is true, such as that one did wrong
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: admit, term: admit, plain: "to say openly that something is true, especially something you did wrong" }
   - { id: sin, term: sin, plain: "a wrong done against what Allah has asked" }
@@ -65,7 +65,7 @@ steps:
         numbered: true
       - type: text
         text: |
-          Following verse 11: it has five words. In word 5, al- comes before sin, a sun letter, so the l is not heard and the sin is doubled.
+          Following verse 11: it has five words. In word 5, al- comes before sin, a sun letter, so the lam (l) is not heard and the sin is doubled.
       - type: more
         title: Where the sun letter rule comes from
         source: "w:tuhfat-al-atfal"
@@ -84,7 +84,7 @@ steps:
       - type: safety
         title: Owning up and staying safe
         text: |
-          Telling a trusted adult about a mistake can feel hard. They can help you put it right. If someone hurts you or frightens you, that is not your sin. Tell a trusted adult straight away.
+          Telling a safe adult you trust about a mistake can feel hard. They can help you put it right. If someone hurts you or frightens you, that is not your sin. Tell a safe adult you trust. If they do not help, or are the one hurting you, tell another. If someone is in immediate danger, contact local emergency services when it is safe. You do not need proof.
 
   - id: try
     title: Admit or not?

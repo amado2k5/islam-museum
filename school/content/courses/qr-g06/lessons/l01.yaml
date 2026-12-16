@@ -9,7 +9,7 @@ outcome:
   can: find a surah, a verse and the first word of a line, and follow from right to left
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: surah, term: surah, plain: "a chapter of the Qur'an, with a name and a number" }
   - { id: ayah, term: ayah, plain: "a verse, one numbered part of a surah" }
@@ -51,12 +51,12 @@ steps:
         text: |
           A place in the Qur'an is written with two numbers. In *103:2*, the first number is the surah and the second is the ayah. So 103:2 means surah 103, verse 2.
 
-          Inside a verse, this course also counts words. Word 1 is at the right-hand end of the first line. Count towards the left. When a line ends, go down and start again at the right.
+          Inside a verse, this course also counts words. Word 1 is at the right-hand end of the verse itself. Where the opening line ("In the name of Allah...") is shown, on its own line, skip it. Count towards the left. When a line ends, go down and start again at the right.
       - type: source
         ref: "q:103:1-3"
         teach_heading: What you are looking at
         teach: |
-          These are the three verses of surah 103, al-Asr. Each has its own number above it. The Arabic of verse 1 begins with the line that opens the surah. In this course that opening line is not counted when words are numbered.
+          These are the three verses of surah 103, al-Asr. Each has its own number above it. Above the Arabic of verse 1, on its own line, is the opening line ("In the name of Allah..."). In this course that opening line is not counted when words are numbered.
       - type: figure
         asset: qr-u1-right-to-left
       - type: example
@@ -65,7 +65,7 @@ steps:
         moves:
           - { label: Surah, text: "103 is the surah number. Here the surah is al-Asr." }
           - { label: Verse, text: "2 is the second verse under that surah." }
-          - { label: Word, text: "Start at the right-hand end of the Arabic line. The first word there is word 1." }
+          - { label: Word, text: "Start at the right-hand end of the verse itself, skipping the opening line where it is shown. The first word there is word 1." }
 
   - id: try
     title: Try it on a numbered verse
@@ -75,7 +75,7 @@ steps:
         ref: "q:103:2"
         numbered: true
         teach: |
-          This verse says that people are in a state of loss. Each word has a small number under it, so you can point and count.
+          This verse says that people are in a state of loss. A small number sits just after each word, low down, to its left as Arabic reads from right to left, so you can point and count.
       - type: choice
         id: find-three
         evidence: guided
@@ -85,7 +85,7 @@ steps:
           - { id: rightof, text: "To the right of word 2.", feedback: "Counting goes the other way. Start at word 1 and watch which way the numbers move." }
           - { id: above, text: "On the line above word 2.", feedback: "Lines are read from top to bottom, so a later word is never higher up." }
         unsure: "Find word 1, then word 2, then word 3. Which way did your finger move?"
-        hint: "Follow the numbers under the words in order. Which way are you moving?"
+        hint: "Follow the small numbers after the words in order. Which way are you moving?"
       - type: text
         text: |
           While you listen, keep a finger under the word you think you are hearing. If you lose your place, wait for the reader to reach the end of a verse, then join again at the next number.
@@ -102,9 +102,9 @@ steps:
         evidence: independent
         prompt: A classmate reads "67:1" above this verse. Which explanation helps the classmate find word 1?
         options:
-          - { id: a, text: "Surah 67, verse 1. Start at the right end of the first line.", correct: true, feedback: "Yes. The first number is the surah, the second is the verse, and counting begins at the right." }
-          - { id: b, text: "Surah 1, verse 67. Start at the right end of the first line.", feedback: "The start side is right, but the two numbers are swapped. The surah number comes first." }
-          - { id: c, text: "Surah 67, verse 1. Start at the left end of the first line.", feedback: "The numbers are read well. Arabic lines start on the other side." }
+          - { id: a, text: "Surah 67, verse 1. Start at the right end of the verse itself.", correct: true, feedback: "Yes. The first number is the surah, the second is the verse, and counting begins at the right." }
+          - { id: b, text: "Surah 1, verse 67. Start at the right end of the verse itself.", feedback: "The start side is right, but the two numbers are swapped. The surah number comes first." }
+          - { id: c, text: "Surah 67, verse 1. Start at the left end of the verse itself.", feedback: "The numbers are read well. Arabic lines start on the other side." }
         unsure: "Ask two things: which number names the surah, and on which side does Arabic writing begin?"
         hint: "Ask about the numbers and the direction separately."
         retry:

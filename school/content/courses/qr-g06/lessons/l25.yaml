@@ -9,11 +9,11 @@ outcome:
   can: say who verse 67:12 speaks about and the two things it says will be theirs
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: forgiveness, term: forgiveness, plain: "when wrong is pardoned" }
   - { id: reward, term: reward, plain: "something good given for what was done" }
-sources: ["q:67:12", "w:tafsir-ibn-kathir-abridged", "w:tuhfat-al-atfal", "w:muqaddima-jazariyya"]
+sources: ["q:67:12", "w:tafsir-ibn-kathir-abridged", "w:tafsir-al-tabari", "w:tuhfat-al-atfal", "w:muqaddima-jazariyya"]
 
 steps:
   - id: open
@@ -56,7 +56,7 @@ steps:
         term: reward
       - type: text
         text: |
-          The verse speaks of fearing one's Lord *in secret*. Ibn Kathir, a well known commentator, explains that such people keep away from wrong and do what is right even when no one can see them.
+          The verse speaks of fearing one's Lord *in secret*. Ibn Kathir, a well known commentator, explains that such people keep away from wrong and do what is right even when no one can see them. The commentary of al-Tabari explains the same words another way: they fear their Lord without having seen Him.
 
           If the word fear sounds heavy, notice that the same verse speaks of forgiveness and then of a great reward. If a worry about Allah or about punishment stays with you, talk to a parent or a teacher you trust.
       - type: text
@@ -66,6 +66,10 @@ steps:
         title: Charity that nobody sees
         source: "w:tafsir-ibn-kathir-abridged"
         text: "In explaining this verse, Ibn Kathir mentions a report about people whom Allah will shade. One of them is a person who gives charity so quietly that hardly anyone knows."
+      - type: more
+        title: Without having seen Him
+        source: "w:tafsir-al-tabari"
+        text: "Al-Tabari explains that the people in this verse fear their Lord although they have not seen Him."
       - type: example
         title: A worked example
         setup: "A pupil finds a page torn in a library book. Nobody saw it happen, and the pupil tore it by accident."
@@ -102,11 +106,11 @@ steps:
           - { words: [1], label: "A doubled nun: hold it with a hum." }
           - { words: [8], label: "A jim with no vowel: give it a small echo." }
         teach: |
-          These are two patterns of sound. You can see where they are. Only a listener can tell you whether they sound right.
+          These are two patterns of sound. You can see where they are. A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation.
       - type: more
         title: Where these two rules come from
         source: "w:tuhfat-al-atfal"
-        text: "The poem Tuhfat al-Atfal asks the reader to hum a nun or mim that is doubled. The echo on jim comes from another poem, al-Muqaddima al-Jazariyya, which names five letters that echo when they carry no vowel."
+        text: "The poem Tuhfat al-Atfal asks the reader to hum a nun or mim that is doubled. The echo on jim comes from another poem, al-Muqaddima al-Jazariyya, which names five letters that echo when they are said without a vowel."
       - type: more
         title: The echo letters
         source: "w:muqaddima-jazariyya"

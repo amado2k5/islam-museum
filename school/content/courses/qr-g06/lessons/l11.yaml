@@ -9,7 +9,7 @@ outcome:
   can: restate verse 4 of al-Humazah calmly and say which idea it answers
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: verily, term: verily, plain: "an old English word meaning truly or surely" }
   - { id: flung, term: flung, plain: "thrown" }
@@ -84,7 +84,7 @@ steps:
       - type: safety
         title: If a warning worries you
         text: |
-          Some verses warn. If this one makes you feel worried or frightened, tell a trusted adult. You do not need to keep it to yourself.
+          Some verses warn. If this one makes you feel worried or frightened, tell a safe adult you trust. You do not need to keep it to yourself.
 
   - id: try
     title: Put the thought and the answer in order
@@ -96,7 +96,7 @@ steps:
         prompt: Put these ideas in the order of verses 2, 3 and 4.
         items:
           - { id: no, text: "No. The person will surely be flung to the Consuming One." }
-          - { id: gather, text: "A person gathers wealth and arranges it." }
+          - { id: gather, text: "A person gathers wealth and counts it." }
           - { id: think, text: "The person thinks wealth will make them immortal." }
         orders:
           - [gather, think, no]

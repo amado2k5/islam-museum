@@ -9,7 +9,7 @@ outcome:
   can: restate what verse 5 says about the lamps and find three patterns of sound in it by word number
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: lamps, term: lamps, plain: "lights; two commentaries say the lamps of verse 5 are the stars" }
   - { id: missiles, term: missiles, plain: "an old word for things that are thrown" }
@@ -33,11 +33,11 @@ steps:
             correct: true
             feedback: "Yes. That is the first thing it says. Read on to find the rest."
           - id: warm
-            text: They keep the earth warm at night.
-            feedback: "The verse does not speak of warmth. Read it and see what it says."
+            text: They show travellers the way.
+            feedback: "Verse 5 does not speak of travellers. Read it and see what it says."
           - id: hours
-            text: They tell people what hour it is.
-            feedback: "The verse does not speak of hours. Read it and see what it says."
+            text: They light every one of the seven heavens.
+            feedback: "The verse names the nearest heaven. Read it again."
         unsure: "What is a lamp often chosen for, apart from giving light? Then read."
         hint: "Think about what Noor enjoys as she looks."
 
@@ -77,7 +77,7 @@ steps:
         text: |
           Now follow the verse with your finger, from right to left, and watch the small signs. Three patterns appear in it. Find each one by its word number, and keep your finger under that word as you look.
 
-          Lam of "al-": before a sun letter the l is not heard, and the next letter is doubled. Hum: a nun with a doubling sign is held with a hum. Echo: a dal with no vowel gets a small bounce.
+          Lam of "al-": before a sun letter the lam (l) is not heard, and the next letter is doubled. Hum: a nun with a doubling sign is held with a hum. Echo: a small bouncing sound on one of five letters when it is said without a vowel, also when stopping leaves one without a vowel. In this course we practise only examples with a written no-vowel sign (sukun) while reading on; learn the other cases with a qualified reciter.
       - type: more
         title: Where these rules come from
         source: "w:tuhfat-al-atfal"
@@ -94,19 +94,19 @@ steps:
         moves:
           - { label: Find al-, text: "The word begins with al-, followed by the letter sin." }
           - { label: Check the signs, text: "The lam has no mark, and the sin has a doubling sign." }
-          - { label: Decide, text: "Sin is a sun letter here: the l is not heard and the sin is doubled." }
+          - { label: Decide, text: "Sin is a sun letter here: the lam is not heard and the sin is doubled." }
       - type: sort
         id: sounds
         evidence: guided
         prompt: Which pattern does each word of verse 5 show? Use the clue and the rules.
         categories:
-          - { id: lam, label: "l not heard" }
+          - { id: lam, label: "Lam not heard" }
           - { id: hum, label: "Hum" }
           - { id: echo, label: "Echo" }
         items:
           - { id: w2, text: "Word 2: a nun with a doubling sign.", category: hum, feedback: "A doubled nun is held with a hum." }
-          - { id: w3, text: "Word 3: al- before a doubled sin.", category: lam, feedback: "The sin is doubled and the l is not heard." }
-          - { id: w4, text: "Word 4: al- before a doubled dal.", category: lam, feedback: "Here dal is doubled after al-, so the l is not heard. It is not an echo: this dal has a vowel." }
+          - { id: w3, text: "Word 3: al- before a doubled sin.", category: lam, feedback: "The sin is doubled and the lam is not heard." }
+          - { id: w4, text: "Word 4: al- before a doubled dal.", category: lam, feedback: "Here dal is doubled after al-, so the lam is not heard. It is not an echo: this dal has a vowel." }
           - { id: w9, text: "Word 9: a dal with no vowel.", category: echo, feedback: "Dal is an echo letter, and here it has no vowel." }
         hint: "Ask of each clue: is there an al-, a doubled nun, or a letter with no vowel?"
 
@@ -123,7 +123,7 @@ steps:
         prompt: Which reply is fair to the whole verse?
         options:
           - id: whole
-            text: "The lamps beautify the nearest heaven, and the verse also speaks of the devils and their punishment."
+            text: "In Pickthall's meaning, the verse says the lamps beautify the nearest heaven, are made missiles for the devils, and that the doom of flame is prepared for the devils."
             correct: true
             feedback: "Yes. It keeps both parts, in the order the verse gives them."
           - id: half
@@ -137,15 +137,15 @@ steps:
         retry:
           prompt: "Another one. In verse 5, word 1 ends with a dal that has no vowel. A friend asks what to listen for. What do you say?"
           options:
-            - { id: bounce, text: "A small bounce on the dal. Let us check it with a teacher or a recitation.", correct: true, feedback: "Yes. A dal with no vowel echoes, and a listener can check the sound." }
+            - { id: bounce, text: "A small bounce on the dal. Let us ask a qualified teacher to check it.", correct: true, feedback: "Yes. A dal with no vowel echoes, and a qualified teacher or reciter who hears you can check it." }
             - { id: hum, text: "A long hum through the nose on the dal. Hold it before going to word 2.", feedback: "The hum belongs to a doubled nun or mim. This letter is dal." }
-            - { id: silent, text: "Nothing at all, because a letter with no vowel is always left silent.", feedback: "A letter with no vowel is still said. An echo letter is given a small bounce." }
+            - { id: silent, text: "Nothing at all, because a letter with the no-vowel sign is always left silent.", feedback: "The dal here is still said. An echo letter with the no-vowel sign is given a small bounce." }
 
 recall:
-  - { id: qr-g06.u5.l20.r1, q: "What does verse 5 say about the lamps?", a: "Allah has made the nearest heaven beautiful with them, and has made them missiles for the devils." }
-  - { id: qr-g06.u5.l20.r2, q: "Name the clue for a hum and the clue for an echo.", a: "A hum: a nun or mim with a doubling sign. An echo: qaf, ta (the heavy one), ba, jim or dal with no vowel." }
+  - { id: qr-g06.u5.l20.r1, q: "What does verse 5 say about the lamps?", a: "In Pickthall's meaning, the verse says Allah has beautified the nearest heaven with lamps, has made them missiles for the devils, and has prepared the doom of flame for the devils." }
+  - { id: qr-g06.u5.l20.r2, q: "Name the clue for a hum and the clue for an echo.", a: "A hum: a nun or mim with a doubling sign. An echo: qaf, ta (the heavy one), ba, jim or dal said without a vowel, also by stopping. This course practises the written sign, reading on." }
 
 paper:
   title: Without a screen
   text: |
-    Using the print pack's copy of verse 5 with numbered words, make three boxes labelled "l not heard", "hum" and "echo". Write the word numbers 2, 3, 4 and 9 in the right boxes. Check with the rules on this page, then listen with a teacher or a recitation you know.
+    Using the print pack's copy of verse 5 with numbered words, make three boxes labelled "lam not heard", "hum" and "echo". Write the word numbers 2, 3, 4 and 9 in the right boxes. Check with the rules on this page, A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation.

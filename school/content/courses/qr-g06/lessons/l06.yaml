@@ -9,7 +9,7 @@ outcome:
   can: name the four things verse 3 lists and say what each asks of a person
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: exception, term: exception, plain: "someone or something that is not included in what was just said" }
   - { id: endurance, term: endurance, plain: "patience: keeping on calmly when something is hard" }
@@ -29,8 +29,8 @@ steps:
         prompt: Before you read, which of these do you expect the verse to list?
         options:
           - { id: act, text: "What people believe and do, also for each other.", correct: true, feedback: "Yes. Read the verse and count the things it names." }
-          - { id: own, text: "What people own and how much they earn.", feedback: "Have a look. The verse does not list things people own." }
-          - { id: place, text: "Where people live and where they were born.", feedback: "Read the verse and see what it speaks of." }
+          - { id: own, text: "Only what people believe in their hearts.", feedback: "Belief is there, but read on: the verse names more than belief." }
+          - { id: place, text: "Only the good things people do on their own.", feedback: "Good works are there, but the verse also speaks of urging one another." }
         unsure: "That is fine. Read the verse and count what it names."
         hint: "Ask what kind of thing a person can choose."
 
@@ -41,7 +41,7 @@ steps:
       - type: verse
         ref: "q:103:3"
         marks:
-          - { words: [3], label: "Those who believe." }
+          - { words: [2, 3], label: "Those who believe." }
           - { words: [4, 5], label: "And do good works." }
           - { words: [6, 7], label: "And urge one another to truth." }
           - { words: [8, 9], label: "And urge one another to endurance." }
@@ -68,11 +68,11 @@ steps:
         source: "w:maarif-al-quran"
       - type: text
         text: |
-          Two commentaries do not explain patience in the same way. Ibn Kathir takes it more narrowly and Ma'arif more widely. It is fine to say that they differ.
+          The two commentaries put the weight in different places. Ibn Kathir speaks of bearing harm when calling others to good. Ma'arif speaks of holding yourself to good and away from wrong. Both can help us understand patience.
       - type: safety
         title: Patience does not mean staying silent
         text: |
-          If someone hurts you, frightens you or makes you feel unsafe, tell a trusted adult. You do not need proof. Telling is not being impatient, and it is not backbiting.
+          If someone hurts you, frightens you or makes you feel unsafe, act on it. Tell a safe adult you trust. If they do not help, or are the one hurting you, tell another. If someone is in immediate danger, contact local emergency services when it is safe. You do not need proof. Telling is not being impatient, and it is not backbiting.
       - type: text
         text: |
           We can name what a person does. This lesson never asks you to judge what is in someone's heart, or to decide who believes.
@@ -93,7 +93,7 @@ steps:
       - type: sort
         id: match
         evidence: guided
-        prompt: Which part of the verse does each action show?
+        prompt: Which description from verse 3 does each action show most directly?
         categories:
           - { id: deed, label: "Doing good works" }
           - { id: truth, label: "Urging one another to truth" }
@@ -102,7 +102,7 @@ steps:
           - { id: i1, text: "A child helps tidy a shared room without being asked.", category: deed, feedback: "A helpful action is a good work." }
           - { id: i2, text: "A friend says kindly, \"Let's tell what really happened.\"", category: truth, feedback: "This encourages truth." }
           - { id: i3, text: "A friend says, \"Keep going, we will finish it calmly.\"", category: patient, feedback: "This encourages patience." }
-        after: "The fourth thing, believing, is inside a person. We do not sort or judge what someone believes."
+        after: "Urging truth and endurance are good works too. Believing, which the verse names first, is inside a person, and we do not sort or judge what someone believes."
         hint: "Ask: is the action doing something, or helping someone else to do something?"
 
   - id: transfer

@@ -9,7 +9,7 @@ outcome:
   can: say what verse 2 gives as the reason for death and life, keeping the words best in conduct
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: conduct, term: conduct, plain: "the way a person behaves and acts" }
   - { id: test, term: test, plain: "something that shows how a person acts" }
@@ -57,6 +57,9 @@ steps:
           The verse says that Allah created death and life so that He may try you, showing which of you is best in *conduct*. It ends by calling Him the Mighty and the *Forgiving*.
         applies: |
           The reason the verse gives is a *test*. The test is about who is best in conduct. The verse does not tell anyone to rank other people, and no pupil can give this mark to another.
+      - type: text
+        text: |
+          A note on the order: the Arabic names death before life, and Pickthall's English says "life and death".
       - type: gloss
         term: conduct
       - type: gloss
@@ -114,7 +117,7 @@ steps:
     blocks:
       - type: text
         text: |
-          The word test can make a person think of one bad mark that cannot be changed. The verse itself ends by calling Allah the Forgiving. If something you have done is worrying you, you can talk to a parent or another adult you trust.
+          The word test can make a person think of one bad mark that cannot be changed. The verse itself ends by calling Allah the Forgiving. If something you have done is worrying you, you can talk to a parent or another safe adult you trust.
 
   - id: transfer
     title: Try somewhere new

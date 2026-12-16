@@ -9,7 +9,7 @@ outcome:
   can: make a guide for surah al-Asr and check it against five points
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: draft, term: draft, plain: "a first version that can still be mended" }
 sources: ["q:103:1-3", "q:103:2", "q:103:3", "w:tuhfat-al-atfal", "w:muqaddima-jazariyya"]
@@ -72,14 +72,14 @@ steps:
 
           Read the page as a new reader would. Can they find the verse, then the word, then the action?
 
-          Keep your first draft. You can compare it with the new one and see what changed. A teacher or a good reader can then look at the page and listen to you read.
+          Keep your first draft. You can compare it with the new one and see what changed. A qualified teacher or reciter can then look at the page and hear you read.
       - type: example
         title: A worked example
         setup: "One line of a guide to surah 103, then its check."
         moves:
           - { label: Line, text: "103:2, word 1: doubled nun. Hold it with a hum." }
           - { label: Check, text: "Word 1 of verse 2 has a nun with a doubling sign." }
-          - { label: Limit, text: "Whether my hum sounds right needs a listener." }
+          - { label: Limit, text: "Only a qualified teacher or reciter who hears me can check my hum." }
       - type: more
         title: The rule for the hum
         source: "w:tuhfat-al-atfal"
@@ -87,7 +87,7 @@ steps:
       - type: more
         title: The rule for the echo
         source: "w:muqaddima-jazariyya"
-        text: "Al-Muqaddima al-Jazariyya names ba among the letters that echo when they have no vowel. In verse 3, word 9, the ba has none."
+        text: "Al-Muqaddima al-Jazariyya names ba among the letters that echo when they are said without a vowel. In verse 3, word 9, the ba has none."
 
   - id: try
     title: Check a friend's draft
@@ -103,9 +103,9 @@ steps:
         items:
           - { id: a, text: "103:3, word 9: ba with no vowel. Give it a small echo.", category: ready, feedback: "Verse, word, letter and action are correct." }
           - { id: b, text: "103:2: there is a hum somewhere in this verse.", category: mend, feedback: "Add the word number and the letter: word 1, a doubled nun." }
-          - { id: c, text: "Meaning: man is in loss, except those the third verse describes.", category: ready, feedback: "This keeps to the verses." }
+          - { id: c, text: "Meaning: by the declining day, man is in loss, except those who believe, do good works, and urge one another to truth and to endurance.", category: ready, feedback: "This keeps every part of the three verses." }
           - { id: d, text: "Meaning: man is in loss, except those who are rich and clever.", category: mend, feedback: "Verse 3 names belief, good works and urging one another to truth and endurance. It does not name riches or cleverness." }
-          - { id: e, text: "This page will make sure your reading is perfect.", category: mend, feedback: "A page cannot hear a reader. Say that a listener is needed." }
+          - { id: e, text: "This page will make sure your reading is perfect.", category: mend, feedback: "A page cannot hear a reader. Say that a qualified teacher or reciter must hear the reader." }
         hint: "Run the five checks on each line."
 
   - id: transfer

@@ -55,7 +55,7 @@ investigation:
           setup: "Turn verse 13 into a poster line."
           moves:
             - { label: Verse, text: "Secret or open, He knows what is in the breasts." }
-            - { label: Line, text: "He knows what you say quietly and what you say aloud." }
+            - { label: Line, text: "Whether people keep words secret or say them openly, Allah knows what is within them." }
             - { label: Check, text: "Both ways of speaking are there, and nothing is ranked." }
         - type: teachback
           id: draft
@@ -63,7 +63,7 @@ investigation:
           model: |
             Verse 12: Those who fear their Lord in secret will have forgiveness and a great reward.
 
-            Verse 13: Whether we speak quietly or openly, He knows what is inside us.
+            Verse 13: Whether people keep words secret or say them openly, Allah knows what is within them.
           criteria:
             - "Each line says what its verse says."
             - "No line adds a promise or a ranking."
@@ -136,8 +136,8 @@ checks:
         prompt: "Read the verse. What does its question connect?"
         options:
           - { id: link, text: "His creating and His knowing.", correct: true, feedback: "Yes. The question asks whether He should not know what He created." }
-          - { id: speak, text: "His speaking and our hearing.", feedback: "Look at the two verbs in the question." }
-          - { id: time, text: "The past and the future.", feedback: "The verse does not speak of past or future here." }
+          - { id: speak, text: "His creating and His forgiving.", feedback: "Forgiving is named in verse 2. This question speaks of another action." }
+          - { id: time, text: "People's speaking and His knowing.", feedback: "Verse 13 speaks of words. The question in verse 14 is about what He created." }
         unsure: "Find the two actions in the question."
         hint: "What did He do, and what does the question say He should surely do?"
       - id: qr-g06.u7.ca.4
@@ -163,7 +163,7 @@ checks:
         prompt: "A pupil thinks, \"If I copy a few answers quietly and no one sees, nothing about it is known.\" What fits verses 67:13 and 67:14?"
         options:
           - { id: known, text: "Quiet things are still known to the One who created us.", correct: true, feedback: "Yes. Verse 13 says He knows what is inside, and verse 14 asks whether He should not know what He created." }
-          - { id: quiet, text: "Quiet things are counted less than loud ones, so it matters little.", feedback: "The verses do not say quiet things count less." }
+          - { id: quiet, text: "Quiet things are known less than loud ones, so it matters little.", feedback: "The verses do not say quiet things are known less." }
           - { id: seen, text: "Things are known only when a person finds them out.", feedback: "Verse 13 speaks of what is in the breasts, which no person has found." }
         unsure: "Ask whose knowing verse 13 speaks about."
         hint: "Think about whether the verses wait for a person to notice."
@@ -180,7 +180,7 @@ checks:
         options:
           - { id: in, text: "All that is in the breasts.", correct: true, feedback: "Yes. That is the end of the verse." }
           - { id: aloud, text: "Only what is said aloud.", feedback: "The verse says more than that: He knows what is inside." }
-          - { id: after, text: "Only what will happen tomorrow.", feedback: "The verse speaks of what is inside people, not of tomorrow." }
+          - { id: after, text: "Only what people do, not what they feel.", feedback: "The verse says He knows what is in the breasts." }
         unsure: "Think of where secret words are kept before they are said."
         hint: "Recall the last part of verse 13."
       - id: qr-g06.u7.cb.2
@@ -233,4 +233,4 @@ checks:
         unsure: "What changes when the teacher leaves the room, and what does not?"
         hint: "Ask whether the verses wait for someone to watch."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }

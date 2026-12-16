@@ -9,10 +9,10 @@ outcome:
   can: follow all nine verses of al-Humazah in parts and find the patterns by word number
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
-  - { id: moon, term: moon letter, plain: "a letter before which the l of al- is heard" }
-  - { id: ghunnah, term: ghunnah, plain: "a hum through the nose on a doubled nun or mim" }
+  - { id: moon, term: moon letter, plain: "a letter before which the lam of al- is heard" }
+  - { id: ghunnah, term: ghunnah, plain: "the nasal sound that goes with nun and mim; this course practises holding it when either has a doubling sign (shaddah)" }
 sources: ["q:104:1-9", "w:tuhfat-al-atfal", "w:muqaddima-jazariyya", "w:tanzil-pause-marks"]
 
 steps:
@@ -27,7 +27,7 @@ steps:
         ref: "q:104:1-9"
         teach_heading: The whole surah
         teach: |
-          The surah warns every person who harms others' good name, tells of a person who trusted wealth, answers No, and then speaks of the Consuming One. Read it calmly. If any part worries you, tell a trusted adult.
+          The surah warns against putting others down and mocking them, tells of a person who trusted wealth, answers No, and then speaks of the Consuming One. Read it calmly. If any part worries you, tell a safe adult you trust.
       - type: choice
         id: predict
         evidence: predict
@@ -45,7 +45,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Follow with a teacher or a recitation your family uses. Keep a finger under the word you hear. Stop at a verse end and repeat. This course cannot check your sound.
+          Follow with a teacher or a recitation your family uses. Keep a finger under the word you hear. Stop at a verse end and repeat. A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation.
       - type: verse
         ref: "q:104:1"
         numbered: true
@@ -60,7 +60,7 @@ steps:
         ref: "q:104:4"
         marks:
           - { words: [2], label: "A doubled nun: hum." }
-          - { words: [4], label: "Al- before a moon letter: the l is heard." }
+          - { words: [4], label: "Al- before a moon letter: the lam is heard." }
       - type: verse
         ref: "q:104:5"
         marks:
@@ -90,11 +90,11 @@ steps:
     blocks:
       - type: text
         text: |
-          **The l of al-.** Before a moon letter you say the l. In the text the l has the no-vowel sign. In word 3 of verse 104:6 the next letter is mim, a moon letter.
+          **The lam of al-.** Before a moon letter you say the lam (l). In the text the lam has the no-vowel sign (sukun). In word 3 of verse 104:6 the next letter is mim, a moon letter.
 
-          **The hum.** A nun or mim with a doubling sign gets a hum. Here we look inside words only.
+          **The hum.** A nun or mim with a doubling sign (shaddah) gets a hum. Here we look inside words only.
 
-          **The echo.** One of qaf, ta (emphatic), ba, jim and dal with no vowel gets a small bounce.
+          **The echo.** It is a small bouncing sound on one of five letters when it is said without a vowel, also when stopping leaves one without a vowel. The five are qaf, ta (emphatic), ba, jim and dal. In this course we practise only examples with a written no-vowel sign (sukun) while reading on; learn the other cases with a qualified reciter.
       - type: text
         text: |
           There is also one small pause sign, after word 1 of verse 104:4. It means you may stop there, but it is better to carry on.
@@ -104,11 +104,11 @@ steps:
         source: "w:tanzil-pause-marks"
       - type: more
         title: Where these rules come from
-        text: "The hum and the l of al- are given in a short poem by al-Jamzuri. The echo letters are given in a poem by Ibn al-Jazari."
+        text: "The hum and the lam of al- are given in a short poem by al-Jamzuri. The echo letters are given in a poem by Ibn al-Jazari."
         source: "w:tuhfat-al-atfal"
       - type: more
         title: The echo source
-        text: "Ibn al-Jazari's poem names the five echo letters and asks for the echo to be clear when a letter has no vowel."
+        text: "Ibn al-Jazari's poem names the five echo letters and asks for the echo to be clear when a letter is said without a vowel, and clearer when you stop on it."
         source: "w:muqaddima-jazariyya"
       - type: gloss
         term: moon
@@ -120,19 +120,19 @@ steps:
         title: A worked example
         setup: "You meet word 4 of verse 104:4."
         moves:
-          - { label: See al-, text: "The l carries the no-vowel sign." }
+          - { label: See al-, text: "The lam carries the no-vowel sign." }
           - { label: Next letter, text: "It is a ha, one of the moon letters." }
-          - { label: Read, text: "Say the l clearly." }
+          - { label: Read, text: "Say the lam clearly." }
       - type: sort
         id: patterns
         evidence: guided
         prompt: Which pattern does each place show?
         categories:
-          - { id: l, label: "l of al- heard" }
+          - { id: l, label: "lam of al- heard" }
           - { id: hum, label: "Hum" }
           - { id: echo, label: "Echo" }
         items:
-          - { id: a, text: "Word 3 of verse 104:6: al- followed by mim.", category: l, feedback: "Mim is a moon letter, so the l is heard." }
+          - { id: a, text: "Word 3 of verse 104:6: al- followed by mim.", category: l, feedback: "Mim is a moon letter, so the lam is heard." }
           - { id: b, text: "Word 1 of verse 104:8: a nun with a doubling sign.", category: hum, feedback: "A doubled nun inside a word gets a hum." }
           - { id: c, text: "Word 2 of verse 104:5: a dal with no vowel.", category: echo, feedback: "Dal is an echo letter, and it has no vowel here." }
         hint: "Look at the letter and the sign that the line names."
@@ -171,7 +171,7 @@ steps:
           options:
             - { id: parts, text: "Take one part, listen, repeat it, then join the next.", correct: true, feedback: "Yes. Small parts and listening make the whole easier." }
             - { id: fast, text: "Read all nine verses once as fast as you can.", feedback: "Speed makes it easy to miss words and signs." }
-            - { id: silent, text: "Look at the verses but never listen to anyone read.", feedback: "Sounds need a teacher or a recitation. Looking alone cannot check them." }
+            - { id: silent, text: "Look at the verses but never listen to anyone read.", feedback: "A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation." }
 
 recall:
   - { id: qr-g06.u4.l16.r1, q: "Name one word of al-Humazah where the hum appears.", a: "Word 2 of verse 104:3, word 2 of verse 104:4, or word 1 of verse 104:8." }
@@ -180,4 +180,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Make three strips headed "Verses 1 to 3", "Verse 4" and "Verses 5 to 9". Under each, write its meaning in one plain sentence. Then add the word numbers for one hum, one echo and one l of al-. Follow the strips as you listen.
+    Make three strips headed "Verses 1 to 3", "Verse 4" and "Verses 5 to 9". Under each, write its meaning in one plain sentence. Then add the word numbers for one hum, one echo and one lam of al-. Follow the strips as you listen.

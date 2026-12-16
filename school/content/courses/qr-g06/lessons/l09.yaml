@@ -9,11 +9,11 @@ outcome:
   can: explain who the first verse of al-Humazah warns, using the words of the translation
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
-  - { id: slander, term: slander, plain: "to say untrue things that harm a person's good name" }
+  - { id: slander, term: slander, plain: "a harmful allegation about someone that is untrue" }
   - { id: traducer, term: traducer, plain: "a person who speaks badly of others and damages their good name" }
-  - { id: backbite, term: backbite, plain: "to say hurtful things about a person who is not there" }
+  - { id: backbite, term: backbite, plain: "to say about a person who is not there something true that they would dislike; if that harmful allegation is untrue, it is slander" }
 sources: ["q:104:1", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran"]
 
 steps:
@@ -29,7 +29,7 @@ steps:
         evidence: predict
         prompt: Surah al-Humazah begins with a warning. What do you expect it may be about?
         options:
-          - { id: hurt, text: "How some people treat others.", correct: true, feedback: "Yes. The first verse warns people who hurt others' good name. Now read it." }
+          - { id: hurt, text: "How some people treat others.", correct: true, feedback: "Yes. The first verse warns against putting others down and mocking them. Now read it." }
           - { id: study, text: "How carefully people do their work.", feedback: "That is a sensible guess about a school story. The first verse turns to how people treat one another." }
           - { id: time, text: "How people use their time.", feedback: "Surah al-Asr, just before it, swears by time. The first verse of al-Humazah turns to how people treat one another." }
         unsure: "Make any guess you like. You will check it in a moment."
@@ -50,7 +50,7 @@ steps:
         ref: "q:104:1"
         teach_heading: What this verse says
         teach: |
-          The verse gives a serious warning. "Woe" means that trouble is coming. It is for every person described as a "slandering traducer": someone who harms other people's good name.
+          The verse gives a serious warning. "Woe" means that trouble is coming. It is for every "slandering traducer". As the commentaries describe, it warns against putting others down and mocking them, by words or gestures. Telling a safe adult about harm is not that.
         applies: |
           The verse describes a kind of behaviour. It does not tell us to point at a classmate and say, "That is the person."
       - type: gloss
@@ -131,12 +131,12 @@ steps:
         retry:
           prompt: "A pupil waits until a classmate has left, then tells others a made-up story about her. Which explanation fits best?"
           options:
-            - { id: back, text: "It harms her good name behind her back, and it is untrue.", correct: true, feedback: "Yes. It is slander, and she is not there to answer." }
+            - { id: back, text: "It harms her good name behind her back, and it is untrue.", correct: true, feedback: "Yes. The harmful story is untrue, so it is slander, and she is not there to answer." }
             - { id: away, text: "It cannot hurt her, because she does not hear it.", feedback: "Others now think differently about her. Her good name is harmed even when she is away." }
             - { id: fun, text: "It is harmless if the others enjoy the story.", feedback: "Their laughing does not repair what the story does to her name." }
 
 recall:
-  - { id: qr-g06.u3.l9.r1, q: "What kind of person does the first verse of al-Humazah warn, in the English translation?", a: "Every slandering traducer: a person who harms others' good name." }
+  - { id: qr-g06.u3.l9.r1, q: "What kind of person does the first verse of al-Humazah warn, in the English translation?", a: "Every slandering traducer. The commentaries describe putting others down and mocking them, by words or gestures." }
   - { id: qr-g06.u3.l9.r2, q: "Name two ways a person can be hurt that the commentaries help us notice.", a: "Any two of these: behind their back, to their face, by words, by gestures." }
 
 paper:

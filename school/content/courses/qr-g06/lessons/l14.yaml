@@ -9,10 +9,10 @@ outcome:
   can: choose kind speech about others and get help when someone is being hurt
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: suspicion, term: suspicion, plain: "thinking something bad about someone without knowing it" }
-  - { id: backbite, term: backbite, plain: "to say hurtful things about a person who is not there" }
+  - { id: backbite, term: backbite, plain: "to say about a person who is not there something true that they would dislike; if that harmful allegation is untrue, it is slander" }
   - { id: repent, term: repent, plain: "to be sorry for a wrong, stop it and turn back to Allah" }
 sources: ["q:104:1", "q:49:12"]
 
@@ -43,7 +43,7 @@ steps:
         ref: "q:104:1"
         teach_heading: A warning
         teach: |
-          This verse warns every person who harms others' good name.
+          This verse warns against putting others down and mocking them, by words or gestures, as the commentaries describe. Telling a safe adult about harm is not that.
       - type: source
         ref: "q:49:12"
         teach_heading: What believers are told
@@ -71,11 +71,11 @@ steps:
       - type: safety
         title: Telling is not backbiting
         text: |
-          If you or someone else is being hurt, frightened or mocked, tell a trusted adult. That is getting help. It is not backbiting or telling tales. You do not need proof before you tell.
+          If you or someone else is being hurt, frightened or mocked, get help. Tell a safe adult you trust. If they do not help, or are the one hurting you, tell another. If someone is in immediate danger, contact local emergency services when it is safe. You do not need proof. That is getting help. It is not backbiting or telling tales.
 
       - type: text
         text: |
-          Sometimes you must talk about someone who is away, for example to get help. The difference is the aim and the listener. Tell the person who can help, say only what you saw or heard, and do not add guesses.
+          Sometimes you must talk about someone who is away, for example to get help. The difference is the aim and the listener. Tell the person who can help, tell what happened, what you noticed or what worries you, and say what you are unsure about. You do not have to investigate or prove it.
   - id: try
     title: Choose your step
     minutes: 3
@@ -106,7 +106,7 @@ steps:
               id: f2
               prompt: What could you do afterwards?
               options:
-                - { id: stop, text: "Say you are sorry you added to it, and ask others not to repeat it.", correct: true, feedback: "Yes. It stops the story and takes back your part." }
+                - { id: stop, text: "Tell those who heard that your part was not true, say sorry, ask them not to pass it on, and tell a safe adult if it goes on.", correct: true, feedback: "Yes. It takes back your part and asks others to stop. The story may still travel, so get help if it goes on." }
                 - { id: hide, text: "Say nothing and hope everyone forgets.", feedback: "Some may remember. Taking your words back helps more." }
               unsure: "Who heard your story, and what do they need to hear now?"
               hint: "A story keeps moving until someone takes it back."
@@ -118,7 +118,7 @@ steps:
               id: f3
               prompt: Who should hear about it?
               options:
-                - { id: adult, text: "A trusted adult, who can help to keep her safe.", correct: true, feedback: "Yes. Telling is getting help, not backbiting." }
+                - { id: adult, text: "A safe adult you trust, who can help to keep her safe. If that adult does not help, tell another.", correct: true, feedback: "Yes. Telling is getting help, not backbiting." }
                 - { id: chat, text: "The whole class chat, so that everyone knows about it.", feedback: "This spreads the hurt. Tell someone who can help." }
               unsure: "Who is able to act?"
               hint: "Ask who can make it stop."
@@ -132,8 +132,8 @@ steps:
         evidence: guided
         prompt: "A pupil says, \"I must not tell the teacher, because that is backbiting.\" What is right?"
         options:
-          - { id: help, text: "\"Getting help for someone who is hurt is not backbiting.\"", correct: true, feedback: "Yes. Tell a trusted adult." }
-          - { id: quiet, text: "\"Right, stay quiet so nobody is talked about.\"", feedback: "Staying quiet can leave someone unsafe. Telling a trusted adult is help." }
+          - { id: help, text: "\"Getting help for someone who is hurt is not backbiting.\"", correct: true, feedback: "Yes. Tell a safe adult you trust." }
+          - { id: quiet, text: "\"Right, stay quiet so nobody is talked about.\"", feedback: "Staying quiet can leave someone unsafe. Telling a safe adult you trust is help." }
           - { id: later, text: "\"Wait until you can prove every detail first.\"", feedback: "You do not need proof to ask for help. The adult can find out." }
         unsure: "What is the aim of telling: to spoil a name, or to keep someone safe?"
         hint: "Think about why the words are being said."
@@ -161,7 +161,7 @@ steps:
 
 recall:
   - { id: qr-g06.u4.l14.r1, q: "Name three things Qur'an 49:12 tells believers to avoid.", a: "Much suspicion, spying and backbiting one another." }
-  - { id: qr-g06.u4.l14.r2, q: "Is telling a trusted adult that someone is being hurt the same as backbiting?", a: "No. It is getting help, and you do not need proof first." }
+  - { id: qr-g06.u4.l14.r2, q: "Is telling a safe adult you trust that someone is being hurt the same as backbiting?", a: "No. It is getting help, and you do not need proof first." }
 
 paper:
   title: Without a screen

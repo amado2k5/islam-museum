@@ -10,15 +10,15 @@ likely_error: "Thinking that the surah teaches that owning money or things is wr
 repair: "Look at what verses 2 and 3 describe: gathering, and thinking wealth will make one immortal. Ma'arif al-Qur'an says wealth is not wrong in itself; the fault is greed, holding back what is owed, pride and forgetting duties."
 summary_points:
   - "Verse 104:4 says No to the thought that wealth makes a person live for ever."
-  - "Verses 104:5 to 104:9 tell what the Consuming One is: Allah's kindled fire that rises over the hearts and is closed in, in outstretched columns. We keep to the words."
-  - "Qur'an 49:12 tells believers to avoid much suspicion, not to spy and not to backbite. Telling a trusted adult about harm is help."
+  - "Verses 104:5 to 104:9 tell what the Consuming One is: Allah's kindled fire that reaches the hearts and is closed in on them, in outstretched columns. We keep to the words."
+  - "Qur'an 49:12 tells believers to avoid much suspicion, not to spy and not to backbite. Telling a safe adult you trust about harm is help."
   - "Ma'arif al-Qur'an explains that wealth is not wrong in itself. Qur'an 2:262 speaks of giving without reproach or injury."
-  - "The surah can be followed in three parts, with word numbers for a hum, an echo and the l of al-."
+  - "The surah can be followed in three parts, with word numbers for a hum, an echo and the lam of al-."
 key_visual: qr-u4-three-parts
 handout:
   title: My surah strips
   task: |
-    Make three strips headed "Verses 1 to 3", "Verse 4" and "Verses 5 to 9". Write one plain sentence of meaning on each. On the back write word numbers for a hum, an echo and the l of al-. Add one kind thing you can do with your words or your things this week. Keep it for yourself.
+    Make three strips headed "Verses 1 to 3", "Verse 4" and "Verses 5 to 9". Write one plain sentence of meaning on each. On the back write word numbers for a hum, an echo and the lam of al-. Add one kind thing you can do with your words or your things this week. Keep it for yourself.
   needs: Paper and a pen.
 investigation:
   id: qr-g06.u4.inv
@@ -33,7 +33,7 @@ investigation:
         - type: source
           ref: "q:104:5-9"
           teach: |
-            These verses ask what the Consuming One is, say it is Allah's kindled fire that rises over the hearts, and say it is closed in on them in outstretched columns. Restate them calmly. If they worry you, talk with a trusted adult.
+            These verses ask what the Consuming One is, say it is Allah's kindled fire that reaches the hearts, and say it is closed in on them in outstretched columns. Restate them calmly. If they worry you, talk with a safe adult you trust.
         - type: sort
           id: faithful
           evidence: guided
@@ -44,7 +44,7 @@ investigation:
           items:
             - { id: a, text: "It is the fire of Allah, kindled.", category: yes, feedback: "This is what verse 6 says." }
             - { id: b, text: "It is a huge cave with walls of black stone.", category: no, feedback: "No cave or stone is named." }
-            - { id: c, text: "It rises over the hearts.", category: yes, feedback: "This is what verse 7 says." }
+            - { id: c, text: "It reaches the hearts.", category: yes, feedback: "This is what verse 7 says." }
           hint: "Check each word against the translation."
     - id: kind
       title: Note two, kind words
@@ -67,7 +67,7 @@ investigation:
         - type: safety
           title: When someone is hurt
           text: |
-            If someone is being hurt or is frightened, tell a trusted adult straight away. That is help, not backbiting.
+            If someone is being hurt or is frightened, get help. Tell a safe adult you trust. If they do not help, or are the one hurting you, tell another. If someone is in immediate danger, contact local emergency services when it is safe. You do not need proof. That is help, not backbiting.
     - id: send
       title: Put the notes together
       minutes: 5
@@ -76,7 +76,7 @@ investigation:
           id: notes
           prompt: "Say or write both notes in four sentences or fewer."
           model: |
-            Note one: verses 5 to 9 say the Consuming One is Allah's kindled fire, rising over the hearts, closed in with outstretched columns. Note two: do not guess bad things, spy or backbite, and tell a trusted adult if someone is hurt.
+            Note one: verse 5 asks what will tell you what the Consuming One is. Verses 6 to 9 answer: it is Allah's kindled fire, reaching the hearts, closed in with outstretched columns. Note two: do not guess bad things, spy or backbite, and tell a safe adult you trust if someone is hurt.
           criteria:
             - "Note one adds nothing to the verses."
             - "Note two keeps to 49:12."
@@ -94,14 +94,14 @@ investigation:
           retry:
             prompt: "A friend adds to note two: \"Never tell an adult about mocking, that is backbiting.\" What do you do?"
             options:
-              - { id: fix, text: "Change it: telling a trusted adult to keep someone safe is help.", correct: true, feedback: "Yes. You do not need proof to ask for help." }
+              - { id: fix, text: "Change it: telling a safe adult you trust to keep someone safe is help.", correct: true, feedback: "Yes. You do not need proof to ask for help." }
               - { id: keep, text: "Keep it, so that nobody is ever talked about.", feedback: "This could leave someone unsafe." }
               - { id: soft, text: "Change it to say tell an adult only with proof.", feedback: "You do not need proof to ask for help." }
   product: "Two short notes: the meaning of verses 5 to 9, and kind speech with help for anyone hurt."
   self_check:
     - "Note one keeps to the verses."
     - "Note two avoids guessing, spying and backbiting."
-    - "Note two says when to tell a trusted adult."
+    - "Note two says when to tell a safe adult."
   paper: "Write both notes on two halves of a page. The unit handout sets out a related task."
 checks:
   a:
@@ -116,8 +116,8 @@ checks:
         prompt: "According to verse 104:6, what is the Consuming One?"
         options:
           - { id: fire, text: "The fire of Allah, kindled.", correct: true, feedback: "Yes. That is verse 6." }
-          - { id: cold, text: "A great storm of wind.", feedback: "Verse 6 names something else." }
-          - { id: flood, text: "A flood of deep water.", feedback: "Water is not named in the verse." }
+          - { id: cold, text: "The outstretched columns.", feedback: "The columns are in verses 8 and 9. Verse 6 says what the Consuming One is." }
+          - { id: flood, text: "A fire that people light for themselves.", feedback: "The verse does not say people light it. It names it the fire of Allah." }
         unsure: "Think of the word about being set alight."
         hint: "Recall the answer that follows the question in verse 5."
       - id: qr-g06.u4.ca.2
@@ -154,11 +154,11 @@ checks:
         categories:
           - { id: hum, label: "Hum" }
           - { id: echo, label: "Echo" }
-          - { id: l, label: "l of al- heard" }
+          - { id: l, label: "lam of al- heard" }
         items:
           - { id: t1, text: "A doubled mim inside a word.", category: hum, feedback: "A doubled nun or mim has a hum." }
           - { id: t2, text: "A dal with no vowel.", category: echo, feedback: "Dal is an echo letter." }
-          - { id: t3, text: "Al- followed by ha, a moon letter.", category: l, feedback: "Before a moon letter the l is heard." }
+          - { id: t3, text: "Al- followed by ha, a moon letter.", category: l, feedback: "Before a moon letter the lam is heard." }
         hint: "Match each description to the rule it fits."
       - id: qr-g06.u4.ca.5
         goal: transfer
@@ -184,8 +184,8 @@ checks:
         prompt: "What do verses 104:8 and 104:9 say?"
         options:
           - { id: closed, text: "It is closed in on them, in outstretched columns.", correct: true, feedback: "Yes. That is what the verses say." }
-          - { id: open, text: "It is opened for them, among tall green trees.", feedback: "The verses say it is closed in." }
-          - { id: gone, text: "It passes over them and then fades away.", feedback: "Nothing about fading is said." }
+          - { id: open, text: "It leaps up over the hearts of people.", feedback: "That is verse 7. Verses 8 and 9 speak of being closed in." }
+          - { id: gone, text: "It is closed in on them, behind iron gates.", feedback: "No gates or iron are named. The verses say outstretched columns." }
         unsure: "Think of the word about being closed."
         hint: "Recall the two ideas at the end of the surah."
       - id: qr-g06.u4.cb.2
@@ -195,7 +195,7 @@ checks:
         type: choice
         prompt: "Which of these is backbiting?"
         options:
-          - { id: talk, text: "Telling friends hurtful things about a classmate who is away.", correct: true, feedback: "Yes. The classmate is not there to answer." }
+          - { id: talk, text: "Telling friends something true but embarrassing about a classmate who is away.", correct: true, feedback: "Yes. The classmate is not there to answer." }
           - { id: help, text: "Telling a parent that a classmate is being pushed around.", feedback: "That is getting help to keep someone safe." }
           - { id: praise, text: "Telling friends that a classmate who is away did well.", feedback: "Kind words that lift someone are not backbiting." }
         unsure: "Is the aim to hurt or to help?"
@@ -222,11 +222,11 @@ checks:
         categories:
           - { id: hum, label: "Hum" }
           - { id: echo, label: "Echo" }
-          - { id: l, label: "l of al- heard" }
+          - { id: l, label: "lam of al- heard" }
         items:
           - { id: t1, text: "A doubled nun inside a word.", category: hum, feedback: "A doubled nun has a hum." }
           - { id: t2, text: "A ba with no vowel.", category: echo, feedback: "Ba is an echo letter." }
-          - { id: t3, text: "Al- followed by mim, a moon letter.", category: l, feedback: "Before a moon letter the l is heard." }
+          - { id: t3, text: "Al- followed by mim, a moon letter.", category: l, feedback: "Before a moon letter the lam is heard." }
         hint: "Match each description to the rule it fits."
       - id: qr-g06.u4.cb.5
         goal: transfer
@@ -241,4 +241,4 @@ checks:
         unsure: "Which statement says more than the surah does?"
         hint: "Find the one that treats owning itself as wrong."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }

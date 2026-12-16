@@ -9,9 +9,9 @@ outcome:
   can: find a doubled nun inside a word and know that it is held with a hum
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
-  - { id: ghunnah, term: ghunnah, plain: "a humming sound made through the nose" }
+  - { id: ghunnah, term: ghunnah, plain: "the nasal sound that goes with nun and mim; this course practises holding it when either has a doubling sign (shaddah)" }
   - { id: doubling, term: doubling sign, plain: "a small sign, shaped rather like a tiny w, that doubles a letter" }
 sources: ["q:103:2", "q:67:4", "q:67:12", "q:67:13", "q:104:3", "w:tuhfat-al-atfal"]
 
@@ -68,14 +68,14 @@ steps:
           - { words: [1], label: "A doubled mim, the other letter that hums." }
       - type: text
         text: |
-          Only a teacher or a recitation can show you how long and how strong the hum sounds. This page shows you where to listen for it, and it cannot check your voice.
+          A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation. This page shows you where to listen for it, and it cannot check your voice.
       - type: example
         title: A worked example
         setup: "You want to check word 1 of verse 103:2."
         moves:
-          - { label: Find, text: "Count from the right. Word 1 is the first word." }
+          - { label: Find, text: "Start at the right-hand end of the verse itself, skipping the opening line where it is shown. Word 1 is the first word." }
           - { label: Look, text: "There is a nun with one dot, and a doubling sign over it." }
-          - { label: Do, text: "Hold the nun with a hum. A teacher or a recitation you know can show how it sounds." }
+          - { label: Do, text: "Hold the nun with a hum. A reliable recording shows how it sounds." }
 
   - id: try
     title: Find the hum

@@ -11,8 +11,8 @@ repair: "Verse 2 says best, not most. Before saying what a verse means, point to
 summary_points:
   - "Verse 1 praises Allah: the dominion is in His hand, and He is able to do all things."
   - "Verse 2 says He created death and life to test which of you is best in conduct, and calls Him the Mighty, the Forgiving."
-  - "Verses 3 and 4 tell the reader to look for any fault in the seven heavens, and to look again."
-  - "Verse 5 speaks of lamps that beautify the nearest heaven, of their being missiles for the devils, and of the devils' punishment."
+  - "Verses 3 and 4 speak of seven heavens in layers and tell the reader to look for rifts, and to look again. The sight returns weary from searching, finding no flaw."
+  - "Verse 5 speaks of lamps that beautify the nearest heaven, of their being made missiles for the devils, and of the doom of flame prepared for the devils."
 key_visual: qr-u5-five-verses
 handout:
   title: My five-verse map
@@ -36,12 +36,12 @@ investigation:
         - type: sort
           id: one
           evidence: guided
-          prompt: Which draft captions keep to verse 1?
+          prompt: "Which statements does verse 1 support? Together they make one full caption."
           categories:
-            - { id: keep, label: "Keeps to verse 1" }
-            - { id: change, label: "Changes it" }
+            - { id: keep, label: "Supported by verse 1" }
+            - { id: change, label: "Not supported" }
           items:
-            - { id: a, text: "All rule is in Allah's hand.", category: keep, feedback: "This restates the first part of the verse." }
+            - { id: a, text: "Praise to Allah: all rule is in His hand.", category: keep, feedback: "This restates the praise and the first part of the verse." }
             - { id: b, text: "He is able to do all things.", category: keep, feedback: "This restates the last part." }
             - { id: c, text: "He can do most things.", category: change, feedback: "The verse says all things." }
             - { id: d, text: "He rules only the heavens.", category: change, feedback: "The verse adds no such limit." }
@@ -60,7 +60,7 @@ investigation:
           prompt: Which caption should go on the display?
           options:
             - id: best
-              text: "Death and life were created to test which of you is best in conduct."
+              text: "Allah created death and life to test which of you is best in conduct. He is the Mighty, the Forgiving."
               correct: true
               feedback: "Yes. It keeps the word best and the reason the verse gives."
             - id: most
@@ -75,9 +75,9 @@ investigation:
           id: say
           prompt: "Say your two captions aloud, or write them neatly."
           model: |
-            Verse 1: All rule is in Allah's hand, and He is able to do all things.
+            Verse 1: Praise to Allah: all rule is in His hand, and He is able to do all things.
 
-            Verse 2: He created death and life to test which of you is best in conduct. He is the Mighty, the Forgiving.
+            Verse 2: Allah created death and life to test which of you is best in conduct. He is the Mighty, the Forgiving.
           criteria:
             - "Each caption belongs to one verse."
             - "Best is not changed to most."
@@ -89,16 +89,16 @@ investigation:
         - type: source
           ref: "q:67:3-5"
           teach: |
-            These verses speak of seven heavens, of looking again, and of lamps in the nearest heaven.
+            These verses speak of seven heavens in layers, of looking again until the sight returns weary without finding a flaw, and of lamps in the nearest heaven.
         - type: choice
           id: sky-caption
           evidence: independent
           prompt: Which caption fits verses 3 to 5?
           options:
             - id: fair
-              text: "Look again for any fault. Lamps beautify the nearest heaven, and are missiles for the devils."
+              text: "Allah created seven heavens in layers. No fault can be seen in the Beneficent One's creation. Look again for any rifts, then look again and again. Sight returns humbled and weary, finding no flaw. Allah beautified the nearest heaven with lamps, made them missiles for the devils, and prepared the doom of flame for them."
               correct: true
-              feedback: "Yes. It keeps the invitation to look and both things said of the lamps."
+              feedback: "Yes. It keeps the heavens, the looking, the returning sight and all three things verse 5 says, in Pickthall's meaning."
             - id: count
               text: "Look again to count the stars. Lamps beautify every heaven, and show the way to travellers."
               feedback: "These verses do not ask for a count, name only the nearest heaven for the lamps, and do not speak of travellers."
@@ -139,7 +139,7 @@ checks:
         prompt: "In the course's words for verse 1, what does dominion mean?"
         options:
           - { id: rule, text: "Rule over something.", correct: true, feedback: "Yes. Dominion is the power to govern." }
-          - { id: place, text: "A large and distant place.", feedback: "Dominion here is about who governs, not how far away a place is." }
+          - { id: place, text: "Rule over the heavens only.", feedback: "The word means rule, and the verse adds no limit to the heavens." }
           - { id: praise, text: "Words of praise for someone.", feedback: "The verse does begin with praise, with the word blessed. Dominion is another word." }
         unsure: "Think of what a king or a leader has, and ask which answer matches that."
         hint: "What question does the word help to answer?"
@@ -155,7 +155,7 @@ checks:
           - { id: not-said, label: "Not said here" }
         items:
           - { id: a, text: "Look again for rifts.", category: said, feedback: "Verse 3 says this." }
-          - { id: b, text: "The sight returns weak and dim.", category: said, feedback: "Verse 4 ends with this." }
+          - { id: b, text: "The sight returns weak and dim.", category: said, feedback: "Verse 4 ends with this. Ibn Kathir explains it is weary from searching and has found no flaw." }
           - { id: c, text: "Count every star you see.", category: not-said, feedback: "Stars are not counted or mentioned in these two verses." }
         hint: "Point to words for each line in the two verses."
       - id: qr-g06.u5.ca.4
@@ -166,7 +166,7 @@ checks:
         type: choice
         prompt: "Your partner drafts: \"Verse 5 says the stars are lamps for travellers.\" What is the better sentence?"
         options:
-          - { id: fair, text: "\"The lamps beautify the nearest heaven and are missiles for the devils.\"", correct: true, feedback: "Yes. This keeps to what verse 5 says about the lamps." }
+          - { id: fair, text: "\"In Pickthall's meaning, lamps beautify the nearest heaven and are made missiles for the devils, and the doom of flame is prepared for the devils.\"", correct: true, feedback: "Yes. This keeps all three things verse 5 says." }
           - { id: travel, text: "\"The lamps beautify the nearest heaven and help travellers find the way.\"", feedback: "Travellers are not mentioned in verse 5." }
           - { id: all, text: "\"The lamps beautify all seven heavens and are missiles for the devils.\"", feedback: "The verse names the nearest heaven." }
         unsure: "Check each half of the sentence against the verse shown."
@@ -251,4 +251,4 @@ checks:
         unsure: "Which sentence could you support with the notice alone?"
         hint: "Look for an added reason or a softened time."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }

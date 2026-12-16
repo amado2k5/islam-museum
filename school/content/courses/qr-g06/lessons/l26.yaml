@@ -9,7 +9,7 @@ outcome:
   can: restate verse 67:13 and say what it says about secret and open words
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: proclaim, term: proclaim, plain: "to say something openly, for others to hear" }
   - { id: breasts, term: "in the breasts", plain: "Pickthall's words for what is inside people" }
@@ -73,7 +73,7 @@ steps:
       - type: safety
         title: Allah knows, and people need to be told
         text: |
-          Allah knows what is inside you. The people who look after you do not, unless you tell them. If someone hurts or frightens you, or asks you to keep that a secret, tell a trusted adult. You do not need proof.
+          Allah knows what is inside you. The people who look after you do not, unless you tell them. If someone hurts or frightens you, or asks you to keep that a secret, act on it. Tell a safe adult you trust. If they do not help, or are the one hurting you, tell another. If someone is in immediate danger, contact local emergency services when it is safe. You do not need proof.
 
   - id: try
     title: Secret or open
@@ -90,7 +90,7 @@ steps:
           - { id: secret, text: "People may keep what they say secret or say it openly, and He knows either way.", category: says, feedback: "This is the heart of the verse." }
           - { id: inside, text: "He knows what is in the breasts.", category: says, feedback: "These words end the verse in Pickthall's English." }
           - { id: whisper, text: "Whispering is better than speaking aloud.", category: not, feedback: "The verse names both ways and ranks neither." }
-          - { id: aloud, text: "Only words said aloud are counted.", category: not, feedback: "The verse says He knows what is in the breasts, so hidden words are not left out of His knowledge." }
+          - { id: aloud, text: "Allah knows only the words people say aloud.", category: not, feedback: "The verse says He knows what is in the breasts, so His knowledge is not limited to spoken words." }
         hint: "For each line, find the words in the English meaning that carry it."
 
   - id: pattern
@@ -103,11 +103,11 @@ steps:
           - { words: [4], label: "A jim with no vowel: give it a small echo." }
       - type: text
         text: |
-          Word 4 is the word for proclaiming it. Listen to a teacher or a recitation your family uses, and notice the jim.
+          Word 4 is the word for proclaiming it. Listen to a reliable recording and notice the jim. Only a qualified teacher or reciter who hears you can check yours.
       - type: more
         title: Where the rule comes from
         source: "w:muqaddima-jazariyya"
-        text: "Al-Muqaddima al-Jazariyya names jim as one of five letters that echo when they carry no vowel."
+        text: "Al-Muqaddima al-Jazariyya names jim as one of five letters that echo when they are said without a vowel."
 
   - id: transfer
     title: Somewhere new
@@ -143,7 +143,7 @@ steps:
           prompt: "A new case. A pupil writes a kind wish in a notebook and shows it to nobody. What fits verse 67:13?"
           options:
             - { id: knows, text: "He knows it, whether or not anyone else ever reads it.", correct: true, feedback: "Yes. Secret or open, He knows." }
-            - { id: show, text: "It counts with Him only after somebody has read it aloud.", feedback: "The verse says He knows what is in the breasts. No reader is needed." }
+            - { id: show, text: "He knows it only after somebody has read it aloud.", feedback: "The verse says He knows what is in the breasts. No reader is needed." }
             - { id: partly, text: "He knows the written words but not the feeling behind them.", feedback: "The verse says He knows all that is in the breasts, which is inside a person." }
 
 recall:

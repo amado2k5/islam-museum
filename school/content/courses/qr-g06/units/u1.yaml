@@ -4,15 +4,15 @@ slug: unit-1
 title: How to follow a recitation
 question: How can you follow along and know where you are?
 intro: |
-  Following a recitation is a skill. In this unit you find your place by surah, verse and word, notice two small pause signs, sort what you can check from what only a listener can check, and learn a short practice routine. There is no recording here: listen with a teacher, or with a recitation your family already uses.
+  Following a recitation is a skill. In this unit you find your place by surah, verse and word, notice two small pause signs, sort what you can check from what only a qualified teacher or reciter can check, and learn a short practice routine. There is no recording here: listen with a teacher, or with a recitation your family already uses.
 lessons: [qr-g06.u1.l1, qr-g06.u1.l2, qr-g06.u1.l3, qr-g06.u1.l4]
 likely_error: "Reading an Arabic line from the left, or guessing what a small sign means."
 repair: "Start at the right. Use the surah and verse numbers to find your place. When you meet a sign you do not know, look it up or ask before acting on it."
 summary_points:
   - "A place is written as surah and verse: 103:2 is surah 103, verse 2."
-  - "Arabic is read from right to left, so word 1 is at the right-hand end of the first line."
+  - "Arabic is read from right to left, so word 1 is at the right-hand end of the verse itself, after the opening line where it is shown."
   - "The pause sign in 104:4 allows a stop but prefers carrying on. The one in 67:2 allows either."
-  - "You can check the text yourself. Only a qualified listener can check how your reading sounds."
+  - "You can check the text yourself. A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation."
   - "Practise in steps: listen, follow, pause, repeat, explain, revisit."
 key_visual: qr-u1-right-to-left
 handout:
@@ -38,8 +38,8 @@ investigation:
           evidence: guided
           prompt: The pupil says, "We are at word 1 of 103:3." Where should the finger be?
           options:
-            - { id: right, text: "At the first word on the right of the top line of verse 3.", correct: true, feedback: "Yes. 103:3 is verse 3, and word 1 is at the right-hand end." }
-            - { id: left, text: "At the last word on the left of the top line of verse 3.", feedback: "Words are counted from the right, so word 1 is at the other end." }
+            - { id: right, text: "At the right-hand end of verse 3 itself.", correct: true, feedback: "Yes. 103:3 is verse 3, and word 1 is at the right-hand end." }
+            - { id: left, text: "At the left-hand end of the first line of verse 3.", feedback: "Words are counted from the right, so word 1 is at the other end." }
             - { id: other, text: "At the third word of verse 1 in the same surah.", feedback: "The second number names the verse, not the word." }
           unsure: "Which number is the verse, and where does counting start?"
           hint: "Ask what each number stands for."
@@ -75,7 +75,7 @@ investigation:
           id: card
           prompt: "Write or say a helper card: where to start, how to read 103:3, and what each pause sign allows."
           model: |
-            Start at the right. In 103:3, 103 is the surah and 3 is the verse. A sign like the one in 104:4 allows a stop but prefers carrying on. A sign like the one in 67:2 allows either. If you meet another sign, ask.
+            Start at the right of the verse itself, skipping the opening line ('In the name of Allah...') where it is shown. In 103:3, 103 is the surah and 3 is the verse. A sign like the one in 104:4 allows a stop but prefers carrying on. A sign like the one in 67:2 allows either. If you meet another sign, ask.
           criteria:
             - "The card gives the reading direction."
             - "The card reads 103:3 correctly."
@@ -108,24 +108,24 @@ checks:
         kind: meaning
         rationale: "Meaning of the sign in 67:2, from lesson 2."
         type: choice
-        prompt: What does a pause sign like the one in verse 67:2 allow?
+        prompt: What is the complete rule of a pause sign like the one in verse 67:2, including which is better?
         options:
-          - { id: either, text: "Stopping or carrying on equally.", correct: true, feedback: "Yes. Both are fine with this sign." }
-          - { id: must, text: "Stopping at once.", feedback: "This sign gives a choice." }
-          - { id: never, text: "Carrying on only.", feedback: "A stop is allowed too." }
+          - { id: either, text: "Stop or carry on; neither is better.", correct: true, feedback: "Yes. Both are fine with this sign." }
+          - { id: must, text: "Stop if you like, though carrying on is better.", feedback: "That is the rule of the other sign. This one prefers neither." }
+          - { id: never, text: "Carry on.", feedback: "This is only part of the rule. A stop is equally good." }
         unsure: "Think about the difference between the two signs."
         hint: "Ask whether this sign prefers one action."
       - id: qr-g06.u1.ca.3
         goal: qr-g06.u1.o3
         kind: source
         show: "q:103:2"
-        rationale: "Sorting what text shows from what needs a listener, lesson 3."
+        rationale: "Sorting what text shows from what needs a qualified listener, lesson 3."
         type: choice
-        prompt: With the verse shown, which thing can you check without a listener?
+        prompt: With the verse shown, which thing can you check without a teacher or reciter?
         options:
           - { id: ref, text: "That the number beside it is 103:2.", correct: true, feedback: "Yes. The reference is printed." }
           - { id: sound, text: "That your reading of it sounded right.", feedback: "Sound needs someone to hear you." }
-          - { id: mem, text: "That you have it by heart without slips.", feedback: "A listener needs to hear you." }
+          - { id: mem, text: "That you have it by heart without slips.", feedback: "A qualified teacher or reciter needs to hear you." }
         unsure: "Ask what you can see on the page."
         hint: "Ask: can it be seen, or must it be heard?"
       - id: qr-g06.u1.ca.4
@@ -173,11 +173,11 @@ checks:
         kind: meaning
         rationale: "Meaning of the sign in 104:4, from lesson 2."
         type: choice
-        prompt: What does a pause sign like the one in verse 104:4 allow?
+        prompt: What is the complete rule of a pause sign like the one in verse 104:4, including which is better?
         options:
           - { id: better, text: "A stop, though carrying on is better.", correct: true, feedback: "Yes. A stop is allowed but carrying on is preferred." }
-          - { id: must, text: "A stop that the reader has to make.", feedback: "This sign does not compel a stop." }
-          - { id: none, text: "No stop of any kind at that place.", feedback: "A stop is allowed, though not preferred." }
+          - { id: must, text: "Stop or carry on; neither is better.", feedback: "That is the rule of the other sign. This one prefers carrying on." }
+          - { id: none, text: "Carry on.", feedback: "This is only part of the rule. A stop is allowed too." }
         unsure: "Remember which sign prefers carrying on."
         hint: "Ask whether a stop is allowed, and which is better."
       - id: qr-g06.u1.cb.3
@@ -189,7 +189,7 @@ checks:
         prompt: With verse 67:1 shown, who can check each thing?
         categories:
           - { id: self, label: "I can check it from the text" }
-          - { id: ear, label: "A listener must hear me" }
+          - { id: ear, label: "A teacher or reciter must hear me" }
         items:
           - { id: a, text: "Which surah and verse this is.", category: self, feedback: "The reference is printed." }
           - { id: b, text: "How well a letter sounded.", category: ear, feedback: "Sound needs hearing." }
@@ -220,4 +220,4 @@ checks:
         unsure: "What did lesson 2 say about unknown signs?"
         hint: "Ask what you can do when you do not know a sign."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }

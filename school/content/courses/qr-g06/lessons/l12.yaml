@@ -9,11 +9,11 @@ outcome:
   can: find a letter with an echo in the text by checking both the letter and its sign
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
-  - { id: qalqalah, term: qalqalah, plain: "a small echo or bounce on one of five letters when it has no vowel" }
-  - { id: vowel, term: vowel, plain: "a short sound such as a, i or u, shown by a small sign on a letter" }
-  - { id: no-vowel, term: no-vowel sign, plain: "the small sign that shows a letter has no vowel" }
+  - { id: qalqalah, term: qalqalah, plain: "a small bouncing sound on one of five letters when it is said without a vowel, also when stopping leaves one without a vowel" }
+  - { id: vowel, term: vowel, plain: "a short sound such as a, i or u, shown by a small vowel mark (harakah) on a letter" }
+  - { id: no-vowel, term: no-vowel sign, plain: "the small written sign (sukun) that shows a letter has no vowel" }
 sources: ["q:103:3", "q:104:4", "q:104:5", "q:104:9", "q:67:3", "w:muqaddima-jazariyya"]
 
 steps:
@@ -41,14 +41,14 @@ steps:
     blocks:
       - type: text
         text: |
-          The echo is called qalqalah. It belongs to five letters: qaf, ta (the emphatic one), ba, jim and dal. When one of them has no vowel, give it a small bounce. In this text, a letter with no vowel carries a small no-vowel sign above it.
+          The echo is called qalqalah. It belongs to five letters: qaf, ta (the emphatic one), ba, jim and dal. Qalqalah is a small bouncing sound on one of five letters when it is said without a vowel, also when stopping leaves one without a vowel. In this course we practise only examples with a written no-vowel sign (sukun) while reading on; learn the other cases with a qualified reciter. Not every letter said without a vowel carries that sign.
 
           The passages in this course show only ba, jim and dal in this way.
       - type: text
         text: |
-          To find an echo, look for two things on the same letter. First, is it one of the five? Second, does it have no vowel? If one answer is no, there is no echo of this kind. A letter with a vowel is said with that vowel, so it does not get the echo.
+          To find an echo, look for two things on the same letter. First, is it one of the five? Second, does it carry the no-vowel sign? If one answer is no, this lesson's rule gives no echo there. While you read on, a letter said with its vowel does not get the echo.
 
-          The echo is a small one. Do not add a whole new vowel after the letter. Listen to a teacher or a recitation to hear how small it is.
+          The echo is a small one. Do not add a whole new vowel after the letter. Listen to a reliable recording to hear how small it is.
       - type: gloss
         term: qalqalah
       - type: gloss
@@ -57,7 +57,7 @@ steps:
         term: no-vowel
       - type: more
         title: Where the rule comes from
-        text: "A short poem on recitation by Ibn al-Jazari names these five letters and says to make the echo clear when the letter has no vowel."
+        text: "A short poem on recitation by Ibn al-Jazari names these five letters and says to make the echo clear when the letter is said without a vowel, and clearer when you stop on it."
         source: "w:muqaddima-jazariyya"
       - type: figure
         asset: qr-u3-echo
@@ -73,7 +73,7 @@ steps:
         marks:
           - { words: [9], label: "A ba with the no-vowel sign." }
         teach: |
-          Listen with a teacher or a recitation your family uses. This course cannot check your sound.
+          A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation.
 
       - type: text
         text: |
@@ -108,8 +108,8 @@ steps:
         evidence: guided
         prompt: "A pupil says, \"Every ba bounces, because ba is on the list.\" What do you say?"
         options:
-          - { id: sign, text: "\"Check the sign too. A ba with a vowel does not bounce.\"", correct: true, feedback: "Yes. The letter and the sign both matter." }
-          - { id: all, text: "\"Yes, the list is the whole rule.\"", feedback: "The list is only the first test. The rule also says the letter has no vowel." }
+          - { id: sign, text: "\"Check the sign too. While you read on, a ba with a vowel does not bounce.\"", correct: true, feedback: "Yes. The letter and the sign both matter." }
+          - { id: all, text: "\"Yes, the list is the whole rule.\"", feedback: "The list is only the first test. The rule also asks whether the letter is still." }
           - { id: never, text: "\"No, ba never bounces in the Qur'an.\"", feedback: "It does when it has no vowel, as in word 9 of verse 103:3." }
         unsure: "Look back at the two tests in the worked example."
         hint: "The rule has two parts. Which part did the pupil leave out?"
@@ -150,9 +150,9 @@ steps:
 
 recall:
   - { id: qr-g06.u3.l12.r1, q: "Name the five echo letters.", a: "Qaf, ta (emphatic), ba, jim and dal." }
-  - { id: qr-g06.u3.l12.r2, q: "What two tests tell you a letter gets the echo?", a: "It is one of the five letters, and it has no vowel." }
+  - { id: qr-g06.u3.l12.r2, q: "What two tests tell you a letter gets the echo?", a: "It is one of the five letters, and it is said without a vowel, also by stopping. This course practises the written sign while reading on." }
 
 paper:
   title: Without a screen
   text: |
-    Write the five letter names in a row. Under them, write the two tests as two questions. Then test these: a ba with no vowel, a dal with a vowel, a sin with no vowel. Write "echo" or "no echo" beside each.
+    Write the five letter names in a row. Under them, write the two tests as two questions. Then test these, as if reading on: a ba with the no-vowel sign, a dal with a vowel, a sin with the no-vowel sign. Write "echo" or "no echo" beside each.

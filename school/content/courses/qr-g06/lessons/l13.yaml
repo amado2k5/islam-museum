@@ -9,7 +9,7 @@ outcome:
   can: restate verses 5 to 9 of al-Humazah calmly, keeping to what they say
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: kindled, term: kindled, plain: "set alight" }
   - { id: convey, term: convey, plain: "in this old English, to tell or make known" }
@@ -44,7 +44,7 @@ steps:
       - type: safety
         title: Read calmly
         text: |
-          These verses warn about punishment. We read them honestly and do not try to picture them. If they make you feel worried or frightened, tell a trusted adult.
+          These verses warn about punishment. We read them honestly and do not try to picture them. If they make you feel worried or frightened, tell a safe adult you trust.
       - type: source
         ref: "q:104:5"
         teach_heading: Verse 5
@@ -54,7 +54,7 @@ steps:
         ref: "q:104:6-7"
         teach_heading: Verses 6 and 7
         teach: |
-          It is the fire of Allah, set alight. It rises over the hearts.
+          It is the fire of Allah, set alight. Pickthall says it leaps up over the hearts: the fire reaches the hearts.
       - type: source
         ref: "q:104:8-9"
         teach_heading: Verses 8 and 9
@@ -79,8 +79,8 @@ steps:
         title: A worked example
         setup: "A pupil restates verses 6 and 7."
         moves:
-          - { label: Find what is said, text: "Whose fire it is, that it is kindled, and that it rises over hearts." }
-          - { label: Say it plainly, text: "\"It is Allah's fire, set alight, and it rises over the hearts.\"" }
+          - { label: Find what is said, text: "Whose fire it is, that it is kindled, and that it reaches the hearts." }
+          - { label: Say it plainly, text: "\"It is Allah's fire, set alight, and it reaches the hearts.\"" }
           - { label: Check, text: "No added picture, sound or story." }
 
       - type: text
@@ -98,10 +98,10 @@ steps:
           - { id: fire, text: "It is the fire of Allah, kindled." }
           - { id: closed, text: "It is closed in on them." }
           - { id: ask, text: "What will tell you what it is?" }
-          - { id: hearts, text: "It rises over the hearts." }
+          - { id: hearts, text: "It leaps up over the hearts." }
         orders:
           - [ask, fire, hearts, closed]
-        why: "A question draws attention, then verse 6 names the fire, verse 7 speaks of hearts and verse 8 says it is closed."
+        why: "A question draws attention, then verse 6 names the fire, verse 7 says it reaches the hearts and verse 8 says it is closed."
         hint: "Which idea is the question that the others answer?"
 
   - id: repair

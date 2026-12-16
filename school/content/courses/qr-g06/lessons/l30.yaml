@@ -9,10 +9,10 @@ outcome:
   can: mark one pattern with its verse, word number, letter and action
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: pattern, term: pattern, plain: "something in the sound that you can find again in the text" }
-  - { id: echo, term: echo, plain: "a small bounce on certain letters with no vowel" }
+  - { id: echo, term: echo, plain: "a small bouncing sound on one of five letters when it is said without a vowel, also when stopping leaves one without a vowel" }
 sources: ["q:67:4", "q:67:5", "q:67:13", "w:muqaddima-jazariyya", "w:tuhfat-al-atfal"]
 
 steps:
@@ -36,7 +36,7 @@ steps:
             text: "\"Somewhere near the middle there is a letter that wants an echo.\""
             feedback: "Friendly, but your friend still has to hunt. A verse and word number would end the hunt."
           - id: rule
-            text: "\"Some letters echo when they have no vowel. Look out for them.\""
+            text: "\"Some letters echo when they are said without a vowel. Look out for them.\""
             feedback: "The rule is true, but it names no place. Your friend still does not know where to look."
         unsure: "Imagine your friend with a finger on the page. Which note tells the finger where to go?"
         hint: "Ask what your friend still does not know after reading each note."
@@ -53,12 +53,12 @@ steps:
         text: |
           A clear mark has four things: the verse, the word number, the letter and what to do.
 
-          Three patterns are in this course. A ba, jim or dal with no vowel gets a small echo. A doubled nun or mim gets a hum. The l of al- is heard before a moon letter and not before a sun letter.
+          Three patterns are in this course. As you read on, a ba, jim or dal with the no-vowel sign gets a small echo. A doubled nun or mim gets a hum. The lam (l) of al- is heard before a moon letter and not before a sun letter.
       - type: text
         text: |
           Follow a clear mark with your finger. First find the verse. Then count along to the word number, right to left. Then look for the letter and read what to do.
 
-          The echo is heard when the letter has no vowel. In the text, a small sign shows that the letter is still. The hum is on a nun or mim with a doubling sign. You can see these signs, but you cannot hear them on the page.
+          The echo is a small bouncing sound on one of five letters when it is said without a vowel, also when stopping leaves one without a vowel. In this course we practise only examples with a written no-vowel sign (sukun) while reading on; learn the other cases with a qualified reciter. The hum is on a nun or mim with a doubling sign (shaddah). You can see these signs, but you cannot hear them on the page.
       - type: verse
         ref: "q:67:4"
         marks:
@@ -68,7 +68,7 @@ steps:
       - type: more
         title: Sources of the rules
         source: "w:muqaddima-jazariyya"
-        text: "Al-Muqaddima al-Jazariyya names the letters that echo. Tuhfat al-Atfal gives the rules for the hum and for the l of al-."
+        text: "Al-Muqaddima al-Jazariyya names the letters that echo. Tuhfat al-Atfal gives the rules for the hum and for the lam of al-."
       - type: example
         title: A worked example
         setup: "Mark the hum in verse 67:5."
@@ -105,11 +105,11 @@ steps:
         categories:
           - { id: echo, label: "Echo" }
           - { id: hum, label: "Hum" }
-          - { id: sun, label: "Silent l before a sun letter" }
+          - { id: sun, label: "Silent lam before a sun letter" }
         items:
           - { id: w9, text: "Word 9.", category: echo, feedback: "Its dal has no vowel, so it gets a small echo." }
           - { id: w2, text: "Word 2.", category: hum, feedback: "Its nun is doubled, so it gets a hum." }
-          - { id: w3, text: "Word 3.", category: sun, feedback: "Its al- comes before a sun letter, so the l is not heard." }
+          - { id: w3, text: "Word 3.", category: sun, feedback: "Its al- comes before a sun letter, so the lam is not heard." }
         hint: "Match each word number with what the question says about that word."
 
   - id: transfer

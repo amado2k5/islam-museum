@@ -9,10 +9,10 @@ lessons: [qr-g06.u3.l9, qr-g06.u3.l10, qr-g06.u3.l11, qr-g06.u3.l12]
 likely_error: "Thinking that the warning in verse 1 is only about lies that are spoken aloud."
 repair: "Ask how a person can be hurt: to their face or behind their back, by a word or a gesture. The two commentaries describe more than spoken lies."
 summary_points:
-  - "Verse 104:1 warns every slandering traducer: a person who harms others' good name. Commentaries speak of hurting behind the back or to the face, by word or gesture."
-  - "Verses 104:2 and 104:3 describe a person who gathered wealth and arranged it, and thinks it will make them immortal."
+  - "Verse 104:1 warns every slandering traducer. As the commentaries describe, it warns against putting others down and mocking them, by words or gestures. Telling a safe adult about harm is not that."
+  - "Verses 104:2 and 104:3 describe a person who gathered wealth and counted it, and thought the wealth would make them live for ever."
   - "Verse 104:4 answers No and warns of the Consuming One. We restate it without picturing it and judge no real person."
-  - "An echo letter needs two tests: it is one of qaf, ta (emphatic), ba, jim or dal, and it has no vowel."
+  - "Echo letters: qaf, ta (emphatic), ba, jim or dal said without a vowel, also by stopping, give a small bounce. We practise the written sukun, reading on; learn other cases with a qualified reciter."
 key_visual: qr-u3-warning
 handout:
   title: Warning, thought, answer
@@ -32,7 +32,7 @@ investigation:
         - type: source
           ref: "q:104:1"
           teach: |
-            This verse warns every person who harms others' good name. Write one sentence for your card about it.
+            This verse warns against putting others down and mocking them, by words or gestures. Telling a safe adult about harm is not that. Write one sentence for your card about it.
         - type: sort
           id: warn-sort
           evidence: guided
@@ -41,7 +41,7 @@ investigation:
             - { id: yes, label: "Keeps to the verse" }
             - { id: no, label: "Adds or narrows" }
           items:
-            - { id: a, text: "The verse warns every person who harms others' good name.", category: yes, feedback: "This says what the translation says." }
+            - { id: a, text: "The verse warns against putting others down and mocking them.", category: yes, feedback: "This keeps to the verse as the commentaries describe it." }
             - { id: b, text: "The verse warns only people who tell lies out loud.", category: no, feedback: "It narrows the warning. The commentaries include gestures and words behind someone's back." }
             - { id: c, text: "The verse names a pupil in our class.", category: no, feedback: "It names no one." }
           hint: "Look for words the translation does not give."
@@ -52,15 +52,15 @@ investigation:
         - type: source
           ref: "q:104:2-3"
           teach: |
-            These verses tell of a person who gathered wealth and arranged it, and thinks it will make them immortal. Write one sentence for each.
+            These verses tell of a person who gathered wealth and counted it, and thought the wealth would make them live for ever. Write one sentence for each.
         - type: order
           id: wealth-order
           evidence: guided
           prompt: Put the ideas in order.
           items:
             - { id: think, text: "The person thinks the wealth will make them immortal." }
-            - { id: warned, text: "A warning is given to every person who harms others' good name." }
-            - { id: gather, text: "The person gathers wealth and arranges it." }
+            - { id: warned, text: "A warning is given against putting others down and mocking them." }
+            - { id: gather, text: "The person gathers wealth and counts it." }
           orders:
             - [warned, gather, think]
           why: "Verse 1 gives the warning, verse 2 tells what was done and verse 3 what was thought."
@@ -91,7 +91,7 @@ investigation:
           id: card-say
           prompt: "Write your card: warning, thought, answer. Say each in one sentence."
           model: |
-            Warning: the surah warns every person who harms others' good name. Thought: a person gathered wealth and thinks it will make them immortal. Answer: No.
+            Warning: the surah warns against putting others down and mocking them. Thought: a person gathered wealth and counted it, and thought the wealth would make them live for ever. Answer: No. The person will surely be flung to the Consuming One.
           criteria:
             - "Each sentence keeps to its verse."
             - "No real person is named."
@@ -109,7 +109,7 @@ investigation:
           retry:
             prompt: "Another card says: \"Verse 2 means he stole all of it.\" What do you do?"
             options:
-              - { id: fix, text: "Change it to say that the person gathered wealth and arranged it.", correct: true, feedback: "Yes. The verse does not say how it was got." }
+              - { id: fix, text: "Change it to say that the person gathered wealth and counted it.", correct: true, feedback: "Yes. The verse does not say how it was got." }
               - { id: stay, text: "Leave it, since gathering means taking from others.", feedback: "Gathering does not mean stealing. Read the verse." }
               - { id: drop, text: "Remove all mention of wealth from the card.", feedback: "Wealth is in the verse. Keep it, but say only what the verse says." }
   product: "A card with three short sentences: the warning, the thought and the answer."
@@ -131,8 +131,8 @@ checks:
         prompt: "What does verse 104:3 say the person thinks?"
         options:
           - { id: live, text: "That wealth will make them immortal.", correct: true, feedback: "Yes. That is what verse 3 says." }
-          - { id: friend, text: "That wealth will win them many friends.", feedback: "Friends are not in the verse. Think of what the thought is about." }
-          - { id: safe, text: "That wealth should be given away quickly.", feedback: "The verse says nothing about giving it away." }
+          - { id: friend, text: "That wealth has been gathered and counted.", feedback: "That is what verse 2 says the person did, not what verse 3 says he thinks." }
+          - { id: safe, text: "That wealth will keep every trouble away.", feedback: "The verse does not speak of every trouble. It speaks of living for ever." }
         unsure: "Think of the word in the translation about living."
         hint: "Recall what the person expected from the wealth."
       - id: qr-g06.u3.ca.2
@@ -142,9 +142,9 @@ checks:
         type: choice
         prompt: "What does it mean to backbite someone?"
         options:
-          - { id: away, text: "To say hurtful things about them when they are not there.", correct: true, feedback: "Yes. They cannot hear or answer." }
-          - { id: face, text: "To say hurtful things to them while they are listening.", feedback: "Then they are there. Backbiting happens when they are not." }
-          - { id: help, text: "To tell a trusted adult that they are being hurt.", feedback: "That is getting help, not backbiting." }
+          - { id: away, text: "To say something true about them that they would dislike, when they are not there.", correct: true, feedback: "Yes. They cannot hear or answer." }
+          - { id: face, text: "To say something they dislike to them while they are listening.", feedback: "Then they are there. Backbiting happens when they are not." }
+          - { id: help, text: "To tell a safe adult you trust that they are being hurt.", feedback: "That is getting help, not backbiting." }
         unsure: "Think about where the person is when the words are said."
         hint: "Ask whether the person can hear."
       - id: qr-g06.u3.ca.3
@@ -165,14 +165,14 @@ checks:
         kind: apply
         rationale: "Application of the two echo tests from lesson 12."
         type: sort
-        prompt: "Use both tests. Which gets an echo?"
+        prompt: "You are reading on, not stopping. Use both tests. Which gets an echo?"
         categories:
           - { id: echo, label: "Echo" }
           - { id: none, label: "No echo" }
         items:
-          - { id: t1, text: "A jim with no vowel.", category: echo, feedback: "Jim is one of the five and has no vowel." }
-          - { id: t2, text: "A jim with a vowel.", category: none, feedback: "The letter has a vowel, so it has no echo." }
-          - { id: t3, text: "A lam with no vowel.", category: none, feedback: "Lam is not one of the five." }
+          - { id: t1, text: "A jim with the no-vowel sign.", category: echo, feedback: "Jim is one of the five and has no vowel." }
+          - { id: t2, text: "A jim with a vowel.", category: none, feedback: "Read on with its vowel, it has no echo." }
+          - { id: t3, text: "A lam with the no-vowel sign.", category: none, feedback: "Lam is not one of the five." }
         hint: "First the letter, then the sign."
       - id: qr-g06.u3.ca.5
         goal: transfer
@@ -197,9 +197,9 @@ checks:
         type: choice
         prompt: "What does verse 104:2 say the person did?"
         options:
-          - { id: gather, text: "Gathered wealth and arranged it.", correct: true, feedback: "Yes. That is what verse 2 says." }
-          - { id: give, text: "Gave wealth away and counted it.", feedback: "Verse 2 does not speak of giving." }
-          - { id: lose, text: "Lost wealth and looked for it.", feedback: "Nothing is said about losing it." }
+          - { id: gather, text: "Gathered wealth and counted it.", correct: true, feedback: "Yes. That is what verse 2 says." }
+          - { id: give, text: "Thought wealth would make them immortal.", feedback: "That is verse 3. Verse 2 tells what the person did." }
+          - { id: lose, text: "Took wealth from other people.", feedback: "The verse does not say how the wealth was got." }
         unsure: "Think of the two actions in verse 2."
         hint: "Recall the two verbs in the translation."
       - id: qr-g06.u3.cb.2
@@ -209,9 +209,9 @@ checks:
         type: choice
         prompt: "Which best says what slander means?"
         options:
-          - { id: untrue, text: "Saying untrue things that harm a person's good name.", correct: true, feedback: "Yes. It damages how others see the person." }
+          - { id: untrue, text: "Making a harmful allegation about someone that is untrue.", correct: true, feedback: "Yes. It damages how others see the person." }
           - { id: praise, text: "Saying kind things that raise a person's good name.", feedback: "That is praise, the opposite." }
-          - { id: warn, text: "Saying honest things that keep a person safe from harm.", feedback: "Slander is untrue and harmful. A safety warning is different." }
+          - { id: warn, text: "Saying honest things that keep a person safe from harm.", feedback: "Slander is a harmful allegation that is untrue. A safety warning is different." }
         unsure: "Think about truth and about a person's name."
         hint: "Ask whether it is true and whom it harms."
       - id: qr-g06.u3.cb.3
@@ -224,7 +224,7 @@ checks:
         items:
           - { id: ans, text: "The verse answers No." }
           - { id: thought, text: "A person thinks wealth makes them immortal." }
-          - { id: did, text: "A person gathers wealth and arranges it." }
+          - { id: did, text: "A person gathers wealth and counts it." }
         orders:
           - [did, thought, ans]
         why: "What was done is in verse 2, the thought is in verse 3 and the answer begins verse 4."
@@ -234,14 +234,14 @@ checks:
         kind: apply
         rationale: "Echo tests with different letters, from lesson 12."
         type: sort
-        prompt: "Use both tests. Which gets an echo?"
+        prompt: "You are reading on, not stopping. Use both tests. Which gets an echo?"
         categories:
           - { id: echo, label: "Echo" }
           - { id: none, label: "No echo" }
         items:
-          - { id: t1, text: "A dal with no vowel.", category: echo, feedback: "Dal is one of the five and has no vowel." }
-          - { id: t2, text: "A mim with no vowel.", category: none, feedback: "Mim is not one of the five." }
-          - { id: t3, text: "A ba with a vowel.", category: none, feedback: "It has a vowel, so it has no echo." }
+          - { id: t1, text: "A dal with the no-vowel sign.", category: echo, feedback: "Dal is one of the five and has no vowel." }
+          - { id: t2, text: "A mim with the no-vowel sign.", category: none, feedback: "Mim is not one of the five." }
+          - { id: t3, text: "A ba with a vowel.", category: none, feedback: "Read on with its vowel, it has no echo." }
         hint: "First the letter, then the sign."
       - id: qr-g06.u3.cb.5
         goal: transfer
@@ -256,4 +256,4 @@ checks:
         unsure: "Who sees the gesture, and what do they learn from it?"
         hint: "Think about the people watching."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }

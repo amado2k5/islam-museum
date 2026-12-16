@@ -4,7 +4,7 @@ slug: unit-8
 title: A guide that helps
 question: How can you help someone follow and understand?
 intro: |
-  In this unit you make a reading and meaning guide. You plan its parts, mark a pattern of sound so another person can find it, and restate a meaning without adding to it. Then you make a guide for surah al-Asr and check it. Your guide can help a friend follow. A teacher or a recitation is still needed for the sound.
+  In this unit you make a reading and meaning guide. You plan its parts, mark a pattern of sound so another person can find it, and restate a meaning without adding to it. Then you make a guide for surah al-Asr and check it. Your guide can help a friend follow. A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation.
 lessons: [qr-g06.u8.l29, qr-g06.u8.l30, qr-g06.u8.l31, qr-g06.u8.l32]
 likely_error: "Thinking that a helpful guide should add extra ideas or promise that following it will make the reading correct."
 repair: "A helpful guide keeps to the verses, names a commentary when it adds what one explains, marks patterns by word number and says what it cannot check."
@@ -12,7 +12,7 @@ summary_points:
   - "A reading guide has a reference, verses from a trusted text with word numbers, patterns, a meaning and a limit."
   - "A clear mark gives the verse, the word number, the letter and what to do."
   - "A fair meaning restates the verse. An added point needs its commentary named."
-  - "A page cannot hear a reader, so it says so and sends the reader to a teacher or a recitation."
+  - "A page cannot hear a reader, so it says so. A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation."
 key_visual: qr-u8-guide-parts
 handout:
   title: My one-page guide
@@ -41,7 +41,7 @@ investigation:
           prompt: A guide for a reader usually goes from finding the place to understanding it. Put these in that order.
           items:
             - { id: ref, text: "Give the surah and verse numbers." }
-            - { id: show, text: "Show the verses with a number under each word." }
+            - { id: show, text: "Show the verses with a small number just after each word." }
             - { id: mark, text: "Mark a pattern by word number." }
             - { id: mean, text: "Restate the meaning." }
             - { id: limit, text: "Say what the page cannot check." }
@@ -63,15 +63,17 @@ investigation:
             - { label: Action, text: "Give it a small echo." }
         - type: teachback
           id: marks
-          prompt: "Write or say your mark for the hum in verse 103:2, word 1, and your limit line."
+          prompt: "Write or say your mark for the hum in verse 103:2, word 1, your meaning of verses 103:2 and 103:3, and your limit line."
           model: |
             103:2, word 1: doubled nun. Hold it with a hum.
 
-            This page cannot hear you. Ask a teacher or listen to a recitation your family uses.
+            Meaning: man is in a state of loss, except those who believe, do good works, and urge one another to truth and to endurance.
+
+            This page cannot hear you. A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation.
           criteria:
             - "The mark has verse, word, letter and action."
             - "The limit says what the page cannot check."
-            - "No mark promises a correct sound."
+            - "The meaning keeps every part of both verses, and nothing promises a correct sound."
     - id: test
       title: Test it
       minutes: 5
@@ -92,10 +94,11 @@ investigation:
               - { id: act, text: "One clear action at a numbered word.", correct: true, feedback: "Yes. A clear action helps more than a wish." }
               - { id: again, text: "The same wish written twice for strength.", feedback: "Repeating it adds no information." }
               - { id: skip, text: "A promise that reading it is easy.", feedback: "A page should not promise what it cannot know." }
-  product: "A one-page draft guide for verses 103:2 and 103:3 with two marks and a limit line."
+  product: "A one-page draft guide for verses 103:2 and 103:3 with two marks, the meaning and a limit line."
   self_check:
     - "My reference shows surah and verse numbers."
     - "Each mark has a word number."
+    - "My meaning keeps every part of both verses."
     - "My page says what it cannot check."
     - "I did not write Qur'an words from memory."
   paper: "Fold a sheet into strips for reference, pattern, meaning and limit, and fill them in pencil."
@@ -112,8 +115,8 @@ checks:
         prompt: "Which list holds the five parts of a reading guide?"
         options:
           - { id: five, text: "Reference, numbered verses, patterns, meaning and limit.", correct: true, feedback: "Yes. These help a reader find, follow and understand, and they stay honest." }
-          - { id: looks, text: "Title, border, colour, picture and a long list of facts.", feedback: "These may decorate a page but do not help the reader find or understand." }
-          - { id: judge, text: "Name, score, grade, comment and a promise of success.", feedback: "A guide does not score a reader or promise success." }
+          - { id: looks, text: "Reference, numbered verses, patterns and meaning.", feedback: "One part is missing: the limit, which says what the page cannot check." }
+          - { id: judge, text: "Reference, patterns, meaning and a promise of correct reading.", feedback: "The verses are missing, and a page cannot promise a correct reading." }
         unsure: "One part tells where, and one says what the page cannot do."
         hint: "Think of what a lost reader needs, step by step."
       - id: qr-g06.u8.ca.2
@@ -136,7 +139,7 @@ checks:
         type: choice
         prompt: "Read the verses. Which restatement is fair?"
         options:
-          - { id: fair, text: "A person gathers wealth and thinks it will make him live for ever.", correct: true, feedback: "Yes. It keeps to the two verses." }
+          - { id: fair, text: "A person gathered wealth and counted it, and thought the wealth would make them live for ever.", correct: true, feedback: "Yes. It keeps to the two verses." }
           - { id: all, text: "Everyone who owns any money is doing wrong.", feedback: "The verses speak of one kind of person, not of everyone with money." }
           - { id: end, text: "A person loses all his wealth and learns a lesson.", feedback: "Neither verse says this." }
         unsure: "Check each part of the line against the verses."
@@ -153,7 +156,7 @@ checks:
         items:
           - { id: a, text: "103:2, word 1: doubled nun. Hold it with a hum.", category: ready, feedback: "Verse, word, letter and action are there." }
           - { id: b, text: "There is a pattern somewhere in verse 3.", category: mend, feedback: "Add the word number, letter and action." }
-          - { id: c, text: "This page cannot hear you. Ask a good reader to listen.", category: ready, feedback: "An honest limit." }
+          - { id: c, text: "This page cannot hear you. A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation.", category: ready, feedback: "An honest limit." }
           - { id: d, text: "Follow this page and your recitation will be correct.", category: mend, feedback: "A page cannot promise that." }
         hint: "Run the five checks on each line."
       - id: qr-g06.u8.ca.5
@@ -177,12 +180,12 @@ checks:
         kind: recall
         rationale: "Recall of the echo mark from lesson 30."
         type: choice
-        prompt: "In this course, what does a ba with no vowel get?"
+        prompt: "In this course, what does a ba with the no-vowel sign get as you read on?"
         options:
           - { id: echo, text: "A small echo.", correct: true, feedback: "Yes. It is one of the echo letters." }
           - { id: hum, text: "A long hum through the nose.", feedback: "The hum is for a doubled nun or mim." }
           - { id: silent, text: "No sound at all.", feedback: "The ba is heard, with a small echo." }
-        unsure: "There are three patterns: echo, hum and the l of al-."
+        unsure: "There are three patterns: echo, hum and the lam of al-."
         hint: "Which pattern is for letters with no vowel?"
       - id: qr-g06.u8.cb.2
         goal: qr-g06.u8.o31
@@ -234,4 +237,4 @@ checks:
         unsure: "Compare the card with the label, word by word."
         hint: "Which words on the card have nothing under them?"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }

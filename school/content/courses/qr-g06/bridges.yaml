@@ -6,33 +6,33 @@ cards:
     idea: |
       A place in the Qur'an is written with two numbers. The first is the *surah* and the second is the *ayah*, or verse.
 
-      Inside a verse, this course also counts words. Word 1 is at the right-hand end of the first line. You count towards the left, and when a line ends you start again at the right of the next one.
+      Inside a verse, this course also counts words. Word 1 is at the right-hand end of the verse itself; where the opening line ("In the name of Allah...") is shown, skip it. You count towards the left, and when a line ends you start again at the right of the next one.
     question:
       id: place
       prompt: A note says "67:4, word 1". Where do you look?
       options:
-        - { id: right, text: "Surah 67, verse 4, at the right-hand end of its first line.", correct: true, feedback: "Yes. Surah first, then verse, and counting starts at the right." }
-        - { id: left, text: "Surah 67, verse 4, at the left-hand end of its first line.", feedback: "The numbers are read well. Arabic lines begin at the other side." }
-        - { id: swap, text: "Surah 4, verse 67, at the right-hand end of its first line.", feedback: "The side is right, but the two numbers have changed places. The surah comes first." }
+        - { id: right, text: "Surah 67, verse 4, at the right-hand end of the verse itself.", correct: true, feedback: "Yes. Surah first, then verse, and counting starts at the right." }
+        - { id: left, text: "Surah 67, verse 4, at the left-hand end of the verse itself.", feedback: "The numbers are read well. Arabic lines begin at the other side." }
+        - { id: swap, text: "Surah 4, verse 67, at the right-hand end of the verse itself.", feedback: "The side is right, but the two numbers have changed places. The surah comes first." }
       unsure: "Take the note in two parts: the two numbers, then the word number."
       hint: "Ask which number names the surah, and which way Arabic runs."
     example: |
-      "103:2, word 1" means surah 103, verse 2, and the first word at the right.
+      "103:2, word 1" means surah 103, verse 2, and the first word at the right of the verse itself.
     used_in: Every unit, and most of all unit 1.
   - id: qr-g06.bridge.patterns
     title: Three patterns of sound
     minutes: 2
     idea: |
-      The l of "al-" is heard before a moon letter. Before a sun letter it is not heard, and the next letter is doubled.
+      The lam (l) of "al-" is heard before a moon letter. Before a sun letter it is not heard, and the next letter is doubled.
 
-      A nun or mim with a doubling sign is held with a hum. A qaf, ta (the emphatic one), ba, jim or dal with no vowel gets a small echo. The passages in this course show that echo only on ba, jim and dal.
+      A nun or mim with a doubling sign (shaddah) is held with a hum. The echo is a small bouncing sound on one of five letters when it is said without a vowel, also when stopping leaves one without a vowel: qaf, ta (the emphatic one), ba, jim or dal. In this course we practise only examples with a written no-vowel sign (sukun) while reading on; learn the other cases with a qualified reciter. The passages in this course show that echo only on ba, jim and dal.
     question:
       id: pattern
       prompt: A guide says, "This word has a dal with no vowel." Which pattern is that?
       options:
         - { id: echo, text: "The small echo.", correct: true, feedback: "Yes. Dal is one of the five letters, and here it has no vowel." }
         - { id: hum, text: "The hum through the nose.", feedback: "The hum belongs to a nun or mim with a doubling sign. Which letter does the guide name?" }
-        - { id: lam, text: "The l of al- that is not heard.", feedback: "That pattern is about al- before a sun letter. The note speaks of a letter with no vowel." }
+        - { id: lam, text: "The lam of al- that is not heard.", feedback: "That pattern is about al- before a sun letter. The note speaks of a letter with no vowel." }
       unsure: "Look for two things in the note: the letter's name and what it lacks. Then find them above."
       hint: "Match the letter and its sign to one of the rules."
     example: |
@@ -63,7 +63,7 @@ cards:
     idea: |
       Some things you can check yourself because you can see them: a reference, a word number, a pause sign, a mark in the text.
 
-      How your reading sounds needs a *qualified listener*, such as a teacher who knows the rules. This course has no recording and cannot hear you.
+      A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation. This course has no recording and cannot hear you.
     question:
       id: ears
       prompt: Which of these needs someone to hear you?

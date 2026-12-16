@@ -9,7 +9,7 @@ outcome:
   can: follow verse 1 of Surah al-Mulk by word number and explain what it says without adding to it
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: dominion, term: dominion, plain: "rule over something; the power to govern it" }
   - { id: blessed, term: blessed, plain: "an old word of praise; here it praises Allah" }
@@ -69,15 +69,15 @@ steps:
         title: A question about the word hand
         source: "w:maarif-al-quran"
         text: |
-          Ma'arif al-Qur'an explains that the word for blessed speaks of how exalted Allah is. It treats the hand as a matter that is believed in without asking how.
+          Ma'arif al-Qur'an explains that the word for blessed speaks of how exalted Allah is. It treats the hand as a matter that is believed in without asking how, and says that Allah is beyond having a body, limbs or organs.
       - type: text
         text: |
-          Follow with a finger. Arabic runs from right to left, so word 1 is on the right. Word 4 gives the surah its name, al-Mulk. It begins with "al-" before the letter mim. Mim is a moon letter, so the l is heard. In the text, that l carries a small mark.
+          Follow with a finger. Arabic runs from right to left, so word 1 is on the right. Word 4 gives the surah its name, al-Mulk. It begins with "al-" before the letter mim. Mim is a moon letter, so the lam (l) is heard. In the text, that lam carries a small mark.
       - type: more
         title: Where the moon letter rule comes from
         source: "w:tuhfat-al-atfal"
         text: |
-          A short poem on recitation, Tuhfat al-Atfal, sorts the letters that follow "al-" into two groups. Before a moon letter the l is said clearly.
+          A short poem on recitation, Tuhfat al-Atfal, sorts the letters that follow "al-" into two groups. Before a moon letter the lam is said clearly.
       - type: example
         title: A worked example
         setup: "A pupil wants to write one line about verse 1 on the chart."

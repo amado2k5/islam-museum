@@ -9,7 +9,7 @@ outcome:
   can: restate verse 67:14 and say how it joins creating with knowing
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: create, term: create, plain: "to make something that was not there" }
   - { id: aware, term: aware, plain: "knowing what there is to know" }
@@ -94,21 +94,21 @@ steps:
         hint: "Read verse 13 from start to end, then verse 14."
 
   - id: pattern
-    title: Two kinds of l
+    title: Two kinds of lam
     minutes: 2
     blocks:
       - type: verse
         ref: "q:67:14"
         marks:
-          - { words: [6], label: "A sun letter: the l of al- is not heard, and the next letter is doubled." }
-          - { words: [7], label: "A moon letter: the l of al- is heard." }
+          - { words: [6], label: "A sun letter: the lam of al- is not heard, and the next letter is doubled." }
+          - { words: [7], label: "A moon letter: the lam of al- is heard." }
       - type: text
         text: |
-          Word 6 and word 7 both begin with al-. In word 6 the doubling sign shows on the letter after the l. In word 7 a small mark sits on the l itself.
+          Word 6 and word 7 both begin with al-. In word 6 the doubling sign (shaddah) shows on the letter after the lam (l). In word 7 the no-vowel sign (sukun), a small mark, sits on the lam itself.
       - type: more
         title: Where the rule comes from
         source: "w:tuhfat-al-atfal"
-        text: "Tuhfat al-Atfal gives two ways for the l of al-: it is shown clearly before the moon letters, and merged into the sun letters."
+        text: "Tuhfat al-Atfal gives two ways for the lam of al-: it is shown clearly before the moon letters, and merged into the sun letters."
 
   - id: transfer
     title: Somewhere new
@@ -125,7 +125,7 @@ steps:
           - id: made
             text: "\"The verse says the Creator knows what He created. He made you, so He knows you.\""
             correct: true
-            feedback: "Yes. It keeps to the verse and speaks gently. A worry can also be told to a trusted adult."
+            feedback: "Yes. It keeps to the verse and speaks gently. A worry can also be told to a safe adult you trust."
           - id: forgot
             text: "\"The verse says that He made you, but it does not say He knows you now.\""
             feedback: "The verse asks whether He should not know what He created, and calls Him Aware. It does not end His knowing."
@@ -143,7 +143,7 @@ steps:
         retry:
           prompt: "A new case. A pupil says, \"I cannot explain what I feel, so it cannot be known.\" What does verse 67:14 help you say?"
           options:
-            - { id: still, text: "\"He created you, and the verse says the Creator knows what He created.\"", correct: true, feedback: "Yes. The pupil does not need the right words for Him to know. A trusted adult can help with finding words too." }
+            - { id: still, text: "\"He created you, and the verse says the Creator knows what He created.\"", correct: true, feedback: "Yes. The pupil does not need the right words for Him to know. A safe adult you trust can help with finding words too." }
             - { id: explain, text: "\"He will know only after you have found the right words for it.\"", feedback: "Verse 13 says He knows what is in the breasts, and verse 14 rests His knowing on creating." }
             - { id: small, text: "\"A feeling is too small a thing for the verse to be about.\"", feedback: "The verse speaks of what He created and sets no smallest size." }
 

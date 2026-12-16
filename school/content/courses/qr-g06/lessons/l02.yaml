@@ -9,7 +9,7 @@ outcome:
   can: notice the two pause signs in these verses, say what each allows, and check before guessing
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: pause-sign, term: pause sign, plain: "a small mark between words that guides where a reader may stop" }
   - { id: verse-number, term: verse number, plain: "the number that tells you which verse of a surah you are in" }
@@ -49,7 +49,7 @@ steps:
         marks:
           - { words: [1], label: "The first pause sign comes just after this word." }
         teach: |
-          This verse rejects a wrong idea and speaks of punishment. Here we look only at the small sign after word 1. If anything worries you, talk with a trusted adult.
+          This verse rejects a wrong idea and speaks of punishment. Here we look only at the small sign after word 1. If anything worries you, talk with a safe adult you trust.
       - type: verse
         ref: "q:67:2"
         marks:
@@ -123,19 +123,19 @@ steps:
       - type: choice
         id: transfer
         evidence: independent
-        prompt: A reader reaches the sign after word 5 of this verse. Compare it with the sign in 104:4. What does it allow?
+        prompt: A reader reaches the sign after word 5 of this verse. Compare it with the sign in 104:4. What is its complete rule, including which is better?
         options:
           - { id: a, text: "A stop is allowed, but carrying on is better.", correct: true, feedback: "Yes. It matches the sign in 104:4, so you may stop, but carrying on is better." }
           - { id: b, text: "Stopping and carrying on are equally good.", feedback: "That is what the other sign, in 67:2, says. Compare the two shapes again." }
-          - { id: c, text: "The reader must stop and take a breath.", feedback: "Neither of these signs makes a stop compulsory. Look at what Tanzil says about each." }
+          - { id: c, text: "Carry on.", feedback: "This is only part of the rule. Say whether a stop is allowed, and which is better." }
         unsure: "Which of the two examples does this shape look like?"
         hint: "First match the shape, then recall what that example said."
         retry:
-          prompt: "Another one. A sign looks like the one after word 8 of verse 67:2. What may the reader do?"
+          prompt: "Another one. A sign looks like the one after word 8 of verse 67:2. What is the complete rule, including which is better?"
           options:
-            - { id: a, text: "Stop or carry on, either one.", correct: true, feedback: "Yes. That is what the sign in 67:2 allows." }
+            - { id: a, text: "Stop or carry on; neither is better.", correct: true, feedback: "Yes. That is what the sign in 67:2 allows." }
             - { id: b, text: "Stop, though carrying on is better.", feedback: "That belongs to the sign in 104:4." }
-            - { id: c, text: "Carry on without any stop.", feedback: "This sign gives a choice. It does not forbid a stop." }
+            - { id: c, text: "Carry on.", feedback: "This is only part of the rule. A stop is equally good." }
 
 recall:
   - { id: qr-g06.u1.l2.r1, q: "What are the two pause signs in this lesson and what does each allow?", a: "One, as in 104:4, allows a stop but prefers carrying on. The other, as in 67:2, allows stopping or carrying on equally." }

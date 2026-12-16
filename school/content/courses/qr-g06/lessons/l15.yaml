@@ -9,7 +9,7 @@ outcome:
   can: choose a generous use of money or things that does not hurt the person helped
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
 terms:
   - { id: generous, term: generous, plain: "ready to give or share" }
   - { id: reproach, term: reproach, plain: "words that blame or remind someone in a hurtful way" }
@@ -29,8 +29,8 @@ steps:
         prompt: What might be a better way to hold those pencils?
         options:
           - { id: share, text: "Lend some, and look after the rest.", correct: true, feedback: "Yes. A thing can be yours and still be shared." }
-          - { id: give, text: "Throw them all away.", feedback: "Losing them helps nobody. Think about how they could be used." }
-          - { id: lock, text: "Count them twice as often.", feedback: "Counting does not help anyone. Think about what the pencils are for." }
+          - { id: give, text: "Lend some, then remind the classmate often.", feedback: "Lending helps, but the reminders can hurt the person helped." }
+          - { id: lock, text: "Lend them only to friends who will praise you.", feedback: "Then the lending looks for praise, and the classmate in need may get nothing." }
         unsure: "Think about what pencils are for and who needs them now."
         hint: "Ask who could be helped."
 
@@ -42,7 +42,7 @@ steps:
         ref: "q:104:2-3"
         teach_heading: A warning about trusting wealth
         teach: |
-          These verses describe a person who gathered wealth and arranged it, and who thinks it will make them immortal. Verse 4 rejects that thought.
+          These verses describe a person who gathered wealth and counted it, and thought the wealth would make them live for ever. Verse 4 rejects that thought.
       - type: text
         text: |
           Ma'arif al-Qur'an explains that having wealth is not wrong in itself. The fault is in greed, holding back what is owed, pride and forgetting duties.
@@ -90,7 +90,7 @@ steps:
           - { id: good, label: "Generous and kind" }
           - { id: miss, label: "Misses something" }
         items:
-          - { id: a, text: "Sharing lunch and saying nothing more about it.", category: good, feedback: "It helps and does not hurt." }
+          - { id: a, text: "Lending a spare ruler and saying nothing more about it.", category: good, feedback: "It helps and does not hurt." }
           - { id: b, text: "Giving a pencil, then reminding everyone that you gave it.", category: miss, feedback: "The reminders can hurt the person who was helped." }
           - { id: c, text: "Putting some saved coins into a collection, with an adult's agreement.", category: good, feedback: "This uses money to help." }
           - { id: d, text: "Refusing to lend a spare sheet so your pile stays the biggest.", category: miss, feedback: "Keeping the pile large matters more here than a classmate's need." }
