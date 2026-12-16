@@ -1,0 +1,232 @@
+id: ih-g09.u4
+number: 4
+slug: unit-4
+title: The Mongol conquests
+question: How did the Mongol conquests reach West Asia?
+intro: |
+  In this unit you follow the Mongol advance in outline, read about Baghdad in 1258 and the battle of Ayn Jalut in 1260, and ask what old numbers can show. Each part comes with the account that reports it. Where accounts differ, we keep the difference.
+lessons: [ih-g09.u4.l13, ih-g09.u4.l14, ih-g09.u4.l15, ih-g09.u4.l16]
+likely_error: "Thinking the biggest number is the truest."
+repair: "Ask who counted, when, and how they could know. Give each figure with its source, and do not average them."
+summary_points:
+  - "The advance came in steps over decades, from Genghis Khan's rise to Mongke giving Hulegu the western task."
+  - "In 656 AH, 1258 CE, Baghdad was taken, the caliph al-Musta'sim was killed and many people died."
+  - "Accounts of Ayn Jalut in 1260 agree on the defeat of the Mongol side and differ on some details."
+  - "A reported figure shows what an account said, not by itself the true number. Check too what each figure counts."
+key_visual: ih-g09-u4-steps
+handout:
+  title: Two accounts of one event
+  task: |
+    Choose Baghdad in 656 AH or Ayn Jalut in 658 AH. Make a table with two columns, one for each of two accounts named in this unit. Write three things each account says. Underline what both share. Then write two sentences: what each account adds, and one thing you still do not know.
+  needs: Paper, a ruler and a pen.
+investigation:
+  id: ih-g09.u4.inv
+  title: What does each account add?
+  minutes: 30
+  brief: "An invented museum panel about Baghdad in 1258 has room for two accounts. You set them side by side and say what each adds, without blending them into one story."
+  steps:
+    - id: read
+      title: Read the two accounts
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            These are short summaries of what the museum's record reports. The school did not open the books themselves.
+
+            Account A, al-Suyuti: the army entered Baghdad on the day of Ashura, after the caliph's army was routed, in 656 AH, and the caliph al-Musta'sim was killed. He puts the dead at more than a million and says the world had no caliph until one was set up in Egypt in Rajab 659 AH. He is speaking of the Abbasid line; others elsewhere, such as the Almohads, also used the title.
+
+            Account B, Ibn Khaldun: Hulegu (also spelled Hulagu) advanced on Iraq in 652 AH and took Baghdad in 656 AH. The caliph al-Musta'sim came out to him and was killed. The city was plundered for days, and books of learning from the treasuries were thrown into the Tigris.
+        - type: safety
+          title: A hard event
+          text: "These accounts speak of killing and loss. If reading them upsets you, stop and tell a trusted adult."
+        - type: figure
+          asset: ih-g09-u4-places
+    - id: sort
+      title: Who says what
+      minutes: 7
+      blocks:
+        - type: sort
+          id: says
+          evidence: guided
+          prompt: Which summary says each point?
+          categories:
+            - { id: a, label: "Account A, al-Suyuti" }
+            - { id: b, label: "Account B, Ibn Khaldun" }
+          items:
+            - { id: p1, text: "Entry on the day of Ashura.", category: a, feedback: "Account A gives the day." }
+            - { id: p2, text: "Books thrown into the Tigris.", category: b, feedback: "Account B reports the books." }
+            - { id: p3, text: "No caliph until Rajab 659 AH.", category: a, feedback: "Account A speaks of the gap." }
+            - { id: p4, text: "An advance on Iraq in 652 AH.", category: b, feedback: "Account B gives this year." }
+          hint: "Find each point in the two summaries above."
+    - id: adds
+      title: Write what each adds
+      minutes: 10
+      blocks:
+        - type: teachback
+          id: table
+          prompt: "On paper, make two columns. In each, list what that account adds. Below, write one sentence about what both show and one about what you do not know."
+          model: |
+            Al-Suyuti adds a named day of entry, a figure for the dead and the gap before a caliph in Egypt. Ibn Khaldun adds the advance from 652 AH and the loss of books. Both report that the city was taken in 656 AH and the caliph killed. From these two summaries alone I cannot tell how many died.
+          criteria:
+            - "Each column lists only points from its own account."
+            - "One sentence says what both accounts share."
+            - "One sentence says something that is not known or not settled."
+    - id: judge
+      title: Check the panel
+      minutes: 5
+      blocks:
+        - type: choice
+          id: panel
+          evidence: independent
+          prompt: "A draft panel says, \"Both accounts agree that more than a million died.\" What should you change?"
+          options:
+            - { id: attr, text: "Say that only al-Suyuti, of the two, gives that figure.", correct: true, feedback: "Yes. Account B as summarised gives no number of dead." }
+            - { id: round, text: "Change the figure to about a million and keep both names.", feedback: "Rounding does not fix the claim that both gave it." }
+            - { id: keep, text: "Keep it, because a second account reports great loss too.", feedback: "Reporting loss is not the same as giving that number." }
+          unsure: "Look for the number in each summary."
+          hint: "Check which account actually gives a number."
+          retry:
+            prompt: "Another one. A draft says, \"Both accounts report that books went into the Tigris.\" What should you change?"
+            options:
+              - { id: attr, text: "Say that Ibn Khaldun, of the two, reports it.", correct: true, feedback: "Yes. Account A as summarised does not mention books." }
+              - { id: soft, text: "Say that both accounts probably report it.", feedback: "A guess about an account is not what it says." }
+              - { id: drop, text: "Leave the books out, since one account is silent.", feedback: "One account does report it. Keep it and name that account." }
+  product: "A two-column table of the accounts, with one sentence on what they share and one on what is not known."
+  self_check:
+    - "No point appears under an account that does not report it."
+    - "Numbers are given with the name of who gives them."
+    - "The last sentence says what is not known, without guessing."
+  paper: "Copy the two summaries from a helper or your notes, draw two columns, then write the two sentences below. No screen is needed."
+checks:
+  a:
+    id: ih-g09.u4.ca
+    title: Check A
+    items:
+      - id: ih-g09.u4.ca.1
+        goal: ih-g09.u4.o13
+        kind: recall
+        rationale: "Recall from lesson 13 of who was given the western task."
+        type: choice
+        prompt: "Whom did the Great Khan Mongke give the task of extending control westward?"
+        options:
+          - { id: hulegu-6, text: "His brother Hulegu.", correct: true, feedback: "Yes. His task was to extend control over Persia, Mesopotamia and, if possible, Syria and Egypt. A task is not the same as a conquest." }
+          - { id: genghis, text: "His kinsman Genghis.", feedback: "Genghis Khan is the king under whom the empire first rose, earlier in the outline." }
+          - { id: kitbuga, text: "His general Kitbuga.", feedback: "Kitbuga is named as the Mongol general at Ayn Jalut." }
+        unsure: "Think about the brother in the outline."
+        hint: "Ask who is linked to Baghdad in the outline."
+      - id: ih-g09.u4.ca.2
+        goal: ih-g09.u4.o15
+        kind: meaning
+        rationale: "Meaning of comparing accounts, from lesson 15."
+        type: choice
+        prompt: "What does it mean to compare two accounts of a battle?"
+        options:
+          - { id: side, text: "Set them side by side and note what matches and differs.", correct: true, feedback: "Yes. Then you can say which account gives which point." }
+          - { id: pick, text: "Judge which is more detailed and follow that one.", feedback: "Detail alone does not show which is right, and the other account is lost." }
+          - { id: merge, text: "Combine their details into one full, smooth story.", feedback: "That hides what a reader needs to know." }
+        unsure: "Think about Sara's two cards."
+        hint: "Think about what a reader should be able to see afterwards."
+      - id: ih-g09.u4.ca.3
+        goal: ih-g09.u4.o14
+        kind: source
+        show: "q:3:140"
+        rationale: "Reading the verse shown in lesson 14 as it stands."
+        type: choice
+        prompt: "According to the English shown, what follows one another among people?"
+        options:
+          - { id: turns-14, text: "The turns of fortune, such as receiving a blow.", correct: true, feedback: "Yes. The verse speaks of vicissitudes that follow one another for mankind." }
+          - { id: cities, text: "The rule of one city after the rule of another.", feedback: "The verse shown names no city." }
+          - { id: kings, text: "The reigns of kings from one family to the next.", feedback: "The verse shown does not mention kings or families." }
+        unsure: "Read the second sentence of the English again."
+        hint: "Find what the sentence says is caused to follow one another."
+      - id: ih-g09.u4.ca.4
+        goal: ih-g09.u4.o16
+        kind: apply
+        rationale: "Applying lesson 16 to a figure from the lessons."
+        type: choice
+        prompt: "A pupil writes, \"The Tatar army at Baghdad was 200,000.\" The figure is al-Suyuti's, as the museum's record reports him, and the record does not say how it was counted. Which rewrite is best?"
+        options:
+          - { id: says-1, text: "Al-Suyuti gives 200,000; how it was counted is not said.", correct: true, feedback: "Yes. It names the giver and says what is missing." }
+          - { id: sure, text: "About 200,000, since a historian recorded the figure.", feedback: "Being recorded, and adding about, does not check a number." }
+          - { id: none, text: "Far fewer than 200,000, since old figures run high.", feedback: "That is a new claim. A doubt about a figure gives no other figure." }
+        unsure: "What can one account show?"
+        hint: "Ask what you actually know from it."
+      - id: ih-g09.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: the biggest number is not the truest."
+        type: choice
+        prompt: "Two invented reports give a parade 2,000 and 9,000 marchers. A friend picks 9,000 as the truest. What is the best reply?"
+        options:
+          - { id: ask-16, text: "Ask who counted each, how, and what they counted.", correct: true, feedback: "Yes. Size alone does not decide." }
+          - { id: low, text: "Choose 2,000, as large crowds are often overstated.", feedback: "A general suspicion does not show which of these two was counted well." }
+          - { id: mid, text: "Report about 5,500 and say it is an estimate.", feedback: "No report gave that number, and calling it an estimate does not give it a source." }
+        unsure: "What would make you trust one report more?"
+        hint: "Think about the counter, not the size."
+  b:
+    id: ih-g09.u4.cb
+    title: Check B
+    items:
+      - id: ih-g09.u4.cb.1
+        goal: ih-g09.u4.o16
+        kind: recall
+        rationale: "Recall from lesson 16 of the figures for Ayn Jalut."
+        type: choice
+        prompt: "What do the figures for the forces at Ayn Jalut show?"
+        options:
+          - { id: differ-2, text: "The estimates differ widely.", correct: true, feedback: "Yes. The texts of Bar-Hebraeus give 120,000 Mamluks; Rashid al-Din speaks of a few thousand, without the record saying which force." }
+          - { id: agree, text: "The estimates broadly agree.", feedback: "The figures range widely." }
+          - { id: none, text: "Only one writer gave figures.", feedback: "Figures are reported from Bar-Hebraeus and Rashid al-Din." }
+        unsure: "Think about the two names in the lesson on numbers."
+        hint: "Recall whether the givers matched."
+      - id: ih-g09.u4.cb.2
+        goal: ih-g09.u4.o13
+        kind: meaning
+        rationale: "Meaning of an outline, from lesson 13."
+        type: choice
+        prompt: "What is an outline of an empire's rise?"
+        options:
+          - { id: steps-8, text: "The main steps in order, with most details left out.", correct: true, feedback: "Yes. It leaves out without adding." }
+          - { id: full, text: "Every event that happened, in full detail.", feedback: "That would be far longer than an outline." }
+          - { id: one, text: "One sentence saying the empire appeared suddenly.", feedback: "That hides the steps an outline should show." }
+        unsure: "Think of the four steps you ordered."
+        hint: "Ask what stays and what is left out."
+      - id: ih-g09.u4.cb.3
+        goal: ih-g09.u4.o14
+        kind: source
+        show: "q:3:140"
+        rationale: "Keeping to what the verse says, as lesson 14 did."
+        type: choice
+        prompt: "Which statement does the English shown support?"
+        options:
+          - { id: wrong, text: "Allah does not love wrongdoers.", correct: true, feedback: "Yes. The verse ends by saying so." }
+          - { id: city, text: "A named city was taken in a certain year.", feedback: "The verse shown names no city and no year." }
+          - { id: win, text: "Every blow is followed at once by a victory.", feedback: "The verse shown does not promise that." }
+        unsure: "Look for what is stated in the English."
+        hint: "Test each statement against the words shown."
+      - id: ih-g09.u4.cb.4
+        goal: ih-g09.u4.o15
+        kind: apply
+        rationale: "Applying lesson 15 to the two reports of Kitbuga's death."
+        type: choice
+        prompt: "The Encyclopaedia of Islam says Kitbuga was captured and put to death. A museum record following Ibn al-Imad says he fell in the fighting. Which summary is fair?"
+        options:
+          - { id: keep-13, text: "Both say he died; they differ on how it happened.", correct: true, feedback: "Yes. The match and the difference are both kept, each with its source." }
+          - { id: june, text: "He was captured in the fighting and died of it.", feedback: "This blends two reports into a story neither gives." }
+          - { id: doubt, text: "His death is doubtful, as the reports disagree.", feedback: "Both report that he died. Only the manner differs." }
+        unsure: "What do the two reports share?"
+        hint: "Separate the shared point from the disputed one."
+      - id: ih-g09.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "An invented notice says a storm broke 700 windows in a town. A later list by one repairer has 90. How should a report put it?"
+        options:
+          - { id: both, text: "Give both, and check what each one counted.", correct: true, feedback: "Yes. One repairer may have listed only the windows that repairer saw, so the two may not count the same thing." }
+          - { id: big, text: "Give 700, as it covers the whole town.", feedback: "Saying it covers the town does not show how it was counted." }
+          - { id: skip, text: "Give 90, as a repairer saw the damage.", feedback: "A repairer may have seen only part of the damage." }
+        unsure: "What should travel with each number?"
+        hint: "Think about who counted and when."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }

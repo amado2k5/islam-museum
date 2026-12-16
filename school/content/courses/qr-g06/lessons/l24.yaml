@@ -1,0 +1,145 @@
+id: qr-g06.u6.l24
+unit: qr-g06.u6
+number: 24
+slug: what-it-means-to-admit
+title: What it means to admit
+question: What does verse 11 say they admit?
+outcome:
+  id: qr-g06.u6.o24
+  can: restate verse 11 and explain that admitting means saying openly that something is true, such as that one did wrong
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
+terms:
+  - { id: admit, term: admit, plain: "to say openly that something is true, especially something you did wrong" }
+  - { id: sin, term: sin, plain: "a wrong done against what Allah has asked" }
+  - { id: mercy, term: mercy, plain: "kindness and forgiveness shown to someone" }
+sources: ["q:67:11", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A jar of paint is on the floor. Hana says, "It fell." A little later she says, "I knocked it over. I was not looking."
+
+          Only one of these sentences admits something.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which sentence admits something Hana did?
+        options:
+          - id: i
+            text: "I knocked it over."
+            correct: true
+            feedback: "Yes. She says openly what she did."
+          - id: fell
+            text: "It fell."
+            feedback: "This is about the jar. Look for the sentence that says who did something."
+          - id: looked
+            text: "Someone should have moved it."
+            feedback: "This points to another person. Admitting is about your own part."
+        unsure: "Which sentence has the word I, and tells of an action?"
+        hint: "Admitting is about one's own part."
+
+  - id: read
+    title: Read and explain
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:67:11"
+        teach: |
+          The verse says that they *admit* their *sins*. It then says that the people of the flames are far removed; Pickthall adds, in brackets, from *mercy*.
+        applies: |
+          This verse speaks of the next life. It follows the words in verses 9 and 10, where they say they denied the warner and had not listened. We borrow only the meaning of the word admit for daily life.
+      - type: gloss
+        term: admit
+      - type: gloss
+        term: sin
+      - type: gloss
+        term: mercy
+      - type: verse
+        ref: "q:67:11"
+        numbered: true
+      - type: text
+        text: |
+          Following verse 11: it has five words. In word 5, al- comes before sin, a sun letter, so the lam (l) is not heard and the sin is doubled.
+      - type: more
+        title: Where the sun letter rule comes from
+        source: "w:tuhfat-al-atfal"
+        text: |
+          Tuhfat al-Atfal, a short poem on recitation, lists the sun letters. Sin is one of them.
+      - type: text
+        text: |
+          The verse does not say that their admitting changes what happens to them. In everyday life, owning up to a mistake is often the first step to putting it right. That is our own point, not part of the verse.
+      - type: example
+        title: A worked example
+        setup: "A pupil wants to restate verse 11 for a reading guide."
+        moves:
+          - { label: First part, text: "They admit their sins." }
+          - { label: Second part, text: "The people of the flames are far from mercy, as Pickthall puts it." }
+          - { label: Leave out, text: "No names, and no guess about anyone alive today." }
+      - type: safety
+        title: Owning up and staying safe
+        text: |
+          Telling a safe adult you trust about a mistake can feel hard. They can help you put it right. If someone hurts you or frightens you, that is not your sin. Tell a safe adult you trust. If they do not help, or are the one hurting you, tell another. If someone is in immediate danger, contact local emergency services when it is safe. You do not need proof.
+
+  - id: try
+    title: Admit or not?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: says
+        evidence: guided
+        prompt: Is the speaker admitting something about themselves?
+        categories:
+          - { id: yes-admit, label: "Admitting" }
+          - { id: not-admit, label: "Not admitting" }
+        items:
+          - { id: a, text: "I did not return the book, and I should have.", category: yes-admit, feedback: "The speaker says openly what they did wrong." }
+          - { id: b, text: "The book is probably somewhere.", category: not-admit, feedback: "This says nothing about the speaker's part." }
+          - { id: c, text: "Yes, I was told, and I ignored it.", category: yes-admit, feedback: "The speaker owns both things." }
+          - { id: d, text: "Anyone would have forgotten it.", category: not-admit, feedback: "This explains it away without saying what the speaker did." }
+        hint: "Ask: does the speaker say what they themselves did wrong?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Idris promised to water the class plant and did not. The leaves are drooping.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which words admit it?
+        options:
+          - id: own
+            text: "I said I would water it and I did not. I will do it now."
+            correct: true
+            feedback: "Yes. He says openly what he did not do, and turns to putting it right."
+          - id: weather
+            text: "It has been a warm week, so plants are sure to droop a bit."
+            feedback: "The weather may be true, but this leaves out what Idris did not do."
+          - id: sorry
+            text: "I am sorry that the plant looks so sad. I wonder what happened."
+            feedback: "He is sorry about the plant, but he does not say that he failed to water it."
+        unsure: "Which answer says what Idris himself did or did not do?"
+        hint: "Sorry and admitting are not quite the same thing."
+        retry:
+          prompt: "Another one. A pupil writes: in verse 11 they say the warner was to blame. What is the repair?"
+          options:
+            - { id: their, text: "In verse 11 they admit their own sins.", correct: true, feedback: "Yes. The verse speaks of their sins, not the warner's." }
+            - { id: none, text: "In verse 11 they say they did nothing wrong.", feedback: "That is the opposite of admitting. Read the first part of the verse again." }
+            - { id: ward, text: "In verse 11 they admit that the wardens sinned.", feedback: "The verse says their sins. The wardens ask the question in verse 8." }
+
+recall:
+  - { id: qr-g06.u6.l24.r1, q: "What does verse 11 say they admit?", a: "Their sins." }
+  - { id: qr-g06.u6.l24.r2, q: "What does it mean to admit something?", a: "To say openly that it is true, especially something you did wrong." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two sentences about a made-up pupil who forgot a promise: one that explains it away and one that admits it. Underline the words that make the second one an admitting. Then write what verse 11 says, in one calm sentence.

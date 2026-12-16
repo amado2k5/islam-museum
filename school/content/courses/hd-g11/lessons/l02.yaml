@@ -1,0 +1,203 @@
+id: hd-g11.u1.l2
+unit: hd-g11.u1
+number: 2
+slug: two-great-commentaries
+title: Two great commentaries
+question: Who wrote the two great commentaries we will use?
+outcome:
+  id: hd-g11.u1.o2
+  can: say who al-Nawawi and Ibn Hajar were and which collection each explained
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
+terms:
+- id: collection
+  term: collection
+  plain: a book that gathers reports
+sources:
+- w:al-minhaj-nawawi
+- w:fath-al-bari
+steps:
+- id: open
+  title: Two names on a shelf
+  minutes: 3
+  blocks:
+  - type: story
+    text: In a fictional school library in Brackenford, Lina finds two sets of thick books. One is called al-Minhaj and the other Fath al-Bari. Her friend says, "They must be two more collections of reports."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you think these two books are?
+    options:
+    - id: comm
+      text: 'Commentaries: books that explain reports found in a collection.'
+      correct: true
+      feedback: Good thinking. The next step shows which collection each one explains.
+    - id: coll
+      text: Two new collections of reports, made from scratch.
+      feedback: A title alone cannot tell you this. Read what each author did.
+    - id: same
+      text: One book printed twice under two different names.
+      feedback: They are two separate works by two different scholars.
+    unsure: Think about what a scholar might write after a collection already exists.
+    hint: Ask whether a book can be about another book.
+- id: read
+  title: The two scholars
+  minutes: 7
+  blocks:
+  - type: text
+    text: |-
+      Yahya ibn Sharaf al-Nawawi died in the year 676 of the Islamic calendar, 1277 CE. He wrote al-Minhaj, a commentary on Sahih Muslim, the collection put together by the scholar Muslim.
+
+      Ahmad ibn Ali ibn Hajar al-Asqalani died in 852 of the Islamic calendar, 1449 CE. He wrote Fath al-Bari, a commentary on Sahih al-Bukhari, the collection put together by the scholar al-Bukhari.
+
+      AH means years counted from the Hijrah, and CE means the common calendar.
+  - type: more
+    title: About al-Minhaj
+    text: The school cites al-Minhaj by volume and page, and restates what it says in the school's own words. No scholar has yet checked these readings.
+    source: w:al-minhaj-nawawi
+  - type: more
+    title: About Fath al-Bari
+    text: The school cites Fath al-Bari by volume and page in the same way. No scholar has yet checked these readings.
+    source: w:fath-al-bari
+  - type: gloss
+    term: collection
+  - type: text
+    text: |-
+      A commentary follows its collection. It explains what a report means, sometimes compares it with other reports, and sometimes lists what other scholars said. The reports are not the commentator's words. The explanations are. When you meet a sentence in a commentary, ask first which part is the report and which part is the scholar speaking. The answer may not be obvious at first, and reading slowly helps.
+
+      So the name of a commentary tells a reader two things: who is explaining, and which collection is being explained. Muslim's reports are explained by al-Nawawi here, and al-Bukhari's by Ibn Hajar. Neither title says that the scholar agrees with everyone before him. To learn what he holds, you read his passage, not only his name.
+  - type: example
+    title: A worked example
+    setup: 'A note says: "Al-Nawawi explains this in his commentary."'
+    moves:
+    - label: Who speaks?
+      text: Al-Nawawi, a scholar who died in 676 AH.
+    - label: Which book?
+      text: His commentary al-Minhaj.
+    - label: On what?
+      text: Sahih Muslim, so look there for the report being explained.
+- id: try
+  title: Match each fact
+  minutes: 4
+  blocks:
+  - type: sort
+    id: match
+    evidence: guided
+    prompt: Which commentator does each fact fit?
+    categories:
+    - id: naw
+      label: Al-Nawawi
+    - id: hajar
+      label: Ibn Hajar
+    items:
+    - id: a
+      text: Wrote al-Minhaj.
+      category: naw
+      feedback: Al-Minhaj is al-Nawawi's commentary.
+    - id: b
+      text: Wrote Fath al-Bari.
+      category: hajar
+      feedback: Fath al-Bari is Ibn Hajar's commentary.
+    - id: c
+      text: Explains Sahih Muslim.
+      category: naw
+      feedback: Al-Nawawi's work is on Sahih Muslim.
+    - id: d
+      text: Explains Sahih al-Bukhari.
+      category: hajar
+      feedback: Ibn Hajar's work is on Sahih al-Bukhari.
+    - id: e
+      text: Died in 852 AH.
+      category: hajar
+      feedback: Ibn Hajar died later, in 852 AH.
+    - id: f
+      text: Died in 676 AH.
+      category: naw
+      feedback: Al-Nawawi died earlier, in 676 AH.
+    hint: Start with the titles, then check which collection each title explains.
+- id: repair
+  title: Fix a mix-up
+  minutes: 3
+  blocks:
+  - type: choice
+    id: mix
+    evidence: guided
+    prompt: A note says, "Ibn Hajar wrote Sahih al-Bukhari." What is the fairest correction?
+    options:
+    - id: wrote
+      text: Al-Bukhari put together the Sahih. Ibn Hajar wrote a commentary on it, Fath al-Bari.
+      correct: true
+      feedback: Yes. Collecting reports and explaining them are two different jobs.
+    - id: both
+      text: Ibn Hajar and al-Bukhari are two names for the same scholar.
+      feedback: They are two people, and the Sahih is named for al-Bukhari.
+    - id: swap
+      text: Al-Nawawi wrote Sahih al-Bukhari, and Ibn Hajar only copied it.
+      feedback: Al-Nawawi's commentary is on Sahih Muslim, and Ibn Hajar wrote an explanation, not a copy.
+    unsure: Ask who gathered the reports and who explained them.
+    hint: 'Two jobs: gathering and explaining. Which did each person do?'
+- id: transfer
+  title: Somewhere new
+  minutes: 3
+  blocks:
+  - type: story
+    text: A pupil in Brackenford is asked about a report from Sahih Muslim. She wants to read an explanation by one of these two scholars.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Which book should she look in first?
+    options:
+    - id: minhaj
+      text: Al-Minhaj, al-Nawawi's commentary on Sahih Muslim.
+      correct: true
+      feedback: Yes. His commentary follows that collection.
+    - id: fath
+      text: Fath al-Bari, Ibn Hajar's commentary, because it came later.
+      feedback: Coming later does not make it the right book. It explains a different collection.
+    - id: none
+      text: Neither, because a commentary cannot be read before all the reports are known.
+      feedback: She can read the explanation of one report. She only needs the right commentary.
+    unsure: Start from the collection the report is in.
+    hint: Which commentary follows the collection named in the story?
+    reason:
+      prompt: Why does the collection matter here?
+      options:
+      - id: follow
+        text: A commentary follows one collection, so it explains that collection's reports.
+        correct: true
+        feedback: Yes. That is how to choose.
+      - id: older
+        text: The older commentary is always more correct than the newer one.
+        feedback: Age does not settle which is correct.
+      - id: short
+        text: One commentary is shorter and so is quicker to read.
+        feedback: Length is not a reason. The collection is.
+    retry:
+      prompt: Another one. A report is from Sahih al-Bukhari. Which of the two commentaries explains that collection?
+      options:
+      - id: fath
+        text: Fath al-Bari by Ibn Hajar.
+        correct: true
+        feedback: Yes. It is a commentary on Sahih al-Bukhari.
+      - id: minhaj
+        text: Al-Minhaj by al-Nawawi.
+        feedback: That work explains Sahih Muslim.
+      - id: both
+        text: Both of them equally, since they are the same kind of book.
+        feedback: They are the same kind of book, but each follows its own collection.
+recall:
+- id: hd-g11.u1.l2.r1
+  q: Who was al-Nawawi and what did he comment on?
+  a: Yahya ibn Sharaf al-Nawawi, who died in 676 AH. He wrote al-Minhaj, a commentary on Sahih Muslim.
+- id: hd-g11.u1.l2.r2
+  q: Who was Ibn Hajar and what did he comment on?
+  a: Ahmad ibn Ali ibn Hajar al-Asqalani, who died in 852 AH. He wrote Fath al-Bari, a commentary on Sahih al-Bukhari.
+explore:
+- title: Two dates
+  text: Put the two death years on a line with the earlier one on the left. Count the years between them.
+  answer: 676 AH comes before 852 AH. The gap is 176 years of the Islamic calendar.
+paper:
+  title: Without a screen
+  text: Make two cards. On each write the scholar's name, the commentary's title, the collection it explains and the year of death in AH. Shuffle them and match them again.

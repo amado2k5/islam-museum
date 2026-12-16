@@ -1,5 +1,6 @@
 // Every page of the school, built from the records. No page is written by hand: a second
 // course needs content only. Each function returns { path, html }.
+import { verseHtml } from "../words.mjs";
 import { esc } from "../util.mjs";
 import { inline, prose, plain } from "../text.mjs";
 import { shell, icon, emblem, HOST, MUSEUM } from "./shell.mjs";
@@ -472,7 +473,7 @@ export function printPage(ctx, c) {
       case "story": case "text": return prose(b.text);
       case "safety": return `<p><strong>${inline(b.title)}.</strong></p>${prose(b.text)}`;
       case "gloss": return "";
-      case "source": { if (!b.ref.startsWith("q:")) { const r = ctx.site.hadith.reports.find((x) => `h:${x.id}` === b.ref); return `<p><strong>${esc(r.collection)} ${esc(r.number)}.</strong> ${inline(r.about)}</p>${prose(b.teach)}`; } const { verses, label } = verseList(b.ref, ctx); return `<p><strong>${esc(label)}.</strong></p>${verses.map((v) => `<p class="ar quran" lang="ar" dir="rtl">${esc(v.text)}</p><p>${esc(v.en)}</p>`).join("")}${prose(b.teach)}${b.applies ? prose(b.applies) : ""}`; }
+      case "source": { if (!b.ref.startsWith("q:")) { const r = ctx.site.hadith.reports.find((x) => `h:${x.id}` === b.ref); return `<p><strong>${esc(r.collection)} ${esc(r.number)}.</strong> ${inline(r.about)}</p>${prose(b.teach)}`; } const { verses, label } = verseList(b.ref, ctx); return `<p><strong>${esc(label)}.</strong></p>${verses.map((v) => `<p class="ar quran" lang="ar" dir="rtl">${verseHtml(v, ctx.site.quran)}</p><p>${esc(v.en)}</p>`).join("")}${prose(b.teach)}${b.applies ? prose(b.applies) : ""}`; }
       case "example": return `<p><strong>${inline(b.title)}.</strong> ${inline(b.setup)}</p><ul>${b.moves.map((m) => `<li><strong>${inline(m.label)}:</strong> ${inline(m.text)}</li>`).join("")}</ul>`;
       case "figure": { const a = ctx.asset(b.asset); return `<p><em>${U("fig.pictureSays")}</em> ${inline(b.state === "after" ? a.alt_after : a.alt_before)}</p>`; }
       case "choice": return `<p class="ask">${inline(b.prompt)}</p><ul class="boxes">${b.options.map((o) => `<li>${inline(o.text)}</li>`).join("")}</ul>`;
@@ -480,7 +481,7 @@ export function printPage(ctx, c) {
       case "order": return `<p class="ask">${inline(b.prompt)}</p><ul class="boxes">${b.items.map((o) => `<li>${inline(o.text)}</li>`).join("")}</ul>`;
       case "case": return `<p class="ask">${inline(b.prompt)}</p><ul>${b.branches.map((br) => `<li><strong>${inline(br.label)}.</strong> ${inline(br.outcome)}</li>`).join("")}</ul>`;
       case "inspect": return `<p class="ask">${inline(b.prompt)}</p><ul>${b.clues.map((x) => `<li><strong>${inline(x.label)}:</strong> ${inline(x.reveal)}</li>`).join("")}</ul>`;
-      case "listen": return `${prose(b.intro)}${b.phrases.map((p) => { const { verses, label } = verseList(p.ref, ctx); return `<p><strong>${esc(label)}</strong></p>${verses.map((v) => `<p class="ar quran" lang="ar" dir="rtl">${esc(v.text)}</p><p>${esc(v.en)}</p>`).join("")}<p>${inline(p.gist)}</p>`; }).join("")}`;
+      case "listen": return `${prose(b.intro)}${b.phrases.map((p) => { const { verses, label } = verseList(p.ref, ctx); return `<p><strong>${esc(label)}</strong></p>${verses.map((v) => `<p class="ar quran" lang="ar" dir="rtl">${verseHtml(v, ctx.site.quran)}</p><p>${esc(v.en)}</p>`).join("")}<p>${inline(p.gist)}</p>`; }).join("")}`;
       case "teachback": return `<p class="ask">${inline(b.prompt)}</p>`;
       case "selfcheck": return `<p class="ask">${inline(b.prompt)}</p><ul class="boxes">${b.criteria.map((x) => `<li>${inline(x)}</li>`).join("")}</ul>`;
       case "compare": return `<table class="compare"><thead><tr><td></td>${b.columns.map((x) => `<th>${inline(x)}</th>`).join("")}</tr></thead><tbody>${b.rows.map((r) => `<tr><th>${inline(r.label)}</th>${r.cells.map((x) => `<td>${inline(x)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;

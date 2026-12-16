@@ -1,0 +1,166 @@
+id: ih-g09.u2.l8
+unit: ih-g09.u2
+number: 8
+slug: nizam-al-mulk
+title: A vizier and a school
+question: What was the work of Nizam al-Mulk?
+outcome:
+  id: ih-g09.u2.o8
+  can: connect a vizier, a school and dated events, naming the other people in the account
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
+terms:
+  - { id: vizier, term: vizier, plain: "a chief minister who helps a ruler govern" }
+  - { id: madrasa, term: madrasa, plain: "a school or college for study" }
+  - { id: jurist, term: jurist, plain: "a scholar of Islamic law" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: One name on a building
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Lina sees the name "Nizamiyya" and says: "Nizam al-Mulk made the school, so I only need to write about him."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What else might belong in an account of a school?
+        options:
+          - id: people
+            text: The people who taught, studied and made it possible.
+            correct: true
+            feedback: "A good guess. Watch for every other name in the accounts below."
+          - id: stone
+            text: Only its size and building materials, since it was a building.
+            feedback: "A school is more than its walls. Look for who did what in it."
+          - id: only
+            text: Nothing else, since its founder explains everything that happened.
+            feedback: "Check this against the accounts. Count how many people act in them."
+        unsure: "Think about what a school needs on its first day."
+        hint: "Ask who must be there for a lesson to happen."
+
+  - id: read
+    title: Vizier and school
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: vizier
+      - type: gloss
+        term: madrasa
+      - type: text
+        text: |
+          Nizam al-Mulk was *vizier* to Alp Arslan, and then to Alp Arslan's son Malikshah. The museum's record says he secured the realm for Malikshah after Alp Arslan died, and kept charge of affairs for twenty years after that. It says he honoured scholars and built the Nizamiyya *madrasa* in Baghdad. Al-Dhahabi, quoted by al-Suyuti, notes that it was said to be the first school built for *jurists*. "It was said" is a caution, so we do not call it certainly the first.
+      - type: gloss
+        term: jurist
+      - type: text
+        text: |
+          Ibn al-Jawzi says work began in the month of Dhu al-Hijja 457 AH, and that the remaining riverside houses were demolished to make way for it. The school was completed in 459 AH (about 1067, a converted year). A scholar, Abu Ishaq al-Shirazi, was appointed to teach there. At first he did not attend and went into hiding. Ibn al-Imad, in his book Shadharat al-Dhahab, reports that a boy asked him how he could teach in a place that had been wrongly taken. Another scholar, Ibn al-Sabbagh, taught instead. People then persuaded al-Shirazi, and Ibn al-Jawzi says he began twenty days later.
+      - type: text
+        text: |
+          Later, in 1091 CE (about 484 AH, converted), the museum's record, following Britannica, says Nizam al-Mulk appointed al-Ghazali chief professor there, and that he lectured to more than 300 students.
+      - type: figure
+        asset: ih-g09-u2-timeline
+      - type: example
+        title: A worked example
+        setup: "Claim: \"Nizam al-Mulk ran the school alone.\""
+        moves:
+          - { label: Who else, text: "Al-Shirazi, Ibn al-Sabbagh, the people who persuaded al-Shirazi, al-Ghazali and students." }
+          - { label: Revise, text: "Nizam al-Mulk built the school; scholars taught in it." }
+          - { label: Cite, text: "Say that the museum's record reports this from the named writers." }
+      - type: more
+        title: Who reports what
+        text: "The museum's records name al-Dhahabi (through al-Suyuti), Ibn al-Jawzi, Ibn al-Imad and, for al-Ghazali, Britannica. The school did not open these works."
+        source: "w:museum-records"
+
+  - id: try
+    title: Put the school in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: school
+        evidence: guided
+        prompt: Put these events about the Nizamiyya in order, earliest first.
+        items:
+          - { id: ghazali, text: "Al-Ghazali is appointed chief professor." }
+          - { id: begin, text: "Building work begins." }
+          - { id: shirazi, text: "Al-Shirazi begins to teach there." }
+          - { id: sabbagh, text: "Ibn al-Sabbagh teaches while al-Shirazi stays away." }
+        orders:
+          - [begin, sabbagh, shirazi, ghazali]
+        why: "Work began in 457 AH. Ibn al-Sabbagh taught first, al-Shirazi twenty days later in 459 AH, and al-Ghazali in 1091 CE (about 484 AH)."
+        hint: "Which teacher came first when the school opened?"
+
+  - id: repair
+    title: Names behind a name
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The slip is "a ruler, or a vizier, acted alone". Put beside each act who did it: the builder, the teachers, the people who persuaded, the writers who reported. Ask also what a record does not say, for example how students felt.
+      - type: sort
+        id: names
+        evidence: guided
+        prompt: Does the account support each sentence?
+        categories:
+          - { id: yes, label: The account supports it }
+          - { id: no, label: It goes further }
+        items:
+          - { id: a, text: "Ibn al-Sabbagh taught before al-Shirazi did.", category: yes, feedback: "The record says he taught when al-Shirazi stayed away." }
+          - { id: b, text: "It was certainly the first school for jurists anywhere.", category: no, feedback: "The account says it was said to be. That is not certainty." }
+          - { id: c, text: "Every student was pleased with the school.", category: no, feedback: "The account says nothing about what students felt." }
+          - { id: d, text: "Al-Ghazali taught there after al-Shirazi's first lessons.", category: yes, feedback: "His appointment is dated 1091, after 459 AH." }
+        hint: "Look for words such as \"said to be\" and for things the account never mentions."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented town, a chief minister orders a library to be built. A scholar is named to run it, a second scholar gives the first talk, and readers come.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which account of the library is the most careful?
+        options:
+          - id: named
+            text: The minister ordered it; two scholars worked there, and readers came.
+            correct: true
+            feedback: "Yes. It gives each person their own act and adds nothing."
+          - id: solo
+            text: The minister alone ordered it, ran it and made it work for readers.
+            feedback: "The scholars and readers also act in the story."
+          - id: loved
+            text: The whole town loved the library that the minister made.
+            feedback: "The story says readers came, not what the whole town felt."
+        reason:
+          prompt: What makes an account of a school or library fair?
+          options:
+            - { id: acts, text: "It links each act to a named person or group.", correct: true, feedback: "Right. That shows who did what." }
+            - { id: big, text: "It gives the largest possible number of readers.", feedback: "A bigger number is not better evidence." }
+            - { id: praise, text: "It praises the founder strongly.", feedback: "Praise is not a fact about who did what." }
+        unsure: "List the actors in the story before choosing."
+        hint: "Count who does something."
+        retry:
+          prompt: "An invented story says a minister paid for a hospital, and two doctors ran it. Which sentence is fairest?"
+          options:
+            - { id: both, text: "The minister paid and two doctors ran it.", correct: true, feedback: "Yes. Both acts are named." }
+            - { id: one, text: "The minister healed the sick there.", feedback: "Healing was not shown as the minister's act." }
+            - { id: none, text: "No one can say anything about the hospital.", feedback: "The story does give two acts." }
+
+recall:
+  - { id: ih-g09.u2.l8.r1, q: "What was Nizam al-Mulk's work, according to the museum's record?", a: "He was vizier to Alp Arslan and then Malikshah, honoured scholars and built the Nizamiyya in Baghdad." }
+  - { id: ih-g09.u2.l8.r2, q: "Name two other people in the story of the Nizamiyya.", a: "Any two of Abu Ishaq al-Shirazi, Ibn al-Sabbagh and al-Ghazali." }
+
+explore:
+  - title: Three dates
+    text: "Write 457, 459 and 484 AH on a line and note one event at each. Say which year in each pair is a conversion."
+    answer: "457: work begins. 459 AH (about 1067 CE, converted): completed. 1091 CE (about 484 AH, converted): al-Ghazali appointed."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a web with "Nizamiyya" in the middle. Join it to every person in the account and write on each line what that person does. Circle any sentence you wrote that the account does not say.

@@ -1,0 +1,152 @@
+id: qr-g06.u8.l32
+unit: qr-g06.u8
+number: 32
+slug: your-guide-for-a-surah
+title: Make it and check it
+question: Can you make your guide for one surah?
+outcome:
+  id: qr-g06.u8.o32
+  can: make a guide for surah al-Asr and check it against five points
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
+terms:
+  - { id: draft, term: draft, plain: "a first version that can still be mended" }
+sources: ["q:103:1-3", "q:103:2", "q:103:3", "w:tuhfat-al-atfal", "w:muqaddima-jazariyya"]
+
+steps:
+  - id: open
+    title: Ready to make it
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Surah al-Asr has three verses, so a whole guide to it fits on one page. You will make a draft and then check it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the best thing to do after your first draft?
+        options:
+          - id: check
+            text: Check it, part by part, against the verses and the rules.
+            correct: true
+            feedback: "Yes. A draft is a chance to find mistakes before a reader meets them."
+          - id: send
+            text: Give it out at once, while it still feels fresh and finished.
+            feedback: "Fresh can feel finished. A check often finds a wrong number or an extra idea."
+          - id: redo
+            text: Throw it away and begin again if any line needs a change.
+            feedback: "A draft does not need to be perfect. Mend the line that is wrong."
+        unsure: "What can a first version miss that a second look would catch?"
+        hint: "Think about what the word draft allows you to do."
+
+  - id: read
+    title: The guide, step by step
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:103:1-3"
+        teach: |
+          The surah opens with an oath by the declining day. It says man is in a state of loss, except those who believe, do good works, and urge one another to truth and to endurance, or patience.
+      - type: verse
+        ref: "q:103:2"
+        numbered: true
+      - type: verse
+        ref: "q:103:3"
+        numbered: true
+      - type: gloss
+        term: draft
+      - type: text
+        text: |
+          Five checks for your page:
+          - Is the reference there: 103:1 to 103:3?
+          - Are the verses shown from a trusted text, with word numbers?
+          - Does each mark have verse, word, letter and action?
+          - Is the meaning a fair restatement?
+          - Does the page say what it cannot check?
+      - type: text
+        text: |
+          Check one line at a time. Put a finger on the verse, then on your line. If the line says more than the verse or the rule, mend it. If you cannot mend it, take it out.
+
+          Slow checking is normal, and every careful writer does it.
+
+          Read the page as a new reader would. Can they find the verse, then the word, then the action?
+
+          Keep your first draft. You can compare it with the new one and see what changed. A qualified teacher or reciter can then look at the page and hear you read.
+      - type: example
+        title: A worked example
+        setup: "One line of a guide to surah 103, then its check."
+        moves:
+          - { label: Line, text: "103:2, word 1: doubled nun. Hold it with a hum." }
+          - { label: Check, text: "Word 1 of verse 2 has a nun with a doubling sign." }
+          - { label: Limit, text: "Only a qualified teacher or reciter who hears me can check my hum." }
+      - type: more
+        title: The rule for the hum
+        source: "w:tuhfat-al-atfal"
+        text: "Tuhfat al-Atfal asks for a hum on a nun or mim that is doubled."
+      - type: more
+        title: The rule for the echo
+        source: "w:muqaddima-jazariyya"
+        text: "Al-Muqaddima al-Jazariyya names ba among the letters that echo when they are said without a vowel. In verse 3, word 9, the ba has none."
+
+  - id: try
+    title: Check a friend's draft
+    minutes: 4
+    blocks:
+      - type: sort
+        id: review
+        evidence: guided
+        prompt: A friend's draft has these lines. Which are ready and which need mending? Use the verses above.
+        categories:
+          - { id: ready, label: "Ready" }
+          - { id: mend, label: "Needs mending" }
+        items:
+          - { id: a, text: "103:3, word 9: ba with no vowel. Give it a small echo.", category: ready, feedback: "Verse, word, letter and action are correct." }
+          - { id: b, text: "103:2: there is a hum somewhere in this verse.", category: mend, feedback: "Add the word number and the letter: word 1, a doubled nun." }
+          - { id: c, text: "Meaning: by the declining day, man is in loss, except those who believe, do good works, and urge one another to truth and to endurance.", category: ready, feedback: "This keeps every part of the three verses." }
+          - { id: d, text: "Meaning: man is in loss, except those who are rich and clever.", category: mend, feedback: "Verse 3 names belief, good works and urging one another to truth and endurance. It does not name riches or cleverness." }
+          - { id: e, text: "This page will make sure your reading is perfect.", category: mend, feedback: "A page cannot hear a reader. Say that a qualified teacher or reciter must hear the reader." }
+        hint: "Run the five checks on each line."
+
+  - id: transfer
+    title: Choose what to mend first
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A finished guide to surah 103 has good marks and a fair meaning, but the word numbers on one mark are wrong. What should happen?
+        options:
+          - id: fix
+            text: Count the words again on the trusted text, then correct the number.
+            correct: true
+            feedback: "Yes. A wrong number sends the reader to the wrong place, so mend it from the text itself."
+          - id: leave
+            text: Leave it, since the reader will see which word you meant.
+            feedback: "A reader who is learning cannot know which word you meant."
+          - id: drop
+            text: Remove every mark, so that no number can be wrong at all.
+            feedback: "That loses the help the other marks give. Mend the wrong one."
+        reason:
+          prompt: Why count on the trusted text and not from memory?
+          options:
+            - { id: text, text: "The page shows exactly which words are there.", correct: true, feedback: "Right. The text in front of you settles the number." }
+            - { id: quick, text: "Memory is slower than looking at the page.", feedback: "Speed is not the point. A memory can be wrong." }
+            - { id: show, text: "It looks more careful to other readers.", feedback: "The aim is that the number is right, not that it looks careful." }
+        unsure: "What can settle which word is number one, two, three?"
+        hint: "Ask where the right answer can be seen."
+        retry:
+          prompt: "A new one. A guide to surah 103 has correct numbers but its meaning says that the surah tells how to become rich. What should happen?"
+          options:
+            - { id: read, text: "Read the three verses again and restate only what they say.", correct: true, feedback: "Yes. The meaning must come from the verses." }
+            - { id: keep, text: "Keep the line, because becoming rich is a useful idea.", feedback: "Useful or not, the verses do not say it." }
+            - { id: hide, text: "Make the line smaller so that readers will not notice it.", feedback: "A small wrong line is still wrong. Mend it." }
+
+recall:
+  - { id: qr-g06.u8.l32.r1, q: "What are the five checks for a guide?", a: "Reference, verses with word numbers, marks with verse, word, letter and action, a fair meaning, and a limit." }
+  - { id: qr-g06.u8.l32.r2, q: "Where is the hum in verse 103:2?", a: "Word 1, on the doubled nun." }
+
+paper:
+  title: Without a screen
+  text: |
+    Take your guide sheet for surah 103. Copy the reference and write the meaning and marks by word number. Do not copy the Qur'an words by hand from memory: keep a printed copy open beside your sheet. Tick each of the five checks, and mend any line that fails.

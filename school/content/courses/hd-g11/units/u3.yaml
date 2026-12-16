@@ -1,0 +1,221 @@
+id: hd-g11.u3
+number: 3
+slug: unit-3
+title: Fasting on a journey
+question: "How does a situation change a reading?"
+intro: "Three reports and two commentaries speak about fasting on a journey. You read each report in its own scene, see which scholars held which views, and practise sending a real question to the right people."
+lessons: [hd-g11.u3.l9, hd-g11.u3.l10, hd-g11.u3.l11, hd-g11.u3.l12]
+likely_error: "Turning one report into the rule for everyone."
+repair: "State its situation: who was there and what was happening, and who explains it in which way."
+summary_points:
+  - "Bukhari 1943 gives one asker a choice; 1946 gives a crowded scene and a saying; 1947 shows travellers who did not blame one another."
+  - "Ibn Hajar and al-Nawawi connect the saying in 1946 with hardship, and both favour the majority view, with care for hardship."
+  - "Scholars held different views, and each view should be named with its holder."
+  - "A real question about a trip goes to a qualified scholar, and health to a doctor."
+key_visual: hd-g11-u3-three-scenes
+handout:
+  title: "Three scenes on one page"
+  task: "Draw three panels for reports 1943, 1946 and 1947. In each, write the scene and the words in your own language. Under the panels, list two views on fasting with their holders, and write one line about what you cannot decide."
+  needs: "Paper and a pen."
+investigation:
+  id: hd-g11.u3.inv
+  title: A map of views
+  minutes: 30
+  brief: "A fictional class wall has one sentence about fasting on a journey and no names. You will rebuild it as a map: the reports first, then the views with who held them, then what stays open."
+  steps:
+    - id: reports
+      title: Put the reports down
+      minutes: 8
+      blocks:
+        - type: inspect
+          id: cards
+          prompt: Open each report and write one line in your own words.
+          clues:
+            - { id: a, label: Bukhari 1943, reveal: "Hamzah ibn Amr, who fasted often, asked about fasting while travelling. Prophet Muhammad told him to fast if he wished and not to fast if he wished." }
+            - { id: b, label: Bukhari 1946, reveal: "On a journey, Prophet Muhammad saw a crowd around a shaded man, was told he was fasting, and said it is not part of goodness to fast on a journey." }
+            - { id: c, label: Bukhari 1947, reveal: "Travelling with Prophet Muhammad, those who fasted and those who did not found no fault with each other." }
+        - type: sort
+          id: scene
+          evidence: guided
+          prompt: Which report does each detail belong to?
+          categories:
+            - { id: r43, label: "Bukhari 1943" }
+            - { id: r46, label: "Bukhari 1946" }
+            - { id: r47, label: "Bukhari 1947" }
+          items:
+            - { id: i1, text: "A choice is given to one asker.", category: r43, feedback: "This is the report about Hamzah." }
+            - { id: i2, text: "A man is being shaded.", category: r46, feedback: "This is the crowded scene." }
+            - { id: i3, text: "Neither side finds fault.", category: r47, feedback: "This is the travellers' report." }
+          hint: "Look back at each card and find the detail."
+    - id: views
+      title: Attach the views
+      minutes: 10
+      blocks:
+        - type: text
+          text: |
+            Ibn Hajar records: fasting is better if easy (Malik, al-Shafii, Abu Hanifah and the majority); breaking it is better (al-Awzai, Ahmad, Ishaq); a free choice (others, not named here); whichever is easier is better (Umar ibn Abd al-Aziz; Ibn al-Mundhir chose it); some Zahiri scholars held that a fast on a journey does not fulfil the Ramadan duty, so the days are made up later. Ibn Hajar judges the majority view stronger, though breaking the fast may be better for one who finds it very hard or is harmed. Al-Nawawi favours the majority view for one who finds fasting easy. Both tie the saying in 1946 to hardship.
+        - type: sort
+          id: owners
+          evidence: guided
+          prompt: Which view goes with each name?
+          categories:
+            - { id: easy, label: Fasting better if easy }
+            - { id: brk, label: Breaking the fast better }
+            - { id: notc, label: Does not fulfil the Ramadan duty }
+          items:
+            - { id: j1, text: "Abu Hanifah", category: easy, feedback: "Named with the majority." }
+            - { id: j2, text: "Al-Awzai", category: brk, feedback: "Named with Ahmad and Ishaq." }
+            - { id: j3, text: "Some Zahiris", category: notc, feedback: "This view is recorded for some of them, about the Ramadan fast." }
+          hint: "Read the paragraph and find which view each name follows."
+    - id: draw
+      title: Draw your map
+      minutes: 12
+      blocks:
+        - type: teachback
+          id: map
+          prompt: "Draw the map on paper, then write three sentences: what the reports show, what two views are and who held them, and what your map does not settle."
+          model: "The reports show a choice given to one asker, a crowded scene where a saying was spoken, and travellers who did not blame one another. Ibn Hajar records that a majority held fasting better if easy, while al-Awzai, Ahmad and Ishaq held that breaking it is better. My map does not decide any real traveller's case."
+          criteria:
+            - "It keeps the three reports apart."
+            - "It names who held each view."
+            - "It ends with an honest limit and gives no verdict."
+  product: "A one-page map of three reports and the views on them, each with a name."
+  self_check:
+    - "Every view on my map has a holder."
+    - "I put the saying about goodness next to its crowd scene."
+    - "I did not mark any view as the winner."
+    - "My map says where a real question should go."
+  paper: "Use a full sheet. Put the three reports across the top, lines down to the views, and a box at the bottom for what stays open."
+checks:
+  a:
+    id: hd-g11.u3.ca
+    title: Check A
+    items:
+      - id: hd-g11.u3.ca.1
+        goal: hd-g11.u3.o1
+        kind: recall
+        rationale: "Recall of report 1943 from lesson 9."
+        type: choice
+        prompt: "In Sahih al-Bukhari 1943, what was Hamzah ibn Amr told?"
+        options:
+          - { id: wish, text: "To fast if he wished and not to fast if he wished.", correct: true, feedback: "Yes. The report gives him a choice." }
+          - { id: must, text: "That he must always fast while travelling.", feedback: "That takes away the choice the report gives." }
+          - { id: never, text: "That fasting on a journey is never allowed.", feedback: "This is not in the report about Hamzah. Remember what he was told." }
+        unsure: "Think of the man who asked about his own fasting."
+        hint: "Ask what exactly the man wanted to know, then recall the reply to him."
+      - id: hd-g11.u3.ca.2
+        goal: hd-g11.u3.o2
+        kind: meaning
+        rationale: "Meaning of context as taught in lesson 10."
+        type: choice
+        prompt: "What does it mean to read a report in its context?"
+        options:
+          - { id: scene, text: "To read it with who was there and what was happening, without adding details.", correct: true, feedback: "Yes. The situation helps, and it stays within what the sources say." }
+          - { id: guess, text: "To imagine the likely details, so the words make more sense.", feedback: "Imagined details are not part of the sources." }
+          - { id: alone, text: "To keep only the key sentence, so that it is clear.", feedback: "Removing the scene can make the sentence look wider than it is." }
+        unsure: "What was around the words when they were said?"
+        hint: "Ask what the reader loses if only one sentence is shown."
+      - id: hd-g11.u3.ca.3
+        goal: hd-g11.u3.o3
+        kind: source
+        show: "h:bukhari-1946"
+        rationale: "Attribution of a view using a shown report and the commentator's explanation."
+        type: choice
+        prompt: "The report shown is the one a speaker uses to say, \"All scholars agree that breaking the fast is better.\" What is the best correction?"
+        options:
+          - { id: views, text: "Ibn Hajar records several views; say who held which, and do not claim all agree.", correct: true, feedback: "Yes. The report has one scene, and scholars held different views." }
+          - { id: yes, text: "The claim is right because the report speaks of goodness.", feedback: "The report gives a scene. What all scholars held is another matter." }
+          - { id: none, text: "The report should not be used at all.", feedback: "It can be used, with its scene and with care about views." }
+        unsure: "Did you read that everyone held one view?"
+        hint: "Ask what a report can show and what only a commentary can tell you about scholars."
+      - id: hd-g11.u3.ca.4
+        goal: hd-g11.u3.o4
+        kind: apply
+        rationale: "Referring a real case, from lesson 12."
+        type: choice
+        prompt: "A fictional neighbour with a health worry asks whether to fast on a trip. What should a pupil who studied the reports do?"
+        options:
+          - { id: refer, text: "Share what was studied if asked, and refer the question to a qualified scholar and a doctor.", correct: true, feedback: "Yes. Study does not decide the case, and health needs a doctor." }
+          - { id: rule, text: "Give the majority view as the neighbour's answer.", feedback: "That turns a list of views into a ruling." }
+          - { id: search, text: "Pick the report that sounds most relevant and tell them to follow it.", feedback: "Choosing a report for someone is still deciding their case." }
+        unsure: "Who can ask about this person's situation?"
+        hint: "Ask who is able to weigh both the religious question and the health worry."
+      - id: hd-g11.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer to the unit's likely error: one report turned into a rule for all."
+        type: choice
+        prompt: "A fictional club has one note from a single meeting: \"No snacks today, because the table is sticky.\" Someone writes, \"No snacks, ever.\" What is wrong?"
+        options:
+          - { id: situation, text: "The reason was tied to that day's situation, so a rule for all days goes further.", correct: true, feedback: "Yes. State the situation before drawing anything from it." }
+          - { id: fine, text: "Nothing, since the note said no snacks.", feedback: "The note also gave a time and a reason." }
+          - { id: delete, text: "The note was wrong and should be thrown away.", feedback: "The note can be true for its day." }
+        unsure: "What did the writer leave out?"
+        hint: "Look for the words that tie the note to a moment."
+  b:
+    id: hd-g11.u3.cb
+    title: Check B
+    items:
+      - id: hd-g11.u3.cb.1
+        goal: hd-g11.u3.o1
+        kind: recall
+        rationale: "Recall of report 1947."
+        type: choice
+        prompt: "Sahih al-Bukhari 1947 reports that when they travelled with Prophet Muhammad, what did those who fasted and those who did not do?"
+        options:
+          - { id: nofault, text: "They did not find fault with each other.", correct: true, feedback: "Yes. That is what the report says." }
+          - { id: argue, text: "They argued about which was right.", feedback: "The report speaks of no fault found." }
+          - { id: same, text: "They all fasted together.", feedback: "The report speaks of some who did not fast." }
+        unsure: "Recall the report from Anas ibn Malik."
+        hint: "Ask whether the report shows a quarrel or its absence."
+      - id: hd-g11.u3.cb.2
+        goal: hd-g11.u3.o2
+        kind: meaning
+        rationale: "Meaning of hardship and its place in the commentator's explanation."
+        type: choice
+        prompt: "When Ibn Hajar connects the saying in 1946 with hardship, what is he doing?"
+        options:
+          - { id: explain, text: "Offering an explanation that helps readers understand when the saying applies, in his name.", correct: true, feedback: "Yes. It is his explanation, separate from the report's words." }
+          - { id: quote, text: "Reporting the exact words Prophet Muhammad added about hardship.", feedback: "The report's words do not include this explanation." }
+          - { id: cancel, text: "Saying the report has no value.", feedback: "Explaining a report is not rejecting it." }
+        unsure: "Who says it: the report or the commentator?"
+        hint: "Separate the words of the report from what was said about them."
+      - id: hd-g11.u3.cb.3
+        goal: hd-g11.u3.o3
+        kind: source
+        show: "h:bukhari-1943"
+        rationale: "Attribution using report 1943 and views from lesson 11."
+        type: choice
+        prompt: "A speaker reads the report shown and says, \"So every scholar thought fasting on a journey is a free choice.\" What is the best reply?"
+        options:
+          - { id: varied, text: "The report gives one asker a choice; the views scholars held differ, so name who held what.", correct: true, feedback: "Yes. Ibn Hajar records other views too." }
+          - { id: agree, text: "Yes, because the report gives a choice.", feedback: "A report's words are not a list of what all scholars held." }
+          - { id: none, text: "No, because the report says nothing about a choice.", feedback: "Look again at the report shown: it speaks of wishing." }
+        unsure: "Does the report tell you what every scholar held?"
+        hint: "Ask what evidence would be needed for a claim about all scholars."
+      - id: hd-g11.u3.cb.4
+        goal: hd-g11.u3.o4
+        kind: apply
+        rationale: "Stating the limit of study."
+        type: choice
+        prompt: "A fictional pupil is asked to decide a relative's trip after reading Fath al-Bari. Which answer is honest?"
+        options:
+          - { id: limit, text: "I can tell you who held which view; I cannot decide your case.", correct: true, feedback: "Yes. It states what study gives and where it stops." }
+          - { id: decide, text: "I read the commentary, so I can decide it.", feedback: "Reading a commentary does not make someone a judge of a case." }
+          - { id: hide, text: "I will not say anything, since reading is useless.", feedback: "Study can still help frame the question." }
+        unsure: "What does reading give you, and what does it not?"
+        hint: "Ask which part of the request is about knowledge and which about deciding."
+      - id: hd-g11.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "A new setting aimed at the unit's likely error."
+        type: choice
+        prompt: "A fictional library sign says, \"Please do not sit here; the floor is being cleaned.\" A visitor says nobody may ever sit there. What is the best reply?"
+        options:
+          - { id: moment, text: "The sign gives a reason tied to the cleaning, so it does not set a rule for all times.", correct: true, feedback: "Yes. A situation can limit what a sentence covers." }
+          - { id: rule, text: "The visitor is right, because a sign is a sign.", feedback: "The sign itself gives the reason and moment." }
+          - { id: ignore, text: "The sign can be ignored.", feedback: "While the floor is being cleaned, the sign still applies." }
+        unsure: "What reason does the sign give?"
+        hint: "Ask how long that reason lasts."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }

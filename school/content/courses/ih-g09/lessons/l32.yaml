@@ -1,0 +1,140 @@
+id: ih-g09.u8.l32
+unit: ih-g09.u8
+number: 32
+slug: revising-a-timeline
+title: The second draft
+question: How do you revise a public timeline?
+outcome:
+  id: ih-g09.u8.o32
+  can: improve a timeline entry by citing a source, qualifying a claim and noting the change
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
+terms:
+  - { id: cite, term: cite, plain: "to say where a piece of information comes from" }
+  - { id: qualify, term: qualify, plain: "to add the limit that keeps a claim true, such as about or according to" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A line on the wall
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented school display says: "1297: Islam arrives in Sumatra." A visitor asks, "How do you know?" Nothing on the display answers.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should the makers do first?
+        options:
+          - { id: check, text: "Find the source and read what it says about 1297.", correct: true, feedback: "Yes. The source shows what the year belongs to before any words are changed." }
+          - { id: bigger, text: "Print the line larger so that visitors trust it more.", feedback: "Larger print adds no support." }
+          - { id: remove, text: "Take the line down and leave Sumatra off the display.", feedback: "The year may well be sound. Checking comes before removing." }
+        unsure: "What would you need to answer the visitor?"
+        hint: "The visitor asked where the claim comes from."
+
+  - id: read
+    title: Check, qualify, note
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          The museum's record on Samudra Pasai says there were already Muslim rulers there in the 13th century. One of them was Malik al-Salih, who died in 1297. According to local tradition, he founded the state and made the country Muslim.
+
+          So 1297 is the year of a ruler's death. The record does not call it the year Islam arrived.
+      - type: text
+        text: |
+          A public timeline is read by people who cannot ask you questions. Each entry has to carry its own support. When you revise, ask three things: where did this come from, what does that source say, and how sure is it?
+      - type: gloss
+        term: cite
+      - type: gloss
+        term: qualify
+      - type: example
+        title: Revising the line
+        setup: "Our own method in three moves."
+        moves:
+          - { label: Before, text: "1297: Islam arrives in Sumatra." }
+          - { label: After, text: "1297: death of Malik al-Salih, a Muslim ruler. Local tradition says he made the country Muslim." }
+          - { label: Source, text: "Islam Museum record of Samudra Pasai, which follows the Encyclopaedia of Islam." }
+          - { label: Change note, text: "Revised: 1297 is a death, not the arrival of Islam." }
+      - type: figure
+        asset: ih-g09-u8-layers
+        caption: A teaching diagram. Read each entry as a claim that could be checked and revised.
+      - type: text
+        text: |
+          A good revision keeps what the source supports and changes what it does not. A short change note tells returning readers what is different. It is not a shame to revise. It is part of the work.
+      - type: more
+        title: Where this comes from
+        source: "w:museum-records"
+        text: |
+          The Islam Museum's record of the kingdom, Samudra Pasai, is marked as published. That is its status on the museum's site; it does not mean a historian has checked it. The museum's separate card on Malik al-Salih, the person, is a draft whose book entry is unchecked.
+
+  - id: try
+    title: Order the revision
+    minutes: 4
+    blocks:
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: Put the four steps of revising an entry into a sensible order.
+        items:
+          - { id: find, text: "Find the source behind the entry." }
+          - { id: compare, text: "Compare the entry's words with what the source says." }
+          - { id: rewrite, text: "Rewrite the entry so that it claims no more than the source." }
+          - { id: note, text: "Add the source and a short note of what changed." }
+        orders:
+          - [find, compare, rewrite, note]
+        why: "You cannot compare without the source, rewrite without comparing, or report a change before making it."
+        hint: "Ask of each step what must already be done before it."
+
+  - id: repair
+    title: Too much doubt is also a fault
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Revising is not adding maybe to every line. If a record states something, say so and name the record. Put the limit exactly where the doubt is.
+      - type: choice
+        id: over
+        evidence: guided
+        prompt: The record says Malik al-Salih died in 1297. Which entry qualifies no more than it needs to?
+        options:
+          - { id: right, text: "1297: Malik al-Salih dies. Source: the museum's Samudra Pasai record.", correct: true, feedback: "Yes. It states what the record states and says where it comes from." }
+          - { id: piled, text: "Possibly around 1297, someone who may be a ruler may have died.", feedback: "The record names him and gives the year. These doubts are not in it." }
+          - { id: bare, text: "1297: the great founding of all Muslim life on the islands.", feedback: "This claims far more than a ruler's death." }
+        unsure: "Which parts of the claim does the record actually doubt?"
+        hint: "Match the strength of the words to the strength of the record."
+
+  - id: transfer
+    title: Another draft
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A draft says: "Malacca was founded in 1403." The source says a plausible founding date is about 1400, and the first checkable mention is in 1403.
+      - type: choice
+        id: malacca
+        evidence: independent
+        prompt: Which revision is best?
+        options:
+          - { id: split, text: "Founded about 1400; first checkable mention 1403. Source named.", correct: true, feedback: "Yes. It separates the estimate from the mention and cites." }
+          - { id: cite, text: "Founded in 1403, when it is named. Source: the museum's record of Malacca.", feedback: "Adding a source does not help if the source says something else." }
+          - { id: soft, text: "Founded perhaps in 1403, though nobody can really know.", feedback: "The doubt is put in the wrong place. 1403 is a firm mention, not the founding." }
+        unsure: "Which year belongs to the founding, and which to the mention?"
+        hint: "Compare each revision with both halves of the source."
+        retry:
+          prompt: "Another one. A draft says: \"The library opened in 1950.\" The source says a newspaper first mentions it in 1950. Which revision is best?"
+          options:
+            - { id: mention, text: "First mentioned in a newspaper in 1950. Opening year not given.", correct: true, feedback: "Yes. It says what is known and what is not." }
+            - { id: same, text: "Opened in 1950, according to a newspaper of that year.", feedback: "The newspaper mentions the library. It is not said to report an opening." }
+            - { id: before, text: "Opened in 1949, the year before the newspaper wrote of it.", feedback: "No source gives 1949." }
+
+recall:
+  - { id: ih-g09.u8.l32.r1, q: "What does the museum's record say about 1297?", a: "It is the year Malik al-Salih died. Local tradition says he founded the state and made the country Muslim." }
+  - { id: ih-g09.u8.l32.r2, q: "What are the steps of a revision in this lesson?", a: "Find the source, compare, rewrite to claim no more than it says, then add the source and a change note." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the draft line "1297: Islam arrives in Sumatra." Under it, write your own revision, its source and a change note of one sentence. Check that every part of your revision is in the lesson.

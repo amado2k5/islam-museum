@@ -1,0 +1,140 @@
+id: qr-g06.u7.l28
+unit: qr-g06.u7
+number: 28
+slug: fourteen-verses-together
+title: Threads across fourteen verses
+question: How do the fourteen verses hang together?
+outcome:
+  id: qr-g06.u7.o28
+  can: link ideas that come back in different verses of al-Mulk 1 to 14
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
+terms:
+  - { id: theme, term: theme, plain: "an idea that comes back in more than one place" }
+sources: ["q:67:1-5", "q:67:6-11", "q:67:12-14"]
+
+steps:
+  - id: open
+    title: Looking for threads
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          You have a long page and a pencil. You want to draw a thread between two verses whenever the same idea comes back.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would make a fair thread between two verses?
+        options:
+          - id: idea
+            text: An idea that you can point to in the words of both verses.
+            correct: true
+            feedback: "Yes. A thread needs words at both ends."
+          - id: near
+            text: Any two verses that happen to stand close to each other.
+            feedback: "Neighbours may or may not share an idea. Look for something in both."
+          - id: like
+            text: Two verses that you happen to like in the same way.
+            feedback: "Liking is yours, and that is fine. A thread on a guide should rest on the words."
+        unsure: "Could another reader check your thread with only the page?"
+        hint: "Think about what another person would need in order to agree with your line."
+
+  - id: read
+    title: Read the passage in three parts
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:67:1-5"
+        teach: |
+          Allah holds all rule and can do all things. He created death and life to test which of you is best in conduct. He is Mighty and Forgiving. The listener is asked to look at the sky.
+      - type: source
+        ref: "q:67:6-11"
+        teach: |
+          These verses speak plainly of punishment for those who disbelieve in their Lord. The people there say a warner came and they denied him, and that had they listened or used their sense they would not be there.
+      - type: source
+        ref: "q:67:12-14"
+        teach: |
+          Those who fear their Lord in secret will have forgiveness and a great reward. He knows what is in the breasts, and He knows what He created.
+      - type: text
+        text: |
+          If the middle verses worry you, talk to a parent or a teacher you trust. Verses 2 and 12 both speak of forgiveness.
+      - type: gloss
+        term: theme
+      - type: text
+        text: |
+          A *theme* is an idea that comes back. To find one, read for words that repeat or meanings that answer each other. In this passage creating appears in verse 2, verse 3 and verse 14. Knowing appears in verse 13 and verse 14.
+
+          A thread is your own way of seeing the page. It helps you remember. It is not a new meaning of the verses, so write it lightly and check it against the words.
+      - type: figure
+        asset: qr-u7-fourteen
+      - type: example
+        title: A worked example
+        setup: "Find a thread for forgiveness."
+        moves:
+          - { label: First end, text: "Verse 2 calls Him the Forgiving." }
+          - { label: Second end, text: "Verse 12 says forgiveness is for those who fear their Lord in secret." }
+          - { label: The thread, text: "Forgiveness comes near the start and again near the end." }
+
+  - id: try
+    title: Match the threads
+    minutes: 4
+    blocks:
+      - type: sort
+        id: threads
+        evidence: guided
+        prompt: Which thread does each verse belong to? Read the verse's words in the boxes above.
+        categories:
+          - { id: make, label: "Creating" }
+          - { id: know, label: "Knowing what is inside, or what was made" }
+          - { id: flame, label: "The flame" }
+        items:
+          - { id: v3, text: "Verse 3, about seven heavens and no fault to be seen.", category: make, feedback: "Verse 3 speaks of the Merciful's creation." }
+          - { id: v13, text: "Verse 13, about secret and open words.", category: know, feedback: "Verse 13 says He knows what is in the breasts." }
+          - { id: v5, text: "Verse 5, about lamps in the sky and what is prepared for devils.", category: flame, also: [make], feedback: "Verse 5 names the doom of flame. It also speaks of the lamps He put in the sky, so creating fits too." }
+          - { id: v10, text: "Verse 10, about wishing they had listened.", category: flame, feedback: "Verse 10 names the dwellers in the flames." }
+          - { id: v14, text: "Verse 14, about what He created.", category: know, also: [make], feedback: "Verse 14 joins knowing and creating, so either thread is fair." }
+        hint: "Look in the English of each verse for the word that names the thread."
+
+  - id: transfer
+    title: A new thread
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A classmate wants to join verses 7 and 10 with a thread about hearing. Which note fits both verses?
+        options:
+          - id: both
+            text: "Verse 7 says they hear its roaring. Verse 10 says they wish they had listened."
+            correct: true
+            feedback: "Yes. Each end is in the words of its verse, and the note keeps them apart: one hearing happens, the other was missed."
+          - id: same
+            text: "Both verses say that the people listened carefully to the warner."
+            feedback: "Verse 10 says the opposite of this: had they listened or had sense, they would not be there."
+          - id: none
+            text: "No thread can be drawn, since verse 7 and verse 10 are not next to each other."
+            feedback: "Threads can jump over verses. What matters is whether both verses hold the idea."
+        reason:
+          prompt: Why is a thread with words at both ends better?
+          options:
+            - { id: check, text: "Another reader can check it on the page.", correct: true, feedback: "Right. A guide should let its reader see for themselves." }
+            - { id: long, text: "It makes the guide look longer and fuller.", feedback: "Length is not the aim. A short line that can be checked helps more." }
+            - { id: final, text: "It shows that no other thread could exist.", feedback: "Other fair threads exist. A passage can hold many." }
+        unsure: "Read verse 7 and verse 10 once more. What does each say about hearing?"
+        hint: "Test each note against the two verses one at a time."
+        retry:
+          prompt: "A new one. A classmate wants to join verses 8 and 9 with a thread about a warner. Which note fits?"
+          options:
+            - { id: ask, text: "Verse 8 asks whether a warner came. Verse 9 answers that one did.", correct: true, feedback: "Yes. A question and its answer make a strong thread." }
+            - { id: no, text: "Verse 8 asks about a warner, and verse 9 says that none ever came.", feedback: "Verse 9 begins with yes: a warner came to them." }
+            - { id: praise, text: "Verses 8 and 9 both praise the people for welcoming the warner.", feedback: "Verse 9 says they denied him." }
+
+recall:
+  - { id: qr-g06.u7.l28.r1, q: "Name a thread that joins verse 2 and verse 12 of al-Mulk.", a: "Forgiveness. Verse 2 calls Him the Forgiving and verse 12 speaks of forgiveness." }
+  - { id: qr-g06.u7.l28.r2, q: "What makes a thread between two verses fair?", a: "The idea can be found in the words of both verses." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the numbers 1 to 14 down a page. Draw a line from 2 to 12 and write "forgiveness" on it. Find one more thread of your own. At each end, write the words from the meaning that carry it. Leave out any thread you cannot back with words.

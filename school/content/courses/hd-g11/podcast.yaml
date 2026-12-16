@@ -1,0 +1,109 @@
+# The companion episode for Hadith 11: a script only. No audio exists, and the page says so.
+id: hd-g11.podcast
+episode: HD-G11-EN-01
+course_edition: "2026.12-ai.1"
+title: "Two reports and a question"
+language: en
+target_minutes: 6
+question: What do you do when two reports seem to disagree?
+summary: |
+  A learner brings two reports that look opposed. Two voices walk through a selection of the course in about six minutes: whose words are whose, what a commentator adds, how a situation changes a reading, why two scholars can give more than one view, and how to write a caveat.
+key_ideas:
+  - A report's words, a commentator's explanation and your own idea are three different things.
+  - When two reports seem to disagree, first look at the situation, the act and the person.
+  - A good comparison says who holds what, what was not read, and that it is not a ruling.
+pause_questions:
+  - What was happening when the report about a journey was said?
+  - Which caveat would your comparison need?
+voices:
+  - id: guide
+    role: Guide
+  - id: learner
+    role: Learner
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by two adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such; no real pupil's voice. Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: hd-g11.podcast.c1
+    start: "0:00"
+    title: Whose words are these?
+    action: Say which part is the report and which is the explanation.
+    lessons: [hd-g11.u1.l1]
+    lines:
+      - who: guide
+        text: Welcome to Islam Museum School. This is the companion to Hadith 11, Two reports, one careful reading. It lasts about six minutes and covers a selection of the course. The course teaches from within mainstream Sunni Islam. It gives no rulings. For a real question of your own, ask a qualified scholar.
+      - who: learner
+        text: I saw two reports that seem to say opposite things. Which one do I follow?
+      - who: guide
+        text: Before we reach that, sort the voices. A report's words are one thing. What a commentator explains is another. What you conclude is a third. We will keep them apart, and we will not decide for you which report to follow.
+      - who: learner
+        text: Who are the commentators?
+      - who: guide
+        text: Two great ones. Al-Nawawi wrote a commentary on Sahih Muslim. Ibn Hajar wrote Fath al-Bari, a commentary on Sahih al-Bukhari. Passages of both were read for this course in online editions, by an AI and not by a scholar.
+  - id: hd-g11.podcast.c2
+    start: "1:05"
+    title: A journey
+    action: Say what was happening when the words were spoken.
+    lessons: [hd-g11.u3.l9, hd-g11.u3.l10, hd-g11.u3.l11]
+    lines:
+      - who: learner
+        text: One report says it is not part of goodness to fast on a journey. Another says those who fasted and those who did not found no fault with each other. Surely one is wrong?
+      - who: guide
+        text: Look at the first one. In Sahih al-Bukhari 1946, Prophet Muhammad saw a crowd round a man who was being shaded, and was told that he was fasting. Then he spoke. And in 1943, he told a man who often fasted that he may fast on a journey or not, as he wished. Pause. What do you notice?
+      - who: learner
+        text: The first one was about a man being shaded.
+      - who: guide
+        text: Ibn Hajar understands the setting of the first report as one of hardship. He records that many scholars, including Malik, al-Shafii and Abu Hanifah, hold fasting better for someone who finds it easy. Others, including al-Awzai and Ahmad, hold breaking it better. Ibn Hajar himself judges the majority view stronger, with an exception for one who finds fasting very hard. Al-Nawawi favours the majority too. We name who says what, and we do not choose. A real journey is a question for a qualified scholar, and for a doctor where health is concerned.
+  - id: hd-g11.podcast.c3
+    start: "2:25"
+    title: A drink and a page
+    action: Name two different readings of one pair of reports.
+    lessons: [hd-g11.u4.l13, hd-g11.u4.l14, hd-g11.u5.l18, hd-g11.u5.l19]
+    lines:
+      - who: learner
+        text: I saw another. One report warns against drinking while standing, and another shows Prophet Muhammad drinking standing.
+      - who: guide
+        text: Al-Nawawi reads the warning as mild dislike, and the drinking as showing it is allowed. Ibn Hajar lists several approaches that scholars offered, and judges mild dislike the best. Notice the words, approaches and judges. They are not the report itself.
+      - who: learner
+        text: And writing reports down? One says do not write from me.
+      - who: guide
+        text: It does, in Sahih Muslim 3004, apart from the Qur'an. Other reports show writing, such as a man, Abu Shah, asking for a speech to be written and being told yes. The commentators give more than one explanation, including that the ban was for someone who might rely on writing, or that it was later lifted. Ibn Hajar judges lifting the ban the nearest reading. That is his judgement, attributed.
+  - id: hd-g11.podcast.c4
+    start: "3:45"
+    title: Praise without harm
+    action: Praise a made-up friend for one act, without judging their heart.
+    lessons: [hd-g11.u6.l21, hd-g11.u6.l22, hd-g11.u6.l23]
+    lines:
+      - who: learner
+        text: There is one about praising people too.
+      - who: guide
+        text: In Sahih al-Bukhari 2662, a man praised another, and Prophet Muhammad told him he had cut his companion's neck, and that whoever must praise should say he thinks the person is so, if he knows that of him. Yet he also told Abu Bakr, to his face, that he was not one of those who drag their garments out of pride. Al-Nawawi explains that the warning is about going too far, or risking conceit or similar harm.
+      - who: learner
+        text: So praise is fine if it stays honest.
+      - who: guide
+        text: Honest is not the only test. Al-Nawawi also looks for no exaggeration and no risk of conceit or similar harm. So name the act you saw, say what you think and do not claim to know the heart.
+  - id: hd-g11.podcast.c5
+    start: "4:45"
+    title: Your comparison
+    action: Write one caveat of your own.
+    lessons: [hd-g11.u7.l25, hd-g11.u7.l28, hd-g11.u8.l31]
+    lines:
+      - who: learner
+        text: Now the comparison. What goes in it?
+      - who: guide
+        text: Each report in your own words, its number, the situation, two readings with their names, and caveats. Say what you did not read, what stays disputed, and that this is not a ruling. And check whether there is a conflict at all. Hakim's vow to take nothing was his own; Umar was told to take money that came unasked. Those reports need not clash.
+      - who: guide
+        text: Pause, and write one caveat now. Then finish your comparison and keep it somewhere private. Thank you for listening.
+pronunciation:
+  - { term: Nawawi, say: NA-wa-wee }
+  - { term: Bukhari, say: boo-KHAA-ree }
+  - { term: Hajar, say: HA-jar }
+prohibited:
+  - Do not add, remove or change any statement about what a source or commentator says.
+  - Do not give a ruling or advice about a real question.
+  - Do not use a voice that imitates a real person.
+sources: ["h:bukhari-1943", "h:bukhari-1946", "h:bukhari-1947", "h:muslim-2024", "h:bukhari-1637", "h:muslim-3004", "h:bukhari-2434", "h:bukhari-2662", "h:bukhari-6062", "h:bukhari-1472", "h:bukhari-1473", "w:fath-al-bari", "w:al-minhaj-nawawi"]
+disclosure: This episode was written by an AI system and checked by other AI systems. No teacher or scholar has reviewed it, and no recording exists yet.
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
