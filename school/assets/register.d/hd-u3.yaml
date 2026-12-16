@@ -1,0 +1,38 @@
+# Hadith 6, unit 3 pictures. Same fields as assets/register.yaml. Both are diagrams drawn for this course.
+assets:
+  - id: hd-u3-two-answers
+    kind: diagram
+    file: hd-u3-two-answers.svg
+    status: original
+    title: Two questions, two answers
+    concept: "In the report cited as Sahih Muslim 8, the answer about islam names five actions and the answer about iman names six beliefs."
+    alt_before: "A diagram headed: Two questions, two answers. The left column is headed What is islam, five actions: testify, prayer, zakat, fast in Ramadan, Hajj if able to go. The right column is headed What is iman, six beliefs: Allah, His angels, His books, His messengers, the Last Day, the decree, good and bad."
+    text_equivalent:
+      - "The heading says: Two questions, two answers."
+      - "Left column, What is islam, five actions: 1 testify, 2 prayer, 3 zakat, 4 fast in Ramadan, 5 Hajj, if able to go."
+      - "Right column, What is iman, six beliefs: Allah, His angels, His books, His messengers, the Last Day, the decree, good and bad."
+    caption: "A teaching diagram of two answers in one report. Short labels, not the full wording."
+    misconception: "That the two columns are two kinds of people, or a checklist for scoring someone."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a subject scholar to confirm the short labels; a teacher to check it at phone width."
+    needs_human: "The labels shorten each part of the two answers (testify stands for the two statements of the testimony; the rows are in the order of the report). A scholar must confirm them."
+    used_in: [hd-g06.u3, hd-g06.u3.l9, hd-g06.u3.l11]
+  - id: hd-u3-verse-and-report
+    kind: diagram
+    file: hd-u3-verse-and-report.svg
+    status: original
+    title: A report and a verse side by side
+    concept: "Qur'an 2:285 names four of the things the report lists under iman: Allah, angels, scriptures and messengers."
+    alt_before: "A table headed: A report and a verse. Six rows: Allah, His angels, His books, His messengers, the Last Day, the decree. The report column has a circle in all six rows. The verse column has circles in the first four rows and short lines in the last two. A key says: circle, named in the list; line, not named in this verse."
+    text_equivalent:
+      - "The report, Sahih Muslim 8, names all six: Allah, His angels, His books, His messengers, the Last Day and the decree."
+      - "The verse, Qur'an 2:285, names four in its list: Allah, His angels, His scriptures (books) and His messengers."
+      - "The verse's list does not name the Last Day or the decree."
+    caption: "What each one names under belief. A line means only that this verse's list does not name it."
+    misconception: "That a line in the verse column means the thing is untrue or less important, or that the verse says nothing about returning to Allah."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a subject scholar to confirm the comparison; a teacher to check it at phone width."
+    needs_human: "The verse ends by saying the journeying is to Allah. A scholar should confirm that marking the Last Day as not named in the verse's list is fair."
+    used_in: [hd-g06.u3.l10]

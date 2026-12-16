@@ -1,0 +1,248 @@
+id: hd-g06.u4
+number: 4
+slug: unit-4
+title: Seeing and not knowing
+question: What changes when you remember that Allah sees?
+intro: |
+  The report of Jibril goes on. A question about ihsan asks how a person worships, and the answer says that Allah sees. Then comes a question about the Hour, and an honest answer about what is not known. In this unit you retell both, try the idea of ihsan on an everyday job, and put the whole report together.
+lessons: [hd-g06.u4.l13, hd-g06.u4.l14, hd-g06.u4.l15, hd-g06.u4.l16]
+likely_error: "Guessing when the Hour will come, from signs heard about today."
+repair: "The report says the one asked knows no more than the one asking: its time is known to Allah. This course does not explain the signs or apply them to any place or people."
+summary_points:
+  - "Ihsan, in the report, is to worship Allah as though you see Him, and if you do not see Him, He sees you."
+  - "We can borrow the idea that Allah sees for everyday jobs: give honest care, and say truthfully what is not done."
+  - "About the Hour, the one asked knows no more than the one asking. Signs are mentioned, but they give no date."
+  - "Jibril came to teach people their religion: the report brings together islam, iman, ihsan and a question about the Hour."
+key_visual: hd-u4-report-map
+handout:
+  title: A map of the report of Jibril
+  task: |
+    Turn a sheet sideways. In the middle write "The report of Jibril". Draw four boxes and label them "Islam", "Iman", "Ihsan" and "The Hour". In each box, write the answer in your own words. Ihsan needs both halves. In the Hour box, write who knows its time, and do not write any date. Under the boxes, write what Prophet Muhammad said the visitor had come to do. At the bottom, write where to find the report: Sahih Muslim, number 8. If you like, add on a separate line: "Another account: Sahih al-Bukhari, number 50." Do not mix its words into your map.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g06.u4.inv
+  title: A one-page map
+  minutes: 20
+  brief: "Make a one-page map of the report of Jibril for someone who has never read it. Every line on your map must come from the report, or be clearly marked as your own example."
+  steps:
+    - id: frame
+      title: Draw the frame
+      minutes: 4
+      blocks:
+        - type: source
+          ref: "h:muslim-8"
+          teach: |
+            The box names four things that are asked about, and says who the questioner was. Give each of the four a space on your page. About the Hour, the answer in our words is: the one asked knows no more about it than the one asking.
+          applies: |
+            Head your page with the collection and the number. Your reader should be able to find the report.
+        - type: choice
+          id: heading
+          evidence: guided
+          prompt: Which heading lets a reader find the report?
+          options:
+            - { id: full, text: "\"The report of Jibril: Sahih Muslim, number 8\"", correct: true, feedback: "Yes. It gives the collection and the number." }
+            - { id: name, text: "\"A well-known report about Jibril and his questions\"", feedback: "This says what it is about, but not where it is." }
+            - { id: book, text: "\"A report about Jibril, found in Sahih Muslim\"", feedback: "The collection is large. Without the number a reader may search for a long time." }
+          unsure: "Imagine your reader opening the collection. What would they need?"
+          hint: "A reader needs to know where to look."
+    - id: ihsan
+      title: Fill the ihsan space
+      minutes: 6
+      blocks:
+        - type: source
+          ref: "h:muslim-8"
+          teach: |
+            On ihsan, the report's answer, in our words, is: worship Allah as though you see Him, and if you do not see Him, He sees you.
+          applies: |
+            Write both halves in your ihsan space, in your own words. Keep what the report says, and add nothing to it. It does not ask anyone to picture Allah.
+        - type: teachback
+          id: halves
+          prompt: "Write the answer about ihsan in your own words."
+          model: "Ihsan is worshipping Allah as if you could see Him. Even though you do not see Him, He sees you."
+          criteria:
+            - "It is about worshipping Allah."
+            - "It keeps the first half: as though you see Him."
+            - "It keeps the second half: He sees you."
+    - id: own
+      title: Add your own example
+      minutes: 5
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Beside the ihsan space, a pupil adds an example and marks it."
+          moves:
+            - { label: The mark, text: "\"My example, not part of the report.\"" }
+            - { label: The example, text: "\"I put away shared things carefully, even in an empty room, remembering that Allah sees.\"" }
+        - type: choice
+          id: marked
+          evidence: guided
+          prompt: Why should the example be marked?
+          options:
+            - { id: apart, text: "So that a reader does not think the report says it.", correct: true, feedback: "Yes. The report's words and your example stay apart." }
+            - { id: better, text: "So that a reader thinks it matters more than the report.", feedback: "The mark does not raise the example. It tells the reader whose it is." }
+            - { id: neat, text: "So that the page has the same number of lines in each space.", feedback: "Neatness is not the reason. Think about what a reader might believe." }
+          unsure: "What might a reader think if the example had no mark?"
+          hint: "Think about where a reader would suppose the sentence came from."
+    - id: finish
+      title: The Hour, and the visitor
+      minutes: 5
+      blocks:
+        - type: choice
+          id: hourbox
+          evidence: independent
+          prompt: Which line belongs in the Hour space?
+          options:
+            - { id: known, text: "The one asked knows no more about it than the one asking.", correct: true, feedback: "Yes. This is the report's answer, and it names no time." }
+            - { id: soon, text: "The signs show that it will come in our own lifetime.", feedback: "The report does not say this. It gives no time." }
+            - { id: work, text: "A careful reader can work out its year from the signs.", feedback: "The signs are not a sum. The one asked said he knew no more than the one asking." }
+          unsure: "Look back at the source box in the first step."
+          hint: "Pick the line you can point to in the report."
+          retry:
+            prompt: "Another one. Which line belongs at the bottom of the map, about the visitor?"
+            options:
+              - { id: teach, text: "Jibril came to teach the people their religion.", correct: true, feedback: "Yes. The source box ends with this." }
+              - { id: ask, text: "Jibril came because he wanted a date for the Hour.", feedback: "The box says he came to teach the people their religion." }
+              - { id: judge, text: "Jibril came to say which people believed the most.", feedback: "The box says nothing of the kind. Read its last words." }
+  product: "A one-page map with the report's reference, four spaces (islam, iman, ihsan, the Hour), one marked example and a line about why Jibril came."
+  self_check:
+    - "My page gives a collection and a number."
+    - "The ihsan space has both halves."
+    - "My own example is marked as mine."
+    - "I wrote no date or guess about the Hour."
+  paper: "All of this is done on one sheet. If you have no screen, use the reference Sahih Muslim, number 8, and your notes from the lessons about that report. The unit handout sets out the same map for printing."
+checks:
+  a:
+    id: hd-g06.u4.ca
+    title: Check A
+    items:
+      - id: hd-g06.u4.ca.1
+        goal: hd-g06.u4.o13
+        kind: recall
+        rationale: "Recall of the two halves of the answer about ihsan, from lesson 13."
+        type: choice
+        prompt: In the report of Jibril, what is the answer about ihsan?
+        options:
+          - { id: both, text: "Worship Allah as though you see Him; if you do not see Him, He sees you.", correct: true, feedback: "Yes. Both halves are here." }
+          - { id: people, text: "Worship Allah as though people see you; if they do not, try to remember them.", feedback: "The answer does not speak of people watching. Who does it say you are to act as though you see?" }
+          - { id: many, text: "Worship Allah as often as you can; if you cannot, make up for it later.", feedback: "The answer is not about how often. It is about seeing and being seen." }
+        unsure: "Think of the two halves. Each one has the idea of seeing in it."
+        hint: "Recall the answer in two parts, and check who sees in each."
+      - id: hd-g06.u4.ca.2
+        goal: hd-g06.u4.o14
+        kind: meaning
+        rationale: "Meaning of applying the idea that Allah sees, from lesson 14."
+        type: choice
+        prompt: A pupil works carefully when alone, remembering that Allah sees. What does this mean?
+        options:
+          - { id: same, text: "The pupil's care does not depend on who is looking.", correct: true, feedback: "Yes. An empty room does not change the fact that Allah sees." }
+          - { id: perfect, text: "The pupil must never make a mistake in the work.", feedback: "Honest care is not the same as being perfect." }
+          - { id: thanks, text: "The pupil should make sure to be thanked for it.", feedback: "Thanks are pleasant, but the care does not wait for them." }
+        unsure: "What is missing from an empty room, and does the care depend on it?"
+        hint: "Compare working with someone beside you and working alone."
+      - id: hd-g06.u4.ca.3
+        goal: hd-g06.u4.o15
+        kind: source
+        show: "h:bukhari-50"
+        rationale: "Source use from lesson 15: what the report says about knowledge of the Hour."
+        type: choice
+        prompt: According to this box, what does Prophet Muhammad answer about the Hour?
+        options:
+          - { id: nomore, text: "The one asked knows no more about it than the one asking.", correct: true, feedback: "Yes. The box says this, and gives no time." }
+          - { id: asker, text: "The one asking already knows when it is and is testing him.", feedback: "The box does not say the asker knows the time. Read the words about the one asked." }
+          - { id: none, text: "Nothing, because a question like that should not be asked.", feedback: "He does answer. The box gives his answer and says he speaks of some signs." }
+        unsure: "Find the sentence in the box that mentions the Hour."
+        hint: "Read what the box says straight after the list of questions."
+      - id: hd-g06.u4.ca.4
+        goal: hd-g06.u4.o16
+        kind: apply
+        rationale: "Application of lesson 16: choosing a description that covers the whole report."
+        type: choice
+        prompt: "You have one sentence to tell a friend what Jibril's visit was for. Which is best?"
+        options:
+          - { id: whole, text: "To teach people their religion: islam, iman, ihsan, with a question about the Hour.", correct: true, feedback: "Yes. It gives the purpose and keeps the parts together." }
+          - { id: actions, text: "To teach people the five actions of islam, which are the only things the report names.", feedback: "The report also asks about iman, ihsan and the Hour." }
+          - { id: time, text: "To give people the date of the Hour, after some questions about islam and iman.", feedback: "No date is given. The one asked said he knew no more than the one asking." }
+        unsure: "List the questions in the report. Which sentence covers them?"
+        hint: "A good sentence should not drop a part or add one."
+      - id: hd-g06.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: guessing about the Hour from things heard today."
+        type: choice
+        prompt: "A neighbour's child says, \"There was a big storm, so I know the Hour is very near now.\" What is the careful reply?"
+        options:
+          - { id: unknown, text: "\"Nobody can tell its time from that. Allah knows it. Are you worried?\"", correct: true, feedback: "Yes. It keeps to the report, claims no date and cares about the worry." }
+          - { id: agree, text: "\"Storms are a sure sign, so we should count how many there are.\"", feedback: "Counting storms is still guessing a time. The course applies no signs to events today." }
+          - { id: far, text: "\"No, it is certainly very far away, so you can forget about it.\"", feedback: "Saying it is far is also a claim about its time. Nobody asked knows more than the one asking." }
+        unsure: "Does the reply claim to know a time, near or far?"
+        hint: "A guess can point either way: soon, or a long time from now."
+  b:
+    id: hd-g06.u4.cb
+    title: Check B
+    items:
+      - id: hd-g06.u4.cb.1
+        goal: hd-g06.u4.o13
+        kind: recall
+        rationale: "Recall of the second half of the answer about ihsan, from lesson 13."
+        type: choice
+        prompt: "The answer about ihsan begins: worship Allah as though you see Him. How does it go on?"
+        options:
+          - { id: sees, text: "And if you do not see Him, He sees you.", correct: true, feedback: "Yes. This is the second half." }
+          - { id: wait, text: "And if you do not see Him, wait until you can.", feedback: "The answer does not tell anyone to wait. It says something about who does the seeing." }
+          - { id: ask, text: "And if you do not see Him, ask others to watch you.", feedback: "The answer does not send you to other people." }
+        unsure: "The second half turns the seeing round."
+        hint: "The first half speaks of your seeing. Ask what the second half speaks of."
+      - id: hd-g06.u4.cb.2
+        goal: hd-g06.u4.o14
+        kind: meaning
+        rationale: "Meaning of honest care when a job cannot be finished, from lesson 14."
+        type: choice
+        prompt: What does doing a job with honest care ask when you run out of time?
+        options:
+          - { id: say, text: "Saying truthfully what is still not done.", correct: true, feedback: "Yes. The next person then knows, and nothing is hidden." }
+          - { id: hide, text: "Making the job look finished from the front.", feedback: "That gives others a wrong idea about the work." }
+          - { id: never, text: "Refusing to stop until every part is perfect.", feedback: "You may stop when time is up. Honest care does not mean never stopping." }
+        unsure: "What should the next person be able to know?"
+        hint: "Think about what is true when the time ends, and who needs to hear it."
+      - id: hd-g06.u4.cb.3
+        goal: hd-g06.u4.o15
+        kind: source
+        show: "h:bukhari-50"
+        rationale: "Source use from lesson 15: separating what the box says from what it does not."
+        type: sort
+        prompt: Does the box say this about the Hour?
+        categories:
+          - { id: yes, label: "The box says it" }
+          - { id: no, label: "The box does not say it" }
+        items:
+          - { id: s1, text: "Some signs are spoken of.", category: yes, feedback: "The box says Prophet Muhammad speaks of some signs." }
+          - { id: s2, text: "The one asked knows no more than the one asking.", category: yes, feedback: "This is the answer the box gives." }
+          - { id: s3, text: "The year in which it will come.", category: no, feedback: "The box gives no year." }
+          - { id: s4, text: "A place today where a sign can be seen.", category: no, feedback: "The box names no place of today." }
+        hint: "For each line, try to put your finger on words in the box."
+      - id: hd-g06.u4.cb.4
+        goal: hd-g06.u4.o16
+        kind: apply
+        rationale: "Application of lesson 16: finding the part of the report that a question belongs to."
+        type: choice
+        prompt: "A pupil asks, \"Which part of the report of Jibril would help me learn what Muslims believe in?\" Where do you point?"
+        options:
+          - { id: iman, text: "The answer about iman.", correct: true, feedback: "Yes. It names Allah, His angels, books and messengers, the Last Day and the decree." }
+          - { id: islam, text: "The answer about islam.", feedback: "That answer names five actions. The question asks about beliefs." }
+          - { id: hour, text: "The answer about the Hour.", feedback: "That answer is about what is not known about a time. Look for the list of beliefs." }
+        unsure: "Which answer lists things to believe in?"
+        hint: "Sort the question first: is it about doing, believing, or a time?"
+      - id: hd-g06.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with a claim from a book cover."
+        type: choice
+        prompt: "A book cover says, \"Inside: the signs tell us the exact year.\" Your friend wants to believe it. What do you say?"
+        options:
+          - { id: report, text: "\"The report says the one asked knew no more than the one asking. A cover cannot know more.\"", correct: true, feedback: "Yes. It goes back to the report and claims no date." }
+          - { id: thick, text: "\"It is a printed book, so the year is probably right. Let's read it carefully.\"", feedback: "Being printed does not give anyone knowledge of the Hour's time." }
+          - { id: mine, text: "\"Their year is wrong. I can work out a better one from the signs myself.\"", feedback: "A different guess is still a guess. Its time is known to Allah." }
+        unsure: "What did the one asked say about his own knowledge of the time?"
+        hint: "Ask whether your reply claims to know a year."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }

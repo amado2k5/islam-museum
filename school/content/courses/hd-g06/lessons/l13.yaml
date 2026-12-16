@@ -1,0 +1,124 @@
+id: hd-g06.u4.l13
+unit: hd-g06.u4
+number: 13
+slug: as-though-you-see
+title: As though you see
+question: What is ihsan?
+outcome:
+  id: hd-g06.u4.o13
+  can: retell the answer about ihsan in both of its halves
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
+terms:
+  - { id: ihsan, term: ihsan, plain: "in this report, worshipping Allah as though you see Him, knowing that He sees you" }
+sources: ["h:muslim-8", "h:bukhari-50"]
+
+steps:
+  - id: open
+    title: A new word
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a long report, a visitor comes to Prophet Muhammad and asks him questions. One question is about *ihsan*. People often use this word for doing good, or for doing something in a fine way.
+
+          Before you read the answer, make a guess.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think the answer about ihsan speaks about first?
+        options:
+          - { id: worship, text: "How a person worships Allah.", correct: true, feedback: "Yes. The answer is about worshipping Allah, and about how a person does it." }
+          - { id: many, text: "How many good deeds a person does.", feedback: "Doing many good deeds is good. This answer does not count anything. Read on to see what it looks at." }
+          - { id: known, text: "How well other people think of a person.", feedback: "The answer does not mention what other people think. Read on to see who it does mention." }
+        unsure: "That is fine. A guess is only a start. Read the next part and compare."
+        hint: "The report is about religion. Think about what an answer there might look at first."
+
+  - id: read
+    title: Read the answer
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:muslim-8"
+        teach_heading: The answer about ihsan
+        teach: |
+          In this report, Prophet Muhammad is asked about ihsan. In our words, he answers in two halves. First: ihsan is to worship Allah as though you see Him. Second: and if you do not see Him, He sees you.
+      - type: gloss
+        term: ihsan
+      - type: source
+        ref: "h:bukhari-50"
+        teach_heading: A second place to read it
+        teach: |
+          Sahih al-Bukhari, number 50, narrated by Abu Hurayrah, also reports the question about ihsan and this answer. So you can find it in two collections.
+      - type: figure
+        asset: hd-u4-two-halves
+      - type: text
+        text: |
+          The first half begins with the words *as though*. It does not say that the worshipper sees Allah. It asks the worshipper to act with the care of someone who does. This does not ask anyone to picture Allah.
+
+          The second half gives the reason this still makes sense. You may not see Him, but He sees you. So the care does not depend on your eyes.
+
+          When you retell the answer, keep both halves and keep their order. Then check your retelling against the source box. If you have added a new idea, take it out, or say clearly that it is your own.
+      - type: example
+        title: A worked example
+        setup: "A pupil retells the answer like this: \"Ihsan means worshipping Allah very carefully.\""
+        moves:
+          - { label: What is kept, text: "It is about worshipping Allah, and care is part of the idea." }
+          - { label: What is missing, text: "Both halves: as though you see Him, and if you do not, He sees you." }
+          - { label: Better retelling, text: "\"Ihsan is to worship Allah as though you see Him. If you do not see Him, He sees you.\"" }
+
+  - id: try
+    title: Sort the two halves
+    minutes: 4
+    blocks:
+      - type: sort
+        id: halves
+        evidence: guided
+        prompt: Where does each sentence belong?
+        categories:
+          - { id: first, label: "First half of the answer" }
+          - { id: second, label: "Second half of the answer" }
+          - { id: none, label: "Not in the answer" }
+        items:
+          - { id: a, text: "Worship Allah as though you see Him.", category: first, feedback: "This is how the answer begins." }
+          - { id: b, text: "If you do not see Him, He sees you.", category: second, feedback: "This completes the answer." }
+          - { id: c, text: "Worship Allah only when other people can see you.", category: none, feedback: "The answer says nothing of the kind. It speaks of Allah seeing you, not of people." }
+          - { id: d, text: "A person who has ihsan never makes a mistake.", category: none, feedback: "The answer does not promise this. It speaks about how a person worships." }
+        hint: "Read the two halves again. For each sentence, ask whether you can find it in one of them."
+
+  - id: somewhere
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Your younger cousin asks what ihsan is. Which retelling keeps the whole answer?
+        options:
+          - { id: both, text: "Worship Allah as if you could see Him. Even if you do not, He sees you.", correct: true, feedback: "Yes. Both halves are there, in simple words, and nothing new is added." }
+          - { id: one, text: "Worship Allah as if you could see Him, and try your hardest at it.", feedback: "The first half is here. The second half, that He sees you, has gone, and something else has taken its place." }
+          - { id: other, text: "Worship Allah well, because other people may be watching what you do.", feedback: "This changes who is seeing. The answer speaks of Allah seeing you." }
+        reason:
+          prompt: Why does the second half matter?
+          options:
+            - { id: sees, text: "It says that Allah sees the worshipper.", correct: true, feedback: "Yes. That is why the care makes sense even though you do not see Him." }
+            - { id: easy, text: "It says that the first half can be skipped.", feedback: "Nothing is skipped. The second half supports the first." }
+            - { id: people, text: "It says that other people should check you.", feedback: "The report gives nobody that job in this answer." }
+        unsure: "Check each retelling for two things: what the worshipper does, and who sees."
+        hint: "Count the halves in each retelling, and compare each one with the source box."
+        retry:
+          prompt: "Another one. A poster says: \"Ihsan: Allah sees you.\" What would make it a full retelling?"
+          options:
+            - { id: add, text: "Add the first half: worship Allah as though you see Him.", correct: true, feedback: "Yes. The poster had the second half only. Now it has both." }
+            - { id: people, text: "Add that your teachers and friends can see you too.", feedback: "That may be true in a classroom, but it is not part of the answer in the report." }
+            - { id: keep, text: "Add nothing, because a short poster is always better.", feedback: "Short is helpful, but this poster has lost half of the answer." }
+
+recall:
+  - { id: hd-g06.u4.l13.r1, q: "What are the two halves of the answer about ihsan?", a: "Worship Allah as though you see Him. And if you do not see Him, He sees you." }
+  - { id: hd-g06.u4.l13.r2, q: "Does the answer say that the worshipper sees Allah?", a: "No. It says as though you see Him, and then: if you do not see Him, He sees you." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a strip of paper in half. On the left, write the first half of the answer about ihsan in your own words. On the right, write the second half. Close the strip so only one side shows, say the hidden half aloud, then open it and check. Under the strip write where to find the report: Sahih Muslim, number 8, and Sahih al-Bukhari, number 50.

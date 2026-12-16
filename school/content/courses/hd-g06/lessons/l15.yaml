@@ -1,0 +1,121 @@
+id: hd-g06.u4.l15
+unit: hd-g06.u4
+number: 15
+slug: a-question-about-the-hour
+title: A question about the Hour
+question: What did Prophet Muhammad answer about the Hour?
+outcome:
+  id: hd-g06.u4.o15
+  can: say that only Allah knows the time of the Hour, without guessing it or applying signs to today
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
+terms:
+  - { id: hour, term: the Hour, plain: "the time when this world ends and the Last Day begins" }
+  - { id: sign, term: sign, plain: "here, something the report mentions in connection with the Hour; it is not a date" }
+sources: ["h:bukhari-50", "h:muslim-8"]
+
+steps:
+  - id: open
+    title: One more question
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          The visitor has asked about islam, iman and ihsan. In the report there is also a question about *the Hour*: when will it be?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What kind of answer do you expect?
+        options:
+          - { id: unknown, text: "An answer that does not give a time.", correct: true, feedback: "Yes. No time is given. Read how Prophet Muhammad says it." }
+          - { id: year, text: "An answer that names a year.", feedback: "Many people would like a date. Read the report and see whether it gives one." }
+          - { id: count, text: "An answer that counts the days left.", feedback: "A count of days would be a way of giving the time. Read what the report says." }
+        unsure: "That is fine. Read the answer and then decide."
+        hint: "Think about who could know such a thing."
+
+  - id: read
+    title: Read the answer
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: hour
+      - type: source
+        ref: "h:bukhari-50"
+        teach_heading: The answer about the Hour
+        teach: |
+          Prophet Muhammad answers that the one being asked knows no more about it than the one asking. Then he speaks of some signs. After that he counts the Hour among five things that only Allah knows.
+      - type: source
+        ref: "h:muslim-8"
+        teach_heading: Also in Sahih Muslim
+        teach: |
+          The long report in Sahih Muslim, number 8, has this question too. The answer is the same: the one asked knows no more than the one asking.
+      - type: gloss
+        term: sign
+      - type: text
+        text: |
+          Look at what the answer does. Prophet Muhammad does not make up a time to satisfy the person asking. He says plainly where his knowledge stops.
+
+          The report does mention signs. A sign is not a date. This course does not explain the signs or apply them to any place or people, and you do not need to. Saying how much you do not know is part of being truthful.
+
+          You can use the same honesty. When you do not know something, you may say: I do not know.
+      - type: example
+        title: A worked example
+        setup: "A pupil says: \"I heard something in the news. It must mean the Hour is next month.\""
+        moves:
+          - { label: What the report says, text: "The time of the Hour is known to Allah." }
+          - { label: What was added, text: "\"Next month\", and the link to something in the news." }
+          - { label: Careful reply, text: "\"The report does not let us name a time. Only Allah knows it.\"" }
+      - type: safety
+        title: If something worries you
+        text: |
+          Talk about the end of the world can feel worrying. If something you heard or saw is bothering you, tell a trusted adult. You do not have to keep it to yourself.
+
+  - id: try
+    title: Report or guess?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: saysorguess
+        evidence: guided
+        prompt: Sort these sentences.
+        categories:
+          - { id: report, label: "The report says this" }
+          - { id: added, label: "Someone has added this" }
+        items:
+          - { id: a, text: "The one asked knows no more about the Hour than the one asking.", category: report, feedback: "This is the answer in the report." }
+          - { id: b, text: "The Hour will come in a year that clever people can work out.", category: added, feedback: "The report says the opposite kind of thing: its time is known to Allah." }
+          - { id: c, text: "Some signs are mentioned.", category: report, feedback: "The report does mention signs. It gives no date with them." }
+          - { id: d, text: "A certain town today is one of the signs.", category: added, feedback: "The report names no town of today. This is a guess laid on top of it." }
+          - { id: e, text: "The person who asked was Jibril.", category: report, feedback: "Prophet Muhammad says this afterwards." }
+        hint: "For each sentence, look for it in the source box and the lines under it."
+
+  - id: somewhere
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A friend says, \"Someone in a video counted the signs and found the exact year.\" What is the best reply?"
+        options:
+          - { id: know, text: "\"The report says its time is with Allah, so nobody's count can give us the year.\"", correct: true, feedback: "Yes. It goes back to the report, adds nothing and blames nobody." }
+          - { id: check, text: "\"Let's count the signs ourselves and see whether we get the same year.\"", feedback: "A second count is still a guess at something the report says is known to Allah." }
+          - { id: share, text: "\"If the video sounds sure, we should tell others so that they can get ready.\"", feedback: "Sounding sure is not the same as knowing. Passing it on could spread worry about a date nobody has." }
+        unsure: "Think about what the one being asked said about his own knowledge."
+        hint: "Ask of each reply: does it end with someone claiming to know a time?"
+        retry:
+          prompt: "Another one. A message says, \"A strange thing happened in the sky, so the Hour is this week.\" What do you do?"
+          options:
+            - { id: stop, text: "Do not pass it on. Its time is known to Allah. Talk to an adult if it worries you.", correct: true, feedback: "Yes. You keep to the report, you do not spread a guess, and you get help with the worry." }
+            - { id: warn, text: "Send it on quickly with the word maybe, so that nobody misses it.", feedback: "Adding maybe still passes on a guess about a time, and others may be frightened." }
+            - { id: decide, text: "Decide for yourself whether the thing in the sky is one of the signs.", feedback: "This course does not apply signs to things happening today, and the time would still be unknown." }
+
+recall:
+  - { id: hd-g06.u4.l15.r1, q: "What did Prophet Muhammad answer when asked about the Hour?", a: "That the one asked knows no more about it than the one asking. Its time is known to Allah." }
+  - { id: hd-g06.u4.l15.r2, q: "The report mentions signs. Do they give us a date?", a: "No. A sign is not a date, and we do not apply the signs to places or people today." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two cards. On one write "The report says". On the other write "Someone added". Put each of these under the right card: the one asked knows no more than the one asking; some signs are mentioned; it will be next year; a town today is a sign. The first two belong to the report. The last two were added. Then say aloud one honest sentence that begins: "I do not know…"

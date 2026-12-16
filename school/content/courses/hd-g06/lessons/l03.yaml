@@ -1,0 +1,145 @@
+id: hd-g06.u1.l3
+unit: hd-g06.u1
+number: 3
+slug: who-passed-it-on
+title: Who passed it on?
+question: Who is the narrator of a report?
+outcome:
+  id: hd-g06.u1.o3
+  can: name the speaker, the narrator and the compiler of a report without mixing them
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
+terms:
+  - { id: speaker, term: speaker, plain: "the person whose words you are reading in a report" }
+  - { id: narrator, term: narrator, plain: "a person who passes a report on" }
+  - { id: compiler, term: compiler, plain: "the scholar who gathered reports into a collection" }
+sources: ["h:bukhari-3"]
+
+steps:
+  - id: open
+    title: A name in the heading
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil reads the heading of a report: "Sahih al-Bukhari, number 3, narrated by Aishah."
+
+          "Good," says the pupil. "Now I know who is speaking in it."
+
+          Is that right? A heading can name one person, while the words inside belong to someone else. To retell a report well, you need to know who did what.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does the heading tell you about Aishah?
+        options:
+          - { id: passed, text: "She passed the report on. The words inside may be another person's.", correct: true, feedback: "That is the idea to test as you read. A person can pass on what someone else said." }
+          - { id: speaks, text: "She is the one speaking, because her name stands in the heading.", feedback: "Think about passing on a message. Is every word in it your own? Keep your guess and check it against the source box." }
+          - { id: wrote, text: "She put together the whole collection that the report is found in.", feedback: "The collection has another name on it. Read the heading again and then check below." }
+        unsure: "Think of a time when you tell someone what a third person said."
+        hint: "Ask what the word \"narrated\" means in ordinary talk."
+
+  - id: read
+    title: Three jobs
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-3"
+        teach: |
+          The heading says Aishah narrated this report. The description says Khadijah reassured Prophet Muhammad. So the reassuring words are Khadijah's. Al-Bukhari gathered the report into his collection.
+        applies: |
+          Other narrators also stand between Aishah and al-Bukhari. The heading names only one of the narrators. So the three jobs we are learning are not a full list of everyone who carried this report.
+      - type: gloss
+        term: narrator
+      - type: gloss
+        term: speaker
+      - type: gloss
+        term: compiler
+      - type: figure
+        asset: hd-u1-three-roles
+        state: before
+      - type: text
+        text: |
+          Sahih al-Bukhari carries the compiler's name. Sahih Muslim also carries its compiler's name: the scholar was called Muslim. So "Bukhari says" can mislead. Al-Bukhari is not the one speaking in every report he gathered.
+
+          Ask three questions. Whose words or actions are these? Who narrated them? Who compiled the collection? Keep the three answers apart, even when one sentence would be shorter. Then another reader can check each answer against the source.
+      - type: example
+        title: A worked example
+        setup: "A class booklet prints: \"The pond froze,\" said Grandpa. His granddaughter told us. A teacher put the booklet together."
+        moves:
+          - { label: Speaker, text: "Grandpa. The words about the pond are his." }
+          - { label: Narrator, text: "His granddaughter. She passed the words on." }
+          - { label: Compiler, text: "The teacher, who gathered the stories into one booklet." }
+
+  - id: try
+    title: Give each a job
+    minutes: 3
+    blocks:
+      - type: sort
+        id: roles
+        evidence: guided
+        prompt: For the reassuring words in Sahih al-Bukhari number 3, what job did each person do?
+        categories:
+          - { id: speak, label: Spoke the words }
+          - { id: narr, label: Narrated the report }
+          - { id: comp, label: Compiled the collection }
+        items:
+          - { id: k, text: "Khadijah", category: speak, feedback: "The description says she reassured Prophet Muhammad. The reassurance is hers." }
+          - { id: a, text: "Aishah", category: narr, feedback: "The heading says it is narrated by her." }
+          - { id: b, text: "Al-Bukhari", category: comp, feedback: "The collection is known by his name." }
+        after: "Three people, three jobs."
+        hint: "Read the heading for two of the names and the description for the third."
+
+  - id: repair
+    title: Mend a sentence
+    minutes: 2
+    blocks:
+      - type: choice
+        id: mend
+        evidence: guided
+        prompt: "A card says: \"Al-Bukhari told Prophet Muhammad that Allah would never disgrace him.\" Which sentence repairs it?"
+        options:
+          - { id: right, text: "Khadijah said it. Al-Bukhari later collected a report that tells of it.", correct: true, feedback: "Yes. The words are hers. Gathering a report is a different job from speaking in it." }
+          - { id: aishah, text: "Aishah said it to him. Al-Bukhari later collected a report about her words.", feedback: "Aishah is the narrator here. The description names someone else as the one who reassured him." }
+          - { id: all, text: "Prophet Muhammad said it to Khadijah. Al-Bukhari later collected a report of his words.", feedback: "This turns it round. In the description, Khadijah reassured Prophet Muhammad, so the words are hers." }
+        unsure: "Look at the description in the source box. Who reassured him?"
+        hint: "Ask three things in turn: whose words, who passed them on, who gathered them."
+
+  - id: transfer
+    title: A new report
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A poster shows this: "Sahih al-Bukhari, number 6018, narrated by Abu Hurayrah." Under it is a saying of Prophet Muhammad about neighbours, guests and speech.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A visitor asks whose saying this is. What is the best answer?
+        options:
+          - { id: pm, text: "Prophet Muhammad's saying. Abu Hurayrah narrated it.", correct: true, feedback: "Yes. The poster says the saying is Prophet Muhammad's, and the heading gives the narrator." }
+          - { id: ah, text: "Abu Hurayrah's saying. He is the one the heading names.", feedback: "The heading names him as narrator. The poster says whose saying it is." }
+          - { id: bu, text: "Al-Bukhari's saying. It comes from his own collection.", feedback: "He gathered the report. Gathering words does not make them his." }
+        reason:
+          prompt: What does al-Bukhari's name tell the visitor?
+          options:
+            - { id: where, text: "Which collection to look in.", correct: true, feedback: "Yes. It is part of the reference: it says where the report is gathered." }
+            - { id: said, text: "Who first said the words.", feedback: "The poster gives that: Prophet Muhammad. The collection's name has another job." }
+            - { id: only, text: "That no other person passed it on.", feedback: "A narrator is named too, and a collection's name does not list the narrators." }
+        unsure: "Three names or titles are on the poster or above it. Give each one a job."
+        hint: "Read the whole poster, not only the heading."
+        retry:
+          prompt: "A newsletter prints: \"The hall opens at ten,\" said the caretaker. Told by a pupil. Put together by the librarian. Who is the speaker?"
+          options:
+            - { id: care, text: "The caretaker.", correct: true, feedback: "Yes. The words are the caretaker's. The pupil passed them on, and the librarian gathered the news." }
+            - { id: pupil, text: "The pupil.", feedback: "The pupil told it, so the pupil is the narrator. Whose words are inside the quotation marks?" }
+            - { id: lib, text: "The librarian.", feedback: "The librarian put the newsletter together, which is the compiler's job." }
+
+recall:
+  - { id: hd-g06.u1.l3.r1, q: "What is a narrator?", a: "A person who passes a report on. The words or actions in the report may be another person's." }
+  - { id: hd-g06.u1.l3.r2, q: "In Sahih al-Bukhari number 3, who spoke the reassurance, who narrated the report and who compiled the collection?", a: "Khadijah spoke the reassurance, Aishah narrated the report and al-Bukhari compiled the collection. Other narrators stand between Aishah and al-Bukhari." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes in a column. Label them "Speaker", "Narrator" and "Compiler". Fill them for the reassurance in Sahih al-Bukhari number 3. Beside the boxes write: "Not the full chain of narrators." Then invent a short class news item and fill in three new boxes for it.

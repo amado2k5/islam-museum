@@ -1,0 +1,175 @@
+id: hd-g06.u5.l17
+unit: hd-g06.u5
+number: 17
+slug: two-people-moved
+title: Two people who moved
+question: What does the report about intentions say?
+outcome:
+  id: hd-g06.u5.o17
+  can: retell the report about intentions, with its example of people who migrated
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
+terms:
+  - { id: intention, term: intention, plain: "what you mean or aim to do something for" }
+  - { id: migrate, term: migrate, plain: "to leave one place and go to live in another" }
+sources: ["h:bukhari-54", "h:bukhari-1"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two families in a made-up story move to the same town. They travel on the same road and arrive on the same day.
+
+          One family moves to be near a new shop job. The other moves to care for a grandmother. A pupil says, "They did exactly the same thing."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Make a guess. Is the pupil right that the two families did exactly the same thing?
+        options:
+          - id: partly
+            text: The journey was the same, but what they moved for was not.
+            correct: true
+            feedback: "That is a good first idea. The report in this lesson looks at what a person moved for."
+          - id: same
+            text: Yes, because they took the same road and arrived on the same day.
+            feedback: "Those things match. Now ask what each family was aiming at when they set out. Read on."
+          - id: better
+            text: No, because one family must have travelled more carefully than the other.
+            feedback: "The story says nothing about how carefully anyone travelled. Look at why each family set out."
+        unsure: "Think about two things: what each family did, and what each family wanted."
+        hint: "Ask two separate questions: what did they do, and what for?"
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: intention
+      - type: source
+        ref: "h:bukhari-54"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 54), narrated by Umar ibn al-Khattab, says that deeds are by intention, and each person has what they intended. Then it gives an example. Whoever migrated for Allah and His Messenger, their migration was for that. Whoever migrated for something of this world, or to marry, their migration was for that. A person is credited for what they intended: this is how Allah values the deed, not a promise that a worldly wish comes true.
+      - type: gloss
+        term: migrate
+      - type: source
+        ref: "h:bukhari-1"
+        teach: |
+          The same collection also has the report as its number 1, narrated by Umar. It says that actions are judged by the intentions behind them, and each person receives what they intended. It goes on to an example about what a person migrated for.
+      - type: text
+        text: |
+          Notice the shape of the report. First comes a general rule about deeds. Then comes an example that helps a listener picture it. When you retell it, keep both parts.
+      - type: example
+        title: A worked example
+        setup: "A pupil retells the report like this: \"Good people moved, and that is the report.\""
+        moves:
+          - { label: Find the rule, text: "Deeds are by intention, and each person has what they intended." }
+          - { label: Find the example, text: "Whoever migrated for Allah and His Messenger, or for something of this world, or to marry." }
+          - { label: Retell again, text: "Deeds go by intention. For example, two people could make the same kind of move for different things." }
+
+  - id: try
+    title: Try it
+    minutes: 4
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Which part of the report does each sentence belong to?
+        categories:
+          - { id: rule, label: "The rule" }
+          - { id: example, label: "The example" }
+          - { id: added, label: "Not in the report" }
+        items:
+          - { id: s1, text: "Deeds are by intention.", category: rule, feedback: "This is the general rule that comes first." }
+          - { id: s2, text: "Each person has what they intended.", category: rule, feedback: "This is also part of the general rule." }
+          - { id: s3, text: "Someone migrated for Allah and His Messenger.", category: example, feedback: "This is one of the cases in the example." }
+          - { id: s4, text: "Someone migrated to marry.", category: example, feedback: "This is also named in the example." }
+          - { id: s5, text: "Only long journeys count as deeds.", category: added, feedback: "The report says nothing about the length of a journey." }
+          - { id: s6, text: "People should tell others their intentions.", category: added, feedback: "The report says nothing about telling anyone." }
+        after: "Now you have the two parts. A good retelling has the rule and the example, and nothing extra."
+        hint: "Ask of each: is it a statement about all deeds, one case of moving, or something the report does not say?"
+
+  - id: repair
+    title: Fix a retelling
+    minutes: 2
+    blocks:
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "A friend says, \"The report is only about people who migrated, so it has nothing to do with me.\" What is a fair reply?"
+        options:
+          - id: rule
+            text: "It starts with a rule about deeds. Migration is the example that shows it."
+            correct: true
+            feedback: "Yes. The rule speaks about deeds and each person. The example helps you see it."
+          - id: only
+            text: "You are right. The report is just a story about one journey long ago."
+            feedback: "Look at the first part again. It speaks about deeds in general, before any journey is named."
+          - id: wrong
+            text: "It is only about marriage, because the example mentions someone marrying."
+            feedback: "Marrying is one thing named in the example. The rule at the start is wider than that."
+        unsure: "Look at what comes first in the report, before the example."
+        hint: "Compare the first words of the report with the words about migration."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Lina and Sami both stay after class to stack chairs. Lina wants to help the caretaker finish. Sami wants to be first to use the new ball.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which retelling uses the report well for this case?
+        options:
+          - id: fair
+            text: "The same job can be done for different reasons, and deeds go by intention."
+            correct: true
+            feedback: "Yes. The report gives the rule, and your case shows two reasons behind one job."
+          - id: equal
+            text: "Both stacked chairs, so what they each did it for makes no difference."
+            feedback: "The report says deeds are by intention. It does not treat what a person meant as unimportant."
+          - id: judge
+            text: "Sami is a bad person, so the report shows that only Lina did anything."
+            feedback: "The report does not call anyone bad, and we should not either. It speaks about what each person intended."
+        reason:
+          prompt: What makes this case like the example in the report?
+          options:
+            - id: same
+              text: The same kind of action is done for different things.
+              correct: true
+              feedback: "Right. In the example, people migrate for different things."
+            - id: travel
+              text: Both pupils travel a long way to get there.
+              feedback: "Nobody in the case travels far. Look at what the two share."
+            - id: chairs
+              text: The report speaks about chairs and about classrooms.
+              feedback: "The report speaks about deeds in general and about migration."
+        unsure: "Say the rule in your own words first. Then look at the two pupils."
+        hint: "Say the rule of the report, then ask what it would notice about these two."
+        retry:
+          prompt: "Another one. Zara and Rayan both join a reading club. Zara wants to read better. Rayan wants to sit near the window. Which retelling fits?"
+          options:
+            - { id: fair, text: "One action, two reasons. The report says deeds are by intention.", correct: true, feedback: "Yes. It keeps the rule and adds nothing about either child." }
+            - { id: equal, text: "Both joined the club, so the report says their reasons are the same.", feedback: "Joining is the same. What they each meant is not, and the report speaks about what each person intended." }
+            - { id: stop, text: "Rayan should leave the club, because the report says so.", feedback: "The report gives no order like this. It tells us that deeds are by intention." }
+
+recall:
+  - { id: hd-g06.u5.l17.r1, q: "What is the rule at the start of the report about intentions?", a: "Deeds are by intention, and each person has what they intended." }
+  - { id: hd-g06.u5.l17.r2, q: "What example does the report give, and who narrated it?", a: "Whoever migrated for Allah and His Messenger, or for something of this world, or to marry: the migration was for that. Umar ibn al-Khattab narrated it." }
+
+explore:
+  - title: One report, two places
+    text: |
+      Write the number of each place where this report appears in the lesson. Which one did you read the full example from?
+    answer: "Sahih al-Bukhari numbers 1 and 54. The lesson's full example came from number 54."
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in two. Write "The rule" at the top of one half and "The example" at the top of the other. Copy these into the right half: "Deeds are by intention." "Someone migrated to marry." "Each person has what they intended." "Someone migrated for Allah and His Messenger." Then say the report aloud to yourself, keeping both halves.

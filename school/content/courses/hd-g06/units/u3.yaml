@@ -1,0 +1,257 @@
+id: hd-g06.u3
+number: 3
+slug: unit-3
+title: What does a Muslim believe in?
+question: What does a Muslim believe in?
+intro: |
+  In the report cited as Sahih Muslim 8, a visitor asks Prophet Muhammad about islam and then about iman. This unit is about the second answer. You learn its six beliefs, set them beside a verse of the Qur'an, and compare them with the five actions of the first answer. Then you ask a careful question: can a list show what is in another person's heart?
+lessons: [hd-g06.u3.l9, hd-g06.u3.l10, hd-g06.u3.l11, hd-g06.u3.l12]
+likely_error: "Using the list of beliefs to judge whether a classmate believes."
+repair: "The list is for understanding. Belief is inside a person, and Allah knows hearts. Say what you saw or heard, and leave the rest."
+summary_points:
+  - "In Sahih Muslim 8, iman is belief in Allah, His angels, His books, His messengers, the Last Day, and the decree, its good and its bad."
+  - "Qur'an 2:285 names belief in Allah, His angels, His scriptures and His messengers. Its list does not name the Last Day or the decree."
+  - "In this report, the answer about islam names five actions and the answer about iman names six beliefs. Both come in one report."
+  - "A report in Sahih Muslim 2564 says Allah looks at hearts and deeds. We cannot see hearts, so the list is not a test for others."
+key_visual: hd-u3-two-answers
+handout:
+  title: Two answers on one page
+  task: |
+    Fold a sheet into two columns. Head one "Islam: what the answer names" and the other "Iman: what the answer names". Write the five actions in the first and the six beliefs in the second. Keep the condition on the pilgrimage: for someone able to get there. Put a star beside each belief that Qur'an 2:285 also names. Under the columns write one sentence about what this page cannot tell you about another person.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g06.u3.inv
+  title: A map of two answers
+  minutes: 20
+  brief: "A reading corner needs a one-page map of two answers in one report. You will make it in two columns, mark what a verse also names, and add a note about how the map should not be used."
+  steps:
+    - id: beliefs
+      title: The column of beliefs
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "h:muslim-8"
+          teach: |
+            In the answer about iman, Prophet Muhammad names belief in Allah, His angels, His books, His messengers and the Last Day, and belief in the decree, its good and its bad.
+          applies: |
+            Draw two columns. Head the right one "Iman" and write the six in it.
+        - type: sort
+          id: check
+          evidence: guided
+          prompt: Should it go in the "Iman" column of your map?
+          categories:
+            - { id: yes-col, label: "Named in the answer" }
+            - { id: no-col, label: "Not named in the answer" }
+          items:
+            - { id: a, text: "His messengers.", category: yes-col, feedback: "They are one of the six." }
+            - { id: b, text: "The decree, its good and its bad.", category: yes-col, feedback: "Keep both words." }
+            - { id: c, text: "Greeting people politely.", category: no-col, feedback: "A good habit, but it is not named in the answer about iman." }
+            - { id: d, text: "The Last Day.", category: yes-col, feedback: "It is one of the six." }
+          hint: "Compare each line with the six in the source box."
+    - id: verse
+      title: Mark what the verse names
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:2:285"
+          teach: |
+            The verse says each believer believes in Allah, His angels, His scriptures and His messengers.
+          applies: |
+            Put a star beside each item on your map that the verse's list names too.
+        - type: choice
+          id: stars
+          evidence: guided
+          prompt: How many of your six items get a star?
+          keep_order: true
+          options:
+            - { id: three, text: "Three of them.", feedback: "Look at the verse again and count the names after \"believeth in\"." }
+            - { id: four, text: "Four of them.", correct: true, feedback: "Yes. Allah, angels, books or scriptures, and messengers." }
+            - { id: all, text: "All six of them.", feedback: "Check for the Last Day and the decree among the names in the verse's list." }
+          unsure: "Count the names in the verse, one finger for each."
+          hint: "Only give a star when you can point to the word in the verse."
+    - id: actions
+      title: The column of actions
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The left column is for the answer about islam. In the report it names: testifying that there is no god but Allah and that Muhammad is the Messenger of Allah; keeping up the prayer; giving zakat; fasting in Ramadan; and the pilgrimage to the House for someone able to get there.
+        - type: teachback
+          id: map
+          prompt: "Write the five in the left column. Then explain your map aloud or in writing."
+          model: |
+            The left column has five actions: the testimony, prayer, zakat, fasting in Ramadan, and pilgrimage for someone able to get there. The right column has six beliefs: Allah, angels, books, messengers, the Last Day, and the decree, its good and its bad. Stars mark Allah, angels, books and messengers.
+          criteria:
+            - "The left column has five actions and keeps the condition on the pilgrimage."
+            - "The right column has six beliefs, including the decree with good and bad."
+            - "Four beliefs have a star for the verse."
+    - id: note
+      title: Add a note for readers
+      minutes: 5
+      blocks:
+        - type: choice
+          id: footnote
+          evidence: independent
+          prompt: Which note belongs under your map?
+          options:
+            - id: learn
+              text: "\"This map helps us understand. It cannot show what is in anyone's heart.\""
+              correct: true
+              feedback: "Yes. The map is about the report's answers, not about any one person."
+            - id: score
+              text: "\"Count how many of these each classmate shows, to see how strong they are.\""
+              feedback: "That turns the map into a score for other people. Actions you see do not tell you everything, and belief cannot be seen."
+            - id: hide
+              text: "\"Do not read this map aloud, or other people may feel judged.\""
+              feedback: "The map is fine to share. What matters is what it is for: understanding, not judging."
+          unsure: "Think about a reader who might use your map on a friend. What should they know first?"
+          hint: "What can a list tell you, and what can it not?"
+          retry:
+            prompt: "A visitor says, \"The boy at the next table did not fill in his map, so he does not believe.\" What fits your note?"
+            options:
+              - { id: dont, text: "\"An empty page shows the page is empty. It doesn't show what he believes.\"", correct: true, feedback: "Yes. There could be many reasons." }
+              - { id: agree, text: "\"Probably. If he believed it, he would want to write it.\"", feedback: "That is a guess about his heart. He may be tired or unsure how to start." }
+              - { id: quiz, text: "\"Let's ask him to say all six, and then we will know.\"", feedback: "Remembering a list does not show belief, and forgetting it does not show unbelief." }
+  product: "A two-column map of the two answers, with stars for the four beliefs that Qur'an 2:285 also names, and one sentence about what the map cannot show."
+  self_check:
+    - "Five actions on one side and six beliefs on the other."
+    - "Stars only where the verse's list names the item."
+    - "My note says the map is for understanding, not judging."
+  paper: "Draw two columns on a sheet. Head them Islam and Iman. Write the five actions and the six beliefs. Star Allah, angels, books and messengers. At the bottom write one sentence about what the map cannot show. Nothing personal goes on the page."
+checks:
+  a:
+    id: hd-g06.u3.ca
+    title: Check A
+    items:
+      - id: hd-g06.u3.ca.1
+        goal: hd-g06.u3.o9
+        kind: recall
+        rationale: "Recall of the six beliefs from lesson 9."
+        type: choice
+        prompt: "Which list gives the six beliefs in the answer about iman in Sahih Muslim 8?"
+        options:
+          - { id: six, text: "Allah, angels, books, messengers, the Last Day, and the decree, its good and its bad.", correct: true, feedback: "Yes. These are the six." }
+          - { id: mixed, text: "Allah, angels, books, messengers, prayer, and the decree, its good and its bad.", feedback: "Prayer is named in the report, in the answer about islam. One belief is missing here." }
+          - { id: good, text: "Allah, angels, books, messengers, the Last Day, and the decree, its good only.", feedback: "The report names the good and the bad of the decree." }
+        unsure: "Say the six slowly and check each list against them."
+        hint: "Take one list at a time and match it item by item with the answer about iman."
+      - id: hd-g06.u3.ca.2
+        goal: hd-g06.u3.o10
+        kind: source
+        show: "q:2:285"
+        rationale: "Source use from lesson 10: what the verse names."
+        type: choice
+        prompt: "Read the verse. Which of these does it name as something each believer believes in?"
+        options:
+          - { id: angels, text: "Allah's angels.", correct: true, feedback: "Yes. The verse names Allah, His angels, His scriptures and His messengers." }
+          - { id: day, text: "The Last Day.", feedback: "The report in Sahih Muslim 8 names it. Look for the words in this verse's list." }
+          - { id: decree, text: "The decree, its good and its bad.", feedback: "That is in the report's list. This verse's list does not name it." }
+        unsure: "Find the words \"Each one believeth in\" and read what follows."
+        hint: "Answer from the words on the screen, not from the report."
+      - id: hd-g06.u3.ca.3
+        goal: hd-g06.u3.o12
+        kind: meaning
+        rationale: "Meaning of hearts being unseen, from lesson 12."
+        type: choice
+        prompt: "What does it mean to say that belief is in a person's heart?"
+        options:
+          - { id: inside, text: "Other people cannot see it directly, so they should not decide about it.", correct: true, feedback: "Yes. We may see some actions and hear some words. The inside stays unseen to us." }
+          - { id: face, text: "A careful watcher can usually read it from the person's face and voice.", feedback: "A face may show a feeling. It does not show what someone believes." }
+          - { id: nomatter, text: "It does not matter much, since only what people do can count for anything.", feedback: "The report in Sahih Muslim 2564 names hearts together with deeds." }
+        unsure: "Ask what you can notice about a person, and what stays inside."
+        hint: "Think about what someone standing nearby can and cannot notice."
+      - id: hd-g06.u3.ca.4
+        goal: hd-g06.u3.o11
+        kind: apply
+        rationale: "Application of lesson 11: sorting actions and beliefs as the report does."
+        type: sort
+        prompt: "A class display has two boards. Put each card on the board where the report puts it."
+        categories:
+          - { id: islam, label: "Islam board" }
+          - { id: iman, label: "Iman board" }
+        items:
+          - { id: t1, text: "Giving zakat.", category: islam, feedback: "One of the five actions." }
+          - { id: t2, text: "Believing in Allah's books.", category: iman, feedback: "One of the six beliefs." }
+          - { id: t3, text: "Keeping up the prayer.", category: islam, feedback: "Named in the answer about islam." }
+          - { id: t4, text: "Believing in the decree, its good and its bad.", category: iman, feedback: "Named in the answer about iman." }
+        hint: "Ask which of the two questions each card answers."
+      - id: hd-g06.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: a list used to judge someone in a new setting."
+        type: choice
+        prompt: "At an after-school club, a pupil cannot name all six beliefs. Another says, \"Then you don't really believe.\" What is the best reply?"
+        options:
+          - { id: learn, text: "\"Forgetting a list doesn't show what someone believes. We can learn it together.\"", correct: true, feedback: "Yes. Remembering and believing are not the same thing, and only Allah knows the heart." }
+          - { id: fair, text: "\"That's fair. Someone who believes would always remember every item.\"", feedback: "Memory can fail for many reasons. It does not show a heart." }
+          - { id: swap, text: "\"You may have forgotten one too, so your belief could be weak as well.\"", feedback: "This judges a second person. The problem is judging a heart at all." }
+        unsure: "What did the pupil actually show: what they remember, or what they believe?"
+        hint: "Separate what happened from what was decided about the person."
+  b:
+    id: hd-g06.u3.cb
+    title: Check B
+    items:
+      - id: hd-g06.u3.cb.1
+        goal: hd-g06.u3.o9
+        kind: recall
+        rationale: "Recall of the six beliefs from lesson 9."
+        type: choice
+        prompt: "A card lists: Allah, His angels, His books, the Last Day, the decree with its good and its bad. Which belief from Sahih Muslim 8 is missing?"
+        options:
+          - { id: mess, text: "His messengers.", correct: true, feedback: "Yes. With the messengers, the card has six." }
+          - { id: fast, text: "Fasting in Ramadan.", feedback: "Fasting is named in the answer about islam, not in this list of beliefs." }
+          - { id: hajj, text: "The pilgrimage.", feedback: "The pilgrimage is one of the actions under islam." }
+        unsure: "Count the card's items and compare with the six."
+        hint: "Go through the six one by one."
+      - id: hd-g06.u3.cb.2
+        goal: hd-g06.u3.o10
+        kind: source
+        show: "q:2:285"
+        rationale: "Source use from lesson 10: what the verse says about messengers."
+        type: choice
+        prompt: "What do the believers in this verse say or do about Allah's messengers?"
+        options:
+          - { id: nodiff, text: "They make no distinction between any of them.", correct: true, feedback: "Yes. The verse says this about His messengers: believers accept all of them and reject none." }
+          - { id: one, text: "They believe in only one of them.", feedback: "The verse says \"His messengers\" and that no distinction is made between any of them." }
+          - { id: rank, text: "They list them from first to last.", feedback: "No list or order of names appears in this verse." }
+        unsure: "Find the words about messengers and read the sentence they are in."
+        hint: "Read the words that come just after \"His messengers\"."
+      - id: hd-g06.u3.cb.3
+        goal: hd-g06.u3.o12
+        kind: meaning
+        show: "h:muslim-2564"
+        rationale: "Meaning of Sahih Muslim 2564 from lesson 12."
+        type: choice
+        prompt: "What does this report say Allah looks at?"
+        options:
+          - { id: hd, text: "People's hearts and their deeds.", correct: true, feedback: "Yes. The report names both." }
+          - { id: aw, text: "People's appearances and wealth.", feedback: "Allah knows all things, but the report says these are not what count with Him." }
+          - { id: heart, text: "Their hearts, and never anything they do.", feedback: "The report names deeds together with hearts." }
+        unsure: "The report names two things Allah does not look at, and two that He does."
+        hint: "Read for the two things on each side of the word \"but\"."
+      - id: hd-g06.u3.cb.4
+        goal: hd-g06.u3.o11
+        kind: apply
+        rationale: "Application of lesson 11 to a new mistake in sorting."
+        type: choice
+        prompt: "A pupil puts \"fasting in Ramadan\" on a list called \"the six beliefs of iman\". How would you fix it, following the report?"
+        options:
+          - { id: move, text: "Move it to the list of actions named for islam.", correct: true, feedback: "Yes. The report names fasting in Ramadan in the answer about islam." }
+          - { id: stay, text: "Keep it there and add it as a seventh belief.", feedback: "The answer about iman names six things, and fasting is not one of them." }
+          - { id: cross, text: "Cross it out, as the report never mentions it.", feedback: "The report does mention it, in the other answer." }
+        unsure: "Which of the two questions has fasting in its answer?"
+        hint: "Check both of the report's two answers before you decide."
+      - id: hd-g06.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, with a message and not a remark in class."
+        type: choice
+        prompt: "A friend shows you a note: \"Sam never posts anything about Ramadan, so Sam doesn't believe.\" What is the careful response?"
+        options:
+          - { id: unknown, text: "\"Not posting tells us nothing about belief. Let's not pass this on.\"", correct: true, feedback: "Yes. It keeps to what was seen and stops a guess about Sam from travelling." }
+          - { id: check, text: "\"Let's ask round first and see whether others have noticed the same.\"", feedback: "Asking round spreads the guess, and more watching still cannot show a heart." }
+          - { id: flip, text: "\"I bet Sam believes a lot. Some people just keep quiet about it.\"", feedback: "Kinder, but still a claim about what is inside Sam. You do not know either way." }
+        unsure: "What does the note actually report, and what does it decide?"
+        hint: "Look for the word \"so\". Does what comes before it prove what comes after?"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }

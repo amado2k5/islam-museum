@@ -1,0 +1,41 @@
+# Hadith course, unit 7 pictures. Same fields as assets/register.yaml.
+assets:
+  - id: hd-u7-two-parts
+    kind: diagram
+    file: hd-u7-two-parts.svg
+    status: original
+    title: A report has two parts
+    concept: "A report has a chain, which names who passed it on, and a text, which is what it says."
+    alt_before: "A diagram headed: A report has two parts. A card is split in two. The upper half is labelled Chain (isnad): who told whom, and shows three boxes marked A, B and C joined by arrows. The lower half is labelled Text (matn): what it says, and shows three plain lines standing for words."
+    text_equivalent:
+      - "The heading says: A report has two parts."
+      - "The upper half is labelled: Chain (isnad), who told whom."
+      - "It shows three boxes marked A, B and C, with arrows from A to B and from B to C."
+      - "The lower half is labelled: Text (matn), what it says."
+      - "It shows three plain lines that stand for words."
+      - "It is an illustration, not a real report."
+    caption: "An illustration, not a real report. The letters are not real people."
+    misconception: "That every chain has three people, or that a chain by itself shows a report is sound."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a teacher to check it at phone width."
+    used_in: [hd-g06.u7, hd-g06.u7.l25]
+  - id: hd-u7-two-paths
+    kind: diagram
+    file: hd-u7-two-paths.svg
+    status: original
+    title: Two chains that meet
+    concept: "The chains of Sahih al-Bukhari numbers 1 and 54 share their earlier part and divide after Yahya ibn Sa'id."
+    alt_before: "A diagram of two chains. From the top: Prophet Muhammad, Umar, Alqamah, Muhammad ibn Ibrahim, Yahya ibn Sa'id. There the path splits. On the left, for number 1: Sufyan, then al-Humaydi. On the right, for number 54: Malik, then Abdullah ibn Maslamah. Both paths end at al-Bukhari."
+    text_equivalent:
+      - "Shared part, from earliest: Prophet Muhammad, Umar, Alqamah, Muhammad ibn Ibrahim, Yahya ibn Sa'id."
+      - "Number 1 goes from Yahya to Sufyan, then al-Humaydi, then al-Bukhari."
+      - "Number 54 goes from Yahya to Malik, then Abdullah ibn Maslamah, then al-Bukhari."
+      - "Arrows point from the giver to the receiver."
+    caption: "The names in the chains of Sahih al-Bukhari 1 and 54. The drawing does not judge any person or link."
+    misconception: "That these are the only chains of this report, or that drawing a chain proves it."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. Names only: no person is depicted."
+    reviewer: "Pending: a subject scholar to confirm both chains in a printed edition; a teacher to check it at phone width."
+    needs_human: "Confirm the names in both chains in a printed edition of Sahih al-Bukhari."
+    used_in: [hd-g06.u7.l27]

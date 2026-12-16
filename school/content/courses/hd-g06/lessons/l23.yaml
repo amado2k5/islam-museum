@@ -1,0 +1,158 @@
+id: hd-g06.u6.l23
+unit: hd-g06.u6
+number: 23
+slug: true-but-still-said
+title: But it is true
+question: Is it backbiting if what you say is true?
+outcome:
+  id: hd-g06.u6.o23
+  can: tell backbiting from slander, and both from telling a trusted adult to get help
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
+terms:
+  - { id: backbiting, term: backbiting, plain: "saying a true thing about someone, usually not there, that they would dislike" }
+  - { id: slander, term: slander, plain: "saying something bad about someone that is not true of them" }
+  - { id: trusted-adult, term: trusted adult, plain: "a grown-up you trust who can help, such as a parent or a teacher" }
+sources: ["h:muslim-2589", "q:49:12", "q:4:148", "w:riyad-al-salihin"]
+
+steps:
+  - id: open
+    title: Only the truth
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hana tells a group at lunch that Mira got a very low mark. Mira is not there. She would hate the others knowing. A boy says, "That is mean." Hana answers, "But it is true!"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Does being true make it all right for Hana to say this?
+        options:
+          - id: "no"
+            text: No. True words about a person can still do wrong.
+            correct: true
+            feedback: "That matches the report you are about to read. See what name it gives to words like these."
+          - id: "yes"
+            text: Yes. A person cannot do wrong by saying what happened.
+            feedback: "Many people think this. Truth matters greatly. But read the report and see what it says about a true thing that someone dislikes."
+          - id: friends
+            text: Yes, as long as the group are all her friends.
+            feedback: "Friends can still learn something Mira did not want them to know. Read on."
+        unsure: "Ask what Mira would feel, and why Hana is telling them."
+        hint: "Think about the person who is not in the room."
+
+  - id: read
+    title: Read the report and the verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:muslim-2589"
+        teach_heading: What the report says
+        teach: |
+          Prophet Muhammad asks what backbiting is. He says it is mentioning your brother in a way he dislikes. He is asked: what if it is true? He answers that if it is true, it is backbiting, and if it is not, it is slander.
+        applies: |
+          The report says brother. In this lesson we apply the same care to any classmate, girl or boy.
+      - type: gloss
+        term: backbiting
+      - type: gloss
+        term: slander
+      - type: source
+        ref: "q:49:12"
+        teach_heading: What the verse says
+        teach: |
+          This verse tells believers to avoid much suspicion, because some suspicion is a sin. It tells them not to spy and not to backbite one another. It compares backbiting to eating the flesh of a dead brother, something a person hates. The verse ends by telling believers to keep their duty to Allah, who is Relenting and Merciful. If we have spoken wrongly, we can stop, ask Allah to forgive us and try to put things right. Ask a trusted adult before telling that person, because it could hurt them more.
+      - type: example
+        title: A worked example
+        setup: "Mira is not there. Hana says, at lunch, that Mira got a low mark."
+        moves:
+          - { label: Would Mira dislike it, text: "Yes." }
+          - { label: Is it true, text: "Yes. So it is backbiting, not slander." }
+          - { label: A better way, text: "Say nothing about the mark. If Mira wants help, offer it to her." }
+
+  - id: try
+    title: Name it
+    minutes: 4
+    blocks:
+      - type: sort
+        id: names
+        evidence: guided
+        prompt: Each line is about something said. What is it?
+        categories:
+          - { id: back, label: "Backbiting" }
+          - { id: slander, label: "Slander" }
+          - { id: help, label: "Telling to get help" }
+        items:
+          - { id: i1, text: "Omar is not there. For fun, Dana tells friends that Omar trips over words when he reads. It is true. Omar hates it being talked about.", category: back, feedback: "Omar is not there, it is true and he dislikes it, so the report's name is backbiting." }
+          - { id: i2, text: "Omar is not there. Dana tells friends that Omar cheated in a test. Omar did not cheat.", category: slander, feedback: "It is not true, so it is slander." }
+          - { id: i3, text: "Dana privately tells a teacher that someone keeps taking Omar's lunch, so that it stops.", category: help, feedback: "Dana tells someone who can act, to protect Omar. This is allowed." }
+          - { id: i4, text: "Lina is away. Dana tells the class that Lina broke a chair. Someone else broke it.", category: slander, feedback: "Lina did not do it, so the words are slander." }
+          - { id: i5, text: "At a party that Lina is not at, Dana mimics how Lina really laughs, to make others giggle at her. Lina would hate it.", category: back, feedback: "Lina is not there. Dana shows something real about her in a way she would dislike." }
+        hint: "Ask two things: why is it being said, and is it true?"
+
+  - id: repair
+    title: Telling to get help
+    minutes: 2
+    blocks:
+      - type: more
+        title: What one scholar wrote about this
+        text: "The scholar al-Nawawi, in his book Riyad al-Salihin, has a chapter about cases where backbiting is permitted. Seeking help against a wrong and protecting people are reasons scholars give."
+        source: "w:riyad-al-salihin"
+      - type: text
+        text: |
+          A worried pupil might think, "Someone is hurting my friend. If I tell, they will dislike it, so I must not." That is a mistake. Scholars explain that it is allowed to tell someone who can help, to stop a wrong or protect a person. Tell what you saw or heard. Backbiting is usually about someone who is not there. Mocking someone to their face is also wrong, but it is not the same word.
+      - type: source
+        ref: "q:4:148"
+        teach: |
+          This verse says that Allah does not love harsh speech spoken openly, except by one who has been wronged.
+      - type: safety
+        title: Tell when someone is hurt or unsafe
+        text: |
+          If you or someone else is being hurt, is frightened or is unsafe, tell a *trusted adult* straight away. You may always ask a trusted adult for help, without first proving anything. It is not tale-telling, and telling to protect someone is allowed. If the first adult does not listen, tell another one.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a sports club, while Ben is not there, Ravi says to you, "Ben still cannot swim. It is true, so let us tell the others and have a laugh."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best reply?
+        options:
+          - id: no-share
+            text: "\"Let's not. Ben would dislike it, even though it is true.\""
+            correct: true
+            feedback: "Yes. A true thing said about someone in a way they dislike is what the report calls backbiting."
+          - id: check
+            text: "\"First check that it is true. If it is, we can tell them.\""
+            feedback: "Checking would save you from slander. It would not stop it being backbiting."
+          - id: quietly
+            text: "\"Fine, but only tell people who will not tell Ben.\""
+            feedback: "Hiding it from Ben does not change what is said about him. He would still dislike it."
+        unsure: "Use both questions: would Ben dislike it, and is it true? Then think about what the report calls that."
+        hint: "Being true answers only one of the two questions."
+        retry:
+          prompt: "Another one. Ravi says, \"Ben is frightened of the deep pool, and someone keeps pushing him towards it.\" What do you do?"
+          options:
+            - { id: coach, text: "Tell the coach or another trusted adult now.", correct: true, feedback: "Yes. Ben may be in danger. Telling to protect him is allowed." }
+            - { id: silent, text: "Say nothing, because Ben would not like his fear talked about.", feedback: "His safety comes first. Tell an adult who can help, and nobody who does not need to know." }
+            - { id: group, text: "Tell the whole team, so that everyone can watch out.", feedback: "That spreads his fear around. A trusted adult can protect him without the whole team hearing." }
+
+recall:
+  - { id: hd-g06.u6.l23.r1, q: "According to Muslim 2589, what is the difference between backbiting and slander?", a: "Both speak of someone in a way they dislike. If what is said is true, it is backbiting. If it is not true, it is slander." }
+  - { id: hd-g06.u6.l23.r2, q: "Is telling a trusted adult that someone is being hurt backbiting?", a: "No. It is done to protect someone, and you should do it straight away." }
+
+explore:
+  - title: More than words about people
+    text: |
+      Read what the verse says just before it mentions backbiting. Which two other things does it tell believers to avoid?
+    source: "q:49:12"
+    answer: "Much suspicion, and spying."
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns: "Backbiting", "Slander" and "Telling to get help". Invent one example for each, using made-up names. Under the third column write the name of no one: write only the words "a trusted adult". Then answer in one sentence: why is "It is true" not enough?

@@ -1,0 +1,139 @@
+id: hd-g06.u8.l30
+unit: hd-g06.u8
+number: 30
+slug: report-explanation-opinion
+title: Three kinds of words
+question: Which words belong to the report, and which to the explanation?
+outcome:
+  id: hd-g06.u8.o30
+  can: separate what a report says from an explanation of it and from a writer's opinion
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
+terms:
+  - { id: explanation, term: explanation, plain: "words that help you understand a report, such as a meaning or an example" }
+  - { id: opinion, term: opinion, plain: "what a person thinks or feels about something" }
+sources: ["h:bukhari-10", "h:bukhari-6018"]
+
+steps:
+  - id: open
+    title: A crowded poster
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class poster has a heading: "A hadith". Under it are three sentences in the same colour and the same size. One sentence retells a report. One gives an example. One says what the poster maker likes. A visitor thinks all three are from Prophet Muhammad.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would best help the visitor?
+        options:
+          - id: label
+            text: A label on each sentence saying what kind of words it is.
+            correct: true
+            feedback: "Yes. Then the visitor can see where the report stops."
+          - id: bright
+            text: Brighter colours, so that all three sentences are easier to read.
+            feedback: "Easier reading is nice. The visitor would still think all three are the report."
+          - id: cut
+            text: A shorter poster with the same three sentences in smaller letters.
+            feedback: "Making it smaller does not show which words belong to the report."
+        unsure: "Think about what the visitor got wrong. What did the poster fail to show?"
+        hint: "What is the visitor mixing up?"
+
+  - id: read
+    title: Read the report
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "h:bukhari-10"
+        teach: |
+          This report has two parts. A Muslim is one from whose tongue and hand other Muslims are safe. One who migrates is one who leaves what Allah has forbidden. Here, to migrate is to leave what Allah forbade, not to move house. The report describes good conduct; it is not a test of who is a Muslim. The words are Prophet Muhammad's.
+        applies: |
+          We use it to practise keeping the report apart from what people say about it. The line "In our words" is our retelling, not a translation.
+      - type: gloss
+        term: explanation
+      - type: gloss
+        term: opinion
+
+  - id: model
+    title: Three labels
+    minutes: 3
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A card has three sentences about Sahih al-Bukhari, number 10."
+        moves:
+          - { label: Retelling of the report, text: "\"Other Muslims are safe from a Muslim's tongue and hand.\" The source says this." }
+          - { label: Explanation, text: "\"For example, a Muslim does not use words to hurt another.\" This helps us understand. It is our example." }
+          - { label: Opinion, text: "\"I think this is the most helpful report for our class.\" This is one person's view." }
+      - type: text
+        text: |
+          All three can be worth writing. The trouble starts when they are mixed. Then a reader may think an example or an opinion came from Prophet Muhammad. A label, a line or a new heading keeps them apart.
+
+          Even our retelling of a report is not its exact words. So give the collection and number, and a reader can go and check.
+
+  - id: try
+    title: Sort the card
+    minutes: 3
+    blocks:
+      - type: source
+        ref: "h:bukhari-6018"
+        teach: |
+          Here is a second report. Use this box to sort the sentences below. It names three things for whoever believes in Allah and the Last Day.
+      - type: sort
+        id: card
+        evidence: guided
+        prompt: A card has these sentences. Which kind of words is each one?
+        categories:
+          - { id: report, label: From the report }
+          - { id: explain, label: Explanation }
+          - { id: opinion, label: Opinion }
+        items:
+          - { id: c1, text: "Be generous to a guest.", category: report, feedback: "This is one of the three things in the source box." }
+          - { id: c2, text: "For example, you might offer a visitor a glass of water.", category: explain, feedback: "The report does not mention water. This is an example to help us understand being generous." }
+          - { id: c3, text: "I feel that guests are the nicest part of this report.", category: opinion, feedback: "This tells us what the writer feels." }
+          - { id: c4, text: "Say what is good or stay silent.", category: report, feedback: "The source box says this." }
+          - { id: c5, text: "A neighbour is someone who lives near you.", category: explain, feedback: "This gives the meaning of a word. The source box does not give it." }
+        hint: "For each sentence, look in the source box. If it is not there, ask: is it helping with meaning, or telling what someone thinks?"
+        unsure: "First find the sentences you can match to words in the source box."
+
+  - id: transfer
+    title: Check a new card
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A younger pupil has written under the heading "The report": "A Muslim does not send unkind messages, and one who migrates leaves what Allah has forbidden."
+      - type: choice
+        id: new-card
+        evidence: independent
+        prompt: How would you help the pupil make the card careful?
+        options:
+          - id: split
+            text: "Retell both parts from the source, then put the message idea under \"Example\"."
+            correct: true
+            feedback: "Yes. The report speaks of tongue and hand. Unkind messages are an example we add, so they get their own label."
+          - id: keep
+            text: "Keep it as it is, because unkind messages really are a way of hurting people."
+            feedback: "They can hurt. But the source box does not mention messages, so they should not sit under \"The report\"."
+          - id: shorten
+            text: "Delete the second half, so that the card is only about being kind with words."
+            feedback: "The second part belongs to the report. Cutting it loses something, and the message example would still be unlabelled."
+        unsure: "Compare the card with the source box, word by word. Which idea is new?"
+        hint: "What is in the source box, what is missing, and what has been added?"
+        retry:
+          prompt: "Another card puts this under \"The report\": \"Say good things or stay silent, and I think silence is usually easier.\" What should happen to the last part?"
+          options:
+            - { id: move, text: "Move it under a label that says it is the writer's opinion.", correct: true, feedback: "Yes. \"I think\" shows the writer's own view, which the report does not say." }
+            - { id: stay, text: "Leave it there, because the report also mentions silence.", feedback: "The report mentions silence. It does not say that silence is easier. That is the writer's view." }
+            - { id: hide, text: "Join it to the first part, so that it sounds like one saying.", feedback: "That would make the opinion look even more like Prophet Muhammad's words." }
+
+recall:
+  - { id: hd-g06.u8.l30.r1, q: "What is the difference between an explanation and an opinion?", a: "An explanation helps you understand a report, with a meaning or an example. An opinion says what a person thinks or feels about it." }
+  - { id: hd-g06.u8.l30.r2, q: "Why label the parts of a card about a report?", a: "So that a reader does not think an explanation or an opinion came from Prophet Muhammad." }
+
+paper:
+  title: Without a screen
+  text: |
+    Take this report: Sahih al-Bukhari, number 10, narrated by Abdullah ibn Amr. In it, Prophet Muhammad says that a Muslim is one from whose tongue and hand other Muslims are safe, and one who migrates is one who leaves what Allah has forbidden. Fold a sheet into three. Head the parts "Report", "Explanation" and "Opinion". Write one sentence in each.

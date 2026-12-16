@@ -1,0 +1,147 @@
+id: hd-g06.u3.l11
+unit: hd-g06.u3
+number: 11
+slug: two-questions-two-answers
+title: Two questions, two answers
+question: What is the difference between islam and iman in this report?
+outcome:
+  id: hd-g06.u3.o11
+  can: sort the report's actions under islam and its beliefs under iman
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g06/review-log.json" }
+terms:
+  - { id: islam, term: islam, plain: "in this report, the five actions named when the visitor asks about islam" }
+  - { id: iman, term: iman, plain: "in this report, the six beliefs named when the visitor asks about iman" }
+  - { id: testify, term: testify, plain: "to say openly that something is true" }
+sources: ["h:muslim-8", "h:muslim-35"]
+
+steps:
+  - id: open
+    title: Two jars
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend has two jars, labelled "islam" and "iman". He has slips of paper to put in them. One says "fasting in Ramadan". Another says "believing in angels". He asks, "Do they go in the same jar?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: In the report, how might the two answers differ?
+        options:
+          - id: act
+            text: One answer is about things done, and the other about things believed.
+            correct: true
+            feedback: "Yes. That is the pattern to look for as you read."
+          - id: same
+            text: The two answers list the very same things under two different names.
+            feedback: "The visitor asks two separate questions and hears two different lists. Read them side by side."
+          - id: age
+            text: One answer is for grown-ups, and the other answer is for children.
+            feedback: "Neither answer in the report is aimed at an age group. Look at the kind of thing each one names."
+        unsure: "Think about the two slips. Is fasting the same kind of thing as believing?"
+        hint: "Compare the two slips. What does a person do with each one?"
+
+  - id: read
+    title: Read the two answers
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:muslim-8"
+        teach_heading: Islam, then iman
+        teach: |
+          Asked about islam, Prophet Muhammad names: testifying that there is no god but Allah and that Muhammad is the Messenger of Allah; keeping up the prayer; giving zakat; fasting in Ramadan; and making the pilgrimage to the House if you are able to get there.
+        applies: |
+          Asked about iman, he names belief in Allah, His angels, His books, His messengers and the Last Day, and belief in the decree, its good and its bad.
+      - type: gloss
+        term: islam
+      - type: gloss
+        term: iman
+      - type: gloss
+        term: testify
+      - type: text
+        text: |
+          In this report, the answer about *islam* names things a person does and says. The answer about *iman* names things a person believes in. The pilgrimage has a condition: it is for someone able to get there.
+
+          A question helps you sort them. Is this something a person does or says, or something a person believes? Then check that the answer really names it. A good deed can be real and still not be named in either of these two lists.
+
+          In this conversation the two answers are given separately. Belief and good actions belong together.
+      - type: source
+        ref: "h:muslim-35"
+        teach: |
+          A report in Sahih Muslim (number 35), narrated by Abu Hurayrah, says iman has more than seventy, or more than sixty, branches. Removing something harmful from the road is one. So other reports use iman in a wider way.
+      - type: example
+        title: A worked example
+        setup: "Where does \"giving zakat\" go?"
+        moves:
+          - { label: Ask what kind it is, text: "Giving is something a person does." }
+          - { label: Check the list, text: "Zakat is named in the answer about islam." }
+          - { label: Place it, text: "It goes under islam." }
+
+  - id: try
+    title: Fill the jars
+    minutes: 4
+    blocks:
+      - type: sort
+        id: jars
+        evidence: guided
+        prompt: Put each slip under the answer that names it.
+        categories:
+          - { id: islam, label: "Answer about islam" }
+          - { id: iman, label: "Answer about iman" }
+        items:
+          - { id: s1, text: "Fasting in Ramadan.", category: islam, feedback: "Fasting is named in the answer about islam." }
+          - { id: s2, text: "Believing in the angels.", category: iman, feedback: "Angels are named in the answer about iman." }
+          - { id: s3, text: "Keeping up the prayer.", category: islam, feedback: "Prayer is one of the five actions." }
+          - { id: s4, text: "Believing in the Last Day.", category: iman, feedback: "The Last Day is one of the six beliefs." }
+          - { id: s5, text: "Testifying that there is no god but Allah and that Muhammad is His Messenger.", category: islam, feedback: "This is the first thing in the answer about islam. It is something a person says openly." }
+          - { id: s6, text: "Believing in the messengers.", category: iman, feedback: "Messengers are named in the answer about iman." }
+        after: "Now look at both columns below."
+        hint: "For each slip, ask: did the answer name it as something done, or something believed?"
+      - type: figure
+        asset: hd-u3-two-answers
+
+  - id: new
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A pupil is writing a quiz. One question says: "Name something from the answer about iman." Three pupils reply.
+      - type: choice
+        id: quiz
+        evidence: independent
+        prompt: Which reply answers the quiz question?
+        options:
+          - id: books
+            text: "Believing in the books from Allah."
+            correct: true
+            feedback: "Yes. It is one of the six beliefs."
+          - id: hajj
+            text: "Making the pilgrimage to the House."
+            feedback: "This is in the report, in the other answer. It is one of the five actions under islam."
+          - id: help
+            text: "Helping a neighbour with a job."
+            feedback: "A good thing to do, but neither of these two answers names it."
+        reason:
+          prompt: How do you know?
+          options:
+            - { id: listed, text: "That answer in the report names it.", correct: true, feedback: "Yes. The report's own list settles it." }
+            - { id: feel, text: "It sounds like the most serious of the three replies.", feedback: "How something sounds does not show where it belongs. Go to the list." }
+        unsure: "Say the six beliefs, then look at the three replies."
+        hint: "The question asks about one answer only. Check each reply against that list."
+        retry:
+          prompt: "Next quiz question: \"Name something from the answer about islam.\""
+          options:
+            - { id: fast, text: "Fasting in Ramadan.", correct: true, feedback: "Yes. It is one of the five actions." }
+            - { id: day, text: "Believing in the Last Day.", feedback: "That is in the answer about iman." }
+            - { id: share, text: "Sharing a snack.", feedback: "Kind, but it is not named in the answer about islam." }
+
+recall:
+  - { id: hd-g06.u3.l11.r1, q: "In this report, what kind of thing does each answer name?", a: "The answer about islam names actions and words said openly. The answer about iman names beliefs." }
+  - { id: hd-g06.u3.l11.r2, q: "What condition does the report give for the pilgrimage?", a: "It is for someone who is able to get there." }
+
+paper:
+  title: Two jars on paper
+  text: |
+    Draw two jars labelled "islam" and "iman". Write these on slips or straight into the jars: prayer; angels; zakat; the Last Day; fasting in Ramadan; books; the testimony; messengers; pilgrimage if able; Allah; the decree, good and bad. Count what is in each jar. One should hold five and the other six.

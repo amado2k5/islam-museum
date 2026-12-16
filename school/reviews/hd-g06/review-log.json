@@ -1,0 +1,867 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "hd-g06",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026). ChatGPT's five unresolved doubts (C-D01 to C-D05) are logged as findings at the severity it gave them. ChatGPT then checked two revised copies (C2 and C3 findings) and, sent the last five changes as text, said none was still a problem of medium severity or worse. Gemini was sent the changed teaching passages and said it saw none.",
+ "how_it_was_settled": "The signing AI read both reviews, decided each finding, read for itself the further sources a fix rests on (al-Bukhari 7501, Muslim 35, Qur'an 4:148 and 76:3), and had one AI worker of the same model apply the decided fixes to the lessons; the checker and the tests were then run.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 345,
+  "committed": false
+ },
+ "request": "You are reviewing a draft school course before it is published. Please be strict. Background: Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This is its second course: Hadith for Grade 6 (ages 11 to 12), \"Who said it, and what does it ask?\". It has 8 units and 32 lessons of about 15 minutes, with an investigation and two check forms per unit, four refreshers, a final exhibition, a podcast script and a guide for adults. It is free, self-paced, asks for no account, awards no certificate or credit, and is in English. It teaches from within mainstream Sunni Islam and says so; where recognised Sunni practices differ, lessons must say so and give no ruling of their own. The lessons were drafted by an AI model from the sources each lesson cites. No teacher or scholar has reviewed them. The attached PDF is the whole course as a learner can read it (345 pages). Every hint, model answer and feedback panel is shown open. In a multiple-choice question the right option is marked [Correct answer] and each option is followed by the feedback a learner gets. The grey line above each page gives its address, record id and file. Please read every one of the 345 pages in full and list every issue you find, in particular: (1) Hadith and Qur'an: wrong or unverifiable collection, number, narrator, in-book heading, chain of narrators, surah or verse; wording or claims that do not match the report or the commentary; plain-English retellings that add to, narrow or soften a report or verse; weak or disputed reports presented as sound; misattributions; anything about grading. (2) Facts: names, dates, numbers, terms. (3) Sunni scholarship: positions misrepresented, a recognised difference presented as the only view, rulings in the school's own voice, sectarian slant, anything a mainstream Sunni teacher would object to. (4) Suitability for ages 11 to 12: reading level, clarity, tone, anything frightening, shaming or intrusive, safeguarding; no task may ask a child for private details. (5) Teaching and assessment: wrong answer keys; keys the stimulus does not settle; questions with two defensible answers or none; wrong or unhelpful feedback; hints or obviously silly options that give the answer away; tasks that test something other than the stated goal; repetition; gaps. (6) Internal consistency: a lesson contradicting another lesson, a unit summary, a model answer or its own sources. For each finding give: an ID (such as C-H01, C-M01, C-L01); a severity (critical, high, medium or low); the location (page heading and record id from the grey line, and the question or sentence); what is wrong, quoting the words; your evidence (cite the primary source where you can, and say when you are unsure); and a proposed fix. Severity: critical = serious harm to a child, or a fundamental misrepresentation of Islam. High = a substantial error of fact, doctrine or safeguarding, or a wrong answer key. Medium = a meaningful defect of accuracy, attribution, balance, age-fit or pedagogy. Low = a local precision or presentation improvement. Separate confirmed problems from doubts. Do not approve the course, and do not confirm religious accuracy on anyone's behalf. Start with a short table of counts by severity, then state plainly how many of the 345 pages you read in full (\"N of 345 pages\"). If you could not read all of it, say which pages remain so that I can send them again.",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/hd-g06/chatgpt-review-2026-12-16.md",
+   "passes": "One pass over the first copy (it said 345 of 345 pages), then checks of two revised copies in the same chat (350 and 351 pages, compared with the earlier copy, changed sections inspected) and of the last five changes sent as text.",
+   "said_it_did_not": "check every Arabic character against a printed edition, inspect every rendered page, test the live pages or hear a recording; it did not approve the course",
+   "verdict_on_the_draft_it_read": "\"NOT READY FOR PUBLICATION\" (before the changes recorded here)",
+   "findings": {
+    "critical": 0,
+    "high": 6,
+    "medium": 51,
+    "low": 7
+   },
+   "decisions": {
+    "fixed": 50,
+    "rejected": 7,
+    "deferred-low": 7
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/hd-g06/gemini-review-2026-12-16.md",
+   "passes": "The PDF in three parts in one chat (pages 1 to 115, 116 to 230, 231 to 345); at the end it said it had read all 345 pages. The changed teaching passages were then sent as text in the same chat.",
+   "said_it_did_not": "approve the course or confirm its religious accuracy",
+   "findings": {
+    "critical": 0,
+    "high": 2,
+    "medium": 7,
+    "low": 19
+   },
+   "decisions": {
+    "fixed": 6,
+    "rejected": 3,
+    "deferred-low": 19
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "C-H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 5, Lesson 19: The plan that was not done, pages 179–183.",
+   "summary": "An intended bad deed is incorrectly taught as automatically earning a good deed if it is not carried out",
+   "decision": "fixed",
+   "change": "l19 now shows h:bukhari-7501 (added to sources and outcome) beside 6491's four cases, says a passing unwanted thought is not choosing wrong and that we cannot say what Allah has written for a real person; Rayan, Kareem, recall r2 and the paper task now say the bad deed was left for Allah's sake. u5 summary and check B item 3 (now shows 7501), the four-cases SVG and assets/register.d/hd-u5.yaml say the same."
+  },
+  {
+   "id": "C-H02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 4 investigation, A one-page map, pages 150–153.",
+   "summary": "The Unit 4 investigation encourages attribution of a combined Hadith of Jibril to one narration",
+   "decision": "fixed",
+   "change": "u4 investigation (source box, heading options, offline note) and handout now rest on Sahih Muslim 8 only; al-Bukhari 50 appears only as a separate, labelled 'Another account' line in the handout. The Hour answer is stated in the investigation's Muslim 8 teach text, because the register's short description of Muslim 8 does not spell it out."
+  },
+  {
+   "id": "C-H03",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 5, Lesson 20: Flowers from next door, page 188, branch Say nothing, because she meant well.",
+   "summary": "Multiple defensible answers in the roses activity",
+   "decision": "fixed",
+   "change": "l20: the question is now which harm remains even though Zara wanted to do something kind; the only true option is that the neighbour's roses are gone, with two false distractors."
+  },
+  {
+   "id": "C-H04",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "For parents and teachers, page 7, “Review status and corrections”.",
+   "summary": "Publication rules allow AI review to substitute for qualified human review",
+   "decision": "rejected",
+   "reason": "The founder decided on 16 December 2026 (decision D20) that a course is released on its AI review with no human approver. Every page says that no teacher or scholar has reviewed the lessons. A reviewer cannot change that decision; the finding is reported to the founder."
+  },
+  {
+   "id": "C-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 4: Say it again, fairly, page 28 — hd-g06.u1.l4.",
+   "summary": "Learners are asked to check a retelling against a report they are not directly shown",
+   "decision": "fixed",
+   "change": "'Against the report' became 'against the source box' (or 'in the source box') in l03, l09, l13, l19, l24, l29, l32 and the exhibition steps and rubric. l04 and adults.yaml each say once that the box is a short description, not the report's own words."
+  },
+  {
+   "id": "C-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Sources used in the course, page 338.",
+   "summary": "A known incorrect Muslim 8 museum record remains in the source system",
+   "decision": "rejected",
+   "reason": "The record is in the museum's own data, outside the school's lane. The lessons do not use its wording and the school states the open question on its Sources page. It is reported to the founder."
+  },
+  {
+   "id": "C-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 2: The address of a report, pages 16–18 — hd-g06.u1.l2.",
+   "summary": "Report numbers are taught as universal and independently sufficient identifiers",
+   "decision": "fixed",
+   "change": "Added once that editions can number reports differently in l02 (sharpened), bridges.yaml, the u8 investigation, podcast.yaml and adults.yaml."
+  },
+  {
+   "id": "C-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 1: Two cards, two kinds of text, page 10 — hd-g06.u1.l1.",
+   "summary": "The introductory definition of hadith is incomplete",
+   "decision": "fixed",
+   "change": "The full definition, including 'and sometimes about what he was like', is now in l01 (term and recall), u1 summary, l25, podcast.yaml and bridges.yaml."
+  },
+  {
+   "id": "C-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 5: The visitor nobody knew, page 52.",
+   "summary": "The definition of a Companion is imprecise",
+   "decision": "fixed",
+   "change": "l05 term: a person who met Prophet Muhammad, believed in him and died a Muslim."
+  },
+  {
+   "id": "C-M06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 5: The visitor nobody knew, page 52 — hd-g06.u2.l5.",
+   "summary": "The Hadith of Jibril is retold as though nobody present knew the visitor",
+   "decision": "fixed",
+   "change": "l05, l06, u2 (intro and summary) and podcast now say Umar says none of the people sitting there knew him; the l05 title is now 'The unknown visitor'."
+  },
+  {
+   "id": "C-M07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 7: Five actions, pages 62–66.",
+   "summary": "The five pillars are introduced with insufficient precision about their religious meaning",
+   "decision": "fixed",
+   "change": "l07: salah and zakat redefined, Hajj named as the pilgrimage to the House, the Ka'bah in Makkah, and 'not all of these are asked of every child yet', with no ruling on any child. q:9:60 is not shown, so it is not cited."
+  },
+  {
+   "id": "C-M08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 9: Six things on a list, page 90.",
+   "summary": "The introduction to divine decree lacks a qualification against fatalism",
+   "decision": "fixed",
+   "change": "l09 adds that people are responsible for what they choose, that the decree does not mean Allah approves of harm and that scholars explain more, with a q:76:3 source block (the teach text notes the English shown says 'disbelieving'). adults.yaml says the same briefly."
+  },
+  {
+   "id": "C-M09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 11: Two questions, two answers, pages 101–106.",
+   "summary": "The distinction between Islam and iman risks becoming too absolute",
+   "decision": "fixed",
+   "change": "l11 adds that the two answers are given separately in this conversation and that belief and good actions belong together, with an h:muslim-35 source block on the wider use of iman."
+  },
+  {
+   "id": "C-M10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 10: A verse beside a report, pages 96–99 — hd-g06.u3.l10.",
+   "summary": "Qur'an 2:285 needs an explanation of “no difference” between messengers",
+   "decision": "fixed",
+   "change": "l10 (teach text, two feedbacks) and the u3 check feedback say believers accept all the messengers and reject none."
+  },
+  {
+   "id": "C-M11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 12: What a list cannot show, page 108 — hd-g06.u3.l12.",
+   "summary": "The expression “Allah does not look at your appearances” needs contextual explanation",
+   "decision": "fixed",
+   "change": "l12, l18, l20, the u5 investigation and podcast add that Allah knows and sees all things and that looks and wealth are not what count with Him; the u3 check feedback and exhibition card prompt were reworded to match."
+  },
+  {
+   "id": "C-M12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 13: As though you see, page 131 — hd-g06.u4.l13.",
+   "summary": "The explanation of ihsan should avoid suggesting a mental image of Allah",
+   "decision": "fixed",
+   "change": "l13 and the u4 investigation add that this does not ask anyone to picture Allah."
+  },
+  {
+   "id": "C-M13",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 15: A question about the Hour, page 141 — hd-g06.u4.l15.",
+   "summary": "Incorrect sequence in the retelling of Bukhari 50",
+   "decision": "fixed",
+   "change": "l15 now gives the signs first, then the Hour counted among five things only Allah knows."
+  },
+  {
+   "id": "C-M14",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 17: Two people who moved, pages 166–170.",
+   "summary": "The intentions hadith is sometimes retold as a guarantee of obtaining what one intended",
+   "decision": "fixed",
+   "change": "l17, l32 and podcast explain that a person is credited for what they intended, not that a wish comes true; the example is worded 'whoever migrated' there and in l18 and u5 (investigation, summary, check A)."
+  },
+  {
+   "id": "C-M15",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 4: Say it again, fairly, pages 28–32 — hd-g06.u1.l4.",
+   "summary": "Bukhari 10 could be understood as denying a person's Muslim identity",
+   "decision": "fixed",
+   "change": "l04 and l22 add that al-Bukhari 10 describes good conduct, is not a test of who is a Muslim, and that migrating there means leaving what Allah forbade; the same is in the exhibition card prompt, u1, l30 and u8. l30 and u8 had glossed it as moving house; both are fixed."
+  },
+  {
+   "id": "C-M16",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 19: The plan that was not done, page 180.",
+   "summary": "Scribbling on a poster is treated as inherently sinful",
+   "decision": "fixed",
+   "change": "l19: the poster is a classmate's and the scribbling is to spoil it, without permission."
+  },
+  {
+   "id": "C-M17",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 20: Flowers from next door, page 185.",
+   "summary": "Qur'an 98:5 is summarized without sufficient emphasis on sincere worship of Allah alone",
+   "decision": "fixed",
+   "change": "l20 restates 98:5 as decided and says the lesson draws a narrower point from it."
+  },
+  {
+   "id": "C-M18",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 20: Flowers from next door, pages 187–189.",
+   "summary": "Restorative action should include safe adult assistance",
+   "decision": "fixed",
+   "change": "l20: the repair branch, third branch, repair text and paper task have Zara tell a parent or trusted adult and, with their help, say sorry and put things right."
+  },
+  {
+   "id": "C-M19",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 5 check, form B, page 203.",
+   "summary": "A model answer treats a person's stated intention as established fact",
+   "decision": "fixed",
+   "change": "u5 check B (and check A's two matching replies) now say 'You say you ...'."
+  },
+  {
+   "id": "C-M20",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 21: Before the words come out, page 210.",
+   "summary": "The model of truthful praise introduces an unestablished fact",
+   "decision": "fixed",
+   "change": "l21 and podcast use 'You have put a lot of work into this boat. Would you like a hand with the sail?'"
+  },
+  {
+   "id": "C-M21",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 23: But it is true, pages 222–223 — hd-g06.u6.l23.",
+   "summary": "The teaching of backbiting inadequately distinguishes it from direct mockery",
+   "decision": "fixed",
+   "change": "l23, u6 (checks and investigation) and podcast make the person spoken about absent, including Lina at the party; l23 and u6 say mocking someone to their face is wrong but is not the same word; the 'Where the person is does not decide' feedback is fixed; the l23 term definition says 'usually not there'."
+  },
+  {
+   "id": "C-M22",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6: Weigh your words, page 206 — hd-g06.u6.",
+   "summary": "Permitted disclosures are explained too narrowly and partly in the school's own religious voice",
+   "decision": "fixed",
+   "change": "l23, u6 (intro, repair, summary), adults.yaml and podcast attribute the point to Muslim scholars; l23 shows q:4:148 and says a child may always ask a trusted adult without first proving anything."
+  },
+  {
+   "id": "C-M23",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 23: But it is true, page 222.",
+   "summary": "The frightening imagery in Qur'an 49:12 should be balanced by the verse's conclusion about mercy",
+   "decision": "fixed",
+   "change": "l23 adds the verse's ending (duty to Allah, Relenting and Merciful; stop, say sorry, try better), matching the snapshot English."
+  },
+  {
+   "id": "C-M24",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 22: Words that leave the hand, page 217.",
+   "summary": "Advice to retain hurtful messages needs a safeguarding exception",
+   "decision": "fixed",
+   "change": "l22 safety block: show an adult, never copy, save or forward a rude or unsafe picture, no need to collect anything first; 'keep the messages' removed."
+  },
+  {
+   "id": "C-M25",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 24: One step, then another, pages 227–230 — hd-g06.u6.l24.",
+   "summary": "Warnings about lying and the Fire need stronger contextual reassurance",
+   "decision": "fixed",
+   "change": "l24, l28, l31 and the u6 and u7 summaries say the warnings concern repeated conduct or deliberate lies, an honest mistake put right is not one, and people can change; nothing is said about anyone's final fate."
+  },
+  {
+   "id": "C-M26",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 26: Hand to hand, pages 255–260 — hd-g06.u7.l26.",
+   "summary": "Hadith authentication is presented mainly as examination of the transmission chain",
+   "decision": "fixed",
+   "change": "l26, u7 (repair and summary) and podcast say scholars study the people, the links and the wording and compare other tellings."
+  },
+  {
+   "id": "C-M27",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 28: Why so careful?, page 268 — hd-g06.u7.l28.",
+   "summary": "Permission to narrate from the Children of Israel is insufficiently qualified",
+   "decision": "fixed",
+   "change": "l28 and l31 explain the Children of Israel as descendants of Prophet Yaqub, also called Israel, and that permission to relate does not make every story true."
+  },
+  {
+   "id": "C-M28",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 28: Why so careful?, page 272 — hd-g06.u7.l28.",
+   "summary": "Finding a hadith reference is confused with establishing that it is safe to use",
+   "decision": "fixed",
+   "change": "l28 and l31 give the order find, compare the words, ask someone who knows, keep explanation apart, and say finding a report is not judging it (the course's reports are from the two Sahihs); one u7 check feedback says the same."
+  },
+  {
+   "id": "C-M29",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 29: Six marks on a report, pages 291–293 — hd-g06.u8.l29.",
+   "summary": "Model annotations drop an explicit qualification from Bukhari 6018",
+   "decision": "fixed",
+   "change": "l29 (worked example and friend's page) and the exhibition example keep 'for whoever believes in Allah and the Last Day'."
+  },
+  {
+   "id": "C-M30",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "see the review file",
+   "summary": "Assessment design frequently rewards prediction and recognition instead of source-based reasoning",
+   "decision": "rejected",
+   "reason": "A prediction before reading is labelled as a guess and is not counted as evidence of learning; only the independent task and the checks are. This is the lesson design of the founder's plan, the same as in the first course. The hints and wrong options that other findings named were changed there."
+  },
+  {
+   "id": "C-M31",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Final exhibition and self-review rubric, pages 329–331.",
+   "summary": "The final exhibition rubric does not assess all of the required work",
+   "decision": "fixed",
+   "change": "Exhibition rubric keeps four criteria, now covering the open question, the object or place label and how the three cards connect; the strong model was rewritten to show all of them, and step 4 asks for the connecting sentence."
+  },
+  {
+   "id": "C-M32",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Sources used in the course, pages 337–342.",
+   "summary": "The source register contains stale or mixed material from other courses",
+   "decision": "fixed",
+   "change": "sources/register.yaml: entries of the other course now name it, the Sahih Muslim entry says reports are cited, and the Sources page says its verse count covers all the school's courses. The page stays one register for the whole school."
+  },
+  {
+   "id": "C-L01",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Course page, page 3.",
+   "summary": "The recommended study order is unclear",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L02",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Lesson 4: Say it again, fairly, page 28.",
+   "summary": "Inconsistent grammatical person in the learning objective",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L03",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Lesson 3: Who passed it on?, pages 22–27 — hd-g06.u1.l3.",
+   "summary": "Narrator identities and roles could be more precisely distinguished",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L04",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Lesson 27: Two paths that meet, pages 265–266 — hd-g06.u7.l27.",
+   "summary": "Questions about shared transmission paths are insufficiently precise",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L05",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Lesson 29: Six marks on a report, page 294.",
+   "summary": "An annotation question introduces a report number not established by its stimulus",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L06",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Unit 8 check, form A, page 316 — hd-g06.u8 check A.",
+   "summary": "Form B incorrectly directs pupils to the second set",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-L07",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Unit 8 check, form A, page 316 — hd-g06.u8 check A.",
+   "summary": "Archaic English vocabulary needs additional support in assessments",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C-D01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Sources, page 338.",
+   "summary": "Does the course link directly to the acknowledged incorrect Muslim 8 record?",
+   "decision": "rejected",
+   "reason": "No page links to the museum's Muslim 8 record: report entries carry no link, and the Sources page shows only the school's own description and the open question."
+  },
+  {
+   "id": "C-D02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Course page, adults' guide, lessons' activities and final exhibition.",
+   "summary": "Unverified privacy guarantees in the working website",
+   "decision": "rejected",
+   "reason": "The school's browser tests fail if any page stores an answer beyond the learner's own device choice or sends a request to another host; they are run for this release. No analytics or third-party embed exists in the code."
+  },
+  {
+   "id": "C-D03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Sources, pages 340–341.",
+   "summary": "Exact Arabic and Pickthall transcription checks remain independently unverified",
+   "decision": "rejected",
+   "reason": "The snapshot is compared with the museum's records by the build's own check, and the English of each verse was compared with a scan of the 1930 printing. The Sources page already says an AI did this and no person has repeated it; nothing on a page claims more."
+  },
+  {
+   "id": "C-D04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 15: A question about the Hour, page 141 — hd-g06.u4.l15.",
+   "summary": "The claim about differences in interpreting the signs of the Hour lacks precise scholarly attribution",
+   "decision": "fixed",
+   "change": "Removed from l15 and the u4 repair; both say the course does not explain the signs or apply them to any place or people (l15 also gained one short sentence to stay at the 250-word minimum)."
+  },
+  {
+   "id": "C-D05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 21: Before the words come out, page 211.",
+   "summary": "An intentional multiple-answer activity needs interactive testing",
+   "decision": "rejected",
+   "reason": "Activities with more than one correct option are a supported type with their own tests; either right answer is accepted with its own feedback."
+  },
+  {
+   "id": "G-H01",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "hd-g06.u3.l10",
+   "summary": "Qur'an 2:285 Arabic text garbled in the PDF's text layer",
+   "decision": "rejected",
+   "reason": "A fault of the PDF's hidden text layer, not of the page: the page image of the review copy shows the verse correctly shaped, and the text on the page is the frozen snapshot's, which the build compares with the museum's records."
+  },
+  {
+   "id": "G-H06",
+   "by": "Gemini",
+   "severity": "high",
+   "location": "hd-g06.u6.l23",
+   "summary": "Qur'an 49:12 Arabic text garbled in the PDF's text layer",
+   "decision": "rejected",
+   "reason": "A fault of the PDF's hidden text layer, not of the page: the page image of the review copy shows the verse correctly shaped, and the text on the page is the frozen snapshot's, which the build compares with the museum's records."
+  },
+  {
+   "id": "G-H02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "hd-g06.u1.l3",
+   "summary": "The description of al-Bukhari 3 gives one part of a long report as if it were the whole",
+   "decision": "fixed",
+   "change": "sources/hadith.yaml: the description of al-Bukhari 3 now says it is from a long report on the first revelation in the cave of Hira and that the reassurance is one of its events."
+  },
+  {
+   "id": "G-H03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "hd-g06.u2.l8",
+   "summary": "Short source boxes for long reports do not say they are short",
+   "decision": "fixed",
+   "change": "sources/hadith.yaml: the descriptions of al-Bukhari 3, al-Bukhari 50 and Muslim 8 now begin by saying they are short accounts of longer reports."
+  },
+  {
+   "id": "G-H04",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "hd-g06.u1.l1",
+   "summary": "The numbering edition is not stated",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-H05",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "hd-g06.u1.l2",
+   "summary": "Doubt about the numbering of Muslim 8",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-H07",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "hd-g06.u5.l17",
+   "summary": "The two wordings of al-Bukhari 1 and 54 could be noted",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-H08",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "source list",
+   "summary": "The Sources page says one report is cited from Sahih Muslim; three are",
+   "decision": "fixed",
+   "change": "sources/register.yaml: the Sahih Muslim entry now says reports are cited, and what was read."
+  },
+  {
+   "id": "G-H09",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "hd-g06.u7",
+   "summary": "No defect found in the two chains",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-F01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "hd-g06 course page and adults' guide",
+   "summary": "No qualified person approves the course before children read it",
+   "decision": "rejected",
+   "reason": "The founder decided on 16 December 2026 (decision D20) that a course is released on its AI review with no human approver. Every page says that no teacher or scholar has reviewed the lessons. A reviewer cannot change that decision; the finding is reported to the founder."
+  },
+  {
+   "id": "G3-F01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "source list",
+   "summary": "The source list mixes entries of another course in without saying so",
+   "decision": "fixed",
+   "change": "sources/register.yaml: entries that belong to Islamic Studies 6 now name it. The Sources page is one page for the whole school, so it lists every course's verses and reports; each is linked to its lessons."
+  },
+  {
+   "id": "G-F02",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "source list",
+   "summary": "Public-domain statement for Pickthall (found accurate)",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-S01",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "hd-g06.u2.l7",
+   "summary": "Definition of zakat could say who gives it",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-A01",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "review PDF",
+   "summary": "PDF contents and file paths have glyph faults",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-A03",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "review PDF",
+   "summary": "PDF renders l as 1 in file paths",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-A05",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "review PDF",
+   "summary": "PDF renders l as 1 in file paths, again",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-P01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "hd-g06.u1.l3",
+   "summary": "An implausible wrong option in 'Mend a sentence'",
+   "decision": "fixed",
+   "change": "l03: the 'all three said it' distractor is now 'Prophet Muhammad said it to Khadijah', with matching feedback."
+  },
+  {
+   "id": "G-P02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "hd-g06.u2.l6",
+   "summary": "A two-option question whose wrong option gives the answer away",
+   "decision": "fixed",
+   "change": "l06: the two-option reason question has a third option ('the question alone teaches them') with feedback."
+  },
+  {
+   "id": "G-P03",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "hd-g06.u1.l4",
+   "summary": "'my own words' where 'your own words' is meant",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-C01",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Stray formatting mark after a number",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-C02",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "The honorific sign is missing from the PDF's text layer",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-C03",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Stray formatting mark after a number",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-C04",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "A term is listed four times in a unit summary",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-C05",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Two nearly identical questions on one summary",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-C06",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "The honorific sign is missing from the PDF's text layer",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-C07",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "The honorific sign is missing from the PDF's text layer",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-C08",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Line order around honorifics in the PDF text layer",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "G-C09",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "see the review file",
+   "summary": "Check B tells the pupil to try the second set",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C2-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g06.u5.l19",
+   "summary": "Lesson 19 hints still left out why a bad deed was abandoned",
+   "decision": "fixed",
+   "change": "l19: the hint now asks why a bad deed was left, the feedback names number 7501, and the second hint does the same."
+  },
+  {
+   "id": "C2-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g06.u7.l25",
+   "summary": "Some activities still blurred the school's retelling and the report's own words",
+   "decision": "fixed",
+   "change": "l25 says its lines about the text are the school's description and labels the pile 'About the text'; l30 says 'Retelling of the report'; the podcast speaks of the passage it retells."
+  },
+  {
+   "id": "C2-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g06.u8 investigation, podcast, l11",
+   "summary": "Absolute statements about numbering remained",
+   "decision": "fixed",
+   "change": "The investigation says a source usually needs a collection and number; the register notes the version letters 35 b and 2564 c, checked on sunnah.com."
+  },
+  {
+   "id": "C2-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g06.u2.l7",
+   "summary": "The definition of zakat left out its conditions",
+   "decision": "fixed",
+   "change": "l07: a share of certain kinds of wealth that must be given when set conditions are met."
+  },
+  {
+   "id": "C2-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g06.u6.l23",
+   "summary": "One example did not say the person was absent, and the definition of slander was imprecise",
+   "decision": "fixed",
+   "change": "l23: the example says Mira is not there; slander is defined as saying something bad about someone that is not true of them."
+  },
+  {
+   "id": "C2-M06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g06.u6.l23",
+   "summary": "The point on permitted disclosure had no scholarly source",
+   "decision": "fixed",
+   "change": "l23 cites al-Nawawi's Riyad al-Salihin, chapter 256, behind Read more; sources/register.yaml says what was and was not read."
+  },
+  {
+   "id": "C2-M07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g06.u7.l28",
+   "summary": "A card was to be used merely because it was found",
+   "decision": "fixed",
+   "change": "l28: the card carries a report of this course, al-Bukhari 6018."
+  },
+  {
+   "id": "C2-M08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g06 exhibition",
+   "summary": "The 'Clear' model did not meet the rubric",
+   "decision": "fixed",
+   "change": "The model now keeps both parts, labels an object and joins the cards."
+  },
+  {
+   "id": "C2-M09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "source list",
+   "summary": "The total number of verses was not attributed to the whole school",
+   "decision": "fixed",
+   "change": "The sentence on the Sources page now says it counts all the school's courses, in all seven menu languages."
+  },
+  {
+   "id": "C2-M10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g06.u3.l11",
+   "summary": "'Some seventy' was numerically imprecise",
+   "decision": "fixed",
+   "change": "l11 and the register: more than seventy, or more than sixty, branches."
+  },
+  {
+   "id": "C2-M11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g06.u6.l23",
+   "summary": "The advice to say sorry could hurt the person spoken about",
+   "decision": "fixed",
+   "change": "l23: ask Allah to forgive, try to put things right, and ask a trusted adult before telling the person."
+  },
+  {
+   "id": "C3-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g06.u5.l19",
+   "summary": "Two feedback lines still omitted why the deed was abandoned",
+   "decision": "fixed",
+   "change": "l19: both feedback lines now also ask why the bad deed was left."
+  },
+  {
+   "id": "C3-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g06 podcast",
+   "summary": "'Each report has a number' remained",
+   "decision": "fixed",
+   "change": "The podcast says 'in an edition each report has a number'."
+  },
+  {
+   "id": "C3-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g06.u6.l23",
+   "summary": "The definition of slander was unchanged",
+   "decision": "fixed",
+   "change": "l23: saying something bad about someone that is not true of them."
+  },
+  {
+   "id": "C3-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g06 exhibition",
+   "summary": "The 'Clear' model's comment conflicted with the rubric",
+   "decision": "fixed",
+   "change": "The model states an open question and a linking question, and the comment no longer asks to add one."
+  },
+  {
+   "id": "C3-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "hd-g06.u6.l23",
+   "summary": "Al-Nawawi's chapter was represented as reclassifying the act",
+   "decision": "fixed",
+   "change": "l23, u6, podcast and adults' guide say it is allowed to tell someone who can help; the note says his chapter is about cases where backbiting is permitted."
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}
