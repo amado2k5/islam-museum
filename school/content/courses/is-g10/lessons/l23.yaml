@@ -1,0 +1,136 @@
+id: is-g10.u6.l23
+unit: is-g10.u6
+number: 23
+slug: each-of-you-a-shepherd
+title: Who is in your care?
+question: Who is a shepherd?
+outcome:
+  id: is-g10.u6.o3
+  can: list the charges a person in a fictional case holds and say who or what each one concerns
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: shepherd, term: shepherd, plain: "one who looks after a flock; in the report, each person, who is responsible for those in their care" }
+  - { id: charge, term: charge, plain: "someone or something you are responsible for looking after" }
+sources: ["h:bukhari-893"]
+
+steps:
+  - id: open
+    title: A full afternoon
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Rafi, an invented 16-year-old, has an ordinary Saturday. His aunt asks him to mind his small cousin for an hour. He is also this month's note-taker for a volunteer group, and the group's rabbit is staying at his house. Rafi says, "I'm not in charge of anything. I'm not a ruler."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Is there anything in the story that Rafi has been given to look after?
+        options:
+          - id: several
+            text: Yes, several things, though none of them makes him a ruler.
+            correct: true
+            feedback: "Yes. A cousin, a task and an animal have each been placed in his care."
+          - id: none
+            text: No, because only people with official titles look after others.
+            feedback: "His aunt asked him to mind a child, with no title at all. Look again at the story."
+          - id: one
+            text: Only the cousin, because a task or an animal cannot need care.
+            feedback: "A rabbit needs food and water, and notes need to be taken. Others are counting on both."
+        unsure: "Ask who is counting on Rafi today, and for what."
+        hint: "Go through the story and mark everything that someone has asked him to keep or do."
+
+  - id: read
+    title: Read the report
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: shepherd
+      - type: gloss
+        term: charge
+      - type: source
+        ref: "h:bukhari-893"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 893), narrated by Abdullah ibn Umar, says that each of you is a shepherd and each of you is responsible for those in your care. It names a ruler, a man, a woman and a servant, each with a charge.
+        applies: |
+          The people named stand in very different positions, yet each is called responsible. Responsibility here is not only for the powerful. The report does not mention students, note-takers or pets, so applying it to Rafi is our own reasoning.
+      - type: text
+        text: |
+          A shepherd does not treat the flock as a thing to use and forget. The picture suggests watching, protecting and answering for what is in your care. That is a reading of the picture, and you can test it: does it fit each person the report names?
+
+          Holding a charge also has edges. Rafi answers for the hour he agreed to mind his cousin. He does not answer for everything in his aunt's life. Naming a charge well means saying what it covers, and who gave it.
+
+          Some charges are too heavy for one person. Saying so, and asking for help, is part of looking after them honestly.
+      - type: example
+        title: A worked example
+        setup: "An invented girl, Mira, holds the only copy of her study group's plan."
+        moves:
+          - { label: The charge, text: "The plan." }
+          - { label: Who it concerns, text: "The other members, who need it." }
+          - { label: What it asks, text: "Keep it safe and share it when agreed. It does not let her change the plan alone." }
+          - { label: Who says so, text: "This is my own application. The report does not mention study groups." }
+
+  - id: try
+    title: In the report, or added?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Which lines report what the lesson says the report contains, and which are applications or additions?
+        categories:
+          - { id: report, label: "The report says this" }
+          - { id: added, label: "Applied or added by us" }
+        items:
+          - { id: i1, text: "Each of you is responsible for those in your care.", category: report, feedback: "This is what the report says, restated." }
+          - { id: i2, text: "A servant is among those with a charge.", category: report, feedback: "The report names a servant." }
+          - { id: i3, text: "Looking after a group's rabbit is a charge.", category: added, feedback: "A fair application, but the report names no rabbit." }
+          - { id: i4, text: "A ruler is among those with a charge.", category: report, feedback: "The report names a ruler." }
+          - { id: i5, text: "A note-taker must finish the notes the same day.", category: added, feedback: "No day is named anywhere in the report." }
+        hint: "Ask whether the line is in the lesson's account of the report, word or idea."
+      - type: safety
+        title: If care is too much
+        text: |
+          If looking after someone is leaving you frightened or unable to cope, or a child or anyone else in your care may be unsafe, tell a parent or another trusted adult straight away. Asking for help is not failing at a charge.
+
+  - id: transfer
+    title: Try a new setting
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          Jonah, invented, helps at a community centre. This week the manager has given him the cupboard key, asked him to welcome a new volunteer on her first day, and asked him to feed the fish in the entrance tank.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which list names Jonah's charges as the story gives them?
+        options:
+          - id: three
+            text: The cupboard key, the new volunteer's welcome and feeding the fish.
+            correct: true
+            feedback: "Yes. These are the three things the manager placed in his care this week."
+          - id: thing
+            text: The cupboard key only, because it is the one thing handed to him.
+            feedback: "A task can be given without anything changing hands. Read what else he was asked."
+          - id: all
+            text: The key, every volunteer's conduct and the whole centre's money.
+            feedback: "Nothing in the story gives him these. A charge covers what was actually given."
+        unsure: "Find each thing the manager gave or asked."
+        hint: "Count only what someone has placed in his care."
+        retry:
+          prompt: "Another one. An invented boy, Ola, is asked by his neighbour to take in her post and keep quiet about when she is away. What are his charges?"
+          options:
+            - { id: two, text: "Looking after the post, and not passing on when she is away.", correct: true, feedback: "Yes. A thing and a piece of information have both been placed with him." }
+            - { id: post, text: "Looking after the post, since information cannot be kept in trust.", feedback: "He was asked to keep something quiet. That is placed in his care too, as this course applies the idea." }
+            - { id: home, text: "Looking after the post, the whole house and the neighbour's family.", feedback: "He was not asked to look after the house or the family." }
+
+recall:
+  - { id: is-g10.u6.l23.r1, q: "What does the report in Bukhari 893 say about shepherds?", a: "Each of you is a shepherd and responsible for those in your care. It names a ruler, a man, a woman and a servant, each with a charge." }
+  - { id: is-g10.u6.l23.r2, q: "What should you say when you list a person's charge?", a: "What is in their care, who it concerns, what it covers and who gave it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a circle for an invented person in the middle of a page. Around it, write four things placed in that person's care, such as a task, an object, a piece of information and an animal. On each line write who gave it. Mark with a star any line that goes beyond what the report itself names.

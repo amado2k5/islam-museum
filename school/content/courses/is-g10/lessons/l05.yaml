@@ -1,0 +1,148 @@
+id: is-g10.u2.l5
+unit: is-g10.u2
+number: 5
+slug: why-scholars-took-up-kalam
+title: Arguing about belief
+question: What is theology (kalam), and why did scholars take it up?
+outcome:
+  id: is-g10.u2.o1
+  can: sort reasons given for the rise of kalam by kind, and say why some scholars distrusted it
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: creed, term: creed, plain: "what a person holds to be true about God and related matters of belief" }
+  - { id: kalam, term: kalam, plain: "theology that studies creed and argues about it with reasons" }
+  - { id: innovation, term: blameworthy innovation, plain: "a new practice in religion that its critics say should not be done" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A question at the desk
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two invented pupils, Samir and Dana, are reading a wall card about the word *kalam*. Samir says, "Belief is just belief. Why would anyone need to argue about it with reasons?" Dana says, "Maybe there were questions that had to be answered."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, which of these do you expect to be one reason reasoned argument about belief grew among Muslims?
+        options:
+          - id: rivals
+            text: There were rival beliefs that could be answered.
+            correct: true
+            feedback: "This matches the museum's records: one reason they give is that the Qur'an itself answers rival beliefs."
+          - id: replace
+            text: Scholars wished to replace the Qur'an with philosophy.
+            feedback: "The records used here give a different picture. One reason they name starts from the Qur'an itself. Read on."
+          - id: trade
+            text: Traders needed new rules for buying and selling.
+            feedback: "Rules of trade belong to law. Kalam is about creed, which is a different kind of question."
+        unsure: "Think about what an argument is for. Who or what might a believer want to answer?"
+        hint: "Kalam is about belief. What kind of thing would push someone to give reasons for a belief?"
+
+  - id: read
+    title: What the records say
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: creed
+      - type: gloss
+        term: kalam
+      - type: text
+        text: |
+          The museum's records, following the historian Ahmad Amin, say that kalam arose in the early Abbasid period out of the study of creed. They name causes from inside the Muslim community and causes from outside it. This lesson lists two inner ones.
+
+          The first comes from the text itself: the Qur'an answers rival beliefs. A scholar who studies those answers is already looking at how a belief can be defended.
+
+          The second comes from history: Muslims reflected further after the conquests.
+
+          The records name outer causes too. This lesson does not list them, so do not guess what they were.
+      - type: gloss
+        term: innovation
+      - type: text
+        text: |
+          Not everyone welcomed this. The records report that some Sunnis and Hanbalis regarded rational argument about creed as a blameworthy innovation. Say "some": this is not a claim about all of them.
+
+          Schools also took shape. The Ash'ari school is named after Abu al-Hasan al-Ash'ari, who died in 324 AH. The Maturidi school is named after al-Maturidi, who died in 333 AH. An early school, the Mu'tazila, gave reason a large part. The Mu'tazila are not counted as Sunni.
+      - type: example
+        title: A worked example
+        setup: "Sort this reason by kind: \"Readers noticed that the Qur'an replies to beliefs that differ from it.\""
+        moves:
+          - { label: Find where it starts, text: "It starts with what the text of the Qur'an does." }
+          - { label: Name the kind, text: "It is an inner cause that comes from the text, not from a later event." }
+          - { label: Keep its limit, text: "It is one cause among several. It does not show that everyone approved of kalam." }
+      - type: more
+        title: About the source
+        text: "These points come from the museum's records, which draw on historians and reference works. They are a summary by others, not words from the early theologians themselves."
+        source: "w:museum-records"
+
+  - id: try
+    title: Sort the reasons
+    minutes: 4
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Each card is about kalam. Which kind of statement is it, going by the reading?
+        categories:
+          - { id: text, label: "Cause from the text" }
+          - { id: history, label: "Cause from history" }
+          - { id: distrust, label: "Why some distrusted it" }
+        items:
+          - { id: answers, text: "The Qur'an itself answers rival beliefs.", category: text, feedback: "This cause starts in the text." }
+          - { id: conquests, text: "Muslims reflected further after the conquests.", category: history, feedback: "This cause starts with events and what followed them." }
+          - { id: newthing, text: "To argue about creed by reason is a new thing that should not be done.", category: distrust, feedback: "This is the worry of those who called it a blameworthy innovation." }
+          - { id: replies, text: "A scholar studies how scripture replies to people who believe otherwise.", category: text, feedback: "The starting point is still the Qur'an's own answers." }
+        hint: "Ask of each card: does it give a reason for the rise, and if so, does that reason begin in a text or in events?"
+
+  - id: transfer
+    title: Check a summary
+    minutes: 5
+    blocks:
+      - type: choice
+        id: summary
+        evidence: independent
+        prompt: An invented student writes, "Sunni scholars took up kalam because they all agreed reason was needed." Which rewrite keeps to what you read?
+        options:
+          - id: some
+            text: Kalam grew for several reasons, and some Sunnis and Hanbalis objected to it.
+            correct: true
+            feedback: "Yes. It keeps both halves: there were causes for its rise, and there was also distrust from some."
+          - id: none
+            text: Kalam had no real causes, and Sunni scholars rejected it as an innovation.
+            feedback: "The reading names causes, and it says only that some objected. This goes too far the other way."
+          - id: mutazila
+            text: Kalam began among the Mu'tazila, so Sunni scholars had no part in it at all.
+            feedback: "The reading does not say this. It names Sunni schools of theology, the Ash'ari and the Maturidi."
+        reason:
+          prompt: What was wrong with the student's sentence?
+          options:
+            - id: all
+              text: It says "all agreed", but some objected.
+              correct: true
+              feedback: "Yes. One word, \"all\", claims more than the evidence gives."
+            - id: word
+              text: It uses the word kalam for theology.
+              feedback: "Kalam is the right word here. Look at how many scholars the sentence speaks for."
+            - id: date
+              text: It gives no date for any scholar.
+              feedback: "A date would help, but the sentence would still claim agreement that the reading denies."
+        unsure: "Read the student's sentence again. Which word speaks for every scholar?"
+        hint: "Compare the number of scholars the sentence speaks for with the number the reading speaks for."
+        retry:
+          prompt: "A second invented student writes, \"Everyone who argued about creed by reason was not Sunni.\" Which rewrite keeps to the reading?"
+          options:
+            - { id: both, text: "The Mu'tazila were not Sunni, but Sunni theological schools also took shape.", correct: true, feedback: "Yes. It separates the Mu'tazila from the Ash'ari and Maturidi schools." }
+            - { id: only, text: "Only the Mu'tazila gave reasons, and every other scholar refused to argue.", feedback: "The reading names Sunni theological schools. It does not say everyone else refused." }
+            - { id: same, text: "The Mu'tazila, Ash'ari and Maturidi schools were one school with one view.", feedback: "The reading names them separately and says the Mu'tazila are not Sunni." }
+
+recall:
+  - { id: is-g10.u2.l5.r1, q: "Name two inner causes the museum's records give for the rise of kalam.", a: "The Qur'an itself answers rival beliefs, and Muslims reflected further after the conquests." }
+  - { id: is-g10.u2.l5.r2, q: "Why did some Sunnis and Hanbalis distrust kalam?", a: "They regarded rational argument about creed as a blameworthy innovation. It is some of them, not all." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three columns: cause from the text, cause from history, reason for distrust. Write these in the right column: the Qur'an answers rival beliefs; reflection after the conquests; rational argument about creed is a blameworthy innovation. Under the columns, write one sentence about kalam that uses the word "some". Check: the first item goes under text, the second under history, the third under distrust.

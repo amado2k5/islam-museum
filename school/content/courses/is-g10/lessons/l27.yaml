@@ -1,0 +1,138 @@
+id: is-g10.u7.l27
+unit: is-g10.u7
+number: 27
+slug: planting-and-thirsty-animals
+title: A tree and a thirsty dog
+question: What do reports say about planting and about thirsty animals?
+outcome:
+  id: is-g10.u7.o3
+  can: retell two reports about planting and animals and draw one careful conclusion
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: report, term: report, plain: "an account passed on about what Prophet Muhammad said or did; also called a hadith" }
+  - { id: charity, term: charity, plain: "good given freely to others, which Muslims hope God will reward (in Arabic, sadaqah)" }
+sources: ["h:bukhari-2320", "h:bukhari-2363"]
+
+steps:
+  - id: open
+    title: Who benefits?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yusra, an invented student, plants a mulberry sapling beside an invented footpath. A friend says, "You will never eat from it. Birds will."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A report speaks about planting and about who eats from what is planted. What do you expect it to say?
+        options:
+          - id: counts
+            text: Eating by others, animals too, can count as good for the planter.
+            correct: true
+            feedback: "Read the report and test this."
+          - id: own
+            text: Only fruit that the planter eats counts as good for the planter.
+            feedback: "Keep this guess and see who the report names as eating."
+          - id: loss
+            text: Fruit taken by birds counts as a loss that the planter must make up.
+            feedback: "Keep this guess and compare it with the report's words about birds."
+        unsure: "Guess whether birds eating from the tree is good, bad or not mentioned."
+        hint: "Make a guess about who the report will name."
+
+  - id: read
+    title: Two reports
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-2320"
+        teach_heading: Planting
+        teach: |
+          A report in Sahih al-Bukhari (number 2320), narrated by Anas ibn Malik, says that when a Muslim plants a tree or sows a crop, and a bird, a person or an animal eats from it, it counts as charity for the one who planted.
+        applies: |
+          The report speaks of what is eaten from the planting. It does not say which trees to plant or where.
+      - type: source
+        ref: "h:bukhari-2363"
+        teach_heading: A thirsty dog
+        teach: |
+          A report in Sahih al-Bukhari (number 2363), narrated by Abu Hurayrah, tells of a thirsty man who gave water to a thirsty dog and was forgiven. Asked whether there is reward in caring for animals, Prophet Muhammad said there is reward for every living creature.
+        applies: |
+          The report ties mercy toward a thirsty creature to forgiveness and reward. It gives no method for caring for particular animals.
+      - type: gloss
+        term: report
+      - type: gloss
+        term: charity
+      - type: text
+        text: |
+          Read together, one careful conclusion is that care reaching a living creature, by food from a planting or by water, is presented as having worth. Careful means saying no more than that. The reports do not tell you how to run a water supply, and they are not a licence to risk your own safety.
+      - type: safety
+        title: Animals you do not know
+        text: |
+          An unfamiliar animal may bite or carry illness. Do not approach it on your own. Tell an adult who can help it safely.
+      - type: example
+        title: A worked example
+        setup: "A speaker says: a report teaches that whoever plants one tree has done enough good for life."
+        moves:
+          - { label: What the report says, text: "Eating from a planting counts as charity for the planter." }
+          - { label: What was added, text: "That one tree is enough for a whole life." }
+          - { label: Better wording, text: "Bukhari 2320 says that what a bird, person or animal eats from a planting counts as charity." }
+
+  - id: try
+    title: Retell it fairly
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Which report holds each point? Use Neither when no report here says it.
+        categories:
+          - { id: plant, label: "Planting report (2320)" }
+          - { id: dog, label: "Thirsty dog report (2363)" }
+          - { id: neither, label: "Neither" }
+        items:
+          - { id: i1, text: "A bird eating from a crop can count as charity.", category: plant, feedback: "The planting report names birds, people and animals." }
+          - { id: i2, text: "A man who gave a dog water was forgiven.", category: dog, feedback: "This is the story in the second report." }
+          - { id: i3, text: "There is reward for every living creature.", category: dog, feedback: "This answers the question asked in that report." }
+          - { id: i4, text: "Fruit trees are better than other trees.", category: neither, feedback: "Neither report compares kinds of tree." }
+        hint: "Recall what each report is about, then check the exact point."
+
+  - id: transfer
+    title: Draw one conclusion
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          At an invented allotment, Idris has a little water left after watering. A tray for birds beside his plot is dry. He wonders whether filling it matters.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which conclusion keeps within the two reports?
+        options:
+          - id: worth
+            text: Water for a thirsty bird can be seen as care that has worth.
+            correct: true
+            feedback: "Yes. It follows the reward for living creatures and claims no more."
+          - id: must
+            text: Filling every bird tray is a duty that comes before the garden.
+            feedback: "The reports speak of reward, and give no ranking of duties."
+          - id: none
+            text: Water for birds has no worth, since only a dog is mentioned.
+            feedback: "The second report answers with every living creature, not only dogs."
+        unsure: "Look at the words about every living creature. What do they allow you to say, and what not?"
+        hint: "Choose the claim that neither shrinks the report nor turns it into a command."
+        retry:
+          prompt: "An invented Muslim man plants beans and a goat eats some leaves. Which conclusion keeps within the reports?"
+          options:
+            - { id: count, text: "What the goat ate can count as charity for him.", correct: true, feedback: "Yes. The planting report names animals eating from a crop." }
+            - { id: owe, text: "He must now leave his whole crop open to goats.", feedback: "The report does not say he must give up his crop." }
+            - { id: lose, text: "Only food eaten by people can count for him.", feedback: "The report names birds and animals as well as people." }
+
+recall:
+  - { id: is-g10.u7.l27.r1, q: "What does the report numbered 2320 say about planting?", a: "When a Muslim plants a tree or sows a crop and a bird, person or animal eats from it, it counts as charity for the planter." }
+  - { id: is-g10.u7.l27.r2, q: "What did Prophet Muhammad answer when asked about reward in caring for animals?", a: "That there is reward for every living creature." }
+
+paper:
+  title: Without a screen
+  text: |
+    On two slips write the two report numbers, 2320 and 2363. From memory, retell each in two sentences, then check against this lesson. On a third slip write one conclusion that claims no more than the reports. Check: does it add a rule, a ranking or a number?

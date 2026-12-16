@@ -1,0 +1,132 @@
+id: is-g10.u7.l25
+unit: is-g10.u7
+number: 25
+slug: the-measure-in-surah-al-rahman
+title: The measure and the balance
+question: What does the balance in Surah al-Rahman ask of people?
+outcome:
+  id: is-g10.u7.o1
+  can: say what verses 55:7-9 ask of people and what they do not say
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: measure, term: measure, plain: "the word the English shown here uses where this lesson's question says balance" }
+  - { id: stewardship, term: stewardship, plain: "looking after something that you are answerable for, rather than using it just as you like" }
+  - { id: value, term: value, plain: "something held to matter and to guide choices, such as fairness or care" }
+sources: ["q:55:7-9"]
+
+steps:
+  - id: open
+    title: A claim on a noticeboard
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At an invented youth centre, Hamid writes on the noticeboard: Surah al-Rahman says that a garden must use half as much water.
+
+          His friend Salma asks, "Where in the verses is the half?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading the verses, what do you expect them to give?
+        options:
+          - id: conduct
+            text: A way people are asked to behave toward a measure.
+            correct: true
+            feedback: "Read on and check. The verses speak to people about how to treat the measure."
+          - id: figure
+            text: An amount of water that each garden may use.
+            feedback: "Keep this guess, and look for an amount or a unit as you read."
+          - id: list
+            text: A list of the plants and animals that need care.
+            feedback: "Keep this guess, and see whether the three verses name any plant or animal."
+        unsure: "Guess one thing: will the verses give a number, or ask for a kind of behaviour?"
+        hint: "Make a prediction you can test against the words."
+
+  - id: read
+    title: Read the three verses
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:55:7-9"
+        teach_heading: What the verses say
+        teach: |
+          These verses say that God raised the sky and set the measure, so that people do not exceed the measure. They then ask people to observe the measure strictly and not to fall short of it. The lesson's question calls it the balance; the English shown here calls it the measure.
+        applies: |
+          Two limits appear: do not go beyond, and do not fall short. A course about care for land and water can take up this value of honest, careful measure. That step is an application of ours. The three verses do not mention water, soil, trees or animals.
+      - type: gloss
+        term: measure
+      - type: gloss
+        term: value
+      - type: gloss
+        term: stewardship
+      - type: text
+        text: |
+          Stewardship asks what care is owed. A verse can set a *value*, such as not overstepping a measure. It does not thereby supply a number about a particular river or field. Numbers need data: someone has to observe, count and record. Keep two sentences apart: what the verses ask, and what you have worked out about your own case.
+      - type: example
+        title: A worked example
+        setup: "An invented sentence: the verses prove that our pond is too low."
+        moves:
+          - { label: What the verses give, text: "A call not to exceed the measure and not to fall short of it." }
+          - { label: What they do not give, text: "Any level for this pond, or any reading from it." }
+          - { label: What would settle the level, text: "Measurements of the pond, taken and compared over time." }
+
+  - id: try
+    title: Stated or added?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Do the three verses themselves say this, or has a reader added it?
+        categories:
+          - { id: says, label: "The verses say it" }
+          - { id: added, label: "A reader added it" }
+        items:
+          - { id: i1, text: "God raised the sky.", category: says, feedback: "The first of the three verses says this." }
+          - { id: i2, text: "People should not fall short of the measure.", category: says, feedback: "The third verse says this." }
+          - { id: i3, text: "Each household may use a fixed number of buckets.", category: added, feedback: "No number or bucket appears in the verses." }
+          - { id: i4, text: "People should not exceed the measure.", category: says, feedback: "The second verse says this." }
+          - { id: i5, text: "Planting trees is the best way to keep the measure.", category: added, feedback: "It may be a good idea to weigh, but the verses do not mention trees." }
+        hint: "Ask whether you can point to it in the English under the verses."
+
+  - id: transfer
+    title: A new claim
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          An invented shopkeeper, Nabil, sells lentils by weight. A customer says that 55:7-9 has something to do with his scales, and also that it shows his scales are now wrong.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reply is accurate about both parts of the customer's claim?
+        options:
+          - id: both
+            text: The verses ask for care with the measure; only a test can show these scales.
+            correct: true
+            feedback: "Yes. You report the value and leave the fact about these scales to be checked."
+          - id: proved
+            text: The verses ask for care with the measure; so they show these scales are wrong.
+            feedback: "The first half is sound. A call to measure well tells you nothing about the state of one set of scales."
+          - id: none
+            text: The verses speak only of the sky; so they ask nothing of anyone who weighs.
+            feedback: "Read the second and third verses again: they are addressed to people and speak of the measure."
+        unsure: "Take the two parts one at a time. Which is a value and which is a fact about one object?"
+        hint: "Ask what you would have to do to learn whether these scales are wrong."
+        retry:
+          prompt: "An invented gardener says that 55:7-9 shows her rain barrel holds too much. Which reply is accurate?"
+          options:
+            - { id: check, text: "The verses set a value; measure the barrel and decide what it is for.", correct: true, feedback: "Yes. The fact needs measuring, and the choice needs reasons." }
+            - { id: agree, text: "The verses set a limit; so any barrel that is full holds too much.", feedback: "The verses give no amount for a barrel." }
+            - { id: drop, text: "The verses name no barrel; so measuring it has nothing to do with them.", feedback: "Care with measure can still be applied, as long as you say that the application is yours." }
+
+recall:
+  - { id: is-g10.u7.l25.r1, q: "What do verses 55:7-9 ask people to do with the measure?", a: "Not to exceed it, to observe it strictly, and not to fall short of it. The verses first say that God raised the sky and set the measure." }
+  - { id: is-g10.u7.l25.r2, q: "Why do these verses not settle an environmental figure?", a: "They give a value about the measure, not a number about any particular place. A number needs data." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed The verses say and I add. Place these: God set the measure; do not exceed it; do not fall short of it; my street should plant ten trees; our tap leaks. Then write one sentence saying what you would have to check about the tap. Answers: the first three belong under The verses say; the last two under I add.

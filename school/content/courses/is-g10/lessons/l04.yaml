@@ -1,0 +1,162 @@
+id: is-g10.u1.l4
+unit: is-g10.u1
+number: 4
+slug: what-we-do-not-know
+title: Where knowledge stops
+question: Does thinking have limits?
+outcome:
+  id: is-g10.u1.o4
+  can: say which of three things an honest "we do not know" covers, and what would or would not help
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: unknown, term: open question, plain: "a question not yet answered with good support" }
+  - { id: limit, term: limit, plain: "a point beyond which a method or a person cannot go" }
+  - { id: vouchsafed, term: vouchsafed, plain: "an old English word for granted or given" }
+sources: ["q:17:85", "q:17:36"]
+
+steps:
+  - id: open
+    title: The empty box on the chart
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Zaid, an invented student, fills in a chart about a lost kite. Under "Where did it go?" he has nothing. He does not like the gap, so he writes a confident answer: "A strong wind took it east."
+
+          He did not see the kite leave, and he did not check the wind.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A verse speaks of people asking about the Spirit. What do you expect about the answer it gives?
+        options:
+          - id: short
+            text: It gives a brief answer and says people have been given little knowledge.
+            correct: true
+            feedback: "Keep this in mind, then read the verse."
+          - id: full
+            text: It explains fully what the Spirit is, step by step, for every reader.
+            feedback: "Read the verse and check how much it says."
+          - id: none
+            text: It says that asking about such things is always forbidden to anyone.
+            feedback: "Check the verse for any such ban before keeping this idea."
+        unsure: "Guess whether a text might answer fully, briefly or not at all."
+        hint: "Ask how much a short verse can say, then compare your guess."
+
+  - id: read
+    title: Two verses on knowing
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:17:85"
+        teach_heading: A short answer
+        teach: |
+          They will ask about the Spirit. Prophet Muhammad is told to say that the Spirit is by command of his Lord, and that of knowledge people have been given only a little.
+        applies: |
+          The verse does not describe the Spirit further. Commentators have discussed what "the Spirit" means here, and this lesson does not settle it. It takes from the verse that some questions may be met with a short answer and an honest statement of little knowledge.
+      - type: source
+        ref: "q:17:36"
+        teach_heading: Do not fill the gap
+        teach: |
+          Do not follow what you have no knowledge of; hearing, sight and the heart will each be asked about.
+        applies: |
+          So a gap should not be filled with a guess and then followed as though it were known.
+      - type: gloss
+        term: unknown
+      - type: gloss
+        term: limit
+      - type: gloss
+        term: vouchsafed
+      - type: text
+        text: |
+          "We do not know" can mean different things. It helps to say which. *Not yet checked*: someone could find out. *Cannot be checked now*: the evidence is gone or out of reach. *Little given*: a source itself says that knowledge of it is small. These are this course's working labels, not terms from the verses. Saying "we do not know" does not stop thought; it says where thought now stands.
+      - type: example
+        title: A worked example
+        setup: "A claim: \"The old map was drawn in a hurry.\""
+        moves:
+          - { label: What is known, text: "A map with uneven lines." }
+          - { label: What is not known, text: "Why the lines are uneven. Haste is only a guess." }
+          - { label: Which kind, text: "Not yet checked, if notes by the maker could be searched; cannot be checked now, if none survive." }
+
+  - id: try
+    title: Name the gap
+    minutes: 5
+    blocks:
+      - type: sort
+        id: gaps
+        evidence: guided
+        prompt: Sort each gap. Use only what the sentence tells you.
+        categories:
+          - { id: yet, label: "Not yet checked" }
+          - { id: cant, label: "Cannot be checked now" }
+          - { id: little, label: "Little given, the source says" }
+        items:
+          - { id: a, text: "How many chairs are in the hall? Nobody has counted, though the hall is open.", category: yet, feedback: "Anyone could count them." }
+          - { id: b, text: "What did a note say before it was burned, with no copy and no one who read it?", category: cant, feedback: "The only source is gone and no one saw it." }
+          - { id: c, text: "What is the Spirit, beyond what 17:85 says about it and about human knowledge?", category: little, feedback: "The verse itself speaks of little knowledge." }
+          - { id: d, text: "Is the gate locked? Someone could walk over and try it.", category: yet, feedback: "One simple action would answer it." }
+          - { id: e, text: "What colour was a lost ribbon that no one saw, noted or kept?", category: cant, feedback: "Nothing is left that records it." }
+        hint: "Ask whether there is still something to look at, or whether a source itself speaks of the limit."
+
+  - id: repair
+    title: Honest is not the same as giving up
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone may say, "If some things stay unknown, thinking is pointless." That does not follow. The open gate can still be tried. And for a question about your own religious duty, the honest step is to ask a teacher or qualified scholar rather than guess.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: How should Zaid rewrite his answer about the kite?
+        options:
+          - id: honest
+            text: "\"I did not see it go; I could ask others and look around.\""
+            correct: true
+            feedback: "Yes. It says what he lacks and what he can try."
+          - id: sure
+            text: "\"The wind took it east; wind is the usual reason.\""
+            feedback: "A usual cause is not an observed one. It is still a guess."
+          - id: never
+            text: "\"No one can ever know where a kite has gone.\""
+            feedback: "Too strong. Someone may have seen it, or it may be found."
+        unsure: "Has anyone tried to look yet?"
+        hint: "Ask what would actually count as finding out."
+
+  - id: new
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: seed
+        evidence: independent
+        prompt: "In an invented garden, one pot of seeds did not sprout. No one has dug it up or tested the soil. Which statement is most honest?"
+        options:
+          - id: yet
+            text: We have not found out yet; we could check the soil and the seeds.
+            correct: true
+            feedback: "Yes. It names the gap as one that a check could fill."
+          - id: cold
+            text: The cold nights killed them; there is no need to look further.
+            feedback: "Cold is possible, but no one has checked. Do not close the question on a guess."
+          - id: ever
+            text: Why seeds fail is beyond what people can ever know.
+            feedback: "There are things to examine here, so this claims a limit that has not been shown."
+        unsure: "Is there anything left to look at in the pot?"
+        hint: "Ask whether the evidence still exists and could be examined."
+        retry:
+          prompt: "A diary page is torn out and burned; no copy exists and no one read it. Which statement is most honest about what was on it?"
+          options:
+            - { id: cant, text: "With nothing left to examine, we cannot now check it.", correct: true, feedback: "Yes. It names the reason the gap cannot be filled at present." }
+            - { id: guess, text: "It must have held something secret, or why burn it?", feedback: "That is a guess from the burning alone." }
+            - { id: soon, text: "We can certainly find it out with a careful enough look.", feedback: "Nothing remains to look at, so this promises too much." }
+
+recall:
+  - { id: is-g10.u1.l4.r1, q: "What does verse 17:85 say about the Spirit and about knowledge?", a: "The Spirit is by command of the Lord, and people have been given only a little knowledge." }
+  - { id: is-g10.u1.l4.r2, q: "Name three kinds of gap used in this lesson.", a: "Not yet checked; cannot be checked now; little given, as the source itself says. These are working labels." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three questions about an invented missing object. Label each gap "not yet", "cannot now" or "little given", and write one line saying what would or would not help. Use "little given" only if a source you can name says so. Self-check: did you fill any gap with a guess?

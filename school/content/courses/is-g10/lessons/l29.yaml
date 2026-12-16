@@ -1,0 +1,140 @@
+id: is-g10.u8.l29
+unit: is-g10.u8
+number: 29
+slug: facts-guesses-and-gaps-in-a-case
+title: Before you judge a case
+question: What is the case, and what do you actually know about it?
+outcome:
+  id: is-g10.u8.o1
+  can: separate what is known in a case from what is guessed and what is missing
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: fact, term: known fact, plain: "something the case actually shows or states, which you can point to" }
+  - { id: assumption, term: guess, plain: "something you supply yourself that the case does not show" }
+  - { id: gap, term: missing information, plain: "something you would need to know and the case does not tell you" }
+sources: ["q:17:36"]
+
+steps:
+  - id: open
+    title: The torn drum
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented music club lends a hand drum to Sami for a week. He brings it back on Friday. On Saturday a member finds a tear in the drum skin and says, "Sami broke it."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can a careful member say first, before knowing anything more?
+        options:
+          - id: found
+            text: A tear was found on Saturday, the day after Sami returned the drum.
+            correct: true
+            feedback: "Yes. This says what was found and when, and no more."
+          - id: sami
+            text: Sami tore the drum while he was looking after it at home that week.
+            feedback: "Perhaps he did, but the case does not show when the tear happened. Look at the gap between Friday and Saturday."
+          - id: other
+            text: Somebody at the club must have torn the drum after Sami brought it back.
+            feedback: "That is also possible, and also unshown. Clearing one person by blaming others is still a guess."
+        unsure: "Which words in the story can you point to?"
+        hint: "Ask what was seen, and by whom."
+
+  - id: read
+    title: Knowledge and its limit
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach: |
+          This verse tells the reader not to follow what they have no knowledge of. It says that the hearing, the sight and the heart will each be asked about.
+        applies: |
+          This lesson takes from it a habit for any analysis: do not state as known what you do not know. The verse does not give a method for sorting a case. The three headings below are the school's own tool.
+      - type: gloss
+        term: fact
+      - type: gloss
+        term: assumption
+      - type: gloss
+        term: gap
+      - type: text
+        text: |
+          A *bounded* analysis is one that says where it stops. It starts by sorting the case three ways.
+
+          Known facts come from the case itself. A report that someone said something is a fact about what was said. It does not yet show that the words are true.
+
+          Guesses often hide inside ordinary words. "Sami broke it" sounds like one fact, but it joins a tear, a person and a time.
+
+          Missing information is what would change your answer if you learned it. Listing it is part of the work, not a sign that you failed.
+      - type: example
+        title: A worked example
+        setup: "Sort the torn drum."
+        moves:
+          - { label: Known, text: "Sami had the drum for a week. It came back on Friday. A tear was found on Saturday." }
+          - { label: Guessed, text: "That Sami tore it, or that he did so carelessly." }
+          - { label: Missing, text: "Whether anyone checked the skin on Friday, and who handled the drum afterwards." }
+      - type: safety
+        title: Real accusations
+        text: |
+          This case is invented. If someone is accusing you or another person and it worries you, tell a parent, a teacher or another trusted adult. You do not need proof to ask for help.
+
+  - id: try
+    title: Sort the lines
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: "An invented reading room. Mina left a bag on a chair and it is gone. The desk log shows she signed out at 4. A friend says, \"A visitor took it.\" Nobody has checked the lost-property box."
+        categories:
+          - { id: known, label: "Known" }
+          - { id: guessed, label: "Guessed" }
+          - { id: missing, label: "Missing" }
+        items:
+          - { id: a, text: "The desk log shows Mina signed out at 4.", category: known, feedback: "The log shows this." }
+          - { id: b, text: "A friend says a visitor took the bag.", category: known, feedback: "It is known that the friend said it. That does not show a visitor took it." }
+          - { id: c, text: "A visitor carried the bag away.", category: guessed, feedback: "Nothing in the case shows this." }
+          - { id: d, text: "Whether the bag is in the lost-property box.", category: missing, feedback: "Nobody has looked, and the answer would matter." }
+          - { id: e, text: "Mina was careless with her things.", category: guessed, feedback: "This judges a person from one missing bag." }
+        hint: "Ask whether the case shows it, someone supplies it, or nobody has found out."
+
+  - id: apply
+    title: A new case
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          At an invented bicycle shed, a lamp is missing from a bike. A note on the shed door says the door was found open this morning.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence keeps known, guessed and missing properly apart?
+        options:
+          - id: apart
+            text: The lamp is gone and a note reports an open door; when it went is not known.
+            correct: true
+            feedback: "Yes. It states what is there and marks what is unknown."
+          - id: thief
+            text: The lamp is gone because the open door let someone in during the night.
+            feedback: "This joins two things with a cause the case never shows."
+          - id: nothing
+            text: Nothing at all can be said, since nobody saw what happened to the lamp.
+            feedback: "Some things can be said: the lamp is missing and a note reports an open door."
+        unsure: "Try saying each part and asking where in the story it comes from."
+        hint: "Watch for a joining word that claims a cause."
+        retry:
+          prompt: "A second note says the lamp was on the bike at 7 yesterday evening. What can now be added?"
+          options:
+            - { id: window, text: "If that note is right, the lamp went after 7 yesterday evening.", correct: true, feedback: "Yes. It narrows the time and keeps the condition that the note is right." }
+            - { id: night, text: "The lamp was taken at night while the door was standing open.", feedback: "Neither the time of night nor the link with the door is shown." }
+            - { id: who, text: "The person who wrote the second note knows who took it.", feedback: "Seeing a lamp at 7 does not show who took it later." }
+
+recall:
+  - { id: is-g10.u8.l29.r1, q: "What are the three headings for sorting a case?", a: "Known facts, guesses and missing information." }
+  - { id: is-g10.u8.l29.r2, q: "What does Qur'an 17:36 tell a person not to follow?", a: "What they have no knowledge of. It adds that the hearing, sight and heart will each be asked about." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a short case about a lost or damaged object in an invented club. Draw three columns: Known, Guessed, Missing. Put at least two lines in each. Then check: can you point to the case for every line under Known?

@@ -1,0 +1,138 @@
+id: is-g10.u3.l9
+unit: is-g10.u3
+number: 9
+slug: ibn-rushd-question-about-philosophy
+title: Ibn Rushd puts a question to the law
+question: What question did Ibn Rushd ask about philosophy and the law?
+outcome:
+  id: is-g10.u3.o1
+  can: restate the question Ibn Rushd asked about philosophy and the answer he argued for
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: philosophy, term: philosophy, plain: "as Ibn Rushd used it here: looking at what exists and reflecting on how it points to its Maker" }
+  - { id: demonstration, term: demonstration, plain: "a strict proof that goes step by step from sure starting points to a conclusion" }
+  - { id: figurative, term: figurative interpretation, plain: "reading a wording in a sense other than its most obvious one" }
+sources: ["w:ibn-rushd-fasl-al-maqal", "q:7:185", "q:88:17-18"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented study circle, Nadim says that a serious believer should leave philosophy alone. Rima says the matter has to be asked properly first: what does the revealed law itself say about studying it?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Ibn Rushd, who died in 1198 CE, asked about this from the side of the law. What answer do you expect he argued for?
+        options:
+          - id: commanded
+            text: The law urges this study, and asks it of those able to do it.
+            correct: true
+            feedback: "That is the answer he argued for. Read on to see how he got there and what he meant by philosophy."
+          - id: forbidden
+            text: The law forbids this study, because revelation already gives enough.
+            feedback: "Some people have been wary of philosophy, but this is not what Ibn Rushd argued. Read how he connects it to verses about reflecting."
+          - id: silent
+            text: The law says nothing about this study, so each person just chooses.
+            feedback: "He did not treat the law as silent. He pointed to verses that call people to look and reflect."
+        unsure: "Think about verses that ask people to look at the world. What might a scholar draw from them?"
+        hint: "Ask what a text that says look and reflect would suggest about studying what you see."
+  - id: read
+    title: His question and his answer
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          Ibn Rushd wrote a short book called *Fasl al-Maqal*, the Decisive Treatise. He opens with a question asked from the standpoint of the law: is the study of philosophy and logic permitted, forbidden, or commanded, whether recommended or obligatory?
+      - type: gloss
+        term: philosophy
+      - type: text
+        text: |
+          He argued that philosophy, in this sense, is something the law urges. He cites verses that call for reflection. He says it is at least recommended, and he argues that the law makes it obligatory for those able to do it.
+      - type: source
+        ref: "q:7:185"
+        teach: |
+          This verse asks whether people have not considered the kingdom of the heavens and the earth and what God has created, and that their own appointed end may be near.
+        applies: Ibn Rushd cites it as a call to reflect.
+      - type: source
+        ref: "q:88:17-18"
+        teach: |
+          These two verses ask whether people will not look at how the camels are created and how the sky is raised.
+      - type: text
+        text: |
+          Then comes a second step. He held that *demonstration* does not lead to opposing what the law brings, because truth does not contradict truth; it agrees with it and bears witness to it. Where the outward wording of a text seems to differ from what has been demonstrated, he held that it should be given a *figurative interpretation*, within the rules of the Arabic language.
+      - type: gloss
+        term: demonstration
+      - type: gloss
+        term: figurative
+      - type: text
+        text: |
+          Others disagreed with philosophers on some questions. Al-Ghazali, for one, had disputed them. This lesson reports Ibn Rushd's argument and gives no verdict.
+      - type: example
+        title: A worked restatement
+        setup: "A pupil writes: Ibn Rushd said philosophy beats religion."
+        moves:
+          - { label: What is wrong, text: "He did not set them against each other. He argued that the law itself urges the study." }
+          - { label: A fair version, text: "Ibn Rushd argued that the law urges philosophy, and that demonstration does not oppose what the law brings." }
+      - type: more
+        title: Where this comes from
+        source: "w:ibn-rushd-fasl-al-maqal"
+        text: |
+          In the edition of Muhammad Imara, the question is on page 21, the appeal to verses on pages 21 and 22, and the argument that truth does not contradict truth on pages 31 and 32. The lesson restates these pages in its own words.
+  - id: try
+    title: Put the argument in order
+    minutes: 5
+    blocks:
+      - type: order
+        id: steps-of-argument
+        evidence: guided
+        prompt: Put the steps in the order this lesson followed.
+        items:
+          - { id: ask, text: "He asks what the law says about studying philosophy." }
+          - { id: urge, text: "He argues that the law urges this study, citing verses on reflection." }
+          - { id: agree, text: "He holds that demonstration does not oppose what the law brings." }
+          - { id: read, text: "Where wording seems to differ, he reads it figuratively within Arabic rules." }
+        orders:
+          - [ask, urge, agree, read]
+        why: "The question comes first, then the answer with its verses. The claim that truth does not contradict truth supports the last step, which says what to do when wording seems to differ."
+        hint: "Start with the question. The last step only makes sense after the claim that the two cannot really clash."
+  - id: apply
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: restate
+        evidence: independent
+        prompt: An invented poster says Ibn Rushd held that any clear wording must be dropped whenever someone has a new idea. Which correction is fair?
+        options:
+          - id: proof
+            text: He spoke of demonstration, a strict proof, and kept within the rules of Arabic.
+            correct: true
+            feedback: "Yes. The trigger he named is demonstration, not any new idea, and the reading stays inside the rules of the language."
+          - id: never
+            text: He held that the wording of a text is never read in any other sense.
+            feedback: "He did allow figurative interpretation in one situation. Look again at what brings it in."
+          - id: popular
+            text: He held that the sense most people prefer should decide the reading.
+            feedback: "Nothing in his argument as given here turns on what most people prefer. Ask what kind of support he required."
+        unsure: "What had to be present before he read a wording figuratively?"
+        hint: "Ask what kind of support he required, and what limit the reading had to stay within."
+        retry:
+          prompt: "Another one. A speaker says Ibn Rushd thought the study was open to anyone, with no condition. Which reply fits what the lesson reports?"
+          options:
+            - { id: able, text: "He argued it was obligatory for those able to do it.", correct: true, feedback: "Yes. The condition of ability is part of what he argued." }
+            - { id: nobody, text: "He argued that nobody at all should take it up.", feedback: "He argued the opposite: the law urges it. The question is about who is able." }
+            - { id: scholars, text: "He argued it was only permitted, never encouraged.", feedback: "He said it was at least recommended, which is more than merely permitted." }
+
+recall:
+  - { id: is-g10.u3.l9.r1, q: "What question did Ibn Rushd ask at the start of Fasl al-Maqal?", a: "From the standpoint of the law, is the study of philosophy and logic permitted, forbidden or commanded (recommended or obligatory)?" }
+  - { id: is-g10.u3.l9.r2, q: "What did he hold about demonstration and the law?", a: "That demonstration does not lead to opposing what the law brings, because truth does not contradict truth. Where outward wording seems to differ, it is read figuratively within the rules of Arabic." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into two halves. On the left write Ibn Rushd's question in your own words. On the right write his answer in three sentences: what the law urges, for whom, and what he did when wording seemed to differ from demonstration. Check each sentence against the lesson and cross out anything it does not say.

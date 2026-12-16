@@ -1,0 +1,246 @@
+id: is-g10.u3
+number: 3
+slug: unit-3
+title: Philosophers, critics and what science can be asked
+question: How did Muslims argue about philosophy and natural knowledge?
+intro: |
+  Ibn Rushd asked what the law says about studying philosophy. Al-Ghazali accepted the proofs of mathematics and warned of two harms. A report about date palms tells a command from an opinion. You end by naming the kind of answer a question needs, and by putting four scholars on a timeline.
+lessons: [is-g10.u3.l9, is-g10.u3.l10, is-g10.u3.l11, is-g10.u3.l12]
+likely_error: "Treating a verse as a science textbook, or thinking that science answers what to do."
+repair: "Name the kind of question first: what is the case, what a text says, or what ought to be done. Each needs its own support."
+summary_points:
+  - "Ibn Rushd argued that the law urges philosophy for those able, and that demonstration does not oppose what the law brings."
+  - "Al-Ghazali held that mathematics carries no religious matter either way, and warned against stretching it or denying it."
+  - "A report in Sahih Muslim tells a command about religion from an opinion of Prophet Muhammad's own on a practical matter."
+  - "A measurement, a reading of a text and a decision are different kinds of answer."
+  - "Dates show the order in which scholars died, not who influenced whom or who was right."
+key_visual: is-g10-u3-question-kinds
+handout:
+  title: Four scholars on a line
+  task: |
+    Draw a line across a sheet and mark four death dates: al-Maturidi 944 CE (333 AH), al-Ghazali 1111 CE (505 AH), Ibn Rushd 1198 CE (595 AH), Ibn Taymiyya 1328 CE (728 AH). Under each, write one sentence of what he argued, using your lessons. At the foot, write one sentence on what the dates do not show.
+  needs: Paper, a pen and a ruler if you have one.
+investigation:
+  id: is-g10.u3.inv
+  title: A chronology of four scholars
+  minutes: 30
+  brief: "Put four scholars from units 2 and 3 in date order, record what each argued in his own terms, and say what the dates cannot tell you."
+  steps:
+    - id: cards
+      title: Read the four cards
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            These cards restate what the course has drawn from each scholar's work. They are in no date order.
+        - type: inspect
+          id: cards
+          prompt: Open each card and note the date.
+          clues:
+            - { id: rushd, label: "Ibn Rushd", reveal: "Died 595 AH (1198 CE). Argued that the law urges philosophy for those able, and that demonstration does not oppose what the law brings." }
+            - { id: maturidi, label: "al-Maturidi", reveal: "Died 333 AH (944 CE). Following others without proof excuses nobody. Religion is known by two roots, transmitted report and reason." }
+            - { id: taymiyya, label: "Ibn Taymiyya", reveal: "Died 728 AH (1328 CE). Whoever goes against sound report has also gone against clear reason. Messengers report what reason cannot find alone, not what it knows to be impossible." }
+            - { id: ghazali, label: "al-Ghazali", reveal: "Died 505 AH (1111 CE). Mathematics has no religious matter either way and its proofs cannot be denied once understood; he warned of two harms." }
+    - id: order
+      title: Put them in order
+      minutes: 7
+      blocks:
+        - type: order
+          id: line
+          evidence: guided
+          prompt: Order the four scholars by the date of death, earliest first.
+          items:
+            - { id: o-ghazali, text: "al-Ghazali" }
+            - { id: o-taymiyya, text: "Ibn Taymiyya" }
+            - { id: o-maturidi, text: "al-Maturidi" }
+            - { id: o-rushd, text: "Ibn Rushd" }
+          orders:
+            - [o-maturidi, o-ghazali, o-rushd, o-taymiyya]
+          why: "The cards give 333 AH, 505 AH, 595 AH and 728 AH. In CE these are 944, 1111, 1198 and 1328."
+          hint: "Read the year on each card and begin with the smallest."
+    - id: write
+      title: Write the chronology
+      minutes: 15
+      blocks:
+        - type: example
+          title: A worked line
+          setup: "One line of a chronology, for an invented scholar."
+          moves:
+            - { label: Date, text: "Died 400 AH." }
+            - { label: What he argued, text: "He argued that a claim should come with its support." }
+            - { label: What the date does not show, text: "Whether anyone read him or agreed with him." }
+        - type: teachback
+          id: chronology
+          prompt: "Write your chronology: four dated lines with one sentence each on what the scholar argued, then one sentence on what the dates do not show."
+          model: |
+            944 CE: al-Maturidi argued that following others without proof excuses nobody. 1111 CE: al-Ghazali accepted the proofs of mathematics and warned of two harms. 1198 CE: Ibn Rushd argued that the law urges philosophy for those able. 1328 CE: Ibn Taymiyya held that sound report and clear reason do not oppose each other. The dates do not show who influenced whom, or which argument is right.
+          criteria:
+            - "The four are in date order, each with a year."
+            - "Each sentence reports the scholar's own claim and does not rank him."
+            - "The last sentence names something the dates cannot show."
+        - type: choice
+          id: inference
+          evidence: independent
+          prompt: "Someone says: Ibn Taymiyya died last of the four, so his view replaced the others. Is this a fair inference?"
+          options:
+            - id: no-replace
+              text: No. A later date shows order, not whether others gave up their views.
+              correct: true
+              feedback: "Yes. Order in time is not a verdict, and nothing on the cards shows that anyone's view was replaced."
+            - id: yes-later
+              text: Yes. The latest scholar always settles what earlier ones had debated.
+              feedback: "A date cannot settle a debate. Ask what evidence would show that others changed their view."
+            - id: yes-most
+              text: Yes. He had read more books than the others, being the latest of them.
+              feedback: "The cards say nothing about what he read. A date alone shows neither that nor agreement."
+          unsure: "What does a year of death tell you, and what does it leave out?"
+          hint: "Ask what kind of evidence would show that one view replaced another."
+          retry:
+            prompt: "Another one. Someone says al-Maturidi came first, so the other three copied him. Is this fair?"
+            options:
+              - { id: no-copy, text: "No. Coming earlier does not show that later ones copied him.", correct: true, feedback: "Yes. Influence needs its own evidence, such as a later writer naming or discussing an earlier one." }
+              - { id: yes-copy, text: "Yes. An earlier writer must be the source of all later ideas.", feedback: "Earlier does not mean source. Influence has to be shown." }
+              - { id: yes-same, text: "Yes. All four were Muslims, so their ideas must be copies.", feedback: "Sharing a religion does not show copying, and these four argued different things." }
+  product: "A dated chronology of four scholars, each with his argument, and one sentence on what the dates do not show."
+  self_check:
+    - "My four scholars are in date order with a year for each."
+    - "Each line says what the scholar argued, not who was best."
+    - "I wrote what the dates cannot show."
+  paper: "Copy the four cards onto slips of paper. Lay them in date order, then write the chronology underneath. The unit handout sets out the same task for printing."
+checks:
+  a:
+    id: is-g10.u3.ca
+    title: Check A
+    items:
+      - id: is-g10.u3.ca.1
+        goal: is-g10.u3.o1
+        kind: recall
+        rationale: "Recall of the question and answer of Ibn Rushd, lesson 9."
+        type: choice
+        prompt: "What did Ibn Rushd argue about studying philosophy, asked from the standpoint of the law?"
+        options:
+          - { id: urged, text: "The law urges it, and asks it of those able.", correct: true, feedback: "Yes. He said it is at least recommended and argued it is obligatory for the able." }
+          - { id: banned, text: "The law forbids it, since it leads to doubt.", feedback: "That is not his argument. He appealed to verses that ask people to reflect." }
+          - { id: free, text: "The law ignores it, so it is a free choice.", feedback: "He did not treat the law as silent. He argued that it speaks to the question." }
+        unsure: "Think of the verses he pointed to. What did they ask people to do?"
+        hint: "Recall what kind of verses he cited and what he concluded from them."
+      - id: is-g10.u3.ca.2
+        goal: is-g10.u3.o2
+        kind: meaning
+        rationale: "Meaning of 'no religious matter' from lesson 10."
+        type: choice
+        prompt: "Al-Ghazali wrote that mathematics has no religious matter in it either way. What does this mean?"
+        options:
+          - { id: neither, text: "Religion does not affirm its results and does not deny them.", correct: true, feedback: "Yes. It stands on its own proofs." }
+          - { id: useless, text: "Mathematics is of no use to any person who holds a religion.", feedback: "The phrase is about whether religion affirms or denies it, not about usefulness." }
+          - { id: opposed, text: "Mathematics and religion are opposed, so one must give way.", feedback: "He warned against this: denying sound science in religion's name harms religion." }
+        unsure: "Read the words either way. Which two ways could there be?"
+        hint: "Ask what the two ways are that religion might treat a claim."
+      - id: is-g10.u3.ca.3
+        goal: is-g10.u3.o3
+        kind: source
+        show: "h:muslim-2362"
+        rationale: "Source use from lesson 11: keeping to what the report says."
+        type: choice
+        prompt: "A speaker says the report shown teaches that no saying of Prophet Muhammad about daily life needs to be taken. What is the fair reply?"
+        options:
+          - { id: limit, text: "The report does not give that rule; it speaks of his opinion in one matter.", correct: true, feedback: "Yes. It tells a command about religion from an opinion of his own, and does not sort all sayings about daily life." }
+          - { id: agree, text: "The report does give that rule, because farming belongs to daily life.", feedback: "One case about palms does not sort every saying about daily life." }
+          - { id: reject, text: "The report cannot be used at all, because it concerns only palm trees.", feedback: "It can be used. It gives a distinction; the question is how far it goes." }
+        unsure: "What two kinds of saying does the report name? Does it list every saying under them?"
+        hint: "Compare the speaker's claim with the two kinds of saying in the report. What does the claim add?"
+      - id: is-g10.u3.ca.4
+        goal: is-g10.u3.o4
+        kind: apply
+        rationale: "Application of lesson 12: naming the kind of question."
+        type: sort
+        prompt: "A rooftop garden is in trouble. Sort each question by the kind of answer it needs."
+        categories:
+          - { id: measure, label: "Measure or observe" }
+          - { id: text, label: "Read a text" }
+          - { id: act, label: "Decide what to do" }
+        items:
+          - { id: s1, text: "How hot does the soil get at noon?", category: measure, feedback: "A reading taken from the soil answers this." }
+          - { id: s2, text: "What exactly does verse 16:43 say?", category: text, feedback: "You answer by reading the passage." }
+          - { id: s3, text: "Should we move the pots into shade?", category: act, feedback: "This asks what to do and needs facts and judgement." }
+          - { id: s4, text: "How many leaves have turned brown?", category: measure, feedback: "Counting the leaves answers it." }
+        hint: "Ask what you would do to find each answer: check the thing, open a text, or weigh a choice."
+      - id: is-g10.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: a measurement does not decide what to do."
+        type: choice
+        prompt: "An invented reading club finds that attendance fell by half after it moved to evenings. A member says the number shows they must move back. What should the club add?"
+        options:
+          - { id: weigh, text: "A look at why it fell and what is fair to the members who can now come.", correct: true, feedback: "Yes. The number is a fact to use. The decision needs reasons and values as well." }
+          - { id: twice, text: "A second count next week, which would then settle the matter by itself.", feedback: "A second count may help check the number, but a number still does not decide." }
+          - { id: none, text: "Nothing more, since a fall of half already holds the decision inside it.", feedback: "The number says what happened. It does not say what the club ought to do." }
+        unsure: "What does the number tell you, and what does it leave open?"
+        hint: "Ask what was measured and what is being claimed to follow from it."
+  b:
+    id: is-g10.u3.cb
+    title: Check B
+    items:
+      - id: is-g10.u3.cb.1
+        goal: is-g10.u3.o3
+        kind: recall
+        rationale: "Recall of the second account of the date palms, lesson 11."
+        type: choice
+        prompt: "In the second account of the date palms, what does Prophet Muhammad tell the people?"
+        options:
+          - { id: know, text: "That they know the affairs of their world better.", correct: true, feedback: "Yes. This is the point of the second account." }
+          - { id: stop, text: "That they should never pollinate their palms again.", feedback: "The account as given here says nothing of the kind. It points to what the people know about their own work." }
+          - { id: ask, text: "That every farming choice must first be put to him.", feedback: "The account points the other way, to what the people know about their own work." }
+        unsure: "Who knew the work of growing dates?"
+        hint: "Think about who had the skill the matter required."
+      - id: is-g10.u3.cb.2
+        goal: is-g10.u3.o2
+        kind: meaning
+        rationale: "Meaning of al-Ghazali's first warning, lesson 10."
+        type: choice
+        prompt: "Which example shows what al-Ghazali meant by the first harm that can come from mathematics?"
+        options:
+          - { id: carried, text: "A reader admires exact calculations and so accepts all the author's other views.", correct: true, feedback: "Yes. Precision in one field is carried over to views that need their own support." }
+          - { id: denied, text: "A preacher denies a proven calculation in order to defend the faith he holds.", feedback: "That is the second harm. The first is about trusting too much." }
+          - { id: skipped, text: "A pupil finds the calculations hard and so gives up studying them altogether.", feedback: "That may be a pity, but it is not one of the two harms he named." }
+        unsure: "Which harm is about trusting too much, and which about rejecting?"
+        hint: "The first harm concerns what a person is led to believe after being impressed. Which example does that?"
+      - id: is-g10.u3.cb.3
+        goal: is-g10.u3.o1
+        kind: source
+        show: "q:88:17-18"
+        rationale: "Source use from lesson 9: what Ibn Rushd drew from a verse, without adding."
+        type: choice
+        prompt: "Ibn Rushd cites verses like these. Which use of them matches his argument?"
+        options:
+          - { id: reflect, text: "As a call to look at what exists and reflect on it.", correct: true, feedback: "Yes. He read such verses as urging reflection." }
+          - { id: facts, text: "As a list of the facts about camels and the sky.", feedback: "The verses ask people to look. They do not set out a list of findings." }
+          - { id: ban, text: "As a warning that looking too closely is unsafe.", feedback: "The verses ask people to look, so they cannot warn them off it." }
+        unsure: "What are the people being asked to do in these verses?"
+        hint: "Read the verses for what they ask people to do, then ask what study that would support."
+      - id: is-g10.u3.cb.4
+        goal: is-g10.u3.o4
+        kind: apply
+        rationale: "Application of lesson 12: what a text can be asked."
+        type: choice
+        prompt: "A bakery worker asks which of these a reading of verse 17:36 can answer. Which one?"
+        options:
+          - { id: says, text: "What the verse tells its reader not to follow.", correct: true, feedback: "Yes. That is a question about what the text says." }
+          - { id: flour, text: "How much flour is left in the sack this morning.", feedback: "Only looking in the sack can tell you that." }
+          - { id: oven, text: "What temperature the oven reached last night.", feedback: "This needs a record or a reading of the oven, not a passage." }
+        unsure: "Which question could be answered by reading alone?"
+        hint: "For each question, ask where the answer is kept: in a passage, or in the thing itself."
+      - id: is-g10.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: a verse is not asked for a figure it does not give."
+        type: choice
+        prompt: "An invented post says a verse about not being wasteful settles that a household may use exactly ten buckets of water a day. What is the fair comment?"
+        options:
+          - { id: number, text: "The value may come from the verse, but the number needs its own support.", correct: true, feedback: "Yes. A figure has to be found by checking what is used and needed, and weighed by someone able to." }
+          - { id: proven, text: "The number is proven by the verse, so no count of any water is needed.", feedback: "The post gives no words of the verse that name a number. Ask where ten came from." }
+          - { id: drop, text: "The verse says nothing that matters here, so it should be left out.", feedback: "A value against waste can matter here. The mistake is asking it for a figure." }
+        unsure: "Where did the number ten come from?"
+        hint: "Separate the value from the figure, and ask what supports each one."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

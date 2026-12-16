@@ -1,0 +1,243 @@
+id: is-g10.u7
+number: 7
+slug: unit-7
+title: Care for the earth
+question: How can stewardship of land, water and living things be described from the sources?
+intro: |
+  Sources can set values about measure, waste and care for living things. In this unit you read verses and reports, meet two institutions for pasture and lasting gifts, and keep apart what a source says from what your own evidence would have to show.
+lessons: [is-g10.u7.l25, is-g10.u7.l26, is-g10.u7.l27, is-g10.u7.l28]
+likely_error: "Thinking that a verse proves a modern environmental figure."
+repair: "A verse sets a value; numbers need data. Say what the source asks, then say what would have to be measured before anyone claims an amount."
+summary_points:
+  - "Verses 55:7-9 ask people not to exceed the measure and not to fall short of it."
+  - "Verses 6:141 and 7:31 allow eating and drinking and warn against being prodigal."
+  - "Two reports speak of charity when others eat from what a Muslim plants, and of reward for care of living creatures."
+  - "A hima reserves pasture under reported conditions; a waqf holds property while its yield benefits those named."
+  - "A source can give a value. A number about a place needs data."
+key_visual: is-g10-u7-value-and-measure
+handout:
+  title: Value, data, choice
+  task: |
+    Invent a shared garden or kitchen. Draw three columns. In the first write one value from this unit and its source. In the second write what you would have to measure, how often and with what. In the third write one choice you might make once you had the numbers, and say that it is your own choice. Finally, write one sentence about something your numbers still could not tell you.
+  needs: Paper, a pen and a ruler if you like.
+investigation:
+  id: is-g10.u7.inv
+  title: A water-and-waste audit plan
+  minutes: 30
+  brief: "The invented Juniper Lane community garden wants to waste less water and less produce. Write a plan that says what to measure, without inventing any results."
+  steps:
+    - id: file
+      title: Read the file
+      minutes: 6
+      blocks:
+        - type: story
+          text: |
+            Juniper Lane is an invented community garden. Members water from a shared tank and sometimes leave ripe vegetables unpicked.
+        - type: inspect
+          id: notes
+          prompt: Open each note and read it slowly.
+          clues:
+            - { id: tank, label: The tank, reveal: "A member writes: the tank seemed to empty quickly last month. Nobody recorded the level." }
+            - { id: veg, label: The vegetables, reveal: "A member writes: I saw soft courgettes left on the ground." }
+            - { id: hose, label: The hose, reveal: "A member writes: the hose joint drips. I have not timed how much." }
+    - id: sort
+      title: Known or to be measured
+      minutes: 8
+      blocks:
+        - type: sort
+          id: known
+          evidence: guided
+          prompt: Do the notes report this, or does it still need measuring?
+          categories:
+            - { id: noted, label: "A note reports it" }
+            - { id: measure, label: "Still needs measuring" }
+          items:
+            - { id: s1, text: "A member saw soft courgettes on the ground.", category: noted, feedback: "The vegetable note says this." }
+            - { id: s2, text: "How many litres the hose joint loses in a day.", category: measure, feedback: "Nobody has timed it." }
+            - { id: s3, text: "The hose joint drips.", category: noted, feedback: "The hose note says this." }
+            - { id: s4, text: "How much the tank level falls in a week.", category: measure, feedback: "Nobody recorded the level." }
+            - { id: s5, text: "How much produce is left unpicked each week.", category: measure, feedback: "One sighting is not a count." }
+          hint: "Ask whether a note states it or only raises the question."
+    - id: plan
+      title: Write the plan
+      minutes: 16
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "An invented school kitchen wants to waste less bread."
+          moves:
+            - { label: Value and source, text: "Eat and drink, but do not be prodigal (7:31)." }
+            - { label: What to measure, text: "Loaves made and loaves left over each day for two weeks." }
+            - { label: What it cannot show, text: "Why people left bread. Someone would need to ask." }
+        - type: teachback
+          id: plan
+          prompt: "Write or say your Juniper Lane plan in four parts: a value with its source; two or three things to measure, how and how often; who would be told; and what the plan cannot show."
+          model: |
+            Value: eat and drink but do not be prodigal (7:31). Measure the tank level each Monday, time the drip into a marked jug once, and weigh unpicked vegetables each week for a month. Share the figures at a members' meeting. The plan cannot show why vegetables were left or what the figures would be in another season.
+          criteria:
+            - "It names a value and the source, without turning it into a number."
+            - "It says what to measure, how and how often."
+            - "It states at least one limit of the plan."
+        - type: choice
+          id: claim
+          evidence: independent
+          prompt: "Before any measuring, a member proposes a sign: our garden wastes half its water, against 55:7-9. What should you do with it?"
+          options:
+            - id: hold
+              text: Remove the figure until someone has measured, and keep the value apart.
+              correct: true
+              feedback: "Yes. The verses speak of measure, and no note or record shows a half."
+            - id: keep
+              text: Keep the figure, since the verses about measure support the amount.
+              feedback: "The verses ask for care with measure. They give no amount for this tank."
+            - id: swap
+              text: Keep the figure but cite 7:31, since that verse speaks of waste.
+              feedback: "Changing the verse does not supply a measurement."
+          unsure: "Where would a figure like this have to come from?"
+          hint: "Ask which part of the sign comes from a source and which from counting."
+          retry:
+            prompt: "Later, a member measures: the drip fills one jug in an hour. What may the sign say?"
+            options:
+              - { id: stated, text: "The drip filled one jug in one hour on the day we timed it.", correct: true, feedback: "Yes. It reports exactly what was measured and when." }
+              - { id: always, text: "The drip loses the same amount every hour of the whole year.", feedback: "One timing does not show that the rate stays the same." }
+              - { id: verse, text: "A verse shows that the drip loses one jug in every hour.", feedback: "The figure comes from the timing, not from a verse." }
+  product: "A written audit plan for Juniper Lane: a sourced value, things to measure, who is told and what stays unknown."
+  self_check:
+    - "I named a value and said where it comes from."
+    - "I did not invent any result."
+    - "Each thing to measure has a way and a frequency."
+    - "I said what the plan cannot show."
+  paper: "Copy the three notes onto slips. Make two piles, reported and to be measured. Then draw a small table with columns for what, how, how often and limit."
+checks:
+  a:
+    id: is-g10.u7.ca
+    title: Check A
+    items:
+      - id: is-g10.u7.ca.1
+        goal: is-g10.u7.o1
+        kind: recall
+        rationale: "Recall of what 55:7-9 asks, from lesson 25."
+        type: choice
+        prompt: "What do verses 55:7-9 ask people to do with the measure?"
+        options:
+          - { id: keep, text: "Neither exceed it nor fall short of it.", correct: true, feedback: "Yes. Both limits are named." }
+          - { id: raise, text: "Raise it a little each year in turn.", feedback: "The verses speak of not exceeding it. Nothing is said about raising it." }
+          - { id: spare, text: "Give more than it, to be generous.", feedback: "Going beyond the measure is what the second verse warns against." }
+        unsure: "Recall the two warnings in the three verses."
+        hint: "There are two directions a person can go wrong. Which answer covers both?"
+      - id: is-g10.u7.ca.2
+        goal: is-g10.u7.o4
+        kind: meaning
+        rationale: "Meaning of waqf, from lesson 28."
+        type: choice
+        prompt: "Someone says a fountain is a waqf. What does the word tell you about the property behind it?"
+        options:
+          - { id: held, text: "It is held, and its yield serves those named.", correct: true, feedback: "Yes. The property stays and the yield is used." }
+          - { id: ruler, text: "It is pasture that a ruler keeps for herds.", feedback: "That describes a hima." }
+          - { id: share, text: "It is sold in turn and the price given away.", feedback: "A waqf as reported cannot be sold." }
+        unsure: "What stays, and what is given out?"
+        hint: "Ask what happens to the property itself and to what it brings in."
+      - id: is-g10.u7.ca.3
+        goal: is-g10.u7.o3
+        kind: source
+        show: "h:bukhari-2320"
+        rationale: "Keeping to a report's content, from lesson 27."
+        type: choice
+        prompt: "Read this report. Which sentence stays within it?"
+        options:
+          - { id: eat, text: "What an animal eats from a Muslim's crop can count as charity.", correct: true, feedback: "Yes. Animals are among those named." }
+          - { id: sell, text: "What a planter sells from a crop can count as charity.", feedback: "The report speaks of eating from it, not selling." }
+          - { id: size, text: "What counts as charity grows with the size of the crop.", feedback: "The report says nothing about size." }
+        unsure: "Look at who does what with the planting."
+        hint: "For each sentence ask whether every part of it is in the report."
+      - id: is-g10.u7.ca.4
+        goal: is-g10.u7.o2
+        kind: apply
+        rationale: "Applying the warning against waste, from lesson 26."
+        type: choice
+        prompt: "An invented family has good leftover stew. Which choice applies the warning in 7:31 most directly?"
+        options:
+          - { id: keep, text: "Keep it safely to eat tomorrow.", correct: true, feedback: "Yes. Food that can be used is not lost." }
+          - { id: bin, text: "Throw it out to clear the pot tonight.", feedback: "Usable food would be lost." }
+          - { id: more, text: "Cook a fresh pot and leave this one.", feedback: "The stew would be left while more is made." }
+        unsure: "Which choice loses food that could still be used?"
+        hint: "Follow the food in each case. Where does it end up?"
+      - id: is-g10.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: a verse as a source of figures."
+        type: choice
+        prompt: "An invented leaflet says a verse shows that rivers have lost a third of their fish. Which revision is accurate?"
+        options:
+          - { id: split, text: "Name the value a verse gives, and cite data for any figure.", correct: true, feedback: "Yes. Value and figure each need their own support." }
+          - { id: verse, text: "Name a second verse, so that the figure has more support.", feedback: "Adding verses does not create a count." }
+          - { id: drop, text: "Drop the verse, since values have no place beside figures.", feedback: "A value can stand beside data when each is labelled." }
+        unsure: "Which part of the claim is a count, and where could a count come from?"
+        hint: "Ask what kind of support a number needs."
+  b:
+    id: is-g10.u7.cb
+    title: Check B
+    items:
+      - id: is-g10.u7.cb.1
+        goal: is-g10.u7.o4
+        kind: recall
+        rationale: "Recall of the hima conditions, from lesson 28."
+        type: choice
+        prompt: "Which is one of the conditions the museum's records report for a ruler's hima?"
+        options:
+          - { id: small, text: "It is small and not private property.", correct: true, feedback: "Yes. Both are reported conditions." }
+          - { id: own, text: "It is the ruler's own private grazing.", feedback: "The records say it is not private property and the ruler may not keep it for himself." }
+          - { id: wide, text: "It is as wide as the ruler wishes it.", feedback: "The records report that it is small." }
+        unsure: "Recall who it serves and how large it may be."
+        hint: "Recall the list of conditions before reading the options."
+      - id: is-g10.u7.cb.2
+        goal: is-g10.u7.o2
+        kind: meaning
+        rationale: "Meaning of prodigal, from lesson 26."
+        type: choice
+        prompt: "When a verse says not to be prodigal, what kind of behaviour does it warn against?"
+        options:
+          - { id: waste, text: "Using things wastefully, without limit.", correct: true, feedback: "Yes. Prodigal means wasteful." }
+          - { id: eat, text: "Eating and drinking at all on a feast.", feedback: "The verses tell people to eat and drink." }
+          - { id: give, text: "Giving what is owed from a harvest.", feedback: "Giving the due is something 6:141 asks for." }
+        unsure: "What did the lesson say prodigal means?"
+        hint: "Ask what the verses also tell people to do, and what they warn against."
+      - id: is-g10.u7.cb.3
+        goal: is-g10.u7.o1
+        kind: source
+        show: "q:55:7-9"
+        rationale: "Saying what the verses do not say, from lesson 25."
+        type: choice
+        prompt: "Read these verses. Which point is not in them?"
+        options:
+          - { id: water, text: "A limit on how much water to draw.", correct: true, feedback: "Yes. No water and no amount is mentioned." }
+          - { id: sky, text: "That the sky was raised.", feedback: "The first verse says this." }
+          - { id: short, text: "That one should not fall short.", feedback: "The third verse says this." }
+        unsure: "Check each option against the English beneath the verses."
+        hint: "Look for each point in the words. One cannot be found."
+      - id: is-g10.u7.cb.4
+        goal: is-g10.u7.o3
+        kind: apply
+        rationale: "Drawing a careful conclusion from the dog report, from lesson 27."
+        type: choice
+        prompt: "An invented walker finds a thirsty cat near a tap and fills a dish from a safe distance. What may she say?"
+        options:
+          - { id: hope, text: "Care for a living creature is something reports link with reward.", correct: true, feedback: "Yes. It follows the report without adding to it." }
+          - { id: sure, text: "Her reward is now certain and larger than for other good deeds.", feedback: "The report gives no such ranking, and no one can judge her reward." }
+          - { id: only, text: "Reward applies to dogs, so the cat makes no difference here.", feedback: "The answer in the report names every living creature." }
+        unsure: "What did the answer in the report cover?"
+        hint: "Check for added rankings or narrowed scope."
+      - id: is-g10.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: value and measurement."
+        type: choice
+        prompt: "An invented club says: our bins prove we are wasteful, so no count is needed. What is the best reply?"
+        options:
+          - { id: count, text: "The value is clear; how much is lost still needs counting.", correct: true, feedback: "Yes. A value does not replace data." }
+          - { id: verse, text: "The value is clear; a verse tells us how much is being lost.", feedback: "Verses give the warning, not the amount." }
+          - { id: none, text: "The value is unclear; so nothing can be said about any waste.", feedback: "The warning against waste is stated. The amount is the open part." }
+        unsure: "What does the club know, and what has it not counted?"
+        hint: "Separate the rule of conduct from the size of the problem."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

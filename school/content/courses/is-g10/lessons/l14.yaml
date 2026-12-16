@@ -1,0 +1,138 @@
+id: is-g10.u4.l14
+unit: is-g10.u4
+number: 14
+slug: aims-stated-in-the-verse-itself
+title: In the verse's own words
+question: Which aims do some verses state in their own words?
+outcome:
+  id: is-g10.u4.o2
+  can: report the aim a verse states, keeping it apart from its commands and from aims you add yourself
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: stated-aim, term: stated aim, plain: "a goal that the text itself names, for example after the words so that" }
+  - { id: inference, term: inference, plain: "something a reader works out that the text does not say outright" }
+sources: ["q:21:107", "q:57:25", "q:16:90", "q:22:78"]
+
+steps:
+  - id: open
+    title: What did the letter say?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A letter to the members of an invented chess club says: We are moving practice to Tuesdays so that more beginners can come. Mika tells a friend, "They moved it so that the club wins more matches."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What has happened to the reason on the way from the letter to the friend?
+        options:
+          - id: added
+            text: Mika has replaced the stated reason with a different one.
+            correct: true
+            feedback: "Yes. The letter names beginners. Winning matches may follow or may not, but the letter does not give it."
+          - id: short
+            text: Mika has given the same reason in a shorter form.
+            feedback: "Beginners being able to come and the club winning matches are two different goals."
+          - id: none
+            text: Mika has shown that the letter gave no reason at all.
+            feedback: "Look for the words so that. The letter does give a reason."
+        unsure: "Put the two reasons side by side. Are they about the same thing?"
+        hint: "Ask which words you could point to in the letter."
+
+  - id: read
+    title: Four verses
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: stated-aim
+      - type: gloss
+        term: inference
+      - type: source
+        ref: "q:21:107"
+        teach: |
+          This verse speaks to Prophet Muhammad. It says he was sent only as a mercy for the peoples.
+      - type: source
+        ref: "q:57:25"
+        teach: |
+          Allah says He sent His messengers with clear proofs and revealed with them the Scripture and the Balance, so that people may observe right measure. The verse also speaks of iron, its power and uses, and says that Allah may know who helps Him and His messengers, though unseen.
+      - type: source
+        ref: "q:16:90"
+        teach: |
+          Allah commands justice, kindness and giving to relatives, and forbids lewdness, abomination and wickedness. He exhorts people so that they may take heed.
+      - type: source
+        ref: "q:22:78"
+        teach: |
+          This longer verse calls believers to strive for Allah, and says He has chosen them and has not laid any hardship on them in religion. It also tells them to establish worship, pay the poor-due and hold fast to Allah.
+      - type: example
+        title: A worked example
+        setup: "Take 16:90 and ask what it states, one part at a time."
+        moves:
+          - { label: Commands, text: "Justice, kindness, giving to relatives; not lewdness, abomination or wickedness." }
+          - { label: Stated aim, text: "The exhortation is so that people may take heed." }
+          - { label: Inference, text: "A reader may say these commands make a fairer town. That may be reasonable, but it is the reader's step, so label it." }
+      - type: text
+        text: |
+          Verses do not all speak in one way. Some name an aim. Some give commands. Some describe what Allah has or has not placed on people. Report each as it is.
+
+  - id: try
+    title: Command, aim or description
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Each line restates part of a verse you read. What kind of statement is it?
+        categories:
+          - { id: command, label: "A command or prohibition" }
+          - { id: aim, label: "A stated aim" }
+          - { id: describe, label: "A description of what has or has not been laid on people" }
+        items:
+          - { id: i1, text: "So that people may observe right measure (57:25).", category: aim, feedback: "The words so that introduce what the sending is for." }
+          - { id: i2, text: "Pay the poor-due (22:78).", category: command, feedback: "This tells believers to do something." }
+          - { id: i3, text: "No hardship has been laid on you in religion (22:78).", category: describe, feedback: "It says what has not been placed on them. It is not an instruction to them." }
+          - { id: i4, text: "Do not commit wickedness (16:90).", category: command, feedback: "The verse forbids it." }
+          - { id: i5, text: "So that you may take heed (16:90).", category: aim, feedback: "This is what the exhortation is for." }
+        after: "A verse can hold more than one kind of statement."
+        hint: "Ask: is it telling someone to act, saying what something is for, or saying how things have been set?"
+
+  - id: transfer
+    title: Report without adding
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          A speaker in an invented debate is preparing a sentence about 57:25.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence reports a stated aim of 57:25 without adding one?
+        options:
+          - id: measure
+            text: The verse gives people observing right measure as an aim of what was revealed.
+            correct: true
+            feedback: "Yes. It keeps to the aim the verse names and claims nothing further."
+          - id: wealth
+            text: The verse gives people growing richer from iron as an aim of what was revealed.
+            feedback: "The verse says iron has uses for people. It does not say the aim is that they grow richer."
+          - id: peace
+            text: The verse gives an end to every quarrel as an aim of what was revealed.
+            feedback: "Ending quarrels is not named. It might be someone's inference, and should be labelled so."
+        unsure: "Read the verse again and find each place where it says that something may happen. Compare the options with those."
+        hint: "For each sentence, ask: where exactly does the verse say this?"
+        retry:
+          prompt: "Now 21:107. Which sentence adds nothing to what the verse says?"
+          options:
+            - { id: mercy, text: "The verse says Prophet Muhammad was sent only as a mercy for the peoples.", correct: true, feedback: "Yes. This is what it says, no more." }
+            - { id: easy, text: "The verse says Prophet Muhammad was sent only to make every duty easy.", feedback: "Mercy is named; making every duty easy is not." }
+            - { id: one, text: "The verse says Prophet Muhammad was sent as a mercy for one city alone.", feedback: "The verse says for the peoples. This narrows it." }
+
+recall:
+  - { id: is-g10.u4.l14.r1, q: "How does a stated aim differ from an inference?", a: "A stated aim is named by the text itself. An inference is worked out by a reader, and should be labelled as the reader's." }
+  - { id: is-g10.u4.l14.r2, q: "What aim does Qur'an 57:25 give for revealing the Scripture and the Balance with the messengers?", a: "That people may observe right measure." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three headings: Command, Stated aim, Description. Under them put: pay the poor-due; so that you may take heed; no hardship has been laid on you in religion. Then write one sentence about an invented club letter that gives a reason, and a second sentence that adds an inference. Mark the second with the words I infer. Answers: the three lines go under the headings in the order given.

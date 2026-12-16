@@ -1,0 +1,247 @@
+id: is-g10.u6
+number: 6
+slug: unit-6
+title: Trust
+question: What does it mean to hold something in trust?
+intro: |
+  A trust is more than a borrowed object. In this unit you name what is held and to whom it is owed, report two verses about viceroys without settling a disputed word, read a report that calls each person a shepherd, and apply the limits that verses name on spending, eating and dealing with others.
+lessons: [is-g10.u6.l21, is-g10.u6.l22, is-g10.u6.l23, is-g10.u6.l24]
+likely_error: "Thinking that trust means only returning borrowed things."
+repair: "A charge can be a role, a secret or a living thing. Ask what was placed in your care, who it concerns and what it asks of you."
+summary_points:
+  - "Qur'an 4:58 names restoring deposits to their owners and judging justly. 33:72 speaks of a trust that man took on."
+  - "2:30 and 6:165 speak of viceroys in the earth. Commentators differ on the word, and this course does not choose."
+  - "A report in Sahih al-Bukhari (number 893) calls each person a shepherd, responsible for those in their care."
+  - "Verses warn against squandering and excess, and name trade by mutual consent. They give no sums."
+  - "When you apply a source to your own case, label the application as your reasoning."
+key_visual: is-g10-u6-kinds-of-charge
+handout:
+  title: Inventory of a trust
+  task: |
+    Invent a person. Make a table with four columns: what is held, who it is owed to or concerns, what it asks, and what you cannot tell. Fill at least four lines, including one object, one piece of information, one role and one living thing. Under the table, name one source from this unit and say what it does not mention about your person.
+  needs: Paper and a pen.
+investigation:
+  id: is-g10.u6.inv
+  title: What does Dara hold?
+  minutes: 30
+  brief: "Dara is invented. Read what has been placed in her care, then make an inventory that says to whom each thing is owed and what you cannot tell."
+  steps:
+    - id: file
+      title: Read the file
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            Dara helps run an invented community garden. Four notes about her week are pinned to the shed door.
+        - type: inspect
+          id: notes
+          prompt: Open each note and read it slowly.
+          clues:
+            - { id: fork, label: Note from Mr. Bello, reveal: "You can borrow my garden fork until Sunday. It was my father's, so please clean it before it comes back." }
+            - { id: seeds, label: Note from the committee, reveal: "Dara holds the seed money this month. It is for seeds only. Keep the receipts for the treasurer." }
+            - { id: hens, label: Note from Mrs. Ama, reveal: "Please give my two hens water and food on Saturday." }
+            - { id: news, label: Note from Lou, reveal: "I have told you I may leave the garden group. Please let me tell the others myself." }
+    - id: sort
+      title: What kind of charge?
+      minutes: 8
+      blocks:
+        - type: sort
+          id: kinds
+          evidence: guided
+          prompt: What kind of thing has been placed with Dara in each line?
+          categories:
+            - { id: object, label: "An object or money" }
+            - { id: secret, label: "Information to keep" }
+            - { id: living, label: "A living thing" }
+          items:
+            - { id: s1, text: "Mr. Bello's fork.", category: object, feedback: "It is a thing lent, with a day for its return." }
+            - { id: s2, text: "The seed money.", category: object, feedback: "It is money held for one stated use." }
+            - { id: s3, text: "Lou's news about leaving.", category: secret, feedback: "Lou asked to be the one who tells it." }
+            - { id: s4, text: "Mrs. Ama's two hens.", category: living, feedback: "They need water and food, not just keeping." }
+          after: "Only one of these four is a borrowed object. The others are charges too."
+          hint: "Ask whether it is a thing, something said, or something that is alive."
+    - id: inventory
+      title: Write the inventory
+      minutes: 15
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A different invented helper holds a neighbour's parcel."
+          moves:
+            - { label: Held and owed to, text: "A parcel, owed to the neighbour." }
+            - { label: What it asks, text: "Keep it safe and hand it over unopened. The second part is my own reading." }
+            - { label: Cannot tell, text: "I do not know when she is back." }
+        - type: teachback
+          id: inventory
+          prompt: "Write or say an inventory of Dara's four charges. For each: to whom it is owed and what it asks. Add one thing you cannot tell."
+          model: |
+            The fork is owed to Mr. Bello, cleaned, by Sunday. The seed money is held for the committee, to be spent on seeds only, with receipts for the treasurer. The hens belong to Mrs. Ama and need water and food on Saturday. Lou's news is Lou's to tell, so Dara should not pass it on. I cannot tell whether Dara has agreed to each request, or what she should do on other days for the hens.
+          criteria:
+            - "Each of the four charges has a person it is owed to or concerns."
+            - "Each duty matches what the note asks and adds nothing as fact."
+            - "At least one thing that cannot be told is named."
+        - type: choice
+          id: change
+          evidence: independent
+          prompt: "A fifth note says Saturday is very hot and the hens' water is already empty at noon. Mrs. Ama asked for water and food on Saturday. What should Dara do?"
+          options:
+            - id: fill
+              text: Refill the water, and let Mrs. Ama know what she found.
+              correct: true
+              feedback: "Yes. The request was water for the hens that day. Telling the owner keeps her informed about her own animals."
+            - id: once
+              text: Leave it, because water was already given once that morning.
+              feedback: "A living thing's need does not end once a task is ticked. What was the water for?"
+            - id: move
+              text: Take the hens home with her, so that she can watch them.
+              feedback: "Nobody asked her to move them. That goes beyond the charge, without asking the owner."
+          unsure: "What was she asked to see to, and what is true now?"
+          hint: "Think about what the request was meant to achieve, and who should know."
+          retry:
+            prompt: "Instead, the committee's money is short for seeds, and Dara has her own cash. What should she do with the receipts and the gap?"
+            options:
+              - { id: tell, text: "Keep the receipts and tell the treasurer about the gap before adding anything.", correct: true, feedback: "Yes. The people whose money it is can see what happened and decide." }
+              - { id: hide, text: "Add her own cash quietly and write the receipts as though nothing was short.", feedback: "This may be kind, but it hides from the committee what happened to its money." }
+              - { id: other, text: "Spend less on seeds and use what is left on snacks for the volunteers.", feedback: "The note says the money is for seeds only." }
+  product: "An inventory of four charges: what is held, to whom each is owed, what it asks and what you cannot tell."
+  self_check:
+    - "I named a person for each charge."
+    - "I counted more than borrowed objects."
+    - "I kept what the notes say apart from what I added."
+    - "I wrote at least one thing I cannot tell."
+  paper: "Copy the four notes onto slips. Sort them into object or money, information and living thing, then write the inventory underneath. Add the hot-day note afterwards and revise in another colour."
+checks:
+  a:
+    id: is-g10.u6.ca
+    title: Check A
+    items:
+      - id: is-g10.u6.ca.1
+        goal: is-g10.u6.o3
+        kind: recall
+        rationale: "Recall of the report on shepherds, from lesson 23."
+        type: choice
+        prompt: "In the report in Sahih al-Bukhari (number 893), who is called a shepherd?"
+        options:
+          - { id: each, text: "Each of you, with those in your care.", correct: true, feedback: "Yes. The report speaks to each person." }
+          - { id: ruler, text: "A ruler alone, with all of the people.", feedback: "A ruler is named, but others are named with charges too." }
+          - { id: elder, text: "Older adults, with children they raise.", feedback: "The report also names a servant. It is not limited to parents or elders." }
+        unsure: "Recall the people the report names."
+        hint: "Ask how widely the report's opening words reach."
+      - id: is-g10.u6.ca.2
+        goal: is-g10.u6.o2
+        kind: meaning
+        rationale: "Reporting a disputed word without choosing, from lesson 22."
+        type: choice
+        prompt: "Someone asks what viceroy means in 2:30. Which answer does what this course did?"
+        options:
+          - { id: differ, text: "Say that commentators differ on it.", correct: true, feedback: "Yes. It reports the difference and claims no verdict." }
+          - { id: clear, text: "Say that the English makes it plain.", feedback: "The English word is one translator's choice. It does not settle the question." }
+          - { id: pick, text: "Say which reading sounds the best.", feedback: "Liking a reading is not support for it, and no commentary was opened." }
+        unsure: "What did the lesson say it had not read?"
+        hint: "Ask what has been shown about each answer."
+      - id: is-g10.u6.ca.3
+        goal: is-g10.u6.o1
+        kind: source
+        show: "q:4:58"
+        rationale: "Naming a duty a verse states, from lesson 21."
+        type: choice
+        prompt: "Read 4:58. Which duty does the verse name about deposits?"
+        options:
+          - { id: back, text: "To restore them to their owners.", correct: true, feedback: "Yes. The verse says this directly." }
+          - { id: share, text: "To share them out among the poor.", feedback: "The verse does not say this about deposits. Look at whom it names." }
+          - { id: count, text: "To write them down before witnesses.", feedback: "The verse shown says nothing about writing or witnesses." }
+        unsure: "Find the word deposits and read on."
+        hint: "For each option, ask whether you can point to it in the verse."
+      - id: is-g10.u6.ca.4
+        goal: is-g10.u6.o4
+        kind: apply
+        rationale: "Applying a named limit, from lesson 24."
+        type: choice
+        prompt: "An invented family cooks three times what anyone will eat and bins the rest each week. Which verse limit fits most directly?"
+        options:
+          - { id: excess, text: "Eat and drink, but do not be prodigal.", correct: true, feedback: "Yes. 7:31 speaks of eating and drinking with this limit. Applying it here is our reasoning." }
+          - { id: owner, text: "Restore deposits to their rightful owners.", feedback: "Nothing has been left with them to give back." }
+          - { id: judge, text: "When judging between people, judge justly.", feedback: "Nobody is judging between people in this case." }
+        unsure: "What is the case about: a deposit, a judgement or food?"
+        hint: "Name what is being done in the case, then find a limit about it."
+      - id: is-g10.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: trust as only returning borrowed things."
+        type: choice
+        prompt: "An invented boy says, \"I borrowed nothing, so I hold no trust.\" He has agreed to water a friend's plants and to keep a surprise quiet. Which reply fits this unit?"
+        options:
+          - { id: more, text: "A task and a secret can be charges too.", correct: true, feedback: "Yes. Both were placed in his care, though nothing was borrowed." }
+          - { id: none, text: "You are right, since nothing changed hands.", feedback: "Something was still placed with him. Who is counting on him, and for what?" }
+          - { id: all, text: "Every part of your friend's life is yours.", feedback: "A charge covers what was given, not everything about the friend." }
+        unsure: "What is his friend counting on him to do?"
+        hint: "Ask whether anything can be placed in someone's care without being lent."
+  b:
+    id: is-g10.u6.cb
+    title: Check B
+    items:
+      - id: is-g10.u6.cb.1
+        goal: is-g10.u6.o4
+        kind: recall
+        rationale: "Recall of the exception in 4:29, from lesson 24."
+        type: choice
+        prompt: "What does 4:29 set apart when it speaks of wealth among believers?"
+        options:
+          - { id: trade, text: "Trade by mutual consent.", correct: true, feedback: "Yes. This is the exception the verse names." }
+          - { id: gift, text: "Gifts to one's family.", feedback: "Family gifts are not the exception named in that verse." }
+          - { id: feast, text: "Food for a festival.", feedback: "The verse names no festival." }
+        unsure: "Recall the words that follow except."
+        hint: "Think about what happens between two people in that verse."
+      - id: is-g10.u6.cb.2
+        goal: is-g10.u6.o1
+        kind: meaning
+        rationale: "Meaning of a trust, from lesson 21."
+        type: choice
+        prompt: "An invented girl is holding her friend's bag during a race. What makes it a trust?"
+        options:
+          - { id: care, text: "It was placed in her care and is owed back.", correct: true, feedback: "Yes. It is kept for its owner." }
+          - { id: hold, text: "It is in her hands, so for now it is hers.", feedback: "Holding a thing does not make you its owner." }
+          - { id: cost, text: "It holds costly things that could be lost.", feedback: "A bag of little value can be a trust too. Ask why she has it." }
+        unsure: "Why does she have the bag at all?"
+        hint: "Ask who owns it and why it is with her."
+      - id: is-g10.u6.cb.3
+        goal: is-g10.u6.o2
+        kind: source
+        show: "q:6:165"
+        rationale: "Reporting what a verse says about viceroys, from lesson 22."
+        type: choice
+        prompt: "Read 6:165. What does the verse say the difference in rank is for?"
+        options:
+          - { id: test, text: "To try people by what they are given.", correct: true, feedback: "Yes. The verse says so." }
+          - { id: prize, text: "To reward those who have worked harder.", feedback: "The verse does not speak of working harder." }
+          - { id: rule, text: "To give some of them power for ever.", feedback: "Nothing in the verse says for ever." }
+        unsure: "Look for the words that follow that He may."
+        hint: "Ask what comes after the mention of rank."
+      - id: is-g10.u6.cb.4
+        goal: is-g10.u6.o3
+        kind: apply
+        rationale: "Listing charges in a new case, from lesson 23."
+        type: sort
+        prompt: "An invented teenager, Ines, is asked to look after her brother until six and to hold the team's kit bag. Where does each belong?"
+        categories:
+          - { id: charge, label: "Placed in her care" }
+          - { id: not, label: "Not placed in her care" }
+        items:
+          - { id: i1, text: "Her brother until six.", category: charge, feedback: "She was asked to look after him." }
+          - { id: i2, text: "The team's kit bag.", category: charge, feedback: "She was asked to hold it." }
+          - { id: i3, text: "How the other players behave at home.", category: not, feedback: "Nothing in the case gives her this." }
+        hint: "Ask what she was actually asked to do."
+      - id: is-g10.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, with an animal and a role."
+        type: choice
+        prompt: "An invented club leader says, \"Trust is only about giving things back.\" Which case best shows that this is too narrow?"
+        options:
+          - { id: dog, text: "Minding a neighbour's dog, which needs care each day.", correct: true, feedback: "Yes. Giving the dog back is not enough; it must be looked after meanwhile." }
+          - { id: pen, text: "Borrowing a pen for one lesson and then returning it.", feedback: "This is only returning a borrowed thing, so it does not test the claim." }
+          - { id: book, text: "Returning a friend's book on the day you promised to.", feedback: "Again the whole duty here is about giving back." }
+        unsure: "Which case asks for more than a hand-back?"
+        hint: "Ask what would go wrong if the thing were only returned at the end."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,143 @@
+id: is-g10.u6.l24
+unit: is-g10.u6
+number: 24
+slug: limits-on-money-and-appetite
+title: Mine, and still limited
+question: Is your own money and body a thing to use however you like?
+outcome:
+  id: is-g10.u6.o4
+  can: apply the limits that three verses name on spending, dealing and consuming to a fictional case
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: squander, term: squander, plain: "to waste or throw away what you have" }
+  - { id: prodigal, term: prodigal, plain: "using up far more than is fitting" }
+sources: ["q:17:26-27", "q:7:31", "q:4:29"]
+
+steps:
+  - id: open
+    title: It's mine
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Kenan, who is invented, is paid for a week of odd jobs. He plans to spend all of it in one evening on far more food than he and his friends can eat, and throw the rest away. "It's my money," he says, "so there is nothing to discuss."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does saying the money is his settle, on its own?
+        options:
+          - id: whose
+            text: Who it belongs to, but not whether every use of it is good.
+            correct: true
+            feedback: "Yes. Ownership answers whose it is. Whether a use is wasteful is a further question."
+          - id: every
+            text: Who it belongs to, and so every use of it is also good.
+            feedback: "These are two questions. Could an owner still waste something? Think about it."
+          - id: nothing
+            text: Nothing at all, because nobody can really own any money.
+            feedback: "The story says he was paid. The question is what follows from that."
+        unsure: "Try two questions: whose is it, and how is it being used?"
+        hint: "Ask whether an owner can ever waste what he owns."
+
+  - id: read
+    title: Read three passages
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: squander
+      - type: gloss
+        term: prodigal
+      - type: source
+        ref: "q:17:26-27"
+        teach_heading: What the verses say
+        teach: |
+          The verses say to give the relative his due, and the needy and the traveller, and not to squander in wantonness, that is, recklessly. They say that squanderers were brothers of the devils, and that the devil was ever ungrateful to his Lord.
+        applies: |
+          Others have a due from what you hold, and waste is warned against in strong words. The verses give no sum or percentage.
+      - type: source
+        ref: "q:7:31"
+        teach_heading: What the verse says
+        teach: |
+          The verse tells the children of Adam to look to their adornment at every place of worship, and to eat and drink but not be prodigal. It says that He does not love the prodigals.
+        applies: |
+          Eating and drinking are told to people, with a limit: not to excess. The verse names no amount of food.
+      - type: source
+        ref: "q:4:29"
+        teach_heading: What the verse says
+        teach: |
+          The verse tells believers not to squander their wealth among themselves in vanity, except it be a trade by mutual consent, and not to kill one another. It says that Allah is ever Merciful to them.
+        applies: |
+          Dealings between people matter too: the verse sets apart trade that both sides agree to.
+      - type: example
+        title: A worked example
+        setup: "An invented girl plans to buy five notebooks she will never use, only because they are on offer."
+        moves:
+          - { label: Which limit, text: "17:26-27 warns against squandering." }
+          - { label: Apply it, text: "My reasoning is that unused notebooks would likely be waste." }
+          - { label: Hold back, text: "I do not know her plans. She might give them to others. I give no ruling." }
+
+  - id: try
+    title: Match the limit
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Each line restates something one of these passages says. Is it about giving, about excess or waste, or about dealing with others?
+        categories:
+          - { id: give, label: "Giving what is due" }
+          - { id: waste, label: "Excess or waste" }
+          - { id: deal, label: "Dealing with others" }
+        items:
+          - { id: i1, text: "The needy and the traveller are to be given to.", category: give, feedback: "17:26 names them among those to give to." }
+          - { id: i2, text: "Eat and drink, but do not be prodigal.", category: waste, feedback: "7:31 sets this limit." }
+          - { id: i3, text: "Trade is agreed by both sides.", category: deal, feedback: "4:29 names trade by mutual consent." }
+          - { id: i4, text: "Do not squander recklessly.", category: waste, feedback: "17:26 says this." }
+          - { id: i5, text: "The relative has a due.", category: give, feedback: "17:26 names the relative first." }
+        hint: "Ask whether the line is about who receives, how much is used, or an agreement."
+      - type: safety
+        title: Food, your body and money worries
+        text: |
+          These verses are not a way to judge anyone's body or appetite. If eating, hurting yourself, spending, gambling or money pressure worries you, tell a parent or another trusted adult, and see a doctor about your health. If you are in danger now, get help at once.
+
+  - id: transfer
+    title: Try a new setting
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          At an invented school fair, Sela swaps a broken torch for a friend's working one. She does not say it is broken. She says, "He said yes, so it was a fair trade."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Using 4:29, which reply is most careful?
+        options:
+          - id: told
+            text: The verse names trade by mutual consent; I doubt he agreed to a broken torch.
+            correct: true
+            feedback: "Yes. It states what the verse names and then gives your own reasoning, marked as your own."
+          - id: yes
+            text: The verse names trade by mutual consent; he said yes, so nothing is left to ask.
+            feedback: "He said yes to something he did not know about. What did he think he was getting?"
+          - id: ban
+            text: The verse names trade by mutual consent; so all swaps between friends are wrong.
+            feedback: "The verse sets apart agreed trade. It does not forbid swapping."
+        unsure: "What did the friend think he was agreeing to?"
+        hint: "Ask what a person needs to know for a yes to mean something."
+        retry:
+          prompt: "Another one. An invented boy leaves a tap running to fill a jar that is already full. Which reply is careful?"
+          options:
+            - { id: own, text: "The verses warn against waste; by my reasoning this seems wasteful.", correct: true, feedback: "Yes. It reports the warning and labels the application as yours." }
+            - { id: name, text: "The verses name running taps; so this case is settled by their words.", feedback: "None of the three passages mentions a tap." }
+            - { id: free, text: "The verses speak of wealth and food; so no other waste can matter.", feedback: "Their silence about water here does not show that wasting it is fine." }
+
+recall:
+  - { id: is-g10.u6.l24.r1, q: "What limit does Qur'an 7:31 put on eating and drinking?", a: "Eat and drink, but do not be prodigal; He does not love the prodigals." }
+  - { id: is-g10.u6.l24.r2, q: "Which exception does 4:29 name in what it says about wealth?", a: "Trade by mutual consent." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent one choice about spending or food. Write it at the top of a page. Underneath, write which of the three passages touches it, what that passage says in your own words, how you apply it, and one thing you do not know. Keep your application on a separate line marked "mine".

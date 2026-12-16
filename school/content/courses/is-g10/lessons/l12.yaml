@@ -1,0 +1,130 @@
+id: is-g10.u3.l12
+unit: is-g10.u3
+number: 12
+slug: what-a-verse-and-a-measurement-answer
+title: A verse, a measurement and a decision
+question: What can a verse and a measurement each be asked?
+outcome:
+  id: is-g10.u3.o4
+  can: sort questions by the kind of answer they need before trying to answer them
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: measurement, term: measurement, plain: "a count, size or amount found by checking the thing itself" }
+  - { id: text-question, term: question about a text, plain: "a question about what a passage says and how far it goes" }
+  - { id: action-question, term: question about action, plain: "a question about what ought to be done" }
+sources: ["q:16:43", "q:17:36"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented village, a shared well is giving less water. At a meeting, one person wants to know how deep the water now is. Another wants to know what the Qur'an says about such things. A third asks what the village should do.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of the three questions can a measuring line answer?
+        options:
+          - id: depth
+            text: How deep the water in the well now is.
+            correct: true
+            feedback: "Yes. This is a matter of checking the well itself."
+          - id: verse
+            text: What the Qur'an says about such things.
+            feedback: "A line in a well cannot tell you what a passage says. That needs reading and, often, people who know the text."
+          - id: should
+            text: What the village ought to do about it.
+            feedback: "A depth is useful for this, but it does not by itself say what ought to be done."
+        unsure: "Which question could you settle by checking the well and nothing else?"
+        hint: "Ask where you would look to find each answer."
+  - id: read
+    title: Name the question first
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          Three kinds of question often arrive together. A *measurement* answers what is the case: how many, how deep, how often. A *question about a text* asks what a passage says and how far it goes. A *question about action* asks what ought to be done, and it usually needs facts and values together, sometimes a person qualified to weigh them.
+      - type: gloss
+        term: measurement
+      - type: gloss
+        term: text-question
+      - type: gloss
+        term: action-question
+      - type: source
+        ref: "q:16:43"
+        teach: |
+          This verse says that the messengers sent before were men whom God inspired, and tells hearers to ask the followers of the Remembrance if they do not know.
+        applies: The lesson borrows one idea, asking someone who knows. The verse's own setting is earlier messengers, and the lesson does not settle who exactly is meant.
+      - type: source
+        ref: "q:17:36"
+        teach: |
+          This verse says not to follow what you have no knowledge of, because hearing, sight and the heart will each be asked about.
+      - type: text
+        text: |
+          Two mistakes are easy to make. One treats a verse as a textbook and looks in it for a number it does not give. The other treats a measurement as if it said what to do. Naming the kind of question first helps you avoid both.
+      - type: example
+        title: A worked example
+        setup: "Should the village limit how much each house draws from the well?"
+        moves:
+          - { label: Measurement, text: "How much water is in the well, and how much is drawn each day?" }
+          - { label: Text, text: "What do the relevant sources say, and what do they not say?" }
+          - { label: Action, text: "Given both, what is fair, and who is qualified to weigh it?" }
+  - id: try
+    title: Sort the questions
+    minutes: 5
+    blocks:
+      - type: sort
+        id: three-kinds
+        evidence: guided
+        prompt: A school garden is drying out. Put each question under the kind of answer it needs.
+        categories:
+          - { id: measure, label: "Measure or observe" }
+          - { id: text, label: "Read a text" }
+          - { id: act, label: "Decide what to do" }
+        items:
+          - { id: a, text: "How many litres did the plants get last week?", category: measure, feedback: "A record or a count answers this." }
+          - { id: b, text: "What does verse 17:36 tell its reader not to do?", category: text, feedback: "You answer by reading the passage, not by measuring." }
+          - { id: c, text: "Ought the pupils to water less on some days?", category: act, feedback: "It asks what should happen. It needs facts and judgement." }
+          - { id: d, text: "Did the soil feel dry this morning?", category: measure, feedback: "This is checked by looking and touching." }
+          - { id: e, text: "Whose job should the watering be from now on?", category: act, feedback: "It asks for a decision about duties, not a reading of an instrument." }
+        hint: "Ask what you would do to answer it: check the garden, open a text, or weigh a choice."
+  - id: apply
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: lantern
+        evidence: independent
+        prompt: An invented club finds that its lamp uses twice as much oil as last month. One member says the figure proves they must stop using the lamp. What is missing?
+        options:
+          - id: reasons
+            text: A judgement about what the lamp is for and what is fair to do.
+            correct: true
+            feedback: "Yes. The figure tells how much oil was used. Deciding what to do needs more than the figure."
+          - id: more-figures
+            text: A figure from a second lamp, which alone would then decide it.
+            feedback: "More figures can help, but a figure still does not say what ought to be done."
+          - id: nothing
+            text: Nothing, since a doubled figure already contains the decision.
+            feedback: "The figure says what happened. It does not say what the club values or needs."
+        unsure: "Does the figure tell you what the lamp is for?"
+        hint: "Separate what was measured from what someone wants done because of it."
+        retry:
+          prompt: "Another one. A member says, \"A verse about not wasting must tell us exactly how much oil is too much.\" What is wrong?"
+          options:
+            - { id: number, text: "It asks a text for a number that the text may not give.", correct: true, feedback: "Yes. A passage can set a value while the amounts have to be found by checking and judging." }
+            - { id: ignore, text: "It reads a text at all, when only figures could matter.", feedback: "Reading the text is reasonable. The mistake is what is being asked of it." }
+            - { id: proof, text: "It should wait until a measurement has proved the verse.", feedback: "A measurement does not prove a verse. It answers a different kind of question." }
+
+recall:
+  - { id: is-g10.u3.l12.r1, q: "What are the three kinds of question in this lesson?", a: "A measurement or observation (what is the case), a question about a text (what a passage says and how far it goes) and a question about action (what ought to be done)." }
+  - { id: is-g10.u3.l12.r2, q: "What two mistakes does naming the kind of question help avoid?", a: "Looking in a verse for a number it does not give, and treating a measurement as if it said what to do." }
+
+paper:
+  title: Without a screen
+  text: |
+    Think of an invented problem in a garden, kitchen or workshop. Write five questions about it. Mark each with M (measure or observe), T (read a text) or A (decide what to do). For one A question, list the facts it would need and the person who should weigh it.

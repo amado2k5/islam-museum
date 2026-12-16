@@ -1,0 +1,134 @@
+id: is-g10.u8.l31
+unit: is-g10.u8
+number: 31
+slug: writing-the-limits-paragraph
+title: The paragraph that says stop
+question: What can your analysis not settle?
+outcome:
+  id: is-g10.u8.o3
+  can: write a limits paragraph that names what facts, sources and your own role cannot settle
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: settle, term: settle, plain: "to decide a question so that it is no longer open" }
+  - { id: limits, term: limits paragraph, plain: "the part of an analysis that says what it cannot decide, and why" }
+  - { id: benefit, term: benefit, plain: "a good that something brings; scholars of law gave the word a careful meaning" }
+sources: ["q:4:83", "w:ghazali-mustasfa"]
+
+steps:
+  - id: open
+    title: A good idea at the sewing circle
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At an invented sewing circle, Bilal proposes that anyone who misses three meetings should lose their place. "A full table is good for everyone," he says, "so this is what we ought to do."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Suppose a full table really is good. What does that alone decide?
+        options:
+          - id: not
+            text: It gives a reason to weigh, but it does not decide what must be done.
+            correct: true
+            feedback: "Yes. A good aim is one thing to weigh. Facts, other goods and who decides remain."
+          - id: rule
+            text: It shows the rule is required, since everyone gains when the table is full.
+            feedback: "This moves from helpful to required without any further step."
+          - id: wrong
+            text: It shows the rule is wrong, since rules should never follow from benefits.
+            feedback: "A benefit can matter. The question is whether it is enough by itself."
+        unsure: "Is a good result the same as a duty?"
+        hint: "Look at the word ought and what it rests on."
+
+  - id: read
+    title: Why benefit alone is not enough
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:4:83"
+        teach: |
+          This verse speaks of people who spread news of safety or fear when it reached them. It says that had they referred it to the messenger and to those in authority among them, those able to work the matter out would have known it. It ends by speaking of Allah's grace and mercy.
+        applies: |
+          This lesson draws only a habit: some matters should go to those able to work them out before you act or pass them on. The verse is about such news. It does not say who is in authority over your case.
+      - type: gloss
+        term: settle
+      - type: gloss
+        term: limits
+      - type: gloss
+        term: benefit
+      - type: text
+        text: |
+          Al-Ghazali (died 505 AH) wrote in al-Mustasfa that following a benefit is allowed under certain conditions. He also wrote that deciding from benefit alone is not a fifth source of law of its own, and that whoever derives a ruling from benefit alone has legislated.
+      - type: more
+        title: Where this is written
+        source: "w:ghazali-mustasfa"
+        text: |
+          This is volume 1, page 180, of the edition listed on the Sources page. The words above are the school's restatement, not a translation.
+      - type: text
+        text: |
+          A limits paragraph has three kinds of line. *Facts:* what I do not know. *Sources:* what mine does not say. *Role:* what I am not qualified to decide. Write each as a plain sentence, and leave it open.
+      - type: example
+        title: A worked example
+        setup: "Limits for the sewing circle."
+        moves:
+          - { label: Facts, text: "I do not know why anyone misses meetings." }
+          - { label: Sources, text: "No source I have read mentions places at a sewing circle." }
+          - { label: Role, text: "I cannot say that a rule is a religious duty. A benefit alone does not make it one." }
+
+  - id: try
+    title: Sort the limits
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Which kind of limit is each line?
+        categories:
+          - { id: facts, label: "About the facts" }
+          - { id: source, label: "About the source" }
+          - { id: role, label: "About my role" }
+        items:
+          - { id: a, text: "I do not know how many members missed meetings.", category: facts, feedback: "A piece of the case is unknown." }
+          - { id: b, text: "The verse I cited does not mention membership.", category: source, feedback: "It marks where the source stops." }
+          - { id: c, text: "I am not the person to say whether this is a religious duty.", category: role, feedback: "It is about what the writer may decide." }
+          - { id: d, text: "Nobody has asked the absent members what happened.", category: facts, feedback: "Information about the case is missing." }
+        hint: "Ask whether the gap is in the case, in the text you cited, or in your standing to decide."
+
+  - id: apply
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: An invented debating club hears that its room may close and a member wants to tell everyone at once. Which limits line is best?
+        options:
+          - id: check
+            text: I do not know that it is true; someone who can find out should be asked.
+            correct: true
+            feedback: "Yes. It names the gap and sends the matter to someone able to work it out."
+          - id: spread
+            text: It may be true and it matters to all, so it is right to tell everyone now.
+            feedback: "Mattering to many does not show it is true. Check before passing it on."
+          - id: never
+            text: It is only a rumour, so it can be ignored without asking anyone at all.
+            feedback: "Unchecked is not the same as false. The member does not yet know either way."
+        unsure: "What would you need to know before you passed it on?"
+        hint: "Ask what is checked and who could check it."
+        retry:
+          prompt: "Another member says, \"Closing the room would save money, which is good, so it must happen.\" Which line is best?"
+          options:
+            - { id: weigh, text: "Saving is one good to weigh; it does not by itself decide what must happen.", correct: true, feedback: "Yes. It keeps the benefit and stops it from becoming a duty." }
+            - { id: must, text: "Saving is a good, and whatever is good for the club becomes its duty.", feedback: "This is the step from helpful to required that the lesson warns about." }
+            - { id: none, text: "Saving money is never a real good, so there is nothing here to weigh.", feedback: "Nothing shows that. A limit need not deny a benefit." }
+
+recall:
+  - { id: is-g10.u8.l31.r1, q: "What three kinds of line can a limits paragraph have?", a: "What I do not know about the facts, what my source does not say, and what I am not qualified to decide." }
+  - { id: is-g10.u8.l31.r2, q: "What did al-Ghazali write about deciding a ruling from benefit alone?", a: "That it is not a fifth source of its own, and that whoever does so has legislated. He allowed following benefit under certain conditions." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a case in which someone says a thing is good and therefore must be done. Write three limit lines, one each for the facts, the source and your role. Cross out any line that ends in a ruling.

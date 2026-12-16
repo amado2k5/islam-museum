@@ -1,0 +1,166 @@
+id: is-g10.u1.l2
+unit: is-g10.u1
+number: 2
+slug: camels-sky-and-hills
+title: Look, then think
+question: What does the Qur'an ask people to look at and think about?
+outcome:
+  id: is-g10.u1.o2
+  can: say what a verse asks its readers to observe, and keep that apart from what a reader adds
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: sign, term: sign, plain: "something that points beyond itself; the Qur'an speaks of signs in creation" }
+  - { id: observe, term: observe, plain: "to look at something carefully and notice what is there" }
+  - { id: dominion, term: dominion, plain: "rule and ownership; here, God's rule over the heavens and the earth" }
+sources: ["q:3:190-191", "q:88:17-21", "q:7:185"]
+
+steps:
+  - id: open
+    title: A list from a window
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Noor, an invented student, is asked to write what the Qur'an asks people to look at. She looks out of her window and writes: "stars, sea, atoms, computers".
+
+          Her teacher says, "Start from the verses, not from the window."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: One passage asks its readers to regard four things. Which list do you expect to find?
+        options:
+          - id: near
+            text: Camels, the sky, the hills and the earth.
+            correct: true
+            feedback: "Keep this in mind and check it against the passage. It names things a listener could see."
+          - id: far
+            text: Stars, the oceans, the winds and the seasons.
+            feedback: "These are all things one could wonder about. Read the passage and see which it actually names."
+          - id: inner
+            text: Dreams, memory, speech and sleep.
+            feedback: "Read the passage and compare. It may point to something else."
+        unsure: "Guess which kind of thing a passage might name: things you can see around you, or things only felt inside."
+        hint: "Ask what a passage that says look might point to, then check."
+
+  - id: read
+    title: Three passages
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:88:17-21"
+        teach_heading: Camels, sky, hills, earth
+        teach: |
+          These verses ask: will they not regard the camels, how they are created; the sky, how it is raised; the hills, how they are set up; and the earth, how it is spread? Then they address Prophet Muhammad: remind them, for he is only a reminder.
+        applies: |
+          The passage asks for looking and asks how each thing came to be as it is. It does not give the answer in scientific terms, and it should not be read here as a statement about the shape of the planet.
+      - type: source
+        ref: "q:7:185"
+        teach_heading: A wider look
+        teach: |
+          This verse asks whether they have not considered the dominion of the heavens and the earth, the things Allah has created, and that their own term may be drawing near. It ends by asking in what, after this, they will believe.
+        applies: |
+          The look turns from the sky and earth to the reader's own limited time. So the verses ask for more than collecting facts.
+      - type: gloss
+        term: sign
+      - type: gloss
+        term: observe
+      - type: gloss
+        term: dominion
+      - type: source
+        ref: "q:3:190-191"
+        teach_heading: Signs for understanding
+        teach: |
+          Here the creation of the heavens and the earth and the difference of night and day are called signs for people of understanding, who remember Allah and consider the creation.
+        applies: |
+          To observe is the start. In these verses the observing leads people to praise their Lord and to ask for His protection.
+      - type: example
+        title: A worked example
+        setup: "Read verse 88:19 and ask what it asks a reader to observe."
+        moves:
+          - { label: What is named, text: "The hills." }
+          - { label: What is asked, text: "To regard how they are set up." }
+          - { label: What I might add, text: "\"Hills were formed over a long time.\" The verse does not say this, so keep it apart." }
+
+  - id: try
+    title: Named or added?
+    minutes: 5
+    blocks:
+      - type: sort
+        id: named
+        evidence: guided
+        prompt: Is each item named in the three passages, or has a reader added it?
+        categories:
+          - { id: named, label: "Named in a passage" }
+          - { id: added, label: "Added by a reader" }
+        items:
+          - { id: a, text: "Camels", category: named, feedback: "Named in 88:17." }
+          - { id: b, text: "The difference of night and day", category: named, feedback: "Named in 3:190." }
+          - { id: c, text: "The tides of the sea", category: added, feedback: "A fine thing to study, but none of these three passages names it." }
+          - { id: d, text: "That one's own term may be drawing near", category: named, feedback: "Verse 7:185 raises it." }
+          - { id: e, text: "How a camel stores water", category: added, feedback: "This goes beyond the words. The verse asks to regard how camels are created, without giving this detail." }
+          - { id: f, text: "The age of the hills in years", category: added, feedback: "No number appears in the passages." }
+        hint: "Return to each passage and ask whether the words themselves name the item."
+
+  - id: repair
+    title: A verse and a method
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "The Qur'an says look, so it has already told us the results" mixes two things. The passages ask a reader to look and to reflect. What a careful study of camels finds is learned by studying them. A Muslim may see that study as part of looking; the verses do not report its findings.
+      - type: choice
+        id: ask
+        evidence: guided
+        prompt: A student writes that 88:18 explains why the sky is blue. What is the fairest correction?
+        options:
+          - id: asks
+            text: It asks readers to regard how the sky is raised; it says nothing about its colour.
+            correct: true
+            feedback: "Yes. It states what the verse asks and marks where the student's claim goes beyond it."
+          - id: silent
+            text: It asks nothing about the sky at all, so the student should not cite it.
+            feedback: "The verse does mention the sky. The problem is the colour, not the whole citation."
+          - id: proof
+            text: It shows that all scientific accounts of the sky are unnecessary for readers.
+            feedback: "Nothing in the verse says study is unnecessary. It asks people to look."
+        unsure: "Read what the verse asks, one word at a time, and compare it with the student's claim."
+        hint: "Ask what the verse's own question is about."
+
+  - id: new
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: night
+        evidence: independent
+        prompt: "A poster for an invented nature club shows a night sky and cites 3:190. Which caption claims only what the verse says?"
+        options:
+          - id: signs
+            text: "\"Creation, and night and day, hold signs for people of understanding.\""
+            correct: true
+            feedback: "Yes. It keeps to what the verse names and to whom it says the signs speak."
+          - id: facts
+            text: "\"Night and day come from the turning of the earth, as this verse explains.\""
+            feedback: "Whatever one knows about night and day, the verse does not give that explanation."
+          - id: stars
+            text: "\"Every star was made to guide travellers, and this verse says so.\""
+            feedback: "Stars and travel are not named in this verse."
+        unsure: "Which caption can you check word by word against the verse?"
+        hint: "For each caption, ask which of its ideas the verse actually states."
+        retry:
+          prompt: "Another poster cites 88:17 under a drawing of a camel. Which caption claims only what the verse says?"
+          options:
+            - { id: regard, text: "The verse asks readers to regard how camels are created.", correct: true, feedback: "Yes. It reports the question the verse asks and adds no finding." }
+            - { id: desert, text: "The verse teaches that camels were made only for travel in deserts.", feedback: "Deserts and travel are not mentioned." }
+            - { id: super, text: "The verse says camels are better than all other animals on earth.", feedback: "The verse makes no comparison between animals." }
+
+recall:
+  - { id: is-g10.u1.l2.r1, q: "What four things do verses 88:17-20 ask readers to regard?", a: "The camels, the sky, the hills and the earth: how they were created, raised, set up and spread." }
+  - { id: is-g10.u1.l2.r2, q: "Why keep what a verse names apart from what a reader adds?", a: "So that a source is not made to say more than it does, and new findings are credited to study, not to the verse." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the references 88:17-21, 7:185 and 3:190-191. Under each, list only the things the passage names, using the English meaning in a printed copy or a saved page. Then draw a line and list two things you wondered about that are not named. Check: each item above the line can be pointed to in the passage.

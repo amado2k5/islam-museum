@@ -1,0 +1,133 @@
+id: is-g10.u3.l11
+unit: is-g10.u3
+number: 11
+slug: the-date-palms-command-and-opinion
+title: The date palms of Madinah
+question: What did Prophet Muhammad say about date palms, and why does it matter?
+outcome:
+  id: is-g10.u3.o3
+  can: separate a command about religion from an opinion on a practical skill, as the report of the date palms does
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: pollinate, term: pollinate, plain: "to move pollen to a flower so that fruit can grow; growers of date palms can do it by hand" }
+  - { id: command, term: command, plain: "an instruction that is to be followed" }
+  - { id: opinion, term: opinion, plain: "what a person thinks on a matter, which can turn out mistaken" }
+sources: ["h:muslim-2362", "h:muslim-2363"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Imagine growers who tend date palms. They have a way of working that they learned over years. A respected person passes by and makes a remark about it. They change their method.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A report tells of a case like this at Madinah. What do you expect Prophet Muhammad said afterwards about his remark?
+        options:
+          - id: opinion
+            text: That an opinion of his own on such a matter was a human opinion.
+            correct: true
+            feedback: "That matches the report in Sahih Muslim. Read the exact distinction he drew."
+          - id: same
+            text: That every remark of his, on any matter, must be followed.
+            feedback: "The report draws a line between two kinds of saying. Read to see where it is."
+          - id: silent
+            text: That religion has no connection with any kind of work.
+            feedback: "The report does not say that. Read what it does say, and notice how far it goes."
+        unsure: "Think about the difference between giving an instruction and giving a view."
+        hint: "Ask whether all kinds of saying from one person need be of the same kind."
+  - id: read
+    title: The two accounts
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "h:muslim-2362"
+        teach: |
+          A report in Sahih Muslim (number 2362), narrated by Rafi ibn Khadij, says that at Madinah, after a remark of Prophet Muhammad led people to stop pollinating their palms, the harvest fell. He then said that he is a human being: what he commands them about their religion they should take, and what he says from his own opinion is a human opinion.
+      - type: source
+        ref: "h:muslim-2363"
+        teach: |
+          Another account in Sahih Muslim (number 2363), from Aishah and Anas ibn Malik, has Prophet Muhammad tell the people that they know the affairs of their world better.
+      - type: gloss
+        term: pollinate
+      - type: gloss
+        term: command
+      - type: gloss
+        term: opinion
+      - type: text
+        text: |
+          Read the first account closely. It names two things. One is a *command* about religion. The other is an *opinion* of his own, here about how to grow dates, which is a practical skill.
+
+          Why does it matter? It shows that not every saying need be of one kind, and that a practical question, such as how to get a good harvest, can be left to those who know the work.
+
+          Stay inside the report. It is about one case. It does not give a list sorting all other sayings, and it does not say that religion has nothing to say about how people work or trade.
+      - type: example
+        title: A worked example
+        setup: "Someone says: the report shows that growers know more than anyone about everything."
+        moves:
+          - { label: What the report says, text: "People know the affairs of their world better, said in a case about palms." }
+          - { label: What was added, text: "The words about everything. The report does not go that far." }
+          - { label: A fair version, text: "In this case, Prophet Muhammad left a matter of growing skill to those who knew it." }
+      - type: safety
+        title: Sorting a real saying
+        text: |
+          Deciding which kind a particular saying is belongs to scholars who study it with its wording and context. If a question touches your own practice, ask a teacher or qualified scholar.
+  - id: try
+    title: Which kind is it?
+    minutes: 5
+    blocks:
+      - type: sort
+        id: command-or-opinion
+        evidence: guided
+        prompt: These invented sentences use the report's distinction. Which side does each one fall on?
+        categories:
+          - { id: religion, label: "About religion" }
+          - { id: skill, label: "A practical skill" }
+        items:
+          - { id: a, text: "How often should these seedlings be watered in dry weather?", category: skill, feedback: "This is a question about growing, answered by knowing the work and watching the plants." }
+          - { id: b, text: "What is the wording and order of a prayer?", category: religion, feedback: "This is about worship, a matter of religion." }
+          - { id: c, text: "Which knife cuts a date stalk most cleanly?", category: skill, feedback: "This is about tools and technique." }
+          - { id: d, text: "Does fasting in Ramadan count as an act of worship?", category: religion, feedback: "This is a question about worship, not a craft." }
+        after: "Many real questions mix both, for example fair dealing in selling a harvest."
+        hint: "Ask what you would need to know to answer it: the way of a craft, or the teaching of the religion."
+  - id: apply
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: beekeeper
+        evidence: independent
+        prompt: An invented beekeeper hears a neighbour, who is not a beekeeper, give a personal view on where to place a hive. Using the report's kind of distinction, what is the careful response?
+        options:
+          - id: test
+            text: Treat it as a view on a craft and check it against what beekeepers know.
+            correct: true
+            feedback: "Yes. A practical view can be weighed against experience of the work."
+          - id: obey
+            text: Treat it as a command that must be followed whatever happens to the bees.
+            feedback: "A neighbour's view on placing a hive is not a command about religion. Ask what kind of saying it is."
+          - id: reject
+            text: Treat it as worthless, since no outsider could ever say anything useful.
+            feedback: "An outsider's view can be right. The point is to check it, not to dismiss it unheard."
+        unsure: "Is this a teaching of religion, or a view about how to do a job?"
+        hint: "Name the kind of saying first. Then ask who knows the matter and how it could be checked."
+        retry:
+          prompt: "Another one. A friend says, \"The date palm report means advice about any job can be ignored.\" What is wrong with this?"
+          options:
+            - { id: over, text: "It stretches one case into a rule about ignoring advice.", correct: true, feedback: "Yes. The report is about one opinion on palms. It does not tell people to ignore advice." }
+            - { id: right, text: "Nothing is wrong, since work is outside all religion.", feedback: "The report does not say that work is outside religion. Honesty in work is one example of where the two meet." }
+            - { id: only, text: "It is wrong only because the report was about animals.", feedback: "The report is about date palms. The trouble is how far the friend stretches it." }
+
+recall:
+  - { id: is-g10.u3.l11.r1, q: "What two kinds of saying does the report in Sahih Muslim 2362 tell apart?", a: "What Prophet Muhammad commands about religion, which is to be taken, and what he says from his own opinion, which is a human opinion." }
+  - { id: is-g10.u3.l11.r2, q: "What does the other account (number 2363) add?", a: "That the people know the affairs of their world better." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two headings: About religion, A practical skill. Invent three questions for each from a garden, a kitchen or a workshop. Then write one question that mixes both and say which part is which. Finally, write one sentence saying what the date palm report does not tell you.

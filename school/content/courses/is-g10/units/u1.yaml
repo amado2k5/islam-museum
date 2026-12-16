@@ -1,0 +1,241 @@
+id: is-g10.u1
+number: 1
+slug: unit-1
+title: Faith asks questions
+question: What do faith, revelation and reason each mean, and what does the Qur'an ask people to think about?
+intro: |
+  What does a claim rest on? In this unit you separate revelation from observation and guesswork, read verses that ask people to look and to bring proof, and practise saying honestly what you do not know.
+lessons: [is-g10.u1.l1, is-g10.u1.l2, is-g10.u1.l3, is-g10.u1.l4]
+likely_error: "Reason and faith are two rivals, so one must lose."
+repair: "Ask what each question is asking for. A measurement, a value and a report of what was seen need different support, and one person may use several."
+summary_points:
+  - "Faith, revelation and reason name different things: trusting, something received, and a way of thinking and checking."
+  - "Some verses ask readers to regard creation and to consider it. What a verse names is kept apart from what a reader adds."
+  - "A claim can be asked for its proof. Repeating what others say or did does not, on its own, show that it is true."
+  - "An honest \"we do not know\" says what kind of gap it is, and does not fill it with a guess."
+key_visual: is-g10-u1-claim-card
+handout:
+  title: My claim card
+  task: |
+    Draw a card with four boxes: the claim; what supports it; what kind of support (revelation, observation and reasoning, or neither); what is missing. Fill it for one claim about an invented place. Then rewrite the claim so it says no more than your support allows.
+  needs: Paper and a pen.
+investigation:
+  id: is-g10.u1.inv
+  title: Build a claim card
+  minutes: 30
+  brief: "An invented notice about a community garden mixes a value, an observation and a rumour. Take it apart and build a claim card for each part."
+  steps:
+    - id: read
+      title: Read the notice
+      minutes: 6
+      blocks:
+        - type: story
+          text: |
+            The notice says: "We should not waste water, because the Qur'an warns against waste. The barrel was half full on Monday and a quarter full on Friday, by the marks I made. Someone has clearly been taking it."
+        - type: inspect
+          id: parts
+          prompt: Open each part of the notice.
+          clues:
+            - { id: value, label: The first sentence, reveal: "A value, with a revealed text given as its ground." }
+            - { id: marks, label: The second sentence, reveal: "Two levels, marked on two days by the writer." }
+            - { id: blame, label: The third sentence, reveal: "An explanation. No one is said to have seen anyone take water." }
+    - id: sort
+      title: Sort the support
+      minutes: 8
+      blocks:
+        - type: sort
+          id: kinds
+          evidence: guided
+          prompt: What kind of support does each statement have in the notice?
+          categories:
+            - { id: rev, label: "Revelation" }
+            - { id: obs, label: "Observation and reasoning" }
+            - { id: none, label: "None given" }
+          items:
+            - { id: a, text: "Water should not be wasted.", category: rev, feedback: "The notice gives the Qur'an's warning against waste as its ground." }
+            - { id: b, text: "The barrel was lower on Friday than on Monday.", category: obs, feedback: "Two marked levels were compared." }
+            - { id: c, text: "Someone has been taking the water.", category: none, feedback: "The marks show a change, not who or what caused it." }
+          hint: "For each statement, ask what the writer points to in support of it."
+        - type: choice
+          id: gap
+          evidence: guided
+          prompt: The level fell. Which list of possible causes should stay open?
+          options:
+            - { id: many, text: "Use, a leak, evaporation or someone taking it; none is shown yet.", correct: true, feedback: "Yes. The marks do not choose between these." }
+            - { id: one, text: "Only someone taking it, since the writer noticed the change.", feedback: "Noticing a change is not seeing its cause." }
+            - { id: nothing, text: "No cause at all, since nobody saw the water leave.", feedback: "The level changed, so something caused it. We just do not know what." }
+          unsure: "What did the marks record, and what did they not record?"
+          hint: "Ask which causes the two marks can rule out."
+    - id: card
+      title: Write your card
+      minutes: 10
+      blocks:
+        - type: teachback
+          id: claimcard
+          prompt: "Write one claim card for the third sentence: the claim, what supports it, what kind of support, and what is missing. Then rewrite the sentence so it claims only what the notice shows."
+          model: |
+            Claim: someone has been taking water. Support: none beyond the fall in level. Kind: a guess. Missing: any observation of who or what caused it, and whether there is a leak. Rewrite: "The barrel fell from half to a quarter between Monday and Friday; we do not yet know why."
+          criteria:
+            - "Names the claim and says what supports it, even if the answer is nothing."
+            - "Says what is missing."
+            - "Rewrites the sentence without blaming anyone."
+    - id: check
+      title: Check a new rumour
+      minutes: 6
+      blocks:
+        - type: choice
+          id: new
+          evidence: independent
+          prompt: "A new note says: \"A neighbour was seen near the barrel on Wednesday, so the neighbour took the water.\" What does it add?"
+          options:
+            - { id: near, text: "A report that someone was near; not that water was taken.", correct: true, feedback: "Yes. Being near a barrel is not taking from it. The source of the report also needs checking." }
+            - { id: proof, text: "Proof that the neighbour took it, because of the place.", feedback: "Presence does not show the act. Do not name a person on this." }
+            - { id: nil, text: "Nothing that could matter, so it may be ignored entirely.", feedback: "It is a lead to check carefully and kindly, but it proves no act." }
+          unsure: "What exactly was reported as seen?"
+          hint: "Separate what was seen from what was concluded."
+          retry:
+            prompt: "Another note: \"The barrel is old, so it must leak.\" What does it add?"
+            options:
+              - { id: may, text: "A possibility worth testing, not a finding.", correct: true, feedback: "Yes. Age makes it worth looking; it does not show a leak." }
+              - { id: yes, text: "A proof that the barrel leaks.", feedback: "No one has seen a leak or tested for one." }
+              - { id: no, text: "A proof that nobody took any water.", feedback: "Even a leak, if found, would not settle that." }
+  product: "A claim card with four boxes, and one sentence rewritten to claim only what is shown."
+  self_check:
+    - "My card names the claim in one sentence."
+    - "I wrote what kind of support it has, or that it has none."
+    - "I wrote at least one thing that is missing."
+    - "My rewrite blames no one."
+  paper: "Copy the notice onto paper, underline each sentence in a different way, and draw a four-box claim card for the third one. Compare with your criteria."
+checks:
+  a:
+    id: is-g10.u1.ca
+    title: Check A
+    items:
+      - id: is-g10.u1.ca.1
+        goal: is-g10.u1.o1
+        kind: recall
+        rationale: "Recall of the three words from lesson 1."
+        type: choice
+        prompt: "Which description of reason matches this unit?"
+        options:
+          - { id: think, text: "The ability to think, compare and check.", correct: true, feedback: "Yes. It is something a person does with observations and what is known." }
+          - { id: sent, text: "Guidance that Muslims hold God sent to prophets.", feedback: "That describes revelation." }
+          - { id: trust, text: "Believing and trusting in God and what He revealed.", feedback: "That describes faith." }
+        unsure: "Which of the three words is something you do?"
+        hint: "Ask whether each description is a trusting, something received or an activity."
+      - id: is-g10.u1.ca.2
+        goal: is-g10.u1.o4
+        kind: meaning
+        rationale: "Meaning of an honest gap, from lesson 4."
+        type: choice
+        prompt: "A shelf has not been searched and a book is missing. What does an honest 'we do not know' mean here?"
+        options:
+          - { id: yet, text: "No one has checked yet, and a search could tell us more.", correct: true, feedback: "Yes. The gap can still be filled by looking." }
+          - { id: ever, text: "No one could ever find out, so searching would be wasted.", feedback: "The shelf is still there to search." }
+          - { id: guess, text: "The likeliest answer can now be treated as settled fact.", feedback: "Likely is not checked. Keep it as a guess." }
+        unsure: "Is there still something to look at?"
+        hint: "Ask whether an action could change what is known."
+      - id: is-g10.u1.ca.3
+        goal: is-g10.u1.o2
+        kind: source
+        show: "q:88:17-21"
+        rationale: "Source use from lesson 2: what the passage asks a reader to observe."
+        type: choice
+        prompt: "Which statement says what verses 17 to 20 ask readers to do?"
+        options:
+          - { id: look, text: "Regard how some created things are made and set.", correct: true, feedback: "Yes. They ask readers to regard camels, sky, hills and earth." }
+          - { id: count, text: "Measure the size of each thing and record the results.", feedback: "No measuring or recording is asked for." }
+          - { id: explain, text: "Accept a scientific account of how each was formed.", feedback: "The passage asks how, and gives no scientific account." }
+        unsure: "Find the verb in the English meaning."
+        hint: "Ask what the passage asks the reader to do, not what you already know."
+      - id: is-g10.u1.ca.4
+        goal: is-g10.u1.o3
+        kind: apply
+        rationale: "Application of lesson 3 to a new claim."
+        type: choice
+        prompt: "An invented club member says the new timetable saves time, \"because the older members said so\". What is the best response?"
+        options:
+          - { id: ask, text: "Ask what they compared before saying it saves time.", correct: true, feedback: "Yes. It asks for the support behind their word." }
+          - { id: accept, text: "Accept it, since older members have been here longest.", feedback: "Long membership is not the comparison itself." }
+          - { id: reject, text: "Reject it, since repeated advice is usually mistaken.", feedback: "That is a new claim without support." }
+        unsure: "What would show that time is saved?"
+        hint: "Ask what could be compared to settle it."
+      - id: is-g10.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error of treating reason and faith as rivals."
+        type: choice
+        prompt: "An invented group plans to clear a stream. One member asks why it matters; another asks how much litter there is. What is the fairest advice?"
+        options:
+          - { id: each, text: "Give each question the support it needs; both can sit in one plan.", correct: true, feedback: "Yes. A value may draw on revelation, and an amount needs counting. Neither must lose." }
+          - { id: faith, text: "Answer both from a verse, since a value matters more than a count.", feedback: "A verse can ground care, but it does not count this stream's litter." }
+          - { id: count, text: "Answer both by counting, since only counts can settle anything.", feedback: "A count shows how much litter there is, not why it matters." }
+        unsure: "Do the two questions ask for the same kind of answer?"
+        hint: "Ask what each question is asking for."
+  b:
+    id: is-g10.u1.cb
+    title: Check B
+    items:
+      - id: is-g10.u1.cb.1
+        goal: is-g10.u1.o1
+        kind: recall
+        rationale: "Recall of the kinds of support from lesson 1."
+        type: choice
+        prompt: "Which statement rests on observation and reasoning, from the ground it gives?"
+        options:
+          - { id: shadow, text: "My shadow was longer at five; I marked it at noon and again.", correct: true, feedback: "Yes. It compares two observations." }
+          - { id: cited, text: "Fasting in Ramadan is prescribed; a verse of the Qur'an says so.", feedback: "The ground given here is revelation." }
+          - { id: wish, text: "The test will be easy; I very much hope that it will be.", feedback: "A hope is neither observation nor revelation." }
+        unsure: "Look for what comes after the reason."
+        hint: "Ask where each speaker got what they say."
+      - id: is-g10.u1.cb.2
+        goal: is-g10.u1.o3
+        kind: meaning
+        rationale: "Meaning of asking for proof, from lesson 3."
+        type: choice
+        prompt: "When is a claim only copying others?"
+        options:
+          - { id: only, text: "When the only support offered is that others say or do it.", correct: true, feedback: "Yes. Nothing is offered about whether it is true." }
+          - { id: any, text: "When the speaker first learned it from another person.", feedback: "Learning from others is normal. The question is what supports it." }
+          - { id: old, text: "When the claim is old and many people already know it.", feedback: "Age does not make it copied or false. Look for the support given." }
+        unsure: "What does the speaker offer besides other people?"
+        hint: "Ask what is left if you remove the people who repeat it."
+      - id: is-g10.u1.cb.3
+        goal: is-g10.u1.o4
+        kind: source
+        show: "q:17:85"
+        rationale: "Source use from lesson 4: the limit stated in the verse."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: little, text: "The Spirit is by the Lord's command; people have little knowledge.", correct: true, feedback: "Yes. It reports both parts and adds nothing." }
+          - { id: none, text: "Nobody may ask about the Spirit or anything else unknown.", feedback: "The verse answers a question; it states no ban." }
+          - { id: full, text: "The verse explains in detail what the Spirit is made of.", feedback: "No description of that kind is given." }
+        unsure: "Which parts of each statement are in the verse?"
+        hint: "Ask which option adds nothing to the words."
+      - id: is-g10.u1.cb.4
+        goal: is-g10.u1.o2
+        kind: apply
+        rationale: "Application of lesson 2: naming without adding."
+        type: choice
+        prompt: "A display cites verse 7:185 under a photo of clouds. Which line keeps to the verse?"
+        options:
+          - { id: keep, text: "Have people considered the heavens, the earth and what God made?", correct: true, feedback: "Yes. It keeps to what the verse asks people to consider." }
+          - { id: rain, text: "Clouds bring rain because God commands each drop to fall.", feedback: "The verse says nothing about clouds or drops." }
+          - { id: weather, text: "Studying weather replaces any need to consider one's own life.", feedback: "The verse also raises a reader's own term drawing near." }
+        unsure: "Which line can be checked against the verse?"
+        hint: "Ask which line states only what the verse states."
+      - id: is-g10.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer on the unit's likely error with a different setting."
+        type: choice
+        prompt: "Someone says, \"If you trust revelation, you have no reason to check your recipe's measurements.\" Which reply is fair?"
+        options:
+          - { id: check, text: "Trusting revelation does not measure flour; check the amount.", correct: true, feedback: "Yes. A recipe question needs measuring. Faith is not a rival to it." }
+          - { id: agree, text: "Yes, a person with faith should leave such checks to others.", feedback: "Nothing in the unit's sources says faith replaces checking." }
+          - { id: drop, text: "No, faith and measuring clash, so one of them has to go.", feedback: "This assumes a contest that the question does not need." }
+        unsure: "What does the recipe question ask for?"
+        hint: "Ask what kind of answer the question needs."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

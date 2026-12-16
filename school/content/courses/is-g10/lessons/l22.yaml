@@ -1,0 +1,134 @@
+id: is-g10.u6.l22
+unit: is-g10.u6
+number: 22
+slug: the-word-viceroy
+title: One word, more than one reading
+question: What do scholars say "viceroy" means in the earth?
+outcome:
+  id: is-g10.u6.o2
+  can: report what two verses say about viceroys and that commentators differ on the word, without choosing
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: viceroy, term: viceroy, plain: "in everyday English, someone who governs on behalf of a king or queen" }
+  - { id: commentator, term: commentator, plain: "a scholar who explains the Qur'an, passage by passage" }
+sources: ["q:2:30", "q:6:165"]
+
+steps:
+  - id: open
+    title: A confident answer
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented study group, Tariq says, "Viceroy is easy. Every scholar agrees on exactly what it means." Lina asks, "Which scholars did you read?" Tariq has read none. He has only read the English word.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Tariq honestly claim so far?
+        options:
+          - id: word
+            text: That the English meaning he read uses the word viceroy.
+            correct: true
+            feedback: "Yes. He has seen a word in one translation. That does not show what any scholar said about it."
+          - id: all
+            text: That all scholars agree, since the English word seems clear.
+            feedback: "A word can look clear in one language and still be discussed. He has not read any scholar."
+          - id: none
+            text: That the word has no meaning at all until scholars agree.
+            feedback: "Readers can understand a good deal from the verse. The question is what may be claimed about scholars."
+        unsure: "Ask what Tariq has actually seen with his own eyes."
+        hint: "Separate what he read from what he says other people think."
+
+  - id: read
+    title: Read the two verses
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: viceroy
+      - type: gloss
+        term: commentator
+      - type: source
+        ref: "q:2:30"
+        teach_heading: What the verse says
+        teach: |
+          The verse tells that your Lord said to the angels that He was about to place a viceroy in the earth. They asked whether He would place there one who would do harm and shed blood, while they praise and sanctify Him. He answered that He knows what they do not know.
+        applies: |
+          The verse reports a question and an answer. It names harm and bloodshed as what the angels asked about. It does not give a list of the viceroy's tasks.
+      - type: source
+        ref: "q:6:165"
+        teach_heading: What the verse says
+        teach: |
+          The verse says that He placed you as viceroys of the earth and raised some of you above others in rank, so that He may try you by what He has given you. It ends by saying that your Lord is swift in prosecution, and is Forgiving and Merciful.
+        applies: |
+          Here what people have been given is a test. That helps when you think about trust, though the verse does not use the word trust.
+      - type: text
+        text: |
+          Commentators differ on what the word translated as viceroy means. This course has not opened their commentaries, so it does not report which scholar held which reading, and it does not choose one. Pickthall's English word is his choice of translation. It does not settle the question.
+      - type: example
+        title: A worked example
+        setup: "Someone writes: \"Scholars agree that viceroy means owner of the earth.\""
+        moves:
+          - { label: Check the verses, text: "2:30 and 6:165 use the word viceroy. Neither says that people own the earth." }
+          - { label: Check the scholars, text: "No commentator is named, and commentators differ on the word." }
+          - { label: Rewrite, text: "\"Two verses speak of a viceroy in the earth. Commentators differ on what the word means.\"" }
+
+  - id: try
+    title: What kind of claim?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Which of these can you say from the two verses as this lesson reports them, and which needs something more?
+        categories:
+          - { id: verse, label: "A verse says this" }
+          - { id: more, label: "Needs more support" }
+        items:
+          - { id: i1, text: "The angels asked about harm and bloodshed.", category: verse, feedback: "2:30 reports their question." }
+          - { id: i2, text: "People were raised in rank, some above others, and are tried by what they were given.", category: verse, feedback: "6:165 says this." }
+          - { id: i3, text: "Those of higher rank are better people.", category: more, feedback: "6:165 speaks of rank and of a test. It does not say the higher rank is the better person." }
+          - { id: i4, text: "One commentator's reading of viceroy is the only right one.", category: more, feedback: "No commentator has been read here, and they differ on the word." }
+          - { id: i5, text: "The answer to the angels was that He knows what they do not.", category: verse, feedback: "2:30 ends with this answer." }
+        hint: "For each line, ask whether you can point to it in what the verses say."
+
+  - id: transfer
+    title: Try a new setting
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          The invented Elm Court youth club is writing a wall panel about caring for shared places. A first draft says, "The Qur'an calls people viceroys, and all scholars agree this means they manage the earth for God."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which rewrite claims only what this lesson's sources support?
+        options:
+          - id: fair
+            text: Verses speak of viceroys in the earth; commentators differ on what the word means.
+            correct: true
+            feedback: "Yes. It reports the verses and the difference, and it does not pick a winner."
+          - id: pick
+            text: Verses speak of viceroys in the earth; the right meaning is surely manager.
+            feedback: "Saying surely chooses a reading. What support for that choice has been shown?"
+          - id: drop
+            text: Scholars differ on the word, so no verse tells us anything about people here.
+            feedback: "A difference about one word does not empty the verses. 6:165 still speaks of a test."
+        unsure: "Check each half of a sentence: the verse part, then the scholar part."
+        hint: "Ask what has been read, and what is only being assumed."
+        retry:
+          prompt: "Another one. A card reads: \"6:165 proves that whoever has more deserves more.\" Which rewrite is careful?"
+          options:
+            - { id: test, text: "6:165 says some are raised in rank and that people are tried by what they are given.", correct: true, feedback: "Yes. It keeps to the verse and adds no verdict about deserving." }
+            - { id: earn, text: "6:165 says that those with more have earned it by their own efforts and skill.", feedback: "The verse says He raised them. It says nothing about earning." }
+            - { id: blame, text: "6:165 says that those with less have failed the test that they were set.", feedback: "The verse names a test. It gives no result for anyone." }
+
+recall:
+  - { id: is-g10.u6.l22.r1, q: "What do 2:30 and 6:165 say about viceroys?", a: "In 2:30 the angels are told of a viceroy to be placed in the earth and ask about harm and bloodshed. In 6:165 people are placed as viceroys, raised in rank, and tried by what they are given." }
+  - { id: is-g10.u6.l22.r2, q: "How should you report the meaning of the word viceroy?", a: "Say that commentators differ on the word, and do not choose a reading or name a scholar's view you have not read." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a page in half. On the left write three things the two verses say. On the right write two things you would still need to read before saying what a named commentator held. Finish with one sentence that reports the difference over the word without choosing.

@@ -1,0 +1,102 @@
+intro: "Four short cards for anyone who would like a reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back to it later. Nothing is marked."
+cards:
+  - id: is-g10.bridge.reference
+    title: How to read a reference
+    minutes: 2
+    idea: |
+      The Qur'an has 114 chapters, each called a *surah*. A surah is made of verses, each called an *ayah*. A reference gives two numbers with a colon between them: the surah first, then the ayah. A dash shows a run of ayahs.
+
+      A report is cited by its collection and number, for example Sahih al-Bukhari 39. The number tells you where to look it up.
+    question:
+      id: reference
+      prompt: "A lesson cites Qur'an 57:25. Which is it?"
+      options:
+        - id: surah-first
+          text: Surah 57, ayah 25.
+          correct: true
+          feedback: "Yes. The number before the colon is the surah, and the number after it is the ayah."
+        - id: swapped
+          text: Surah 25, ayah 57.
+          feedback: "The surah comes first. Swapping the numbers sends you to a different passage."
+        - id: report
+          text: Report number 57 in the twenty-fifth book.
+          feedback: "A reference with a colon here points into the Qur'an. A report is cited by the name of its collection and a number."
+      unsure: "Look at the colon. Which comes first: the chapter or the verse inside it?"
+      hint: "The bigger unit is named first."
+    example: |
+      Take "Qur'an 3:190-191": surah 3, ayahs 190 to 191. Lessons show the passage beside the reference, so you do not need to look it up alone.
+    used_in: "Every lesson that shows a passage or a report."
+  - id: is-g10.bridge.guidance
+    title: Where guidance comes from
+    minutes: 2
+    idea: |
+      Sunni Muslims look for guidance first in the Qur'an and in the Sunnah, the teaching and practice of Prophet Muhammad. Scholars also use the agreement of qualified scholars and careful comparison of one case with another. Careful scholars can reach different views on the same question.
+
+      You do not need any earlier course to start this one.
+    question:
+      id: guidance
+      prompt: "A post says, \"Lots of people in my group agree, so this is the teaching.\" What is missing?"
+      options:
+        - id: grounds
+          text: Which source or scholarly reasoning the view rests on.
+          correct: true
+          feedback: "Yes. How many people agree in a group does not show what a view rests on."
+        - id: more
+          text: A bigger group with more people who agree with the post.
+          feedback: "A larger number still does not show which text, scholars or reasoning the view rests on."
+        - id: louder
+          text: A stronger statement of the same view in clearer words.
+          feedback: "Saying it more forcefully adds no support. Ask what it rests on."
+      unsure: "Think about what you could go and check."
+      hint: "Ask what the view rests on, not how many hold it."
+    example: |
+      "My cousin's group thinks so" tells you what a group thinks. "A qualified scholar explained it from this verse, and others read it differently" tells you the grounds and that there is a difference.
+    used_in: "Units 1, 5 and 8."
+  - id: is-g10.bridge.support
+    title: Different kinds of support
+    minutes: 2
+    idea: |
+      A claim can rest on a text, on observation or measurement, or on reasoning from either. Each kind can show some things and not others. Before you accept a claim, ask which kind it offers.
+    question:
+      id: support
+      prompt: "Which claim rests on observation?"
+      options:
+        - id: measured
+          text: "The water in our tank fell by a third since Monday; I marked the level each day."
+          correct: true
+          feedback: "Yes. It reports marks made on the tank, which someone else could check."
+        - id: command
+          text: "A verse tells believers not to be wasteful."
+          feedback: "This rests on a text. It states what believers are asked, not what a tank did."
+        - id: hope
+          text: "Surely nobody in our building would waste water."
+          feedback: "This is a hope about people. It offers no observation or measurement."
+      unsure: "Which one could you check by looking or measuring again?"
+      hint: "Look for something that was seen or counted."
+    example: |
+      "The garden hose was left running for an hour" rests on someone watching. "Wasting water is wrong" rests on a value and its sources. A good analysis keeps both and does not mix them.
+    used_in: "Units 1, 3, 7 and 8."
+  - id: is-g10.bridge.purpose
+    title: A purpose is not a ruling
+    minutes: 2
+    idea: |
+      A *ruling* says what is required, allowed or forbidden. A *purpose* is a good that scholars say rulings serve, such as protecting life or property. Saying that something serves a good purpose does not by itself make it a ruling. Deriving rulings is work for qualified scholars.
+    question:
+      id: purpose
+      prompt: "\"This would protect health, so it is now a religious duty.\" What is the gap?"
+      options:
+        - id: step
+          text: A good aim alone does not show what the ruling is or who derives it.
+          correct: true
+          feedback: "Yes. The sentence jumps from an aim to a duty without the sources and method in between."
+        - id: health
+          text: Protecting health is not a good aim for anyone to have.
+          feedback: "The aim may well be good. The problem is the jump from the aim to a duty."
+        - id: none
+          text: There is no gap, because every good aim creates a duty.
+          feedback: "That would make every helpful idea a duty. Scholars do not reason that way."
+      unsure: "Count the steps between the aim and the word duty."
+      hint: "What would have to be shown between \"it helps\" and \"you must\"?"
+    example: |
+      "A rule of the school garden helps protect the plants" states a purpose. Whether anyone is religiously bound by it is a different question.
+    used_in: "Units 4, 5 and 8."

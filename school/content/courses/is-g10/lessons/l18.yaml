@@ -1,0 +1,139 @@
+id: is-g10.u5.l18
+unit: is-g10.u5
+number: 18
+slug: ease-and-what-is-easiest
+title: Ease, and what it is attached to
+question: Does ease mean choosing whatever is easiest?
+outcome:
+  id: is-g10.u5.o2
+  can: explain what two verses and a report say about ease, and what they leave to rules
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: ease, term: ease, plain: "the removal of undue difficulty" }
+  - { id: concession, term: concession, plain: "a lighter way that is given for a stated case" }
+  - { id: excess, term: excess, plain: "going further than is right, so that it overwhelms" }
+sources: ["h:bukhari-39", "q:2:185", "q:22:78"]
+
+steps:
+  - id: open
+    title: A shortcut in a good word
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented student, Sana, says, "Religion is about ease. So whenever there are two choices, the one that takes less effort is the religious one."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading, what would best test Sana's sentence?
+        options:
+          - id: read
+            text: Read what the sources on ease say, and what they say beside it.
+            correct: true
+            feedback: "Yes. A short phrase can lose its meaning when the words around it are dropped."
+          - id: poll
+            text: Ask several friends which of the two choices they find less tiring.
+            feedback: "That finds out what is easier for them. It does not show what the sources mean by ease."
+          - id: word
+            text: Look at the word ease and take it in its most everyday meaning.
+            feedback: "The everyday meaning is a start, but the sources may use it of something particular. Read them."
+        unsure: "Where does the idea that religion is about ease come from?"
+        hint: "Go to where the claim says it comes from."
+
+  - id: read
+    title: Three sources
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: ease
+      - type: gloss
+        term: concession
+      - type: gloss
+        term: excess
+      - type: source
+        ref: "q:2:185"
+        teach: |
+          Speaking of Ramadan, this verse says that whoever is present fasts the month, and whoever is sick or on a journey fasts the same number of other days. It says Allah desires ease for you, not hardship, and that you should complete the period.
+      - type: source
+        ref: "q:22:78"
+        teach: |
+          This verse tells its hearers to strive for Allah. It says He has not laid upon them any hardship in religion, and it goes on to tell them to establish worship, pay the poor-due and hold fast to Allah.
+      - type: source
+        ref: "h:bukhari-39"
+        teach: |
+          A report in Sahih al-Bukhari (number 39), narrated by Abu Hurayrah, says that the religion is ease, and that whoever makes it too hard on himself is overcome by it. So people should aim for what is right, come close to it and take heart.
+      - type: text
+        text: |
+          Read together, these speak of ease and of things to do. The fast in 2:185 is not dropped: for the sick or the traveller, the days move. That *concession* names its cases. The verses do not say that each person may make a new concession whenever a task feels heavy. Which other cases count, and how, is a matter of rules that qualified scholars work out.
+      - type: example
+        title: A worked example
+        setup: "Test the claim: \"2:185 mentions ease, so a traveller may forget the fast altogether.\""
+        moves:
+          - { label: What is said, text: "Ease is desired, and a traveller fasts other days." }
+          - { label: What the claim adds, text: "That the days need not be fasted at all. The verse does not say so." }
+          - { label: Careful version, text: "For a journey, the verse gives a lighter way: the same number of other days." }
+
+  - id: try
+    title: Said, or added?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Is each line said by the sources above, or added to them?
+        categories:
+          - { id: said, label: "The sources say this" }
+          - { id: added, label: "This is added" }
+        items:
+          - { id: i1, text: "Allah desires ease for you, not hardship.", category: said, feedback: "Verse 2:185 says this." }
+          - { id: i2, text: "Whoever makes the religion too hard on himself is overcome by it.", category: said, feedback: "The report says this." }
+          - { id: i3, text: "Whatever takes less effort is always the right choice.", category: added, feedback: "None of the three says this. Both verses name things to do." }
+          - { id: i4, text: "A sick person fasts the same number of other days.", category: said, feedback: "Verse 2:185 says this." }
+          - { id: i5, text: "Anyone who feels busy may skip the poor-due.", category: added, feedback: "Verse 22:78 tells its hearers to pay it and says nothing of the kind about being busy." }
+        hint: "For each line, try to point to words in one of the three sources."
+      - type: safety
+        title: Your own duties and health
+        text: |
+          This lesson does not decide whether a concession applies to you. Ask a parent, a teacher or a qualified scholar. If fasting or tiredness affects your health, tell a trusted adult and ask a doctor.
+
+  - id: transfer
+    title: A new setting
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          An invented post says, "Praying is easier if you skip it on busy days, and religion is ease, so skipping is the better choice."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reply uses the sources fairly?
+        options:
+          - id: fair
+            text: Ease is real, but these sources keep it beside duties and do not let effort alone decide.
+            correct: true
+            feedback: "Yes. It grants what the sources say about ease and does not stretch it. What a particular person may do is a further question for someone qualified."
+          - id: deny
+            text: Ease has no real place in religion, so the harder of two choices is always the better one.
+            feedback: "The sources do speak of ease, and the report warns against making the religion too hard on oneself."
+          - id: stretch
+            text: Religion is ease, so each person may set aside whatever they personally find tiring.
+            feedback: "None of the sources gives each person that choice. Both verses name things to be done."
+        unsure: "Does the reply keep both the ease and the duties in view?"
+        hint: "Check each reply against what 22:78 says after speaking of hardship."
+        retry:
+          prompt: "Another one. An invented friend says, \"The report says religion is ease, so the harder I push myself the worse I am doing.\" What is fair?"
+          options:
+            - { id: fair, text: "The report warns against overdoing it, and also says to aim for what is right.", correct: true, feedback: "Yes. It speaks against being overcome by hardship, not against effort." }
+            - { id: deny, text: "The report praises overdoing it, since aiming for what is right means doing the most.", feedback: "The report says that whoever makes it too hard on himself is overcome by it." }
+            - { id: stretch, text: "The report ranks people by effort, so the one who does least is the best.", feedback: "The report ranks no one. It gives advice about how to go on." }
+
+recall:
+  - { id: is-g10.u5.l18.r1, q: "What does verse 2:185 give to someone who is sick or on a journey?", a: "To fast the same number of other days. It also says Allah desires ease, not hardship." }
+  - { id: is-g10.u5.l18.r2, q: "What two things does the report numbered 39 hold together?", a: "It warns against making the religion too hard on oneself, and it says to aim for what is right, come close to it and take heart." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed Said and Added. Put these under one: ease is desired; sick people fast other days; do whatever is least tiring; aim for what is right; busy people may skip the poor-due. Answers: the first, second and fourth are said; the third and fifth are added.

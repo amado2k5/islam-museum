@@ -1,0 +1,145 @@
+id: is-g10.u4.l16
+unit: is-g10.u4
+number: 16
+slug: al-shatibi-three-weights-of-need
+title: How much depends on it?
+question: How did al-Shatibi sort needs by weight?
+outcome:
+  id: is-g10.u4.o4
+  can: sort items into necessity, need and refinement by asking what would be lost without each
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: necessity, term: necessity, plain: "what religion and worldly life cannot stand properly without" }
+  - { id: need, term: need, plain: "what gives room and removes hardship; without it life is hard but not ruined" }
+  - { id: refinement, term: refinement, plain: "good manners and seemliness that make conduct better" }
+sources: ["w:shatibi-muwafaqat"]
+
+steps:
+  - id: open
+    title: Three things for a journey
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented group is planning a long walk across dry country. They list drinking water, a cart to carry heavy packs, and a clean cloth to spread before they eat.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which question would best put these three in order of weight?
+        options:
+          - id: lost
+            text: What would happen to the walkers if this one were missing?
+            correct: true
+            feedback: "That is a useful test. It looks at what depends on each thing."
+          - id: cost
+            text: How much would this one cost the walkers to bring along?
+            feedback: "Cost may matter for packing, but something cheap can be something no one can live without."
+          - id: liked
+            text: Which of these would the walkers most enjoy having?
+            feedback: "Enjoyment can differ from person to person and does not show how much depends on a thing."
+        unsure: "Imagine leaving one behind. What follows?"
+        hint: "Ask what depends on each item."
+
+  - id: read
+    title: Al-Shatibi's three kinds
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: necessity
+      - type: gloss
+        term: need
+      - type: gloss
+        term: refinement
+      - type: text
+        text: |
+          Al-Shatibi (died 790 AH) wrote al-Muwafaqat. He explained that the duties of the law go back to preserving its aims for people, and that these aims are of three kinds.
+
+          Necessities: without them the affairs of religion and of this world would not stand upright. He wrote that they are kept by what builds them up and by what keeps harm away. He named five: religion, life, lineage, property and intellect, and reported that it has been said every religious community kept them.
+      - type: text
+        text: |
+          Needs give room and remove the hardship that usually leads to difficulty. His examples include concessions in worship for a sick person. Without them people face hardship, but not ruin.
+
+          Refinements take up the best of good manners and avoid what sound minds find unworthy. His examples include cleanliness, covering oneself, manners of eating, and avoiding waste and stinginess.
+      - type: more
+        title: Where this is written
+        source: "w:shatibi-muwafaqat"
+        text: |
+          This account is in volume 2, pages 17 to 22, of the edition listed on the Sources page. The words here are the school's restatement, not a translation.
+      - type: figure
+        asset: is-g10-u4-three-levels
+      - type: example
+        title: A worked example
+        setup: "Test the clean cloth from the walk."
+        moves:
+          - { label: Is there ruin without it, text: "No. The walkers live and can still do what they must." }
+          - { label: Is there real hardship without it, text: "No. The meal is no harder to eat." }
+          - { label: What is left, text: "It makes the meal cleaner and more mannerly: a refinement." }
+      - type: text
+        text: |
+          The test asks how much depends on a thing. It does not by itself say what is a religious duty for anyone.
+
+  - id: try
+    title: Sort by weight
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Use the clue in each invented line. Where does it belong?
+        categories:
+          - { id: necessity, label: "Necessity" }
+          - { id: need, label: "Need" }
+          - { id: refinement, label: "Refinement" }
+        items:
+          - { id: i1, text: "Water to drink in the desert; without it the walkers would die.", category: necessity, feedback: "Life itself depends on it." }
+          - { id: i2, text: "A cart for packs; without it the walk is exhausting but can still be done safely.", category: need, feedback: "It removes hardship. Without it there is difficulty, not ruin." }
+          - { id: i3, text: "Waiting until everyone is served before eating; a matter of good manners only.", category: refinement, feedback: "It is manners of eating, which al-Shatibi gave as an example of this kind." }
+          - { id: i4, text: "A sick traveller is given a concession in worship that eases a real difficulty.", category: need, feedback: "Al-Shatibi gave concessions for the sick as an example of a need." }
+          - { id: i5, text: "Food enough to stay alive during a month of bad weather.", category: necessity, feedback: "Without it lives are lost." }
+        hint: "Ask in order: would there be ruin without it? If not, hardship? If not, what does it improve?"
+      - type: safety
+        title: Illness and worship
+        text: |
+          Whether a concession applies to you is not something this sorting decides. Ask a parent, a teacher or a qualified scholar. For your health, tell a trusted adult and ask a doctor.
+
+  - id: transfer
+    title: A new setting
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          An invented island school has one boat. Without it, pupils on the far shore walk two extra hours round the bay: tiring, but they arrive safely and learn.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: On these facts, which level fits the boat best, and why?
+        options:
+          - id: need
+            text: A need, because without it there is hardship but the pupils are not ruined.
+            correct: true
+            feedback: "Yes. The facts given show difficulty, with safety and learning still intact."
+          - id: necessity
+            text: A necessity, because anything a school uses every day cannot be done without.
+            feedback: "Daily use does not show ruin. The facts say pupils still arrive safely and learn."
+          - id: refinement
+            text: A refinement, because the journey can be done in some other way at all.
+            feedback: "Another way exists, but it costs two tiring hours. Removing hardship is what marks a need."
+        unsure: "Apply the two tests in order to the facts given."
+        hint: "What would be lost, and how badly?"
+        retry:
+          prompt: "Change the facts: there is no path round the bay, and the boat is the only way to bring food and water to the far shore. Which fits?"
+          options:
+            - { id: necessity, text: "A necessity, because without it lives on the far shore would be at risk.", correct: true, feedback: "Yes. The same object weighs differently when life depends on it." }
+            - { id: need, text: "A need, because it was already sorted as a need in the school case.", feedback: "The facts have changed. Sort by what depends on it now." }
+            - { id: refinement, text: "A refinement, because a boat is only one of many ways of travel.", feedback: "Here the facts say there is no other way." }
+
+recall:
+  - { id: is-g10.u4.l16.r1, q: "What are al-Shatibi's three kinds, in order of weight?", a: "Necessities, needs and refinements." }
+  - { id: is-g10.u4.l16.r2, q: "What happens if a need is missing, compared with a necessity?", a: "Without a need people face hardship but not ruin. Without the necessities the affairs of religion and this world would not stand upright." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three stacked boxes: necessity at the bottom, need in the middle, refinement on top. Place these: water without which someone would die; a cart without which a journey is very tiring; waiting for others before eating. Write beside each what would be lost without it. Answers: necessity, need, refinement, in that order.

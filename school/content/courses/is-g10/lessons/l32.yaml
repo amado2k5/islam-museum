@@ -1,0 +1,130 @@
+id: is-g10.u8.l32
+unit: is-g10.u8
+number: 32
+slug: a-precise-question-and-a-revision
+title: Ask well, then revise
+question: What would you ask a qualified scholar, and how would you revise?
+outcome:
+  id: is-g10.u8.o4
+  can: write a precise question for a qualified scholar and revise a claim that says too much
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: qualified, term: qualified scholar, plain: "a person trained in religious learning whom you have good reason to trust for this kind of question" }
+  - { id: precise, term: precise question, plain: "a question with the facts needed to answer it and one clear thing being asked" }
+  - { id: revise, term: revise, plain: "to change your writing so that it claims only what you can support" }
+sources: ["q:16:43"]
+
+steps:
+  - id: open
+    title: The umbrella in the reading room
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At an invented reading room, a good umbrella has sat by the door for two months. Nobody has claimed it. A volunteer, Yara, wants to give it to a visitor who has none and writes, "It is charity, so it is fine."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which question would help a qualified scholar most?
+        options:
+          - id: facts
+            text: A found umbrella, unclaimed for two months, no notice posted; may we give it away?
+            correct: true
+            feedback: "Yes. It gives facts that could change the answer and asks one thing."
+          - id: bare
+            text: Is giving something to a person in need a good thing for a believer to do?
+            feedback: "This leaves out that the umbrella belongs to someone else, which is the point at issue."
+          - id: push
+            text: You agree that helping people is good, so may we please go ahead today?
+            feedback: "This asks for agreement and hides the facts. A fair question leaves the answer open."
+        unsure: "What would the scholar have to guess from each version?"
+        hint: "Ask which facts could change the reply."
+
+  - id: read
+    title: Ask those who know
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "q:16:43"
+        teach: |
+          This verse says that the messengers sent before were men whom Allah inspired, and it says to ask the people of the Remembrance if you do not know.
+        applies: |
+          This lesson draws from it the habit of asking those who know when you do not. The verse does not name who is qualified for your question.
+      - type: gloss
+        term: qualified
+      - type: gloss
+        term: precise
+      - type: gloss
+        term: revise
+      - type: text
+        text: |
+          A precise question has three parts: the facts that matter, including what you do not know; the one thing you are asking; and nothing that pushes toward an answer.
+
+          Then revise. Find a sentence that claims more than you know or more than a source says. Words such as so, always, must and clearly deserve a second look. Rewrite it to say what you have, and keep the old version beside it so you can see the change. A revision is not a defeat. It is how an honest analysis improves.
+      - type: example
+        title: A worked example
+        setup: "Revise Yara's sentence."
+        moves:
+          - { label: First version, text: "It is charity, so it is fine." }
+          - { label: What is wrong, text: "It assumes the umbrella is ours to give." }
+          - { label: Revised, text: "Giving may be kind, but I do not know whether we may give away what may still belong to someone. I will ask." }
+      - type: safety
+        title: Your own questions
+        text: |
+          This lesson does not answer Yara's question. For a real question about your duty, ask a parent, a teacher or a qualified scholar. If something is unsafe, tell a trusted adult.
+
+  - id: try
+    title: Put the question in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: order
+        evidence: guided
+        prompt: "Put Yara's message in this order: what was found, what has been done since, what is not known, then the one thing asked."
+        items:
+          - { id: found, text: "An umbrella was left by the door of our reading room two months ago." }
+          - { id: done, text: "Since then nobody has claimed it, and we have not put up a notice." }
+          - { id: unknown, text: "We do not know whose it is or whether the owner still wants it." }
+          - { id: ask, text: "What should we do with it?" }
+        orders: [[found, done, unknown, ask]]
+        why: "Each sentence does one job, and the question comes last so the facts are read first."
+        hint: "Follow the four clues in the instruction in turn."
+
+  - id: apply
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "An invented student writes, \"The owner would not mind, so I may use my friend's paints.\" Which revision is best?"
+        options:
+          - id: ask
+            text: I do not know whether my friend would mind, so I will ask before using them.
+            correct: true
+            feedback: "Yes. The guess is now marked as unknown and the next step is to find out."
+          - id: likely
+            text: My friend is kind and would not mind, so it is clear that I may use them.
+            feedback: "Kindness does not show permission. The guess is still stated as fact."
+          - id: forbid
+            text: Using them is surely forbidden, so I will tell others never to borrow.
+            feedback: "This goes too far the other way and gives a ruling without support."
+        unsure: "Which part of the first sentence is a guess?"
+        hint: "Find the words that claim to know another person's mind."
+        retry:
+          prompt: "Another sentence says, \"A verse tells us to ask those who know, so my uncle can answer anything.\" Which revision is best?"
+          options:
+            - { id: match, text: "I should ask someone with knowledge of this kind of question.", correct: true, feedback: "Yes. The verse does not say that any one person knows everything." }
+            - { id: anyone, text: "I may ask whoever is closest, since everyone knows something.", feedback: "Knowing something is not knowing this. The point is knowledge of the matter." }
+            - { id: self, text: "I need not ask anyone once I have read the verse for myself.", feedback: "The verse speaks of asking when you do not know." }
+
+recall:
+  - { id: is-g10.u8.l32.r1, q: "What are the three parts of a precise question?", a: "The facts that matter including unknowns, one thing being asked, and nothing that pushes toward an answer." }
+  - { id: is-g10.u8.l32.r2, q: "What does Qur'an 16:43 say to do if you do not know?", a: "To ask the people of the Remembrance." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a case about a borrowed or found object. Write one sentence that claims too much. Under it write a revision, and then a question of at least two facts and one request, for a qualified scholar. Check that your question does not suggest the answer you want.

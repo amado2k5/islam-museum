@@ -1,0 +1,138 @@
+id: is-g10.u5.l17
+unit: is-g10.u5
+number: 17
+slug: from-it-helps-to-it-is-allowed
+title: It helps. Is that enough?
+question: Why is knowing a purpose not the same as making a ruling?
+outcome:
+  id: is-g10.u5.o1
+  can: spot the step from "this helps" to "so it is allowed" and name what is missing from it
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: benefit, term: benefit, plain: "for al-Ghazali, what keeps the aims of the law" }
+  - { id: ruling, term: ruling, plain: "a statement of what a person must, may or must not do" }
+  - { id: derive, term: derive, plain: "to work a conclusion out from a starting point by a method" }
+sources: ["w:ghazali-mustasfa"]
+
+steps:
+  - id: open
+    title: A quick conclusion
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented choir practises in a borrowed hall. Tariq says, "Staying an extra hour would help us sing better, so we are allowed to stay."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What has Tariq shown so far?
+        options:
+          - id: help
+            text: At most that staying may help the singing.
+            correct: true
+            feedback: "That is as far as his reason reaches. Permission to use a borrowed hall needs something more, such as what was agreed."
+          - id: allowed
+            text: That the choir now has leave to stay.
+            feedback: "A good result does not show that anyone gave leave. Look for what connects the two halves of his sentence."
+          - id: wrong
+            text: That staying longer would be forbidden.
+            feedback: "Nothing shown says it is forbidden either. A missing support does not prove the opposite."
+        unsure: "Cut his sentence at the word so. What supports the second half?"
+        hint: "Look at each half of the sentence separately."
+
+  - id: read
+    title: What al-Ghazali warned about
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: benefit
+      - type: gloss
+        term: ruling
+      - type: gloss
+        term: derive
+      - type: text
+        text: |
+          Al-Ghazali (died 505 AH) wrote al-Mustasfa, a book on the principles of law. In it, a *benefit* means keeping the aim of the law. He named five things the law aims to preserve for people: religion, life, intellect, lineage and property.
+
+          Someone might think this is enough to decide anything: find the benefit, then announce the ruling. Al-Ghazali did not say that. He wrote that, with certain conditions, following benefits is allowed. He also wrote that deciding from benefit alone is not a fifth source of law beside the ones he had already set out. A person who derives a ruling from benefit alone, he wrote, has made law of his own.
+      - type: more
+        title: Where this is written
+        source: "w:ghazali-mustasfa"
+        text: |
+          The five are in volume 1, page 174, and the warning is on page 180, of the edition listed on the Sources page. The words here are the school's restatement, not a translation. This lesson does not go through his conditions.
+      - type: figure
+        asset: is-g10-u5-three-asks
+      - type: text
+        text: |
+          So a purpose and a ruling answer different questions. A purpose says what something serves. A ruling says what a person must, may or must not do. To get from one to the other, someone has to show the way.
+
+          This course uses three questions to find that way: Who derives the ruling? From what? By what method? The questions are a study aid written for this course. Al-Ghazali did not set them out as a list.
+      - type: example
+        title: A worked example
+        setup: "Test the sentence: \"Borrowing my friend's notes would help me learn, so it is allowed.\""
+        moves:
+          - { label: Find the benefit, text: "It may help learning. That is a claim about a good result." }
+          - { label: Find the step, text: "The word so jumps from the good result to permission." }
+          - { label: Name what is missing, text: "Who says it is allowed, on what basis, and how did they get there? The friend's agreement is one fact still unknown." }
+
+  - id: try
+    title: Sort the sentences
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: What is each invented sentence doing?
+        categories:
+          - { id: helps, label: "Only says something helps" }
+          - { id: rules, label: "Only states a ruling" }
+          - { id: jumps, label: "Jumps from help to ruling" }
+        items:
+          - { id: i1, text: "A shared calendar would help the team arrive on time.", category: helps, feedback: "It claims a good result and nothing about what is permitted or required." }
+          - { id: i2, text: "The team is permitted to use a shared calendar.", category: rules, feedback: "It says what may be done. It gives no benefit, and no support either." }
+          - { id: i3, text: "A shared calendar would help, so it must be permitted.", category: jumps, feedback: "The word so carries the whole weight, with nothing under it." }
+          - { id: i4, text: "A rota gives everyone a fair turn at cleaning.", category: helps, feedback: "It describes a good the rota may serve." }
+          - { id: i5, text: "This rota is good for us, so religion requires it.", category: jumps, feedback: "It moves from a good result straight to a duty. That is the same step, towards must instead of may." }
+        hint: "Look for a good result, a may or must, and a word that joins them."
+
+  - id: transfer
+    title: A new setting
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          An invented reading circle wants to copy a member's private letter to study its handwriting. One member says it would help everyone learn.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reply stops before the unsupported step?
+        options:
+          - id: careful
+            text: It may help us learn, but that alone does not show that we may copy it.
+            correct: true
+            feedback: "Yes. The benefit is granted, and the permission is left as a separate question. The owner's agreement and a sound basis are still needed."
+          - id: good
+            text: It will help us all to learn, so copying it is permitted for that good end.
+            feedback: "This is the step itself: a good end is treated as if it were permission."
+          - id: none
+            text: It may help us learn, but a benefit can play no part in any question of law.
+            feedback: "Al-Ghazali did give benefit a part, with conditions. What he rejected was deciding from benefit alone."
+        unsure: "Does the reply say what else would be needed besides the good result?"
+        hint: "Ask whether the reply lets the good result decide by itself, or throws it away."
+        retry:
+          prompt: "Another one. An invented cook says, \"Using my flatmate's flour would save a trip to the shop, so I may use it.\" Which reply is careful?"
+          options:
+            - { id: careful, text: "It saves a trip, but that does not by itself show that you may use it.", correct: true, feedback: "Yes. Convenience is one fact. Permission needs its own support, such as asking the owner." }
+            - { id: good, text: "It saves a trip and wastes less time, so you may certainly use it.", feedback: "Adding a second benefit does not supply the missing support." }
+            - { id: none, text: "It saves a trip, and anything that saves effort is always forbidden.", feedback: "Nothing shows that saving effort is forbidden. The problem is only the unsupported step." }
+
+recall:
+  - { id: is-g10.u5.l17.r1, q: "What did al-Ghazali write about deciding from benefit alone?", a: "That it is not a fifth source of law of its own, and that someone who derives a ruling from benefit alone has made law of his own. He also wrote that following benefits is allowed with certain conditions." }
+  - { id: is-g10.u5.l17.r2, q: "Which three questions test the step from a good aim to a ruling?", a: "Who derives it, from what, and by what method? These are this course's study questions." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three sentences about an invented club that begin "It would help if". Add "so it is allowed" to one of them. Draw a line where the step happens and write under it: who, from what, by what method? Check yourself: the line should fall before the words "so it is allowed".

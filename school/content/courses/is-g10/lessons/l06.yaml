@@ -1,0 +1,144 @@
+id: is-g10.u2.l6
+unit: is-g10.u2
+number: 6
+slug: ghazali-on-where-reason-stops
+title: Reason, then acceptance
+question: How did al-Ghazali describe reason's part and its stopping point?
+outcome:
+  id: is-g10.u2.o2
+  can: state what reason establishes first in al-Ghazali's account, and what it then accepts
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: theologian, term: theologian, plain: "a scholar who studies creed and argues about it with reasons" }
+  - { id: miracle, term: miracle, plain: "an event beyond the ordinary, given as a sign for a messenger" }
+sources: ["w:ghazali-mustasfa"]
+
+steps:
+  - id: open
+    title: A doubt on the bus
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented student, Rami, says: "If I can reason, why should I accept anything I cannot work out for myself?" His friend answers: "Some things you accept because you have good grounds to trust the one who tells you."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Suppose reason has concluded that a messenger tells the truth. What do you expect a scholar like al-Ghazali to say reason does next?
+        options:
+          - id: accept
+            text: It accepts from him things it could not reach alone.
+            correct: true
+            feedback: "Yes, this is the shape of his account. The reading adds a condition that matters."
+          - id: reject
+            text: It rejects whatever it cannot work out by itself.
+            feedback: "Then the messenger's truthfulness would change nothing. Read how al-Ghazali describes the next step."
+          - id: repeat
+            text: It starts again and proves each of his statements alone.
+            feedback: "Some things, on his account, reason cannot reach by itself, so it could not prove them alone."
+        unsure: "Think about why you would trust a teacher on something you cannot test. What did you check first?"
+        hint: "Ask what is gained by first concluding that someone is truthful."
+
+  - id: read
+    title: al-Ghazali's account
+    minutes: 8
+    blocks:
+      - type: gloss
+        term: theologian
+      - type: gloss
+        term: miracle
+      - type: text
+        text: |
+          Abu Hamid al-Ghazali, who died in 505 AH (1111 CE), wrote about theology near the start of a book on the principles of law, al-Mustasfa. He described a path with a turning point.
+
+          First, the theologian shows that miracles prove a messenger truthful. This is work for reason.
+
+          Second, reason reaches the end of its own work here. It has shown that Prophet Muhammad is truthful, and then it steps back. al-Ghazali says, in effect, that it dismisses itself.
+
+          Third, it accepts from him what he says about God and the Last Day. These are things reason could not reach on its own, and does not judge impossible.
+
+          His example: reason alone cannot know that obedience leads to happiness in the next life. Yet it does not judge that impossible either. Notice the two halves. Not being able to find something out is one thing. Ruling it out is another.
+      - type: text
+        text: |
+          Keep his account inside its limits. It is one scholar's description of what reason does beside revelation. It is not a claim that reason has no part, since reason does the first step. It does not say that reason does everything, since it stops.
+      - type: example
+        title: A worked example
+        setup: "Label each move in this sentence: \"I have good grounds that this messenger is truthful, so I accept what he says about the Last Day.\""
+        moves:
+          - { label: Reason's own work, text: "Having good grounds that the messenger is truthful." }
+          - { label: The turning point, text: "Reason steps back from trying to find the rest alone." }
+          - { label: What is accepted, text: "What he says about the Last Day, which reason could not reach and does not judge impossible." }
+      - type: more
+        title: Where this comes from
+        text: "al-Mustasfa, volume 1, page 6, in the edition the course uses. The lesson restates his words and does not quote them."
+        source: "w:ghazali-mustasfa"
+
+  - id: try
+    title: Put the path in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: path
+        evidence: guided
+        prompt: In al-Ghazali's account, what comes first, next and last?
+        items:
+          - { id: shows, text: "Miracles are shown to prove the messenger truthful." }
+          - { id: steps, text: "Reason, having reached that conclusion, steps back." }
+          - { id: accepts, text: "What the messenger says about God and the Last Day is accepted." }
+        orders:
+          - [shows, steps, accepts]
+        why: "Reason does its own work first. It then steps back, and after that it accepts what it could not reach on its own and does not judge impossible."
+        hint: "Which step would have no ground if the others had not happened?"
+        unsure: "Ask what must already be settled before anyone accepts a report on trust."
+
+  - id: transfer
+    title: Test a new claim
+    minutes: 5
+    blocks:
+      - type: choice
+        id: newclaim
+        evidence: independent
+        prompt: An invented writer says, "Reason cannot show what happens after death, so reason shows that nothing happens." Using al-Ghazali's account, what is the flaw?
+        options:
+          - id: gap
+            text: Being unable to find something out is not the same as ruling it out.
+            correct: true
+            feedback: "Yes. al-Ghazali's example keeps these apart: reason cannot know it alone and does not judge it impossible."
+          - id: never
+            text: Reason may never be used to think about anything religious.
+            feedback: "In his account reason does the first step, showing the messenger's truthfulness. This goes too far."
+          - id: proof
+            text: Reason can in fact prove every detail of the next life by itself.
+            feedback: "He says the opposite in his example: reason alone cannot know that obedience leads to happiness there."
+        reason:
+          prompt: What did reason do before stepping back, in his account?
+          options:
+            - id: truth
+              text: It concluded that the messenger is truthful.
+              correct: true
+              feedback: "Yes. That is the ground for accepting what follows."
+            - id: rules
+              text: It wrote all the rules of the law.
+              feedback: "This passage is about the messenger's truthfulness, not writing rules."
+            - id: nothing
+              text: It did nothing until a report arrived.
+              feedback: "It had work of its own: showing that the messenger is truthful."
+        unsure: "Compare two sentences: \"I cannot tell\" and \"it cannot be\". Do they say the same thing?"
+        hint: "Look at the word the writer moved to: from \"cannot show\" to \"shows that nothing\"."
+        retry:
+          prompt: "Another invented writer says, \"Reason could not have found this by itself, so reason must call it impossible.\" What does al-Ghazali's account say to this?"
+          options:
+            - { id: apart, text: "Not reaching something alone does not make it impossible.", correct: true, feedback: "Yes. These are two separate judgements in his account." }
+            - { id: agree, text: "That is right, since reason accepts only what it discovers.", feedback: "In his account reason accepts things it could not reach on its own." }
+            - { id: silent, text: "Reason has no role before or after any report arrives.", feedback: "Reason does the work of showing the messenger truthful." }
+
+recall:
+  - { id: is-g10.u2.l6.r1, q: "In al-Ghazali's account, what does reason establish first?", a: "That the messenger, Prophet Muhammad, is truthful; miracles are shown to prove it. Then reason steps back." }
+  - { id: is-g10.u2.l6.r2, q: "What kind of things does reason then accept from him?", a: "What he says about God and the Last Day that reason could not reach on its own and does not judge impossible." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes in a row joined by arrows. Write in them: what reason shows; what reason then does; what is accepted. Then write two sentences, one beginning "I cannot find out" and one beginning "It is impossible", about an invented locked box. Check: your boxes read truthfulness, stepping back, what he says about God and the Last Day. Your two sentences should not mean the same.

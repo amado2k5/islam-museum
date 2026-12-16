@@ -1,0 +1,245 @@
+id: is-g10.u8
+number: 8
+slug: unit-8
+title: A bounded ethical analysis
+question: How do you write an analysis that is honest about its limits?
+intro: |
+  A good analysis does not have to decide everything. In this unit you sort a case into facts, guesses and gaps, cite a source with its limit, report a difference fairly, write what stays open and ask a precise question.
+lessons: [is-g10.u8.l29, is-g10.u8.l30, is-g10.u8.l31, is-g10.u8.l32]
+likely_error: "Ending an analysis with a ruling."
+repair: "End with what is known, what differs, what is open and what to ask."
+summary_points:
+  - "Keep known facts, guesses and missing information apart."
+  - "Give each source its reference, a plain restatement and what it does not say."
+  - "Report a difference in words each holder would accept, and add no winner."
+  - "A benefit is something to weigh. It does not by itself make something a duty."
+  - "End with a precise question for a qualified scholar, and revise any claim that says too much."
+key_visual: is-g10-u8-four-parts
+handout:
+  title: One analysis on one page
+  task: |
+    Invent a small case in an invented club or shop. On one page write four parts: (1) known, guessed and missing; (2) one source with its reference, your restatement and what it does not say; (3) what differs, or what you have not found; (4) what stays open and the question you would ask a qualified scholar. Do not end with a ruling.
+  needs: Paper and a pen.
+investigation:
+  id: is-g10.u8.inv
+  title: The hall key
+  minutes: 30
+  brief: "An invented case about a shared key. Draft an analysis that ends with what is known, what differs, what is open and what to ask."
+  steps:
+    - id: file
+      title: Read the file
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            The invented Lantern Arts Hall gives Karim a key so that he can open the hall on Tuesdays. A friend asks to borrow it on Sunday to practise. A member says, "Lending it is fine, because practice helps the whole community."
+        - type: inspect
+          id: papers
+          prompt: Open each paper and read it slowly.
+          clues:
+            - { id: note, label: The key note, reveal: "Karim holds one key. Purpose written: to open the hall on Tuesdays." }
+            - { id: book, label: The hall diary, reveal: "Nothing is booked for Sunday." }
+            - { id: message, label: A message from the friend, reveal: "I will lock up after. The hall keeper will not mind." }
+    - id: sort
+      title: Known or not
+      minutes: 7
+      blocks:
+        - type: sort
+          id: sort
+          evidence: guided
+          prompt: What does the file show?
+          categories:
+            - { id: known, label: "The file shows it" }
+            - { id: unshown, label: "Guessed or missing" }
+          items:
+            - { id: a, text: "The note names Tuesdays as the purpose of the key.", category: known, feedback: "The key note says so." }
+            - { id: b, text: "Nothing is booked for Sunday.", category: known, feedback: "The diary shows this." }
+            - { id: c, text: "The hall keeper would not mind.", category: unshown, feedback: "The friend says this, but nothing shows what the keeper thinks." }
+            - { id: d, text: "Whether lending the key is allowed.", category: unshown, feedback: "No paper in the file says so either way." }
+          hint: "An empty diary is not permission."
+    - id: draft
+      title: Draft the analysis
+      minutes: 16
+      blocks:
+        - type: example
+          title: A part worked for you
+          setup: "The source part, using the report numbered 893 in Sahih al-Bukhari."
+          moves:
+            - { label: Restate, text: "Each person is responsible for those in their care." }
+            - { label: Limit, text: "It does not mention keys or lending; applying it to Karim is my own reasoning." }
+        - type: teachback
+          id: draft
+          prompt: "Write four short parts about the hall key: known and missing; one source with its limit; what differs or what you have not found; what is open and what you would ask."
+          model: |
+            Known: Karim has a key for Tuesdays; Sunday has no booking. Missing: whether the keeper allows lending. Source: Sahih al-Bukhari 893 says each person is responsible for those in their care; it does not mention keys. Differences: I have not found any on this question, which does not show there are none. Open: whether a key given for one use may be lent for another. I will ask the hall keeper first. My question for a qualified scholar, if it remains: when a key is given for one stated use, what may the holder do with it when nothing was said about lending?
+          criteria:
+            - "Facts and guesses are kept apart."
+            - "The source has a reference and a limit."
+            - "It ends with an open question and not a ruling."
+        - type: choice
+          id: revise
+          evidence: independent
+          prompt: "A new paper: the keeper once wrote that keys must not be lent. What should your analysis do?"
+          options:
+            - id: update
+              text: Add the keeper's rule as a known fact and revise what you called open.
+              correct: true
+              feedback: "Yes. The new paper answers the question about the hall's permission."
+            - id: ignore
+              text: Keep the old draft, since a good analysis should stay the same.
+              feedback: "New evidence is a reason to revise."
+            - id: benefit
+              text: Set the rule aside, since practising helps the community more.
+              feedback: "A benefit is something to weigh, and it does not cancel a rule by itself."
+          unsure: "What did you not know before that the new paper tells you?"
+          hint: "Ask which of your four parts the new paper changes."
+          retry:
+            prompt: "Instead, the new paper is a friend saying the keeper is away. What changes?"
+            options:
+              - { id: still, text: "Permission is still unknown, so say so and ask someone in charge.", correct: true, feedback: "Yes. Being away does not show what the keeper allows." }
+              - { id: free, text: "The keeper cannot object, so lending becomes allowed.", feedback: "Absence is not permission." }
+              - { id: never, text: "The keeper is away, so the question no longer matters.", feedback: "The key is still held for a purpose, and someone may be able to answer." }
+  product: "A four-part draft analysis of an invented case that ends with an open question, not a ruling."
+  self_check:
+    - "I kept facts, guesses and missing information apart."
+    - "My source has a reference and a sentence on what it does not say."
+    - "I reported differences fairly, or said I had not found any."
+    - "I ended with what is open and what to ask, not with a ruling."
+    - "I revised at least one claim that said too much."
+  paper: "Copy the key note, the diary line and the message onto three slips. Sort them, then write the four parts on one sheet. Add the keeper's note afterwards and revise in another colour."
+checks:
+  a:
+    id: is-g10.u8.ca
+    title: Check A
+    items:
+      - id: is-g10.u8.ca.1
+        goal: is-g10.u8.o1
+        kind: recall
+        rationale: "Recall of the three headings, from lesson 29."
+        type: choice
+        prompt: "Into which three groups does the unit sort what a case gives you?"
+        options:
+          - { id: kgm, text: "Known facts, guesses and missing information.", correct: true, feedback: "Yes. These three keep a case honest." }
+          - { id: gbn, text: "Good facts, bad facts and facts of no use.", feedback: "Facts are not sorted by being welcome. Ask how sure you are." }
+          - { id: owm, text: "Opinions, rulings and matters for the law.", feedback: "These are kinds of statement, not a way to sort what the case shows." }
+        unsure: "Recall how you know what you know."
+        hint: "Recall the headings before reading the choices."
+      - id: is-g10.u8.ca.2
+        goal: is-g10.u8.o3
+        kind: meaning
+        rationale: "Meaning of a limits paragraph, from lesson 31."
+        type: choice
+        prompt: "What is a limits paragraph for?"
+        options:
+          - { id: stop, text: "To say what the analysis cannot decide, and why.", correct: true, feedback: "Yes. It shows where the work stops." }
+          - { id: end, text: "To state the answer the writer finally reached.", feedback: "That would be a verdict, which limits do not give." }
+          - { id: hide, text: "To excuse the writer from looking for any facts.", feedback: "Naming a gap does not excuse you from looking where you can." }
+        unsure: "Think of the word limit."
+        hint: "Ask what the paragraph tells a reader not to assume."
+      - id: is-g10.u8.ca.3
+        goal: is-g10.u8.o2
+        kind: source
+        show: "q:16:90"
+        rationale: "Restating a source with its limit, from lesson 30."
+        type: choice
+        prompt: "Read 16:90. A group disagrees about who cleans a shared room. Which sentence reports the verse and its limit?"
+        options:
+          - { id: fair, text: "It commands justice; it names no cleaning rota.", correct: true, feedback: "Yes. It states a command in the verse and where the verse stops." }
+          - { id: turns, text: "It commands equal turns for everyone who cleans.", feedback: "The verse does not mention turns." }
+          - { id: quiet, text: "It says nothing that bears on shared rooms.", feedback: "Justice is commanded in general terms. It names no rota, but it is not silent on values." }
+        unsure: "What is in the verse, and what is your own step?"
+        hint: "Check each half against the verse."
+      - id: is-g10.u8.ca.4
+        goal: is-g10.u8.o4
+        kind: apply
+        rationale: "Writing a precise question, from lesson 32."
+        type: choice
+        prompt: "An invented gardener has found a tool on a shared path. Which question is precise?"
+        options:
+          - { id: full, text: "Found a spade on our path yesterday; owner unknown. What should I do?", correct: true, feedback: "Yes. It gives the facts, admits the unknown and asks one thing." }
+          - { id: thin, text: "Is finding things good or bad, and what do people usually do with them?", feedback: "It gives no facts of this case and asks two broad things." }
+          - { id: lead, text: "I may keep the spade I found, since nobody came for it, may I not?", feedback: "It pushes toward an answer and leaves out how long and whether anyone looked." }
+        unsure: "Which gives a scholar something to work with?"
+        hint: "Look for facts, one request, and no push."
+      - id: is-g10.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: ending with a ruling."
+        type: choice
+        prompt: "An invented analysis of a club dispute ends: So the treasurer must resign. Which ending is better?"
+        options:
+          - { id: open, text: "Missing: what was agreed. I would ask, then put my question to someone qualified.", correct: true, feedback: "Yes. It ends on the gap and the next question." }
+          - { id: soft, text: "It seems to me that the treasurer must surely resign as soon as he can.", feedback: "Softer words still end in a ruling." }
+          - { id: flip, text: "So the treasurer must stay, because the club needs someone to do the work.", feedback: "This is the opposite ruling, and it rests on one benefit." }
+        unsure: "Does the ending decide what a person must do?"
+        hint: "Ask what an analysis can honestly end with."
+  b:
+    id: is-g10.u8.cb
+    title: Check B
+    items:
+      - id: is-g10.u8.cb.1
+        goal: is-g10.u8.o3
+        kind: recall
+        rationale: "Recall of the three kinds of limit, from lesson 31."
+        type: choice
+        prompt: "Which three kinds of limit can a limits paragraph name?"
+        options:
+          - { id: fsr, text: "Gaps in facts, what a source leaves out, and my standing to decide.", correct: true, feedback: "Yes. These are facts, source and role." }
+          - { id: tme, text: "Shortage of time, shortage of space and shortage of any interest.", feedback: "These describe the writer's working conditions, not what the analysis can settle." }
+          - { id: wlp, text: "Weak spelling, long sentences and a poor plan for the pages.", feedback: "These are about writing quality, not about what can be settled." }
+        unsure: "Think of the case, the text you cite and yourself."
+        hint: "Recall the worked example's three labels."
+      - id: is-g10.u8.cb.2
+        goal: is-g10.u8.o1
+        kind: meaning
+        rationale: "Meaning of a guess, from lesson 29."
+        type: choice
+        prompt: "When is a sentence in an analysis a guess?"
+        options:
+          - { id: supplied, text: "When the writer supplies what the case does not show.", correct: true, feedback: "Yes. It comes from the writer, not the case." }
+          - { id: unliked, text: "When the writer does not like what the case shows.", feedback: "Disliking a fact does not make it a guess." }
+          - { id: short, text: "When the writer states it briefly, without any detail.", feedback: "Length has nothing to do with support." }
+        unsure: "Where does the sentence come from?"
+        hint: "Ask whether you can point to it in the case."
+      - id: is-g10.u8.cb.3
+        goal: is-g10.u8.o2
+        kind: source
+        show: "h:bukhari-893"
+        rationale: "Restating a report without adding, from lesson 30."
+        type: choice
+        prompt: "Read the report. Which statement about it is accurate?"
+        options:
+          - { id: care, text: "It speaks of responsibility for those in one's care.", correct: true, feedback: "Yes. That is its point, with examples of charges." }
+          - { id: coach, text: "It names a coach and gives the rules a coach follows.", feedback: "No coach is named. Keep to the four examples." }
+          - { id: ruler, text: "It says that only a ruler is responsible for others.", feedback: "It names others besides the ruler." }
+        unsure: "Who does it name, and what does it say of them?"
+        hint: "Test each statement against the report's examples."
+      - id: is-g10.u8.cb.4
+        goal: is-g10.u8.o4
+        kind: apply
+        rationale: "Revising an overclaim, from lesson 32."
+        type: choice
+        prompt: "An invented writer says: Everyone knows the absent member did not care. Which revision is best?"
+        options:
+          - { id: unknown, text: "I do not know why the member was absent.", correct: true, feedback: "Yes. It states only what the writer knows." }
+          - { id: maybe, text: "Probably the member did not care very much.", feedback: "This is the same guess in softer words." }
+          - { id: cared, text: "I am sure the member cared a great deal.", feedback: "This swaps one unsupported claim for another." }
+        unsure: "Which part of the sentence claims to know a mind?"
+        hint: "Ask what the writer can actually know about another person."
+      - id: is-g10.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: ending with a ruling."
+        type: sort
+        prompt: "In an invented noticeboard review, which lines may end an analysis, and which are rulings?"
+        categories:
+          - { id: ending, label: "An honest ending" }
+          - { id: ruling, label: "A ruling" }
+        items:
+          - { id: a, text: "Open: whether the writer had permission.", category: ending, feedback: "It names what is still undecided." }
+          - { id: b, text: "I would ask a qualified scholar this question.", category: ending, feedback: "It passes the matter to someone able to answer." }
+          - { id: c, text: "The writer must remove the notice today.", category: ruling, feedback: "It says what a person must do." }
+          - { id: d, text: "Posting it was forbidden for any believer.", category: ruling, feedback: "It gives a religious verdict." }
+        hint: "Ask whether the line leaves the question open or decides it."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
