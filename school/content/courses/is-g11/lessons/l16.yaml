@@ -1,0 +1,130 @@
+id: is-g11.u4.l16
+unit: is-g11.u4
+number: 16
+slug: easy-going-in-dealings
+title: Easy to deal with
+question: What does being easy-going in dealings look like?
+outcome:
+  id: is-g11.u4.o4
+  can: apply the verse's call to give time, and its praise of forgiving, to a fictional debt, without giving financial advice
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
+terms:
+  - { id: lenient, term: lenient, plain: "gentle and patient in asking for what one could insist on" }
+  - { id: remit, term: remit, plain: "to let go of a debt, so that it is no longer owed" }
+sources: ["h:bukhari-2076", "q:2:280"]
+
+steps:
+  - id: open
+    title: A late payment
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          At the fictional Pinewood fair, Sam sold a poster to Lina, who agreed to pay on Friday. On Friday, Lina says she cannot pay yet. Sam must decide how to ask.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might being easy-going look like here?
+        options:
+          - id: time
+            text: Speaking gently and agreeing a later day.
+            correct: true
+            feedback: "Read on to see how the sources speak of easing and of giving more time."
+          - id: forget
+            text: Never mentioning money again.
+            feedback: "Being gentle is not the same as pretending nothing is owed."
+          - id: press
+            text: Reminding her loudly in front of others until she pays.
+            feedback: "Sam has a right to what is owed, but think about how asking is done."
+        unsure: "How would you want to be asked if you were short?"
+        hint: "Think about what a kind way of asking would keep."
+
+  - id: read
+    title: A report and a verse
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-2076"
+        teach: |
+          A report in Sahih al-Bukhari (number 2076), narrated by Jabir ibn Abdullah, says: may Allah have mercy on a person who is easy when selling, when buying and when asking for what is owed.
+      - type: source
+        ref: "q:2:280"
+        teach: |
+          If the debtor is in difficult circumstances, let the payment be postponed until a time of ease. And to remit the debt as charity would be better for you, if you only knew.
+        applies: |
+          The verse directs that a debtor in real hardship be given more time until things ease. Forgiving the debt is a further step: encouraged as charity and described as better, not required. The two are not the same. The lesson gives no advice about real money.
+      - type: text
+        text: |
+          Being easy does not mean being careless with the truth. The amount stays what it was until the person who is owed chooses otherwise. What changes is the manner: the voice, the timing and the room given to someone who is struggling. A kind question in private often does more than a demand in front of others, and it leaves both people their dignity.
+      - type: gloss
+        term: lenient
+      - type: gloss
+        term: remit
+      - type: example
+        title: A worked example
+        setup: "A fictional seller is owed a small sum by a friend who is short."
+        moves:
+          - { label: Ask kindly, text: "\"I know this week is hard. When could you pay?\"" }
+          - { label: Keep truth, text: "The amount and the new date are written down." }
+          - { label: A further step, text: "The seller may choose to let it go. That is a gift, not a demand on anyone." }
+      - type: safety
+        title: If money worries feel heavy
+        text: |
+          This includes fear caused by money or pressure. If you are unsafe, frightened or being hurt, tell a trusted adult as soon as you can. If they do not help, tell another. In immediate danger, contact local emergency services when it is safe. You do not need proof.
+
+  - id: try
+    title: Sort the responses
+    minutes: 5
+    blocks:
+      - type: sort
+        id: ease
+        evidence: guided
+        prompt: Which responses are lenient, and which are not?
+        categories:
+          - { id: len, label: Lenient }
+          - { id: not, label: Not lenient }
+        items:
+          - { id: a, text: "Agreeing a later date after hearing of a hard week.", category: len, feedback: "This gives time, as 2:280 speaks of for difficulty." }
+          - { id: b, text: "Mocking the person for being late.", category: not, feedback: "Harsh asking is not easy-going." }
+          - { id: c, text: "Choosing freely to cancel what is owed.", category: len, feedback: "2:280 calls remitting as charity better than only waiting." }
+          - { id: d, text: "Adding a surprise penalty after agreeing a later date.", category: not, feedback: "It makes things harder for someone already in difficulty." }
+        hint: "Ask whether the response eases the difficulty."
+
+  - id: use
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A fictional player owes his team captain for a shared ball and says his week is difficult. What is a fitting response?
+        options:
+          - id: later
+            text: Ask him for a date that works, and write it down; the captain may also choose to let it go.
+            correct: true
+            feedback: "Yes. It gives time, keeps the truth clear and leaves remitting as a free choice."
+          - id: must
+            text: Tell the captain he is obliged to cancel the debt now.
+            feedback: "The verse calls remitting better; this lesson does not say it is forced."
+          - id: lie
+            text: Let him say he has already paid, to spare him embarrassment.
+            feedback: "Leniency keeps things truthful. It does not rewrite what happened."
+        unsure: "Which response eases without hiding anything?"
+        hint: "Look for time, truth and a free choice."
+        retry:
+          prompt: "Another one. A fictional buyer could pay on time but prefers to delay. What does 2:280 say about him?"
+          options:
+            - { id: diff, text: "The verse speaks of a debtor in difficulty, so it does not itself cover this case.", correct: true, feedback: "Yes. Keep to the condition the verse states." }
+            - { id: all, text: "Every debtor must be given more time.", feedback: "That drops the condition of difficulty." }
+            - { id: free, text: "His debt is cancelled by the verse.", feedback: "Remitting is the creditor's choice for one in difficulty, not an automatic end." }
+
+recall:
+  - { id: is-g11.u4.l16.r1, q: "When is a person in Bukhari 2076 easy, according to the report?", a: "When selling, when buying and when asking for what is owed." }
+  - { id: is-g11.u4.l16.r2, q: "What does 2:280 say for a debtor in difficulty?", a: "Postpone until ease; and remitting the debt as charity is better." }
+paper:
+  title: Without a screen
+  text: |
+    Write a short, kind message to a fictional friend who owes you a small amount and is short. Include a new date as a question. Then underline where the message stays truthful and where it is gentle.

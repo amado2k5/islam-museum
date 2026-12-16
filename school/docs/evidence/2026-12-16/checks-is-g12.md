@@ -4,11 +4,11 @@ Written by the AI that released the course (Claude Sonnet 5.5), on the branch af
 
 | Check | State |
 | --- | --- |
-| `node tools/check.mjs`, blocked-names rule included | passed: 7 courses, 224 lessons, no errors, 0 warnings |
+| `node tools/check.mjs`, blocked-names rule included | passed: 7 courses, 224 lessons; after the last merge of `main`, 11 courses, 352 lessons; no errors, 0 warnings |
 | `npm run blocked:verify` | the school's patterns match the museum's |
 | `npm run snapshot:verify` | passed: 191 verses |
 | `npm run typecheck` | clean |
-| `npm test` | passed: 221 of 221 |
+| `npm test` | passed: 221 of 221; after the last merge 237 of 237 |
 | Release build | 582 pages, 620 files |
 | `node tools/measure.mjs` | every page inside both budgets |
 | Host tests (`workers/school`) | 195: 194 passed, 1 skipped |

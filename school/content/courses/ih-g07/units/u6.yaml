@@ -1,0 +1,236 @@
+id: ih-g07.u6
+number: 6
+slug: unit-6
+title: Al-Andalus
+question: How did Córdoba become a capital?
+intro: |
+  A caption about 711, two cards for two cities, an arrow from Baghdad and a mosque built in stages. In this unit you date what happened in al-Andalus, keep what a record says apart from what you work out, and decide what belongs in the year 800.
+lessons: [ih-g07.u6.l21, ih-g07.u6.l22, ih-g07.u6.l23, ih-g07.u6.l24]
+likely_error: "Thinking that al-Andalus was ruled from Baghdad."
+repair: "From 756, Abd al-Rahman I and his line ruled in al-Andalus independently of the Abbasids, until the early 11th century."
+summary_points:
+  - "Rule entered Iberia in 711, in the time of the Umayyad caliphate. Changes in belief and language took generations."
+  - "The governor al-Hurr moved the capital of al-Andalus from Seville to Córdoba between 716 and 719."
+  - "Abd al-Rahman I, a member of the Umayyad family, ruled from 756. His line ruled independently of the Abbasids."
+  - "The Great Mosque was begun by Abd al-Rahman I, completed by Hisham I and made bigger by later rulers."
+  - "Keep what a record says apart from what you work out, and say when something is not known."
+key_visual: ih-g07-u6-timeline
+handout:
+  title: Córdoba's dates on one strip
+  task: |
+    Draw a strip of paper with 711, 716 to 719, 756, 787 to 788 and 796. Write one short event under each. Put a star by any date the lesson says has another version. Draw a mark for the year 800 at the end and write one thing that you cannot say about 800 from these dates.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g07.u6.inv
+  title: The label desk
+  minutes: 20
+  brief: "A made-up pupil, Ravi, has written labels for a class display about Córdoba. Check each against the record cards, mark what is supported, and rewrite what goes too far."
+  steps:
+    - id: cards
+      title: Read the record cards
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Card A: Córdoba is in al-Andalus, in southern Spain, on the right bank of the Guadalquivir. Card B: rule entered Iberia in 711; changes in belief and language took generations. Card C: a governor moved the capital of al-Andalus from Seville to Córdoba between 716 and 719. No reason is given here.
+        - type: sort
+          id: first-labels
+          evidence: guided
+          prompt: "Ravi's first labels. Which do the cards support?"
+          categories:
+            - { id: yes, label: Supported }
+            - { id: no, label: Goes too far }
+          items:
+            - { id: river, text: "Córdoba is on the Guadalquivir.", category: yes, feedback: "Card A says so." }
+            - { id: atonce, text: "All people there changed their language in 711.", category: no, feedback: "Card B says change took generations." }
+            - { id: range, text: "The capital moved between 716 and 719.", category: yes, feedback: "Card C gives this range." }
+            - { id: why, text: "It moved because Seville was too small.", category: no, feedback: "Card C gives no reason." }
+          hint: "Find the card each label would rest on."
+    - id: more-labels
+      title: Two more labels
+      minutes: 7
+      blocks:
+        - type: choice
+          id: fix-reason
+          evidence: guided
+          prompt: "Ravi wants to repair \"It moved because Seville was too small.\" Which new label is best?"
+          options:
+            - { id: gap, text: "The capital moved to Córdoba between 716 and 719. These cards give no reason.", correct: true, feedback: "Yes. It keeps the date range and names the gap." }
+            - { id: maybe, text: "The capital moved to Córdoba between 716 and 719, surely because it was bigger.", feedback: "The word surely turns a guess into a claim." }
+            - { id: cut, text: "The capital was always in Córdoba, so nothing needed to be moved at all.", feedback: "Card C says it moved there from Seville." }
+          unsure: "What do the cards say about the reason?"
+          hint: "Look for a label that claims no more than the cards."
+        - type: teachback
+          id: inference-note
+          prompt: "Rule entered Iberia in 711 and the Umayyad caliphate ruled 661 to 750. Write one inference from these and say which two statements it rests on."
+          model: |
+            Rule entered Iberia during the time of the Umayyad caliphate. This is worked out from two statements: 711 is the year rule entered, and 711 lies between 661 and 750.
+          criteria:
+            - "The sentence is something worked out, not copied."
+            - "It names both statements it rests on."
+            - "It says nothing about what any person there felt or believed."
+    - id: finish
+      title: Finish the display
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Card D: Abd al-Rahman I ruled in al-Andalus from 756. His line ruled independently of the Abbasids. Card E: he began the Great Mosque in 787 to 788; Hisham I completed it. Later rulers made it bigger.
+        - type: choice
+          id: last-label
+          evidence: independent
+          prompt: "Which final label keeps to cards D and E?"
+          options:
+            - { id: good, text: "Córdoba's line ruled apart from the Abbasids. Its mosque was begun, completed, then later enlarged.", correct: true, feedback: "Yes. It keeps the independence and the stages." }
+            - { id: baghdad, text: "Baghdad's Abbasids ruled Córdoba and built its mosque, which later rulers then enlarged.", feedback: "Card D says the line was independent of the Abbasids, and card E names who began the mosque." }
+            - { id: one, text: "Córdoba's line ruled apart from the Abbasids. Its mosque was finished at its full size in 788.", feedback: "Card E says later rulers made it bigger." }
+          unsure: "Check the label against card D first, then card E."
+          hint: "Check who ruled, then how the building grew."
+          retry:
+            prompt: "Another one. Which label about the start of the mosque keeps to the cards?"
+            options:
+              - { id: card, text: "Abd al-Rahman I began it, and his son Hisham I completed it.", correct: true, feedback: "Yes. This follows the cards." }
+              - { id: swap, text: "Hisham I began it, and his father later completed it.", feedback: "Card E gives the order the other way round." }
+              - { id: gov, text: "The governor who moved the capital began it in 716.", feedback: "Card E names Abd al-Rahman I, not the governor." }
+  product: "A set of corrected display labels, one inference note and one label for the mosque."
+  self_check:
+    - "Each label rests on a card."
+    - "My date ranges stay as ranges."
+    - "Where a card gives no reason, I said so."
+  paper: "Copy cards A to E onto slips. Write Ravi's labels on other slips, lay each beside the card it rests on, and rewrite any label with no card."
+checks:
+  a:
+    id: ih-g07.u6.ca
+    title: Check A
+    items:
+      - id: ih-g07.u6.ca.1
+        goal: ih-g07.u6.o1
+        kind: recall
+        rationale: "Recall of the year rule entered Iberia, from lesson 21."
+        type: choice
+        prompt: "In which year does the record say rule entered Iberia?"
+        options:
+          - { id: a, text: "In 711.", correct: true, feedback: "Yes. It falls within the Umayyad caliphate." }
+          - { id: b, text: "In 750.", feedback: "That is when the Abbasids replaced the Umayyads." }
+          - { id: c, text: "In 756.", feedback: "That is when Abd al-Rahman I began to rule in al-Andalus." }
+        unsure: "Think of the three events: rule arriving, a change of caliphs, a new ruler in al-Andalus."
+        hint: "Ask which event the question is about, then find its year."
+      - id: ih-g07.u6.ca.2
+        goal: ih-g07.u6.o2
+        kind: meaning
+        rationale: "Meaning of a date range, from lesson 22."
+        type: choice
+        prompt: "The capital moved \"between 716 and 719\". What does that tell you?"
+        options:
+          - { id: span, text: "It happened at some time in that span; the exact year is not given.", correct: true, feedback: "Yes. A range shows how exact the record is." }
+          - { id: long, text: "The move went on without stopping for all of those years.", feedback: "A range does not say how long the move took." }
+          - { id: twice, text: "The capital moved twice, once in 716 and again in 719.", feedback: "The record speaks of one move, somewhere in that span." }
+        unsure: "Think of \"I was born between two dates\". Does it mean it took that long?"
+        hint: "Ask what a writer means when the exact year is not sure."
+      - id: ih-g07.u6.ca.3
+        goal: ih-g07.u6.o3
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 and linking it to the habit of not adding unknown details about Abd al-Rahman I (lesson 23)."
+        type: choice
+        prompt: "The record used here does not say how Abd al-Rahman I travelled. Which choice fits this verse?"
+        options:
+          - { id: leave, text: "Leave the way he travelled out, since you have no knowledge of it.", correct: true, feedback: "Yes. The verse says not to follow what you have no knowledge of." }
+          - { id: likely, text: "Add the most likely way of travel, since a sensible guess counts as knowing.", feedback: "A guess is not knowledge. The verse warns against following what you do not know." }
+          - { id: heard, text: "Add any way of travel that you have heard, since hearing is enough to go on.", feedback: "The verse says hearing will be asked about; it does not make everything heard into knowledge." }
+        unsure: "Read the first sentence of the verse again."
+        hint: "Compare each choice with what the verse says about knowledge."
+      - id: ih-g07.u6.ca.4
+        goal: ih-g07.u6.o4
+        kind: apply
+        rationale: "Placing the stages of the mosque against the year 800, from lesson 24."
+        type: choice
+        prompt: "Which label fits the Great Mosque in a picture of 800?"
+        options:
+          - { id: done, text: "Completed by Hisham I; made bigger by rulers later on.", correct: true, feedback: "Yes. Hisham I's rule ended in 796." }
+          - { id: full, text: "Shown with every later enlargement already in place.", feedback: "Those are later work and should not be shown as if present in 800." }
+          - { id: none, text: "Not yet begun, since its bigger form came much later.", feedback: "It had been begun and completed before 800." }
+        unsure: "Which rulers worked on it before 796?"
+        hint: "Compare each stage with the year of the picture."
+      - id: ih-g07.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error on a new map task."
+        type: choice
+        prompt: "On a map of 800, a pupil draws an arrow from Baghdad to Córdoba marked \"rules\". What is the best correction?"
+        options:
+          - { id: remove, text: "Remove it; Córdoba's line ruled independently of the Abbasids.", correct: true, feedback: "Yes. Córdoba had its own rulers from 756." }
+          - { id: flip, text: "Turn it round, so that Córdoba is shown as the ruler of Baghdad.", feedback: "Nothing says that either. Independence is not rule over the other." }
+          - { id: faint, text: "Keep it as a faint line, since both cities had Muslim rulers.", feedback: "Sharing a faith does not show that one ruled the other." }
+        unsure: "Who ruled in Córdoba after 756?"
+        hint: "Ask what evidence an arrow marked rules would need."
+  b:
+    id: ih-g07.u6.cb
+    title: Check B
+    items:
+      - id: ih-g07.u6.cb.1
+        goal: ih-g07.u6.o2
+        kind: recall
+        rationale: "Recall of the move of the capital, from lesson 22."
+        type: choice
+        prompt: "From which city did a governor move the capital of al-Andalus to Córdoba?"
+        options:
+          - { id: seville, text: "Seville.", correct: true, feedback: "Yes. This was between 716 and 719." }
+          - { id: damascus, text: "Damascus.", feedback: "Damascus was the capital of the Umayyad caliphate, not the city the governor moved from." }
+          - { id: baghdad, text: "Baghdad.", feedback: "Baghdad was founded later by the Abbasids." }
+        unsure: "Think of the two city cards: one of them is Córdoba."
+        hint: "Ask which city in al-Andalus held the capital before."
+      - id: ih-g07.u6.cb.2
+        goal: ih-g07.u6.o3
+        kind: meaning
+        rationale: "Meaning of independent rule, from lesson 23."
+        type: choice
+        prompt: "What does it mean that Abd al-Rahman I's line ruled independently of the Abbasids?"
+        options:
+          - { id: own, text: "They governed on their own, not under Abbasid command.", correct: true, feedback: "Yes. That is what independent means here." }
+          - { id: cut, text: "Nothing and no one could ever travel between their lands.", feedback: "Independent rule does not tell you about travel or trade." }
+          - { id: war, text: "They must have been fighting the Abbasids in every year.", feedback: "Ruling apart does not mean constant fighting, and the record does not say so." }
+        unsure: "Who gave orders in Córdoba?"
+        hint: "Ask what the word says about who was in charge."
+      - id: ih-g07.u6.cb.3
+        goal: ih-g07.u6.o4
+        kind: source
+        show: "q:49:6"
+        rationale: "Reading 49:6 and linking it to checking a claim before adding it to a label, for the mosque's stages."
+        type: choice
+        prompt: "What does this verse tell believers to do when an evil-liver brings news?"
+        options:
+          - { id: verify, text: "Check it, so that they do not harm people in ignorance.", correct: true, feedback: "Yes. It says to verify it, lest you harm some folk in ignorance." }
+          - { id: reject, text: "Turn it down at once, without looking into it at all.", feedback: "The verse says to verify it. That means looking into it." }
+          - { id: many, text: "Accept it as soon as several other people repeat it.", feedback: "The verse asks for checking, not only for repeating." }
+        unsure: "Find the words about what to do with the news."
+        hint: "Look at what comes after the word bring in the verse."
+      - id: ih-g07.u6.cb.4
+        goal: ih-g07.u6.o1
+        kind: apply
+        rationale: "Observation against inference applied to the dates of lesson 21."
+        type: sort
+        prompt: "The record says rule entered Iberia in 711, and the Umayyad caliphate ruled 661 to 750. Sort these."
+        categories:
+          - { id: said, label: Stated }
+          - { id: worked, label: Worked out }
+          - { id: unshown, label: Not supported }
+        items:
+          - { id: year, text: "Rule entered Iberia in 711.", category: said, feedback: "This is given directly." }
+          - { id: during, text: "This happened while the Umayyad caliphate ruled.", category: worked, feedback: "You compare 711 with 661 and 750." }
+          - { id: belief, text: "Everyone there became Muslim in 711.", category: unshown, feedback: "Neither statement says anything of the kind." }
+        hint: "Point to it, work it out, or neither?"
+      - id: ih-g07.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "A new setting aimed at the unit's likely error: assuming one centre rules another."
+        type: choice
+        prompt: "A made-up chess club was once run from one city. Now a second club says, \"We choose our own leader.\" A poster shows the first club ruling it. What is fair?"
+        options:
+          - { id: check, text: "Change the poster: the second club runs itself.", correct: true, feedback: "Yes. It follows what was said about who chooses." }
+          - { id: keep, text: "Keep it: an old link must always still be a link of command.", feedback: "Being linked before does not show command now." }
+          - { id: both, text: "Change it: the second club now runs the first one as well.", feedback: "Choosing your own leader does not give you the other club." }
+        unsure: "Who chooses the second club's leader?"
+        hint: "Ask who is in charge of each club."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }

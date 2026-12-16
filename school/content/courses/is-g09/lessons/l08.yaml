@@ -1,0 +1,167 @@
+id: is-g09.u2.l8
+unit: is-g09.u2
+number: 8
+slug: asking-when-unsure
+title: Taking a question to someone
+question: What should you do when your own question is unclear?
+outcome:
+  id: is-g09.u2.o8
+  can: choose whom to ask about an unclear matter and what facts to tell them
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }
+terms:
+  - { id: doubtful, term: doubtful matter, plain: "something that is not clearly allowed or clearly forbidden to you" }
+  - { id: fact, term: relevant fact, plain: "a detail that could change the answer" }
+sources: ["q:16:43", "h:bukhari-52", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A raffle ticket
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At an invented school fair, Karim is offered a ticket for a prize draw. Part of the money goes to repairs. He is not sure whether buying it is acceptable in his faith. A friend says, "Just decide for yourself. Nobody will know."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is a sensible first move?
+        options:
+          - id: ask
+            text: Pause, note what he knows, and ask someone who can advise.
+            correct: true
+            feedback: "Yes. Pausing gives him time to gather details and to ask. It settles nothing about the ticket yet."
+          - id: coin
+            text: Toss a coin, since both answers seem possible to him.
+            feedback: "A coin tells him nothing about the question."
+          - id: friends
+            text: Watch what most of the people standing nearby are doing, and then do the same as them.
+            feedback: "Their choice may be hasty too. A crowd is not a source."
+        unsure: "What would you want to know before acting?"
+        hint: "Think about what would help him, rather than what would be quickest."
+
+  - id: read
+    title: Read and notice
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:16:43"
+        teach: |
+          This verse says that the messengers sent before were men whom God inspired, and then: ask the followers of the Remembrance if you do not know.
+        applies: |
+          Its setting is a point about earlier messengers. Using its words for other questions is our own application.
+      - type: source
+        ref: "h:bukhari-52"
+        teach: |
+          A report in Sahih al-Bukhari (number 52), narrated by al-Numan ibn Bashir, says that the lawful is clear and the unlawful is clear, and between them are doubtful matters many people do not know. Keeping away from the doubtful protects a person's religion and honour.
+      - type: gloss
+        term: doubtful
+      - type: gloss
+        term: fact
+      - type: text
+        text: |
+          Who can Karim ask? A parent or teacher can help him gather the facts and find the right person. The religious question belongs with a suitably qualified scholar. If it also touches health or safety, he needs someone trained in that too. He should give them the facts that could change the answer, and say what he does not know. He should not shape the story to get the answer he hopes for. The museum's record on disagreement reports al-Shatibi's view that following one of two answers out of whim is following one's desire.
+      - type: figure
+        asset: is-g09-u2-question-path
+        state: before
+      - type: more
+        title: Choosing by preference
+        text: |
+          The museum's record on disagreement reports more than one view about what an ordinary person should do when answers differ. It includes al-Shatibi's view that there is no free choice by liking.
+        source: "w:museum-records"
+      - type: example
+        title: A worked message
+        setup: "Karim writes to a teacher."
+        moves:
+          - { label: The question, text: "May I buy a ticket in this draw?" }
+          - { label: The facts, text: "The price, what the prize is, and where the money goes." }
+          - { label: The gaps, text: "He does not know how much goes to repairs." }
+
+  - id: try
+    title: Pack the question
+    minutes: 5
+    blocks:
+      - type: sort
+        id: facts
+        evidence: guided
+        prompt: Karim is writing his question. Which details could change the answer?
+        categories:
+          - { id: in, label: "Include it" }
+          - { id: out, label: "Leave it out" }
+        items:
+          - { id: i1, text: "Each ticket costs money and only one wins the prize.", category: in, feedback: "How the draw works is central to the question." }
+          - { id: i2, text: "The tickets are printed on yellow paper.", category: out, feedback: "The colour cannot affect the answer." }
+          - { id: i3, text: "Part of the money goes to building repairs.", category: in, feedback: "Where the money goes is a detail an adviser may need." }
+          - { id: i4, text: "His friend thinks he worries too much.", category: out, feedback: "A friend's opinion about him does not describe the draw." }
+          - { id: i5, text: "He does not know how much goes to repairs.", category: in, feedback: "Saying what you do not know stops the adviser assuming it." }
+        hint: "Ask whether changing that detail could change the answer."
+
+  - id: repair
+    title: Not asking until you like the answer
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Suppose Karim hears one answer, dislikes it and keeps asking until someone says what he wants. Scholars may differ, but that difference is meant to rest on evidence, not on the listener's wishes. If two qualified people answer differently, he can ask one of them how to proceed, and a parent or teacher can help him do it.
+      - type: choice
+        id: shop
+        evidence: guided
+        prompt: Why is asking around for a favourite answer a weak method?
+        options:
+          - id: wish
+            text: It lets what he wants decide, rather than the evidence.
+            correct: true
+            feedback: "Yes. The choice then follows a wish, and the facts no longer guide it."
+          - id: many
+            text: Asking more than one person is forbidden.
+            feedback: "Nothing here says that. The problem is picking by preference."
+          - id: rude
+            text: The first person he asked might feel upset on learning that he had asked again.
+            feedback: "Feelings matter, but that is not the main weakness in the method."
+        unsure: "What is steering his choice in that story?"
+        hint: "Ask what he is using to decide which answer to keep."
+      - type: safety
+        title: When it is not only a question
+        text: |
+          If an unclear matter involves someone being hurt, frightened or unsafe, tell a trusted adult straight away. You do not need to work it out first.
+
+  - id: transfer
+    title: A new case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Mina, an invented pupil, finds that a stallholder gave her too much change. She is unsure whether the money was a mistake or a discount.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which plan is best?
+        options:
+          - id: check
+            text: Ask the stallholder, and if still unsure, ask a parent or teacher.
+            correct: true
+            feedback: "Yes. The stallholder knows what was meant. A trusted adult can help with what is left."
+          - id: keep
+            text: Keep it, since the stallholder handed it over herself and no one there objected.
+            feedback: "No objection may only mean the mistake was not noticed."
+          - id: crowd
+            text: Ask several friends which answer they prefer, then follow them.
+            feedback: "Friends cannot know what the stallholder intended."
+        unsure: "Who knows the fact that is missing?"
+        hint: "Ask where the missing fact can be found."
+        retry:
+          prompt: "Another. Sami is not sure whether a shared snack contains something he avoids for religious reasons. What is best?"
+          options:
+            - { id: look, text: "Read the label or ask the person who made it, then ask an adult if unsure.", correct: true, feedback: "Yes. First find the fact; then get advice on what remains." }
+            - { id: guess, text: "Go ahead and eat it if it looks just like something that he has often eaten before now.", feedback: "Looks can mislead, and the fact can be checked." }
+            - { id: poll, text: "Let the group vote on what is in it.", feedback: "A vote cannot tell what ingredients are there." }
+
+recall:
+  - { id: is-g09.u2.l8.r1, q: "Whom can a person ask about an unclear religious question?", a: "A suitably qualified scholar. A parent or teacher can help gather the facts and find one." }
+  - { id: is-g09.u2.l8.r2, q: "What does the report in Sahih al-Bukhari (52) say about doubtful matters?", a: "Between the clearly lawful and unlawful are doubtful matters that many do not know; keeping away from them protects a person's religion and honour." }
+
+paper:
+  title: A question card
+  text: |
+    On a card, write an invented question in one sentence. Under it, list the facts that could change the answer and mark those you do not know with a question mark. At the bottom, write whom the invented person would ask.

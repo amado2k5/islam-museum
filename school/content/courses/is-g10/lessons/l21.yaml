@@ -1,0 +1,141 @@
+id: is-g10.u6.l21
+unit: is-g10.u6
+number: 21
+slug: a-trust-and-its-owner
+title: Held for someone else
+question: What is a trust, and what is owed to its owner?
+outcome:
+  id: is-g10.u6.o1
+  can: name the thing held, its owner and the duty owed in a fictional case of trust
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
+terms:
+  - { id: trust, term: trust, plain: "something placed in your care that you must treat as owed to someone" }
+  - { id: owner, term: owner, plain: "the person the thing belongs to" }
+sources: ["q:4:58", "q:33:72", "w:tafsir-ibn-kathir-arabic"]
+
+steps:
+  - id: open
+    title: A key on a hook
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the invented town of Fenwick, Mrs. Orla goes away for a week. She hands Sami her spare key and says, "Please water my plants, and give the key back on Friday." On Wednesday a friend asks Sami to lend him the key so that he can sit in her front room and use her games table.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: On what was said in the story, whose decision is it that someone else may use the key?
+        options:
+          - id: orla
+            text: Mrs. Orla's, because she gave the key for a stated job.
+            correct: true
+            feedback: "Yes. She owns the key and the home, and she said what the key was for. Holding it does not make Sami its owner."
+          - id: sami
+            text: Sami's, because the key is in his pocket for the whole week.
+            feedback: "Holding a thing and owning it differ. Look again at who gave the key, and for what."
+          - id: friend
+            text: The friend's, provided that he promises not to break anything.
+            feedback: "A careful visitor is still a visitor nobody invited. Ask who the home belongs to."
+        unsure: "Ask two things: whose is it, and what was it handed over for?"
+        hint: "Look at the words Mrs. Orla said when she handed it over."
+
+  - id: read
+    title: Read two verses
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: trust
+      - type: gloss
+        term: owner
+      - type: source
+        ref: "q:4:58"
+        teach_heading: What the verse says
+        teach: |
+          The verse says that Allah commands you to restore deposits to their owners, and, if you judge between people, to judge justly. It calls this admonition comely, which means good and fitting, and says that Allah hears and sees.
+        applies: |
+          Ibn Kathir reads trusts here as duties to God as well as to people. A deposit is something left to be kept: Sami owes the key back to Mrs. Orla.
+      - type: source
+        ref: "q:33:72"
+        teach_heading: What the verse says
+        teach: |
+          The verse says that the trust was offered to the heavens, the earth and the hills. They shrank from bearing it and were afraid of it. Man took it on. The verse ends by saying that man has proved a tyrant and a fool.
+        applies: |
+          Verse 33:72 presents a trust as something weighty to bear. The commentator Ibn Kathir reports from Ibn Abbas that the trust means obedience, or the obligatory duties. It is not a verdict on anyone.
+      - type: more
+        title: Where this explanation is
+        source: "w:tafsir-ibn-kathir-arabic"
+        text: "Volume 2, page 338, on 4:58, and volume 6, page 488, on 33:72. Restated, not quoted."
+      - type: example
+        title: A worked example
+        setup: "An invented neighbour leaves a bicycle in your shed while he moves house."
+        moves:
+          - { label: What is held, text: "The bicycle." }
+          - { label: Who owns it, text: "The neighbour. Keeping it in your shed does not change that." }
+          - { label: What is owed, text: "To give it back to him. That you should not lend it out is my own reading of why he left it." }
+      - type: text
+        text: |
+          For each trust, ask three questions: What am I holding? Whose is it, or who is it for? What did they hand it to me to do? A careful answer keeps what a source says apart from what you work out for your own case.
+
+  - id: try
+    title: Sort the duties
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Sami has the key to water plants until Friday. Which actions keep to what he was trusted with, and which do not?
+        categories:
+          - { id: keeps, label: "Keeps to the trust" }
+          - { id: goes, label: "Goes beyond or against it" }
+        items:
+          - { id: i1, text: "Water the plants during the week.", category: keeps, feedback: "This is the job the key was given for." }
+          - { id: i2, text: "Lend the key to a friend for an afternoon.", category: goes, feedback: "Nothing said allows another person to use it." }
+          - { id: i3, text: "Hand the key back on Friday.", category: keeps, feedback: "She asked for this, and it restores what was left with him." }
+          - { id: i4, text: "Keep the key for a few extra weeks, just in case.", category: goes, feedback: "She named a day. Keeping it longer is his choice, not hers." }
+        hint: "Compare each action with the words she said."
+      - type: safety
+        title: Some things must be told
+        text: |
+          A trust never requires you to hide that someone is being hurt or is in danger, even if you were asked to keep it secret. Tell a parent or another trusted adult straight away. You do not need proof.
+
+  - id: transfer
+    title: Try a new setting
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          At the invented Brook Street hall, Noor is given an envelope to pass to the treasurer. It holds money that other people have collected. On the way she remembers that she needs bus fare, and she plans to repay it tomorrow.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which statement best names the duty in this case?
+        options:
+          - id: whole
+            text: Pass the envelope to the treasurer as given, and find the fare another way.
+            correct: true
+            feedback: "Yes. She holds it to deliver it. Planning to repay does not give her the owners' agreement to use it."
+          - id: repay
+            text: Take only the fare, and put the same sum back before anyone notices it.
+            feedback: "The money was not handed to her to spend, even for a day. Who agreed that she could?"
+          - id: split
+            text: Count the money, keep the fare, and tell the treasurer about it next month.
+            feedback: "Telling later is not asking first. The envelope was given to be passed on."
+        unsure: "Ask what the envelope was given to her to do."
+        hint: "Name what is held, whose it is and what she was asked to do with it."
+        retry:
+          prompt: "Another one. An invented librarian lends Yan a camera for a nature project. Yan's cousin wants it for a party. What is owed?"
+          options:
+            - { id: ask, text: "Use it for the project, and ask the librarian before anyone else has it.", correct: true, feedback: "Yes. The camera was lent for a stated use, and the lender decides about another one." }
+            - { id: lend, text: "Lend it for the party, as long as the cousin returns it the next day.", feedback: "Returning it on time does not show that the lender agreed to the party." }
+            - { id: keep, text: "Keep it after the project, since the librarian has other cameras too.", feedback: "Having others does not give up this one. It still has an owner to go back to." }
+
+recall:
+  - { id: is-g10.u6.l21.r1, q: "What two duties does Qur'an 4:58 name?", a: "To restore deposits to their owners, and, if you judge between people, to judge justly." }
+  - { id: is-g10.u6.l21.r2, q: "Which three questions help you name the duty in a case of trust?", a: "What am I holding? Whose is it, or who is it for? What was it handed to me to do?" }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three columns: Held, Owed to, Duty. Fill one line for each: a spare key left for watering plants; an envelope of other people's money to deliver; a camera lent for a project. Then underline any word that you worked out yourself and that was not said in the case.

@@ -1,0 +1,169 @@
+id: ih-g07.u8.l32
+unit: ih-g07.u8
+number: 32
+slug: two-city-sketches-800
+title: Two sketches, the year 800
+question: Can you compare two city maps at one date?
+outcome:
+  id: ih-g07.u8.o4
+  can: compare two sketch maps at 800 CE, with a likeness, a difference and a note of what is uncertain
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }
+terms:
+  - { id: sketch, term: sketch map, plain: "a simple drawing that shows a few chosen features and is not to scale" }
+  - { id: difference, term: difference, plain: "something that is not the same in two things" }
+  - { id: uncertain, term: uncertain, plain: "not settled by the record you are using" }
+sources: ["w:museum-baghdad", "w:museum-cordoba-mosque", "w:museum-abbasids", "w:museum-hisham-i", "w:museum-al-hakam-i"]
+
+steps:
+  - id: open
+    title: Before you look
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          You are given two *sketch maps*, one of Baghdad and one of Córdoba, both for 800 CE. On the Córdoba sketch there are fewer marks than on the Baghdad sketch.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can the smaller number of marks tell you, on its own?
+        options:
+          - id: chosen
+            text: Only that fewer features were drawn from the facts chosen for that sketch.
+            correct: true
+            feedback: "Yes. A sketch shows what its maker chose and could support."
+          - id: smaller
+            text: That Córdoba was a smaller city than Baghdad in the year 800.
+            feedback: "A sketch that is not to scale does not measure a city. Ask where the marks came from."
+          - id: empty
+            text: That there was little else in Córdoba apart from what is drawn.
+            feedback: "A space on a sketch is not a record of empty ground. Think about what was left off, and why."
+        unsure: "Who decides what goes on a sketch?"
+        hint: "Ask how a mark gets onto a sketch."
+
+  - id: read
+    title: Read the two sketches
+    minutes: 4
+    blocks:
+      - type: figure
+        asset: ih-g07-u8-two-sketches
+      - type: text
+        text: |
+          **Baghdad.** The Round City stands on the west bank of the Tigris. It has a ditch and walls, with the caliph's palace and the great mosque at the centre. Its gates are Khurasan (north-east), Basra (south-east), Syria (north-west) and Kufa (south-west). (Basra and Kufa: Le Strange.) Al-Karkh, with the markets, lies to the south. Al-Rusafa is on the east bank. The caliph in 800 was the Abbasid Harun al-Rashid.
+
+          **Córdoba.** It lies on the right bank of the Guadalquivir. The Great Mosque, completed under Hisham I, is drawn near the river. The emir in 800 was al-Hakam I, of the line of Abd al-Rahman I, ruling independently of the Abbasids.
+      - type: text
+        text: |
+          **The bridge.** Al-Maqqari says Hisham I renewed it, so it was there before 800 and can be drawn.
+
+          **Left off Córdoba.** A record speaks of a palace, the Alcázar, when describing the middle of the 800s. The facts used here do not show it for the year 800. So it goes in the note as *uncertain* for that year.
+      - type: more
+        title: The emir in 800
+        text: "The museum's record of al-Hakam I, following al-Maqqari, says he ruled in Córdoba from 180 to 206 in the Hijri calendar, which is about 796 to 822 CE."
+        source: "w:museum-al-hakam-i"
+      - type: gloss
+        term: sketch
+      - type: gloss
+        term: difference
+      - type: gloss
+        term: uncertain
+      - type: example
+        title: A worked example
+        setup: "Write one difference between the two sketches."
+        moves:
+          - { label: Baghdad, text: "Its caliph in 800 was an Abbasid." }
+          - { label: Córdoba, text: "Its rulers were of Abd al-Rahman I's line, independent of the Abbasids." }
+          - { label: Claim and sources, text: "\"The two cities had different ruling families.\" Name the record used for each half." }
+      - type: more
+        title: Sources for Baghdad
+        text: "The museum's record of Baghdad gives the plan, the gates, al-Karkh and al-Rusafa."
+        source: "w:museum-baghdad"
+      - type: more
+        title: Source for the Abbasids
+        text: "The museum's record of the Abbasid caliphate says who the Abbasids were and when they ruled."
+        source: "w:museum-abbasids"
+      - type: more
+        title: Sources for Córdoba
+        text: "The museum's record of the Great Mosque gives the river bank, the mosque, the rulers and the later mention of the Alcázar."
+        source: "w:museum-cordoba-mosque"
+      - type: more
+        title: The bridge
+        text: "The museum's record of Hisham I reports from al-Maqqari that he finished his father's mosque and renewed the bridge of Córdoba."
+        source: "w:museum-hisham-i"
+
+  - id: try
+    title: Answer a friend's idea
+    minutes: 4
+    blocks:
+      - type: case
+        id: add-mark
+        evidence: guided
+        prompt: "Your friend says, \"The Córdoba sketch looks bare. Let us add something.\" Try each idea and see where it leads."
+        branches:
+          - { id: palace, label: "Draw the Alcázar beside the mosque as a sure feature.", outcome: "The record mentions it when describing the middle of the 800s. A solid mark would claim it stood in 800, which these facts do not show. Put it in the note instead." }
+          - { id: round, label: "Draw a round wall with four gates, to match Baghdad.", outcome: "The two sketches would look alike because one was copied onto the other. Nothing used here gives Córdoba that plan." }
+          - { id: note, label: "Add a note: the Alcázar is not shown for 800 by these facts.", outcome: "The drawing stays honest and the reader learns what is uncertain. A later search could settle it." }
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "A good map shows everything as it was." A sketch shows chosen features that have a source. It is not a photograph, it is not to scale, and a blank patch does not mean that nothing stood there. A short list of what you left out, and why, makes a comparison stronger.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Two made-up sketches show year 12. Town P: a river, a hall, a round wall. Town R: a river, a hall; a note says \"no record yet about a wall\". Which report compares them well?"
+        options:
+          - id: full
+            text: "Both have a river and a hall. A round wall is shown for P; for R it is not known."
+            correct: true
+            feedback: "Yes. It gives a likeness, says what is shown for one town, and keeps the unknown as unknown."
+          - id: nowall
+            text: "Both have a river and a hall. P had a round wall, and R had no wall of any shape."
+            feedback: "The note says there is no record yet. That is not a record that R had no wall."
+          - id: copy
+            text: "Both have a river and a hall. R is like P, so R had a round wall as well."
+            feedback: "Sharing two features does not show that they share a third."
+        reason:
+          prompt: What does the note on R's sketch do?
+          options:
+            - { id: open, text: "It tells the reader that the question about R's wall is still open.", correct: true, feedback: "Yes. It marks the edge of what is known." }
+            - { id: proof, text: "It proves that the maker looked everywhere and R had nothing there.", feedback: "The note says \"no record yet\". It does not say a search found nothing was built." }
+            - { id: fault, text: "It shows that the whole sketch of R is wrong and should be put aside.", feedback: "A marked gap does not spoil the features that do have a source." }
+        unsure: "What is known for each town, and what is only missing?"
+        hint: "Read the note on R again, word by word."
+        retry:
+          prompt: "Another one. Sketches of two made-up schools show year 3. School M: a yard, a tree, a bell. School N: a yard, a tree; a note says the bell is mentioned only for a later year. Which report is best?"
+          options:
+            - { id: ok, text: "Both have a yard and a tree. A bell is shown for M; for N in year 3 it is not known.", correct: true, feedback: "Yes. A later mention does not settle year 3." }
+            - { id: had, text: "Both have a yard and a tree. M and N had bells, since N's bell is mentioned later.", feedback: "A later mention does not show that the bell was there in year 3." }
+            - { id: never, text: "Both have a yard and a tree. M had a bell, and N had none at all in year 3.", feedback: "The note does not say there was no bell. It leaves year 3 open." }
+      - type: teachback
+        id: compare-report
+        prompt: "On paper, write three sentences about Baghdad and Córdoba in 800: one likeness, one difference and one thing that is uncertain. Name the source for each."
+        model: "Likeness: each city was beside a river (museum records of Baghdad and of the Great Mosque of Córdoba). Difference: an Abbasid caliph ruled in Baghdad, while Córdoba's rulers were independent of the Abbasids (the same records). Uncertain: these facts do not show whether the Alcázar at Córdoba stood in 800 (museum record of the Great Mosque)."
+        criteria:
+          - "The likeness is supported for both cities."
+          - "The difference rests on what is recorded, not on a blank space."
+          - "The uncertain point is not written as yes or no."
+
+recall:
+  - { id: ih-g07.u8.l32.r1, q: "What three things does a good comparison of the two sketches give?", a: "A likeness, a difference and a note of what is uncertain, each with its source, all for one date." }
+  - { id: ih-g07.u8.l32.r2, q: "Why is the Alcázar not drawn as a sure feature of Córdoba in 800?", a: "The record used speaks of it when describing the middle of the 800s. These facts do not show that it stood in 800." }
+
+explore:
+  - title: A question for next time
+    text: "Choose one thing in the note of uncertain features. Write the question you would ask a librarian or teacher about it, and what kind of source might answer it."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two small sketches for 800. Baghdad: a river, a round wall with four named gates, palace and mosque at the centre, al-Karkh to the south and al-Rusafa across the river. Córdoba: a river and the Great Mosque on its right bank. Add a key, a note of what is uncertain, one likeness and one difference.

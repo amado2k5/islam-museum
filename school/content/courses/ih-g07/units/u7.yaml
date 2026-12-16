@@ -1,0 +1,238 @@
+id: ih-g07.u7
+number: 7
+slug: unit-7
+title: Reading a city map
+question: What can a sketch show?
+intro: |
+  A library with no mark, four gates on a circle, a palace drawn with a dashed line. In this unit you draw sketch maps of Baghdad and Córdoba for the year 800 and learn to say what a sketch shows, what it leaves out and what the drawer chose.
+lessons: [ih-g07.u7.l25, ih-g07.u7.l26, ih-g07.u7.l27, ih-g07.u7.l28]
+likely_error: "A map shows everything as it was."
+repair: "A sketch shows chosen, sourced features. Fix the date, mark what is recorded later, and do not read a gap as proof that nothing was there."
+summary_points:
+  - "A sketch map shows chosen features and is not to scale. A missing thing is not proof that it was not there."
+  - "Baghdad in 800: the Round City on the west bank of the Tigris, al-Karkh to the south and al-Rusafa on the east bank."
+  - "Córdoba in 800: on the right bank of the Guadalquivir, with the Great Mosque. The Alcázar is recorded later in the century."
+  - "Say which parts are recorded, which are worked out and which are drawing choices."
+key_visual: ih-g07-u7-baghdad-800
+handout:
+  title: Two sketch frames
+  task: |
+    Fold a page in half. On one side sketch Baghdad in 800, on the other Córdoba in 800. Give each a title with the date, a key, "Not to scale", and one note about something uncertain.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g07.u7.inv
+  title: Repair a muddled sketch
+  minutes: 20
+  brief: "A made-up pupil has sent a sketch plan of Baghdad in 800 with mistakes in it. Find them, decide how to mend each one, and draw a better sketch."
+  steps:
+    - id: plan
+      title: Read the muddled plan
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The record says: the Round City is on the west bank of the Tigris; the Khurasan Gate is on the north-east; al-Karkh is south of the Round City; al-Rusafa is on the east bank; the Round City mosque was rebuilt in 807.
+
+            Adam's plan, titled "Baghdad in 800", shows: the Round City on the west bank; the Khurasan Gate on the south-west; al-Karkh to the south; al-Rusafa on the west bank; a label "new mosque of 807".
+        - type: sort
+          id: find-faults
+          evidence: guided
+          prompt: Compare each part of Adam's plan with the record above.
+          categories:
+            - { id: fits, label: Fits the record for 800 }
+            - { id: change, label: Needs changing }
+          items:
+            - { id: round, text: The Round City on the west bank, category: fits, feedback: "The record puts it there." }
+            - { id: gate, text: The Khurasan Gate on the south-west, category: change, feedback: "The record puts it on the north-east." }
+            - { id: karkh, text: Al-Karkh to the south of the Round City, category: fits, feedback: "This matches the record." }
+            - { id: rusafa, text: Al-Rusafa on the west bank, category: change, feedback: "The record puts it on the east bank." }
+            - { id: new, text: The label about the mosque of 807, category: change, feedback: "807 is after the date in the title." }
+          hint: "For each part, ask two things: is the place right, and was it so by 800?"
+    - id: decide
+      title: Decide how to mend it
+      minutes: 5
+      blocks:
+        - type: case
+          id: library-case
+          evidence: guided
+          prompt: "Adam also wants to add the House of Wisdom. The record says al-Rashid, caliph from 786 to 809, laid its foundation in a year it does not give, and its exact place is uncertain. Choose what he does."
+          branches:
+            - { id: note, label: Write a note beside the map, outcome: "The reader learns about the library and also that its place is uncertain. This keeps to the record." }
+            - { id: spot, label: Put a mark in the middle of the circle, outcome: "A reader would think the library stood there. The record gives no such place, so the mark would be invented." }
+            - { id: silent, label: Leave it out and say nothing, outcome: "Nothing false is drawn, but a reader may think there was no library. A short note would help." }
+    - id: draw
+      title: Draw the better plan
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Mending one mistake: the Khurasan Gate."
+          moves:
+            - { label: What is wrong, text: "It is on the south-west." }
+            - { label: What the record says, text: "It was on the north-east." }
+            - { label: Mend, text: "Move it up and to the right, with north at the top." }
+        - type: teachback
+          id: mend-report
+          prompt: "Draw your mended plan of Baghdad in 800. Then explain in two or three sentences what you changed and why."
+          model: |
+            I moved the Khurasan Gate to the north-east and al-Rusafa to the east bank, because the record puts them there. I removed the mosque of 807 because my map is for 800. I wrote "not to scale" and a note that the place of the House of Wisdom is uncertain.
+          criteria:
+            - "The gate and al-Rusafa are where the record puts them."
+            - "Nothing later than 800 is drawn as if it were there."
+            - "It says the sketch is not to scale."
+        - type: choice
+          id: check-cordoba
+          evidence: independent
+          prompt: "Adam's plan of Córdoba in 800 shows a solid palace-city, Madinat al-Zahra. Later writers describe it as built in the 10th century. What should he do?"
+          options:
+            - { id: off, text: "Take it off the map, or mention it only in a note as later.", correct: true, feedback: "Yes. It was built after the date of the map." }
+            - { id: dash, text: "Keep it on the same spot, changing its line to a dashed one.", feedback: "A dashed line here means not shown for 800. This place is recorded as built later, so it does not belong on the map." }
+            - { id: keep, text: "Keep it solid, since it is a well known part of Córdoba.", feedback: "Being well known does not place it in 800." }
+          unsure: "In which century was it built, and what year is the map for?"
+          hint: "Compare the time it was built with the time in the title."
+          retry:
+            prompt: "Another one. A plan of a made-up town in 1700 shows a railway station, first opened in 1860. What should the drawer do?"
+            options:
+              - { id: off, text: "Take the station off, or note it outside the map as later.", correct: true, feedback: "Yes. It opened after the date of the plan." }
+              - { id: faint, text: "Keep the station on the plan but draw it much smaller.", feedback: "Making it small still says it was there." }
+              - { id: stay, text: "Keep the station, since the town is known for it today.", feedback: "Today is not the date of the plan." }
+  product: "A mended sketch plan of Baghdad in 800, with two or three sentences on what changed."
+  self_check:
+    - "My title gives the date."
+    - "I put the gates and quarters where the record puts them."
+    - "I kept later things off the sketch."
+    - "I wrote that it is not to scale."
+  paper: "Copy the five parts of Adam's plan onto slips. Sort them into fits and needs changing, then draw the mended plan on paper."
+checks:
+  a:
+    id: ih-g07.u7.ca
+    title: Check A
+    items:
+      - id: ih-g07.u7.ca.1
+        goal: ih-g07.u7.o2
+        kind: recall
+        rationale: "Recall of the position of al-Karkh, from lesson 26."
+        type: choice
+        prompt: "In the record, where was al-Karkh, the area the markets moved to?"
+        options:
+          - { id: south, text: South of the Round City., correct: true, feedback: "Yes. The markets moved out there in 773." }
+          - { id: east, text: On the east bank of the Tigris., feedback: "That is where al-Rusafa grew." }
+          - { id: centre, text: At the centre of the Round City., feedback: "The centre held the palace and the great mosque." }
+        unsure: "Picture the sketch: which area sits below the circle?"
+        hint: "Ask which way the markets moved when they left the walls."
+      - id: ih-g07.u7.ca.2
+        goal: ih-g07.u7.o1
+        kind: meaning
+        rationale: "Meaning of 'not to scale', from lesson 25."
+        type: choice
+        prompt: "A sketch map says \"not to scale\". What does that tell you?"
+        options:
+          - { id: size, text: "Do not measure sizes or distances from the drawing.", correct: true, feedback: "Yes. It can still show what is beside what." }
+          - { id: place, text: "Do not trust where anything is placed on the drawing.", feedback: "Relative places can still follow a source. It is size and distance that do not." }
+          - { id: full, text: "Do not expect the drawing to name the things it shows.", feedback: "A sketch can name every feature it shows." }
+        unsure: "What does a map to scale let you work out?"
+        hint: "Ask what you could do with a ruler on a map drawn to scale."
+      - id: ih-g07.u7.ca.3
+        goal: ih-g07.u7.o4
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says, linked to the habit of saying how we know, from lesson 28."
+        type: choice
+        prompt: "A pupil wants to add a tall tower to a sketch map because it would look good. Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives both the instruction and what will be asked." }
+          - { id: seen, text: "Follow only what you have seen yourself, since what you hear from others will not be asked about.", feedback: "The verse names hearing together with sight and heart." }
+          - { id: ask, text: "Follow what most people around you say, and they alone will be asked if it turns out wrong.", feedback: "The verse says hearing, sight and heart will be asked about. It does not move this onto other people." }
+        unsure: "Read the verse again. What does it say not to follow?"
+        hint: "Match each statement with both halves of the verse."
+      - id: ih-g07.u7.ca.4
+        goal: ih-g07.u7.o3
+        kind: apply
+        rationale: "Choosing a line style for a later mention, from lesson 27."
+        type: choice
+        prompt: "For a map of a made-up city in 1500: a list of 1500 names a market; a letter of 1620 first mentions a garden, with no planting date. How should the garden be drawn?"
+        options:
+          - { id: dash, text: "Dashed, with a note that it is first mentioned in 1620.", correct: true, feedback: "Yes. It shows the mention and its limit." }
+          - { id: solid, text: "Solid, the same as the market that the list of 1500 names.", feedback: "The market has support for 1500. The garden does not." }
+          - { id: gone, text: "Crossed out, with a note that there was none before 1620.", feedback: "A first mention is not a planting date. We cannot say it was absent." }
+        unsure: "Which year does the letter speak from?"
+        hint: "Ask what each source can tell you about the year of the map."
+      - id: ih-g07.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a map shows everything as it was."
+        type: choice
+        prompt: "A museum-style sketch of a made-up village shows five houses. A visitor says, \"So the village had exactly five houses.\" What is a careful reply?"
+        options:
+          - { id: ask, text: "A sketch may show only some. Let us read its note and source.", correct: true, feedback: "Yes. Count what the source says, not only what was drawn." }
+          - { id: agree, text: "That is right, because a drawer adds each house that there was.", feedback: "A sketch is a choice of features. It may stand for more, or leave some out." }
+          - { id: reject, text: "That is wrong, because the village surely had far more houses.", feedback: "Nothing shows the number either way." }
+        unsure: "Does the drawing itself promise that it shows every house?"
+        hint: "Ask what you would need to read before counting from a sketch."
+  b:
+    id: ih-g07.u7.cb
+    title: Check B
+    items:
+      - id: ih-g07.u7.cb.1
+        goal: ih-g07.u7.o3
+        kind: recall
+        rationale: "Recall of the Alcázar note, from lesson 27."
+        type: choice
+        prompt: "Why is the Alcázar drawn with a dashed line on the sketch of Córdoba in 800?"
+        options:
+          - { id: later, text: "It is recorded when the record describes a later time in the century.", correct: true, feedback: "Yes. It speaks of the mid-9th century." }
+          - { id: built, text: "It is recorded as built in the 10th century, well after the mosque.", feedback: "That is what later writers say of Madinat al-Zahra, a different place." }
+          - { id: far, text: "It is recorded as standing on the other bank of the Guadalquivir.", feedback: "The record puts it west of the mosque." }
+        unsure: "What does a dashed line on this sketch ask the reader to be careful about?"
+        hint: "Ask what time the mention of the palace is about."
+      - id: ih-g07.u7.cb.2
+        goal: ih-g07.u7.o4
+        kind: meaning
+        rationale: "Meaning of 'worked out', from lesson 28."
+        type: choice
+        prompt: "Which of these best describes a worked-out statement?"
+        options:
+          - { id: step, text: "One you reach by reasoning from what a source says.", correct: true, feedback: "Yes. You can show the step." }
+          - { id: copy, text: "One you copy just as a named source has written it.", feedback: "That is a recorded statement." }
+          - { id: pick, text: "One you choose so that the drawing looks complete.", feedback: "That is a drawing choice." }
+        unsure: "Think of the mosque being finished before 800. How did we get there?"
+        hint: "Ask where the statement came from: the page, your reasoning or your pencil."
+      - id: ih-g07.u7.cb.3
+        goal: ih-g07.u7.o1
+        kind: source
+        show: "q:49:6"
+        rationale: "Reading 49:6 for what it says, linked to checking before acting on a claim, from lesson 25."
+        type: choice
+        prompt: "A boy who likes starting arguments says your partner has been laughing at your map. Which statement keeps to what this verse says?"
+        options:
+          - { id: verify, text: "If a wrongdoer brings news, check it, so you do not harm people unknowingly and then regret it.", correct: true, feedback: "Yes. It gives the case, the action and the reason." }
+          - { id: refuse, text: "If a wrongdoer brings news, reject it at once, so you never need to spend time checking any of it.", feedback: "The verse says to verify it, not to reject it unchecked." }
+          - { id: spread, text: "If a wrongdoer brings news, pass it on quickly, so that other people can check it for you later.", feedback: "The verse asks those who receive it to verify it, to avoid harming people in ignorance." }
+        unsure: "What does the verse say to do with the news?"
+        hint: "Find the action the verse asks for, and then its reason."
+      - id: ih-g07.u7.cb.4
+        goal: ih-g07.u7.o2
+        kind: apply
+        rationale: "Applying the one-date rule and positions to a new plan, from lesson 26."
+        type: choice
+        prompt: "A made-up town's notes say: a clock tower on the north side, built 1890; a library on the south side, built 1930. Which plan fits the town in 1900?"
+        options:
+          - { id: north, text: "A tower at the top, with north up, and no library.", correct: true, feedback: "Yes. Right place and right date." }
+          - { id: both, text: "A tower at the top and a library at the bottom.", feedback: "The library was built after 1900." }
+          - { id: south, text: "A tower at the bottom, with north up, and no library.", feedback: "The notes put the tower on the north side." }
+        unsure: "Which building was there by 1900, and on which side?"
+        hint: "Check the year of each building, then its side."
+      - id: ih-g07.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with a new kind of picture."
+        type: choice
+        prompt: "A seating sketch for a made-up play shows chairs and a stage, but no door. A helper says, \"This room has no door.\" What is fair?"
+        options:
+          - { id: purpose, text: "The sketch was drawn for seats, so it says nothing about doors.", correct: true, feedback: "Yes. What a drawing is for shapes what it includes." }
+          - { id: none, text: "The helper is right, since a door would be drawn if one existed.", feedback: "Drawings often leave out things that are certainly there." }
+          - { id: wall, text: "The door must be behind the stage, where nobody has drawn it.", feedback: "Nothing shows where a door is. That would be inventing a place." }
+        unsure: "What was the sketch made to show?"
+        hint: "Ask why the drawer made it, and what that reason needs."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }

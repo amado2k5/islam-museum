@@ -1,0 +1,38 @@
+# Islamic Studies 9, unit 3 pictures. Same fields as assets/register.yaml.
+assets:
+  - id: is-g09-u3-difference-card
+    kind: diagram
+    file: is-g09-u3-difference-card.svg
+    status: original
+    title: A difference card
+    concept: "A difference can be laid out as one shared source, two readings of it and the courtesy between the readers."
+    alt_before: "A diagram. A box at the top reads Shared source. Two lines lead down to two boxes, Reading A with a solid border and Reading B with a dashed border. A wide band at the bottom reads Courtesy between them."
+    text_equivalent:
+      - "At the top is one box: Shared source."
+      - "Two lines lead from it to two separate boxes."
+      - "One box says Reading A and the other says Reading B, so both readings start from the same source."
+      - "A band below both says: Courtesy between them."
+    caption: "A teaching diagram. It is not a ruling and does not say which reading is stronger."
+    misconception: "That every pair of readings is equally sound, or that the card decides between them."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a teacher to confirm the labels can be read at phone width."
+    used_in: [is-g09.u3, is-g09.u3.l9]
+  - id: is-g09-u3-clear-doubtful
+    kind: diagram
+    file: is-g09-u3-clear-doubtful.svg
+    status: original
+    title: Clear, doubtful, clear
+    concept: "Between what is clearly lawful and what is clearly unlawful lie doubtful matters."
+    alt_before: "Three boxes in a row. The left box reads Clearly lawful. The middle box, with a dashed border, reads Doubtful. The right box reads Clearly unlawful. A line below reads Ask before acting on the middle."
+    text_equivalent:
+      - "Three boxes stand in a row."
+      - "The first says Clearly lawful and the third says Clearly unlawful."
+      - "The middle box says Doubtful."
+      - "A line underneath says: Ask before acting on the middle. This line is the course's own advice."
+    caption: "A teaching diagram, not to scale and not a ruling. The advice underneath is the course's own."
+    misconception: "That the doubtful is a third ruling, or that the picture lists which matters are doubtful."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a subject scholar to confirm the wording against the report cited as Bukhari 52."
+    used_in: [is-g09.u3.l12]

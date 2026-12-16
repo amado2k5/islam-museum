@@ -1,0 +1,147 @@
+id: is-g11.u8.l29
+unit: is-g11.u8
+number: 29
+slug: three-values
+title: Three values, three sources
+question: Which values will the charter rest on, and what evidence?
+outcome:
+  id: is-g11.u8.o29
+  can: choose three values for a made-up community, and give each a source and an honest limit
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
+terms:
+  - { id: charter, term: charter, plain: "a short written statement of what a group agrees to live by" }
+  - { id: value, term: value, plain: "something a group decides matters, such as fairness" }
+  - { id: limit, term: limit, plain: "what your evidence does not settle" }
+sources: ["q:4:135", "q:49:13", "h:bukhari-6016"]
+
+steps:
+  - id: open
+    title: A blank page
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          The made-up Willow Court shares a garden and a small room. Some neighbours hold different faiths, and some hold none. They want a *charter*. Tomas writes, "We value kindness, because everybody knows kindness is good."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would make Tomas's line stronger?
+        options:
+          - id: backed
+            text: Name the source he rests it on, and say what it does not settle.
+            correct: true
+            feedback: "Yes. Then readers can check the support and see how far it goes."
+          - id: louder
+            text: Write it in bigger letters so that everyone takes it seriously.
+            feedback: "Size does not show why something is true or how far it applies."
+          - id: many
+            text: Ask everyone to say they agree, so that no evidence is needed.
+            feedback: "Agreement matters, but it is a different thing from support in a source."
+        unsure: "A reader asks, \"How do you know?\" What could Tomas show?"
+        hint: "Think about what a reader could look up."
+
+  - id: read
+    title: Three sources
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:4:135"
+        teach: |
+          This verse speaks to believers. They are to stand firmly for justice as witnesses for Allah, even against themselves, their parents or relatives, whether the person is rich or poor, for Allah is nearer to both than they are. They are not to follow their own desires and so turn aside.
+        applies: |
+          A charter might rest a value of fairness here. The verse does not write any community's rules.
+      - type: source
+        ref: "q:49:13"
+        teach: |
+          This verse speaks to all people. It says Allah created them male and female, and made them nations and tribes so that they may know one another. It says the noblest of them in Allah's sight is the one with most taqwa, being mindful of Allah and living by it (Pickthall: the best in conduct).
+        applies: |
+          A charter might rest a value of getting to know one another here. It gives no rank by family or nation.
+      - type: source
+        ref: "h:bukhari-6016"
+        teach: |
+          A report in Sahih al-Bukhari (number 6016), narrated by Abu Shurayh, says Prophet Muhammad swore three times that a person does not truly believe if their neighbour is not safe from their harm.
+        applies: |
+          A charter might rest a value of safety from harm here. The report does not list what counts as harm in one court.
+      - type: gloss
+        term: charter
+      - type: gloss
+        term: value
+      - type: gloss
+        term: limit
+
+  - id: try
+    title: Match and limit
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A clause card for one value."
+        moves:
+          - { label: Value, text: "Neighbours should be safe from one another's harm." }
+          - { label: Source, text: "Sahih al-Bukhari 6016." }
+          - { label: Limit, text: "It does not say which noises or habits count as harm here." }
+      - type: sort
+        id: fits
+        evidence: guided
+        prompt: Does the named source support the value?
+        categories:
+          - { id: yes, label: "Supports it" }
+          - { id: no, label: "Does not support it" }
+        items:
+          - { id: f1, text: "Judge fairly even when it costs you (4:135).", category: yes, feedback: "The verse asks for justice even against oneself." }
+          - { id: f2, text: "Every member must pay the same fee (49:13).", category: no, feedback: "The verse says nothing about fees." }
+          - { id: f3, text: "Members get to know each other across differences (49:13).", category: yes, feedback: "The verse speaks of knowing one another." }
+          - { id: f4, text: "The garden opens at eight in the morning (6016).", category: no, feedback: "The report speaks of harm to a neighbour, not opening times." }
+        hint: "Ask whether the source speaks about the same thing."
+
+  - id: repair
+    title: A value with no evidence
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Two mistakes are common: a value with no evidence, and evidence that does not support it. Check each line against its source, then add the limit. Some choices, such as opening times, are the community's own. Say so.
+
+          In a charter line, the value is what you claim, the source is your evidence and the limit is what the evidence does not show.
+
+          Neighbours who do not accept these sources can still ask what a value means and whether a clause is fair. You can give them your reasons without asking them to believe.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up art club writes, "We clean our brushes, because Qur'an 49:13 tells us to." What is the best repair?
+        options:
+          - id: own
+            text: Keep the rule as the club's own choice, and cite 49:13 only for what it says.
+            correct: true
+            feedback: "Yes. The verse speaks of people knowing one another, not brushes."
+          - id: stronger
+            text: Add more verses in brackets so that the rule looks well supported.
+            feedback: "Extra references that do not speak to the rule do not support it."
+          - id: delete
+            text: Remove every rule that no verse mentions, because it cannot be kept.
+            feedback: "A group may make practical rules of its own and say that they are its own."
+        unsure: "What does the verse speak about? Is it brushes?"
+        hint: "Compare the rule with what the source says."
+        retry:
+          prompt: "Another one. A made-up sports group writes, \"Shared kit is returned by Friday, as Sahih al-Bukhari 6016 says.\" What is fair?"
+          options:
+            - { id: choice, text: "Say Friday is the group's choice and cite the report only about harm.", correct: true, feedback: "Yes. The day is theirs to choose." }
+            - { id: keep, text: "Keep it, since any report can support any rule.", feedback: "A source supports only what it speaks about." }
+            - { id: hide, text: "Delete the report and add no reason anywhere.", feedback: "The report could still support a value about harm, if the group wants one." }
+
+recall:
+  - { id: is-g11.u8.l29.r1, q: "What are the three parts of a charter line in this lesson?", a: "The value, the source and the limit." }
+  - { id: is-g11.u8.l29.r2, q: "What does verse 49:13 say about who is noblest?", a: "In Allah's sight, the noblest is the one with most taqwa, mindfulness of Him lived out." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a table with three columns: Value, Source and Limit. Fill in three rows for a made-up place. Mark any choice that is the community's own.

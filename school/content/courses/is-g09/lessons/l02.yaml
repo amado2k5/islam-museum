@@ -1,0 +1,180 @@
+id: is-g09.u1.l2
+unit: is-g09.u1
+number: 2
+slug: beside-the-quran
+title: Beside the Qur'an
+question: How does the Sunnah stand beside the Qur'an?
+outcome:
+  id: is-g09.u1.o2
+  can: explain why Sunni Muslims turn to both the Qur'an and the Sunnah, and what Sunnah means here
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }
+terms:
+  - { id: sunnah, term: Sunnah, plain: "here: what came from Prophet Muhammad in words, actions or approval" }
+  - { id: approval, term: tacit approval, plain: "letting an act pass in silence after seeing it or being told of it" }
+  - { id: report, term: report, plain: "an account, passed on by narrators, of what was said or done" }
+sources: ["q:59:7", "q:33:21", "w:museum-records"]
+
+steps:
+  - id: open
+    title: One word, two uses
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented class, Huda says, "Following the Sunnah is part of where Muslims find guidance." Bilal says, "No, sunnah just means an extra good deed you can skip."
+
+          The teacher smiles and says, "You may be using one word in two ways."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might the teacher mean?
+        options:
+          - id: two
+            text: The word can name a source, and also a grade of action.
+            correct: true
+            feedback: "That is the idea this lesson tests. Read on and see how each use is defined."
+          - id: huda
+            text: Huda's use is a real meaning of the word, and Bilal's is a slip.
+            feedback: "Keep that open. Jurists do use the word for something recommended. Read both definitions before you choose."
+          - id: bilal
+            text: Bilal's use is a real meaning of the word, and Huda's is a slip.
+            feedback: "Scholars who study the sources of law use the word differently. Read on."
+        unsure: "Think of an English word that means one thing in daily talk and another in a science lesson."
+        hint: "The teacher does not say either pupil is wrong. What else could explain the clash?"
+
+  - id: read
+    title: Two verses and a definition
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:59:7"
+        teach_heading: What this verse says
+        teach: |
+          The verse is first about wealth gained from certain towns. It names who it is for, so that it does not only circulate among the rich. It then tells believers to take what the messenger gives them and to keep away from what he forbids.
+        applies: |
+          Muslims point to that later sentence when they explain following Prophet Muhammad. Remember that it sits in a passage about sharing wealth.
+      - type: source
+        ref: "q:33:21"
+        teach_heading: A good example
+        teach: |
+          The verse says there is a good example in the messenger of Allah for whoever looks to Allah and the Last Day and remembers Allah much.
+      - type: gloss
+        term: sunnah
+      - type: gloss
+        term: report
+      - type: text
+        text: |
+          Scholars of legal theory define the Sunnah as what came from Prophet Muhammad in speech, action or tacit approval. It reaches later people through reports.
+
+          So Sunni Muslims turn to both. The Qur'an itself points them to his teaching and example, and the Sunnah is how that teaching and example are known.
+      - type: gloss
+        term: approval
+      - type: text
+        text: |
+          Jurists also use *sunnah* for a grade of action: something asked for, but not as a binding duty. That use answers "how strongly is this asked?" The first answers "where does this come from?"
+
+          You also meet the word in "Sunni Islam", the name of a broad tradition. The museum's record says that calling someone one of the people of the sunnah means that he follows the upright way. This lesson tests only the first two uses.
+      - type: more
+        title: How reports are sorted
+        text: "The museum's record describes three kinds by how widely a report was passed on: mass-transmitted, widely transmitted and single-report. It comes from an encyclopedia of Islamic law, and it notes that scholars did not all place the middle kind the same way. These are technical names, so do not read \"single-report\" as a simple count of narrators. It says a mass-transmitted report gives certain knowledge. For most scholars, it says, a single report calls for action without that certainty. That does not mean every account anyone passes on is accepted as evidence."
+        source: "w:museum-records"
+      - type: example
+        title: "A worked example: which use?"
+        setup: "A leaflet says: \"Muslim scholars take rulings from the Sunnah.\""
+        moves:
+          - { label: Look at the verb, text: "Rulings are taken from it, so it is being treated as a place guidance comes from." }
+          - { label: Name the use, text: "This is the source meaning: what came from Prophet Muhammad." }
+          - { label: Check the other use, text: "A grade of action is not something you take rulings from, so it does not fit." }
+
+  - id: try
+    title: Sort the sentences
+    minutes: 4
+    blocks:
+      - type: sort
+        id: uses
+        evidence: guided
+        prompt: How is "sunnah" used in each invented sentence?
+        categories:
+          - { id: src, label: Where guidance comes from }
+          - { id: grade, label: How strongly an act is asked }
+        items:
+          - { id: i1, text: "\"We learn this from the Qur'an and the Sunnah.\"", category: src, feedback: "It is named beside the Qur'an as a place to learn from." }
+          - { id: i2, text: "\"This act is a sunnah, not an obligation.\"", category: grade, feedback: "It is set against an obligation, so it is a grade." }
+          - { id: i3, text: "\"The scholar searched the Sunnah for a report on the question.\"", category: src, feedback: "Reports are searched within the source." }
+          - { id: i4, text: "\"Is it required, or is it sunnah?\"", category: grade, feedback: "The question is how strongly something is asked." }
+        hint: "Ask whether the sentence is about where something comes from, or how strongly it is asked."
+
+  - id: repair
+    title: Keep the sizes right
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is a mistake to hear "sunnah" and think every part of the source is optional. The grade "sunnah" describes particular acts. The Sunnah as a source can also carry prohibitions, as 59:7 speaks of what he forbids.
+
+          A question about your own practice needs a suitably qualified scholar. A parent or teacher can help you find one.
+      - type: choice
+        id: repair-bilal
+        evidence: guided
+        prompt: Bilal says, "The Sunnah can be skipped, so it is not really guidance." What has gone wrong?
+        options:
+          - id: mixed
+            text: He has moved a fact about one grade onto the whole source.
+            correct: true
+            feedback: "Yes. One use of the word was about acts that are not binding. The other names a source."
+          - id: quran
+            text: He should have said that the Qur'an, not reports, mentions actions.
+            feedback: "Reports also describe actions. 59:7 and 33:21 point towards the messenger's teaching and example."
+          - id: nothing
+            text: Nothing, since the two uses mean the same thing.
+            feedback: "They answer different questions: where something comes from, and how strongly it is asked."
+        unsure: "Which of the two uses was Bilal describing?"
+        hint: "Compare what he says about one use with what he concludes about the other."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented podcast host says: "Muslims follow the Qur'an. The Sunnah is only people's later opinions about it."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reply describes the Sunni view accurately?
+        options:
+          - id: both
+            text: "The Sunnah is what came from Prophet Muhammad, known through reports. It is distinct from later opinions."
+            correct: true
+            feedback: "Yes. A scholar's opinion reads the sources. The Sunnah is itself counted as a source."
+          - id: same
+            text: "The Sunnah is another copy of the Qur'an in different words, so it adds nothing to what the Qur'an says."
+            feedback: "The definition speaks of his words, actions and approval. It does not call them a copy of the Qur'an."
+          - id: agree
+            text: "The Sunnah is whatever most Muslims in a place happen to do, so it may differ from one town to the next."
+            feedback: "Local custom is not the definition. It is what came from Prophet Muhammad."
+        reason:
+          prompt: Which point from the verses supports turning to him?
+          options:
+            - { id: take, text: "Believers are to take what the messenger gives; he is a good example.", correct: true, feedback: "Yes. That is what 59:7 and 33:21 say, keeping in mind the setting of 59:7." }
+            - { id: count, text: "The verses say that a saying which has many supporters is to be followed.", feedback: "Neither verse says anything about counting supporters." }
+            - { id: every, text: "The verses say that a report passed on by any person counts as certain.", feedback: "Neither verse says that. Scholars sort and examine reports." }
+        unsure: "What is the difference between the thing being explained and someone's explanation of it?"
+        hint: "Ask whose words and actions the definition is about."
+        retry:
+          prompt: "An invented card reads: \"Sunnah means a nice extra, so no scholar builds a ruling on it.\" Which reply fits?"
+          options:
+            - { id: fix, text: "That mixes two uses. As a source, scholars do derive rulings from it.", correct: true, feedback: "Yes. The grade of an act and the source of a ruling are different uses." }
+            - { id: agree, text: "Correct, since a thing called sunnah is not used as evidence.", feedback: "The record counts the Sunnah among the sources of rulings." }
+            - { id: drop, text: "The word has no settled meaning, so it is best to ignore the card.", feedback: "Each use has a clear definition. Say which one is meant." }
+
+recall:
+  - { id: is-g09.u1.l2.r1, q: "What do scholars of legal theory mean by the Sunnah?", a: "What came from Prophet Muhammad in speech, action or tacit approval. It is known through reports." }
+  - { id: is-g09.u1.l2.r2, q: "What is the other use of the word sunnah?", a: "A grade of action used by jurists: something asked for but not as a binding duty." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two headings, "Where guidance comes from" and "How strongly an act is asked". Under each, write one invented sentence that uses the word sunnah that way. Then add one line on why the two verses in this lesson lead Muslims to Prophet Muhammad, and one line on the setting of 59:7.

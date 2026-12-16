@@ -1,0 +1,150 @@
+id: is-g10.u4.l15
+unit: is-g10.u4
+number: 15
+slug: al-ghazali-five-things-protected
+title: Five things to protect
+question: What five things did al-Ghazali say the law protects?
+outcome:
+  id: is-g10.u4.o3
+  can: match examples to al-Ghazali's five and say where the list comes from
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
+terms:
+  - { id: maslaha, term: maslaha, plain: "benefit; for al-Ghazali here, keeping what the law aims to keep" }
+  - { id: intellect, term: intellect, plain: "the power to think and understand" }
+  - { id: lineage, term: lineage, plain: "family line: who descends from whom" }
+sources: ["w:ghazali-mustasfa"]
+
+steps:
+  - id: open
+    title: What would you protect?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Zaynab, an invented student, has read that Muslim scholars spoke of five things the law protects. A friend says, "Easy. It is a list of five in the Qur'an."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading, what would you want to check first about the friend's claim?
+        options:
+          - id: source
+            text: Who drew up the list, and in which text it is found.
+            correct: true
+            feedback: "A good start. A claim about a list needs its source before anything is built on it."
+          - id: count
+            text: Whether five is a sensible number for any list of this kind.
+            feedback: "A number can sound sensible wherever it comes from. That does not tell you who said it."
+          - id: agree
+            text: Whether most people you know have already heard the same list.
+            feedback: "Hearing something often does not show where it is written."
+        unsure: "If you wanted to prove the claim, what would you need to open and read?"
+        hint: "Ask where a reader could go to see the list."
+
+  - id: read
+    title: Al-Ghazali's account
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: maslaha
+      - type: gloss
+        term: intellect
+      - type: gloss
+        term: lineage
+      - type: text
+        text: |
+          Al-Ghazali (died 505 AH / 1111 CE) wrote a book on the principles of law called al-Mustasfa. There he explained that by maslaha, or benefit, he meant keeping the aim of the law. He wrote that the law's aim for people is five: to preserve their religion, their lives, their intellect, their lineage and their property.
+
+          Whatever preserves these five, he wrote, is a benefit, and whatever loses them is a harm. So each aim means keeping and protecting from harm, and is wider than a simple example. He placed keeping them at the level of necessities, the strongest level.
+      - type: text
+        text: |
+          So the list is a scholar's statement about the law's aim. It is found in his book, and it is not a verse of the Qur'an. When you use it, say whose list it is. When you place an example under one of the five, that step is your own reasoning. Later in this unit you will see that al-Shatibi also wrote of five necessities.
+      - type: more
+        title: Where this is written
+        source: "w:ghazali-mustasfa"
+        text: |
+          This account is in volume 1, page 174, of the edition listed on the Sources page. The words here are the school's restatement, not a translation.
+      - type: figure
+        asset: is-g10-u4-five
+      - type: example
+        title: A worked example
+        setup: "In an invented village, a neighbour returns a purse that someone dropped."
+        moves:
+          - { label: What is kept safe, text: "Money that belongs to a person." }
+          - { label: Which of the five, text: "Property." }
+          - { label: Who says so, text: "The list is al-Ghazali's. Placing this example under it is our own step." }
+
+  - id: try
+    title: Match the examples
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: These invented examples are ours, not al-Ghazali's. Which aim does each most directly keep?
+        categories:
+          - { id: religion, label: "Religion" }
+          - { id: life, label: "Life" }
+          - { id: intellect, label: "Intellect" }
+        items:
+          - { id: i1, text: "A man is pulled from a river before he drowns.", category: life, feedback: "What is at stake is that he stays alive." }
+          - { id: i2, text: "A worker is free to stop and pray at the time of prayer.", category: religion, feedback: "One small part of keeping religion: the worker's practice." }
+          - { id: i3, text: "A student refuses something that would leave him unable to think clearly.", category: intellect, feedback: "What is kept is the power to think, here by keeping harm away." }
+        hint: "Ask of each example: what would be lost if this had not happened?"
+      - type: sort
+        id: sort2
+        evidence: guided
+        prompt: Now the other two. Lineage or property?
+        categories:
+          - { id: lineage, label: "Lineage" }
+          - { id: property, label: "Property" }
+        items:
+          - { id: i4, text: "A family record keeps clear who a child's parents are.", category: lineage, feedback: "This is one small example of keeping lineage: who descends from whom." }
+          - { id: i6, text: "A record that names the wrong father by descent is corrected.", category: lineage, feedback: "Here lineage is kept by keeping harm away." }
+          - { id: i5, text: "A borrowed bicycle is returned to its owner undamaged.", category: property, feedback: "This is property: what a person owns." }
+        hint: "Ask whether it concerns family descent or something owned."
+      - type: safety
+        title: When someone is in danger
+        text: |
+          If a real person's life or safety is at risk, get help from an adult or the emergency services at once. Do not stop to sort which aim is involved.
+
+  - id: transfer
+    title: A new case
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          At an invented market, a stallholder checks that her scales are true, so that no buyer pays for more flour than they receive.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which answer matches the case to the list and also says where the list comes from?
+        options:
+          - id: property
+            text: It keeps property; the list is one al-Ghazali set out in al-Mustasfa.
+            correct: true
+            feedback: "Yes. The buyer's money is what is kept, and you named the scholar and the book."
+          - id: quran
+            text: It keeps property; the list is one the Qur'an sets out as five items.
+            feedback: "The match is sound, but this list is al-Ghazali's statement in his own book, not a verse."
+          - id: lineage
+            text: It keeps lineage; the list is one al-Ghazali set out in al-Mustasfa.
+            feedback: "Lineage is about who descends from whom. Ask what the buyer stands to lose."
+        unsure: "Decide what the buyer would lose. Then decide who wrote the list."
+        hint: "Two checks: what is being kept safe, and whose list are you using?"
+        retry:
+          prompt: "An invented school nurse makes sure a pupil who has fainted is looked after at once. Which answer is complete?"
+          options:
+            - { id: life, text: "It keeps life; al-Ghazali named this among five aims in al-Mustasfa.", correct: true, feedback: "Yes. The match and the source are both there." }
+            - { id: intellect, text: "It keeps property; al-Ghazali named this among five aims in al-Mustasfa.", feedback: "Nothing owned is at stake. Ask what is in danger." }
+            - { id: verse, text: "It keeps life; a single verse of the Qur'an names this among five aims.", feedback: "The list you are using is al-Ghazali's, in his book." }
+
+recall:
+  - { id: is-g10.u4.l15.r1, q: "What five things did al-Ghazali say the law aims to preserve?", a: "Religion, life, intellect, lineage and property." }
+  - { id: is-g10.u4.l15.r2, q: "Where does this list of five come from?", a: "From al-Ghazali's book al-Mustasfa. It is a scholar's statement of the law's aim, not a list in a verse of the Qur'an." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the five on five cards: religion, life, intellect, lineage, property. Place these under the right card: a swimmer is rescued; a lost wallet is returned; someone is free to pray. Then write who drew up the list and in which book. Answers: life; property; religion; al-Ghazali, al-Mustasfa.

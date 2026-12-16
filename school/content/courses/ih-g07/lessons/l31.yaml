@@ -1,0 +1,159 @@
+id: ih-g07.u8.l31
+unit: ih-g07.u8
+number: 31
+slug: alike-claims-tested
+title: Testing "both cities"
+question: What can we say is alike?
+outcome:
+  id: ih-g07.u8.o3
+  can: make a claim of likeness that the record supports for both cities, and set aside one it does not
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }
+terms:
+  - { id: claim, term: claim, plain: "a sentence that says something is so, and can be checked" }
+  - { id: supported, term: supported, plain: "shown by the record you are using" }
+  - { id: likeness, term: likeness, plain: "something that two things share" }
+sources: ["w:museum-baghdad", "w:museum-cordoba-mosque"]
+
+steps:
+  - id: open
+    title: Two words that claim a lot
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Mei reads that Baghdad's Round City had four gates. She has also read about Córdoba's Great Mosque. She starts to write, "Both cities had ..." and stops. What may follow the word "both"?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: When may Mei write "Both cities had" something?
+        options:
+          - id: two
+            text: When the record shows that thing for Baghdad and also shows it for Córdoba.
+            correct: true
+            feedback: "Yes. A claim about both needs support for each one."
+          - id: one
+            text: When the record shows it for one city and it seems likely for the other one.
+            feedback: "Likely is a guess about the second city. The word \"both\" says more than a guess."
+          - id: none
+            text: When the record does not say that either of the two cities was without it.
+            feedback: "Silence does not show that something was there. Ask what the record does say."
+        unsure: "Think what a reader would believe after reading the word \"both\"."
+        hint: "Count how many cities the word is about."
+
+  - id: read
+    title: Read the two records side by side
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A *claim* about two cities is *supported* only if each half is supported, for the same date. Read what the record says for 800, one city at a time. Then look across each row and ask whether both boxes really hold the same thing.
+      - type: compare
+        title: What the record says, for 800 CE
+        columns: [Baghdad, Córdoba]
+        rows:
+          - { label: River, cells: ["Founded on the Tigris", "On the right bank of the Guadalquivir"] }
+          - { label: Great mosque, cells: ["At the centre of the Round City, finished by 763", "Completed under Hisham I, who ruled from 788 to 796"] }
+          - { label: Rule, cells: ["Seat of the Abbasid caliph", "Capital of al-Andalus, under Abd al-Rahman I's line"] }
+          - { label: Plan, cells: ["A round city with a ditch, walls and four gates", "No overall plan is described here"] }
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: supported
+      - type: gloss
+        term: likeness
+      - type: text
+        text: |
+          So three *likenesses* hold: each city was beside a river, each had a great mosque, and each was a seat of rule.
+
+          Notice the last row. The record describes a round plan for Baghdad. It gives no overall plan for Córdoba here. You may say what is described. You may not say that Córdoba had no walls or no gates.
+
+          Keep observation and inference apart. "Both were beside a river" is read from the record. "So both grew rich from river boats" is an inference, and this record does not show it.
+      - type: example
+        title: A worked example
+        setup: "Test the claim: \"Both cities had a great mosque in 800.\""
+        moves:
+          - { label: Baghdad half, text: "Yes. Palace, mosque and offices were finished by 763." }
+          - { label: Córdoba half, text: "Yes. Hisham I, who ruled from 788 to 796, completed the Great Mosque." }
+          - { label: Decide, text: "Supported for both, at 800. The claim can stay, with its two sources." }
+      - type: more
+        title: Source for Baghdad
+        text: "The museum's record of Baghdad describes the river, the Round City and its mosque."
+        source: "w:museum-baghdad"
+      - type: more
+        title: Source for Córdoba
+        text: "The museum's record of the Great Mosque of Córdoba gives the river, the mosque and the rulers."
+        source: "w:museum-cordoba-mosque"
+
+  - id: try
+    title: Sort the claims
+    minutes: 4
+    blocks:
+      - type: sort
+        id: claim-sort
+        evidence: guided
+        prompt: "Use only the table above. What does it support for each claim, for 800?"
+        categories:
+          - { id: both, label: Supported for both }
+          - { id: one, label: Described for one city only }
+          - { id: neither, label: Not in the table }
+        items:
+          - { id: river, text: "Built beside a river.", category: both, feedback: "The table names a river for each city." }
+          - { id: mosque, text: "Had a great mosque.", category: both, feedback: "The table has a mosque for each." }
+          - { id: round, text: "Had a round walled centre.", category: one, feedback: "The table describes this for Baghdad. It gives no overall plan for Córdoba." }
+          - { id: caliph, text: "Was the seat of an Abbasid caliph.", category: one, feedback: "This is Baghdad. Córdoba's rulers were of another line." }
+          - { id: people, text: "Had the same number of people.", category: neither, feedback: "The table gives no number of people for either city." }
+          - { id: stone, text: "Had mosques built of the same stone.", category: neither, feedback: "The table says nothing about materials." }
+        hint: "Look for the claim in the Baghdad column, then in the Córdoba column."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "The record gives no plan for Córdoba, so Córdoba had none." This turns a gap in our reading into a fact about the city. Write "no overall plan is described in the record used here". That sentence is true, and it tells a reader where to look next.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Made-up notes for one spring day. Garden A: a pond, a bench, a gate. Garden B: a pond, a shed. Which sentence do the notes support?"
+        options:
+          - id: pond
+            text: Both gardens had a pond on that day, and only the note for A lists a bench.
+            correct: true
+            feedback: "Yes. It claims a likeness that both notes show, and reports the bench as far as the notes go."
+          - id: size
+            text: Both gardens had a pond on that day, and the two ponds were the same size.
+            feedback: "The first half is supported. Neither note gives any size."
+          - id: gate
+            text: Both gardens had a gate on that day, since a garden needs a way to get in.
+            feedback: "Only the note for Garden A lists a gate. What a garden usually has is a guess about B."
+        reason:
+          prompt: What makes a "both" sentence safe here?
+          options:
+            - { id: listed, text: "The thing is listed in the note for A and also in the note for B.", correct: true, feedback: "Yes. Each half has its own support, on the same day." }
+            - { id: common, text: "The thing is common in gardens, so each garden is likely to have one.", feedback: "What is common elsewhere does not show what these notes record." }
+            - { id: longer, text: "The note for A is longer, so whatever it lists can be used for B.", feedback: "A longer note tells more about A. It tells nothing extra about B." }
+        unsure: "Find each thing in the first note, then look for it in the second."
+        hint: "Check both notes before you use the word \"both\"."
+        retry:
+          prompt: "Another one. Made-up notes for one day. Room 1: a clock, two windows. Room 2: a clock, a map. Which sentence do the notes support?"
+          options:
+            - { id: clock, text: "Both rooms had a clock, and the note for Room 1 lists two windows.", correct: true, feedback: "Yes. It claims only what each note shows." }
+            - { id: nowin, text: "Both rooms had a clock, and Room 2 was a room without any windows.", feedback: "The note for Room 2 does not mention windows. That is not the same as having none." }
+            - { id: map, text: "Both rooms had a map, since a room with a clock often has a map too.", feedback: "Only Room 2's note lists a map. The rest is a guess." }
+
+recall:
+  - { id: ih-g07.u8.l31.r1, q: "What must be true before you write \"both cities had\" something?", a: "The record shows it for each city, at the same date." }
+  - { id: ih-g07.u8.l31.r2, q: "Name one likeness between Baghdad and Córdoba in 800 that the record supports.", a: "Any one of these: each was beside a river, each had a great mosque, each was a seat of rule." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two headings, "Baghdad" and "Córdoba". Under each, copy from memory what you know about a river, a mosque and a ruler in 800. Draw a line between matching items. For each line, write one "both" sentence. Cross out any sentence that has support on only one side.

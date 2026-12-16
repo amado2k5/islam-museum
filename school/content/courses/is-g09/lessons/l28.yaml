@@ -1,0 +1,140 @@
+id: is-g09.u7.l28
+unit: is-g09.u7
+number: 28
+slug: an-answer-without-a-source
+title: A sure answer, no source
+question: Why is a ruling without knowledge a danger to others?
+outcome:
+  id: is-g09.u7.o28
+  can: treat a confident unsourced ruling with care and take the question to someone qualified
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }
+terms:
+  - { id: ruling, term: ruling, plain: "an answer saying how religious law applies to a case" }
+  - { id: unsourced, term: unsourced, plain: "giving no text, reasoning or person you could check" }
+  - { id: qualified, term: qualified, plain: "trained well enough in this field to answer responsibly" }
+sources: ["h:bukhari-100", "q:4:83"]
+
+steps:
+  - id: open
+    title: A very sure post
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On Lantern Board, an invented board, someone asks about a religious duty they missed. An account with no real name replies at once: "Definitely. There is only one answer and you need not ask anyone." It gives no text and no reasons. Many people share it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the main problem with this reply?
+        options:
+          - id: uncheck
+            text: Nobody can check what it rests on or who is answering.
+            correct: true
+            feedback: "Yes. Confidence is not evidence. Without a source or a known person, a reader cannot test it."
+          - id: short
+            text: It is too short to be a serious answer to the question.
+            feedback: "A short answer can be sound and a long one unsound. Ask what stands behind it."
+          - id: wrong
+            text: Its conclusion must be wrong, because it came so quickly.
+            feedback: "We cannot tell from speed whether a conclusion is right. The point is that we cannot check it."
+        unsure: "If you wanted to test the reply, where would you start?"
+        hint: "Ask what a reader could look up or whom they could question."
+
+  - id: read
+    title: Why it matters to others
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:4:83"
+        teach_heading: What the verse says
+        teach: |
+          This verse describes people who spread news of safety or fear when it reached them. Had they referred it to the messenger and those in authority among them, those able to think it through would have known it.
+        applies: |
+          The verse is about news of safety or fear, not about online rulings. Our own step is the habit it points to: some matters should go to those able to judge them before they are spread.
+      - type: source
+        ref: "h:bukhari-100"
+        teach_heading: Knowledge and those who answer
+        teach: |
+          A report in Sahih al-Bukhari (number 100), narrated by Abd Allah ibn Amr, says that knowledge is not taken away by being pulled from people's hearts but by the death of scholars, until people take ignorant leaders who answer without knowledge and mislead.
+      - type: text
+        text: |
+          The harm does not stop with the one who answers. Others act on the answer, and others pass it on. We use the report to ask where an answer comes from. We do not use it to judge any real person, and nobody can see another's heart.
+      - type: gloss
+        term: ruling
+      - type: gloss
+        term: unsourced
+      - type: gloss
+        term: qualified
+      - type: example
+        title: A worked example
+        setup: "A forwarded card says: \"Everyone must do it this way. No discussion.\""
+        moves:
+          - { label: Who says, text: "No name is given." }
+          - { label: On what, text: "No text or reasoning is shown." }
+          - { label: For whom, text: "It cannot know each reader's situation." }
+          - { label: Do, text: "Do not forward it. A parent or teacher can help you reach a qualified scholar." }
+
+  - id: try
+    title: What to do
+    minutes: 5
+    blocks:
+      - type: case
+        id: case
+        evidence: guided
+        prompt: A friend sends you the sure reply and asks what you think.
+        branches:
+          - id: forward
+            label: Forward it to others who may need it
+            outcome: "Others may now act on an answer that nobody has checked, and it may not fit their case."
+          - id: argue
+            label: Post your own confident answer in reply
+            outcome: "Now there are two sure answers with nothing to test either. Disagreeing loudly does not supply knowledge."
+          - id: ask
+            label: Say you cannot tell, and suggest whom to ask
+            outcome: "Your friend has a route to a real answer: a qualified scholar who can hear the details, perhaps found with help from a parent or teacher."
+      - type: safety
+        title: Online safety is a separate matter
+        text: |
+          This is not about who is qualified to answer, or about the report above. If a message tells someone to hurt themselves, or to keep secrets from the adults who care for them, do not follow it. Tell a trusted adult straight away. If someone is in immediate danger, call your local emergency number.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          Leila hears an invented video host say, "I have never studied this, but the ruling is obvious. Do as I say." Her cousin plans to follow it tonight.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the most careful thing Leila can say to her cousin?
+        options:
+          - id: check
+            text: "\"The host says they have not studied it. Let's ask someone qualified before acting.\""
+            correct: true
+            feedback: "Yes. It gives a reason anyone can check and offers a next step, without attacking the host."
+          - id: opposite
+            text: "\"The host is certainly wrong, so do exactly the opposite of what they said tonight.\""
+            feedback: "An unsourced claim is not shown false by being unsourced. Doing the opposite is also a ruling with no knowledge behind it."
+          - id: views
+            text: "\"Lots of people watch this host, so see what most viewers decide to do and follow them.\""
+            feedback: "A large audience counts interest, not knowledge. The question is still unanswered."
+        unsure: "Which reply avoids making a new ruling of your own?"
+        hint: "Ask who could answer, and what the reply itself claims to know."
+        retry:
+          prompt: "A classmate says, \"My uncle is a great cook, so his answer about this religious question is enough.\" Which reply fits?"
+          options:
+            - { id: field, text: "\"He may cook well. Has he studied this? If not, let's ask someone who has.\"", correct: true, feedback: "Yes. Skill in one field does not show knowledge in another, and this is said without insulting him." }
+            - { id: trust, text: "\"If he is very skilled at one thing, he is likely to be right about other things too.\"", feedback: "Skill in cooking tells us nothing about this question." }
+            - { id: dismiss, text: "\"Family members don't usually know much about religion, so just ignore what he said.\"", feedback: "That judges a whole group without grounds. A relative may well have studied; the thing to do is find out." }
+
+recall:
+  - { id: is-g09.u7.l28.r1, q: "What does the report in Bukhari 100 say happens as scholars die?", a: "Knowledge is lost, until people take ignorant leaders who answer without knowledge and mislead." }
+  - { id: is-g09.u7.l28.r2, q: "Name two questions to ask of a confident unsourced ruling.", a: "Who says this, and what text or reasoning does it rest on? A question about your own practice goes to a qualified scholar; a parent or teacher can help you find one." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write an invented sure reply of one sentence that names no source. Under it, write three questions: Who says this? What does it rest on? Does it know the person's situation? Then write one calm sentence suggesting whom to ask.
