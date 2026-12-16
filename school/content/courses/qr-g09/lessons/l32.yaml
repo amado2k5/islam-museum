@@ -67,9 +67,9 @@ steps:
         title: Everything, as the commentary reads it
         source: "w:tafsir-ibn-kathir-abridged"
         text: "Ibn Kathir reads this of the Qur'an: it explains such matters as what is allowed and forbidden, acts of worship, and Allah's names. Do not read it as saying this one story answers every question."
-      - type: more
+      - type: words
         title: A word in the verse
-        text: "The word {w:ibrah} means something to think about and learn from."
+        entries: [ibrah]
 
   - id: try
     title: Said or not said
@@ -110,8 +110,8 @@ steps:
         prompt: "A card says, \"Verse 111 says this story was told to amuse listeners.\" Which correction is best?"
         options:
           - { id: fair, text: "It says there is a lesson in their history, and guidance and mercy for believers.", correct: true, feedback: "Yes. It states what the verse names as its purpose." }
-          - { id: law, text: "It says the story was told only to give listeners a list of rules that they must copy exactly in their own lives.", feedback: "The verse speaks of lesson, confirmation, explanation, guidance and mercy, not only rules." }
-          - { id: none, text: "It gives no hint of what the story is for.", feedback: "The verse does give reasons." }
+          - { id: law, text: "It says the story gives listeners a list of rules that they must copy exactly.", feedback: "The verse speaks of lesson, confirmation, explanation, guidance and mercy, not only rules." }
+          - { id: none, text: "It says nothing at all about what the story is for, so any purpose will do.", feedback: "The verse does give reasons." }
         unsure: "Read verse 111 again and find its own words about purpose."
         hint: "Which words in the verse tell you why it matters?"
         retry:

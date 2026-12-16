@@ -136,7 +136,7 @@ checks:
         type: choice
         prompt: "In the verse shown, what does the Prophet Yusuf say he has followed?"
         options:
-          - { id: fathers, text: "The religion of his forefathers.", correct: true, feedback: "Yes. The verse names Abraham, Isaac and Jacob." }
+          - { id: fathers, text: "The religion of his forefathers.", correct: true, feedback: "Yes. The verse names Abraham, Isaac and Yaqub." }
           - { id: prison, text: "The habits of the people in prison.", feedback: "The verse speaks of his fathers, not the people around him." }
           - { id: many, text: "The way of most people.", feedback: "It says most men give not thanks, so that is not what he followed." }
         unsure: "Find the word \"followed\"."

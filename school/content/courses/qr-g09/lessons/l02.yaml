@@ -42,7 +42,7 @@ steps:
       - type: source
         ref: "q:12:4-6"
         teach: |
-          Yusuf tells his father that in a dream he saw eleven planets, the sun and the moon prostrating themselves before him. His father tells him not to tell his brothers, or they may plot against him, and says that Satan is an open enemy to people. Verse 6 speaks of the Lord choosing him, teaching him the interpretation of events and completing His grace on him and on the family of Jacob.
+          Yusuf tells his father that in a dream he saw eleven planets, the sun and the moon prostrating themselves before him. His father tells him not to tell his brothers, or they may plot against him, and says that Satan is an open enemy to people. Verse 6 speaks of the Lord choosing him, teaching him the interpretation of events and completing His grace on him and on the family of Yaqub.
       - type: text
         text: |
           Pickthall writes Joseph and Jacob. These are the Prophet Yusuf and his father, the Prophet Yaqub. Ibn Kathir takes verse 6 as the father's words to his son.
@@ -115,8 +115,8 @@ steps:
         retry:
           prompt: "Which sentence about verse 6 keeps to it?"
           options:
-            - { id: keep, text: "It speaks of grace on Yusuf and on the family of Jacob.", correct: true, feedback: "Yes. Both are named in the verse." }
-            - { id: only, text: "It says grace is for Yusuf alone.", feedback: "The verse also names the family of Jacob." }
+            - { id: keep, text: "It speaks of grace on Yusuf and on the family of Yaqub.", correct: true, feedback: "Yes. Both are named in the verse." }
+            - { id: only, text: "It says grace is for Yusuf alone.", feedback: "The verse also names the family of Yaqub." }
             - { id: dream, text: "It lists what each of the eleven planets, the sun and the moon means.", feedback: "Verse 6 gives no such list." }
 
 recall:

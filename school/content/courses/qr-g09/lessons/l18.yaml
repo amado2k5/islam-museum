@@ -66,7 +66,7 @@ steps:
         setup: "A pupil asks, \"Who says 'O thou truthful one', and to whom?\""
         moves:
           - { label: Look back, text: "Verse 45 has the released man ask to be sent." }
-          - { label: Read the address, text: "Verse 46 calls Joseph by name." }
+          - { label: Read the address, text: "Verse 46 calls Yusuf by name." }
           - { label: Answer, text: "The released man says it to Yusuf." }
       - type: text
         text: |
@@ -104,9 +104,9 @@ steps:
         evidence: independent
         prompt: A classmate says, "The man asks to be sent so that he can free Yusuf." Which reply follows verses 45 and 46?
         options:
-          - { id: explain, text: "He asks to be sent for an interpretation, and tells Yusuf he wants the people to know it.", correct: true, feedback: "Yes. That is what the two verses state as his errand." }
-          - { id: free, text: "He asks to be sent to open the prison and bring Yusuf out, because he had once promised Yusuf that he would free him.", feedback: "Neither verse speaks of opening the prison or of a promise." }
-          - { id: reward, text: "He asks to be sent so that he can claim a reward.", feedback: "No reward is mentioned. Look at the words at the end of verse 46." }
+          - { id: explain, text: "He asks to be sent, then asks Yusuf to explain the dream so that people may know.", correct: true, feedback: "Yes. That is what the two verses state as his errand." }
+          - { id: free, text: "He asks to be sent so that he can open the prison and bring Yusuf out of it.", feedback: "Neither verse speaks of opening the prison." }
+          - { id: reward, text: "He asks to be sent so that he can bring the king a reward for his trouble.", feedback: "No reward is mentioned. Look at the words at the end of verse 46." }
         unsure: "Find the words that begin \"that I may\" in verse 46."
         hint: "Ask what the verses give as the reason for going."
         retry:

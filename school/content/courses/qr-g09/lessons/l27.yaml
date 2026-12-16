@@ -28,7 +28,7 @@ steps:
         evidence: predict
         prompt: "Make a first guess, to check against the verses: how will they find out who he is?"
         options:
-          - { id: question, text: "He asks them about what they did to Joseph.", correct: true, feedback: "A fair first guess. Check it against verses 88 to 90." }
+          - { id: question, text: "He asks them about what they did to Yusuf.", correct: true, feedback: "A fair first guess. Check it against verses 88 to 90." }
           - { id: stranger, text: "A stranger in the market tells them his name.", feedback: "Read on. The verses show the two sides speaking to each other." }
           - { id: dream, text: "They learn it from a dream on the way home.", feedback: "Read on. It happens while they are with him." }
         unsure: "Who knows the secret at this moment, and who does not?"
@@ -41,7 +41,7 @@ steps:
       - type: source
         ref: "q:12:88-90"
         teach: |
-          The brothers say that hardship has touched them and their people. Their goods are poor, yet they ask for full measure and for charity. He asks if they know what they did to Joseph and his brother in their ignorance. They ask: are you Joseph? He says yes, and this is my brother; Allah has shown us favour. Then he says that whoever guards against evil and endures: Allah does not let the reward of those who do good be lost.
+          The brothers say that hardship has touched them and their people. Their goods are poor, yet they ask for full measure and for charity. He asks if they know what they did to Yusuf and his brother in their ignorance. They ask: are you Yusuf? He says yes, and this is my brother; Allah has shown us favour. Then he says that whoever guards against evil and endures: Allah does not let the reward of those who do good be lost.
       - type: text
         text: "Pickthall adds \"findeth favour\" in brackets. They are the translator's words, so this restatement leaves them out."
       - type: gloss
@@ -57,7 +57,7 @@ steps:
         source: "w:tafsir-ibn-kathir-abridged"
       - type: text
         text: |
-          Watch the order of the talk. First the brothers ask for help with food. Then the ruler asks what they did to Joseph and his brother. Only after that do they ask who he is. His name is given in answer to their question, and the reason follows it. Keep that order when you retell it.
+          Watch the order of the talk. First the brothers ask for help with food. Then the ruler asks what they did to Yusuf and his brother. Only after that do they ask who he is. His name is given in answer to their question, and the reason follows it. Keep that order when you retell it.
       - type: example
         title: A worked example
         setup: "A learner writes: \"Yusuf said he was favoured because he was clever.\""
@@ -79,8 +79,8 @@ steps:
           - { id: yusuf, label: Yusuf }
         items:
           - { id: i1, text: "Hardship has touched us and our people.", category: brothers, feedback: "They say this in verse 88." }
-          - { id: i2, text: "Do you know what you did to Joseph?", category: yusuf, feedback: "He asks this in verse 89." }
-          - { id: i3, text: "Are you really Joseph?", category: brothers, feedback: "They ask at the start of verse 90." }
+          - { id: i2, text: "Do you know what you did to Yusuf?", category: yusuf, feedback: "He asks this in verse 89." }
+          - { id: i3, text: "Are you really Yusuf?", category: brothers, feedback: "They ask at the start of verse 90." }
           - { id: i4, text: "Allah has shown us favour.", category: yusuf, feedback: "He says this in verse 90, after giving his name." }
         hint: "A new \"said\" in the English marks a change of speaker."
 
@@ -102,7 +102,7 @@ steps:
         prompt: "An invented study card says: \"Verse 89: Yusuf first tells them his name, then asks what they did.\" Which correction is right?"
         options:
           - { id: order, text: "He asks about what they did first; he gives his name in verse 90.", correct: true, feedback: "Yes. The question comes first, and the name follows their question." }
-          - { id: never, text: "He never gives them his name himself; the brothers only guess who he is from his question.", feedback: "In verse 90 he says that he is Joseph." }
+          - { id: never, text: "He never gives them his name himself; the brothers only guess who he is from his question.", feedback: "In verse 90 he says that he is Yusuf." }
           - { id: father, text: "Their father tells them his name before they arrive.", feedback: "Nothing in these verses says that." }
         unsure: "Read verses 89 and 90 again and number each speaking turn."
         hint: "Check which verse holds the words \"I am Joseph\"."
@@ -114,7 +114,7 @@ steps:
             - { id: rich, text: "He says that the reward is food and money for all.", feedback: "The verse does not name food or money as the reward." }
 
 recall:
-  - { id: qr-g09.u7.l27.r1, q: "What does Yusuf ask his brothers in verse 89?", a: "Whether they know what they did to Joseph and his brother in their ignorance." }
+  - { id: qr-g09.u7.l27.r1, q: "What does Yusuf ask his brothers in verse 89?", a: "Whether they know what they did to Yusuf and his brother in their ignorance." }
   - { id: qr-g09.u7.l27.r2, q: "What two things does verse 90 name before speaking of reward?", a: "Guarding against evil and enduring." }
 
 paper:

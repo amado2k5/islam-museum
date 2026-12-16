@@ -17,7 +17,7 @@ key_visual: qr-g09-u8-two-ends
 handout:
   title: My theme map
   task: |
-    Choose patience, trust, hope or forgiveness. Write it in the middle of a page. Add at least three branches, each with a verse number from surah Yusuf, one line saying what that verse says, and your link beginning "To me". Finish with one line saying what your map leaves out. Do not copy Qur'an words from memory.
+    Choose patience, trust, hope or forgiveness. Write it in the middle of a page. Add at least three branches, each with a verse number from surah Yusuf, one line saying what that verse says, and your link beginning "To me". Finish with one line saying what your map leaves out. Copy any Qur'an words from the printed surah, never from memory.
   needs: Paper, a pen and a printed copy of the surah.
 investigation:
   id: qr-g09.u8.inv
@@ -70,6 +70,8 @@ investigation:
 
             12:98: he says he will ask his Lord. To me, this shows forgiveness sought from Allah.
 
+            12:100: Yusuf says Satan had made strife between him and his brothers. To me, this shows the quarrel is named at the reunion.
+
             Left out: other verses, and what each person felt.
           criteria:
             - "Every entry has a verse number and a true line."
@@ -97,7 +99,7 @@ investigation:
     - "My restatement adds nothing to the verse."
     - "My links are marked as my own."
     - "I wrote what the map leaves out."
-    - "I did not write Qur'an words from memory."
+    - "I wrote no Qur'an words from memory; any I wrote are copied from the printed surah."
   paper: "Use one page. Put the theme in a circle in the middle and draw one branch for each verse."
 checks:
   a:
@@ -137,8 +139,8 @@ checks:
         prompt: "Read the verse. Which entry for a map about hope is fair?"
         options:
           - { id: fair, text: "12:87: he tells his sons not to despair of the Spirit of Allah. To me, this is hope.", correct: true, feedback: "Yes. The verse is restated and the link is labelled." }
-          - { id: found, text: "12:87: he says Yusuf has been found. To me, this is hope.", feedback: "The verse sends them to find out; it does not say Yusuf is found." }
-          - { id: wait, text: "12:87: he tells his sons to stay home and wait. To me, this is hope.", feedback: "The verse tells them to go." }
+          - { id: found, text: "12:87: he tells his sons that Yusuf has now been found alive. To me, this is hope.", feedback: "The verse sends them to find out; it does not say Yusuf is found." }
+          - { id: wait, text: "12:87: he tells his sons to stay at home and wait for some news. To me, this is hope.", feedback: "The verse tells them to go." }
         unsure: "Compare each line with the English of the verse."
         hint: "Which entry says nothing the verse does not say?"
       - id: qr-g09.u8.ca.4
@@ -165,7 +167,7 @@ checks:
         options:
           - { id: more, text: "One line supports one entry; check other parts before naming the theme.", correct: true, feedback: "Yes. A theme needs several places." }
           - { id: agree, text: "One clear line is enough to decide what a whole story is about.", feedback: "The rest of the story could be about something else." }
-          - { id: deny, text: "The line cannot be about kindness in any way, because one line never shows anything at all.", feedback: "The line does show kindness; it is only one line." }
+          - { id: deny, text: "The line shows no kindness, since one line shows nothing.", feedback: "The line does show kindness; it is only one line." }
         unsure: "How much of the story has the pupil used?"
         hint: "Ask how many places the claim rests on."
   b:
@@ -205,8 +207,8 @@ checks:
         prompt: "Read the verse. Which restatement keeps to it?"
         options:
           - { id: will, text: "He says he will ask his Lord to forgive them; He is the Forgiving, the Merciful.", correct: true, feedback: "Yes. It keeps \"will ask\" and both names." }
-          - { id: done, text: "He says that Allah has already forgiven all of them that same day, so no more asking is needed.", feedback: "The verse says he shall ask; it does not say it is done." }
-          - { id: cond, text: "He says he will ask only if they promise never to travel again.", feedback: "No condition like this is in the verse." }
+          - { id: done, text: "He says that Allah has already forgiven them, so there is no need to ask.", feedback: "The verse says he shall ask; it does not say it is done." }
+          - { id: cond, text: "He says he will ask his Lord only if they promise never to travel again.", feedback: "No condition like this is in the verse." }
         unsure: "Look at the tense of the father's words."
         hint: "Has the asking happened yet in this verse?"
       - id: qr-g09.u8.cb.4
@@ -232,8 +234,8 @@ checks:
         prompt: "An invented club report has ten lines. One says, \"We planted a tree.\" A pupil's summary says, \"The club only plants trees.\" What would you do?"
         options:
           - { id: read, text: "Read the other lines and give a reference for each claim.", correct: true, feedback: "Yes. One line is one piece of evidence." }
-          - { id: keep, text: "Keep the summary, since the one line about planting a tree is true and was written by the club.", feedback: "A true line does not show that nothing else happened." }
-          - { id: drop, text: "Delete the line about the tree as unreliable.", feedback: "The line is fine; the word only goes too far." }
+          - { id: keep, text: "Keep the summary, because the line about the tree is true.", feedback: "A true line does not show that nothing else happened." }
+          - { id: drop, text: "Delete the line about the tree, since one line proves nothing.", feedback: "The line is fine; the word only goes too far." }
         unsure: "Which word in the summary claims more than one line can show?"
         hint: "Look at the word \"only\"."
 updated: "2026-12-16"

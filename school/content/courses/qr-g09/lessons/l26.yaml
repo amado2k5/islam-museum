@@ -28,7 +28,7 @@ steps:
         prompt: "Make a first guess, to check against the verses: what might the father say when his sons warn him about his grief?"
         options:
           - { id: allah, text: "That he takes his distress to Allah.", correct: true, feedback: "A fair first guess. Check it against verses 85 to 87." }
-          - { id: stop, text: "That he will now forget Joseph and stop grieving.", feedback: "Read on. His next words do not speak of forgetting." }
+          - { id: stop, text: "That he will now forget Yusuf and stop grieving.", feedback: "Read on. His next words do not speak of forgetting." }
           - { id: none, text: "That nothing can be done, so no one should look.", feedback: "Read on. He gives his sons something to do." }
         unsure: "Think of verse 83, where he hopes Allah will bring them all to him."
         hint: "He has already spoken of Allah once. Where might he turn now?"
@@ -40,7 +40,7 @@ steps:
       - type: source
         ref: "q:12:85-87"
         teach: |
-          The sons say he will not stop remembering Joseph until his health is ruined or he dies. He answers that he shows his distress and pain only to Allah, and that he knows from Allah what they do not. Then he tells them to go and find out about Joseph and his brother, and not to despair of the Spirit of Allah. He adds that only disbelieving people despair of it.
+          The sons say he will not stop remembering Yusuf until his health is ruined or he dies. He answers that he shows his distress and pain only to Allah, and that he knows from Allah what they do not. Then he tells them to go and find out about Yusuf and his brother, and not to despair of the Spirit of Allah. He adds that only disbelieving people despair of it.
       - type: gloss
         term: despair
       - type: text
@@ -51,7 +51,7 @@ steps:
           The abridged English Ibn Kathir explains that the sons spoke out of pity, fearing for their father. It reads his words about knowing from Allah as expecting every kind of good from Him. It explains Pickthall's "Spirit of Allah" here as Allah's mercy, and says he told his sons never to give up hope in Allah.
       - type: more
         title: An early view Ibn Kathir reports
-        text: "Ibn Kathir also reports a view from Ibn Abbas: the father's words about what he knows mean that Joseph's dream was true and Allah would make it come about. The verse itself does not mention the dream."
+        text: "Ibn Kathir also reports a view from Ibn Abbas: the father's words about what he knows mean that Yusuf's dream was true and Allah would make it come about. The verse itself does not mention the dream."
         source: "w:tafsir-ibn-kathir-abridged"
       - type: text
         text: |
@@ -61,7 +61,7 @@ steps:
         setup: "A learner writes: \"The father only waited and did nothing.\""
         moves:
           - { label: Verse 86, text: "He takes his distress and pain to Allah." }
-          - { label: Verse 87, text: "He sends his sons to find out about Joseph and his brother." }
+          - { label: Verse 87, text: "He sends his sons to find out about Yusuf and his brother." }
           - { label: Better sentence, text: "\"In verses 86 and 87 he turns to Allah, asks his sons to search and speaks of hope.\"" }
 
   - id: try
@@ -73,9 +73,9 @@ steps:
         evidence: guided
         prompt: Put the parts of verses 85 to 87 in order.
         items:
-          - { id: warn, text: "The sons say he will not stop remembering Joseph." }
+          - { id: warn, text: "The sons say he will not stop remembering Yusuf." }
           - { id: allah, text: "The father says he shows his distress only to Allah." }
-          - { id: go, text: "He tells them to go and find out about Joseph and his brother." }
+          - { id: go, text: "He tells them to go and find out about Yusuf and his brother." }
           - { id: hope, text: "He tells them not to despair of the Spirit of Allah." }
         orders: [[warn, allah, go, hope]]
         why: "Verse 85 is the sons, verse 86 his answer, and verse 87 gives the errand and then the warning against despair."
@@ -115,7 +115,7 @@ steps:
 
 recall:
   - { id: qr-g09.u7.l26.r1, q: "To whom does the father say he shows his distress?", a: "Only to Allah (verse 86)." }
-  - { id: qr-g09.u7.l26.r2, q: "What two things does he tell his sons in verse 87?", a: "To go and find out about Joseph and his brother, and not to despair of the Spirit of Allah." }
+  - { id: qr-g09.u7.l26.r2, q: "What two things does he tell his sons in verse 87?", a: "To go and find out about Yusuf and his brother, and not to despair of the Spirit of Allah." }
 
 paper:
   title: Without a screen

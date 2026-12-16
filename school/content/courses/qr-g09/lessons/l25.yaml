@@ -24,7 +24,7 @@ steps:
         text: |
           Surah Yusuf tells of the Prophet Yusuf and his father, the Prophet Yaqub. Pickthall's English calls them Joseph and Jacob.
 
-          Long before, the sons came home without Joseph, with false blood on his shirt. Later they come home without their younger brother too. What will their father say now?
+          Long before, the sons came home without Yusuf, with false blood on his shirt. Later they come home without their younger brother too. What will their father say now?
       - type: choice
         id: predict
         evidence: predict
@@ -47,7 +47,7 @@ steps:
       - type: source
         ref: "q:12:83-84"
         teach: |
-          At the second loss he begins in the same way. Then he adds a hope: it may be that Allah will bring them all to him. Allah is the Knower, the Wise. He turns away, grieving for Joseph, and his eyes are whitened by the sorrow he holds in.
+          At the second loss he begins in the same way. Then he adds a hope: it may be that Allah will bring them all to him. Allah is the Knower, the Wise. He turns away, grieving for Yusuf, and his eyes are whitened by the sorrow he holds in.
       - type: gloss
         term: comely
       - type: words
@@ -57,7 +57,7 @@ steps:
         term: commentary
       - type: text
         text: |
-          The abridged English Ibn Kathir explains that the new loss renewed the old sadness that the father had kept to himself. That is the commentary speaking. The verse itself shows him turning away and naming his grief for Joseph.
+          The abridged English Ibn Kathir explains that the new loss renewed the old sadness that the father had kept to himself, and that he lost his sight because of the sorrow he was holding in. That is the commentary speaking. The verse itself shows him turning away and naming his grief for Yusuf.
       - type: more
         title: The Knower, the Wise
         text: "The abridged English Ibn Kathir explains these two names here: Allah knows the father's distress, and is wise in what He decides."
@@ -130,7 +130,7 @@ steps:
 
 recall:
   - { id: qr-g09.u7.l25.r1, q: "What does verse 83 add to the words of verse 18?", a: "A hope that Allah will bring them all to him, and that Allah is the Knower, the Wise." }
-  - { id: qr-g09.u7.l25.r2, q: "What does verse 84 show about the father?", a: "He turns away and grieves for Joseph; his eyes are whitened by the sorrow he holds in." }
+  - { id: qr-g09.u7.l25.r2, q: "What does verse 84 show about the father?", a: "He turns away and grieves for Yusuf; his eyes are whitened by the sorrow he holds in." }
 
 paper:
   title: Without a screen

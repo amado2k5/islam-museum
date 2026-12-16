@@ -48,9 +48,6 @@ steps:
       - type: text
         text: |
           The verse gives numbers and descriptions. There are two groups of cows, fat and lean, and two kinds of ears, green and dry. Pickthall is careful with *lean* and *fat*, so keep them in the right places. The lean ones are doing the eating, which is the strange part of the picture.
-      - type: text
-        text: |
-          The verse gives numbers and descriptions. There are two groups of cows, fat and lean, and two kinds of ears, green and dry. Pickthall is careful with *lean* and *fat*, so keep them in the right places. The lean ones are doing the eating, which is the strange part of the picture.
       - type: gloss
         term: kine
       - type: gloss
@@ -104,9 +101,9 @@ steps:
         evidence: independent
         prompt: A younger reader asks you what happens in verses 43 and 44. Which retelling is faithful?
         options:
-          - { id: plain, text: "The king describes cows and ears of grain from a dream and asks for its meaning. Those he asks say they do not know how to interpret it.", correct: true, feedback: "Yes. It keeps the dream, the question and the answer, and adds nothing." }
-          - { id: warn, text: "The king describes cows and ears of grain, and his notables warn him that hungry years will follow. He thanks them for it.", feedback: "The notables give no meaning and no warning. Verse 44 has them say they do not know." }
-          - { id: swap, text: "The notables describe a dream of cows and grain, and the king answers that dreams are jumbled and cannot be explained.", feedback: "The speakers are swapped. The king sees the dream; the others answer." }
+          - { id: plain, text: "The king tells a dream of cows and grain and asks what it means. Those he asks say they do not know.", correct: true, feedback: "Yes. It keeps the dream, the question and the answer, and adds nothing." }
+          - { id: warn, text: "The king tells a dream of cows and grain, and those he asks warn him that hungry years are coming.", feedback: "The notables give no meaning and no warning. Verse 44 has them say they do not know." }
+          - { id: swap, text: "The notables tell a dream of cows and grain, and the king answers that it is only a jumbled dream.", feedback: "The speakers are swapped. The king sees the dream; the others answer." }
         unsure: "Ask who speaks in verse 43 and who speaks in verse 44."
         hint: "Check who is speaking and whether anything has been added."
         retry:

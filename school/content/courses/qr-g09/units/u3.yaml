@@ -127,7 +127,7 @@ checks:
         prompt: "Read the verse. Which of these is part of what the man says?"
         options:
           - { id: son, text: "We may adopt him as a son.", correct: true, feedback: "Yes. He says this to his wife." }
-          - { id: land, text: "We established Joseph in the land.", feedback: "This follows the man's words. \"We\" is Allah." }
+          - { id: land, text: "We established Yusuf in the land.", feedback: "This follows the man's words. \"We\" is Allah." }
           - { id: know, text: "Most of mankind know not.", feedback: "This is the close of the verse, not the man's speech." }
         unsure: "Find where his speech to his wife ends."
         hint: "Ask where the word \"Thus\" falls."
@@ -182,7 +182,7 @@ checks:
         options:
           - { id: hope, text: "A hope about what might happen.", correct: true, feedback: "Yes. \"Perchance\" means perhaps." }
           - { id: fact, text: "A report of help already given.", feedback: "The man is looking ahead, not back." }
-          - { id: order, text: "A command given to Joseph.", feedback: "He is speaking to his wife about Joseph." }
+          - { id: order, text: "A command given to Yusuf.", feedback: "He is speaking to his wife about Yusuf." }
         unsure: "What does \"perchance\" do to the sentence?"
         hint: "Ask whether the thing has happened yet."
       - id: qr-g09.u3.cb.3

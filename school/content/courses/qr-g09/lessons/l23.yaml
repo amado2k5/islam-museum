@@ -49,7 +49,7 @@ steps:
         ref: "q:12:67-68"
         teach_heading: What the verses report
         teach: |
-          The father tells his sons not to enter by one gate but by different gates. In the same speech he says that he cannot help them at all against Allah, that the decision is Allah's alone, that he puts his trust in Him, and that all who trust should do the same. They enter as he told them. Verse 68 says this would not have helped them against Allah; it met a need in Jacob's soul. It also says he had knowledge because Allah had taught him, and that most people do not know.
+          The father tells his sons not to enter by one gate but by different gates. In the same speech he says that he cannot help them at all against Allah, that the decision is Allah's alone, that he puts his trust in Him, and that all who trust should do the same. They enter as he told them. Verse 68 says this would not have helped them against Allah; it met a need in Yaqub's soul. It also says he had knowledge because Allah had taught him, and that most people do not know.
       - type: text
         text: |
           Verse 68 looks at what happened when they entered. It gives two facts side by side. The step met a need in the father's soul. It would not have helped against Allah. Neither fact cancels the other, and the verse does not call the step a mistake.
@@ -102,9 +102,9 @@ steps:
         evidence: independent
         prompt: "An invented pupil says, \"If I trust Allah, I need not study for a test.\" Which reply follows the pattern of verse 67?"
         options:
-          - { id: a, text: "Verse 67 joins a step with trust; neither replaces the other.", correct: true, feedback: "Yes. The verse shows both. It says nothing about tests, and you have only borrowed the pattern." }
-          - { id: b, text: "Study hard, because a good enough plan is what decides the result of anything you do.", feedback: "That drops the second half: the decision rests with Allah." }
-          - { id: c, text: "Do not study, because nothing helps against Allah.", feedback: "The father said those words and still told his sons what to do." }
+          - { id: a, text: "Take the step of studying, and also put your trust in Allah.", correct: true, feedback: "Yes. The verse shows both. It says nothing about tests, and you have only borrowed the pattern." }
+          - { id: b, text: "Study hard, since a good enough plan is what decides how a test will go.", feedback: "That drops the second half: the decision rests with Allah." }
+          - { id: c, text: "Leave the books shut, since no step of yours can help against Allah.", feedback: "The father said those words and still told his sons what to do." }
         unsure: "Look at what the father does as well as what he says."
         hint: "Ask whether one half cancels the other."
         retry:

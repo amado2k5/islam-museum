@@ -31,12 +31,12 @@ investigation:
       blocks:
         - type: source
           ref: "q:12:83-84"
-          teach: "The father speaks of comely patience and a hope, then grieves for Joseph."
+          teach: "The father speaks of comely patience and a hope, then grieves for Yusuf."
         - type: teachback
           id: first
           prompt: "Draw two boxes. In each, write one point from these verses and its number. Mark it S for sorrow, H for hope, or both."
           model: |
-            12:83: he speaks of comely patience and says it may be that Allah will bring them all to him (H). 12:84: he grieves for Joseph and his eyes are whitened by the sorrow he holds in (S).
+            12:83: he speaks of comely patience and says it may be that Allah will bring them all to him (H). 12:84: he grieves for Yusuf and his eyes are whitened by the sorrow he holds in (S).
           criteria:
             - "Each box has a verse number."
             - "It shows both patience and grief."
@@ -54,7 +54,7 @@ investigation:
           prompt: "Put these three in the order of the verses, then add them to your map."
           items:
             - { id: allah, text: "He shows his distress only to Allah." }
-            - { id: go, text: "He sends his sons to find out about Joseph and his brother." }
+            - { id: go, text: "He sends his sons to find out about Yusuf and his brother." }
             - { id: hope, text: "He tells them not to despair of the Spirit of Allah." }
           orders: [[allah, go, hope]]
           why: "Verse 86 comes first, then verse 87 gives the errand before the words about despair."
@@ -112,7 +112,7 @@ checks:
         options:
           - { id: all, text: "Allah may bring them all to him.", correct: true, feedback: "Yes. It is a hope, stated as something that may be." }
           - { id: ruler, text: "The ruler may send their brother home.", feedback: "The verse speaks of Allah bringing them, not of a ruler." }
-          - { id: forget, text: "He may soon be able to forget Joseph.", feedback: "He does not speak of forgetting." }
+          - { id: forget, text: "He may soon be able to forget Yusuf.", feedback: "He does not speak of forgetting." }
         unsure: "Think of the words after comely patience."
         hint: "Recall what comes after the patience in verse 83."
       - id: qr-g09.u7.ca.2
@@ -175,7 +175,7 @@ checks:
         type: choice
         prompt: "What does the father tell his sons to do in verse 87?"
         options:
-          - { id: find, text: "Go and find out about Joseph and his brother.", correct: true, feedback: "Yes. It is an errand joined to a word of hope." }
+          - { id: find, text: "Go and find out about Yusuf and his brother.", correct: true, feedback: "Yes. It is an errand joined to a word of hope." }
           - { id: stay, text: "Wait at home and hope for news of them.", feedback: "He sends them out." }
           - { id: ruler, text: "Go back and ask only for more food.", feedback: "Verse 87 does not say that." }
         unsure: "Recall the first word of the errand."
@@ -213,9 +213,9 @@ checks:
         prompt: "An invented text-only storyboard, with no drawn people, has written captions for verses 88 to 90. Put the captions in order."
         items:
           - { id: ask, text: "The brothers speak of hardship and ask for food." }
-          - { id: did, text: "Yusuf asks what they did to Joseph and his brother." }
-          - { id: you, text: "The brothers ask if he is Joseph." }
-          - { id: am, text: "He says he is Joseph." }
+          - { id: did, text: "The ruler asks what they did to Yusuf and his brother." }
+          - { id: you, text: "The brothers ask if he is Yusuf." }
+          - { id: am, text: "He says he is Yusuf." }
         orders: [[ask, did, you, am]]
         why: "Verse 88 is the request, verse 89 his question, and verse 90 their question and his answer."
         hint: "A question about him comes after his question to them."

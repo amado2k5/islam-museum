@@ -44,7 +44,7 @@ steps:
       - type: source
         ref: "q:12:1-3"
         teach: |
-          Verse 1 begins with three letters, then speaks of the verses of a Scripture that makes things plain. Verse 2 says it was revealed in Arabic so that people may understand. Verse 3 is addressed to Prophet Muhammad: the best of narratives is told to him through the revelation of this Qur'an, though before it he was among those who did not know of it.
+          Verse 1 begins with three letters, then speaks of the verses of a Scripture that makes things plain. Verse 2 says it was revealed in Arabic so that people may understand. Verse 3 is addressed to Prophet Muhammad: the best of narratives is told to him through the revelation of this Qur'an, though before it he was, in Pickthall's word, among the heedless.
       - type: gloss
         term: restatement
       - type: text
@@ -104,7 +104,7 @@ steps:
         prompt: "Sami, an invented pupil, gives a talk on 12:1-3. Which sentence keeps to the verses?"
         options:
           - { id: keep, text: "Verse 3 says the narrative is told through this revelation.", correct: true, feedback: "Yes. It stays close to verse 3 and gives the number." }
-          - { id: add, text: "Verse 3 says the Prophet Muhammad had already heard the story.", feedback: "Verse 3 says the opposite: before this he was among those who did not know." }
+          - { id: add, text: "Verse 3 says the Prophet Muhammad had already heard the story.", feedback: "Verse 3 says these narratives are told to him by this revelation, and that before it he was among the heedless." }
           - { id: narrow, text: "Verse 2 says the Book is only for people who speak Arabic.", feedback: "Verse 2 names Arabic and understanding. It does not say only." }
         unsure: "Test each claim in the sentence against its verse."
         hint: "Ask whether the sentence claims anything the verse does not say."
