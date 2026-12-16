@@ -65,4 +65,4 @@ rubric:
     strong: "I revised one claim after comparing with a model, and I can say why."
 paper: "Print this page or copy one card from each list by hand. Fold a sheet into four parts headed Common ground, Side one, Side two and Not settled. Write in each, underline words that praise or blame, and rewrite them."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }

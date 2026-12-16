@@ -9,7 +9,7 @@ outcome:
   can: keep a difference of recitation apart from a difference of law
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }
 terms:
   - { id: recitation, term: recitation, plain: "saying the words of the Qur'an aloud as they were taught" }
   - { id: law, term: question of law, plain: "a question about what a person may or should do" }

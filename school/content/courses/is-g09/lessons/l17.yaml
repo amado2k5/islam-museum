@@ -9,11 +9,11 @@ outcome:
   can: name the Ja'fari, Zaydi and Ibadi traditions and describe each in fair terms
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }
 terms:
   - { id: tradition, term: legal tradition, plain: "a continuing way of studying and applying Islamic law, passed from teachers to students" }
   - { id: imam, term: Imam, plain: "a title with several uses; here, a leader whom a tradition follows" }
-sources: ["w:museum-records"]
+sources: ["w:museum-records", "w:saet-zaydi-shiism"]
 
 steps:
   - id: open
@@ -55,7 +55,7 @@ steps:
         text: |
           The *Ja'fari* school is the law school of Twelver Shi'a Muslims. It is named for Ja'far al-Sadiq, whom they count as their sixth *Imam*. They understand it as the school of the Imams from the family of Prophet Muhammad, passed on from al-Baqir and Ja'far al-Sadiq. It has its own principles for working out law.
 
-          *Zaydi* Muslims are Shi'a who take their name from Zayd ibn Ali, a grandson of Husayn. They hold that leadership as Imam may belong to a descendant of Ali and Fatimah who meets its conditions. One reference work names personal piety and sound health among them. They have their own school of law. Zaydis have a long history in northern Yemen.
+          *Zaydi* Muslims are Shi'a who take their name from Zayd ibn Ali, a grandson of Husayn. They hold that leadership as Imam may belong to a descendant of al-Hasan or al-Husayn, the two sons of Ali and Fatimah, who meets its conditions, among them sound religious knowledge. They have their own school of law. Zaydis have a long history in northern Yemen.
       - type: gloss
         term: tradition
       - type: gloss
@@ -68,6 +68,10 @@ steps:
         text: |
           These short descriptions come from the Islam Museum's records, which are drafts. They are not taken from these traditions' own books, so followers might word them differently or disagree. Read what their own scholars say, and ask a teacher.
         source: "w:museum-records"
+      - type: more
+        title: A second reference for one point
+        text: "The point about who may be Imam among Zaydi Muslims was also checked against the article on Zaydi Shi'ism in the St Andrews Encyclopaedia of Theology."
+        source: "w:saet-zaydi-shiism"
       - type: example
         title: A worked example
         setup: "A first draft says: \"The Ja'faris are a group that split away and made up their own rules.\" Here is how to repair it."

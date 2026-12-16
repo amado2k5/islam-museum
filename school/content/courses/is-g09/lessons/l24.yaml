@@ -9,7 +9,7 @@ outcome:
   can: separate covering a person's fault from hiding a danger, and know to take danger to a trusted adult
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }
 terms:
   - { id: fault, term: fault, plain: "something a person has done badly or wrongly" }
   - { id: cover, term: cover a fault, plain: "not to expose or spread someone's mistake" }

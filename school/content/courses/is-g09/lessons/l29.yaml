@@ -9,7 +9,7 @@ outcome:
   can: state what two sides share before saying where they differ
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }
 terms:
   - { id: common-ground, term: common ground, plain: "what both sides of a disagreement would accept" }
   - { id: position, term: position, plain: "what one side holds or does, and why, as that side would put it" }

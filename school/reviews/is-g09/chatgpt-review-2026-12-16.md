@@ -1264,3 +1264,7 @@ I did not identify a confirmed critical-severity defect in the material reviewed
 
 The course remains unapproved. It requires revision followed by qualified human scholarly, historical, educational and safeguarding review before publication. I do not confirm its religious accuracy on behalf of Islam Museum School or any religious authority.
 
+
+## Confirmation of the changed points (same chat)
+
+Same chat. Verdicts: 1 backbiting accurate; 2 four sources acceptable; 4 Bukhari 2410 accurate; 5 Bukhari 946 accurate; 6 safeguarding acceptable; 3 the Zaydi and other traditions needed further revision (medium, C2-M01): name the lineages through al-Hasan and al-Husayn, add religious learning to the qualifications, and representative sources from the three traditions are still needed.

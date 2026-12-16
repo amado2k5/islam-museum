@@ -200,3 +200,65 @@ D-03 | Pickthall 1930 Word-by-Word Audit Claim (p. 370): The Sources page lists 
 
 Note: All 346 pages provided across part1, part2, part3, and part3b have now been read in full. This remains a pre-review AI audit; it does not approve the course or replace formal review by a qualified teacher, historian, and Islamic scholar.
 
+
+## Confirmation of the changed points (same chat)
+
+Here is the verification of each of the six substantive revisions to is-g09. None of these approvals certify the whole course; formal review by a qualified teacher, historian, and Islamic scholar is still required.
+
+Evaluation of the Six Revisions
+1. Backbiting & Slander (Sahih Muslim 2589)
+
+Verdict: Accurate and acceptable.
+
+Notes: Defining ghibah (backbiting) as mentioning something true about another person that they would dislike, and distinguishing an untrue statement as buhtan (slander), matches Sahih Muslim 2589 accurately.
+
+New problem: None, provided Sahih Muslim 2589 has been added to the /en/sources/ list alongside the Bukhari reports with its citation check noted as pending scholar confirmation (Low if still missing from /en/sources/).
+
+2. The Four Sources & the Zahiris
+
+Verdict: Accurate and acceptable.
+
+Notes: Changing "four agreed sources" to "the main sources most Sunni scholars name" and naming the Zahiris as rejecting analogy (qiyas) directly resolves the contradiction flagged in F-05 and F-13 without over-claiming unanimity.
+
+New problem: None.
+
+3. Zaydi Imam & Source Attribution for the Three Other Traditions
+
+Verdict: Acceptable with one minor precision caveat (no High/Critical error).
+
+Notes: Naming descent from Ali and Fatimah, adding piety and sound health from a reference work, and explicitly stating that all three non-Sunni traditions are described from the museum's records rather than their own books is transparent and appropriate for Grade 9.
+
+New problem (Low — Precision): "a descendant of Ali and Fatimah" is accurate, though Zaydi theology traditionally specifies the Hasanid or Husaynid line (descendants of al-Hasan or al-Husayn, sons of Ali and Fatimah), and the phrase "one reference work" is vague for a Grade 9 source-checking course. Naming the specific reference work in the source list (and, if space allows, adding "through al-Hasan or al-Husayn") would make it stronger.
+
+4. Sahih al-Bukhari 2410 (Ibn Mas'ud)
+
+Verdict: Accurate and acceptable.
+
+Notes: Specifying that Ibn Mas'ud heard the man reciting differently and that the Prophet told them both had done well (kullun muhsin) fixes the missing context from F-03 and aligns with the text of Sahih al-Bukhari 2410.
+
+New problem: None, though ensure the narrator's hedge (azunnuhu — "I think") on the added warning remains clearly distinguished as a narrator's remark if the lesson still includes that line.
+
+5. Sahih al-Bukhari 946 (Banu Qurayzah / al-Ahzab)
+
+Verdict: Accurate and acceptable.
+
+Notes: Naming the campaign as the return from al-Ahzab (the Trench) and phrasing the companions' reasoning as "delaying the prayer was not what had been wanted of them" is faithful to Sahih al-Bukhari 946 and preserves the exact nuance of the report.
+
+New problem: None.
+
+6. Safety Wording
+
+Verdict: Accurate and acceptable.
+
+Notes: "Tell a trusted adult, another if needed, local emergency number for immediate danger" is clear, age-appropriate, actionable, and cleanly separates immediate child-safety escalation from religious/scholarly rulings (resolving the safeguarding concern in F-01).
+
+New problem: None.
+
+Summary of New Problems Found
+ID Severity Location / Item Issue
+R-01 Low Item 1 (Sahih Muslim 2589) Confirm Sahih Muslim 2589 is added to /en/sources/ if it was not already listed (the previous part3b source page only listed Sahih al-Bukhari reports).
+R-02 Low Item 3 (Zaydi Imam) "One reference work" is unnamed in the text, and "descendant of Ali and Fatimah" is slightly broader than the traditional Hasanid/Husaynid specification.
+
+Note: This review checks only the six revised statements summarized above. It does not approve is-g09 for publication.
+
+

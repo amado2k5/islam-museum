@@ -19,16 +19,16 @@
    "model": "as shown in the chat window: \"6.2 Sol High\"",
    "read_whole_pdf": true,
    "review_file": "reviews/is-g09/chatgpt-review-2026-12-16.md",
-   "passes": "One pass in one new chat; it stated 344 of 344 pages. An earlier attempt on the Instant model was abandoned and is not the review of record.",
+   "passes": "One pass in one new chat; it stated 344 of 344 pages. A second message in the same chat asked it to confirm six changes that alter what lessons teach: five accepted, one (C2-M01) fixed afterwards. An earlier attempt on the Instant model was abandoned and is not the review of record.",
    "said_it_did_not": "inspect every rendered page, test the live pages, or authenticate every Arabic character and source record; it did not approve the course",
    "findings": {
     "critical": 0,
     "high": 7,
-    "medium": 43,
+    "medium": 44,
     "low": 21
    },
    "decisions": {
-    "fixed": 46,
+    "fixed": 47,
     "rejected": 4,
     "deferred-low": 21
    }
@@ -38,17 +38,17 @@
    "model": "as shown in the chat window: \"Hydrogen\"",
    "read_whole_pdf": true,
    "review_file": "reviews/is-g09/gemini-review-2026-12-16.md",
-   "passes": "The PDF in three parts in one chat; after it reported part 3 cut off after 81 of 109 pages, the remaining 28 were sent and it stated 346 of 346 pages (the split copy adds two part pages).",
+   "passes": "The PDF in three parts in one chat, then a confirmation of the same six changes (all accepted, two low notes); after it reported part 3 cut off after 81 of 109 pages, the remaining 28 were sent and it stated 346 of 346 pages (the split copy adds two part pages).",
    "said_it_did_not": "approve the course or confirm its religious accuracy",
    "findings": {
     "critical": 1,
     "high": 3,
     "medium": 7,
-    "low": 9
+    "low": 11
    },
    "decisions": {
     "fixed": 11,
-    "deferred-low": 9
+    "deferred-low": 11
    }
   }
  ],
@@ -901,6 +901,32 @@
    "severity": "low",
    "location": "course",
    "summary": "Doubt: the corrected Pickthall verses should be spot-checked by a person.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "C2-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "is-g09.u5.l17",
+   "summary": "Confirmation round: the Zaydi conditions for an Imam omitted religious knowledge and the two lineages, and sources from the traditions themselves are still wanted.",
+   "decision": "fixed",
+   "change": "Lesson 17 now says a descendant of al-Hasan or al-Husayn who meets conditions including sound religious knowledge, and cites the St Andrews article on Zaydi Shiism. No source written inside the three traditions was added; the lesson says the descriptions are from the museum's records.",
+   "verified": "Read the article on 16 December 2026 through a page reader."
+  },
+  {
+   "id": "R-01",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "sources page",
+   "summary": "Check that Sahih Muslim 2589 is listed on the Sources page.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "R-02",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "is-g09.u5.l17",
+   "summary": "The reference work was unnamed and the Zaydi lineage was broad.",
    "decision": "deferred-low"
   }
  ],
