@@ -1,0 +1,145 @@
+id: ih-g09.u6.l21
+unit: ih-g09.u6
+number: 21
+slug: sindh-and-its-record
+title: Sindh and its record
+question: "What happened in Sindh?"
+outcome:
+  id: ih-g09.u6.o21
+  can: "place the conquest of Sindh in time, name who the accounts say led it, and state how sure the date is"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
+terms:
+  - { id: dynasty, term: dynasty, plain: "a line of rulers from one house who follow one another" }
+  - { id: derived, term: derived date, plain: "a date worked out from other information, not read directly in an old account" }
+  - { id: draft, term: draft card, plain: "a museum page that is still unfinished and not yet checked" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A date with a label
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sindh is a region of South Asia. A museum card about its rulers gives about 712 CE as the year their rule ended. Beside the year are two marks: tradition and derived. A pupil wants to copy the year onto a timeline.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should the pupil do with the marks?
+        options:
+          - id: keep
+            text: Copy the year together with its marks.
+            correct: true
+            feedback: "Yes. The marks tell a reader how much weight the year can carry."
+          - id: drop
+            text: Copy the year alone, since a number is clearer.
+            feedback: "A bare year looks more certain than this card says it is."
+          - id: leave
+            text: Leave the event off, since it is not certain.
+            feedback: "Uncertain is not the same as unknown. A marked date is still useful."
+        unsure: "Ask what the marks are there to tell a reader."
+        hint: "Ask what a reader would believe if the marks vanished."
+
+  - id: read
+    title: Read what the accounts say
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          The museum's record says that before the Arab conquest, Sindh had Hindu rulers known as the Brahmin *dynasty*. The card about them is a *draft card*: its sources are not yet checked on the page. It gives their years as about 631 to 712 CE, marked as tradition and *derived*. We have not checked either year.
+
+          The record cites the historian al-Baladhuri, who names the last king Dahir and places him at al-Rur, on the river Mehran. It says his state ended with the conquests of Muhammad ibn al-Qasim al-Thaqafi, in the time of the caliph al-Walid ibn Abd al-Malik.
+      - type: gloss
+        term: dynasty
+      - type: gloss
+        term: draft
+      - type: text
+        text: |
+          Another page of the record, drawing on a modern book, says that al-Hajjaj appointed Muhammad ibn al-Qasim to the Sindh frontier. The campaign took Daybul, Nirun, al-Rur and Multan, and Dahir was killed in a battle on the Mehran.
+
+          The geographer Yaqut also reports that Muhammad ibn al-Qasim killed Dahir and took Multan. The record notes that Yaqut gives no CE date for this.
+      - type: gloss
+        term: derived
+      - type: example
+        title: A worked example
+        setup: "Write one timeline entry that does not claim too much."
+        moves:
+          - { label: What, text: "The end of the Brahmin dynasty in Sindh, by Muhammad ibn al-Qasim's conquest." }
+          - { label: When, text: "About 712 CE, marked tradition and derived." }
+          - { label: Who says so, text: "A draft card in the museum's record. It is our own choice to write this on the line." }
+      - type: more
+        title: A second doubt
+        text: |
+          The record's page on the city of Multan gives 712 CE (a converted year) in its summary for the conquest. Further down, the same page says that this date needs an additional source. Keep both statements in mind.
+        source: "w:museum-records"
+      - type: safety
+        title: War and death
+        text: |
+          This lesson speaks briefly of conquest and killing. If it upsets you, stop and talk to a trusted adult.
+
+  - id: try
+    title: Sort what is given
+    minutes: 4
+    blocks:
+      - type: sort
+        id: given
+        evidence: guided
+        prompt: Using only this lesson, sort each line.
+        categories:
+          - { id: yes, label: "The lesson's accounts give this" }
+          - { id: no, label: "The lesson does not give this" }
+        items:
+          - { id: king, text: "The name of the king of Sindh.", category: yes, feedback: "Al-Baladhuri, as cited by the record, names him Dahir." }
+          - { id: days, text: "How many days the battle lasted.", category: no, feedback: "No account here says how long it lasted." }
+          - { id: towns, text: "Some of the towns the campaign took.", category: yes, feedback: "Daybul, Nirun, al-Rur and Multan are named." }
+          - { id: yaqut, text: "A CE year written by Yaqut.", category: no, feedback: "The record notes that Yaqut gives none." }
+          - { id: feel, text: "What the people of al-Rur felt about the change.", category: no, feedback: "Nothing here reports their feelings." }
+        hint: "Ask of each line: can I point to the sentence that says it?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          An invented town has a card about its old bridge. It says the bridge was opened in 900, worked out from a later list of mayors. No writing from the time mentions it.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which label is most honest?
+        options:
+          - id: worked
+            text: "Opened about 900, a year worked out from a later list."
+            correct: true
+            feedback: "Yes. It gives the year and says how it was reached."
+          - id: firm
+            text: "Opened in 900, as the town's card states."
+            feedback: "Naming the card helps, but a reader still cannot tell that the year was worked out later."
+          - id: none
+            text: "Opening year unknown, since nobody at the time wrote it down."
+            feedback: "There is an estimate with a stated basis. Dropping it loses information."
+        reason:
+          prompt: Why does the basis of the year matter?
+          options:
+            - { id: weigh, text: "A reader can judge how far to trust it.", correct: true, feedback: "Yes. That is the job of the label." }
+            - { id: wrong, text: "A worked-out year is always a wrong year.", feedback: "It may well be right. It is just less secure." }
+            - { id: long, text: "A longer label looks more like a historian's work.", feedback: "Length is not the point. What the words tell the reader is." }
+        unsure: "Ask what a visitor could not know from the number alone."
+        hint: "Ask how the year was reached."
+        retry:
+          prompt: "Another one. A card says an invented market began in 1100, marked tradition. Which label is honest?"
+          options:
+            - { id: trad, text: "Began in 1100 by tradition.", correct: true, feedback: "Yes. The mark travels with the year." }
+            - { id: proof, text: "Proved to have begun in 1100.", feedback: "Tradition is not proof. The card claims less." }
+            - { id: never, text: "The market's story is made up.", feedback: "The card gives no ground for saying that." }
+
+recall:
+  - { id: ih-g09.u6.l21.r1, q: "What do the accounts in this lesson say ended the Brahmin dynasty's rule in Sindh?", a: "The conquests of Muhammad ibn al-Qasim al-Thaqafi, in which Dahir was killed, according to the accounts the record cites." }
+  - { id: ih-g09.u6.l21.r2, q: "How sure is the year, about 712 CE, in the museum's record?", a: "It is marked tradition and derived on a draft card, and the Multan page says the date needs an additional source." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a short line. Mark about 712 CE and write the event. Under it write two words that show how sure the year is, and who says so. Then add one thing you would want to check before calling the date firm.

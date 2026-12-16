@@ -1,0 +1,173 @@
+id: ih-g09.u2.l5
+unit: ih-g09.u2
+number: 5
+slug: who-were-the-seljuks
+title: Who were the Seljuks?
+question: Who were the Seljuks?
+outcome:
+  id: ih-g09.u2.o5
+  can: place the rise and reach of the Seljuks in time and space, and say which account a date comes from
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
+terms:
+  - { id: dynasty, term: dynasty, plain: "a ruling family whose power passes from one member to another" }
+  - { id: vassal, term: vassal, plain: "a ruler who keeps a local throne but serves a stronger ruler" }
+  - { id: khutbah, term: khutbah, plain: "the sermon at the Friday prayer, where a ruler could be named" }
+sources: ["w:museum-records", "q:49:13"]
+
+steps:
+  - id: open
+    title: One big shape
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Dina colours one large shape on a map, writes "Seljuks" across it and looks for one date.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should she find out before she draws?
+        options:
+          - id: ask
+            text: When they held which places, and who says so.
+            correct: true
+            feedback: "This is the plan for today. A dynasty changes over time, so a place needs a date and a source."
+          - id: colour
+            text: Which colour best shows that it was one solid land.
+            feedback: "A colour cannot tell you whether it was one solid land. That has to be checked first."
+          - id: today
+            text: Which present-day borders the shape should follow.
+            feedback: "Later borders do not show how far an earlier dynasty reached."
+        unsure: "Think about what could be different between the first years and the last."
+        hint: "Ask whether one shape and one date can be true for every year."
+
+  - id: read
+    title: A family that rose
+    minutes: 7
+    blocks:
+      - type: gloss
+        term: dynasty
+      - type: text
+        text: |
+          The museum's record calls the Seljuks a Turkish *dynasty*. They began as a family group of the Oghuz Turks, from the Kinik tribe. In the tenth century their leader Seljuk moved with his herds to the lower Syr Darya, a river, where his family and followers became Muslim. Later, two of his grandsons, Tughril Beg and Chaghri Beg, led the family. After a defeat by Mahmud of Ghazna, Oghuz bands were scattered. By 429 AH (about 1038, converted), Tughril Beg was named in the *khutbah* at Nishapur.
+      - type: gloss
+        term: khutbah
+      - type: text
+        text: |
+          At their height, in the eleventh and twelfth centuries CE, the Seljuks ruled a wide area of Western Asia, from Transoxania and Khwarazm in the east to Anatolia, Syria and the Hijaz in the west. Some of it they ruled directly and some through *vassals*. Tughril Beg entered Baghdad in 447 AH (about 1055, converted). Junior branches of the family ruled in Kirman, Syria and Anatolia.
+      - type: gloss
+        term: vassal
+      - type: figure
+        asset: ih-g09-u2-cities
+      - type: text
+        text: |
+          When did it end? The line the record calls Great Seljuk ended with Sanjar's death in 552 AH (about 1157, converted). A line of western sultans went on until 590 AH (about 1194, converted).
+      - type: source
+        ref: "q:49:13"
+        teach_heading: Nations and tribes
+        teach: |
+          This verse addresses all people. It says they were created male and female and made into nations and tribes so that they may know one another, and that the noblest in the sight of Allah is the best in conduct.
+        applies: |
+          We do not use it to rank Turks, Persians or Arabs, or to judge any side.
+      - type: example
+        title: A worked example
+        setup: "A card says: \"The Seljuks ruled from Khwarazm to the Hijaz.\""
+        moves:
+          - { label: When, text: "At their height, in the eleventh and twelfth centuries, not in every year." }
+          - { label: How, text: "Directly or through vassals, so power differed from place to place." }
+          - { label: Who says, text: "The museum's record, following the Encyclopaedia of Islam." }
+      - type: more
+        title: Where these dates come from
+        text: "The museum's record follows the Encyclopaedia of Islam for the dates about 1038, about 1157 and about 1194. The same record also carries a start year of 1037 from a database. Different sources can count the start from different moments."
+        source: "w:museum-records"
+
+  - id: try
+    title: In order
+    minutes: 4
+    blocks:
+      - type: order
+        id: rise
+        evidence: guided
+        prompt: Put these steps in the Seljuk story in order, earliest first.
+        items:
+          - { id: khutbah, text: "Tughril Beg is named in the khutbah at Nishapur." }
+          - { id: river, text: "Seljuk moves with his herds to the lower Syr Darya." }
+          - { id: end, text: "Sanjar dies, ending the Great Seljuk line." }
+          - { id: baghdad, text: "Tughril Beg enters Baghdad." }
+        orders:
+          - [river, khutbah, baghdad, end]
+        why: "The move to the river comes first, while Seljuk was still leader. The khutbah is dated about 1038, Baghdad about 1055 and Sanjar's death about 1157."
+        hint: "Which step has no year but happens in the life of the family's first leader?"
+
+  - id: repair
+    title: One block or many parts?
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common slip is to picture one solid block, ruled by one person, in one year. The account above has vassals, junior branches and two different endings. It also says that how much the Seljuks changed the region is disputed.
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Does the account above support each statement?
+        categories:
+          - { id: yes, label: The account supports it }
+          - { id: no, label: It goes too far }
+        items:
+          - { id: a, text: "Some areas were ruled through vassals.", category: yes, feedback: "The account says directly or through vassals." }
+          - { id: b, text: "Every town from Khwarazm to the Hijaz was ruled by the sultan in person.", category: no, feedback: "Vassals held some of the area, so this adds too much." }
+          - { id: c, text: "The Great Seljuk line and the western sultans' line ended in different years.", category: yes, feedback: "The record gives about 1157 and about 1194." }
+          - { id: d, text: "All historians agree on how big a change the Seljuks made.", category: no, feedback: "The account says the nature and extent of the change are disputed." }
+        hint: "Ask which words in the account limit the claim."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented history, a record says the Tamur family "at their height ruled, directly or through vassals, from the Green Lake to the Red Hills". A poster shows one colour and the label "Ruled by one king, 800".
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: How would you improve the poster?
+        options:
+          - id: qualify
+            text: Say "at their height", mention vassals and ask where the year 800 comes from.
+            correct: true
+            feedback: "Yes. It keeps the limits in the record and checks the date, which the record sentence does not give."
+          - id: darker
+            text: Make the colour darker so that the single ruler stands out more clearly.
+            feedback: "A stronger colour makes the claim look surer. The record speaks of vassals too."
+          - id: remove
+            text: Delete the whole map, because a record with vassals cannot be mapped at all.
+            feedback: "You can still show the places named. Just say what is not known about who ruled each part."
+        reason:
+          prompt: What tells you the poster says too much?
+          options:
+            - { id: words, text: "The record says \"at their height\" and \"through vassals\".", correct: true, feedback: "Right. Both limit the claim." }
+            - { id: names, text: "The place names are unfamiliar to me.", feedback: "Unfamiliar names do not show that a claim is too strong." }
+            - { id: single, text: "A poster should never use only one colour.", feedback: "The number of colours is not the problem. The claims behind them are." }
+        unsure: "Compare each word on the poster with the record sentence."
+        hint: "Ask what the record sentence limits, and what it leaves out."
+        retry:
+          prompt: "A new invented record says a dynasty's eastern branch ended in 910 and its western branch in 960. A card says \"The dynasty ended in 910.\" What do you do?"
+          options:
+            - { id: branch, text: "Write which branch ended in each year.", correct: true, feedback: "Yes. The two years belong to different branches." }
+            - { id: first, text: "Keep 910, because the first ending of a line is the one that counts.", feedback: "The record shows a branch going on until 960." }
+            - { id: middle, text: "Choose 935, which lies halfway between the two recorded years.", feedback: "No record gives that year. Do not make one." }
+
+recall:
+  - { id: ih-g09.u2.l5.r1, q: "Where did the Seljuks begin, and how did they come to power in outline?", a: "They began as a family group of Oghuz Turks. Later, led by Tughril Beg and Chaghri Beg, they rose: Tughril named in the khutbah at Nishapur about 1038 and entering Baghdad about 1055." }
+  - { id: ih-g09.u2.l5.r2, q: "Why is one coloured shape a poor map of the Seljuks?", a: "Their reach changed over time, some areas were ruled through vassals, and junior branches had their own lines and endings." }
+
+explore:
+  - title: Two endings
+    text: "The record gives two end years, about 1157 and about 1194 (converted). Write one sentence for each, saying which line it belongs to."
+    answer: "About 1157, Sanjar's death ends the Great Seljuk line. About 1194, the line of the western sultans ends."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a time line from 1000 to 1200. Mark about 1038, 1055, 1157 and 1194 (all converted years) and label each. Below it, write the four cities or regions you would put on a map, and one thing that is not certain.
