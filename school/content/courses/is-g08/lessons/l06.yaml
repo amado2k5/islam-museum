@@ -1,0 +1,158 @@
+id: is-g08.u2.l6
+unit: is-g08.u2
+number: 6
+slug: books-the-verses-name
+title: Books on the label
+question: Which books does the Qur'an name?
+outcome:
+  id: is-g08.u2.o2
+  can: match the Torah, the Psalms, the Gospel and the Qur'an with what these verses say of each
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: scripture, term: scripture, plain: "a sacred book or writing that people hold to come from God" }
+  - { id: confirm, term: confirm, plain: "to say that something earlier was true" }
+sources: ["q:3:3-4", "q:5:44", "q:5:46", "q:4:163"]
+
+steps:
+  - id: open
+    title: A label to test
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Idris is writing labels for a display of book stands. His first label says: "The Qur'an names no holy book but itself."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What could show that Idris's label is wrong?
+        options:
+          - id: other
+            text: A verse of the Qur'an that names another book.
+            correct: true
+            feedback: "Yes. The label says no other book is named, so one named book is enough to disprove it."
+          - id: long
+            text: A verse of the Qur'an that says much about itself.
+            feedback: "A verse about the Qur'an does not show whether other books are named elsewhere."
+          - id: shelf
+            text: A library that keeps several holy books on one shelf.
+            feedback: "That shows the books exist. The label is about what the Qur'an names."
+        unsure: "The label says \"no holy book but itself\". What single find would break that?"
+        hint: "Ask whose words the label is describing."
+
+  - id: read
+    title: Read four verses
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: scripture
+      - type: gloss
+        term: confirm
+      - type: source
+        ref: "q:3:3-4"
+        teach: |
+          Allah revealed the Scripture to Prophet Muhammad, confirming what came before it. He had revealed the Torah and the Gospel as guidance for people. He also revealed the Criterion of right and wrong. The passage ends with a severe warning to those who disbelieve Allah's revelations.
+      - type: source
+        ref: "q:5:44"
+        teach: |
+          Allah revealed the Torah, which held guidance and light. By it the prophets who submitted to Allah judged the Jews. The verse goes on with more about judging, and a warning.
+      - type: source
+        ref: "q:5:46"
+        teach: |
+          Allah sent Prophet Isa (Jesus), son of Mary, and gave him the Gospel, which held guidance and light and confirming the Torah.
+      - type: source
+        ref: "q:4:163"
+        teach: |
+          The verse names several prophets who received inspiration, and says Prophet Dawud (David) was given the Psalms.
+      - type: text
+        text: |
+          The Qur'an speaks of the Torah and the Gospel as Allah revealed them: they held guidance and light. These verses do not compare them with the books read today. Many Jews use the word Torah for the first five books of their Bible, and also more widely for their teaching. Many Christians read four Gospels that tell of the life and teaching of Jesus. When you write about them, say whose account you are giving: the Qur'an's, or a community's about its own book.
+      - type: figure
+        asset: is-g08-u2-books
+      - type: example
+        title: A worked example
+        setup: "A label says: \"The Qur'an speaks of the Torah.\""
+        moves:
+          - { label: Find it, text: "5:44 names the Torah and says that, as Allah revealed it, it held guidance and light." }
+          - { label: Add only what is there, text: "The label may also say that prophets judged the Jews by it." }
+          - { label: Leave out, text: "Anything about what is inside the book that no verse here tells you." }
+
+  - id: try
+    title: Match the books
+    minutes: 3
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Which book does each line describe?
+        categories:
+          - { id: torah, label: Torah }
+          - { id: psalms, label: Psalms }
+          - { id: gospel, label: Gospel }
+          - { id: quran, label: "Qur'an" }
+        items:
+          - { id: judged, text: "Prophets who submitted to Allah judged the Jews by it.", category: torah, feedback: "This is in 5:44." }
+          - { id: isa, text: "It was given to Prophet Isa, son of Mary.", category: gospel, feedback: "This is in 5:46." }
+          - { id: dawud, text: "It was given to Prophet Dawud.", category: psalms, feedback: "This is in 4:163." }
+          - { id: last, text: "It was revealed to Prophet Muhammad and confirms what came before it.", category: quran, feedback: "3:3 calls it the Scripture." }
+        hint: "Each line has a name or an action. Find which verse holds it."
+
+  - id: repair
+    title: Repair a claim
+    minutes: 2
+    blocks:
+      - type: choice
+        id: value
+        evidence: guided
+        prompt: "Someone says: \"The Qur'an has nothing good to say about the Torah and the Gospel.\" What do 5:44 and 5:46 say?"
+        options:
+          - id: light
+            text: As Allah revealed them, each held guidance and light.
+            correct: true
+            feedback: "Yes. Those words are used of the Torah in 5:44 and of the Gospel in 5:46."
+          - id: names
+            text: Each is named once, and no quality is given to either.
+            feedback: "Look again. Both verses give qualities: guidance and light."
+          - id: same
+            text: Each has the very same words as the Qur'an has.
+            feedback: "Confirming is not the same as repeating word for word. The verses do not say that."
+        unsure: "What two things does each verse say is inside the book?"
+        hint: "Find the words that describe what each book holds."
+
+  - id: new
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: stand
+        evidence: independent
+        prompt: A museum stand is marked Gospel. Which label keeps to what these verses say?
+        options:
+          - id: given
+            text: "The Qur'an says Allah gave it to Prophet Isa, with guidance and light."
+            correct: true
+            feedback: "Yes. 5:46 says this, and the label says who is speaking."
+          - id: four
+            text: "The Qur'an says it is four books written by followers of Prophet Isa."
+            feedback: "Many Christians speak of four Gospels, but these verses do not. The label mixes two accounts."
+          - id: musa
+            text: "The Qur'an says Allah gave it to Prophet Musa, with guidance and light."
+            feedback: "5:46 names Isa, son of Mary, as the one given the Gospel."
+        unsure: "Which verse names the Gospel together with a person?"
+        hint: "Check who the label says and what it says, one part at a time."
+        retry:
+          prompt: "Now a stand marked Psalms. Which label keeps to 4:163?"
+          options:
+            - { id: dawud, text: "The Qur'an says Prophet Dawud was given the Psalms.", correct: true, feedback: "Yes. That is what 4:163 says of them." }
+            - { id: isa, text: "The Qur'an says Prophet Isa was given the Psalms.", feedback: "Isa is named in 4:163 among those inspired, but the Psalms are tied to Dawud." }
+            - { id: all, text: "The Qur'an says every prophet was given the Psalms.", feedback: "The verse names one prophet for the Psalms." }
+
+recall:
+  - { id: is-g08.u2.l6.r1, q: "Which two earlier books does 3:3 name?", a: "The Torah and the Gospel." }
+  - { id: is-g08.u2.l6.r2, q: "Who does 4:163 say was given the Psalms?", a: "Prophet Dawud." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make four cards: Torah, Psalms, Gospel, Qur'an. On the back of each, write one thing a verse in this lesson says of it, and the verse number. Shuffle, then match them again.

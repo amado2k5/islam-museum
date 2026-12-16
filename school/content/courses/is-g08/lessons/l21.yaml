@@ -1,0 +1,206 @@
+id: is-g08.u6.l21
+unit: is-g08.u6
+number: 21
+slug: the-label-and-the-scale
+title: The label and the scale
+question: Why does the Qur'an speak about scales?
+outcome:
+  id: is-g08.u6.o21
+  can: compare what a label promises with what is given, and say what the comparison does not show
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - id: measure
+    term: measure
+    plain: a way of finding how much there is, such as by weighing or filling
+  - id: label
+    term: label
+    plain: the words or numbers that say what you will get
+sources:
+  - q:55:7-9
+  - q:83:1-3
+  - q:17:35
+  - q:6:152
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: 'Lantern Lane Market is a made-up market. At one stall, a bag of dried figs has a label: "500 grams". You buy it. The market has a checking scale that anyone may use. Your bag reads 440 grams.'
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you know so far?
+        options:
+          - id: short
+            text: This bag reads less than its label on this scale.
+            feedback: Yes. That compares one bag with one label on one scale. It is a good place to start.
+            correct: true
+          - id: cheat
+            text: The seller took figs out in order to cheat buyers.
+            feedback: The reading shows a gap. It does not show how the gap happened or what anyone meant. Look again at what was seen.
+          - id: all
+            text: The bags at this stall hold less than they promise.
+            feedback: Only one bag was weighed. It cannot tell you about the others.
+        unsure: Ask what was weighed, how many times and by what.
+        hint: Which things did someone actually see?
+  - id: read
+    title: Read and compare
+    minutes: 5
+    blocks:
+      - type: source
+        ref: q:55:7-9
+        teach_heading: What the passage says
+        teach: These verses say that Allah raised the sky and set the measure. People are told not to go beyond the measure, to keep it strictly and not to fall short of it.
+        applies: "We use one idea here: a measure is something to keep honestly, neither pushed over nor cut short."
+      - type: source
+        ref: q:83:1-3
+        teach_heading: What the passage says
+        teach: These verses warn those who cheat. When they take a measure from people, they demand it in full. When they measure or weigh for others, they give less.
+        applies: Notice the two directions. A fair person wants the same honest measure when giving as when receiving.
+      - type: gloss
+        term: measure
+      - type: gloss
+        term: label
+      - type: text
+        text: A label is a promise about what you will get. A scale, a jug or a ruler lets someone else check that promise. A check can find a gap. On its own it cannot say why the gap is there.
+      - type: more
+        title: A right balance
+        text: Qur'an 17:35 tells people to give full measure and to weigh with a right balance, and says this is good and better in the end.
+        source: q:17:35
+      - type: more
+        title: Measure and justice
+        text: Qur'an 6:152 tells people to give full measure and weight in justice. The same verse also protects an orphan's wealth and asks people to speak justly, even against a relative.
+        source: q:6:152
+      - type: figure
+        asset: is-g08-u6-label-and-scale
+      - type: example
+        title: A worked example
+        setup: A sack at another stall says "2 kilograms". The checking scale reads 1 kilogram and 800 grams.
+        moves:
+          - label: Promised
+            text: 2 kilograms, on the label.
+          - label: Given
+            text: 1 kilogram and 800 grams, on the checking scale.
+          - label: Gap
+            text: 200 grams less.
+          - label: Still unknown
+            text: Whether the scale starts at zero, and how the gap happened.
+  - id: try
+    title: Try it
+    minutes: 3
+    blocks:
+      - type: sort
+        id: seen
+        evidence: guided
+        prompt: Back to the figs. Which sentences did the check show, and which are still unknown?
+        categories:
+          - id: shown
+            label: The check showed this
+          - id: unknown
+            label: Still unknown
+        items:
+          - id: label
+            text: The label says 500 grams.
+            category: shown
+            feedback: You can read it on the bag.
+          - id: read
+            text: The checking scale read 440 grams for this bag.
+            category: shown
+            feedback: This is the reading you saw.
+          - id: why
+            text: How the bag came to be light.
+            category: unknown
+            feedback: Nobody watched it being filled. The reading gives no cause.
+          - id: others
+            text: What the other bags weigh.
+            category: unknown
+            feedback: Only one bag went on the scale.
+        hint: "Ask of each sentence: did anyone see or read this?"
+  - id: repair
+    title: Repair the mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: 'It is easy to jump from "light bag" to "dishonest seller". First check the check: does the scale show zero when it is empty? Allow for the weight of the bag itself. Then tell the seller what you read and ask to weigh together. A wrong weight is not put right by changing the price. Before the buyer agrees, give what the label says or correct the offer. After a sale, explain the gap and agree a fair remedy.'
+      - type: choice
+        id: words
+        evidence: guided
+        prompt: Which words are fair to say to the seller?
+        options:
+          - id: ask
+            text: '"This read 440 grams. Can we weigh it together?"'
+            feedback: Yes. It states what you saw and invites a check that both of you can watch.
+            correct: true
+          - id: accuse
+            text: '"You filled this short. I want everyone here to know."'
+            feedback: It states a cause that nobody has seen, and it shames a person before any check.
+          - id: hide
+            text: '"It is probably my mistake, so I will say nothing."'
+            feedback: The reading is worth checking. Saying nothing leaves the label untested, for you and for the next buyer.
+        unsure: Which words say only what was seen?
+        hint: Ask what the seller can do after hearing each one.
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A juice stall sign says "Each cup 300 millilitres". You pour your full cup into a clean measuring jug. It reaches 240. What is the best next step?
+        options:
+          - id: again
+            text: Ask to see a new cup filled and measured.
+            feedback: Yes. A second cup, measured where both can watch, tests the sign fairly.
+            correct: true
+          - id: warn
+            text: Tell the queue that the stall gives short measure.
+            feedback: You measured one cup. Telling the queue now goes further than what you saw.
+          - id: trust
+            text: Accept the sign, since a printed number is reliable.
+            feedback: The sign is the promise being tested. It cannot also be the proof that it was kept.
+        unsure: What would show whether this happens again?
+        hint: Ask who needs to see the measurement.
+        reason:
+          prompt: Why is one measurement not the whole answer?
+          options:
+            - id: one
+              text: It tells you about one cup, filled one time.
+              feedback: Right. It is real evidence, and it is limited.
+              correct: true
+            - id: jug
+              text: A measuring jug can never be used as a check.
+              feedback: A jug is a sensible check if it is marked well. The limit is how much one reading covers.
+            - id: kind
+              text: A kind seller cannot give a short measure.
+              feedback: Kindness does not fill a cup. Anyone can make a mistake, so measure.
+        retry:
+          prompt: Another one. A card says "Ribbon, 2 metres". Your piece measures 1 metre 80 on a tape. What do you do first?
+          options:
+            - id: together
+              text: Show the seller and measure it again together.
+              feedback: Yes. You compare the promise with the piece, with both people watching.
+              correct: true
+            - id: post
+              text: Write a sign warning people away from the stall.
+              feedback: That judges the whole stall from one piece, before the seller has seen it.
+            - id: cut
+              text: Guess that ribbon shrinks and forget the difference.
+              feedback: That is a guess about the cause. The gap is still there to check.
+recall:
+  - id: is-g08.u6.l21.r1
+    q: A label says 1 kilogram and a checking scale reads less. What does this show?
+    a: That this item read less than its label on that scale. It does not show why, or anything about other items.
+  - id: is-g08.u6.l21.r2
+    q: What do Qur'an 83:1-3 warn against?
+    a: Demanding full measure when taking from people, and giving them less when measuring or weighing for them.
+explore:
+  - title: Both directions
+    text: Read Qur'an 83:1-3 again. Think of a swap, such as trading stickers or sharing food. What would it mean to use one fair measure for what you give and what you get?
+    source: q:83:1-3
+    answer: You would count or measure your side with the same care you expect from the other person.
+paper:
+  title: Without a screen
+  text: 'Draw two columns headed "Promised" and "Given". Fill them for three made-up items: figs labelled 500 grams that weigh 440, juice labelled 300 millilitres that measures 240, ribbon labelled 2 metres that measures 1 metre 80. Write the gap beside each, then one thing you still do not know.'

@@ -1,0 +1,143 @@
+id: is-g08.u5.l18
+unit: is-g08.u5
+number: 18
+slug: the-quiet-voice
+title: "The quiet voice"
+question: "How can a group decide together?"
+outcome:
+  id: is-g08.u5.o18
+  can: "tell a fair consultation from an unfair one, and plan one where a quiet member is heard"
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: consultation, term: "consultation", plain: "asking people for their views before deciding something that concerns them" }
+  - { id: shura, term: "shura", plain: "the Arabic word for consultation" }
+  - { id: reason, term: "reason", plain: "what someone gives to show why they hold a view" }
+sources: ["q:42:38", "q:3:159"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A reading club of five must choose a place for its new bookshelf. Three members talk fast and want the corner by the window. Hamid starts to say something, stops, and looks down. The leader says, "Three is most of us. Done!"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What has the group not yet found out?
+        options:
+          - { id: count, text: "Whether three is more than half of five.", feedback: "It is, and counting is not the gap. Look at what happened to one member." }
+          - { id: hamid, text: "What Hamid was going to say, and why.", correct: true, feedback: "Yes. He began to speak and stopped. He may know something the others do not." }
+          - { id: fast, text: "Which of the three members spoke first.", feedback: "The order of the fast speakers tells us nothing new about the shelf." }
+        unsure: "Look for something in the story that was started and not finished."
+        hint: "Ask what information could still change the choice."
+
+  - id: read
+    title: Read the sources
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:42:38"
+        teach_heading: What the verse says
+        teach: |
+          This verse describes people who answer the call of their Lord. They keep up worship, their affairs are a matter of counsel among them, and they spend from what Allah has given them.
+        applies: |
+          It names consultation as part of how they live. It does not say how to take turns or how to count views.
+      - type: source
+        ref: "q:3:159"
+        teach: |
+          This verse speaks to Prophet Muhammad. By Allah's mercy he was gentle with the people around him; had he been harsh, they would have scattered. He is told to pardon them, ask forgiveness for them and consult them. When he has decided, he is to trust in Allah.
+        applies: |
+          We take two ideas for our club: gentleness helps people stay and speak, and after talking comes a decision.
+      - type: gloss
+        term: consultation
+      - type: gloss
+        term: shura
+      - type: gloss
+        term: reason
+      - type: text
+        text: |
+          The steps that follow are our own plan, not words from the verses. State the question. Give each person a turn. Ask for reasons. Check any fact that can be checked. Then decide, and say how.
+      - type: example
+        title: A worked example
+        setup: "A class group is choosing a day to water its plants."
+        moves:
+          - { label: Each gets a turn, text: "One member says she cannot stay on Mondays." }
+          - { label: Reasons are asked, text: "Another wants Friday because the soil would be dry after the weekend." }
+          - { label: A fact is checked, text: "They look at the soil instead of guessing, then choose." }
+
+  - id: try
+    title: Make room
+    minutes: 3
+    blocks:
+      - type: sort
+        id: room
+        evidence: guided
+        prompt: The club starts again. Does each move help Hamid to be heard, or shut him out?
+        categories:
+          - { id: opens, label: "Helps him be heard" }
+          - { id: shuts, label: "Shuts him out" }
+        items:
+          - { id: turns, text: "Everyone speaks once before anyone speaks twice.", category: opens, feedback: "His turn is kept for him, so he does not have to push in." }
+          - { id: note, text: "Members may write their view on a slip first.", category: opens, feedback: "He has time to think, and another way to say it." }
+          - { id: hurry, text: "\"Quick, anyone against? No? Good.\"", category: shuts, feedback: "A rushed question leaves no time to answer, so silence gets counted as agreement." }
+          - { id: laugh, text: "Laughing at an idea before its reason is given.", category: shuts, feedback: "People who fear being laughed at may stop speaking." }
+        hint: "Ask of each move: after it, is it easier or harder to speak?"
+
+  - id: repair
+    title: Use what is heard
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          On his turn, Hamid says, "I saw water on the floor by that window after rain." This is something he observed. That it will happen again is an inference.
+      - type: choice
+        id: water
+        evidence: guided
+        prompt: What should the club do with this?
+        options:
+          - { id: outvote, text: "Thank him and keep the vote already taken.", feedback: "The vote was taken before anyone knew about the water. Thanking him does not use what he said." }
+          - { id: look, text: "Check the window corner, then decide again.", correct: true, feedback: "Yes. His observation can be checked, and books and water matter to the choice." }
+          - { id: obey, text: "Drop the corner because Hamid said so.", feedback: "His view counts, but one remark does not settle it. The leak may have been mended. Check." }
+        unsure: "Could someone find out whether the corner gets wet?"
+        hint: "Separate what he saw from what might follow, and think how to test it."
+      - type: safety
+        title: When silence is fear
+        text: |
+          Sometimes a person stays quiet because they are being mocked or frightened. Tell a trusted adult. You do not need proof first.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A team is choosing its practice day. Most shout "Wednesday!" Lina, who is new, has said nothing.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the fairest next move?
+        options:
+          - { id: assume, text: "Count Lina as a yes, because she did not object.", feedback: "Silence does not tell you what she thinks. She may not have found a moment to speak." }
+          - { id: ask, text: "Offer her a turn or a note, and ask what works for her.", correct: true, feedback: "Yes. It opens a door without forcing her, and it may bring out a fact about Wednesday." }
+          - { id: force, text: "Tell her she must give a long speech before the vote.", feedback: "Pressure in front of everyone can make speaking harder. Offer a turn, and let her choose how." }
+        unsure: "Do you know what Lina thinks yet?"
+        hint: "Think of a way in that does not put her on the spot."
+        retry:
+          prompt: "Another one. In a group chat about a poster colour, five reply at once. One member usually answers in the evening and has not replied yet. What is fair?"
+          options:
+            - { id: close, text: "Close the question now, as five have replied.", feedback: "You know when this member usually answers. Closing early leaves them out." }
+            - { id: wait, text: "Set a closing time that includes the evening.", correct: true, feedback: "Yes. Everyone gets a real chance, and the group still has an end point." }
+            - { id: never, text: "Wait to decide until everyone agrees on a colour.", feedback: "Hearing everyone does not require everyone to agree. The group still needs to decide." }
+
+recall:
+  - { id: is-g08.u5.l18.r1, q: "What does Qur'an 3:159 tell Prophet Muhammad to do with those around him?", a: "To pardon them, ask forgiveness for them and consult them about affairs, and when he has decided, to trust in Allah." }
+  - { id: is-g08.u5.l18.r2, q: "Name two moves that help a quiet member be heard.", a: "For example, giving each person a turn before anyone speaks twice, and letting people write their view first." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the club's question at the top of a sheet. Draw five boxes, one for each member. In one box write Hamid's observation: water on the floor by the window after rain. Under the boxes write one thing to check and how the club will decide.
