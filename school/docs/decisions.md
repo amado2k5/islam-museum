@@ -93,6 +93,8 @@ The founder's instructions for this lane are kept in `school/docs/founder-brief.
 **D34. Islamic Studies 8 keeps to principles and a made-up market (16 December 2026).** `is-g08` gives no ruling on any real product, contract or brand, uses only fictional stalls, and where it cannot source how a rule works (the choice to cancel a sale in Sahih al-Bukhari 2079) it does not explain or test it; on whether writing a debt is required it reports, from Ibn Kathir's commentary, that early scholars differed. Four verses it shows differ between the digital Pickthall and the 1930 printing (5:2, 5:44, 5:46, 29:46) and are shown as printed (D21).
 
 
+**D35. Islamic History 6 teaches from the museum's records and says where they disagree (16 December 2026).** The course `ih-g06` follows the plan's cell (late antique Arabia; the Hijrah and Madinah; treaties and early succession). Dates, places and map points come from the museum's records, with their disagreements stated; the records found wrong or doubtful while writing are not used and are listed in the founder's report. The inscription of about 552 is not identified with the Year of the Elephant. On the succession the Sunni account comes first and the Twelver Shi'i understanding is stated in its own terms, citing a Shi'i library's page, with no verdict. Maps are drawn points from recorded coordinates, with no coastlines or borders.
+
 ## 3. What is deliberately not built
 
 A general map editor, an Arabic composition engine, public collaboration, automated essay marking, accounts, any server-side code per visitor, any model call from a page, analytics of any kind.

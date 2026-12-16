@@ -1,0 +1,217 @@
+# The companion episode for Hadith 7: a script only; no audio exists.
+id: hd-g07.podcast
+episode: HD-G07-EN-01
+course_edition: "2026.12-ai.1"
+title: "How did it reach us?"
+language: en
+target_minutes: 10
+question: How did a report reach us, and what does it ask next door?
+summary: |
+  Two voices walk through the course in about ten minutes: how reports were passed on, what a collection is, how to trace who narrated and who collected, and what the reports ask of you as a neighbour.
+key_ideas:
+  - Keep to what you heard, and ask when you are unsure.
+  - A narrator passed a report on; a compiler put it in a book.
+  - A neighbour is owed care and safety, and small acts count.
+pause_questions:
+  - How did the two neighbours share what they learned?
+  - What is one thing a neighbour is owed?
+voices:
+  - id: guide
+    role: Guide
+  - id: learner
+    role: Learner
+  - id: reciter
+    role: Reciter
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by adult performers under a written release, or with a licensed synthetic voice disclosed as such. The verse read aloud is its English meaning (Pickthall, 1930). Nothing is cleared until the founder records the licences.
+chapters:
+  - id: hd-g07.podcast.c1
+    start: "0:00"
+    title: Two neighbours
+    action: Pause and say how the two neighbours shared what they learned.
+    lessons: [hd-g07.u1.l1, hd-g07.u1.l3]
+    lines:
+      - who: guide
+        text: "Welcome to Islam Museum School. This is the companion to Hadith 7, How did it reach us? It lasts about ten minutes. The course teaches from within mainstream Sunni Islam. I will sometimes ask you to pause and answer out loud, or in your head. There are no marks."
+      - who: learner
+        text: "How did people learn when they could not be there every day?"
+      - who: guide
+        text: "A report in Sahih al-Bukhari, number 89, narrated by Umar ibn al-Khattab, tells how Umar and a neighbour took turns to go to Prophet Muhammad, one day each, and each brought the other the news. The report then goes on to another matter."
+      - who: guide
+        text: "Pause here. Say how they shared what they learned."
+      - who: learner
+        text: "One went, then told the other. So each could learn on the days they were away."
+      - who: guide
+        text: "In another report, number 67, Prophet Muhammad asks those present to pass on what he said to those absent, since an absent person may understand it better."
+      - who: learner
+        text: "Why would taking turns help?"
+      - who: guide
+        text: "Neither of them had to be there every day. What one heard, the other could hear the same evening or later, and then each had both days. But it only works if the one who was there tells it with care, and if the one who listens asks when something is unclear."
+      - who: learner
+        text: "So the learning depends on two people, not one."
+      - who: guide
+        text: "It does. Keep that in mind, because the whole course is about what happens between a speaker and a listener."
+  - id: hd-g07.podcast.c2
+    start: "1:20"
+    title: Careful listening
+    action: Think of one question you would ask.
+    lessons: [hd-g07.u1.l2, hd-g07.u2.l5]
+    lines:
+      - who: learner
+        text: "What does a listener have to do?"
+      - who: guide
+        text: "A report, number 87, tells of visitors from far away who were told what to do, and to remember it and tell those at home. And Aishah, in a report numbered 103, asked again whenever she did not understand something."
+      - who: learner
+        text: "So asking again is part of learning."
+      - who: guide
+        text: "Yes. If you are not sure, ask, before you pass it on. The Qur'an says in chapter seventeen, verse 36, not to follow what you have no knowledge of."
+      - who: learner
+        text: "What if I am shy about asking again?"
+      - who: guide
+        text: "Many people are. But guessing and passing on a guess is worse than asking. A good question names the part you did not follow. For example, you could say: I understood the first part, but what did you mean by the second? A good speaker is glad to say it again."
+      - who: learner
+        text: "And if nobody knows?"
+      - who: guide
+        text: "Then say that you do not know. That is an honest answer, and it stops a guess from travelling."
+  - id: hd-g07.podcast.c3
+    start: "2:30"
+    title: Writing and chains
+    action: Notice what a chain can and cannot show.
+    lessons: [hd-g07.u2.l6, hd-g07.u2.l8]
+    lines:
+      - who: learner
+        text: "Did they only remember, or did anyone write?"
+      - who: guide
+        text: "In a report numbered 113, Abu Hurayrah says that Abdullah ibn Amr used to write reports down, while he did not. Both ways are mentioned."
+      - who: guide
+        text: "Many collections keep a chain with a report: a list of who passed it to whom. Some books shorten it or leave it out. A list of names shows who is said to have told whom. It does not by itself show that each person was reliable or that they met. Scholars study that."
+      - who: learner
+        text: "Which is safer, memory or writing?"
+      - who: guide
+        text: "The lesson does not rank them. A person can forget, and a copy can be miscopied. That is why scholars compared what people passed on. When you hear that a report is sound or weak, that is their work, and it is careful work."
+      - who: learner
+        text: "So when I draw a chain, what am I really showing?"
+      - who: guide
+        text: "You are showing who is said to have passed it to whom, in order. You are not proving it. Say exactly that, and you will not claim too much."
+  - id: hd-g07.podcast.c4
+    start: "3:40"
+    title: Books of reports
+    action: Pause and name a compiler.
+    lessons: [hd-g07.u3.l9, hd-g07.u3.l11, hd-g07.u3.l12]
+    lines:
+      - who: learner
+        text: "What is a collection?"
+      - who: guide
+        text: "A book in which a scholar gathered reports. Al-Bukhari and Muslim each made one, called a Sahih. With the books of Abu Dawud, al-Tirmidhi, al-Nasai and Ibn Majah they are known as the Six Books."
+      - who: learner
+        text: "Are there others?"
+      - who: guide
+        text: "Yes. Malik's Muwatta is an early book of reports and law. Ahmad ibn Hanbal's Musnad is arranged by the first narrator, not by subject. Al-Nawawi's Riyad al-Salihin is arranged by subject. Books differ, and grading reports is scholars' work."
+      - who: learner
+        text: "So is every report in every book equally strong?"
+      - who: guide
+        text: "No. Collectors had different aims and rules, and some books hold reports that scholars judge weak. This course gives no grading of those books. When you meet a report from a collection other than al-Bukhari and Muslim, ask a scholar you trust how it is graded."
+      - who: learner
+        text: "And how do I remember which book is which?"
+      - who: guide
+        text: "Give each one a card: the compiler's name, roughly when he lived, and how the book is arranged. That is enough to find your way, without claiming to know what is inside."
+  - id: hd-g07.podcast.c5
+    start: "5:00"
+    title: Tracing a saying
+    action: "Ask: who collected it, and who narrated it?"
+    lessons: [hd-g07.u4.l13, hd-g07.u4.l15, hd-g07.u4.l16]
+    lines:
+      - who: learner
+        text: "I saw a saying online with a famous name on it."
+      - who: guide
+        text: "Ask for the collection and the number. The narrator is the person who passed it on; the collector is the one who put it in a book. If you cannot find either, do not pass it on as his words, and ask someone who knows. Having no source does not prove it is false."
+      - who: learner
+        text: "Can you give me an example?"
+      - who: guide
+        text: "A poster says, Prophet Muhammad said every neighbour must share every meal. No collection is named. First, do not repeat it as his words. Second, ask where it came from. Third, ask someone who can check. If nobody can find it, say that you could not find it. That is a fair and calm thing to say."
+  - id: hd-g07.podcast.c6
+    start: "6:05"
+    title: The neighbour
+    action: Pause and say one thing a neighbour is owed.
+    lessons: [hd-g07.u5.l17, hd-g07.u5.l18, hd-g07.u5.l19]
+    lines:
+      - who: learner
+        text: "What do reports say about neighbours?"
+      - who: guide
+        text: "A report in Sahih al-Bukhari, number 6014, narrated by Aishah, says Jibril kept urging Prophet Muhammad to treat the neighbour well, until he thought the neighbour would be made an heir."
+      - who: guide
+        text: "The Qur'an names the neighbour who is kin and the neighbour who is not. Here is its meaning."
+      - who: reciter
+        quote: "q:4:36"
+      - who: guide
+        text: "The verse ends its list with people who were held as slaves at that time, asking kindness to them too. And a report numbered 6016 warns of a neighbour who is not safe from someone's harm."
+      - who: learner
+        text: "What does being safe from harm include?"
+      - who: guide
+        text: "More than you might think. It can mean loud noise at night, rubbish left at a door, an unkind word, or a rumour. A neighbour should not have to worry about any of those from you. And if a neighbour is doing harm to you or your family, that is for adults to deal with, so tell one."
+  - id: hd-g07.podcast.c7
+    start: "7:25"
+    title: Small things next door
+    action: Think of one small, safe act.
+    lessons: [hd-g07.u6.l21, hd-g07.u6.l22, hd-g07.u7.l26]
+    lines:
+      - who: learner
+        text: "What if I have little to give?"
+      - who: guide
+        text: "A report says no neighbour should think little of a small gift. Another, in Sahih Muslim 2625, says to add water to a broth and share it with neighbours. Do such things with a parent or carer."
+      - who: learner
+        text: "And if a neighbour is unkind?"
+      - who: guide
+        text: "The Qur'an, chapter forty-one, verse 34, says to answer an evil deed with a better one. That does not mean putting up with harm. If you are hurt or afraid, tell a trusted adult."
+      - who: learner
+        text: "Is there a right neighbour to start with?"
+      - who: guide
+        text: "Aishah asked which of two neighbours to send a gift to, and was told: the one whose door is nearer. That is a report in Sahih al-Bukhari, number 6020. It answers that one question about a gift; it is not a rule for emergencies."
+      - who: learner
+        text: "So start close, and start small."
+  - id: hd-g07.podcast.c8
+    start: "8:45"
+    title: Putting it together
+    action: Trace one report and give one example.
+    lessons: [hd-g07.u8.l29, hd-g07.u8.l32]
+    lines:
+      - who: learner
+        text: "So I can say: al-Bukhari collected it, Aishah narrated it, this is what it says, and this is my example."
+      - who: guide
+        text: "Exactly. Keep the report and your example apart. The course has thirty-two lessons, and you can open any of them. If something worries you, talk to a parent or a trusted adult."
+      - who: guide
+        text: "Here is the last thing. When you tell someone about a report, give the reference, say it in your own words, and say which part is your own idea. Someone who listens can then check it for themselves."
+      - who: learner
+        text: "That is what my neighbour would want too: the truth, told carefully."
+pronunciation:
+  - { term: "Sahih al-Bukhari", say: "sa-HEEH al-boo-KHAA-ree" }
+  - { term: "Umar ibn al-Khattab", say: "OO-mar ibn al-khat-TAAB" }
+  - { term: "Aishah", say: "AA-i-shah" }
+  - { term: "Abu Hurayrah", say: "a-boo hoo-RAY-rah" }
+  - { term: "Abdullah ibn Amr", say: "ab-DOOL-lah ibn AMR" }
+  - { term: "Riyad al-Salihin", say: "ri-YAAD as-saa-li-HEEN" }
+  - { term: "Musnad", say: "MOOS-nad" }
+prohibited:
+  - No machine voice recites the Qur'an or imitates recitation.
+  - No voice plays Prophet Muhammad, any prophet, a Companion or a scholar.
+  - No real pupil is recorded or imitated.
+  - No saying is presented as a report without its collection and number.
+  - No ruling is given on anyone's own duty.
+sources:
+  - "h:bukhari-89"
+  - "h:bukhari-67"
+  - "h:bukhari-87"
+  - "h:bukhari-103"
+  - "q:17:36"
+  - "h:bukhari-113"
+  - "h:bukhari-6014"
+  - "h:bukhari-6016"
+  - "h:bukhari-6017"
+  - "h:muslim-2625"
+  - "q:41:34"
+  - "q:4:36"
+disclosure: This script was drafted with AI help and has not been reviewed by a teacher or a scholar. No recording exists yet.
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }

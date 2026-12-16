@@ -1,0 +1,159 @@
+id: hd-g07.u4.l16
+unit: hd-g07.u4
+number: 16
+slug: tracing-a-loose-line
+title: The message with no source
+question: How do you trace a saying you saw with no source?
+outcome:
+  id: hd-g07.u4.o4
+  can: plan the steps for checking an unsourced saying and say when to stop
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
+terms:
+  - { id: trace, term: trace, plain: "follow something back to where it can be found" }
+  - { id: source, term: source, plain: "the place a saying or fact comes from, such as a report in a collection" }
+sources: ["q:49:6", "q:17:36"]
+
+steps:
+  - id: open
+    title: A line on the screen
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Noor sees a picture with a saying about sharing food. Under it is written "Prophet Muhammad". There is no collection and no number. Noor likes it and wants to send it to her cousins now.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Noor do first?
+        options:
+          - id: wait
+            text: Hold it back and look for where it can be found.
+            correct: true
+            feedback: "Yes. A name under a picture does not show where the saying can be checked."
+          - id: send
+            text: Send it now, since sharing food is a good thing.
+            feedback: "Sharing food is good. The question here is whether these words are really reported from the person named."
+          - id: cross
+            text: Tell the sender straight away that it is made up.
+            feedback: "Noor does not know that. Having no source leaves the question open; it does not answer it."
+        unsure: "What does Noor know about these words, and what does she only see written?"
+        hint: "Ask what she could show someone who said, \"Where is that from?\""
+
+  - id: read
+    title: Two verses about knowing
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach_heading: Do not follow what you do not know
+        teach: |
+          This verse says not to follow what you have no knowledge of. It says that hearing, sight and the heart will each be asked about.
+      - type: source
+        ref: "q:49:6"
+        teach_heading: Check news
+        teach: |
+          This verse speaks to believers. If a wrongdoer brings them news, they are to check it, so that they do not harm people out of ignorance and then regret what they did.
+        applies: |
+          Neither verse is about messages on a screen. This lesson borrows the care they teach. It does not mean that whoever shared Noor's picture is a wrongdoer.
+      - type: text
+        text: |
+          To *trace* a saying, look for a *source*: a place where someone else can go and see it. A name under a picture is not such a place. A collection and a number are a start, and you still need to read what is there. If you are stuck, a teacher or a parent can help you search.
+      - type: gloss
+        term: trace
+      - type: gloss
+        term: source
+      - type: figure
+        asset: hd-g07-u4-tracing-path
+      - type: example
+        title: A worked example
+        setup: "A card says Aishah narrated something about neighbours, and gives nothing else."
+        moves:
+          - { label: Pause, text: "Do not pass it on as settled." }
+          - { label: Ask, text: "Which collection, and what number?" }
+          - { label: Answer found, text: "Sahih al-Bukhari, number 6014." }
+          - { label: Compare, text: "Read the report and check that it says what the card says." }
+
+  - id: try
+    title: Plan the check
+    minutes: 4
+    blocks:
+      - type: order
+        id: plan
+        evidence: guided
+        prompt: A saying arrives with no source. Put Noor's steps in order.
+        items:
+          - { id: open, text: "Open that collection at that number, with a teacher's help if needed." }
+          - { id: pause, text: "Hold the saying back for now." }
+          - { id: decide, text: "Share it with the reference only if the report says what the saying says." }
+          - { id: ask, text: "Ask the sender or a teacher for a collection and a number." }
+        orders:
+          - [pause, ask, open, decide]
+        why: "Holding back comes first. You need a collection and a number before you can open the place, and you must read it before you can compare."
+        hint: "Ask what each step needs from the one before it."
+      - type: case
+        id: outcomes
+        evidence: guided
+        prompt: Noor asks for a source. Choose what comes back and see what she can do.
+        branches:
+          - id: match
+            label: A collection and number, and the report says the same thing.
+            outcome: "If it is in al-Bukhari or Muslim, Noor can share it with the collection, number and narrator. From another collection, she first finds out what qualified scholars have said about its grading, and she does not present a weak or disputed report as reliably established."
+          - id: other
+            label: A collection and number, but the report says something else.
+            outcome: "The reference does not support the words. Noor does not pass the saying on with that reference, and can tell the sender kindly."
+          - id: none
+            label: Nobody can give a collection or number.
+            outcome: "Noor stops. She can say, \"I could not trace it,\" and not pass it on as words of Prophet Muhammad."
+
+  - id: repair
+    title: When to stop
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "I could not trace it" is an honest result. It does not say the words are false. It says you do not know. A teacher or scholar you trust may be able to take the search further. Whether a report is sound is for trained scholars to study, not for you to decide.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A poster says a well-known scholar taught that early risers learn faster, with no book named. Hamza asked two adults; neither knows where it comes from. What is fair?"
+        options:
+          - id: open
+            text: Say he could not trace it, and leave the name off if he mentions the idea.
+            correct: true
+            feedback: "Yes. He stops claiming that the scholar said it, without claiming the opposite."
+          - id: false
+            text: Say that the scholar never said it, since two adults could not find where.
+            feedback: "Two people not knowing does not show it was never said. It stays unknown."
+          - id: keep
+            text: Keep the name on it, since a well-known scholar could easily have said it.
+            feedback: "That something could have been said does not show that it was. A famous name is not a source."
+        reason:
+          prompt: Why does that fit what he found?
+          options:
+            - { id: know, text: "He has found no place to check, so he does not know either way.", correct: true, feedback: "Yes. His words match what he knows." }
+            - { id: adult, text: "Adults have the final say on whether a saying is true or not.", feedback: "Adults can help to search. Not knowing where it is from settles nothing." }
+            - { id: harm, text: "A saying about rising early is harmless, so the name can stay.", feedback: "Even a harmless idea should not be put in someone's mouth without a source." }
+        unsure: "What did Hamza find out, and what did he not find out?"
+        hint: "Ask what a search that found nothing can show."
+        retry:
+          prompt: "Another one. A message gives a collection and number for a saying. Lina cannot open the collection today. What can she honestly do?"
+          options:
+            - { id: later, text: "Say she has not checked it yet, and check before passing it on.", correct: true, feedback: "Yes. A number is a place to look, and she has not looked yet." }
+            - { id: num, text: "Pass it on now, because a saying with a number has been proved.", feedback: "A number can be copied wrongly or attached to other words. It helps only when someone reads the place." }
+            - { id: bin, text: "Tell everyone it is false, because she was not able to open it.", feedback: "Not being able to look today tells her nothing about the words." }
+
+recall:
+  - { id: hd-g07.u4.l16.r1, q: "What are the steps for checking a saying with no source?", a: "Hold it back, ask for a collection and number, open that place with help if needed, and compare. Share only if it matches, with the reference." }
+  - { id: hd-g07.u4.l16.r2, q: "What can you say when you cannot find where a saying comes from?", a: "I could not trace it. That does not prove it is false, and you do not pass it on as words of Prophet Muhammad." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write on four slips: hold it back, ask for collection and number, open and read, compare and decide. Shuffle and lay them in order. Under the row, draw two exits: "It matches: share with the reference" and "I could not trace it: stop".

@@ -1,0 +1,226 @@
+id: ih-g06.u8
+number: 8
+slug: unit-8
+title: A map that says how sure it is
+question: How do you show history on a map honestly?
+intro: |
+  A map can look very sure of itself. In this unit you learn to make one that tells the truth about what it knows. You write labels with a name, a date and a source. You make a key for what is certain, approximate and believed. You number places in order of time, and then you make and check your own map.
+lessons: [ih-g06.u8.l29, ih-g06.u8.l30, ih-g06.u8.l31, ih-g06.u8.l32]
+likely_error: "Drawing a line that looks exact but is a guess."
+repair: "Write sketch, not to scale. Mark guesses, draw them differently and say what you do not know."
+summary_points:
+  - "A history map label gives a name, a date, a source and how sure we can be."
+  - "A key can show what is certain, approximate or believed. Believed does not mean false; say who believes it."
+  - "Numbers and dates show order of time. They are not automatically the stops of one journey."
+  - "A sketch says it is a sketch and states its limits. It draws no border or road that no record gives."
+key_visual: ih-u8-map
+handout:
+  title: My dated, sourced map
+  task: |
+    Draw a key: filled circle for certain, dashed circle for approximate, diamond for believed. Place three or four places with north at the top. Beside each write name, date, source and one limit, and add a mark. Number them in order of time. Write "Sketch, not to scale" under the map. Draw no borders. Draw a line only if you can say what it shows.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g06.u8.inv
+  title: The draft map
+  minutes: 20
+  brief: "A museum corner wants a draft map about early Muslim history. It must be easy to read and honest about what it does not know. You make the draft."
+  steps:
+    - id: place
+      title: Place and label
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            Put north at the top of a page. Draw Makkah low in the middle. Put Madinah above it, to the north. Put al-Hudaybiyyah right beside Makkah. The Islam Museum's records of the Hijra and of the Treaty of al-Hudaybiyyah give these dates: Makkah, left in September 622; Madinah, moved into after reaching Quba, 622; al-Hudaybiyyah, agreement, March 628. The museum's record of the place al-Hudaybiyyah calls its point approximate.
+
+            Beside each point write a name, a date and a source. For the two Hijrah dates, write "the Islam Museum's record of the Hijra". For the agreement, write "the Islam Museum's record of the Treaty of al-Hudaybiyyah". Both use The Sealed Nectar, a modern biography.
+    - id: key
+      title: Add the key
+      minutes: 7
+      blocks:
+        - type: text
+          text: |
+            Draw a key with a filled circle for certain, a dashed circle for approximate and a diamond for believed. Mark each point for its position, and add a second mark for its date if it needs one. A claim can be believed and approximate: write both. Certain means the evidence is strong and it can be checked. Where people disagree, write "disputed". Where nobody knows, write "not known". Under the map write: Sketch, not to scale. Shows no borders.
+        - type: sort
+          id: marks
+          evidence: guided
+          prompt: Which mark does each claim need?
+          categories:
+            - { id: sure, label: Certain }
+            - { id: rough, label: Approximate }
+            - { id: held, label: Believed }
+          items:
+            - { id: a, text: "Where Makkah is today.", category: sure, feedback: "This can be checked today." }
+            - { id: b, text: "The position of al-Hudaybiyyah on your map.", category: rough, feedback: "The record says this position is not exact." }
+            - { id: c, text: "Allah helped Prophet Muhammad in the cave.", category: held, feedback: "Muslims believe this. It rests on faith, and the label says who holds it." }
+          hint: "Ask whether each can be checked, is rough, or is held in faith."
+    - id: check
+      title: Test a line
+      minutes: 5
+      blocks:
+        - type: choice
+          id: line
+          evidence: independent
+          prompt: "You want a line from Makkah to Madinah. No map of the exact path was given to you. What do you do?"
+          options:
+            - id: dashed
+              text: Draw it dashed and write that it shows order only, not the road.
+              correct: true
+              feedback: "Yes. The reader sees an order and is not told more than you know."
+            - id: solid
+              text: Draw it solid and straight, since a straight line is the simplest to read.
+              feedback: "A solid straight line looks like a known road. You do not have one."
+            - id: wind
+              text: Draw it with many bends, since real roads are usually not straight.
+              feedback: "Invented bends make a guess look measured."
+          unsure: "What would each line make a reader think you know?"
+          hint: "Match the look of the line to what you know."
+          retry:
+            prompt: "Another one. You want a circle to show where a fair was held, but your record gives only a rough point. What do you draw?"
+            options:
+              - { id: dash, text: "A dashed circle with the word approximate.", correct: true, feedback: "Yes. It shows the doubt." }
+              - { id: tiny, text: "A tiny solid dot with no word beside it.", feedback: "A tiny dot looks very exact." }
+              - { id: big, text: "A large solid circle with a firm outline.", feedback: "A firm outline looks like a known edge." }
+  product: "A draft sketch map with three labelled, dated and sourced points, a three-mark key and a note that it is not to scale."
+  self_check:
+    - "Each point has a name, a date and a source."
+    - "My key explains every mark I used."
+    - "The map says sketch, not to scale."
+    - "I drew no border or road that I do not know."
+  paper: "This whole task is done with pencil and paper. Draw the sorting task as three columns headed Certain, Approximate and Believed. The unit handout sets out the map task for printing."
+checks:
+  a:
+    id: ih-g06.u8.ca
+    title: Check A
+    items:
+      - id: ih-g06.u8.ca.1
+        goal: ih-g06.u8.o30
+        kind: recall
+        rationale: "Recall of the three marks from lesson 30."
+        type: choice
+        prompt: "In this course's map key, what does the word approximate mean?"
+        options:
+          - { id: rough, text: "Roughly right, but not exact.", correct: true, feedback: "Yes. The claim is near the mark, but the map does not promise more." }
+          - { id: faith, text: "Held to be true because of faith.", feedback: "That is what the believed mark is for." }
+          - { id: false, text: "Probably wrong, so do not use it.", feedback: "Approximate does not mean wrong. It means not exact." }
+        unsure: "Think about a point that is near the right spot."
+        hint: "Think about how exact the claim is."
+      - id: ih-g06.u8.ca.2
+        goal: ih-g06.u8.o31
+        kind: meaning
+        rationale: "Meaning of numbers on a dated map, from lesson 31."
+        type: choice
+        prompt: "A map numbers three dated places 1, 2 and 3 by their years. No line joins them. What do the numbers tell you?"
+        options:
+          - { id: time, text: "The order in time of the events at those places.", correct: true, feedback: "Yes. The numbers follow the years." }
+          - { id: trip, text: "The order in which one person walked between them.", feedback: "Nothing shows one person or one journey. The numbers follow the years." }
+          - { id: size, text: "The order of the places from biggest to smallest.", feedback: "Size is not what the numbers were based on. Read how they were chosen." }
+        unsure: "Read how the numbers were chosen."
+        hint: "Look at what the numbering was based on."
+      - id: ih-g06.u8.ca.3
+        goal: ih-g06.u8.o29
+        kind: source
+        show: "q:9:40"
+        rationale: "Source use from lesson 29: what the verse shown says and does not name."
+        type: choice
+        prompt: "Read the verse. A label says: Cave of Thawr, September 622. What is true about the label and the verse?"
+        options:
+          - { id: other, text: "The verse speaks of a cave, so the name and date need another source.", correct: true, feedback: "Yes. The English shown names no cave and gives no date." }
+          - { id: both, text: "The verse gives the cave and its name, so no other source is needed.", feedback: "Read the verse again. It says a cave, without naming it." }
+          - { id: none, text: "The verse says nothing about a cave, so the label has no basis at all.", feedback: "Read the verse again. It does speak of two who were in a cave." }
+        unsure: "Look in the verse for a name of a place and for a date."
+        hint: "Check each part of the label against the words shown."
+      - id: ih-g06.u8.ca.4
+        goal: ih-g06.u8.o32
+        kind: apply
+        rationale: "Application of lesson 32: checking a draft map."
+        type: sort
+        prompt: "A draft map of a park is checked. Which lines are ready, and which need mending?"
+        categories:
+          - { id: ready, label: Ready }
+          - { id: mend, label: Needs mending }
+        items:
+          - { id: a, text: "\"Oak tree. Planted 2001, says the sign beside it. Sign only, year not checked.\"", category: ready, feedback: "It has a name, date, source, how sure and a limit." }
+          - { id: b, text: "\"Old gate, built 1900.\"", category: mend, feedback: "There is no source, so nobody can check the year." }
+          - { id: c, text: "\"Sketch, not to scale\" under the map.", category: ready, feedback: "This tells readers not to measure from it." }
+          - { id: d, text: "A solid path through woods, with no survey, map or visit behind it.", category: mend, feedback: "It looks known but is a guess. Mark it or remove it." }
+        hint: "Ask: can a reader check it, and does it look surer than it is?"
+      - id: ih-g06.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error in a new setting."
+        type: choice
+        prompt: "A class map of a nature walk shows a stream as a neat blue line. The pupils saw the stream at two bridges only. What should they do?"
+        options:
+          - { id: mark, text: "Keep the two bridges solid and draw the stream between them dashed, marked as a guess.", correct: true, feedback: "Yes. What was seen stays clear, and the guess is shown as a guess." }
+          - { id: keep, text: "Keep the neat line, because water has to get from one bridge to the other somehow.", feedback: "Water does get there, but the path drawn was not seen. The line claims to know it." }
+          - { id: bends, text: "Add several bends to the line, because most streams do not flow in a straight path.", feedback: "The bends would be invented too, and they make the line look surveyed." }
+        unsure: "Which parts did the pupils see?"
+        hint: "Separate what was seen from what was filled in."
+  b:
+    id: ih-g06.u8.cb
+    title: Check B
+    items:
+      - id: ih-g06.u8.cb.1
+        goal: ih-g06.u8.o29
+        kind: recall
+        rationale: "Recall of the four parts of a label from lesson 29."
+        type: choice
+        prompt: "Which list gives the four parts of a history map label from this unit?"
+        options:
+          - { id: right, text: "Name, date, source, certainty.", correct: true, feedback: "Yes. Which place, when, from where and how sure." }
+          - { id: size, text: "Name, date, source, distance.", feedback: "Distance can be useful, but this list does not say how sure the reader can be." }
+          - { id: story, text: "Name, date, story, certainty.", feedback: "A story can help, but it does not say where the facts came from." }
+        unsure: "Think of the questions a friend might ask about a dot."
+        hint: "Think about which, when, and what else a reader needs to check."
+      - id: ih-g06.u8.cb.2
+        goal: ih-g06.u8.o30
+        kind: meaning
+        rationale: "Meaning of the believed mark, from lesson 30."
+        type: choice
+        prompt: "A label is marked believed. What is the mapmaker telling you?"
+        options:
+          - { id: held, text: "Some people hold this from faith or tradition, and the label should say who.", correct: true, feedback: "Yes. The mark names the kind of claim, without calling it false." }
+          - { id: false, text: "The mapmaker thinks this is untrue, but has put it on the map anyway.", feedback: "Believed is not a way of saying false." }
+          - { id: rough, text: "The place is in roughly the right spot, but the point is not exact.", feedback: "A rough position is what approximate is for." }
+        unsure: "Think about the difference between a rough spot and a claim of faith."
+        hint: "Ask what kind of claim the mark names."
+      - id: ih-g06.u8.cb.3
+        goal: ih-g06.u8.o31
+        kind: source
+        show: "h:bukhari-3934"
+        rationale: "Source use from lesson 31: where the Companions started the calendar."
+        type: choice
+        prompt: "Read the report. Which event does it give as the start the Companions chose?"
+        options:
+          - { id: arrive, text: "Prophet Muhammad's arrival in Madinah.", correct: true, feedback: "Yes. The report names the arrival." }
+          - { id: sent, text: "The day Prophet Muhammad was sent.", feedback: "The report names this as one they did not use." }
+          - { id: death, text: "The death of Prophet Muhammad.", feedback: "The report names this as one they did not use." }
+        unsure: "The report names three events and chooses one."
+        hint: "Notice which events the report sets aside."
+      - id: ih-g06.u8.cb.4
+        goal: ih-g06.u8.o32
+        kind: apply
+        rationale: "Application of lesson 32: stating a limit."
+        type: choice
+        prompt: "A label reads: Market hall, opened 1950, from a neighbour's memory. Nobody has checked the year. Which limit is honest to add?"
+        options:
+          - { id: mem, text: "This year comes from one person's memory and has not been checked.", correct: true, feedback: "Yes. It says where the year came from and what is still missing." }
+          - { id: sure, text: "This year is certain, because the neighbour has lived here a long time.", feedback: "A long memory can still be mistaken. A second source would help." }
+          - { id: wrong, text: "This year is false, because memory can never tell us about the past.", feedback: "Memory can tell us things. It needs saying where it came from, and checking if you can." }
+        unsure: "What has been checked, and what has not?"
+        hint: "A limit says what your source cannot promise."
+      - id: ih-g06.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, with a drawn edge instead of a path."
+        type: choice
+        prompt: "A pupil draws a firm outline round the area where an old fair was held. The only record gives one rough point. What is the best repair?"
+        options:
+          - { id: point, text: "Show one point marked approximate, and say the fair's edges are not known.", correct: true, feedback: "Yes. It keeps to what the record gives." }
+          - { id: thick, text: "Keep the outline and write fair inside it, so readers know what it was.", feedback: "A word helps, but the outline still claims an edge the record does not give." }
+          - { id: square, text: "Keep the outline but colour it lightly, so that it looks less firm.", feedback: "A pale area still looks like an area with edges. The record gives a point." }
+        unsure: "Does the record give a point or an area?"
+        hint: "Draw no more than the record gives."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
