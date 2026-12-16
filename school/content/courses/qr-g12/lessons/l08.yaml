@@ -13,7 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: verdict, term: verdict, plain: "a decision that one view is right and another wrong" }
   - { id: attribute, term: attribute, plain: "to say whose view or words something is" }
-sources: ["q:50:18", "q:2:83", "w:tafsir-al-tabari", "w:tafsir-al-qurtubi", "w:maarif-al-quran", "w:tafsir-al-saadi"]
+sources: ["q:50:18", "q:55:7-9", "w:tafsir-al-tabari", "w:tafsir-al-qurtubi", "w:maarif-al-quran"]
 
 steps:
   - id: open
@@ -47,18 +47,18 @@ steps:
           The question below is about what is recorded.
       - type: text
         text: |
-          Al-Tabari, al-Qurtubi and Ma'arif report a difference among early readers. Al-Hasan and Qatada held that every word is written. Ibn Abbas, and also Ikrimah, held that only words that earn reward or blame are written. Ma'arif adds that Ibn Kathir prefers "every word", and reports a view that reconciles the two.
+          Three works report a difference among early readers, with different names. Al-Tabari: al-Hasan and Qatada say every word is written; Ikrimah, only good and evil. Al-Qurtubi: Abu al-Jawza' and Mujahid say everything; Ikrimah, only what earns reward or blame. Ma'arif: al-Hasan and Qatada say every word; Ibn Abbas, only the sinful or rewardable. Separately, Ma'arif says Ibn Kathir prefers every word, and gives a reconciling report.
       - type: gloss
         term: verdict
       - type: gloss
         term: attribute
       - type: source
-        ref: "q:2:83"
+        ref: "q:55:7-9"
         teach_heading: Another difference
         teach: |
-          Within a covenant with the Children of Israel, the verse includes speaking kindly to people.
+          These verses say that God raised the sky and set the measure, so that people should not go beyond it, and should observe it strictly.
         applies: |
-          Al-Tabari takes the good speech as a particular good kind. Al-Sa'di widens it to all kind talk.
+          Al-Tabari, from Mujahid, reads the measure as justice. Al-Qurtubi also records that al-Hasan, Qatada and al-Dahhak meant a weighing scale.
       - type: text
         text: |
           A fair report has four moves: name the question, give each view with its owner, say what they share, and say what you leave open.
@@ -69,12 +69,12 @@ steps:
         title: "Every word, or some"
         source: "w:tafsir-al-tabari"
         text: |
-          Al-Tabari reports the two early views on what is written.
+          Al-Tabari gives al-Hasan and Qatada for every word, and Ikrimah for good and evil.
       - type: more
         title: "The same reports"
         source: "w:tafsir-al-qurtubi"
         text: |
-          Al-Qurtubi also reports both.
+          Al-Qurtubi names Abu al-Jawza' and Mujahid for everything, and Ikrimah for reward or blame.
       - type: figure
         asset: qr-g12-u2-two-views
       - type: example
@@ -82,7 +82,7 @@ steps:
         setup: "Farah rewrites her sentence."
         moves:
           - { label: Question, text: "On 50:18, which words are written?" }
-          - { label: Views, text: "Al-Hasan and Qatada: every word. Ibn Abbas: those that earn reward or blame. (Reported by al-Tabari and al-Qurtubi.)" }
+          - { label: Views, text: "Every word: al-Hasan and Qatada, in al-Tabari. Only what earns reward or blame: Ikrimah, in al-Qurtubi." }
           - { label: Shared, text: "Words matter, and there is one ready to observe them." }
           - { label: Open, text: "I do not decide between them here." }
       - type: more
@@ -100,18 +100,18 @@ steps:
         text: |
           Ma'arif says Ibn Kathir prefers that every word is written, and reports a view that reconciles the two.
       - type: more
-        title: "Kind talk, widely"
-        source: "w:tafsir-al-saadi"
+        title: "A literal scale, recorded"
+        source: "w:tafsir-al-qurtubi"
         text: |
-          On 2:83 al-Sa'di takes good speech to include all kind talk, including urging right and forbidding wrong.
+          On 55:7 al-Qurtubi gives several views of the measure: justice, a weighing scale, the Qur'an and the scale of the hereafter.
       - type: order
         id: order-report
         evidence: guided
-        prompt: "Order the moves of a fair report on 2:83."
+        prompt: "Order the moves of a fair report on the measure in 55:7."
         items:
-          - { id: q, text: "Name the question: how wide is the good speech asked for?" }
-          - { id: v, text: "Give al-Tabari's view and al-Sa'di's view, each with its name." }
-          - { id: s, text: "Say what they share: speech to people should be good." }
+          - { id: q, text: "Name the question: what is the measure?" }
+          - { id: v, text: "Give justice (al-Tabari, from Mujahid) and a scale (recorded by al-Qurtubi)." }
+          - { id: s, text: "Say what they share: neither allows cheating someone." }
           - { id: o, text: "Say what you leave open." }
         orders: [[q, v, s, o]]
         why: "A reader needs the question first, then the views with owners, then what joins them, then what remains."
@@ -138,10 +138,10 @@ steps:
         unsure: "Which view did he record, and which did he favour?"
         hint: "Check each report for who holds what."
         retry:
-          prompt: "Another one. On why the word read is repeated, al-Qurtubi says it is for emphasis; Ma'arif says first for Prophet Muhammad himself, then to convey to others. What do you write?"
+          prompt: "Another one. On why the word read is repeated, al-Qurtubi says it is for emphasis; Ma'arif says first for Prophet Muhammad himself, then to convey to others, and allows it may also be emphasis. What do you write?"
           options:
-            - { id: two, text: "Both explanations, each with its name, and no claim that one wins.", correct: true, feedback: "Yes. A reader sees both and who holds them." }
-            - { id: pick, text: "The longer one only, presented as what the commentators all say.", feedback: "That drops one view and claims an agreement that was not shown." }
+            - { id: two, text: "Both, each named, saying that they overlap.", correct: true, feedback: "Yes. Ma'arif adds an explanation without rejecting emphasis." }
+            - { id: pick, text: "That they flatly disagree, since one says emphasis and one does not.", feedback: "Ma'arif allows emphasis too, so this invents a clash." }
             - { id: blend, text: "A new mixture of the two, credited equally to both of the authors.", feedback: "Neither wrote your mixture, so neither should be credited with it." }
 
 recall:

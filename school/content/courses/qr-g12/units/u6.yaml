@@ -23,7 +23,7 @@ investigation:
   id: qr-g12.u6.inv
   title: One page on the good tree
   minutes: 30
-  brief: "Build a fair one-page account of two readings of the good tree in 14:24-25, ready to use in your essay."
+  brief: "Build a fair one-page account of the good tree in 14:24-25, keeping three questions apart, ready to use in your essay."
   steps:
     - id: notes
       title: Read the notes and sort them
@@ -36,21 +36,21 @@ investigation:
             A good word is compared to a good tree with a firm root, branches reaching into heaven and fruit at every season by its Lord's permission.
         - type: story
           text: |
-            Noor's notes: Al-Tabari and Ibn Kathir pass on from Ibn Abbas, and al-Sa'di holds, that the good word is the testimony that there is no god but God. Al-Sa'di takes the tree as the date palm, and al-Tabari prefers this because of a sound report. Al-Qurtubi and al-Tabari also record that the tree may be the believer.
+            Noor's notes: Al-Tabari and Ibn Kathir pass on from Ibn Abbas, and al-Sa'di holds, that the good word is the testimony that there is no god but God. Al-Sa'di takes the tree as the date palm. Al-Tabari prefers this to a tree in Paradise, because of a report from Ibn Umar: Prophet Muhammad spoke of a tree that is like a Muslim, and named the date palm (Sahih al-Bukhari 4698). Al-Tabari also cites a wording that asks which the good tree is. Reports in al-Tabari and al-Qurtubi say the tree pictures the believer.
         - type: sort
           id: note-sort
           evidence: guided
           prompt: Where does each point belong on the page?
           categories:
-            - { id: shared, label: About the good word }
-            - { id: palm, label: Tree as date palm }
-            - { id: believer, label: Tree as believer }
+            - { id: shared, label: What the good word is }
+            - { id: palm, label: Which tree is pictured }
+            - { id: believer, label: What the tree stands for }
           items:
             - { id: testimony, text: "The good word is the testimony of faith.", category: shared, feedback: "The notes give this about the word, before the question of the tree." }
             - { id: saadi, text: "Al-Sa'di takes the tree to be a date palm.", category: palm, feedback: "His reading." }
             - { id: sound, text: "Al-Tabari prefers it because of a sound report.", category: palm, feedback: "The reason given for the preference." }
-            - { id: person, text: "Reports say the tree may be the believer.", category: believer, feedback: "Al-Qurtubi and al-Tabari record these." }
-          hint: "Ask whether it is about the word or the tree."
+            - { id: person, text: "Reports say the tree pictures the believer.", category: believer, feedback: "Al-Qurtubi and al-Tabari record these." }
+          hint: "Ask whether it answers which word, which tree, or what the tree pictures."
     - id: weigh
       title: Weigh the support
       minutes: 8
@@ -58,22 +58,22 @@ investigation:
         - type: choice
           id: support
           evidence: guided
-          prompt: What can fairly be said about the support for the two readings of the tree?
+          prompt: Al-Tabari prefers the palm to a tree in Paradise. What does the report he relies on support?
           options:
-            - { id: reason, text: "A reason is given for al-Tabari preferring the palm.", correct: true, feedback: "Yes. The notes give that reason and do not say the other view was never held." }
-            - { id: none, text: "The believer reading has no support of any kind behind it.", feedback: "It is recorded in reports. Recorded is not the same as unsupported." }
-            - { id: proof, text: "The believer reading has been proved false by every commentator.", feedback: "Nothing in the notes says so." }
-          unsure: "What reason do the notes give, and for which view?"
+            - { id: reason, text: "It names the palm, as a likeness of a Muslim.", correct: true, feedback: "Yes. That wording does not name the verse; al-Tabari also cites one that asks about the good tree, so a reader can weigh both." }
+            - { id: none, text: "It shows that the tree cannot stand for a believer.", feedback: "The report compares the palm with a Muslim, so it goes with that picture." }
+            - { id: proof, text: "It proves that no one ever held another view about the tree.", feedback: "Al-Tabari himself records the view of a tree in Paradise." }
+          unsure: "What does the report say, and what step does the commentator add?"
           hint: "Keep to the notes."
         - type: choice
           id: open-point
           evidence: guided
           prompt: Which line honestly marks something Noor has not checked?
           options:
-            - { id: report, text: "I have not read the report al-Tabari relies on.", correct: true, feedback: "Yes. Her notes mention it but do not show it." }
+            - { id: report, text: "I have only a summary of the report, not its wording.", correct: true, feedback: "Yes. Her notes restate it but do not show the text." }
             - { id: verse, text: "I cannot know whether the verse mentions a tree.", feedback: "She can: the meaning of the verse is in front of her." }
             - { id: all, text: "Nothing in my notes can be trusted at all.", feedback: "She has named sources. The gap is one particular thing." }
-          unsure: "What do her notes mention without showing?"
+          unsure: "What does she have only in short form?"
           hint: "Look for something she only has by name."
     - id: page
       title: Write the page
@@ -88,19 +88,19 @@ investigation:
             - { label: Shared, text: "Do not wrong others past the right measure." }
         - type: teachback
           id: page-write
-          prompt: "Write about 100 words on the good tree: the verses in plain words, both readings with names, what they share, and one thing still open or unchecked."
+          prompt: "Write about 120 words on the good tree: the verses in plain words; the three questions with names; how al-Tabari's reason supports his preference, and what step links it to the verse; and one thing still open or unchecked."
           model: |
-            Verses 14:24-25 compare a good word to a firmly rooted tree that gives fruit at every season. Al-Sa'di takes the tree as the date palm, and al-Tabari prefers this, citing a sound report. Al-Qurtubi and al-Tabari also record that it may be the believer. Both readings keep the verses' picture of something rooted that bears fruit. I have not read the report al-Tabari relies on, and I would ask a teacher to show it to me.
+            Verses 14:24-25 compare a good word to a firmly rooted tree that gives fruit at every season. Al-Sa'di takes the word to be the testimony of faith and the tree to be the date palm. Al-Tabari prefers the palm to a tree in Paradise, relying on a report in which Prophet Muhammad likens a Muslim to it. Al-Bukhari's wording does not name the verse; another he cites asks about the good tree. Other reports say the tree pictures the believer. I have not checked how those who said Paradise argued for it.
           criteria:
-            - "Each reading has a holder or a recorder named."
-            - "What is shared is something both readings keep."
+            - "Each answer has a holder or a recorder named."
+            - "The reason for al-Tabari's preference is explained, with the step it takes."
             - "One open or unchecked thing is stated."
         - type: choice
           id: check-page
           evidence: independent
-          prompt: "A reader asks, \"So which is it?\" Which reply is best?"
+          prompt: "A reader asks, \"So which tree is it?\" Which reply is best?"
           options:
-            - { id: give, text: "Al-Tabari prefers the palm; another reading is recorded.", correct: true, feedback: "Yes. It answers with what is known and whose preference it is." }
+            - { id: give, text: "Al-Tabari prefers the palm; a tree in Paradise is also recorded.", correct: true, feedback: "Yes. It answers with what is known and whose preference it is." }
             - { id: mine, text: "It is whichever one you happen to like better today.", feedback: "That ignores the support you gathered." }
             - { id: fact, text: "It is certainly the palm, and no other view was ever put forward.", feedback: "Another view is recorded, so this is untrue." }
           unsure: "What can you say without dropping a view?"
@@ -111,9 +111,9 @@ investigation:
               - { id: not, text: "What I read does not show that either is mistaken.", correct: true, feedback: "Yes. A verdict would need support you do not have." }
               - { id: rude, text: "Because no view about any verse can ever be mistaken.", feedback: "Some views can be mistaken. You have not shown it for these." }
               - { id: fear, text: "Because taking a position is always impolite in study.", feedback: "Positions can be stated politely. The question is what supports them." }
-  product: "About 100 words on the two readings of the good tree, with names, a shared core and one open point."
+  product: "About 120 words on the good tree, with names, one explained reason and one open point."
   self_check:
-    - "Someone holding either reading would accept my account of it."
+    - "Someone holding another answer would accept my account of it."
     - "Preferences are written as preferences."
     - "I said what I have not checked."
   paper: "Write the four notes on slips, place them in three piles, then write the page by hand."
@@ -130,7 +130,7 @@ checks:
         prompt: "On 50:18, which view did al-Hasan and Qatada hold?"
         options:
           - { id: every, text: "Every word is written.", correct: true, feedback: "Yes. This is the wider view." }
-          - { id: some, text: "Only words earning reward or blame are written.", feedback: "That view is given from Ibn Abbas." }
+          - { id: some, text: "Only words earning reward or blame are written.", feedback: "Al-Tabari and al-Qurtubi give that view from Ikrimah, and Ma'arif from Ibn Abbas." }
           - { id: none, text: "Words are heard but none are written.", feedback: "No such view was given." }
         unsure: "Two views were given. Which names went with which?"
         hint: "Recall who was on each side."

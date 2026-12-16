@@ -11,7 +11,7 @@ lessons:
 - qr-g12.u3.l11
 - qr-g12.u3.l12
 likely_error: Thinking that kind speech means putting up with harm without telling anyone.
-repair: Choose what you say with care, and tell a trusted adult about harm. Asking for help is not backbiting.
+repair: Choose what you say with care, and tell a trusted adult about harm; if that adult does not help, tell another. Asking for help is not backbiting.
 summary_points:
 - Qur'an 33:70 asks for words straight to the point. Commentators explain the key word in more than one way.
 - A parable can be read in more than one way. Name who reads it how.
@@ -36,8 +36,7 @@ investigation:
     minutes: 7
     blocks:
     - type: story
-      text: 'The draft says: "1. Speak straight to the point. 2. Straight means an arrow. 3. A good word is a date
-        palm. 4. I think tone matters most. 5. All scholars say silence is always best."'
+      text: 'The draft says: "1. Speak straight to the point. 2. Straight means an arrow. 3. The good tree is a date palm. 4. I think tone matters most. 5. All scholars say silence is always best."'
     - type: sort
       id: layers
       evidence: guided
@@ -59,9 +58,9 @@ investigation:
         category: c
         feedback: Al-Qurtubi links the word to aim. The line needs his name.
       - id: three
-        text: A good word is a date palm.
+        text: The good tree is a date palm.
         category: c
-        feedback: The palm comes from commentators, including al-Sa'di. The verse says a goodly tree.
+        feedback: The palm comes from early authorities and commentators, including al-Sa'di. The verse says a goodly tree, and the good word is not the tree.
       - id: four
         text: I think tone matters most.
         category: m
@@ -103,14 +102,14 @@ investigation:
       - label: Comment
         text: 'My suggestion: wait before replying.'
       - label: Limit
-        text: Tell a trusted adult about threats or repeated insults.
+        text: If someone threatens, harms or frightens you, tell a trusted adult promptly; if that adult does not help, tell another. In immediate danger, contact local emergency services when safe. No proof is needed. Do not confront anyone or collect evidence if that is risky.
     - type: teachback
       id: guide
       prompt: Write two more entries for the guide, from different passages in this unit, each with verse, named
         commentator, comment and limit. Then say it aloud as a one-minute talk.
-      model: 'Verse: speak words straight to the point (Qur''an 33:70). Commentator: al-Sa''di includes gentle speech.
+      model: 'Verse: speak words straight to the point (Qur''an 33:70, Pickthall, 1930). Commentator: al-Sa''di includes gentle speech.
         Comment: I would correct a fact without an insult. Limit: this does not cover every hard case. Second entry:
-        do not backbite (49:12); al-Sa''di explains it as talk the person would dislike; I would leave a chat that
+        do not backbite (Qur''an 49:12, Pickthall, 1930); al-Sa''di explains it as true talk the person would dislike, and the report in Sahih Muslim 2589 calls untrue talk slander; I would leave a chat that
         turns on someone; reporting harm is different.'
       criteria:
       - Each entry has a reference with verse number and translator.
@@ -244,8 +243,8 @@ checks:
         correct: true
         feedback: Yes. Truth does not remove it.
       - id: lie
-        text: Saying of your brother something you know is untrue.
-        feedback: The explanation says even if true.
+        text: Saying of your brother something that is not true of him.
+        feedback: The report al-Sa'di draws on calls that slander. Backbiting is true talk he dislikes.
       - id: face
         text: Telling your brother a hard fact to his face.
         feedback: Backbiting concerns talk about a person who is away.
@@ -259,9 +258,9 @@ checks:
       prompt: Which example shows speech that is straight in the sense al-Sa'di explains?
       options:
       - id: near
-        text: '"I think it was Monday, but I have not checked."'
+        text: '"I checked the calendar and asked two people; I think it was Monday."'
         correct: true
-        feedback: Yes. It comes as near to correct as the speaker can.
+        feedback: Yes. The speaker checked, and says how near they could get.
       - id: bold
         text: '"It was Monday, and only a fool would doubt it."'
         feedback: It claims certainty and adds an insult.

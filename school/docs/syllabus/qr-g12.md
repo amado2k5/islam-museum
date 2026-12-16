@@ -15,7 +15,7 @@ about 20 minutes, core reading 250 to 400 words, a 30-minute investigation done 
 
 **Themes:** speech, justice, knowledge. **Commentaries** (read on quran.com on 16 December 2026, named in every
 statement drawn from them, nothing quoted): al-Tabari (d. 310 AH), al-Qurtubi (d. 671), Ibn Kathir (d. 774),
-and two modern Sunni works, al-Sa'di (d. 1956) and Muhammad Shafi's Ma'arif al-Qur'an (d. 1976). No commentator
+and two modern Sunni works, al-Sa'di (d. 1957) and Muhammad Shafi's Ma'arif al-Qur'an (d. 1976). No commentator
 tied to a modern political or militant movement is used.
 
 **Boundary.** No verse about fighting or punishment is taught; no verse is applied to a present-day political
@@ -42,7 +42,7 @@ Speech: 2:83, 14:24-25, 17:53, 31:19, 33:70-71, 41:33-34, 49:11-12, 50:18. Justi
 | 2 Commentary. **What does a commentary add?** | 5 | What did the classical commentators work from? | Name al-Tabari, al-Qurtubi, Ibn Kathir and their kind of material | 96:1-5 |
 | | 6 | What does a modern commentary add? | Compare al-Sa'di and Ma'arif with them | 2:83 |
 | | 7 | How do you cite a commentary honestly? | Write a reference with edition or site | 20:114 |
-| | 8 | When two commentators differ, what do you write? | Report both without a verdict | 2:83; 50:18 |
+| | 8 | When two commentators differ, what do you write? | Report both without a verdict | 55:7-9; 50:18 |
 | 3 Speech. **What does good speech look like?** | 9 | What does "speak straight" mean? | Compare explanations of one key word | 33:70-71 |
 | | 10 | How can a good word be like a tree? | Read the parable and two readings of it | 14:24-25 |
 | | 11 | How do you answer what hurts? | Apply 17:53 and 41:34 with limits; keep reporting harm separate | 17:53; 41:33-34 |
@@ -56,7 +56,7 @@ Speech: 2:83, 14:24-25, 17:53, 31:19, 33:70-71, 41:33-34, 49:11-12, 50:18. Justi
 | | 19 | What must you not claim? | 17:36 and checking | 17:36 |
 | | 20 | Why ask for more knowledge? | 20:114 and 35:28 and two readings | 20:114; 35:28; 58:11 |
 | 6 Comparing. **How do you weigh two readings?** | 21 | What is each reading's evidence? | List what each commentator rests on | 50:18 |
-| | 22 | Where do they agree? | Find the shared core | 55:7-9; 2:83 |
+| | 22 | Where do they agree? | Find the shared core | 55:7-9; 20:114 |
 | | 23 | What would a fair summary say? | Write one each holder would accept | 14:24-25; 60:8 |
 | | 24 | What should you leave open? | State an open question honestly | 16:43; 41:33 |
 | 7 A recitation portfolio. **How do you keep your own honest record?** | 25 | What goes in a portfolio? | Plan entries: passage, date, what you practised, who listened | 96:1-5 |

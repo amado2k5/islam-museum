@@ -105,17 +105,15 @@ investigation:
         text: Someone may say the notice is only a courtesy. I would still use one test for all.
     - type: teachback
       id: advice
-      prompt: 'Write about 200 words of advice to Hala: one point on trust, one on fairness, each with a reference
+      prompt: 'Write about 100 words of advice to Hala: one point on trust, one on fairness, each with a reference
         and a named commentator, your own comment, and the strongest objection.'
-      model: Qur'an 4:58 asks that deposits go back to their owners. Al-Sa'di counts office among trusts, so I suggest
-        the key and list be handed on when your term ends. Qur'an 5:8 asks that hatred not lead to injustice. Ma'arif
-        reads the danger there as hostility to others, so name every member who worked. You may say friends did
-        more. If the record shows it, say so and use the same record for everyone.
+      model: >-
+        Hala, the key and list are held for members. Qur'an 4:58 (Pickthall, 1930) says to restore deposits to their owners. Al-Sa'di (Taysir, on 4:58, quran.com, 16 December 2026) counts office among trusts, so I advise handing both on. Qur'an 5:8 (Pickthall, 1930) says hatred must not make you unjust. Ma'arif al-Qur'an (on 5:8, quran.com, same date) reads the danger as hostility to others; my step is to name everyone who worked. You may say friends did more. If the record shows it, say so, and judge all by that record.
       criteria:
-      - Each point has a verse reference and a named commentator.
+      - Each point has a verse reference, the translator and a named commentator with where it was read.
       - The advice is marked as mine, not the verse's.
       - The strongest objection is stated fairly and answered.
-  product: About 200 words of advice with two referenced points and one objection answered.
+  product: About 100 words of advice with two referenced points and one objection answered.
   self_check:
   - I wrote sura, verse and translator for each quotation of meaning.
   - Each explanation carries its commentator's name.
@@ -133,12 +131,12 @@ checks:
       kind: recall
       rationale: Recall of who prefers rulers, from lesson 13.
       type: choice
-      prompt: Which commentator prefers to read 4:58 as addressed to rulers?
+      prompt: Which commentator first prefers rulers for 4:58, then lets it take in all who hold a trust?
       options:
       - id: tab
         text: Al-Tabari.
         correct: true
-        feedback: Yes. It is his stated preference.
+        feedback: Yes. Both parts of the position are his.
       - id: qur
         text: Al-Qurtubi.
         feedback: Al-Qurtubi says it most evidently addresses everyone.
@@ -146,7 +144,7 @@ checks:
         text: Al-Sa'di.
         feedback: Al-Sa'di was used for what trusts include.
       unsure: One name went with rulers and another with everyone.
-      hint: Ask who narrowed the audience.
+      hint: Ask who began with rulers.
     - id: qr-g12.u4.ca.2
       goal: qr-g12.u4.o3
       kind: meaning
@@ -277,7 +275,7 @@ checks:
       prompt: Which statement keeps to what this verse says?
       options:
       - id: kind
-        text: Kindness to those who did not fight or expel you is allowed.
+        text: Kindness is allowed to those who did not fight you over religion or drive you from your homes.
         correct: true
         feedback: Yes. It keeps the condition and the permission.
       - id: cmd

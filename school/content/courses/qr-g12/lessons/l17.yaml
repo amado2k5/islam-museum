@@ -14,7 +14,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: iqra, term: iqra, plain: "the Arabic word at the start of 96:1, meaning read or recite" }
   - { id: qalam, term: qalam, plain: "the Arabic word for the pen in 96:4" }
-sources: ["q:96:1-5", "w:tafsir-al-qurtubi", "w:tafsir-al-tabari", "w:tafsir-al-saadi", "w:maarif-al-quran"]
+sources: ["q:96:1-5", "h:bukhari-3-g08", "w:tafsir-al-qurtubi", "w:tafsir-al-tabari", "w:tafsir-al-saadi", "w:maarif-al-quran"]
 
 steps:
   - id: open
@@ -50,7 +50,7 @@ steps:
         term: iqra
       - type: text
         text: |
-          Al-Qurtubi says that most commentators take these to be the first verses revealed, relying on a report from Aishah in al-Bukhari. He records other views and judges this one sound.
+          Al-Qurtubi says that most commentators take these to be the first verses revealed, relying on a report from Aishah in al-Bukhari (Sahih al-Bukhari 3). He records other views and judges this one sound.
 
           Al-Sa'di explains that Prophet Muhammad did not then know scripture, and that Jibril pressed him until he recited. Al-Tabari explains reading in the name of your Lord as mentioning your Lord.
       - type: gloss
@@ -77,6 +77,11 @@ steps:
         title: "Al-Tabari on reading and the pen"
         source: "w:tafsir-al-tabari"
         text: "Al-Tabari is a source for two points above: what reading in your Lord's name means, at 96:1, and the words of Qatada about the pen, at 96:4."
+      - type: more
+        title: "The report from Aishah"
+        source: "h:bukhari-3-g08"
+        text: >-
+          Sahih al-Bukhari 3, narrated by Aishah: revelation began with good dreams; later, in the cave of Hira, the angel came to Prophet Muhammad and asked him to read. Checked in the open hadith dataset, 16 December 2026.
       - type: figure
         asset: qr-g12-u5-four-moves
       - type: example

@@ -18,7 +18,7 @@ key_visual: qr-g12-u8-pathway
 handout:
   title: My pathway on one page
   task: |
-    Draw six boxes joined by arrows. In each write a verse reference and one line that starts "This comes here because". Under the boxes write the translation used, one open question and one thing to read next.
+    Draw six boxes joined by arrows. In each write a verse reference and one line that starts "This comes here because". Under the boxes write the translation used, one open question and one thing to read next. Then, for one check question, write two sentences on why the nearest wrong answer is wrong.
   needs: Paper and a pen.
 investigation:
   id: qr-g12.u8.inv
@@ -86,7 +86,7 @@ investigation:
           prompt: "Daniyal asks an AI assistant to write his essay and plans to hand it over as his own reading. What is best?"
           options:
             - { id: own, text: "Write it himself; check any help and say how he used it.", correct: true, feedback: "Yes. The claims stay his, and the reader knows about the help." }
-            - { id: copy, text: "Use it unchanged, since it reads smoothly and sounds right.", feedback: "Smooth text may include claims he never read." }
+            - { id: copy, text: "Rewrite it in his own words and leave the help unmentioned.", feedback: "New wording does not check the claims, and hides the help." }
             - { id: hide, text: "Change some words so that nobody can tell where it came from.", feedback: "Changed words still hide the source of the work." }
           unsure: "Whose reading is the essay meant to show?"
           hint: "Think about honesty and checking."
@@ -96,6 +96,62 @@ investigation:
               - { id: find, text: "Find and read it first, or leave it out.", correct: true, feedback: "Yes. A reference must be something he has actually checked." }
               - { id: cite, text: "Cite it, since the title sounds relevant.", feedback: "He cannot know it exists or says what is claimed." }
               - { id: maybe, text: "Cite it with a note that it may be real.", feedback: "A doubtful reference still should not stand as support." }
+    - id: full-model
+      title: A complete model to read
+      blocks:
+        - type: text
+          text: |
+            This is one complete pathway for the final exhibition, from a made-up learner. Read it after your own draft. Do not copy it: its choices are one reader's. It shows the stop list and reason for the order, the essay, the record, the talk and a revision.
+            Order: what to say (stops 1 and 2), how to answer (3 and 4), what not to say (5), why it matters (6).
+        - type: text
+          text: |
+            Stop 1: Qur'an 33:70-71. Al-Qurtubi, al-Jami li-ahkam al-Quran (Arabic): the key word is linked to an arrow aimed at its mark. Question: how do I aim when unsure?
+            Stop 2: 41:33. Ibn Kathir (abridged English): anyone who calls to good and practises it. Question: does my conduct match?
+            Stop 3: 17:53. Al-Tabari, Jami al-bayan (Arabic), from al-Hasan: do not answer in kind.
+            Stop 4: 41:34. Ma'arif al-Qur'an (English), from Ibn Abbas: patience, forbearance, pardon.
+            Stop 5: 49:11-12. Al-Sa'di, Taysir (Arabic): backbiting is saying what a brother dislikes, even if true.
+            Stop 6: 50:18. Ibn Kathir: no word is left out. Al-Tabari also gives Ikrimah: only good and evil.
+            All: Pickthall, 1930. Each commentary on its stop's verse, read on quran.com, 16 December 2026. Left open: what is written.
+        - type: text
+          text: |
+            What does it mean to speak well? I chose six passages, all in Pickthall's meaning of 1930. The choice and the order are mine; the Qur'an does not hand me this list. My path runs from what a speaker should say, to how to answer, to what should not be said, and ends with why any of it matters. I report one commentator's point at each stop and keep my own question beside it. I read these points through this course or through the works named on my stop list, in part, not whole. A reader who wants to check me should open the same verse in the same work and compare.
+        - type: text
+          text: |
+            I begin with 33:70-71, where believers are asked to keep their duty to God and speak words straight to the point, and a promise follows. Al-Qurtubi links the key word to aiming an arrow at its mark. I put this first because it gives a test for every later stop: is what I say true, and does it reach what it is about? It does not give a right to be harsh. A blunt line can miss its mark as badly as a flattering one, since aim is about what is true and fitting, not about force. When I am not sure of a fact, I try to check it first, and if I still cannot settle it, I say how sure I am.
+        - type: text
+          text: |
+            Next comes 41:33, which asks who is better in speech than one who calls people to God, does right and says he surrenders to Him. Pickthall writes of praying to the Lord, but the Arabic refers to inviting others. Commentators differ over whom it particularly concerns. Ibn Kathir reads it generally, for anyone who calls to good and practises it. I place it second because it ties speech to action. My own thought, which is not the verse's, is that a speaker who asks others for patience should be seen trying it. A talk that praises honesty while hiding what its speaker has not read would undo itself.
+        - type: text
+          text: |
+            The third and fourth stops concern answering. In 17:53 God's servants are to be told to speak what is kindlier. Al-Tabari reports from al-Hasan an example: not answering in kind. In 41:34 evil is to be repelled with what is better, so that an enemy may become like a close friend. Ma'arif al-Qur'an reports from Ibn Abbas patience when angry, forbearance and pardon. These stops need a limit that is my own: answering well is not keeping silent about harm. Someone threatened tells a trusted adult, and another if the first does not help. No proof is needed first, and nobody should confront a person or gather evidence if that puts them at risk. A kind reply and a request for help can go together.
+        - type: text
+          text: |
+            Fifth is 49:11-12, which turns to speech about people who cannot answer: mockery, insulting nicknames, suspicion, spying and backbiting. Al-Sa'di explains backbiting as saying of your brother what he dislikes, even if it is true; the report in Sahih Muslim 2589 calls an untrue statement slander. This stop answers a mistake I once made in an earlier draft, that truth alone makes talk fair. It also has a limit: telling a teacher that someone is at risk is seeking help, not backbiting. My question here is simple: would I say this if the person could hear me and answer? If not, I wait.
+        - type: text
+          text: |
+            I end with 50:18: no word is uttered without an observer ready. Commentators differ about what is written. Ibn Kathir says no word is left out, while al-Tabari also gives Ikrimah's view that only good and evil are written. I have not found a reason in my reading that obliges me to drop the second report, though Ibn Kathir gives one for the first, the general wording. I leave it open. Either way, the passage gives me a reason to think before speaking, which is where the path began.
+        - type: text
+          text: |
+            A careful reader might object that the path should start with harm, at 49:11-12, because damage matters most. I see the force of that. I keep the positive command first so that restraint has something to serve. What I leave out matters too: 2:83 and 31:19 are about speech and are not here, and my six passages are not all there is. If you follow this path, open the works yourself, check my reports, and change the order where your reasons are better than mine.
+        - type: text
+          text: |
+            Fictional record (the learner is made up):
+            3 March: 33:70-71, read three times with the page open; looked twice. Who listened: nobody.
+            7 March: 17:53, read twice. Who listened: aunt. She said she enjoyed it; she is not a teacher.
+            14 March: 33:70-71, read to a class teacher, with aunt present. Teacher said to work on one place in verse 71.
+            21 March: missed. No session.
+            28 March: 33:70-71 again. Not yet rechecked by the teacher.
+        - type: text
+          text: |
+            Talk outline, three minutes:
+            0:00 Theme, six stops, Pickthall 1930, my choice.
+            0:30 Stop 1, 33:70-71: al-Qurtubi's arrow, my question.
+            1:15 Stops 3 and 4: not answering in kind; the safety limit.
+            2:00 The other view: start with harm. Why I did not.
+            2:30 What stays open on 50:18, and where to read more.
+        - type: text
+          text: |
+            Challenge and revision (fictional). A listener asked: "Does Ibn Kathir's preference settle 50:18?" I had written that all words are certainly written. Changed: stop 6 and the last paragraph now report both views and Ibn Kathir's reason. Why: a preference is not a settlement. AI help: none. Checked: each stop against the work named.
   product: "An outline with two reason lines, the strongest other view and one change note."
   self_check:
     - "I kept the verse, the commentator and my own words apart."
@@ -128,8 +184,8 @@ checks:
         prompt: "What is a reading pathway, as used here?"
         options:
           - { id: path, text: "Chosen verses in a chosen order, with reasons.", correct: true, feedback: "Yes, and the choice is the curator's." }
-          - { id: all, text: "Every verse on a theme, in the order of the surahs.", feedback: "A pathway is a selection, and order can follow other principles." }
-          - { id: list, text: "Verses a learner likes, set down as they were found.", feedback: "Without an order and reasons it is only a list." }
+          - { id: all, text: "The verses a commentator groups on a theme, in the commentator's order.", feedback: "Here the curator chooses and orders; a commentator did not order your path." }
+          - { id: list, text: "Chosen verses on one theme, listed by surah number with no reasons.", feedback: "Surah order can be a principle, but without reasons a reader cannot follow the path." }
         unsure: "What makes a list into a path?"
         hint: "Look for choice, order and reason."
       - id: qr-g12.u8.ca.3
@@ -153,8 +209,8 @@ checks:
         prompt: "Amira's talk has time for only part of her eight cards. What should she do?"
         options:
           - { id: two, text: "Explain two or three, and offer the rest.", correct: true, feedback: "Yes. Listeners can follow and look further." }
-          - { id: race, text: "Read all eight as fast as she can manage.", feedback: "Listeners cannot take it in." }
-          - { id: cut, text: "Drop every reference to save the time.", feedback: "Then nobody can check what she says." }
+          - { id: race, text: "Explain all eight briefly, one sentence each, without references.", feedback: "It covers more, but listeners can neither follow nor check it." }
+          - { id: cut, text: "Explain two, and leave out that six more exist.", feedback: "Listeners should know the path is longer, and where to read the rest." }
         unsure: "What helps the listener most?"
         hint: "Weigh clarity against coverage."
       - id: qr-g12.u8.ca.5
@@ -218,7 +274,7 @@ checks:
         prompt: "Sofia cannot finish \"This comes here because\" for one stop. What should she do?"
         options:
           - { id: move, text: "Move it, or take it off the path.", correct: true, feedback: "Yes. Every stop needs a place and a reason." }
-          - { id: keep, text: "Keep it and hope no one asks.", feedback: "A reader may well ask." }
+          - { id: keep, text: "Keep it, and give its own wording as the reason.", feedback: "A liked verse may stay, but the reader is owed a reason." }
           - { id: borrow, text: "Say a commentator placed it there.", feedback: "No commentator ordered her pathway." }
         unsure: "What does an unfinished sentence tell her?"
         hint: "Test the stop against its purpose."
@@ -230,8 +286,8 @@ checks:
         prompt: "A study group's pathway puts 17:36 first. A member asks why. What answer helps most?"
         options:
           - { id: reason, text: "We start with care in claims; that is our choice.", correct: true, feedback: "Yes. It gives a reason and owns the choice." }
-          - { id: fact, text: "Because every reading of a theme must begin there.", feedback: "Nothing shows that. It is the group's decision." }
-          - { id: none, text: "No reason is needed, as the verse speaks itself.", feedback: "The order is the group's, so it can be explained." }
+          - { id: fact, text: "Because it speaks of knowledge, so it belongs first.", feedback: "Belonging to a theme does not show why it comes first." }
+          - { id: none, text: "Because a commentator says it is about checking claims.", feedback: "A commentator explains the verse, not your group's order." }
         unsure: "Whose decision was the order?"
         hint: "Look for an answer that gives a reason without overclaiming."
 updated: "2026-12-16"

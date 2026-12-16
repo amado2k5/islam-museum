@@ -14,7 +14,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: core, term: shared core, plain: "what both readings would accept, stated no more widely than that" }
   - { id: mizan, term: mizan, plain: "Arabic for balance, translated as measure in 55:7" }
-sources: ["q:55:7-9", "q:2:83", "w:tafsir-al-qurtubi", "w:tafsir-al-tabari", "w:tafsir-al-saadi", "w:tafsir-ibn-kathir-abridged"]
+sources: ["q:55:7-9", "q:20:114", "w:tafsir-al-qurtubi", "w:tafsir-al-tabari", "w:tafsir-al-saadi", "w:tafsir-ibn-kathir-abridged"]
 
 steps:
   - id: open
@@ -55,13 +55,13 @@ steps:
         text: |
           This lesson's step is to name the shared core: on either reading, do not wrong another person by going past the right measure. The difference stays: one reading is wider than the other.
       - type: source
-        ref: "q:2:83"
-        teach_heading: Kind speech
+        ref: "q:20:114"
+        teach_heading: Do not hasten
         teach: |
-          This verse recalls a covenant with the Children of Israel. Among its commands is to speak kindly to people.
+          This verse tells Prophet Muhammad not to hasten with the Qur'an before its revelation to him is complete, and to ask for more knowledge.
       - type: text
         text: |
-          Al-Tabari prefers a reading of the key word that means the good kind of speech in particular. Al-Sa'di takes it widely, as all kind talk, including urging what is right and warning against wrong. Shared core: speech to people should be good.
+          Ibn Kathir says: do not recite along before the revelation ends. Al-Tabari, from Mujahid and Qatada: do not pass it on before its meaning has been made clear to you. Shared core: he is told not to rush ahead with what is being revealed.
       - type: more
         title: "Al-Tabari on weighing"
         source: "w:tafsir-al-tabari"
@@ -69,7 +69,7 @@ steps:
       - type: more
         title: "Al-Qurtubi's other views"
         source: "w:tafsir-al-qurtubi"
-        text: "For the balance, al-Qurtubi records a literal scale, the Qur'an, or the scale of the hereafter. On 2:83 he reports an early gloss: answer people as you would wish to be answered."
+        text: "For the balance, al-Qurtubi records a literal scale, the Qur'an, or the scale of the hereafter. "
       - type: more
         title: "Al-Sa'di on the balance"
         source: "w:tafsir-al-saadi"
@@ -124,12 +124,12 @@ steps:
       - type: choice
         id: transfer
         evidence: independent
-        prompt: "Which sentence gives the shared core of the two readings of kind speech in 2:83?"
+        prompt: "Which sentence gives the shared core of the two readings of the haste in 20:114?"
         options:
-          - { id: good, text: "What we say to people should be good.", correct: true, feedback: "Yes. Both al-Tabari's narrower reading and al-Sa'di's wider one include this." }
-          - { id: urge, text: "Kind speech must include urging others to do what is right.", feedback: "This belongs to al-Sa'di's wider reading. It is not shown to be shared." }
-          - { id: one, text: "Only one particular kind of saying counts as good speech.", feedback: "This narrows the matter more than the wider reading would accept." }
-          - { id: flat, text: "Whatever pleases the listener counts as good speech.", feedback: "Neither reading, as given, says that pleasing people is the test." }
+          - { id: good, text: "He is not to rush ahead with what is being revealed.", correct: true, feedback: "Yes. Reciting early and passing on early are both rushing ahead." }
+          - { id: urge, text: "He must not recite any of it until the whole Qur'an is complete.", feedback: "Neither reading was reported to say this. It goes beyond both." }
+          - { id: one, text: "He must not teach it until its meaning has been made clear.", feedback: "This is al-Tabari's reading alone, so it is not the shared part." }
+          - { id: flat, text: "He must not say the words while they are still being revealed.", feedback: "This is Ibn Kathir's reading alone, so it is not the shared part." }
         reason:
           prompt: How can you test a proposed shared core?
           options:
@@ -137,7 +137,7 @@ steps:
             - { id: short, text: "Ask whether it is the shortest sentence.", feedback: "A short sentence can still take one side." }
             - { id: like, text: "Ask whether you agree with it yourself.", feedback: "Your agreement does not show what the two commentators share." }
         unsure: "Remove what only one commentator adds. What is left?"
-        hint: "Check each sentence against the narrower reading and the wider one."
+        hint: "Check each sentence against both readings."
         retry:
           prompt: "Another one. One reader says a saying about patience means patience in study. Another says it means patience in every task, study included. Which is the shared core?"
           options:
@@ -147,7 +147,7 @@ steps:
 
 recall:
   - { id: qr-g12.u6.l22.r1, q: "What does al-Qurtubi say overstepping the measure means on each reading?", a: "Oppression if the balance is justice; giving short weight if it is a scale." }
-  - { id: qr-g12.u6.l22.r2, q: "How do al-Tabari and al-Sa'di differ on kind speech in 2:83?", a: "Al-Tabari prefers the good kind of speech in particular; al-Sa'di takes it to cover all kind talk, including urging right and warning against wrong." }
+  - { id: qr-g12.u6.l22.r2, q: "How do Ibn Kathir and al-Tabari differ on the haste in 20:114?", a: "Ibn Kathir: not reciting along before the revelation ends. Al-Tabari: not passing it on before its meaning is clear." }
 
 paper:
   title: Without a screen

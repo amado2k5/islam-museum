@@ -14,7 +14,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: evidence, term: evidence, plain: "what a view rests on, which someone else can look at" }
   - { id: authority, term: early authority, plain: "a respected scholar of the first generations whose explanation is passed on" }
-sources: ["q:50:18", "w:tafsir-al-tabari", "w:tafsir-al-qurtubi", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran"]
+sources: ["q:50:18", "h:tirmidhi-2319", "w:tafsir-al-tabari", "w:tafsir-al-qurtubi", "w:tafsir-ibn-kathir-abridged", "w:maarif-al-quran"]
 
 steps:
   - id: open
@@ -48,16 +48,16 @@ steps:
           The explanations below discuss what happens to the words. The lesson studies them to help you speak with care, not to make you afraid.
       - type: text
         text: |
-          Ibn Kathir and al-Tabari set the verse within a passage about God's nearness and two recording angels. Al-Hasan and Qatada, early scholars, held that every word is written. Ibn Abbas held that what is written is what earns reward or blame. Al-Tabari, al-Qurtubi and Ma'arif al-Qur'an pass on this difference.
+          Ibn Kathir and al-Tabari set the verse within a passage about God's nearness and two recording angels. Al-Tabari gives al-Hasan and Qatada for every word, and Ikrimah for good and evil only. Al-Qurtubi gives Abu al-Jawza' and Mujahid for everything, and Ikrimah for reward or blame. Ma'arif al-Qur'an gives al-Hasan and Qatada for every word, and Ibn Abbas for reward or blame.
       - type: gloss
         term: evidence
       - type: gloss
         term: authority
       - type: text
         text: |
-          Ibn Kathir says that no word is left out, and Ma'arif al-Qur'an reports that he prefers this. It also reports a view that brings the two together.
+          Ibn Kathir says that no word is left out, giving al-Hasan and Qatada and calling this the apparent meaning. Ma'arif says he prefers it because the verse's words are general. It also gives a report that brings the two views together: every word is written first, and later only what earns reward or blame is kept.
 
-          Ibn Kathir and Ma'arif al-Qur'an cite a report that a person may say a word, not knowing its weight, which brings God's pleasure or anger.
+          Ibn Kathir and Ma'arif al-Qur'an cite a report from Bilal ibn al-Harith (al-Tirmidhi 2319) that a person may say a word, not knowing its weight, which brings God's pleasure or anger.
 
           This lesson's own observation: the verse's "no word" speaks of the observer's presence. The meaning shown does not itself mention writing.
       - type: more
@@ -67,7 +67,7 @@ steps:
       - type: more
         title: "Al-Qurtubi on the difference"
         source: "w:tafsir-al-qurtubi"
-        text: "Al-Qurtubi explains the two words in the same way and passes on both readings of what is written."
+        text: "Al-Qurtubi discusses the two words for the observer and passes on both readings of what is written."
       - type: more
         title: "Ibn Kathir on every word"
         source: "w:tafsir-ibn-kathir-abridged"
@@ -76,13 +76,18 @@ steps:
         title: "Ma'arif al-Qur'an on his preference"
         source: "w:maarif-al-quran"
         text: "Ma'arif al-Qur'an, by Muhammad Shafi, says Ibn Kathir prefers the wider reading and reports a way of joining the two."
+      - type: more
+        title: "The report on a weighty word"
+        source: "h:tirmidhi-2319"
+        text: >-
+          Al-Tirmidhi 2319, narrated by Bilal ibn al-Harith: a word pleasing or angering Allah may reach further than its speaker realises. The course met it in Ibn Kathir and Ma'arif and checked it in the open hadith dataset, 16 December 2026.
       - type: figure
         asset: qr-g12-u6-weighing-table
       - type: example
         title: A worked example
         setup: "Layla lists the support for her view."
         moves:
-          - { label: Who holds it, text: "Al-Hasan and Qatada; Ibn Kathir." }
+          - { label: Who holds it, text: "Al-Hasan and Qatada (in al-Tabari); Ibn Kathir prefers it." }
           - { label: Wording I noticed, text: "The verse says no word. This is my observation." }
           - { label: Still to ask, text: "Does the observer's presence mean each word is written?" }
 
@@ -100,7 +105,7 @@ steps:
           - { id: own, label: A reader's observation }
         items:
           - { id: hasan, text: "Al-Hasan held that every word is written.", category: early, feedback: "A named early scholar's explanation." }
-          - { id: abbas, text: "Ibn Abbas held that what earns reward or blame is written.", category: early, feedback: "The other view also has a named early scholar behind it." }
+          - { id: abbas, text: "Ibn Abbas, as Ma'arif reports, held that what earns reward or blame is written.", category: early, feedback: "The other view also has a named early scholar behind it." }
           - { id: weight, text: "A person may say a word without knowing its weight.", category: report, feedback: "Ibn Kathir and Ma'arif al-Qur'an cite this. It shows that words matter." }
           - { id: none, text: "I see that the meaning shown does not mention writing.", category: own, feedback: "This is something a reader notices in the wording." }
         hint: "Ask whether it comes from a named scholar, a cited report or your own eyes."
@@ -113,7 +118,7 @@ steps:
         text: |
           Layla may think the report about a weighty word settles the question. It shows that a word can matter greatly. Read on its own terms, it does not say whether every small word is written.
 
-          Write that limit down. A useful list says what each piece of support can show, and also what it cannot show.
+          Write that limit down, and write why Ibn Kathir's appeal to the general words is an argument, not only a name. A useful list says what each piece of support can show, and what it cannot.
 
   - id: transfer
     title: Try somewhere new
@@ -130,7 +135,7 @@ steps:
         reason:
           prompt: Why is it fair to say both have support?
           options:
-            - { id: named, text: "Each is traced to named early scholars.", correct: true, feedback: "Yes. A reader can see that neither view was invented by the students." }
+            - { id: named, text: "Each is traced to named early scholars in works you can open.", correct: true, feedback: "Yes. A reader can see that neither view was invented by the students." }
             - { id: equal, text: "All views on a verse are equally strong.", feedback: "That is a much larger claim. Some views may be better supported than others." }
             - { id: kind, text: "It keeps the two students from arguing.", feedback: "Peace is welcome, but the reason here is what the commentaries record." }
         unsure: "Look for the names given for each view."
@@ -143,7 +148,7 @@ steps:
             - { id: unknown, text: "Nobody can say what any commentator prefers about it.", feedback: "Ma'arif al-Qur'an says which view Ibn Kathir prefers." }
 
 recall:
-  - { id: qr-g12.u6.l21.r1, q: "What are the two readings of what is written, on 50:18?", a: "Every word (al-Hasan and Qatada), or what earns reward or blame (Ibn Abbas)." }
+  - { id: qr-g12.u6.l21.r1, q: "What are the two readings of what is written, on 50:18?", a: "Every word (al-Hasan and Qatada), or what earns reward or blame (Ibn Abbas in Ma'arif; al-Tabari names Ikrimah for good and evil)." }
   - { id: qr-g12.u6.l21.r2, q: "What does the report cited by Ibn Kathir and Ma'arif al-Qur'an show?", a: "That a word may carry great weight that its speaker does not realise." }
 
 paper:

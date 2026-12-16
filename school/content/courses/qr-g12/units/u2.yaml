@@ -17,7 +17,7 @@ key_visual: qr-g12-u2-commentators
 handout:
   title: One verse, two commentators
   task: |
-    Take 2:83. Write the verse in your own words in one line. Add al-Tabari's point and al-Sa'di's point, each named. Write a full reference for each, marking any details you invented for practice. End with one line on what you leave open.
+    Take 2:83. Write the verse in your own words in one line. Add one point from al-Tabari and one from al-Sa'di, each named. Then, for one check question, write two sentences on why the nearest wrong answer is wrong. Write a full reference for each, marking any details you invented for practice. End with one line on what you leave open.
   needs: Paper and a pen.
 investigation:
   id: qr-g12.u2.inv
@@ -59,8 +59,8 @@ investigation:
           prompt: "Lina's note reads only \"Ibn Kathir\". She read an abridged English version on a site called Verse Desk, a made-up name. What should she add?"
           options:
             - { id: full, text: "Title, that it is abridged English, the verse, the site and address, and the date read.", correct: true, feedback: "Yes. A reader can find the same words and knows which version." }
-            - { id: yr, text: "The year of the author's death, which shows that the work is old and trusted.", feedback: "That may be interesting, but it leads nobody to the passage." }
-            - { id: said, text: "A line saying that scholars everywhere, in every age, have agreed with this one explanation of the verse.", feedback: "That is an unsupported claim and locates nothing." }
+            - { id: yr, text: "The title, the verse and the year the author died, so the work is identified.", feedback: "It names the work and place, but not the abridged version, the site or the date read." }
+            - { id: said, text: "The title, the verse and the site name, leaving the version out because it is the same work.", feedback: "An abridged English version may differ from the full Arabic work, so it must be said." }
           unsure: "What would a stranger need in order to open the same entry?"
           hint: "Think of finding, and of which version."
     - id: report
@@ -72,7 +72,7 @@ investigation:
           teach: "No word is uttered without an observer ready with the person."
         - type: text
           text: |
-            Lina's last note says: "Al-Tabari, al-Qurtubi and Ma'arif report two views. Al-Hasan and Qatada: every word is written. Ibn Abbas: only what earns reward or blame."
+            Lina's last note says: "Al-Tabari: al-Hasan and Qatada say every word is written; Ikrimah, only good and evil. Ma'arif: Ibn Abbas says only what earns reward or blame."
         - type: choice
           id: which-report
           evidence: independent
@@ -80,7 +80,7 @@ investigation:
           options:
             - { id: fair, text: "Early readers differed on whether every word is written or only some.", correct: true, feedback: "Yes. It states the question and leaves both views standing." }
             - { id: verse, text: "The verse states that only words with reward or blame are written.", feedback: "That is one view, and the verse does not say it in those words." }
-            - { id: agree, text: "All three commentators teach that each word of every kind is written.", feedback: "They report a difference; this turns it into agreement." }
+            - { id: agree, text: "Al-Tabari and Ma'arif both teach that each word of every kind is written.", feedback: "They report a difference; this turns it into agreement." }
           unsure: "Does the verse itself settle which words are written?"
           hint: "Separate what the verse says from what the views say."
           retry:
@@ -93,7 +93,7 @@ investigation:
           id: four-moves
           prompt: "Write the report on 50:18 in the four moves: question, views with owners, what they share, what you leave open."
           model: |
-            Which words are written? Al-Hasan and Qatada say every word; Ibn Abbas says only what earns reward or blame (reported by al-Tabari, al-Qurtubi and Ma'arif). Both take words to matter and to be observed. I leave open which view is right.
+            Which words are written? Al-Hasan and Qatada say every word (in al-Tabari); Ibn Abbas, only what earns reward or blame (in Ma'arif). Both take words to matter and to be observed. I leave open which view is right.
           criteria:
             - "Each view has an owner."
             - "What the views share is stated."
@@ -130,8 +130,8 @@ checks:
         prompt: "Why does a reference say which version of a commentary you read?"
         options:
           - { id: differ, text: "A shortened or translated form may differ from the full work.", correct: true, feedback: "Yes. A reader needs to know what you actually saw." }
-          - { id: long, text: "A longer reference always shows a reader that the study was done with care.", feedback: "Length is not the point." }
-          - { id: fame, text: "A version tells the reader how well known the author is.", feedback: "It says nothing about fame." }
+          - { id: long, text: "A translation or abridgement changes the author, so it must be named.", feedback: "The author is the same; what may differ is how much of the text you saw." }
+          - { id: fame, text: "Only a printed version has page numbers, so it shows which was used.", feedback: "Page numbers help, but the point is that the content may differ." }
         unsure: "Think of the abridged English form of a long work."
         hint: "Ask what two readers of the same author might not share."
       - id: qr-g12.u2.ca.3
@@ -154,9 +154,9 @@ checks:
         type: choice
         prompt: "A learner read al-Tabari and al-Sa'di on 2:83 only. What may she write?"
         options:
-          - { id: here, text: "On this verse, al-Sa'di gives a wider scope than al-Tabari.", correct: true, feedback: "Yes. It is limited to the verse and the two she read." }
-          - { id: all, text: "Modern writers always give a much wider scope than the older writers do.", feedback: "Two passages cannot support always." }
-          - { id: first, text: "No one before al-Sa'di had ever taken the speech widely.", feedback: "She has not read enough to know that." }
+          - { id: here, text: "Al-Sa'di lists kinds of good speech; al-Tabari also discusses its reading.", correct: true, feedback: "Yes. It says what each entry does without inventing a clash between them." }
+          - { id: all, text: "Al-Tabari limits the speech more narrowly than al-Sa'di does.", feedback: "His entry also records wide explanations, so a narrow view is not shown." }
+          - { id: first, text: "Al-Sa'di was the first to include urging right in good speech.", feedback: "Al-Tabari's entry already records that explanation, from Sufyan al-Thawri." }
         unsure: "How much did she read, and how far does each claim reach?"
         hint: "Look for words that reach beyond her two passages."
       - id: qr-g12.u2.ca.5
@@ -185,7 +185,7 @@ checks:
           - { id: two, text: "Al-Sa'di and Ma'arif al-Qur'an.", correct: true, feedback: "Yes. Both belong to the twentieth century." }
           - { id: old, text: "Al-Qurtubi and Ibn Kathir.", feedback: "These are two of the classical works." }
           - { id: mix, text: "Al-Tabari and Ma'arif al-Qur'an.", feedback: "Al-Tabari is classical." }
-        unsure: "Think of the authors who died in 1956 and 1976."
+        unsure: "Think of the authors who died in 1957 and 1976."
         hint: "Look for dates near our own."
       - id: qr-g12.u2.cb.2
         goal: qr-g12.u2.o4
@@ -219,9 +219,9 @@ checks:
         type: choice
         prompt: "Rui read al-Qurtubi's entry on 96:1 in Arabic on a made-up site called Study Shelf. Which reference serves a reader best?"
         options:
-          - { id: full, text: "Al-Qurtubi, commentary, Arabic, on 96:1; Study Shelf, address, read 9 May.", correct: true, feedback: "Yes. Author, work, language, verse, place and date are there." }
-          - { id: thin, text: "Al-Qurtubi, the very well-known commentary, which anyone at all can easily find online.", feedback: "This gives no verse, place or date." }
-          - { id: verse, text: "The verse 96:1, as explained by the scholars in their commentaries.", feedback: "It names no commentary at all." }
+          - { id: full, text: "Al-Qurtubi, commentary, Arabic, on 96:1; Study Shelf, page 'Surah 96', read 9 May 2026.", correct: true, feedback: "Yes. Author, work, language, verse, place and date are there." }
+          - { id: thin, text: "Al-Qurtubi, commentary, on 96:1; read on Study Shelf.", feedback: "Close, but it omits the language and the date read, so the reader cannot tell what was seen or when." }
+          - { id: verse, text: "Al-Qurtubi, al-Jami li-ahkam al-Quran, Arabic, read 9 May 2026.", feedback: "A full title is good, but with no verse the entry cannot be found." }
         unsure: "Could someone open the very entry he read?"
         hint: "Try to follow each reference as a stranger."
       - id: qr-g12.u2.cb.5

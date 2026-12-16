@@ -4,20 +4,20 @@ minutes: 90
 intro: |
   This is the last piece of the course. You choose one theme and lay out six to eight verses as a path another reader could follow, each with the translation named, one commentator's point with the work and verse, your question and what is left open. You add your own recitation record, write an essay of about 700 to 1,000 words, give a three-minute talk and revise once.
 
-  Take several sittings; 90 minutes is a minimum. Use only commentator points you have read in this course or opened yourself. Nobody collects your work. It is worth asking a teacher you trust to read it, and to listen to your recitation.
+  Plan for about five hours over several sittings. Unit 8's investigation ends with a complete model to read. Use only commentator points you have read in this course or opened yourself. Nobody collects your work. It is worth asking a teacher you trust to read it, and to listen to your recitation; if you are under 18, only with a parent or carer's agreement and never in secret.
 steps:
   - title: Choose a theme and verses.
-    text: "Pick one theme card and six to eight verses. Write one line on why each belongs and why in that order. About 15 minutes."
+    text: "Pick one theme card and six to eight verses. Write one line on why each belongs and why in that order. About 40 minutes."
   - title: Add the layers.
-    text: "For each stop: the verse in your words, the translator, one commentator's point with the work and verse, your question, and what you leave open. About 30 minutes."
+    text: "For each stop: the verse in your words, the translator, one commentator's point with the work and verse, your question, and what you leave open. About two hours."
   - title: Keep your recitation record.
-    text: "List what you practised, on which dates, who listened and what they said. Nothing here is checked by the school. About 10 minutes."
+    text: "List what you practised, on which dates, who listened and what they said. Nothing here is checked by the school. About 20 minutes."
   - title: Write and speak.
-    text: "Write your essay on the pathway, then give a three-minute talk to a trusted adult, or aloud alone. About 25 minutes."
+    text: "Write your essay on the pathway, then give a three-minute talk to a trusted adult, or aloud alone. About one and a half hours."
   - title: Test it.
-    text: "Ask what a careful reader could challenge: the choice of verses, a commentator's point, your reading. Answer or change. About 5 minutes."
+    text: "Ask what a careful reader could challenge: the choice of verses, a commentator's point, your reading. Answer or change. About 20 minutes."
   - title: Revise and record.
-    text: "Change what needs changing and write why. Say if an AI assistant helped, how, and what you checked. About 5 minutes."
+    text: "Change what needs changing and write why. Say if an AI assistant helped, how, and what you checked. About 30 minutes."
 cards:
   sources:
     - { id: src-speech, label: "Speak what is better", ref: "q:17:53", prompt: "What does the verse ask and why, as it says?" }
@@ -32,7 +32,7 @@ cards:
     - { id: place-card, label: "A bookmark card", prompt: "What fits on a card for each stop?", caution: "Do not put verse text where it may be discarded carelessly; use the reference." }
   cases:
     - { id: case-clash, label: "Two readings", prompt: "A reader says your commentator is the only correct one." }
-    - { id: case-harm, label: "Hurtful talk", prompt: "Someone says a verse about kind speech means you must never report a cruel message." }
+    - { id: case-harm, label: "Hurtful talk", prompt: "Someone says a verse about kind speech means you must never report a cruel message. Remember: tell a trusted adult, then another if the first does not help; in immediate danger, contact emergency services when safe." }
     - { id: case-ai, label: "A quick summary", prompt: "An assistant offers a confident account of a commentator you have not opened." }
     - { id: case-hear, label: "A listener", prompt: "Someone asks whether your recitation is correct." }
 example:
@@ -43,10 +43,10 @@ example:
   link: "The kind word comes first in speech; safety is handled separately."
 models:
   - level: clear
-    label: "Excerpt. Stop 1: Qur'an 17:53 (Pickthall, 1930). Commentator: al-Tabari, at 17:53, reports from al-Hasan that the better word is not answering in kind. My question: what does that look like online?"
+    label: "Excerpt. Stop 1: Qur'an 17:53 (Pickthall, 1930). Commentator: al-Tabari, Jami al-bayan, Arabic, at 17:53, read on quran.com 16 December 2026, reports from al-Hasan that the better word is not answering in kind. My question: what does that look like online?"
     comment: "Clear. The verse, the translator, a named commentator and a question are all there. To make it strong, add why this stop comes first and what stays open."
   - level: strong
-    label: "Excerpt. Stop 1: Qur'an 17:53 (Pickthall, 1930), first because it names a cause of quarrels. Commentator: al-Tabari, at 17:53, reports from al-Hasan an example of not answering in kind; al-Sa'di, at the same verse, says that where two good words compete one should choose the better. I leave open whether the address is only to believers: al-Qurtubi records more than one reading. My comment: reporting harm is separate."
+    label: "Excerpt. Stop 1: Qur'an 17:53 (Pickthall, 1930), first because it names a cause of quarrels. Both read on quran.com, 16 December 2026, in Arabic. Al-Tabari, Jami al-bayan, at 17:53, reports from al-Hasan an example of not answering in kind; al-Sa'di, Taysir, at the same verse, encourages choosing the better of two good courses of speech when both cannot be followed. I leave open whether the address is only to believers: al-Qurtubi records more than one reading. My comment: reporting harm is separate."
     comment: "Strong. It gives the order's reason, two attributed points, an open question and a boundary, without a verdict."
 rubric:
   - criterion: Citations

@@ -110,7 +110,7 @@ steps:
           options:
             - { id: see, text: "It lets the reader judge why the stop belongs.", correct: true, feedback: "Yes, and the reader may disagree, which is fine." }
             - { id: proof, text: "It proves that the order is the only correct one.", feedback: "No order here is the only correct one." }
-            - { id: fill, text: "It makes the pathway look longer and more serious.", feedback: "Length is not the purpose." }
+            - { id: fill, text: "It shows that each stop came from a commentator.", feedback: "The order and choice are the curator's, so the reason is too." }
         unsure: "What would a reader ask about that seventh stop?"
         hint: "Ask what the reader gains from the stop."
         retry:

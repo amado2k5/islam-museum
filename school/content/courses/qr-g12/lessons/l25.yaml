@@ -30,7 +30,7 @@ steps:
         prompt: What is the main thing missing from Idris's page?
         options:
           - { id: facts, text: "Dated facts of what he did and who heard it.", correct: true, feedback: "Yes. A later reader, including Idris himself, needs to know what happened." }
-          - { id: praise, text: "A higher mark, with stronger words about how good it was.", feedback: "Stronger praise still does not say what he did or how anyone knows." }
+          - { id: praise, text: "A note of which verses felt easy and which felt hard.", feedback: "Useful to add, but without the date and what he did, the page still cannot be followed." }
           - { id: long, text: "A copy of every verse, written out in full on the page.", feedback: "The passage can be named by surah and verse. Copying it does not show what he did with it." }
         unsure: "Imagine you find this page a year from now. What would you want to ask?"
         hint: "Ask what someone would need in order to trust the page."

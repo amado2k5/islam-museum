@@ -18,7 +18,7 @@ key_visual: qr-g12-u7-entry-card
 handout:
   title: Portfolio page
   task: |
-    Rule a page with five boxes: passage, date, what I practised, what I noticed, who listened. Fill one page for a made-up learner. Below it, write one question for a teacher and one thing that only the teacher can check.
+    Rule a page with five boxes: passage, date, what I practised, what I noticed, who listened. Fill one page for a made-up learner. Below it, write one question for a teacher and one thing that only the teacher can check. Then, for one check question, write two sentences on why the nearest wrong answer is wrong.
   needs: Paper and a pen.
 investigation:
   id: qr-g12.u7.inv
@@ -55,7 +55,7 @@ investigation:
           evidence: guided
           prompt: What should Imran add for Week 2?
           options:
-            - { id: none, text: "\"Week 2: no sessions.\"", correct: true, feedback: "Yes. A gap is true information, and no private reason is needed." }
+            - { id: none, text: "\"Week 2: no sessions recorded; whether I practised is not established.\"", correct: true, feedback: "Yes. The notes show no entries, which is not proof that he did nothing." }
             - { id: guess, text: "\"Week 2: some practice, probably.\"", feedback: "Nothing shows that any practice happened." }
             - { id: blank, text: "Leave no trace that there was a Week 2.", feedback: "Then his record looks as if the weeks ran on." }
           unsure: "What does the notebook show for that week?"
@@ -75,7 +75,7 @@ investigation:
           id: imran-plan
           prompt: "Rewrite one of Imran's claims as a fact, plan three weeks for him with review days, and write one question for a teacher."
           model: |
-            "I practised 96:1-5 once on Monday; not yet checked." Week 1: Sunday and Wednesday on 96:1-5, Friday review. Week 2: add 31:19 on one day. Week 3: review both and ask a teacher. Question: "Could you hear 96:1-3 and tell me what to work on first?"
+            "I practised 96:1-5 on Monday; not yet checked." Week 1: 96:1-5 on Sunday and Wednesday, review Friday, spare day Saturday. Week 2: 31:19 on Sunday and Tuesday, review 96:1-5 Friday, spare Saturday. Week 3: both on Monday, review Thursday, spare Saturday; ask a teacher at the review. Question: "Could you hear 96:1-3 and tell me what to work on first?"
           criteria:
             - "The rewritten line claims only what happened."
             - "The plan has review days and room for a lost day."
@@ -116,8 +116,8 @@ checks:
         prompt: "Which set of parts makes a useful portfolio entry?"
         options:
           - { id: five, text: "Passage, date, practised, noticed, who listened.", correct: true, feedback: "Yes. These let a later reader see what happened." }
-          - { id: mark, text: "Passage, mark out of ten, praise, date, a signature.", feedback: "A mark and praise are verdicts, not a record of what happened." }
-          - { id: copy, text: "Passage copied out, its length, a title, a picture.", feedback: "These say nothing about what you did or who heard it." }
+          - { id: mark, text: "Passage, date, practised, a friend's verdict, signature.", feedback: "A verdict and a signature do not record what was noticed, and may claim a judgement nobody can make." }
+          - { id: copy, text: "Passage, date, practised, noticed, how good it was.", feedback: "It drops who listened and adds a judgement the page cannot support." }
         unsure: "What would you want to know a month later?"
         hint: "Look for the list that records events."
       - id: qr-g12.u7.ca.2
@@ -141,8 +141,8 @@ checks:
         prompt: "Which statement keeps to what this verse says?"
         options:
           - { id: know, text: "Do not follow what you have no knowledge of.", correct: true, feedback: "Yes. The verse opens with this." }
-          - { id: record, text: "Keep a written record of everything you hear.", feedback: "The verse names hearing but says nothing about writing records." }
-          - { id: teacher, text: "Only teachers will be asked about what they see.", feedback: "The verse speaks to people in general and names no group." }
+          - { id: record, text: "Do not say anything you have not personally seen.", feedback: "It speaks of knowledge, and names hearing as well as sight." }
+          - { id: teacher, text: "Check your knowledge only when others will ask you.", feedback: "The verse says the faculties will be asked about, with no such condition." }
         unsure: "Read the first sentence again."
         hint: "Match each statement to words in the verse."
       - id: qr-g12.u7.ca.4
@@ -153,8 +153,8 @@ checks:
         prompt: "Yusuf is offered free private lessons by someone he does not know, who asks him not to tell anyone. What should he do?"
         options:
           - { id: tell, text: "Decline and tell a trusted adult.", correct: true, feedback: "Yes. A request for secrecy is a clear warning sign." }
-          - { id: once, text: "Try one lesson and see if it helps him.", feedback: "One lesson is already private contact with a stranger." }
-          - { id: record, text: "Record the lessons and keep them to himself.", feedback: "Recording does not make secret contact safe." }
+          - { id: once, text: "Ask for the person's training first, then decide alone.", feedback: "A claim of training cannot be checked alone, and secrecy remains the warning." }
+          - { id: record, text: "Agree, but only by video so that they never meet.", feedback: "Secret online contact with a stranger is still unsafe." }
         unsure: "Which part of the offer should worry him?"
         hint: "Weigh safety before skill."
       - id: qr-g12.u7.ca.5
@@ -165,8 +165,8 @@ checks:
         prompt: "Dina has twenty entries and says her recitation is therefore correct. What is fair?"
         options:
           - { id: done, text: "They show practice, not correctness.", correct: true, feedback: "Yes. A qualified listener checks correctness." }
-          - { id: yes, text: "Twenty entries are enough to show it.", feedback: "A larger number of entries changes nothing about what they can show." }
-          - { id: none, text: "The entries are of no value at all now.", feedback: "They show her effort and give a teacher a start." }
+          - { id: yes, text: "They show it, if her friend who listened agreed each time.", feedback: "A listener's agreement counts for correctness only if the listener is qualified to judge." }
+          - { id: none, text: "They show correctness for the verses where she never looked at the page.", feedback: "Not looking shows memory of the words, not that they are recited correctly." }
         unsure: "What does an entry record?"
         hint: "Ask who has judged the recitation."
   b:
@@ -182,7 +182,7 @@ checks:
         options:
           - { id: count, text: "How many days you practised.", correct: true, feedback: "Yes. Your dated entries show it." }
           - { id: right, text: "Whether a verse is recited rightly.", feedback: "That is a teacher's check." }
-          - { id: fixed, text: "Whether a named problem has gone.", feedback: "Someone qualified needs to hear it again." }
+          - { id: fixed, text: "Whether you no longer stumble on a sound.", feedback: "You may notice a stumble, but whether the sound is now right needs someone qualified." }
         unsure: "Which one is settled by a count?"
         hint: "Look for the one that needs no listener."
       - id: qr-g12.u7.cb.2
@@ -193,7 +193,7 @@ checks:
         prompt: "What makes a portfolio entry honest?"
         options:
           - { id: match, text: "It records only what really happened.", correct: true, feedback: "Yes, including gaps and doubts." }
-          - { id: full, text: "It fills every box, even if by guessing.", feedback: "A guess in a box claims more than you know." }
+          - { id: full, text: "It records sessions but leaves out the weeks missed.", feedback: "Each line may be true, yet the record then misleads about the gap." }
           - { id: nice, text: "It keeps a hopeful tone and leaves out gaps.", feedback: "Hope is welcome, but a left-out gap misleads you." }
         unsure: "Think about the missed session."
         hint: "Ask what a reader can rely on."
@@ -207,7 +207,7 @@ checks:
         options:
           - { id: ask, text: "Ask those of the Remembrance if you do not know.", correct: true, feedback: "Yes. Using it for finding a teacher is a further step." }
           - { id: recite, text: "Recite only before a teacher who has been trained.", feedback: "The verse does not mention reciting or training." }
-          - { id: pay, text: "Seek knowledge from anyone who offers to teach.", feedback: "The verse names particular people to ask, not anyone who offers." }
+          - { id: pay, text: "Ask a qualified teacher about anything you do not know.", feedback: "That is a wider use; the words name the followers of the Remembrance." }
         unsure: "Who does the verse tell hearers to ask?"
         hint: "Keep to the words of the verse."
       - id: qr-g12.u7.cb.4
@@ -218,8 +218,8 @@ checks:
         prompt: "Karim's entries show one session a week, though he planned four. What is the best change?"
         options:
           - { id: less, text: "Plan two, with a review day.", correct: true, feedback: "Yes. It fits what he does and still goes back." }
-          - { id: more, text: "Plan six, so that he does four.", feedback: "Planning far above what happens only widens the gap." }
-          - { id: stop, text: "Stop planning until next year.", feedback: "Then there is no review and nothing to learn from." }
+          - { id: more, text: "Keep four and add a review day, so lost work is caught.", feedback: "A review helps, but four sessions is still far from what the entries show." }
+          - { id: stop, text: "Plan one session, and drop review days until it is steady.", feedback: "Without review days he cannot see what has stayed." }
         unsure: "What do the entries say?"
         hint: "Let the record guide the plan."
       - id: qr-g12.u7.cb.5

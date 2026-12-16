@@ -51,9 +51,9 @@ steps:
         term: emphasis
       - type: text
         text: |
-          The key word is *husnan*, good speech. Al-Tabari prefers a reading that he takes to mean the good kind of speech in particular. Al-Qurtubi collects early explanations, such as to say pleasant words, and adds that one should be gentle and open with good and bad people alike, without flattery.
+          The key word is *husnan*, good speech. Al-Tabari discusses two ways of reading the word and prefers *hasanan*, because what is asked is good in speech, not other kinds of good. He also records gentle speech (al-Hasan) and urging right (Sufyan al-Thawri). Al-Qurtubi collects early explanations, such as to say pleasant words, and adds that one should be gentle and open with good and bad people alike, without flattery.
 
-          Al-Sa'di, who died in 1956, widens it to all kind talk, including urging right and forbidding wrong. He also gives a reason: wealth cannot reach everyone, but good words can.
+          Al-Sa'di, who died in 1957, lists kinds of good speech: urging right, forbidding wrong, teaching, greeting and cheerfulness. He also gives a reason: wealth cannot reach everyone, but good words can.
       - type: source
         ref: "q:33:70-71"
         teach_heading: A second verse
@@ -63,12 +63,12 @@ steps:
           Muhammad Shafi (died 1976), in Ma'arif al-Qur'an, argues that getting speech right makes the rest of conduct easier to set right.
       - type: text
         text: |
-          What, then, does a newer work add? From these passages: sometimes a wider scope, sometimes a reason that links the verse to daily life, sometimes a summary that joins several qualities. It may also restate older points. You cannot tell which from a single entry, so say what you compared and no more.
+          What does a newer work add? Here: sometimes a reason linking the verse to daily life, or a summary joining several qualities. It may restate older points. Say what you compared and no more.
       - type: more
         title: "Al-Tabari on the good speech"
         source: "w:tafsir-al-tabari"
         text: |
-          Al-Tabari prefers the reading he takes to mean the good kind of speech in particular.
+          Al-Tabari prefers the reading *hasanan*, meaning what is good in speech. The text shown in this course reads *husnan*.
       - type: more
         title: "Early explanations"
         source: "w:tafsir-al-qurtubi"
@@ -78,7 +78,7 @@ steps:
         title: "Good words reach further"
         source: "w:tafsir-al-saadi"
         text: |
-          Al-Sa'di includes teaching, greeting and cheerfulness in good words.
+          Al-Sa'di says wealth cannot reach everyone, but good words can.
       - type: more
         title: "Several qualities in one word"
         source: "w:maarif-al-quran"
@@ -90,8 +90,8 @@ steps:
         title: A worked example
         setup: "Salma reports one comparison."
         moves:
-          - { label: Older, text: "Al-Tabari takes husnan as a particular kind of good speech." }
-          - { label: Newer, text: "Al-Sa'di takes it widely and gives a reason about wealth and words." }
+          - { label: Older, text: "Al-Tabari discusses the forms of the word and records explanations of good speech." }
+          - { label: Newer, text: "Al-Sa'di lists kinds of good speech and gives a reason about wealth and words." }
           - { label: Limit, text: "I read these passages only, so I cannot say no older writer says it." }
 
   - id: try
@@ -109,12 +109,12 @@ steps:
           - { id: reason, text: "Al-Sa'di links kind words to what wealth cannot reach.", category: fair, feedback: "This reports his reason." }
           - { id: first, text: "Al-Sa'di was the first person ever to give that reason.", category: far, feedback: "A few passages cannot show who was first." }
           - { id: conduct, text: "Ma'arif links right speech with setting conduct right.", category: fair, feedback: "This is its argument on 33:71." }
-          - { id: same, text: "All commentators explain husnan in exactly the same way.", category: far, feedback: "Al-Tabari and al-Sa'di differ in emphasis." }
+          - { id: same, text: "All commentators explain husnan in exactly the same way.", category: far, feedback: "The entries take up different things, and a few entries cannot show what all commentators say." }
         hint: "Look for words such as first, all or only, and ask what would prove them."
       - type: safety
         title: Gentle is not silent
         text: |
-          Being gentle with everyone does not mean staying near someone who harms you. If someone insults or threatens you, tell a trusted adult. Reporting harm is not backbiting.
+          Being gentle does not mean staying near someone who harms you. If someone threatens, harms or frightens you, tell a trusted adult promptly. If that adult does not help, tell another. If you are in immediate danger, contact local emergency services when safe to do so. You do not need proof before seeking help. Do not confront someone or collect evidence if doing so could put you at risk.
 
   - id: transfer
     title: Report a new comparison
