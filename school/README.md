@@ -35,6 +35,7 @@ npm run serve      # http://localhost:4321/
 | `npm run measure` | Weighs every built page against the budgets. |
 | `npm run build:release` | Builds a public edition. **Refuses** until every course has a signed-off AI review (`docs/reviews/ai-review.md`), or, where the policy requires approvals, until every record has its named reviewers' approvals. |
 | `npm run snapshot:verify` | Confirms the Qur'an text is unchanged from the museum's records. |
+| `npm run blocked:verify` | Confirms the school's copy of the blocked-names patterns is the museum's list (`node tools/sync-blocked.mjs` rewrites it). The checker itself refuses any mention of a blocked organisation in the school's files. |
 | `node tools/screens.mjs` | Takes evidence pictures of a built school. |
 
 ## One course or several
