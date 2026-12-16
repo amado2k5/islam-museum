@@ -1,6 +1,6 @@
 name: R2 cleanup — UAT
-# Manual only. Dry-run by default. Deletes only objects NOT in the live
-# _r2-sync/manifest.json and older than retention_days. All prefixes scanned.
+# Weekly inventory is read-only. Manual cleanup is dry-run by default.
+# Only reviewed unreferenced objects or unpinned old releases can be deleted.
 on:
   # Weekly reporting is read-only; deletion always requires a manual run.
   schedule:
@@ -58,6 +58,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          sparse-checkout: scripts
       - name: Wait for this environment's publishers
         env:
           GH_TOKEN: ${{ github.token }}
@@ -78,6 +79,8 @@ jobs:
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -158,6 +161,8 @@ jobs:
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
       - name: Require a saved inventory
         env:
           INVENTORY_RUN: ${{ inputs.inventory_run_id }}
