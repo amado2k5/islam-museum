@@ -3,7 +3,7 @@
 import { esc } from "../util.mjs";
 import { inline, prose, plain } from "../text.mjs";
 import { shell, icon, emblem, HOST, MUSEUM } from "./shell.mjs";
-import { renderBlocks, renderBlock, answerOf, sourceLabel, verseList, domId } from "./blocks.mjs";
+import { renderBlocks, renderBlock, answerOf, sourceLabel, verseList, domId, shownSource } from "./blocks.mjs";
 import { ACTIVITY_TYPES } from "../schema.mjs";
 
 // ---- model helpers ---------------------------------------------------------------------------
@@ -131,7 +131,7 @@ ${reviewNote(ctx, c)}`;
     path,
     html: shell(ctx, {
       path, kind: "course", section: "course", title: c.title, desc: c.lede, crumbs: [crumbHome(ctx), { href: ctx.url("grade", c), html: U("grade.n", { n: gradeOf(ctx, c).number }) }, here(esc(c.short))], main,
-      jsonld: { "@context": "https://schema.org", "@type": "Course", name: c.title, description: plain(c.about), url: `${HOST}${path}`, inLanguage: "en", isAccessibleForFree: true, educationalLevel: `Grade ${gradeOf(ctx, c).number} (suggested starting point)`, provider: { "@type": "Organization", name: "Islam Museum", url: `${MUSEUM}/` }, license: "https://creativecommons.org/licenses/by-sa/4.0/", hasCourseInstance: { "@type": "CourseInstance", courseMode: "online", courseWorkload: "PT12H45M" } },
+      jsonld: { "@context": "https://schema.org", "@type": "Course", name: c.title, description: plain(c.about), url: `${HOST}${path}`, inLanguage: "en", isAccessibleForFree: true, educationalLevel: `Grade ${gradeOf(ctx, c).number} (suggested starting point)`, provider: { "@type": "Organization", name: "Islam Museum", url: `${MUSEUM}/` }, usageInfo: `${HOST}${ctx.url("sources")}`, hasCourseInstance: { "@type": "CourseInstance", courseMode: "online", courseWorkload: "PT12H45M" } },
     }),
   };
 }
@@ -264,7 +264,7 @@ ${contents}
     html: shell(ctx, {
       path, kind: "lesson", section: "course", title: `${plain(l.title)}: ${plain(l.question)}`, desc: `${plain(l.question)} ${ctx.text("lesson.descTail", { n: l.minutes })}`, lessonBar,
       crumbs: [crumbHome(ctx), crumbCourse(ctx, c), ...(u ? [crumbUnit(ctx, c, u)] : []), here(`<span lang="en">${inline(l.title)}</span>`)], main,
-      jsonld: { "@context": "https://schema.org", "@type": "LearningResource", name: l.title, description: plain(l.question), url: `${HOST}${path}`, inLanguage: "en", isAccessibleForFree: true, learningResourceType: "lesson", timeRequired: `PT${l.minutes}M`, teaches: l.outcome.can, educationalLevel: `Grade ${gradeOf(ctx, c).number} (suggested starting point)`, isPartOf: { "@type": "Course", name: c.title, url: `${HOST}${ctx.url("course", c)}` }, license: "https://creativecommons.org/licenses/by-sa/4.0/", dateModified: l.updated },
+      jsonld: { "@context": "https://schema.org", "@type": "LearningResource", name: l.title, description: plain(l.question), url: `${HOST}${path}`, inLanguage: "en", isAccessibleForFree: true, learningResourceType: "lesson", timeRequired: `PT${l.minutes}M`, teaches: l.outcome.can, educationalLevel: `Grade ${gradeOf(ctx, c).number} (suggested starting point)`, isPartOf: { "@type": "Course", name: c.title, url: `${HOST}${ctx.url("course", c)}` }, ...(l.sources.some((s) => s.startsWith("q:")) ? {} : { license: OWN_LICENCE }), usageInfo: `${HOST}${ctx.url("sources")}`, dateModified: l.updated },
     }),
   };
 }
@@ -295,9 +295,9 @@ ${v.steps.map((s, k) => `<section class="step" id="step-${s.id}" aria-labelledby
 export function checkPage(ctx, c, u, which) {
   const { U } = ctx; const form = u.checks[which]; const other = which === "a" ? "b" : "a";
   const items = form.items.map((it, k) => {
-    const { id, goal, kind, rationale, ...blk } = it;
+    const { id, goal, kind, rationale, show, ...blk } = it;
     const html = renderBlock({ ...blk, id: `i${k + 1}`, evidence: "independent" }, { ...ctx, recordId: form.id, outcomeId: goal === "transfer" ? null : goal, terms: [], h: 2 });
-    return `<li class="check-item" data-kind="${kind}"><p class="item-n">${U("check.itemOf", { n: k + 1, total: form.items.length })} · ${U("check.kind." + kind)}</p>${html}</li>`;
+    return `<li class="check-item" data-kind="${kind}"><p class="item-n">${U("check.itemOf", { n: k + 1, total: form.items.length })} · ${U("check.kind." + kind)}</p>${show ? shownSource(show, { ...ctx, h: 3 }) : ""}${html}</li>`;
   }).join("\n");
   const main = `<article class="lesson check" data-check="${form.id}">
 <header class="lesson-head">
@@ -392,7 +392,7 @@ export function answersPage(ctx, c) {
   const lessonAns = (l) => `<section id="${domId(l.id)}"><h3>${U("lesson.n", { n: l.number })}: ${inline(l.title)}</h3>${activitiesOf(l.steps).map((b) => answerOf(b, ctx)).join("")}
 <p class="ans-q">${U("lesson.recallHead")}</p><ul>${l.recall.map((r) => `<li>${inline(r.q)} <strong>${inline(r.a)}</strong></li>`).join("")}</ul>
 ${(l.explore ?? []).filter((x) => x.answer).map((x) => `<p class="ans-q">${inline(x.title)}</p><p>${inline(x.answer)}</p>`).join("")}</section>`;
-  const checkAns = (form) => `<section id="${domId(form.id)}"><h3>${inline(form.title)}</h3>${form.items.map((it, k) => { const { id, goal, kind, rationale, ...blk } = it; return `<div class="ans-item"><p class="item-n">${U("check.itemOf", { n: k + 1, total: 5 })} · ${U("check.kind." + kind)}</p>${answerOf(blk, ctx)}<p class="rationale"><span class="about-label">${U("answers.why")}</span> ${inline(rationale)}</p></div>`; }).join("")}</section>`;
+  const checkAns = (form) => `<section id="${domId(form.id)}"><h3>${inline(form.title)}</h3>${form.items.map((it, k) => { const { id, goal, kind, rationale, show, ...blk } = it; return `<div class="ans-item"><p class="item-n">${U("check.itemOf", { n: k + 1, total: 5 })} · ${U("check.kind." + kind)}</p>${answerOf(blk, ctx)}<p class="rationale"><span class="about-label">${U("answers.why")}</span> ${inline(rationale)}</p></div>`; }).join("")}</section>`;
   const main = `<header class="page-head"><h1>${U("course.answers")}</h1><p class="lede">${U("answers.lede")}</p></header>
 ${unitsOf(c).map((u) => `<section class="ans-unit"><h2>${U("unit.n", { n: u.number })}: ${inline(u.title)}</h2>
 ${lessonsOf(c, u).map(lessonAns).join("")}
@@ -434,13 +434,14 @@ ${l.steps.map((s) => `<h4>${inline(s.title)}</h4>${s.blocks.map(textOf).join("\n
 <h4>${U("lesson.paperHead")}: ${inline(l.paper.title)}</h4>${prose(l.paper.text)}</section>`;
   const main = `<header class="page-head"><h1>${U("course.print")}</h1><p class="lede">${U("print.lede")}</p>
 <p class="js-only no-print"><button type="button" class="btn btn-main" data-print>${icon("print")}${U("act.print")}</button></p>
-<p class="note">${esc(c.title)} · ${U("foot.edition", { edition: c.edition })} · ${inline(c.licence)}</p></header>
+<p class="note">${esc(c.title)} · ${U("foot.edition", { edition: c.edition })} · ${inline(c.licence)}</p>
+<p class="note">${U("source.arabicCredit")} <a href="https://tanzil.net" rel="noopener external">tanzil.net</a>. ${U("source.translationCredit")} <a href="${ctx.url("sources")}">${U("foot.sources")}</a>: school.islam.museum${ctx.url("sources")}</p></header>
 <div class="print-pack">
 ${unitsOf(c).map((u) => `<section class="print-unit"><h2>${U("unit.n", { n: u.number })}: ${inline(u.title)}</h2><p>${inline(u.intro)}</p>
 ${lessonsOf(c, u).map(lessonPrint).join("\n")}
 <section class="print-lesson"><h3>${U("unit.investigation")}: ${inline(u.investigation.title)}</h3><p>${inline(u.investigation.brief)}</p><p>${inline(u.investigation.paper)}</p><p><strong>${U("invest.product")}:</strong> ${inline(u.investigation.product)}</p></section>
 <section class="print-lesson"><h3>${U("summary.handout")}: ${inline(u.handout.title)}</h3>${prose(u.handout.task)}</section>
-<section class="print-lesson"><h3>${inline(u.checks.a.title)}</h3>${u.checks.a.items.map(({ id, goal, kind, rationale, ...blk }) => textOf(blk)).join("")}</section></section>`).join("\n")}
+<section class="print-lesson"><h3>${inline(u.checks.a.title)}</h3>${u.checks.a.items.map(({ id, goal, kind, rationale, show, ...blk }) => (show ? textOf({ type: "source", ref: show, teach: "" }) : "") + textOf(blk)).join("")}</section></section>`).join("\n")}
 ${allLessons(c).filter((l) => !unitOf(c, l)).map(lessonPrint).join("\n")}
 </div>
 <p class="no-print"><a href="${ctx.url("answers", c)}">${U("lesson.answersLink")}</a></p>`;
@@ -579,6 +580,10 @@ ${a.sections.map((s) => `<section id="${esc(s.id)}"><h2>${inline(s.title)}</h2>$
   const path = ctx.url("adults");
   return { path, html: shell(ctx, { path, kind: "adults", title: plain(a.title), desc: ctx.text("adults.lede"), crumbs: [crumbHome(ctx), here(inline(a.title))], main }) };
 }
+
+// The school's own text and pictures. A page that also shows Qur'an text does not declare this licence for
+// the whole page: that text keeps Tanzil's terms (sources/register.yaml).
+const OWN_LICENCE = "https://creativecommons.org/licenses/by-sa/4.0/";
 
 // ---- source register ---------------------------------------------------------------------------
 export function sourcesPage(ctx) {

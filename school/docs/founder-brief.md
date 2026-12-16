@@ -18,6 +18,16 @@ fixed or rejected with a reason, the AI agent signs it off, and the release buil
 reviewed anything, every released page says that no teacher or scholar has reviewed it, and each of them is still
 worth having: only their approvals make a page say "Reviewed".
 
+**Done on 16 December 2026: the Grade 6 course has had that review and is signed off.** ChatGPT and Gemini each
+read all 448 pages and then every branch of the 11 branching activities. They raised 205 findings (14 high, 144
+medium, 47 low, none critical). Every high and medium finding is settled: 152 fixed, 6 rejected with the reason.
+The 44 low findings that stand alone were not acted on, as you asked. The record is
+`reviews/is-g06/review-log.json`; the reviews as given are beside it. `npm run build:release` now builds. What you
+should know before you deploy: neither reviewer approved the course, and ChatGPT's verdict on the draft it read was
+"FIX — do not publish the course in its present form" (that was before the corrections; it has not re-read the
+corrected course); nine English verses were corrected against the 1930 printed book by an AI, not by a person;
+the rights audit (`docs/rights.md`) lists what is assumed and not verified, and is not legal advice.
+
 ## Decisions and people needed
 
 | Who | What | Where to start |
@@ -25,9 +35,9 @@ worth having: only their approvals make a page say "Reviewed".
 | **A scholar** (Sunni, named) | Approve each of 32 lessons, 8 units, the exhibition, the refresher cards, the podcast script and the three source registers. Settle the open question on the wording and edition of Sahih Muslim 8. Decide the flagged points first: Lesson 25 (what Khadijah said), Lesson 7 (Qur'an 67:5 shown whole), Lesson 10 (Qur'an 5:6 shown whole), Lesson 18 (Qur'an 20:39). | `docs/reviews/ai-pre-review.md`, `docs/facts-to-verify.md`, `docs/reviews/how-to-approve.md` |
 | **A qualified teacher** (named) | Approve the same records for teaching quality, level and fairness of the questions. | The same |
 | **A safeguarding lead** | Approve the release as a whole, and Lesson 10's private card and every safety note in particular (Lessons 1, 2, 10, 14, 20). | `docs/reviews/ai-pre-review.md` |
-| **A health educator** | Write or decline the "fuller explanation" card in Lesson 10. Today it is a placeholder that says it is unwritten. | `content/courses/is-g06/lessons/l10.yaml` |
+| **A health educator** | Decide whether Lesson 10 needs a fuller explanation, and write it if so. The placeholder card was removed on 16 December 2026; the lesson sends a child to a parent, a carer or a trusted teacher. | `content/courses/is-g06/lessons/l10.yaml` |
 | **An accessibility reviewer** | Test with screen readers, switch and voice control, 200% and 400% zoom, braille and print. Record the results. | `docs/accessibility.md` |
-| **Six native-language reviewers** (Arabic, Urdu, French, Spanish, Turkish, Indonesian) | Approve the 352 menu strings of each language (349 when this was written; three were added on 16 December 2026 for the AI-review labels), and the museum banner's strings. | `docs/reviews/menu-languages.md`, `docs/museum-integration.md` |
+| **Six native-language reviewers** (Arabic, Urdu, French, Spanish, Turkish, Indonesian) | Approve the 353 menu strings of each language (349 when this was written; on 16 December 2026 three were added for the AI-review labels and one for the note on a surah's opening line; the footer licence line, the translation credit and two progress labels were reworded), and the museum banner's strings. | `docs/reviews/menu-languages.md`, `docs/museum-integration.md` |
 | **A historian** | Confirm the dates in Unit 6 and the year of al-Bukhari's death. | `docs/facts-to-verify.md` |
 | **Performers, or a licensed voice, and a reciter's licence** | Record the podcast. No episode exists. | `docs/podcast-production.md` |
 | **An artist or a tool that makes raster images** | PNG app icons and a podcast cover. Only an SVG favicon exists. | `docs/requirements.md` R6.2 |
@@ -42,13 +52,15 @@ Each step is yours. An agent runs none of them.
    `.github/workflows/school-*.yml`), then the museum integration (`docs/museum-integration.md` lists the files).
    Open pull requests to `main`. The museum's own checks (`validate`, tests, build) run there; they could not be
    run in the partial checkout this was written in.
-2. **Collect the approvals** in `school/reviews/approvals.yaml`. Any later change to a record reopens its review.
+2. **Approvals by named people** in `school/reviews/approvals.yaml` are no longer needed for a release (D20). They
+   are still wanted. Any later change to an approved record reopens its review.
 3. **Cloudflare and GitHub set-up**: nothing to create. Since 16 December 2026 the school's deploys use the
    Environments `production` and `uat`, their variables and their secrets, as the open-learning programme's deploy
    does, and the museum's bucket of each environment under `school/` (`docs/cloudflare-runbook.md` sections 1 to 5).
    The first release of each environment creates its Worker and Custom Domain. Afterwards, confirm logging and
    observability are off (section 6).
-4. **Build**: `school-build.yml` on `main` with target `release`. It refuses if any approval is missing.
+4. **Build**: `school-build.yml` on `main` with target `release`. It refuses a course whose AI review is not
+   signed off, or whose records are not all marked released (`docs/reviews/ai-review.md`).
 5. **UAT**: `school-deploy-uat.yml` with `check`, then `release`, naming the build's run id. Look at
    `https://uat-school.islam.museum/` yourself: first visit, a lesson, the last lesson's address, offline, the
    seven menu languages, the museum link and Back.

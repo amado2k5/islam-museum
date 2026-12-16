@@ -1,19 +1,20 @@
 # The companion episode for Islamic Studies 6: one episode for the whole course (plan section 16).
-# This is an episode PACKET and a DRAFT SCRIPT. No audio exists yet. The page says so, and the
-# release gate stays closed until a recording has been made, checked line by line against this
-# script, and approved (audio.status: approved, with the file's size and SHA-256).
+# This is an episode PACKET and a SCRIPT. No audio exists yet, and the page says so. A release
+# may carry the script without a recording (decision D20). A recording is published only after it
+# has been checked line by line against this script (audio.status: approved, with the file's size
+# and SHA-256).
 #
 # A line with `quote:` is not typed here: the build takes the exact English wording from the
 # frozen snapshot. Qur'an recitation is never given to a machine voice.
 id: is-g06.podcast
 episode: IS-G06-EN-01
-course_edition: "2026.12-draft.1"
+course_edition: "2026.12-ai.1"
 title: "The missing box: what do we really know?"
 language: en
-target_minutes: 12
+target_minutes: 14
 question: What should happen between hearing something and passing it on?
 summary: |
-  A donation box has gone from the hall, and a message says the money was taken. Two voices walk through the whole course in twelve minutes: checking news, choosing words, intention, getting ready for prayer, fasting and giving, stories and the people who carried them, and fairness. You are asked to pause and answer seven times.
+  A donation box has gone from the hall, and a message says the money was taken. Two voices walk through the whole course in about fourteen minutes: checking news, choosing words, intention, getting ready for prayer, fasting and giving, stories and the people who carried them, and fairness. You are asked to pause and answer seven times.
 key_ideas:
   - A picture or a message shows one moment. The explanation that travels with it is a guess until someone checks.
   - What you can choose is your own next step and your own reason. You cannot see into another person's heart.
@@ -40,7 +41,7 @@ chapters:
     lessons: [is-g06.u1.l1]
     lines:
       - who: guide
-        text: Welcome to Islam Museum School. This is the companion to Islamic Studies 6, Faith in everyday life. It lasts about twelve minutes. The course teaches from within mainstream Sunni Islam. It explains ideas and gives no personal rulings. Seven times I will ask you to pause and answer out loud, or in your head. There are no marks, and nobody is listening to you.
+        text: Welcome to Islam Museum School. This is the companion to Islamic Studies 6, Faith in everyday life. It lasts about fourteen minutes. The course teaches from within mainstream Sunni Islam. It explains ideas and gives no personal rulings. Seven times I will ask you to pause and answer out loud, or in your head. There are no marks, and nobody is listening to you.
       - who: learner
         text: I have a message here. Can I read it?
       - who: guide
@@ -54,9 +55,9 @@ chapters:
       - who: guide
         text: Here is your first pause. Say one thing the photograph shows. Only what it shows.
       - who: guide
-        text: You might have said that the table is empty, or that the picture was taken at five past eight. Both are things you can see. We call that evidence. "Someone took the money" is not in the photograph at all. It is a guess.
+        text: "You might have said that the table is empty, or that the time on the picture says five past eight. Both are things you can see. We call that evidence. A picture can be old or changed, so it helps that you know this one is real: your friend took it this morning. \"Someone took the money\" is not in the photograph at all. It is a guess."
   - id: is-g06.podcast.c2
-    start: "1:30"
+    start: "1:45"
     title: Check first, then choose your words
     action: Name the part of the message that nobody has checked.
     lessons: [is-g06.u1.l1, is-g06.u1.l2]
@@ -70,7 +71,7 @@ chapters:
       - who: guide
         quote: "q:49:6"
       - who: guide
-        text: That translation is nearly a hundred years old, so the English sounds old. In plain words, if someone who cannot be trusted brings you news, find out whether it is true before you act on it, so that you do not hurt people by mistake and then feel sorry for what you did. Your friend is not like that person. She may be completely honest. We are taking one idea from the verse. Check first.
+        text: That translation is nearly a hundred years old, so the English sounds old. In plain words, if a wrongdoer brings you news, find out whether it is true before you act on it, so that you do not hurt people by mistake and then feel sorry for what you did. Muslim scholars explain the verse's word as a sinful or wicked person, which is more than someone who gets things wrong. Your friend is not like that person. She may be completely honest. We are taking one idea from the verse. Check first.
       - who: learner
         text: So I check. And while I am checking, what do I say to the six people who have already asked me about it?
       - who: guide
@@ -80,7 +81,7 @@ chapters:
       - who: learner
         text: That someone took it. And that money is missing at all.
   - id: is-g06.podcast.c3
-    start: "3:15"
+    start: "3:45"
     title: The part you can choose
     action: Give a reason for one choice of your own, without guessing what is in someone else's heart.
     lessons: [is-g06.u1.l3, is-g06.u2.l5, is-g06.u2.l8]
@@ -92,15 +93,15 @@ chapters:
       - who: learner
         text: So I can ask myself why I want to forward the message. I cannot announce why he helps with the collection.
       - who: guide
-        text: Exactly. In the course you meet three words that fit together. They come from a well-known report in which a visitor asks Prophet Muhammad about islam, iman and ihsan. Set side by side like this, islam means what a Muslim does, such as prayer and fasting. Iman means what a Muslim believes. Ihsan means doing it with care, remembering that Allah sees you.
+        text: "Exactly. In the course you meet three words that fit together. They come from a well-known report in which a visitor asks Prophet Muhammad about islam, iman and ihsan. The course gives the three answers short labels. They are a memory aid, not full definitions. Islam: what a Muslim does, such as prayer and fasting. Iman: what a Muslim believes. Ihsan: doing it with care, remembering that Allah sees you."
       - who: learner
         text: And if I trust Allah, do I still have to do the checking myself?
       - who: guide
-        text: The course looks at a verse that speaks to Prophet Muhammad about leading his community. It puts the steps in order. Ask the people with you for their ideas, decide, and then put your trust in Allah. The course borrows that order. Trust does not replace the plan. It comes with it.
+        text: The course looks at a verse that speaks to Prophet Muhammad about leading his community. It names the steps in order. Ask the people with you for their ideas, decide, and then put your trust in Allah. The course borrows that order. Trust does not replace the plan, and it does not wait for the last step. It goes with the plan all the way.
       - who: guide
         text: Pause. Think of one choice you could make about this message. Give your own reason for it. Do not give a reason on behalf of anyone else.
   - id: is-g06.podcast.c4
-    start: "5:00"
+    start: "5:50"
     title: Getting ready, fasting and giving
     action: Explain one way a gift can protect the dignity of the person who receives it.
     lessons: [is-g06.u3.l10, is-g06.u4.l13, is-g06.u4.l16]
@@ -108,23 +109,23 @@ chapters:
       - who: learner
         text: What was the box for?
       - who: guide
-        text: It was a class collection in Ramadan. That brings in three more parts of the course. The first is getting ready. Before the prayer a Muslim washes and finds the direction of the Ka'bah in Makkah. The course also asks how to make room for someone who needs support, such as a chair for a person who cannot stand for long. Getting ready is part of the act.
+        text: It was a class collection in Ramadan. That brings in three more parts of the course. The first is getting ready. To get ready for prayer a Muslim makes wudu, the washing for prayer, if it is needed, and finds the direction of the Ka'bah in Makkah. The course also asks how to make room for someone who needs support, such as a chair for a person who cannot stand for long. Getting ready is part of the act.
       - who: guide
-        text: The second is fasting. In the month of Ramadan, Muslims who are able to fast go without food and drink during the day. The passage about it gives fasting a purpose, and it makes things easier for people who are ill or travelling. Communities can begin the month a day apart. The course explains why, and it does not decide anyone's own case.
+        text: The second is fasting. In the month of Ramadan, Muslims who are able to fast go without food and drink during the day. The passage about it gives fasting a purpose, and it makes things easier for people who are ill or travelling. In Islamic teaching the duty to fast comes with growing up, and nobody should press a child to fast. Communities can begin the month a day apart. The course explains why, and it does not decide anyone's own case.
       - who: learner
         text: Is the third one giving?
       - who: guide
-        text: Yes. Some giving is a duty with rules, called zakat. Some is a free gift, called sadaqah. Here is a verse about how a gift is given.
+        text: Yes. Some giving is a duty with rules, called zakat. Some is freely chosen, and the course calls that voluntary sadaqah. Here is a verse about how a gift is given.
       - who: guide
         quote: "q:2:271"
       - who: guide
-        text: In plain words, giving openly is good, and giving quietly to someone in need is better for you. A nearby verse warns against spoiling a gift by reminding the person of it or by hurting them.
+        text: In plain words, the verse calls giving openly good, and hidden giving to the poor better for you. The course applies this to voluntary gifts. Scholars discuss zakat separately. A nearby verse warns against spoiling a gift by reminding the person of it or by hurting them.
       - who: guide
         text: Pause. How could a class collect money in a way that protects the dignity of the families it helps?
       - who: learner
         text: Nobody reads out names. And nobody finds out which family received it.
   - id: is-g06.podcast.c5
-    start: "6:45"
+    start: "8:10"
     title: Stories, a welcome, and who is speaking
     action: Separate one detail the source reports from one use we make of it today.
     lessons: [is-g06.u5.l19, is-g06.u6.l22, is-g06.u7.l26]
@@ -140,13 +141,13 @@ chapters:
       - who: learner
         text: How do we know that things like that were said and done?
       - who: guide
-        text: Much of it reaches us in reports. A report has a narrator, and you can ask who that is. The account of the first revelation is narrated by Aishah. Inside her account are words of comfort that Khadijah said. Long afterwards, al-Bukhari gathered the report into his collection. That makes three people and three different jobs. One spoke, one narrated and one collected.
+        text: Much of it reaches us in reports. A report has a narrator, and you can ask who that is. The account of the first revelation is narrated by Aishah. Inside her account are words of comfort that Khadijah said. Long afterwards, al-Bukhari gathered the report into his collection. Other narrators carried it from Aishah to him. So there are three different jobs here. One spoke, one narrated and one collected. Three jobs are not the report's whole chain.
       - who: guide
         text: Pause. From the story at the water of Midian, name one detail the passage reports. Then name one way a person might use it today.
       - who: learner
         text: It reports that he watered the flock for the two women and then turned aside into the shade. Today, I might help carry the collection without needing anyone to notice. The second part is mine. It is not in the text.
   - id: is-g06.podcast.c6
-    start: "8:45"
+    start: "10:45"
     title: The dated note
     action: Say a fair correction out loud. Then name one time you would go straight to a trusted adult.
     lessons: [is-g06.u1.l1, is-g06.u8.l29]
@@ -172,7 +173,7 @@ chapters:
       - who: learner
         text: "I would write: \"The organiser's note says the sealed box was moved to the office at 7:40. Please don't pass on the earlier message.\" And I would go straight to a trusted adult if someone might be in danger or was being hurt. Checking is for rumours. Safety does not wait."
   - id: is-g06.podcast.c7
-    start: "10:30"
+    start: "12:35"
     title: Your turn
     action: Answer the new case aloud, compare it with the model, then open any unit you like.
     lessons: [is-g06.u8.l32]
@@ -198,6 +199,7 @@ pronunciation:
   - { term: "iman", say: "ee-MAAN" }
   - { term: "ihsan", say: "ih-SAAN" }
   - { term: "zakat", say: "za-KAAT" }
+  - { term: "wudu", say: "wu-DOO" }
   - { term: "sadaqah", say: "SA-da-kah" }
   - { term: "Ramadan", say: "ra-ma-DAAN" }
   - { term: "Ka'bah", say: "KAA-bah" }
@@ -232,4 +234,4 @@ sources:
   - "q:4:135"
 disclosure: This script was drafted with AI help and has not been reviewed by a teacher or a scholar. No recording exists yet. When one is made, this page will say who performed it, whether any voice is synthetic, and who reviewed the final audio against the transcript.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }

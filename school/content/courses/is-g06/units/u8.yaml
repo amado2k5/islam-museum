@@ -9,11 +9,11 @@ lessons: [is-g06.u8.l29, is-g06.u8.l30, is-g06.u8.l31, is-g06.u8.l32]
 likely_error: "Thinking that only big, visible actions count, or that you understand an idea only if you can carry it out in the real world."
 repair: "A plan can show understanding even when real-world action is not possible. A small, quiet act helps real people. A careful plan on paper, with a reason from a source and a clear line about who benefits, already shows what you know."
 summary_points:
-  - "Fair treatment is owed to everyone by the same rule. Qur'an 4:135 says to stand for justice even against yourself, your parents or your relatives. Being fair to someone you hardly know is not disloyal to a friend."
-  - "An exchange is fair when the buyer gets what was promised. Qur'an 83:1-3 warns those who demand full measure for themselves and give others less. An unclear label and a short measure both leave the buyer unable to check."
+  - "Everyone is owed fair treatment. In a dispute that means judging by what happened, whoever is involved. Qur'an 4:135 says to stand for justice even against yourself, your parents or your relatives. Being fair is not disloyal to a friend."
+  - "A fair exchange needs an honest label and a true measure, so that the buyer gets what was promised. That is one part of fair trade, not the whole of it. Qur'an 83:1-3 warns those who demand full measure for themselves and give others less."
   - "Qur'an 7:31 says to eat and drink but not to be wasteful. A report in Sahih al-Bukhari (2320) says that when a Muslim plants and a bird, a person or an animal eats from it, that counts as charity."
   - "A recycling club or a watering rota is a modern project inspired by a teaching. Say what the source says first, and then what people have added."
-  - "Surah al-Ma'un warns about holding back small kindnesses. A small, safe, quiet act counts, and so does a careful plan on paper."
+  - "In the English meaning, Surah al-Ma'un ends with a warning about refusing small kindnesses. Scholars explain its last word in other ways too. A small, safe, quiet act counts, and so does a careful plan on paper."
 key_visual: u8-tap-and-seedling
 handout:
   title: The improvement plan sheet
@@ -57,8 +57,8 @@ investigation:
             - { id: p1, text: "The card says only \"SWAP SHELF\".", category: label, feedback: "A user cannot tell what the deal is. In a fair exchange, both sides know what is being given and taken." }
             - { id: p2, text: "The box says \"12 sharp pencils\" and holds five.", category: label, feedback: "The label promises more than is inside, like a short measure at a stall." }
             - { id: p3, text: "The youngest pupils cannot reach their own books.", category: fair, feedback: "The shelf is meant for everyone, but it works only for the tall. A shelf is fair when the people it is meant for can use it." }
-            - { id: p4, text: "The plant's soil is dry.", category: care, feedback: "The sticker says the plant is for everyone, so nobody in particular waters it." }
-            - { id: p5, text: "Two of the pencils are broken.", category: care, also: [label], feedback: "They need sharpening or taking out. They also make the word \"sharp\" on the box untrue, so either answer is fair." }
+            - { id: p4, text: "The plant's soil is dry.", category: care, feedback: "The plant looks as if it needs water. The clue does not show why it is dry, or whose job the plant is. The sticker says \"For everyone\" and names nobody." }
+            - { id: p5, text: "Two of the pencils are broken.", category: care, also: [label], feedback: "Either answer is right. Broken pencils need looking after: sharpen them or take them out. They also make the word \"sharp\" on the box untrue, so this fits \"An unclear or untrue label\" as well." }
           after: "Four clues, three kinds of problem. You are going to choose just one thing to improve."
           hint: "Ask of each clue: is a promise unclear, is someone left out, or is something being neglected?"
     - id: choose
@@ -76,12 +76,12 @@ investigation:
             - { id: small, label: "Small and safe to plan" }
             - { id: big, label: "Too big, or a job for adults" }
           items:
-            - { id: z1, text: "Write a clear card: \"Take one, leave one. Books and pencils only.\"", category: small, feedback: "Paper and a pen. It answers the user's question: what is the deal here?" }
+            - { id: z1, text: "Write a clear card: \"Take what you need. Leave what you can. Books and pencils only.\"", category: small, feedback: "Paper and a pen. It answers the user's question: what is the deal here? A pupil with nothing to leave can still take what they need. The adult in charge agrees the exact words." }
             - { id: z2, text: "Move the picture books to the lowest shelf.", category: small, feedback: "Light work, and the youngest pupils are the ones who benefit." }
             - { id: z3, text: "Build a second, taller bookcase with a saw and screws.", category: big, feedback: "Tools and building are for adults. It is also far more than the problem needs." }
             - { id: z4, text: "Correct the label on the pencil box to say what is really inside.", category: small, feedback: "One honest label. The box now matches its promise." }
             - { id: z5, text: "Collect money from every class to buy new books.", category: big, feedback: "Handling other people's money needs adults and clear records. It is not a small first step." }
-            - { id: z6, text: "Hang a tag on the plant: \"Water me on Mondays\".", category: small, feedback: "A tiny reminder that shares out a job nobody owned." }
+            - { id: z6, text: "Ask the adult in charge who looks after the plant, and offer to write a tag with the name of whoever waters it.", category: small, feedback: "A question and a paper tag. Dry soil does not show why the plant was missed, or how often it needs water. The adult who knows the plant can say, and the tag gives the job to someone." }
           hint: "Ask of each idea: could a pupil plan this with paper, a pen and a few minutes, and with no risk?"
         - type: choice
           id: permission
@@ -203,10 +203,10 @@ checks:
         prompt: "Qur'an 7:31 tells people to eat and drink. What does it add?"
         options:
           - { id: waste, text: "But do not be wasteful.", correct: true, feedback: "Yes. The verse allows eating and drinking and sets one limit: no waste. It ends by saying that Allah does not love those who waste." }
-          - { id: little, text: "But eat and drink as little as you possibly can.", feedback: "The verse does not ask people to go without. It says to eat and drink, and not to waste. Look again at the limit it sets." }
-          - { id: recycle, text: "But recycle everything you use.", feedback: "Recycling is a modern way to waste less. The verse itself speaks of not being wasteful and does not mention recycling." }
+          - { id: little, text: "But eat and drink only a little.", feedback: "The verse does not ask people to go without. It tells them to eat and drink, and then it sets one limit. Ask what that limit is about." }
+          - { id: recycle, text: "But recycle what is left over.", feedback: "Recycling is a modern way to waste less. The verse itself does not mention it. Look for the verse's own words." }
         unsure: "The verse gives a permission and then one limit. What is the limit about?"
-        hint: "Think of the dripping tap."
+        hint: "Say the verse's teaching in your own words first. Then check each answer: is it the verse's own idea, or something people have added to it?"
       - id: is-g06.u8.ca.2
         goal: is-g06.u8.o30
         kind: meaning
@@ -217,20 +217,21 @@ checks:
           - { id: short, text: "A sign says \"1 full jug\", and the jug is handed over three-quarters full.", correct: true, feedback: "Yes. The promise was clear and less was given. That gap is a short measure." }
           - { id: dear, text: "A sign says \"1 full jug: 5 tokens\", which you think is a lot.", feedback: "A high price that is clearly written is not a short measure. You know what you would get, and you can decide not to buy." }
           - { id: vague, text: "A sign says \"Some juice: 1 token\", and each buyer is given a different amount.", feedback: "This is an unclear label. Nobody promised a set amount, so you cannot tell whether a promise was kept. It is a different problem from a short measure." }
-        unsure: "Look for the case where an amount was promised and then not given."
-        hint: "A short measure needs two things: a clear promise, and less than the promise."
+        unsure: "Read each sign as a promise to the buyer. Is the promise clear?"
+        hint: "For each case, ask what was promised, and what was given."
       - id: is-g06.u8.ca.3
         goal: is-g06.u8.o32
         kind: source
-        rationale: "Source use from lesson 32: what Surah al-Ma'un itself names, without adding to it and without judging anyone's heart."
+        show: "q:107:1-7"
+        rationale: "Source use from lesson 32: what the English meaning of the last ayah of Surah al-Ma'un itself names, told apart from what an earlier ayah names and without adding to it."
         type: choice
-        prompt: "Surah al-Ma'un (Qur'an 107) warns people who pray but are careless about their prayer, and who want to be seen. What does its last ayah say they hold back?"
+        prompt: "Surah al-Ma'un (Qur'an 107) warns people who pray but are careless about their prayer, and who want to be seen. In the English meaning that lesson 32 shows, what does its last ayah say they refuse?"
         options:
-          - { id: small, text: "Small kindnesses.", correct: true, feedback: "Yes. The surah ends with something little: the everyday help that people refuse to give." }
-          - { id: money, text: "Large sums of money.", feedback: "The surah mentions feeding the needy earlier on, but its last ayah is about small kindnesses. Look again at how it ends." }
-          - { id: secrets, text: "Their secret thoughts.", feedback: "The surah does not ask anyone to reveal their thoughts, and it gives nobody a way to read another person's heart. Its last ayah is about small acts of help." }
-        unsure: "The surah ends with the smallest thing in it. What kind of help costs almost nothing?"
-        hint: "Think of lending a pencil."
+          - { id: small, text: "Small kindnesses.", correct: true, feedback: "Yes. That is how the English meaning gives the surah's last word. Muslim scholars explain that word in more than one way. Some explain it as small, everyday help, and some as zakat. Lesson 32 follows the English meaning." }
+          - { id: money, text: "Large sums of money.", feedback: "The English meaning does not speak of large sums. Read the last ayah again, one word at a time." }
+          - { id: secrets, text: "Food for the needy.", feedback: "Feeding the needy is in the surah, but in an earlier ayah. The question is about the last one. Read how the surah ends." }
+        unsure: "The surah has seven short ayahs. Find the last one and read it slowly."
+        hint: "An answer may be in the surah and still not be in its last ayah. Check which ayah each answer comes from."
       - id: is-g06.u8.ca.4
         goal: is-g06.u8.o29
         kind: apply
@@ -242,19 +243,19 @@ checks:
           - { id: friend, text: "\"My friend was first.\"", feedback: "It helps your friend for one lunchtime and costs the other pupil their place. It also makes your word worth less the next time." }
           - { id: dunno, text: "\"I wasn't looking, so I can't say.\"", feedback: "You were looking. Saying you were not leaves the pupil who was first without the one witness they had." }
         unsure: "Swap the two pupils in your mind. Would your answer change?"
-        hint: "The helper asked what you saw, not whom you like."
+        hint: "Ask who is owed a true answer here, and what each reply would cost them."
       - id: is-g06.u8.ca.5
         goal: transfer
         kind: apply
-        rationale: "Transfer task aimed at the unit's likely error: a small, quiet action counts even without a big, visible result."
+        rationale: "Transfer task aimed at the unit's likely error: a small, quiet action counts even without a big, visible result. Every option's feedback also states the safeguarding rule that nobody takes or shares pictures in a changing room."
         type: choice
         prompt: "A sports club wants to leave its changing room better than it found it. One member says, \"Unless we repaint the whole room and put photos of it online, it does not count.\" Which reply is best?"
         options:
-          - { id: small, text: "\"Hanging up clothes and wiping the benches after each session counts. The next team benefits, even if nobody posts a photo.\"", correct: true, feedback: "Yes. The test is who benefits, not how big the action looks or who sees it. A small job done every time can matter more than one big job done once." }
-          - { id: agree, text: "\"True. The point is to show that the club cares. If nobody outside the club ever sees what we did, there is no reason to do it.\"", feedback: "The next team will sit on a clean bench whether or not anyone posts a photo. The benefit is real without an audience." }
-          - { id: nothing, text: "\"Then we should leave the changing room as it is, since we are not able to repaint the whole of it.\"", feedback: "Being unable to do the big thing is not a reason to skip the small one. Look for what is safe, allowed and within reach." }
+          - { id: small, text: "\"Picking up litter and wiping the benches after each session counts. The next team benefits. And no photos: a changing room is private, so nobody takes pictures in it.\"", correct: true, feedback: "Yes. The test is who benefits, not how big the action looks or who sees it. A small job done every time, in the way the coach allows, can matter more than one big job done once. The reply is right about photos too. Nobody takes or shares pictures or videos in a changing room. If someone does, tell a trusted adult straight away." }
+          - { id: agree, text: "\"True. A big job that everyone can see shows that the club cares. Small jobs that nobody notices do not change much.\"", feedback: "The next team will sit on a clean bench whether or not anyone outside sees it. The benefit is real without an audience. And a changing room is a private place: nobody takes or shares pictures or videos there. If someone does, tell a trusted adult straight away." }
+          - { id: nothing, text: "\"Then we should leave the changing room as it is, since we are not able to repaint the whole of it.\"", feedback: "Being unable to do the big thing is not a reason to skip the small one. Look for what is safe, allowed and within reach. Photos are no part of it: a changing room is private, and nobody takes pictures or videos there." }
         unsure: "Ask who uses the changing room next, and what would make it better for them."
-        hint: "Count who benefits, not who watches."
+        hint: "For each reply, ask: who would be better off afterwards? Does that depend on anyone seeing it?"
   b:
     id: is-g06.u8.cb
     title: Check B
@@ -268,9 +269,9 @@ checks:
         options:
           - { id: self, text: "Themselves, their parents and their relatives.", correct: true, feedback: "Yes. The verse begins with yourselves and then names parents and relatives. It adds: whether the person is rich or poor." }
           - { id: enemies, text: "Their enemies, and the people they most dislike.", feedback: "Being fair to people you dislike matters too. But this verse names the opposite case: the people you would most want to protect." }
-          - { id: strangers, text: "Strangers and travellers only.", feedback: "The verse names those nearest to you. That is where fairness is hardest to keep." }
+          - { id: strangers, text: "Strangers, newcomers and people they hardly know.", feedback: "Being fair to people you hardly know matters too. But this verse makes a harder list. Whom would it be hardest to speak against?" }
         unsure: "The verse names the people it is hardest to be fair against. Who are they?"
-        hint: "The list starts with you."
+        hint: "The question says \"even when it goes against\" these people. Ask what the word \"even\" tells you about them."
       - id: is-g06.u8.cb.2
         goal: is-g06.u8.o32
         kind: meaning
@@ -280,21 +281,22 @@ checks:
         options:
           - { id: lend, text: "Lending a ruler to the person next to you, and saying nothing more about it.", correct: true, feedback: "Yes. It costs you almost nothing, it helps someone straight away, and it does not need an audience." }
           - { id: risk, text: "Climbing onto a high cupboard to fetch a ball for a younger pupil who is upset.", feedback: "The wish to help is good, but a small kindness never needs a risk. Here the kind act is to fetch an adult." }
-          - { id: show, text: "Giving the largest present at a party.", feedback: "A present can be kind, but it is not small, and being the largest is not what makes an act of help count." }
-        unsure: "Look for the act that is little, safe and useful."
-        hint: "It costs almost nothing."
+          - { id: show, text: "Spending a whole weekend making a big poster for the classroom wall.", feedback: "That is kind, and it is a big piece of work. The question asks for a small kindness, as lesson 32 uses the words. Think about what the act costs the person who does it." }
+        unsure: "Think about what lesson 32 means by a small kindness. What does it ask of the person who does it?"
+        hint: "Ask three things of each act: what does it cost, could anyone get hurt, and does it help straight away?"
       - id: is-g06.u8.cb.3
         goal: is-g06.u8.o30
         kind: source
+        show: "q:83:1-3"
         rationale: "Source use from lesson 30: recognising the two-sided pattern in Qur'an 83:1-3 without stretching it to prices or to trade in general."
         type: choice
         prompt: "Qur'an 83:1-3 describes people who do two things. Which pair is in the verses?"
         options:
           - { id: pair, text: "They demand full measure when they receive, and give less when they measure for others.", correct: true, feedback: "Yes. The verses put the two side by side: full for themselves, short for other people." }
           - { id: price, text: "They charge high prices when they sell, and they refuse to give a discount to anyone who asks.", feedback: "The verses speak about measuring and weighing, not about the price. A clear price is a different matter." }
-          - { id: sell, text: "They sell in the market on some days, and they buy in the market on others.", feedback: "Buying and selling are ordinary. The verses warn about using one measure for yourself and another for others." }
+          - { id: sell, text: "They give less than a full measure when they sell, and they hide it so that buyers do not notice.", feedback: "Giving less is in the verses. Hiding it is not mentioned. The verses set two moments side by side. Read again what these people do when they are the ones receiving." }
         unsure: "The verses describe a person at two moments: taking and giving. What changes between the two?"
-        hint: "One measure is full. The other is not."
+        hint: "Read the second and third verses one after the other. Say in your own words what the person does in each. Then find the pair that matches both."
       - id: is-g06.u8.cb.4
         goal: is-g06.u8.o31
         kind: apply
@@ -324,4 +326,4 @@ checks:
         unsure: "What were the pupils asked to show: a changed shed, or that they understand how to leave a place better?"
         hint: "No changes are allowed this term. What does each pupil's work show about that?"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }

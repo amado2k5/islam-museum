@@ -6,12 +6,12 @@ title: Two dots on a map
 question: Why leave home?
 outcome:
   id: is-g06.u6.o21
-  can: find Makkah and Madinah on a simple diagram, and use a source, not the map, to say why Prophet Muhammad left Makkah
+  can: find Makkah and Madinah on a simple diagram, and name a source that says why Prophet Muhammad left Makkah, which this diagram does not show
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
-  - { id: hijrah, term: Hijrah, plain: "the migration of Prophet Muhammad and the early Muslims from Makkah to Madinah in 622 CE" }
+  - { id: hijrah, term: Hijrah, plain: "the migration of Prophet Muhammad from Makkah to Madinah in 622 CE. The early Muslims of Makkah migrated too, in stages" }
   - { id: migrate, term: migrate, plain: "to leave the place where you live and settle somewhere else" }
   - { id: commentary, term: commentary, plain: "a scholar's explanation of a verse, which is not part of the verse itself" }
 sources: ["q:9:40", "h:bukhari-3905", "w:museum-records"]
@@ -23,9 +23,9 @@ steps:
     blocks:
       - type: story
         text: |
-          Sami has a history question to answer: why did the first Muslim community leave Makkah for Madinah? He opens a map, finds two dots and smiles. "Madinah is north of Makkah. Done!"
+          Sami has a history question: why did the first Muslim community leave Makkah for Madinah? He opens a map, finds two dots and smiles. "Madinah is north of Makkah. Done!"
 
-          His sister looks over his shoulder. "Is that an answer to your question?"
+          His sister looks over his shoulder. "Does that answer your question?"
       - type: figure
         asset: u6-two-cities
       - type: choice
@@ -36,15 +36,15 @@ steps:
           - id: where
             text: Where the two cities are, and which one lies further north.
             correct: true
-            feedback: "Yes. Place and direction are what a map is for. Sami's sister was right to ask: nothing on the diagram gives a reason. For that he will need something else."
+            feedback: "Yes. Place and direction are what this map shows. Sami's sister was right to ask: nothing on the diagram gives a reason. For that he will need another source."
           - id: why
             text: Why people left one city for the other.
             feedback: "Look at the diagram again. It has two names, a dotted line and an arrow for north. A reason would need words from someone who knew. Where could those come from?"
           - id: how
             text: Who travelled, and how the journey went.
-            feedback: "The dotted line shows that a journey was made. It does not show who made it or what happened on the way. A drawing cannot report events."
+            feedback: "The dotted line shows that a journey was made. It does not show who made it or what happened on the way. This drawing has no words that report events."
         unsure: "That is fine. Try this: point to something on the diagram, then say what it tells you. Can you point to a reason?"
-        hint: "A map answers questions that begin with one particular word."
+        hint: "This map answers questions that begin with one particular word."
 
   - id: read
     title: Read the sources
@@ -52,9 +52,9 @@ steps:
     blocks:
       - type: text
         text: |
-          Makkah and Madinah are two cities in the west of the Arabian Peninsula. Madinah lies to the north of Makkah. It was once called Yathrib.
+          Makkah and Madinah are two cities in the west of the Arabian Peninsula. Madinah, once called Yathrib, lies to the north of Makkah.
 
-          In 622 CE Prophet Muhammad and the early Muslims left Makkah and settled in Madinah. This is the *Hijrah*. The Islamic calendar counts its years from it.
+          In 622 CE Prophet Muhammad migrated from Makkah to Madinah. This is the *Hijrah*, and the Islamic calendar counts its years from it. The early Muslims of Makkah migrated too, in stages.
       - type: gloss
         term: hijrah
       - type: gloss
@@ -64,31 +64,31 @@ steps:
         teach: |
           Scholars explain that this verse is about Prophet Muhammad. It says that Allah helped him when those who disbelieved drove him out. He was one of two in a cave. He told his companion not to grieve, because Allah was with them. Then Allah sent down calm and supported him with forces that people could not see.
         applies: |
-          The verse gives no name and no place. Scholars who explain the Qur'an say he was leaving Makkah, and that the companion was Abu Bakr. That is commentary, so we keep it apart from the verse's own words. The verse answers *why*: he was driven out.
+          The verse gives no name and no place. Scholars who explain the Qur'an say it is about his leaving Makkah. The report below names the companion: Abu Bakr. We keep report and commentary apart from the verse's own words. The verse answers *why*: he was driven out.
       - type: gloss
         term: commentary
       - type: source
         ref: "h:bukhari-3905"
         teach: |
-          A report in Sahih al-Bukhari (number 3905), narrated by Aishah, gives the long account of the migration from Makkah to Madinah. This lesson does not retell it.
+          A report in Sahih al-Bukhari (number 3905), narrated by Aishah, gives the long account of the migration. It says Prophet Muhammad and Abu Bakr stayed three nights in a cave. This lesson retells no more.
         applies: |
-          We are using it to see what kind of source answers *how*. A map has no narrator. This report has one, and a number, so anyone can find it.
+          Sami's map is a source too, but only for *where*. This report answers *how* and *who*. It has a narrator and a number, so anyone can find it.
       - type: example
         title: A worked example
-        setup: "The question is: why did Prophet Muhammad leave Makkah? Ask each tool for what it can give."
+        setup: "Why did Prophet Muhammad leave Makkah? Ask each tool for what it can give."
         moves:
           - { label: The map, text: "Two cities and a direction. No reason." }
           - { label: The verse, text: "Qur'an 9:40 says those who disbelieved drove him out. That is a reason." }
-          - { label: The report, text: "Bukhari 3905, narrated by Aishah, is the long account of how the migration happened." }
-          - { label: The answer, text: "Use the map for *where*. Name a source for *why* and *how*." }
+          - { label: The report, text: "Bukhari 3905, narrated by Aishah, tells how the migration happened." }
+          - { label: The answer, text: "Use the map for *where*. Name another source for *why* and *how*." }
       - type: more
-        title: Where the date comes from
+        title: Where the date and the stages come from
         text: |
-          The year 622 CE is taken from the Islam Museum's records.
+          The year 622 CE is taken from the Islam Museum's records. They also say that the early Muslims had already left Makkah in small groups before Prophet Muhammad did. The report from Aishah (Sahih al-Bukhari 3905) also mentions Muslims who had migrated earlier still, to Abyssinia.
         source: "w:museum-records"
 
   - id: try
-    title: Map or source?
+    title: This map, or another source?
     minutes: 4
     blocks:
       - type: sort
@@ -96,17 +96,17 @@ steps:
         evidence: guided
         prompt: Sami has written six questions. Which tool can answer each one?
         categories:
-          - { id: map, label: "The map can show this" }
-          - { id: source, label: "You need a source" }
+          - { id: map, label: "This map can show it" }
+          - { id: source, label: "You need another source" }
         items:
-          - { id: q1, text: "Which of the two cities lies further north?", category: map, feedback: "Direction is exactly what a map shows. Madinah is above Makkah, and the arrow says north is up." }
-          - { id: q2, text: "Why did Prophet Muhammad leave Makkah?", category: source, feedback: "A map holds no reasons. Qur'an 9:40 gives one: those who disbelieved drove him out." }
+          - { id: q1, text: "Which of the two cities lies further north?", category: map, feedback: "Direction is exactly what this map shows. Madinah is above Makkah, and the arrow says north is up." }
+          - { id: q2, text: "Why did Prophet Muhammad leave Makkah?", category: source, feedback: "This map holds no reasons. Qur'an 9:40 gives one: those who disbelieved drove him out." }
           - { id: q3, text: "Which city does the dotted line start from?", category: map, feedback: "You can put your finger on it. The dotted line starts at Makkah, and its arrowhead points to Madinah." }
           - { id: q4, text: "Who narrated the long account of the migration?", category: source, feedback: "The source tells you: Aishah, in Sahih al-Bukhari, number 3905." }
-          - { id: q5, text: "What did he say to his companion in the cave?", category: source, feedback: "Only a source can report words. The verse says he told his companion not to grieve, because Allah was with them." }
-          - { id: q6, text: "Who was the companion in the cave?", category: source, feedback: "Not the map, and not the verse's own words either. Commentary names Abu Bakr. A careful answer says where each detail comes from." }
-        after: "A map answers *where*. Sources answer *why*, *how* and *who said so*."
-        hint: "Could you put your finger on the answer in the diagram? If not, you need a source."
+          - { id: q5, text: "What did he say to his companion in the cave?", category: source, feedback: "This map reports no words. The verse does: it says he told his companion not to grieve, because Allah was with them." }
+          - { id: q6, text: "Who was the companion in the cave?", category: source, feedback: "Not the map, and not the verse's own words either. The report from Aishah (Sahih al-Bukhari 3905) names Abu Bakr, and scholars who explain the verse say the same. A careful answer says where each detail comes from." }
+        after: "This map is a source for *where*. For *why*, *how* and *who said so*, Sami needs other sources. Some maps carry notes, dates or routes that tell more. This one does not."
+        hint: "Could you put your finger on the answer in the diagram? If not, you need another source."
 
   - id: repair
     title: Repair the sentence
@@ -114,7 +114,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Here is a sentence from Sami's first draft:
+          Here is a sentence from Sami's draft:
 
           > "They moved because Madinah is north of Makkah."
       - type: choice
@@ -125,7 +125,7 @@ steps:
           - id: mixes
             text: It uses a fact from the map as if it were a reason.
             correct: true
-            feedback: "Yes. \"North\" tells you where. It cannot explain a decision to leave home. The reason has to come from a source, and Qur'an 9:40 gives one."
+            feedback: "Yes. \"North\" tells you where. It cannot explain a decision to leave home. The reason has to come from a source that gives one, and Qur'an 9:40 does."
           - id: north
             text: Madinah is not really north of Makkah.
             feedback: "It is. The fact is correct. The trouble starts at the word \"because\". Look at what kind of fact follows it."
@@ -178,12 +178,12 @@ steps:
             text: In the suitcase. Its size shows why she left.
             feedback: "A suitcase can hint at how much she carried. That would still be a guess about why. One part of the display states a reason plainly."
         reason:
-          prompt: What does the card give you that the map cannot?
+          prompt: What does the card give you that this map does not?
           options:
             - id: teller
               text: A reason, and the person who reported it.
               correct: true
-              feedback: "Right. A source says something and tells you where it comes from. That is what lets you check it."
+              feedback: "Right. The card says something and tells you where it comes from. That is what lets you check it."
             - id: scale
               text: A way to measure the distance.
               feedback: "Measuring distance is a job for a map with a scale. The card does a different job. What does it tell you about the flood?"
@@ -200,17 +200,17 @@ steps:
             - { id: stops, text: "The bus stops, because there are so many of them.", feedback: "The number of stops tells you about the journey, not about why it is made. One part of the display uses the word \"so\"." }
 
 recall:
-  - { id: is-g06.u6.l21.r1, q: "A map shows two cities. Which kind of question can it answer, and which kind can it not?", a: "It can answer where the cities are and in which direction. It cannot answer why people moved, or how. For that you need a source." }
+  - { id: is-g06.u6.l21.r1, q: "A map shows only two cities, a line between them and an arrow for north. Which kind of question can it answer, and which kind can it not?", a: "It can answer where the cities are and in which direction. It gives no reason why people moved, and it does not say how. For that you need another source, one that says so." }
   - { id: is-g06.u6.l21.r2, q: "What reason does Qur'an 9:40 give for Prophet Muhammad leaving Makkah?", a: "Those who disbelieved drove him out. The verse adds that Allah helped him and sent down calm." }
 
 explore:
-  - title: Verse or commentary?
+  - title: Verse, report or commentary?
     text: |
       Read the English of Qur'an 9:40 once more and look for a name. Is the companion in the cave named? Then decide where the name Abu Bakr comes from, and how you would say so in one careful sentence.
     source: "q:9:40"
-    answer: "The verse names no one. Scholars who explain the Qur'an identify the companion as Abu Bakr. A careful sentence keeps the two apart: the verse speaks of a companion in the cave, and commentary says he was Abu Bakr."
+    answer: "The verse names no one. The name comes from hadith: the report from Aishah in Sahih al-Bukhari (number 3905) says Abu Bakr was with Prophet Muhammad in the cave. Scholars who explain the Qur'an say he is the companion in the verse. A careful sentence keeps these apart: the verse speaks of a companion in the cave, and a report and the commentary say he was Abu Bakr."
 
 paper:
   title: Without a screen
   text: |
-    Draw two markers on a sheet. Label the lower one Makkah and the upper one Madinah. Add an arrow marked N that points up, and write "Not to scale". Fold a second sheet in half. Write "The map can show" on one side and "A source tells" on the other. Copy Sami's six questions and sort them into the two halves. The answers are on the answer page for this lesson.
+    Draw two markers on a sheet. Label the lower one Makkah and the upper one Madinah. Add an arrow marked N that points up, and write "Not to scale". Fold a second sheet in half. Write "This map shows" on one side and "Another source tells" on the other. Copy Sami's six questions and sort them into the two halves. The answers are on the answer page for this lesson.

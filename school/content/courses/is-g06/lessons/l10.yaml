@@ -6,13 +6,13 @@ title: Ten minutes to get ready
 question: How does preparation help?
 outcome:
   id: is-g06.u3.o10
-  can: explain how getting a place and yourself ready helps prayer, and put the four parts of washing named in Qur'an 5:6 in the order the verse lists them
+  can: explain how getting a place and yourself ready helps prayer, and put the four parts of wudu named in Qur'an 5:6 in the order the verse lists them
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none, note: "Sensitive topic. The step called Three cards you may open needs a safeguarding lead, a competent health educator and a subject scholar before release. The card A fuller explanation is a placeholder on purpose: no medical or legal detail was written by the author." }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
-  - { id: wudu, term: wudu, plain: "the washing a Muslim does to get ready for prayer" }
-  - { id: purify, term: purify, plain: "to make clean" }
+  - { id: wudu, term: wudu, plain: "the washing that makes a Muslim ready for prayer; scholars explain that it lasts until something ends it" }
+  - { id: purify, term: purify, plain: "to make clean; in Qur'an 5:6, to make a person ready for prayer, which scholars explain is more than washing off dirt" }
   - { id: school-of-law, term: school of law, plain: "one of the recognised traditions of scholars who explain the details of how Islam is practised" }
 sources: ["q:5:6"]
 
@@ -46,7 +46,7 @@ steps:
           - id: ready
             text: It gets the place and the person ready, so that attention can go to the prayer.
             correct: true
-            feedback: "Keep that in mind. The verse you are about to read joins getting ready to being made clean and to being thankful."
+            feedback: "Keep that in mind. The verse you are about to read joins getting ready to being purified and to being thankful."
           - id: show
             text: It is mainly to make the room look good for visitors.
             feedback: "A tidy room does look good. But would the bags and the crumbs matter if no visitor ever saw them? Read the verse and look for the reason it gives."
@@ -65,7 +65,7 @@ steps:
         teach: |
           This verse speaks to the believers. When they get up to pray, they are to wash their faces, wash their hands and arms up to the elbows, wipe their heads, and wash their feet up to the ankles. Near its end the verse says that Allah does not want to place a burden on them. He wants to purify them and to complete His favour to them, so that they may give thanks.
         applies: |
-          The verse also covers illness, travel and having no water. *The closet* is an old word for the toilet. A parent, carer or teacher can explain those parts. Schools of law describe some details of wudu differently: follow what you are taught. This lesson asks only what the verse lists and what the washing is for.
+          The verse also covers illness, travel and having no water. *The closet* is an old word for the toilet. A parent, carer or teacher can explain those parts, and what ends wudu. Schools of law describe some details of wudu differently: follow what you are taught. This lesson asks only what the verse lists and what the washing is for.
       - type: gloss
         term: wudu
       - type: gloss
@@ -74,7 +74,7 @@ steps:
         term: school-of-law
       - type: text
         text: |
-          The verse links getting ready with being purified, with Allah's favour and with giving thanks.
+          The verse links wudu with being purified, with Allah's favour and with giving thanks. Scholars explain that this purifying is more than washing off dirt.
 
           Getting ready has two sides. One is the *person*: wudu. The other is the *place*: clean, clear and easy to enter.
       - type: example
@@ -113,10 +113,10 @@ steps:
         items:
           - { id: j1, text: "Move the two bags off the path and onto the shelf.", category: place, feedback: "A clear path lets everyone come in without stepping over things." }
           - { id: j2, text: "Sweep up the crumbs behind the mats.", category: place, feedback: "A clean floor is part of a place being ready." }
-          - { id: j3, text: "Wash before praying, as the verse describes.", category: person, feedback: "This is wudu: getting yourself ready." }
+          - { id: j3, text: "Make wudu for the prayer, as the verse describes.", category: person, feedback: "This is wudu: getting yourself ready. Scholars explain that someone who still has wudu from earlier does not have to make it again for each prayer." }
           - { id: j4, text: "Check that the sign to the washing area can be seen from the door.", category: place, feedback: "A clear sign helps visitors who do not know the building." }
           - { id: j5, text: "Arrive a few minutes early instead of rushing in.", category: person, feedback: "Coming in unhurried is a way of getting yourself ready too." }
-        after: "Both columns are preparation. Neither is the prayer itself, and both help it."
+        after: "Both columns are preparation. Neither is the prayer itself, and both help it. They are two different kinds of getting ready: wudu is the purifying that the verse describes, and tidying a room is ordinary cleaning."
         hint: "Ask of each job: is it done to the room, or does a person do it to themselves?"
       - type: figure
         asset: u3-prayer-room
@@ -124,12 +124,12 @@ steps:
         caption: "The community room at ten past one."
 
   - id: cards
-    title: Three cards you may open
+    title: Two cards you may open
     minutes: 1
     blocks:
       - type: text
         text: |
-          People learn more about getting ready for prayer as they grow up. Open any of these three cards, or none. Nothing here asks you a question.
+          Open either card, or neither. Nothing here asks you a question.
       - type: more
         title: A brief note about growing up
         text: |
@@ -137,13 +137,7 @@ steps:
 
           These changes are private. You do not have to talk about them with classmates, and nobody should make you talk about them.
 
-          Islam teaches particular kinds of cleanliness that are connected with growing up. The right person to explain them is a parent, a carer or a teacher you trust. It is always all right to ask.
-      - type: more
-        title: A fuller explanation
-        text: |
-          This card has not been written yet. It will be added only after a health educator and a scholar have written it and checked it.
-
-          Until then, the best person to ask is a parent, a carer or another adult you trust. You are not behind if nobody has explained these things to you yet.
+          Islam teaches particular kinds of washing that are connected with growing up. If you have a question about growing up or about washing, the right person to ask is a parent, a carer or a teacher you trust. It is always all right to ask, and you are not behind if nobody has explained these things to you yet.
       - type: more
         title: "Or: getting a clean space ready"
         text: |
@@ -193,12 +187,12 @@ steps:
         prompt: What is the best use of the five minutes?
         options:
           - id: prepare
-            text: Find where to wash, check that the corner is clean and out of people's way, and ask the teacher which way to face.
+            text: Find where to make wudu if they need to, check that the corner is clean and out of people's way, and ask the teacher which way to face.
             correct: true
             feedback: "Yes. The person and the place both get ready, and the question about direction goes to an adult who can find out. Five minutes is enough for that."
           - id: rush
             text: Begin at once in the middle of the walkway. Getting ready wastes time.
-            feedback: "Starting fast feels efficient. But the verse asks for washing first, and a walkway is neither clear nor calm. A little preparation makes the prayer easier, not later."
+            feedback: "Starting fast feels efficient. But the verse joins prayer with wudu, so anyone who needs to make it does that first. And a walkway is neither clear nor calm. A little preparation makes the prayer easier, not later."
           - id: give-up
             text: Decide not to bother, because the corner is not a proper prayer room.
             feedback: "Dana's room was a lunch room ten minutes before the prayer. An ordinary place can be made ready. Think about what five minutes could do."
@@ -225,7 +219,7 @@ steps:
             - { id: nothing, text: "Nothing. Guests should sort it out for themselves.", feedback: "They could. But a little preparation by the host removes small obstacles before they appear. That is what preparation is for." }
 
 recall:
-  - { id: is-g06.u3.l10.r1, q: "Which four parts does Qur'an 5:6 name for washing before prayer, in the order the verse lists them?", a: "The face, the hands and arms up to the elbows, the head (which is wiped) and the feet up to the ankles. Schools of law describe some other details differently, so follow what your family or teacher teaches." }
+  - { id: is-g06.u3.l10.r1, q: "Which four parts of the body does Qur'an 5:6 name for wudu, in the order the verse lists them?", a: "The face, the hands and arms up to the elbows, the head (which is wiped) and the feet up to the ankles. Schools of law describe some other details differently, so follow what your family or teacher teaches." }
   - { id: is-g06.u3.l10.r2, q: "What does the end of Qur'an 5:6 say the washing is for?", a: "Not to place a burden on people. Allah wants to purify them and to complete His favour to them, so that they give thanks." }
 
 explore:

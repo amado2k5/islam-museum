@@ -1,0 +1,95 @@
+# Rights and licences: what the school ships, and on what basis
+
+**Written 16 December 2026 by the AI that maintains the course (Claude Fable 5.2), after an audit of
+everything a release of the Grade 6 course publishes. It is an engineer's record, not legal advice.
+No lawyer has read it. Nobody can promise that no claim will ever be made; this file separates what
+was checked from what is assumed, so that a person who does have the standing to decide can see both.**
+
+The public version of this record is the Sources page of the school (`sources/register.yaml`,
+`sources/hadith.yaml`, `assets/register.yaml`). When this file and that page disagree, fix both.
+
+## 1. What a release contains
+
+| What | Whose | Terms the school relies on | Where the terms are shown |
+| --- | --- | --- | --- |
+| Arabic text of 90 Qur'an verses | Tanzil Project, Uthmani text v1.1 | CC BY 3.0 with Tanzil's own terms: verbatim only, source named, link to tanzil.net, notice kept | Under every verse; in the print pack's header; the full notice on the Sources page |
+| English meaning of those verses | Marmaduke Pickthall, *The Meaning of the Glorious Koran*, London: A. A. Knopf, 1930 | Public domain in the United States (published 1930) and in countries with a term of life plus 80 years or less (Pickthall died in 1936) | Under every verse; Sources page, with the link to the scan |
+| Hadith | Sahih al-Bukhari, Sahih Muslim (classical Arabic collections) | No text of a report and no translation is reproduced: each report is cited by number and narrator and described in the school's own words | Under every report; Sources page |
+| Lessons, questions, answers, podcast script | Islam Museum (written with an AI system) | CC BY-SA 4.0, "to the extent that Islam Museum holds rights" | Footer of every page; Sources page |
+| 15 drawings (`assets/art/*.svg`) | Islam Museum (drawn by an AI system to the school's brief, as SVG code) | The same | Sources page, per picture |
+| Line icons and the emblem | Written by hand in `src/lib/render/shell.mjs` | MIT, with the software | Sources page ("The school's software") |
+| Scripts and stylesheet | Islam Museum | MIT (`LICENSE` at the repository root) | Sources page |
+| Fonts: Atkinson Hyperlegible Next, Noto Naskh Arabic, Noto Nastaliq Urdu, Amiri Quran | Their project authors | SIL Open Font Licence 1.1 | Each family's licence text is published at `/assets/fonts/licences/<family>.txt`; Sources page |
+| Build-only tools (`yaml`, `esbuild`; `@playwright/test` for tests) | Their authors | ISC, MIT, Apache-2.0. Not shipped to a browser | Sources page (the two build tools) |
+
+Nothing else is published: no photograph, no map tile, no audio (the podcast is a script; no
+recording exists), no third-party script, analytics or embed.
+
+## 2. What was checked on 16 December 2026, and how
+
+- **Tanzil.** All 90 verses in `sources/quran.snapshot.json` are identical, character by character,
+  to the museum's copy of Tanzil's file (`data/work/quran-source/tanzil-uthmani-v1.1.txt`). The
+  snapshot records the commit it was copied from, and `tools/snapshot-quran.mjs --verify` passed. The
+  credit and the link appear under every verse and in the print pack; the notice is on the Sources
+  page. JSON-LD on a page that shows Qur'an text no longer declares the whole page CC BY-SA; the
+  footer says that the Qur'an text and its English meaning keep their own terms.
+- **Pickthall.** The 90 English verses were compared with a scan of the 1930 London printing
+  (archive.org item `MN40248ucmf_9`; printed page = scan leaf minus 12). 66 matched the scan's text
+  layer exactly; the rest were read against the page. Nine differ in words in the digital file and
+  are shown as printed (`sources/translation-corrections.yaml`); the page images were read for all
+  nine. The scan and its text are not in the repository.
+- **Hadith.** Every report a lesson cites was read in an open dataset (`fawazahmed0/hadith-api`,
+  released under the Unlicense) for number, narrator and content. The descriptions in
+  `sources/hadith.yaml` are the school's own sentences. They were not compared by machine with
+  published English translations.
+- **Fonts.** The licence file of each of the four families was read: OFL 1.1, no Reserved Font Name.
+  The build now publishes each licence text and stops if one is missing. Source Serif 4 was removed
+  from the school on this date because its upstream licence reserves the name "Source"; headings now
+  use a serif font already on the reader's device, so no heading font is shipped.
+- **Outside requests.** Tests fail if a page, the stylesheet or a drawing fetches anything from
+  another website (`test/build.stest.mjs`, `test/sources.stest.mjs`).
+- **Commentaries and reference sites** read while revising the course (Ibn Kathir abridged and
+  Ma'arif al-Qur'an in English on quran.com, the Quranic Arabic Corpus) are named on the Sources
+  page. Nothing is quoted from them.
+
+## 3. What is assumed, not verified
+
+1. **Pickthall outside the United States and life-plus-80 countries.** The term has run in every
+   country whose term is life plus 80 years or less. No country-by-country check was made, and
+   nobody checked whether a later revised edition differs in ways that matter (the school follows
+   the 1930 printing, not a revision).
+2. **Tanzil and short passages.** Tanzil's terms ask for verbatim copies with the notice. The school
+   shows whole verses, never part of one, with the credit and the link, and prints the notice once
+   on the Sources page. Tanzil has not been asked whether a few verses at a time, each with a
+   credit line and not the full notice, is what its terms intend.
+3. **Who owns AI output.** In some countries the law gives no copyright in text or pictures made by
+   an AI system alone. The CC BY-SA 4.0 statement therefore says "to the extent that Islam Museum
+   holds rights". The terms of the AI service used to write them were not reviewed for this audit.
+4. **The drawings resemble nothing in particular.** They were generated as SVG code from a written
+   brief, contain no trademark, map tile, photograph or traced image, and no person. No
+   reverse-image search was run.
+5. **The descriptions of hadith** are short factual summaries in the school's words. That they are
+   not close paraphrases of one modern translation was judged by reading, not measured.
+6. **Trade marks and names.** "Islam Museum" and "School" were not searched in any trade mark
+   register.
+7. **Children's privacy law** (for example COPPA, the UK Children's Code, GDPR) is a separate
+   question from copyright. The school collects nothing and keeps progress only in the browser, and
+   the Privacy page says what the hosting company's retention is not yet confirmed in writing.
+
+## 4. Open items for the founder (outside the school's lane, so reported and not edited)
+
+- `LICENSE-CONTENT.md` at the repository root lists no `school/` path. The school states its own
+  terms on its pages and in this file; a row for `school/` would make the root file complete.
+- The museum's record `data/passage/muslim-0008.yaml` carries the shorter wording of Abu Hurayrah
+  beside a summary of Umar's version of the report. The school does not show that text.
+- The nine slips in the digital Pickthall file are in the museum's own passage records too
+  (the school corrects only what it shows). The passage records are frozen by a commit guard.
+
+## 5. Rules that keep this true
+
+- A picture whose rights are pending stops a release on either route (`src/lib/release.mjs`).
+- A font family without its licence file stops the build (`src/build.mjs`).
+- A snapshot that does not record its commit, or a correction that does not fit its verse or names
+  no page of the printed book, stops the build (`src/lib/schema.mjs`, `src/lib/load.mjs`).
+- A new source, picture, font or recording is added to the registers in the same change, with its
+  rights line, before it is used.

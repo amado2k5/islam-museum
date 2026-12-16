@@ -9,7 +9,7 @@ outcome:
   can: say what Surah al-Ikhlas affirms about Allah, and tell those four statements apart from a comparison that someone imagined
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: surah, term: surah, plain: "a chapter of the Qur'an" }
   - { id: affirm, term: affirm, plain: "to say clearly that something is true" }
@@ -55,7 +55,7 @@ steps:
       - type: source
         ref: "q:112:1-4"
         teach: |
-          This surah begins with the command *Say*. It then states four things about Allah. Allah is One. All depend on Allah. Allah has no child and was not born. And nothing at all is comparable to Allah.
+          This surah begins with the command *Say*. It then states four things about Allah. Allah is One. All depend on Allah, and Muslim scholars explain that the Arabic word in this line also means that He needs no one. Allah has no child and was not born. And nothing at all is comparable to Allah.
         applies: |
           This lesson stays with these four statements. It uses them to tell what the surah affirms apart from pictures that people make up. It does not try to say anything about Allah beyond what the surah says.
       - type: gloss
@@ -96,13 +96,13 @@ steps:
                 - id: fourth
                   text: "The fourth: nothing is comparable to Allah."
                   correct: true
-                  feedback: "Yes. A drawing is a likeness. The fourth line says there is no likeness to draw."
+                  feedback: "Yes. The fourth line says that nothing is comparable to Allah. A picture meant to show Allah would give a likeness that the surah does not give. So Muslims do not try to draw Allah."
                 - id: first
                   text: "The first: Allah is One."
                   feedback: "The trouble with the drawing is not about number. It is that it offers a likeness at all. Look further down the surah."
                 - id: none
                   text: None of them. The surah does not mention drawings.
-                  feedback: "It does not use the word drawing. But it says nothing is comparable to Allah, and a drawing claims to be comparable. Which line says that?"
+                  feedback: "It does not use the word drawing. But it says that nothing is comparable to Allah, and a picture meant to show Allah would offer a likeness. Which line says that?"
               unsure: "What is a drawing, if not a way of saying \"it is like this\"?"
               hint: "Ask what a drawing claims to be. Then read the four lines again."
           - id: words
@@ -139,7 +139,7 @@ steps:
                 - { id: s1, text: "Allah is One.", category: affirms, feedback: "This is the first line." }
                 - { id: s2, text: "Allah was not born.", category: affirms, feedback: "This is in the third line." }
                 - { id: s3, text: "Allah is like the ocean, only deeper.", category: imagined, feedback: "A comparison. The fourth line says nothing is comparable to Allah." }
-                - { id: s4, text: "All depend on Allah.", category: affirms, feedback: "This is the second line." }
+                - { id: s4, text: "All depend on Allah.", category: affirms, feedback: "This is the second line. Scholars explain that the same line also means that Allah needs no one." }
               after: "So the poster does not have to be blank. There are four statements to write."
               hint: "Read the four lines of the surah again. Is the sentence one of them, in other words?"
           - id: unsure
@@ -159,7 +159,7 @@ steps:
                   feedback: "Two lines do say what is not true of Allah. But \"Allah is One\" and \"all depend on Him\" are clear statements of what is true."
                 - id: many
                   text: As many as the group can imagine.
-                  feedback: "Imagining is exactly what the fourth line stops. The surah gives four statements. Keep to those."
+                  feedback: "The fourth line says that nothing is comparable to Allah, so the group should not invent a description. The surah gives its own statements. Keep to those."
               unsure: "Read the plain-words summary under the surah again. How many statements about Allah does it list?"
               hint: "Go through the surah one line at a time."
 
@@ -240,7 +240,7 @@ steps:
             - { id: blank, text: "Take the photo off and leave the slide empty, with no picture and no words either.", feedback: "The surah gives four statements to say. Words that restate them belong on the slide." }
 
 recall:
-  - { id: is-g06.u2.l6.r1, q: "What four things does Surah al-Ikhlas affirm about Allah?", a: "Allah is One. All depend on Allah. Allah has no child and was not born. Nothing is comparable to Allah." }
+  - { id: is-g06.u2.l6.r1, q: "What four things does Surah al-Ikhlas affirm about Allah?", a: "Allah is One. All depend on Allah. (Scholars explain that this line also means that He needs no one.) Allah has no child and was not born. Nothing is comparable to Allah." }
   - { id: is-g06.u2.l6.r2, q: "Someone says, \"Allah is like the ocean, only deeper.\" What is the problem, and how do you repair it?", a: "It is a comparison that someone imagined, and the surah says nothing is comparable to Allah. Repair it by taking out the comparison and saying what the surah affirms." }
 
 explore:
@@ -250,7 +250,7 @@ explore:
 
       Which are which?
     source: "q:112:1-4"
-    answer: "Lines 1 and 2 state what is true: Allah is One, and all depend on Him. Lines 3 and 4 rule things out: He has no child and was not born, and nothing is comparable to Him."
+    answer: "Lines 1 and 2 state what is true: Allah is One, and all depend on Him. Scholars explain that line 2 also means that He needs no one. Lines 3 and 4 rule things out: He has no child and was not born, and nothing is comparable to Him."
 
 paper:
   title: Without a screen

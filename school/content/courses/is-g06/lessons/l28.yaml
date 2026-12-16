@@ -9,7 +9,7 @@ outcome:
   can: follow a teaching diagram of places connected to Hajj, give two purposes of gathering from the Qur'an, and say why the diagram is not a travel guide
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: hajj, term: Hajj, plain: "the pilgrimage to Makkah, a journey of worship made at a set time of the year" }
   - { id: pilgrim, term: pilgrim, plain: "a person who travels to a holy place as an act of worship" }
@@ -57,28 +57,35 @@ steps:
       - type: source
         ref: "q:22:27-29"
         teach: |
-          These verses tell of a call to all people to make the pilgrimage. People will come on foot and on lean camels, from every deep valley. They come to witness things that benefit them, and to mention Allah's name on appointed days. They are to eat and to feed the poor, then complete their rites, the acts of the pilgrimage, and go round the ancient House.
+          These verses tell of a call to all people to make the pilgrimage. People will come on foot and on lean camels, from every deep valley. They come to witness things that benefit them, and to mention Allah's name on appointed days over the cattle He has given them. They are to eat of these and feed the poor. Then they are to complete their rites, the acts of the pilgrimage, keep their vows and go round the ancient House.
         applies: |
-          Scholars explain that the ancient House is the Ka'bah in Makkah. We are looking for reasons for gathering, not for the steps of Hajj. The passage gives two: remembering Allah together, and benefit for people, including food for the poor.
+          Scholars explain that the ancient House is the Ka'bah in Makkah. We are looking for reasons for gathering, not the steps of Hajj.
       - type: source
         ref: "q:2:198-200"
         teach: |
-          These verses say there is no blame in seeking the bounty of your Lord. When the crowd moves on from Arafat, they are to remember Allah at the sacred monument. Then they are to move on from where the people move on, and ask Allah's forgiveness. When the rites are complete, they are to remember Allah as they remember their fathers, or more.
+          These verses say there is no sin in seeking the bounty of your Lord. When the crowd moves on from Arafat, they are to remember Allah at the sacred monument, as He has guided them. Then they are to move on from where the people move on, and ask Allah's forgiveness. When the rites are complete, they are to remember Allah as they remember their fathers, or more. The passage then warns of a person who asks his Lord for things of this world: he has no share in the Hereafter.
         applies: |
-          Here the Qur'an names a place, Arafat, and a landmark, the sacred monument. Scholars explain that this landmark is at Muzdalifah. Notice the pattern: people move together and keep remembering Allah.
+          Scholars explain that the sacred monument is at Muzdalifah, and that the warning is about asking for this world alone.
       - type: text
         text: |
-          So why so many places? Because Hajj is a gathering that moves. People come from far away and go from place to place together. On the way they remember Allah, and people benefit.
+          So why so many places? Hajj is a gathering that moves: people go from place to place together. Two purposes run through both passages: remembering Allah, and benefit for people.
       - type: gloss
         term: diagram
       - type: example
         title: A worked example
-        setup: "Take one box from the diagram and ask three questions about it."
+        setup: "Ask three questions about one box."
         moves:
           - { label: The box, text: "Arafat." }
           - { label: "Is it named in today's passages?", text: "Yes. Qur'an 2:198 speaks of the people moving on from Arafat." }
           - { label: "What happens next?", text: "They are to remember Allah at the sacred monument." }
           - { label: What the box cannot tell you, text: "How far, how long or which way." }
+      - type: compare
+        title: Three kinds of line in the two passages
+        columns: ["What it is", "Lines from the passages"]
+        rows:
+          - { label: Worship, cells: ["Remembering Allah.", "Mentioning His name on appointed days. Remembering Him at the sacred monument. Asking His forgiveness. Going round the ancient House."] }
+          - { label: Benefit for people, cells: ["Good that reaches people.", "Witnessing things that benefit them. Feeding the poor."] }
+          - { label: A permission, cells: ["Called no sin. Not given as a purpose of the gathering.", "Seeking the bounty of your Lord."] }
 
   - id: try
     title: Follow the boxes
@@ -95,19 +102,20 @@ steps:
       - type: sort
         id: purposes
         evidence: guided
-        prompt: The two passages give reasons for gathering. Sort each line by its purpose.
+        prompt: "The two passages give two purposes of gathering, and one permission. Sort each line."
         categories:
-          - { id: remember, label: "Remembering Allah together" }
-          - { id: benefit, label: "Benefit and care for people" }
+          - { id: remember, label: "Purpose: remembering Allah together" }
+          - { id: benefit, label: "Purpose: benefit and care for people" }
+          - { id: permitted, label: "A permission: called no sin" }
         items:
-          - { id: p1, text: "Mentioning Allah's name on appointed days.", category: remember, feedback: "This is remembering Allah, and the passage ties it to set days that everyone shares." }
-          - { id: p2, text: "Feeding the poor.", category: benefit, feedback: "Qur'an 22:28 tells the pilgrims to eat and to feed the poor. The gathering reaches people in need." }
+          - { id: p1, text: "Mentioning Allah's name on appointed days, over the cattle He has given them.", category: remember, feedback: "This is remembering Allah, and Qur'an 22:28 ties it to set days that everyone shares." }
+          - { id: p2, text: "Feeding the poor.", category: benefit, feedback: "Qur'an 22:28 tells the pilgrims to eat of those animals and to feed the poor. The gathering reaches people in need." }
           - { id: p3, text: "Remembering Allah at the sacred monument.", category: remember, feedback: "Qur'an 2:198 names the place where the people are to remember Him." }
           - { id: p4, text: "Witnessing things that benefit them.", category: benefit, feedback: "Qur'an 22:28 gives benefit as a reason for coming." }
-          - { id: p5, text: "Seeking the bounty of your Lord.", category: benefit, feedback: "Qur'an 2:198 says there is no blame in this. The translator adds \"by trading\" in brackets to explain it." }
+          - { id: p5, text: "Seeking the bounty of your Lord.", category: permitted, feedback: "Qur'an 2:198 says there is no sin in this. The translator adds \"by trading\" in brackets to explain it. The verse permits it. It does not give it as a purpose of the gathering." }
           - { id: p6, text: "Asking Allah's forgiveness.", category: remember, feedback: "Qur'an 2:199 tells the people to ask forgiveness as they move on together. It is part of turning to Allah." }
-        after: "Two purposes run through both passages: remembering Allah together, and benefit for people."
-        hint: "Ask of each line: is it mainly about turning to Allah, or about good reaching people?"
+        after: "Two purposes run through both passages: remembering Allah together, and benefit for people. Seeking bounty is something the passage permits."
+        hint: "Ask of each line: is it about turning to Allah, about good reaching people, or about something the verse calls no sin?"
 
   - id: repair
     title: Repair the idea
@@ -135,7 +143,7 @@ steps:
         hint: "Read the note under the boxes once more."
       - type: text
         text: |
-          A teaching diagram gives names and an idea. Travel guidance says what to do, where and when. Those are different jobs.
+          A teaching diagram gives names and an idea. Travel guidance says what to do, where and when.
 
   - id: transfer
     title: Try somewhere new
@@ -143,7 +151,7 @@ steps:
     blocks:
       - type: story
         text: |
-          A poster about the town's food festival shows three labelled boxes: the square, the riverside and the old hall. A visitor asks two things. "Is the festival all in one place?" And: "Which bus do I take to the old hall on Saturday?"
+          A poster about the town's food festival shows three labelled boxes: the square, the riverside and the old hall. A visitor asks, "Is the festival all in one place?" and "Which bus do I take to the old hall on Saturday?"
       - type: choice
         id: transfer
         evidence: independent
@@ -158,7 +166,7 @@ steps:
             feedback: "The boxes show that the old hall is part of the festival. They show no roads, stops or times. Which question is about an idea, not a journey?"
           - id: both
             text: Both. Any poster with places on it is a map.
-            feedback: "Places on a poster do not make it a map. A map has scale and routes. Check what this poster actually shows."
+            feedback: "Places on a poster do not make it a map you can travel by. This poster shows no roads, stops or times. Check what it actually shows."
         reason:
           prompt: Why can the poster not answer the other question?
           options:
@@ -177,12 +185,12 @@ steps:
         retry:
           prompt: "Another one. A pupil sums up today's passages like this: \"People gather for Hajj only to trade.\" Which correction fits the passages?"
           options:
-            - { id: two, text: "\"The passage says seeking bounty is no sin. But the passages also name remembering Allah together, and feeding the poor.\"", correct: true, feedback: "Yes. Qur'an 2:198 says there is no blame in seeking bounty. Both passages return again and again to remembering Allah, and 22:28 adds feeding the poor." }
-            - { id: forbid, text: "\"No. The passages forbid all trade, so nobody may buy or sell anything on the journey.\"", feedback: "Qur'an 2:198 says there is no blame in seeking the bounty of your Lord. Keep to what the passage says." }
-            - { id: only, text: "\"Yes. Trade is the only purpose the passages name, so that must be why people gather.\"", feedback: "Read the passages again. Remembering Allah is named several times, and feeding the poor is named too." }
+            - { id: two, text: "\"Seeking bounty is called no sin, which is a permission. The purposes named are remembering Allah and benefit for people.\"", correct: true, feedback: "Yes. Qur'an 2:198 says there is no sin in seeking bounty. Both passages return again and again to remembering Allah, and 22:28 adds feeding the poor. Qur'an 2:200 also warns of a person who asks for this world and has no share in the Hereafter." }
+            - { id: forbid, text: "\"No. The passages forbid all trade, so nobody may buy or sell anything on the journey.\"", feedback: "Qur'an 2:198 says there is no sin in seeking the bounty of your Lord. Keep to what the passage says." }
+            - { id: only, text: "\"Yes. Trade is the only purpose the passages name, so that must be why people gather.\"", feedback: "Read the passages again. Seeking bounty is called no sin, which is a permission. Remembering Allah is named several times, and feeding the poor is named too." }
 
 recall:
-  - { id: is-g06.u7.l28.r1, q: "Name two purposes of gathering that the Qur'an passages give for Hajj.", a: "Remembering Allah together, on appointed days and at named places. And benefit for people, including feeding the poor." }
+  - { id: is-g06.u7.l28.r1, q: "Name two purposes of gathering that the Qur'an passages give for Hajj.", a: "Remembering Allah together, on appointed days and at named places. And benefit for people, including feeding the poor. Seeking bounty is called no sin: that is a permission, not a purpose." }
   - { id: is-g06.u7.l28.r2, q: "Why is the four-box drawing not a travel guide?", a: "It is a teaching diagram. It shows names and one idea, and it is not to scale. It gives no distances, times or instructions. A real journey needs proper guidance." }
 
 paper:

@@ -9,7 +9,7 @@ import { buildSite } from "../src/build.mjs";
 import { loadSite } from "../src/lib/load.mjs";
 import { checkSite } from "../src/lib/schema.mjs";
 import { checkRelease } from "../src/lib/release.mjs";
-import { makeRoot, tempDir, approveEverything, aiRelease, editYaml, standInRecording } from "./helpers.mjs";
+import { makeRoot, tempDir, approveEverything, aiRelease, editYaml, standInRecording, readYaml } from "./helpers.mjs";
 
 const PODCAST = "content/courses/is-g06/podcast.yaml";
 const PAGE = "en/grades/6/islamic-studies/podcast/index.html";
@@ -68,7 +68,9 @@ test("a recording awaiting approval can be heard in a preview and is kept out of
   assert.equal((html.match(/data-speed="/g) ?? []).length >= 3, true, "speed choices");
   assert.equal((html.match(/data-seek="/g) ?? []).length, 7, "one 'play from here' per chapter");
   assert.match(html, /data-seek="0"/);
-  assert.match(html, /data-seek="630"/);
+  // The last chapter's start, read from the script (12:35 on 16 December 2026), so that retiming the script does not break this.
+  const [mm, ss] = readYaml(root, PODCAST).chapters.at(-1).start.split(":").map(Number);
+  assert.match(html, new RegExp(`data-seek="${mm * 60 + ss}"`));
   assert.match(html, /href="\/media\/is-g06-en-01\.mp3" download/);
   assert.match(html, /Fixture voices \(test only\)\./);
   assert.ok(readFileSync(join(out, "media/is-g06-en-01.mp3")).equals(data), "the copied file differs from the recording");
