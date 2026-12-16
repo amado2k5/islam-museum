@@ -1,0 +1,131 @@
+id: ih-g06.u3.l10
+unit: ih-g06.u3
+number: 10
+slug: winter-and-summer
+title: Winter and summer
+question: What were the journeys of winter and summer?
+outcome:
+  id: ih-g06.u3.o10
+  can: explain the two trade journeys and say which details come from the Qur'an and which from other books
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
+terms:
+  - { id: caravan, term: caravan, plain: "a group of travellers who move together with their animals and goods" }
+  - { id: ilaf, term: ilaf, plain: "a word explained as the Quraysh's agreements and the safety they were used to" }
+sources: ["q:106:1-4", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Two seasons
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the last weeks of a school term, your friend is making a page about old Makkah. Your friend reads a short surah about the Quraysh. It speaks of journeys in winter and summer. Your friend asks, "Does it say where they went?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The surah mentions winter and summer journeys. What do you expect to need if you want to know where they went?
+        options:
+          - { id: other, text: "Perhaps another book that explains more, if the surah does not name places.", correct: true, feedback: "A careful guess. Read the surah next and check whether any place is named." }
+          - { id: seasons, text: "Only the words winter and summer, because each season has one fixed place.", feedback: "A season is a time, not a place. You would need something that names where they went." }
+          - { id: guess, text: "Only a map of today, because old trade roads must be the same.", feedback: "A map of today does not tell us where traders went long ago." }
+        unsure: "Think about whether a time of year can tell you a place."
+        hint: "Winter and summer answer the question \"when\". What answers \"where\"?"
+
+  - id: read
+    title: The surah and the history books
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:106:1-4"
+        teach_heading: What the surah tells
+        teach: |
+          The surah speaks of the Quraysh and their journeys of winter and summer. (Where this old English says "taming", commentaries explain the word ilaf as agreements and safety. "Hath" means "has".) It tells them to worship the Lord of this House, who fed them against hunger and made them safe from fear.
+        applies: |
+          The verses name the two seasons. They do not name Yemen or Syria, and they do not list any goods. For those details you need other sources, and you should say that you are using them.
+      - type: gloss
+        term: caravan
+      - type: gloss
+        term: ilaf
+      - type: text
+        text: |
+          Al-Razi's commentary on this surah, which the museum's records use, adds more. It says that the Quraysh went to Yemen in winter and to al-Sham, a region wider than today's Syria, in summer. It explains that the Quraysh, as the people of the House, were not raided, so they travelled in safety. That safety is how it explains *ilaf*.
+
+          A caravan's journey had to be safe. The Encyclopaedia of Islam says that the merchants had to make agreements with rulers and nomad chiefs along the way.
+      - type: figure
+        asset: ih-u3-two-journeys
+      - type: example
+        title: A worked example
+        setup: "Where does this sentence come from: \"The summer journey was to al-Sham\"?"
+        moves:
+          - { label: Look in the surah, text: "It says summer, but not al-Sham." }
+          - { label: Look further, text: "Al-Razi's commentary names al-Sham." }
+          - { label: Write it carefully, text: "\"Al-Razi says the summer journey was to al-Sham.\"" }
+
+  - id: try
+    title: Where does it come from?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: origin
+        evidence: guided
+        prompt: Is each point in Surah 106 as shown, or only in the other books?
+        categories:
+          - { id: surah, label: "In the surah" }
+          - { id: books, label: "Only in the other books" }
+        items:
+          - { id: seasons, text: "There were journeys in winter and summer.", category: surah, feedback: "The verses name both seasons." }
+          - { id: yemen, text: "The winter journey was to Yemen.", category: books, feedback: "No place is named in the four verses." }
+          - { id: fed, text: "Their Lord fed them against hunger.", category: surah, feedback: "The last verse says this." }
+          - { id: goods, text: "The summer journey was to al-Sham.", category: books, feedback: "The verses name no place." }
+          - { id: safe, text: "Their Lord made them safe from fear.", category: surah, feedback: "The last verse says this too." }
+        hint: "Go back to the four verses and try to point to words for each sentence."
+        after: "Both kinds of source are useful. Say which one you are using."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A museum label beside a model camel says: "Surah 106 tells us that Quraysh travelled to al-Sham every summer."
+      - type: choice
+        id: label
+        evidence: independent
+        prompt: Which new label is fair to both the surah and the other books?
+        options:
+          - { id: split, text: "\"Surah 106 speaks of winter and summer journeys. Al-Razi says where they went.\"", correct: true, feedback: "Yes. Each source is given only what it says." }
+          - { id: swap, text: "\"Surah 106 tells us that Quraysh travelled to Yemen every winter.\"", feedback: "The place and season now match al-Razi, but the label still says the surah tells us them." }
+          - { id: none, text: "\"Nothing is known about where the Quraysh went.\"", feedback: "The commentary does say. The label only needs to credit it, not the surah." }
+        reason:
+          prompt: What was the problem with the old label?
+          options:
+            - { id: credit, text: "It gave the surah details that the verses do not contain.", correct: true, feedback: "Right. The surah names the seasons, and al-Razi names the places." }
+            - { id: camel, text: "It named al-Sham, which no record links with the journeys.", feedback: "Al-Razi does name al-Sham, for the summer journey." }
+            - { id: season, text: "It mentioned summer, which the surah never mentions.", feedback: "The surah does mention summer. Look at the other details." }
+        unsure: "Which words in the label can you find in the four verses?"
+        hint: "Test each part of the label: season, place and who says it."
+        retry:
+          prompt: "Another one. A card says: \"Surah 106 says their Lord kept the Quraysh safe from raids on the road to Yemen.\" What is the fair version?"
+          options:
+            - { id: books, text: "\"Surah 106 speaks of safety from fear. Al-Razi links it with journeys to Yemen and al-Sham.\"", correct: true, feedback: "Yes. Each source is credited with what it says." }
+            - { id: keep, text: "\"The surah says the Quraysh were safe on the road to Yemen.\"", feedback: "The surah names no road and no country." }
+            - { id: deny, text: "\"The surah says nothing about safety.\"", feedback: "The last verse does speak of safety from fear." }
+
+recall:
+  - { id: ih-g06.u3.l10.r1, q: "What does Surah 106 say about the journeys?", a: "That the Quraysh had journeys in winter and summer. It names no place." }
+  - { id: ih-g06.u3.l10.r2, q: "According to al-Razi's commentary, where did the two journeys go?", a: "In winter to Yemen, and in summer to al-Sham." }
+
+explore:
+  - title: Who began the journeys?
+    text: |
+      Ibn Hisham's book passes on a report that Hashim, the man the Hashim clan is named after, first set up the two journeys. How would you write this carefully?
+    source: "w:museum-records"
+    answer: "For example: \"It is reported that Hashim began the two journeys.\" The words \"it is reported\" show it is passed on, not proved by you."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes in a column: "al-Sham" at the top, "Makkah" in the middle and "Yemen" at the bottom. Draw an arrow from Makkah to each end. Label the arrow to al-Sham "summer" and the arrow to Yemen "winter". Under the drawing write: "A diagram, not a map. The seasons are in Surah 106. The places are from al-Razi's commentary."

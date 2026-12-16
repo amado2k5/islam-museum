@@ -1,0 +1,260 @@
+id: is-g09.u7
+number: 7
+slug: unit-7
+title: Claims and attribution
+question: How do you keep a claim tied to who said it?
+intro: |
+  A claim can travel a long way from the person who first made it. In this unit you choose a check that fits, follow a quotation back towards its source, compare a retelling with the words it retells, and meet a confident answer that rests on nothing you can see.
+lessons: [is-g09.u7.l25, is-g09.u7.l26, is-g09.u7.l27, is-g09.u7.l28]
+likely_error: "Thinking that many shares make a claim true."
+repair: "Shares count interest, not accuracy. Ask who first said it, where, and what it rests on. Many copies of one message are still one message."
+summary_points:
+  - "Choose a check that can answer the claim: the person or dated record able to know. Some private matters are not yours to pass on."
+  - "A named source is a claim to check. Follow the trail back, and say honestly where it stops."
+  - "A paraphrase can drop a limit, add a judgement or sound surer than the original. Keep the shape of what was said."
+  - "A confident ruling with no source can mislead others. A parent or teacher can help you take the question to a qualified scholar."
+key_visual: is-g09-u7-trail
+handout:
+  title: Provenance file
+  task: |
+    Choose an invented post of your own, or use the seed swap post. Write five headed lines: the claim, who is named, where and when it was first said, what changed along the way, and how to check it. Under them, write one sentence that is fair to pass on now, or say that nothing should be passed on yet.
+  needs: Paper and a pen.
+investigation:
+  id: is-g09.u7.inv
+  title: The provenance file of one post
+  minutes: 30
+  brief: "An invented post says that a seed swap has moved. Many people have shared it. Trace it back, mark what is known, and build its file."
+  steps:
+    - id: read
+      title: Read the pieces
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            On Lantern Board, an invented message board, a post reads: "The seed swap has moved to Saturday. Organisers say so!" It has no writer's name. It has been shared 200 times.
+        - type: inspect
+          id: pieces
+          prompt: Open each piece and note its day.
+          clues:
+            - { id: minutes, label: "Meeting note, Monday", reveal: "Ms Rahma, the organiser, is recorded as saying: \"We might move the swap to Saturday, if the hall is free.\"" }
+            - { id: message, label: "Idris's message, Monday evening", reveal: "\"Swap might move to Saturday.\" Idris was at the meeting and names Ms Rahma." }
+            - { id: chat, label: "A friend's message, Tuesday", reveal: "\"Swap is moving to Saturday.\" No name is given." }
+            - { id: post, label: "The board post, Wednesday", reveal: "\"The seed swap has moved to Saturday. Organisers say so!\" Unsigned, and shared 200 times." }
+    - id: trace
+      title: Trace it back
+      minutes: 8
+      blocks:
+        - type: order
+          id: trail
+          evidence: guided
+          prompt: Put the pieces in date order, earliest first. Date order does not show who got the news from whom.
+          items:
+            - { id: minutes, text: "The meeting note." }
+            - { id: message, text: "Idris's message." }
+            - { id: chat, text: "The friend's message." }
+            - { id: post, text: "The board post." }
+          orders:
+            - [minutes, message, chat, post]
+          why: "Monday's meeting comes first, then Idris that evening, the friend on Tuesday and the post on Wednesday. Compared in this order, the later versions drop the condition and then the \"might\". No piece shows that the friend or the post got the news from Idris."
+          hint: "Use the day and time on each piece."
+        - type: sort
+          id: known
+          evidence: guided
+          prompt: What do these pieces establish?
+          categories:
+            - { id: shown, label: "Established by a piece" }
+            - { id: claimed, label: "Claimed but not established" }
+            - { id: open, label: "No piece answers this" }
+          items:
+            - { id: s1, text: "Ms Rahma spoke of a possible move on Monday.", category: shown, feedback: "The meeting note records it." }
+            - { id: s2, text: "The hall is free on Saturday.", category: open, feedback: "The note names this as a condition, but no piece says whether it is met." }
+            - { id: s3, text: "The post has no writer's name.", category: shown, feedback: "You can see that on the post." }
+            - { id: s4, text: "The swap has definitely moved.", category: claimed, feedback: "The post says so, but the earliest record only says \"might\". The 200 shares add nothing." }
+          hint: "Ask which piece you could point to."
+    - id: file
+      title: Build the file
+      minutes: 15
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A file for a different post: \"The pool is shut all summer.\""
+          moves:
+            - { label: Claim, text: "The pool is closed for the whole summer." }
+            - { label: Versions, text: "A dated pool notice says closed for one week; a later message has no length." }
+            - { label: Known, text: "The notice says one week." }
+            - { label: Fair to say, text: "\"The pool notice says it is closed for one week.\"" }
+        - type: teachback
+          id: provenance
+          prompt: "Write the file for the seed swap post: the claim, the versions with days, which links are shown, what changed, what is still open, and how to check it."
+          model: |
+            Claim: the seed swap has moved to Saturday. By date: Monday's meeting note, Idris that evening, a friend on Tuesday, an unsigned post on Wednesday. Shown link: Idris was at the meeting and names Ms Rahma. No piece shows where the friend or the post got the news. Changed: compared with the note, the later versions drop the hall condition, then "might". Open: whether the hall is free and whether the swap has moved. Check: ask Ms Rahma or read a later dated note. The 200 shares do not settle it.
+          criteria:
+            - "It gives the versions with days, names Ms Rahma as the earliest voice recorded and draws no link that no piece shows."
+            - "It shows what was lost: the condition and the uncertainty."
+            - "It names a check and does not treat shares as proof."
+        - type: choice
+          id: shares
+          evidence: independent
+          prompt: "The share count rises to 900. What changes in your file?"
+          options:
+            - id: nothing
+              text: Nothing about whether it is true. It only shows the post has spread further.
+              correct: true
+              feedback: "Yes. A share count measures interest. The hall question is exactly as open as before."
+            - id: likely
+              text: The move becomes more likely, since so many readers have accepted it.
+              feedback: "The readers may all be repeating one unsigned post. No new fact has entered."
+            - id: urgent
+              text: It should be passed on faster, so that people do not miss out on Saturday.
+              feedback: "If the swap has not moved, faster passing on misleads more people. Check first."
+          unsure: "Did any of the 900 check the hall?"
+          hint: "Ask what new fact the number brings."
+          retry:
+            prompt: "Another one. A post about a lost-property sale is shared by a popular pupil. What does that popularity add to the file?"
+            options:
+              - { id: none, text: "No evidence about the sale. Record who shared it, then check with the organiser.", correct: true, feedback: "Yes. Popularity tells you about the sharer's reach, not about the sale." }
+              - { id: proof, text: "Good evidence about the sale, since a popular person would not want to be wrong.", feedback: "Wishing to be right is not the same as having checked." }
+              - { id: discard, text: "A good enough reason to mark the post as false straight away, without checking.", feedback: "A popular sharer does not make it false either. It needs a check." }
+  product: "A one-page provenance file with the claim, the trail, what changed, what is open and how to check."
+  self_check:
+    - "My list has days, starts with the earliest record and claims no link that no piece shows."
+    - "I showed what changed between versions."
+    - "I said what is still open."
+    - "I did not use the share count as proof."
+  paper: "Copy the four pieces onto slips of paper. Lay them in date order, then write the five headed lines of the file beneath them."
+checks:
+  a:
+    id: is-g09.u7.ca
+    title: Check A
+    items:
+      - id: is-g09.u7.ca.1
+        goal: is-g09.u7.o28
+        kind: recall
+        rationale: "Recall of the report on knowledge and answers without it, from lesson 28."
+        type: choice
+        prompt: "In Sahih al-Bukhari 100, how is knowledge said to be taken away?"
+        options:
+          - { id: scholars, text: "By the death of scholars, until people take ignorant leaders who mislead.", correct: true, feedback: "Yes. The report links the loss with scholars dying and others answering without knowledge." }
+          - { id: hearts, text: "By being pulled suddenly from the hearts of all the people who hold it.", feedback: "The report says it is not taken in this way." }
+          - { id: books, text: "By the loss of books, until what was written can no longer be read.", feedback: "Books are not part of the report. Think about which people it mentions." }
+        unsure: "Which people does the report mention?"
+        hint: "Ask whom the report says is lost, and who answers after."
+      - id: is-g09.u7.ca.2
+        goal: is-g09.u7.o27
+        kind: meaning
+        rationale: "Meaning of a faithful paraphrase, from lesson 27."
+        type: choice
+        prompt: "What makes a paraphrase faithful?"
+        options:
+          - { id: same, text: "It keeps the meaning, its limits and how sure the speaker was.", correct: true, feedback: "Yes. Words may change while the claim stays the same size and strength." }
+          - { id: words, text: "It uses as many of the speaker's own words as it possibly can.", feedback: "Repeating words can still drop a limit, and different words can keep the meaning." }
+          - { id: short, text: "It is shorter and simpler than what the speaker actually said.", feedback: "Short can be helpful, but it may cut a condition that matters." }
+        unsure: "Would the first speaker say yes, that is what I meant?"
+        hint: "Ask what must survive when the words change."
+      - id: is-g09.u7.ca.3
+        goal: is-g09.u7.o25
+        kind: source
+        show: "q:49:6"
+        rationale: "Source use from lesson 25: what 49:6 says, and where our own step begins."
+        type: sort
+        prompt: "Sort each sentence about the verse shown."
+        categories:
+          - { id: verse, label: "In the verse" }
+          - { id: ours, label: "Our own step or addition" }
+        items:
+          - { id: check, text: "News brought by a wrongdoer should be verified.", category: verse, feedback: "This is the verse's instruction, with its condition." }
+          - { id: harm, text: "Acting in ignorance could harm people and bring regret.", category: verse, feedback: "The verse gives this as the reason." }
+          - { id: posts, text: "So check every post online before sharing.", category: ours, feedback: "This may be a sensible habit, but the verse names a wrongdoer's news and mentions no posts." }
+          - { id: judge, text: "Anyone who forwards an unchecked message is a wrongdoer.", category: ours, feedback: "The verse does not say this. It is a judgement added to it." }
+        hint: "Ask which words you could point to in the passage."
+      - id: is-g09.u7.ca.4
+        goal: is-g09.u7.o26
+        kind: apply
+        rationale: "Application of lesson 26: tracing a claimed attribution."
+        type: choice
+        prompt: "A note says, \"The head of the choir said rehearsals are cancelled.\" Your cousin sent it and heard it from a friend. What is the best next step?"
+        options:
+          - { id: head, text: "Ask the choir head, or read the choir's dated notice.", correct: true, feedback: "Yes. These reach the person named." }
+          - { id: cousin, text: "Ask your cousin whether they trust the friend.", feedback: "Trust in the friend says nothing about what the choir head said." }
+          - { id: group, text: "Ask the choir group who else has received the note.", feedback: "That spreads it and may only find more copies of the same note." }
+        unsure: "Which step gets to the person named in the note?"
+        hint: "Ask how many links there are, and how to reach the first."
+      - id: is-g09.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the likely error that shares make a claim true."
+        type: choice
+        prompt: "An invented recipe page says, \"Shared 5,000 times: this method always works.\" What does the number show?"
+        options:
+          - { id: interest, text: "That many people passed it on.", correct: true, feedback: "Yes. It tells you nothing about whether the method was tried." }
+          - { id: tested, text: "That many people tried the method and it worked.", feedback: "Sharing does not show trying. People share things before testing them." }
+          - { id: mostly, text: "That it probably works, though not necessarily every time.", feedback: "This is gentler, but still treats shares as evidence." }
+        unsure: "What does a person do when they share? Do they have to test anything first?"
+        hint: "Ask what the number counts."
+  b:
+    id: is-g09.u7.cb
+    title: Check B
+    items:
+      - id: is-g09.u7.cb.1
+        goal: is-g09.u7.o25
+        kind: recall
+        rationale: "Recall of a fitting check, from lesson 25."
+        type: choice
+        prompt: "Which best describes a fitting check?"
+        options:
+          - { id: able, text: "One that goes to a person or record able to answer this claim.", correct: true, feedback: "Yes. The check has to match what is claimed." }
+          - { id: many, text: "One that asks as many people as you can reach.", feedback: "Many people without knowledge do not add knowledge." }
+          - { id: quick, text: "One that gives the quickest answer before the news goes stale.", feedback: "Speed matters less than reaching someone who can know." }
+        unsure: "Who would really know?"
+        hint: "Ask what a check needs to be able to do."
+      - id: is-g09.u7.cb.2
+        goal: is-g09.u7.o26
+        kind: meaning
+        rationale: "Meaning of attribution and trail, from lesson 26."
+        type: choice
+        prompt: "A card says, \"A wise teacher said this,\" and names nobody. What can you say about its attribution?"
+        options:
+          - { id: missing, text: "It cannot be traced from this card, because no person or place is given.", correct: true, feedback: "Yes. The honest result is to say where the trail stops." }
+          - { id: false, text: "It is false, because a real saying would carry a name.", feedback: "A missing name does not prove falsehood. It leaves the claim unchecked." }
+          - { id: fine, text: "It is enough, because \"a wise teacher\" tells you the source is good.", feedback: "Praise of an unnamed person cannot be checked." }
+        unsure: "What would you open or whom would you ask?"
+        hint: "Ask whether the card gives you anything to follow."
+      - id: is-g09.u7.cb.3
+        goal: is-g09.u7.o28
+        kind: source
+        show: "h:bukhari-100"
+        rationale: "Source use from lesson 28: what the report says and what someone adds to it."
+        type: choice
+        prompt: "A speaker says, \"Bukhari 100 shows that anyone who answers without knowledge is a bad person at heart.\" What is the problem?"
+        options:
+          - { id: heart, text: "The report is about misleading answers, not what is in a heart.", correct: true, feedback: "Yes. The judgement about hearts is the speaker's addition." }
+          - { id: none, text: "There is no problem, because the report calls the leaders ignorant.", feedback: "Ignorance is lack of knowledge. It is not a statement about someone's heart or goodness." }
+          - { id: scholars, text: "The report does not speak at all about people answering without knowledge.", feedback: "It does: it speaks of leaders who answer without knowledge and mislead." }
+        unsure: "Which part of the speaker's sentence is not in the report shown?"
+        hint: "Compare each part of the sentence with the report."
+      - id: is-g09.u7.cb.4
+        goal: is-g09.u7.o27
+        kind: apply
+        rationale: "Application of lesson 27 to a new sentence."
+        type: choice
+        prompt: "A coach says, \"A few players could try a new position next term.\" Which retelling is faithful?"
+        options:
+          - { id: few, text: "A few players might try a new position next term.", correct: true, feedback: "Yes. \"A few\" stays a small number, and \"could\" stays uncertain." }
+          - { id: all, text: "The whole team is changing position next term.", feedback: "\"A few\" and \"could\" have both gone." }
+          - { id: you, text: "A few of the players have to change position next term.", feedback: "\"Could try\" has become \"have to\"." }
+        unsure: "How many, and how sure?"
+        hint: "Ask which limit words the retelling must keep."
+      - id: is-g09.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the likely error: a popular claim is still unchecked."
+        type: choice
+        prompt: "A rumour that a new cafe is closing has been repeated by almost everyone in your invented class. What is a sound step?"
+        options:
+          - { id: ask, text: "Ask the cafe owner or look for the owner's own notice before repeating it.", correct: true, feedback: "Yes. Only someone who can know settles it." }
+          - { id: join, text: "Repeat it as fairly likely to be true, since so many people agree.", feedback: "They may share one origin. Agreement is not a check." }
+          - { id: deny, text: "Tell people that it is false, because popular rumours are usually wrong.", feedback: "Popularity does not show falsehood either. That would be a new unchecked claim." }
+        unsure: "Has anyone who could know been asked?"
+        hint: "Ask whether agreement adds a new fact."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }

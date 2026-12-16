@@ -1,0 +1,149 @@
+id: is-g09.u7.l26
+unit: is-g09.u7
+number: 26
+slug: who-said-it-and-where
+title: Who said it, and where?
+question: Who said it, and where?
+outcome:
+  id: is-g09.u7.o26
+  can: trace a quotation back towards its source and say where the trail stops
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }
+terms:
+  - { id: attribution, term: attribution, plain: "saying who said or wrote something" }
+  - { id: source, term: original source, plain: "the first place the words came from, as far as you can reach it" }
+  - { id: trail, term: trail, plain: "the chain of people and messages that carried the words to you" }
+sources: ["h:bukhari-6018", "q:50:18"]
+
+steps:
+  - id: open
+    title: A quotation appears
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Tariq posts in an invented team group: "Coach Amal said: Miss one practice and you are off the team." The words sit inside quotation marks. Several players are upset.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do the quotation marks show on their own?
+        options:
+          - id: presents
+            text: That the writer presents these as someone's words.
+            correct: true
+            feedback: "Yes. The marks say what the writer is claiming. They cannot show that the coach said it."
+          - id: exact
+            text: That these are the coach's exact words, or they would not be marked.
+            feedback: "Anyone can type marks around anything. Ask where Tariq got the words."
+          - id: heard
+            text: That Tariq was there and heard the coach say them.
+            feedback: "Nothing in the post says so. A person can quote words that reached them through others."
+        unsure: "Could you put marks around a sentence you had only heard about?"
+        hint: "Ask what the writer had to know before adding the marks."
+
+  - id: read
+    title: Words are observed
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:50:18"
+        teach_heading: What the verse says
+        teach: |
+          This verse says that a person utters no word without an observer ready.
+        applies: |
+          As our own step, we treat words that carry another person's name with care, because what is said is not lost.
+      - type: source
+        ref: "h:bukhari-6018"
+        teach_heading: A retelling with its reference
+        teach: |
+          A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+        applies: |
+          Saying what is good includes saying only what you can stand behind, including who said what. That is our own step.
+      - type: text
+        text: |
+          Notice how this sentence is built. It names the collection, the number and the narrator, so a reader can go and look. The words are our retelling, not a translation, so they carry no quotation marks.
+
+          Each link in a trail can shorten, sharpen or add. Ask who saw or heard it first, when, and what they wrote down.
+      - type: gloss
+        term: attribution
+      - type: gloss
+        term: source
+      - type: gloss
+        term: trail
+      - type: example
+        title: A worked example
+        setup: "A message says: \"The librarian said the loan period is now two weeks.\""
+        moves:
+          - { label: Who passed it, text: "Your friend, who got it from a cousin." }
+          - { label: Who is named, text: "The librarian, who is the source claimed." }
+          - { label: Where, text: "No place or date is given." }
+          - { label: Next step, text: "Ask the librarian, or read the library's dated rules." }
+
+  - id: trace
+    title: Follow the trail
+    minutes: 7
+    blocks:
+      - type: inspect
+        id: clues
+        prompt: Open the four clues about Tariq's post.
+        clues:
+          - { id: post, label: "Tariq's post, Wednesday", reveal: "\"Coach Amal said: Miss one practice and you are off the team.\" Tariq writes that Leila told him." }
+          - { id: leila, label: "Leila's message, Tuesday", reveal: "\"Coach is strict: don't miss practice.\" Leila writes that her brother told her." }
+          - { id: brother, label: "Leila's brother, Monday evening", reveal: "\"Coach wants to know before anyone misses practice. She sounded firm.\" He was at the meeting." }
+          - { id: notes, label: "Team notes, Monday meeting", reveal: "Written at the meeting, Coach Amal's words: \"If you will miss practice, tell me first.\"" }
+      - type: order
+        id: order
+        evidence: guided
+        prompt: Put the versions in order, from the earliest to the latest.
+        items:
+          - { id: notes, text: "Team notes: tell me first." }
+          - { id: brother, text: "Brother: the coach wants to know, and sounded firm." }
+          - { id: leila, text: "Leila: coach is strict, don't miss practice." }
+          - { id: post, text: "Tariq: miss one practice and you are off the team." }
+        orders:
+          - [notes, brother, leila, post]
+        why: "The meeting and its notes come first, then the brother that evening, Leila on Tuesday and Tariq on Wednesday. The brother, Leila and Tariq each say who or what they relied on. By the end, asking to be told had become a threat that the notes do not contain."
+        hint: "Use the day and time on each clue."
+
+  - id: transfer
+    title: Trace another
+    minutes: 5
+    blocks:
+      - type: figure
+        asset: is-g09-u7-trail
+      - type: story
+        text: |
+          Now a new case. Hana reads: "The head gardener said we must never water at noon." The post names no date or place. The writer says a neighbour told them. The garden club keeps dated notes of the gardener's advice.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which is the best next step?
+        options:
+          - id: notes
+            text: Look in the club's dated notes, or ask the gardener.
+            correct: true
+            feedback: "Yes. These reach the source claimed, not another link in the trail."
+          - id: neighbour
+            text: Ask the neighbour to repeat it, to see whether the story stays the same.
+            feedback: "It may help to ask where they heard it, but a steady story can still be steadily wrong. It is not the source."
+          - id: believe
+            text: Accept it, since it names the head gardener, who knows about plants.
+            feedback: "Naming an expert does not show that the expert said it. The attribution is the very thing to check."
+        unsure: "Which choice gets closest to the gardener's own words?"
+        hint: "Ask which step reaches the person named."
+        retry:
+          prompt: "Another one. A card says, \"A famous poet once said that silence is always best.\" It names no poet, book or place. What can you honestly say?"
+          options:
+            - { id: unknown, text: "That the source is not given, so I cannot tell who said it.", correct: true, feedback: "Yes. You can say where the trail stops. That is an honest result." }
+            - { id: false, text: "That it was not really said, because no poet is named on the card.", feedback: "A missing name does not prove that nobody said it. It only means you cannot check it from this card." }
+            - { id: true, text: "That a poet said it, though which one does not matter much.", feedback: "Without a name or place there is nothing to check, and \"famous\" adds no evidence." }
+
+recall:
+  - { id: is-g09.u7.l26.r1, q: "What three details let a reader find a report again?", a: "The collection, the number and the narrator, as in Sahih al-Bukhari 6018, narrated by Abu Hurayrah." }
+  - { id: is-g09.u7.l26.r2, q: "What should you say when a quotation gives no source?", a: "Say that the source is not given and where the trail stops. Do not treat it as true or as certainly false." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write four cards: team notes ("tell me first"), brother, who was at the meeting ("she wants to know, and sounded firm"), Leila, told by her brother ("coach is strict"), Tariq, told by Leila ("miss one practice and you are off"). Draw an arrow only where a card says who heard it from whom. Under each version, write what changed.

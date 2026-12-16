@@ -1,0 +1,162 @@
+id: ih-g06.u2.l5
+unit: ih-g06.u2
+number: 5
+slug: arabia-on-the-map
+title: Arabia on the map
+question: What did Arabia look like on the map of its time?
+outcome:
+  id: ih-g06.u2.o5
+  can: place Arabia among its seas and neighbouring lands, using points from records and no invented borders
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
+terms:
+  - { id: peninsula, term: peninsula, plain: "a large piece of land with sea around much of it" }
+  - { id: coordinates, term: coordinates, plain: "two numbers that say where a place is: how far north, and how far east" }
+  - { id: border, term: border, plain: "a line that says where one ruler's land ends and another's begins" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A blank sheet
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil wants to draw Arabia as it was before Islam. She has a blank sheet and a pencil. "I will start with the border lines," she says, "like the ones on a map of today."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think she should put on the sheet first?
+        options:
+          - id: points
+            text: Dots for places that records can put on the earth.
+            correct: true
+            feedback: "This is what we will do. A record can give the position of a city, so a dot has something to stand on."
+          - id: modern
+            text: The border lines from a map of the world today.
+            feedback: "Today's lines were drawn much later. They would not show the lands of that time."
+          - id: guess
+            text: Coloured areas where each ruler probably had power.
+            feedback: "A coloured area looks very sure. We would need a record that tells us where it ends."
+        unsure: "Think about what you could check. Which of these could you support with a record?"
+        hint: "Ask how you would know that each mark on the sheet is right."
+
+  - id: read
+    title: Read the land
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: peninsula
+      - type: text
+        text: |
+          Arabia is a *peninsula*. To the west is the Red Sea. Makkah lies in a region called the Hijaz. The museum's record gives about 72 km from the Red Sea port of Jeddah, inland. Yathrib, later called Madinah, lies north of Makkah.
+
+          Arabia had neighbours. To the north was al-Sham, a region wider than today's Syria. To the north-east was Iraq. Yemen is the south-west corner of Arabia. Across the Red Sea was the kingdom of Aksum, in Africa. To the east is the sea called the Gulf.
+
+          Two great empires had power to the north. So Arabia was not cut off. People and powers lay around it.
+      - type: gloss
+        term: coordinates
+      - type: text
+        text: |
+          The museum keeps a record for each place. Many records give *coordinates*. With them we can put a dot in roughly the right position. A bigger north number goes higher on the sheet. A bigger east number goes further to the right. We call our drawing a sketch, because the positions are rounded and we do not draw coasts.
+      - type: figure
+        asset: ih-u2-points
+      - type: gloss
+        term: border
+      - type: text
+        text: |
+          Rulers' power did have edges. But the records used here give points, not *borders*. So our sketch shows none.
+      - type: example
+        title: A worked example
+        setup: "A record gives Makkah as about 21.4 north, and Damascus, in al-Sham, as about 33.5 north."
+        moves:
+          - { label: Compare, text: "33.5 is a bigger north number than 21.4." }
+          - { label: Place, text: "So Damascus goes higher up the sheet than Makkah." }
+          - { label: Stop, text: "The numbers place two cities. They say nothing about where al-Sham ends." }
+      - type: more
+        title: Where the places come from
+        text: "The positions in this lesson come from the museum's place records. The numbers are rounded. No historian has checked them for this course."
+        source: "w:museum-records"
+
+  - id: try
+    title: Put them in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: north-south
+        evidence: guided
+        prompt: Put these places in order from the furthest north to the furthest south.
+        items:
+          - { id: makkah, text: "Makkah, about 21.4 north" }
+          - { id: aksum, text: "Aksum, about 14.1 north" }
+          - { id: const, text: "Constantinople, about 41 north" }
+          - { id: yathrib, text: "Yathrib, about 24.5 north" }
+          - { id: damascus, text: "Damascus, about 33.5 north" }
+        orders:
+          - [const, damascus, yathrib, makkah, aksum]
+        why: "A bigger north number means further north. So the order is 41, 33.5, 24.5, 21.4 and then 14.1."
+        hint: "Look only at the numbers. Which one is biggest?"
+
+  - id: repair
+    title: Points and lines
+    minutes: 2
+    blocks:
+      - type: sort
+        id: show
+        evidence: guided
+        prompt: Can our place records support each mark?
+        categories:
+          - { id: yes, label: "A record supports it" }
+          - { id: no, label: "Needs another record" }
+        items:
+          - { id: a, text: "A dot for Makkah at its coordinates.", category: yes, feedback: "The place record gives coordinates for Makkah." }
+          - { id: b, text: "A line where al-Sham stops and the desert starts.", category: no, feedback: "A city's position does not tell us where a land ends." }
+          - { id: c, text: "A dot for Aksum south of Yathrib.", category: yes, feedback: "Aksum's north number, 14.1, is smaller than Yathrib's, 24.5." }
+          - { id: d, text: "A colour over all the land one king ruled.", category: no, feedback: "To colour an area, we would need to know its edges." }
+        hint: "Ask whether the mark is one position, or a whole shape with edges."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Your friend is sketching an old kingdom. The class has one record. It gives the position of the king's city, and nothing about how far the kingdom reached.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the careful way to draw it?
+        options:
+          - id: dot
+            text: Draw a dot for the city, name the kingdom, and write that its edges are not given.
+            correct: true
+            feedback: "Yes. The sketch shows what the record gives and says openly what is missing."
+          - id: circle
+            text: Draw a neat circle round the city to show the land that the king most likely ruled.
+            feedback: "A circle is a border with a round shape. The record does not say how far the king's power went, or in which directions."
+          - id: leave
+            text: Leave the kingdom off the sketch completely, because one record cannot show anything.
+            feedback: "One record does show something: where the city was. You can draw that and say what you do not know."
+        unsure: "Say in one sentence what the record tells you. Then draw only that."
+        hint: "Separate what the record gives from what it leaves out."
+        retry:
+          prompt: "Another one. A record says a village had a well and gives the village's position. It does not say where the village fields ended. What goes on the sketch?"
+          options:
+            - { id: mark, text: "A dot for the village, with a note that the edge of its fields is not known.", correct: true, feedback: "Yes. Draw the position and name the gap." }
+            - { id: square, text: "A square of fields round the village, because every village has some fields.", feedback: "It may have had fields. The record does not say where they ended." }
+            - { id: today, text: "The field lines that someone could see in that area today.", feedback: "Today's lines need not match the old ones. They are not in this record." }
+
+recall:
+  - { id: ih-g06.u2.l5.r1, q: "Name the sea west of Arabia and one land to its north.", a: "The Red Sea is to the west. Al-Sham, a region wider than today's Syria, is to the north. Iraq is to the north-east." }
+  - { id: ih-g06.u2.l5.r2, q: "Why does our sketch of old Arabia show dots but no borders?", a: "The place records used give positions for cities. They do not tell us where each land ended." }
+
+explore:
+  - title: A quick check of east and west
+    text: "A record gives Jeddah as about 39.2 east and Makkah as about 39.8 east. Which of the two is further west?"
+    answer: "Jeddah. A smaller east number means further west. This fits the record that says Makkah is inland from Jeddah."
+
+paper:
+  title: Without a screen
+  text: |
+    Turn a sheet so the long side goes from top to bottom. Write North at the top. Mark five dots from top to bottom: Constantinople (41 north), Damascus (33.5), Yathrib (24.5), Makkah (21.4) and Aksum (14.1). Do not join them or draw any border. Write under your sketch: "A sketch, not to scale. It shows no borders."

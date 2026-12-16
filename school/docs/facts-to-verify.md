@@ -350,6 +350,15 @@ any of it.
   consent; the witness rules of 2:282.
 - **Safety and practical advice** (lamps, weighing, secrets, money threats) is general care, not from a source.
 
+## Islamic History 6 (`ih-g06`), 16 December 2026: for a historian
+
+Every date, place and event rests on the museum's records (`w:museum-records`), which no historian has checked.
+Look first at: the succession lessons (25 to 28) and the statement of the Shi'i view; Abraha and the Elephant year;
+the pledges of al-Aqaba and the stages of the Hijrah; the terms of al-Hudaybiyyah; the Ayla and Najran payments;
+the early kingdoms' dates. Records found wrong or doubtful while writing, to be corrected in the museum's own data:
+the coordinates of `place/majanna` (they fall in Tunisia) and of `place/al-aqaba` (the Jordanian city); Hijrah
+arrival dates that disagree; Umar's month of death; the calendar decision's year; Himyar's capital; the Ghassanid
+seat; the wording of the Ghadir Khumm record's sources and its machine-translated English.
 ## Hadith 7 (`hd-g07`), 16 December 2026: for a scholar or teacher
 
 No person has checked any of these.

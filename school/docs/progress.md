@@ -81,7 +81,8 @@ One branch and pull request per course, in the order Hadith, Islamic History, Qu
 
 - Engine for several courses: merged (amado2k5/islam-museum#11658).
 - Hadith (`hd-g06`): **released in the repository** on its AI review; `reviews/hd-g06/`, `docs/evidence/2026-12-16/checks-hd-g06.md`.
-- Next: Islamic History (`ih-g06`), then Qur'an, then Arabic.
+- Islamic History (`ih-g06`): **released in the repository** on its AI review; `reviews/ih-g06/`, `docs/evidence/2026-12-16/checks-ih-g06.md`.
+- Next: Qur'an (`qr-g06`), then Arabic (`ar-g06`).
 
 ## Grade 7 (second session of 16 December 2026, Claude Sonnet 5.5)
 
@@ -110,7 +111,8 @@ reviews are still wanted (`reviews/how-to-approve.md`); none is recorded.
 ## Grade 9 (session of 16 December 2026, Claude Sonnet 5.5)
 
 - 16 Dec: the teaching band 9 to 12 needs no engine or checker change beyond amado2k5/islam-museum#11666 (lesson and unit lengths from the records), which is merged. See decision D29. Grade 10 can write with `main` as it is, apart from two-digit grades.
-- 16 Dec: `is-g09` syllabus, sources and verses are on branch `school/grade9-islamic-studies`; units are being written.
+- 16 Dec: **`is-g09` released** in the repository on its AI review (`reviews/is-g09/`, `docs/evidence/2026-12-16/checks-is-g09.md`). ChatGPT 6.2 Sol High and Gemini Hydrogen read all of it; 94 log entries, none medium or worse left open. No teacher or scholar reviewed it.
+- Next: `hd-g09`, then `ih-g09`, `qr-g09` and `ar-g09` (the Arabic and verse-word mechanisms, D28, are on `main`).
 
 
 ## The blocked-names rule (session of 16 December 2026, Claude Fable 5.2)
