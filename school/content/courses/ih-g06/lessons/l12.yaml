@@ -9,7 +9,7 @@ outcome:
   can: describe the fairs near Makkah and what the sacred months were for
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
 terms:
   - { id: fair, term: fair, plain: "a large market held at a known time, where many people gather" }
   - { id: sacred-months, term: sacred months, plain: "four months of the year in which, by custom, fighting was held back" }
@@ -117,7 +117,7 @@ steps:
         retry:
           prompt: "Another one. A pupil writes: \"Every account agrees that Ukaz was held only in sacred months.\" What is the careful version?"
           options:
-            - { id: some, text: "\"The Sealed Nectar places the fairs in the sacred months, but accounts of the weeks differ.\"", correct: true, feedback: "Yes. It says who says what and shows the difference." }
+            - { id: some, text: "\"The Sealed Nectar places the fairs in the sacred months, but accounts disagree about the month of Ukaz, one of them outside the sacred months.\"", correct: true, feedback: "Yes. It says who says what and shows the difference." }
             - { id: never, text: "\"No account places Ukaz in any sacred month at all.\"", feedback: "Some accounts do, such as the one naming Dhu al-Qa'dah." }
             - { id: always, text: "\"All accounts give the very same days for Ukaz.\"", feedback: "They do not. One account speaks of Shawwal and another of Dhu al-Qa'dah." }
 

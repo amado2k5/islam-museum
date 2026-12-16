@@ -9,7 +9,7 @@ outcome:
   can: use a key to show what is certain, what is approximate and what is believed
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
 terms:
   - { id: key, term: key, plain: "a small list that says what each mark on a map means" }
   - { id: approximate, term: approximate, plain: "roughly right, but not exact" }
@@ -59,7 +59,7 @@ steps:
         text: |
           This course uses three marks. A mark is about the claim itself. **Certain** means the evidence is strong and it can be checked, such as where Makkah is today. **Approximate** is for something roughly right. **Believed** is for something people hold because of faith or tradition. Always say who believes it.
 
-          Where people disagree, or nobody knows, write "not known" instead of a mark.
+          Where people disagree, write "disputed" and give the accounts. Where nobody knows, write "not known".
 
           Believed does not mean false. A claim can be both believed and approximate, such as a traditional date known only to the month. Then write both.
       - type: source

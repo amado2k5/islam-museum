@@ -49,7 +49,7 @@ models:
     label: "1. Makkah: left, Sept 622. Islam Museum record of the Hijra. Date: believed (tradition) and approximate. Limit: day not exact. 2. Madinah: moved into, 622. Islam Museum record of the Hijra. Place certain; date believed and approximate. Limit: stay at Quba differs. 3. Al-Hudaybiyyah: agreement, March 628. Islam Museum record of the Treaty of al-Hudaybiyyah. Position approximate. Limit: CE date converted. Sketch, not to scale. Dates checked against my cards."
     comment: "Clear. Each point has a name, date, source, mark and limit, in order of time. To make it strong, say which source supports which claim and show one change."
   - level: strong
-    label: "1. Madinah moved into, 622. Count: Bukhari 3934; date: Islam Museum record of the Hijra. City certain; date believed, approximate. Limit: stay at Quba disputed. 2. Al-Hudaybiyyah agreement, March 628. Event: Bukhari 2731; date: Islam Museum record of the Treaty of al-Hudaybiyyah. Point approximate. Limit: date converted. 3. Najran agreement, 9 AH (630/631). Islam Museum record of the delegation of Najran. Town certain; year approximate. Limit: made in Madinah. Sketch, not to scale. Before: one line, 'one journey'. After: no line, as no source gives one."
+    label: "1. Madinah moved into, 622. Count: Bukhari 3934; date: Islam Museum record of the Hijra. City certain; date believed, approximate. Limit: stay at Quba disputed. 2. Al-Hudaybiyyah agreement, March 628. Event: Bukhari 2731; date: Islam Museum record of the Treaty of al-Hudaybiyyah. Point: the museum's place record, approximate. Limit: date converted. 3. Najran agreement, 9 AH (630/631). Islam Museum record of the delegation of Najran. Town certain; year approximate. Limit: made in Madinah. Sketch, not to scale. Changed: I removed a line, as no source gives one."
     comment: "Strong. Each source is matched to its claim, each mark says what it is about, each limit fits, and one change is shown with its reason."
 rubric:
   - criterion: Name, date and source
@@ -70,4 +70,4 @@ rubric:
     strong: "I also changed one claim and can say why."
 paper: "Print this page, or copy your cards by hand. On one sheet, put north at the top, mark three or four points and number them by date. List the labels underneath: name, date, source, how sure, limit. Write: Sketch, not to scale. It shows no borders."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }

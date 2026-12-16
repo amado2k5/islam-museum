@@ -239,4 +239,4 @@ checks:
           - { id: g3, text: "A month later the dog has not got out once.", category: result, feedback: "This is what was seen afterwards. A note that it was because of the gate rule would need support." }
         hint: "Ask of each note: was it agreed, was it a response, or did it happen later?"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }

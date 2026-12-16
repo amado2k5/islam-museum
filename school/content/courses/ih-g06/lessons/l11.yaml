@@ -9,7 +9,7 @@ outcome:
   can: tell the account of the Elephant and say what is debated about its date
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
 terms:
   - { id: tradition, term: tradition, plain: "what a community has passed on from one generation to the next" }
   - { id: estimate, term: estimate, plain: "a careful judgement of a number or date that is not certain" }

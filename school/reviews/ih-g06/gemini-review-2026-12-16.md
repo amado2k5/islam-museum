@@ -352,3 +352,17 @@ Part 2: Pages 114 to 226 (113 pages)
 Part 3: Pages 227 to 339 (113 pages)
 
 Pages not read: None (0 pages skipped).
+
+## Follow-up: the changed teaching, sent as text in the same chat
+
+I see no problems of medium severity or worse in any of those four revised statements:
+
+Abraha / Year of the Elephant (c. 552 vs. c. 570 CE): Accurately distinguishes the Murayghan inscription (dated to about 552 CE) from the Elephant expedition against Makkah placed by Muslim tradition around 570 CE, without overstating what the stone proves.
+
+Treaty of al-Hudaybiyyah return condition & Qur'an 60:10: Accurately states that the return clause applied to men and that believing women were not returned following Qur'an 60:10 (Sahih al-Bukhari 4180).
+
+Pledge to Abu Bakr & Sahih al-Bukhari 4240: Accurately reflects that consensus was not instantaneous—citing Sahih al-Bukhari 4240 for Ali's pledge some months later—while clearly stating the mainstream Sunni position that Abu Bakr was the rightful first caliph.
+
+Ghadir Khumm attribution: Properly scopes the appointment reading to Twelver Shi'i Muslims while fairly summarizing the broader Shi'i position that Ali had a special claim to leadership.
+
+Course status: Not approved. (Human scholarly and teacher review remains pending, as noted in G-M06.)

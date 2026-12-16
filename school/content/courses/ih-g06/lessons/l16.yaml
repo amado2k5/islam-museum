@@ -9,7 +9,7 @@ outcome:
   can: read a Hijri date beside a CE date and say when one of them was converted
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
 terms:
   - { id: lunar, term: lunar, plain: "following the moon" }
   - { id: hijri, term: Hijri date, plain: "a date in the calendar counted from the Hijrah, marked AH" }
@@ -76,7 +76,7 @@ steps:
         moves:
           - { label: Month, text: "Dhu al-Qa'dah, the eleventh month." }
           - { label: Hijri year, text: "Year 6 counted from the Hijrah." }
-          - { label: CE, text: "About March to April 628. A Hijri month spans two CE months." }
+          - { label: CE, text: "About March to April 628. A Hijri month often spans parts of two CE months." }
       - type: text
         text: |
           Ask three things of any Hijri date. Which month is it? Which year from the Hijrah? Was the CE date given by the source, or converted?

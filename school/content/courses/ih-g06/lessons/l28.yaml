@@ -9,7 +9,7 @@ outcome:
   can: state the Sunni and the Shi'i understanding fairly, saying who holds each
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
 terms:
   - { id: view, term: view, plain: "the way a person or group understands something" }
   - { id: mawla, term: mawla, plain: "an Arabic word with more than one meaning, such as close supporter or master" }
@@ -45,7 +45,7 @@ steps:
       - type: source
         ref: "h:tirmidhi-3713"
         teach: |
-          The words, in meaning, are that whoever had him as *mawla* had Ali as *mawla* too. Al-Tirmidhi, who recorded it, called it hasan gharib: good, reached by one route. Later scholars graded it sahih, or sound.
+          The words, in meaning, are that whoever had him as *mawla* had Ali as *mawla* too. Al-Tirmidhi, who recorded it, called it hasan gharib: good, with something uncommon about its chain. Later scholars graded it sahih, or sound.
       - type: gloss
         term: mawla
       - type: text

@@ -1129,3 +1129,193 @@ Final review status: REVISIONS REQUIRED.
 There are 59 confirmed findings and 8 unresolved doubts in this review. The absence of a confirmed critical finding does not constitute approval.
 
 I do not approve this draft for publication or certify its historical, religious or educational accuracy.
+
+---
+
+## Follow-up 1: the revised copy (343 pages)
+
+Its opening lines and table are summarised; the findings are as it wrote them.
+
+I compared the extracted text of all 343 revised pages against the original PDF, checking the eight high-severity
+findings, 43 medium-severity findings, eight doubts and consequential changes. I also checked selected primary
+sources. Remaining or newly identified: Critical 0, High 2, Medium 8.
+
+C2-H01 — Incorrect attribution to al-Razi (new)
+Pages 98–101 and 114–115; ih-g06.u3.l10, Unit 3 investigation.
+
+Al-Razi's commentary discusses wation.
+
+Al-Razi's commentary discusses winter travel to Yemen and summer travel to al-Sham. However, his discussion of Abyssinia describes food being transported from Abyssinia towards Makkah, not a separate Quraysh caravan journey to Abyssinia. The detailed cargo lists are also insufficiently supported by the cited commentary. 
+Ayah 2
++1
+
+Fix: Correct the attribution, diagram, model answers and assessment feedback. Check the underlying Islam Museum ilaf record too.
+
+C2-H02 — Ambiguous empire sorting answer (C-M10 partially unresolved)
+Page 58; ih-g06.u2.l6.
+
+“It ruled Egypt and al-Sham” is keyed exclusively to the Byzantine Empire. The Sasanians also controlled these territories during the early seventh century.
+
+Fix: Add the time qualification to the statement itself: “It ruled Egypt and al-Sham for much of the period before the wars of the early 600s.”
+
+Medium severity
+
+C2-M01 — Calendar month conversions remain incomplete (C-M20)
+Pages 149–152; ih-g06.u4.l16.
+
+The no-screen exercise still equates Rabi' al-Awwal 1 AH with September 622 and Dhu al-Qa'dah 6 AH with March 628. These complete lunar months extend into October and April respectively.
+
+Fix: Give approximate CE month ranges, distinguishing them from dates of individual events.
+
+C2-M02 — Arrival in central Madinah remains dated too confidently (C-M21)
+Pages 300, 306, 311 and 328–329; Lessons 31–32, Unit 8 investigation and exhibition.
+
+The revised journey lesson distinguishes reaching Quba from subsequently entering Madinah, but later material still unconditionally dates the latter to September 622.
+
+Fix: Attribute that month to a particular traditional chronology or retain only the year for the later arrival.
+
+C2-M03 — Certainty classification remains conceptually incomplete (C-M01)
+Pages 293–295, 311 and 328–330; ih-g06.u8.l30, investigation and exhibition.
+
+Allowing combined marks is an improvement. However, “certain” still means something checkable, which is not necessarily established as true. Religious belief and historical tradition remain grouped together, and disputed or unknown claims lack their own category.
+
+Fix: Separate the basis of a claim from its degree of certainty and precision.
+
+C2-M04 — Universal brotherhood claim survives (C-M24)
+Pages 181–182; ih-g06.u5.l19.
+
+The title “A pair for each newcomer” and correct answer “Each one being joined with a particular person” still imply universal pairing.
+
+Fix: Use “How newcomers were paired with helpers” and remove “each one” from the answer.
+
+C2-M05 — Original treaty condition versus its application (C-H04 partially unresolved)
+Page 217; ih-g06.u6.l22.
+
+The exception concerning believing women is now correctly included. However, the hadith paraphrase describes the original condition as specifically concerning men. Bukhari 4180–4181 describes its initial wording more generally and then distinguishes its application to men and the revelation concerning believing women. 
+sunnah.com
+
+Fix: Distinguish the original stipulation from its subsequent application.
+
+C2-M06 — Hadith grading attribution (new)
+Page 265; ih-g06.u7.l28.
+
+Jami al-Tirmidhi 3713 is described as graded sahih. Later scholars graded it accordingly, but al-Tirmidhi himself described it as hasan gharib. The source register identifies later graders, but the learner-facing account does not. 
+sunnah.com
+
+Fix: Identify both the compiler's grading and the later grading explicitly.
+
+C2-M07 — Historical source traceability remains incomplete (C-M41)
+Pages 287, 306, 329–330; Unit 8 lessons and exhibition.
+
+Named historical works have substantially improved attribution, but labels such as “museum records” and “date: records” remain insufficient for independently locating specific supporting records. Page 287 acknowledges that a record may not identify the source of its coordinates.
+
+Fix: Supply specific record links and identify which source supports each claim, distinguishing unresolved provenance where necessary.
+
+C2-M08 — Disagreement about Ukaz's timing remains understated
+Pages 110–112 and 115; ih-g06.u3.l12, Unit 3 investigation.
+
+“Accounts of the weeks differ” obscures the more important disagreement: one account places Ukaz in a sacred month, while another places it in Shawwal, which is not a sacred month.
+
+Fix: Explicitly identify the disagreement about the months in the correct answer and model explanation.
+
+C-M43: Recorded as an intentionally unresolved editorial recommendation following the founder's decision. I have not counted it again among the ten findings above.
+
+The other original findings were satisfactorily addressed for the purposes of this targeted revision review. The low-severity findings were excluded as requested. I did not independently reverify every historical source or visually inspect every rendere
+
+## Follow-up 2: the second revision (344 pages)
+
+I compared the extracted text of all 344 revised pages with the previous revision, checking the ten Round 2 findings, changed passages, dependent assessments, model answers and source register.
+
+Severity
+
+	
+
+Remaining or new findings
+
+
+
+
+Critical
+
+	
+
+0
+
+
+
+
+High
+
+	
+
+0
+
+
+
+
+Medium
+
+	
+
+5
+
+C3-M01 — Calendar generalisation (new)
+
+Page 150; ih-g06.u4.l16.
+
+“A Hijri month spans two CE months.”
+
+This is not universally true. A lunar month can fall entirely within a CE month.
+
+Fix: Replace with “A Hijri month often spans parts of two CE months.”
+
+C3-M02 — Disagreement confused with lack of knowledge (new)
+
+Pages 294, 312 and 329; Lesson 30, Unit 8 investigation and exhibition.
+
+“Where people disagree, or nobody knows, write ‘not known’ instead of a mark.”
+
+Disagreement does not necessarily establish that something is unknown.
+
+Fix: Distinguish “disputed” from “not known” and identify differing accounts where appropriate.
+
+C3-M03 — Definition of gharib oversimplified (new)
+
+Pages 266 and 339; ih-g06.u7.l28, source register.
+
+“Good, reached by one route.”
+
+A hadith classified as gharib may involve singularity at a particular stage of transmission without having only one transmission route overall. Al-Tirmidhi 3713 itself mentions another route. 
+sunnah.com
+
+Fix: Use “Good, with an uncommon feature in its chain of transmission.”
+
+C3-M04 — Exhibition source attribution remains incomplete (C2-M07 partially unresolved)
+
+Page 331; ih-g06 exhibition.
+
+The Strong model now identifies specific event records but does not identify the place records supporting the geographical certainty marks.
+
+Fix: Cite the relevant place records separately, particularly the Hudaybiyyah place record establishing its approximate location. 
+Islam Museum
+
+C3-M05 — Ukaz assessment wording remains unchanged (C2-M08 partially unresolved)
+
+Pages 110 and 112; ih-g06.u3.l12.
+
+“Accounts of the weeks differ.”
+
+Although the main explanation has been corrected, the worked example and marked correct answer retain this wording.
+
+Fix: State explicitly that accounts disagree about the month, including whether Ukaz occurred during a sacred month.
+
+Both previous high-severity findings have been addressed. I found no remaining medium-or-worse problems in the other targeted corrections.
+
+This was a targeted revision review, not another full independent historical or visual audit.
+
+I do not approve the course or certify its accuracy.
+
+## Follow-up 3: the last five changes, sent as text
+
+Asked whether any of C3-M01 to C3-M05 was still a problem of medium severity or worse, it answered "No", that it
+had assessed the wording supplied and not checked it in a PDF, and that it did not approve the course.

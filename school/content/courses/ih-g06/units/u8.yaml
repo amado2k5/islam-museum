@@ -40,7 +40,7 @@ investigation:
       blocks:
         - type: text
           text: |
-            Draw a key with a filled circle for certain, a dashed circle for approximate and a diamond for believed. Mark each point for its position, and add a second mark for its date if it needs one. A claim can be believed and approximate: write both. Certain means the evidence is strong and it can be checked. Where people disagree or nobody knows, write "not known" instead of a mark. Under the map write: Sketch, not to scale. Shows no borders.
+            Draw a key with a filled circle for certain, a dashed circle for approximate and a diamond for believed. Mark each point for its position, and add a second mark for its date if it needs one. A claim can be believed and approximate: write both. Certain means the evidence is strong and it can be checked. Where people disagree, write "disputed". Where nobody knows, write "not known". Under the map write: Sketch, not to scale. Shows no borders.
         - type: sort
           id: marks
           evidence: guided
@@ -223,4 +223,4 @@ checks:
         unsure: "Does the record give a point or an area?"
         hint: "Draw no more than the record gives."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
