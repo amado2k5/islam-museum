@@ -1,0 +1,159 @@
+# The companion episode for Islamic Studies 11: a script only. No audio exists, and the page says so.
+# A line with `quote:` is not typed here: the build takes the exact English wording from the frozen snapshot.
+id: is-g11.podcast
+episode: IS-G11-EN-01
+course_edition: "2026.12-draft.1"
+title: "The charter on the wall: what can we promise each other?"
+language: en
+target_minutes: 11
+question: What would a fair community promise each other, and what would it leave open?
+summary: |
+  A group that shares a room and a garden wants to write down how to live together. Two voices walk through the whole course in about eleven minutes: reading a source and stopping where it stops, ties of family, neighbours, honest dealing, wealth, people of other faiths, promises, and a charter with evidence. You are asked to pause and answer.
+key_ideas:
+  - A source says something, a scholar may conclude something, and a reader may assume something. Keep the three apart.
+  - A clause is stronger when it names its source and says what the source does not settle.
+  - Living with people of other faiths asks for fairness and kindness, not for giving up what you believe.
+pause_questions:
+  - What does the report on keeping family ties add, and what does it leave open?
+  - Who would your clause leave out, and how would you find out?
+voices:
+  - id: guide
+    role: Guide
+  - id: learner
+    role: Learner
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by two adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such; no real pupil's voice. Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: is-g11.podcast.c1
+    start: "0:00"
+    title: A wall and a promise
+    action: Listen, then say what a source can settle.
+    lessons: [is-g11.u1.l1]
+    lines:
+      - who: guide
+        text: Welcome to Islam Museum School. This is the companion to Islamic Studies 11, Living together with evidence. It lasts about eleven minutes. The course teaches from within mainstream Sunni Islam. It explains what named sources say and how to argue from them. It gives no rulings and no advice about your own family, money or country.
+      - who: learner
+        text: My group shares a room and a garden. We want a list of promises for the wall. I wrote, "We value kindness, because everybody knows kindness is good."
+      - who: guide
+        text: That is a fine value. Now ask what a reader could check. Which source do you rest it on, and what does that source leave open?
+      - who: learner
+        text: So a number after a sentence is enough?
+      - who: guide
+        text: A number only tells you where to look. Three things are different. What the source says. What a scholar concludes, after comparing many texts and giving reasons. And what a reader assumes, often without noticing. A good sentence says only what the source says, and then names its limit.
+  - id: is-g11.podcast.c2
+    start: "1:30"
+    title: Ties that last
+    action: Say what a report on ties adds, and what it leaves open.
+    lessons: [is-g11.u1.l1, is-g11.u1.l2, is-g11.u1.l3]
+    lines:
+      - who: learner
+        text: Start me with family.
+      - who: guide
+        text: A report in Sahih al-Bukhari, number 5991, narrated by Abdullah ibn Amr, says that keeping family ties is more than returning good for good. The one who truly keeps them holds on to the tie with relatives who have cut it. Pause. What does that add, and what does it not say?
+      - who: learner
+        text: It adds that I should not just repay kindness. It does not say how often to be in touch.
+      - who: guide
+        text: Good. Another report, number 5971, tells of a man who asked who most deserves his good company. Three times the answer was his mother, and the fourth time his father. It gives no share of time and no fraction of money. And keeping ties never means staying silent about harm. If anyone is unsafe or worried at home, they should tell a trusted adult straight away. No proof is needed.
+      - who: learner
+        text: What if a parent believes something different?
+      - who: guide
+        text: The Qur'an speaks of parents who strive to make a child give God a partner. The child is not to obey in that, and is still to keep them company kindly. A report tells of a woman, Asma, whose mother did not share her faith. She was told to keep good ties.
+  - id: is-g11.podcast.c3
+    start: "3:05"
+    title: Who is next door
+    action: Name a neighbour your first idea of a neighbour would miss.
+    lessons: [is-g11.u3.l9, is-g11.u3.l10, is-g11.u3.l11]
+    lines:
+      - who: learner
+        text: Now the neighbours. Is a neighbour someone I know?
+      - who: guide
+        text: The verse, 4:36, names the neighbour who is kin and the neighbour who is not, the companion on a journey and the traveller. A report in Sahih al-Bukhari, number 6016, says that a person does not truly believe if their neighbour is not safe from their harm. Harm is wider than a blow. It can be lost sleep, a blocked stair or watching who visits.
+      - who: learner
+        text: And if I dislike the neighbour?
+      - who: guide
+        text: Listen to the verse.
+      - who: guide
+        quote: "q:5:8"
+      - who: guide
+        text: In plain words, be steady witnesses in fairness, and do not let hatred of any people make you unjust. Use the same standard for a friend and for someone you dislike.
+  - id: is-g11.podcast.c4
+    start: "4:45"
+    title: Nothing hidden
+    action: Rewrite a notice so nothing that matters is hidden.
+    lessons: [is-g11.u4.l14, is-g11.u4.l15, is-g11.u4.l16]
+    lines:
+      - who: learner
+        text: My stall sells a lamp that flickers. My sign says, "Desk lamp. Works." Is that true?
+      - who: guide
+        text: It works for a while, so the words may be true. A report in Sahih Muslim, number 102, tells of a heap of food that was wet inside. The seller was told to put the wet part where buyers could see it. Hiding a fault that matters is deceit, even without a false word. So what would your sign say?
+      - who: learner
+        text: "\"Desk lamp. Flickers after about ten minutes.\""
+      - who: guide
+        text: Better. For a debt, the Qur'an asks for it to be written down, and asks that a debtor in difficulty be given time. Letting the debt go as charity is called better. None of this is advice about a real contract or a real loan. For that, ask a qualified person.
+  - id: is-g11.podcast.c5
+    start: "6:00"
+    title: Held in trust
+    action: Say who zakat is for, and what the verse does not decide.
+    lessons: [is-g11.u5.l17, is-g11.u5.l18, is-g11.u5.l19]
+    lines:
+      - who: learner
+        text: If wealth is a trust, can anyone take mine?
+      - who: guide
+        text: No. The verse, 57:7, asks the one who holds it to spend from it. It does not hand it to a passer-by. Verse 9:60 names who the alms are for, including the poor, the needy, people in debt and the wayfarer. It does not decide whether one particular person is owed zakat or must pay it. The Qur'an permits trade and forbids usury. Whether a modern product counts as usury depends on its exact terms, and this course does not decide that.
+  - id: is-g11.podcast.c6
+    start: "7:15"
+    title: Many faiths, one street
+    action: Keep your view and your courtesy in one sentence.
+    lessons: [is-g11.u6.l21, is-g11.u6.l22, is-g11.u6.l24]
+    lines:
+      - who: learner
+        text: Our group has people of several faiths and none.
+      - who: guide
+        text: The Qur'an says that people were made nations and tribes so that they may know one another. It says there is no compulsion in religion, and also that the right way is clear from error. Both halves stand. It allows kindness and justice toward those who have not fought believers over religion or driven them from their homes. And it asks that people be called with wisdom and fair words.
+      - who: learner
+        text: So kindness is not agreement.
+      - who: guide
+        text: Exactly. You can hold what you believe and still be just and courteous.
+  - id: is-g11.podcast.c7
+    start: "8:30"
+    title: Promises and old pages
+    action: Say when and where an old document was made.
+    lessons: [is-g11.u7.l25, is-g11.u7.l26, is-g11.u7.l27]
+    lines:
+      - who: learner
+        text: There is a famous old document from Medina. Can we just copy it?
+      - who: guide
+        text: The museum records a document preserved in early sources, about 622 of the common era, with the date marked as debated. As the museum summarises it, the believers formed one community, the Jewish groups kept their religion and property, help was promised between the parties and disputes were referred to God and to Prophet Muhammad. Historians discuss whether it was one agreement or several. It is an example to think with. It is not a law for your reading room.
+      - who: learner
+        text: And the king in Abyssinia?
+      - who: guide
+        text: The museum tells that early Muslims went there for safety, to a just king who was a Christian. One case, long ago. It shows that justice can be found in a ruler of another faith. It does not tell anyone what to do under a law today.
+  - id: is-g11.podcast.c8
+    start: "9:40"
+    title: Your charter
+    action: Draft one clause with a source and a limit.
+    lessons: [is-g11.u8.l29, is-g11.u8.l30, is-g11.u8.l31, is-g11.u8.l32]
+    lines:
+      - who: learner
+        text: So my line about kindness becomes what?
+      - who: guide
+        text: Make it an action, name its source and add the limit. For example, members keep the shared stairs clear. That rests on the report about a neighbour being safe from harm, and it does not say anything about stairs, which is your group's choice. Pause. Who would your clause leave out, and how would you find out?
+      - who: learner
+        text: I could test it on someone who cannot climb stairs, and someone who keeps another day of worship.
+      - who: guide
+        text: Good. Then write what stays open and who to ask. A charter is a promise among its members, not a ruling on religion or on the law of any country. Read it as a neighbour of another faith would, change a line that sounds like a command to believe, and keep your copy somewhere private. Thank you for listening.
+pronunciation:
+  - { term: zakat, say: za-KAAT }
+  - { term: riba, say: ri-BAA }
+  - { term: Bukhari, say: boo-KHAA-ree }
+  - { term: Abyssinia, say: ab-ih-SIN-ee-a }
+prohibited:
+  - Do not add, remove or change any statement about what a source says.
+  - Do not give a ruling or advice about a real family, financial or legal matter.
+  - Do not use a voice that imitates a real person.
+sources: ["q:4:36", "q:5:8", "q:9:60", "q:57:7", "h:bukhari-5971", "h:bukhari-5991", "h:bukhari-6016", "h:muslim-102"]
+disclosure: This episode was written by an AI system and checked by other AI systems. No teacher or scholar has reviewed it, and no recording exists yet.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
