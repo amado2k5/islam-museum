@@ -1,0 +1,169 @@
+id: hd-g10.u3.l11
+unit: hd-g10.u3
+number: 11
+slug: widely-known-one-narrator
+title: Many hands at the far end
+question: Can a report be widely known and still rest on one narrator at a point?
+outcome:
+  id: hd-g10.u3.o11
+  can: explain al-Tirmidhi's example of a report that many people took from one narrator
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: early
+  term: early point
+  plain: a place in a chain close to its beginning, near the first speaker
+- id: route
+  term: route
+  plain: one path of narrators by which a report has travelled
+sources:
+- w:tirmidhi-ilal
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: Imagine a recipe that one grandmother learned from one neighbour. She teaches it to her daughter. The daughter teaches forty people at a cooking class. Years later the whole town cooks it. Someone says, "Forty people and a whole town know it, so it came to us by many separate paths."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Is the speaker right about many separate paths?
+    options:
+    - id: 'no'
+      text: No. The many cooks all depend on one person near the start.
+      correct: true
+      feedback: Yes. Count the paths at the narrowest point, not only at the wide end.
+    - id: 'yes'
+      text: Yes. Forty cooks make forty separate paths back to the start.
+      feedback: Follow any cook back. Where do all the lines meet?
+    - id: town
+      text: Yes, but only because a town is larger than a class.
+      feedback: The size of the crowd at the end does not change how the recipe reached the class.
+    unsure: Draw the recipe as lines. Where is the line thinnest?
+    hint: Trace two of the cooks backwards and see whether they stay apart.
+- id: read
+  title: Read his example
+  minutes: 7
+  blocks:
+  - type: gloss
+    term: route
+  - type: gloss
+    term: early
+  - type: figure
+    asset: hd-g10-u3-narrow-point
+  - type: text
+    text: Al-Tirmidhi gives an example of a *gharib* report. A report came through Hammad ibn Salama, from Abu al-Ushara, from his father. It was known only through Hammad. Then many people took it from Hammad, and it became well known among scholars.
+  - type: text
+    text: 'Follow the shape. Near the *early* end there is one path: the father, then his son Abu al-Ushara, then Hammad. After Hammad the path opens out, because many took the report from him. All of those later people still depend on Hammad.'
+  - type: text
+    text: So a report can be widely passed on later and still rest on one narrator at an early point. The number of people at the far end does not add routes before the narrow point.
+  - type: text
+    text: Why does this matter? A reader who counts only the crowd at the end may think the report has many separate supports. To count routes, begin with each later person and go back, one step at a time, toward the first speaker. Where all those paths meet in a single name, that name is the narrow point. Being well known later is one fact. How many routes lead back to the start is another. A careful sentence can state both.
+  - type: example
+    title: A worked example
+    setup: 'An invented chain: one teacher hears a saying from one man. Then thirty pupils each pass it on.'
+    moves:
+    - label: Find the narrow point
+      text: Every pupil's copy goes back to the one teacher.
+    - label: Count the routes early
+      text: There is one route up to the teacher.
+    - label: State it fairly
+      text: '"It is widely known later, and it rests on one narrator at an early point."'
+  - type: more
+    title: Where this comes from
+    text: The example is in al-Tirmidhi's al-Ilal al-Saghir. He uses it to show one way a report is gharib. This lesson does not give the wording of the report.
+    source: w:tirmidhi-ilal
+- id: try
+  title: Put the story in order
+  minutes: 5
+  blocks:
+  - type: order
+    id: spread
+    evidence: guided
+    prompt: Put the stages of al-Tirmidhi's example in order, from the earliest.
+    items:
+    - id: father
+      text: The father of Abu al-Ushara is the source of what his son passes on.
+    - id: son
+      text: Abu al-Ushara passes the report on.
+    - id: hammad
+      text: Hammad ibn Salama takes it; it is known only through him.
+    - id: many
+      text: Many people take it from Hammad, and it becomes well known.
+    orders:
+    - - father
+      - son
+      - hammad
+      - many
+    why: The son takes it from the father, and Hammad from the son. The many come after Hammad, because they took it from him.
+    hint: Ask who could not have had it until someone else gave it to them.
+- id: repair
+  title: Meet the mistake
+  minutes: 2
+  blocks:
+  - type: choice
+    id: repair-many
+    evidence: guided
+    prompt: 'A note says: "Thousands know this report, so it cannot be gharib." What is wrong with it?'
+    options:
+    - id: point
+      text: A report can be widely known later and still rest on one narrator at an early point.
+      correct: true
+      feedback: Yes. That is what al-Tirmidhi's example shows.
+    - id: never
+      text: A report known by thousands of people is always the weakest kind of report.
+      feedback: Nothing here says that a well-known report is weak. The question is about routes.
+    - id: count
+      text: The note should have said millions, since thousands is too few to matter.
+      feedback: A larger number at the far end still does not add early routes.
+    unsure: Where did the thousands get it from?
+    hint: Think about the narrowest place in the example.
+- id: transfer
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: 'An invented school story: one pupil saw a lost notebook handed to a teacher and told a friend. By lunch thirty pupils were repeating it. What can you fairly say?'
+    options:
+    - id: one
+      text: Many now repeat it, but it rests on what one pupil said they saw.
+      correct: true
+      feedback: Yes. The crowd is wide, and the start is narrow.
+    - id: thirty
+      text: Thirty pupils have now each seen the notebook handed over.
+      feedback: Repeating is not seeing. They heard it from someone else.
+    - id: lie
+      text: The story must be false, because it began with just one pupil.
+      feedback: One witness is not proof of falsehood. It only tells you what the story rests on.
+    unsure: Who actually saw the event? Who only heard of it?
+    hint: Separate those who saw from those who repeated.
+    retry:
+      prompt: 'An invented news item: a single old letter describes a market, and many later books repeat that description. What can you fairly say?'
+      options:
+      - id: letter
+        text: Many books say it, and the description still rests on the one letter.
+        correct: true
+        feedback: Yes. Later copies do not add separate witnesses.
+      - id: books
+        text: Many books agree, so many separate people visited the market.
+        feedback: The books repeat one letter. They are not separate visitors.
+      - id: wrong
+        text: The description is wrong, since only one letter records it.
+        feedback: One source does not show it is wrong. It shows what it depends on.
+recall:
+- id: hd-g10.u3.l11.r1
+  q: In al-Tirmidhi's example, through whom was the report known?
+  a: Only through Hammad ibn Salama, who had it from Abu al-Ushara, from his father. Many then took it from Hammad.
+- id: hd-g10.u3.l11.r2
+  q: Why can a report be widely known and still be narrated by one route at a point?
+  a: Because everyone after the narrow point depends on that one narrator. Their number does not add paths before it.
+paper:
+  title: Without a screen
+  text: 'Copy al-Tirmidhi''s example as a drawing: father, Abu al-Ushara, Hammad, then a fan of lines for the many. Circle the narrowest point. Under it write one sentence about what the fan of lines does and does not add.'

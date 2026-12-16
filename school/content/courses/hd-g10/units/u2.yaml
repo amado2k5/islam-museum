@@ -1,0 +1,331 @@
+id: hd-g10.u2
+number: 2
+slug: unit-2
+title: Abu Dawud's letter
+question: What did one compiler promise, and what did he not promise?
+intro: Abu Dawud wrote a letter about his Sunan. In this unit you read what he says he chose, what he did with gaps, what he pointed out, and where his statements stop.
+lessons:
+- hd-g10.u2.l5
+- hd-g10.u2.l6
+- hd-g10.u2.l7
+- hd-g10.u2.l8
+likely_error: Thinking that if he said nothing about a report, it is certainly sound.
+repair: He says what he passed over is fit, and that some are sounder than others. Say that, and no more.
+summary_points:
+- He wrote one or two reports on a topic to keep the book useful, and repeated or shortened some for stated reasons.
+- He uses a sent report where no connected one exists, though it is not as strong.
+- He says he explains severe weakness. What he passed over is fit, and some are sounder than others.
+- He admits he sometimes did not notice things, and does not set out every defect for ordinary readers.
+key_visual: hd-g10-u2-letter
+handout:
+  title: Promise and limit
+  task: 'Draw two columns: "Abu Dawud says" and "This does not show". Write four pairs from the unit. Then underline the word "fit" in your own sentence about silence and write what it does not mean.'
+  needs: Paper and a pen.
+investigation:
+  id: hd-g10.u2.inv
+  title: Promises and limits
+  minutes: 30
+  brief: Build a table of what Abu Dawud says he did and the limits of what he says, then test a claim against it.
+  steps:
+  - id: read
+    title: The statements
+    minutes: 10
+    blocks:
+    - type: text
+      text: Here is what the school reports from his letter. He wrote one or two reports on a topic to keep the book useful. He repeated for added wording and shortened so the legal point could be seen. A sent report is used where no connected one exists, though it is weaker. He points out severe weakness. What he passed over is fit, and some are sounder than others. He admits there were things he did not notice, and he does not set out every defect for ordinary readers.
+    - type: sort
+      id: kind
+      evidence: guided
+      prompt: Is each sentence a promise about what he did, or a limit on what can be drawn from it?
+      categories:
+      - id: did
+        label: Something he says he did
+      - id: limit
+        label: A limit on what we can draw
+      items:
+      - id: i1
+        text: He explains a severe weakness.
+        category: did
+        feedback: He says he does this.
+      - id: i2
+        text: A silent report is not thereby of the highest strength.
+        category: limit
+        feedback: He says some are sounder than others.
+      - id: i3
+        text: He shortened some long reports.
+        category: did
+        feedback: He says he did this.
+      - id: i4
+        text: Sometimes he did not notice something.
+        category: limit
+        feedback: It limits what silence can show.
+      hint: Ask whether the sentence says what was done, or what we cannot conclude.
+  - id: build
+    title: Build the table
+    minutes: 10
+    blocks:
+    - type: example
+      title: A worked table row
+      setup: 'An invented gardener writes: "I labelled poisonous plants. I may have missed some."'
+      moves:
+      - label: Promise
+        text: Poisonous plants are labelled.
+      - label: Limit
+        text: Some may be unlabelled.
+      - label: Do not claim
+        text: '"Unlabelled plants are safe."'
+    - type: teachback
+      id: table
+      prompt: 'Write a three-row table about Abu Dawud: promise, limit, claim you must not make.'
+      model: 'Promise: he explains severe weakness. Limit: he sometimes did not notice things. Do not claim: every unmarked report is certainly sound.'
+      criteria:
+      - Each promise is one the school reported from the letter.
+      - Each limit is admitted or follows from his words.
+      - No claim uses "certainly" for silence.
+  - id: test
+    title: Test a claim
+    minutes: 10
+    blocks:
+    - type: choice
+      id: test
+      evidence: independent
+      prompt: 'An invented post says: "Abu Dawud is silent on it, so it is proven beyond doubt." Which reply uses your table?'
+      options:
+      - id: a
+        text: 'He says it is fit, and some are sounder: that is not beyond doubt.'
+        correct: true
+        feedback: Yes. The reply states his words and stops where they stop.
+      - id: b
+        text: He is silent on it, so by his own method it is certainly weak.
+        feedback: Silence is not a mark of weakness in his statement.
+      - id: c
+        text: Nothing at all can be said about any report he is silent on.
+        feedback: 'He does say something: they are fit.'
+      unsure: Which word in the post goes beyond his statement?
+      hint: Check the post against your "limit" column.
+      retry:
+        prompt: Another one. A post says, "His book has no sent reports." What is right?
+        options:
+        - id: a
+          text: He says some are not connected, including sent ones.
+          correct: true
+          feedback: Yes. The post contradicts his own account.
+        - id: b
+          text: It is right, since he explains severe weakness.
+          feedback: Explaining weakness does not remove sent reports.
+        - id: c
+          text: We cannot know, because he never mentions them.
+          feedback: He discusses them in the letter.
+  product: A table of promises and limits, with one claim you must not make for each row.
+  self_check:
+  - Each promise is one the lessons reported from the letter.
+  - Each row has a limit.
+  - I did not say that silence proves a report sound or weak.
+  - I wrote no grade of my own.
+  paper: 'Draw three columns: Promise, Limit, Do not claim. Fill three rows from the text in the first step. No screen is needed.'
+checks:
+  a:
+    id: hd-g10.u2.ca
+    title: Check A
+    items:
+    - id: hd-g10.u2.ca.1
+      goal: hd-g10.u2.o5
+      kind: source
+      show: h:bukhari-1
+      rationale: Applies shortening, lesson 5, to a shown report without claiming that any compiler did it.
+      type: choice
+      prompt: A fictional compiler keeps only the first sentence of the report shown, on actions and intentions. What has been left out?
+      options:
+      - id: a
+        text: The example about migration that follows.
+        correct: true
+        feedback: Yes. A shortened version drops what the longer one goes on to say.
+      - id: b
+        text: The part about intentions.
+        feedback: That is the sentence that was kept.
+      - id: c
+        text: Nothing, since one sentence is enough to stand for all.
+        feedback: The report goes on to an example, which is no longer there.
+      unsure: Read the description of the report and find what comes after its opening.
+      hint: Ask what the report says after its first point.
+    - id: hd-g10.u2.ca.2
+      goal: hd-g10.u2.o6
+      kind: recall
+      rationale: Recalls the definition of a sent report, lesson 6.
+      type: choice
+      prompt: Which describes a sent report?
+      options:
+      - id: a
+        text: A successor attributes something to Prophet Muhammad with no source.
+        correct: true
+        feedback: Yes. That link is missing.
+      - id: b
+        text: A companion tells what he himself heard from Prophet Muhammad directly.
+        feedback: Then the source is direct.
+      - id: c
+        text: A compiler copies a report from a written page without any teacher.
+        feedback: That is not what the lesson calls sent.
+      unsure: Who speaks, and whom does he fail to name?
+      hint: Think about which link the name "sent" refers to.
+    - id: hd-g10.u2.ca.3
+      goal: hd-g10.u2.o7
+      kind: meaning
+      rationale: Tests the meaning of silence in his statement, lesson 7.
+      type: choice
+      prompt: What does Abu Dawud's sentence about what he passed over in silence say?
+      options:
+      - id: a
+        text: It is fit, and some are sounder than others.
+        correct: true
+        feedback: Yes. He says both.
+      - id: b
+        text: All of it is of one highest strength.
+        feedback: He says some are sounder than others.
+      - id: c
+        text: It is left for the reader to reject.
+        feedback: He calls it fit.
+      unsure: Recall both halves of the sentence.
+      hint: Ask what he says about the group and about its members.
+    - id: hd-g10.u2.ca.4
+      goal: hd-g10.u2.o8
+      kind: apply
+      rationale: Applies the admitted limits, lesson 8.
+      type: choice
+      prompt: A talk says, "Abu Dawud explained every defect to every reader." Which fact from his letter shows the problem?
+      options:
+      - id: a
+        text: He says he holds back some defects from ordinary readers.
+        correct: true
+        feedback: Yes. This contradicts "every defect to every reader".
+      - id: b
+        text: He says he wrote only one or two reports on a topic.
+        feedback: This is about how many reports, not about defects.
+      - id: c
+        text: He says he shortened some long reports.
+        feedback: This is about length, not defects.
+      unsure: Which admission is about defects?
+      hint: Match the talk's words with what he says about readers.
+    - id: hd-g10.u2.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Aims at the unit's likely error in a new setting.
+      type: choice
+      prompt: 'A fictional inspector writes: "I flag serious faults. Unflagged parts are fit, some better than others." An unflagged part fails a test. What follows?'
+      options:
+      - id: a
+        text: Her note did not promise that each unflagged part was flawless.
+        correct: true
+        feedback: Yes. "Fit" with differences is not a promise of no faults.
+      - id: b
+        text: Her note was false, since an unflagged part cannot fail.
+        feedback: She never said unflagged parts cannot fail.
+      - id: c
+        text: No note can be trusted about anything.
+        feedback: The note still tells us what she flags.
+      unsure: What exactly did she promise about unflagged parts?
+      hint: Compare the failed test with the words of her note.
+  b:
+    id: hd-g10.u2.cb
+    title: Check B
+    items:
+    - id: hd-g10.u2.cb.1
+      goal: hd-g10.u2.o5
+      kind: apply
+      rationale: Applies the reason for few reports, lesson 5, to a new case.
+      type: choice
+      prompt: A fictional compiler of sports rules gives one example for a rule, though she has several. Which reason matches Abu Dawud's approach to few reports?
+      options:
+      - id: a
+        text: To keep the book useful.
+        correct: true
+        feedback: Yes. He says more sound reports may exist.
+      - id: b
+        text: To show that the other examples are false.
+        feedback: Choosing few is not a judgement against the rest.
+      - id: c
+        text: To stop readers from looking at any other book.
+        feedback: He gives no such reason.
+      unsure: What did he say his aim was in choosing few?
+      hint: Think about the reader of the book.
+    - id: hd-g10.u2.cb.2
+      goal: hd-g10.u2.o6
+      kind: meaning
+      rationale: Tests the strength of a sent report, lesson 6.
+      type: choice
+      prompt: What does Abu Dawud say about the strength of a sent report?
+      options:
+      - id: a
+        text: It serves if nothing connected exists, but is weaker.
+        correct: true
+        feedback: Yes. He says both.
+      - id: b
+        text: It is just as strong as any connected report is.
+        feedback: He says it is not as strong.
+      - id: c
+        text: It is never used as proof by anyone at all.
+        feedback: He says earlier scholars used it, and he uses it in some places.
+      unsure: Recall when he uses one and how he ranks it.
+      hint: Ask under what condition it is used.
+    - id: hd-g10.u2.cb.3
+      goal: hd-g10.u2.o7
+      kind: recall
+      rationale: Recalls what he says about abandoned narrators, lesson 7.
+      type: choice
+      prompt: What does Abu Dawud say about narrators whose reports were abandoned?
+      options:
+      - id: a
+        text: The Sunan has nothing from them.
+        correct: true
+        feedback: Yes. This is his statement.
+      - id: b
+        text: He includes them only in sent reports.
+        feedback: He does not say this.
+      - id: c
+        text: He includes them and marks each one.
+        feedback: He says there is nothing from them.
+      unsure: Think of what he says is absent.
+      hint: Ask whether he includes them at all.
+    - id: hd-g10.u2.cb.4
+      goal: hd-g10.u2.o8
+      kind: source
+      show: h:bukhari-6018
+      rationale: Applies the limit that a partial account does not show the rest, lesson 8, using a shown report.
+      type: choice
+      prompt: 'A fictional card gives only the last part of the report shown: say what is good or stay silent. What can the card alone not tell you?'
+      options:
+      - id: a
+        text: That the report also speaks of neighbours and guests.
+        correct: true
+        feedback: Yes. The card leaves those parts out.
+      - id: b
+        text: That speaking what is good is mentioned in the report.
+        feedback: The card does show that.
+      - id: c
+        text: That staying silent is mentioned in the report as well.
+        feedback: The card does show that too.
+      unsure: Set the card beside the full description of the report.
+      hint: List what the card gives and what the report has besides.
+    - id: hd-g10.u2.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Aims at the likely error that silence means certainly sound.
+      type: choice
+      prompt: 'A fictional cook lists ingredients and writes: "I note any that are stale. Others are usable, some fresher than others." What can you say of an ingredient with no note?'
+      options:
+      - id: a
+        text: It is usable, but not for sure the freshest.
+        correct: true
+        feedback: Yes. No note means usable, with differences.
+      - id: b
+        text: It is the freshest ingredient on her list.
+        feedback: She says some are fresher than others.
+      - id: c
+        text: She has not looked at that ingredient at all.
+        feedback: Her statement counts unnoted items as usable.
+      unsure: Which two things does she say about the unnoted ones?
+      hint: Look for both halves of her sentence.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

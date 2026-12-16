@@ -1,0 +1,137 @@
+id: hd-g10.u6.l21
+unit: hd-g10.u6
+number: 21
+slug: the-advice-al-tirmidhi-graded
+title: The report and its grade
+question: What report did al-Tirmidhi grade, and what did he call it?
+outcome:
+  id: hd-g10.u6.o1
+  can: set out a report, the named links of one chain for it, and al-Tirmidhi's grading with its source
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: chain, term: chain, plain: "the line of people who passed a report on, one to the next" }
+  - { id: link, term: link, plain: "one person in a chain, taking the report from the person before" }
+sources: ["h:tirmidhi-1987", "w:ibn-rajab-jami"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil, preparing a talk, writes: "There is a report about being mindful of God. It is graded." The talk has no name of a grader, no grade and no chain.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would most help a listener check the claim?
+        options:
+          - id: full
+            text: The report's place, who graded it, and the word they used.
+            correct: true
+            feedback: "Yes. These let a listener find the report and see whose judgement it is."
+          - id: praise
+            text: A sentence saying that many people find the advice beautiful.
+            feedback: "Liking the advice does not show where it is or who judged it."
+          - id: longer
+            text: A longer retelling of the advice in more colourful words.
+            feedback: "More words about the advice do not say who graded it."
+        unsure: "What would you need if you wanted to look it up yourself?"
+        hint: "Ask what is missing from \"it is graded\"."
+
+  - id: read
+    title: Read the report
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "h:tirmidhi-1987"
+        teach_heading: What the report says
+        teach: |
+          In al-Tirmidhi's book (number 1987), Abu Dharr narrates that Prophet Muhammad told him to be mindful of God wherever he is, to follow a bad deed with a good one that wipes it out, and to treat people with good character. In the edition read for this course, al-Tirmidhi's grade is hasan sahih.
+      - type: text
+        text: |
+          Ibn Rajab al-Hanbali, a later scholar, discussed this report. He says al-Tirmidhi called it hasan, and that some copies of the book say hasan sahih. He says al-Tirmidhi related it through Sufyan al-Thawri, from Habib, from Maymun ibn Abi Shabib, from Abu Dharr.
+
+          He also says al-Tirmidhi related it from Maymun from Muadh, and that al-Tirmidhi reported his teacher Mahmud ibn Ghaylan saying the Abu Dharr chain is sounder.
+      - type: gloss
+        term: chain
+      - type: gloss
+        term: link
+      - type: example
+        title: A worked example
+        setup: "A short record of the report."
+        moves:
+          - { label: Report, text: "Be mindful of God; follow a bad deed with a good one; show good character." }
+          - { label: Named links, text: "Sufyan al-Thawri, Habib, Maymun ibn Abi Shabib, Abu Dharr." }
+          - { label: Grading, text: "Al-Tirmidhi: hasan sahih in the edition read; Ibn Rajab: hasan, with hasan sahih in some copies." }
+      - type: more
+        title: Where this comes from
+        source: "w:ibn-rajab-jami"
+        text: |
+          Ibn Rajab wrote Jami al-Ulum wa-al-Hikam, which comments on al-Nawawi's Forty and more. This report is the eighteenth in the collection he comments on. His discussion is at pages 394 to 396 of the first volume in the edition used.
+      - type: text
+        text: |
+          Notice two different things here. The report is the advice itself. The grading is a judgement about how strong it is as a report. A reader needs both, and needs to know who made the judgement and in which book or copy it is found.
+
+  - id: try
+    title: Order the chain
+    minutes: 4
+    blocks:
+      - type: order
+        id: chain
+        evidence: guided
+        prompt: "Using Ibn Rajab's account, put the links in order, starting with the man who took it directly from the companion."
+        items:
+          - { id: maymun, text: "Maymun ibn Abi Shabib" }
+          - { id: habib, text: "Habib" }
+          - { id: sufyan, text: "Sufyan al-Thawri" }
+        orders:
+          - [maymun, habib, sufyan]
+        why: "The account reads Sufyan from Habib, Habib from Maymun, Maymun from Abu Dharr. So, starting nearest the companion, the order is Maymun, Habib, Sufyan."
+        hint: "\"From\" tells you who took the report from whom."
+        unsure: "Read the chain sentence again. Which name stands right before Abu Dharr?"
+      - type: text
+        text: |
+          A chain is read from the compiler back toward Prophet Muhammad, one person at a time. Each name took the report from the next. When you draw it, write only the names your source gives you.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A made-up archive note: "Letter 5: a rule for the library. Passed from Yusra to Kamal, from Kamal to Dana. The archivist judged it 'reliable'."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which record keeps report, chain and grading apart?
+        options:
+          - id: apart
+            text: "Rule for the library; Yusra, then Kamal, then Dana; the archivist: reliable."
+            correct: true
+            feedback: "Yes. The content, the people who passed it on and the judgement each have their own place."
+          - id: melt
+            text: "Dana reliably told a library rule that Yusra and Kamal had both agreed."
+            feedback: "This turns the judgement into a description of Dana and adds an agreement the note does not mention."
+          - id: nograde
+            text: "A reliable library rule which was passed around by three different people."
+            feedback: "Who judged it reliable has disappeared, and so has the order."
+        unsure: "The note has three kinds of information. Can you find each in your answer?"
+        hint: "Ask: what was said, who passed it on, and who judged it."
+        retry:
+          prompt: "Another one: \"Item 9: a recipe. From Noor to Samir to Ines. The club's cook judged it 'sound'.\" Which record keeps them apart?"
+          options:
+            - { id: ok, text: "A recipe; Noor, then Samir, then Ines; the club's cook: sound.", correct: true, feedback: "Yes. All three are kept and labelled." }
+            - { id: a, text: "A sound recipe that Ines cooked after Noor and Samir had tried it.", feedback: "The note says nothing about cooking or trying." }
+            - { id: b, text: "Noor, Samir and Ines judged a recipe to be sound at the club.", feedback: "The judge is the cook, not the people who passed it on." }
+
+recall:
+  - { id: hd-g10.u6.l21.r1, q: "What are the three pieces of advice in al-Tirmidhi 1987?", a: "Be mindful of God wherever you are, follow a bad deed with a good one that wipes it out, and treat people with good character." }
+  - { id: hd-g10.u6.l21.r2, q: "What does Ibn Rajab say about al-Tirmidhi's grading word?", a: "He says al-Tirmidhi called it hasan, and that some copies say hasan sahih." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes joined by arrows: Maymun, Habib, Sufyan al-Thawri. Put Abu Dharr at the start of the line, and write "Prophet Muhammad" above him. Beside the line, write the grading and who gave it.

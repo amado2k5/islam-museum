@@ -1,0 +1,165 @@
+id: hd-g10.u2.l5
+unit: hd-g10.u2
+number: 5
+slug: one-or-two-reports-on-a-topic
+title: One or two on a topic
+question: Why only one or two reports on a topic?
+outcome:
+  id: hd-g10.u2.o5
+  can: explain why Abu Dawud wrote few reports on a topic and why he repeated or shortened some
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: topic
+  term: topic
+  plain: one question or matter that a group of reports is about
+- id: route
+  term: route
+  plain: one line of people through whom a report came
+- id: shorten
+  term: to shorten
+  plain: to give part of a report instead of all of it
+sources:
+- w:abu-dawud-risala
+steps:
+- id: open
+  title: A very short chapter
+  minutes: 3
+  blocks:
+  - type: story
+    text: Noor is putting together a fictional guide to planting. On watering young trees she has nine good notes from nine gardeners. Most of them say the same thing.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why might a careful writer print only one or two of them?
+    options:
+    - id: a
+      text: So that the guide stays useful and the reader is not buried.
+      correct: true
+      feedback: Yes. Leaving a note out need not mean it is wrong. The writer may want the book to serve its reader.
+    - id: b
+      text: Because the other seven notes must be mistaken about it.
+      feedback: Agreeing notes are not wrong for being left out.
+    - id: c
+      text: Because a writer may only quote each gardener a single time.
+      feedback: There is no such rule in the story.
+    unsure: Ask what happens to a reader faced with nine nearly identical notes.
+    hint: Think about what a reader is trying to do with a guide.
+- id: read
+  title: Choosing, repeating, shortening
+  minutes: 7
+  blocks:
+  - type: gloss
+    term: topic
+  - type: gloss
+    term: route
+  - type: text
+    text: |-
+      In his letter, Abu Dawud says he wrote only one or two reports on a topic, although there may be more sound ones. His aim was to keep the book useful.
+
+      So a missing report in a chapter is not by itself a judgement against it. There may be sound reports on the same matter that he chose not to add.
+  - type: text
+    text: Sometimes he does repeat a report, giving it from two or three routes. He says this is because one route carries added wording.
+  - type: gloss
+    term: shorten
+  - type: text
+    text: |-
+      He also says that he sometimes shortened a long report. Written in full, he explains, some of those who heard it would not see the legal point in it.
+
+      So three things a reader sees in the book, few reports, repeats and short versions, each have a purpose he names.
+  - type: text
+    text: |-
+      These choices matter when you compare books. Two compilers may both know a report, yet one prints it in full, another shortens it and a third leaves it out. A difference on the page is not automatically a difference of opinion about the report.
+
+      Therefore ask what each writer says about length and repetition before you read a silence or a short version as a judgement.
+  - type: example
+    title: A worked example
+    setup: A chapter gives a report once, then again from another route with a few extra words.
+    moves:
+    - label: What you see
+      text: A repeat.
+    - label: What his letter says
+      text: Repeats are for added wording.
+    - label: What to do
+      text: Compare the two and find the added words.
+  - type: more
+    title: Where he says it
+    text: The school restates Abu Dawud's letter and quotes none of it. It was read in a digital copy of a printed Arabic edition, and no scholar has checked the restatement.
+    source: w:abu-dawud-risala
+- id: try
+  title: Match the choice to the reason
+  minutes: 6
+  blocks:
+  - type: sort
+    id: reasons
+    evidence: guided
+    prompt: Which of Abu Dawud's stated reasons fits each invented situation?
+    categories:
+    - id: few
+      label: Keeping the book useful
+    - id: added
+      label: Added wording
+    - id: point
+      label: Making the legal point visible
+    items:
+    - id: i1
+      text: A chapter has two reports, though more sound ones exist.
+      category: few
+      feedback: He says he writes one or two to keep the book useful.
+    - id: i2
+      text: The same report appears twice, the second with an extra sentence.
+      category: added
+      feedback: He says repeats carry added wording.
+    - id: i3
+      text: Only the part of a long report that bears on the question is given.
+      category: point
+      feedback: He says he sometimes shortened so the legal point could be seen.
+    hint: 'Ask what the writer is doing in each case: leaving out, repeating or cutting down.'
+- id: apply
+  title: Somewhere new
+  minutes: 4
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A fictional compiler of cooking advice gives one tip on boiling rice, though she knows several good ones. A reader says she thinks the others are wrong. What is the best answer?
+    options:
+    - id: a
+      text: 'Ask why she chose few: a short list need not judge the rest.'
+      correct: true
+      feedback: Yes. A choice to be brief is not a verdict on what is left out.
+    - id: b
+      text: 'The reader is right: any tip left out has been rejected by her.'
+      feedback: The story says she knows several good ones.
+    - id: c
+      text: She must have run out of space because the other tips were long.
+      feedback: Nothing is said about space or length.
+    unsure: What does leaving something out show, and what does it not show?
+    hint: Ask whether "not included" and "wrong" mean the same.
+    retry:
+      prompt: Another one. A fictional compiler gives the same travel tip twice, once with a warning added at the end. What is the best explanation to test first?
+      options:
+      - id: a
+        text: The second version may be there for the added warning.
+        correct: true
+        feedback: Yes. Compare the two and look for what is new.
+      - id: b
+        text: He simply forgot that he had already given the tip.
+        feedback: It is possible, but the added warning is a better clue to check first.
+      - id: c
+        text: The second version proves that the first was wrong.
+        feedback: Added words do not show that the first was wrong.
+recall:
+- id: hd-g10.u2.l5.r1
+  q: Why did Abu Dawud write only one or two reports on a topic?
+  a: To keep the book useful, although there may be more sound reports on it.
+- id: hd-g10.u2.l5.r2
+  q: Why did he sometimes repeat a report or shorten it?
+  a: He repeated for added wording, and shortened so that hearers could see the legal point.
+paper:
+  title: Without a screen
+  text: 'Write an invented five-line "report" about a garden rule. Copy it once, shortened to the point that matters. Then write which of Abu Dawud''s reasons each of these would serve: a short chapter, a repeat, a shortened version. Self-check: does your shortened copy keep the point?'

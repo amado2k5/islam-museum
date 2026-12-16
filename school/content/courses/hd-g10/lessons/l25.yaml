@@ -1,0 +1,134 @@
+id: hd-g10.u7.l25
+unit: hd-g10.u7
+number: 25
+slug: two-copies-two-gradings
+title: Two copies, two gradings
+question: Why can the copy of a book matter to a grading?
+outcome:
+  id: hd-g10.u7.o1
+  can: record the grading words a copy gives, say where you read them, and note that other copies differ
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: copy, term: copy, plain: "one version of a book's text, written by hand or printed" }
+  - { id: edition, term: edition, plain: "a printed version of a book prepared by named editors" }
+sources: ["h:tirmidhi-1987", "w:ibn-rajab-jami"]
+
+steps:
+  - id: open
+    title: Two pages that disagree
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two invented pupils, Rayan and Lina, each look up one report in a book by al-Tirmidhi. Rayan writes that al-Tirmidhi called it *hasan*. Lina writes that he called it *hasan sahih*. Each is sure of having read carefully.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading on, what is the most likely way both could be reporting honestly?
+        options:
+          - id: copies
+            text: The copies they read give different grading words.
+            correct: true
+            feedback: "Read on. A scholar tells us that copies of al-Tirmidhi's book do differ at this report."
+          - id: same
+            text: The two sets of words are simply one word said twice.
+            feedback: "Keep this guess and look for whether the lesson treats the two wordings as the same."
+          - id: two
+            text: They must have opened reports on two different subjects.
+            feedback: "That can happen, but both pupils say they looked up one report. Look for another explanation."
+        unsure: "Ask what could differ even when two readers look for the same report."
+        hint: "Think about what each pupil actually had in front of them."
+
+  - id: read
+    title: The report and the two wordings
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:tirmidhi-1987"
+        teach_heading: The report
+        teach: |
+          A report in Jami al-Tirmidhi (number 1987), narrated by Abu Dharr through Maymun ibn Abi Shabib, says that Prophet Muhammad told the narrator to be mindful of God wherever he is, to follow a bad deed with a good one that wipes it out, and to treat people with good character.
+        applies: |
+          This lesson uses the report for one thing: the words al-Tirmidhi's book places with it as a grading. It takes no ruling from the report.
+      - type: gloss
+        term: copy
+      - type: gloss
+        term: edition
+      - type: more
+        title: What Ibn Rajab says about the wording
+        text: |
+          Ibn Rajab, a later scholar, discusses this report. He writes that al-Tirmidhi related it and called it *hasan*, and that some copies of al-Tirmidhi's book have *hasan sahih*. The printed edition prepared by Ahmad Shakir and others, which this course used, has *hasan sahih*.
+        source: "w:ibn-rajab-jami"
+      - type: text
+        text: |
+          Ibn Rajab, a later scholar, records that al-Tirmidhi called this report *hasan*, and that some copies of the book say *hasan sahih*. The printed edition this course used says *hasan sahih*. So the two pupils in the story may both have read correctly.
+
+          The difference matters, because the words are not the same and Ibn Rajab judges them differently. The course does not tell you why the copies differ.
+      - type: example
+        title: A worked example
+        setup: "An invented note: al-Tirmidhi graded this report hasan sahih."
+        moves:
+          - { label: Add the place, text: "In the Shakir edition, at report 1987, the grading reads hasan sahih." }
+          - { label: Add the difference, text: "Ibn Rajab records hasan, and says some copies have hasan sahih." }
+          - { label: Stop there, text: "Do not pick the wording you like better and leave out the other." }
+
+  - id: try
+    title: Keep or repair
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: An invented pupil wrote these notes. Which give the reader enough to trace the wording, and which need repair?
+        categories:
+          - { id: trace, label: "A reader can trace it" }
+          - { id: repair, label: "Needs repair" }
+        items:
+          - { id: i1, text: "Shakir edition, report 1987: hasan sahih.", category: trace, feedback: "It names the edition, the number and the words." }
+          - { id: i2, text: "Everyone knows it is hasan sahih.", category: repair, feedback: "No book, edition or person is named." }
+          - { id: i3, text: "Ibn Rajab says al-Tirmidhi called it hasan, and that some copies have hasan sahih.", category: trace, feedback: "It names who reports the difference and what each wording is." }
+          - { id: i4, text: "al-Tirmidhi said sahih, I think.", category: repair, feedback: "The wording is shortened and no place is given." }
+          - { id: i5, text: "It says hasan somewhere.", category: repair, feedback: "A reader cannot find it or know what copy was read." }
+        hint: "Ask whether another reader could open the same place and check the words."
+
+  - id: transfer
+    title: A new pair of copies
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          An invented case: Sami reads an old print of a book in which a grading is one word. A newer edition of the same book gives two words for the same report. Sami has only these two.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence should Sami write?
+        options:
+          - id: both
+            text: The old print has one word and the newer edition has two; I name both.
+            correct: true
+            feedback: "Yes. You report what each copy shows, and you do not decide which is right."
+          - id: newer
+            text: The newer edition has two words, so the old print was mistaken.
+            feedback: "Being newer does not show which wording is right. Sami has no evidence about that."
+          - id: longer
+            text: The two-word grading is fuller, so I quote that one alone.
+            feedback: "Leaving one wording out hides a difference your reader needs to know about."
+        unsure: "Ask what Sami has seen with his own eyes, and what he would be deciding."
+        hint: "Ask which sentence lets a reader check both places."
+        retry:
+          prompt: "Another invented case. A printed book and a handwritten copy give different grading words. Which sentence is fair?"
+          options:
+            - { id: report, text: "The two copies differ; here are the words and where each is found.", correct: true, feedback: "Yes. It reports the difference and leaves the judgement to those qualified." }
+            - { id: print, text: "The printed book is clearer to read, so its words are the real ones.", feedback: "Easy reading does not show which wording is correct." }
+            - { id: hide, text: "Copies often differ, so the grading words are not worth recording.", feedback: "A difference is a reason to record more carefully, not to record nothing." }
+
+recall:
+  - { id: hd-g10.u7.l25.r1, q: "What grading words does Ibn Rajab record for the report al-Tirmidhi related?", a: "Hasan, and he says that some copies of al-Tirmidhi's book have hasan sahih." }
+  - { id: hd-g10.u7.l25.r2, q: "What should a note about a grading name besides the words?", a: "Where they were read, such as the edition and report number, and any difference between copies that you know of." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two cards. Card A: Shakir edition, report 1987, hasan sahih. Card B: Ibn Rajab's report, al-Tirmidhi called it hasan; some copies hasan sahih. Under them write one sentence that uses both and picks no winner. Check: does your sentence say where each wording comes from?

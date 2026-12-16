@@ -1,0 +1,141 @@
+id: hd-g10.u5.l18
+unit: hd-g10.u5
+number: 18
+slug: words-inserted-into-a-report
+title: Words that slip in
+question: What happens when words are inserted into a report?
+outcome:
+  id: hd-g10.u5.o2
+  can: say what inserted words are, where they can sit, and how a lack of marking lets them arise
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: inserted, term: inserted words, plain: "words placed in a report that are not part of it" }
+  - { id: unmarked, term: unmarked, plain: "with nothing to show where one speaker stops and another starts" }
+sources: ["w:ibn-hajar-nuzha"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up message from a youth centre reads: "The manager says the hall closes at six, so do not come after that."
+
+          Later someone copies it as: The manager says, "The hall closes at six, so do not come after that."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might a reader of the copy now believe?
+        options:
+          - id: all
+            text: That the manager said the whole of it, including the warning.
+            correct: true
+            feedback: "Yes. The quotation marks now wrap the warning too, so it looks like the manager's words."
+          - id: none
+            text: That the manager did not say anything at all about when the hall closes.
+            feedback: "The copy still names the manager. It gives the manager more words, not fewer."
+          - id: time
+            text: That the closing time has been moved to a later hour.
+            feedback: "The hour is the same in both. Look at where the quotation marks begin and end."
+        unsure: "Compare where each version puts the start and end of the manager's words."
+        hint: "Look at which words sit inside the marks in the second version."
+
+  - id: read
+    title: Read the explanation
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          A report has a chain of narrators and a text. Scholars of hadith have a name, *mudraj*, for something inserted. Ibn Hajar al-Asqalani, writing about inserted words in the text, describes words that are not part of the report coming to be placed in it.
+
+          He says this can happen at the start, the middle or the end, and most often at the end. One way it arises: the words of a companion, or of someone later, are joined to the words of Prophet Muhammad with nothing to mark the join.
+      - type: gloss
+        term: inserted
+      - type: gloss
+        term: unmarked
+      - type: example
+        title: A worked example
+        setup: "Made-up case: a coach says, \"Practice is on Monday.\" A player adds, \"so bring boots\", without saying it is her own."
+        moves:
+          - { label: The coach's words, text: "\"Practice is on Monday.\"" }
+          - { label: The added words, text: "\"So bring boots.\" These are the player's, joined at the end." }
+          - { label: The fix, text: "Write: the coach said practice is on Monday. My own advice is to bring boots." }
+      - type: more
+        title: Where this comes from
+        source: "w:ibn-hajar-nuzha"
+        text: |
+          Ibn Hajar's Nuzhat al-Nazar explains terms of hadith study. This lesson takes from it only the description of inserted words in the text (page 93 of the edition used).
+
+  - id: try
+    title: Find the join
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          An inserted sentence need not be false or unkind. The problem is that a reader can no longer tell who said it. A clear mark, such as "he added", keeps the two apart.
+      - type: choice
+        id: join
+        evidence: guided
+        prompt: "Which made-up sentence marks the join clearly?"
+        options:
+          - id: marked
+            text: "The nurse said, \"Wash your hands.\" I add: use warm water."
+            correct: true
+            feedback: "Yes. The quotation ends, and \"I add\" shows that what follows is the writer's."
+          - id: run
+            text: "The nurse said that you should wash your hands and also use warm water."
+            feedback: "Both pieces of advice now look like the nurse's. Nothing shows a second speaker."
+          - id: inside
+            text: "The nurse said, \"Wash your hands, and use warm water.\""
+            feedback: "The extra advice sits inside the nurse's marks, so it reads as hers."
+        unsure: "Look for words that tell you a new speaker has started."
+        hint: "Ask of each sentence: could a reader tell where the nurse stops?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          A made-up club secretary writes: "The treasurer said, 'Fees are due this week. Late members lose their seat.'" In fact the treasurer said only the first sentence. The second was the secretary's own guess.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which description of the secretary's note is best?
+        options:
+          - id: end
+            text: Words were added at the end of the treasurer's words without a mark.
+            correct: true
+            feedback: "Yes. The addition comes after the real sentence and sits inside the same quotation."
+          - id: start
+            text: Words were added at the start of the treasurer's words without a mark.
+            feedback: "The first sentence is the real one. Check which sentence was added."
+          - id: cut
+            text: Words were taken away from the treasurer's words without a mark.
+            feedback: "Nothing was removed. A sentence was put in."
+        reason:
+          prompt: Why can a reader not spot the addition?
+          options:
+            - { id: inside, text: "It sits inside the same quotation as the real words.", correct: true, feedback: "Yes. One pair of marks makes two voices look like one." }
+            - { id: true, text: "It is a sentence that could well be true.", feedback: "Truth is not the issue here. A true sentence can still be given to the wrong speaker." }
+            - { id: short, text: "It is shorter than the sentence before it.", feedback: "Length tells a reader nothing about who spoke." }
+        unsure: "Which sentence did the treasurer really say? Where does the other one sit?"
+        hint: "Compare what was really said with what the quotation holds."
+        retry:
+          prompt: "Another one. A made-up note says: \"The captain said, 'Remember, everyone who is new: we meet at noon.'\" The captain said only \"we meet at noon\". Where is the addition?"
+          options:
+            - { id: s, text: "At the start of the captain's words.", correct: true, feedback: "Yes. The opening address was added before the real words." }
+            - { id: e, text: "At the end of the captain's words.", feedback: "The end, \"we meet at noon\", is what the captain did say." }
+            - { id: m, text: "Outside the captain's words, clearly marked.", feedback: "The addition is inside the quotation, and nothing marks it." }
+
+recall:
+  - { id: hd-g10.u5.l18.r1, q: "What are inserted words in a report?", a: "Words that are not part of the report but have come to be placed in it." }
+  - { id: hd-g10.u5.l18.r2, q: "Where can they sit, according to Ibn Hajar, and where most often?", a: "At the start, middle or end, and most often at the end." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a made-up instruction in quotation marks. Below it, add one sentence of your own in two ways: first inside the marks, then outside them after the words "I add". Circle the version a reader could be misled by. Write one line saying why.

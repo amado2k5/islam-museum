@@ -1,0 +1,171 @@
+id: hd-g10.u2.l8
+unit: hd-g10.u2
+number: 8
+slug: what-his-statements-leave-open
+title: What the letter leaves open
+question: What can his statements not tell you?
+outcome:
+  id: hd-g10.u2.o8
+  can: list the limits Abu Dawud admits in his statements and questions they do not settle
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: limit
+  term: limit
+  plain: a point beyond which a statement does not reach
+- id: defect
+  term: defect
+  plain: a fault in a report that harms how far it can be relied on
+- id: settle
+  term: to settle
+  plain: to give an answer that closes a question
+sources:
+- w:abu-dawud-risala
+steps:
+- id: open
+  title: A guide with edges
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'A fictional birdwatcher writes: "I noted what I could make out. I may have missed some. I did not write down every doubt for beginners."'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should a reader do with her notebook?
+    options:
+    - id: a
+      text: Use it for what it holds, and remember what it may miss.
+      correct: true
+      feedback: Yes. Her honesty about limits helps the reader use it well.
+    - id: b
+      text: Throw it away, because she admits that she may have missed things.
+      feedback: Admitting a limit does not make the whole record useless.
+    - id: c
+      text: Treat it as complete, because she was clearly very careful.
+      feedback: Care does not make it complete, and she says so.
+    unsure: What does she tell you the notebook cannot do?
+    hint: Read each of her three sentences for what it allows and what it does not.
+- id: read
+  title: What he admits
+  minutes: 7
+  blocks:
+  - type: gloss
+    term: limit
+  - type: gloss
+    term: defect
+  - type: text
+    text: |-
+      Near the end of his letter, Abu Dawud admits limits. He may leave out a report that he did not understand. Sometimes he wrote such a report and explained it. And sometimes, he says, he simply did not notice.
+
+      He also says that he holds back from exposing every defect to ordinary readers, because their knowledge falls short of it.
+  - type: text
+    text: So his silence about a report is not a promise that no defect of any kind exists. His statements also do not tell you, for any one unmarked report, how strong it is compared with another. He says some are sounder than others, without saying which in this sentence.
+  - type: gloss
+    term: settle
+  - type: text
+    text: A fair reader can therefore say what the compiler states about his book, and also what these statements do not settle. Settling how strong a particular report is belongs to qualified scholars, who study the chains and the wording.
+  - type: text
+    text: |-
+      Limits like these are not a weakness to hide. A writer who says where he stopped gives his reader a way to use the book honestly.
+
+      When you report him, give both halves. Say what he claims to have done, and then what he says he did not do or may have missed. Leaving out either half changes the picture.
+  - type: example
+    title: A worked example
+    setup: A pupil writes, "Abu Dawud found every defect and told every reader."
+    moves:
+    - label: Compare
+      text: He says sometimes he did not notice, and he holds back some defects from ordinary readers.
+    - label: Problem
+      text: The sentence says far more than he does.
+    - label: Rewrite
+      text: '"Abu Dawud says he explains severe weakness, and admits limits to what he noticed and published."'
+  - type: safety
+    title: Your own questions
+    text: If a report seems to concern what you should do, do not decide from a book's silence. Ask a teacher or qualified scholar you trust.
+  - type: more
+    title: Where he says it
+    text: The school restates Abu Dawud's letter and quotes none of it. It was read in a digital copy of a printed Arabic edition, and no scholar has checked the restatement.
+    source: w:abu-dawud-risala
+- id: try
+  title: Admitted or open
+  minutes: 6
+  blocks:
+  - type: sort
+    id: limits
+    evidence: guided
+    prompt: Sort each statement about the letter.
+    categories:
+    - id: admits
+      label: A limit he admits
+    - id: open
+      label: A question this sentence does not settle
+    items:
+    - id: i1
+      text: He may leave out a report he did not understand.
+      category: admits
+      feedback: He says this about himself.
+    - id: i2
+      text: Sometimes he did not notice something.
+      category: admits
+      feedback: He says so.
+    - id: i3
+      text: Which of two unmarked reports is the sounder.
+      category: open
+      feedback: He says some are sounder but does not say which there.
+    - id: i4
+      text: How strong one particular unmarked report is compared with a connected one in another book.
+      category: open
+      feedback: His general statements do not decide a single comparison.
+    - id: i5
+      text: He does not set out every defect for ordinary readers.
+      category: admits
+      feedback: He gives their knowledge as the reason.
+    hint: Ask whether he says it about himself, or whether it is something you would still have to find out.
+- id: apply
+  title: Somewhere new
+  minutes: 4
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: 'A fictional herbalist writes: "I list the plants I am sure of. I may have missed some." A reader says, "Any plant not listed is dangerous." What should be said?'
+    options:
+    - id: a
+      text: 'Her list does not say that: unlisted plants are just not ones she vouches for.'
+      correct: true
+      feedback: Yes. Her stated limits block the reader's conclusion.
+    - id: b
+      text: That is fair, because she only lists the plants that she feels sure of.
+      feedback: Being unsure of a plant is not calling it dangerous.
+    - id: c
+      text: Her list is therefore worthless to anyone who wants to use it.
+      feedback: A limit does not make a list worthless.
+    unsure: What would she have had to write for the reader's claim to follow?
+    hint: Compare the claim with each of her two sentences.
+    retry:
+      prompt: 'Another one. A fictional map-maker writes: "I drew the paths I walked. There are others." Someone says there are no other paths. What follows?'
+      options:
+      - id: a
+        text: The map-maker's own words say there are others.
+        correct: true
+        feedback: Yes. A map's silence is not a claim that nothing else exists.
+      - id: b
+        text: Any path left off the map is not there.
+        feedback: The writer says the opposite.
+      - id: c
+        text: The paths that were mapped must be wrong.
+        feedback: Nothing casts doubt on the walked paths.
+recall:
+- id: hd-g10.u2.l8.r1
+  q: Name two limits Abu Dawud admits.
+  a: He may leave a report he did not understand, and sometimes he did not notice. He also holds back some defects from ordinary readers.
+- id: hd-g10.u2.l8.r2
+  q: What does his statement that some are sounder than others not tell you by itself?
+  a: Which unmarked report is sounder than which.
+paper:
+  title: Without a screen
+  text: 'Make two lists: "He admits" and "Still to be found out". Write three lines in each from the lesson. Then write one overclaim about the letter and correct it. Self-check: does your correction use only what he says?'

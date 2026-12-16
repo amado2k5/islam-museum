@@ -1,0 +1,138 @@
+id: hd-g10.u6.l22
+unit: hd-g10.u6
+number: 22
+slug: ibn-rajab-and-the-maymun-link
+title: A question about one link
+question: What did Ibn Rajab question, and why?
+outcome:
+  id: hd-g10.u6.o2
+  can: state which link Ibn Rajab doubted, what he accepted and what he called far-fetched
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: sent, term: sent report, plain: "one where a successor, of the generation after the companions, quotes him without naming who told them" }
+  - { id: farfetched, term: far-fetched, plain: "unlikely to be right" }
+sources: ["w:ibn-rajab-jami"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up chain of a family story runs: Rami heard it from Sara, and Sara from her grandmother. Someone asks, "Did Sara ever actually hear her grandmother tell it?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is that question about?
+        options:
+          - id: join
+            text: Whether one person really took the story from the next one.
+            correct: true
+            feedback: "Yes. It asks about one join in the line, not about whether the story is a good one."
+          - id: liar
+            text: Whether Sara is a person who often says things that are false.
+            feedback: "Nothing in the question says Sara is untruthful. It asks about hearing."
+          - id: story
+            text: Whether the story itself could ever have happened at all.
+            feedback: "The question is narrower. It is about one step in how the story travelled."
+        unsure: "Which two people does the question name?"
+        hint: "Look at the two people the question connects."
+
+  - id: read
+    title: Read Ibn Rajab's question
+    minutes: 8
+    blocks:
+      - type: text
+        text: |
+          Al-Tirmidhi graded a report that advises being mindful of God. Ibn Rajab al-Hanbali looked at its chain, which includes Maymun ibn Abi Shabib taking it from a companion.
+
+          Ibn Rajab says the chain was narrated in different ways. Some narrate it from Maymun straight from Prophet Muhammad, which makes it a sent report, and al-Daraqutni preferred that sent form. He says al-Tirmidhi's calling it good stands, but that the grade of sound found in some copies is far-fetched.
+
+          Al-Hakim also graded it sound, on the conditions of al-Bukhari and Muslim. Ibn Rajab calls that a mistake. He says it is not established that Maymun heard from any companion, citing several critics, and that al-Bukhari and Muslim did not use him in this way.
+      - type: gloss
+        term: sent
+      - type: gloss
+        term: farfetched
+      - type: example
+        title: A worked example
+        setup: "Turn a loose sentence into an exact one: \"Ibn Rajab rejected the report.\""
+        moves:
+          - { label: What he accepts, text: "He says al-Tirmidhi's grading of it as good stands." }
+          - { label: What he doubts, text: "The grading of sound, and Maymun's hearing from a companion." }
+          - { label: The exact sentence, text: "Ibn Rajab accepted good but found sound far-fetched." }
+      - type: more
+        title: Where this comes from
+        source: "w:ibn-rajab-jami"
+        text: |
+          The question is in Ibn Rajab's Jami al-Ulum wa-al-Hikam, on pages 394 and 395 of the first volume of the edition used. The course restates it and quotes nothing.
+      - type: text
+        text: |
+          So Ibn Rajab sets out two difficulties about the chain. One concerns the join between Maymun and a
+          companion. The other is that the chain was also narrated in a sent form. Both are about how the report
+          travelled, and he still lets the grading of good stand.
+      - type: figure
+        asset: hd-g10-u6-one-join
+
+  - id: try
+    title: Sort what he said
+    minutes: 4
+    blocks:
+      - type: sort
+        id: said
+        evidence: guided
+        prompt: Sort each statement by what Ibn Rajab does with it.
+        categories:
+          - { id: stands, label: "He says it stands" }
+          - { id: doubts, label: "He doubts or rejects it" }
+        items:
+          - { id: i1, text: "Al-Tirmidhi's grading of the report as good.", category: stands, feedback: "He says this grading stands." }
+          - { id: i2, text: "The grading of sound found in some copies.", category: doubts, feedback: "He calls it far-fetched." }
+          - { id: i3, text: "Al-Hakim's grading on the conditions of al-Bukhari and Muslim.", category: doubts, feedback: "He calls this a mistake." }
+        after: "Notice that the same scholar accepts one grading and doubts another."
+        hint: "He speaks about each grading separately. Which one does he let stand?"
+      - type: text
+        text: |
+          When you report a doubt, keep its size. A doubt about one grade is not a doubt about every grade, and a doubt about a chain is not a statement that the words are false.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A made-up museum label says a letter passed from a builder to Farid to Nasreen. A researcher writes: "The letter is interesting and probably genuine. But I find no evidence that Farid ever met the builder."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which summary is accurate?
+        options:
+          - id: join
+            text: The researcher doubts one join, while still finding the letter probably genuine.
+            correct: true
+            feedback: "Yes. The doubt is about one step, and the researcher says what is still accepted."
+          - id: fake
+            text: The researcher has shown that the letter is a fake and that nobody should use it.
+            feedback: "The researcher says it is probably genuine. A doubt about a step is not proof of forgery."
+          - id: farid
+            text: The researcher says Farid lied about where he got the letter from and why.
+            feedback: "No lie is claimed. The point is that a meeting is not shown."
+        unsure: "Which words say what is accepted, and which say what is doubted?"
+        hint: "Report both halves of what the researcher wrote."
+        retry:
+          prompt: "Another one: \"The score is likely right, though I cannot show that the second scorer watched the first half.\" Which summary is accurate?"
+          options:
+            - { id: ok, text: "The writer accepts the likely score and questions one point about the scorer.", correct: true, feedback: "Yes. Both halves are kept." }
+            - { id: a, text: "The writer says the score is wrong because the scorer missed half of it.", feedback: "The writer says it is likely right, and only cannot show the scorer watched." }
+            - { id: b, text: "The writer says the second scorer invented a score for the first half.", feedback: "Nothing is said about invention." }
+
+recall:
+  - { id: hd-g10.u6.l22.r1, q: "Which step in the chain does Ibn Rajab say is not established?", a: "Maymun ibn Abi Shabib's hearing from any companion." }
+  - { id: hd-g10.u6.l22.r2, q: "Which grading does he say stands, and which does he find far-fetched?", a: "Good stands. Sound, found in some copies, is far-fetched." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw the line Abu Dharr, Maymun, Habib, Sufyan al-Thawri. Put a question mark on the join between Abu Dharr and Maymun. Under it, write what Ibn Rajab accepts and what he doubts.

@@ -1,0 +1,135 @@
+id: hd-g10.u5.l17
+unit: hd-g10.u5
+number: 17
+slug: two-speakers-one-report
+title: Two voices in one report
+question: How can two speakers sit in one report?
+outcome:
+  id: hd-g10.u5.o1
+  can: separate the words a companion spoke from the words reported of Prophet Muhammad in one report
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: companion, term: companion, plain: "a believer who met Prophet Muhammad" }
+  - { id: attribution, term: attribution, plain: "saying whose words or actions something is" }
+sources: ["h:bukhari-165"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A pupil in a made-up class reads about a club meeting. The note says: "Bring your own pencil. The caretaker said the store cupboard is locked."
+
+          The pupil tells a friend, "The caretaker said bring your own pencil."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What has gone wrong in the pupil's retelling?
+        options:
+          - id: moved
+            text: One person's words were given to another person.
+            correct: true
+            feedback: "Yes. In the note, the caretaker is given only the statement about the cupboard. The advice about pencils is the note writer's."
+          - id: short
+            text: The retelling is shorter than the note was.
+            feedback: "Shortening is not a fault by itself. Look at who is now said to have spoken the words that are left."
+          - id: locked
+            text: The cupboard might not really be locked after all.
+            feedback: "That is a different question. Even if it is locked, check who is said to have spoken about pencils."
+        unsure: "Read the note again. Which sentence names the caretaker?"
+        hint: "Ask who is named as the speaker of each sentence."
+
+  - id: read
+    title: Read the report
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-165"
+        teach_heading: What the report holds
+        teach: |
+          A report in Sahih al-Bukhari (number 165), narrated by Abu Hurayrah, tells how he passed people who were washing for prayer. He told them to wash fully. As his reason he gave a warning that Prophet Muhammad said: woe to the heels from the Fire.
+        applies: |
+          Two voices are here. The advice to wash fully is Abu Hurayrah's own. The warning about heels is reported from Prophet Muhammad. This lesson uses the report to study attribution, and takes no ruling about washing from it.
+      - type: gloss
+        term: companion
+      - type: gloss
+        term: attribution
+      - type: text
+        text: |
+          Abu Hurayrah was a companion. A companion may speak in his own voice, and may also report what Prophet Muhammad said. Both can sit side by side in one report. Your job as a reader is to mark where one voice ends and the other begins.
+      - type: example
+        title: A worked example
+        setup: "Made-up message: \"Rest your eyes now and then, because the librarian said long reading tires them.\""
+        moves:
+          - { label: The speaker's own advice, text: "\"Rest your eyes now and then.\" This is the message writer." }
+          - { label: The words reported, text: "\"Long reading tires them.\" The writer gives this to the librarian." }
+          - { label: The joining word, text: "\"Because\" shows where the writer's advice meets the reason taken from someone else." }
+      - type: figure
+        asset: hd-g10-u5-two-voices
+
+  - id: try
+    title: Sort the voices
+    minutes: 5
+    blocks:
+      - type: sort
+        id: voices
+        evidence: guided
+        prompt: Sort each part of Sahih al-Bukhari 165 by whose words the report gives.
+        categories:
+          - { id: hurayrah, label: "Abu Hurayrah's own" }
+          - { id: muhammad, label: "Reported from Prophet Muhammad" }
+          - { id: setting, label: "The setting of the report" }
+        items:
+          - { id: i1, text: "The instruction to wash fully.", category: hurayrah, feedback: "This is Abu Hurayrah speaking to the people in front of him." }
+          - { id: i2, text: "The warning about the heels and the Fire.", category: muhammad, feedback: "Abu Hurayrah reports this from Prophet Muhammad." }
+          - { id: i3, text: "People were washing for prayer as he passed them.", category: setting, feedback: "This tells what was happening. It is neither the advice nor the warning." }
+        after: "The advice comes first and the reported warning follows as its reason."
+        hint: "Ask of each part: who says it, and is it said or only described?"
+      - type: safety
+        title: Your own practice
+        text: |
+          This lesson studies who is speaking. It does not tell you how to wash for your own prayer. For that, ask a parent, teacher or qualified scholar you trust.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          A made-up report about a school garden: "Mr Ali told us, 'Water early in the day.' He had heard the head gardener say, 'Young plants dry out quickly.'"
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence reports the two voices correctly?
+        options:
+          - id: both
+            text: Mr Ali advised watering early, and reported the gardener's warning about young plants.
+            correct: true
+            feedback: "Yes. The advice stays with Mr Ali and the statement about plants stays with the gardener."
+          - id: gardener
+            text: The head gardener advised watering early, because young plants dry out so quickly.
+            feedback: "The note gives the watering advice to Mr Ali. The gardener is given only the statement about drying out."
+          - id: one
+            text: Mr Ali said that young plants dry out quickly, so water them early in the day.
+            feedback: "This hides that the statement about plants came from the gardener. Name both speakers."
+        unsure: "Find the verbs \"told\" and \"heard\". Who did each one?"
+        hint: "Give each sentence back to the person the note names for it."
+        retry:
+          prompt: "Another made-up note: \"Nadia said, 'Label your boxes,' and added that the storekeeper had said, 'Unmarked boxes go missing.'\" Which is right?"
+          options:
+            - { id: ok, text: "Labelling is Nadia's advice. Lost boxes are the storekeeper's point.", correct: true, feedback: "Yes. Each sentence keeps its own speaker." }
+            - { id: keeper, text: "The storekeeper asked everyone to label their boxes before storing.", feedback: "The note does not give that request to the storekeeper. It is Nadia's." }
+            - { id: nadia, text: "Nadia herself has seen that unmarked boxes often go missing.", feedback: "Nadia reports this from the storekeeper. The note does not say she saw it." }
+
+recall:
+  - { id: hd-g10.u5.l17.r1, q: "In Sahih al-Bukhari 165, which words are Abu Hurayrah's own?", a: "His instruction to wash fully." }
+  - { id: hd-g10.u5.l17.r2, q: "Which words does he report from Prophet Muhammad there?", a: "The warning: woe to the heels from the Fire. It is given here in the course's own words." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns: "Abu Hurayrah's own" and "Reported from Prophet Muhammad". In the first, write "wash fully". In the second, write "warning about the heels". Above them, write the setting: people washing for prayer. Then write one made-up sentence with two speakers and split it the same way.

@@ -1,0 +1,138 @@
+id: hd-g10.u8.l32
+unit: hd-g10.u8
+number: 32
+slug: revise-an-overclaim
+title: Take it back a step
+question: How do you revise a claim that goes too far?
+outcome:
+  id: hd-g10.u8.o4
+  can: find where a claim goes beyond its source, rewrite it, and say why you changed it
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: overclaim, term: overclaim, plain: "a statement that says more than its source supports" }
+  - { id: revise, term: revise, plain: "to change a draft after checking it again" }
+sources: ["q:49:6"]
+
+steps:
+  - id: open
+    title: The confident first draft
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented pupil, Rania, has written: "Scholars showed that al-Tirmidhi was wrong about this report." Her source is one later scholar, Ibn Rajab.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which words in Rania's sentence go beyond one source?
+        options:
+          - id: both
+            text: The plural scholars and the flat word wrong.
+            correct: true
+            feedback: "Read on and test both."
+          - id: name
+            text: The name of al-Tirmidhi and nothing more.
+            feedback: "Keep this guess, and ask what she was told about how many scholars."
+          - id: report
+            text: Only the words about this report at the end.
+            feedback: "Keep this guess, and check the other words against her source."
+        unsure: "Count the scholars she was given, then compare the strength of the verb."
+        hint: "Ask how many people and how strong a judgement her source gives."
+
+  - id: read
+    title: Check, then change
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:49:6"
+        teach_heading: What the verse says
+        teach: |
+          This verse speaks to believers. If a wrongdoer brings them news, they are to check it, so that they do not harm people without knowing and then regret what they did.
+        applies: |
+          Nobody here is called a wrongdoer. We borrow the habit of checking before a claim goes out. The verse does not mention scholarship or drafts.
+      - type: gloss
+        term: overclaim
+      - type: gloss
+        term: revise
+      - type: text
+        text: |
+          Revision has four moves. Underline the strong words. Find the sentence in your source that each one needs. Change the word to match. Then write one line saying why.
+
+          The most common strong words are about number, such as *all* or *scholars*, and about force, such as *proved*, *false* or *certainly*. Each needs something in the source that says as much. If nothing does, use a smaller word or remove it.
+
+          Rania's source says that Ibn Rajab accepts the grading *hasan* and finds the grading *sound*, in some copies, far-fetched. So "wrong about this report" is too broad, and "scholars" is too many.
+      - type: example
+        title: A worked example
+        setup: "First draft: scholars showed that al-Tirmidhi was wrong."
+        moves:
+          - { label: Name the person, text: "Ibn Rajab, one later scholar." }
+          - { label: Narrow the point, text: "He questions the word sound, and says hasan stands." }
+          - { label: Revised line, text: "Ibn Rajab finds the grading of sound, in some copies, far-fetched; he says hasan stands." }
+          - { label: Why, text: "My source gives one scholar and one part of the grading." }
+
+  - id: try
+    title: Match word to source
+    minutes: 4
+    blocks:
+      - type: choice
+        id: match
+        evidence: guided
+        prompt: "A draft says: \"Ibn Rajab proved the chain was never heard.\" Which change matches his point?"
+        options:
+          - id: match
+            text: Ibn Rajab says Maymun's hearing from any companion is not established.
+            correct: true
+            feedback: "Yes. Not established is what he says, and it names whose hearing."
+          - id: flip
+            text: Ibn Rajab says Maymun's hearing from companions is certain in the end.
+            feedback: "This turns his point upside down."
+          - id: blur
+            text: Ibn Rajab says there may be some trouble with this report somewhere.
+            feedback: "This removes his precise point, so a reader cannot check it."
+        unsure: "Which version keeps the strength and the person he speaks of?"
+        hint: "Ask which change is neither stronger nor vaguer than what he wrote."
+      - type: text
+        text: |
+          Revising is part of the work, not a sign of failure.
+
+  - id: transfer
+    title: Revise a new claim
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          An invented case. A draft says, "All experts agree this wording is false." The only source is a note that one scholar prefers a different wording.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which revision, with its reason, is sound?
+        options:
+          - id: sound
+            text: "One scholar prefers another wording. Reason: my note shows one person and a preference."
+            correct: true
+            feedback: "Yes. The number of people and the strength now match the note."
+          - id: half
+            text: "Most experts prefer another wording. Reason: one scholar is likely to speak for many."
+            feedback: "Nothing shows what others think. Most is still unsupported."
+          - id: keep
+            text: "All experts agree this wording is weaker. Reason: weaker is a gentler word than false."
+            feedback: "A softer verb does not repair the claim about all experts."
+        unsure: "Check two things: how many people, and how strong a word."
+        hint: "Ask whether the reason points to something in the note."
+        retry:
+          prompt: "Another invented case. A draft says, \"This report is certainly sound.\" The source says one named scholar graded it hasan. What is the sound revision?"
+          options:
+            - { id: ok, text: "A named scholar graded it hasan, in the book I cite.", correct: true, feedback: "Yes. It gives his word, his name and the place, and adds no grade." }
+            - { id: up, text: "A named scholar graded it sound, in the book I cite.", feedback: "His word was hasan. Changing it gives him a grading he did not give." }
+            - { id: me, text: "I think it is sound, since a named scholar graded it.", feedback: "This adds your own grade, which is not your task." }
+
+recall:
+  - { id: hd-g10.u8.l32.r1, q: "What are the four moves of revising an overclaim?", a: "Underline the strong words, find what each needs in the source, change the word to match, and write why." }
+  - { id: hd-g10.u8.l32.r2, q: "Can a softer verb alone repair an overclaim?", a: "Not always. The number of people claimed and the scope must match too." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write this draft: Everyone knows this report has been disproved. Underline three strong words. Rewrite it using only this: Ibn Rajab questions calling the report sound and says hasan stands. Write one line saying why you changed each word.

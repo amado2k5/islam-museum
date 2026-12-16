@@ -1,0 +1,184 @@
+id: hd-g10.u3.l10
+unit: hd-g10.u3
+number: 10
+slug: one-route-in-gharib
+title: Uncommon in what way?
+question: What did al-Tirmidhi mean by gharib?
+outcome:
+  id: hd-g10.u3.o10
+  can: say that gharib can describe something uncommon about a report's chain, such as its being narrated by one route only
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: gharib
+  term: gharib
+  plain: a word for a report that is uncommon in some way, for instance in its chain
+- id: route
+  term: route
+  plain: one path of narrators by which a report has travelled
+sources:
+- w:tirmidhi-ilal
+- h:tirmidhi-3713
+steps:
+- id: open
+  title: Open the case
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'Hamid finds two words side by side under a report in al-Tirmidhi''s book: hasan gharib. A friend tells him that gharib means strange. Hamid concludes, "So the words of the report are strange, and nobody should believe it."'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you predict a scholar of hadith might be calling uncommon when he writes gharib?
+    options:
+    - id: chain
+      text: Something about the path of narrators by which the report came.
+      correct: true
+      feedback: Yes. That is what the reading in this lesson shows, at least for some reports.
+    - id: topic
+      text: Only the subject of the report, when few people ever discuss that subject.
+      feedback: The reading speaks of how a report was narrated, not of how popular its subject is.
+    - id: length
+      text: The number of words, when a report is longer than usual.
+      feedback: Length is not what the reading points to. Think about who passed it on.
+    unsure: A word like uncommon needs something to be uncommon about. What could it be for a report that was passed from person to person?
+    hint: Think about what a report has besides its wording.
+- id: read
+  title: Read the explanation
+  minutes: 6
+  blocks:
+  - type: gloss
+    term: gharib
+  - type: gloss
+    term: route
+  - type: text
+    text: In the piece at the end of his book, al-Tirmidhi writes that scholars of hadith call a report *gharib* for more than one reason. One of those reasons is that a report is narrated by one *route* only. So the word can be about the path of narrators, and not about whether the words seem odd to a reader.
+  - type: source
+    ref: h:tirmidhi-3713
+    teach_heading: A report where he used the word
+    teach: A report in al-Tirmidhi's book (number 3713), narrated by Zayd ibn Arqam or Abu Sarihah, says that Prophet Muhammad said that whoever had him as mawla had Ali as mawla. As the edition the course used prints it, al-Tirmidhi called it hasan gharib.
+    applies: This lesson looks only at the words al-Tirmidhi used about the report. It does not explain the report itself; for its meaning, ask a teacher or scholar you trust.
+  - type: text
+    text: Here hasan and gharib stand together. So do not read gharib as if it cancelled hasan, or as if it meant made up. How the two words fit together in any one case is a further question, which this lesson does not settle.
+  - type: example
+    title: A worked example
+    setup: 'A note says: "Al-Tirmidhi calls this report gharib, so he thought it was false."'
+    moves:
+    - label: What the word can mean
+      text: It can mean that the report is narrated by one route only.
+    - label: What is missing
+      text: The word by itself does not say that the report is false.
+    - label: Better note
+      text: '"Al-Tirmidhi calls it gharib, pointing to something uncommon about it, possibly its route."'
+  - type: more
+    title: Where this comes from
+    text: The explanation of gharib is in al-Tirmidhi's al-Ilal al-Saghir, at the end of his book. He names more than one reason for the word; this lesson uses the one about a single route.
+    source: w:tirmidhi-ilal
+- id: try
+  title: Draw the routes
+  minutes: 5
+  blocks:
+  - type: sort
+    id: routes
+    evidence: guided
+    prompt: These are invented reports. In which is there something uncommon about the number of routes, of the kind this lesson describes?
+    categories:
+    - id: one
+      label: One route only
+    - id: more
+      label: More than one route
+    - id: unknown
+      label: The note does not say
+    items:
+    - id: i1
+      text: Every copy that scholars have found goes back through the same single path of narrators.
+      category: one
+      feedback: All the copies share one path, so this is narrated by one route.
+    - id: i2
+      text: Two separate paths of narrators carry the report, and they do not share names.
+      category: more
+      feedback: Two separate paths are two routes.
+    - id: i3
+      text: The report uses a word that the reader has never seen before.
+      category: unknown
+      feedback: An unfamiliar word says nothing about how many routes there are.
+    - id: i4
+      text: The report has been narrated through three different paths.
+      category: more
+      feedback: Three paths are more than one route.
+    - id: i5
+      text: A speaker says the report surprised him when he first heard it.
+      category: unknown
+      feedback: A listener's surprise does not tell you about the routes.
+    hint: 'Ask only: does the note say how many paths of narrators carry the report?'
+- id: repair
+  title: Repair the conclusion
+  minutes: 3
+  blocks:
+  - type: text
+    text: Hamid moved from a translation of the word to a judgement of the report. The step he missed was to ask how the writer uses the word.
+  - type: choice
+    id: repair-hamid
+    evidence: guided
+    prompt: Which sentence should Hamid write instead?
+    options:
+    - id: fair
+      text: '"Al-Tirmidhi called it hasan gharib; gharib can point to something uncommon in its chain."'
+      correct: true
+      feedback: Yes. It keeps the name of the scholar, his words and the limit of what gharib tells you.
+    - id: 'false'
+      text: '"Al-Tirmidhi called it gharib, which shows that he did not accept it at all."'
+      feedback: He also wrote hasan. And gharib by itself does not say that a report is rejected.
+    - id: skip
+      text: '"Al-Tirmidhi added gharib, which carries no meaning and can be left out."'
+      feedback: It carries a meaning, and leaving it out changes what he said.
+    unsure: Which sentence reports both words and draws no further verdict?
+    hint: Count the words al-Tirmidhi used, and see which sentence keeps them all.
+- id: transfer
+  title: Try somewhere new
+  minutes: 3
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: 'An invented catalogue says of an old family story: "Rare: we know it from one teller only." A visitor says, "Rare, so the story is untrue." What is the best reply?'
+    options:
+    - id: one
+      text: '"Rare" here says how many tellers carried it; it does not by itself say the story is untrue.'
+      correct: true
+      feedback: Yes. You separated how a thing travelled from whether it is true.
+    - id: 'true'
+      text: '"Rare" means it is precious, so the story is certainly true.'
+      feedback: Being rare does not make a story certain either. It only says how it travelled.
+    - id: 'false'
+      text: The visitor is right, because a true story is always told by many people.
+      feedback: A true thing can be known through one person. The number of tellers alone does not settle it.
+    unsure: What does the catalogue say "rare" means? Does it say anything about truth?
+    hint: Look for the words after the colon in the catalogue's note.
+    retry:
+      prompt: 'A label on an invented old map reads: "Unusual: only one copy has been found." A pupil says it must be a forgery. What is the best reply?'
+      options:
+      - id: copy
+        text: The label speaks of how many copies were found, not of whether it is forged.
+        correct: true
+        feedback: Yes. A count of copies is not a judgement of forgery.
+      - id: forge
+        text: A map with one copy cannot have been made by anyone honest, so yes.
+        feedback: The label gives no sign of dishonesty. It gives a count.
+      - id: real
+        text: One copy shows that it is certainly the original and truthful map.
+        feedback: A single copy does not prove that either. Keep to what the label says.
+recall:
+- id: hd-g10.u3.l10.r1
+  q: Name one reason al-Tirmidhi gives for a report being called gharib.
+  a: That it is narrated by one route only. He writes that scholars use the word for more than one reason.
+- id: hd-g10.u3.l10.r2
+  q: Does gharib by itself mean a report is made up?
+  a: No. It points to something uncommon, such as a single route. It is not by itself a statement that someone invented the report.
+paper:
+  title: Without a screen
+  text: On paper draw two invented reports. For the first, draw one line of names from a speaker to a collector. For the second, draw two separate lines. Label which one is narrated by one route only, and write one sentence saying what that label does not tell you.

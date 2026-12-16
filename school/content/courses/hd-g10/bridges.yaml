@@ -1,0 +1,106 @@
+intro: Four short cards for anyone who would like a reminder before a lesson. Each takes about two minutes and asks one question. You can skip a card or come back to it. Nothing is marked.
+cards:
+- id: hd-g10.bridge.reference
+  title: Reading a hadith reference
+  minutes: 2
+  idea: 'A report is cited by its collection and its number, for example Sahih al-Bukhari 165. The narrator is the person the report is told from. The compiler is the one who put the collection together.
+
+    '
+  question:
+    id: reference
+    prompt: In "Sahih al-Bukhari 165, narrated by Abu Hurayrah", who compiled the collection?
+    options:
+    - id: bukhari
+      text: Al-Bukhari
+      correct: true
+      feedback: Yes. The collection carries the compiler's name.
+    - id: hurayrah
+      text: Abu Hurayrah
+      feedback: Abu Hurayrah is named as the narrator. Ask whose book the number points into.
+    - id: reader
+      text: The person quoting it now
+      feedback: Quoting a report does not make anyone its compiler.
+    unsure: Which name belongs to the book?
+    hint: Look at the name of the collection.
+  example: 'In "Sahih Muslim 8", Muslim is the compiler and the number points into his book.
+
+    '
+  used_in: Every unit.
+- id: hd-g10.bridge.chain
+  title: Chain and text
+  minutes: 2
+  idea: 'A report has a *chain*, the list of people who passed it on, and a *text*, the words passed on. A gap in the chain or a problem in the text is what scholars look for.
+
+    '
+  question:
+    id: chain
+    prompt: A report names three people and then its words. What is the chain?
+    options:
+    - id: names
+      text: The three people who passed it on
+      correct: true
+      feedback: Yes. The chain is the line of people.
+    - id: words
+      text: The words that were passed on
+      feedback: Those are the text.
+    - id: book
+      text: The name of the book
+      feedback: The book is where it is written, not who passed it on.
+    unsure: Who handed it to whom?
+    hint: Think of people, not words.
+  example: '"A told B, who told C, that..." The chain is A, B, C. What follows "that" is the text.
+
+    '
+  used_in: Units 2 to 7.
+- id: hd-g10.bridge.who
+  title: Whose words are these?
+  minutes: 2
+  idea: 'A report can give the words of Prophet Muhammad, the words of a companion or a later person, or a compiler''s own comment. Keeping them apart is part of citing honestly.
+
+    '
+  question:
+    id: who
+    prompt: A compiler adds, after a report, that he thinks one chain is sounder. Whose words are those?
+    options:
+    - id: compiler
+      text: The compiler's own comment
+      correct: true
+      feedback: Yes. It is his judgement, not part of the report.
+    - id: prophet
+      text: Words of Prophet Muhammad
+      feedback: The comment is about the chain, added by the compiler.
+    - id: narrator
+      text: Words of the first narrator
+      feedback: The first narrator's part is the report, not a later judgement about chains.
+    unsure: Who is speaking about the chain?
+    hint: A judgement about a chain comes after the chain exists.
+  example: '"The report: ... . The compiler says: this is good." The last sentence is the compiler''s.
+
+    '
+  used_in: Units 5 to 8.
+- id: hd-g10.bridge.grading
+  title: A grading belongs to someone
+  minutes: 2
+  idea: 'A grading is a scholar''s judgement about a report. To report it honestly, name the scholar, the book and, if you can, the page. You do not grade reports yourself.
+
+    '
+  question:
+    id: grading
+    prompt: Which sentence reports a grading honestly?
+    options:
+    - id: named
+      text: Al-Tirmidhi, in his book, called this report hasan sahih in the printed edition used here.
+      correct: true
+      feedback: Yes. It names who, where and which copy.
+    - id: bare
+      text: This report is sahih.
+      feedback: Who says so, and where? A grading without a holder cannot be checked.
+    - id: mine
+      text: I read it carefully and I find it sound.
+      feedback: A learner does not grade reports. Report what a qualified scholar said.
+    unsure: Can someone else check the sentence?
+    hint: Look for a person and a place.
+  example: '"Ibn Rajab questioned the grading of sound found in some copies." The sentence names who questioned what.
+
+    '
+  used_in: Units 6 to 8.

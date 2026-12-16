@@ -1,0 +1,214 @@
+id: hd-g10.u5
+number: 5
+slug: unit-5
+title: Attribution
+question: Whose words are these, and who says so?
+intro: |
+  A report may hold more than one voice, and a printed page may carry more than one judgement. In this unit you keep them apart: a companion's words and those reported of Prophet Muhammad, words placed into a report, the names on a reference, and the owner of each grading.
+lessons: [hd-g10.u5.l17, hd-g10.u5.l18, hd-g10.u5.l19, hd-g10.u5.l20]
+likely_error: "Writing \"al-Tirmidhi says\" about a grading that a later editor or scholar gave."
+repair: "Name who graded and where you read it. A compiler's book and a later scholar's judgement can sit on the same page, but they are not the same person's words."
+summary_points:
+  - "One report can hold a companion's own words and words reported from Prophet Muhammad."
+  - "Ibn Hajar describes inserted words as words not part of a report that come to be placed in it, most often at the end."
+  - "A full reference names the speaker, the narrator, the compiler, the book and the number."
+  - "A grading belongs to a named scholar. Say who gave it and where it is recorded."
+key_visual: hd-g10-u5-three-names
+handout:
+  title: The attribution sheet
+  task: |
+    Make a table with five columns: report and number, whose words, narrator, compiler, grading and who gave it. Fill a row each for Sahih al-Bukhari 1 and 165, al-Tirmidhi 3713 and Sunan Abi Dawud 4398. Write "not given in this unit" where the unit gives nothing.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g10.u5.inv
+  title: The attribution sheet
+  minutes: 30
+  brief: "Four reports are on the desk. Build a sheet that says whose words each holds, who passed them on, who gathered them and, where the unit gives one, who graded them."
+  steps:
+    - id: cards
+      title: Open the four cards
+      minutes: 8
+      blocks:
+        - type: inspect
+          id: reports
+          prompt: Read each card slowly before you write anything.
+          clues:
+            - { id: b1, label: "Sahih al-Bukhari 1", reveal: "Narrated by Umar ibn al-Khattab. Reported from Prophet Muhammad: actions are judged by their intentions. No grading is given in this unit." }
+            - { id: b165, label: "Sahih al-Bukhari 165", reveal: "Narrated by Abu Hurayrah, who tells people to wash fully and reports from Prophet Muhammad a warning about the heels. No grading is given in this unit." }
+            - { id: t3713, label: "Al-Tirmidhi 3713", reveal: "Narrated by Zayd ibn Arqam or Abu Sarihah. Al-Tirmidhi: hasan gharib. A dataset records Ahmad Shakir and al-Albani: sahih." }
+            - { id: d4398, label: "Sunan Abi Dawud 4398", reveal: "Narrated by Aishah. Al-Albani: sahih, as sunnah.com shows. A dataset lists Abd al-Hamid and al-Arnaut as sound, Zubayr Ali Zai as weak." }
+    - id: voices
+      title: Separate the voices
+      minutes: 10
+      blocks:
+        - type: sort
+          id: whose
+          evidence: guided
+          prompt: Sort these words or statements by whose they are.
+          categories:
+            - { id: companion, label: "A companion's own" }
+            - { id: muhammad, label: "Reported from Prophet Muhammad" }
+            - { id: grader, label: "A later judgement" }
+          items:
+            - { id: s1, text: "Wash fully (report 165).", category: companion, feedback: "This is Abu Hurayrah's own advice." }
+            - { id: s2, text: "Actions are judged by their intentions (report 1).", category: muhammad, feedback: "Report 1 gives this from Prophet Muhammad." }
+            - { id: s3, text: "The warning about the heels (report 165).", category: muhammad, feedback: "Abu Hurayrah reports this from him." }
+            - { id: s4, text: "Al-Albani: sahih (report 4398).", category: grader, feedback: "This is a scholar's judgement on the report, not part of its words." }
+          after: "A grading is never part of the words of a report. Write it in its own column."
+          hint: "Ask whether it is something said in the report, or something said about it."
+    - id: sheet
+      title: Write your sheet
+      minutes: 12
+      blocks:
+        - type: teachback
+          id: fill
+          prompt: "Write the sheet for al-Tirmidhi 3713: whose words, narrator, compiler, and each grading with its owner."
+          model: |
+            Words reported from Prophet Muhammad. Narrator: Zayd ibn Arqam or Abu Sarihah. Compiler: al-Tirmidhi, number 3713. Al-Tirmidhi, as his book prints it: hasan gharib. Ahmad Shakir and al-Albani, as recorded in an open hadith dataset: sahih.
+          criteria:
+            - "It names the narrator and the compiler separately."
+            - "Each grading has a named owner."
+            - "It does not give al-Tirmidhi's name to a later scholar's word."
+  product: "A sheet with four rows, each showing the voices, the narrator, the compiler and any grading with its owner."
+  self_check:
+    - "Each voice in report 165 has its own name."
+    - "Every grading has a named person beside it."
+    - "No later grading is written as the compiler's."
+    - "Where no grading was given, I said so."
+  paper: "Copy the four cards onto slips. Lay them down and write the table under them on one sheet of paper."
+checks:
+  a:
+    id: hd-g10.u5.ca
+    title: Check A
+    items:
+      - id: hd-g10.u5.ca.1
+        goal: hd-g10.u5.o2
+        kind: recall
+        rationale: "Recall from lesson 18 of where Ibn Hajar says inserted words most often sit."
+        type: choice
+        prompt: "According to Ibn Hajar, where do inserted words in a report's text most often sit?"
+        options:
+          - { id: end, text: "At the end of the report.", correct: true, feedback: "Yes. He allows the start and the middle too, and says the end is most common." }
+          - { id: start, text: "At the start of the report.", feedback: "It can happen at the start, but he does not call that the most frequent place." }
+          - { id: mid, text: "In the middle of the report.", feedback: "It can happen there, but it is not the place he names as most frequent." }
+        unsure: "Think of the made-up cases where someone adds a comment after quoting another."
+        hint: "Ask where a speaker's own comment usually goes after a quotation."
+      - id: hd-g10.u5.ca.2
+        goal: hd-g10.u5.o3
+        kind: meaning
+        rationale: "Meaning of compiler and narrator from lesson 19."
+        type: choice
+        prompt: "What does it mean to call someone the compiler of a report?"
+        options:
+          - { id: book, text: "That he put reports in a book.", correct: true, feedback: "Yes. The compiler collects; he is not thereby the speaker." }
+          - { id: first, text: "That he was the first to speak the words.", feedback: "That is the speaker. A compiler passes on what he gathered." }
+          - { id: judge, text: "That he later graded the words.", feedback: "Grading is a separate act. A compiler may or may not be the one who grades." }
+        unsure: "Think about what al-Bukhari did with report 1."
+        hint: "Ask what the word \"compiler\" describes a person doing."
+      - id: hd-g10.u5.ca.3
+        goal: hd-g10.u5.o1
+        kind: source
+        show: "h:bukhari-165"
+        rationale: "Source use from lesson 17: separating the two voices."
+        type: choice
+        prompt: "Read the report shown. Which sentence gives the two voices correctly?"
+        options:
+          - { id: ok, text: "Abu Hurayrah advises washing fully, and reports the warning from Prophet Muhammad.", correct: true, feedback: "Yes. The advice is his own and the warning is reported." }
+          - { id: swap, text: "Prophet Muhammad advises washing fully, and Abu Hurayrah adds the warning about heels.", feedback: "This swaps the voices. Check who is said to have given the warning." }
+          - { id: one, text: "Abu Hurayrah gives both the advice and the warning as words that are his own.", feedback: "The warning is not presented as his own. He reports it." }
+        unsure: "Which part of the report is given as a reason, and from whom?"
+        hint: "Ask who is named as the source of the warning."
+      - id: hd-g10.u5.ca.4
+        goal: hd-g10.u5.o4
+        kind: apply
+        rationale: "Application of lesson 20: attributing a grading."
+        type: choice
+        prompt: "A made-up card says \"report 3713: sahih\". Which revision attributes the grading correctly?"
+        options:
+          - { id: later, text: "Graded sahih by Ahmad Shakir and al-Albani, as recorded in an open dataset.", correct: true, feedback: "Yes. It names the graders and where you read it." }
+          - { id: comp, text: "Graded sahih by al-Tirmidhi, whose book is the place where the report is found.", feedback: "Al-Tirmidhi's own word, as his book prints it, is hasan gharib." }
+          - { id: none, text: "Graded sahih, as anyone can see when they open a modern copy of the book.", feedback: "It names no one, so a reader cannot check whose judgement it is." }
+        unsure: "Who is given the word sahih for this report?"
+        hint: "Ask whose word it is and where you would find it."
+      - id: hd-g10.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's error: a page with two voices."
+        type: choice
+        prompt: "A made-up theatre programme prints an author's note and, below it, a director's verdict: \"a masterpiece\". Which sentence is safe to repeat?"
+        options:
+          - { id: dir, text: "The director calls the play a masterpiece, in the programme.", correct: true, feedback: "Yes. The verdict keeps its owner and its place." }
+          - { id: auth, text: "The author calls the play a masterpiece, in the programme.", feedback: "The verdict is the director's, though the page also has the author's note." }
+          - { id: prog, text: "The programme proves that the play really is a masterpiece.", feedback: "A printed verdict is someone's judgement. Name the person." }
+        unsure: "Whose line holds the word \"masterpiece\"?"
+        hint: "Ask which person the verdict belongs to."
+  b:
+    id: hd-g10.u5.cb
+    title: Check B
+    items:
+      - id: hd-g10.u5.cb.1
+        goal: hd-g10.u5.o1
+        kind: recall
+        rationale: "Recall from lesson 17 of the two voices in one report."
+        type: choice
+        prompt: "In Sahih al-Bukhari 165, who says to wash fully?"
+        options:
+          - { id: hur, text: "Abu Hurayrah, as his own advice.", correct: true, feedback: "Yes. He gives it as his own advice and then a reason." }
+          - { id: proph, text: "Prophet Muhammad, as reported.", feedback: "What is reported from him there is the warning about the heels." }
+          - { id: buk, text: "Al-Bukhari, who compiled the book.", feedback: "Al-Bukhari gathered the report. He is not the one giving this advice." }
+        unsure: "Who was passing the people who were washing?"
+        hint: "Ask who was speaking to the people in the report's setting."
+      - id: hd-g10.u5.cb.2
+        goal: hd-g10.u5.o2
+        kind: meaning
+        rationale: "Meaning of inserted words from lesson 18."
+        type: choice
+        prompt: "Which description fits inserted words in a report?"
+        options:
+          - { id: in, text: "Words not part of it that come to be placed in it.", correct: true, feedback: "Yes. They can sit at the start, middle or end." }
+          - { id: miss, text: "Words that were part of it but later dropped out.", feedback: "That is about loss. Inserted words are additions." }
+          - { id: note, text: "A grading written beside it by a later scholar.", feedback: "A clearly separate grading is about the report, not placed in its words." }
+        unsure: "Think of the word \"insert\". Which way do the words move?"
+        hint: "Ask whether something was added, removed or written alongside."
+      - id: hd-g10.u5.cb.3
+        goal: hd-g10.u5.o4
+        kind: source
+        show: "h:abudawud-4398"
+        rationale: "Source use from lesson 20: what the report says and who graded it."
+        type: choice
+        prompt: "Read the report shown. A card says: \"Abu Dawud 4398, weak.\" What must be added before this card can be used?"
+        options:
+          - { id: who, text: "Who graded it weak, and that others are recorded as grading it sound.", correct: true, feedback: "Yes. Zubayr Ali Zai is listed as grading it weak, and others, including al-Albani, as grading it sound." }
+          - { id: ad, text: "That Abu Dawud himself graded it weak, since the report is in his book.", feedback: "Being in his book does not make a later grading his. Nothing here gives him that word." }
+          - { id: cut, text: "The report's full wording, so a reader can decide on a grade themselves.", feedback: "Grading is scholars' work. The card needs the name of who graded." }
+        unsure: "Whose judgement is the word \"weak\" on this report?"
+        hint: "Ask who said it, and whether anyone said otherwise."
+      - id: hd-g10.u5.cb.4
+        goal: hd-g10.u5.o3
+        kind: apply
+        rationale: "Application of lesson 19: the jobs of names."
+        type: sort
+        prompt: "Made-up item: \"Collected by Hadi. Told by Sana. Said by the coach: warm up first.\" Sort each name."
+        categories:
+          - { id: speak, label: "Speaker" }
+          - { id: tell, label: "Narrator" }
+          - { id: comp, label: "Compiler" }
+        items:
+          - { id: c, text: "The coach", category: speak, feedback: "The advice is given as the coach's." }
+          - { id: s, text: "Sana", category: tell, feedback: "She passed it on." }
+          - { id: h, text: "Hadi", category: comp, feedback: "He put it in his collection." }
+        hint: "Match each name to the verb beside it: said, told, collected."
+      - id: hd-g10.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's error, with an inserted comment."
+        type: choice
+        prompt: "A made-up newsletter prints: The mayor said, \"The park opens in May, and it will be the best yet.\" The mayor said only the first part. What has happened?"
+        options:
+          - { id: add, text: "The writer's comment was placed inside the mayor's words.", correct: true, feedback: "Yes. A reader will think the mayor praised the park." }
+          - { id: drop, text: "Part of the mayor's words was left out by the writer.", feedback: "Nothing was left out. Something was added." }
+          - { id: fine, text: "Nothing, because the comment is only the writer's hope.", feedback: "A hope inside the quotation looks like the mayor's own words." }
+        unsure: "Where does the quotation end, and where does the mayor's own sentence end?"
+        hint: "Ask which words would be given to the mayor by a reader."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

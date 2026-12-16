@@ -1,0 +1,179 @@
+id: hd-g10.u2.l7
+unit: hd-g10.u2
+number: 7
+slug: what-he-said-he-would-mark
+title: What he would point out
+question: What did he say he would point out?
+outcome:
+  id: hd-g10.u2.o7
+  can: separate the weaknesses Abu Dawud says he points out from what he says nothing about
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: abandoned
+  term: abandoned narrator
+  plain: a narrator whose reports scholars have set aside
+- id: weakness
+  term: severe weakness
+  plain: a serious fault that lowers how far a report can be relied on
+- id: fit
+  term: fit
+  plain: Abu Dawud's word, salih, for what he passed over in silence
+sources:
+- w:abu-dawud-risala
+steps:
+- id: open
+  title: No label
+  minutes: 3
+  blocks:
+  - type: story
+    text: Sami is using a fictional parts list. Some parts carry a red tag that says what is wrong with them. Most parts have no tag.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What does an untagged part show?
+    options:
+    - id: a
+      text: It means only what the list-maker says it means.
+      correct: true
+      feedback: Yes. Silence has the meaning its author gives it, and no more.
+    - id: b
+      text: It is perfect, because every fault is always tagged.
+      feedback: '"No tag" means perfect only if the maker says so.'
+    - id: c
+      text: It was never checked, because it has no tag on it.
+      feedback: Nothing shows that either.
+    unsure: Who decides what silence means in this list?
+    hint: Ask where you would find the rule for tags.
+- id: read
+  title: What he marks, and what he does not
+  minutes: 7
+  blocks:
+  - type: gloss
+    term: abandoned
+  - type: gloss
+    term: weakness
+  - type: gloss
+    term: fit
+  - type: text
+    text: Abu Dawud states several things about what he marks. He says the Sunan has nothing from a narrator whose reports were abandoned. Where there is a rejected report, he says so. Where a report has a severe weakness, he has explained it, and some reports have unsound chains.
+  - type: text
+    text: |-
+      Then comes the sentence readers remember. What he said nothing about is fit, and some of these are sounder than others.
+
+      So silence is a statement, but a limited one. It does not say that each unmarked report is of the highest strength. He himself says they differ among one another.
+  - type: text
+    text: |-
+      Notice how careful you have to be with a silence. A reader could turn it into approval of the highest kind, or into no information at all. Both miss what the compiler wrote.
+
+      The word fit is also his own word, used in his own sense. Do not quietly swap it for a grading word from a later book. When you report it, say that it is Abu Dawud's description of what he passed over. That keeps his meaning and his name together.
+  - type: example
+    title: A worked example
+    setup: A reader says, "He is silent about this report, so it is certainly sound."
+    moves:
+    - label: What he says
+      text: What he passed over is fit, and some are sounder than others.
+    - label: What goes too far
+      text: '"Certainly sound", which no sentence here says.'
+    - label: Fair version
+      text: '"Abu Dawud passed over it, so by his account it is fit."'
+  - type: more
+    title: Where he says it
+    text: The school restates Abu Dawud's letter and quotes none of it. It was read in a digital copy of a printed Arabic edition, and no scholar has checked the restatement.
+    source: w:abu-dawud-risala
+- id: try
+  title: Marked or passed over
+  minutes: 6
+  blocks:
+  - type: sort
+    id: marks
+    evidence: guided
+    prompt: Which does his letter say he does with each?
+    categories:
+    - id: marks
+      label: He says he points it out
+    - id: silent
+      label: He says it is passed over and fit
+    items:
+    - id: i1
+      text: A report with a severe weakness.
+      category: marks
+      feedback: He says he has explained it.
+    - id: i2
+      text: A rejected report.
+      category: marks
+      feedback: He says that he states it.
+    - id: i3
+      text: A report he said nothing about.
+      category: silent
+      feedback: By his statement, this is fit, and some are sounder than others.
+    - id: i4
+      text: A second unmarked report, stronger than the first.
+      category: silent
+      feedback: Also passed over. His sentence allows differences among them.
+    hint: 'Ask of each: does it have a severe weakness or rejected label, or is nothing said?'
+  - type: choice
+    id: abandon
+    evidence: guided
+    prompt: What does his statement about abandoned narrators rule out, on his own account?
+    options:
+    - id: a
+      text: Reports from narrators whose reports were set aside.
+      correct: true
+      feedback: Yes. He says the Sunan has nothing from them.
+    - id: b
+      text: Every report that has any weakness of any kind at all.
+      feedback: He says some have unsound chains and that he explains severe weakness.
+    - id: c
+      text: Every report that has a gap anywhere in its chain.
+      feedback: He says some reports are not connected.
+    unsure: What did he say is absent from the book?
+    hint: Read the sentence about abandoned narrators again.
+- id: apply
+  title: Somewhere new
+  minutes: 4
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: 'A fictional museum note says: "We mark items with serious damage. Unmarked items are usable, some better than others." A visitor says every unmarked item is in perfect condition. What is right?'
+    options:
+    - id: a
+      text: The note says usable and differing, not perfect.
+      correct: true
+      feedback: Yes. Silence means what its author says it means.
+    - id: b
+      text: The visitor is right, since damage would have been marked.
+      feedback: Only serious damage is marked.
+    - id: c
+      text: The note tells us nothing about unmarked items.
+      feedback: It says they are usable, with differences.
+    unsure: Which words does the note use for the unmarked items?
+    hint: Compare the visitor's word with the note's word.
+    retry:
+      prompt: 'Another one. A fictional teacher says: "I will comment on serious errors. Work without comment is acceptable." A pupil says an uncommented page is flawless. Reply?'
+      options:
+      - id: a
+        text: 'Acceptable is not flawless: small faults may remain.'
+        correct: true
+        feedback: Yes. The pupil claims more than the teacher said.
+      - id: b
+        text: It is right, because no comment must mean no error.
+        feedback: The teacher only promised comments on serious errors.
+      - id: c
+        text: The teacher cannot have read the page without a comment.
+        feedback: Nothing suggests that.
+recall:
+- id: hd-g10.u2.l7.r1
+  q: What does Abu Dawud say about a report with a severe weakness?
+  a: That he has explained it.
+- id: hd-g10.u2.l7.r2
+  q: What does he say about reports he said nothing about?
+  a: They are fit, and some are sounder than others.
+paper:
+  title: Without a screen
+  text: 'Write "He marks" and "He passes over" as two headings. Under each, write in your words what he says. Then write one sentence that begins "Silence does not show that". Self-check: did you keep the word "fit" and the words "sounder than others"?'

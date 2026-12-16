@@ -1,0 +1,133 @@
+id: hd-g10.u7.l27
+unit: hd-g10.u7
+number: 27
+slug: reporting-a-grading-or-giving-one
+title: Reporting and grading
+question: Who is in a position to grade a report?
+outcome:
+  id: hd-g10.u7.o3
+  can: tell apart what a pupil may do with a grading and what is scholars' work
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: grading, term: grading, plain: "a scholar's judgement of how strongly a report is established" }
+  - { id: qualified, term: qualified, plain: "trained for the work and recognised as able to do it" }
+sources: ["q:16:43"]
+
+steps:
+  - id: open
+    title: A question in a study group
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented study group, Hana has read the names in a chain and finds them all familiar. She says, "I can tell this one is sound."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can Hana honestly say from what she has done?
+        options:
+          - id: read
+            text: She has read the names and can report a scholar's grading.
+            correct: true
+            feedback: "Read on. Reading names and judging them are different tasks."
+          - id: sound
+            text: Familiar names are enough to call the report sound.
+            feedback: "Keep this guess, and ask what knowing a name tells you about a narrator or a link."
+          - id: nothing
+            text: She may say nothing at all about the report to anyone.
+            feedback: "Keep this guess, and see whether there is something a pupil can still do well."
+        unsure: "Ask what she would have to know about each narrator and each link."
+        hint: "Separate what she saw from what she concluded."
+
+  - id: read
+    title: Ask those who know
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:16:43"
+        teach_heading: What the verse says
+        teach: |
+          This verse says that the messengers sent before Prophet Muhammad were men whom God inspired, and tells the listeners to ask the followers of the Remembrance if they do not know.
+        applies: |
+          We draw one habit from it: when you do not know, ask someone who does. The verse speaks about messengers and does not mention hadith grading, so that step is our application.
+      - type: gloss
+        term: grading
+      - type: gloss
+        term: qualified
+      - type: text
+        text: |
+          Judging a report means weighing narrators, links between them, other routes and hidden problems. That is scholars' work, learned over long study.
+
+          A pupil can still do real and useful work. You can find a report, copy its reference exactly, say who graded it and where, notice that two sources differ, and say plainly what you do not know. None of these is a grading of your own. A question about your own practice goes to a teacher or a scholar.
+      - type: example
+        title: A worked example
+        setup: "An invented pupil finds a report and a grading note under it."
+        moves:
+          - { label: A pupil may do, text: "Write who graded it, in which book, and the words used." }
+          - { label: A pupil may do, text: "Write that a second source gives different words." }
+          - { label: Scholars' work, text: "Decide which grading is stronger and why." }
+      - type: safety
+        title: Your own religious questions
+        text: |
+          If a report touches something you feel you must do or must avoid, do not decide it from a grading you read. Ask a parent, a teacher or a qualified scholar you trust.
+
+  - id: try
+    title: Sort the tasks
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Which of these can a pupil do, and which are scholars' work?
+        categories:
+          - { id: pupil, label: "A pupil can do it" }
+          - { id: scholar, label: "Scholars' work" }
+        items:
+          - { id: i1, text: "Copy the number of a report and the name of its collection.", category: pupil, feedback: "This is careful referencing." }
+          - { id: i2, text: "Decide whether a narrator's memory was reliable.", category: scholar, feedback: "This needs knowledge of narrators and their reports." }
+          - { id: i3, text: "Say that al-Tirmidhi gave a grading, and quote its term.", category: pupil, feedback: "This reports and attributes." }
+          - { id: i4, text: "Judge whether two people in a chain ever met.", category: scholar, feedback: "Establishing hearing between narrators is specialist work." }
+          - { id: i5, text: "Write that you do not know why two copies differ.", category: pupil, feedback: "Saying what you do not know is honest work." }
+        hint: "Ask whether the task reports something on the page or judges its reliability."
+
+  - id: transfer
+    title: A new request
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          An invented case. A friend sends Omar a report and writes, "You study this, so tell me if it is sound." Omar has not seen any grading of it.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which answer fits Omar's position?
+        options:
+          - id: look
+            text: I have no grading for it yet; I can help find one and ask someone qualified.
+            correct: true
+            feedback: "Yes. You offer what you can do and leave the judgement where it belongs."
+          - id: guess
+            text: It reads well to me, so I would call it sound until someone corrects me.
+            feedback: "How a report reads to you is not a grading, and it may mislead your friend."
+          - id: weak
+            text: I have not seen a grading for it, so it must be weak and should be dropped.
+            feedback: "Having seen no grading says nothing about how strong the report is."
+        unsure: "Ask what Omar actually knows, and who could know more."
+        hint: "Ask which answer adds no grade of the speaker's own."
+        retry:
+          prompt: "Another invented case. Mariam finds a chain and thinks one name looks unfamiliar. What should she say?"
+          options:
+            - { id: note, text: "I do not know this narrator; I will ask someone who studies them.", correct: true, feedback: "Yes. Unfamiliar to you is a reason to ask, not a finding." }
+            - { id: reject, text: "I do not know this narrator, so the report cannot be relied on.", feedback: "Your not knowing a name says nothing about the narrator." }
+            - { id: skip, text: "I do not know this narrator, but names rarely matter much.", feedback: "Names matter a great deal in judging chains. That is why it takes trained people." }
+
+recall:
+  - { id: hd-g10.u7.l27.r1, q: "What does 16:43 tell listeners to do if they do not know?", a: "To ask the followers of the Remembrance. The verse does not mention hadith grading." }
+  - { id: hd-g10.u7.l27.r2, q: "Name two things a pupil may do with a grading.", a: "For example, copy it with who said it and where, and note where sources differ. Judging which is right is scholars' work." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes: I can do this, and this is for scholars. Place these: copy a reference; judge a narrator's memory; say who graded a report; decide between two gradings. Answers: the first and third go in the first box; the second and fourth in the second.

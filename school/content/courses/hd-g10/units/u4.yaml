@@ -1,0 +1,347 @@
+id: hd-g10.u4
+number: 4
+slug: unit-4
+title: Classifications
+question: How do scholars sort reports, and by what?
+intro: |
+  Scholars of hadith use names that point to particular things about a report. In this unit you read a definition of the sound report, find gaps in invented chains, sort two kinds of problem, and ask why people who share the words can still differ.
+lessons:
+- hd-g10.u4.l13
+- hd-g10.u4.l14
+- hd-g10.u4.l15
+- hd-g10.u4.l16
+likely_error: Weak means made up.
+repair: Each word names a particular gap or problem. A missing link or a disagreement does not by itself say that anyone invented the report.
+summary_points:
+- Ibn al-Salah names sound, good and weak; a sound report has a connected chain of upright, accurate narrators and is neither irregular nor defective.
+- A suspended report lacks links at the compiler's end; a sent report lacks the name of who told the successor.
+- A hidden defect is a concealed harmful flaw; an irregular report has a narrator disagreeing with someone stronger.
+- Scholars can differ on whether a report has a quality, or on whether a condition is required.
+key_visual: hd-g10-u4-chain-gaps
+handout:
+  title: Gaps and problems
+  task: Draw a chain with the compiler on the left and Prophet Muhammad on the right. Copy it four times. Show a suspended gap on one, a sent gap on another, and write a clue for a hidden defect and for an irregular report on the last two. Mark every drawing as invented.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g10.u4.inv
+  title: A diagram of the categories
+  minutes: 30
+  brief: Draw a diagram of the terms in this unit, with one invented chain for each, so that each word names a particular gap or problem.
+  steps:
+  - id: gather
+    title: Gather the terms
+    minutes: 8
+    blocks:
+    - type: text
+      text: 'Write these words on cards: sound, suspended, sent, hidden defect, irregular. For each, write what you read about it in your own words. Do not look up anything new.'
+    - type: sort
+      id: terms
+      evidence: guided
+      prompt: Sort each term by what it speaks of.
+      categories:
+      - id: meets
+        label: Meets the conditions
+      - id: gap
+        label: A missing link
+      - id: flaw
+        label: A flaw other than a visible gap
+      items:
+      - id: i1
+        text: Sound
+        category: meets
+        feedback: It is the name for a report that has all the conditions.
+      - id: i2
+        text: Suspended
+        category: gap
+        feedback: Links are missing at the compiler's end.
+      - id: i3
+        text: Sent
+        category: gap
+        feedback: A successor does not name who told them.
+      - id: i4
+        text: Hidden defect
+        category: flaw
+        feedback: A concealed flaw that harms.
+      - id: i5
+        text: Irregular
+        category: flaw
+        feedback: A disagreement with a stronger narrator.
+      hint: 'Ask of each: is something missing, something wrong, or neither?'
+  - id: draw
+    title: Draw and invent
+    minutes: 14
+    blocks:
+    - type: example
+      title: A worked example
+      setup: 'For sent: draw compiler, two links, a successor, an empty box, then Prophet Muhammad.'
+      moves:
+      - label: Chain
+        text: Mark the empty box after the successor.
+      - label: Caption
+        text: '"Invented. The person who told the successor is not named."'
+    - type: choice
+      id: draw-check
+      evidence: guided
+      prompt: Your drawing for suspended shows an empty box next to the successor. What should you change?
+      options:
+      - id: start
+        text: Move the empty box to the compiler's end of the chain.
+        correct: true
+        feedback: Yes. A suspended report lacks links at the start.
+      - id: delete
+        text: Delete the successor so that no empty box remains.
+        feedback: The empty box should show the gap, not disappear.
+      - id: end
+        text: Move the empty box to sit after Prophet Muhammad.
+        feedback: The chain ends with him; the gap is nearer the compiler.
+      unsure: Where do the missing links of a suspended report sit?
+      hint: Think about which end the compiler is.
+    - type: text
+      text: Now draw one invented chain for each term. Label every drawing invented. For hidden defect and irregular, write a short clue beside the chain, since the flaw cannot be drawn as an empty box.
+  - id: check
+    title: Check the meaning
+    minutes: 8
+    blocks:
+    - type: choice
+      id: weak
+      evidence: independent
+      prompt: A reader of your diagram says, "All of these except sound mean the report was made up." What is the best answer?
+      options:
+      - id: particular
+        text: Each word names a particular gap or problem; none of them says it was invented.
+        correct: true
+        feedback: Yes. Point to what each term actually describes.
+      - id: agree
+        text: Yes. A report with any problem was invented by one of its narrators.
+        feedback: A missing link or a disagreement does not show that anyone invented it.
+      - id: half
+        text: Only the two words about missing links mean it was invented.
+        feedback: A gap means a person is not named, not that words were invented.
+      unsure: Read the definition under each card. Does any say someone made the words up?
+      hint: Compare the reader's claim with the words you wrote.
+      retry:
+        prompt: A reader says, "Irregular and hidden defect are the same word twice." What is the best answer?
+        options:
+        - id: two
+          text: One is a disagreement with a stronger narrator; the other is a concealed harmful flaw.
+          correct: true
+          feedback: Yes. Give the two definitions side by side.
+        - id: 'yes'
+          text: Yes. Both mean that a link is missing from the middle of the chain.
+          feedback: Neither definition speaks of a visible missing link.
+        - id: len
+          text: One is about long reports and the other about short reports.
+          feedback: Neither definition is about length.
+  product: A one-page diagram with five labelled terms and an invented chain for each.
+  self_check:
+  - Each term has its own invented chain.
+  - The gap for suspended and for sent sits at the right place.
+  - Every drawing is marked invented.
+  - No label says that a report was made up.
+  paper: Use one large sheet. Draw each chain as a row of small boxes with the compiler on the left and Prophet Muhammad on the right. Leave an empty box for a gap.
+checks:
+  a:
+    id: hd-g10.u4.ca
+    title: Check A
+    items:
+    - id: hd-g10.u4.ca.1
+      goal: hd-g10.u4.o13
+      kind: recall
+      rationale: Recall of Ibn al-Salah's conditions, lesson 13.
+      type: choice
+      prompt: Which list states Ibn al-Salah's conditions for a sound report?
+      options:
+      - id: right
+        text: Connected chain of upright, accurate narrators; not irregular, no hidden defect.
+        correct: true
+        feedback: Yes. It keeps all the parts.
+      - id: part
+        text: Connected chain of well-known narrators; short wording, no unfamiliar words.
+        feedback: The first idea is near, but wording length and familiarity are not conditions.
+      - id: alt
+        text: Upright narrators and a famous compiler; accepted by a large number of people.
+        feedback: Fame and numbers are not in the definition.
+      unsure: Think of the chain first, then the people, then the report.
+      hint: Check which list covers gaps, narrators and the two problems.
+    - id: hd-g10.u4.ca.2
+      goal: hd-g10.u4.o14
+      kind: meaning
+      rationale: Meaning of sent, lesson 14.
+      type: choice
+      prompt: What is missing in a sent report?
+      options:
+      - id: who
+        text: The name of the person who told the successor.
+        correct: true
+        feedback: Yes. That person could be a companion or another successor.
+      - id: comp
+        text: The names of the compiler's own teachers, at the start.
+        feedback: That is the gap in a suspended report.
+      - id: text
+        text: The words that are being reported, in the middle.
+        feedback: The words are given. A link in the chain is missing.
+      unsure: Which person's name should follow the successor?
+      hint: Picture where a successor stands in the chain.
+    - id: hd-g10.u4.ca.3
+      goal: transfer
+      kind: source
+      show: q:17:36
+      rationale: Keeping a claim within what one knows.
+      type: choice
+      prompt: A pupil sees a chain with a gap and announces that the report is made up. Which response keeps to this verse?
+      options:
+      - id: know
+        text: He should say what he sees, a missing link, and not claim what he does not know.
+        correct: true
+        feedback: Yes. The gap is visible; the invention is not.
+      - id: bold
+        text: He should repeat it strongly, since a gap speaks for itself to anyone.
+        feedback: A gap does not tell him that someone invented the report.
+      - id: quiet
+        text: He should say nothing about the chain, even that there is a gap.
+        feedback: The verse does not forbid saying what he can see. It forbids following what he has no knowledge of.
+      unsure: What does the verse say about things you do not know?
+      hint: Separate what is seen from what is concluded.
+    - id: hd-g10.u4.ca.4
+      goal: hd-g10.u4.o15
+      kind: apply
+      rationale: Sorting one new case, lesson 15.
+      type: choice
+      prompt: 'Invented case: a narrator''s detail differs from what a more relied-on narrator reports. Which term fits?'
+      options:
+      - id: irr
+        text: Irregular, on the definition of disagreeing with someone stronger.
+        correct: true
+        feedback: Yes. The disagreement with a stronger narrator is the clue.
+      - id: def
+        text: Suspended, since something in the report differs from another.
+        feedback: Suspended speaks of links missing at the start.
+      - id: sent
+        text: Sent, since the narrator did not follow the stronger one.
+        feedback: Sent speaks of a successor not naming who told him.
+      unsure: Does the case describe a missing link or a disagreement?
+      hint: Match the clue with each definition.
+    - id: hd-g10.u4.ca.5
+      goal: hd-g10.u4.o16
+      kind: apply
+      rationale: Applying the two reasons, lesson 16.
+      type: choice
+      prompt: 'Invented: two scholars both require a connected chain. They disagree whether two narrators met. Which reason is this?'
+      options:
+      - id: has
+        text: Differing on whether the report has a required quality.
+        correct: true
+        feedback: Yes. The condition is agreed; whether it is met is not.
+      - id: need
+        text: Differing on whether the condition is required at all.
+        feedback: Both require it.
+      - id: none
+        text: Differing only about which compiler printed the report.
+        feedback: The case speaks of narrators meeting.
+      unsure: Do they agree that the chain must be connected?
+      hint: Ask what they share first.
+  b:
+    id: hd-g10.u4.cb
+    title: Check B
+    items:
+    - id: hd-g10.u4.cb.1
+      goal: hd-g10.u4.o13
+      kind: recall
+      rationale: Recall of what a condition shuts out.
+      type: choice
+      prompt: In Ibn al-Salah's definition, what does the need for upright and accurate narrators rule out?
+      options:
+      - id: faults
+        text: Narrators with faults.
+        correct: true
+        feedback: Yes. Faults in honesty or accuracy.
+      - id: gaps
+        text: Missing links in the chain.
+        feedback: A connected chain deals with gaps.
+      - id: hid
+        text: Concealed flaws in the report.
+        feedback: The condition about hidden defects deals with these.
+      unsure: Which of his conditions is about people?
+      hint: Ask what each condition is about.
+    - id: hd-g10.u4.cb.2
+      goal: hd-g10.u4.o14
+      kind: meaning
+      rationale: Meaning of suspended.
+      type: choice
+      prompt: What does it mean to call a report suspended?
+      options:
+      - id: start
+        text: One or more links are missing from the start of the chain, at the compiler's end.
+        correct: true
+        feedback: Yes. That is Ibn Hajar's definition.
+      - id: after
+        text: A successor has named nobody between himself and Prophet Muhammad.
+        feedback: That describes a sent report.
+      - id: wait
+        text: No scholar has yet decided what grade the report should have.
+        feedback: The word describes the chain, not a delay in judging.
+      unsure: Where in the chain does the word point?
+      hint: Think of the gap's place.
+    - id: hd-g10.u4.cb.3
+      goal: transfer
+      kind: source
+      show: q:49:6
+      rationale: Checking news before acting, applied to a message about a grading.
+      type: choice
+      prompt: A message from someone you do not trust says a report is irregular. Which step follows the idea of this verse?
+      options:
+      - id: check
+        text: Check who said so, and where, before passing it on or acting on it.
+        correct: true
+        feedback: Yes. The verse asks believers to verify news from an untrustworthy bringer.
+      - id: pass
+        text: Pass it on at once, because a technical word shows that it is true.
+        feedback: A technical word does not check the news.
+      - id: grade
+        text: Read the chain yourself and announce your own grade for the report.
+        feedback: Grading is scholars' work, and checking a message does not need it.
+      unsure: What does the verse ask for when news comes?
+      hint: Find the step that comes before acting.
+    - id: hd-g10.u4.cb.4
+      goal: hd-g10.u4.o15
+      kind: apply
+      rationale: Sorting a concealed flaw.
+      type: choice
+      prompt: 'Invented: the chain looks complete, and only after long study is a concealed flaw found that harms the report. Which term fits?'
+      options:
+      - id: hid
+        text: Hidden defect.
+        correct: true
+        feedback: Yes. A concealed, harmful flaw.
+      - id: susp
+        text: Suspended report.
+        feedback: Nothing is visibly missing at the start.
+      - id: irr
+        text: Irregular report.
+        feedback: No disagreement with a stronger narrator is described.
+      unsure: 'What is the clue: a gap, a disagreement, or something concealed?'
+      hint: Look for the word that tells how the problem was found.
+    - id: hd-g10.u4.cb.5
+      goal: hd-g10.u4.o16
+      kind: apply
+      rationale: Applying the second reason.
+      type: choice
+      prompt: 'Invented: one scholar accepts a certain sent report as proof, and another says no sent report counts. Which reason is this?'
+      options:
+      - id: need
+        text: Differing on whether a condition, a connected chain, is required.
+        correct: true
+        feedback: Yes. It is Ibn al-Salah's own example.
+      - id: has
+        text: Differing on whether this report has a connected chain.
+        feedback: Both know it is sent.
+      - id: word
+        text: Differing on how the report should be translated.
+        feedback: Translation does not come into the case.
+      unsure: Do they both see the same gap?
+      hint: Ask whether they disagree about the fact or the requirement.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

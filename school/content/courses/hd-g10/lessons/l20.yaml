@@ -1,0 +1,127 @@
+id: hd-g10.u5.l20
+unit: hd-g10.u5
+number: 20
+slug: whose-grading-is-it
+title: Who said it is sound?
+question: Whose grading are you quoting?
+outcome:
+  id: hd-g10.u5.o4
+  can: attribute a grading of a report to a named scholar and to where it is recorded
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: grading, term: grading, plain: "a scholar's judgement on how strong a report is" }
+sources: ["h:tirmidhi-3713", "h:abudawud-4398"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up message says: "Tirmidhi says this report is sahih." It gives only a number in al-Tirmidhi's book. The reader opens a modern copy and finds the word "sahih" beside an editor's name.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should the reader check first?
+        options:
+          - id: who
+            text: Whether the word comes from al-Tirmidhi or from the editor.
+            correct: true
+            feedback: "Yes. A printed page can carry a compiler's words and a later scholar's judgement side by side."
+          - id: count
+            text: Whether the message has been shared by many other people.
+            feedback: "Sharing does not tell you who made a judgement."
+          - id: size
+            text: Whether the number in the book is a large or a small one.
+            feedback: "The number helps you find the report. It does not say who graded it."
+        unsure: "Look at whose name stands beside the word."
+        hint: "Ask who is speaking when the page says \"sahih\"."
+
+  - id: read
+    title: Read two cases
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:tirmidhi-3713"
+        teach_heading: One report, several graders
+        teach: |
+          This report is in al-Tirmidhi's book (number 3713), narrated by Zayd ibn Arqam or Abu Sarihah. It says that Prophet Muhammad said whoever had him as mawla had Ali as mawla. As the book prints it, al-Tirmidhi called it hasan gharib. An open hadith dataset records that the later scholars Ahmad Shakir and al-Albani graded it sahih.
+        applies: |
+          "Al-Tirmidhi calls it sahih" would be wrong here. That word belongs to the later scholars.
+      - type: source
+        ref: "h:abudawud-4398"
+        teach_heading: Scholars who differ
+        teach: |
+          This report in Sunan Abi Dawud (number 4398), narrated by Aishah, says the pen is lifted from three: a sleeper, a person who has lost the use of reason, and a child. The website the course checked shows al-Albani's grading, sahih. An open dataset lists Abd al-Hamid and al-Arnaut as grading it sound, and Zubayr Ali Zai as grading it weak.
+      - type: gloss
+        term: grading
+      - type: example
+        title: A worked example
+        setup: "Turn \"This one is weak\" into an attributed statement about report 4398."
+        moves:
+          - { label: Name the grader, text: "Zubayr Ali Zai." }
+          - { label: Say where it is recorded, text: "As listed in the open hadith dataset the course checked." }
+          - { label: Keep the others, text: "Other named scholars are recorded as grading it sound." }
+
+  - id: try
+    title: Match grader and word
+    minutes: 4
+    blocks:
+      - type: sort
+        id: graders
+        evidence: guided
+        prompt: For report 3713, sort each judgement by who the course says made it.
+        categories:
+          - { id: tirmidhi, label: "Al-Tirmidhi, in his book" }
+          - { id: later, label: "Later scholars, in the dataset" }
+        items:
+          - { id: i1, text: "Hasan gharib.", category: tirmidhi, feedback: "This is what al-Tirmidhi's book prints as his own judgement." }
+          - { id: i2, text: "Ahmad Shakir: sahih.", category: later, feedback: "He is one of the later scholars the dataset names." }
+          - { id: i3, text: "Al-Albani: sahih.", category: later, feedback: "He is the other later scholar named for this report." }
+        hint: "Which words does the lesson give to the compiler himself?"
+      - type: text
+        text: |
+          You are not asked to decide which grading is right. Grading reports is work for qualified scholars. Your job is to say who graded, and where you read it.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          A made-up school report: An essay has a comment from its author, Hana: "a fair first try". Below it, a later reviewer, Mr Bilal, wrote "excellent".
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence quotes the judgements fairly?
+        options:
+          - id: fair
+            text: "Hana called it a fair first try; Mr Bilal, reviewing later, called it excellent."
+            correct: true
+            feedback: "Yes. Each word stays with the person who wrote it, and you know the order."
+          - id: author
+            text: "Hana called her own essay excellent, as anyone can read on the very same page of it."
+            feedback: "Sharing a page does not make Mr Bilal's word hers."
+          - id: merge
+            text: "The essay was judged fair and excellent, according to the page as a whole."
+            feedback: "A page does not judge. Name the two people and give each their own word."
+        unsure: "Who wrote each word? Would your sentence let a reader know?"
+        hint: "Keep every judgement tied to a name."
+        retry:
+          prompt: "Another one. A made-up cookbook writer calls a dish \"worth trying\". A later editor's footnote says \"the best in the book\". Which is fair?"
+          options:
+            - { id: ok, text: "The writer said worth trying; the editor's footnote said best in the book.", correct: true, feedback: "Yes. Both judgements keep their owners." }
+            - { id: w, text: "The writer said it is the best dish in the whole of her cookbook.", feedback: "That claim is the editor's, not the writer's." }
+            - { id: b, text: "The book says it is both worth trying and the best that it has.", feedback: "\"The book says\" hides two different people." }
+
+recall:
+  - { id: hd-g10.u5.l20.r1, q: "What did al-Tirmidhi call report 3713, as his book prints it?", a: "Hasan gharib: good, with something uncommon about its chain." }
+  - { id: hd-g10.u5.l20.r2, q: "What does an attributed grading need?", a: "The name of the scholar who graded and where the grading is recorded." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a table with three columns: report, grader, grading. For 3713 write rows for al-Tirmidhi (hasan gharib), Ahmad Shakir (sahih) and al-Albani (sahih). Cover the grader column and notice how little the other two columns tell you.

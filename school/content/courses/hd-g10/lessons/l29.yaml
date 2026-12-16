@@ -1,0 +1,141 @@
+id: hd-g10.u8.l29
+unit: hd-g10.u8
+number: 29
+slug: choose-the-assessment-and-record-it
+title: Where you read it
+question: Which assessment will you explain, and from where?
+outcome:
+  id: hd-g10.u8.o1
+  can: record which assessment you are explaining, with the book, edition and page, and what you did not open yourself
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: assessment, term: assessment, plain: "a scholar's judgement about a report, with the reasons given" }
+  - { id: record, term: source record, plain: "a short note saying which book, edition and place something comes from" }
+sources: ["h:tirmidhi-1987", "w:ibn-rajab-jami", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A claim with no home
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented pupil, Kareem, begins his explanation with "A scholar had doubts about this famous report." His reader asks, "Which scholar, which report, and where can I look?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Kareem fix first?
+        options:
+          - id: name
+            text: Say whose assessment it is, of what report, and where.
+            correct: true
+            feedback: "Read on and build the record."
+          - id: longer
+            text: Add more sentences describing how famous the report is.
+            feedback: "Keep this guess, and ask whether fame helps a reader find anything."
+          - id: own
+            text: Give his own opinion of whether the doubt is right.
+            feedback: "Keep this guess, and see what the course asks a pupil to leave to scholars."
+        unsure: "Imagine you want to check his sentence. What would you need?"
+        hint: "Ask what a reader must be told to find the same page."
+
+  - id: read
+    title: The assessment this course follows
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:tirmidhi-1987"
+        teach_heading: The report
+        teach: |
+          A report in Jami al-Tirmidhi (number 1987), narrated by Abu Dharr through Maymun ibn Abi Shabib, says that Prophet Muhammad told the narrator to be mindful of God wherever he is, to follow a bad deed with a good one that wipes it out, and to treat people with good character.
+        applies: |
+          This is the report you will write about. It is the eighteenth in al-Nawawi's Forty, on which Ibn Rajab comments.
+      - type: gloss
+        term: assessment
+      - type: gloss
+        term: record
+      - type: text
+        text: |
+          Choose this assessment: Ibn Rajab's discussion of al-Tirmidhi's grading, in Jami al-Ulum wa-al-Hikam, volume 1, pages 394 to 396.
+
+          The course used the edition of Shuayb al-Arnaut and Ibrahim Bajis, Muassasat al-Risala, seventh printing, 2001, in a digital text. If you have not opened the book, say that you are relying on this course.
+
+          A source record is short, but each line does a job. The name tells a reader whose judgement it is. The book and pages tell them where to look. The last line tells them how much you checked yourself, so they know what still needs checking.
+      - type: more
+        title: How far apart are the two writers?
+        text: |
+          The museum's records date al-Tirmidhi's death to 279 AH. Ibn Rajab died in 795 AH. So Ibn Rajab is writing about al-Tirmidhi's grading about five centuries later. Keep their words apart in your notes.
+        source: "w:museum-records"
+      - type: more
+        title: What is on those pages
+        text: |
+          There Ibn Rajab discusses the report on being mindful of God: how al-Tirmidhi related and graded it, how its chain was narrated, and what other routes carry.
+        source: "w:ibn-rajab-jami"
+      - type: example
+        title: A worked example
+        setup: "A record for the grading itself."
+        moves:
+          - { label: Who and what, text: "al-Tirmidhi's grading of the report numbered 1987 in his book." }
+          - { label: Where, text: "The Shakir edition, which reads hasan sahih." }
+          - { label: How I know, text: "Taken from this course; I have not opened the edition." }
+
+  - id: try
+    title: Fill the record
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Where does each item belong in your source record?
+        categories:
+          - { id: who, label: "Who assessed" }
+          - { id: where, label: "Where it is" }
+          - { id: how, label: "How I know it" }
+        items:
+          - { id: i1, text: "Ibn Rajab.", category: who, feedback: "He is the writer of the assessment you follow." }
+          - { id: i2, text: "Jami al-Ulum wa-al-Hikam, volume 1, pages 394 to 396.", category: where, feedback: "Book, volume and pages say where." }
+          - { id: i3, text: "I rely on the course's restatement and have not opened the book.", category: how, feedback: "This tells your reader how close you came to the source." }
+          - { id: i4, text: "Edition of al-Arnaut and Bajis, seventh printing, 2001.", category: where, feedback: "Page numbers belong to an edition." }
+        hint: "Ask whether it names a person, a place in print or your own route to it."
+
+  - id: transfer
+    title: A new record
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          An invented case. Salma reads, on a library card made by a teacher, that a certain scholar questioned a grading. The card gives the scholar's name and a book but no page. She has not seen the book.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which record is honest?
+        options:
+          - id: honest
+            text: Name, book, page unknown; taken from the teacher's card.
+            correct: true
+            feedback: "Yes. It says what you have, what is missing and how you got it."
+          - id: borrow
+            text: Name and book, with the page you guess from the report's number.
+            feedback: "A guessed page looks checked and is not. It can send a reader to the wrong place."
+          - id: direct
+            text: Name and book, written as though you had read the passage.
+            feedback: "You saw a card, not the book. Say so."
+        unsure: "Separate what the card shows from what Salma has seen."
+        hint: "Ask whether the record claims anything she has not done."
+        retry:
+          prompt: "Another invented case. Hadi has a page number from one edition but is using another edition. What should he write?"
+          options:
+            - { id: say, text: "The page number, and which edition it belongs to.", correct: true, feedback: "Yes. A page number only works with its edition." }
+            - { id: swap, text: "The page number, with the name of the edition he is holding.", feedback: "That page may hold different text in his edition." }
+            - { id: drop, text: "No page at all, since editions always number differently.", feedback: "The number is still useful if you say which edition it is from." }
+
+recall:
+  - { id: hd-g10.u8.l29.r1, q: "What belongs in a source record for an assessment?", a: "Who assessed, what, the book with edition and page, and how you came to know it." }
+  - { id: hd-g10.u8.l29.r2, q: "Why name the edition with a page number?", a: "Page numbers belong to a particular edition, so without it a reader may not find the place." }
+
+paper:
+  title: Without a screen
+  text: |
+    On one card write: Who, What, Book, Edition, Pages, How I know. Fill it for Ibn Rajab's discussion of the eighteenth report, using this lesson. Check: does your last line say whether you opened the book?

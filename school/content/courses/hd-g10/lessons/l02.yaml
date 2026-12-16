@@ -1,0 +1,167 @@
+id: hd-g10.u1.l2
+unit: hd-g10.u1
+number: 2
+slug: the-order-muslim-set-out
+title: The order Muslim set out
+question: What did Muslim plan to do with narrators of different strength?
+outcome:
+  id: hd-g10.u1.o2
+  can: set out, in order, the two kinds of narrators Muslim says he planned to bring
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: narrator
+  term: narrator
+  plain: a person who passes a report on to others
+- id: accuracy
+  term: accuracy
+  plain: passing something on as it was, without changing or mixing it
+- id: chain
+  term: chain
+  plain: the line of people through whom a report reached the one who wrote it down
+sources:
+- w:muslim-introduction
+steps:
+- id: open
+  title: Two witnesses
+  minutes: 3
+  blocks:
+  - type: story
+    text: A fictional librarian is collecting accounts of how an old hall was built. Some tellers are honest and remember exactly. Others are honest too, but mix up details now and then.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: If she wants her file to be clear about which is which, what is a sensible plan?
+    options:
+    - id: a
+      text: Put the accounts of the most exact tellers first, then the others, and say that she is doing so.
+      correct: true
+      feedback: Yes. The reader can see that honesty and accuracy are two different things, and which accounts rest on which.
+    - id: b
+      text: Mix all the accounts together with no marks, because every one of the tellers is equally honest.
+      feedback: Honesty is not the same as remembering exactly. Mixing them hides that difference.
+    - id: c
+      text: Keep only the accounts that agree with what she already believed about the old hall before asking.
+      feedback: That sorts by her opinion, not by how reliable the telling is.
+    unsure: Ask what a reader of the file would need to know.
+    hint: Think about two qualities a teller can have. Are they the same quality?
+- id: read
+  title: Muslim describes his plan
+  minutes: 7
+  blocks:
+  - type: gloss
+    term: narrator
+  - type: gloss
+    term: accuracy
+  - type: gloss
+    term: chain
+  - type: text
+    text: |-
+      Muslim ibn al-Hajjaj, who died in the year 261 after the Hijrah, compiled a well-known collection, Sahih Muslim. At its start he wrote an introduction, where he describes how he planned to go about it.
+
+      First, he says, he brings the reports of those freest of faults: narrators who are upright in their reports and accurate in what they pass on, with no severe disagreement or serious confusion in what they narrate.
+
+      After them, he says, come reports whose chains include some narrators not described as having the same memory and accuracy. They are still known for good conduct, truthfulness and study. He names examples.
+  - type: text
+    text: |-
+      Notice what separates the two kinds. It is not honesty against dishonesty. Both are spoken of as truthful. The difference is in memory and accuracy.
+
+      This lesson keeps to the plan as he states it. It says nothing about how far the book carries it out, which scholars have discussed.
+  - type: text
+    text: |-
+      Why would a compiler say this at the start of a book? A reader who knows the plan can ask of any narrator which kind is meant, instead of assuming that all stand on the same footing. The plan also shows that a compiler may include reports from people of different strength, and say so openly.
+
+      To use it, keep two questions apart. Is this person truthful? Is this person exact? A yes to the first does not answer the second.
+  - type: example
+    title: A worked example
+    setup: 'A fictional description: "Truthful and devoted to study, but not as exact in memory as the best."'
+    moves:
+    - label: Look for truthfulness
+      text: Yes, he is called truthful.
+    - label: Look for memory and accuracy
+      text: They are not described as equal to the best.
+    - label: Place in the plan
+      text: The kind that comes after the first.
+  - type: more
+    title: Where this comes from
+    text: The school restates two passages of the introduction, from a digital copy of a printed Arabic edition. No scholar has checked the restatement.
+    source: w:muslim-introduction
+- id: try
+  title: Place each description
+  minutes: 6
+  blocks:
+  - type: sort
+    id: kinds
+    evidence: guided
+    prompt: These descriptions are invented for practice. Which place in Muslim's plan does each fit?
+    categories:
+    - id: first
+      label: Brought first
+    - id: after
+      label: Comes after
+    items:
+    - id: i1
+      text: Upright, and passes on exactly what was heard, without serious confusion.
+      category: first
+      feedback: This matches the narrators freest of faults.
+    - id: i2
+      text: Truthful and a keen student, but with weaker memory than the best.
+      category: after
+      feedback: Truthfulness is there. The difference is memory.
+    - id: i3
+      text: Very accurate, with no severe disagreement in what is narrated.
+      category: first
+      feedback: Accuracy without severe disagreement belongs to the first kind.
+    - id: i4
+      text: Of good conduct, yet not described as having the accuracy of the first group.
+      category: after
+      feedback: Good conduct keeps the person in view, but the accuracy differs.
+    hint: 'Ask of each: is memory and accuracy of the highest level being described?'
+- id: apply
+  title: Somewhere new
+  minutes: 4
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: 'A fictional compiler of family recipes writes: "First come cooks who remember exact amounts. Then honest cooks who are less sure of amounts." Where does Aunt Salma go, who is truthful but often forgets the measures?'
+    options:
+    - id: a
+      text: In the second group.
+      correct: true
+      feedback: Yes. Her honesty is not in question. The plan separates the groups by how exactly they remember.
+    - id: b
+      text: In the first group, because she is truthful.
+      feedback: Truthfulness alone does not place her first. Look at what the plan says separates the groups.
+    - id: c
+      text: Outside the file, because forgetting is the same as inventing.
+      feedback: Forgetting an amount is not inventing. The plan has a place for honest cooks who are less sure.
+    unsure: Which two qualities does the plan use, and which one differs between its groups?
+    hint: Read the two groups again and ask what changes from one to the other.
+    retry:
+      prompt: 'Another one. A compiler of walking routes writes: "First, guides who recall every turn. Then honest guides who sometimes muddle turns." Which statement is right?'
+      options:
+      - id: a
+        text: Both groups are honest, and they differ in how exactly they recall.
+        correct: true
+        feedback: Yes. The plan separates by accuracy, not by honesty.
+      - id: b
+        text: The second group of guides is being called dishonest about the turns.
+        feedback: The plan calls them honest. Muddling a turn is a matter of memory.
+      - id: c
+        text: The order given shows nothing about how exactly either group recalls.
+        feedback: The order is given by how exactly each group recalls.
+recall:
+- id: hd-g10.u1.l2.r1
+  q: Which narrators does Muslim say he brings first?
+  a: 'Those freest of faults: upright in their reports and accurate, with no severe disagreement or serious confusion.'
+- id: hd-g10.u1.l2.r2
+  q: What differs in the kind that comes after?
+  a: Their memory and accuracy are not described as the same, though they are still known for good conduct, truthfulness and study.
+paper:
+  title: Without a screen
+  text: 'Write two headings, "First" and "After". Under each, copy in your own words what Muslim says about that kind of narrator. Then circle the one quality that differs. Self-check: did you avoid calling the second kind dishonest?'

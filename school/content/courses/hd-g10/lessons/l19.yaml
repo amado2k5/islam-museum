@@ -1,0 +1,141 @@
+id: hd-g10.u5.l19
+unit: hd-g10.u5
+number: 19
+slug: annotating-speaker-narrator-compiler
+title: Three names on one card
+question: How do you name the speaker, the narrator and the compiler?
+outcome:
+  id: hd-g10.u5.o3
+  can: annotate a report reference with its speaker, narrator, compiler, collection and number
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: speaker, term: speaker, plain: "the person whose words are being given" }
+  - { id: narrator, term: narrator, plain: "a person who passed the report on" }
+  - { id: compiler, term: compiler, plain: "the scholar who gathered reports into a book" }
+sources: ["h:bukhari-1", "h:bukhari-165"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil writes on a card: "Bukhari says actions are judged by intentions." A friend asks, "Do you mean the man who made the book said this first?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the card's main problem?
+        options:
+          - id: roles
+            text: It makes the compiler sound like the one who first said the words.
+            correct: true
+            feedback: "Yes. Al-Bukhari gathered and passed on the report. The card does not show whose words are reported."
+          - id: english
+            text: It gives the teaching in English, and not in the language it was first spoken in.
+            feedback: "A restatement in your own words is allowed, if it is clear that it is one."
+          - id: long
+            text: It is too long to be a useful card for revising from.
+            feedback: "The card is short. What it says about who spoke is the trouble."
+        unsure: "Ask what al-Bukhari did with the report: did he say it first, or collect it?"
+        hint: "Think about what each name on a reference does."
+
+  - id: read
+    title: Read two reports
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-1"
+        teach_heading: Report one
+        teach: |
+          This report in Sahih al-Bukhari (number 1), narrated by Umar ibn al-Khattab, reports from Prophet Muhammad that actions are judged by their intentions and each person receives what they intended. It goes on to the example of someone who migrated for worldly gain or to marry.
+      - type: source
+        ref: "h:bukhari-165"
+        teach_heading: Report two
+        teach: |
+          This report (number 165) is narrated by Abu Hurayrah. He tells people washing for prayer to wash fully, and gives a warning reported from Prophet Muhammad about the heels and the Fire.
+        applies: |
+          Here the narrator also speaks in his own voice. So the card must name two speakers.
+      - type: gloss
+        term: speaker
+      - type: gloss
+        term: narrator
+      - type: gloss
+        term: compiler
+      - type: example
+        title: A worked example
+        setup: "A full card for report one."
+        moves:
+          - { label: Speaker, text: "Prophet Muhammad, as reported." }
+          - { label: Narrator, text: "Umar ibn al-Khattab." }
+          - { label: Compiler and book, text: "Al-Bukhari, Sahih al-Bukhari, number 1." }
+      - type: more
+        title: The other names in the chain
+        text: |
+          The course's record of report one notes this chain in the edition it read: al-Bukhari, from al-Humaydi, from Sufyan, from Yahya ibn Sa'id, from Muhammad ibn Ibrahim, from Alqamah ibn Waqqas, from Umar. So more than one person narrated it. The short cards in this lesson name the companion, here Umar.
+      - type: text
+        text: |
+          A reference is a short set of directions. It lets another reader find the same report and see whose words it gives. Each name on it answers a different question. Who is the speaker? Who passed the words on? Who put the report into a book? And where in the book is it?
+
+  - id: try
+    title: Fill in a card
+    minutes: 5
+    blocks:
+      - type: sort
+        id: card
+        evidence: guided
+        prompt: Sort each name on a card for Sahih al-Bukhari 165 into its job.
+        categories:
+          - { id: speaks, label: "Speaker of the warning" }
+          - { id: tells, label: "Narrator who also advises" }
+          - { id: gathers, label: "Compiler" }
+        items:
+          - { id: i1, text: "Prophet Muhammad", category: speaks, feedback: "The warning about the heels is reported from him." }
+          - { id: i2, text: "Abu Hurayrah", category: tells, feedback: "He passes on the warning and adds the advice to wash fully." }
+          - { id: i3, text: "Al-Bukhari", category: gathers, feedback: "He gathered the report into his Sahih." }
+        hint: "Ask of each name: did he say the warning, pass it on, or put it in a book?"
+      - type: text
+        text: |
+          Keep the narrator and the speaker apart even when you know both names well. A companion who passes on the words of Prophet Muhammad is telling what was said. When the same companion adds advice of his own, he becomes a speaker too, and your card should say so.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          A made-up card about a made-up school book of sayings: The book was put together by Ms Rahman. Item 12 was told to her by Omar, who heard the headteacher say, "Read the question twice."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which annotation is complete and correct?
+        options:
+          - id: right
+            text: "Said by the headteacher; told by Omar; gathered by Ms Rahman; item 12."
+            correct: true
+            feedback: "Yes. Each name has its own job and the item can be found."
+          - id: swap
+            text: "Said by Omar; told by the headteacher; gathered by Ms Rahman; item 12."
+            feedback: "Omar heard the words and passed them on. He did not first say them."
+          - id: book
+            text: "Said by Ms Rahman; told by Omar; gathered by the headteacher; item 12."
+            feedback: "Ms Rahman gathered the items. The headteacher spoke these words."
+        unsure: "Follow the words from the first person who said them to the book."
+        hint: "Start with who first spoke, then who passed it on, then who wrote the book."
+        retry:
+          prompt: "Another made-up item: Lina collected family recipes. Recipe 4 was given to her by Sami, who says his aunt told him, \"Salt the water first.\" Which is right?"
+          options:
+            - { id: ok, text: "Said by the aunt; told by Sami; gathered by Lina; recipe 4.", correct: true, feedback: "Yes. The aunt spoke, Sami passed it on, Lina collected it." }
+            - { id: a, text: "Said by Sami; told by the aunt; gathered by Lina; recipe 4.", feedback: "Sami is passing on his aunt's words, so she is the speaker." }
+            - { id: b, text: "Said by Lina; told by Sami; gathered by the aunt; recipe 4.", feedback: "Lina made the collection. She did not speak the line." }
+
+recall:
+  - { id: hd-g10.u5.l19.r1, q: "For Sahih al-Bukhari 1, who is the narrator named on a short card and who is the compiler?", a: "Narrator: Umar ibn al-Khattab. Compiler: al-Bukhari." }
+  - { id: hd-g10.u5.l19.r2, q: "Why should a card for Sahih al-Bukhari 165 name two speakers?", a: "Because Abu Hurayrah speaks in his own voice and also reports a warning from Prophet Muhammad." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two cards, one for Sahih al-Bukhari 1 and one for 165. On each write: speaker or speakers, narrator, compiler, book and number. Check card one against this: Prophet Muhammad; Umar ibn al-Khattab; al-Bukhari; Sahih al-Bukhari; 1.

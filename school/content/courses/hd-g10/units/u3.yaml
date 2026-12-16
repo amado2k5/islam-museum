@@ -1,0 +1,361 @@
+id: hd-g10.u3
+number: 3
+slug: unit-3
+title: Al-Tirmidhi's words and the shape of books
+question: What did a compiler's own grading words mean in his book?
+intro: |
+  A grading word can look familiar and mean something particular. In this unit you read what al-Tirmidhi says about two of his words, follow his own example, and choose where to look for a question by how a book is laid out.
+lessons:
+- hd-g10.u3.l9
+- hd-g10.u3.l10
+- hd-g10.u3.l11
+- hd-g10.u3.l12
+likely_error: Reading al-Tirmidhi's words with a later definition.
+repair: Ask what this writer says he means. His explanation covers his own book; a different definition elsewhere may not fit it.
+summary_points:
+- 'For al-Tirmidhi, hasan in his book means a chain he judges good: no narrator accused of lying, not irregular, more than one route.'
+- Gharib is used for more than one reason; one is that a report is narrated by one route only.
+- In his example a report became well known through many who took it from Hammad, yet rested on Hammad at an early point.
+- A book's arrangement helps you find a report; it does not tell you its grade.
+key_visual: hd-g10-u3-narrow-point
+handout:
+  title: Three rows of a finding guide
+  task: Make three rows headed Subject, Person and Word. In each row write one invented question, the first place you would look, and one thing that place will not tell you. Finish with one sentence stating al-Tirmidhi's three conditions for hasan.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g10.u3.inv
+  title: A finding guide for invented questions
+  minutes: 30
+  brief: Make a one-page guide that tells a reader where to look first for invented questions, and what al-Tirmidhi's two words do and do not tell them.
+  steps:
+  - id: sort
+    title: Sort the questions
+    minutes: 10
+    blocks:
+    - type: story
+      text: Six invented cards lie on a table. Some ask about a subject, some about a person, and some ask what a grading word means.
+    - type: sort
+      id: cards
+      evidence: guided
+      prompt: Which kind of question is each card?
+      categories:
+      - id: subject
+        label: About a subject
+      - id: person
+        label: About a person
+      - id: word
+        label: About a writer's word
+      items:
+      - id: i1
+        text: What did the collectors gather about giving in charity?
+        category: subject
+        feedback: It names a matter.
+      - id: i2
+        text: What is recorded from one named companion?
+        category: person
+        feedback: It names a narrator.
+      - id: i3
+        text: What does al-Tirmidhi mean when he writes hasan?
+        category: word
+        feedback: It asks for a writer's meaning.
+      - id: i4
+        text: Where are reports about the pilgrimage?
+        category: subject
+        feedback: It names a matter.
+      - id: i5
+        text: What does al-Tirmidhi mean when he writes gharib?
+        category: word
+        feedback: It asks for a writer's meaning.
+      - id: i6
+        text: Which reports come first from a certain companion?
+        category: person
+        feedback: It names a narrator.
+      hint: 'Ask what the card is looking for: a matter, a person or a meaning.'
+  - id: choose
+    title: Choose the place
+    minutes: 10
+    blocks:
+    - type: example
+      title: A worked example
+      setup: A card asks about fasting.
+      moves:
+      - label: Kind
+        text: A subject question.
+      - label: First place
+        text: A collection arranged by topics or chapters, such as al-Bukhari's or Muslim's.
+      - label: Note
+        text: '"Finding it there does not tell me its grade from this guide."'
+    - type: choice
+      id: place
+      evidence: guided
+      prompt: A card asks what al-Tirmidhi means by gharib. Where does your guide send the reader?
+      options:
+      - id: own
+        text: To what al-Tirmidhi wrote about his own words at the end of his book.
+        correct: true
+        feedback: Yes. A writer's explanation is the first place for his meaning.
+      - id: index
+        text: To the list of narrators' names in a book arranged by narrator.
+        feedback: A list of names does not explain a grading word.
+      - id: guess
+        text: To the reader's own sense of what strange sounds like in English.
+        feedback: An English sense may not be what the writer meant.
+      unsure: Who is best placed to say what the writer meant?
+      hint: Think of where lesson material showed you his meaning.
+  - id: write
+    title: Write the guide
+    minutes: 10
+    blocks:
+    - type: text
+      text: 'Write your guide on one page. Give three rows: subject questions, person questions, word questions. In each row name a first place to look and one thing that looking there will not tell the reader.'
+    - type: teachback
+      id: guide
+      prompt: Write the three rows of your finding guide, with what each place cannot tell.
+      model: 'Subject questions: start with a collection arranged by topics or chapters; its heading does not give a grade. Person questions: start with the Musnad of Ahmad under the narrator''s name; this does not group subjects. Word questions: start with al-Tirmidhi''s own explanation for his book; it does not say how every scholar uses the word.'
+      criteria:
+      - It gives a first place for each of the three kinds of question.
+      - It states one limit for each place.
+      - It reads al-Tirmidhi's words by his own explanation.
+    - type: choice
+      id: check-row
+      evidence: independent
+      prompt: 'A reader says your guide''s word row should read: "Hasan means the same in every book." Should you add it?'
+      options:
+      - id: 'no'
+        text: No. The row rests on al-Tirmidhi's explanation of his own book only.
+        correct: true
+        feedback: Yes. Say whose meaning you are reporting.
+      - id: 'yes'
+        text: Yes. A guide is easier to use when each word has one meaning.
+        feedback: Easier is not the same as supported. Nothing you read shows that.
+      - id: half
+        text: Yes, but only for the word hasan and not for gharib.
+        feedback: Neither word was shown to be used identically everywhere.
+      unsure: Whose explanation did you read?
+      hint: Check how far your source reaches.
+      retry:
+        prompt: 'A reader asks to add: "A report filed under a good subject is sound." Should you?'
+        options:
+        - id: 'no'
+          text: No. Where a report is filed is a matter of finding, not of judging.
+          correct: true
+          feedback: Yes. Keep the two jobs apart.
+        - id: 'yes'
+          text: Yes. Collectors would not file a weak report under a good subject.
+          feedback: The guide has no support for that, and a heading is not a grading.
+        - id: some
+          text: Yes, but only when the heading comes near the start of the book.
+          feedback: The position of a heading says nothing about a grade.
+  product: A one-page finding guide with three rows.
+  self_check:
+  - Each row names a first place to look.
+  - Each row says what that place cannot tell.
+  - I described al-Tirmidhi's words by his own explanation.
+  - I gave no report a grade of my own.
+  paper: Use one sheet folded in three. Write one kind of question on each third, then the first place to look and the limit. Cards can be slips of paper.
+checks:
+  a:
+    id: hd-g10.u3.ca
+    title: Check A
+    items:
+    - id: hd-g10.u3.ca.1
+      goal: hd-g10.u3.o9
+      kind: recall
+      rationale: Recall of the three conditions from lesson 9.
+      type: choice
+      prompt: Which list gives al-Tirmidhi's three conditions for hasan in his book?
+      options:
+      - id: right
+        text: No narrator accused of lying, not irregular, and more than one route.
+        correct: true
+        feedback: Yes. These are the three he names.
+      - id: topic
+        text: A short wording, a familiar subject, and more than one route.
+        feedback: Routes are one of the three, but the length and subject of a report are not.
+      - id: lie
+        text: No narrator accused of lying, a famous compiler, and a topic heading.
+        feedback: The first belongs, but neither the compiler's fame nor a heading is a condition.
+      unsure: Think of one condition about a narrator, one about agreement with others and one about paths.
+      hint: 'Ask what each condition is about: people, agreement or paths.'
+    - id: hd-g10.u3.ca.2
+      goal: hd-g10.u3.o10
+      kind: meaning
+      rationale: Meaning of gharib as one route, from lesson 10.
+      type: choice
+      prompt: A report is narrated by one route only. What can al-Tirmidhi's word gharib describe here?
+      options:
+      - id: path
+        text: That there is something uncommon about its path of narrators.
+        correct: true
+        feedback: Yes. A single route is one reason for the word.
+      - id: made
+        text: That someone made the report up and attached names to it.
+        feedback: A single route says how it travelled, not that it was invented.
+      - id: odd
+        text: That its wording will sound odd to anyone who hears it.
+        feedback: The word here is about routes, not about how the words sound.
+      unsure: What does one route tell you about a report?
+      hint: Ask whether the word is about travel, truth or sound.
+    - id: hd-g10.u3.ca.3
+      goal: transfer
+      kind: source
+      show: h:tirmidhi-3713
+      rationale: Reporting a two-part grading without adding a verdict.
+      type: choice
+      prompt: The book prints al-Tirmidhi calling this report hasan gharib. Which sentence reports that fairly?
+      options:
+      - id: both
+        text: Al-Tirmidhi called it hasan gharib, in the printing the school used.
+        correct: true
+        feedback: Yes. It keeps both words, names who said them and says where.
+      - id: drop
+        text: Al-Tirmidhi called it hasan, and the second word can be left out.
+        feedback: Leaving out a word changes his statement.
+      - id: mine
+        text: This report is hasan gharib, as anyone who reads it can see.
+        feedback: It loses the name of the person who judged and suggests a reader can grade it.
+      unsure: Who used the words, where, and how many words were there?
+      hint: Check for a name, a place and both words.
+    - id: hd-g10.u3.ca.4
+      goal: hd-g10.u3.o11
+      kind: apply
+      rationale: Applying the Hammad example to a new chain.
+      type: choice
+      prompt: 'Invented case: one man passes a saying to one woman, and then sixty people take it from her. Which statement is right?'
+      options:
+      - id: narrow
+        text: It is widely passed on later and rests on one narrator early on.
+        correct: true
+        feedback: Yes. The narrow point is before the sixty.
+      - id: sixty
+        text: It has sixty routes from the first speaker down to the present.
+        feedback: The sixty all depend on the woman, so the paths are not separate before her.
+      - id: none
+        text: It cannot be widely known, since only one woman heard it first.
+        feedback: 'It can: many took it from her later.'
+      unsure: Where is the path thinnest?
+      hint: Trace two of the sixty backwards.
+    - id: hd-g10.u3.ca.5
+      goal: hd-g10.u3.o12
+      kind: apply
+      rationale: Choosing a starting place by arrangement, from lesson 12.
+      type: choice
+      prompt: You want reports recorded from one companion whose name you know. Where do you start?
+      options:
+      - id: musnad
+        text: With a book arranged by first narrator, such as Ahmad's Musnad.
+        correct: true
+        feedback: Yes. Its layout matches a question about a person.
+      - id: topic
+        text: With the subject headings of al-Bukhari's book, one by one.
+        feedback: Topic headings do not lead you to a person's name.
+      - id: dawud
+        text: With Abu Dawud's letter, where he explains his method.
+        feedback: The letter explains his method; it is not a list of one companion's reports.
+      unsure: Is this a question about a matter or about a person?
+      hint: Match the question to the kind of heading.
+  b:
+    id: hd-g10.u3.cb
+    title: Check B
+    items:
+    - id: hd-g10.u3.cb.1
+      goal: hd-g10.u3.o9
+      kind: recall
+      rationale: Recall of one condition, with a different wording.
+      type: choice
+      prompt: Which of these is among al-Tirmidhi's three conditions for hasan in his book?
+      options:
+      - id: irr
+        text: The report does not go against what others report.
+        correct: true
+        feedback: Yes. This is the condition that it is not irregular.
+      - id: age
+        text: The report was written down before its narrators had died.
+        feedback: Writing it down at a certain time is not among the three.
+      - id: sub
+        text: The report deals with a subject that concerns legal rulings.
+        feedback: A subject is not one of the three conditions.
+      unsure: The three concern a narrator's honesty, agreement and paths. Which fits?
+      hint: Ask which choice is about agreement with other people.
+    - id: hd-g10.u3.cb.2
+      goal: hd-g10.u3.o10
+      kind: meaning
+      rationale: Meaning of one route.
+      type: choice
+      prompt: What does it mean to say that a report is narrated by one route only?
+      options:
+      - id: path
+        text: It has come down through a single path of narrators.
+        correct: true
+        feedback: Yes. A route is a path of narrators.
+      - id: book
+        text: It appears in a single printed collection of reports.
+        feedback: A route is about narrators, not about how many books print it.
+      - id: say
+        text: It was spoken on a single occasion and never repeated.
+        feedback: The word route speaks of the path of passing on, not of the number of times something was said.
+      unsure: What is a route made of?
+      hint: Think about people passing something on.
+    - id: hd-g10.u3.cb.3
+      goal: transfer
+      kind: source
+      show: q:17:36
+      rationale: Keeping to what one knows when a word is unfamiliar.
+      type: choice
+      prompt: A pupil sees a grading word he has not studied and announces what it means. Which action keeps to this verse?
+      options:
+      - id: look
+        text: Find out what the writer says the word means, and say if he is unsure.
+        correct: true
+        feedback: Yes. He does not state what he does not know.
+      - id: sure
+        text: Say his guess firmly, so that other people are not left wondering.
+        feedback: Firmness does not give him knowledge of the meaning.
+      - id: many
+        text: Ask several friends which meaning sounds best and pick the most popular.
+        feedback: A popular guess is still a guess.
+      unsure: What does the verse say about things you do not know?
+      hint: Ask which action states only what is known.
+    - id: hd-g10.u3.cb.4
+      goal: hd-g10.u3.o11
+      kind: apply
+      rationale: A second invented chain with one narrow point.
+      type: choice
+      prompt: 'Invented case: one old teacher alone records a saying from one man; later a whole school repeats it. What rests on one narrator?'
+      options:
+      - id: early
+        text: The early part of the path, up to the teacher.
+        correct: true
+        feedback: Yes. After the teacher there are many, but all depend on that one.
+      - id: late
+        text: Only the later repeating, done by everyone in the school.
+        feedback: The school is the wide part, not the narrow part.
+      - id: nothing
+        text: Nothing at all, because a whole school now repeats it.
+        feedback: Later repetition does not add an earlier path.
+      unsure: Where did all of the school get it?
+      hint: Look for the single place that everything passes through.
+    - id: hd-g10.u3.cb.5
+      goal: hd-g10.u3.o12
+      kind: apply
+      rationale: Choosing by compiler's stated subject.
+      type: choice
+      prompt: You want reports about a legal ruling. Which starting place fits best on what you have learnt?
+      options:
+      - id: sunan
+        text: Abu Dawud's Sunan, which he says holds reports on rulings.
+        correct: true
+        feedback: Yes. The compiler's stated subject matches your question.
+      - id: musnad
+        text: Ahmad's Musnad, choosing a narrator name at random.
+        feedback: Its headings are names, so a random name is unlikely to reach your subject.
+      - id: merit
+        text: A work on the merits of good deeds, chosen for its pleasant topics.
+        feedback: Its subject is not the one you want.
+      unsure: Which compiler told you what subject his book holds?
+      hint: Match your question's subject with a stated purpose.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

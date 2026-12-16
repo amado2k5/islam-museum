@@ -1,0 +1,183 @@
+id: hd-g10.u2.l6
+unit: hd-g10.u2
+number: 6
+slug: reports-with-a-gap
+title: Reports with a gap
+question: What did he do with reports that are not fully connected?
+outcome:
+  id: hd-g10.u2.o6
+  can: say what Abu Dawud says about sent reports and how strong they are
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: connected
+  term: connected
+  plain: with every person in the chain named, each receiving it from the one before
+- id: successor
+  term: successor
+  plain: a person of the generation after the companions of Prophet Muhammad
+- id: sent
+  term: sent report
+  plain: a successor says Prophet Muhammad said or did something, without naming who told him
+sources:
+- w:abu-dawud-risala
+steps:
+- id: open
+  title: A missing step
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'A fictional note reads: "My neighbour says the old well was dug in one summer." The neighbour is young and could not have seen it, and does not say who told her.'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is the weak spot in this note?
+    options:
+    - id: a
+      text: Someone between the digging and her is not named.
+      correct: true
+      feedback: Yes. We cannot ask how that person knew, because we do not know who it was.
+    - id: b
+      text: The neighbour must be making the whole thing up.
+      feedback: A missing name is not the same as a lie. She may have been told.
+    - id: c
+      text: No well could ever be dug in just one summer.
+      feedback: The question here is where the knowledge came from.
+    unsure: Follow the information backwards. Where do you have to stop?
+    hint: Trace the news back one person at a time.
+- id: read
+  title: What he says about sent reports
+  minutes: 7
+  blocks:
+  - type: gloss
+    term: connected
+  - type: gloss
+    term: successor
+  - type: gloss
+    term: sent
+  - type: figure
+    asset: hd-g10-u2-gap
+  - type: text
+    text: Abu Dawud discusses sent reports in his letter. He writes that earlier scholars such as Sufyan al-Thawri, Malik and al-Awzai used them as proof. Then al-Shafi'i questioned them, and Ahmad ibn Hanbal and others followed him.
+  - type: text
+    text: |-
+      His own position is this. If there is no connected report, a sent one is used, though it is not as strong as a connected one.
+
+      He also says that some reports in the Sunan are not connected: some are sent, and some have a gap that is hidden. He uses them where sound connected reports are not found.
+
+      So a report's presence in the Sunan does not mean its chain is complete.
+  - type: text
+    text: |-
+      Why does the missing name matter? To judge a chain, a scholar asks about each person in it: who they were and whether they could have heard the one before. When a name is missing, that question cannot be asked about that link. The gap might be harmless, or it might not. The letter shows that scholars did not all treat it the same way.
+
+      So say what is missing, and say who accepted or questioned its use.
+  - type: example
+    title: A worked example
+    setup: 'An invented chain: a teacher, then a successor, then straight to Prophet Muhammad.'
+    moves:
+    - label: Find the gap
+      text: The successor names nobody between himself and Prophet Muhammad.
+    - label: Name it
+      text: A sent report.
+    - label: Abu Dawud's view
+      text: Used if no connected report exists, but weaker than a connected one.
+  - type: more
+    title: Where he says it
+    text: The school restates Abu Dawud's letter and quotes none of it. It was read in a digital copy of a printed Arabic edition, and no scholar has checked the restatement.
+    source: w:abu-dawud-risala
+- id: try
+  title: Where is the gap?
+  minutes: 6
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: 'An invented chain reads: compiler, teacher, teacher''s teacher, a successor, then "Prophet Muhammad said". What is this?'
+    options:
+    - id: a
+      text: 'A sent report: the successor does not say who told him.'
+      correct: true
+      feedback: Yes. The link between the successor and Prophet Muhammad is not named.
+    - id: b
+      text: A connected report, because it has several names.
+      feedback: Several names do not fill a missing one.
+    - id: c
+      text: A report with no chain at all.
+      feedback: It has a chain, but one part is missing.
+    unsure: Who, in this chain, could have heard Prophet Muhammad directly?
+    hint: Look at the last two entries and ask who joins them.
+  - type: sort
+    id: positions
+    evidence: guided
+    prompt: Going by Abu Dawud's letter, sort these statements.
+    categories:
+    - id: his
+      label: What he writes
+    - id: not
+      label: More than he writes
+    items:
+    - id: i1
+      text: A sent report is used when there is no connected one.
+      category: his
+      feedback: This is what he says.
+    - id: i2
+      text: A sent report is as strong as a connected one.
+      category: not
+      feedback: He says it is not as strong.
+    - id: i3
+      text: Earlier scholars used sent reports as proof.
+      category: his
+      feedback: He names Sufyan al-Thawri, Malik and al-Awzai.
+    - id: i4
+      text: Every scholar has always accepted sent reports.
+      category: not
+      feedback: He says al-Shafi'i questioned them and others followed.
+    hint: 'Check each against the text: does it say this, or more?'
+- id: apply
+  title: Somewhere new
+  minutes: 4
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: 'A fictional family account says: "A cousin says Great-grandfather planted the orchard." The cousin was born long after. A written land record names the planter and who saw it. Which use is fair?'
+    options:
+    - id: a
+      text: Rely first on the fuller record; treat the cousin's account as weaker.
+      correct: true
+      feedback: Yes. It is not thrown away, but it has a gap.
+    - id: b
+      text: Treat both as equally strong, since both speak of the same orchard.
+      feedback: The same subject does not give them the same support.
+    - id: c
+      text: Say the cousin's account is certainly false.
+      feedback: A gap shows that we cannot check it, not that it is false.
+    unsure: Which account lets you follow the knowledge back to someone who saw?
+    hint: Compare what each one names.
+    retry:
+      prompt: Another one. Only one account of a fictional bridge exists, and it has a missing name. What fits best?
+      options:
+      - id: a
+        text: It may be used with care, saying that it has a gap.
+        correct: true
+        feedback: Yes. The gap is stated openly.
+      - id: b
+        text: It must be ignored, since a gap means it is false.
+        feedback: A gap does not show falsehood.
+      - id: c
+        text: It is as solid as a fully named account.
+        feedback: The missing name is still missing.
+recall:
+- id: hd-g10.u2.l6.r1
+  q: What is a sent report?
+  a: A successor says Prophet Muhammad said or did something without naming who told him.
+- id: hd-g10.u2.l6.r2
+  q: What does Abu Dawud say about using one?
+  a: It is used when there is no connected report, though it is not as strong as a connected one.
+paper:
+  title: Without a screen
+  text: 'Draw a row of five boxes: compiler, teacher, teacher, successor, Prophet Muhammad. Cross out the link a sent report does not name. Write one sentence on what that gap means for how strong the report is. Self-check: did you avoid writing "false"?'

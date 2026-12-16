@@ -1,0 +1,336 @@
+id: hd-g10.u1
+number: 1
+slug: unit-1
+title: Compilers explain themselves
+question: How can we know how a collection was made?
+intro: Some compilers wrote about their own books. In this unit you read what two of them said, keep their statements apart from later claims, and practise the care with passing things on that one of them raises.
+lessons:
+- hd-g10.u1.l1
+- hd-g10.u1.l2
+- hd-g10.u1.l3
+- hd-g10.u1.l4
+likely_error: Thinking that a famous book has one method, the same as every other.
+repair: Read what that compiler says about his own book.
+summary_points:
+- A compiler's own statement shows what he says he set out to do. It does not by itself show that he did it everywhere.
+- Muslim says he brings first the reports of the most accurate narrators, then reports with some narrators of lesser memory who are still truthful.
+- Passing on everything you hear hands on the wrong things too. Check before you rely on news.
+- Abu Dawud says his Sunan holds reports on legal rulings, not books on self-restraint or the merits of deeds.
+key_visual: hd-g10-u1-two-voices
+handout:
+  title: A method card
+  task: On a sheet, write a compiler's name (Muslim or Abu Dawud). Under it, write two things he says about his own method, one claim that would go too far, and where to check. Then underline the words in the false claim that go beyond what he said.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g10.u1.inv
+  title: A method card for one compiler
+  minutes: 30
+  brief: Make one card that says what a compiler wrote about his own method, what a later reader might wrongly claim, and what the card cannot tell anyone. Choose Muslim or Abu Dawud.
+  steps:
+  - id: gather
+    title: Gather what he wrote
+    minutes: 10
+    blocks:
+    - type: text
+      text: |-
+        Choose your compiler.
+
+        Muslim, in his introduction, says he brings first the reports of narrators freest of faults and accurate, then reports whose chains include some with less memory and accuracy who are still known for good conduct and truthfulness.
+
+        Abu Dawud, in his letter, answers a question about how sound his reports are, says he explains a severe weakness, and admits there were things he sometimes did not notice.
+    - type: sort
+      id: source
+      evidence: guided
+      prompt: Before you write, sort these sentences.
+      categories:
+      - id: said
+        label: A compiler's statement given above
+      - id: added
+        label: Not given above
+      items:
+      - id: i1
+        text: Muslim says he brings the most accurate narrators first.
+        category: said
+        feedback: This is his stated order.
+      - id: i2
+        text: Muslim says every other collection is weaker than his.
+        category: added
+        feedback: Nothing above says this.
+      - id: i3
+        text: Abu Dawud says he explains a severe weakness.
+        category: said
+        feedback: He states it in the letter.
+      - id: i4
+        text: Abu Dawud says nobody needs to study his book further.
+        category: added
+        feedback: Nothing above says this.
+      hint: Look for each sentence in the text above.
+  - id: draft
+    title: Draft the card
+    minutes: 10
+    blocks:
+    - type: example
+      title: A worked card for an invented compiler
+      setup: 'Rahim, a made-up compiler of village accounts, wrote: "I took only accounts from eyewitnesses. Some I could not date."'
+      moves:
+      - label: He says
+        text: He took only eyewitness accounts.
+      - label: He admits
+        text: Some he could not date.
+      - label: Do not claim
+        text: That every account is exact.
+    - type: teachback
+      id: card
+      prompt: 'Write your card: the compiler''s name, two things he says about his method, one claim that would go too far, and how someone could check it.'
+      model: 'Abu Dawud. He says: his Sunan holds reports on legal rulings; where a report has a severe weakness he explained it. Too far: "every report in it is sound". Check: read his letter, which says some chains are not sound.'
+      criteria:
+      - Both statements are ones the lesson reported from him.
+      - The claim that goes too far is clearly marked as not his.
+      - It says where to check.
+  - id: test
+    title: Test your card
+    minutes: 10
+    blocks:
+    - type: choice
+      id: other
+      evidence: independent
+      prompt: A friend reads your card and says, "So all the big collections were made this way." What do you answer?
+      options:
+      - id: a
+        text: The card shows one compiler's method; read what each other one says.
+        correct: true
+        feedback: Yes. Each statement belongs to the one who made it.
+      - id: b
+        text: Yes, since careful scholars would surely all have worked in the same way.
+        feedback: That is an expectation, not something your card shows.
+      - id: c
+        text: No collection can be known at all, so the card tells us nothing useful.
+        feedback: It tells us what one compiler says he did.
+      unsure: Whose words are on your card?
+      hint: Ask how many compilers your card reports.
+      retry:
+        prompt: Another one. Someone uses your Muslim card to say what Abu Dawud left out. What is wrong?
+        options:
+        - id: a
+          text: Muslim's words cannot tell us what Abu Dawud did.
+          correct: true
+          feedback: Yes. Go to Abu Dawud's own words.
+        - id: b
+          text: Nothing is wrong, if the two men lived in the same period.
+          feedback: Living at a similar time does not give them one method.
+        - id: c
+          text: The card must be wrong about what Muslim himself did.
+          feedback: The card may be right about Muslim. It just is not about Abu Dawud.
+  product: A method card for one compiler, with his statements, one claim that goes too far and where to check.
+  self_check:
+  - Each statement on my card was reported as the compiler's own.
+  - The claim that goes too far is labelled as such.
+  - I did not apply one compiler's method to another.
+  - My card says where to check.
+  paper: 'Fold a sheet into four boxes: Compiler, He says, Too far, Where to check. Fill them from the text in the steps. No screen is needed.'
+checks:
+  a:
+    id: hd-g10.u1.ca
+    title: Check A
+    items:
+    - id: hd-g10.u1.ca.1
+      goal: hd-g10.u1.o1
+      kind: recall
+      rationale: Recalls why lesson 1 sends a reader to the compiler's own words.
+      type: choice
+      prompt: Where did Abu Dawud answer a question from people of Makkah about his Sunan?
+      options:
+      - id: a
+        text: In a letter to them.
+        correct: true
+        feedback: Yes. The letter is his own account of the book.
+      - id: b
+        text: In a study note by a later reader.
+        feedback: A later reader's note is not Abu Dawud speaking.
+      - id: c
+        text: In the introduction to another man's collection.
+        feedback: Muslim wrote an introduction to his own collection. That is a different work.
+      unsure: Think of what the people of Makkah sent and what he sent back.
+      hint: Ask what form an answer to a written question might take.
+    - id: hd-g10.u1.ca.2
+      goal: hd-g10.u1.o2
+      kind: meaning
+      rationale: Tests that the difference between Muslim's two kinds is memory and accuracy, from lesson 2.
+      type: choice
+      prompt: What mainly separates Muslim's second kind of narrator from the first?
+      options:
+      - id: a
+        text: Their memory and accuracy are not described as the same.
+        correct: true
+        feedback: Yes. They are still spoken of as truthful.
+      - id: b
+        text: Their truthfulness is in doubt, so they are called liars.
+        feedback: Muslim speaks of them as covered by truthfulness. The difference lies elsewhere.
+      - id: c
+        text: Their reports are older than those of the first kind.
+        feedback: Age of a report is not what he uses to separate them.
+      unsure: Which qualities does he say both kinds have, and which only one has in full?
+      hint: Ask which quality changes between the two descriptions.
+    - id: hd-g10.u1.ca.3
+      goal: hd-g10.u1.o3
+      kind: source
+      show: q:17:36
+      rationale: Reads the verse and keeps the answer to what it says, from lesson 3.
+      type: choice
+      prompt: Which summary keeps to the verse shown?
+      options:
+      - id: a
+        text: Do not follow what you do not know; hearing, sight and heart are asked about.
+        correct: true
+        feedback: Yes. This keeps to what the verse says.
+      - id: b
+        text: Never repeat anything you did not see with your own eyes.
+        feedback: The verse names hearing and the heart too, and speaks of knowledge, not only of sight.
+      - id: c
+        text: Believe what you hear unless someone shows that it is wrong.
+        feedback: 'The verse turns the other way: without knowledge, do not follow.'
+      unsure: Read the English meaning slowly and list what it names.
+      hint: Ask which option adds nothing and drops nothing important.
+    - id: hd-g10.u1.ca.4
+      goal: hd-g10.u1.o4
+      kind: apply
+      rationale: Applies the stated subject of the Sunan, from lesson 4.
+      type: choice
+      prompt: A reader cannot find a report about the merit of a deed in Abu Dawud's Sunan. What is the fair conclusion?
+      options:
+      - id: a
+        text: It may lie outside the subject he chose.
+        correct: true
+        feedback: Yes. He says the book holds reports on legal rulings.
+      - id: b
+        text: Abu Dawud judged that report to be false.
+        feedback: Leaving it out is not a judgement that it is false.
+      - id: c
+        text: Abu Dawud had never once heard of that report.
+        feedback: Nothing shows what he had or had not heard.
+      unsure: What did he say the book is about?
+      hint: Ask whether the thing searched for belongs to the stated subject.
+    - id: hd-g10.u1.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Aims at the unit's likely error that all famous books share one method.
+      type: choice
+      prompt: A fictional student reads how one compiler arranged narrators and says, "Now I know how every collection was made." What should the student do next?
+      options:
+      - id: a
+        text: Read what each other compiler says about his own work.
+        correct: true
+        feedback: Yes. One compiler's statement is about his own method.
+      - id: b
+        text: Use the same description for the other books, since they are all well known.
+        feedback: Being well known does not give books one method.
+      - id: c
+        text: Give up, because no compiler's method can be known.
+        feedback: Some compilers did describe their methods, so much can be learned.
+      unsure: Whose method has the student actually read about?
+      hint: Ask whom the statement is about.
+  b:
+    id: hd-g10.u1.cb
+    title: Check B
+    items:
+    - id: hd-g10.u1.cb.1
+      goal: hd-g10.u1.o1
+      kind: recall
+      rationale: Recalls the limit of a compiler's statement, from lesson 1.
+      type: choice
+      prompt: What does a compiler's statement about his method show by itself?
+      options:
+      - id: a
+        text: What he says he set out to do.
+        correct: true
+        feedback: Yes. Whether he did it everywhere needs further study.
+      - id: b
+        text: That every page matches the plan exactly.
+        feedback: A plan and a finished page can differ. Abu Dawud admits missing things.
+      - id: c
+        text: What all later readers think of the book.
+        feedback: It comes from the compiler, not from later readers.
+      unsure: Who is speaking, and about what?
+      hint: Separate what someone intends from what can be seen on each page.
+    - id: hd-g10.u1.cb.2
+      goal: hd-g10.u1.o2
+      kind: meaning
+      rationale: Tests the order in Muslim's plan with a new example.
+      type: choice
+      prompt: In an invented file built on Muslim's order, which teller's account comes first?
+      options:
+      - id: a
+        text: One who is upright and exact, with no serious confusion.
+        correct: true
+        feedback: Yes. This matches the first kind.
+      - id: b
+        text: One who is truthful but often mixes up the details.
+        feedback: This fits the kind that comes after.
+      - id: c
+        text: One whose account is the longest and fullest of all.
+        feedback: Length is not part of his description.
+      unsure: What qualities does the first kind have?
+      hint: Ask which description mentions both uprightness and exact memory.
+    - id: hd-g10.u1.cb.3
+      goal: hd-g10.u1.o3
+      kind: source
+      show: q:49:6
+      rationale: Uses a different verse on checking news before acting.
+      type: choice
+      prompt: A fictional pupil is told something about a classmate. Which step matches the verse shown?
+      options:
+      - id: a
+        text: Check the news before acting on it.
+        correct: true
+        feedback: Yes. The verse asks believers to check so that they do not harm people unknowingly.
+      - id: b
+        text: Act at once and check later if anyone complains.
+        feedback: The verse puts checking before acting, to avoid harm and regret.
+      - id: c
+        text: Reject all news from everyone as false.
+        feedback: The verse asks for checking, not for rejecting everything.
+      unsure: What does the verse ask believers to do with news, and why?
+      hint: 'Look for the order the verse gives: what comes before what?'
+    - id: hd-g10.u1.cb.4
+      goal: hd-g10.u1.o4
+      kind: apply
+      rationale: Applies the stated subject of the Sunan to a new claim.
+      type: choice
+      prompt: A talk says, "Abu Dawud's Sunan is his book on the merits of good deeds." How should this be corrected?
+      options:
+      - id: a
+        text: He says it gathers reports on legal rulings instead.
+        correct: true
+        feedback: Yes. This is his own statement of the subject.
+      - id: b
+        text: He says it covers every subject, merits of deeds too.
+        feedback: He names subjects the book is not about.
+      - id: c
+        text: He never said anything at all about what its subject is.
+        feedback: He did, in his letter to the people of Makkah.
+      unsure: What did he say about the subject in his letter?
+      hint: Compare the talk's sentence with what the compiler said he put in.
+    - id: hd-g10.u1.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Aims at the likely error with a non-hadith setting.
+      type: choice
+      prompt: Two fictional atlases are both well known. One says in its preface that it shows only rivers. What can you say about the other?
+      options:
+      - id: a
+        text: 'Nothing yet: read its own preface or look at its pages.'
+        correct: true
+        feedback: Yes. One book's statement does not describe another.
+      - id: b
+        text: It also shows only rivers, because both are well known.
+        feedback: Fame does not give two books one plan.
+      - id: c
+        text: It shows everything except rivers, to avoid repeating.
+        feedback: Nothing suggests the two writers divided the work.
+      unsure: Which book did the preface belong to?
+      hint: Ask what evidence you have about the second book.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

@@ -1,0 +1,166 @@
+id: hd-g10.u1.l4
+unit: hd-g10.u1
+number: 4
+slug: the-subject-of-abu-dawuds-sunan
+title: What the Sunan is about
+question: What did Abu Dawud say his Sunan was for?
+outcome:
+  id: hd-g10.u1.o4
+  can: state the subject of Abu Dawud's Sunan and what he says he left out of it
+minutes: 20
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: subject
+  term: subject
+  plain: what a book is about
+- id: ruling
+  term: legal ruling
+  plain: a judgement about what is required, allowed or forbidden
+- id: self-restraint
+  term: self-restraint
+  plain: holding back from wanting too much of worldly things
+sources:
+- w:abu-dawud-risala
+steps:
+- id: open
+  title: A missing chapter
+  minutes: 3
+  blocks:
+  - type: story
+    text: Zayd opens a fictional book on the care of trees. He finds nothing on how to cook their fruit, and says, "The writer forgot it."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should Zayd find out before he says that?
+    options:
+    - id: a
+      text: What the writer says the book is about.
+      correct: true
+      feedback: Yes. A book cannot be faulted for leaving out what it never set out to include.
+    - id: b
+      text: How long the book is compared with other books.
+      feedback: Length does not tell you what a writer meant to cover.
+    - id: c
+      text: Whether other readers liked the book.
+      feedback: Their liking does not show what the writer intended.
+    unsure: Ask what would turn "missing" into "left out on purpose".
+    hint: Think about what tells you the job a book was meant to do.
+- id: read
+  title: What he put in and left out
+  minutes: 7
+  blocks:
+  - type: gloss
+    term: subject
+  - type: gloss
+    term: ruling
+  - type: text
+    text: |-
+      In his letter to the people of Makkah, Abu Dawud says what kind of book the Sunan is. He put into it only reports that bear on legal rulings.
+
+      He did not make it a book about self-restraint, or about the merits of good deeds. Those are real subjects with reports of their own. They are simply not the subject of this book.
+  - type: gloss
+    term: self-restraint
+  - type: text
+    text: |-
+      He also gives the size: about 4,800 reports, and in addition about 600 sent reports. A sent report is one that a person of a later generation passes on from Prophet Muhammad without naming who told them.
+
+      So if you look in the Sunan for a report about a merit and do not find it, you cannot conclude that Abu Dawud did not know it or rejected it. It may simply lie outside what he set out to gather.
+  - type: text
+    text: |-
+      Knowing the subject changes how you use a book. A reader looking for a legal ruling has good reason to open the Sunan. A reader looking for encouragement to be patient or generous might need another kind of collection, and should not blame this one for lacking it.
+
+      It also tells you what a count means. A large number of reports on one subject is not a claim to hold everything that has been reported.
+  - type: example
+    title: A worked example
+    setup: 'A reader says: "Abu Dawud''s Sunan has all the reports a Muslim needs on every matter."'
+    moves:
+    - label: Check the subject
+      text: He says it holds reports on legal rulings.
+    - label: Check what is left out
+      text: Books on self-restraint and on merits of deeds are not part of his plan.
+    - label: Fair version
+      text: '"Abu Dawud says he gathered reports on legal rulings in his Sunan."'
+  - type: more
+    title: Where he says it
+    text: The school restates these statements from the letter and quotes none of it. No scholar has checked the restatement.
+    source: w:abu-dawud-risala
+- id: try
+  title: Where would it be?
+  minutes: 6
+  blocks:
+  - type: sort
+    id: topics
+    evidence: guided
+    prompt: Going by what Abu Dawud says about his subject, sort these invented search topics.
+    categories:
+    - id: in
+      label: Within the stated subject
+    - id: out
+      label: Outside the stated subject
+    items:
+    - id: i1
+      text: Whether an act in prayer is required.
+      category: in
+      feedback: This asks for a legal ruling.
+    - id: i2
+      text: Encouragement to live with few possessions.
+      category: out
+      feedback: This is about self-restraint, which he says the book is not.
+    - id: i3
+      text: Whether a certain sale is allowed.
+      category: in
+      feedback: Allowed or not is a question of legal ruling.
+    - id: i4
+      text: How great the reward is for a kind deed.
+      category: out
+      feedback: This is about the merits of deeds.
+    hint: Ask whether the topic asks what is required or allowed, or something else.
+    after: Outside the stated subject does not mean unimportant. It means this compiler did not set out to gather it here.
+- id: apply
+  title: Somewhere new
+  minutes: 4
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: 'A fictional compiler writes: "This book gathers sayings about travel by sea only." A reader finds nothing about deserts and says the compiler thought desert sayings worthless. What is right?'
+    options:
+    - id: a
+      text: The book is about sea travel, so leaving deserts out shows no view of them.
+      correct: true
+      feedback: Yes. Leaving a subject out is not judging it.
+    - id: b
+      text: The reader is right, since a good compiler puts in all that he truly values.
+      feedback: A compiler may value many things that do not belong in one book.
+    - id: c
+      text: The compiler cannot have known a single saying about deserts at all.
+      feedback: Nothing shows that. His stated subject explains the gap by itself.
+    unsure: What did the compiler say the book was for?
+    hint: Separate "not included" from "rejected".
+    retry:
+      prompt: Another one. A fictional author says her book covers only rules of a board game. A reader finds no stories of famous players. What follows?
+      options:
+      - id: a
+        text: 'Nothing about her view: they lie outside her subject.'
+        correct: true
+        feedback: Yes. The subject accounts for the gap.
+      - id: b
+        text: She must believe that those stories are false.
+        feedback: She has said nothing about them.
+      - id: c
+        text: Her rules of the game must be incomplete too.
+        feedback: Stories of players are not rules of the game.
+recall:
+- id: hd-g10.u1.l4.r1
+  q: What does Abu Dawud say the reports in his Sunan are about?
+  a: Legal rulings.
+- id: hd-g10.u1.l4.r2
+  q: What does he say the book is not?
+  a: A book on self-restraint or on the merits of deeds.
+paper:
+  title: Without a screen
+  text: 'On a sheet, write "Inside" and "Outside". Invent three topics for each, using what Abu Dawud says about his subject. Then write one sentence on why "not there" does not mean "rejected". Self-check: does every "Inside" topic ask what is required, allowed or forbidden?'
