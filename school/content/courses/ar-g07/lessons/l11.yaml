@@ -9,7 +9,7 @@ outcome:
   can: choose a verb that matches the number of the subject when the subject comes first
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
 terms:
   - { id: agree, term: agree, plain: "to take a matching form; a verb agrees with its subject when both show the same number" }
 sources: ["w:thatcher-arabic-grammar"]

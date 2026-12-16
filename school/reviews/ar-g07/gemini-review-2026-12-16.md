@@ -385,3 +385,10 @@ Ready for **Part 2 (pages 178–353)** whenever you send it.
 
 * **Part 2 (`ar-g07-part2.pdf`, `–`):** **176 of 176 pages** read in full.
 * **Part 1:** **0 pages** read in this session (Part 1 was not included in the prompt or conversation context).
+
+---
+
+## Answer to the summary of changes (same chat)
+
+It raised one point, without a severity: verify the spelling of li before the article (lit-) beside bil-. It said the
+course is not approved.

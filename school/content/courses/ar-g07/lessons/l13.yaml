@@ -9,7 +9,7 @@ outcome:
   can: choose between fī and ʿalā to say that something is in or on something
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g07/review-log.json" }
 terms:
   - { id: preposition, term: preposition, plain: "a small word put before a noun to show how it is connected, such as in, on, to or from" }
 sources: ["w:thatcher-arabic-grammar", "q:67:15"]

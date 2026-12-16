@@ -621,3 +621,10 @@ These are not counted as confirmed problems.
 My principal recommendation is to correct the transliteration system centrally before revising the individual lessons. Otherwise, the same defects will persist across the vocabulary register, assessments, diagrams and podcast.
 
 This is a pre-human-review defect report, not an approval of the course, an Arabic teacher's certification or confirmation of religious accuracy.
+
+---
+
+## Answer to the summary of changes (same chat)
+
+It said there are no new medium, high or critical findings in the seven described changes, that it had not inspected
+a revised PDF, and that this is not a course approval.
