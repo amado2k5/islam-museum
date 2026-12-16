@@ -1,0 +1,147 @@
+id: is-g12.u3.l12
+unit: is-g12.u3
+number: 12
+slug: one-bed-and-a-notebook
+title: One bed and a notebook
+question: "What can one person plant or mend?"
+outcome:
+  id: is-g12.u3.o4
+  can: "design a small change with a starting count, a way to see whether it worked and a stated limit"
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: baseline, term: baseline, plain: "the count you take before changing anything, to compare with later" }
+  - { id: limit, term: limit, plain: "what your plan cannot show or cannot do" }
+sources: ["h:bukhari-2320", "h:bukhari-6464"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yusra, 17, writes in her notebook: "This month I will plant fifty trees and end waste in my building." She has one window box, little money and exams coming.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the biggest weakness of her sentence as a plan?
+        options:
+          - id: size
+            text: It is far bigger than what she can do and check.
+            correct: true
+            feedback: "Yes. A plan she cannot carry out or measure will not tell her anything."
+          - id: faith
+            text: It does not mention a verse, so it has no real reason.
+            feedback: "A plan can have a good reason without stating it. Look at whether she can carry it out."
+          - id: tree
+            text: Trees are never a useful thing for one person to plant.
+            feedback: "Planting can be good. The problem here is the size and the lack of a check."
+        unsure: "Could she do it, and how would she know she had?"
+        hint: "Set her sentence beside what she has."
+
+  - id: read
+    title: Read the reports
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-2320"
+        teach_heading: Planting that feeds others
+        teach: |
+          A report in Sahih al-Bukhari (number 2320), narrated by Anas ibn Malik, says that when a Muslim plants a tree or sows a crop and a bird, a person or an animal eats from it, it counts as charity for the one who planted.
+        applies: |
+          The report speaks of planting that is eaten from. Counting a window box of herbs, or a mended tap, among small good acts is this lesson's step.
+      - type: source
+        ref: "h:bukhari-6464"
+        teach_heading: Keeping it up
+        teach: |
+          A report in Sahih al-Bukhari (number 6464), narrated by Aishah, says to aim for what is right and keep to moderation, that no one's deeds alone bring them into Paradise, and that the deed Allah loves most is the one kept up, even if it is small.
+        applies: |
+          It does not speak of the environment. This lesson applies its advice on small, steady deeds to the size of a plan.
+      - type: gloss
+        term: baseline
+      - type: gloss
+        term: limit
+      - type: figure
+        asset: is-g12-u3-measure-loop
+      - type: example
+        title: A worked example
+        setup: "Yusra shrinks her plan to one change."
+        moves:
+          - { label: Baseline, text: "For one week she counts the food scraps her home throws out, in cupfuls." }
+          - { label: One change, text: "She plans meals on Sunday and uses leftovers first." }
+          - { label: Check, text: "She counts again for a week, in the same cup." }
+          - { label: Limit, text: "Two weeks cannot show that the change will last, and guests could alter the count." }
+      - type: safety
+        title: Before you start
+        text: |
+          Ask permission before planting or changing shared ground. Do not handle sharp or unknown waste, or eat any plant you cannot identify. Do not collect money from others for a plan.
+
+  - id: try
+    title: Put the plan in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: order-plan
+        evidence: guided
+        prompt: "A tap in a shared kitchen drips. Put the steps of a small, checkable plan in order."
+        items:
+          - { id: count, text: "Count how much drips into a jug in one hour." }
+          - { id: tell, text: "Ask the person who looks after the building to mend it." }
+          - { id: again, text: "After the repair, count again with the same jug for an hour." }
+          - { id: note, text: "Write what changed and what the count cannot show." }
+        orders: [[count, tell, again, note]]
+        why: "The first count gives something to compare with. The repair comes next, then the same count, then an honest note."
+        hint: "Ask what you must have before you can say something changed."
+
+  - id: repair
+    title: Meet an objection
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Someone may say, "One window box changes nothing, so do not bother." This is a strong point: one household's act will not by itself fix a large problem. Accept that part. The answer is that the plan claims only what it can show, can be kept up, and may teach you what to try next. A verse or report is still no proof that your method works; only your count and honest note can speak to that.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Tomas, 18, wants his club to use less paper. Which plan lets him see whether it worked?"
+        options:
+          - id: count
+            text: "Count sheets used for two meetings, print on both sides, then count two more."
+            correct: true
+            feedback: "Yes. It has a before and an after, counted the same way, and one change."
+          - id: ask
+            text: "Tell members to care about paper and ask later whether they felt it helped."
+            feedback: "Feelings about it are worth hearing, but they do not count the paper."
+          - id: many
+            text: "Change printing, cups and lighting at once, then say the club now wastes less."
+            feedback: "Nothing was counted first, and several changes hide which one did anything."
+        reason:
+          prompt: Why does that plan work as a test?
+          options:
+            - { id: same, text: "It compares like with like and alters one thing.", correct: true, feedback: "Yes. A difference then has fewer possible explanations." }
+            - { id: sure, text: "It proves that both-side printing will always save paper.", feedback: "Two meetings cannot show always. That is its limit." }
+            - { id: kind, text: "It is the plan that members are most likely to praise.", feedback: "Praise does not show whether less paper was used." }
+        unsure: "Which plan gives two numbers you could set side by side?"
+        hint: "Look for a before, an after and one change."
+        retry:
+          prompt: "Another one. Mei wants to know if a note by the switch saves lights left on. What should she do?"
+          options:
+            - { id: tally, text: "Tally lights left on for a week, add the note, then tally a week again.", correct: true, feedback: "Yes. Same count, one change. Longer weeks of daylight could still affect it, and she should say so." }
+            - { id: stick, text: "Put up the note and decide that it works if nobody in the home complains about it.", feedback: "Silence does not count lights." }
+            - { id: once, text: "Look once after the note goes up, and report how the room is.", feedback: "One look with nothing before it cannot show a change." }
+
+recall:
+  - { id: is-g12.u3.l12.r1, q: "According to the report in Sahih al-Bukhari (number 6464), which deed does Allah love most?", a: "The one that is kept up, even if it is small." }
+  - { id: is-g12.u3.l12.r2, q: "What three parts let you see whether a small change worked?", a: "A count before, one change, and the same count after, with a note of the limit." }
+
+paper:
+  title: Without a screen
+  text: |
+    Pick a made-up problem. Write a baseline, one change, how and when you will count again, one thing the plan cannot show, and what you will do if a week is missed.

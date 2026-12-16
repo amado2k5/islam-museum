@@ -1,0 +1,131 @@
+id: is-g12.u5.l20
+unit: is-g12.u5
+number: 20
+slug: the-person-not-in-the-room
+title: The person not in the room
+question: How can your use of a tool harm someone you never see?
+outcome:
+  id: is-g12.u5.o4
+  can: find who a forwarded item affects and take steps to put it right
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: forward, term: forward, plain: "send on to others something you received" }
+  - { id: repair, term: put right, plain: "do what you can to undo or reduce the harm of an act" }
+sources: ["h:bukhari-6016", "h:bukhari-2442"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A clip reaches Hana: a boy from another school trips and drops his tray. The caption mocks him. Hana does not know him. She forwards it to her group of twenty with a laughing face. She made neither the clip nor the caption.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Has Hana done anything that she must answer for?
+        options:
+          - { id: act, text: "Yes. Sending it on was her own act, and it reached twenty more.", correct: true, feedback: "Yes. She did not make it, but she chose to pass it on." }
+          - { id: maker, text: "No. Whoever filmed and captioned it carries the whole of it.", feedback: "The maker answers for making it. That does not remove Hana's own choice to send it." }
+          - { id: unseen, text: "No. The boy will never know her, so he cannot be harmed by what she did.", feedback: "He can be harmed without knowing who helped. More people have now seen him mocked." }
+        unsure: "What is different in the world after she pressed send?"
+        hint: "Look for what Hana herself chose to do."
+
+  - id: read
+    title: Read the reports
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-6016"
+        teach_heading: A report about a neighbour
+        teach: |
+          A report in Sahih al-Bukhari (number 6016), narrated by Abu Shurayh, says that Prophet Muhammad said three times that a person does not believe, and, asked who, said it is the one whose neighbour is not safe from their harm.
+        applies: |
+          The report speaks of a neighbour. A stranger in a clip is not a neighbour in the ordinary sense. This lesson takes its own step and asks: who is within reach of what I send, and are they safe from me?
+      - type: source
+        ref: "h:bukhari-2442"
+        teach_heading: A report about brotherhood
+        teach: |
+          A report in Sahih al-Bukhari (number 2442), narrated by Abdullah ibn Umar, says that a Muslim is a brother to a Muslim: he does not wrong him or hand him over to wrong. It adds that Allah meets the need of one who meets a brother's need, and relieves on the Day of Resurrection a distress of one who relieves one.
+        applies: |
+          The report names a Muslim brother. Using its idea for anyone a message touches is our step, not the report's. It suggests two questions: am I wronging someone, and can I relieve what has been done?
+      - type: gloss
+        term: forward
+      - type: gloss
+        term: repair
+      - type: example
+        title: A worked example
+        setup: "Sami forwarded a false claim that a local shop had closed."
+        moves:
+          - { label: Who it affects, text: "The shop's owner, and people who now stay away." }
+          - { label: Stop, text: "Delete it and do not send it again." }
+          - { label: Put right, text: "Tell the same group plainly that it was not true." }
+
+  - id: try
+    title: Put it in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: repair-order
+        evidence: guided
+        prompt: "Hana wants to put the clip right. Put her steps in a sensible order."
+        items:
+          - { id: remove, text: "Delete her own copy from the group, if the app allows it." }
+          - { id: say, text: "Tell the group she should not have sent it, and ask them not to pass it on." }
+          - { id: check, text: "A day later, look whether it has been sent on again, and ask once more if so." }
+        orders: [[remove, say, check]]
+        why: "Removing it first stops new viewers. Then those who already have it are asked to stop. A later look shows whether that worked."
+        hint: "What limits the spread soonest? What can only be done afterwards?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "I only forwarded it." Passing on is an act of one's own. You may not be able to take it all back, since others may hold copies. You can still stop, delete yours, say it was wrong, and not repeat the harm by showing the clip again as you apologise.
+      - type: safety
+        title: If someone may be in danger
+        text: |
+          If a picture or message suggests that someone is being hurt, bullied or threatened, do not pass it on. Tell a trusted adult or a qualified person straight away.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Tariq shared a photo of a crowded bus stop in his club chat as a joke about queues. A member says one stranger's face is clear in it and she looks upset. What is the best response?"
+        options:
+          - { id: down, text: "Remove the photo and ask members to delete any copies.", correct: true, feedback: "Yes. She is the person affected, and this limits where her picture goes." }
+          - { id: stranger, text: "Keep it, since none of the members knows who she is.", feedback: "Not knowing her name does not stop the picture travelling further." }
+          - { id: intent, text: "Explain that the joke was about queues and not about her.", feedback: "His intention explains the act but does not change where her face now is." }
+          - { id: hunt, text: "Ask the members to find out who she is so that he can write.", feedback: "Searching for a stranger would intrude on her further." }
+        reason:
+          prompt: Why does her being unknown to them not settle the matter?
+          options:
+            - { id: still, text: "The effect on her does not depend on their knowing her.", correct: true, feedback: "Yes. A person you never meet can still be shown, mocked or misjudged." }
+            - { id: law, text: "Every photograph of a street is forbidden in all cases.", feedback: "The lesson says no such thing, and gives no ruling about photographs." }
+            - { id: club, text: "A club is judged by the number of photos that it keeps.", feedback: "Nothing suggests that. The concern is the woman in this one." }
+        unsure: "Who is affected, even though she is not in the chat?"
+        hint: "Find the person who has no say in the chat."
+        retry:
+          prompt: "Another one. Maya forwarded a message that named a fictional tutor as dishonest, then learned that nothing supports it. What should she do?"
+          options:
+            - { id: correct, text: "Tell those she sent it to that it is unsupported, and delete it.", correct: true, feedback: "Yes. It reaches the same readers and stops her copy from travelling." }
+            - { id: drop, text: "Say nothing more about it and hope that people soon forget what it said.", feedback: "Those who read it may still believe it." }
+            - { id: soften, text: "Send it again with a note that it might possibly be untrue.", feedback: "This spreads the claim a second time." }
+
+recall:
+  - { id: is-g12.u5.l20.r1, q: "What three things can you do after forwarding something harmful?", a: "Stop and delete your copy, tell those you sent it to that it was wrong, and ask them not to pass it on." }
+  - { id: is-g12.u5.l20.r2, q: "What does the report in Sahih al-Bukhari (number 6016) say about a neighbour?", a: "Prophet Muhammad said three times that a person does not believe: the one whose neighbour is not safe from their harm." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a forwarded item. Draw it in a box in the middle of a page. Around it, write everyone it touches, including people who are not in the chat. Under each, write one harm it could do and one step that would reduce it.

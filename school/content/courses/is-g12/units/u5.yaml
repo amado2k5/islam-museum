@@ -1,0 +1,234 @@
+id: is-g12.u5
+number: 5
+slug: unit-5
+title: Tools with a purpose
+question: Does the tool serve what you care about?
+intro: |
+  An hour that slipped away, a sharp reply, a free file from nowhere, a clip passed on. In this unit you set a purpose and a stop, choose whether to speak, name what is doubtful and whom to ask, and follow what you send to the people it reaches.
+lessons: [is-g12.u5.l17, is-g12.u5.l18, is-g12.u5.l19, is-g12.u5.l20]
+likely_error: "Thinking a message is harmless because you did not write it."
+repair: "Passing on is an act of your own. Ask who it reaches before you send it, and if you already have, stop, delete and say so."
+summary_points:
+  - "Set a purpose and a stop before you open a tool, and keep a plain record to learn from."
+  - "Say what is good or stay silent. Where something true is needed, say it straight and to the right people."
+  - "A report says there are doubtful matters between the clearly lawful and the clearly forbidden. Name the doubt and ask someone who knows."
+  - "What you forward can affect people you never see. Stop, delete and put right what you can."
+key_visual: is-g12-u5-before-you-act
+handout:
+  title: My use card
+  task: |
+    On a small card, write four questions in your own words: What am I here to do? When will I stop? Is anything doubtful, and who knows? Who will this reach? Try the card on a made-up pupil's evening and note which question changed what the pupil did.
+  needs: Paper and a pen.
+investigation:
+  id: is-g12.u5.inv
+  title: A use charter for a study group
+  minutes: 30
+  brief: "A fictional study group of six has one shared chat. Read their week and write a short charter they could keep: purpose, speaking, doubtful material and passing things on."
+  steps:
+    - id: week
+      title: Read the week
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            The group chat is for planning revision. On Monday, 140 messages arrived, mostly clips. On Tuesday, Sami posted a wrong page number and Zara answered, "Can you even read?" On Wednesday someone shared a "free textbook" file with no source. On Thursday, a photo of a stranger was forwarded with a joke. On Friday, two members missed the real revision plan among the noise.
+        - type: sort
+          id: week-sort
+          evidence: guided
+          prompt: Which idea would help most with each problem?
+          categories:
+            - { id: aim, label: Purpose and stop }
+            - { id: speak, label: Choosing how to speak }
+            - { id: doubt, label: Naming a doubt and asking }
+          items:
+            - { id: clips, text: Clips bury the plan, category: aim, feedback: "The chat has lost its purpose. A stated purpose says what belongs." }
+            - { id: jibe, text: A correction turns into a sharp remark, category: speak, feedback: "The page number needed fixing; the remark did not." }
+            - { id: file, text: A file of unknown origin is shared, category: doubt, feedback: "Nobody knows whether it may be shared or is safe." }
+          hint: "For each problem, ask what was missing at that moment."
+    - id: rules
+      title: Speak or wait
+      minutes: 8
+      blocks:
+        - type: choice
+          id: reply-rule
+          evidence: guided
+          prompt: "Which rule would best handle Tuesday's wrong page number?"
+          options:
+            - { id: fix, text: "Give the right page in the chat, with no remark about the writer.", correct: true, feedback: "Yes. Everyone who saw the error gets the fix, and nobody is shamed." }
+            - { id: private, text: "Tell only the writer and let the others discover it for themselves.", feedback: "The others have read the wrong number too." }
+            - { id: ban, text: "Forbid corrections so that no member can ever feel embarrassed.", feedback: "Mistakes would then spread uncorrected." }
+          unsure: "Who saw the mistake?"
+          hint: "Think about what the group needs and what it does not."
+    - id: unseen
+      title: The person who is not there
+      minutes: 5
+      blocks:
+        - type: choice
+          id: photo-step
+          evidence: guided
+          prompt: "Thursday's photo shows a stranger. What should the charter ask of a member who forwarded it?"
+          options:
+            - { id: undo, text: "Delete it, ask others to delete it, and do not send it on.", correct: true, feedback: "Yes. It limits where the stranger's picture can go." }
+            - { id: wait, text: "Wait to see whether anyone complains before doing anything.", feedback: "The stranger is not in the chat and may never know to complain." }
+            - { id: maker, text: "Nothing, since the member did not take the photo himself.", feedback: "Forwarding was his own act." }
+          unsure: "Who can speak for the stranger in this chat?"
+          hint: "Ask who bears the effect."
+    - id: charter
+      title: Write the charter
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked line
+          setup: "A rule that can be checked."
+          moves:
+            - { label: Weak, text: "Be good online." }
+            - { label: Better, text: "This chat is for the revision plan. Other things go elsewhere." }
+        - type: teachback
+          id: charter-report
+          prompt: "Write four short rules for the group: its purpose and stop, how to correct a mistake, what to do with a doubtful file, and what to do before and after forwarding."
+          model: |
+            This chat is for revision plans; we check it at 6 and leave when the plan is noted. Correct facts plainly in the chat, with no remarks about people; sharp words wait. We do not open or share a file we cannot account for; we ask a teacher or librarian. Before forwarding, ask who it shows or affects. If we have sent harm, we delete it, say so and ask others not to pass it on.
+          criteria:
+            - "Each rule says an action someone could check."
+            - "It names a person to ask about a doubtful file."
+            - "It covers people who are not in the chat."
+  product: "A charter of four checkable rules for the group's chat, written on one page."
+  self_check:
+    - "Each of my rules names something a member does, not only a wish."
+    - "My charter says what to do after a mistake, not only how to avoid one."
+    - "I protected the stranger who is not in the chat."
+  paper: "Copy the week's five events onto slips. Sort them under purpose, speech, doubt and passing on, then write one rule under each heading."
+checks:
+  a:
+    id: is-g12.u5.ca
+    title: Check A
+    items:
+      - id: is-g12.u5.ca.1
+        goal: is-g12.u5.o3
+        kind: recall
+        rationale: "Recall of the report in Bukhari 52, from lesson 19."
+        type: choice
+        prompt: "In the report in Sahih al-Bukhari (number 52), what lies between the clearly lawful and the clearly forbidden?"
+        options:
+          - { id: doubt, text: "Doubtful matters that many people do not know about.", correct: true, feedback: "Yes. The report says so." }
+          - { id: free, text: "Matters that each person may settle as they please.", feedback: "The report speaks of keeping away from them, not of choosing freely." }
+          - { id: none, text: "Nothing at all, since each thing is one or the other.", feedback: "The report names a middle group." }
+        unsure: "The report names three kinds of matter."
+        hint: "Recall what the report says of the middle."
+      - id: is-g12.u5.ca.2
+        goal: is-g12.u5.o1
+        kind: meaning
+        rationale: "Meaning of a stop point, from lesson 17."
+        type: choice
+        prompt: "What is a stop point, as used in this unit?"
+        options:
+          - { id: sign, text: "A sign, chosen beforehand, that tells you to finish.", correct: true, feedback: "Yes. Choosing it first is what makes it useful." }
+          - { id: tired, text: "The moment when you become too bored or tired to carry on.", feedback: "That is left to mood and is not chosen beforehand." }
+          - { id: ban, text: "A promise never to open that tool again in future.", feedback: "That ends use altogether; a stop point ends one visit." }
+        unsure: "Think of the step taken before the tool is opened."
+        hint: "Ask when it is decided."
+      - id: is-g12.u5.ca.3
+        goal: is-g12.u5.o2
+        kind: source
+        show: "h:bukhari-6018"
+        rationale: "Reading Bukhari 6018 for what it says, from lesson 18."
+        type: choice
+        prompt: "Which statement keeps to what this report says about speech?"
+        options:
+          - { id: good, text: "One who believes should say what is good or stay silent.", correct: true, feedback: "Yes. It links this to belief in Allah and the Last Day." }
+          - { id: always, text: "One who believes should stay silent whatever is at stake.", feedback: "It gives two courses, saying good or keeping silent." }
+          - { id: screen, text: "One who believes should not post messages in a group.", feedback: "The report names no group or screen. Applying it there is a later step." }
+        unsure: "How many courses does the report offer?"
+        hint: "Compare each statement with the words about speaking."
+      - id: is-g12.u5.ca.4
+        goal: is-g12.u5.o4
+        kind: apply
+        rationale: "Who a forwarded item affects, from lesson 20."
+        type: choice
+        prompt: "Bilal forwards a message that says a fictional bakery sells stale bread. He has not checked it. Who should he think of first?"
+        options:
+          - { id: named, text: "The bakery's owner and those who may now stay away.", correct: true, feedback: "Yes. They bear the effect if the claim is false." }
+          - { id: self, text: "Only himself, since his name appears on the forward.", feedback: "His standing matters less than the people the claim is about." }
+          - { id: group, text: "Only the chat members, who are the ones who read it.", feedback: "Readers count, but so does the business the claim is about." }
+        unsure: "Whose day could change because of this message?"
+        hint: "Look beyond the screen to whom the claim is about."
+      - id: is-g12.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: harm from passing on what one did not write."
+        type: choice
+        prompt: "Hana says, \"I only passed on the poster about the tutor. Someone else wrote it.\" The poster's claim is unsupported. What is fair?"
+        options:
+          - { id: own, text: "Her sending was her act; she can retract it to the same people.", correct: true, feedback: "Yes. It keeps the writer's part and hers apart and gives a next step." }
+          - { id: free, text: "She is clear, since neither the words nor the claim in them were hers.", feedback: "Not writing it does not undo choosing to send it." }
+          - { id: all, text: "She now answers for all that the writer has ever posted.", feedback: "That goes beyond what she did." }
+        unsure: "Which act in this story was Hana's?"
+        hint: "Separate writing from sending."
+  b:
+    id: is-g12.u5.cb
+    title: Check B
+    items:
+      - id: is-g12.u5.cb.1
+        goal: is-g12.u5.o2
+        kind: recall
+        rationale: "Recall of the four moves, from lesson 18."
+        type: choice
+        prompt: "Which list gives the four moves open to you before sending a message?"
+        options:
+          - { id: four, text: "Post to the group, reply privately, wait, or say nothing.", correct: true, feedback: "Yes. Each fits some cases." }
+          - { id: react, text: "Post at once, post again, forward it on, or report all of it.", feedback: "These are all ways of reacting at once; none pauses or keeps quiet." }
+          - { id: block, text: "Block the person, leave the group, argue, or give in.", feedback: "These are about quarrels, not the choice about one message." }
+        unsure: "Think of the sorting with four boxes."
+        hint: "Which list includes pausing?"
+      - id: is-g12.u5.cb.2
+        goal: is-g12.u5.o3
+        kind: meaning
+        rationale: "Meaning of doubtful, from lesson 19."
+        type: choice
+        prompt: "Which case is doubtful, rather than clearly fine or clearly wrong, on what is told?"
+        options:
+          - { id: unsure, text: "Recording a talk when no one has said whether that is allowed.", correct: true, feedback: "Yes. No one has settled it, so ask." }
+          - { id: fake, text: "Signing another pupil's name on a school form to save that pupil time.", feedback: "That passes oneself off as another. It is clear enough." }
+          - { id: fine, text: "Reading the handout that the teacher gave to the whole class.", feedback: "It was given for reading." }
+        unsure: "For which case is a needed fact missing?"
+        hint: "Ask which one the description leaves open."
+      - id: is-g12.u5.cb.3
+        goal: is-g12.u5.o1
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says, from lesson 17."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of.", correct: true, feedback: "Yes. It opens with this and names the hearing, sight and heart." }
+          - { id: hour, text: "Do not spend more than one hour looking at anything.", feedback: "The verse names no length of time." }
+          - { id: ears, text: "Only what you hear will be asked about, not what you see.", feedback: "The verse names the sight and the heart too." }
+        unsure: "Read the first sentence and then the list that follows."
+        hint: "Check each statement against the words shown."
+      - id: is-g12.u5.cb.4
+        goal: is-g12.u5.o4
+        kind: apply
+        rationale: "Putting a forwarded item right, from lesson 20."
+        type: order
+        prompt: "Sami sent his team a doctored photo of a fictional referee. Put his steps in a sensible order."
+        items:
+          - { id: del, text: Delete his own copy from the chat }
+          - { id: tell, text: Tell the team it was altered and ask them not to share it }
+          - { id: look, text: "Later, check whether it has travelled further and follow up" }
+        orders: [[del, tell, look]]
+        why: "Removing it stops new viewers at once; telling those who have it comes next; a later check shows whether the request worked."
+        hint: "Which step stops the spread soonest, and which can only come last?"
+      - id: is-g12.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "At a club, Yusuf reads aloud a note that mocks a member who is away. He did not write it. What is the best account of his part?"
+        options:
+          - { id: read, text: "Reading it out was his choice, and it spread the mockery.", correct: true, feedback: "Yes. It is the same as forwarding: passing on is an act." }
+          - { id: none, text: "He has no part, since the words came from another's hand.", feedback: "He chose to voice them to others." }
+          - { id: writer, text: "He is the writer now, since he is the one who spoke it.", feedback: "He did not write it. His act is passing it on." }
+        unsure: "What changed because Yusuf read it?"
+        hint: "Compare it with sending a message on."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,139 @@
+id: is-g12.u2.l6
+unit: is-g12.u2
+number: 6
+slug: the-wet-grain
+title: The side you do not show
+question: When is hiding a fault a kind of deception?
+outcome:
+  id: is-g12.u2.o2
+  can: judge when showing only the good side leads another person to believe something false
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: deceive, term: deceive, plain: "to lead someone to believe what is not so, by words, silence or arrangement" }
+  - { id: conceal, term: conceal, plain: "to keep something hidden from a person" }
+  - { id: material, term: material fault, plain: "a fault that could change what the other person decides" }
+sources: ["h:muslim-102", "q:2:42"]
+
+steps:
+  - id: open
+    title: The best photo
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Farah is selling a used desk lamp to another student. She photographs the side with no crack and writes, "Works well." The switch fails about half the time. Every word she has written is something she has seen happen.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Has she deceived the buyer if she says nothing more?
+        options:
+          - id: yes
+            text: Yes. The buyer is led to expect a lamp that switches on reliably.
+            correct: true
+            feedback: "Yes. A true phrase and a chosen angle can still build a false belief."
+          - id: words
+            text: No. She has not written a single word that is untrue about it.
+            feedback: "True words are not the whole test. Look at what the buyer will believe after reading them."
+          - id: ask
+            text: No. It is the buyer's task to ask about the switch before buying.
+            feedback: "Asking is wise. It does not undo a picture arranged to keep a fault out of sight."
+        unsure: "What does the buyer now believe about the switch?"
+        hint: "Look past the words to the belief they create."
+
+  - id: read
+    title: Put it where it can be seen
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:muslim-102"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih Muslim (number 102), narrated by Abu Hurayrah, says that Prophet Muhammad put his hand into a heap of food for sale and found it wet inside. He asked why the wet part had not been put on top where people could see it, and said that whoever deceives is not one of his people.
+        applies: |
+          The report concerns food for sale. Applying it to photographs, applications or a project's results is this lesson's step.
+      - type: source
+        ref: "q:2:42"
+        teach_heading: What the verse says
+        teach: |
+          This verse says not to mix truth with falsehood, and not to hide the truth knowingly.
+        applies: |
+          The lesson uses both halves: adding something false, and keeping back something true that you know.
+      - type: gloss
+        term: deceive
+      - type: gloss
+        term: conceal
+      - type: gloss
+        term: material
+      - type: text
+        text: |
+          Not every unsaid thing deceives. Choosing your best work for a portfolio is expected when everyone knows a portfolio shows your best. The lesson's test has two questions: *Could this fault change their decision?* and *Will my way of showing things make them think it is not there?*
+      - type: example
+        title: A worked example
+        setup: "Hamid reports on a plant experiment. Two of ten pots died when he forgot to water them."
+        moves:
+          - { label: Could it matter, text: "Yes. A reader judging the result needs all ten." }
+          - { label: Would silence mislead, text: "Yes. Showing eight pots suggests there were eight." }
+          - { label: His step, text: "Report all ten, and say what happened to the two." }
+
+  - id: try
+    title: Walk into the case
+    minutes: 4
+    blocks:
+      - type: case
+        id: case-lamp
+        evidence: guided
+        prompt: "Farah rethinks her advert. Choose what she does and see what follows."
+        branches:
+          - { id: say, label: "Write that the switch often fails, and show it.", outcome: "The buyer can decide with the facts, perhaps at a lower price or not at all. Nothing is hidden." }
+          - { id: vague, label: "Add \"used, sold as seen\" and no more.", outcome: "The buyer learns it is used, not that the switch fails. A general warning does not tell them about a fault she knows." }
+          - { id: later, label: "Mention the switch only if asked.", outcome: "A buyer who does not think to ask pays for a belief she knows is false." }
+
+  - id: repair
+    title: Honesty without cruelty to yourself
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Being open about a fault does not mean listing every flaw you have ever had. Private matters that do not bear on the other person's decision may stay private.
+      - type: safety
+        title: Before you meet a buyer or seller
+        text: |
+          If you buy or sell anything with a stranger, tell an adult you trust first. Never go alone to meet someone you only know online, and never send money or personal details under pressure.
+
+  - id: transfer
+    title: A new case
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Kwame's application lists a course he began but did not finish. Which line is honest?"
+        options:
+          - { id: began, text: "Studied part of it; not completed.", correct: true, feedback: "Yes. It credits what he did and does not let the reader think he finished." }
+          - { id: name, text: "Course: first aid, the last academic year.", feedback: "A reader is likely to take this as completed." }
+          - { id: skill, text: "Trained in all the skills of the first aid course.", feedback: "This says more than he has: he did not finish." }
+        reason:
+          prompt: Why is leaving out "not completed" a problem here?
+          options:
+            - { id: decide, text: "It may sway the choice, and a reader would assume he finished.", correct: true, feedback: "Yes. Both of the lesson's questions are answered with a yes." }
+            - { id: every, text: "An honest application has to report every unfinished thing in a life.", feedback: "Only what bears on this decision, and would mislead by silence." }
+            - { id: caught, text: "The reader may find out, and that would look very bad for him.", feedback: "It would still mislead even if nobody ever found out." }
+        unsure: "What would a reader assume from the bare course name?"
+        hint: "Ask what the reader would believe, and whether it matters to them."
+        retry:
+          prompt: "Another one. Lucia shares three sketches from a folder of thirty, asked to show her best three. Has she deceived?"
+          options:
+            - { id: no, text: "No. Everyone knows these were picked as her best three.", correct: true, feedback: "Yes. The selection is open, so it creates no false belief." }
+            - { id: yes, text: "Yes. Any choosing of good work hides the weaker work.", feedback: "Choosing is not deceiving when the other person knows it was a choice." }
+            - { id: show, text: "Yes, unless she says how many sketches went wrong.", feedback: "That was not asked, and nothing false is suggested." }
+
+recall:
+  - { id: is-g12.u2.l6.r1, q: "What two questions does the lesson use to test a silence?", a: "Could this fault change their decision, and will my way of showing things make them think it is not there?" }
+  - { id: is-g12.u2.l6.r2, q: "What does the report in Sahih Muslim (number 102) say Prophet Muhammad found, and asked?", a: "He found a heap of food for sale wet inside, and asked why the wet part had not been put on top where people could see it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent an advert, an application line and a project result, each showing only the good side. For each, write what the other person would believe, whether it matters to their decision, and one honest rewrite.

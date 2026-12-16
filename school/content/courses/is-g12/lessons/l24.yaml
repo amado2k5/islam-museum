@@ -1,0 +1,131 @@
+id: is-g12.u6.l24
+unit: is-g12.u6
+number: 24
+slug: two-careful-answers
+title: Two careful answers
+question: Why can two qualified people answer differently?
+outcome:
+  id: is-g12.u6.o4
+  can: set out both reasons behind two qualified answers fairly without choosing a winner
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: strive, term: strive, plain: "work hard and honestly to reach the right answer" }
+  - { id: fair, term: fair summary, plain: "a statement of a view that its holder would accept as theirs" }
+sources: ["h:bukhari-7352", "q:39:17-18"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two experienced teachers are asked how to learn a long passage. One says to understand its meaning before memorising. The other says to memorise short parts first, then study the meaning. Yusuf concludes that one of them cannot know their job.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is a better first thought than Yusuf's?
+        options:
+          - { id: why, text: "Find out each one's reason before judging either of them.", correct: true, feedback: "Yes. A difference is a question to look into." }
+          - { id: newer, text: "Believe whichever of the two spoke to him most recently.", feedback: "The order of speaking says nothing about the reasons." }
+          - { id: both, text: "Assume both are right about everything and stop thinking.", feedback: "Being qualified does not make every answer right, and the reasons still matter." }
+        unsure: "What would you need to hear before you could compare the two?"
+        hint: "Ask what you do not yet know about either answer."
+
+  - id: read
+    title: Read the sources
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-7352"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 7352), narrated by Amr ibn al-As, says that when a judge strives to reach a ruling and is right, he has two rewards, and when he strives and is mistaken, he has one.
+        applies: |
+          The report is about a judge. It shows that someone who strives may still be mistaken. Using it to think about other qualified people who differ is our step. It does not say that both answers are correct, or that anyone may answer without the training.
+      - type: gloss
+        term: strive
+      - type: source
+        ref: "q:39:17-18"
+        teach_heading: What the verses say
+        teach: |
+          These verses speak of those who turned away from false gods and turned to Allah, and give good news to His servants who hear advice and follow the best of it.
+        applies: |
+          Our step: listen to the whole of a view before weighing it. Following the best is not the same as picking the most pleasing.
+      - type: gloss
+        term: fair
+      - type: figure
+        asset: is-g12-u6-two-reasons
+      - type: example
+        title: A worked example
+        setup: "The two teachers give their reasons."
+        moves:
+          - { label: Teacher one, text: "Meaning first, because what is understood is easier to hold." }
+          - { label: Teacher two, text: "Memory first, because known words can be thought about anywhere." }
+          - { label: Check, text: "Would each accept this wording? Ask them." }
+
+  - id: try
+    title: Where do they differ?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: why-differ
+        evidence: guided
+        prompt: "Two gardeners answer differently about watering a new plant. Sort each pair of statements by the likely source of the difference."
+        categories:
+          - { id: facts, label: They heard different facts }
+          - { id: weigh, label: They weigh the same facts differently }
+        items:
+          - { id: pot, text: "One was told it is in a pot; the other thought it was in the ground.", category: facts, feedback: "The situation in each mind was different." }
+          - { id: risk, text: "Both know it is windy; one fears dry soil more, the other soaked roots.", category: weigh, feedback: "Same facts, different weight on two risks." }
+          - { id: sun, text: "Only one heard that the plant stands in full sun.", category: facts, feedback: "One had a fact the other did not." }
+          - { id: aim, text: "Both know the plant; one puts saving water first, the other fast growth.", category: weigh, feedback: "They agree on facts and differ on what matters most." }
+        hint: "Ask whether the two have the same picture of the case."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "I will describe the view I dislike in its weakest form." That is not a comparison. State the strongest reason on each side, say where they agree, and say plainly what you still do not know. For a religious question where scholars differ, this lesson gives no verdict: take your own case to a qualified scholar.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Two librarians disagree: one would sort a shelf by subject, one by author. Which summary is fair to both?"
+        options:
+          - { id: even, text: "One wants related books together; one wants a known writer found fast.", correct: true, feedback: "Yes. Each reason is stated at its strength, with no winner." }
+          - { id: tilt, text: "One wants related books together; one just likes the old habit.", feedback: "The second view has been made to look empty." }
+          - { id: none, text: "They disagree about the shelf, so neither has thought about it much.", feedback: "Disagreement does not show a lack of thought." }
+          - { id: win, text: "The subject plan is plainly better, though the other person means well.", feedback: "This picks a winner and gives no reason for the other view." }
+        reason:
+          prompt: What is the test of a fair summary?
+          options:
+            - { id: accept, text: "Each holder would accept the wording of their own view.", correct: true, feedback: "Yes. If they would object, rewrite it." }
+            - { id: length, text: "Each view is given exactly the same number of words.", feedback: "Equal length can still distort one side." }
+            - { id: liked, text: "Both holders would like the person who wrote the summary.", feedback: "Being liked is not the test. Accuracy is." }
+        unsure: "Imagine each librarian reading your sentence."
+        hint: "Read each summary as the person it describes."
+        retry:
+          prompt: "Another one. Two cooks differ: one salts beans early, one late. Each believes the beans turn out better that way. Which reply is fair?"
+          options:
+            - { id: reasons, text: "Ask each what they have seen happen, and set both reasons side by side.", correct: true, feedback: "Yes. It gets the reasons and judges nobody first." }
+            - { id: old, text: "Take the older cook's word on it and drop the other view altogether, without asking why.", feedback: "Age alone does not give the reason, and the other view is lost." }
+            - { id: half, text: "Say the truth must lie halfway, so salt them at the middle.", feedback: "A midpoint is a third answer that neither has given a reason for." }
+
+recall:
+  - { id: is-g12.u6.l24.r1, q: "What does the report in Sahih al-Bukhari (number 7352) say about a judge who strives?", a: "If he is right he has two rewards; if he is mistaken he has one." }
+  - { id: is-g12.u6.l24.r2, q: "Name two sources of difference between qualified answers.", a: "They may have different facts in mind, or weigh the same facts differently." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent two careful people who disagree about a small practical matter. Write each view with its best reason in two sentences, so that its holder would sign it. Add one line on where they agree and one on what would help to decide. Do not name a winner.

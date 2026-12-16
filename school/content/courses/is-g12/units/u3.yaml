@@ -1,0 +1,246 @@
+id: is-g12.u3
+number: 3
+slug: unit-3
+title: Care for the earth
+question: "What is owed to the living world?"
+intro: |
+  Half full food bins, a thirsty dog, an alarming message about a lake and a plan too big to keep. In this unit you retell what two passages and three reports say, keep your own steps in view, weigh claims about harm and design a small change you can check.
+lessons: [is-g12.u3.l9, is-g12.u3.l10, is-g12.u3.l11, is-g12.u3.l12]
+likely_error: "Thinking a verse gives a scientific fact about pollution or settles what a town or building should do."
+repair: "Say what the verse says. Then say what evidence and whose expertise a practical question also needs, and mark your own step as yours."
+summary_points:
+  - "Qur'an 55:7-9 speaks of keeping the measure, and 7:31 of eating and drinking without being prodigal. Applying them to the environment is your own step."
+  - "The report in Sahih al-Bukhari 2363 speaks of reward for every living creature. A kind act toward an animal should also be safe."
+  - "A motive to care is not evidence about a cause. Trace a claim to its origin."
+  - "A small change needs a count before, one change, the same count after and a stated limit."
+key_visual: is-g12-u3-three-layers
+handout:
+  title: Three layers and one change
+  task: |
+    Choose a made-up household or club. Write what a verse says, your step from it, and what you still need to find out. Then plan one small change: the count before, the change, the count after, and what the count cannot show.
+  needs: Paper and a pen.
+investigation:
+  id: is-g12.u3.inv
+  title: A week of water and waste
+  minutes: 30
+  brief: "A fictional household kept a one-week record. Read it, separate what it shows from what it does not, choose one change and state its limit."
+  steps:
+    - id: record
+      title: Read the record
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            A household of four adults records one week. Portions of cooked food thrown away: Monday 3, Tuesday 1, Wednesday 4, Thursday 0, Friday 2, Saturday 6, Sunday 2. Saturday had two guests. A kitchen tap drips into a jug: half a jug in one hour, measured once, on Sunday.
+        - type: sort
+          id: record-sort
+          evidence: guided
+          prompt: "Which statements does the record show, and which go beyond it?"
+          categories:
+            - { id: shows, label: The record shows it }
+            - { id: beyond, label: Goes beyond the record }
+          items:
+            - { id: sat, text: More portions were thrown away on Saturday than on any other day., category: shows, feedback: "Six is the highest number." }
+            - { id: guests, text: The guests caused all the Saturday waste., category: beyond, feedback: "Guests were there, but the record does not show why food was left." }
+            - { id: drip, text: The tap dripped half a jug in the hour that was measured., category: shows, feedback: "That is what was measured." }
+            - { id: year, text: The tap wastes the same amount every hour all year., category: beyond, feedback: "One hour cannot show a year." }
+          hint: "Ask whether someone counted it or you worked it out."
+    - id: verses
+      title: Keep the layers apart
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "q:7:31"
+          teach: |
+            This verse tells the children of Adam to eat and drink but not be prodigal, for Allah does not love the prodigals.
+          applies: |
+            It speaks of eating and drinking. Using it about the household's thrown-away food is a step close to the text. A dripping tap is a little further.
+        - type: choice
+          id: claim
+          evidence: guided
+          prompt: "Which sentence about the household is honest?"
+          options:
+            - { id: layered, text: "Qur'an 7:31 warns against excess, and we choose to apply that to our leftovers.", correct: true, feedback: "Yes. It keeps the verse and the household's choice apart." }
+            - { id: proof, text: "Qur'an 7:31 shows that our Saturday waste came from cooking far too much for our guests.", feedback: "The verse says nothing about this Saturday." }
+            - { id: rule, text: "Qur'an 7:31 orders every household to count its food for one week.", feedback: "The verse gives no counting rule." }
+          unsure: "Which part is the verse, and which is the household?"
+          hint: "Check what each sentence claims is in the verse."
+    - id: change
+      title: Choose one change
+      minutes: 14
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A different household wants to use less hot water."
+          moves:
+            - { label: Before, text: "Time each shower for a week." }
+            - { label: Change, text: "Set a timer for a shorter shower." }
+            - { label: After, text: "Time each shower for another week." }
+            - { label: Limit, text: "Colder weather or visitors could change the result." }
+        - type: teachback
+          id: change-report
+          prompt: "Write the household's plan. Choose one change for food or water. Give the count before, the change, how you will count again, one thing the record cannot show, and who you would ask about a repair or a health worry."
+          model: |
+            Change: plan evening meals on Sunday. Before: the week's 18 portions. After: count portions in the same way for another week. Limit: guests and holidays can change the count, and two weeks cannot show a lasting habit. For the tap, ask whoever looks after the building.
+          criteria:
+            - "There is a count before and the same count after."
+            - "It names one change and one limit."
+            - "It does not say that a verse or one hour proves a cause."
+        - type: choice
+          id: check-plan
+          evidence: independent
+          prompt: "Next week the household throws away 9 portions, with no guests. What can they honestly say?"
+          options:
+            - { id: fall, text: "The count fell from 18 to 9; fewer guests may be part of why.", correct: true, feedback: "Yes. It reports the numbers and names another possible reason." }
+            - { id: proven, text: "Our meal plan has been proved to halve waste in any household.", feedback: "Two weeks in one home cannot show that." }
+            - { id: none, text: "The plan did nothing, since guests explain the whole difference.", feedback: "The record does not show that guests explain all of it." }
+          unsure: "What changed besides the meal plan?"
+          hint: "Compare the two weeks for anything else that differed."
+          retry:
+            prompt: "Another one. A second jug test after the tap is mended shows no drips in an hour. What can they say?"
+            options:
+              - { id: hour, text: "No drips were seen in the hour tested after the repair.", correct: true, feedback: "Yes. It states what was tested." }
+              - { id: forever, text: "The tap is now certain never to drip again in this house.", feedback: "One hour cannot show never." }
+              - { id: fine, text: "Water use in the whole house has now been solved.", feedback: "Only one tap was tested." }
+  product: "A one-page record with what was seen, one change, the count after and one limit."
+  self_check:
+    - "I kept what the record shows apart from what I guessed."
+    - "My plan changes one thing and counts it the same way."
+    - "I stated a limit and did not treat a verse as a measurement."
+  paper: "Copy the seven days onto paper. Total them, draw a box for one change and write the limit under it."
+checks:
+  a:
+    id: is-g12.u3.ca
+    title: Check A
+    items:
+      - id: is-g12.u3.ca.1
+        goal: is-g12.u3.o2
+        kind: recall
+        rationale: "Recall of the report of the thirsty dog, from lesson 10."
+        type: choice
+        prompt: "In the report in Sahih al-Bukhari (number 2363), what did Prophet Muhammad say when asked about caring for animals?"
+        options:
+          - { id: every, text: "There is a reward for every living creature.", correct: true, feedback: "Yes. This answers the question about animals." }
+          - { id: thirst, text: "There is a reward only for giving water to dogs.", feedback: "The reply speaks of every living creature." }
+          - { id: owned, text: "There is a reward for care of animals you own.", feedback: "No ownership is named." }
+        unsure: "Think about how wide the reply was."
+        hint: "Ask which creatures the reply covers."
+      - id: is-g12.u3.ca.2
+        goal: is-g12.u3.o3
+        kind: meaning
+        rationale: "Meaning of tracing a claim to its origin, from lesson 11."
+        type: choice
+        prompt: "What does it mean to trace a claim to its origin?"
+        options:
+          - { id: first, text: "Finding who or what it first came from.", correct: true, feedback: "Yes. Then you can ask what they saw or tested." }
+          - { id: count, text: "Counting how often it has been shared.", feedback: "Shares show spread, not where it began." }
+          - { id: agree, text: "Checking whether it agrees with your values.", feedback: "Agreement does not show where a claim came from." }
+        unsure: "Think of the unsigned message about the lake."
+        hint: "Ask where a claim starts, not where it goes."
+      - id: is-g12.u3.ca.3
+        goal: is-g12.u3.o1
+        kind: source
+        show: "q:55:7-9"
+        rationale: "Reading 55:7-9 for what it says, from lesson 9."
+        type: choice
+        prompt: "Which statement keeps to what these verses say?"
+        options:
+          - { id: keep, text: "The measure is set so that people do not exceed it or fall short of it.", correct: true, feedback: "Yes. Both exceeding and falling short are named." }
+          - { id: air, text: "The measure means a set limit on how much smoke may be allowed to enter the air.", feedback: "Smoke and air are not named. That would be a step." }
+          - { id: more, text: "People may go beyond the measure when they later put things right.", feedback: "The verses give no such permission." }
+        unsure: "Read all three verses before choosing."
+        hint: "Point to the words that support each statement."
+      - id: is-g12.u3.ca.4
+        goal: is-g12.u3.o4
+        kind: apply
+        rationale: "Designing a checkable change, from lesson 12."
+        type: choice
+        prompt: "Lin wants to know whether carrying a bag cuts the plastic bags she brings home. Which plan lets her see?"
+        options:
+          - { id: tally, text: "Count bags for two weeks, carry a bag, count two weeks again.", correct: true, feedback: "Yes. Before, one change, after, counted the same way." }
+          - { id: feel, text: "Carry a bag from now on and trust that far fewer bags will come home.", feedback: "Nothing is counted, so nothing can be compared." }
+          - { id: after, text: "Carry a bag and count bags only after the change is made.", feedback: "Without a count before, there is nothing to compare." }
+        unsure: "Which plan gives two numbers?"
+        hint: "Ask what she would compare the later count with."
+      - id: is-g12.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: a verse treated as a scientific fact or a policy."
+        type: choice
+        prompt: "A speaker says, \"Qur'an 30:41 proves that this town must ban all cars.\" What is the best reply?"
+        options:
+          - { id: split, text: "The verse gives a reason to care; a ban also needs evidence and expert judgement.", correct: true, feedback: "Yes. It honours the reason and asks what a practical decision needs." }
+          - { id: agree, text: "It does, since cars are made by people's hands and the harm they cause appears on land.", feedback: "The verse names no cars and no policy." }
+          - { id: drop, text: "The verse has nothing to do with how people live, so drop the matter.", feedback: "It speaks of what people's hands have done, which can move someone to care." }
+        unsure: "What does the verse name, and what does a ban need?"
+        hint: "Separate the reason from the decision."
+  b:
+    id: is-g12.u3.cb
+    title: Check B
+    items:
+      - id: is-g12.u3.cb.1
+        goal: is-g12.u3.o1
+        kind: recall
+        rationale: "Recall of 7:31, from lesson 9."
+        type: choice
+        prompt: "What does Qur'an 7:31 say about eating and drinking?"
+        options:
+          - { id: notpro, text: "Eat and drink, but do not be prodigal.", correct: true, feedback: "Yes. The verse adds that Allah does not love the prodigals." }
+          - { id: little, text: "Eat and drink as little as you possibly can.", feedback: "The verse tells people to eat and drink, not to go without." }
+          - { id: share, text: "Eat and drink only after others have had some.", feedback: "Sharing order is not in this verse." }
+        unsure: "Recall the word for wasteful use."
+        hint: "Ask what the verse allows and what it warns against."
+      - id: is-g12.u3.cb.2
+        goal: is-g12.u3.o4
+        kind: meaning
+        rationale: "Meaning of a baseline, from lesson 12."
+        type: choice
+        prompt: "What is a baseline?"
+        options:
+          - { id: before, text: "The count taken before a change, for comparison.", correct: true, feedback: "Yes. Without it you cannot tell what changed." }
+          - { id: goal, text: "The number that you hope to reach by the very end.", feedback: "That is a target, not a starting count." }
+          - { id: limit, text: "Something your plan is not able to show.", feedback: "That is a limit." }
+        unsure: "When is it taken?"
+        hint: "Ask at what point in the plan you would count."
+      - id: is-g12.u3.cb.3
+        goal: is-g12.u3.o2
+        kind: source
+        show: "q:6:38"
+        rationale: "Reading 6:38 for what it says, from lesson 10."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: peoples, text: "Animals and flying creatures are peoples like you, and will be gathered.", correct: true, feedback: "Yes. It says both." }
+          - { id: feed, text: "Every person must give food to each stray animal that they happen to see anywhere.", feedback: "The verse gives no rule about feeding." }
+          - { id: equal, text: "An animal's needs must always come ahead of any person's needs.", feedback: "The verse does not rank needs." }
+        unsure: "What does the verse call them?"
+        hint: "Look for a rule that is not there."
+      - id: is-g12.u3.cb.4
+        goal: is-g12.u3.o3
+        kind: apply
+        rationale: "Sorting motive from evidence in a new case, from lesson 11."
+        type: sort
+        prompt: "A group is worried that a path is killing wild flowers. Sort what they have."
+        categories:
+          - { id: motive, label: Reason to care }
+          - { id: evidence, label: Evidence on the cause }
+        items:
+          - { id: belief, text: "A member's wish to look after what Allah made.", category: motive, feedback: "It explains why they care." }
+          - { id: count, text: "A count of flowers beside the path and away from it.", category: evidence, feedback: "It compares places and bears on the cause, though it cannot settle it alone." }
+          - { id: love, text: "Their love of walking among the flowers.", category: motive, feedback: "This is why it matters to them." }
+          - { id: photos, text: "Dated photos of the same spot before and after the path opened.", category: evidence, feedback: "They show a change over time." }
+        hint: "Did someone observe or count something about the path?"
+      - id: is-g12.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, in a new setting with a shared garden."
+        type: choice
+        prompt: "A garden committee argues about a spray. One member says a verse on corruption settles it. What should the group do next?"
+        options:
+          - { id: ask, text: "Say why they care, then ask someone who knows sprays and read the evidence.", correct: true, feedback: "Yes. The motive stays, and the practical question gets the knowledge it needs." }
+          - { id: vote, text: "Treat the verse as settling the whole matter and ban every kind of spray at once.", feedback: "The verse names no spray. The decision needs more." }
+          - { id: none, text: "Keep faith out of the garden and decide by what is cheapest to buy.", feedback: "Cost is one matter. Neither faith nor safety is answered by dropping them." }
+        unsure: "Which questions can a verse answer, and which need tests?"
+        hint: "Think about who knows how a spray behaves."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

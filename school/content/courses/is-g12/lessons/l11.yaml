@@ -1,0 +1,153 @@
+id: is-g12.u3.l11
+unit: is-g12.u3
+number: 11
+slug: the-post-about-the-lake
+title: The post about the lake
+question: "How do you weigh a claim about the environment?"
+outcome:
+  id: is-g12.u3.o3
+  can: "trace a claim to its origin and keep a religious reason for caring apart from scientific evidence about a cause"
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: origin, term: origin, plain: "the first place or person a claim came from" }
+  - { id: evidence, term: evidence, plain: "what was seen, counted or tested that bears on a claim" }
+  - { id: motive, term: motive, plain: "the reason that moves someone to care or to act" }
+sources: ["q:30:41", "q:49:6"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A message reaches Priyan, 18: "Fish are dying in Reed Lake because of the new laundry. Qur'an 30:41 proves it. Share now." It has a photo of dead fish. It names no writer and gives no date.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can the verse, by itself, tell Priyan about this lake?
+        options:
+          - id: not
+            text: Nothing about which lake, or what caused these deaths.
+            correct: true
+            feedback: "Right. A verse can move a person to care. It does not identify this cause."
+          - id: proves
+            text: That the laundry did it, since people's hands are behind harm.
+            feedback: "The verse names no laundry and no lake. The link needs evidence."
+          - id: false
+            text: That the message is false, since a verse was misused in it.
+            feedback: "A bad argument does not show that the claim is false. It still needs checking."
+        unsure: "Would the verse read differently if the lake were clean?"
+        hint: "Ask what the verse names."
+
+  - id: read
+    title: Read the verses
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:30:41"
+        teach_heading: What the verse says
+        teach: |
+          This verse says that corruption appears on land and sea because of what people's hands have done, so that Allah may make them taste part of what they have done, in order that they may return.
+        applies: |
+          It can give a reader a motive to ask what our hands are doing. It does not name a lake, a substance or a cause, so it is not evidence for any one claim.
+      - type: source
+        ref: "q:49:6"
+        teach_heading: What this verse says
+        teach: |
+          This verse tells believers that if an evil-doer brings them news, they should check it, so that they do not harm people in ignorance and then regret what they did.
+        applies: |
+          The verse speaks of news from an evil-doer. This lesson takes a further step: check any claim of harm before you pass it on. That step says nothing about the character of whoever sent Priyan the message.
+      - type: gloss
+        term: origin
+      - type: gloss
+        term: evidence
+      - type: gloss
+        term: motive
+      - type: example
+        title: A worked example
+        setup: "Priyan traces the message before doing anything else."
+        moves:
+          - { label: Who said it first, text: "He asks the sender where it came from and finds an unsigned page." }
+          - { label: The photo, text: "Nothing shows where or when it was taken." }
+          - { label: What he can say, text: "I have seen a claim about Reed Lake. I cannot confirm it." }
+      - type: safety
+        title: Before you post or ask
+        text: |
+          Do not accuse a named person or business on the strength of a forwarded message. Do not arrange to meet a stranger from the internet to check a story, and do not go into water to look. A concern about pollution can be taken to the public body that handles it, with a trusted adult.
+
+  - id: try
+    title: Sort what you have
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-claim
+        evidence: guided
+        prompt: "Priyan collects four things. Which give a reason to care, which are evidence about the cause, and which are neither?"
+        categories:
+          - { id: motive, label: Reason to care }
+          - { id: evidence, label: Evidence on the cause }
+          - { id: neither, label: Neither }
+        items:
+          - { id: verse, text: "Qur'an 30:41 on what people's hands have done.", category: motive, feedback: "It may move him to care. It does not test this lake." }
+          - { id: test, text: "A dated water test from the lake, with the name of who ran it.", category: evidence, feedback: "It was measured, and it can be checked." }
+          - { id: shares, text: "The message has been forwarded many times.", category: neither, feedback: "Many copies can come from one unchecked start." }
+          - { id: record, text: "A dated record of what the laundry's drain released.", category: evidence, feedback: "It bears on whether the laundry is involved. Someone who knows the subject must read it." }
+        hint: "Ask: did anyone see, count or test something about this cause?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The likely mistake is to think that a verse gives a scientific fact about pollution or settles what a town should do. The strongest reply to Priyan's care might be: "You have no proof, so drop it." That goes too far as well. Lack of proof is a reason to find out, not proof of no harm. Keep two sentences apart: why it matters to me, and what has been shown.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A post says: \"Believers must care, so it is certain that the new road killed our bees.\" What is the fairest reply?"
+        options:
+          - id: split
+            text: "Care is a good motive. What caused the bee losses still needs to be shown."
+            correct: true
+            feedback: "Yes. It accepts the concern and asks for evidence about the cause."
+          - id: agree
+            text: "Agreed. A sincere reason for caring makes the cause of the losses clear enough."
+            feedback: "Sincerity tells us why someone asks, not what killed the bees."
+          - id: mock
+            text: "This mixes faith with science, so the whole concern should be ignored."
+            feedback: "A weak argument can sit on a real problem. Check the problem."
+        reason:
+          prompt: Why is that reply fair?
+          options:
+            - { id: kinds, text: "A reason to care and proof of a cause are different kinds of thing.", correct: true, feedback: "Yes. Each needs its own support." }
+            - { id: calm, text: "A calm and polite tone is the surest way to make any claim become accurate.", feedback: "Tone helps talk, but it does not change what is known." }
+            - { id: never, text: "Roads can never harm bees, so the post must be mistaken.", feedback: "Nothing here shows that. The question is open." }
+        unsure: "Split the post into a reason and a claim about a cause."
+        hint: "Ask what has been shown and what is only felt."
+        retry:
+          prompt: "Another one. A friend sends an unsigned note that tap water in your area is unsafe. What is a good first step?"
+          options:
+            - { id: check, text: "Look for a notice from whoever supplies the water before passing it on.", correct: true, feedback: "Yes. Go to a source that is responsible for the fact. For a health worry, ask a qualified person." }
+            - { id: forward, text: "Forward it to everyone you know at once, in case it turns out to be true.", feedback: "An unchecked warning can harm people too." }
+            - { id: taste, text: "Taste a glass of the water and report to friends how it seems.", feedback: "Taste cannot show safety, and it may put you at risk." }
+
+recall:
+  - { id: is-g12.u3.l11.r1, q: "What does Qur'an 49:6 tell believers to do when an evil-doer brings news, and why?", a: "Check it, so that they do not harm people in ignorance and then regret it." }
+  - { id: is-g12.u3.l11.r2, q: "Why is Qur'an 30:41 not evidence that a particular factory harmed a particular lake?", a: "It names no factory or lake. It can give a motive to care, while the cause needs its own evidence." }
+
+explore:
+  - title: An assistant's summary
+    text: "Suppose an AI assistant told you that a study shows the laundry poisoned the lake. Write what you would need before using that sentence: the title, who wrote it, the year and the page, and a look at the study itself. If you cannot find it, leave it out."
+
+paper:
+  title: Without a screen
+  text: |
+    Write a made-up warning about a park. Under it write: who said it first, when, what was seen or tested, and what you can honestly say now. Then write one reason for caring on a separate line.

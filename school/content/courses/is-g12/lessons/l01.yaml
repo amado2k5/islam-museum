@@ -1,0 +1,148 @@
+id: is-g12.u1.l1
+unit: is-g12.u1
+number: 1
+slug: four-kinds-of-question
+title: Four kinds of question
+question: What kind of question is this?
+outcome:
+  id: is-g12.u1.o1
+  can: tell apart a question of fact, of source, of ruling and of personal choice, and name who can answer each
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: fact, term: question of fact, plain: "a question about what is so, settled by checking evidence or by someone who knows the field" }
+  - { id: source, term: question of source, plain: "a question about what a particular text says and where it says it" }
+  - { id: ruling, term: ruling, plain: "a qualified scholar's answer about what someone may or should do in Islam" }
+sources: ["q:16:43", "q:17:36"]
+
+steps:
+  - id: open
+    title: One evening, four questions
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Idris is writing about fasting for a study group. In one evening he asks four things. How many days are in a Ramadan month? What does a verse he has been told about actually say? May his cousin, who is ill, miss a fast? Should Idris himself write about fasting or about charity?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Can one person or one search answer all four well?
+        options:
+          - id: no
+            text: No. They need different kinds of answer from different places.
+            correct: true
+            feedback: "Yes. A calendar matter, a text, a ruling about a real person and his own choice are not settled the same way."
+          - id: scholar
+            text: Yes. A good scholar can settle every one of them for him.
+            feedback: "A scholar can help with much of it. But which topic Idris picks is his to decide, and a count of days can be checked directly."
+          - id: search
+            text: Yes. A careful search online will settle each of the four.
+            feedback: "A search can find pages. It cannot weigh a sick person's situation, and it cannot make Idris's choice."
+        unsure: "Take the cousin's question and the choice of topic. Would you ask the same person?"
+        hint: "For each question, ask what would settle it."
+
+  - id: read
+    title: Two verses, four kinds
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:16:43"
+        teach_heading: What the verse says
+        teach: |
+          This verse tells Prophet Muhammad that the messengers sent before him were men whom God inspired. It then says: if you do not know, ask the followers of the Remembrance.
+        applies: |
+          The verse speaks about earlier messengers. This lesson takes one further step of its own: when you do not know, go to someone who does.
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What the verse says
+        teach: |
+          This verse says not to follow what you have no knowledge of. Hearing, sight and heart will each be asked about.
+        applies: |
+          It does not list kinds of question. The lesson uses it as a reason to notice what you do not yet know before you repeat an answer.
+      - type: gloss
+        term: fact
+      - type: gloss
+        term: source
+      - type: gloss
+        term: ruling
+      - type: text
+        text: |
+          The fourth kind is a *personal choice*: something that is yours to decide, such as your topic. Others can advise; you choose.
+
+          One sentence can hide two kinds. "What does the verse say, and does it apply to me?" holds a source question and then a possible ruling. Split it before you answer.
+      - type: figure
+        asset: is-g12-u1-four-questions
+      - type: example
+        title: A worked example
+        setup: "Salma asks, \"Does my library close early on Fridays, and should I study there?\""
+        moves:
+          - { label: Part one, text: "Opening hours are a fact. Check the library's notice or ask its staff." }
+          - { label: Part two, text: "Where she studies is her own choice, informed by the hours." }
+          - { label: What she avoids, text: "Choosing first and then assuming the hours fit." }
+
+  - id: try
+    title: Sort the questions
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-kinds
+        evidence: guided
+        prompt: "Sort these questions by the kind of answer they need."
+        categories:
+          - { id: fact, label: Fact }
+          - { id: source, label: Source }
+          - { id: ruling, label: Ruling }
+          - { id: choice, label: Personal choice }
+        items:
+          - { id: bus, text: "What time does the last bus leave?", category: fact, feedback: "It is so or not so; a timetable settles it." }
+          - { id: says, text: "What does verse 17:36 say about knowledge?", category: source, feedback: "It asks what a text says, so read the text." }
+          - { id: debt, text: "I owe a friend and want to give to charity. In Islam, which should I do first?", category: ruling, feedback: "It asks what a real person should do in Islam. That goes to a qualified scholar." }
+          - { id: club, text: "Shall I join the chess club or the reading club?", category: choice, feedback: "Advice may help, but the decision is the asker's." }
+          - { id: report, text: "Which collection is this report said to be in?", category: source, feedback: "It asks where a text is, so trace the reference." }
+        hint: "Ask: would a check, a text, a scholar or my own decision settle it?"
+
+  - id: repair
+    title: A tempting mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Finding a verse or a report does not by itself answer a ruling question. A text must be understood, and a real situation has facts. For a question about your own life in Islam, ask a qualified scholar. For health, safety, money or law, ask a qualified person in that field.
+
+  - id: transfer
+    title: A new setting
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Kemal asks a study group, \"My night shifts have started. May I change when I pray?\" What kind of answer does he need first?"
+        options:
+          - { id: ruling, text: "A ruling: take it, with the facts, to a qualified scholar.", correct: true, feedback: "Yes. It asks what he may do in his own situation, so it needs someone qualified who hears the facts." }
+          - { id: fact, text: "A fact: look up his shift hours and the answer follows.", feedback: "His hours are facts the scholar will need, but they do not by themselves say what he may do." }
+          - { id: choice, text: "A choice: it is his own life, so he simply decides.", feedback: "Much in his life is his to choose. This question asks what is permitted to him, which is a different thing." }
+          - { id: group, text: "A vote: ask what most of the study group would do.", feedback: "Friends can support him, but a count of opinions does not make a qualified answer." }
+        reason:
+          prompt: Why not answer from a verse he finds himself?
+          options:
+            - { id: facts, text: "Applying a text to his case takes knowledge and his facts.", correct: true, feedback: "Yes. The text matters, and so does who can apply it to a real situation." }
+            - { id: hidden, text: "Verses are not meant to be read by people who are not scholars.", feedback: "Nothing here says that. Reading is good; giving a ruling for a case is another task." }
+            - { id: time, text: "Finding a verse would take longer than he has before work.", feedback: "Time is not the reason. The issue is what a found verse can settle alone." }
+        unsure: "Is he asking what is so, what a text says, what he may do, or what he prefers?"
+        hint: "Look at the verb in his question."
+        retry:
+          prompt: "Another one. Lina asks, \"Which page of my textbook mentions the Hijrah?\" What kind of question is it?"
+          options:
+            - { id: source, text: "Source: she needs to look in the text and note the page.", correct: true, feedback: "Yes. It asks where a particular text says something." }
+            - { id: ruling, text: "Ruling: it touches religion, so only a scholar may answer.", feedback: "A religious topic does not make every question a ruling." }
+            - { id: choice, text: "Personal choice: she may pick whichever page she likes.", feedback: "The page that mentions it is not up to her." }
+
+recall:
+  - { id: is-g12.u1.l1.r1, q: "Name the four kinds of question.", a: "Fact, source, ruling and personal choice." }
+  - { id: is-g12.u1.l1.r2, q: "What does verse 17:36 say not to do?", a: "Not to follow what you have no knowledge of; hearing, sight and heart will each be asked about." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write six questions a made-up student might ask in one week. Beside each, write F, S, R or C for fact, source, ruling or choice, and who or what could answer it. Find one question that holds two kinds and split it into two sentences.

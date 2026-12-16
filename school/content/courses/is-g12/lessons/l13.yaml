@@ -1,0 +1,145 @@
+id: is-g12.u4.l13
+unit: is-g12.u4
+number: 13
+slug: the-flat-next-door
+title: The flat next door
+question: "What does a neighbour have a right to expect?"
+outcome:
+  id: is-g12.u4.o1
+  can: "turn two reports about neighbours into things a neighbour would notice, and say which part is your own step"
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: neighbour, term: neighbour, plain: "someone who lives close by you" }
+  - { id: harm, term: harm, plain: "hurt, loss or trouble caused to someone" }
+sources: ["h:bukhari-6014", "h:bukhari-6016"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Omar, 18, has moved into a flat. Mrs Ito lives below. He plays music late, leaves his bicycle across the stair and has never said hello. "I have done nothing to her," he says. "I am a good neighbour."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Is it enough that Omar means no harm?
+        options:
+          - id: effect
+            text: No. What matters also is how his acts reach her.
+            correct: true
+            feedback: "Yes. She lives with the noise and the blocked stair, whatever he intends."
+          - id: intend
+            text: Yes. Without a wish to hurt, there is nothing to answer for.
+            feedback: "Meaning no harm is good, but a person can still be troubled by what you do."
+          - id: ask
+            text: Yes. Until she complains, he can assume all is well.
+            feedback: "Silence may be patience or worry. It does not show that nothing troubles her."
+        unsure: "What does Mrs Ito notice from below?"
+        hint: "Look from the flat below."
+
+  - id: read
+    title: Read the reports
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-6014"
+        teach_heading: Urged again and again
+        teach: |
+          A report in Sahih al-Bukhari (number 6014), narrated by Aishah, says that Jibril kept urging Prophet Muhammad to treat neighbours well, so much that he thought neighbours would be given a share of inheritance.
+        applies: |
+          It shows how strongly good treatment of neighbours was urged. It does not say that neighbours inherit.
+      - type: source
+        ref: "h:bukhari-6016"
+        teach_heading: Safety from harm
+        teach: |
+          A report in Sahih al-Bukhari (number 6016), narrated by Abu Shurayh, says that Prophet Muhammad said three times that a person does not believe, and, asked who, said it is the one whose neighbour is not safe from their harm.
+        applies: |
+          This lesson does not use the report to judge anyone's heart. It takes from it that a neighbour's safety from your harm is a serious matter. The report does not name music or stairs.
+      - type: gloss
+        term: neighbour
+      - type: gloss
+        term: harm
+      - type: example
+        title: From report to notice
+        setup: "Turn the words into things Mrs Ito could notice. This step is ours."
+        moves:
+          - { label: Safe from harm, text: "The stair is clear, so she can pass without tripping." }
+          - { label: Treat well, text: "Quiet late at night, and a polite greeting." }
+          - { label: If you fail, text: "Say sorry plainly and change what you did." }
+      - type: safety
+        title: Meeting neighbours
+        text: |
+          Say hello in a shared, open place. Do not go alone into the home of someone you do not know, and tell someone you trust where you are going. If a neighbour frightens or threatens you, do not argue it out alone; get help from a trusted adult, or emergency services if there is danger.
+
+  - id: try
+    title: Sort what she would notice
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-notice
+        evidence: guided
+        prompt: "Which of these would Mrs Ito be able to notice as better treatment, and which stays only in Omar's mind?"
+        categories:
+          - { id: notice, label: She can notice it }
+          - { id: mind, label: Only in his mind }
+        items:
+          - { id: bike, text: He moves the bicycle off the stair., category: notice, feedback: "She can walk past safely." }
+          - { id: quiet, text: He turns the music down late at night., category: notice, feedback: "She can hear the difference." }
+          - { id: wish, text: He wishes her well privately., category: mind, feedback: "A kind wish is good, but it does not move the bicycle." }
+          - { id: view, text: He tells himself he is a good neighbour., category: mind, feedback: "A view of oneself is not something she receives." }
+        hint: "Ask whether anything changes on her side of the floor."
+
+  - id: repair
+    title: Weigh the other view
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Omar might argue, "A neighbour cannot expect me to guess every wish. I have my own life." That is fair in part: nobody can know every wish, and he may rightly live in his home. But the report in number 6016 speaks of safety from harm, not of pleasing every taste. A sensible test is to notice likely harm, ask politely where unsure, and agree on small things. That seems a fair thing for a neighbour to hope for. It is our reading, not a wording of the report.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Zara, 18, will drill holes for shelves on a wall she shares with a neighbour who works nights. What is the best step?"
+        options:
+          - id: agree
+            text: "Ask when he sleeps and agree a time that does not wake him."
+            correct: true
+            feedback: "Yes. It prevents a likely harm and lets him say what he needs."
+          - id: fast
+            text: "Drill quickly at midday without a word, since daytime noise is normal."
+            feedback: "Midday may be his night. Asking finds out."
+          - id: never
+            text: "Give up the shelves for good, so that he is never disturbed by her."
+            feedback: "Care for him does not mean she may do nothing in her own home."
+        reason:
+          prompt: Why is that step good?
+          options:
+            - { id: notice, text: "It acts before a harm he would notice, using what only he can tell her.", correct: true, feedback: "Yes. His hours are not hers to guess." }
+            - { id: blame, text: "It makes him the one responsible for any noise that happens after they speak.", feedback: "Her noise is still hers." }
+            - { id: look, text: "It makes her appear thoughtful to others in the building.", feedback: "The aim is his rest, not her image." }
+        unsure: "What does she know about his day, and what must she ask?"
+        hint: "Think about what he would notice and when."
+        retry:
+          prompt: "Another one. A parcel for the flat next door is left with you. What would a neighbour expect?"
+          options:
+            - { id: keep, text: "That it is kept unopened and they are told it has arrived.", correct: true, feedback: "Yes. It is safe and they can collect it." }
+            - { id: open, text: "That you open it to check nothing inside has been broken.", feedback: "It is not yours to open." }
+            - { id: stairs, text: "That you leave it on the open stairs for them to come across.", feedback: "It could be lost or block the way." }
+
+recall:
+  - { id: is-g12.u4.l13.r1, q: "What did Jibril keep urging, in the report narrated by Aishah (Sahih al-Bukhari 6014)?", a: "That neighbours be treated well, so much that Prophet Muhammad thought they would be given a share of inheritance." }
+  - { id: is-g12.u4.l13.r2, q: "What does the report in Sahih al-Bukhari (number 6016) link to a neighbour not being safe from one's harm?", a: "Prophet Muhammad said three times that such a person does not believe." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a made-up flat beside another. Write three things the neighbour would notice if treated well, and one thing you would have to ask rather than guess. Write the reference for one report as collection, number and narrator.

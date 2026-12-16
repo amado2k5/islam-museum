@@ -1,0 +1,134 @@
+id: is-g12.u6.l22
+unit: is-g12.u6
+number: 22
+slug: the-three-word-question
+title: The three-word question
+question: How do you ask a good question?
+outcome:
+  id: is-g12.u6.o2
+  can: rewrite a vague question with the facts that matter and without private details that do not
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: relevant, term: relevant, plain: "able to change what a good answer would be" }
+  - { id: vague, term: vague, plain: "so general that the listener cannot tell what is asked" }
+sources: ["q:16:43", "h:bukhari-52"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Bilal sends his teacher three words: "Is this OK?" There is no attachment and no context. The teacher replies, "Is what OK, and for what?" A day is lost, and his work is due on Friday.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What did Bilal's message most need?
+        options:
+          - { id: facts, text: "What \"this\" is, what it is for, and what worries him.", correct: true, feedback: "Yes. With those, the teacher can begin to answer." }
+          - { id: polite, text: "A longer greeting and thanks, so it sounded respectful.", feedback: "Courtesy is good, but the teacher would still not know what is asked." }
+          - { id: whole, text: "Everything about his week, so that nothing was left out.", feedback: "Too much hides the question and gives away things the teacher does not need." }
+        unsure: "Put yourself in the teacher's place. What could you not answer without?"
+        hint: "Ask what the teacher would have to ask back."
+
+  - id: read
+    title: Read the sources
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:16:43"
+        teach_heading: What the verse says
+        teach: |
+          The verse speaks of the messengers sent before, men whom Allah inspired, and says to ask the followers of the Remembrance if you do not know.
+        applies: |
+          The verse tells the one who does not know to ask; it was said about messengers. How to word a question is this lesson's own advice, not the verse's.
+      - type: source
+        ref: "h:bukhari-52"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 52), narrated by al-Nu'man ibn Bashir, says that the lawful is clear and the forbidden is clear, with doubtful matters between them that many people do not know about; whoever keeps away from them keeps their religion and honour safe. It ends by speaking of the heart.
+        applies: |
+          Our step: a good question points at the doubtful part, so that the person asked can see it.
+      - type: gloss
+        term: vague
+      - type: gloss
+        term: relevant
+      - type: example
+        title: A worked example
+        setup: "Zara's draft question: \"Can I use this?\""
+        moves:
+          - { label: Thing, text: "A chart from a book, for my science poster." }
+          - { label: Use, text: "The poster will hang in the school hall." }
+          - { label: Doubt, text: "I do not know if copying it with the source named is enough." }
+
+  - id: try
+    title: Keep or leave out
+    minutes: 4
+    blocks:
+      - type: sort
+        id: keep-leave
+        evidence: guided
+        prompt: "Hana will ask her teacher for more time on an essay. Sort these details."
+        categories:
+          - { id: keep, label: Put in the question }
+          - { id: out, label: Leave out }
+        items:
+          - { id: due, text: The essay is due on Friday, category: keep, feedback: "The date changes what the teacher can offer." }
+          - { id: done, text: She has a plan and two of five paragraphs, category: keep, feedback: "It shows how far she is and how much time would help." }
+          - { id: ask, text: She is asking for three more days, category: keep, feedback: "A clear request can be answered yes, no or otherwise." }
+          - { id: gossip, text: A classmate's family trouble that she heard about, category: out, feedback: "It is another person's private matter and changes nothing here." }
+          - { id: show, text: What she watched last night, category: out, feedback: "It does not help the teacher decide." }
+        hint: "Would the answer change if this line were removed?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "I will leave out the awkward part, so the answer is kinder." An answer is only as good as the facts behind it. Give the facts that matter, including the ones that do not flatter you. Leaving out a private detail that changes nothing is care; leaving out one that changes the answer misleads.
+      - type: safety
+        title: Private matters
+        text: |
+          Do not post a question about health, safety, money or family trouble where many can read it. Take it privately to a trusted adult or a qualified person.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Sami wants a librarian's help to find material. Which question is best?"
+        options:
+          - { id: good, text: "\"I need two books on water use for an essay due next week.\"", correct: true, feedback: "Yes. It gives topic, amount, purpose and time, and nothing extra." }
+          - { id: broad, text: "\"Do you have anything about water or the sea or rivers?\"", feedback: "It names a topic only, and very widely." }
+          - { id: story, text: "\"I left it late because of a quarrel at home; can you help?\"", feedback: "It shares a private matter and still does not say what he needs." }
+          - { id: lead, text: "\"You agree the internet is enough for this, don't you?\"", feedback: "It asks for agreement, not for help." }
+        reason:
+          prompt: What makes a detail worth including?
+          options:
+            - { id: change, text: "It could change what a good answer would be.", correct: true, feedback: "Yes. That is the test of a relevant fact." }
+            - { id: true, text: "It is true, and it is something about himself.", feedback: "Many true things make no difference to the answer." }
+            - { id: pity, text: "It may move the listener to try much harder.", feedback: "Winning sympathy is not the purpose of a fact." }
+        unsure: "Which one could the librarian act on straight away?"
+        hint: "Read each as the person who must reply to it."
+        retry:
+          prompt: "Another one. Idris wants to ask a sports coach about training. Which question is best?"
+          options:
+            - { id: clear, text: "\"I can train two evenings; which drill helps my passing most?\"", correct: true, feedback: "Yes. It gives the limit that matters and asks one thing." }
+            - { id: best, text: "\"What is the very best way for anybody to get better?\"", feedback: "Too wide, and it gives no fact about him." }
+            - { id: flat, text: "\"Please just say that the training plan I already made is fine.\"", feedback: "It asks for approval and shows nothing of the plan." }
+
+recall:
+  - { id: is-g12.u6.l22.r1, q: "What three parts did the worked example give a question?", a: "The thing asked about, what it is for, and the exact point in doubt." }
+  - { id: is-g12.u6.l22.r2, q: "How do you decide whether a private detail belongs in a question?", a: "Ask whether it could change the answer. If not, leave it out." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a vague question a made-up student might ask. Under it list every fact you can invent. Cross out those that could not change the answer. Rewrite the question in no more than three sentences, ending with exactly what is asked.

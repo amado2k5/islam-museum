@@ -1,0 +1,135 @@
+id: is-g12.u8.l30
+unit: is-g12.u8
+number: 30
+slug: the-empty-chair
+title: The empty chair
+question: What would a fair critic say?
+outcome:
+  id: is-g12.u8.o2
+  can: state the strongest objection to a plan and either answer it or accept it
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: objection, term: objection, plain: "a reason against a plan or a claim" }
+  - { id: strongest, term: strongest objection, plain: "the reason against that would be hardest to answer and most fair to the critic" }
+  - { id: concede, term: concede, plain: "admit that a point is right and change your plan or claim to match" }
+sources: ["q:42:38", "q:39:17-18"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Amir proposes a free breakfast table for students before class. He lists one objection himself: "Some may say food costs money." He answers, "I will find a way." His friend Lina says that is not the hardest question.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which objection would test his plan hardest?
+        options:
+          - { id: food, text: "Who checks food safety and allergies, and can they?", correct: true, feedback: "Yes. A failure here could hurt people, and his plan says nothing about it." }
+          - { id: name, text: "The plan needs a more attractive name before it starts.", feedback: "A name is a minor matter. Look for what could go badly wrong." }
+          - { id: dislike, text: "A few students may not care for breakfast food at all.", feedback: "That is a weak point. People can simply not come." }
+        unsure: "What could happen to someone because of the plan?"
+        hint: "Ask where a failure would cost most."
+
+  - id: read
+    title: Read two passages
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:42:38"
+        teach_heading: What this verse says
+        teach: |
+          Among the qualities of the people it describes, this verse says that their affairs are a matter of counsel.
+      - type: source
+        ref: "q:39:17-18"
+        teach_heading: What these verses say
+        teach: |
+          These verses give good news to those who turn away from false gods and turn to Allah, and tell Prophet Muhammad to give good tidings to His servants, who hear advice and follow the best of it. They call them guided and people of understanding.
+        applies: |
+          Neither passage describes a written objection. It is this lesson's step to say that hearing counsel includes hearing what you would rather not, and choosing what is best in it.
+      - type: gloss
+        term: objection
+      - type: gloss
+        term: strongest
+      - type: gloss
+        term: concede
+      - type: text
+        text: |
+          To state an objection fairly, write it so the critic would say, "Yes, that is my point." Then choose: *answer* it with a change or a reason, *concede* it and alter the plan, or admit that you cannot yet answer it. You do not have to win.
+      - type: example
+        title: A worked example
+        setup: "Lina's objection to Amir's table."
+        moves:
+          - { label: Stated fairly, text: "Nobody has checked who is allergic or how food is kept." }
+          - { label: Response, text: "Concede: sealed, labelled items only, run by the canteen." }
+          - { label: Still open, text: "Who pays is not yet settled, and the proposal says so." }
+
+  - id: try
+    title: Fair or unfair
+    minutes: 5
+    blocks:
+      - type: sort
+        id: fair-unfair
+        evidence: guided
+        prompt: "Is each a fair statement of a critic's objection, or an unfair one?"
+        categories:
+          - { id: fair, label: Fair to the critic }
+          - { id: unfair, label: Unfair to the critic }
+        items:
+          - { id: time, text: "Staff would have to arrive early, and nobody has asked them.", category: fair, feedback: "It states a real cost in words the critic could accept." }
+          - { id: mean, text: "Some people just do not want students to be happy.", category: unfair, feedback: "It attacks the critic's character instead of giving a reason." }
+          - { id: straw, text: "Critics think hungry students should be left to suffer.", category: unfair, feedback: "It makes the critic's view look absurd, which no careful critic said." }
+          - { id: waste, text: "Food may be thrown away if too few students come.", category: fair, feedback: "A real risk, stated plainly." }
+        hint: "Would the critic recognise the words as their own?"
+
+  - id: repair
+    title: Use help honestly
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          An AI assistant can be asked to suggest objections. Treat them as suggestions, not evidence: check any fact or source it gives against the source itself, throw out anything you cannot check, and say in your proposal that you used it. The judgement about which objection is strongest remains yours.
+      - type: safety
+        title: Keep private things private
+        text: |
+          Do not put anyone's name, health or family details into an AI assistant or a shared draft. Use made-up examples.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Yusra proposes a weekly reading hour. A critic says few will come. Which reply is the sound one?"
+        options:
+          - { id: trial, text: "That could be so: I will run four weeks, count, and stop if it fails.", correct: true, feedback: "Yes. It accepts the risk and builds a test and a stopping point." }
+          - { id: sure, text: "They will come, because reading is good and most people know it.", feedback: "Reading being good does not show that people will attend." }
+          - { id: ignore, text: "Critics will always find something to say, so the plan should go on unchanged.", feedback: "This dismisses the point rather than answering it." }
+        reason:
+          prompt: "Why is that a good reply?"
+          options:
+            - { id: change, text: "It takes the point seriously and alters the plan.", correct: true, feedback: "Yes. An objection is allowed to change something." }
+            - { id: win, text: "It defeats the critic and settles the question for good.", feedback: "Nothing is settled yet. The count will show what happens." }
+            - { id: agree, text: "It agrees with the critic and drops the plan.", feedback: "The plan goes on, with a limit added." }
+        unsure: "Which reply would the critic feel had been heard?"
+        hint: "Ask which one changes something."
+        retry:
+          prompt: "Another one. A critic says a park tidy-up may leave litter pickers touching broken glass. What is the strongest response?"
+          options:
+            - { id: adult, text: "Add adult supervision and gloves, and leave sharp items to staff.", correct: true, feedback: "Yes. It accepts the risk and changes the plan to reduce it." }
+            - { id: rare, text: "Say broken glass is rare, so the plan needs no change.", feedback: "Nothing shows it is rare, and the harm would be real if it happened." }
+            - { id: thank, text: "Thank the critic warmly for caring and keep the plan exactly as it was written.", feedback: "Thanks are polite, but the risk is left where it was." }
+
+recall:
+  - { id: is-g12.u8.l30.r1, q: "What are the three honest ways to respond to a strong objection?", a: "Answer it with a reason or change, concede it and alter the plan, or say that you cannot yet answer it." }
+  - { id: is-g12.u8.l30.r2, q: "What does 39:18 praise the hearers for doing?", a: "Hearing advice and following the best of it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw an empty chair and imagine a thoughtful critic in it. Write their strongest objection to a made-up plan in words they would accept. Below, write whether you answer, concede or cannot yet answer it, and what changes in the plan.

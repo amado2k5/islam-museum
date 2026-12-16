@@ -1,0 +1,143 @@
+id: is-g12.u4.l14
+unit: is-g12.u4
+number: 14
+slug: two-doors-on-alder-lane
+title: Two doors on Alder Lane
+question: "How does the Qur'an ask believers to treat people of other faiths who live in peace with them?"
+outcome:
+  id: is-g12.u4.o2
+  can: "retell Qur'an 60:8 and 49:13 with their limits and apply them to a fictional street"
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: justly, term: deal justly, plain: "to treat someone fairly and give what is due to them" }
+  - { id: condition, term: condition, plain: "what must be true for a statement to apply" }
+sources: ["q:60:8", "q:49:13"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On Alder Lane, Hamza, 18, lives beside the Lopez family, who follow another faith. They have always been peaceful neighbours. They invite him to help carry chairs for a street gathering. A cousin says, "Be polite, but do not be kind to people who believe differently."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading, what would you want to check about the cousin's claim?
+        options:
+          - id: text
+            text: Whether the Qur'an forbids kindness to such neighbours.
+            correct: true
+            feedback: "Yes. His claim is about what is allowed, so look at the words."
+          - id: nice
+            text: Whether the family has been generous to Hamza before now.
+            feedback: "That may matter to friendship, but it does not test the claim about belief."
+          - id: many
+            text: Whether most people on the lane would agree with the cousin.
+            feedback: "A count of opinions cannot show what a text says."
+        unsure: "What would settle what a text allows?"
+        hint: "Ask what the cousin is claiming about."
+
+  - id: read
+    title: Read the verses
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:60:8"
+        teach_heading: What the verse says
+        teach: |
+          This verse says that Allah does not forbid believers to show kindness and deal justly with those who did not make war on them because of religion and did not drive them from their homes. It ends by saying that Allah loves those who deal justly.
+        applies: |
+          Note the condition: the verse speaks of people who have not fought believers over religion or driven them out. The Lopez family have done neither.
+      - type: source
+        ref: "q:49:13"
+        teach_heading: What this verse says
+        teach: |
+          This verse is addressed to mankind. It says that Allah created you male and female and made you nations and tribes so that you may know one another, and that the noblest of you in Allah's sight is the best in conduct.
+        applies: |
+          It speaks of nations and tribes, not of faiths. Using it to encourage knowing neighbours of other faiths is this lesson's step.
+      - type: gloss
+        term: justly
+      - type: gloss
+        term: condition
+      - type: figure
+        asset: is-g12-u4-belief-conduct
+      - type: example
+        title: A worked example
+        setup: "Hamza answers his cousin."
+        moves:
+          - { label: The words, text: "Qur'an 60:8 does not forbid kindness and justice to peaceful people." }
+          - { label: The fit, text: "Our neighbours have been peaceful with us." }
+          - { label: The limit, text: "The verse does not say that our beliefs are the same." }
+
+  - id: try
+    title: Judge the statements
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-verses
+        evidence: guided
+        prompt: "Which statements keep to these two verses, and which add something?"
+        categories:
+          - { id: keep, label: Keeps to the verses }
+          - { id: add, label: Adds something }
+        items:
+          - { id: kind, text: Believers are not forbidden to be kind to peaceful people of the kind 60:8 describes., category: keep, feedback: "This repeats the verse with its condition." }
+          - { id: conduct, text: In Allah's sight the noblest is the best in conduct., category: keep, feedback: "This is what 49:13 says." }
+          - { id: same, text: All faiths teach the same things., category: add, feedback: "Neither verse says this." }
+          - { id: must, text: Each believer must attend every gathering a neighbour holds., category: add, feedback: "Neither verse gives such a rule. Whether to take part in a religious rite is a question for someone qualified." }
+        hint: "Hold each sentence against the words, one verse at a time."
+
+  - id: repair
+    title: Weigh the other view
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The cousin's strongest point might be: "Too much closeness can blur what you believe." That is a real concern. But the answer is clarity about belief, not coldness in conduct. You can carry chairs, deal fairly and still say honestly what you do not share. Kindness to someone is not agreeing with them. Helping with chairs is not joining a rite, and a person may ask a trusted scholar where the line lies.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Sana, 17, is asked to split the cost of a broken fence with a neighbour of another faith. It was her family's ball that broke it. What do the verses support?"
+        options:
+          - id: fair
+            text: "Deal fairly: own the damage, and let the adults settle what is owed."
+            correct: true
+            feedback: "Yes. 60:8 speaks of dealing justly with peaceful neighbours; how to settle costs belongs to the adults."
+          - id: less
+            text: "Give less than is fair, since the neighbour does not share her faith."
+            feedback: "60:8 speaks of dealing justly with such people and praises the just."
+          - id: faith
+            text: "Refuse to discuss it until the neighbour agrees about belief."
+            feedback: "Fairness over a fence does not wait on agreement about faith."
+        reason:
+          prompt: Why does that follow?
+          options:
+            - { id: just, text: "Justice is owed in conduct even where belief differs.", correct: true, feedback: "Yes. The verse names justice for peaceful people without asking for agreement." }
+            - { id: kin, text: "49:13 says that neighbours are in fact members of one family.", feedback: "It speaks of nations and tribes knowing one another, not of family." }
+            - { id: peace, text: "Paying anything asked keeps peace, which is the only aim.", feedback: "Justice is not the same as paying whatever is asked." }
+        unsure: "Who broke the fence, and does faith change that?"
+        hint: "Start with what is fair, then check what the verse says."
+        retry:
+          prompt: "Another one. A neighbour of another faith asks Ravi to water plants while away. What fits the verses?"
+          options:
+            - { id: help, text: "Agree if he can do it well, and say honestly if he cannot.", correct: true, feedback: "Yes. It is kindness with honest dealing." }
+            - { id: preach, text: "Agree only if the neighbour listens to a talk about his faith first.", feedback: "Kindness in the verse is not tied to such a price." }
+            - { id: avoid, text: "Refuse without a reason, so as to keep his distance from them.", feedback: "The verse does not forbid kindness to peaceful neighbours." }
+
+recall:
+  - { id: is-g12.u4.l14.r1, q: "Whom does Qur'an 60:8 describe when it speaks of kindness and justice?", a: "Those who did not make war on believers because of religion and did not drive them from their homes." }
+  - { id: is-g12.u4.l14.r2, q: "According to Qur'an 49:13, why were people made nations and tribes, and who is noblest in Allah's sight?", a: "So that they may know one another. The noblest is the best in conduct." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a fictional street with three doors. For one neighbour, write one act of kindness, one act of fairness and one thing you would state honestly as a difference. Add the reference for 60:8 with translator and year.

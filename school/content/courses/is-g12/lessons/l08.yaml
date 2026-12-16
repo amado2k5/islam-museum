@@ -1,0 +1,142 @@
+id: is-g12.u2.l8
+unit: is-g12.u2
+number: 8
+slug: full-measure
+title: Full measure
+question: What does full measure look like in your own work?
+outcome:
+  id: is-g12.u2.o4
+  can: compare what was promised with what was given and put a shortfall right honestly
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: measure, term: full measure, plain: "giving all of what is due, not a smaller amount made to look complete" }
+  - { id: shortfall, term: shortfall, plain: "the part that was promised or due and was not given" }
+  - { id: witness, term: witness, plain: "someone who states what is so, even when it is not welcome" }
+sources: ["q:83:1-3", "q:4:135"]
+
+steps:
+  - id: open
+    title: Twenty sources, twelve read
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Mariam told her group she would read four short articles and summarise them. Time ran out. She read one and skimmed the headings of three. Her summary sheet has four neat paragraphs. She expects others to do their parts fully.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the main problem with the sheet?
+        options:
+          - id: look
+            text: It looks like four readings when she has done one.
+            correct: true
+            feedback: "Yes. The shortfall is hidden behind a full-looking page."
+          - id: time
+            text: She ran out of time, which a good worker never does.
+            feedback: "Running out of time happens to careful people. What she shows the others is the issue."
+          - id: brief
+            text: Summaries of articles are shorter than the articles.
+            feedback: "That is what a summary is. The trouble is whether the reading was done."
+        unsure: "What will the group believe when they see four paragraphs?"
+        hint: "Compare what the page suggests with what happened."
+
+  - id: read
+    title: The same measure both ways
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:83:1-3"
+        teach_heading: What the verses say
+        teach: |
+          These verses say woe to those who defraud: who demand full measure when they receive from people, but give less than is due when they measure or weigh for them.
+        applies: |
+          The verses speak of measuring and weighing. Reading them as a mirror for shared work is this lesson's step.
+      - type: source
+        ref: "q:4:135"
+        teach_heading: What the verse says
+        teach: |
+          This verse tells believers to stand firmly for justice as witnesses for God, even against themselves, their parents or relatives, whether the person is rich or poor, and not to follow desire and so stray from the truth. God knows what they do.
+        applies: |
+          Its setting is justice and witnessing. The lesson draws one point: be willing to state the truth about your own work.
+      - type: gloss
+        term: measure
+      - type: gloss
+        term: shortfall
+      - type: gloss
+        term: witness
+      - type: text
+        text: |
+          Put a shortfall right in four moves: say what is missing, say what was in fact done, offer what you can still do by a named time, and do it. No long excuse is needed. Send it as soon as you see the gap, not when the work is due, so that others still have time to act.
+      - type: example
+        title: A worked example
+        setup: "Arun promised thirty labelled photographs and has eighteen."
+        moves:
+          - { label: Missing, text: "Twelve photographs." }
+          - { label: Done, text: "Eighteen, all labelled and checked." }
+          - { label: Offer, text: "Six more by Thursday; can someone take the other six?" }
+
+  - id: try
+    title: Order the message
+    minutes: 4
+    blocks:
+      - type: order
+        id: order-repair
+        evidence: guided
+        prompt: "Put Mariam's honest message to her group in a good order."
+        items:
+          - { id: missing, text: "\"I have read only one article properly; the other three I skimmed.\"" }
+          - { id: done, text: "\"The paragraph on the first one is checked and you can use it.\"" }
+          - { id: offer, text: "\"I can read one more by Friday. Can we share or drop the other two?\"" }
+          - { id: label, text: "\"I will mark the three skimmed paragraphs as unchecked until then.\"" }
+        orders:
+          - [missing, done, offer, label]
+          - [missing, done, label, offer]
+          - [missing, label, done, offer]
+        why: "Start with the gap, so nobody relies on the wrong thing while reading on. Then what is sound, and what happens next."
+        hint: "What would someone most need to know before using the sheet?"
+
+  - id: repair
+    title: Fair to yourself too
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Full measure does not mean perfect work, or never needing help. It means that what you hand over matches what you say it is. If a load is truly too heavy, say so to the person who set it.
+
+  - id: transfer
+    title: A new case
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Leon gives careful feedback on others' drafts only when theirs on his has been detailed. He gave Ana two quick words after she gave him a page. What fits full measure?"
+        options:
+          - { id: redo, text: "Tell her his was thin and send proper comments by a set day.", correct: true, feedback: "Yes. He names the gap and offers the measure he himself received." }
+          - { id: even, text: "Leave it, since two words are still feedback of some kind.", feedback: "He took a full page and gave far less than was due in return." }
+          - { id: praise, text: "Tell her the draft is excellent, so that she feels repaid.", feedback: "Praise he has not checked is another short measure." }
+        reason:
+          prompt: How do verses 83:1-3 bear on this, with the lesson's step?
+          options:
+            - { id: both, text: "They fault wanting full measure from others while giving them less.", correct: true, feedback: "Yes. The same standard is to run in both directions." }
+            - { id: equal, text: "They require every exchange of help to be exactly equal in length.", feedback: "They speak of giving less than due while demanding full, not of word counts." }
+            - { id: trade, text: "They concern only traders, so no other part of life can learn from them.", feedback: "They speak of measuring; drawing a wider lesson is allowed when we say it is our step." }
+        unsure: "What did Leon receive, and what did he give?"
+        hint: "Look at what he takes and what he gives back."
+        retry:
+          prompt: "Another one. Dana told a neighbour she would water plants daily for a week and missed two days. What fits?"
+          options:
+            - { id: tell, text: "Water them now, and tell the neighbour about the two days.", correct: true, feedback: "Yes. She repairs what she can and states the shortfall." }
+            - { id: more, text: "Give extra water, and say nothing if the plants look fine.", feedback: "The neighbour would still believe the days were kept." }
+            - { id: stop, text: "Stop watering, since the promise has already been broken.", feedback: "The remaining days are still owed." }
+
+recall:
+  - { id: is-g12.u2.l8.r1, q: "What do verses 83:1-3 say the defrauders do?", a: "They demand full measure when they receive, but give less than due when they measure or weigh for others." }
+  - { id: is-g12.u2.l8.r2, q: "What are the four moves for putting a shortfall right?", a: "Say what is missing, say what was done, offer what you can still do by a named time, and do it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a promise in study or work that was only partly kept. Write two columns, "Promised" and "Given". Then write the message that states the gap and offers a real next step with a day.

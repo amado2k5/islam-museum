@@ -1,0 +1,140 @@
+id: is-g12.u1.l3
+unit: is-g12.u1
+number: 3
+slug: the-trail-back
+title: The trail back
+question: How do you say exactly where something came from?
+outcome:
+  id: is-g12.u1.o3
+  can: write a reference for a verse, a report and a web page in one style, naming the edition or site read
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: reference, term: reference, plain: "the details that let a reader find exactly what you used" }
+  - { id: edition, term: edition, plain: "the particular version of a work you read, such as a printing or a website's copy" }
+  - { id: narrator, term: narrator, plain: "the person a report is related from" }
+sources: ["h:bukhari-52", "q:33:70-71"]
+
+steps:
+  - id: open
+    title: "It says somewhere"
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a talk draft, Omar writes, "There is a saying about doubtful things." His cousin asks, "Where is it? Who reports it? Which wording did you read?" Omar saw it somewhere last month. He is almost sure.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Omar do before he uses the saying?
+        options:
+          - id: trace
+            text: Find where it is recorded and note which version he read.
+            correct: true
+            feedback: "Yes. Then a listener can check it, and so can Omar."
+          - id: keep
+            text: Keep it as it is, since the meaning is good whoever said it.
+            feedback: "A good meaning does not show who said it. Presenting it without that can mislead."
+          - id: guess
+            text: Name the most famous collection, as it is probably in there.
+            feedback: "A guessed reference looks checked when it is not. That is worse than none."
+        unsure: "Think about what his cousin would need in order to check."
+        hint: "Ask what would let someone else find the same words."
+
+  - id: read
+    title: A style for three sources
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-52"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 52), narrated by al-Nu'man ibn Bashir, says that the lawful is clear and the forbidden is clear, and between them are doubtful matters many people do not know about. Whoever keeps away from the doubtful keeps their religion and honour safe. It ends by saying that when the heart is sound, the whole body is sound.
+        applies: |
+          The report is not about referencing. The lesson's step is modest: if you cannot tell where a thing came from, treat it as unsure and do not pass it on as certain.
+      - type: source
+        ref: "q:33:70-71"
+        teach_heading: What the verses say
+        teach: |
+          These verses call on believers to keep their duty to God and speak words straight to the point. God will then set their works right and forgive their sins, and whoever obeys God and His messenger has gained a great victory.
+        applies: |
+          Applying "straight to the point" to giving exact references is this lesson's own use of it.
+      - type: gloss
+        term: reference
+      - type: gloss
+        term: edition
+      - type: gloss
+        term: narrator
+      - type: text
+        text: |
+          *Verse:* sura and verse, translator, year. *Report:* collection, number, narrator, and the edition or website you read. *Web page:* publisher, title, address, and the date you read it. *Book:* author, title, edition or publisher, year and page.
+      - type: example
+        title: A worked example
+        setup: "Three references in the course's style. The web page is made up."
+        moves:
+          - { label: Verse, text: "Qur'an 33:70-71, translated by Marmaduke Pickthall, 1930." }
+          - { label: Report, text: "Sahih al-Bukhari, number 52, narrated by al-Nu'man ibn Bashir, then the edition or website you actually read." }
+          - { label: Web page, text: "Hill Road Study Circle, \"Planning a study week\", then its address, read 4 May 2026." }
+
+  - id: try
+    title: What is missing?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-refs
+        evidence: guided
+        prompt: "Which of these references are complete in the course's style? The pages and sites are made up."
+        categories:
+          - { id: full, label: Complete }
+          - { id: gap, label: Something missing }
+        items:
+          - { id: verse, text: "Qur'an 39:18, translated by Marmaduke Pickthall, 1930.", category: full, feedback: "Sura and verse, translator and year are all there." }
+          - { id: report, text: "Sahih al-Bukhari, narrated by al-Nu'man ibn Bashir, printed edition on the shelf.", category: gap, feedback: "The report's number is missing, and \"on the shelf\" does not name the edition." }
+          - { id: web, text: "Riverside Reading Group, \"How we take notes\", page address copied, read 2 June 2026.", category: full, feedback: "Publisher, title, address and date read are all present." }
+          - { id: weballthere, text: "\"Study tips\", found online last week.", category: gap, feedback: "No publisher, no address and no exact date." }
+        hint: "Go through the parts for that kind of source, one by one."
+
+  - id: repair
+    title: Honest gaps
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          If you cannot find a detail, do not fill it from memory. Write "number not found" or leave the point out until you have checked. A second-hand quotation should say so: "quoted in" followed by what you actually read.
+
+  - id: transfer
+    title: A new case
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Sara saw a report quoted on a page of a made-up reading club, which names a collection and number. She has not opened the collection. What should her reference say?"
+        options:
+          - { id: second, text: "The report's details, as quoted on that club page, with its address and date.", correct: true, feedback: "Yes. It says what she really read and lets others follow the trail." }
+          - { id: direct, text: "Only the collection and number, since that is where the report really comes from.", feedback: "That suggests she checked the collection herself, and she did not." }
+          - { id: pageonly, text: "Only the club page's title, since the report's own details are not her concern.", feedback: "The reader also needs to know which report it is." }
+        reason:
+          prompt: Why does it matter what she really read?
+          options:
+            - { id: copy, text: "A copy may differ, and a reader should know.", correct: true, feedback: "Yes. An unchecked copy may have a slip that she cannot see." }
+            - { id: web, text: "Anything on a club page is bound to be wrong in some way.", feedback: "It may be quite right. The point is that she has not checked it." }
+            - { id: long, text: "A longer reference shows that she has worked harder on it.", feedback: "The aim is a clear trail, not the look of effort." }
+        unsure: "Which did she actually see: the collection or a page that quotes it?"
+        hint: "Ask what the reference would claim that she has done."
+        retry:
+          prompt: "Another one. Ali read a verse in an English translation and does not know the translator. What should he do?"
+          options:
+            - { id: find, text: "Look for the translator and year, or say they are unknown.", correct: true, feedback: "Yes. A translation is someone's work, so name it, or be open that you cannot." }
+            - { id: skip, text: "Give sura and verse alone, as translations are all the same.", feedback: "Translations differ in wording, so which one matters." }
+            - { id: pick, text: "Name a well-known translator so that the line looks whole.", feedback: "That states something he does not know." }
+
+recall:
+  - { id: is-g12.u1.l3.r1, q: "What are the parts of a report's reference in the course's style?", a: "Collection, number, narrator, and the edition or website you read." }
+  - { id: is-g12.u1.l3.r2, q: "What are the parts of a web page's reference?", a: "Who published it, its title, its address and the date you read it." }
+
+paper:
+  title: Without a screen
+  text: |
+    From memory, write the parts of a reference for a verse, a report, a web page and a book. Then take any book near you and write its reference in full from the pages at the front. Mark any part you could not find, rather than guessing it.

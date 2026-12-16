@@ -1,0 +1,140 @@
+id: is-g12.u8.l29
+unit: is-g12.u8
+number: 29
+slug: the-poster-wish
+title: The poster wish
+question: What makes a proposal answerable?
+outcome:
+  id: is-g12.u8.o1
+  can: turn a wish into a question, a need, a plan, a limit and a measure
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: proposal, term: proposal, plain: "a written plan you put to others so that they can question it" }
+  - { id: limit, term: limit, plain: "a clear line saying what the plan will not do or cannot promise" }
+  - { id: measure, term: measure, plain: "something you can count or observe to see whether the plan worked" }
+sources: ["h:bukhari-6464", "q:4:58"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Salma writes, "I want to make our neighbourhood better for readers." A friend says, "That is lovely. What would you actually do, and how would anyone know if it worked?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why can nobody yet answer Salma, for or against?
+        options:
+          - { id: vague, text: "It names no need, step, limit or sign of success.", correct: true, feedback: "Yes. There is nothing definite to test or question." }
+          - { id: small, text: "Her idea is too small to be worth any discussion.", feedback: "Small plans can be discussed well. The trouble is that this one is not yet definite." }
+          - { id: proof, text: "She has not proved that reading is good for people.", feedback: "Few would dispute that. The gap is in what she would do." }
+        unsure: "Try to disagree with her sentence. What would you disagree with?"
+        hint: "Ask what a critic could point to."
+
+  - id: read
+    title: Read two sources
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-6464"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6464), narrated by Aishah, says to aim for what is right and keep to moderation, that no one's deeds alone bring them into Paradise, and that the deed Allah loves most is the one kept up, even if it is small.
+      - type: source
+        ref: "q:4:58"
+        teach_heading: What this verse says
+        teach: |
+          This verse says that Allah commands you to give back what has been entrusted to its owners and, when you judge between people, to judge justly.
+        applies: |
+          Neither source is about proposals. It is this lesson's step to say that a plan others rely on is a kind of trust, and that a small plan which can be kept is worth more than a grand one that stops.
+      - type: gloss
+        term: proposal
+      - type: gloss
+        term: limit
+      - type: gloss
+        term: measure
+      - type: text
+        text: |
+          Five parts make a wish answerable: a *question*, a *need* (found by asking), a *plan*, a *limit* and a *measure*. Then name your sources. For a report give collection, number, narrator and the edition or site read; for a verse, sura and verse with translator and year, such as Qur'an 4:58, translated by Marmaduke Pickthall, 1930.
+      - type: figure
+        asset: is-g12-u8-five-parts
+      - type: example
+        title: A worked example
+        setup: "Salma's second try."
+        moves:
+          - { label: Question, text: "Could a weekly book swap help people find books?" }
+          - { label: Need, text: "Residents asked told her books are hard to get." }
+          - { label: Plan and limit, text: "One table in the library hall, staff present, eight weeks." }
+          - { label: Measure, text: "Count books taken and returned each week." }
+
+  - id: try
+    title: Name the part
+    minutes: 5
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: "Which part of a proposal does each line belong to?"
+        categories:
+          - { id: need, label: Need }
+          - { id: plan, label: Plan }
+          - { id: limit, label: Limit }
+          - { id: measure, label: Measure }
+        items:
+          - { id: heard, text: "Three of the adults asked said they cannot find books in their language.", category: need, feedback: "It reports what people told her." }
+          - { id: table, text: "Set up a swap table on Fridays in the library hall.", category: plan, feedback: "It says what will be done." }
+          - { id: nomoney, text: "No money will be collected and no books lent from homes.", category: limit, feedback: "It draws a line round the plan." }
+          - { id: count, text: "Record how many books are taken each week.", category: measure, feedback: "It gives something to count." }
+        hint: "Ask whether the line reports, does, forbids or counts."
+
+  - id: repair
+    title: Do not promise too much
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common mistake is a measure that claims too much: "Count books taken to show that people read more." Books taken show books taken. They do not show reading. Claim only what your measure can see.
+      - type: safety
+        title: Keep the project safe
+        text: |
+          Choose a small, lawful project with an adult organiser. Collect no money from others, visit no strangers and do not work alone with a child or a vulnerable adult.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Karim writes, \"We should be greener.\" Which rewrite is answerable?"
+        options:
+          - { id: bin, text: "Add a labelled bin in the hall for a month, with staff agreement, and weigh it weekly.", correct: true, feedback: "Yes. It has a plan, a limit, a permission and something to observe." }
+          - { id: care, text: "Everyone in our building should care much more deeply about the earth and act on that care.", feedback: "It is a stronger wish, but there is nothing to do or to check." }
+          - { id: save, text: "Our new habits will end waste in the whole town within a single short year.", feedback: "The claim is far beyond what any small plan could deliver or measure." }
+        reason:
+          prompt: "Why can this one be answered?"
+          options:
+            - { id: test, text: "A critic can question its steps, limit and count.", correct: true, feedback: "Yes. It is definite enough to disagree with." }
+            - { id: long, text: "It is longer than the other two and more detailed.", feedback: "Length alone does not make a plan definite." }
+            - { id: sure, text: "It is certain to work, so nobody could object to it.", feedback: "Nothing shows it will work. That is why it has a measure." }
+        unsure: "Which rewrite gives you something to check after a month?"
+        hint: "Ask what you could look at in four weeks."
+        retry:
+          prompt: "Another one. Which line is a measure for a weekly study table?"
+          options:
+            - { id: count, text: "Note how many people sit down each week.", correct: true, feedback: "Yes. It can be counted." }
+            - { id: aim, text: "Make our hall a place people love to use.", feedback: "That is an aim, with nothing to count." }
+            - { id: rule, text: "The table is open only when staff are in.", feedback: "That is a limit of the plan." }
+
+recall:
+  - { id: is-g12.u8.l29.r1, q: "What five parts make a wish into an answerable proposal?", a: "A question, a need, a plan, a limit and a measure." }
+  - { id: is-g12.u8.l29.r2, q: "What does the report in Bukhari 6464 say about small deeds?", a: "That the deed Allah loves most is the one kept up, even if it is small." }
+
+paper:
+  title: Without a screen
+  text: |
+    Think of a small project for a made-up place. Write one line each for question, need, plan, limit and measure, under five headings. Draft a longer version of about 700 to 1,000 words later, with references for every source.

@@ -1,0 +1,244 @@
+id: is-g12.u8
+number: 8
+slug: unit-8
+title: A proposal you can defend
+question: Can you propose something, hear objections and make it better?
+intro: |
+  A wish for a better neighbourhood, an objection nobody stated, a talk that ran out of time and a draft with only its spelling fixed. In this unit you write a proposal that can be answered, hear the strongest objection, present it in three minutes and revise it honestly.
+lessons: [is-g12.u8.l29, is-g12.u8.l30, is-g12.u8.l31, is-g12.u8.l32]
+likely_error: "Thinking that revising means fixing spelling."
+repair: "Revision changes what is claimed, what is planned and what is admitted. Keep a change log that says what changed and why."
+summary_points:
+  - "Turn a wish into a question, a need, a plan, a limit and a measure, and name your sources."
+  - "State the strongest objection in words the critic would accept; answer it, concede it or say you cannot yet."
+  - "In a short talk, put need and plan first, speak to the point and keep your own step apart from the source."
+  - "Revise against a checklist, log what and why, admit what is open, then set a date and stop."
+key_visual: is-g12-u8-five-parts
+handout:
+  title: One page to defend
+  task: |
+    Write five headings for a made-up project: question, need, plan, limit, measure. Add the strongest objection and your reply, then two lines of a change log. Name each source in the course's style.
+  needs: Paper and a pen.
+investigation:
+  id: is-g12.u8.inv
+  title: Two revisions
+  minutes: 30
+  brief: "A fictional pupil, Karim, has a proposal that over-claims and hides a problem. Revise it twice and keep a change log for each round."
+  steps:
+    - id: draft
+      title: Read the first draft
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            Karim's draft: "A lending box of tools in our building will end waste and bring everyone together. I will keep it in the stairwell. It will work because neighbours like sharing." He has not asked anyone. A caretaker's note says nothing may block the stairs.
+        - type: sort
+          id: find-faults
+          evidence: guided
+          prompt: "Which kind of fault is each part?"
+          categories:
+            - { id: claim, label: Claims too much }
+            - { id: unasked, label: Not asked or checked }
+            - { id: safety, label: Safety or permission }
+          items:
+            - { id: waste, text: It will end waste, category: claim, feedback: "No small box could show this." }
+            - { id: together, text: It will bring everyone together, category: claim, feedback: "'Everyone' is far beyond what can be seen." }
+            - { id: like, text: Neighbours like sharing, category: unasked, feedback: "He has not asked them." }
+            - { id: stair, text: It will stand in the stairwell, category: safety, feedback: "The caretaker's note forbids blocking the stairs." }
+          hint: "Ask: is it too big, unchecked or unsafe?"
+    - id: first
+      title: First revision
+      minutes: 8
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Another pupil narrowed a claim."
+          moves:
+            - { label: Before, text: "\"This table will make students smarter.\"" }
+            - { label: After, text: "\"I will count how many students use the table.\"" }
+            - { label: Log, text: "Narrowed the claim, because a count cannot show cleverness." }
+        - type: teachback
+          id: rewrite-one
+          prompt: "Rewrite Karim's draft with a need to check, a plan, a limit and a measure. Write two lines of change log."
+          model: |
+            Need: I will ask neighbours, through a notice, whether they would borrow or lend tools. Plan: a box in a staffed room, with the manager's permission, for one month. Limit: hand tools only, no money, no sharp or powered items. Measure: count loans each week. Log: removed "end waste" because a count cannot show it; moved the box off the stairs because they must stay clear.
+          criteria:
+            - "No claim goes beyond what the measure can show."
+            - "The box is off the stairs and has permission."
+            - "Each log line says what changed and why."
+    - id: second
+      title: Second revision
+      minutes: 15
+      blocks:
+        - type: story
+          text: |
+            A critic writes: "If a tool breaks or goes missing, who answers? And your box is checked by nobody."
+        - type: teachback
+          id: rewrite-two
+          prompt: "Answer or accept the critic and write the second round of the change log, with anything still open."
+          model: |
+            Concede: nobody checks the box yet. Change: a loan sheet and one adult who checks it each week; only tools their owners agree to lend, with the risk explained to owners. Still open: what happens if a tool breaks. I will ask the manager before starting. Log: added an adult checker and a loan sheet, because loans must be traceable; admitted the breakage question as open.
+          criteria:
+            - "The objection is stated fairly, not mocked."
+            - "A change to plan or admission is made."
+            - "An open question is named honestly."
+        - type: choice
+          id: check-revise
+          evidence: independent
+          prompt: "Karim now changes \"neighbour\" to \"resident\" and says he has revised a third time. What is the fairest comment?"
+          options:
+            - { id: surf, text: "It is a surface edit: claim, plan and admissions stay the same.", correct: true, feedback: "Yes. A word swap changes nothing a reader judges." }
+            - { id: real, text: "It is revision, since any new word makes the draft a new one.", feedback: "Not every edit moves the proposal." }
+            - { id: bad, text: "It is a mistake, since surface edits should never be made at all.", feedback: "Surface edits are fine; they are just not revision." }
+          unsure: "What would a reader judge differently after the change?"
+          hint: "Compare the two versions for claim, plan and admission."
+          retry:
+            prompt: "Another one. He adds that powered tools are excluded. What kind of change is this?"
+            options:
+              - { id: limit, text: "A revision, because it changes the limit of the plan.", correct: true, feedback: "Yes. It changes what the plan will and will not do." }
+              - { id: style, text: "A surface edit, because it adds only a short sentence.", feedback: "Length does not decide it; what it changes does." }
+              - { id: none, text: "No change at all, because nobody has used a tool yet.", feedback: "A plan can be changed before anyone uses it." }
+  product: "A twice-revised proposal with a change log and one open question."
+  self_check:
+    - "Each log line says what changed and why."
+    - "My measure claims only what it can show."
+    - "I stated the objection fairly and named what is still open."
+  paper: "Copy the draft, cross out and rewrite in a second colour, then in a third, and write the log beside each change."
+checks:
+  a:
+    id: is-g12.u8.ca
+    title: Check A
+    items:
+      - id: is-g12.u8.ca.1
+        goal: is-g12.u8.o1
+        kind: recall
+        rationale: "Recall of the five parts of an answerable proposal, from lesson 29."
+        type: choice
+        prompt: "Which five parts make a wish into an answerable proposal?"
+        options:
+          - { id: five, text: "Question, need, plan, limit, measure.", correct: true, feedback: "Yes. Each gives a critic something to test." }
+          - { id: story, text: "Title, story, photograph, slogan, date.", feedback: "These may present an idea, but nothing can be tested." }
+          - { id: cost, text: "Wish, budget, poster, speech, reward.", feedback: "These do not say what is needed or how success is seen." }
+        unsure: "Think of what a critic needs to point at."
+        hint: "Ask which list could be tested and questioned."
+      - id: is-g12.u8.ca.2
+        goal: is-g12.u8.o2
+        kind: meaning
+        rationale: "Meaning of concede, from lesson 30."
+        type: choice
+        prompt: "What does it mean to concede an objection?"
+        options:
+          - { id: admit, text: "Admit it is right and change the plan or claim.", correct: true, feedback: "Yes. It lets the objection do its work." }
+          - { id: thank, text: "Thank the critic politely and carry on exactly as before.", feedback: "Politeness without change is not conceding." }
+          - { id: drop, text: "Give up the whole proposal at once.", feedback: "You can concede one point and keep the rest." }
+        unsure: "Think about whether anything must change."
+        hint: "Ask what happens to the plan afterwards."
+      - id: is-g12.u8.ca.3
+        goal: is-g12.u8.o4
+        kind: source
+        show: "q:20:114"
+        rationale: "Keeping to what 20:114 says, from lesson 32."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: pray, text: "Prophet Muhammad is told to ask for more knowledge.", correct: true, feedback: "Yes. The verse tells him to say it." }
+          - { id: fast, text: "A learner must finish every course as fast as possible.", feedback: "The verse tells him not to hasten with the Qur'an before its revelation is completed." }
+          - { id: enough, text: "Once a person has learned enough, they may stop asking.", feedback: "The verse asks for increase, not an end." }
+        unsure: "Read the last words of the verse."
+        hint: "Check who is addressed and what he is told."
+      - id: is-g12.u8.ca.4
+        goal: is-g12.u8.o3
+        kind: apply
+        rationale: "Order of a short talk, from lesson 31."
+        type: order
+        prompt: "Put these parts of a three-minute talk in the lesson's order."
+        items:
+          - { id: need, text: "The need you found." }
+          - { id: plan, text: "The plan you propose." }
+          - { id: obj, text: "The strongest objection and reply." }
+          - { id: end, text: "The limit, measure and sources." }
+        orders: [[need, plan, obj, end]]
+        why: "Need comes before plan, the objection after the plan is known, and limits and sources close the talk."
+        hint: "Ask what the listener must know before each part."
+      - id: is-g12.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: revision as spelling."
+        type: choice
+        prompt: "A group's poster says \"Our bake sale will end hunger\". Asked to revise, they fix the font. What does real revision do here?"
+        options:
+          - { id: claim, text: "Narrow the claim to what the sale can honestly achieve.", correct: true, feedback: "Yes. It changes what is claimed." }
+          - { id: colour, text: "Choose brighter colours so that more people read it.", feedback: "This changes the look, not the claim." }
+          - { id: longer, text: "Add more sentences that repeat the hope with more force.", feedback: "Saying it more strongly makes the over-claim worse." }
+        unsure: "What would a fair critic object to first?"
+        hint: "Ask what is promised and whether it can be delivered."
+  b:
+    id: is-g12.u8.cb
+    title: Check B
+    items:
+      - id: is-g12.u8.cb.1
+        goal: is-g12.u8.o4
+        kind: recall
+        rationale: "Recall of what revision can change, from lesson 32."
+        type: choice
+        prompt: "According to this unit, real revision changes which things?"
+        options:
+          - { id: three, text: "What is claimed, planned and admitted.", correct: true, feedback: "Yes. Those are what a reader judges." }
+          - { id: look, text: "Spelling, spacing and size of headings.", feedback: "These are surface edits." }
+          - { id: author, text: "The author, the title and the date written.", feedback: "These identify a draft, but do not revise its content." }
+        unsure: "Think of what a critic argues with."
+        hint: "Ask what a critic could disagree with."
+      - id: is-g12.u8.cb.2
+        goal: is-g12.u8.o1
+        kind: meaning
+        rationale: "Meaning of measure, from lesson 29."
+        type: choice
+        prompt: "Which of these is a measure?"
+        options:
+          - { id: count, text: "Count how many books are borrowed each week.", correct: true, feedback: "Yes. It can be observed." }
+          - { id: hope, text: "Make the hall feel much more welcoming to everyone.", feedback: "An aim, with nothing to count." }
+          - { id: rule, text: "Open the table only with staff present.", feedback: "A limit of the plan." }
+        unsure: "Look for something you could write a number beside."
+        hint: "Ask what you could check after a month."
+      - id: is-g12.u8.cb.3
+        goal: is-g12.u8.o2
+        kind: source
+        show: "q:39:17-18"
+        rationale: "Keeping to what 39:17-18 says, from lesson 30."
+        type: choice
+        prompt: "Which statement keeps to what these verses say?"
+        options:
+          - { id: hear, text: "Those praised hear advice and follow the best of it.", correct: true, feedback: "Yes. The verses say so." }
+          - { id: all, text: "Every piece of advice should be followed by the listener.", feedback: "The verses speak of following the best of it, not all of it." }
+          - { id: none, text: "Advice from others should usually be set aside and ignored.", feedback: "The verses praise those who hear it." }
+        unsure: "Read what these people do with advice."
+        hint: "Ask what they do after hearing."
+      - id: is-g12.u8.cb.4
+        goal: is-g12.u8.o3
+        kind: apply
+        rationale: "Attribution in a short talk, from lesson 31."
+        type: choice
+        prompt: "Which talk line keeps the source and the speaker's step apart?"
+        options:
+          - { id: split, text: "\"Bukhari 6464 speaks of small deeds kept up. My step: keep it weekly.\"", correct: true, feedback: "Yes. The source and the step are separate and the reference is given." }
+          - { id: merge, text: "\"Bukhari 6464 orders every community hall to run a weekly reading table.\"", feedback: "The report mentions no reading table." }
+          - { id: none, text: "\"Small deeds are wise, as everyone knows, so support this plan.\"", feedback: "No source is named." }
+        unsure: "Where does the source stop?"
+        hint: "Look for a reference followed by the speaker's own words."
+      - id: is-g12.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, with a new setting."
+        type: sort
+        prompt: "A pupil revises a plan for a quiet study corner. Sort the edits."
+        categories:
+          - { id: rev, label: Revision }
+          - { id: surf, label: Surface edit }
+        items:
+          - { id: staff, text: "Adds that staff must be present.", category: rev, feedback: "The plan changed." }
+          - { id: claim, text: "Drops \"will raise grades\" and counts visitors instead.", category: rev, feedback: "The claim changed." }
+          - { id: cap, text: "Capitalises the title.", category: surf, feedback: "Only the look changed." }
+          - { id: typo, text: "Corrects \"libary\" to \"library\".", category: surf, feedback: "A spelling fix." }
+        hint: "Ask whether a claim, a plan or an admission moved."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

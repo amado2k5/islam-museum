@@ -1,0 +1,154 @@
+# The companion episode for Islamic Studies 12: one episode for the whole course. A script only: no audio
+# exists, and the page says so. A line with `quote:` takes the exact English from the frozen snapshot.
+id: is-g12.podcast
+episode: IS-G12-EN-01
+course_edition: "2026.12-draft.1"
+title: "How will you find out, and whom will you help?"
+language: en
+target_minutes: 10
+question: How will you find out, and whom will you help?
+summary: |
+  Two voices walk through the course in about ten minutes: studying a question, honest work, care for the living world and for neighbours, technology and doubtful things, asking someone qualified, and service you can defend.
+key_ideas:
+  - Keep a source's words, your retelling and your comment apart, and check before you pass anything on.
+  - Ask someone qualified, give the facts honestly, and do not turn one person's answer into everyone's rule.
+  - Ask what is needed, keep a plan small and safe, and change it when a fair objection is right.
+pause_questions:
+  - Which part of your question is a fact, and which needs someone qualified?
+  - What is the strongest objection to your idea?
+voices:
+  - { id: guide, role: Guide }
+  - { id: learner, role: Learner }
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such. The verse read aloud is its English meaning (Pickthall, 1930). Music: none planned. Nothing here is cleared until the founder records the licences in assets/register.yaml.
+chapters:
+  - id: is-g12.podcast.c1
+    start: "0:00"
+    title: "A question, and a way to study it"
+    action: "Pause and say what kind of question it is."
+    lessons: [is-g12.u1.l1, is-g12.u1.l2, is-g12.u1.l4]
+    lines:
+      - who: guide
+        text: "Welcome to Islam Museum School. This is the companion to Islamic Studies 12, Asking well and serving well. It lasts about ten minutes. The course teaches from within mainstream Sunni Islam. It gives no personal rulings and no medical, legal or financial advice. I will ask you to pause now and then. There are no marks, and nobody is listening to you."
+      - who: learner
+        text: "I have a question I cannot answer. A group I study with wants to put out food for birds. Is that a good thing to do, and how?"
+      - who: guide
+        text: "Pause, and split your question. Which part is a fact about birds? Which part is about what a source teaches? Which part needs permission from someone?"
+      - who: learner
+        text: "What birds can safely eat is a fact. Someone who knows about birds could tell me. Whether we may use the garden is for whoever looks after it."
+      - who: guide
+        text: "Good. When you read a source for the other part, keep three things apart: its words, your retelling, and your own comment. Mark every copied phrase as you copy it, and note where it came from. Then plan your weeks, with days set aside to look back."
+  - id: is-g12.podcast.c2
+    start: "1:40"
+    title: "Honest work"
+    action: "Think of one help you used and how you would say so."
+    lessons: [is-g12.u2.l5, is-g12.u2.l6, is-g12.u2.l7]
+    lines:
+      - who: learner
+        text: "An AI assistant wrote most of my paragraph. I changed some words. Is it mine now?"
+      - who: guide
+        text: "Changing words does not make an idea yours. Say what help you had, check each claim against a source you can open, and do the thinking yourself. The Qur'an says this."
+      - who: guide
+        quote: "q:17:36"
+      - who: guide
+        text: "Applying that verse to an assistant's answer is our step. A report in Sahih Muslim, number 102, narrated by Abu Hurayrah, tells of food for sale that was wet inside and dry on top. Prophet Muhammad said that whoever deceives is not one of his people. Using it for a draft that hides where its sentences came from is also our step."
+      - who: learner
+        text: "So the honest thing is a short note: what I used, and what I checked."
+      - who: guide
+        text: "Yes, and follow the rules of whoever set the work."
+  - id: is-g12.podcast.c3
+    start: "3:15"
+    title: "The living world and the neighbour"
+    action: "Pause and name one thing a neighbour would notice."
+    lessons: [is-g12.u3.l10, is-g12.u3.l12, is-g12.u4.l13, is-g12.u4.l15]
+    lines:
+      - who: guide
+        text: "A report in Sahih al-Bukhari, number 2363, narrated by Abu Hurayrah, tells of a thirsty man who climbed down a well again to give water to a dog, and was forgiven. Asked about animals, Prophet Muhammad said there is a reward for every living creature."
+      - who: learner
+        text: "So feeding birds is a good intention. But the wrong food could hurt them."
+      - who: guide
+        text: "Then care includes finding out. A good motive does not replace evidence. And neighbours?"
+      - who: learner
+        text: "Ours are of another faith. Do I have to hide what I believe to be kind to them?"
+      - who: guide
+        text: "No. Verse 60:8 says Allah does not forbid kindness and just dealing towards those who did not fight believers over religion or drive them from their homes. A report in Sahih al-Bukhari, number 6014, narrated by Aishah, says that Jibril kept urging Prophet Muhammad to treat neighbours well. Pause, and name one thing your neighbour would actually notice."
+      - who: learner
+        text: "That I bring their parcel in, and keep quiet late at night."
+  - id: is-g12.podcast.c4
+    start: "4:55"
+    title: "Tools and doubtful things"
+    action: "Pause before you forward something."
+    lessons: [is-g12.u5.l18, is-g12.u5.l19, is-g12.u5.l20]
+    lines:
+      - who: learner
+        text: "Someone sent me a story about a person at my college. I did not write it. May I pass it on?"
+      - who: guide
+        text: "Passing it on would be your own act. A report in Sahih al-Bukhari, number 6018, narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should say what is good or stay silent. Ask who the message touches, whether you know it is true, and whether it needs saying at all."
+      - who: learner
+        text: "And when I cannot tell if something is allowed?"
+      - who: guide
+        text: "A report in Sahih al-Bukhari, number 52, says that the lawful is clear and the forbidden is clear, and between them are doubtful matters that many people do not know about. Keeping back from the doubtful protects a person. And you can ask someone who does know."
+  - id: is-g12.podcast.c5
+    start: "6:15"
+    title: "Asking someone qualified"
+    action: "Say how you would check who is answering."
+    lessons: [is-g12.u6.l21, is-g12.u6.l22, is-g12.u6.l24]
+    lines:
+      - who: learner
+        text: "The first answer I found online sounded very sure. Is that enough?"
+      - who: guide
+        text: "Sureness is not training. Ask what the person has studied, with whom, in which field, and whether they ever say they do not know. A report in Sahih al-Bukhari, number 100, warns of a time when people ask the ignorant, who answer without knowledge."
+      - who: learner
+        text: "And if two trained scholars disagree?"
+      - who: guide
+        text: "Set out both reasons fairly. A report in Sahih al-Bukhari, number 7352, says that a judge who strives and is right has two rewards, and one who strives and is mistaken has one. That is about a qualified judge who does the work. It does not make every opinion equal. And an answer given to one person, with their facts, is not a rule for everyone."
+  - id: is-g12.podcast.c6
+    start: "7:40"
+    title: "Service and the proposal"
+    action: "Think of the strongest objection to your idea."
+    lessons: [is-g12.u7.l25, is-g12.u7.l27, is-g12.u8.l30, is-g12.u8.l32]
+    lines:
+      - who: learner
+        text: "I have nothing to give. No money, not much time."
+      - who: guide
+        text: "A report in Sahih al-Bukhari, number 6022, narrated by Abu Musa al-Ashari, says that one who has nothing can work and give, or help someone in distress, or urge what is good, or at least hold back from harm, and that this counts as charity."
+      - who: learner
+        text: "I want to start a reading hour."
+      - who: guide
+        text: "Ask first what is wanted. Keep it small, safe and allowed. Then face the best objection a fair person could make, and change your plan if it is right. Record what you changed."
+      - who: learner
+        text: "And after this course?"
+      - who: guide
+        text: "Keep the habits. Open Islamic Education, a free programme that awards no degree, has first-year courses that take them further, and any other study you choose will ask for honest notes, references and argument. This course earns you no certificate and no place anywhere. It gives you practice."
+      - who: guide
+        text: "Pause one last time. What will you find out next, and whom will you ask?"
+pronunciation:
+  - { term: "Qur'an", say: "kur-AAN" }
+  - { term: "Sahih al-Bukhari", say: "sa-HEEH al-boo-KHAA-ree" }
+  - { term: "Abu Hurayrah", say: "a-boo hoo-RAY-rah" }
+  - { term: "Abu Musa al-Ashari", say: "a-boo MOO-saa al-ash-AA-ree" }
+  - { term: "Aishah", say: "AA-i-shah" }
+  - { term: "Jibril", say: "jib-REEL" }
+prohibited:
+  - No machine voice recites the Qur'an, in Arabic or in imitation of recitation.
+  - No voice plays Prophet Muhammad, any prophet, a Companion or a scholar. Their words are reported by the guide and never acted.
+  - The learner is played by an adult or a disclosed synthetic voice. No real pupil is recorded or imitated.
+  - No ruling and no medical, legal or financial advice is given.
+  - No date, number or detail is added that the lessons do not source.
+  - No request to comment, subscribe, sign in or send anything.
+sources:
+  - "q:17:36"
+  - "h:muslim-102"
+  - "h:bukhari-2363"
+  - "q:60:8"
+  - "h:bukhari-6014"
+  - "h:bukhari-6018"
+  - "h:bukhari-52"
+  - "h:bukhari-100"
+  - "h:bukhari-7352"
+  - "h:bukhari-6022"
+disclosure: This script was drafted with AI help and has not been reviewed by a teacher or a scholar. No recording exists yet. When one is made, this page will say who performed it, whether any voice is synthetic, and who reviewed the final audio against the transcript.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

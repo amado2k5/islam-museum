@@ -1,0 +1,136 @@
+id: is-g12.u7.l25
+unit: is-g12.u7
+number: 25
+slug: the-empty-pockets
+title: The empty pockets
+question: What counts as charity when you have little?
+outcome:
+  id: is-g12.u7.o1
+  can: match forms of help to what a person really has, including when there is no money
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: charity, term: charity, plain: "good given for the sake of others, which in the report of this lesson is more than money" }
+  - { id: means, term: means, plain: "what a person actually has to help with, such as time, skill, strength or money" }
+  - { id: distress, term: distress, plain: "serious trouble or worry that a person is struggling with" }
+sources: ["h:bukhari-6022"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Nadia is eighteen. Her college group is collecting for a food shelf, and she has no spare money this month. A classmate says, "Then there is nothing you can give. Charity is for people with money."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading, what do you think of the classmate's claim?
+        options:
+          - { id: more, text: "It is too narrow. Help can take forms that cost nothing.", correct: true, feedback: "Yes. The report in this lesson goes well beyond money." }
+          - { id: money, text: "It is right. Only something with a price can be charity.", feedback: "Money is one way to give. The report you will read names others." }
+          - { id: later, text: "It is right for now. She can only give once she earns.", feedback: "This makes help wait for income. The report does not leave a person with nothing to offer." }
+        unsure: "Think of a time when help mattered and no money changed hands."
+        hint: "Ask what else a person can give besides what is in a wallet."
+
+  - id: read
+    title: Read the report
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-6022"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6022), narrated by Abu Musa al-Ashari, says that every Muslim owes charity. One who has nothing should work, benefit themselves and give. One who is unable should help someone in distress. If not that, they should urge what is good. If not even that, they should hold back from harm, which counts as charity.
+        applies: |
+          The report does not mention colleges or food shelves. It is this lesson's step to use its order as a way to look for help you can actually give. It is not a ruling about how much anyone must give.
+      - type: gloss
+        term: charity
+      - type: gloss
+        term: means
+      - type: gloss
+        term: distress
+      - type: text
+        text: |
+          Notice two things. First, the report moves from one kind of help to another when a person cannot do the one before. Second, it ends with something open to almost anyone: not doing harm. Having little changes *which* help you give. It does not make you useless.
+
+          An honest match starts with means. What do you have this week: an hour, a skill, a calm voice? A plan that needs what you lack is not kind to you or to the person waiting for it.
+      - type: figure
+        asset: is-g12-u7-forms-of-help
+      - type: example
+        title: A worked example
+        setup: "Karim has no money to spare and only Saturday mornings free."
+        moves:
+          - { label: Means, text: "One morning, strong arms, patience." }
+          - { label: Match, text: "Help carry boxes at the food shelf, with the organiser there." }
+          - { label: Limit, text: "He promises Saturdays only, and says so at the start." }
+
+  - id: try
+    title: Match help to means
+    minutes: 5
+    blocks:
+      - type: sort
+        id: match-means
+        evidence: guided
+        prompt: "Which form of help from the report does each fictional action show?"
+        categories:
+          - { id: give, label: Work and give }
+          - { id: aid, label: Help someone in distress }
+          - { id: urge, label: Urge what is good }
+          - { id: hold, label: Hold back from harm }
+        items:
+          - { id: wage, text: "Lina takes a small job, keeps what she needs and gives some of the rest.", category: give, feedback: "She works, benefits herself and gives." }
+          - { id: carry, text: "Amir stops to help a worried neighbour look for a lost set of keys.", category: aid, feedback: "He cannot give money here, but he eases someone's trouble." }
+          - { id: remind, text: "Yusra kindly encourages her study group to thank the cleaner.", category: urge, feedback: "She moves others toward a good act." }
+          - { id: silent, text: "Tariq decides not to pass on a mocking picture of a classmate.", category: hold, feedback: "Holding back is counted by the report as charity." }
+        hint: "Ask what the person actually did: gave, helped, encouraged or refrained."
+
+  - id: repair
+    title: Keep it honest and safe
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A second mistake is to think more is always better. Giving what you need for food or travel, or promising hours you do not have, can leave you and others worse off. The report's list suggests a fair question: *what can I really do?*
+      - type: safety
+        title: Before you give or volunteer
+        text: |
+          Do not give away what you or your household need, and do not collect money from other people for this course. For questions about your own money, ask a qualified person or a trusted adult.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Samira is ill at home for a fortnight. She cannot go out and has no spare money. A friend's messages show he is very anxious about an exam. Which fits her means?"
+        options:
+          - { id: listen, text: "Send a calm, short message and listen to him for a while.", correct: true, feedback: "Yes. It eases someone's trouble with what she has, without claiming more." }
+          - { id: nothing, text: "Do nothing, since illness means she has nothing to offer.", feedback: "Rest comes first, but the report shows help in forms smaller than going out." }
+          - { id: promise, text: "Promise to tutor him every evening until the exam is over.", feedback: "This goes past her means while she is ill, and a broken promise would hurt." }
+        reason:
+          prompt: "Why does this fit?"
+          options:
+            - { id: fit, text: "It uses what she can give now and does not promise more.", correct: true, feedback: "Yes. An honest match of help to means." }
+            - { id: big, text: "The more a helper offers, the more the help is worth.", feedback: "Size is not the test here. Over-promising can fail the person." }
+            - { id: cost, text: "Help only counts if it costs the helper something large.", feedback: "The report ends with holding back from harm, which can cost very little." }
+        unsure: "List what Samira has this week, then what she does not."
+        hint: "Ask what she can do from where she is, and keep doing."
+        retry:
+          prompt: "Another one. Tomas has no money and no free time this week. A group chat starts to laugh at a new student. What can he still do?"
+          options:
+            - { id: stay, text: "Refuse to join in and say kindly that it is not fair.", correct: true, feedback: "Yes. He holds back from harm and urges what is good." }
+            - { id: wait, text: "Wait until he has money, then buy the student a gift.", feedback: "The harm is happening now, and no money is needed to answer it." }
+            - { id: join, text: "Join in mildly, so that the joke stops growing later.", feedback: "Joining in adds to the harm the report asks people to hold back from." }
+
+recall:
+  - { id: is-g12.u7.l25.r1, q: "In the report of Bukhari 6022, what should a person do who has nothing to give?", a: "Work, benefit themselves and give; if unable, help someone in distress; if not, urge what is good; if not even that, hold back from harm." }
+  - { id: is-g12.u7.l25.r2, q: "Why start from a person's means when planning help?", a: "So that the help can really be given and kept, without harming the helper or letting down the person waiting." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a person with very little money. Write four lines: what they have (time, skill, strength), one person they could ease, one good thing they could encourage, and one harm they could hold back from. Cross out anything that needs means they do not have.
