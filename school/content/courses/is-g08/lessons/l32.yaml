@@ -1,0 +1,166 @@
+id: is-g08.u8.l32
+unit: is-g08.u8
+number: 32
+slug: one-fair-change
+title: One fair change
+question: What would make the market fairer, and who decides?
+outcome:
+  id: is-g08.u8.o32
+  can: propose one change that fits a finding and say who must agree to it
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: proposal, term: proposal, plain: "an idea for a change that others can accept, alter or turn down" }
+  - { id: consult, term: consult, plain: "to ask others what they think before deciding" }
+sources: ["q:42:38", "q:3:159"]
+
+steps:
+  - id: open
+    title: An idea arrives
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At Lantern Lane Market, each stall owner decides about their own stall. Rules for the whole lane are decided by the market organiser after the stallholders' meeting. The book card shows "2 coins" big and "One book: 3 coins" small, and one buyer was confused.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Who can change the writing on the book stall's card?
+        options:
+          - id: owner
+            text: The book stall's owner.
+            correct: true
+            feedback: "Yes. The card is part of one stall, and the owner decides about it."
+          - id: reviewer
+            text: The person writing the review.
+            feedback: "A review can suggest a change. It does not give power to make it."
+          - id: buyer
+            text: The buyer who was confused.
+            feedback: "The buyer's experience matters, but the card belongs to the stall."
+        unsure: "Whose stall is the card on?"
+        hint: "Look at what the story says each person or group decides."
+
+  - id: read
+    title: Read the sources
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:42:38"
+        teach_heading: What this can teach us
+        teach: |
+          This verse describes people who answer their Lord: they keep up prayer, their affairs are a matter of counsel, and they spend from what Allah has given them.
+      - type: source
+        ref: "q:3:159"
+        teach_heading: A second verse
+        teach: |
+          This verse speaks to Prophet Muhammad. It says that by Allah's mercy he was gentle with those around him. He is told to pardon them, ask forgiveness for them and consult them, and, once resolved, to trust Allah.
+        applies: |
+          We use one idea from these verses: ask the people affected before a shared matter is settled. They do not say who runs a market. That rule belongs to our made-up lane.
+      - type: gloss
+        term: proposal
+      - type: gloss
+        term: consult
+      - type: example
+        title: A worked example
+        setup: "At another market, buyers could not find where to queue at a soup stall."
+        moves:
+          - { label: Change, text: "Put a small sign where the queue starts." }
+          - { label: Who agrees, text: "The soup stall's owner." }
+          - { label: Who to ask, text: "The next-door stall, whose front the queue may cross." }
+          - { label: Later check, text: "Watch at lunch whether buyers find the start." }
+
+      - type: text
+        text: |
+          A good proposal is small and tied to one finding. It says what would change, who can decide it and who else it affects. The people asked may improve it or reject it. A review should not punish anyone. It should make the next exchange clearer for both buyer and seller. Say also what you still do not know, such as whether other buyers were confused too.
+
+  - id: plan
+    title: Build a proposal
+    minutes: 4
+    blocks:
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: "Put these steps for the price card in order. Each step uses what the step before it gives."
+        items:
+          - { id: find, text: "Write the finding about the card and the buyer." }
+          - { id: draft, text: "Draft one change that answers that finding." }
+          - { id: ask, text: "Ask the stall owner and a few buyers what they think of the draft." }
+          - { id: agree, text: "The owner decides whether to use it, as it is or altered." }
+          - { id: look, text: "Later, check whether buyers can read the price of one book." }
+        orders:
+          - [find, draft, ask, agree, look]
+        why: "A change answers a finding, so the finding comes first. People can only comment on a draft that exists, and the owner decides after hearing them. A later check needs a change that was decided."
+        hint: "Ask what each step needs to have happened already."
+
+  - id: repair
+    title: Choose a fitting change
+    minutes: 2
+    blocks:
+      - type: choice
+        id: fit
+        evidence: guided
+        prompt: Which proposal best answers the confusing card?
+        options:
+          - id: card
+            text: "Show \"1 book: 3 coins\" and \"3 books: 6 coins\" in letters of the same size."
+            correct: true
+            feedback: "Yes. It addresses a likely cause of the confusion, and both offers can still be made. A later check shows whether it helps."
+          - id: close
+            text: "Close the book stall until the owner has earned everyone's trust again."
+            feedback: "This punishes a person for one unclear card."
+          - id: rule
+            text: "Stop every stall in the lane from offering a lower price for buying several."
+            feedback: "The problem was how one offer was written, not that there was an offer."
+        unsure: "Which change addresses a likely cause of the confusion?"
+        hint: "Ask what the buyer may have missed."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a shared club room, two groups use one cupboard. Glue often runs out without anyone knowing. The club leader sets room rules.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which is the fairest next step for a room rule?
+        options:
+          - id: both
+            text: Ask both groups about a refill list, then take it to the club leader.
+            correct: true
+            feedback: "Yes. Those affected are asked, and the person who decides gets the proposal."
+          - id: own
+            text: Pin up a refill list yourself and announce it as the new rule.
+            feedback: "A rule for the room is the club leader's to set, and others were not asked."
+          - id: group
+            text: Ask your own group to vote, then tell the other group the result.
+            feedback: "The other group uses the cupboard too and had no say."
+        reason:
+          prompt: Why ask before the leader decides?
+          options:
+            - id: see
+              text: The other group may know something that changes the proposal.
+              correct: true
+              feedback: "Yes. They use the cupboard and may see a problem you cannot."
+            - id: win
+              text: Then nobody can disagree with the rule later.
+              feedback: "Asking does not remove disagreement. It lets it be heard."
+        unsure: "Who uses the cupboard, and who sets room rules?"
+        hint: "Ask who is affected and who decides."
+        retry:
+          prompt: "A shared garden path is often blocked by tools. The gardeners use it; the caretaker sets path rules. What is the fairest next step?"
+          options:
+            - { id: ask, text: "Ask the gardeners about a tool spot, then take it to the caretaker.", correct: true, feedback: "Yes. The users are asked and the decider gets the proposal." }
+            - { id: move, text: "Move everyone's tools to a spot you choose.", feedback: "That takes over other people's things without asking." }
+            - { id: blame, text: "Tell the caretaker which gardener is the untidy one.", feedback: "That judges a person and offers no change." }
+
+recall:
+  - { id: is-g08.u8.l32.r1, q: "In Lantern Lane, who decides about one stall and who decides lane-wide rules?", a: "Each stall owner decides about their own stall. The market organiser decides lane-wide rules after the stallholders' meeting." }
+  - { id: is-g08.u8.l32.r2, q: "What does Qur'an 3:159 tell Prophet Muhammad to do about affairs?", a: "To consult those around him, and when resolved to trust Allah." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into three: Change, Who decides, Who to ask. Fill it in for the confusing book card, asking a few buyers as well as the owner. Then add one line saying how you would check later whether the change helped. Swap the card for the lamp sign and try once more.

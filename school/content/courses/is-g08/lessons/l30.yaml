@@ -1,0 +1,167 @@
+id: is-g08.u8.l30
+unit: is-g08.u8
+number: 30
+slug: a-safe-check
+title: Which claim, which check?
+question: Which claims can be checked, and how?
+outcome:
+  id: is-g08.u8.o30
+  can: pick a safe check that would settle an open claim, and say what it cannot settle
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: claim, term: claim, plain: "something said or written as true that someone could question" }
+  - { id: check, term: safe check, plain: "a way to find out that harms nobody and takes nothing without asking" }
+sources: ["q:17:36"]
+
+steps:
+  - id: open
+    title: A claim on a sign
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At Lantern Lane Market, the lamp stall sign says "Every lamp tested. The best in the lane!" One lamp box has a cracked corner, and you have not seen a lamp switched on.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which part of the sign would be easiest to check?
+        options:
+          - id: tested
+            text: Whether the lamps were tested.
+            correct: true
+            feedback: "Yes. A test either happened or not, so there may be a record or a way to show it."
+          - id: best
+            text: Whether these lamps are the best in the lane.
+            feedback: "\"Best\" needs someone to say best at what. As written, it is hard to check."
+          - id: happy
+            text: Whether buyers will be happy with a lamp.
+            feedback: "That is about the future and about feelings. Nothing on the sign can settle it today."
+        unsure: "Which part is about something that either happened or did not?"
+        hint: "Ask which words could be shown true or false by looking at something."
+
+  - id: read
+    title: Read the source
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What this can teach us
+        teach: |
+          This verse tells people not to follow what they have no knowledge of. It says that the hearing, the sight and the heart will each be asked about.
+        applies: |
+          We use one idea for a review: do not write a claim as fact until you know it. The verse does not list ways of checking a market. Choosing the check is our own work here.
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: check
+      - type: text
+        text: |
+          A good check fits the claim, is safe, and can come out either way. Ask the person who can know, look at the thing itself with permission, or measure it with a fair tool. In Lantern Lane, the market organiser keeps a check scale at her table.
+      - type: example
+        title: A worked example
+        setup: "A stall in another market says its jars hold 500 ml."
+        moves:
+          - { label: The claim, text: "Each jar holds 500 ml." }
+          - { label: The check, text: "With the seller's agreement, pour one jar into a measuring jug." }
+          - { label: What it settles, text: "That one jar only. More jars would tell you more." }
+
+      - type: text
+        text: |
+          At the date stall you watched one bag read 900 g on the stall's own scale, while the sign says 1 kg. That reading raises a question. It does not yet say whether the bag, the scale or something else is the reason. First weigh that very bag again on the check scale. Weighing more bags shows the weight of those bags only.
+
+  - id: try
+    title: Match the check
+    minutes: 4
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Which check fits each open claim?
+        categories:
+          - { id: weigh, label: Weigh on the check scale }
+          - { id: switch, label: Ask an adult if it is safe to switch on }
+          - { id: read, label: Ask a new reader what the card says }
+        items:
+          - { id: dates, text: "Each bag of dates is 1 kg.", category: weigh, feedback: "Weight is measured on a scale. First reweigh the 900 g bag, with the seller's agreement. Other bags show only their own weights." }
+          - { id: lamp, text: "The lamp in the cracked box works.", category: switch, feedback: "First ask a responsible adult whether it has been checked and is safe to switch on. If it then lights, that shows only that it lit then, not that it is safe or that every lamp was tested." }
+          - { id: price, text: "Buyers can tell from the card what one book costs.", category: read, feedback: "A person who has not been told can say what they understand from it." }
+          - { id: bag, text: "The bag a buyer chose is as heavy as the sign says.", category: weigh, feedback: "The same kind of check settles one chosen bag." }
+        hint: "Ask what each claim is about: weight, working or understanding."
+      - type: safety
+        title: Stay safe while you check
+        text: |
+          Before any lamp is switched on, ask a responsible adult whether it has been checked and is safe. Never plug in damaged goods yourself. Never take, open or move another person's goods without asking. Do not argue or block a stall, and do not photograph people. If someone gets angry or you feel unsafe, leave and tell a trusted adult straight away.
+
+  - id: limit
+    title: What one check settles
+    minutes: 2
+    blocks:
+      - type: choice
+        id: limit
+        evidence: guided
+        prompt: You weigh three date bags on the check scale, and each reads 1 kg. What can you now say?
+        options:
+          - id: three
+            text: The three bags I weighed were 1 kg today.
+            correct: true
+            feedback: "Yes. It says which bags and when. The 900 g reading is still unexplained."
+          - id: all
+            text: All the bags at the stall are 1 kg.
+            feedback: "Three bags do not show what the rest weigh."
+          - id: wrong
+            text: The 900 g reading was my mistake.
+            feedback: "These readings do not explain the first one. It may have been a different bag or scale."
+        unsure: "Which bags did the check touch?"
+        hint: "Ask how far the check reaches."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A sign at a plant table says: "These seedlings were watered this morning."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which check would best test the claim?
+        options:
+          - id: soil
+            text: With permission, feel the soil, and ask who watered and when.
+            correct: true
+            feedback: "Yes. The soil and the person who did it both bear on the claim. Damp soil alone would not prove the time."
+          - id: tall
+            text: Compare how tall the seedlings are with those at another table.
+            feedback: "Height grows over weeks. It cannot show what happened this morning."
+          - id: count
+            text: Ask several shoppers whether they believe the sign.
+            feedback: "Their belief is not knowledge of the watering."
+        reason:
+          prompt: What would damp soil still leave open?
+          options:
+            - id: time
+              text: Exactly when the water was given.
+              correct: true
+              feedback: "Yes. Soil can stay damp, so it may have been watered earlier."
+            - id: damp
+              text: Whether the soil is damp.
+              feedback: "You felt that already."
+        unsure: "Who knows about the watering, and what can you touch with permission?"
+        hint: "Ask who was there, and what the soil could show."
+        retry:
+          prompt: "A sign on a second-hand game says: \"All pieces are here.\" Which check fits best?"
+          options:
+            - { id: count, text: "Ask to open the box and count the pieces against the list.", correct: true, feedback: "Yes. It compares the pieces with what should be there, with permission." }
+            - { id: shake, text: "Shake the closed box and listen for the pieces.", feedback: "A rattle shows that something is inside, not how many pieces." }
+            - { id: price, text: "Compare its price with a new game.", feedback: "The price tells you nothing about which pieces are inside." }
+
+recall:
+  - { id: is-g08.u8.l30.r1, q: "What three things make a check a good one?", a: "It fits the claim, it is safe and asks permission, and it can come out either way." }
+  - { id: is-g08.u8.l30.r2, q: "What does weighing three bags settle?", a: "The weight of those three bags at that time, not of every bag." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three claims on three slips: each date bag is 1 kg; the lamp in the cracked box works; buyers can tell what one book costs. Under each, write one safe check (for the lamp, first ask a responsible adult whether it has been checked and is safe to switch on), who must agree to it, and one thing it would still leave open.

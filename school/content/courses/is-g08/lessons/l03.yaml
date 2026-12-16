@@ -1,0 +1,128 @@
+id: is-g08.u1.l3
+unit: is-g08.u1
+number: 3
+slug: three-ways
+title: Three ways
+question: In what ways does Allah speak to human beings?
+outcome:
+  id: is-g08.u1.o3
+  can: name the three ways in verse 42:51 and say what the verse does not describe
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: mortal, term: mortal, plain: "a human being, who will one day die" }
+  - { id: veil, term: veil, plain: "something that covers or hides; the verse does not tell us what this veil is like" }
+  - { id: leave, term: by His leave, plain: "with Allah's permission" }
+sources: ["q:42:51"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A sign at a library reads: "You may ask for a book by note, by telephone or at the desk." A visitor says she now knows what the desk looks like.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can you learn from the sign alone?
+        options:
+          - { id: ways, text: "The ways you can ask for a book.", correct: true, feedback: "Yes. It names ways. It does not describe any of them." }
+          - { id: desk, text: "What the desk looks like and where it stands.", feedback: "The sign names the desk but gives no picture of it." }
+          - { id: most, text: "Which of the three ways people choose most often.", feedback: "The sign lists them without saying which is used most." }
+        unsure: "Which things does the sign actually say? Which would you need to see for yourself?"
+        hint: "Ask what the words state, and nothing further."
+
+  - id: read
+    title: Read the source
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:42:51"
+        teach: |
+          This verse says that Allah does not speak to any human being except in one of these ways: by revelation, or from behind a veil, or by sending a messenger who reveals, by Allah's permission, what He wills. It ends by saying that He is Exalted and Wise.
+        applies: |
+          We use the verse as a short list of three ways. It does not say which human being received which way, and it does not name the messenger.
+      - type: gloss
+        term: mortal
+      - type: gloss
+        term: veil
+      - type: gloss
+        term: leave
+      - type: text
+        text: |
+          Short verses can invite long explanations. A careful reader separates two kinds of sentence. "The verse says" is followed only by what is in the verse. "I infer" or "I wonder" comes before your own idea or question. For example, the verse does not tell us what the veil is like, so we should not picture a curtain. A teacher or scholar may tell you how Muslim scholars have explained it.
+      - type: example
+        title: A worked example
+        setup: "A note reads: The verse says a messenger is sent, and he always arrives at night."
+        moves:
+          - { label: The verse says, text: "A messenger is sent who reveals, by Allah's permission, what He wills." }
+          - { label: Added, text: "That he always arrives at night." }
+          - { label: Repair, text: "Keep the first part only." }
+
+  - id: try
+    title: Sort the statements
+    minutes: 4
+    blocks:
+      - type: sort
+        id: says
+        evidence: guided
+        prompt: Is each statement in verse 42:51, or not?
+        categories:
+          - { id: in, label: "The verse says it" }
+          - { id: out, label: "The verse does not say it" }
+        items:
+          - { id: i1, text: "One way is revelation.", category: in, feedback: "The verse names revelation first." }
+          - { id: i2, text: "One way is from behind a veil.", category: in, feedback: "This is the second way." }
+          - { id: i3, text: "A messenger may be sent, who reveals what Allah wills.", category: in, feedback: "This is the third way." }
+          - { id: i4, text: "The veil is made of cloth.", category: out, feedback: "The verse does not describe the veil at all." }
+          - { id: i5, text: "Each way was used with the same number of people.", category: out, feedback: "The verse gives no count." }
+          - { id: i6, text: "Allah is Wise.", category: in, feedback: "The verse ends with words about Allah: Exalted, Wise." }
+        hint: "For each line, ask which words of the verse you could point to."
+
+  - id: repair
+    title: Repair the idea
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A verse can list ways without describing them. Adding a picture does not make the list clearer. It mixes your idea with the verse.
+      - type: safety
+        title: If someone claims a message
+        text: |
+          If anyone says that God told them you must keep a secret, do something that could hurt you or give them something, tell a trusted adult straight away. You do not need proof first.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Zaid is making a slide about verse 42:51. He wants one sentence that a reader can trust.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence should Zaid use?
+        options:
+          - { id: faithful, text: "The verse names revelation, speech from behind a veil and a sent messenger.", correct: true, feedback: "Yes. It gives the three ways and adds no description." }
+          - { id: seen, text: "The verse names three ways, and in each the person sees who is speaking.", feedback: "The verse says nothing about seeing. One way it names is from behind a veil." }
+          - { id: two, text: "The verse names two ways, revelation and a messenger, and no others.", feedback: "It leaves out speech from behind a veil. Count the ways again." }
+        unsure: "Count the ways in the verse, then check each sentence for anything extra."
+        hint: "Ask two questions: is anything missing, and is anything added?"
+        retry:
+          prompt: "Another one. Which note keeps the learner's own idea apart from the verse?"
+          options:
+            - { id: marked, text: "The verse mentions a veil. I wonder what that means here.", correct: true, feedback: "Yes. The first sentence reports the verse, and the second is clearly your own question." }
+            - { id: blended, text: "The verse mentions a veil, a wall that no one can pass.", feedback: "The words about a wall are not in the verse, yet nothing marks them as yours." }
+            - { id: certain, text: "The verse shows that the veil is a cloud in the sky.", feedback: "The verse does not say what the veil is. This presents a guess as fact." }
+
+recall:
+  - { id: is-g08.u1.l3.r1, q: "Name the three ways in verse 42:51.", a: "By revelation, from behind a veil, or by a sent messenger who reveals what Allah wills, by His permission." }
+  - { id: is-g08.u1.l3.r2, q: "Give one thing verse 42:51 does not describe.", a: "It does not describe the veil. It also does not name the messenger or say who received which way." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three boxes and write one of the three ways from verse 42:51 in each. Under each box, write one thing the verse does not tell you, beginning "The verse does not say".

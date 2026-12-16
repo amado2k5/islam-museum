@@ -83,6 +83,14 @@ One branch and pull request per course, in the order Hadith, Islamic History, Qu
 - Hadith (`hd-g06`): **released in the repository** on its AI review; `reviews/hd-g06/`, `docs/evidence/2026-12-16/checks-hd-g06.md`.
 - Next: Islamic History (`ih-g06`), then Qur'an, then Arabic.
 
+## Grade 8 (session of 16 December 2026, Claude Sonnet 5.5)
+
+Order: `is-g08`, `hd-g08`, `ih-g08`, `qr-g08`, `ar-g08`, one branch and pull request each. Qur'an and Arabic wait
+for the Grade 6 session's mechanisms on `main`.
+
+- Islamic Studies 8 (`is-g08`): **released in the repository** on its AI review; `reviews/is-g08/`,
+  `docs/evidence/2026-12-16/checks-is-g08.md`. Next: Hadith (`hd-g08`).
+
 ## Next action
 
 As of 16 December 2026: the founder starts "Build School" with the target `release` and then "Deploy School"

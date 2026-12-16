@@ -1,0 +1,138 @@
+id: is-g08.u3.l9
+unit: is-g08.u3
+number: 9
+slug: around-the-words
+title: One line on a card
+question: What is the verse around the words about?
+outcome:
+  id: is-g08.u3.o9
+  can: read a line with and without its neighbours and say what the neighbours change
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: context, term: context, plain: "the words around a line, and what they are talking about" }
+  - { id: inference, term: inference, plain: "something you work out that the words do not say themselves" }
+sources: ["q:16:43-44"]
+
+steps:
+  - id: open
+    title: A card with one line
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Maryam finds a small card on a library table. It says, "Ask, if you do not know." Under the words is a number: 16:43.
+
+          Her friend says, "Easy. It means you can ask anyone about anything."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: You have only the card. What can you honestly say about the line?
+        options:
+          - { id: ask, text: "It tells someone who does not know to ask. The card does not show about what.", correct: true, feedback: "Yes. The card gives the request and a number. The subject of the asking is missing, so the next job is to read around it." }
+          - { id: anyone, text: "It tells every reader that any person at all can answer any question.", feedback: "The card says to ask. It does not say whom, or what about. That part was added by Maryam's friend." }
+          - { id: exam, text: "It is mainly about pupils asking their teachers for help with school work.", feedback: "That is one place where asking helps, but nothing on the card mentions pupils or school." }
+        unsure: "Read the card again. Which questions does it leave open?"
+        hint: "Ask what you would still need to know if you wanted to do what the line says."
+
+  - id: read
+    title: Read the neighbours
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:16:43-44"
+        teach_heading: What these verses say
+        teach: |
+          These verses say that the messengers Allah sent before were men whom Allah inspired. Those who do not know are told to ask the followers of the Remembrance. The next verse speaks of clear proofs and writings. It says Allah revealed the Remembrance to Prophet Muhammad so that he would explain it to people, and that perhaps they would reflect.
+        applies: |
+          Here the line sits inside words about messengers. We use it to practise one habit: read what comes before and after a line before you say what it is about.
+      - type: figure
+        asset: is-g08-u3-line-and-neighbours
+      - type: gloss
+        term: context
+      - type: gloss
+        term: inference
+      - type: text
+        text: |
+          Ibn Kathir's commentary explains that "the followers of the Remembrance" here are the people of earlier books. This course also draws a wider lesson about asking those who know. That wider lesson is an *inference* from the line. It can be a good one, and it should be named as one.
+      - type: example
+        title: A worked example
+        setup: "A poster shows one line: \"Come early.\" The full notice says: \"Helpers for the book sale: come early. Visitors: doors open at ten.\""
+        moves:
+          - { label: The line alone, text: "Someone should come early. We cannot tell who." }
+          - { label: With its neighbours, text: "It is the helpers who should come early. Visitors have a different time." }
+          - { label: What changed, text: "The words stayed the same. What we know about who they are for changed." }
+
+  - id: sort
+    title: Said here, or added
+    minutes: 3
+    blocks:
+      - type: sort
+        id: said
+        evidence: guided
+        prompt: Look at verses 16:43 and 16:44 again. Which sentences do they say, and which were added?
+        categories:
+          - { id: said, label: "These verses say it" }
+          - { id: added, label: "These verses do not say it" }
+        items:
+          - { id: i1, text: "The earlier messengers were men whom Allah inspired.", category: said, feedback: "This is what the line's first neighbour says." }
+          - { id: i2, text: "The Remembrance was revealed to Prophet Muhammad so that he would explain it to people.", category: said, feedback: "The second verse says this." }
+          - { id: i3, text: "Anyone who sounds sure is a good person to ask.", category: added, feedback: "Neither verse says anything about how sure a person sounds." }
+          - { id: i4, text: "Perhaps people will reflect.", category: said, feedback: "The second verse ends with this hope." }
+          - { id: i5, text: "A person who does not ask has done something wrong.", category: added, feedback: "The line asks the hearer to ask. The verses shown give no judgement like this one about a person." }
+        hint: "For each sentence, can you point to the part of the verses that says it?"
+
+  - id: repair
+    title: Fix a quick reading
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair-read
+        evidence: guided
+        prompt: "A pupil says, \"The line says ask, so I never need to think about it myself.\" What is the best reply?"
+        options:
+          - { id: reflect, text: "Read on. The next verse hopes that people will reflect, so asking does not remove thinking.", correct: true, feedback: "Yes. The neighbour verse mentions reflecting. We infer that asking and thinking can go together." }
+          - { id: never, text: "You are right. Once you have asked someone, the thinking has been done for you.", feedback: "The verses do not say that. The second one ends by speaking of people reflecting." }
+          - { id: skip, text: "Ignore the line. A line about messengers can never teach anything about asking.", feedback: "That goes too far the other way. This course draws a lesson about asking from it, and names it as an inference." }
+        unsure: "Which word near the end of the second verse is about the mind?"
+        hint: "Ask what the pupil left out when stopping at one line."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Before a hill walk, a friend sends Idris one line: "No need to bring anything." The full note says: "Lunch for the walk is provided by the organisers. No need to bring anything. For the walk itself, bring water and a coat."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What do the neighbouring sentences change?
+        options:
+          - { id: food, text: "\"Anything\" is about lunch. Water and a coat are still needed.", correct: true, feedback: "Yes. The sentence before is about lunch, and the sentence after asks for water and a coat." }
+          - { id: nothing, text: "Nothing changes, because the line itself says it very clearly.", feedback: "Read the last sentence of the note. If the line meant everything, that sentence would make no sense." }
+          - { id: cancel, text: "The line is wrong, so the whole note should be ignored.", feedback: "The line is not wrong. It needs its neighbours so that you know what it is about." }
+        reason:
+          prompt: How did you find out what the line is about?
+          options:
+            - { id: around, text: "I read the sentences before and after it.", correct: true, feedback: "Yes. That is where its subject is." }
+            - { id: sender, text: "I trusted the friend who sent it.", feedback: "Your friend may be honest and still have sent only part of the note." }
+            - { id: short, text: "I read the one line very slowly.", feedback: "Reading slowly helps, but the subject is not inside that line." }
+        unsure: "What was being talked about just before the line?"
+        hint: "Ask what \"anything\" points back to."
+        retry:
+          prompt: "Another one. A message says, \"It is closed on Friday.\" The full note says: \"The side gate is being painted. It is closed on Friday. Please use the front gate.\""
+          options:
+            - { id: gate, text: "The side gate is closed. People can still come in at the front.", correct: true, feedback: "Yes. The sentences around it show what \"it\" is and what to do." }
+            - { id: all, text: "The whole building is closed on Friday, so stay at home.", feedback: "The next sentence asks people to use the front gate, so they are expected to come." }
+            - { id: front, text: "The front gate is closed on Friday, so use the side gate.", feedback: "Look at which gate is being painted, and which one the note tells you to use." }
+
+recall:
+  - { id: is-g08.u3.l9.r1, q: "What is \"context\", and why does it matter?", a: "The words around a line and what they are talking about. They can show what the line is about and who it is for." }
+  - { id: is-g08.u3.l9.r2, q: "What comes near the line about asking in 16:43 and 16:44?", a: "Before it: earlier messengers were men whom Allah inspired. After it: clear proofs and writings, the Remembrance revealed to Prophet Muhammad so that he would explain it to people, and a hope that people reflect." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a strip of paper in three. In the middle write: "Ask, if you do not know (16:43)." On the left write what comes before it, and on the right what comes after it, in your own words from a copy of the verses or from this lesson. Fold the sides away and read the middle alone. Then open them and say one thing that became clearer.

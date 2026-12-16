@@ -80,6 +80,10 @@ The founder's instructions for this lane are kept in `school/docs/founder-brief.
 
 **D27. Merges do not wait for the long checks (the founder, 16 December 2026, in chat: "do not wait for ci/build/test").** A course's pull request is merged without waiting for CI, the "Build School" run or the longer local test runs, including the browser tests. The build is still started after the merge and looked at once. Whatever had not finished at merge time is recorded as not run.
 
+**D28. Every grade gets all five courses, and the browser, ChatGPT and Gemini may be used for help (the founder, 16 December 2026, in chat).** Islamic Studies is required for every grade, beside Qur'an, Arabic, Islamic History and Hadith. Sessions and their helpers may use the browser to research, may ask ChatGPT or Gemini for reviews and help, and may make pictures with them where a course needs one: their answers are help, not evidence, and nothing is cited until it has been opened and read. No picture depicts a prophet or a Companion or a real person, carries Qur'an text or Arabic script, or uses third-party material; a generated picture is recorded with its tool, date and prompt and never called a photograph. The full rule is in the session brief (these lines record what it says for later sessions). So far `is-g08` uses only drawings written as SVG code.
+
+**D29. Islamic Studies 8 keeps to principles and a made-up market (16 December 2026).** `is-g08` gives no ruling on any real product, contract or brand, uses only fictional stalls, and where it cannot source how a rule works (the choice to cancel a sale in Sahih al-Bukhari 2079) it does not explain or test it; on whether writing a debt is required it reports, from Ibn Kathir's commentary, that early scholars differed. Four verses it shows differ between the digital Pickthall and the 1930 printing (5:2, 5:44, 5:46, 29:46) and are shown as printed (D21).
+
 ## 3. What is deliberately not built
 
 A general map editor, an Arabic composition engine, public collaboration, automated essay marking, accounts, any server-side code per visitor, any model call from a page, analytics of any kind.

@@ -1,0 +1,156 @@
+id: is-g08.u2.l7
+unit: is-g08.u2
+number: 7
+slug: believing-in-the-messengers
+title: No distinction
+question: What does believing in the messengers ask of a Muslim?
+outcome:
+  id: is-g08.u2.o3
+  can: explain what "no distinction" asks without claiming that all the messengers' stories are the same
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: distinction, term: distinction, plain: "a line drawn between things, treating them differently" }
+  - { id: tribes, term: the tribes, plain: "the tribes of the Children of Israel, among whom there were prophets (Ibn Kathir's commentary)" }
+sources: ["q:2:136", "q:2:285", "q:4:164"]
+
+steps:
+  - id: open
+    title: Two words to test
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Salma reads the line "We make no distinction between any of them". She says, "So every messenger had the same life and the same events." Hamza is not sure.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Hamza look at to test Salma's idea?
+        options:
+          - id: around
+            text: What the words around the line are about.
+            correct: true
+            feedback: "Yes. The words near a line show what \"no distinction\" is being said about."
+          - id: feels
+            text: Which meaning of the line sounds kindest.
+            feedback: "A kind-sounding meaning can still be one the verse does not give."
+          - id: count
+            text: How many words the short line has in it.
+            feedback: "The length of a line does not tell you what it is about."
+        unsure: "Distinction between whom, and in what? Where might that be answered?"
+        hint: "A short line sits inside a longer verse."
+
+  - id: read
+    title: Read the verses
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: distinction
+      - type: gloss
+        term: tribes
+      - type: source
+        ref: "q:2:136"
+        teach: |
+          Muslims are told to say that they believe in Allah, in what was revealed to them, and in what Prophets Ibrahim, Isma'il, Ishaq, Ya'qub, the tribes, Musa, Isa and the prophets received. They make no distinction between any of them, and they have surrendered to Allah.
+      - type: source
+        ref: "q:2:285"
+        teach: |
+          The messenger and the believers believe in Allah, His angels, His books and His messengers, making no distinction between any of His messengers. They say they hear and obey, ask forgiveness, and say that the journey is to Him.
+      - type: source
+        ref: "q:4:164"
+        teach: |
+          Allah says there are messengers He has told Prophet Muhammad about and messengers He has not, and that Allah spoke directly to Prophet Musa.
+      - type: text
+        text: |
+          The line about distinction sits inside words about believing. This course reads it this way: a Muslim does not accept some messengers and reject others. "No distinction" is about believing. It does not say that all messengers had the same role, rank or story. 4:164 even singles out Prophet Musa: Allah spoke to him directly. So messengers can share one kind of belief from believers and still have different stories.
+      - type: example
+        title: A worked example
+        setup: "A claim: \"No distinction means Musa and Nuh faced the same events.\""
+        moves:
+          - { label: What the verses say, text: "Believers believe in what the prophets received, with no distinction between them." }
+          - { label: What is added, text: "That the events of their lives were the same." }
+          - { label: A fair sentence, text: "Muslims believe in all of Allah's messengers; their stories are not said to be identical." }
+
+  - id: try
+    title: What is asked?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: asked
+        evidence: guided
+        prompt: Which of these do the verses ask of believers?
+        categories:
+          - { id: yes, label: "Asked by these verses" }
+          - { id: no, label: "Not asked by these verses" }
+        items:
+          - { id: believe, text: "Believe in Allah's messengers.", category: yes, feedback: "2:285 says this." }
+          - { id: earlier, text: "Believe in what Prophets Ibrahim, Musa and Isa received.", category: yes, feedback: "2:136 names them." }
+          - { id: every, text: "Know the name of every messenger.", category: no, feedback: "4:164 says there are messengers not mentioned to Prophet Muhammad." }
+          - { id: alike, text: "Say every messenger had the same story.", category: no, feedback: "No verse here says that." }
+          - { id: split, text: "Not divide the messengers into accepted and rejected.", category: yes, feedback: "This is how the lesson explains no distinction." }
+        hint: "For each line, ask which verse would have to say it."
+
+  - id: repair
+    title: Repair the poster
+    minutes: 2
+    blocks:
+      - type: choice
+        id: poster
+        evidence: guided
+        prompt: "A poster says: \"No distinction: all messengers did exactly the same things.\" Which repair is fair?"
+        options:
+          - id: all
+            text: "No distinction: believers accept every one of Allah's messengers."
+            correct: true
+            feedback: "Yes. It speaks of belief, which is what the verses are about."
+          - id: names
+            text: "No distinction: believers can name every one of Allah's messengers."
+            feedback: "4:164 says some were not mentioned, so naming every one is not what is asked."
+          - id: one
+            text: "No distinction: believers need to accept only the last messenger."
+            feedback: "2:136 speaks of believing in what earlier prophets received too."
+        unsure: "Is the line about what messengers did, or about how believers treat them?"
+        hint: "Find the verb that stands near the line."
+
+  - id: new
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: unnamed
+        evidence: independent
+        prompt: "A classmate says, \"If a messenger is not named in the Qur'an, then Muslims say he never existed.\" Which answer fits the verses?"
+        options:
+          - id: untold
+            text: 4:164 speaks of messengers not mentioned, so no name is no proof of none.
+            correct: true
+            feedback: "Yes. The verse itself says some were not mentioned."
+          - id: agree
+            text: The verses list every messenger there was, so the classmate is right.
+            feedback: "4:164 says there are messengers not mentioned to Prophet Muhammad."
+          - id: invent
+            text: Muslims may add any name they like, since some were not mentioned.
+            feedback: "That some are unmentioned does not show who they were. Adding a name would go beyond the verse."
+        reason:
+          prompt: What can you honestly say about a messenger who is not mentioned?
+          options:
+            - { id: unknown, text: "These verses do not tell us who that was.", correct: true, feedback: "Yes. Saying what is unknown keeps you inside the source." }
+            - { id: guess, text: "He must have been like Prophet Musa.", feedback: "Nothing here tells us what an unmentioned messenger was like." }
+        unsure: "Which verse talks about messengers who are not mentioned?"
+        hint: "Look for the verse that speaks about what has not been told."
+        retry:
+          prompt: "Another claim: \"A Muslim believes in Prophet Muhammad, so earlier prophets do not matter.\" What fits 2:136?"
+          options:
+            - { id: matter, text: "Muslims are told to say they believe in what earlier prophets received.", correct: true, feedback: "Yes. 2:136 names several of them." }
+            - { id: old, text: "Muslims are told that what earlier prophets received was for others only.", feedback: "The verse has Muslims say that they believe in it." }
+            - { id: pick, text: "Muslims are told to choose which earlier prophets to believe in.", feedback: "Choosing some and leaving others is a distinction, which the verse says they do not make." }
+
+recall:
+  - { id: is-g08.u2.l7.r1, q: "What is the line about no distinction said about?", a: "Believing: believers make no distinction between Allah's messengers." }
+  - { id: is-g08.u2.l7.r2, q: "Does 4:164 say every messenger is mentioned?", a: "No. It says there are messengers not mentioned to Prophet Muhammad." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write "no distinction" in the middle of a page. On the left, list what it asks, using the verses. On the right, list two things people might think it says that it does not.

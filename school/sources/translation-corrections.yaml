@@ -23,6 +23,7 @@ method: >-
   and each was then read on the page image itself. Capital letters and punctuation were not compared
   and are shown as the digital file has them.
 also_checked:
+  - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI). No person has repeated this check.", verses: "2:2-5, 2:136, 2:280-282, 3:3-4, 3:104, 4:29, 4:58, 4:163-165, 5:2, 5:44, 5:46, 6:152, 8:27, 9:71, 10:57, 16:36, 16:43-44, 17:9, 17:35, 29:46, 39:17-18, 42:38, 42:51, 55:7-9, 60:8, 96:1-5 (the verses added for Islamic Studies 8)", how: "Compared word by word with the text layer of the same scan, ignoring capital letters and punctuation. Wherever a difference remained, the page image was read. Four verses differed: 5:2, 5:44, 5:46 and 29:46." }
   - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI). No person has repeated this check.", verses: "2:285, 4:148, 17:36, 33:21, 33:70-71, 50:18, 76:3, 98:5", how: "Compared word by word with the text layer of the same scan. 2:285 differed and was then read on the page image." }
 corrections:
   - { ref: "1:4", file: "Master of the Day", print: "Owner of the Day", page: 21, leaf: 33 }
@@ -32,6 +33,10 @@ corrections:
   - { ref: "5:6", file: "wash you faces", print: "wash your faces", page: 119, leaf: 131 }
   - { ref: "12:90", file: "for lo! Allah loseth not", print: "for verily Allah loseth not", page: 245, leaf: 257 }
   - { ref: "28:26", file: "canst hire in the strong", print: "canst hire is the strong", page: 397, leaf: 409 }
+  - { ref: "5:2", file: "grace and pleasure of their Lord", print: "grace and pleasure of Allah", page: 118, leaf: 130 }
+  - { ref: "5:44", file: "fear Me. And My revelations", print: "fear Me. And barter not My revelations", page: 125, leaf: 137 }
+  - { ref: "5:46", file: "before him in the Torah, and We", print: "before him, and We", page: 125, leaf: 137 }
+  - { ref: "29:46", file: "our Allah and your Allah is One", print: "our God and your God is One", page: 408, leaf: 420 }
   - { ref: "49:11", file: "not let women", print: "nor let women", page: 534, leaf: 546 }
   - { ref: "83:3", file: "or weight for them", print: "or weigh for them", page: 640, leaf: 652 }
   - { ref: "103:2", file: "man is a state of loss", print: "man is in a state of loss", page: 667, leaf: 679 }

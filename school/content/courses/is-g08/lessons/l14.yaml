@@ -1,0 +1,149 @@
+id: is-g08.u4.l14
+unit: is-g08.u4
+number: 14
+slug: a-wish-into-action
+title: From wish to action
+question: What does wishing good for others ask you to do?
+outcome:
+  id: is-g08.u4.o2
+  can: turn a wish for someone's good into a fair action
+minutes: 15
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+- id: prefer
+  term: prefer
+  plain: to choose one thing or person ahead of another
+- id: greed
+  term: greed
+  plain: wanting to keep more and more for yourself
+- id: fair
+  term: fair action
+  plain: an action that gives the other person the same proper chance you would want
+sources:
+- h:bukhari-13
+- q:59:9
+steps:
+- id: open
+  title: One good seat
+  minutes: 2
+  blocks:
+  - type: story
+    text: There are a few seats near the front of a hall, where it is easy to hear. Sami gets there early. Sami says, "I hope everyone can hear well." A pupil who finds it hard to hear comes in next.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which action puts Sami's wish to work?
+    options:
+    - id: offer
+      text: Ask the pupil whether a front seat would help, and make room.
+      correct: true
+      feedback: This turns the wish into something the other pupil can use, and lets them choose.
+    - id: say
+      text: Say the wish again, warmly, so the pupil knows Sami means it.
+      feedback: Warm words are pleasant. The pupil still cannot hear.
+    - id: move
+      text: Pick up the pupil's bag and move it to the front without asking.
+      feedback: It aims to help, but it decides for the pupil. Ask first.
+    unsure: Ask what would be different for the other pupil after each action.
+    hint: A wish stays in the head. Which action changes something the other person needs?
+- id: read
+  title: Read the sources
+  minutes: 5
+  blocks:
+  - type: source
+    ref: h:bukhari-13
+    teach_heading: What this can teach us
+    teach: A report in Sahih al-Bukhari (number 13), narrated by Anas ibn Malik, says that none of you truly believes until he loves for his brother what he loves for himself.
+    applies: 'We use this to test a wish: what would I want if I stood where the other person stands? This lesson never judges anyone''s faith, and neither should we. Faith in the heart is not ours to measure. The report is not a test for deciding who is a Muslim, and never a reason to say that someone is outside Islam.'
+  - type: source
+    ref: q:59:9
+    teach_heading: What this can teach us
+    teach: This verse tells of people already settled in the city and in the faith. They love those who come to them for refuge, and prefer them above themselves even when they are in need. It says that those saved from their own greed are successful.
+    applies: The verse describes a generous act of particular people. We learn that love for others can show in what someone gives. It does not tell you to give away what you need to stay safe or well.
+  - type: gloss
+    term: prefer
+  - type: gloss
+    term: greed
+  - type: gloss
+    term: fair
+  - type: text
+    text: Wishing someone good is a start. Ask next what they need, whether they want help, and what you can rightly give. What you would like yourself is a clue, not the whole answer, because other people can need different things.
+  - type: example
+    title: A worked example
+    setup: You wish a new group member to do well. You have the instructions; they missed them.
+    moves:
+    - label: Stand in their place
+      text: I would want to know what to do.
+    - label: Ask
+      text: Would it help if I went through the steps?
+    - label: Act
+      text: Share the instructions and let them do their own part.
+- id: try
+  title: Put a wish to work
+  minutes: 4
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: You want your partner to get a fair turn with the one microscope. Your turn is going well. What do you do?
+    options:
+    - id: share
+      text: Agree a time to swap and keep to it.
+      correct: true
+      feedback: A clear time gives your partner the chance you wanted for yourself.
+    - id: later
+      text: Tell your partner they can have it when you have finished everything.
+      feedback: There may be no time left. The wish would stay a wish.
+    - id: quit
+      text: Leave the whole lesson's use to your partner and write nothing yourself.
+      feedback: Generous in one way, but you also have work to do. A fair plan can serve you both.
+    unsure: Think about what you would want if your partner held the microscope first.
+    hint: Ask which plan you would call fair from the other chair.
+- id: new
+  title: Somewhere new
+  minutes: 4
+  blocks:
+  - type: safety
+    title: Kindness does not mean giving up safety
+    text: You do not have to hand over food you need, money, passwords or private things to show good will. If someone presses you, or you feel unsafe, tell a trusted adult.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A younger pupil wants to join a game that older pupils understand. Mina says she wishes the younger one a good time. What should Mina try first?
+    options:
+    - id: teach
+      text: Ask if they want to learn the rules, then give them a real turn.
+      correct: true
+      feedback: Mina offers what a newcomer needs and lets them decide.
+    - id: watch
+      text: Tell them to sit close and enjoy watching the older pupils play.
+      feedback: They asked to join. Watching decides for them that they will not.
+    - id: win
+      text: Let them win every round without telling them that you are doing it.
+      feedback: It may please for a moment, but it is not a real turn, and they are not told the truth.
+    unsure: What did the younger pupil want, and what would you want in their place?
+    hint: Ask whether the plan gives the newcomer what they came for and a say in it.
+    retry:
+      prompt: A classmate who reads slowly is given a shared sheet. You wish them well. What could you try?
+      options:
+      - id: ask
+        text: Ask quietly whether more time or reading aloud together would help.
+        correct: true
+        feedback: You ask what helps and do not embarrass them.
+      - id: take
+        text: Take the sheet and do their half so they need not read it.
+        feedback: They lose the chance to take part, and nobody asked them.
+      - id: tell
+        text: Tell the group they read slowly so everyone can be patient.
+        feedback: This shares something about them without asking and may shame them.
+recall:
+- id: is-g08.u4.l14.r1
+  q: What does the report in Sahih al-Bukhari, number 13, say a believer loves for his brother?
+  a: What he loves for himself.
+- id: is-g08.u4.l14.r2
+  q: How can you turn a wish into a fair action?
+  a: Think what you would want in their place, ask what they need, and offer something you can rightly give.
+paper:
+  title: Without a screen
+  text: 'On paper make three columns: the wish, what they might need, one action. Fill it in for a pupil who missed a lesson. Circle the question you would ask them before acting.'
