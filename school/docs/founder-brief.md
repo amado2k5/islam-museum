@@ -3,6 +3,11 @@
 Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
 uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 
+
+## Hadith 12, 16 December 2026
+
+`hd-g12` (32 lessons) is released in the repository: reviewed by ChatGPT and Gemini, settled and signed off by the AI. No teacher or scholar has reviewed it. A scholar should look first at the gradings and chains in units 4 and 5 and 7: every report was read in the open hadith dataset (fawazahmed0/hadith-api), not in a printed edition, and the named gradings are the dataset's.
+
 ## Islamic History 9, 16 December 2026
 
 `ih-g09` ("Many clocks, many places", 32 lessons of 20 minutes) is released in the repository on the same route: ChatGPT
@@ -90,6 +95,8 @@ No teacher or scholar has reviewed it. A scholar should look first at the unit o
 claims about Arabic wording. Going live is your deploy.
 
 ## Islamic Studies 8, 16 December 2026
+
+Hadith 10 (`hd-g10`, "How was it chosen, and how was it judged?") is released the same way.
 
 Islamic Studies for Grade 10 (`is-g10`, "Reasons, purposes and what is held in trust", 32 lessons on faith and reason,
 the purposes of the law and stewardship) is also released in the repository on its AI review. No teacher or scholar

@@ -170,3 +170,17 @@ Text and drawings are the school's own (CC BY-SA 4.0). Verses 67:15 to 30 are th
 shown unchanged, with Pickthall's 1930 English (67:22 restored from the printed page). The four rules are restated
 from al-Jamzuri's Tuhfat al-Atfal (public domain); Ibn Kathir's abridged commentary was read and nothing quoted. No
 recording is used or made.
+
+## Hadith 10 (`hd-g10`), 16 December 2026
+
+- **Text and drawings:** written and drawn (SVG as code) by an AI, Claude Sonnet 5.5; CC BY-SA 4.0. No third-party
+  picture, photograph or recording.
+- **Reports:** cited by collection and number in the school's words; no translation is reproduced.
+- **Classical Arabic works** (Muslim's introduction, Abu Dawud's letter, al-Tirmidhi's al-Ilal al-Saghir, Ibn al-Salah,
+  Nuzhat al-Nazar, Jami al-Ulum wa-al-Hikam, Tafsir Ibn Kathir): public domain works read as OpenITI digital texts of
+  named editions and restated; nothing is quoted.
+- **Qur'an:** whole verses from the frozen records; Pickthall 1930.
+
+## Hadith 12 (`hd-g12`), 16 December 2026
+
+Same rules as above. Reports are restated in the school's own words with collection, number and narrator, read in the open dataset named in `sources/hadith.yaml`; no translation is reproduced. Verses are shown from the frozen snapshot. Drawings were written as SVG code by an AI system. No recording exists. This is not legal advice.

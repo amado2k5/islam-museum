@@ -1,0 +1,135 @@
+id: hd-g12.u7.l25
+unit: hd-g12.u7
+number: 25
+slug: from-report-to-situation
+title: From a report to a situation
+question: How do you move from a report to a situation?
+outcome:
+  id: hd-g12.u7.o1
+  can: name the teaching in a report, the case in front of you and the step that is your own
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g12/review-log.json" }
+terms:
+  - { id: teaching, term: teaching, plain: "what the report itself says" }
+  - { id: case, term: case, plain: "the particular situation you are thinking about" }
+  - { id: step, term: your step, plain: "the choice you make when you connect the two, which is yours and not the report's" }
+sources: ["h:bukhari-13", "h:muslim-47"]
+
+steps:
+  - id: open
+    title: A missed session
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Nadia and Yusuf are in the same study group. Yusuf missed last week's session and asks to see her notes. Nadia spent two evenings on them. She remembers a report about loving for others what you love for yourself and wonders what it asks of her here.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Does the report tell Nadia exactly what to do with her notes?
+        options:
+          - { id: no, text: "No. It gives a teaching, and she must work out a step for this case.", correct: true, feedback: "Yes. The report speaks of what a person loves for another. Notes and study groups are not in it." }
+          - { id: share, text: "Yes. It says that anything you made must be handed over to whoever asks.", feedback: "Look at what the report speaks of. Handing over things on request is not in it." }
+          - { id: none, text: "It has nothing to do with her, since notes are not mentioned in it at all.", feedback: "A teaching can bear on a case it never names. The link is then something you have to argue." }
+        unsure: "Ask what the report speaks about, and what Nadia has to decide."
+        hint: "Ask which parts of her situation appear in the report."
+
+  - id: read
+    title: Read two reports
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-13"
+        teach_heading: The first report
+        teach: |
+          A report in Sahih al-Bukhari (number 13), narrated by Anas ibn Malik, says that true belief is tied to wanting for one's brother the good one wants for oneself.
+        applies: |
+          The words about true belief are not a test to apply to anyone's faith. It does not mention notes, lessons or what to do when lending costs you something. Using it for Nadia is this lesson's step.
+      - type: source
+        ref: "h:muslim-47"
+        teach_heading: The second report
+        teach: |
+          A report in Sahih Muslim (number 47), narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should say what is good or else be silent, should treat the neighbour well and should be generous to a guest.
+      - type: gloss
+        term: teaching
+      - type: gloss
+        term: case
+      - type: gloss
+        term: step
+      - type: text
+        text: |
+          Keep three lines apart. The first holds what the report says. The second holds the facts of the case. The third holds what you choose, with your reason. A reader can then disagree with your third line without thinking that the first is in doubt.
+      - type: figure
+        asset: hd-g12-u7-three-lines
+      - type: example
+        title: A worked example
+        setup: "Imran knows a free revision session is coming. A new classmate, Bilal, has not heard of it."
+        moves:
+          - { label: Teaching, text: "Love for your brother what you love for yourself (al-Bukhari 13, Anas)." }
+          - { label: Case, text: "Imran would want to hear about the session. Bilal has not." }
+          - { label: Step, text: "Imran tells him. This is Imran's own choice about this case." }
+
+  - id: try
+    title: Sort the three lines
+    minutes: 4
+    blocks:
+      - type: sort
+        id: lines
+        evidence: guided
+        prompt: "Sort Nadia's thoughts into the three lines."
+        categories:
+          - { id: teach, label: Teaching }
+          - { id: facts, label: Case }
+          - { id: mine, label: Her step }
+        items:
+          - { id: love, text: "One loves for one's brother what one loves for oneself.", category: teach, feedback: "This restates al-Bukhari 13." }
+          - { id: missed, text: "Yusuf missed last week's session.", category: facts, feedback: "A fact about this situation." }
+          - { id: effort, text: "The notes took her two evenings.", category: facts, feedback: "Another fact. It matters, but it is not in the report." }
+          - { id: share, text: "I will share the notes and go through the hard part with him.", category: mine, feedback: "This is what she chooses to do." }
+          - { id: speak, text: "One should say what is good or else be silent.", category: teach, feedback: "This restates part of Muslim 47." }
+        hint: "Ask where each sentence came from: a report, the story or a decision."
+
+  - id: repair
+    title: When a step is called a report
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common slip is to write, "The report says you must share your notes." It does not. Write instead, "The report speaks of loving for your brother what you love for yourself; I think sharing these notes is one way to act on it." The words "I think" are honest work, not weakness. For a question about what you are obliged to do, ask a qualified person.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Tariq's neighbour on the stairs struggles with heavy bags. Tariq connects this with Muslim 47. Which note is honest?"
+        options:
+          - { id: split, text: "Muslim 47 speaks of treating the neighbour well. I will offer to carry a bag.", correct: true, feedback: "Yes. It gives the teaching as the report has it and marks the offer as Tariq's own." }
+          - { id: order, text: "Muslim 47 says to carry your neighbour's bags whenever you see them struggling.", feedback: "Bags are not in the report. His own idea has been put into its mouth." }
+          - { id: skip, text: "I will offer to carry a bag, and Muslim 47 proves that this is the right way.", feedback: "Offering may be kind, but the report does not prove that this particular act is the one required." }
+        reason:
+          prompt: Why does that note hold up?
+          options:
+            - { id: apart, text: "A reader can tell the report's words from Tariq's.", correct: true, feedback: "Yes. That lets them check one and weigh the other." }
+            - { id: cite, text: "Any note that carries a number is accurate about what was said.", feedback: "A number can sit beside words the report never had. It has to be checked." }
+            - { id: kind, text: "A kind act always shows that the report was read correctly.", feedback: "Kindness and accuracy are separate tests." }
+        unsure: "Underline the part that comes from the report. What is left?"
+        hint: "Compare each note with the words of the report as described."
+        retry:
+          prompt: "Another one. Amina's guest arrives early while she is busy. She thinks of Muslim 47. Which note is honest?"
+          options:
+            - { id: split, text: "It says to be generous to a guest. I choose to stop and offer a drink.", correct: true, feedback: "Yes. The teaching and her choice are kept apart." }
+            - { id: drink, text: "It says that a guest must be given a drink before any work goes on.", feedback: "Drinks and work are not in the report." }
+            - { id: none, text: "It speaks only of guests who were invited, so this visit does not count.", feedback: "The description mentions no invitation either way. That limit has been added." }
+
+recall:
+  - { id: hd-g12.u7.l25.r1, q: "What are the three lines to keep apart?", a: "The teaching the report gives, the facts of the case, and your own step with its reason." }
+  - { id: hd-g12.u7.l25.r2, q: "What does Sahih al-Bukhari 13, narrated by Anas ibn Malik, say?", a: "That true belief is tied to wanting for one's brother the good one wants for oneself." }
+
+paper:
+  title: Without a screen
+  text: |
+    Rule three columns headed Teaching, Case and My step. Invent a small situation between two students. Choose al-Bukhari 13 or Muslim 47, restate it in the first column without quotation marks, write the facts in the second and a step in the third. Then circle any word in the first column that the report does not give.
