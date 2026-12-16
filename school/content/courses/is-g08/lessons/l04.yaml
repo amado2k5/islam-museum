@@ -1,0 +1,138 @@
+id: is-g08.u1.l4
+unit: is-g08.u1
+number: 4
+slug: what-it-says-it-does
+title: What it says it does
+question: Why does the Qur'an call itself a guide?
+outcome:
+  id: is-g08.u1.o4
+  can: match three verses to what each says about what has been revealed
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: criterion, term: criterion, plain: "something used to tell one thing from another, such as right from wrong" }
+  - { id: exhortation, term: exhortation, plain: "a strong call that urges people to do what is good" }
+  - { id: mercy, term: mercy, plain: "kindness and care" }
+sources: ["q:2:185", "q:17:9", "q:10:57"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A poster in a fictional school says: "The Qur'an is a book of rules." Mariam wonders whether a few verses would agree that this is the whole story.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the best way to test the poster?
+        options:
+          - { id: read, text: "Read some verses and see what they say about it.", correct: true, feedback: "Yes. The source itself can show what it says it does." }
+          - { id: ask, text: "Count how many classmates agree with the poster.", feedback: "Many people may agree with something that leaves things out. What would the verses say?" }
+          - { id: cover, text: "Judge by the size and colour of the book.", feedback: "The cover cannot tell you what the words say." }
+        unsure: "Which choice puts the words of the book in front of you?"
+        hint: "Ask who or what can best say what the book claims."
+
+  - id: read
+    title: Read three verses
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:2:185"
+        teach: |
+          This verse says the Qur'an was revealed in the month of Ramadan, as a guidance for mankind, with clear proofs of the guidance, and as the Criterion of right and wrong. The verse also speaks about fasting.
+        applies: |
+          Here we look only at what it says about the Qur'an.
+      - type: gloss
+        term: criterion
+      - type: source
+        ref: "q:17:9"
+        teach: |
+          This verse says the Qur'an guides to what is straightest. It gives good news to believers who do good works: they will have a great reward.
+      - type: source
+        ref: "q:10:57"
+        teach: |
+          This verse speaks to all people. It says an exhortation has come from their Lord, a healing for what is in their hearts, and a guidance and a mercy for believers.
+        applies: |
+          This verse does not use the word Qur'an. This course reads it as speaking about the Qur'an.
+      - type: gloss
+        term: exhortation
+      - type: gloss
+        term: mercy
+      - type: text
+        text: |
+          Notice who is mentioned. Verse 2:185 says mankind. Verse 10:57 speaks of guidance and mercy for believers. We keep both wordings as they are and do not remove either one.
+
+  - id: try
+    title: Match the verses
+    minutes: 3
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A card says: It gives good news to believers who do good works."
+        moves:
+          - { label: Find the words, text: "Verse 17:9 speaks of good news for believers who do good works." }
+          - { label: Name the verse, text: "Write 17:9 beside the card." }
+          - { label: Check, text: "The other two verses do not use these words." }
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Which verse says each thing?
+        categories:
+          - { id: ramadan, label: "Verse 2:185" }
+          - { id: straight, label: "Verse 17:9" }
+          - { id: heart, label: "Verse 10:57" }
+        items:
+          - { id: i1, text: "It is the Criterion of right and wrong.", category: ramadan, feedback: "Verse 2:185 uses this word." }
+          - { id: i2, text: "It guides to what is straightest.", category: straight, feedback: "These are the words of verse 17:9." }
+          - { id: i3, text: "It is a healing for what is in hearts.", category: heart, feedback: "Verse 10:57 speaks of what is in the breasts, meaning hearts." }
+          - { id: i4, text: "It was revealed in Ramadan.", category: ramadan, feedback: "Verse 2:185 opens with the month." }
+          - { id: i5, text: "It comes as an exhortation from your Lord.", category: heart, feedback: "Verse 10:57 begins with this." }
+        hint: "Go back to each translation and look for the matching words."
+
+  - id: repair
+    title: Repair the poster
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Calling something "only rules" leaves out what these verses also say: proofs, good news, healing for hearts and mercy. A better poster names what each verse says.
+      - type: safety
+        title: Healing for hearts
+        text: |
+          Verse 10:57 is not a reason to keep quiet about pain. If you or someone else feels very sad, frightened or unsafe, tell a trusted adult straight away. Help from a doctor or counsellor is welcome.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Kareem is writing a caption: "These verses show that the Qur'an does more than give rules."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reason supports his caption?
+        options:
+          - { id: more, text: "Verses 17:9 and 10:57 speak of good news, healing and mercy.", correct: true, feedback: "Yes. These are things the verses say it brings, beyond a list of rules." }
+          - { id: none, text: "Verse 2:185 shows that it gives no teaching about right and wrong.", feedback: "Verse 2:185 calls it the Criterion of right and wrong, so this contradicts the verse." }
+          - { id: every, text: "Verse 17:9 says that it gives a separate rule for every possible event.", feedback: "The verse says it guides to what is straightest. It does not say this." }
+        unsure: "Which reason uses words you can find in the verses?"
+        hint: "For each reason, ask whether the named verse really says it."
+        retry:
+          prompt: "Another caption: The Qur'an is described as guidance in these verses. Which support is accurate?"
+          options:
+            - { id: human, text: "Verse 2:185 calls it a guidance for mankind.", correct: true, feedback: "Yes. These are the verse's own words." }
+            - { id: only, text: "Verse 2:185 calls it a guidance for scholars only.", feedback: "The verse says mankind, not scholars only." }
+            - { id: past, text: "Verse 17:9 says its guidance ended long ago.", feedback: "Nothing in the verse says that. Read it again." }
+
+recall:
+  - { id: is-g08.u1.l4.r1, q: "What does verse 2:185 call the Qur'an?", a: "A guidance for mankind, with clear proofs of the guidance, and the Criterion of right and wrong." }
+  - { id: is-g08.u1.l4.r2, q: "What does verse 10:57 say has come from your Lord?", a: "An exhortation, a healing for what is in hearts, and a guidance and mercy for believers." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three cards numbered 2:185, 17:9 and 10:57. On separate slips write: "the Criterion", "what is straightest" and "healing for hearts". Match each slip to its card, then check with the verses.

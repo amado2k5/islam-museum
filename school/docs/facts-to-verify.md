@@ -334,3 +334,28 @@ No person has checked any of these.
 - **The course's own applications** of each source to school life, labelled as such in the lessons.
 - **Safeguarding:** lessons 24 and 27 and the unit 2 cards on whom to ask.
 
+## Islamic Studies 8 (`is-g08`), 16 December 2026
+
+Written by AI workers (Claude Sonnet 5.5). Nothing below is word for word in a cited source; no person has checked
+any of it.
+
+- **Definitions in plain words:** guidance and knowing about, the Unseen, veil, context, inference, right, trust,
+  gift and loan, consent, evidence, claim and promise, finding.
+- **Other faiths:** what many Jews, Christians and Sikhs hold or do (Sabbath, festivals, the Torah and the four
+  Gospels). No source from those communities is cited.
+- **Readings the course makes its own:** 10:57 as speaking of the Qur'an; "no argument" in 4:165; applying 49:6,
+  49:11-12, 42:38 and 3:159 to a market review; using Bukhari 893 and 2442 in school settings.
+- **Ibn Kathir's commentary** (abridged English, read on quran.com) for 2:136, 16:43, 39:18 and 2:282.
+- **Fiqh left unexplained:** the choice to cancel a sale (al-Bukhari 2079); which exchanges are forbidden even with
+  consent; the witness rules of 2:282.
+- **Safety and practical advice** (lamps, weighing, secrets, money threats) is general care, not from a source.
+
+## Islamic History 6 (`ih-g06`), 16 December 2026: for a historian
+
+Every date, place and event rests on the museum's records (`w:museum-records`), which no historian has checked.
+Look first at: the succession lessons (25 to 28) and the statement of the Shi'i view; Abraha and the Elephant year;
+the pledges of al-Aqaba and the stages of the Hijrah; the terms of al-Hudaybiyyah; the Ayla and Najran payments;
+the early kingdoms' dates. Records found wrong or doubtful while writing, to be corrected in the museum's own data:
+the coordinates of `place/majanna` (they fall in Tunisia) and of `place/al-aqaba` (the Jordanian city); Hijrah
+arrival dates that disagree; Umar's month of death; the calendar decision's year; Himyar's capital; the Ghassanid
+seat; the wording of the Ghadir Khumm record's sources and its machine-translated English.

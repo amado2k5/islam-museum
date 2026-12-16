@@ -1,0 +1,164 @@
+id: is-g08.u6.l23
+unit: is-g08.u6
+number: 23
+slug: two-memories
+title: Two memories
+question: Why write an agreement down?
+outcome:
+  id: is-g08.u6.o23
+  can: draft clear terms and say what memory alone cannot settle
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - id: debt
+    term: debt
+    plain: something that one person still has to pay or give back to another
+  - id: terms
+    term: terms
+    plain: "what has been agreed: who, what, how much and by when"
+  - id: witness
+    term: witness
+    plain: a person who sees or hears something and can later say what happened
+sources:
+  - q:2:282
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: In Lantern Lane Market, a made-up place, Sana sells Omar a crate. He will pay later. Both agree that the price is 6 coins. Two weeks on, Omar remembers "pay at the end of the month". Sana remembers "pay this Friday". Nothing was written.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can the two memories settle about the day?
+        options:
+          - id: none
+            text: They cannot show on their own which day was agreed.
+            feedback: Yes. The memories disagree, and nothing else here tells us which is right.
+            correct: true
+          - id: sana
+            text: Friday is right, because the crate belonged to Sana.
+            feedback: Owning the crate does not make one memory more exact than the other.
+          - id: omar
+            text: The month's end is right, because Omar is the one paying.
+            feedback: Being the payer does not let one side fix the day alone.
+        unsure: Is there anything in the story besides what each one remembers?
+        hint: Ask what a third person could look at.
+  - id: read
+    title: Read the verse
+    minutes: 5
+    blocks:
+      - type: source
+        ref: q:2:282
+        teach_heading: What the passage says
+        teach: This long verse tells believers to write down a debt that is for a fixed time. It speaks of a fair scribe and of witnesses, and protects them from harm. Small or large debts are to be written with their date. It says this is fairer, surer as testimony and best for avoiding doubt. Goods passed from hand to hand on the spot need not be written.
+        applies: The verse also gives different rules about who witnesses. Scholars explain them, and a trusted teacher can help. Nothing in this lesson says anything about anyone's worth.
+      - type: gloss
+        term: debt
+      - type: gloss
+        term: terms
+      - type: gloss
+        term: witness
+      - type: text
+        text: Ibn Kathir's commentary says early scholars differed. Some spoke of writing a debt as required, and some of them said a later verse lifted that. Others took it as guidance. This lesson does not choose.
+      - type: figure
+        asset: is-g08-u6-clear-note
+      - type: example
+        title: A worked example
+        setup: 'A made-up note: "Lina owes Adam 4 coins for a basket. She will pay on Monday 6 May. Written with both present. Witness: the market helper."'
+        moves:
+          - label: Who
+            text: Lina owes Adam.
+          - label: What and how much
+            text: 4 coins, for a basket.
+          - label: By when
+            text: Monday 6 May.
+          - label: Who can confirm it
+            text: The market helper, named as witness.
+      - type: text
+        text: This made-up note is only a memory aid. It does not show how to meet the verse's rules for witnesses.
+  - id: try
+    title: Try it
+    minutes: 3
+    blocks:
+      - type: sort
+        id: lines
+        evidence: guided
+        prompt: Which lines give a clear term, and which leave room for two meanings?
+        categories:
+          - id: clear
+            label: Clear
+          - id: unclear
+            label: Could mean two things
+        items:
+          - id: soon
+            text: '"I will pay you soon."'
+            category: unclear
+            feedback: One person's soon is tomorrow and another's is next month.
+          - id: date
+            text: '"Omar will pay on Friday 10 May."'
+            category: clear
+            feedback: It names who pays and the exact day.
+          - id: some
+            text: '"The price is a few coins."'
+            category: unclear
+            feedback: A few is not a number.
+          - id: six
+            text: '"The price of the crate is 6 coins."'
+            category: clear
+            feedback: It names the item and the number.
+        hint: "Ask: could two honest people read this line differently?"
+  - id: repair
+    title: Repair the mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: Someone may think that asking for a written note means "I do not trust you". A note can protect both people, including from their own forgetting. Each should read it, or hear it read, and be able to ask for a change before agreeing.
+      - type: text
+        text: A note made by one side alone, after a quarrel has started, records what that side says. It does not show what both agreed.
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: 'A note says: "Kai owes Mira 5 coins for a kite. Signed by both." They already disagree about when he must pay. What one line would have prevented this?'
+        options:
+          - id: day
+            text: '"Kai pays on Saturday 18 May."'
+            feedback: Yes. The missing term is the day, and this line fixes it.
+            correct: true
+          - id: colour
+            text: '"The kite is red with a long tail."'
+            feedback: This may help identify the kite, but the disagreement is about the day.
+          - id: trust
+            text: '"Kai and Mira trust each other."'
+            feedback: Trust is good, but this line names no day.
+        unsure: What exactly do they disagree about?
+        hint: Which question is the note unable to answer?
+        retry:
+          prompt: 'Another one. A note says: "Jo will pay Eli on 2 June for the plant." They disagree about the price. What line is needed?'
+          options:
+            - id: price
+              text: '"The price is 7 coins."'
+              feedback: Yes. The day is there. The amount was missing.
+              correct: true
+            - id: again
+              text: '"Jo really will pay on 2 June."'
+              feedback: This repeats the day, which is not in dispute.
+            - id: nice
+              text: '"The plant is a lovely one."'
+              feedback: It praises the plant and says nothing about the price.
+recall:
+  - id: is-g08.u6.l23.r1
+    q: What does Qur'an 2:282 say about a debt for a fixed time?
+    a: It tells believers to write it down, whether small or large, with its date, and says this helps fairness, testimony and avoiding doubt.
+  - id: is-g08.u6.l23.r2
+    q: Name four things that clear terms state.
+    a: Who owes whom, what it is for, how much, and by when.
+paper:
+  title: Without a screen
+  text: Invent a market debt between two made-up people. Write a note of no more than four lines that says who, what, how much and by when. Give it to a partner or read it again later, and try to find a second meaning in any line.

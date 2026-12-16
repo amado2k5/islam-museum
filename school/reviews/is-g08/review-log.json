@@ -1,0 +1,621 @@
+{
+  "format": "im.school.ai-review/1",
+  "course": "is-g08",
+  "scope": "en",
+  "human_review": "none",
+  "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026). ChatGPT's five unconfirmed doubts are logged at the potential severity it gave.",
+  "how_it_was_settled": "The signing AI read both reviews, decided each finding and checked the sources where a finding turned on them (the open hadith dataset; Ibn Kathir's commentary on quran.com). Shared source records were changed by the signing AI; unit text was changed by four AI workers of the same model, each given its units and the decisions. The signing AI read the changed passages of the lessons it judged most sensitive and ran the checker and tests.",
+  "pdf": {
+    "built": "2026-12-16",
+    "tool": "school/tools/review-pdf.mjs",
+    "pages": 343,
+    "committed": false
+  },
+  "request": "Course is-g08 review. Sent to each reviewer with the whole course as PDF: background (the school, Grade 8, ages 13 to 14, the Sunni frame, written by AI, reviewed by no person), and a request for every issue in Qur'an and hadith references and restatements, facts including other faiths, Sunni scholarship, suitability and safeguarding, teaching and assessment, and internal consistency, each with an id, a severity, a location, the words at fault, evidence and a fix; the reviewer was asked not to approve the course and to say how many of the 343 pages it read in full.",
+  "reviews": [
+    {
+      "by": "ChatGPT",
+      "model": "as shown in the chat window: \"6.2 Sol High\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/is-g08/chatgpt-review-2026-12-16.md",
+      "passes": "One pass over one PDF: \"343 of 343 pages read in full\" through text extraction, with some pages viewed as rendered.",
+      "said_it_did_not": "a character-by-character comparison of the Arabic with Tanzil's distribution, a visual check of every page, or a test of the live site; it did not approve the course",
+      "findings": {
+        "critical": 0,
+        "high": 6,
+        "medium": 34,
+        "low": 8
+      },
+      "decisions": {
+        "fixed": 37,
+        "rejected": 3,
+        "deferred-low": 8
+      }
+    },
+    {
+      "by": "Gemini",
+      "model": "as shown in the chat window: \"Hydrogen\"",
+      "read_whole_pdf": true,
+      "review_file": "reviews/is-g08/gemini-review-2026-12-16.md",
+      "passes": "The PDF in three parts in one chat; it said pages 309 to 343 were cut off, so pages 308 to 343 were sent again, and it then said it had read all 343 pages.",
+      "said_it_did_not": "approve the course or confirm its religious accuracy",
+      "findings": {
+        "critical": 0,
+        "high": 0,
+        "medium": 5,
+        "low": 11
+      },
+      "decisions": {
+        "fixed": 4,
+        "rejected": 1,
+        "deferred-low": 11
+      }
+    }
+  ],
+  "issues": [
+    {
+      "id": "IS-G08-H01",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "is-g08.u1 investigation",
+      "summary": "The instruction named \"the first three\" lines as sourced, which did not match the keys.",
+      "decision": "fixed",
+      "change": "Unit 1 investigation now names the sourced statements by content, matching the keys."
+    },
+    {
+      "id": "IS-G08-H02",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "is-g08.u5.l20 and the source list",
+      "summary": "\"Allah is busy with their need\" is a wrong way to speak of Allah.",
+      "decision": "fixed",
+      "change": "Reworded in the report description and lesson 20: Allah sees to the person's need; the promises about the Day of Resurrection are kept apart."
+    },
+    {
+      "id": "IS-G08-H03",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "is-g08.u7.l27 prediction",
+      "summary": "The keyed answer claimed the seller's aim and that the bottle was untested.",
+      "decision": "fixed",
+      "change": "New key: the seller says it never leaks, but no test is shown here; all feedback, the hint and the unsure prompt match."
+    },
+    {
+      "id": "IS-G08-H04",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "is-g08.u8.l30, investigation, exhibition",
+      "summary": "A possibly damaged lamp was to be switched on as a safe check.",
+      "decision": "fixed",
+      "change": "Every lamp check now asks a responsible adult whether it is safe first, forbids plugging in damaged goods, and says what a lit lamp does not show."
+    },
+    {
+      "id": "IS-G08-H05",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "is-g08.u8.l31",
+      "summary": "The key said other bags had not been weighed, which the learner cannot know.",
+      "decision": "fixed",
+      "change": "Now \"I did not see other bags weighed\", in lesson 31, lesson 29 and the exhibition."
+    },
+    {
+      "id": "IS-G08-M01",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u1.l1",
+      "summary": "The definition of the Unseen covered anything out of sight.",
+      "decision": "fixed",
+      "change": "The Unseen is now realities beyond our senses, such as angels and the life to come."
+    },
+    {
+      "id": "IS-G08-M02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u1.l3",
+      "summary": "The veil was explained like a physical curtain.",
+      "decision": "fixed",
+      "change": "The lesson now says the verse does not tell what the veil is like and that no curtain should be pictured. The suggested line about the last prophet was not added: the lesson is about this verse."
+    },
+    {
+      "id": "IS-G08-M03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u1 check A item 3",
+      "summary": "The source card shown did not contain the events the question asked about.",
+      "decision": "fixed",
+      "change": "A second record of report 3 (bukhari-3-g08) covers its opening; lesson 2, the investigation and check A show it."
+    },
+    {
+      "id": "IS-G08-M04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "unit 1 and unit 5 investigations, lesson 32",
+      "summary": "Unsupported ideas were filed as inferences.",
+      "decision": "fixed",
+      "change": "Unit 1 categories are now \"The source says\" and \"Added: not in the source\"; lesson 32 speaks of a likely cause that a later check tests. Unit 5's model answer keeps the fictional character's own account."
+    },
+    {
+      "id": "IS-G08-M05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u2.l6, unit 2",
+      "summary": "Present-day scriptures were not kept apart from the books as revealed.",
+      "decision": "fixed",
+      "change": "Unit 2 speaks of the Torah and Gospel as Allah revealed them and says once that the verses do not compare them with the books read today."
+    },
+    {
+      "id": "IS-G08-M06",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u2.l7",
+      "summary": "\"No distinction\" could read as all messengers having the same rank.",
+      "decision": "fixed",
+      "change": "Added that the line is about believing and does not say their roles, ranks or stories were the same."
+    },
+    {
+      "id": "IS-G08-M07",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u2.l7",
+      "summary": "The explanation of \"the tribes\" was circular.",
+      "decision": "fixed",
+      "change": "Now the tribes of the Children of Israel, among whom there were prophets, as Ibn Kathir's commentary explains."
+    },
+    {
+      "id": "IS-G08-M08",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u2.l8",
+      "summary": "The exception in 29:46 could be read as permission to mistreat.",
+      "decision": "fixed",
+      "change": "Lesson 8 says it permits no insult, threat or mistreatment, and to tell a trusted adult."
+    },
+    {
+      "id": "IS-G08-M09",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u2",
+      "summary": "Claims about other communities spoke of all members and had no sources.",
+      "decision": "fixed",
+      "change": "Claims now say \"many Jews\" and \"many Christians\". No web references were added: the statements are limited to widely known practice and listed for a teacher to check."
+    },
+    {
+      "id": "IS-G08-M10",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u3.l9 and podcast",
+      "summary": "The summary of 16:44 dropped that the Remembrance was revealed to Prophet Muhammad.",
+      "decision": "fixed",
+      "change": "He is named as the one who explains, in the lesson, unit, diagram and podcast."
+    },
+    {
+      "id": "IS-G08-M11",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "several lessons",
+      "summary": "Appeals to \"scholars\" named none.",
+      "decision": "fixed",
+      "change": "Attributed to Ibn Kathir's commentary where the AI read it there (16:43, 39:18, 2:282, the tribes), otherwise marked as the course's own reading."
+    },
+    {
+      "id": "IS-G08-M12",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u4.l13",
+      "summary": "Replying to a sneeze was taught without its condition.",
+      "decision": "fixed",
+      "change": "Added that the reply follows the sneezer's praise of Allah, citing Sahih al-Bukhari 6224."
+    },
+    {
+      "id": "IS-G08-M13",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u4.l14",
+      "summary": "\"None truly believes\" could be read as a test of who is Muslim.",
+      "decision": "fixed",
+      "change": "Added that it is no test of who is a Muslim and never a reason to call someone outside Islam."
+    },
+    {
+      "id": "IS-G08-M14",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u4.l15",
+      "summary": "Sincere good will towards Allah was not explained.",
+      "decision": "fixed",
+      "change": "Added that towards Allah it cannot mean advice, but sincerity in faith and worship."
+    },
+    {
+      "id": "IS-G08-M15",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u4.l16",
+      "summary": "Community duties were reduced to shared chores, with no limit for children.",
+      "decision": "fixed",
+      "change": "Chores are now one example; children do not police others or confront anyone dangerous, they tell a trusted adult."
+    },
+    {
+      "id": "IS-G08-M16",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u5.l17",
+      "summary": "Trust, gift and loan were shown as exclusive.",
+      "decision": "fixed",
+      "change": "Categories renamed (kept safe, gift, lent to use); safekeeping and loan both involve trust, also in the refresher."
+    },
+    {
+      "id": "IS-G08-M17",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u5.l18",
+      "summary": "The outcome promised more than the task assesses.",
+      "decision": "fixed",
+      "change": "The outcome now matches the task: telling fair consultation from unfair and planning one."
+    },
+    {
+      "id": "IS-G08-M18",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u5.l19",
+      "summary": "\"Employer\" modernised the report's servant and master.",
+      "decision": "fixed",
+      "change": "Now \"the servant's master\"; applying it to work today is named as ours."
+    },
+    {
+      "id": "IS-G08-M19",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u5.l20",
+      "summary": "Kindness to other faiths was presented as only the school's choice.",
+      "decision": "fixed",
+      "change": "Tied to Qur'an 60:8, which the lesson now shows."
+    },
+    {
+      "id": "IS-G08-M20",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u6.l21",
+      "summary": "Changing a price was offered as fixing a wrong weight.",
+      "decision": "fixed",
+      "change": "The offer is corrected before agreement; after a sale the gap is explained and a fair remedy agreed; packaging weight is allowed for."
+    },
+    {
+      "id": "IS-G08-M21",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u6.l22",
+      "summary": "Consent looked like the only condition of a lawful exchange.",
+      "decision": "fixed",
+      "change": "Added that some exchanges are not allowed even if both agree, and to ask a teacher or scholar; no product is named."
+    },
+    {
+      "id": "IS-G08-M22",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u6.l23",
+      "summary": "The one-witness note could read as meeting 2:282.",
+      "decision": "fixed",
+      "change": "The note is called a memory aid only; the lesson says the verse has its own witness rules, which scholars explain."
+    },
+    {
+      "id": "IS-G08-M23",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u6.l24",
+      "summary": "Required time and optional remission were placed level.",
+      "decision": "fixed",
+      "change": "Every branch and the Tess question now give time as what the verse asks and remission as the better, free choice."
+    },
+    {
+      "id": "IS-G08-M24",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u6 investigation",
+      "summary": "The honey calculation assumed identical jars without saying so.",
+      "decision": "fixed",
+      "change": "The helper now weighs an identical empty jar and lid."
+    },
+    {
+      "id": "IS-G08-M25",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u7, exhibition, podcast",
+      "summary": "The warning was softened and \"grain\" was attributed to the report.",
+      "decision": "fixed",
+      "change": "\"Is not of him\", with a note that it is no judgement of anyone's faith; \"a heap of food\" throughout; lesson title, question and address updated."
+    },
+    {
+      "id": "IS-G08-M26",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u7.l26",
+      "summary": "Disclosure alone was enough for dangerous defects.",
+      "decision": "fixed",
+      "change": "A fault that could injure keeps the item out of use until an adult has had it checked or repaired."
+    },
+    {
+      "id": "IS-G08-M27",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u7.l27",
+      "summary": "Evidence and promise were defined wrongly.",
+      "decision": "fixed",
+      "change": "New definitions include reliable records and testimony, and separate a claim from a promise."
+    },
+    {
+      "id": "IS-G08-M28",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u8.l30, investigation, exhibition",
+      "summary": "Weighing other bags was offered as testing the one that read short.",
+      "decision": "fixed",
+      "change": "The first check is reweighing that bag; other bags show only themselves."
+    },
+    {
+      "id": "IS-G08-M29",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u8.l31",
+      "summary": "\"Crime\" and true backbiting were not explained.",
+      "decision": "fixed",
+      "change": "\"Crime\" is glossed as sin; Sahih Muslim 2589 is shown: true words can be backbiting; tell someone who can fix the problem."
+    },
+    {
+      "id": "IS-G08-M30",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08 exhibition",
+      "summary": "Both models proposed the check scale that already exists.",
+      "decision": "fixed",
+      "change": "The change is now a clear way to ask for a second weighing, noting which bag."
+    },
+    {
+      "id": "IS-G08-L01",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "PDF contents",
+      "summary": "Contents numbers clipped in the review copy.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IS-G08-L02",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "is-g08.u2",
+      "summary": "\"Books named\" where 3:3 says Scripture.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IS-G08-L03",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "is-g08.u2.l8",
+      "summary": "Times of the Sabbath could be more precise.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IS-G08-L04",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "is-g08.u4.l16",
+      "summary": "\"Ticks the soil\" wording.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IS-G08-L05",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "several lessons",
+      "summary": "Repeated \"Without a screen\" heading.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IS-G08-L06",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "is-g08 exhibition",
+      "summary": "Card headings run together in the review copy.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IS-G08-L07",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "source list",
+      "summary": "Year range in the Tanzil notice.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IS-G08-L08",
+      "by": "ChatGPT",
+      "severity": "low",
+      "location": "is-g08 podcast",
+      "summary": "Verses are not numbered when spoken.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "IS-G08-D01",
+      "by": "ChatGPT",
+      "severity": "high",
+      "location": "all Qur'an passages",
+      "summary": "Doubt: the Arabic was not independently compared with Tanzil's distribution.",
+      "decision": "rejected",
+      "reason": "Not a defect found. The build shows the snapshot of the museum's frozen Tanzil records, verified record by record (npm run snapshot:verify), and the sources page says what was compared and by whom. No claim of an independent person's check is made."
+    },
+    {
+      "id": "IS-G08-D02",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "source list",
+      "summary": "Doubt: the printed Pickthall wording was not independently compared.",
+      "decision": "rejected",
+      "reason": "The four new corrections were each read on the page image of the 1930 scan by the AI that wrote the course; page and scan leaf are recorded in translation-corrections.yaml. No person has repeated it, and the page says so."
+    },
+    {
+      "id": "IS-G08-D03",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "source list",
+      "summary": "The register and the report notes disagreed on what was read in Arabic.",
+      "decision": "fixed",
+      "change": "The dataset entry now says English and, where a report's own note says so, Arabic."
+    },
+    {
+      "id": "IS-G08-D04",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "is-g08.u6.l23, is-g08.u7.l26",
+      "summary": "Differences about debts and cancellation had no traceable source.",
+      "decision": "fixed",
+      "change": "The debt difference is attributed to Ibn Kathir's commentary; the unsourced claim about the choice to cancel was removed and the lesson says it does not explain it."
+    },
+    {
+      "id": "IS-G08-D05",
+      "by": "ChatGPT",
+      "severity": "medium",
+      "location": "whole course",
+      "summary": "Doubt: a PDF cannot show the live behaviour or privacy promises.",
+      "decision": "rejected",
+      "reason": "Not a defect of the course text. The site's behaviour is covered by the school's browser and unit tests; a person has not tested it with assistive technology, and no page says one has."
+    },
+    {
+      "id": "G-F01",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "course page",
+      "summary": "Lessons seem numbered twice (1.1, 2.2).",
+      "decision": "rejected",
+      "reason": "An artefact of the review copy, which prints pages without the site's style sheet. The site hides the list markers (.lesson-list { list-style: none }) and shows one number per lesson."
+    },
+    {
+      "id": "G-F02",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "is-g08.u1.l2",
+      "summary": "The report description skipped the events the tasks ask about.",
+      "decision": "fixed",
+      "change": "Same fix as ChatGPT M03: a description of report 3 that covers its opening (bukhari-3-g08)."
+    },
+    {
+      "id": "G-F10",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "source list",
+      "summary": "A note pointed to Sahih Muslim 8, which is not in this course; the verse check is by AI only.",
+      "decision": "fixed",
+      "change": "The dangling pointer was reworded. The AI-only check stays disclosed as such."
+    },
+    {
+      "id": "G-D01",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "is-g08.u6.l23",
+      "summary": "The verse shown gives different witness rules that the lesson did not address.",
+      "decision": "fixed",
+      "change": "Lesson 23 now says the verse has different rules about who witnesses, that scholars explain them, and that nothing there speaks of anyone's worth."
+    },
+    {
+      "id": "G-D02",
+      "by": "Gemini",
+      "severity": "medium",
+      "location": "is-g08.u7.l25",
+      "summary": "\"Not of his way\" may not keep the weight of the report.",
+      "decision": "fixed",
+      "change": "Now \"is not of him\", a strong warning and not a judgement of faith."
+    },
+    {
+      "id": "G-F03",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "PDF contents",
+      "summary": "Contents numbering clipped.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-F04",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "review copy ids",
+      "summary": "l and 1 look alike in the review copy.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-F05",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "several pages",
+      "summary": "Line break around the rendered honorific.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-F06",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "lessons 2 and 21",
+      "summary": "Opening line shown beside verse 1.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-F07",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "several hints",
+      "summary": "Some hints point closely at the answer.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-F08",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "unit 7 investigation",
+      "summary": "Stray characters under the bicycle drawing.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-F09",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "is-g08.u8.l31",
+      "summary": "Odd characters in the review copy around \"2\".",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-F11",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "unit 8 check B",
+      "summary": "Closing line mentions \"the second set\".",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-F12",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "podcast and sources",
+      "summary": "Line break around the honorific.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-F13",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "exhibition",
+      "summary": "Label interleaved in the worked example.",
+      "decision": "deferred-low"
+    },
+    {
+      "id": "G-F14",
+      "by": "Gemini",
+      "severity": "low",
+      "location": "sources lists",
+      "summary": "Stray bullet characters.",
+      "decision": "deferred-low"
+    }
+  ],
+  "sign_off": {
+    "date": "2026-12-16",
+    "signed_off_by": "Claude Sonnet 5.5 (AI)",
+    "status": "released",
+    "human_review": "none",
+    "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+  }
+}

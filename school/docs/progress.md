@@ -81,7 +81,8 @@ One branch and pull request per course, in the order Hadith, Islamic History, Qu
 
 - Engine for several courses: merged (amado2k5/islam-museum#11658).
 - Hadith (`hd-g06`): **released in the repository** on its AI review; `reviews/hd-g06/`, `docs/evidence/2026-12-16/checks-hd-g06.md`.
-- Next: Islamic History (`ih-g06`), then Qur'an, then Arabic.
+- Islamic History (`ih-g06`): **released in the repository** on its AI review; `reviews/ih-g06/`, `docs/evidence/2026-12-16/checks-ih-g06.md`.
+- Next: Qur'an (`qr-g06`), then Arabic (`ar-g06`).
 
 ## Grade 7 (second session of 16 December 2026, Claude Sonnet 5.5)
 
@@ -90,6 +91,15 @@ Five courses in the order `is-g07`, `hd-g07`, `ih-g07`, `qr-g07`, `ar-g07`, one 
 - Baseline on `4f36069fa4a` before starting: checker no errors, 0 warnings (2 courses); snapshot 99 verses; types clean; unit tests 150 of 150; release build 174 pages, 212 files; page budgets met; host tests 194 pass, 1 skipped.
 - `is-g07`: **released in the repository** on its AI review; `reviews/is-g07/`, `docs/evidence/2026-12-16/checks-is-g07.md`.
 - Next: `hd-g07`, then `ih-g07`, then `qr-g07` and `ar-g07` (the Arabic and verse-word mechanism is now on `main`, D28).
+
+## Grade 8 (session of 16 December 2026, Claude Sonnet 5.5)
+
+Order: `is-g08`, `hd-g08`, `ih-g08`, `qr-g08`, `ar-g08`, one branch and pull request each. Qur'an and Arabic wait
+for the Grade 6 session's mechanisms on `main`.
+
+- Islamic Studies 8 (`is-g08`): **released in the repository** on its AI review; `reviews/is-g08/`,
+  `docs/evidence/2026-12-16/checks-is-g08.md`. Next: Hadith (`hd-g08`).
+
 
 ## Next action
 

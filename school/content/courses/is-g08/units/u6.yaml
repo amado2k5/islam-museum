@@ -1,0 +1,358 @@
+id: is-g08.u6
+number: 6
+slug: unit-6
+title: Fair measure and clear terms
+question: What makes an exchange fair before anything is handed over?
+intro: Before coins or goods change hands, a fair exchange needs an honest measure, a free and informed yes, and terms that both sides understand. In this unit you test labels, look at a rushed sale, write a clear note and think about a payment that cannot be made yet. The market is made up.
+lessons:
+  - is-g08.u6.l21
+  - is-g08.u6.l22
+  - is-g08.u6.l23
+  - is-g08.u6.l24
+likely_error: Thinking that "they agreed" settles everything.
+repair: Agreement counts when both sides know what they agree to and can freely say yes or no. Check the measure, the information, the pressure and the terms.
+summary_points:
+  - A label is a promise that can be checked. One check shows a gap in one item, not why it happened.
+  - Qur'an 4:29 names trade by mutual consent. Pressure and missing information are two things to look for. Consent is necessary but not enough on its own, as some exchanges are not allowed even if both agree.
+  - Qur'an 2:282 tells believers to write down a debt for a fixed time. Ibn Kathir's commentary says early scholars differed on whether this is required or is guidance.
+  - Qur'an 2:280 asks for more time for a debtor in difficulty, and says that freely letting the debt go as charity is better still.
+key_visual: is-g08-u6-price-card
+handout:
+  title: Repair the price card
+  task: 'A made-up stall card says: "HONEY! Only 4! Big jar. Hurry!" Write what a buyer cannot tell from it. Then draw a new card that states what is sold, how much is in it, the price and anything extra. Add one sentence the seller could say that leaves the buyer free to say no.'
+  needs: Paper and a pen.
+investigation:
+  id: is-g08.u6.inv
+  title: The honey card
+  minutes: 20
+  brief: 'A card at a made-up honey stall reads: "HONEY! Only 4! Big jar. Hurry!" Find what it leaves out, test its promise and rewrite it.'
+  steps:
+    - id: card
+      title: Read the card
+      minutes: 7
+      blocks:
+        - type: figure
+          asset: is-g08-u6-price-card
+        - type: inspect
+          id: parts
+          prompt: Look closely at each part of the card.
+          clues:
+            - id: four
+              label: '"Only 4!"'
+              reveal: The card does not say 4 of what, or for how much honey.
+            - id: big
+              label: '"Big jar"'
+              reveal: No weight or volume is given.
+            - id: small
+              label: The small line
+              reveal: 'In small letters: "Jar costs 1 extra."'
+            - id: hurry
+              label: '"Hurry!"'
+              reveal: The card gives no time and no reason.
+        - type: sort
+          id: kinds
+          evidence: guided
+          prompt: What is the trouble with each part?
+          categories:
+            - id: info
+              label: Information is missing or hard to see
+            - id: push
+              label: It pushes the buyer to be quick
+          items:
+            - id: big
+              text: '"Big jar" with no amount'
+              category: info
+              feedback: '"Big" cannot be compared or checked.'
+            - id: small
+              text: The extra cost in tiny letters
+              category: info
+              feedback: A buyer may miss part of the price.
+            - id: coin
+              text: '"4" with no word after it'
+              category: info
+              feedback: The buyer does not know what 4 counts.
+            - id: hurry
+              text: '"Hurry!"'
+              category: push
+              feedback: It asks for speed and gives no fact.
+          hint: "Ask of each: does it leave something out, or does it urge?"
+    - id: measure
+      title: Test the promise
+      minutes: 8
+      blocks:
+        - type: text
+          text: 'The seller now says, "Each jar holds 250 grams of honey." A helper weighs an identical empty jar and lid: 100 grams. The full jar weighs 340 grams with its lid.'
+        - type: example
+          title: A worked example
+          setup: A different jar says it holds 200 grams of jam. Empty it weighs 80 grams. Full it weighs 280.
+          moves:
+            - label: Take away the jar
+              text: 280 minus 80 leaves 200 grams of jam.
+            - label: Compare
+              text: 200 was promised and 200 is there.
+        - type: choice
+          id: honey
+          evidence: guided
+          prompt: What does the helper's check show about this honey jar?
+          options:
+            - id: ten
+              text: It holds 10 grams less honey than the seller said.
+              feedback: Yes. 340 minus 100 is 240, and 250 was promised.
+              correct: true
+            - id: more
+              text: It holds 90 grams more honey than the seller said.
+              feedback: 340 includes the jar and lid. Take their 100 grams away first.
+            - id: all
+              text: Every jar on the stall is 10 grams short of honey.
+              feedback: Only one full jar was weighed.
+          unsure: How much of the 340 grams is the jar?
+          hint: Ask what must be taken away before comparing.
+    - id: new
+      title: Write a new card
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: rewrite
+          prompt: Write a new card for this jar, using only what you have checked. Use coins for the price, with 1 extra for the jar.
+          model: Honey, 240 grams in this jar (checked). Honey 4 coins, jar 1 coin, total 5 coins. Take your time and ask us anything.
+          criteria:
+            - It states how much honey, matching the check.
+            - It shows the whole price, including the jar.
+            - It does not rush the buyer.
+        - type: choice
+          id: limit
+          evidence: independent
+          prompt: May your card say that all the jars hold 240 grams?
+          options:
+            - id: no
+              text: No. Only one jar was weighed.
+              feedback: Yes. The other jars need their own check, or the card should speak of this jar.
+              correct: true
+            - id: yes
+              text: Yes. Jars that look alike weigh alike.
+              feedback: Looking alike is not a measurement.
+            - id: half
+              text: Yes, if the letters are made small enough.
+              feedback: Small letters do not make an unchecked claim true.
+          unsure: How many jars went on the scale?
+          hint: Ask what your evidence covers.
+  product: A repaired price card that states the amount, the full price and nothing unchecked.
+  self_check:
+    - My card gives an amount that someone could check.
+    - My card shows the whole price in letters that are easy to see.
+    - My card does not push the buyer to hurry.
+    - I claim nothing about jars that nobody weighed.
+  paper: 'Copy the old card: "HONEY! Only 4! Big jar. Hurry!" and in tiny letters "Jar costs 1 extra." Note that the seller promises 250 grams, an identical empty jar and lid weighs 100 and the full jar with its lid 340. Write your new card underneath.'
+checks:
+  a:
+    id: is-g08.u6.ca
+    title: Check A
+    items:
+      - id: is-g08.u6.ca.1
+        goal: is-g08.u6.o21
+        kind: recall
+        rationale: Recall of what 83:1-3 warns against, from lesson 21.
+        type: choice
+        prompt: Which person does Qur'an 83:1-3 warn?
+        options:
+          - id: two
+            text: One who demands full measure but gives others less.
+            feedback: Yes. The warning is about taking in full and giving short.
+            correct: true
+          - id: both
+            text: One who takes less than full measure and gives others more.
+            feedback: This turns the passage round. Who gains in the verses, and who loses?
+          - id: price
+            text: One who asks a higher price than the stall next door.
+            feedback: These verses speak about measure and weight, not about comparing prices.
+        unsure: "Think of the two moments: receiving and giving."
+        hint: Ask what the person does when measuring for someone else.
+      - id: is-g08.u6.ca.2
+        goal: is-g08.u6.o22
+        kind: meaning
+        rationale: Meaning of mutual consent, from lesson 22.
+        type: choice
+        prompt: In a trade, what does "mutual consent" mean?
+        options:
+          - id: both
+            text: Buyer and seller both agree to the trade.
+            feedback: Yes. Mutual means on both sides.
+            correct: true
+          - id: buyer
+            text: The buyer agrees, whatever the seller wants.
+            feedback: Mutual cannot be one side only.
+          - id: others
+            text: People at nearby stalls agree the price is fair.
+            feedback: Others' opinions are not the consent of the two who trade.
+        unsure: What does the word mutual add?
+        hint: Ask whose yes is needed.
+      - id: is-g08.u6.ca.3
+        goal: is-g08.u6.o23
+        kind: source
+        rationale: Reading 2:282 for what it says about writing small debts.
+        show: q:2:282
+        type: choice
+        prompt: A trader says, "It is only a tiny debt with a date, so the verse tells us not to bother writing it." What does the verse shown say?
+        options:
+          - id: small
+            text: Write it, small or large, with its date.
+            feedback: Yes. The verse tells believers not to be averse to writing it, small or great.
+            correct: true
+          - id: big
+            text: Write large debts, and leave small ones to memory.
+            feedback: The verse names small as well as great. Read that sentence again.
+          - id: hand
+            text: Do not write it, because all trade is hand to hand.
+            feedback: The exception is for goods passed on the spot. This is a debt with a date.
+        unsure: Find the words about small and great.
+        hint: Ask whether this is paid on the spot or later.
+      - id: is-g08.u6.ca.4
+        goal: is-g08.u6.o24
+        kind: apply
+        rationale: Applying postponement and remitting to a new case.
+        type: sort
+        prompt: A stallholder is owed 9 coins by a neighbour in difficulty. Sort each reply.
+        categories:
+          - id: time
+            label: Gives more time
+          - id: go
+            label: Lets some or all of it go
+        items:
+          - id: next
+            text: '"Pay the 9 coins next month."'
+            category: time
+            feedback: All 9 are still owed, later.
+          - id: three
+            text: '"3 of the 9 coins need not be paid."'
+            category: go
+            feedback: 3 coins are no longer owed.
+          - id: none
+            text: '"You owe me nothing now."'
+            category: go
+            feedback: The whole debt is let go.
+          - id: wait
+            text: '"I can wait until your stall opens again."'
+            category: time
+            feedback: The debt stays and the day moves.
+        hint: After each reply, ask how many coins are still owed.
+      - id: is-g08.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: Transfer against the likely error that an agreement settles everything.
+        type: choice
+        prompt: A pupil agrees to join a paid craft session. Only afterwards is she told that materials cost extra. The organiser says, "You agreed." What is the best answer?
+        options:
+          - id: again
+            text: Show her the full price and ask again.
+            feedback: Yes. Her yes did not cover a cost she did not know about.
+            correct: true
+          - id: done
+            text: She said yes, so every later cost is now part of it.
+            feedback: A yes covers what a person knew they were agreeing to. Think about what was left out.
+          - id: never
+            text: No one can agree to a session before it has happened.
+            feedback: People can agree in advance. What matters is that they know the terms.
+        unsure: What did she know when she said yes?
+        hint: Ask whether anything important came out later.
+  b:
+    id: is-g08.u6.cb
+    title: Check B
+    items:
+      - id: is-g08.u6.cb.1
+        goal: is-g08.u6.o22
+        kind: recall
+        rationale: Recall of the two checks on consent, from lesson 22.
+        type: choice
+        prompt: Which pair of things did the lesson say can spoil a yes?
+        options:
+          - id: pm
+            text: Pressure and missing information.
+            feedback: Yes. One pushes the person, the other leaves them without what they need.
+            correct: true
+          - id: ct
+            text: A low price and a short conversation.
+            feedback: A quick, cheap trade can still be free and informed.
+          - id: nw
+            text: Having no written note and no witness.
+            feedback: Those matter for recording a debt. The lesson on consent asked something else.
+        unsure: Think of the stall where the seller was counting.
+        hint: Ask what stops a person choosing well.
+      - id: is-g08.u6.cb.2
+        goal: is-g08.u6.o23
+        kind: meaning
+        rationale: Meaning of clear terms, from lesson 23.
+        type: choice
+        prompt: Which sentence states a clear term?
+        options:
+          - id: day
+            text: '"Pay 5 coins on 3 May."'
+            feedback: Yes. The amount and the day can each be checked.
+            correct: true
+          - id: soon
+            text: '"Pay a fair amount when you are able."'
+            feedback: Neither the amount nor the day is fixed, so two people could read it differently.
+          - id: trust
+            text: '"We both know what we mean."'
+            feedback: Nobody else, and perhaps not even the two of them later, can tell what was meant.
+        unsure: Could two people read it in different ways?
+        hint: Ask what number and what day each sentence gives.
+      - id: is-g08.u6.cb.3
+        goal: is-g08.u6.o21
+        kind: source
+        rationale: Reading 17:35 without adding to it.
+        show: q:17:35
+        type: choice
+        prompt: What does the verse shown with this question tell people to do?
+        options:
+          - id: full
+            text: Measure in full and weigh rightly.
+            feedback: Yes. It adds that this is good and better in the end.
+            correct: true
+          - id: more
+            text: Always give more than was asked, to be safe.
+            feedback: Generosity may be kind, but the verse speaks of full measure and a right balance.
+          - id: guess
+            text: Judge weight by eye when a sale is small.
+            feedback: The verse speaks of a right balance. It does not allow for guessing.
+        unsure: Read the verse one instruction at a time.
+        hint: Ask which words about measure and weighing are in it.
+      - id: is-g08.u6.cb.4
+        goal: is-g08.u6.o24
+        kind: apply
+        rationale: Applying honest talk to the debtor's side.
+        type: choice
+        prompt: You know today that you cannot repay a friend's 4 coins on Friday. What is the most honest step?
+        options:
+          - id: tell
+            text: Tell them now and suggest another day.
+            feedback: Yes. They can plan, and there is a new term to agree.
+            correct: true
+          - id: avoid
+            text: Stay away until you have all the coins, then pay.
+            feedback: They are left not knowing what is happening, and the agreed day passes in silence.
+          - id: yes
+            text: Say Friday is fine, and hope that something turns up.
+            feedback: That gives a promise you do not expect to keep.
+        unsure: What does your friend need to know, and when?
+        hint: Ask which step leaves them informed.
+      - id: is-g08.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: Transfer against the likely error, using a changed setting.
+        type: choice
+        prompt: Two pupils "agreed" to share a rented bench at a fair. One thought it was for the morning, the other for the whole day. What went wrong?
+        options:
+          - id: same
+            text: They had different hours in mind.
+            feedback: Yes. The same word, "agreed", covered two different ideas.
+            correct: true
+          - id: lie
+            text: One of them must be lying about what was said.
+            feedback: Two honest people can understand a vague plan differently.
+          - id: fine
+            text: Nothing, because both of them said the word agreed.
+            feedback: The word does not fix the hours. Ask what each thought they were agreeing to.
+        unsure: Did they have the same thing in mind?
+        hint: Ask what was never stated.
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }

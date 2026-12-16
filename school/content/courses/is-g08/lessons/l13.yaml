@@ -1,0 +1,167 @@
+id: is-g08.u4.l13
+unit: is-g08.u4
+number: 13
+slug: five-on-the-list
+title: Five on the list
+question: What do Muslims owe one another?
+outcome:
+  id: is-g08.u4.o1
+  can: name the five things in one report and sort them from other kindnesses
+minutes: 15
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+- id: right
+  term: right
+  plain: something a person can fairly expect from others
+- id: greeting
+  term: greeting of peace
+  plain: the Muslim greeting that wishes peace to the person you meet
+- id: funeral
+  term: funeral
+  plain: the gathering and journey to bury a person who has died
+sources:
+- h:bukhari-1240
+- h:bukhari-6224
+steps:
+- id: open
+  title: A new pupil
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pupil called Nur joins a club. On the first day Nur greets the others with the greeting of peace. One pupil, busy with a game, hears it and says nothing.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do you expect one report to say about a moment like this?
+    options:
+    - id: reply
+      text: Returning a greeting is something one Muslim can expect from another.
+      correct: true
+      feedback: Yes. The report you are about to read names returning the greeting of peace.
+    - id: free
+      text: A reply is a nice extra that the greeter has no reason to expect.
+      feedback: It is easy to think of a reply that way. The report uses a stronger word. Read it and see which.
+    - id: friend
+      text: A reply is expected between close friends, not between people who have just met.
+      feedback: The report speaks of one Muslim and another. It does not mention friendship. Read it and see.
+    unsure: Think about how it feels to greet someone and hear nothing. Then read the report.
+    hint: 'Ask who the report might speak about: friends only, or more people than that?'
+- id: read
+  title: Read the report
+  minutes: 5
+  blocks:
+  - type: source
+    ref: h:bukhari-1240
+    teach_heading: What this can teach us
+    teach: A report in Sahih al-Bukhari (number 1240), narrated by Abu Hurayrah, says that a Muslim has five rights over another Muslim. They are returning the greeting of peace, visiting the sick, following the funeral, accepting an invitation and replying to someone who sneezes.
+    applies: We use this list to notice what people can expect from one another. The report names these five. It does not say that they are the only good things a person can do, and this lesson does not decide what any one person must do in a particular case.
+  - type: gloss
+    term: right
+  - type: gloss
+    term: greeting
+  - type: gloss
+    term: funeral
+  - type: more
+    title: When someone sneezes
+    source: h:bukhari-6224
+    text: A report in Sahih al-Bukhari (number 6224), narrated by Abu Hurayrah, says that the one who sneezes should praise Allah. Their brother or companion then answers by asking Allah to have mercy on them, and the sneezer asks Allah to guide them and set their affairs right. So the reply is for a sneezer who praises Allah. Scholars discuss detailed cases.
+  - type: text
+    text: 'A *right* looks at an action from the other side. It is not only a kind thing you might give. It is something the other person can fairly expect.
+
+
+      Many kind actions are not on this list. Carrying a bag or sharing a pencil can be good. To answer what this report says, keep to the five it names.'
+  - type: example
+    title: A worked example
+    setup: Someone says, "The report lists lending a book as one of the five."
+    moves:
+    - label: Check the list
+      text: Greeting, sick, funeral, invitation, sneeze. Lending is not there.
+    - label: Say it fairly
+      text: Lending a book can be kind, but this report does not name it.
+- id: try
+  title: Sort the actions
+  minutes: 4
+  blocks:
+  - type: sort
+    id: list
+    evidence: guided
+    prompt: Which actions does the report name?
+    categories:
+    - id: named
+      label: Named in the report
+    - id: other
+      label: A kindness the report does not name
+    items:
+    - id: sneeze
+      text: Replying to a classmate who sneezes
+      category: named
+      feedback: The report names replying to someone who sneezes.
+    - id: visit
+      text: Visiting a neighbour who is ill
+      category: named
+      feedback: The report names visiting the sick.
+    - id: bag
+      text: Carrying a heavy bag for someone
+      category: other
+      feedback: A helpful act, and not one of the five in this report.
+    - id: invite
+      text: Accepting an invitation to a meal
+      category: named
+      feedback: The report names accepting an invitation.
+    - id: pencil
+      text: Lending a pencil before a test
+      category: other
+      feedback: Kind, and not one of the five in this report.
+    - id: follow
+      text: Going with the funeral of a neighbour
+      category: named
+      feedback: The report names following the funeral.
+    hint: Say the five from memory, then match each action to one of them or to none.
+- id: new
+  title: Somewhere new
+  minutes: 4
+  blocks:
+  - type: safety
+    title: Care comes with safety
+    text: Visiting someone who is ill needs the agreement of the family and of your own parent or trusted adult. Never go alone to a home you do not know. If you are worried that someone is in danger, tell a trusted adult straight away.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A speaker says, "One report names five rights, so a good Muslim never needs to do anything else for others." Which reply keeps to the report?
+    options:
+    - id: keep
+      text: It names five rights. It does not say nothing else is good.
+      correct: true
+      feedback: Yes. It states what the report says and does not stretch it.
+    - id: only
+      text: Right. Anything outside the five is a waste of effort.
+      feedback: The report lists five things. It never calls other help a waste.
+    - id: none
+      text: Wrong. The five are examples, so none of them really matters.
+      feedback: The report calls them rights. Calling them unimportant goes against it.
+    unsure: 'Separate two claims: what the list includes, and what it says about everything else.'
+    hint: Ask whether the report says anything about actions that are not on the list.
+    retry:
+      prompt: Someone says, "Helping a lost visitor find the door is one of the five." What is the fair reply?
+      options:
+      - id: fair
+        text: It can be a kind act, but this report does not name it.
+        correct: true
+        feedback: Yes. You can praise the act without adding it to the report.
+      - id: 'yes'
+        text: Yes, because every kind act is part of the five.
+        feedback: The report names five particular things. Adding more changes what it says.
+      - id: 'no'
+        text: No, so there is no reason to help the visitor.
+        feedback: Not being on one list does not make an act pointless.
+recall:
+- id: is-g08.u4.l13.r1
+  q: Name the five things in the report in Sahih al-Bukhari, number 1240.
+  a: Returning the greeting of peace, visiting the sick, following the funeral, accepting an invitation and replying to someone who sneezes.
+- id: is-g08.u4.l13.r2
+  q: Is every good act on this list?
+  a: No. The report names five rights. Many other acts can be kind, but this report does not name them.
+paper:
+  title: Without a screen
+  text: Draw a hand and write one of the five things on each finger from memory. Under the hand write two other kind acts that the report does not name. Check your five against the report.

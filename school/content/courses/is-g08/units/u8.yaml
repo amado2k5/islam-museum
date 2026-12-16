@@ -1,0 +1,247 @@
+id: is-g08.u8
+number: 8
+slug: unit-8
+title: Review a fictional market
+question: How can you judge a market fairly, and say what you do not know?
+intro: |
+  Lantern Lane Market does not exist, so you can study it safely. You walk past a date stall, a lamp stall and a book stall. You keep what you saw apart from what you guessed, choose safe checks, write about acts instead of people, and suggest one fair change.
+lessons: [is-g08.u8.l29, is-g08.u8.l30, is-g08.u8.l31, is-g08.u8.l32]
+likely_error: "Calling a trader a cheat from one observation."
+repair: "Describe what was seen, say what would settle it and ask. One bag, one box or one buyer shows that much and no more."
+summary_points:
+  - "An observation is what you saw, heard or read. An inference is an idea built from it, and it may be wrong."
+  - "A good check fits the claim, is safe, asks permission and could come out either way. It settles only what it touched."
+  - "A fair finding is about an act or thing and gives no label to a person. True words can still be backbiting (Sahih Muslim 2589): tell someone who can fix the problem, without spreading personal details."
+  - "A proposal answers a finding. Ask the people affected, and take it to whoever decides."
+  - "Qur'an 17:36 warns against following what one has no knowledge of, and 49:11-12 speaks to believers against insult, much suspicion, spying and backbiting."
+key_visual: is-g08-u8-lane
+handout:
+  title: The market review sheet
+  task: |
+    Make a table with a row for each stall: dates, lamps, books. Write four columns: Observed, Inferred, Safe check, Who decides. Fill each box with one short line. Circle the claim you would check first and say why.
+  needs: Paper, a pen and a ruler.
+investigation:
+  id: is-g08.u8.inv
+  title: A first walk through Lantern Lane
+  minutes: 20
+  brief: "Walk past three made-up stalls. Note what you see and hear, mark what you only guess, and plan a safe check for each open claim. Name no one as a cheat."
+  steps:
+    - id: walk
+      title: Walk past the stalls
+      minutes: 5
+      blocks:
+        - type: inspect
+          id: stalls
+          prompt: Open each stall and read slowly.
+          clues:
+            - { id: dates, label: Date stall, reveal: "Sign: \"Dates, 1 kg bag, 6 coins\". One bag you watched read 900 g on the stall's scale. The seller says, \"They are all one kilogram.\"" }
+            - { id: lamps, label: Lamp stall, reveal: "Sign: \"Every lamp tested. The best in the lane!\" One box has a cracked corner. The seller tells a buyer, \"I promise it works.\" No lamp is switched on." }
+            - { id: books, label: Book stall, reveal: "Card: big \"2 coins\", small \"each when you buy three. One book: 3 coins\". A buyer pays 3 coins and says, \"I thought it was 2.\"" }
+    - id: columns
+      title: Seen or guessed
+      minutes: 5
+      blocks:
+        - type: sort
+          id: shown
+          evidence: guided
+          prompt: Which lines did the walk show, and which are still open?
+          categories:
+            - { id: shown, label: The walk shows this }
+            - { id: open, label: Still open }
+          items:
+            - { id: s1, text: "One bag read 900 g on the stall's scale.", category: shown, feedback: "You watched this reading." }
+            - { id: s2, text: "The stall's scale reads correctly.", category: open, feedback: "You did not see the scale itself tested." }
+            - { id: s3, text: "The lamp seller promised that a lamp works.", category: shown, feedback: "You heard the promise. That is different from seeing the lamp work." }
+            - { id: s4, text: "The lamps were tested.", category: open, feedback: "The sign says so. The walk shows no test." }
+            - { id: s5, text: "One buyer expected to pay 2 coins.", category: shown, feedback: "The buyer said this." }
+          hint: "Ask whether you saw or heard it, or only read a claim about it."
+    - id: checks
+      title: Plan the checks
+      minutes: 5
+      blocks:
+        - type: choice
+          id: first
+          evidence: guided
+          prompt: The stall's own scale gave the 900 g reading. What would best check the bag?
+          options:
+            - { id: organiser, text: "With the seller's agreement, weigh it on the organiser's check scale.", correct: true, feedback: "Yes. A second, checked scale can show whether the bag or the stall's scale is the question." }
+            - { id: again, text: "Weigh it again on the stall's scale and trust the second reading.", feedback: "If that scale is wrong, it may be wrong twice." }
+            - { id: lift, text: "Lift it in your hand and compare it with another bag.", feedback: "Hands cannot measure 100 g reliably." }
+          unsure: "Which tool does not depend on the thing being questioned?"
+          hint: "Ask what else could be wrong besides the bag."
+    - id: note
+      title: Write and report
+      minutes: 5
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A finding from a different market:"
+          moves:
+            - { label: Seen, text: "The price board was blank at 10 o'clock." }
+            - { label: Not known, text: "Whether prices were told to buyers aloud." }
+            - { label: Check, text: "Ask the stall owner and one buyer." }
+        - type: teachback
+          id: report
+          prompt: Now write or say a finding for one Lantern Lane stall with Seen, Not known and Check.
+          model: |
+            Seen: one bag read 900 g on the date stall's scale. Not known: whether the scale is correct or how much other bags weigh. Check: with the seller's agreement, weigh that same bag again on the organiser's check scale.
+          criteria:
+            - "It says what was seen or heard."
+            - "It says honestly what is not known."
+            - "It gives a safe check and no label for a person."
+        - type: choice
+          id: rumour
+          evidence: independent
+          prompt: "A passer-by says, \"The book seller always tricks people.\" What do you write?"
+          options:
+            - { id: leave, text: "Nothing as a finding; it is a claim nobody has shown me.", correct: true, feedback: "Yes. One sentence from a passer-by is not an observation of the stall." }
+            - { id: add, text: "That the seller tricks people, as a second person says so.", feedback: "Repeating it gives it weight it has not earned." }
+            - { id: soft, text: "That the seller may trick people, so buyers should avoid her.", feedback: "\"May\" still spreads the accusation and gives advice from nothing seen." }
+          unsure: "Did the passer-by show you anything?"
+          hint: "Ask what the sentence rests on."
+          retry:
+            prompt: "A shopper says, \"Those lamps never work.\" What do you write?"
+            options:
+              - { id: out, text: "Nothing yet; I would ask an adult whether a lamp is safe to try.", correct: true, feedback: "Yes. An adult first says whether it has been checked and is safe. A lamp lighting shows only that it lit then." }
+              - { id: in, text: "That the lamps do not work, since a shopper knows.", feedback: "The shopper has shown no lamp that failed." }
+              - { id: half, text: "That some lamps probably fail, to be careful.", feedback: "This is still a guess written as a finding." }
+  product: "A sheet with observed and open lines, one safe check and one finding."
+  self_check:
+    - "I kept what I saw apart from what I guessed."
+    - "Each open claim has a safe check that asks permission."
+    - "My finding is about an act or thing, not a person."
+    - "I said what I still do not know."
+  paper: "Write the three stall descriptions on three cards. Sort your sentences into Seen and Still open, then write one finding on the back of a card."
+checks:
+  a:
+    id: is-g08.u8.ca
+    title: Check A
+    items:
+      - id: is-g08.u8.ca.1
+        goal: is-g08.u8.o29
+        kind: recall
+        rationale: "Recall of lesson 29: the meaning of inference."
+        type: choice
+        prompt: "Which of these best describes an inference?"
+        options:
+          - { id: work, text: "An idea worked out from what was observed, which may be wrong.", correct: true, feedback: "Yes. It goes beyond what was seen, so it needs checking." }
+          - { id: saw, text: "Something you saw or heard yourself and then wrote down.", feedback: "That is an observation." }
+          - { id: false, text: "A statement about a person that is known to be false.", feedback: "An inference is not known to be false. It may turn out to be right." }
+        unsure: "Think of the two columns from the first walk."
+        hint: "Ask whether the idea was seen, or built from what was seen."
+      - id: is-g08.u8.ca.2
+        goal: is-g08.u8.o31
+        kind: meaning
+        rationale: "Meaning of a fair finding, lesson 31."
+        type: choice
+        prompt: "A stall's sign was taped over in the morning. Which line is a fair finding?"
+        options:
+          - { id: seen, text: "The sign was taped over this morning; I do not know why.", correct: true, feedback: "Yes. It gives the act and the open point." }
+          - { id: hide, text: "The owner taped the sign to hide an old price from buyers.", feedback: "Nobody observed the reason." }
+          - { id: messy, text: "The owner of this stall is a careless sort of person.", feedback: "This judges the person, not what happened." }
+        unsure: "What could you see on the sign?"
+        hint: "Ask which line states something seen and leaves the reason open."
+      - id: is-g08.u8.ca.3
+        goal: is-g08.u8.o30
+        kind: source
+        rationale: "Use of 17:36 as taught in lesson 30, without adding to it."
+        show: "q:17:36"
+        type: choice
+        prompt: "A reviewer says: this verse tells us to weigh every bag at a market. Which reply is accurate?"
+        options:
+          - { id: own, text: "It says not to follow what one has no knowledge of; weighing is our own check.", correct: true, feedback: "Yes. The verse is about knowledge and accountability. The scale is our idea." }
+          - { id: scales, text: "It tells traders to weigh goods with a fair scale in front of buyers.", feedback: "Read the verse shown again. It does not mention weighing or traders." }
+          - { id: silent, text: "It tells people not to speak about a market at all, to avoid mistakes.", feedback: "It does not forbid speaking. It is about following what one does not know." }
+        unsure: "Look for the words about knowledge."
+        hint: "Ask which words are in the verse and which were added."
+      - id: is-g08.u8.ca.4
+        goal: is-g08.u8.o32
+        kind: apply
+        rationale: "Application of lesson 32: matching a change and a decider."
+        type: choice
+        prompt: "At Lantern Lane, rules for the whole lane are decided by the organiser after the stallholders' meeting. You propose that every price card use one letter size. What should happen?"
+        options:
+          - { id: meet, text: "Bring it to the stallholders' meeting, then the organiser decides.", correct: true, feedback: "Yes. It is a lane-wide rule, so it follows the lane's way of deciding." }
+          - { id: each, text: "Ask the book stall owner alone, since the idea began there.", feedback: "Her stall is one of many. A lane rule affects them all." }
+          - { id: post, text: "Pin the rule on the notice board so that stalls start today.", feedback: "A review proposes. It does not make the rule." }
+        unsure: "Is this about one stall or all of them?"
+        hint: "Ask who is affected, and who the lane says decides."
+      - id: is-g08.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: the unit's likely error, calling a trader a cheat from one observation."
+        type: choice
+        prompt: "At a swap table a jigsaw marked complete is missing one piece when opened. What is the fairest step?"
+        options:
+          - { id: ask, text: "Note the one missing piece and ask the person at the table about it.", correct: true, feedback: "Yes. One box, one missing piece, and a calm question." }
+          - { id: cheat, text: "Tell others the table cheats, so that they check every box.", feedback: "One box does not show what the person knew or meant." }
+          - { id: skip, text: "Put the box back and say nothing, since one piece is small.", feedback: "The next person may take it believing it is complete." }
+        unsure: "What do you know about this one box?"
+        hint: "Ask what you saw, and who could explain it."
+  b:
+    id: is-g08.u8.cb
+    title: Check B
+    items:
+      - id: is-g08.u8.cb.1
+        goal: is-g08.u8.o30
+        kind: recall
+        rationale: "Recall of lesson 30: what makes a check good."
+        type: choice
+        prompt: "Which is a good check for a claim?"
+        options:
+          - { id: fit, text: "One that fits the claim, is safe and could come out either way.", correct: true, feedback: "Yes. A check that can only agree with you tests nothing." }
+          - { id: agree, text: "One that is quick and is sure to agree with your first idea.", feedback: "If it cannot disagree with you, it does not test the claim." }
+          - { id: many, text: "One that asks as many people as possible whether they believe it.", feedback: "Belief spreads without anyone knowing. Ask who can know." }
+        unsure: "Could your check show you were wrong?"
+        hint: "Ask whether the check could come out against your guess."
+      - id: is-g08.u8.cb.2
+        goal: is-g08.u8.o32
+        kind: meaning
+        rationale: "Meaning of consulting, lesson 32."
+        type: choice
+        prompt: "A club wants to change how its shared paints are stored. Which action is consulting?"
+        options:
+          - { id: ask, text: "Asking the members who use the paints before the leader decides.", correct: true, feedback: "Yes. Their views can still change what is decided." }
+          - { id: tell, text: "Telling the members about the new shelf after it has been put up.", feedback: "That is informing. The decision is already made." }
+          - { id: alone, text: "Thinking carefully about the best shelf on your own first.", feedback: "Careful thought helps, but nobody else has been asked." }
+        unsure: "When could someone's view still matter?"
+        hint: "Ask who was heard, and whether it was before the decision."
+      - id: is-g08.u8.cb.3
+        goal: is-g08.u8.o31
+        kind: source
+        rationale: "Use of 49:12, keeping to its words."
+        show: "q:49:12"
+        type: choice
+        prompt: "Which of these does this verse tell believers not to do?"
+        options:
+          - { id: spy, text: "To spy on one another.", correct: true, feedback: "Yes. The verse says not to spy." }
+          - { id: nick, text: "To call one another by insulting nicknames.", feedback: "That is in the verse before this one, not the one shown." }
+          - { id: check, text: "To check a matter before speaking about it.", feedback: "The verse does not forbid checking. It tells believers to avoid much suspicion." }
+        unsure: "Read the verse shown, one part at a time."
+        hint: "Ask which words appear in this verse."
+      - id: is-g08.u8.cb.4
+        goal: is-g08.u8.o29
+        kind: apply
+        rationale: "Application of lesson 29 to a new stall."
+        type: choice
+        prompt: "A honey stall has a jar with a broken seal on the shelf. Which note is an observation only?"
+        options:
+          - { id: seal, text: "One jar on the shelf has a broken seal.", correct: true, feedback: "Yes. It can be seen by anyone there." }
+          - { id: used, text: "Someone has tasted the honey in that jar.", feedback: "A broken seal does not show that anyone tasted it." }
+          - { id: old, text: "The seller keeps old jars on the shelf to sell.", feedback: "This says what the seller does and why. It was not seen." }
+        unsure: "What could another person see at the shelf?"
+        hint: "Ask which note needs no guess about what happened."
+      - id: is-g08.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: one observation does not make a person a cheat."
+        type: choice
+        prompt: "A friend says a juice seller is a cheat because one cup looked less full than another. What is the best reply?"
+        options:
+          - { id: both, text: "Say the two cups looked different, and ask what size was promised.", correct: true, feedback: "Yes. It keeps to what was seen and names what would settle it." }
+          - { id: agree, text: "Agree, because a fuller cup proves the other buyer was cheated.", feedback: "Cups can differ by size or ice. One look does not show cheating." }
+          - { id: deny, text: "Say the seller is honest, because sellers do not do such things.", feedback: "That is also a claim nobody has checked." }
+        unsure: "What was promised for each cup?"
+        hint: "Ask what a look can show, and what would need measuring."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }

@@ -1,0 +1,146 @@
+id: is-g08.u5.l19
+unit: is-g08.u5
+number: 19
+slug: the-returns-trolley
+title: "The returns trolley"
+question: "What are you responsible for?"
+outcome:
+  id: is-g08.u5.o19
+  can: "map what is in one role's care and what is not, and say whom to tell about the rest"
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g08/review-log.json" }
+terms:
+  - { id: responsible, term: "responsible", plain: "having something in your care, so that it is for you to look after it" }
+  - { id: role, term: "role", plain: "a job or place a person has, such as helper or leader" }
+  - { id: shepherd, term: "shepherd", plain: "a person who looks after a flock; here, a picture for anyone with others or things in their care" }
+sources: ["h:bukhari-893"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Iman is a library helper. Her card says: "Your care: the returns trolley. Put returned books back on their shelves. Show damaged books to the librarian. The librarian deals with repairs and late returns."
+
+          Today a returned book has a torn page.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is Iman's part, going by her card?
+        options:
+          - { id: tape, text: "Tape the page herself and shelve the book.", feedback: "It is meant kindly, but the card gives repairs to the librarian." }
+          - { id: show, text: "Take the book to the librarian.", correct: true, feedback: "Yes. Showing damaged books is on her card. Mending them is not." }
+          - { id: shelve, text: "Shelve it, as repairs are not her job.", feedback: "Repairs are not hers, but showing the damage is. Read the third sentence of the card." }
+        unsure: "Find the sentence on the card that mentions damaged books."
+        hint: "A card can give one person part of a problem and another person the rest."
+
+  - id: read
+    title: Read the source
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-893"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 893), narrated by Ibn Umar, says that each of you is a shepherd and each of you is responsible for those in your care. It names the leader for the people, a man in his family, a woman in her husband's house, and a servant for what belongs to the servant's master.
+        applies: |
+          We use one idea: different people have different things in their care. Applying it to work and helping today is our own step. The report does not mention libraries or helpers, and we do not use it to share out jobs in anyone's home.
+      - type: gloss
+        term: shepherd
+      - type: gloss
+        term: responsible
+      - type: gloss
+        term: role
+      - type: figure
+        asset: is-g08-u5-care-map
+      - type: text
+        text: |
+          To map a role, make two areas. In one, put what this person must look after. In the other, put what belongs to someone else, and name who that is. "Not mine" does not mean "I saw nothing". You can still tell the person whose care it is.
+      - type: example
+        title: A worked example
+        setup: "A pupil's job is to wipe the board. She sees that the projector cable is loose."
+        moves:
+          - { label: In her care, text: "Wiping the board." }
+          - { label: Not in her care, text: "Fixing the cable. That is for an adult." }
+          - { label: Still useful, text: "Telling the teacher what she saw, without touching it." }
+
+  - id: map
+    title: Map the role
+    minutes: 3
+    blocks:
+      - type: sort
+        id: care
+        evidence: guided
+        prompt: Use Iman's card. Is each task hers, or the librarian's?
+        categories:
+          - { id: iman, label: "Iman's care" }
+          - { id: librarian, label: "Librarian's care" }
+        items:
+          - { id: shelf, text: "Putting a returned atlas back on its shelf.", category: iman, feedback: "Putting returned books back is on her card." }
+          - { id: mend, text: "Mending a loose cover.", category: librarian, feedback: "The card gives repairs to the librarian." }
+          - { id: report, text: "Showing a book with scribbles to the librarian.", category: iman, feedback: "Scribbles are damage, and showing damage is on her card." }
+          - { id: late, text: "Deciding what happens about a late book.", category: librarian, feedback: "Late returns are the librarian's." }
+        hint: "Go back to the card and match each task to one of its sentences."
+
+  - id: repair
+    title: Not my job?
+    minutes: 3
+    blocks:
+      - type: choice
+        id: leak
+        evidence: guided
+        prompt: Iman sees water dripping near the shelves. It is not on her card. What is a good step?
+        options:
+          - { id: ignore, text: "Leave it, because it is not on her card.", feedback: "Mending it is not her task, but saying nothing leaves the books and people at risk." }
+          - { id: climb, text: "Climb up and try to find the leak.", feedback: "That takes on a job she was not given, and could hurt her." }
+          - { id: tell, text: "Tell the librarian at once, and keep clear.", correct: true, feedback: "Yes. She passes it to someone who can act, and stays safe." }
+        unsure: "Who can act on this, and do they know yet?"
+        hint: "Think of a step that neither ignores the water nor takes over."
+      - type: safety
+        title: Care has limits
+        text: |
+          A role never asks you to put yourself in danger. If something is unsafe, or a job given to you frightens you, tell a trusted adult straight away.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          You look after a garden club's tool box. Your card says: "Count the tools after each session. Tell the leader if any are missing. The leader decides who may take tools away."
+
+          A member asks to take a trowel home.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What do you do?
+        options:
+          - { id: yes, text: "Agree, since the box is in your care.", feedback: "Looking after the box is not the same as deciding who takes tools away. The card gives that to the leader." }
+          - { id: leader, text: "Send them to the leader to ask.", correct: true, feedback: "Yes. Deciding about taking tools away belongs to the leader." }
+          - { id: no, text: "Refuse, and tell them it is not allowed.", feedback: "Refusing is also a decision, and it is not yours. The leader may well agree." }
+        reason:
+          prompt: Why?
+          options:
+            - { id: card, text: "The card gives that decision to someone else.", correct: true, feedback: "Yes. You map a role by what it includes and what it leaves to others." }
+            - { id: small, text: "A trowel is too small for you to decide about.", feedback: "Size does not settle it. A large tool or a small one, the card names the same person." }
+            - { id: none, text: "Helpers are not responsible for anything.", feedback: "You are responsible for counting and reporting. Only this decision is someone else's." }
+        unsure: "Which sentence of the card is about taking tools away?"
+        hint: "Looking after and deciding may sit with different people."
+        retry:
+          prompt: "Another one. After a session, one pair of gloves is missing from the box. What is your part?"
+          options:
+            - { id: replace, text: "Buy new gloves and say nothing.", feedback: "It hides something the leader needs to know, and the old pair may turn up." }
+            - { id: blame, text: "Ask who took them, in front of everyone.", feedback: "Nothing shows that anyone took them. Your card says to tell the leader." }
+            - { id: tell, text: "Tell the leader what the count shows.", correct: true, feedback: "Yes. You report what you counted, without guessing why." }
+
+recall:
+  - { id: is-g08.u5.l19.r1, q: "Which people does the report in Sahih al-Bukhari (number 893) name as examples?", a: "The leader for the people, a man in his family, a woman in her husband's house, and a servant for what belongs to the servant's master." }
+  - { id: is-g08.u5.l19.r2, q: "Something is not in your care, but you notice a problem with it. What can you do?", a: "Tell the person whose care it is, without taking over or putting yourself in danger." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two large boxes: "Iman's care" and "Librarian's care". Place these: putting back an atlas, mending a cover, showing a scribbled book, deciding about a late book. Then add the dripping water and write one sentence saying what Iman does about it.
