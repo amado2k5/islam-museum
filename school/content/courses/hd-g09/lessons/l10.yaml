@@ -1,0 +1,146 @@
+id: hd-g09.u3.l10
+unit: hd-g09.u3
+number: 10
+slug: good-and-weak-reports
+title: Good, weak and false
+question: What is a good report, and what is a weak one?
+outcome:
+  id: hd-g09.u3.o10
+  can: use good and weak without treating weak as another word for false
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
+terms:
+  - { id: good, term: good (hasan), plain: "for Ibn Hajar, a report that is accepted but stands below the sound" }
+  - { id: weak, term: weak (da'if), plain: "graded as not meeting the standard for acceptance" }
+  - { id: fabricated, term: fabricated (mawdu'), plain: "made up and wrongly attributed" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented case. A pupil reads in a study guide that a certain report is "weak". She tells her class, "That means somebody made it up." A classmate asks, "Is that what the word says?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading on, what would you say to the classmate?
+        options:
+          - { id: check, text: "We should find out what scholars mean by weak before saying that.", correct: true, feedback: "Yes. A scholarly term may mean less, or something other, than its everyday sound." }
+          - { id: same, text: "Yes, a weak report is one that scholars think was made up.", feedback: "That is the idea to test. Nothing in the guide, as described, says it." }
+          - { id: fine, text: "No, weak means only a little less certain than sound.", feedback: "That is also a guess. The word needs its meaning checked." }
+        unsure: "What has the pupil actually read, and what has she added?"
+        hint: "Which would you trust: how a word sounds, or how it is defined?"
+
+  - id: read
+    title: Read what the terms mean
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          The museum's record, quoting Ibn Hajar, begins from the sound report. If a narrator's accuracy is lighter, while the other conditions still hold, the report is *good* in itself. It can still serve as proof, below the sound. He also says that such a report with several chains can be declared sound through another, because together they make up for the lighter accuracy. More chains do not raise every report. A second kind, good through another, gains its standing from support.
+      - type: gloss
+        term: good
+      - type: text
+        text: |
+          The same definition keeps the weak report out of this class. The museum's records also cite an encyclopaedia of Islam, which says that weak reports come in degrees. It lists several kinds of rejected report, and calls the fabricated one the worst of all.
+      - type: gloss
+        term: weak
+      - type: gloss
+        term: fabricated
+      - type: text
+        text: |
+          One example shows why a report may be rejected without being shown false. In a *mursal* report, someone from the generation after the Companions quotes Prophet Muhammad directly. Ibn Hajar lists it among rejected reports because the missing narrator is unknown. That person might have been reliable, or might not.
+      - type: figure
+        asset: hd-g09-u3-five-conditions
+        state: before
+        caption: "The conditions for sound in itself. A lighter accuracy, with the rest in place, gives good in itself."
+      - type: example
+        title: A worked example, using our own wording
+        setup: "A guide says a report is weak."
+        moves:
+          - { label: What it says, text: "A grader found that it does not meet the standard for acceptance." }
+          - { label: What it does not say, text: "That someone invented it. That needs its own judgement." }
+          - { label: What it does not allow, text: "Passing it on as if it were established." }
+      - type: more
+        title: Scholars differ on the loose report
+        source: "w:museum-records"
+        text: |
+          The record on the mursal reports that Sunni scholars differed where the reporter is known to leave out only reliable people. Some held judgement back, some accepted it, and al-Shafi'i accepted it only conditionally. The condition the record names is support from another, distinct route. The school has not read al-Shafi'i's own book, so this may not be all of his conditions.
+
+          Where this comes from: the record cites Nuzhat al-Nazar ('Itr edition, 2011), pages 53, 60 to 61 and 78 to 79, and the Encyclopaedia of Islam, volume 3, pages 34 to 35, for the grades. The school has opened neither.
+
+  - id: try
+    title: Sort the sentences
+    minutes: 5
+    blocks:
+      - type: sort
+        id: follows
+        evidence: guided
+        prompt: "A scholar has graded an invented report weak. Sort each sentence by whether that grading alone supports it."
+        categories:
+          - { id: yes, label: Supported }
+          - { id: no, label: Not supported }
+        items:
+          - { id: standard, text: "The grader did not find it meets the standard for acceptance.", category: yes, feedback: "This is what a weak grading says." }
+          - { id: invented, text: "Someone certainly invented its wording.", category: no, feedback: "Weak is not the same grade as fabricated." }
+          - { id: proven, text: "It can be passed on as firmly established.", category: no, feedback: "A weak grading gives no ground for that." }
+          - { id: who, text: "It matters who gave the grading and where.", category: yes, feedback: "A grading is someone's judgement, so it travels with a name." }
+        after: "Weak lies between two hasty claims: it is sound, and it is surely made up."
+        hint: "Ask of each sentence whether the word weak says it, or whether someone added it."
+
+  - id: repair
+    title: Repair a shortcut
+    minutes: 2
+    blocks:
+      - type: choice
+        id: shortcut
+        evidence: guided
+        prompt: "A summary says, \"Good means nearly false.\" What is wrong with it?"
+        options:
+          - { id: proof, text: "In Ibn Hajar's account, a good report is accepted and can serve as proof.", correct: true, feedback: "Yes. It stands below the sound, but on the accepted side." }
+          - { id: same, text: "In Ibn Hajar's account, good and sound are one grade with two names.", feedback: "He separates them: the accuracy behind a good report is lighter." }
+          - { id: order, text: "In Ibn Hajar's account, good ranks above sound.", feedback: "It is the other way: good stands below sound." }
+        unsure: "Is a good report on the accepted side or the rejected side?"
+        hint: "What can a good report still be used for?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          An invented case. A card in a reading room says of a report, "Graded weak by a named scholar." A visitor wants to write one line about it in a notebook.
+      - type: choice
+        id: card
+        evidence: independent
+        prompt: Which line is careful?
+        options:
+          - { id: careful, text: "\"This scholar graded it weak; that is not a finding that it was invented.\"", correct: true, feedback: "Yes. It keeps the name and does not stretch the grade." }
+          - { id: fake, text: "\"This report is fake, as a scholar has now shown.\"", feedback: "The card says weak. Fake claims more than that." }
+          - { id: fine, text: "\"This scholar graded it weak, so it stands only a little below sound.\"", feedback: "Weak reports are not in the accepted class that Ibn Hajar calls sound." }
+        reason:
+          prompt: Why keep the scholar's name in the line?
+          options:
+            - { id: judge, text: "A grading is a judgement that someone gave.", correct: true, feedback: "Yes. A reader can then see whose it is and check it." }
+            - { id: long, text: "The name shows that other scholars agree.", feedback: "One name shows one judgement, not agreement." }
+        unsure: "Which words are on the card, and which would be new?"
+        hint: "Compare each line with the card, word by word."
+        retry:
+          prompt: "Another invented card says, \"Graded good by a named scholar.\" Which line is careful?"
+          options:
+            - { id: ok, text: "\"This scholar graded it good.\"", correct: true, feedback: "Yes. It says what the card says." }
+            - { id: up, text: "\"Everyone agrees it is of the highest rank.\"", feedback: "The card names one scholar, and good is below sound." }
+            - { id: down, text: "\"It is probably made up.\"", feedback: "A good report is on the accepted side in Ibn Hajar's account." }
+
+recall:
+  - { id: hd-g09.u3.l10.r1, q: "In Ibn Hajar's account, what makes a report good in itself rather than sound?", a: "The narrator's accuracy is lighter while the other conditions of the sound report still hold." }
+  - { id: hd-g09.u3.l10.r2, q: "Does weak mean fabricated?", a: "No. Fabricated is a separate and worse kind. A weak grading says the standard for acceptance was not met." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three columns headed "sound", "good" and "weak". Under each, write one line in your own words about what it tells you. Under the table, write one sentence that shows why weak and made up are different claims.

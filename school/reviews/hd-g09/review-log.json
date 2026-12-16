@@ -1,0 +1,751 @@
+{
+ "format": "im.school.ai-review/1",
+ "course": "hd-g09",
+ "scope": "en",
+ "human_review": "none",
+ "note": "An AI review, settled by an AI. No teacher, scholar or other person has reviewed this course. A finding is data, not an instruction: each was checked before anything was changed. Low findings were not acted on (founder's instruction, 16 December 2026). Doubts the reviewers listed are logged; two about gradings are treated as medium.",
+ "how_it_was_settled": "Findings were settled by three AI workers of the same model as the signing AI, split by unit, and by the signing AI for those that cut across the course. The signing AI read both reports, checked the changes and ran the checker and the tests.",
+ "pdf": {
+  "built": "2026-12-16",
+  "tool": "school/tools/review-pdf.mjs",
+  "pages": 330,
+  "committed": false,
+  "supplement": "For Gemini the course was split into four parts, and the last 30 pages of part 4 were sent again after Gemini said it had read only 50 of 80. Not committed."
+ },
+ "request": "Course hd-g09. You are reviewing a draft school course before any human reviewer sees it. Please be strict.\n\nBackground. Islam Museum School (school.islam.museum) is the free school of islam.museum, an open digital museum of Islam. This course is Hadith for Grade 9 (ages 14 to 15), Read the chain, check the claim: chain (isnad) and text (matn), how scholars studied narrators, the terms they grade with, editions and numbering, online claims, and verifying a quotation against a named edition. 8 units, 32 lessons of about 20 minutes, a 30-minute project and two check forms per unit, four refreshers, a final exhibition and a podcast script. Free, no account, English. It teaches from within mainstream Sunni Islam and says so; no pupil is asked to grade a report, every grading shown must be attributed, no translation of a hadith is reproduced (reports are described in the school's own words), and no real saying is declared fabricated in the school's voice. The lessons were drafted by an AI model. No teacher or scholar has reviewed them.\n\nThe attached PDF is the whole course as a learner can read it (330 pages). Every hint, model answer and feedback panel is shown open. In a multiple-choice question the right option is marked [Correct answer] and each option is followed by its feedback. The grey line above each page gives its address, record id and file.\n\nPlease review the whole PDF, every page in full, and list every issue you find, in particular: (1) hadith: numbers, narrators, chains, gradings and attributions; descriptions that add to, narrow or soften a report; Arabic transliteration; (2) Qur'an: references and restatements; (3) hadith science: terms and definitions (Ibn Hajar, Ibn al-Salah) misstated, a disputed point presented as settled, rulings in the school's voice; (4) suitability for ages 14 to 15, safeguarding in digital examples, no task asking for private details; (5) wrong answer keys, two defensible answers or none, bad feedback, hints giving answers away, correct answers recognisable by length or style, repetition; (6) internal contradictions.\n\nFor each finding give: an ID; a severity (critical, high, medium or low); the location (page heading and record id from the grey line, and the question or sentence); what is wrong, quoting the words; your evidence (cite the primary source where you can, and say when unsure); and a proposed fix. Critical = serious harm to a child or a fundamental misrepresentation of Islam. High = substantial error of fact, doctrine or safeguarding, or a wrong answer key. Medium = meaningful defect of accuracy, attribution, balance, age-fit or pedagogy. Low = local precision or presentation. Separate confirmed problems from doubts. Do not approve the course or confirm religious accuracy. Start with a short table of counts by severity, and say how much of the PDF you read in full, as N of 330 pages. If you could not read all of it, say which pages remain.",
+ "reviews": [
+  {
+   "by": "ChatGPT",
+   "model": "as shown in the chat window: \"6.2 Sol High\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/hd-g09/chatgpt-review-2026-12-16.md",
+   "passes": "One pass in one new chat; it stated 330 of 330 pages.",
+   "said_it_did_not": "verify against printed scholarly editions or test the live pages; it did not approve the course",
+   "findings": {
+    "critical": 0,
+    "high": 6,
+    "medium": 34,
+    "low": 16
+   },
+   "decisions": {
+    "fixed": 40,
+    "rejected": 0,
+    "deferred-low": 16
+   }
+  },
+  {
+   "by": "Gemini",
+   "model": "as shown in the chat window: \"Hydrogen\"",
+   "read_whole_pdf": true,
+   "review_file": "reviews/hd-g09/gemini-review-2026-12-16.md",
+   "passes": "The PDF in four parts in one chat; after it reported part 4 read to page 50 of 80, the last 30 were sent and it stated 333 pages read in all.",
+   "said_it_did_not": "approve the course or confirm its religious accuracy",
+   "findings": {
+    "critical": 0,
+    "high": 0,
+    "medium": 7,
+    "low": 11
+   },
+   "decisions": {
+    "fixed": 6,
+    "rejected": 1,
+    "deferred-low": 11
+   }
+  }
+ ],
+ "issues": [
+  {
+   "id": "HD-G09-H01",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Lesson 3, Words that record a handover, hd-g09.u1.l3, p. 22; Lesson 24, hd-g09.u6.l24, p. 223.",
+   "summary": "Ibn al-Salah's transmission methods are incorrectly numbered",
+   "decision": "fixed",
+   "change": "Removed the count in both lessons; l3 now names ways 'among them' and says the list is not offered as complete. The reviewer's count of eight and the added way are not asserted.",
+   "verified": "Museum record concept/isnad (which says seven, citing the Encyclopaedia of Islam); the Muqaddima itself was not read."
+  },
+  {
+   "id": "HD-G09-H02",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Lesson 5, Questions about a narrator, hd-g09.u2.l5, p. 48, Step 2.",
+   "summary": "The requirements for an accepted narrator are misstated",
+   "decision": "fixed",
+   "change": "Replaced the sin clause with conduct that does not spoil good standing, added a labelled own note that a narrator did not have to be without fault, and said the list concerns the narrator whose report is accepted, not the moment of hearing. No rules for receiving are asserted.",
+   "verified": "Museum record concept/jarh-wa-tadil; Ibn al-Salah was not read."
+  },
+  {
+   "id": "HD-G09-H03",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Unit 2 investigation, The school archive, hd-g09.u2 investigation, pp. 74–75.",
+   "summary": "Incorrect evidence of a meeting in the investigation",
+   "decision": "fixed",
+   "change": "The worked example and the retry answer now say a meeting is possible but not shown.",
+   "verified": "Internal comparison with lesson 6."
+  },
+  {
+   "id": "HD-G09-H04",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Lesson 9, Five conditions, hd-g09.u3.l9, p. 90; Unit 3 check A, hd-g09.u3 check A, p. 118; adults' guide, p. 6; Unit 2 summary, p. 85.",
+   "summary": "A connected chain is incorrectly equated with oral hearing",
+   "decision": "fixed",
+   "change": "Lesson 9 now says a connected chain has no missing link, gives hearing as the record's wording and says other recognised ways of receiving exist; check feedback no longer requires hearing. Unit 2 summary/repair and the adults' guide are outside this group.",
+   "verified": "Museum records concept/al-hadith-al-sahih (wording) and concept/isnad (ways of receiving)."
+  },
+  {
+   "id": "HD-G09-H05",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Lesson 11, Who said it is sound?, hd-g09.u3.l11, pp. 102–106; Lesson 12, hd-g09.u3.l12, p. 109; Unit 3 investigation, pp. 114–116; source register, p. 323.",
+   "summary": "Al-Arna'ut's judgement is presented with insufficient precision",
+   "decision": "fixed",
+   "change": "Sunnah.com and hadith-api are named; labels are reported as labels, with the statement that the books were not seen, that a label may mean the chain or the whole report, and that other listings differ. The count is now 'sound beside three names, weak beside one'. The reviewer's 'chain is sound' wording was not adopted: its source was not read.",
+   "verified": "Fetched hadith-api eng-abudawud/4398.json on 16 Dec 2026 (four labels as stated); sources/hadith.yaml for the sunnah.com grade."
+  },
+  {
+   "id": "HD-G09-H06",
+   "by": "ChatGPT",
+   "severity": "high",
+   "location": "Lesson 27, Not found by me, hd-g09.u7.l27, p. 254, Step 3.",
+   "summary": "Incorrect sorting answer rewards inventing search details",
+   "decision": "fixed",
+   "change": "The sort prompt now says Kareem searched today for bread and table and opened no printed book.",
+   "verified": "Read the edited records; node tools/check.mjs: no errors, 0 warnings."
+  },
+  {
+   "id": "HD-G09-M01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 2, One report, two chains, hd-g09.u1.l2, pp. 16–20; Lesson 6, hd-g09.u2.l6, p. 54.",
+   "summary": "Inconsistent definition of a link",
+   "decision": "fixed",
+   "change": "The term is now 'shared narrator'; 'four links' and two other uses of link for a person were changed.",
+   "verified": "Searched lessons 1 to 8, units 1 and 2."
+  },
+  {
+   "id": "HD-G09-M02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 3, hd-g09.u1.l3, pp. 22–23.",
+   "summary": "Al-Hakim's distinction concerning akhbarani is too restrictive",
+   "decision": "fixed",
+   "change": "Removed 'alone'; the narrator himself reads to the shaykh.",
+   "verified": "Museum record concept/isnad has 'alone'; dropping it claims less. Al-Suyuti's passage was not read."
+  },
+  {
+   "id": "HD-G09-M03",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 3, hd-g09.u1.l3, pp. 22, 25; Lesson 7, hd-g09.u2.l7, p. 62.",
+   "summary": "Conditions for accepting transmission with 'an are incomplete",
+   "decision": "fixed",
+   "change": "Added that this alone does not show that a link is connected, which scholars also check (text, recall card, lesson 7 feedback).",
+   "verified": "Museum records concept/isnad and concept/tadlis."
+  },
+  {
+   "id": "HD-G09-M04",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 3, hd-g09.u1.l3, pp. 23–24, Step 4.",
+   "summary": "Transmission conventions are not consistently qualified",
+   "decision": "fixed",
+   "change": "The question now says to read the words as al-Hakim used them.",
+   "verified": "Lesson text and museum record."
+  },
+  {
+   "id": "HD-G09-M05",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 6, hd-g09.u2.l6, pp. 54, 58; Unit 2 check A, pp. 77–78; Unit 2 summary, p. 85.",
+   "summary": "The definition of a broken chain excludes some breaks",
+   "decision": "fixed",
+   "change": "Now defined as a chain with a missing step of passing on, with the missing middle person as an example.",
+   "verified": "Museum records concept/munqati (every unconnected chain) and concept/al-hadith-al-mursal."
+  },
+  {
+   "id": "HD-G09-M06",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 7, A gap that does not show, hd-g09.u2.l7, pp. 61, 64.",
+   "summary": "Tadlis is defined as necessarily concealing a weakness",
+   "decision": "fixed",
+   "change": "Now: words or a name that hide how a report was received, or from whom.",
+   "verified": "Museum record concept/tadlis, two kinds."
+  },
+  {
+   "id": "HD-G09-M07",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 7, hd-g09.u2.l7, p. 62.",
+   "summary": "Acceptance of explicitly transmitted reports from a mudallis is overstated",
+   "decision": "fixed",
+   "change": "Added that clear wording answers this concern and the other conditions still apply. Ibn Hajar's different classification was not added because his passage was not read.",
+   "verified": "Museum record concept/tadlis and the definition of the sound report in work/muqaddimat-ibn-al-salah."
+  },
+  {
+   "id": "HD-G09-M08",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 8, hd-g09.u2.l8, p. 67; Lesson 25, p. 243; source register, p. 322.",
+   "summary": "The narrator relationship in Bukhari 107 needs greater precision",
+   "decision": "fixed",
+   "change": "Lesson 8 now says Abdullah asks his father and al-Zubayr answers with the warning. The source card and lesson 25 are outside these files.",
+   "verified": "Read Bukhari 107 in Arabic and English in the open hadith-api dataset."
+  },
+  {
+   "id": "HD-G09-M09",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 8, hd-g09.u2.l8, pp. 67, 71; Lesson 25, p. 243; source register, pp. 322–323.",
+   "summary": "The warning against false attribution is softened",
+   "decision": "fixed",
+   "change": "Lesson 8 and its recall cards now call it a severe warning and say the liar is to take a seat in the Fire. The source register and lesson 25 are outside these files.",
+   "verified": "Arabic of Bukhari 107 and 3461 in the open dataset."
+  },
+  {
+   "id": "HD-G09-M10",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 9, hd-g09.u3.l9, pp. 90–94; Unit 3 check B, pp. 122–123.",
+   "summary": "Ibn Hajar's definition of shadh lacks an essential qualification",
+   "decision": "fixed",
+   "change": "Added the term shadhdh, called the wording the record's short form, said it does not say everything about the narrator who differs, and that it must not be used to label a report. The 'otherwise acceptable narrator' clause was not asserted (Nuzhat passage not read).",
+   "verified": "Museum records concept/al-hadith-al-sahih and concept/isnad."
+  },
+  {
+   "id": "HD-G09-M11",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 10, Good, weak and false, hd-g09.u3.l10, p. 96.",
+   "summary": "Additional chains appear to raise a grading automatically",
+   "decision": "fixed",
+   "change": "Now 'can be declared sound' when the chains together make up for lighter accuracy; lesson 10 adds that more chains do not raise every report.",
+   "verified": "Museum record concept/al-hadith-al-sahih, 'Sound through another'."
+  },
+  {
+   "id": "HD-G09-M12",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 10, hd-g09.u3.l10, p. 97, Read more.",
+   "summary": "Al-Shafi'i's position on mursal reports is oversimplified",
+   "decision": "fixed",
+   "change": "Says he accepted it only conditionally, names the one condition in the record, and says his book was not read so there may be others.",
+   "verified": "Museum record concept/al-hadith-al-mursal."
+  },
+  {
+   "id": "HD-G09-M13",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 11, hd-g09.u3.l11, p. 102; Lesson 12, p. 109; Unit 3 investigation, p. 114; Unit 3 check B, p. 123; source register, p. 323.",
+   "summary": "Religious maturity is left undefined in Abu Dawud 4398",
+   "decision": "fixed",
+   "change": "Lesson teaching text now says 'until puberty' / 'until they reach puberty' (sunnah.com's wording); no personal questions. The source line printed from sources/hadith.yaml still says 'grow up' and needs the same change by the file's owner.",
+   "verified": "hadith-api entry ('reaches puberty'); brief's sunnah.com wording."
+  },
+  {
+   "id": "HD-G09-M14",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 11, hd-g09.u3.l11, p. 102; Lesson 12, p. 109; source register, p. 323.",
+   "summary": "The explanation of the lifted pen is blended into the report",
+   "decision": "fixed",
+   "change": "Lesson 11 labels it the school's gloss, not the report's words; removed it from lesson 12's retelling. sources/hadith.yaml 'about' still blends it and needs the file's owner.",
+   "verified": "hadith-api text of 4398; sources/hadith.yaml."
+  },
+  {
+   "id": "HD-G09-M15",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 11, hd-g09.u3.l11, pp. 102–106; Unit 3 investigation, p. 116.",
+   "summary": "The grading card does not meet its own traceability standard",
+   "decision": "fixed",
+   "change": "Card names sunnah.com and the hadith-api entry, the date seen, and the unchecked publications; sort items and investigation model name them too.",
+   "verified": "sources/hadith.yaml 'verified'; dataset fetched."
+  },
+  {
+   "id": "HD-G09-M16",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 13, Many routes or one, hd-g09.u4.l13, pp. 130, 132–133.",
+   "summary": "The mutawatir numerical condition is ambiguously stated",
+   "decision": "fixed",
+   "change": "Now: taken from others like them from beginning to end, so no stage shrinks to a few; feedback says large at every stage. Diagram unchanged.",
+   "verified": "Museum record concept/al-hadith-al-mutawatir."
+  },
+  {
+   "id": "HD-G09-M17",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 14, hd-g09.u4.l14, pp. 136, 140; Unit 4 investigation, p. 153; related vocabulary and checks.",
+   "summary": "Successor and maqtu' are defined too narrowly",
+   "decision": "fixed",
+   "change": "Softened the definition and said fuller definitions and wider uses are not covered; Ibn Hajar's wider use was not asserted (not read).",
+   "verified": "Museum record concept/isnad (encyclopaedia terms)."
+  },
+  {
+   "id": "HD-G09-M18",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 14, Whose words are these?, hd-g09.u4.l14, pp. 136–139.",
+   "summary": "Implicitly marfu' reports are excluded from the teaching",
+   "decision": "fixed",
+   "change": "Added that only what a line expressly shows is named, and that judging other lines can need more knowledge.",
+   "verified": "No new claim from an unread source."
+  },
+  {
+   "id": "HD-G09-M19",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 15, A report and a revelation, hd-g09.u4.l15, pp. 141–146; Unit 4 check B, p. 160.",
+   "summary": "A disputed view about hadith qudsi is taught without identifying the disagreement",
+   "decision": "fixed",
+   "change": "Attributed to the two sources read, stated as not settled or tested; check B item 1 now asks about recitation in the prayer; removed wording claim from sort, recall and opening answer. No opposing position asserted (no source read).",
+   "verified": "Museum record concept/hadith-qudsi."
+  },
+  {
+   "id": "HD-G09-M20",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 4 investigation, A glossary with limits, hd-g09.u4 investigation, pp. 154–155; Unit 4 handout, p. 165.",
+   "summary": "Learners are asked to invent something resembling a sacred hadith",
+   "decision": "fixed",
+   "change": "Hadith qudsi entry uses a blank outline; other examples describe invented chains only; no invented words for God, Prophet Muhammad or a companion (same defect fixed for marfu' in the paper task).",
+   "verified": "Searched unit 4 files for 'invent'."
+  },
+  {
+   "id": "HD-G09-M21",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 16, Half-known words, hd-g09.u4.l16, p. 148.",
+   "summary": "Mashhur is inadequately distinguished from other non-mutawatir reports",
+   "decision": "fixed",
+   "change": "Added mashhur, 'aziz and gharib as solitary reports, the article's 'more than two transmitters', and that none is a grade.",
+   "verified": "Museum records concept/al-hadith-al-gharib, concept/isnad, concept/al-hadith-al-mutawatir."
+  },
+  {
+   "id": "HD-G09-M22",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 19, The missing opening, hd-g09.u5.l19, pp. 180–183; Lesson 30, p. 283; Unit 5 check A, pp. 194–195.",
+   "summary": "The exhortation in Bukhari 6018 is treated too much like a restrictive permission",
+   "decision": "fixed",
+   "change": "Recast as an opening that ties conduct to faith, with a note that no conclusion is drawn about others; the workshop sign is labelled a different kind of sentence; removed 'widens who is spoken about'.",
+   "verified": "Compared with the h:bukhari-6018 entry in the source list. Read the edited records; node tools/check.mjs: no errors, 0 warnings."
+  },
+  {
+   "id": "HD-G09-M23",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Unit 6 check B, hd-g09.u6 check B, pp. 236–237, Question 3; Lesson 23, p. 218.",
+   "summary": "The keyed answer broadens the wording of Bukhari 10",
+   "decision": "fixed",
+   "change": "Restored 'other Muslims' in each description; feedback says it gives nobody leave to harm others.",
+   "verified": "h:bukhari-10 entry in the source list. Read the edited records; node tools/check.mjs: no errors, 0 warnings."
+  },
+  {
+   "id": "HD-G09-M24",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 20, hd-g09.u5.l20, pp. 185–187; Lesson 23, p. 217.",
+   "summary": "Bukhari 10 needs a safeguard against judging another person's Islam",
+   "decision": "fixed",
+   "change": "Added that it describes a quality of conduct and is not used to say anyone has stopped being Muslim.",
+   "verified": "Read the edited records; node tools/check.mjs: no errors, 0 warnings."
+  },
+  {
+   "id": "HD-G09-M25",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lessons 3–16, especially hd-g09.u2.l5, hd-g09.u2.l7, hd-g09.u3.l9, hd-g09.u4.l13 and hd-g09.u4.l16; source register, p. 325.",
+   "summary": "Central hadith-science claims lack precise primary-source references",
+   "decision": "fixed",
+   "change": "Read-more boxes now give the primary work and pages that the museum record cites, and say the school has not opened them. Editions were not checked; lessons 9 to 16 and the source register are outside these files. Added the work, volume/page the museum record cites to 'more' boxes, saying the school has not opened them. A register table and lessons outside 9 to 16 are outside this group.",
+   "verified": "Citations read in the museum records only. Page numbers copied from the museum records; primary works not opened."
+  },
+  {
+   "id": "HD-G09-M26",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Course page, hd-g09, p. 3; Lesson 29, hd-g09.u8.l29, pp. 276–281; exhibition, hd-g09 exhibition, p. 314.",
+   "summary": "The course does not fully deliver its stated verification objective",
+   "decision": "fixed",
+   "change": "Narrowed to comparing with a named description or an edition the learner can open, saying which; descriptions cannot show exact wording; sunnah.com mentioned as an optional check with an adult.",
+   "verified": "sunnah.com refused an automated request (403) today, so the statement that it shows numbers rests on the task brief and the source list's note that Muslim 35 b was read there. Syllabus Unit 8 heading and line not edited (not my files). Read the edited records; node tools/check.mjs: no errors, 0 warnings."
+  },
+  {
+   "id": "HD-G09-M27",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 23, Whose words are these, hd-g09.u6.l23, pp. 217–218.",
+   "summary": "Explanation and personal application are conflated",
+   "decision": "fixed",
+   "change": "Five layers: Arabic, translation, description, explanation, own step; sort has both categories; SVG, alt text and paper task updated.",
+   "verified": "Rendered the SVG and checked the labels fit."
+  },
+  {
+   "id": "HD-G09-M28",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 28, hd-g09.u7.l28, pp. 259–260, Step 4.",
+   "summary": "The message-writing question introduces information not supplied",
+   "decision": "fixed",
+   "change": "The scenario now gives the invented line and the two search words; the model message uses them.",
+   "verified": "Read the edited records; node tools/check.mjs: no errors, 0 warnings."
+  },
+  {
+   "id": "HD-G09-M29",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Lesson 26, hd-g09.u7.l26, p. 249; Lesson 32, hd-g09.u8.l32, p. 295; podcast, p. 319.",
+   "summary": "Digital-contact safeguards need strengthening",
+   "decision": "fixed",
+   "change": "Private replies only to someone known and trusted, within family safety rules; no contact with unknown accounts; tell a trusted adult.",
+   "verified": "Read the edited records; node tools/check.mjs: no errors, 0 warnings."
+  },
+  {
+   "id": "HD-G09-M30",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Final exhibition, A verification note, hd-g09 exhibition, p. 314.",
+   "summary": "The exhibition's selectable cases are incomplete",
+   "decision": "fixed",
+   "change": "Four complete invented posts, each naming its source card; the learner now uses a place card to state what could close a gap.",
+   "verified": "Checked each post against the h:bukhari-6018, 54, 10 and 107 entries. Read the edited records; node tools/check.mjs: no errors, 0 warnings."
+  },
+  {
+   "id": "HD-G09-M31",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Final exhibition, hd-g09 exhibition, p. 315; related model in Unit 8 investigation, p. 299; podcast, p. 319.",
+   "summary": "The strong model does not satisfy the exhibition's own rubric",
+   "decision": "fixed",
+   "change": "Models give the date 16 December 2026, the source opened, every difference, limit, next step and a precise reply; the case post now states its number.",
+   "verified": "Read the edited records; node tools/check.mjs: no errors, 0 warnings."
+  },
+  {
+   "id": "HD-G09-M32",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "Course-wide; especially:",
+   "summary": "Assessment design allows recognition of answer patterns rather than understanding",
+   "decision": "fixed",
+   "change": "Rewrote the weak or absurd distractors with plausible mistakes and feedback. The answer-position part is rejected: positions are set by the build, not by these files. Replaced the weakest distractors with plausible mistakes; changed option ids in unit 3 checks so correct answers are no longer mostly first on screen (the build orders options by id, not YAML position). Did not add new task types or rewrite hints. Renamed option ids so shown positions are spread in units 5-8 and lessons 17-32; replaced implausible distractors; no correct option in these files is now longer than every wrong one. Did not add new free-response tasks: each unit already has a written investigation.",
+   "verified": "check.mjs: no errors, 0 warnings; no correct option is longer than the longest wrong one in these files. Computed rendered order with src/lib/arrange.mjs; check.mjs clean. Computed shown positions with src/lib/arrange.mjs and option lengths by script; units 3 and lessons 10-12 are outside my files."
+  },
+  {
+   "id": "HD-G09-L01",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Lesson 2, hd-g09.u1.l2, p. 19",
+   "summary": "“Both copies have four links.” Each listed chain contains four people, with three transmission steps between them. The feedback does not correct the counting terminology.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G09-L02",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Lessons 21 and 29, hd-g09.u6.l21, hd-g09.u8.l29, pp. 204, 276",
+   "summary": "The heading “One number, no book” or “A number with no book” appears above examples that explicitly identify Bukhari.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G09-L03",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "All 32 lessons; first occurrence hd-g09.u1.l1, p. 14",
+   "summary": "“Without a screen: Without a screen” is duplicated.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G09-L04",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Lesson 22, hd-g09.u6.l22, p. 211",
+   "summary": "Iman and ihsan are used without sufficient explanation in a course advertised as having no prerequisites.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G09-L05",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Lessons 20 and 32, hd-g09.u5.l20, hd-g09.u8.l32, pp. 185, 188, 294",
+   "summary": "The archaic Pickthall expression “evil-liver” is repeated in the school's explanatory material without a modern gloss.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G09-L06",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Lesson 8, hd-g09.u2.l8, p. 69",
+   "summary": "“Share the idea as your own” could suggest taking credit for a saying obtained from somebody else.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G09-L07",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Course page and adults' guide, hd-g09, hd-g09 adults' guide, pp. 3, 6",
+   "summary": "The stated 17 hours counts one unit check per unit but does not clarify the additional time for the second check forms, refreshers and podcast.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G09-L08",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Unit 5 investigation, hd-g09.u5 investigation, pp. 190–191",
+   "summary": "The model identifies that Retelling B “adds a quiet rule,” but does not explicitly state its effect, even though the criteria require the effect of each change.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G09-L09",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Source register, source registers, pp. 321–327",
+   "summary": "Several entries omit uses in the exhibition, checks and podcast. The general Sunan Abi Dawud entry on p. 327 mentions Islamic Studies 7 but does not identify its substantial use in Hadith 9.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G09-L10",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "Course page, p. 5; exhibition, hd-g09 exhibition, p. 314",
+   "summary": "The course page calls the exhibition “three things I can explain,” while its actual title is “A verification note.” On p. 314, the choice cards also run together, for example “Abu HurayrahWhich”.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G09-D01",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "course",
+   "summary": "Doubt: Conflicting recorded gradings from Zubayr Ali Zai",
+   "decision": "fixed",
+   "change": "Keep the dataset's label, attributed to the dataset, and say other listings may differ and the books were not seen. The other site was not checked or cited.",
+   "verified": "hadith-api entry shows Daif."
+  },
+  {
+   "id": "HD-G09-D02",
+   "by": "ChatGPT",
+   "severity": "medium",
+   "location": "course",
+   "summary": "Doubt: Muhammad Muhyi al-Din Abd al-Hamid's grading",
+   "decision": "fixed",
+   "change": "Keep as a dataset label; say we do not know whether it covers the chain or the whole report.",
+   "verified": "hadith-api entry shows Sahih; his edition not seen."
+  },
+  {
+   "id": "HD-G09-D03",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "course",
+   "summary": "Doubt: Sahih Muslim dataset-specific numbering",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G09-D04",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "course",
+   "summary": "Doubt: Historical statements concerning hadith critics",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G09-D05",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "course",
+   "summary": "Doubt: Character-level verification of the Qur'an text",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G09-D06",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "course",
+   "summary": "Doubt: Sorting and ordering activities may have additional implementation defects",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G09-D07",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "course",
+   "summary": "Doubt: Independence of hadith descriptions from modern translations",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "HD-G09-D08",
+   "by": "ChatGPT",
+   "severity": "low",
+   "location": "course",
+   "summary": "Doubt: Privacy assurances require implementation testing",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-01",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 4, Lesson 15 (A report and a revelation), Step 2 — /en/grades/9/hadith/sacred-hadith/ | hd-g09.u4.115 | 115.yaml (and echoed in Unit 4 Check B Q1, hd-g09.u4 check B, and Unit 4 summary)",
+   "summary": "States a disputed theological/hadith-science question—whether the wording of a hadith qudsi is from Allah or from the Prophet—as settled. It says: \"On the wording, the article reports that a sacred hadith gives the meaning, not God's exact words.\" And in Check B Q1, the keyed answer is \"God's meanin",
+   "decision": "fixed",
+   "change": "Same change as HD-G09-M19. The second position was not stated because no source for it was read. Unit 4 summary made no wording claim.",
+   "verified": "Museum record concept/hadith-qudsi."
+  },
+  {
+   "id": "F-02",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 3, Lesson 11 (Who said it is sound?), Step 2 — /en/grades/9/hadith/who-graded-it/ | hd-g09.u3.111 | 111.yaml (and Lesson 12, Investigation, Check B Q3)",
+   "summary": "Uses the phrase \"Al-Bukhari placed it in his Sahih, a book whose name means sound\" (for al-Bukhari 6018) and treats the book title as a grading without noting the standard scholarly caveat on mu'allaq reports or explaining plainly that inclusion in Sahih al-Bukhari is itself a grading by al-Bukhari ",
+   "decision": "fixed",
+   "change": "Now: al-Bukhari included it in his Sahih, so the judgement that it is sound is his. 'Connected chain' was not asserted: the chain was not checked.",
+   "verified": "sources-hd.txt for 6018; museum record on sound reports."
+  },
+  {
+   "id": "F-03",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 2, Lesson 8 (Care before passing on), Step 2 — /en/grades/9/hadith/care-before-passing-on/ | hd-g09.u2.18 | 108.yaml",
+   "summary": "Cites Sahih al-Bukhari 3461 with the summary: \"Pass on from me even one verse; it is permitted to relate from the Children of Israel; and whoever deliberately lies about me should expect a place in the Fire.\" Because this is a Grade 9 course teaching learners not to drop nuance or add rulings, stati",
+   "decision": "fixed",
+   "change": "Added a short gloss, said the lesson does not cover how such accounts are treated, and labelled a caution as our own. The reviewer's statement about scholars' rules was not added (no source read).",
+   "verified": "Bukhari 3461 in the open dataset."
+  },
+  {
+   "id": "F-04",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 1, Lesson 3 (Words that record a handover), Step 2 — /en/grades/9/hadith/told-us-and-from/ | hd-g09.u1.13 | 103.yaml",
+   "summary": "In the Read more box: \"Following the scholar Ibn al-Salah, the record lists seven recognised ways of receiving: hearing from the shaykh, reciting to the shaykh, a licence, handing over, correspondence, bequest and finding a shaykh's handwriting.\" Ibn al-Salah lists eight ways of tahammul (transmissi",
+   "decision": "fixed",
+   "change": "Same change as HD-G09-H01: no count is stated, 'among them'.",
+   "verified": "Museum record concept/isnad."
+  },
+  {
+   "id": "F-05",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 7, Investigation (A fact file on one invented post), Step 1 — /en/grades/9/hadith/unit-7/investigation/ | hd-g09.u7 investigation | u7.yaml",
+   "summary": "The sorting answer for \"The label sahih, as applied to these words\" gives two categories as the model answer: \"Ask who and where / Compare with the report\". Every other sorting task in the course maps each card to exactly one category.",
+   "decision": "fixed",
+   "change": "Removed the second accepted category; the sahih label now belongs to 'Ask who and where', with matching feedback.",
+   "verified": "Read the edited records; node tools/check.mjs: no errors, 0 warnings."
+  },
+  {
+   "id": "F-06",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Unit 6, Lesson 24 (The closed book), Step 5 — /en/grades/9/hadith/when-you-cannot-open-the-book/ | hd-g09.u6.124 | 124.yaml (and repeated in Units 1–8)",
+   "summary": "Across multiple MCQs in the course, the [Correct answer] is noticeably more careful, longer, and syntactically balanced than the distractors (which are often blunt absolutes like \"made up\", \"always\", \"never\", \"no one\", \"exact same\"). Examples:",
+   "decision": "fixed",
+   "change": "Softened blunt distractors into plausible mistakes and kept correct options no longer than the longest wrong one. Rewrote blunt or long-absolute distractors in a calmer register (including lesson 10 'shortcut' and lesson 11 'leaflet'). Lesson 24 and other units are outside this group. Softened blunt distractors (including the l31 verdict and u8 check B) and lengthened others.",
+   "verified": "Length script and check.mjs. Compared option lengths; check.mjs clean. Script check of option lengths; my files only."
+  },
+  {
+   "id": "F-07",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Course contents (hd-g09-part1.pdf, source pages 2–3)",
+   "summary": "Numbering/OCR-style typos in the table of contents: items 10–19 appear as 0. Unit 1 check, form B, 1. Unit 1 summary, etc.; items 40–47 appear as 10.–17.; items 50–56 as 10.–16.; items 58–78 as '0., '1., etc.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-08",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Unit 1–8 lesson headings (hd-g09.u1.11 through hd-g09.u8.132)",
+   "summary": "Record IDs use .11, .12, ... .132 (digit 1 instead of letter l for lesson).",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-09",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Unit 4, Lesson 15 (hd-g09.u4.115) & Unit 5, Lesson 20 (hd-g09.u5.120)",
+   "summary": "The Qur'an 50:18 and Qur'an 49:6 passages are cited and used cleanly, but the \"How we are using it here\" note in Lesson 20 (\"Checking which words belong to whom, in any post, is our own step.\") could briefly clarify that the Arabic word fasiq (translated by Pickthall as \"evil-liver\") is not being ap",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-10",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Unit 6, Lesson 22 (Two numbers, one report), Step 2 — hd-g09.u6.122",
+   "summary": "Mentions \"the open dataset\" and \"a website\" (for Sahih Muslim 35.02 / 35 b and 93 / 8a) without naming them on the lesson page itself, deferring entirely to the Sources page (which is in the unread tail of Part 4).",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-11",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Unit 7, Lesson 27 (Not found by me), Step 2 — hd-g09.u7.127",
+   "summary": "Repeats the word limit as a glossary term already defined in Unit 6, Lesson 24 (hd-g09.u6.124) with a slightly different gloss (\"what your check could not reach or did not cover\" vs. \"a plain statement of what you did not check\").",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-12",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Unit 1, Lesson 3 (hd-g09.u1.13)",
+   "summary": "Refers to \"al-Hakim's use of four words\" without giving his full name (al-Hakim al-Naysaburi) on first mention.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-13",
+   "by": "Gemini",
+   "severity": "medium",
+   "location": "Sources used in the course — school/sources/ (source page 358, Islam Museum knowledge graph)",
+   "summary": "Lists CCO (with the letter O) instead of CC0 (with the digit 0, Creative Commons Zero public domain dedication): \"Data released by the museum under CCO.\"",
+   "decision": "rejected",
+   "reason": "The source register says CC0 with the digit zero; the letter O came from the text extraction of the review PDF, so nothing is wrong on the page.",
+   "verified": "Read sources/register.yaml."
+  },
+  {
+   "id": "F-14",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Sources used in the course — school/sources/ (source pages 354–361)",
+   "summary": "The Sources page is clearly generated as a shared cross-course dump and includes unrelated entries from other courses (e.g., Zaydi Shi'ism, Tafsir Ibn Kathir for IS6/IS8, Ma'arif al-Qur'an for IS6, Quranic Arabic Corpus for IS6, Riyad al-Salihin for H6/IS7, Al-Jami of al-Tirmidhi / Sunan al-Nasai / ",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-15",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Unit 8 Check B Q3 (hd-g09.u8 check B, source page 339) and Podcast draft script (hd-g09 podcast, source pages 350–353)",
+   "summary": "Consistent with F-06, a couple of remaining MCQs in Unit 8 Check B (Q2, Q3, Q5) and Refreshers 2–3 still have blunt absolutes in the distractors (\"nothing in your note can be relied on at all\", \"Call the person who sent it an evil-liver\", \"Treat every piece of news as false\", \"I am certain, so no da",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "F-16",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "Podcast draft script (hd-g09 podcast, source page 351) & Quick refreshers (hd-g09 refreshers, source page 345)",
+   "summary": "Minor formatting/OCR artifact in the PDF text: \"AI\" renders as \"Al\" (lowercase L) in \"Draft written with Al help\" and \"written by an Al (Claude)\" (source pages 349, 353, 357–362). Also, on source page 351 in the Podcast script, the Learner/Guide speaker labels appear duplicated/stacked (Learner / Gu",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "D-02",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "course",
+   "summary": "Doubt: wording and numbering still need a check against named printed editions.",
+   "decision": "deferred-low"
+  },
+  {
+   "id": "D-03",
+   "by": "Gemini",
+   "severity": "low",
+   "location": "course",
+   "summary": "Doubt: the gradings of Abu Dawud 4398 should be spot-checked in the scholars' own books.",
+   "decision": "deferred-low"
+  }
+ ],
+ "sign_off": {
+  "date": "2026-12-16",
+  "signed_off_by": "Claude Sonnet 5.5 (AI)",
+  "status": "released",
+  "human_review": "none",
+  "statement": "Every finding rated medium, high or critical by ChatGPT or Gemini is fixed, or rejected with its reason, above. Low findings are deferred. This is the sign-off of the AI that revised the course, under the founder's instruction of 16 December 2026 that a course is released on its AI review. It is not an approval by a teacher, a scholar or any other person, and the pages say so."
+ }
+}

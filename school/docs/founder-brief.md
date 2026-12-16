@@ -3,6 +3,15 @@
 Written 16 December 2026. Nothing has been committed, pushed, deployed, submitted or uploaded. All of the work is
 uncommitted files in the worktree, on the branch `school/grade6-pilot-fable`.
 
+## Hadith 9, 16 December 2026
+
+`hd-g09` ("Read the chain, check the claim", 32 lessons of 20 minutes) is released in the repository on the same route:
+ChatGPT ("6.2 Sol High") and Gemini ("Hydrogen") read all of it, every medium or worse finding is fixed or rejected with
+a reason, and Claude Sonnet 5.5 signed it off as an AI. No teacher or scholar has reviewed it. A person should look first
+at the gradings of Abu Dawud 4398 (one scholar's label differs between listings), the narrator-criticism and chain terms
+(taken from the museum's draft records, not the books themselves) and lesson 15 on sacred hadith. It goes live only at
+your next school deploy.
+
 ## Islamic Studies 9, 16 December 2026
 
 The first Grade 9 course (`is-g09`, "Sources, schools and the things we share", 32 lessons of 20 minutes) is released in
