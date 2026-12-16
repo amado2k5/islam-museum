@@ -48,7 +48,7 @@ steps:
     blocks:
       - type: text
         text: |
-          According to Saudipedia, an encyclopaedia backed by the government of Saudi Arabia, the King Fahd complex for printing the Qur'an in Madinah opened in 1984. The complex reports that it has produced over 361 million copies. The total has no date.
+          According to Saudipedia, an encyclopaedia backed by the government of Saudi Arabia, the King Fahd complex for printing the Qur'an in Madinah opened in 1984. The complex reports that it has produced over 361 million copies of its publications: complete Qur'ans, parts of it, translations and works about the study of the Qur'an. The total has no date.
       - type: gloss
         term: copy
       - type: gloss
@@ -59,7 +59,7 @@ steps:
         asset: ih-g12-u5-count-card
       - type: text
         text: |
-          Here *copy* means the printed item. The facts above speak of how many were produced. They say nothing about any change to the words of the Qur'an.
+          So *copy* does not mean a complete Qur'an. The facts above speak of how many were produced. They say nothing about any change to the words of the Qur'an.
 
           They also do not tell us how copies were made before 1984, so they cannot show what printing *changed*. What they do support is narrower: one place in Madinah, open since 1984, reports producing copies in very large numbers. We also have no definition here of what counts as one copy.
 
@@ -70,8 +70,8 @@ steps:
         moves:
           - { label: Who reports, text: "The complex, as given by Saudipedia." }
           - { label: How it is worded, text: "Over 361 million, so keep the word over." }
-          - { label: What is missing, text: "The date the total runs to, and what one copy is." }
-          - { label: A fair label, text: "The complex reports over 361 million copies produced, date of total not given (Saudipedia)." }
+          - { label: What is missing, text: "The date the total runs to, and how many of the copies are complete Qur'ans." }
+          - { label: A fair label, text: "The complex reports over 361 million copies of its publications, complete Qur'ans and other works together; date of total not given (Saudipedia)." }
       - type: more
         title: Where this comes from
         source: "w:ih12-saudipedia-printing"
@@ -90,7 +90,7 @@ steps:
           - { id: need, label: Needs other evidence }
         items:
           - { id: opened, text: The complex opened in 1984., category: carry, feedback: "This is the dated event on the page." }
-          - { id: total, text: The complex reports producing over 361 million copies., category: carry, feedback: "It is worded as a report, with the same amount." }
+          - { id: total, text: The complex reports producing over 361 million copies of its publications., category: carry, feedback: "It is worded as a report, with the same amount." }
           - { id: yearly, text: It produces about ten million copies each year., category: need, feedback: "Without the date the total runs to, no yearly rate can be worked out." }
           - { id: first, text: No printed copies existed before 1984., category: need, feedback: "Nothing here speaks of earlier printing." }
         hint: "Ask whether any sum or earlier date in the sentence is really on the page."
@@ -138,7 +138,7 @@ steps:
             - { id: all, text: "All 4,000 items are on show to visitors in its rooms.", feedback: "Holding an item does not show that it is on display." }
 
 recall:
-  - { id: ih-g12.u5.l18.r1, q: "When did the King Fahd complex in Madinah open, and what total does it report?", a: "It opened in 1984 and reports over 361 million copies produced, with no date for the total (Saudipedia)." }
+  - { id: ih-g12.u5.l18.r1, q: "When did the King Fahd complex in Madinah open, and what total does it report?", a: "It opened in 1984 and reports over 361 million copies of its publications, not all complete Qur'ans, produced, with no date for the total (Saudipedia)." }
   - { id: ih-g12.u5.l18.r2, q: "Why can these facts not show what printing changed?", a: "They say nothing about how copies were made before 1984." }
 
 paper:

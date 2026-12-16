@@ -12,7 +12,7 @@ summary_points:
   - "Pew (2025) gives about 2.02 billion Muslims in 2020, with 59% of them in Asia-Pacific."
   - "A share and a number answer different questions. Ask what a percentage is of."
   - "The Middle East and North Africa was 94.2% Muslim; Asia-Pacific was 26.1% but had far more Muslims."
-  - "A median age of 24, against 33 for others, says where the middle of a group is, not any one person's age."
+  - "A median age of 24.1, against 30.6 for the world, says where the middle of a group is, not any one person's age."
   - "A strong argument states the other view and says how far its own claim reaches."
 key_visual: ih-g12-u4-where
 handout:
@@ -125,9 +125,9 @@ checks:
         type: choice
         prompt: "What does a median age of 24 mean?"
         options:
-          - { id: split, text: "Half of the group is younger than 24 and half is older.", correct: true, feedback: "Yes. It splits the group in two." }
+          - { id: split, text: "At least half are 24 or younger, and at least half are 24 or older.", correct: true, feedback: "Yes. Some may be exactly 24." }
           - { id: most, text: "Most of the people in the group are about 24 years old.", feedback: "The median does not say that many share that age." }
-          - { id: cap, text: "Few people in the group are much older than 24 years.", feedback: "Half are older, and some may be far older." }
+          - { id: cap, text: "Few people in the group are much older than 24 years.", feedback: "Many are older than 24, and some may be far older." }
         unsure: "Line a group up by age and find the middle."
         hint: "Ask what a middle point does to a group."
       - id: ih-g12.u4.ca.3
@@ -178,8 +178,8 @@ checks:
         type: choice
         prompt: "What median ages does Pew give for Muslims and for people who are not Muslim?"
         options:
-          - { id: right, text: "24 and 33", correct: true, feedback: "Yes. Muslims were younger on this measure." }
-          - { id: swap, text: "33 and 24", feedback: "The order is the other way round." }
+          - { id: right, text: "24.1 and 30.6", correct: true, feedback: "Yes. Muslims were younger on this measure." }
+          - { id: swap, text: "30.6 and 24.1", feedback: "The order is the other way round." }
           - { id: other, text: "24 and 25", feedback: "25 is not one of the two median ages given." }
         unsure: "Which group was younger?"
         hint: "Ask which number belongs to which group."

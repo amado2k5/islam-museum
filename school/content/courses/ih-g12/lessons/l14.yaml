@@ -87,7 +87,7 @@ steps:
           - { id: many, text: "How many Muslims lived in Europe in 2020?", category: count, feedback: "Pew gives 45,510,000." }
           - { id: part, text: "What part of Europe's people were Muslim?", category: share, feedback: "Pew gives 6.0%." }
           - { id: majority, text: "Were Muslims a majority in a region?", category: share, feedback: "Majority means more than half, so you need a share of the whole." }
-          - { id: bigger, text: "Which region had more Muslims than any other?", category: count, feedback: "Compare the counts: Asia-Pacific had the most." }
+          - { id: bigger, text: "How many Muslims lived in the largest region?", category: count, feedback: "Compare the counts: Asia-Pacific had the most." }
         hint: "Ask whether the size of the whole group matters to the answer."
 
   - id: repair

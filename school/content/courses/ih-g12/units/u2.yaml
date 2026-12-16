@@ -64,7 +64,7 @@ investigation:
       minutes: 8
       blocks:
         - type: text
-          text: "Destatis, citing UN DESA: migrants were 2.9% of the world's people in 1990 and 3.7% in 2024. UNESCO: about 6.9 million students study outside their home country (reported 2025), three times the number in 2000."
+          text: "Destatis, citing UN DESA: migrants were 2.9% of the world's people in 1990 and 3.7% in 2024. UNESCO: about 6.9 million higher-education students study outside their home country (reported 2025), three times the number in 2000."
         - type: sort
           id: inv-nums
           evidence: independent
@@ -118,7 +118,7 @@ checks:
         prompt: "What did West Germany and Turkey sign on 30 October 1961?"
         options:
           - { id: rec, text: "A recruitment agreement for time-limited work.", correct: true, feedback: "Yes. So bpb describes it." }
-          - { id: fam, text: "An agreement allowing families to come and join workers.", feedback: "Family joining came later, between 1974 and 1980." }
+          - { id: fam, text: "An agreement allowing families to come and join workers.", feedback: "The 1961 agreement was about workers. bpb reports many family members moving between 1974 and 1980." }
           - { id: stop, text: "An agreement to end the hiring of workers.", feedback: "Recruitment stopped in 1973." }
         unsure: "What was the work meant to be?"
         hint: "Think of what the word on the time line was."
@@ -236,8 +236,8 @@ checks:
         prompt: "A made-up poster says, \"The pop-up library was planned for a month, so it closed after a month.\" What is wrong?"
         options:
           - { id: plan, text: "It treats the plan as proof of what happened.", correct: true, feedback: "Yes. A record of closing is needed." }
-          - { id: month, text: "A single month is too short a time for anything to be planned.", feedback: "Plans of any length can be made." }
-          - { id: name, text: "Pop-up libraries cannot be written about.", feedback: "Any event can be written about with support." }
+          - { id: month, text: "The plan should have said why one month was chosen.", feedback: "A reason for the plan would still not show what happened afterwards." }
+          - { id: name, text: "A short plan is less likely to have been kept than a long one.", feedback: "Length gives no evidence either way about whether it was kept." }
         unsure: "Which part of the sentence has evidence?"
         hint: "Look at the word so."
 updated: "2026-12-16"

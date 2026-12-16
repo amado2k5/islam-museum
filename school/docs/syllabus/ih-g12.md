@@ -44,8 +44,8 @@ with the share of the region's people: Asia-Pacific 1,187,660,000 (26.1%); Middl
 (94.2%); sub-Saharan Africa 368,640,000 (32.8%); Europe 45,510,000 (6.0%); North America 5,910,000 (1.6%); Latin
 America and the Caribbean 750,000 (0.1%). Of the world's Muslims: 59% in Asia-Pacific, 20.5% Middle East and North
 Africa, 18.2% sub-Saharan Africa, 2.2% Europe, 0.3% North America. Largest Muslim populations: Indonesia about 239
-million, Pakistan about 227 million, India 213 million, Bangladesh 151 million. Median age 24 for Muslims, 33 for
-others (Pew).
+million, Pakistan about 227 million, India 213 million, Bangladesh 151 million. Median age 24.1 for Muslims, 30.6 for
+the world (Pew, 2025 report).
 
 Learning, language, print, broadcast: the Islamic University of Madinah was founded on 5 September 1961 and admits
 Saudis, non-Saudis and Muslim scholarship students (Saudipedia). The King Fahd complex for printing the Qur'an in
@@ -90,20 +90,20 @@ from the early twentieth century on an older mosque's site and is kept by yearly
 | | 6 | What happens when temporary work lasts? | Follow 1961 to 1980 without guessing anyone's mind | bpb |
 | | 7 | Why else do people move? | Separate work, study and family | pew-migrants; unesco-students |
 | | 8 | How big is a number? | Compare totals and shares (2.9% to 3.7%) | destatis; pew-migrants |
-| 3 Communities. **What did newcomers build?** | 9 | Who is counted as a Muslim migrant? | Read what a survey can and cannot say | pew-migrants |
+| 3 Communities. **What do records show about newcomers?** | 9 | Who is counted as a Muslim migrant? | Read what a survey can and cannot say | pew-migrants |
 | | 10 | How do families change a community? | Use the 1974 to 1980 movement with limits | bpb |
 | | 11 | How do people keep their history? | Read the DOMiD founding account | domid |
 | | 12 | What travels with people? | Look at food and practices named as heritage | unesco-iftar; unesco-living |
 | 4 Muslim societies today. **Where do Muslims live?** | 13 | Where do most Muslims live? | Compare region shares | pew-change |
 | | 14 | Is a majority the same as a large number? | Contrast 94.2% with 26.1% | pew-change |
-| | 15 | What does a young population mean? | Read the median age with care | pew-age |
+| | 15 | What does a young population mean? | Read the median age with care | pew-change |
 | | 16 | Why is one "Muslim world" too small an idea? | Argue with figures and say the strongest other view | pew-change; 49:13 |
 | 5 Learning, language and print. **How did learning and texts travel?** | 17 | What is a university for people from many lands? | Read the Madinah founding | saudipedia-university |
 | | 18 | How did printing change the copy of the Qur'an? | Read the complex's own figures with care | saudipedia-printing |
 | | 19 | What does broadcasting add? | Compare print and radio | saudipedia-radio |
 | | 20 | What makes a language official? | Read the 1973 decision and the 2012 day | unesco-arabic-day; unesco-calligraphy |
 | 6 Pilgrimage in the air age. **What changed about reaching Makkah?** | 21 | How many came, and when? | Read a table of totals | saudipedia-hajj |
-| | 22 | How do most pilgrims arrive now? | Read 2025's air, land, sea shares | gastat |
+| | 22 | How did pilgrims from abroad arrive in 2025? | Read 2025's air, land, sea shares | gastat |
 | | 23 | What does a sudden drop tell us? | Explain 2020 and 2022 without guessing more | saudipedia-hajj |
 | | 24 | How does a building answer a crowd? | Read the terminal as evidence | akdn |
 | 7 Public memory. **Who decides what is remembered?** | 25 | What does a museum choose to show? | Compare two museums' own accounts | mia; iamm; museum-records |

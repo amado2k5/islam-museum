@@ -48,7 +48,7 @@ steps:
     blocks:
       - type: text
         text: |
-          According to the Aga Khan Development Network, a tented pilgrim terminal at Jeddah airport was completed in 1981. It received an Aga Khan Award for Architecture in the 1981 to 1983 cycle. This is the network's own account, so name the network when you use it.
+          According to the Aga Khan Development Network, a tented pilgrim terminal at Jeddah airport was completed in 1981. It received an Aga Khan Award for Architecture in the 1981 to 1983 cycle. Its page estimates the capacity at any one time as 50,000 arriving pilgrims for up to 18 hours, or 80,000 departing for up to 36 hours. This is the network's own account, so name the network when you use it.
       - type: gloss
         term: terminal
       - type: gloss
@@ -57,7 +57,7 @@ steps:
         term: infer
       - type: text
         text: |
-          Saudipedia, backed by the government of Saudi Arabia, gives 1,949,634 pilgrims for 1980. That is the year before the terminal was completed. It is tempting to say the terminal answered that crowd. We can *infer* that a building for pilgrims at an airport was meant for people arriving by air. The facts here do not give how many used it, how it was planned or why the jury chose it.
+          Saudipedia, backed by the government of Saudi Arabia, gives 1,949,634 pilgrims for 1980. That is the year before the terminal was completed. It is tempting to say the terminal answered that crowd. We can *infer* that a building for pilgrims at an airport was meant for people arriving by air. An estimated capacity is not a count of who used it, and the facts here do not show whether it reduced waiting.
 
           A building can still be good evidence. It is a physical result of a decision, with a date, which a later reader can set beside other records.
       - type: example
@@ -66,7 +66,7 @@ steps:
         moves:
           - { label: Recorded, text: "A tented pilgrim terminal at Jeddah airport, completed in 1981, with an award." }
           - { label: Inferred, text: "It was meant for pilgrims arriving by air." }
-          - { label: Not known here, text: "Its capacity, and whether it eased crowding." }
+          - { label: Not known here, text: "How many used it in any year, and whether it eased crowding." }
       - type: more
         title: Where this comes from
         source: "w:ih12-akdn-terminal"

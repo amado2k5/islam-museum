@@ -11,10 +11,10 @@ minutes: 20
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
-  - { id: median, term: median age, plain: "the age that splits a group in two, with half younger and half older" }
+  - { id: median, term: median age, plain: "the middle age of a group: at least half are that age or younger, and at least half that age or older" }
   - { id: young, term: young population, plain: "a population with a low median age compared with another" }
   - { id: assistant, term: AI assistant, plain: "a computer program that answers in sentences; it can be wrong and must be checked" }
-sources: ["w:ih12-pew-age"]
+sources: ["w:ih12-pew-change"]
 
 steps:
   - id: open
@@ -32,7 +32,7 @@ steps:
         prompt: What does a median age of 24 say?
         options:
           - id: half
-            text: Half of the group is younger than 24 and half is older.
+            text: At least half are 24 or younger, and at least half are 24 or older.
             correct: true
             feedback: "Yes. The median is the dividing point of the group."
           - id: most
@@ -40,7 +40,7 @@ steps:
             feedback: "The median divides a group. It does not say many people share that age."
           - id: max
             text: Nobody in the group is very much older than 24.
-            feedback: "Half are older, and some may be much older."
+            feedback: "Many are older than 24, and some may be much older."
         unsure: "Line five people up by age. Which one is the middle?"
         hint: "Ask what the word median picks out."
 
@@ -50,13 +50,13 @@ steps:
     blocks:
       - type: text
         text: |
-          Pew Research Center, in an article published in 2025 about the years 2010 to 2020, gives a median age of 24 for Muslims and 33 for people who are not Muslim.
+          Pew Research Center, in a report published in 2025, gives a median age in 2020 of 24.1 for Muslims and 30.6 for the world's people as a whole.
 
           So Muslims, taken together, were younger. Keep ages in mind when you read other figures about the two groups.
       - type: more
         title: The source
         text: "Pew Research Center, Islam was the world's fastest-growing religion from 2010 to 2020, June 2025. The school states the two median ages in its own words."
-        source: w:ih12-pew-age
+        source: w:ih12-pew-change
       - type: gloss
         term: median
       - type: gloss
@@ -88,8 +88,8 @@ steps:
           - { id: yes, label: Follows }
           - { id: no, label: Does not follow }
         items:
-          - { id: lower, text: "The median age for Muslims was lower than for others.", category: yes, feedback: "24 is lower than 33." }
-          - { id: half, text: "About half of Muslims were younger than 24.", category: yes, feedback: "That is what a median of 24 means." }
+          - { id: lower, text: "The median age for Muslims was lower than the world's.", category: yes, feedback: "24.1 is lower than 30.6." }
+          - { id: half, text: "At least half of Muslims were about 24 or younger.", category: yes, feedback: "That is what a median of 24 means." }
           - { id: all, text: "Every Muslim country has a median age of 24.", category: no, feedback: "One figure for a whole group says nothing about each country." }
           - { id: cause, text: "Faith is the reason why the two ages differ.", category: no, feedback: "The figures describe. They give no cause." }
           - { id: future, text: "Muslims will be the younger group for a hundred years.", category: no, feedback: "Nothing here looks that far ahead." }
@@ -101,7 +101,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Someone says, "A young population means a population of children." It does not. A median of 24 means half are older than 24, so many adults of every age are in the group. Compare the word *young* with what it is measured against before you use it.
+          Someone says, "A young population means a population of children." It does not. A median of 24 means at least half are 24 or older, so many adults of every age are in the group. Compare the word *young* with what it is measured against before you use it.
 
   - id: transfer
     title: Try somewhere new
@@ -136,12 +136,12 @@ steps:
         retry:
           prompt: "Another one. A made-up town has a median age of 50. Which statement is safe?"
           options:
-            - { id: older, text: "About half of its people are older than 50.", correct: true, feedback: "Yes. The median splits the town in two." }
+            - { id: older, text: "At least half of its people are 50 or older.", correct: true, feedback: "Yes. That is what a median of 50 tells you." }
             - { id: nobaby, text: "There are no young children living in it.", feedback: "Half of the town is younger than 50, and children could be among them." }
             - { id: most, text: "Most people there are exactly 50 years old.", feedback: "A median does not say that many share one age." }
 
 recall:
-  - { id: ih-g12.u4.l15.r1, q: "What median ages does Pew give for Muslims and for others?", a: "24 for Muslims and 33 for people who are not Muslim." }
+  - { id: ih-g12.u4.l15.r1, q: "What median ages does Pew give for Muslims and for the world, in 2020?", a: "24.1 for Muslims and 30.6 for the world's people as a whole." }
   - { id: ih-g12.u4.l15.r2, q: "What should you do with an AI assistant's explanation of a figure?", a: "Check it against the original source and say honestly how you used the assistant." }
 
 paper:

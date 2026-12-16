@@ -48,7 +48,7 @@ steps:
     blocks:
       - type: text
         text: |
-          According to Saudipedia, an encyclopaedia backed by the government of Saudi Arabia, the Islamic University of Madinah was founded on 5 September 1961. It admits Saudis, non-Saudis and Muslim scholarship students.
+          According to Saudipedia, an encyclopaedia backed by the government of Saudi Arabia, the Islamic University of Madinah was founded on 5 September 1961. It says the university is attended by Saudi and non-Saudi students and by Muslim scholarship students from around the world.
       - type: gloss
         term: founded
       - type: gloss
@@ -57,16 +57,16 @@ steps:
         term: scholarship
       - type: text
         text: |
-          Read the two sentences as two kinds of statement. The first is a *dated event*: something was set up on a given day. The second is a *present rule* on the page: whom the university admits. The page was read on 16 December 2026, so the rule is what it said then. It does not tell us the rule in 1961.
+          Read the two sentences as two kinds of statement. The first is a *dated event*: something was set up on a given day. The second is a *description* on the page of who attends. The page was read on 16 December 2026, so the rule is what it said then. It does not tell us the rule in 1961.
 
           Saudipedia has government backing, and the university is in that country. That does not make the statements wrong. It does tell you whose account you are reading.
       - type: example
         title: A worked example
         setup: "Take the draft sentence: \"The university has admitted students from every country since 1961.\""
         moves:
-          - { label: What the source gives, text: "A founding date in 1961, and a rule that admits non-Saudis." }
+          - { label: What the source gives, text: "A founding date in 1961, and a description naming non-Saudi students." }
           - { label: What was added, text: "Every country, and that the rule has run since the first day." }
-          - { label: A fair sentence, text: "According to Saudipedia, it was founded in 1961 and admits non-Saudis." }
+          - { label: A fair sentence, text: "According to Saudipedia, it was founded in 1961, and non-Saudis are among its students." }
       - type: more
         title: Where this comes from
         source: "w:ih12-saudipedia-university"
@@ -85,7 +85,7 @@ steps:
           - { id: open, label: The account leaves it open }
         items:
           - { id: date, text: The university was founded on 5 September 1961., category: stated, feedback: "This is the dated event on the page." }
-          - { id: non, text: It admits people who are not Saudis., category: stated, feedback: "Non-Saudis are named in the admission rule." }
+          - { id: non, text: Some of its students are not Saudis., category: stated, feedback: "Non-Saudis are named among its students." }
           - { id: count, text: Most of its students come from abroad., category: open, feedback: "Admitting a group gives no count of it." }
           - { id: ideas, text: Its graduates all agree with one another., category: open, feedback: "Nothing on admission or founding reports what anyone thinks." }
         hint: "For each sentence, ask which words of the account would have to say it."
@@ -141,4 +141,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Draw two columns, "Stated" and "Left open". Under them, place these: founded in 1961; admits non-Saudis; number of students; what graduates did. Then write one sentence for a talk that uses only the first column and names the publisher.
+    Draw two columns, "Stated" and "Left open". Under them, place these: founded in 1961; attended by non-Saudis; number of students; what graduates did. Then write one sentence for a talk that uses only the first column and names the publisher.
