@@ -1,0 +1,151 @@
+id: ih-g07.u5.l17
+unit: ih-g07.u5
+number: 17
+slug: dots-and-links-round-baghdad
+title: Dots and links
+question: What is a network?
+outcome:
+  id: ih-g07.u5.o1
+  can: draw places and links, and mark each link as stated by a record or inferred
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }
+terms:
+  - { id: network, term: network, plain: "a set of places or people joined to each other by links" }
+  - { id: link, term: link, plain: "one joining between two places or people, which you can give a reason for" }
+  - { id: infer, term: infer, plain: "to work something out from clues, when it has not been said outright" }
+sources: [ "w:museum-baghdad", "w:museum-abbasids" ]
+
+steps:
+  - id: open
+    title: Samira's dots
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Samira puts dots on a page for Baghdad, Kufa, Basra and Khurasan. Then she joins every dot to every other dot. "Look," she says, "a network!"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does Samira need before a line on her page tells a reader something true?
+        options:
+          - id: reason
+            text: A reason for that line, such as something a record says about the two places.
+            correct: true
+            feedback: "Yes. A line is a claim that two places were joined. A claim needs a reason."
+          - id: dots
+            text: Both dots on the same page, since places drawn together must be joined.
+            feedback: "Putting two dots on a page is Samira's choice. It says nothing about the places themselves."
+          - id: many
+            text: As many lines as possible, since a network is better when it looks full.
+            feedback: "A full page can still be a guessed page. Think about what each single line is saying."
+        unsure: "Point to one line. What would you answer if someone asked, \"How do you know?\""
+        hint: "Ask what one line is claiming about the two places."
+
+  - id: read
+    title: Links a record gives
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: network
+      - type: gloss
+        term: link
+      - type: text
+        text: Al-Mansur's Round City had four gates, named Khurasan (north-east), Basra (south-east), Syria (north-west) and Kufa (south-west); the sides of the last two follow the historian Le Strange. In 773 the markets were moved out to al-Karkh, south of the Round City.
+      - type: more
+        title: What the record of Baghdad says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-baghdad
+      - type: text
+        text: Before Baghdad was founded, the Abbasid movement was directed from Kufa and aimed at Khurasan. In 750 the Abbasids replaced the Umayyads.
+      - type: more
+        title: What the record of the Abbasids says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-abbasids
+      - type: gloss
+        term: infer
+      - type: example
+        title: A worked example
+        setup: "Draw one link from the Round City, and say how you know it."
+        moves:
+          - { label: Read, text: "A gate of the Round City is named Basra." }
+          - { label: Infer, text: "That gate probably faced the way to the town of Basra. The record gives the name, not a road." }
+          - { label: Draw, text: "A dashed line from the gate to Basra, labelled with the gate's name." }
+      - type: text
+        text: |
+          A network does not have to show distances or the shape of the land. It shows what is joined to what. That makes it useful, and also easy to misuse: a neat line looks certain even when it was guessed.
+
+          Before you draw, ask two questions about each link. *What joins these two?* and *How do I know?* A gate's name, markets that moved and a movement aimed at a region are three different kinds of link, so write the kind beside each line.
+
+  - id: try
+    title: Choose a line
+    minutes: 4
+    blocks:
+      - type: case
+        id: which-line
+        evidence: guided
+        prompt: "Samira may add one line. Pick a plan and see where it leads."
+        branches:
+          - id: karkh
+            label: "Round City to al-Karkh, labelled \"markets moved, 773\""
+            outcome: "This works as a solid line. The record itself states that the markets moved out to al-Karkh."
+          - id: syria
+            label: "Gate to Syria, dashed, labelled \"gate named Syria\""
+            outcome: "This works as a dashed line. The name is recorded; the way to Syria is your inference."
+          - id: silk
+            label: "Gate to Khurasan, labelled \"cloth carried this way\""
+            outcome: "Stop here. Nothing you have read says what was carried. Keep the place name and drop the cargo."
+
+  - id: repair
+    title: Two kinds of line
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          Use a *solid* line when a record states the link. Use a *dashed* line when you infer it. A reader can then see which is which. A link you cannot give any reason for is left out.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A school note says: "The door by the hall is called the Garden Door. The paint pots were moved from the art room to the store."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which line should be dashed, because the reader has to infer it?
+        options:
+          - id: door
+            text: From the Garden Door to the garden.
+            correct: true
+            feedback: "Yes. The note gives the door's name. That it leads to the garden is worked out from the name."
+          - id: pots
+            text: From the art room to the store.
+            feedback: "The note says outright that the pots were moved between these two, so this can be solid."
+          - id: both
+            text: Both lines, since a note is never certain.
+            feedback: "A note could be checked, but here we are asking what it states. One of these links is stated outright."
+        reason:
+          prompt: Why is that line different?
+          options:
+            - { id: name, text: "The note gives a name, but never says where the door leads.", correct: true, feedback: "Yes. The name is a clue, not a statement about the path." }
+            - { id: far, text: "A garden is usually further away than a store room is.", feedback: "Nothing gives any distance, and distance would not change what the note states." }
+            - { id: order, text: "The door is mentioned first, so it is the less certain one.", feedback: "The order of sentences does not decide this. Compare what each sentence says." }
+        unsure: "For each line, look for a sentence that says it outright."
+        hint: "Ask of each line: does a sentence say it, or did I work it out from a name?"
+        retry:
+          prompt: "Another one. A note says: \"Bus stop sign: Library. Books were sent from the library to Room 4.\" Which link is inferred?"
+          options:
+            - { id: stop, text: "From the bus stop to the library.", correct: true, feedback: "Yes. The sign gives a name; where the bus or path goes is worked out." }
+            - { id: books, text: "From the library to Room 4.", feedback: "The note states that books were sent between these two." }
+            - { id: none, text: "Neither link, as both are written down.", feedback: "Both notes are written, but one writes only a name, not a joining." }
+
+recall:
+  - { id: ih-g07.u5.l17.r1, q: "What is a network?", a: "A set of places or people joined by links." }
+  - { id: ih-g07.u5.l17.r2, q: "When is a line solid, and when is it dashed?", a: "Solid when a record states the link. Dashed when you infer it from a clue such as a name." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a small circle for the Round City with four gates: Khurasan top right, Syria top left, Kufa bottom left, Basra bottom right. Draw a dashed line out from each gate to its place name. Below the circle write "al-Karkh" and draw a solid line to it, labelled "markets moved, 773". Say why the lines differ. This is a sketch, not to scale.

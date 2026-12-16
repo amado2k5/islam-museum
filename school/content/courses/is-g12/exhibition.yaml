@@ -1,0 +1,72 @@
+id: is-g12.exhibition
+title: A proposal to serve
+minutes: 90
+intro: |
+  This is the last piece of the course, and it is yours. You choose a small, lawful and safe way of serving others, find out what is needed, and write a proposal of about 700 to 1,000 words with references. You face the strongest objection, give a three-minute talk and revise the proposal once.
+
+  Take more than one sitting; the 90 minutes are a minimum, and several hours is normal. The whole piece may be done as a made-up case: you do not need to contact anyone. The project involves no money collected from others, no visit to a stranger and no time alone with a child or a vulnerable adult. Nobody collects your work, and there is nothing to upload. It is worth asking a teacher or another adult you trust to read it.
+steps:
+  - title: Choose a need.
+    text: "Pick one source card, one place card and one case card, or bring a need you have seen. Write the question your proposal answers. If something you notice worries you about someone's safety, tell a trusted adult. About 10 minutes."
+  - title: Find out.
+    text: "Note what you saw, what you were told and what you only guess. Read your source again and write its reference. Say whom you would need to ask, and what permission you would need. About 20 minutes."
+  - title: Write the proposal.
+    text: "Use these headings: the need; the source and what it says; the plan, step by step; limits and safety; how you would know it helped. Aim for 700 to 1,000 words, with your references listed. About 30 minutes."
+  - title: Face the strongest objection.
+    text: "Write the best case a fair critic could make against your plan. Answer it, or change the plan and say why. About 10 minutes."
+  - title: Speak it.
+    text: "Give a three-minute talk to a trusted adult, or aloud on your own, naming your sources and one limit. About 5 minutes."
+  - title: Revise and record.
+    text: "Check against the list below. Change what needs changing, and write what you changed and why; if you keep a point the list questions, write your reason. Say if an AI assistant helped, how, and what you checked. About 15 minutes."
+cards:
+  sources:
+    - { id: src-help, label: "Help in what is good", ref: "q:5:2", prompt: "What does this verse ask believers to help one another in, and not to help in?" }
+    - { id: src-feed, label: "No reward asked", ref: "q:76:8-9", prompt: "What reason do these verses give for feeding others?" }
+    - { id: src-counsel, label: "Affairs by counsel", ref: "q:42:38", prompt: "How are the affairs of these people said to be handled?" }
+    - { id: src-charity, label: "Charity with little", ref: "h:bukhari-6022", prompt: "What can a person do who has nothing to give?" }
+    - { id: src-relief, label: "Relieving distress", ref: "h:muslim-2699", prompt: "Which acts toward others does this report name?" }
+    - { id: src-small, label: "A deed kept up", ref: "h:bukhari-6464", prompt: "What does this report say about small deeds that continue?" }
+  places:
+    - { id: place-library, label: "A library corner", prompt: "A corner where younger readers could be read to during open hours, with staff present. What would be needed?", caution: "Nothing happens without the permission of those responsible for the place." }
+    - { id: place-garden, label: "A shared garden bed", prompt: "A neglected bed beside a building. What would grow, and who would water it?", caution: "Land has an owner or a manager who must agree first." }
+    - { id: place-hall, label: "A community hall", prompt: "A hall where neighbours meet. What small task do its users say would help?", caution: "Ask before assuming. Do not collect money." }
+    - { id: place-study, label: "A study table", prompt: "A table where classmates revise together. How could it welcome someone who is new?", caution: "Meet only where adults know about it." }
+  cases:
+    - { id: case-reading, label: "The quiet reading hour", prompt: "A librarian says few families come on weekday afternoons and does not know why." }
+    - { id: case-litter, label: "The path to the school", prompt: "Litter collects along a path. Some neighbours say it is the council's job." }
+    - { id: case-newcomer, label: "The new classmate", prompt: "A classmate who arrived last month eats alone and has not asked for anything." }
+    - { id: case-notes, label: "Notes for someone absent", prompt: "A classmate has been away for two weeks and several people mean to help but have not arranged it." }
+    - { id: case-water, label: "The dripping tap", prompt: "A tap in a shared hall drips. Everyone assumes somebody has reported it." }
+example:
+  theme: "How can a new classmate be welcomed without being put on show?"
+  source: "Qur'an 42:38, Pickthall, 1930. Paraphrase: the verse praises people who answer their Lord, keep up worship, settle their affairs by counsel and give from what they were given."
+  place: "A study table. Note: it is only a place. Permission and safety come from the adults responsible for it."
+  case: "The new classmate. Seen: they eat alone. Guessed: they would like company. I have not asked."
+  link: "Counsel suggests asking before acting. The plan begins with a quiet question to the classmate, not a public welcome."
+models:
+  - level: clear
+    label: "Need: a new classmate eats alone. Source: Qur'an 42:38 (Pickthall, 1930) describes people whose affairs are settled by counsel. Plan: two of us ask, once, whether they would like to sit with us on Tuesdays. Limit: they may say no, and that is fine. Measure: after four weeks, ask whether to continue."
+    comment: "Clear. The need, source, plan, limit and measure are all there and nothing is overstated. To make it strong, separate what was seen from what was guessed and answer an objection."
+  - level: strong
+    label: "Seen: they eat alone on most days. Guessed: that they are lonely. Source: Qur'an 42:38 (Pickthall, 1930) describes affairs settled by counsel; applying it to a lunch table is my own step. Objection: inviting them may feel like pity, or they may want quiet. Reply: I would ask privately, with a teacher's knowledge, offer a study table rather than a rescue, stop if they prefer, and ask after four weeks whether to go on. Changed after review: I removed a group invitation, because it would put them on show."
+    comment: "Strong. It marks its own step, keeps guess apart from observation, states the objection fairly and shows a real revision."
+rubric:
+  - criterion: The need
+    look: "My proposal states what others need without any sign that they were asked."
+    clear: "My proposal says what I saw and what I was told."
+    strong: "My proposal keeps seen, told and guessed apart, and says whom to ask."
+  - criterion: Sources
+    look: "My sources have no reference, or my words and theirs are mixed."
+    clear: "Each source has a reference and is retold accurately."
+    strong: "I also show where the source stops and where my own step begins."
+  - criterion: Safety and dignity
+    look: "My plan could embarrass someone or has no limit."
+    clear: "My plan is small, lawful and safe, names a limit and says how I would know it helped."
+    strong: "My plan also says who must agree, when to stop, and what my measure cannot show."
+  - criterion: Revision
+    look: "I corrected spelling only, or changed nothing."
+    clear: "I changed something or gave my reason for keeping it, and said whether an AI assistant helped."
+    strong: "I answered the strongest objection, aloud as well as in writing, explained my decision and said what I checked myself."
+paper: "Fold two sheets into five headed parts: need, source, plan, limits and safety, how to tell it helped. Write your references on the last page. Read it aloud once, mark one change in another colour and note why."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }

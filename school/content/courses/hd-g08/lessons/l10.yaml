@@ -1,0 +1,155 @@
+id: hd-g08.u3.l10
+unit: hd-g08.u3
+number: 10
+slug: the-sixth-item
+title: The sixth item
+question: What is the sixth?
+outcome:
+  id: hd-g08.u3.o2
+  can: find the item added in the report of six and the question that leads to the list
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
+terms:
+  - { id: advice, term: sincere advice, plain: "honest help about what to do, given for the other person's good" }
+  - { id: lead, term: lead-in, plain: "the words that come just before a list and open it" }
+sources: ["h:muslim-2162-six", "h:muslim-2162-five"]
+
+steps:
+  - id: open
+    title: A new card arrives
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          The display team already has cards with five items. A new card says six, and it gives a reference in Sahih Muslim numbered 2162.02. One of the cards of five cites 2162.01. A pupil frowns: "How can number 2162 hold both?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A report says there are six. What will you look for so that you can say what is new?
+        options:
+          - id: match
+            text: Which items match the five, and which one has no partner.
+            correct: true
+            feedback: "Yes. Matching first is how you find what is added."
+          - id: last
+            text: Whichever item comes sixth, since it must be the new one.
+            feedback: "A new item can sit anywhere in a list. Its place alone does not tell you whether it is new."
+          - id: longest
+            text: Whichever item has the longest wording, since it adds the most.
+            feedback: "Long wording can describe an item that is already in the five. Match the items instead."
+        unsure: "If two lists are in different orders, can you trust the position?"
+        hint: "You saw in the reports of five that places can move."
+
+  - id: read
+    title: Read the report of six
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:muslim-2162-six"
+        teach_heading: A question, then a list
+        teach: |
+          A report in Sahih Muslim (number 2162.02), narrated by Abu Hurayrah, says that Prophet Muhammad said a Muslim has six rights over another. He was asked what they are. He named: greet them when you meet them, accept their invitation, give sincere advice when they ask for it, reply when they sneeze and praise Allah, visit them when ill, and follow their funeral.
+        applies: |
+          The report does not name the person who asked. We match items by what they are about, and that matching is the course's own reading.
+      - type: gloss
+        term: advice
+      - type: gloss
+        term: lead
+      - type: text
+        text: |
+          The *lead-in* matters. First comes the number, then the question "what are they?", then the six. Also look closely at items that seem familiar. The report of five speaks of *returning* a greeting. This one says to greet someone *when you meet them*. The sneeze item here adds that the person praises Allah.
+      - type: source
+        ref: "h:muslim-2162-five"
+        teach_heading: The five, to compare
+        teach: |
+          Another telling, 2162.01, names five. One number can hold more than one telling, and editions may number differently. It names: returning the greeting, replying to one who sneezes, accepting an invitation, visiting the sick and following the funeral.
+      - type: example
+        title: A worked example
+        setup: "Compare the greeting item in the two reports."
+        moves:
+          - { label: Report of five, text: "Returning the greeting." }
+          - { label: Report of six, text: "Greeting someone when you meet them." }
+          - { label: Careful wording, text: "Both are about greeting. One speaks of answering it, the other of offering it on meeting." }
+
+  - id: try
+    title: Find the added item
+    minutes: 4
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Sort each item from the report of six. Match by subject.
+        categories:
+          - { id: partner, label: "Has a partner in the five" }
+          - { id: new, label: "Has no partner in the five" }
+        items:
+          - { id: invite, text: "Accepting an invitation", category: partner, feedback: "The five name it too." }
+          - { id: advice, text: "Giving sincere advice when asked", category: new, feedback: "Nothing in the five is about advice. This is the added item." }
+          - { id: meet, text: "Greeting on meeting", category: partner, feedback: "Its partner is returning the greeting. The wording differs, so note that too." }
+          - { id: ill, text: "Visiting when ill", category: partner, feedback: "The five name visiting the sick." }
+          - { id: die, text: "Following the funeral", category: partner, feedback: "The five name it too." }
+          - { id: sneeze, text: "Replying to a sneezer who praises Allah", category: partner, feedback: "Its partner is replying to a sneeze. This report adds that the person praises Allah." }
+        after: "Sincere advice is the added item. The greeting and sneeze items are also worded differently."
+        hint: "For each item, look for a line about the same subject in the five."
+      - type: choice
+        id: leadin
+        evidence: guided
+        prompt: In the report of six, what comes just before the six items are named?
+        options:
+          - id: asked
+            text: A question asking what the six are.
+            correct: true
+            feedback: "Yes. The number comes first, then the question, then the answer."
+          - id: story
+            text: A story about a sick person who had no visitor.
+            feedback: "The report as described here tells no such story."
+          - id: compare
+            text: A remark that five had been said before.
+            feedback: "The report does not mention the five at all."
+        unsure: "Read the source once more, from the number to the first item."
+        hint: "Look between the number and the first item."
+      - type: safety
+        title: Advice has limits
+        text: |
+          If a friend asks your advice about being hurt, unsafe or frightened, do not try to solve it alone. Tell a trusted adult. If they do not help, tell another. If you or someone else is in immediate danger, contact emergency services when it is safe. You do not need proof, and you do not have to confront anyone.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A poster for a youth group says, citing Sahih Muslim 2162.02: "Give every Muslim your advice whenever you can."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: How does the poster differ from the report of six?
+        options:
+          - id: asked
+            text: The report speaks of advice when the other person asks for it.
+            correct: true
+            feedback: "Yes. The poster drops that condition and widens the item."
+          - id: nothing
+            text: It does not differ, since advice is in the report and the poster says advice.
+            feedback: "Sharing a topic is not enough. Look at when the report says the advice is given."
+          - id: five
+            text: The report has no advice item, so the whole poster is a mistake.
+            feedback: "The report of six does name sincere advice. The report of five under the same number does not."
+        unsure: "Compare the word \"whenever\" with what the report says about asking."
+        hint: "When does the report say advice is given?"
+        retry:
+          prompt: "Another one. A second poster says, citing the report of six: \"Reply to every sneeze.\" What does it leave out?"
+          options:
+            - { id: praise, text: "The report speaks of the one who sneezes and praises Allah.", correct: true, feedback: "Yes. The poster drops the praising." }
+            - { id: visit, text: "The report speaks only of sneezes that come with an illness.", feedback: "Visiting the ill is a separate item. The report does not join it to sneezing." }
+            - { id: order, text: "The report puts sneezing first, ahead of greeting.", feedback: "In this report greeting comes first. The missing words are about the sneezer." }
+
+recall:
+  - { id: hd-g08.u3.l10.r1, q: "Which item in the report of six has no partner in the report of five?", a: "Giving sincere advice when the other person asks for it." }
+  - { id: hd-g08.u3.l10.r2, q: "What leads into the list of six?", a: "The number six, and then a question asking what they are. The answer names them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the six items on six slips: greet on meeting, accept an invitation, give sincere advice when asked, reply to a sneezer who praises Allah, visit the ill, follow the funeral. Lay them beside the five: returning the greeting, replying to a sneeze, accepting an invitation, visiting the sick, following the funeral. Pair the slips that share a subject and circle the one left over.

@@ -1,0 +1,157 @@
+id: ih-g07.u8.l29
+unit: ih-g07.u8
+number: 29
+slug: one-date-two-cities
+title: One date, two cities
+question: Why compare at one date?
+outcome:
+  id: ih-g07.u8.o1
+  can: explain why two cities are compared at one date, and check whether a feature fits that date
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }
+terms:
+  - { id: compare, term: compare, plain: "to set two things side by side and say what is alike and what is different" }
+  - { id: feature, term: feature, plain: "one thing marked on a map, such as a river, a gate or a building" }
+  - { id: fixed, term: fixed date, plain: "one chosen year that both maps are drawn to show" }
+sources: ["w:museum-baghdad", "w:museum-cordoba-mosque", "w:museum-cordoba"]
+
+steps:
+  - id: open
+    title: Two drawings on a desk
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Nadia and Sam are comparing two cities, Baghdad and Córdoba. Nadia draws Baghdad as it was in 800 CE. Sam draws Córdoba and adds Madinat al-Zahra, a palace-city that later writers say was built in the 10th century, after the year 900.
+
+          Sam says, "Look, my city has a palace-city and yours does not."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Is Sam's comparison fair?
+        options:
+          - id: notyet
+            text: Not yet. His drawing shows a later time than hers, so the two do not match.
+            correct: true
+            feedback: "Yes. A feature from a later century tells us nothing about the two cities in 800."
+          - id: fair
+            text: Yes. Both drawings show real places in the two cities, so they can be compared.
+            feedback: "Being real is not enough. Ask whether the place was there in the year that Nadia chose."
+          - id: more
+            text: Yes. A map is better when it shows everything from every time that is known.
+            feedback: "A drawing that mixes centuries can show things that never stood together. Think about what year it is meant to show."
+        unsure: "Ask when each thing on the two drawings was there."
+        hint: "Ask which year each drawing shows."
+
+  - id: read
+    title: Fix the date first
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Cities change. Buildings are begun, finished, enlarged and added. So before you *compare* two cities, choose one *fixed date*. Here the date is 800 CE.
+
+          Then test every *feature*. The museum's record says work on Baghdad began in 762 and the Round City was finished by 766, so it can go on an 800 map. Harun al-Rashid rebuilt the mosque of the Round City in 807. That new building work is later than 800.
+
+          In Córdoba, the Great Mosque was begun about 787 (one account says 785), and Hisham I, who ruled from 788 to 796, completed it. So it can go on an 800 map. Later rulers enlarged it. The drawing for 800 does not show those later parts.
+      - type: gloss
+        term: compare
+      - type: gloss
+        term: feature
+      - type: gloss
+        term: fixed
+      - type: figure
+        asset: ih-g07-u8-date-line
+      - type: example
+        title: A worked example
+        setup: "Should Nadia draw al-Rusafa, on the east bank of the Tigris, on her map for 800?"
+        moves:
+          - { label: Find the date, text: "The record says the quarter of al-Rusafa grew from 768 to 773." }
+          - { label: Set it beside 800, text: "Those years come before 800." }
+          - { label: Decide, text: "Yes, it can go on the map. A short note says where the date comes from." }
+      - type: more
+        title: Where the Baghdad dates come from
+        text: "The museum's record of Baghdad gives the founding by al-Mansur, the Round City, al-Rusafa and the later rebuilding of the mosque."
+        source: "w:museum-baghdad"
+      - type: more
+        title: Where the Córdoba dates come from
+        text: "The museum's record of the Great Mosque of Córdoba gives when it was begun and completed, and says later rulers enlarged it."
+        source: "w:museum-cordoba-mosque"
+      - type: more
+        title: The palace-city in Sam's drawing
+        text: "The museum's record of Córdoba says that later writers describe Madinat al-Zahra, built in the 10th century."
+        source: "w:museum-cordoba"
+
+  - id: try
+    title: Test each feature
+    minutes: 4
+    blocks:
+      - type: sort
+        id: date-sort
+        evidence: guided
+        prompt: Use the date written in each line. Which can go on a map of the year 800?
+        categories:
+          - { id: on, label: Already there by 800 }
+          - { id: later, label: Comes after 800 }
+        items:
+          - { id: round, text: "The Round City of Baghdad, finished by 766.", category: on, feedback: "766 is before 800." }
+          - { id: karkh, text: "Markets at al-Karkh, moved there in 773.", category: on, feedback: "773 is before 800." }
+          - { id: cmosque, text: "Córdoba's Great Mosque, completed by 796.", category: on, feedback: "796 is before 800." }
+          - { id: rebuild, text: "The rebuilding of the Round City mosque in 807.", category: later, feedback: "807 is after 800. An older mosque stood there, but this new work does not belong on the map." }
+          - { id: zahra, text: "Madinat al-Zahra, built in the 10th century.", category: later, feedback: "The 10th century begins after the year 900." }
+          - { id: samarra, text: "Caliphs living at Samarra, from 836.", category: later, feedback: "836 is after 800." }
+        hint: "Set each year beside 800. Which is the smaller number?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A tempting idea is, "Both are maps of old cities, so I can set them side by side." Old is not one date. A map of 770 and a map of 950 can differ because the years differ, not only because the places differ.
+
+          Fix the date first. If you cannot find when a feature was there, do not guess. Write it in a note marked "date not known from this record".
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In a made-up story, Mei has a drawing of a harbour town in its year 1 and a drawing of a hill town in its year 30. She wants to say the hill town had more wells. What should she do first?"
+        options:
+          - id: same
+            text: Find what each town had in one chosen year, and count the wells for that year.
+            correct: true
+            feedback: "Yes. Then, if both lists also cover the same kind of thing and count it in the same way, a difference in the count can be a difference between the towns at that time."
+          - id: newer
+            text: Count the wells on both drawings, and trust the newer drawing more than the older.
+            feedback: "Newer does not make the years match. Twenty-nine years lie between the two drawings."
+          - id: tidy
+            text: Redraw both towns in the same size and style, and then count the wells again.
+            feedback: "A matching style is tidy, but it does not change which year each drawing shows."
+        reason:
+          prompt: Why is that the right first step?
+          options:
+            - { id: change, text: "A town can gain or lose wells over the years, so the year has to match.", correct: true, feedback: "Yes. Otherwise time and place are mixed together." }
+            - { id: hill, text: "Hill towns and harbour towns are too unlike to be compared in any year.", feedback: "Unlike places can be compared. The comparison needs one date, not two places that look the same." }
+            - { id: count, text: "Counting wells is only fair when both towns are about the same size.", feedback: "You can count wells in towns of any size. The trouble here is the two years." }
+        unsure: "Could the harbour town have dug new wells between year 1 and year 30?"
+        hint: "Ask what else is different between the drawings besides the town."
+        retry:
+          prompt: "Another one. Ravi has a list of a made-up market's stalls in spring and a list of another market's stalls in winter. He says the first market is busier. What should he do first?"
+          options:
+            - { id: season, text: "Get a list of both markets for the same time, then compare the stalls.", correct: true, feedback: "Yes. Fix the time first, then compare the places." }
+            - { id: long, text: "Compare the longer list first, since it was probably made with more care.", feedback: "A longer list may only reflect the season. Nothing shows how it was made." }
+            - { id: names, text: "Match the names of the stalls, and ignore the season when each was listed.", feedback: "The season is the thing that does not match. It cannot be ignored." }
+
+recall:
+  - { id: ih-g07.u8.l29.r1, q: "Why do you fix one date before comparing two cities?", a: "Cities change. With one date, a difference you find is between the two places at that time, not between two times." }
+  - { id: ih-g07.u8.l29.r2, q: "Why does the rebuilding of the Round City mosque in 807 not go on an 800 map?", a: "807 is after 800. The map for 800 does not show later building work." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line across a page and mark 800 in the middle. Place these on it: 766, the Round City finished; 796, the latest year for completing Córdoba's Great Mosque; 807, the Round City mosque rebuilt; 836, caliphs at Samarra. Circle what can go on a map of 800.

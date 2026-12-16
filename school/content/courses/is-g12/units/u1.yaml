@@ -1,0 +1,241 @@
+id: is-g12.u1
+number: 1
+slug: unit-1
+title: Studying a question
+question: How do you find out, honestly?
+intro: |
+  A question about a fast, a note nobody can trace, a saying with no address, a plan that broke. In this unit you sort questions by who can answer them, take notes that keep other people's words apart from yours, write references a reader can follow, and plan four weeks of study on your own.
+lessons: [is-g12.u1.l1, is-g12.u1.l2, is-g12.u1.l3, is-g12.u1.l4]
+likely_error: "Copying words into notes without marking them, so that later they look like your own."
+repair: "Mark every copied phrase with quotation marks and note its place at the moment you copy it."
+summary_points:
+  - "Ask what kind of question it is: fact, source, ruling or personal choice. Take each to where it can be answered."
+  - "Keep quotation, paraphrase and comment apart, and give every note a place reference."
+  - "A reference lets a reader find what you used, and names the edition or website you actually read."
+  - "Plan in small sessions with review days, and decide before you need it how you will restart."
+key_visual: is-g12-u1-three-columns
+handout:
+  title: A research page
+  task: |
+    Take a made-up question. Write its kind at the top. Rule three columns headed Quotation, Paraphrase and Comment, with a place for each row. Below, draft references for two sources you would look for. At the foot, mark four weeks, with one review session each week and your restart rule.
+  needs: Paper and a pen.
+investigation:
+  id: is-g12.u1.inv
+  title: A research log for the garden club
+  minutes: 30
+  brief: "A made-up school garden club asks, \"What food may we give to birds?\" You will not answer it. You will build the research log that someone would need in order to answer it honestly, with a four-week plan."
+  steps:
+    - id: question
+      title: Shape the question
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            The club leader says, "We have a tin of leftovers from lunch. Can we put it out for the birds? Our neighbour says it is fine. Somebody has to decide whether we do it."
+        - type: sort
+          id: club-kinds
+          evidence: guided
+          prompt: Sort the parts of the club's problem by the kind of question.
+          categories:
+            - { id: fact, label: Fact }
+            - { id: source, label: Source }
+            - { id: choice, label: A decision to make }
+          items:
+            - { id: safe, text: "Which foods are safe for the birds that visit?", category: fact, feedback: "It is about what is so, and needs someone who knows birds or a reliable guide." }
+            - { id: says, text: "What does the school's garden notice say about leaving food out?", category: source, feedback: "It asks what a particular text says." }
+            - { id: week, text: "Will the club feed birds this term at all?", category: choice, feedback: "That is for the club and whoever is responsible for it to decide, once the facts are known." }
+          hint: "Ask what would settle each one."
+    - id: notes
+      title: Three sources, three columns
+      minutes: 13
+      blocks:
+        - type: story
+          text: |
+            A made-up leaflet, "Visitors to the school garden", says on page 2: "Our club puts out only a little food at a time and clears away what is left."
+        - type: choice
+          id: club-note
+          evidence: guided
+          prompt: Which note keeps to the leaflet?
+          options:
+            - { id: para, text: "Its club says it offers small amounts and tidies up leftovers (p. 2).", correct: true, feedback: "Yes. It is about that club, it says what the leaflet says, and the page is noted." }
+            - { id: rule, text: "Bird food must be given in small amounts and cleared away (p. 2).", feedback: "The leaflet describes what one club does. It states no rule." }
+            - { id: copy, text: "Our club puts out only a little food at a time and clears up (p. 2).", feedback: "These are nearly the leaflet's words, with no marks, and \"our club\" would now read as yours." }
+          unsure: "Whose club is it, and is it a description or a rule?"
+          hint: "Check who is speaking and what kind of statement it is."
+        - type: teachback
+          id: three-sources
+          prompt: "Name three sources you would look for and how you would reference each. Then draw your three columns and write one quotation, one paraphrase and one comment from the leaflet."
+          model: |
+            Sources: a published bird guide (author, title, publisher or edition, year, page); a wildlife group's web page (publisher, title, address, date read); the school's garden notice (who issued it, title, date). Columns: the leaflet's sentence in quotation marks with page 2; "That club offers little and clears up" with page 2; "Is this advice or just their habit?" with page 2.
+          criteria:
+            - "Each source has the parts its reference needs."
+            - "Copied words are inside quotation marks."
+            - "Every row has a place reference."
+    - id: plan
+      title: Four weeks
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "For a different made-up question, about a reading corner, a student plans four weeks."
+          moves:
+            - { label: Weeks one and two, text: "Find sources and take notes, with one review session each week." }
+            - { label: Week three, text: "Check claims against the sources and fill the gaps." }
+            - { label: Week four, text: "Write up, check references. Restart rule: review first, then drop the weakest source." }
+        - type: teachback
+          id: club-plan
+          prompt: "Write a four-week plan for the garden question, with review sessions and a restart rule."
+          model: |
+            Week one: shape the question and find three sources. Week two: notes in three columns, then recall. Week three: check claims and ask the teacher what the school allows. Week four: write a half page with references. After a missed week: recall first, then keep the two strongest sources.
+          criteria:
+            - "Each week has a named task."
+            - "At least one session each week or fortnight is review."
+            - "There is a restart rule."
+  product: "A research log: the question split into kinds, three sources to look for, notes in three columns and a four-week plan."
+  self_check:
+    - "My question is split into facts, source questions and decisions."
+    - "Every copied phrase has quotation marks and a place."
+    - "Each source has a reference I could complete."
+    - "My plan has review and a way to restart."
+  paper: "On one sheet write the question. Make three boxes for the three sources, a three-column table for notes, and four rows for the weeks."
+checks:
+  a:
+    id: is-g12.u1.ca
+    title: Check A
+    items:
+      - id: is-g12.u1.ca.1
+        goal: is-g12.u1.o3
+        kind: recall
+        rationale: "Recall of the parts of a web page reference, from lesson 3."
+        type: choice
+        keep_order: true
+        prompt: "Which set of details makes a complete web page reference in the course's style?"
+        options:
+          - { id: full, text: "Publisher, title, address and date read.", correct: true, feedback: "Yes. These let a reader find the page and know when you saw it." }
+          - { id: nodate, text: "Publisher, title, address and number of pages.", feedback: "A page count does not say when you read it, and web pages can change." }
+          - { id: search, text: "Search words, title, and the position in the results.", feedback: "Search results change and do not identify the page." }
+        unsure: "What would a reader need to reach the same page, and to know which version you saw?"
+        hint: "Think about finding it again, and about pages that change."
+      - id: is-g12.u1.ca.2
+        goal: is-g12.u1.o2
+        kind: meaning
+        rationale: "Meaning of paraphrase, from lesson 2."
+        type: choice
+        keep_order: true
+        prompt: "What makes something a paraphrase, not a comment?"
+        options:
+          - { id: shorter, text: "It is shorter than the sentence it came from.", feedback: "Length does not decide. A paraphrase can be as long as the original." }
+          - { id: same, text: "It gives the source's meaning in new words.", correct: true, feedback: "Yes. Your own view or doubt goes in the comment column." }
+          - { id: agree, text: "It says which part of the source you agree with.", feedback: "That is your judgement, so it is comment." }
+        unsure: "Whose meaning does the note carry?"
+        hint: "Ask whose thought the line reports."
+      - id: is-g12.u1.ca.3
+        goal: is-g12.u1.o1
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says, from lesson 1."
+        type: choice
+        keep_order: true
+        prompt: "Which statement keeps to this verse?"
+        options:
+          - { id: ask, text: "Do not repeat anything until a second person has told you the same thing.", feedback: "A second voice is not named in the verse, and two people can repeat the same mistake." }
+          - { id: eyes, text: "Trust only what you have seen with your own eyes, and nothing that you have only heard.", feedback: "Hearing is named along with sight. Neither is ranked." }
+          - { id: know, text: "Do not follow what you do not know; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives the instruction and what will be asked about." }
+        unsure: "Read the verse again. What is forbidden, and what is asked about?"
+        hint: "Check each statement for anything the verse does not contain."
+      - id: is-g12.u1.ca.4
+        goal: is-g12.u1.o4
+        kind: apply
+        rationale: "Restart after a missed week, from lesson 4."
+        type: choice
+        keep_order: true
+        prompt: "Kofi missed week three of four. His plan had one review a week. What is the best restart?"
+        options:
+          - { id: all, text: "Do both weeks' tasks in week four and leave out the review.", feedback: "Cramming usually costs the review, and more than fits gets rushed." }
+          - { id: keep, text: "Recall first, cut the least needed task, keep review.", correct: true, feedback: "Yes. It shows what he still holds and fits the time left." }
+          - { id: stop, text: "Leave the plan, since a missed week means it has failed.", feedback: "A missed week is information. The plan can be changed." }
+        unsure: "What is still possible in one week, and what matters most?"
+        hint: "Think about what to protect and what to cut."
+      - id: is-g12.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: unmarked copying."
+        type: choice
+        keep_order: true
+        prompt: "While reading, Hana copies a striking sentence into her notes, meaning to sort it later. What should she do?"
+        options:
+          - { id: now, text: "Add quotation marks and the page now, before reading on.", correct: true, feedback: "Yes. Later she may not remember whose words they were." }
+          - { id: later, text: "Keep reading and add the marks when she writes the essay.", feedback: "By then the line may look like her own." }
+          - { id: swap, text: "Change two or three words now, so no marks are needed.", feedback: "It is still the author's sentence and idea. Changed words do not make it hers." }
+        unsure: "What will she know about this line in three weeks?"
+        hint: "Think about her memory when she returns to the note."
+  b:
+    id: is-g12.u1.cb
+    title: Check B
+    items:
+      - id: is-g12.u1.cb.1
+        goal: is-g12.u1.o1
+        kind: recall
+        rationale: "Recall of the four kinds of question, from lesson 1."
+        type: choice
+        prompt: "Which of these is one of the four kinds of question in this unit?"
+        options:
+          - { id: ruling, text: "A question of ruling", correct: true, feedback: "Yes: fact, source, ruling and personal choice." }
+          - { id: long, text: "A question of length", feedback: "How long a question is does not decide who can answer it." }
+          - { id: popular, text: "A question of majority", feedback: "Counting opinions was not one of the kinds." }
+        unsure: "Think of the four ways a question gets settled."
+        hint: "Ask which of these says who could settle it."
+      - id: is-g12.u1.cb.2
+        goal: is-g12.u1.o4
+        kind: meaning
+        rationale: "Meaning of a restart rule, from lesson 4."
+        type: choice
+        prompt: "What is a restart rule?"
+        options:
+          - { id: ahead, text: "A choice made ahead about what to do after a miss.", correct: true, feedback: "Yes. You decide it calmly, before you need it." }
+          - { id: punish, text: "A penalty that you set yourself for every session skipped.", feedback: "A penalty does not tell you how to return." }
+          - { id: begin, text: "A promise to begin the plan again from its first day.", feedback: "Beginning again is rarely needed and costs time." }
+        unsure: "When is it decided, and what is it for?"
+        hint: "Ask when you would write it and why."
+      - id: is-g12.u1.cb.3
+        goal: is-g12.u1.o2
+        kind: source
+        show: "q:39:17-18"
+        rationale: "Reading 39:17-18 for what it says, from lesson 2."
+        type: choice
+        prompt: "Which note is a faithful paraphrase of what the second verse says about these people?"
+        options:
+          - { id: best, text: "They hear advice and follow the best of it.", correct: true, feedback: "Yes. Both the hearing and the choosing of the best are kept." }
+          - { id: every, text: "They follow every piece of advice they hear.", feedback: "The verse speaks of following the best of it, not all of it." }
+          - { id: none, text: "They distrust advice until they have proof.", feedback: "The verse says nothing about distrust or proof." }
+        unsure: "Which words say what they do with advice?"
+        hint: "Look closely at what is followed."
+      - id: is-g12.u1.cb.4
+        goal: is-g12.u1.o3
+        kind: apply
+        rationale: "Referencing a report seen second-hand, from lesson 3."
+        type: choice
+        prompt: "Ivan read a report's collection and number in a made-up study booklet and did not open the collection. What should he write?"
+        options:
+          - { id: in, text: "The report's details, \"quoted in\" the booklet, with its own details.", correct: true, feedback: "Yes. A reader sees exactly what he read." }
+          - { id: coll, text: "The collection and number only, as if he had read the report there.", feedback: "That claims a check he did not make." }
+          - { id: book, text: "The booklet's own details only, leaving out the report's collection and number.", feedback: "The reader also needs to know which report is meant." }
+        unsure: "What did he actually have in front of him?"
+        hint: "Ask what each choice says he has seen."
+      - id: is-g12.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, in a new setting."
+        type: sort
+        prompt: "Mina's notes on a made-up museum label saying \"This jar was probably used for oil.\" Sort them."
+        categories:
+          - { id: safe, label: Safe to use as noted }
+          - { id: fix, label: Needs fixing first }
+        items:
+          - { id: q, text: "\"This jar was probably used for oil.\" (label, case 4)", category: safe, feedback: "Marked as copied, with its place." }
+          - { id: bare, text: "This jar was probably used for oil.", category: fix, feedback: "Copied words with no marks and no place." }
+          - { id: firm, text: "The jar held oil (label, case 4).", category: fix, feedback: "\"Probably\" has been lost." }
+          - { id: mine, text: "My question: how do they know? (case 4)", category: safe, feedback: "Clearly her own comment." }
+        hint: "Check marks, place and the strength of each line."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }

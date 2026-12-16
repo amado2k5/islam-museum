@@ -1,0 +1,245 @@
+id: is-g12.u4
+number: 4
+slug: unit-4
+title: Living among neighbours of other faiths
+question: "How do you keep your belief and be a good neighbour?"
+intro: |
+  A noisy flat, a street gathering, a reply typed at midnight and a summary that says the opposite of what was said. In this unit you find what neighbours can expect, read what the Qur'an says about peaceful people of other faiths, explain your belief without pressure and report other views fairly.
+lessons: [is-g12.u4.l13, is-g12.u4.l14, is-g12.u4.l15, is-g12.u4.l16]
+likely_error: "Thinking that kindness to someone means agreeing with them."
+repair: "Be clear about what you believe and generous in how you act. The two do not compete."
+summary_points:
+  - "The reports in Sahih al-Bukhari 6014 and 6016 treat a neighbour's good treatment and safety from harm as serious matters."
+  - "Qur'an 60:8 does not forbid kindness and justice to those who did not fight believers over religion or drive them out."
+  - "Qur'an 16:125 asks for wisdom and fair exhortation, and 2:256 says there is no compulsion in religion."
+  - "A fair report of a view keeps its claim and reason so that its holder would accept it."
+key_visual: is-g12-u4-belief-conduct
+handout:
+  title: A neighbourly plan
+  task: |
+    Invent three flats on one stair. Write one thing each neighbour would notice as good treatment, one thing you would ask rather than guess, and one difference of belief stated in words its holder would accept.
+  needs: Paper and a pen.
+investigation:
+  id: is-g12.u4.inv
+  title: The shared stairwell
+  minutes: 30
+  brief: "Three flats share one stair. There is a festival, a noise complaint and a parcel left at the wrong door. Plan what a neighbourly resident would do, keeping belief clear and conduct generous."
+  steps:
+    - id: case
+      title: Read the case
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Yusra, 18, is in flat 3. Mr Okafor in flat 1 works nights and sleeps in the day. The Dela family in flat 2 are preparing a festival of their own faith, with friends coming on Saturday afternoon. Mr Okafor says he cannot sleep. A parcel for him was left at Yusra's door. The Delas ask her to come and eat with them.
+        - type: sort
+          id: stair-sort
+          evidence: guided
+          prompt: "What does Yusra know, and what would she have to ask?"
+          categories:
+            - { id: know, label: The case tells her }
+            - { id: ask, label: She must ask }
+          items:
+            - { id: nights, text: Mr Okafor works nights., category: know, feedback: "The case says so." }
+            - { id: time, text: What time on Saturday the friends will arrive., category: ask, feedback: "Only the afternoon is given." }
+            - { id: ritual, text: Whether the invitation includes a religious rite., category: ask, feedback: "Eating together may or may not include a rite, and she cannot guess." }
+            - { id: parcel, text: The parcel is for Mr Okafor., category: know, feedback: "The case says it was left at her door for him." }
+          hint: "Check each item against the story."
+    - id: sources
+      title: Use the sources
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "q:60:8"
+          teach: |
+            This verse says that Allah does not forbid believers to show kindness and deal justly with those who did not fight them over religion or drive them from their homes, and that Allah loves those who deal justly.
+          applies: |
+            Nothing in the case shows the Delas doing either. The verse does not settle whether Yusra should take part in a rite; that is a question for someone qualified.
+        - type: choice
+          id: invite
+          evidence: guided
+          prompt: "Which reply to the Delas is clear and generous?"
+          options:
+            - { id: clear, text: "\"I would like to share the meal. I will not join a religious rite, and I hope that is all right.\"", correct: true, feedback: "Yes. It accepts what she can and says honestly what she will not do." }
+            - { id: hide, text: "\"Of course, I will join in everything you do, whatever it may be.\"", feedback: "This agrees before knowing and hides a difference she holds." }
+            - { id: cold, text: "\"Thank you, but I cannot visit or eat with people whose faith is not the same as mine, so please do not ask.\"", feedback: "60:8 does not forbid kindness to peaceful neighbours." }
+          unsure: "Which reply is both honest and warm?"
+          hint: "Look for honesty about belief alongside a friendly answer."
+    - id: plan
+      title: Write the plan
+      minutes: 14
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A different resident, Ben, has a late band practice."
+          moves:
+            - { label: Notice, text: "A neighbour's child goes to bed early." }
+            - { label: Ask, text: "When would quiet help most?" }
+            - { label: Agree, text: "Practice ends at an agreed time." }
+        - type: teachback
+          id: plan-report
+          prompt: "Write Yusra's plan in four parts: the parcel, the sleep, the invitation and one sentence that states the Delas' wish for Saturday in a way they would accept."
+          model: |
+            Parcel: keep it unopened and tell Mr Okafor, at a time that does not wake him. Sleep: ask the Delas about their times and ask Mr Okafor when he needs quiet, then suggest a time and place for the noisiest part. Invitation: thank them, ask what the gathering involves before deciding, and ask someone qualified if it includes anything religious. Scholars differ on some forms of sharing in another religion's festival, and the course gives no verdict. Their wish: "The Delas want to celebrate with friends on Saturday afternoon."
+          criteria:
+            - "Each problem has a small step she can take."
+            - "It asks before guessing and keeps belief clear."
+            - "It states the other household's wish fairly."
+        - type: choice
+          id: check-plan
+          evidence: independent
+          prompt: "A friend says, \"If you eat with them, you are saying their faith is true.\" What is the best answer?"
+          options:
+            - { id: sep, text: "Sharing a meal is kindness; it does not state that I hold their belief.", correct: true, feedback: "Yes. Kindness and agreement are different things." }
+            - { id: yes, text: "That is right, so from now on I had better turn down every one of their invitations.", feedback: "Kindness to a neighbour is not a statement of agreement." }
+            - { id: same, text: "It does not matter, since all of us believe much the same thing.", feedback: "That hides real differences and the case does not show it." }
+          unsure: "What would a meal show, and what would it not show?"
+          hint: "Ask what eating together says about belief."
+          retry:
+            prompt: "Another one. Someone says, \"If you disagree with them, you cannot be a good neighbour.\" What fits?"
+            options:
+              - { id: both, text: "I can disagree openly and still keep the parcel safe and be fair.", correct: true, feedback: "Yes. Belief and good conduct do not compete." }
+              - { id: hide, text: "Then I must pretend that I agree with them, so that we can stay on good terms.", feedback: "Pretending is not honest, and fairness does not require it." }
+              - { id: away, text: "Then it is best to keep away from them for good.", feedback: "Keeping away is not what 60:8 asks." }
+  product: "A four-part neighbourly plan for flat 3."
+  self_check:
+    - "I asked rather than guessed about times and rites."
+    - "I kept Yusra's belief clear and her conduct kind."
+    - "Each neighbour would accept how I described their wish or need."
+  paper: "Draw the stair with three doors. Write one note on each door and one sentence for the invitation."
+checks:
+  a:
+    id: is-g12.u4.ca
+    title: Check A
+    items:
+      - id: is-g12.u4.ca.1
+        goal: is-g12.u4.o1
+        kind: recall
+        rationale: "Recall of the report on safety from harm, from lesson 13."
+        type: choice
+        prompt: "The report in Sahih al-Bukhari (number 6016) says three times that a person does not believe. Who is it about?"
+        options:
+          - { id: harm, text: "One whose neighbour is not safe from their harm.", correct: true, feedback: "Yes. It names safety from harm." }
+          - { id: gift, text: "One who does not give their neighbour any gifts.", feedback: "Gifts are not named." }
+          - { id: visit, text: "One who does not visit their neighbour every day.", feedback: "Visits are not named." }
+        unsure: "Think about what a neighbour needs to be safe from."
+        hint: "Ask which example concerns safety."
+      - id: is-g12.u4.ca.2
+        goal: is-g12.u4.o3
+        kind: meaning
+        rationale: "Meaning of compulsion, from lesson 15."
+        type: choice
+        prompt: "What does compulsion mean?"
+        options:
+          - { id: force, text: "Forcing someone against their will.", correct: true, feedback: "Yes. Qur'an 2:256 says there is none in religion." }
+          - { id: argue, text: "Giving reasons for a view in a calm way.", feedback: "Reasoning leaves the listener free." }
+          - { id: agree, text: "Agreeing with what someone else believes.", feedback: "Agreeing is not being forced." }
+        unsure: "Think of a friendship used to push a choice."
+        hint: "Ask whether the listener is left free."
+      - id: is-g12.u4.ca.3
+        goal: is-g12.u4.o2
+        kind: source
+        show: "q:60:8"
+        rationale: "Reading 60:8 with its condition, from lesson 14."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: cond, text: "Kindness and justice are not forbidden toward those who did not fight over religion or expel.", correct: true, feedback: "Yes. It keeps the condition." }
+          - { id: all, text: "Kindness and justice are owed to every person in every situation, whatever they may have done to you.", feedback: "The verse speaks of a described group. That does not allow anyone to be treated unjustly: Qur'an 5:8 tells believers to be just even towards a people they hate." }
+          - { id: same, text: "Faiths do not differ in any way that matters to how neighbours live.", feedback: "The verse says nothing of that kind." }
+        unsure: "Who does the verse describe?"
+        hint: "Find the condition in the verse."
+      - id: is-g12.u4.ca.4
+        goal: is-g12.u4.o4
+        kind: apply
+        rationale: "Fair report of another view, from lesson 16."
+        type: choice
+        prompt: "Dev says, \"I think charity should be given quietly so that nobody is embarrassed.\" Which summary would he accept?"
+        options:
+          - { id: quiet, text: "Dev thinks giving should be quiet, to spare people embarrassment.", correct: true, feedback: "Yes. It keeps his claim and reason." }
+          - { id: hide, text: "Dev thinks givers should hide, since giving in public is always wrong.", feedback: "He did not say always wrong." }
+          - { id: shy, text: "Dev is shy about giving, so he would rather nobody saw him at it.", feedback: "This swaps his reason for a guessed one." }
+        unsure: "What reason did Dev give?"
+        hint: "Check both the claim and the reason."
+      - id: is-g12.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: kindness taken as agreement."
+        type: choice
+        prompt: "Ola helps an elderly neighbour of another faith carry shopping. Her cousin says, \"So you accept what they believe.\" What is fair?"
+        options:
+          - { id: act, text: "Helping is kindness; it says nothing about agreeing with their belief.", correct: true, feedback: "Yes. Conduct and belief are different questions." }
+          - { id: stop, text: "The cousin is right, so she should stop helping in order to stay clear.", feedback: "Kindness to a peaceful neighbour is not forbidden by 60:8." }
+          - { id: hide, text: "She should help only when nobody can see, so as not to be misread.", feedback: "Hiding does not answer the claim and treats help as something shameful." }
+        unsure: "What does carrying bags state?"
+        hint: "Ask what a helpful act says about belief."
+  b:
+    id: is-g12.u4.cb
+    title: Check B
+    items:
+      - id: is-g12.u4.cb.1
+        goal: is-g12.u4.o3
+        kind: recall
+        rationale: "Recall of 16:125, from lesson 15."
+        type: choice
+        prompt: "According to Qur'an 16:125, how should one call to the way of the Lord?"
+        options:
+          - { id: wise, text: "With wisdom and fair exhortation.", correct: true, feedback: "Yes. And reason with people in the better way." }
+          - { id: force, text: "With firm pressure until they agree.", feedback: "The verse asks for wisdom, not pressure." }
+          - { id: silent, text: "By saying nothing about one's faith.", feedback: "The verse tells the reader to call." }
+        unsure: "The verse names two ways of calling."
+        hint: "Ask which manner matches courtesy and clarity."
+      - id: is-g12.u4.cb.2
+        goal: is-g12.u4.o4
+        kind: meaning
+        rationale: "Meaning of the strongest version of a view, from lesson 16."
+        type: choice
+        prompt: "What is the strongest version of a view?"
+        options:
+          - { id: best, text: "Its best and fairest form, as a thoughtful holder would put it.", correct: true, feedback: "Yes. Then your answer meets the real view." }
+          - { id: loud, text: "The form that its holder says with the most force.", feedback: "Volume does not make a view stronger." }
+          - { id: easy, text: "The form that is easiest to answer clearly and fully in just a few lines.", feedback: "That would be a weak version." }
+        unsure: "Think about who should recognise it."
+        hint: "Ask who would say \"yes, that is what I hold\"."
+      - id: is-g12.u4.cb.3
+        goal: is-g12.u4.o1
+        kind: source
+        show: "h:bukhari-6014"
+        rationale: "Reading the report about Jibril for what it says, from lesson 13."
+        type: choice
+        prompt: "Which statement keeps to what this report says?"
+        options:
+          - { id: urged, text: "Good treatment of neighbours was urged so much that inheritance came to mind.", correct: true, feedback: "Yes. It shows how strongly it was urged." }
+          - { id: share, text: "Neighbours have a fixed share of whatever a person leaves behind them when that person dies.", feedback: "The report speaks of what Prophet Muhammad thought would be given, not of a share that was given." }
+          - { id: only, text: "Only neighbours who share a person's faith are to be treated well.", feedback: "No faith is named." }
+        unsure: "Did the report say the share was given?"
+        hint: "Look at what was thought and what was urged."
+      - id: is-g12.u4.cb.4
+        goal: is-g12.u4.o2
+        kind: apply
+        rationale: "Applying 60:8 and 49:13 to a new case, from lesson 14."
+        type: sort
+        prompt: "A peaceful neighbour of another faith is new on your street. Sort these."
+        categories:
+          - { id: fits, label: Fits 60:8 and 49:13 }
+          - { id: not, label: Does not fit }
+        items:
+          - { id: greet, text: "Introduce yourself and learn their name.", category: fits, feedback: "It is a way of coming to know one another; the link to faith is our step." }
+          - { id: fair, text: "Split a shared cost fairly.", category: fits, feedback: "60:8 names dealing justly." }
+          - { id: cheat, text: "Charge them more because they believe differently.", category: not, feedback: "That is not just." }
+          - { id: scorn, text: "Mock their beliefs when they are out of hearing.", category: not, feedback: "It is not kindness, and it fails the measure of good conduct in 49:13." }
+        hint: "Ask whether the act is kind and just."
+      - id: is-g12.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, in a study-group setting."
+        type: choice
+        prompt: "A group partner of another faith asks, \"Are you sure you can work with me when we disagree about God?\" What is the best reply?"
+        options:
+          - { id: yes, text: "Yes. We disagree, and I can still be fair and friendly in our work.", correct: true, feedback: "Yes. It is clear about the difference and generous in conduct." }
+          - { id: same, text: "Yes, because underneath we surely believe all the same things.", feedback: "That hides the difference the partner named." }
+          - { id: no, text: "No, working closely together would mean that I accept what you believe about God.", feedback: "Working together is not agreeing." }
+        unsure: "Can two things both be true: difference and fair conduct?"
+        hint: "Look for honesty about the difference and about conduct."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }

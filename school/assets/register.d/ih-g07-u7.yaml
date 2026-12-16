@@ -1,0 +1,46 @@
+# Unit 7 pictures for ih-g07. Same fields as assets/register.yaml. Both were drawn for this course.
+assets:
+  - id: ih-g07-u7-baghdad-800
+    kind: map
+    file: ih-g07-u7-baghdad-800.svg
+    status: original
+    title: "A sketch of Baghdad in 800"
+    concept: "A sketch map shows a few chosen features in the positions the record gives, and nothing about size or distance."
+    alt_before: "A sketch map of Baghdad in 800, north at the top, not to scale. The river Tigris runs down the right side. West of it is the round city with a ditch, walls, four gates, and a palace and mosque in the middle. Al-Karkh, with markets, is south of the round city. Al-Rusafa is on the east bank."
+    text_equivalent:
+      - "The title says Baghdad in 800 CE, a sketch, not to scale. North is at the top."
+      - "The river Tigris runs from top to bottom. The Round City is on its west bank. A ditch and walls go round it."
+      - "The palace and the great mosque are at the centre of the Round City."
+      - "Four gates, equally spaced: Khurasan Gate north-east, Basra Gate south-east, Syria Gate north-west, Kufa Gate south-west."
+      - "Al-Karkh is south of the Round City. Its label says markets, from 773."
+      - "Al-Rusafa is on the east bank of the Tigris. Its label says palace, mosque, markets."
+      - "A note says that sizes, shapes and distances are drawing choices."
+    caption: "A sketch, not to scale. It shows chosen features from the museum's record, not everything that stood there. Gate directions follow Guy Le Strange (1900)."
+    misconception: "That the sketch shows the whole of Baghdad, its true size and shape, or the streets as they were."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026, from the positions in the course's fact sheet. No third-party material."
+    reviewer: "Pending: a historian to confirm the positions against the museum's record; a teacher to confirm the labels can be read at phone width."
+    needs_human: "The exact place of al-Karkh and al-Rusafa along the river is not given; the sketch chooses it."
+    used_in: [ih-g07.u7, ih-g07.u7.l25, ih-g07.u7.l26, ih-g07.u7.l28]
+  - id: ih-g07-u7-cordoba-800
+    kind: map
+    file: ih-g07-u7-cordoba-800.svg
+    status: original
+    title: "A sketch of Córdoba in 800"
+    concept: "A sketch map can mark what was recorded only later, or has no date, with dashed lines."
+    alt_before: "A sketch map of Córdoba in 800, not to scale. The city is on the right bank of the river Guadalquivir. The Great Mosque, with its minaret, is drawn near the river. A dashed box west of the mosque is the Alcázar, recorded later in the century. A solid bridge crosses the river, renewed before 796."
+    text_equivalent:
+      - "The title says Córdoba in 800 CE, a sketch, not to scale."
+      - "The city is on the right bank of the river Guadalquivir."
+      - "The Great Mosque, drawn with a solid line and labelled with minaret, is near the river."
+      - "The Alcázar, a palace, is west of the mosque. It has a dashed line and the words recorded later in the century."
+      - "A bridge crosses the river. It has a solid line and the words renewed before 796."
+      - "The key says dashed means do not read as known for 800."
+      - "A note says that the direction of the river on the page is a drawing choice."
+    caption: "A sketch, not to scale. The dashed outline is not known for the year 800: the Alcázar is recorded later in the century."
+    misconception: "That the dashed palace certainly stood in 800, or that the sketch shows which way the river runs."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026, from the positions in the course's fact sheet. No third-party material."
+    reviewer: "Pending: a historian to confirm the mosque's place near the river, the Alcázar note and the bridge note; a teacher to check phone width."
+    needs_human: "The fact sheet does not say the mosque is near the river (the course brief asks for it), and gives no date for the bridge."
+    used_in: [ih-g07.u7.l27, ih-g07.u7.l28]

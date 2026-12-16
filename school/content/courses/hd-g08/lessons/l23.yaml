@@ -1,0 +1,145 @@
+id: hd-g08.u6.l23
+unit: hd-g08.u6
+number: 23
+slug: warning-not-label
+title: Warning, not label
+question: Why is a warning not a label?
+outcome:
+  id: hd-g08.u6.o23
+  can: change a sentence that labels a person into a warning about an act
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
+terms:
+  - { id: label, term: label, plain: "a name stuck on a person that claims to say what they are" }
+  - { id: warning, term: warning, plain: "words that tell people what to watch out for" }
+sources: ["h:bukhari-33", "q:49:6"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a class chat, someone writes about a classmate who did not return a borrowed book: "Signs of a hypocrite! We all know what you are."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does anyone in the chat actually know from this message?
+        options:
+          - { id: claim, text: "Only that someone says a book was not returned.", correct: true, feedback: "Yes. Even that is a claim so far. The message does not show why, or what is inside the classmate." }
+          - { id: broke, text: "That the classmate has broken a promise on purpose.", feedback: "Nothing here mentions a promise or a choice. The book might be lost, forgotten or already on its way." }
+          - { id: heart, text: "That the classmate does not care about others.", feedback: "This is about what is inside a person. A missing book cannot show that." }
+        unsure: "Separate what was said to happen from what the writer decided about the person."
+        hint: "Cross out every word that describes the person. What remains?"
+
+  - id: read
+    title: Read the sources
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-33"
+        teach_heading: A warning about acts
+        teach: |
+          A report in Sahih al-Bukhari (number 33), narrated by Abu Hurayrah, says that the signs of a hypocrite are three: lying when speaking, breaking a promise and betraying a trust.
+        applies: |
+          Our own reading: the three are acts a person can watch for. Nothing in this report lets us see into someone's heart, so this course uses it as a warning, not as a name for a person.
+      - type: source
+        ref: "q:49:6"
+        teach_heading: Check before acting
+        teach: |
+          This verse tells believers that if a wrongdoer brings them news, they are to check it, so that they do not harm people without knowing and later regret it. In Pickthall's older English, *evil-liver* means a wrongdoer and *smite* means harm.
+        applies: |
+          We use one idea here: check before you act on what you hear. We are not applying the verse's description of a person to anyone here.
+      - type: text
+        text: |
+          Words about an act can be checked: did it happen, and why? Words about what a person is are much harder to check, because nobody in the chat can see inside them. A warning can also include the speaker. "Let us keep our word" speaks to everyone, including the one who says it.
+      - type: gloss
+        term: label
+      - type: gloss
+        term: warning
+      - type: figure
+        asset: hd-g08-u6-label-to-act
+      - type: example
+        title: A worked example
+        setup: "A sentence says: \"That pupil is a liar.\""
+        moves:
+          - { label: The label, text: "It says what the person is." }
+          - { label: The act, text: "Perhaps something untrue was said. That still needs checking." }
+          - { label: The warning, text: "\"Saying what we know is false breaks trust. I will check my own words.\"" }
+
+  - id: try
+    title: Label or warning
+    minutes: 4
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Each sentence is from a chat. Does it label a person, or warn about an act?
+        categories:
+          - { id: label, label: Labels a person }
+          - { id: act, label: Warns about an act }
+        items:
+          - { id: i1, text: "\"Spoiling a friend's surprise that you agreed to keep breaks a trust.\"", category: act, feedback: "It is about an act and names nobody. It means a harmless surprise. A secret about harm, threats, abuse or feeling unsafe is different: tell a trusted adult, even if you promised not to." }
+          - { id: i2, text: "\"You're obviously a hypocrite.\"", category: label, feedback: "It claims to know what a person is." }
+          - { id: i3, text: "\"Before we promise to help, let's check that we can.\"", category: act, feedback: "It is about promising, and it includes the speaker." }
+          - { id: i4, text: "\"That whole team can never be trusted.\"", category: label, feedback: "It puts a name on a group and says it will never change." }
+          - { id: i5, text: "\"Saying something false to get out of trouble damages trust.\"", category: act, feedback: "It warns about an act that anyone might be tempted to do." }
+        hint: "Ask what each sentence is about: something done, or someone."
+        after: "A label closes the matter. A warning leaves room to do better."
+
+  - id: repair
+    title: Repair the message
+    minutes: 2
+    blocks:
+      - type: choice
+        id: rewrite
+        evidence: guided
+        prompt: The book has not come back. Which message is a warning about an act and not a label?
+        options:
+          - { id: ask, text: "\"Borrowed things matter to their owners. Could you check where the book is?\"", correct: true, feedback: "Yes. It speaks about the act and leaves room for an explanation. It is best sent privately." }
+          - { id: soft, text: "\"I'm not saying you're a hypocrite, but people who keep books usually are.\"", feedback: "It puts the label on anyway, only sideways. Take the person's name and the label out." }
+          - { id: quote, text: "\"Sahih al-Bukhari 33. You know which one you are.\"", feedback: "Using a report to point at someone turns a warning into a label. The reference does not make it kinder or truer." }
+        unsure: "Which message leaves the classmate able to answer?"
+        hint: "Check each message for any words about what the classmate is."
+      - type: safety
+        title: If messages are hurting someone
+        text: |
+          If someone is being called names or feels frightened, act now; do not wait for it to happen again. Tell a trusted adult. If they do not help, tell another. If you or someone else is in immediate danger, contact emergency services when it is safe. You do not need proof, and you do not have to confront anyone. Keeping a secret is never a duty when it is about harm, threats, abuse or something that makes you feel unsafe: tell, even if you promised not to. You have done nothing wrong.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A club poster draft says, "Members who miss practice after saying yes are hypocrites." Which replacement is best?
+        options:
+          - { id: act, text: "\"If you have said you will come and cannot, tell the coach early.\"", correct: true, feedback: "Yes. It is about an act, says what to do and names nobody as anything." }
+          - { id: soft, text: "\"Members who miss practice after saying yes are sometimes hypocrites.\"", feedback: "Softer words still stick the label on members. Turn the sentence to the act." }
+          - { id: shame, text: "\"Members who miss practice will be listed so that others know what they are like.\"", feedback: "A list shames people and says what they are like. It also ignores that reasons differ." }
+        reason:
+          prompt: Why is that replacement better?
+          options:
+            - { id: room, text: "It speaks about an act and leaves room to do better.", correct: true, feedback: "Right. Nobody is told what they are." }
+            - { id: polite, text: "It uses polite words, so the meaning does not matter.", feedback: "Polite words can still label. Look at what the sentence is about." }
+            - { id: nothing, text: "It avoids mentioning promises at all.", feedback: "It does deal with keeping one's word. The difference is that it speaks about the act." }
+        unsure: "Which option tells a member what to do, without saying what kind of person they are?"
+        hint: "Find the subject of each sentence: an act, or a kind of person?"
+        retry:
+          prompt: "Another draft says, \"Anyone who tells a secret is a traitor.\" Which replacement warns about the act?"
+          options:
+            - { id: keep, text: "\"Keep a harmless surprise. Tell a trusted adult any secret about harm or feeling unsafe.\"", correct: true, feedback: "Yes. It speaks about acts and puts safety first: a secret about harm, threats, abuse or feeling unsafe is never one you must keep, even if you promised." }
+            - { id: list, text: "\"Traitors are people we know by name, so be careful around them.\"", feedback: "It keeps the label and adds suspicion of particular people." }
+            - { id: never, text: "\"Never tell any secret to anyone, whatever happens.\"", feedback: "Harmless surprises can be kept. Secrets about harm, threats, abuse or feeling unsafe should go to a trusted adult." }
+
+recall:
+  - { id: hd-g08.u6.l23.r1, q: "What is the difference between a label and a warning?", a: "A label claims to say what a person is. A warning tells people what act to watch out for." }
+  - { id: hd-g08.u6.l23.r2, q: "What does Qur'an 49:6 tell believers to do when a wrongdoer brings news?", a: "To check it, so that they do not harm people without knowing and regret it later." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a page into two columns. On the left, write two invented label sentences with no real names. On the right, rewrite each as a warning about an act, with "I" or "we" in it. Cross out the left column when you finish.

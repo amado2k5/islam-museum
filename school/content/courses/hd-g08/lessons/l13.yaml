@@ -1,0 +1,137 @@
+id: hd-g08.u4.l13
+unit: hd-g08.u4
+number: 13
+slug: what-was-asked
+title: The missing half
+question: What was asked?
+outcome:
+  id: hd-g08.u4.o1
+  can: keep the question of a report together with its answer
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
+terms:
+  - { id: narrator, term: narrator, plain: "a person who passes a report on" }
+  - { id: context, term: context, plain: "what surrounds some words and helps you understand them, such as the question they answer" }
+sources: ["h:bukhari-11"]
+
+steps:
+  - id: open
+    title: A card with half a talk
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A pupil finds a slip of paper on a desk. It says only: The one from whose tongue and hand the Muslims are safe.
+
+          The words sound like an answer. But an answer to what? The slip has no first line.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you most want to find before you use this slip?
+        options:
+          - id: question
+            text: The words that came before it, such as a question.
+            correct: true
+            feedback: "Yes. A reply is easier to understand when you know what it replies to."
+          - id: neat
+            text: A neater copy of the same words.
+            feedback: "A neater copy would carry the same gap. It would still not tell you what the words reply to."
+          - id: longer
+            text: A second slip that agrees with it.
+            feedback: "Agreement would not fill the gap. You would still not know what either slip was replying to."
+        unsure: "Imagine hearing only the word yes. What would you need to know?"
+        hint: "Think about what makes a short reply clear when you hear it in a conversation."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-11"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 11), narrated by Abu Musa, says that people asked Prophet Muhammad whose islam is best. He answered that it is the one from whose tongue and hand the Muslims are safe.
+        applies: |
+          We use this report to practise one habit: copy the question beside the answer. The report does not give the names of the people who asked.
+      - type: figure
+        asset: hd-g08-u4-question-cards
+      - type: gloss
+        term: narrator
+      - type: gloss
+        term: context
+      - type: text
+        text: |
+          The slip in the story kept the answer and lost the question. The question shows what the answer is about: a comparison, whose islam is best.
+
+          The word tongue points to what a person says. The word hand points to what a person does. That is our plain reading of the two words. Use it to look at your own words and actions, not to judge another person.
+      - type: example
+        title: A worked example
+        setup: "A friend writes down only: Room twelve."
+        moves:
+          - { label: Find the question, text: "The full exchange was: Where is the art club meeting? Room twelve." }
+          - { label: Keep both, text: "Write the question and the answer on one line." }
+          - { label: Check, text: "Without the question, Room twelve could be about anything." }
+
+  - id: try
+    title: Put the halves together
+    minutes: 4
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Sort each line using Bukhari 11. Which part of the report does it belong to?
+        categories:
+          - { id: asked, label: The question }
+          - { id: answer, label: The answer }
+          - { id: extra, label: Not in this report }
+        items:
+          - { id: i1, text: "Whose islam is best?", category: asked, feedback: "This is what the people asked." }
+          - { id: i2, text: "The one from whose tongue and hand the Muslims are safe.", category: answer, feedback: "This is the reply." }
+          - { id: i3, text: "The people who asked were visitors from far away.", category: extra, feedback: "The report does not say who they were or where they came from." }
+          - { id: i4, text: "Prophet Muhammad was asked this on a market day.", category: extra, feedback: "The report gives no day or place." }
+        hint: "Ask of each line: can I point to it in what the report says?"
+      - type: safety
+        title: If someone is being hurt
+        text: |
+          If anyone's words or actions are hurting you or someone else, act. Tell a trusted adult. If they do not help, tell another. If you or someone else is in immediate danger, contact emergency services when it is safe. You do not need proof, and you do not have to confront anyone.
+
+  - id: new
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          At a sports day, a coach is asked: Which pupil helped the team most today? The coach answers: The one who kept the water bottles full. Later a pupil writes on the board only: The one who kept the water bottles full.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which board note keeps the meaning best?
+        options:
+          - id: both
+            text: "Asked who helped the team most today, the coach said: the one who kept the water bottles full."
+            correct: true
+            feedback: "Yes. The question travels with the answer, so a reader knows what the reply was about."
+          - id: rule
+            text: "A good team member is someone who always keeps the water bottles full, at every match."
+            feedback: "This turns one reply about one day into a rule for every match. Neither the question nor the answer said that."
+          - id: bare
+            text: "Well done to the one who kept the water bottles full today, from all of us."
+            feedback: "It is kind, but a reader cannot tell the question was about who helped most."
+        unsure: "Which note lets a stranger say what the coach was asked?"
+        hint: "Imagine someone who was not at the sports day reading each note. What could they tell?"
+        retry:
+          prompt: "Another one. Someone asks a librarian: Which shelf has the newest books? The librarian says: The one by the window. Which note keeps the meaning?"
+          options:
+            - { id: full, text: "Newest books: the librarian says they are on the shelf by the window.", correct: true, feedback: "Yes. The note says what was asked about and what was answered." }
+            - { id: short, text: "The one by the window.", feedback: "A reader cannot tell which thing by the window, or why it matters." }
+            - { id: wide, text: "The best books in the library are by the window.", feedback: "The question was about the newest books, not the best ones." }
+
+recall:
+  - { id: hd-g08.u4.l13.r1, q: "What were the question and answer in Bukhari 11?", a: "People asked whose islam is best. Prophet Muhammad answered: the one from whose tongue and hand the Muslims are safe." }
+  - { id: hd-g08.u4.l13.r2, q: "Why should a question be kept beside its answer?", a: "The question shows what the answer is about. Without it a reader may understand the reply in a different way." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into two columns: Question and Answer. Copy the question and the answer of Bukhari 11 in your own words, and write the reference under them. Then invent a short everyday exchange and do the same. Cover the question column and say what a reader could no longer tell.

@@ -370,6 +370,19 @@ No person has checked any of these.
 - **Definitions:** Companion, weak report, the chain of al-Bukhari 1.
 - **Safeguarding:** visits, gifts, food and emergencies in Units 6 and 7.
 
+## Islamic History 7 (`ih-g07`), 16 December 2026: for a historian or teacher
+
+1. The Baghdad gates: the course puts Basra south-east and Kufa south-west, after Le Strange. The museum's English
+   Baghdad record (citing the Encyclopaedia of Islam) has them the other way round. One of the two is wrong.
+2. The bridge of Cordoba drawn for 800 rests on al-Maqqari's report that Hisham I renewed it, read in the museum's
+   record, not in the book.
+3. The course makes no claim about a palace (Alcazar) at Cordoba in 800. ChatGPT says scholarship puts one there
+   from the 780s; nobody here has checked.
+4. The reasons for Baghdad's site and for moving its markets come from the museum's summary of an Encyclopaedia of
+   Islam article the school has not opened.
+5. The House of Wisdom's part in translation is given as Ahmad Amin's account; other historians judge it differently.
+6. ChatGPT's findings file lists five further doubts for specialists.
+
 ## Islamic Studies 11 (`is-g11`), 16 December 2026
 
 Written by AI workers (Claude Sonnet 5.5). Nothing below is word for word in a cited source; no person has checked
@@ -385,10 +398,17 @@ any of it.
   Constitution of Medina are the museum's records; the books they cite were not opened.
 - **Fictional cases and safety advice** are the course's own.
 
-## Hadith 11 (`hd-g11`), 16 December 2026
+## Hadith 8 (`hd-g08`), 16 December 2026: for a scholar or teacher
 
-Written by AI workers (Claude Sonnet 5.5). Nothing below is word for word in a cited source; no person has checked
-any of it.
+No person has checked any of these.
+
+- **Readings the course makes itself:** "or he said" as a narrator's doubt; matching the five and six rights by subject; "do not rank" as method; ease gives no permission to drop duties; a warning used on oneself; quotation only for words in front of you.
+- **Arabic:** that al-Bukhari 13 and the first wording of Muslim 45 match apart from the added words (read in the open dataset only); "best" and "good" in al-Bukhari 11 and 12.
+- **Ibn Kathir** (abridged English on quran.com) for hypocrisy of belief and deeds (2:8) and "straight speech" (33:70). That hypocrisy in deeds does not take a Muslim outside Islam is the course's plain reading of that distinction.
+- **Numbering:** the variant numbers come from the open dataset.
+- **Safeguarding lines** (secrets, emergency services, unsafe invitations) are general care, not from a source.
+
+## Hadith 11 (`hd-g11`), 16 December 2026
 
 - **Commentary:** al-Nawawi and Ibn Hajar are restated from online editions read by an AI; page numbers and
   attributions on fasting, drinking standing, writing, praise and accepting wealth want a scholar's check first.
