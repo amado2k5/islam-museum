@@ -4,7 +4,8 @@ from hashlib import sha256
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.parse import urlsplit
-from urllib.request import urlopen
+from urllib.error import HTTPError
+from urllib.request import Request, urlopen
 import json
 import os
 import re
@@ -148,23 +149,40 @@ def publish(files, temp):
     print(f"Updated {len(changed)} of {len(files)} selected files")
 
 
+def check_route(site, key):
+    with urlopen(Request(site + "/" + key, method="HEAD"), timeout=20) as page:
+        require(page.status == 200 and page.headers.get("x-museum-quick-file") == "r2",
+                f"{key}: quick-file Worker not active at {site}. No R2 writes made. "
+                "Build shared from current main and deploy shared parts to this environment first.")
+
+
 def deploy(files):
     bucket, site = SITES[os.environ["TARGET"]]
     require(os.environ["BUCKET"] == bucket and os.environ["SITE_URL"].rstrip("/") == site,
             "Environment bucket or site URL mismatch")
     require(re.fullmatch("[a-fA-F0-9]{32}", os.environ["ACCOUNT_ID"]), "Missing Cloudflare account ID")
-    for key in ROOT.intersection(files):
-        with urlopen(site + "/" + key, timeout=20) as page:
-            require(page.headers.get("x-museum-quick-file") == "r2",
-                    "Publish the updated shared Worker and R2 files once before quick root updates")
+    # Probe the ordinary URLs before changing any object or the manifest. An old
+    # Worker can keep serving yesterday's feed even after a successful R2 write.
+    for key in files:
+        try:
+            check_route(site, key)
+        except HTTPError as error:
+            if error.code != 404 or key in ROOT:
+                raise
+            # A new podcast path has no object or marker yet. Check an established
+            # feed on the same route instead, without publishing a probe object.
+            error.close()
+            check_route(site, "podcast/feed.xml" if key != "podcast/feed.xml" else "podcast/feed-ar.xml")
     with TemporaryDirectory() as folder:
         publish(files, Path(folder))
     for key, data in files.items():
         with urlopen(site + "/" + key, timeout=30) as page:
             require(page.status == 200 and page.read(len(data) + 1) == data,
-                    f"Public bytes differ for {key}. Check the Worker cache and shared deployment.")
-            if page.headers.get("x-museum-quick-file") != "r2":
-                print("::warning::Old site Worker detected. Other edges may still cache this file. Publish the updated shared Worker once.")
+                    f"{key}: R2 verified but public bytes differ at {site}/{key}. "
+                    f"Cache status: {page.headers.get('cf-cache-status', 'unknown')}. "
+                    "Check the active shared Worker before retrying.")
+            require(page.headers.get("x-museum-quick-file") == "r2",
+                    f"{key}: quick-file Worker marker missing after publication. Check the shared deployment.")
             print("Verified public URL:", site + "/" + key)
 
 
