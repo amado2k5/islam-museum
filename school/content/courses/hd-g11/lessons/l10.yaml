@@ -1,0 +1,132 @@
+id: hd-g11.u3.l10
+unit: hd-g11.u3
+number: 10
+slug: why-the-crowd-matters
+title: The man in the crowd
+question: "Why does the crowd matter?"
+outcome:
+  id: hd-g11.u3.o2
+  can: use the scene of a report as context and say what the report does not tell us
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
+terms:
+  - { id: context, term: context, plain: "the situation around words: who, where and what was happening" }
+  - { id: hardship, term: hardship, plain: "something that makes a task hard to bear" }
+sources: ["h:bukhari-1946", "w:fath-al-bari"]
+
+steps:
+  - id: open
+    title: One sentence, two speakers
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          At a fictional school in Larkfield, a coach tells one tired runner, "Running today is not a good idea." A pupil posts it as: "Running is not a good idea." The post leaves out who was spoken to and what was happening.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What has the post lost?
+        options:
+          - id: scene
+            text: The scene that shows whom the sentence was about.
+            correct: true
+            feedback: "Yes. Without the scene, a sentence about one moment can look like a rule for all."
+          - id: words
+            text: Nothing important, because the main words are still there.
+            feedback: "The words remain, but readers can no longer tell who they were for. That changes what they seem to say."
+          - id: truth
+            text: The coach's sentence, which must now be false.
+            feedback: "Losing the scene does not make the sentence false. It makes it easier to misread."
+        unsure: "Ask who the coach was talking to, and whether the post tells you."
+        hint: "Compare what a reader of the post knows with what a listener on the track knew."
+
+  - id: read
+    title: The setting of report 1946
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-1946"
+        teach: |
+          A report in Sahih al-Bukhari (number 1946), narrated by Jabir ibn Abdullah, says that on a journey Prophet Muhammad saw a crowd around a man who was being shaded and was told that he was fasting. Prophet Muhammad then said that it is not part of goodness to fast on a journey.
+      - type: text
+        text: |
+          **What the commentary says**
+
+          Ibn Hajar, in Fath al-Bari, his commentary on Sahih al-Bukhari (volume 4, pages 183 to 185), connects this saying with hardship. That is his explanation. It is not part of the report's own words.
+
+          Read the report's scene first, then the commentator. The scene tells us of a crowd and a shaded man. The commentary offers a way to understand the saying.
+      - type: more
+        title: "Where this comes from"
+        source: "w:fath-al-bari"
+        text: "This is restated in the school's words from Ibn Hajar, in Fath al-Bari. No scholar has checked the reading."
+      - type: gloss
+        term: context
+      - type: gloss
+        term: hardship
+      - type: text
+        text: |
+          The report does not tell us how long the journey was, how the man felt or why he was shaded. We should not fill those gaps with our own story. A careful reader can say that the saying came at a scene with a crowd and a shaded man, and that a commentator ties it to hardship.
+      - type: example
+        title: A worked example
+        setup: "A fictional card says: \"Report 1946: the man was faint and very ill.\""
+        moves:
+          - { label: Check the report, text: "It says he was being shaded and was fasting." }
+          - { label: Spot the addition, text: "Faint and very ill are not there." }
+          - { label: Rewrite, text: "He was being shaded and was fasting. The report gives no more about how he was." }
+
+  - id: try
+    title: Report, commentator or guess
+    minutes: 5
+    blocks:
+      - type: sort
+        id: layers
+        evidence: guided
+        prompt: Where does each statement come from?
+        categories:
+          - { id: report, label: In the report }
+          - { id: comm, label: The commentator's explanation }
+          - { id: guess, label: A reader's addition }
+        items:
+          - { id: a, text: "A man on a journey was being shaded.", category: report, feedback: "This is part of the scene in Bukhari 1946." }
+          - { id: b, text: "The saying is connected with hardship.", category: comm, feedback: "This is how Ibn Hajar explains it in Fath al-Bari." }
+          - { id: c, text: "The man had walked for two full days.", category: guess, feedback: "Neither the report nor what you read of the commentary gives any length of time." }
+          - { id: d, text: "Prophet Muhammad was told that the man was fasting.", category: report, feedback: "The report states this." }
+        hint: "Ask of each sentence: can I point to it in the report, or in what you were told Ibn Hajar says?"
+
+  - id: use
+    title: Try another scene
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A fictional post shows only the saying from 1946 and adds, "So every traveller who fasts does wrong." What is the best reply?
+        options:
+          - id: scene
+            text: The report gives a scene, and Ibn Hajar ties the saying to hardship, so a rule for every traveller goes further.
+            correct: true
+            feedback: "Yes. You restore the context and name who explains it."
+          - id: delete
+            text: The saying should be ignored because it has a scene around it.
+            feedback: "A scene does not remove a report. It helps a reader understand it."
+          - id: repeat
+            text: The post is fine, because it quotes the key words.
+            feedback: "The key words are not all of the report. The post adds a claim about every traveller that the scene does not carry."
+        unsure: "Ask what the post removed and what it added."
+        hint: "Look for the part of the post that neither the report nor the commentator says."
+        retry:
+          prompt: "A new example. A sign in a fictional museum quotes a report and drops the event that led to it. A friend says the event does not matter. What do you say?"
+          options:
+            - { id: matters, text: "The event is part of the context, so it can help show what the words were about.", correct: true, feedback: "Yes. The scene can matter for reading, though it does not let you add facts." }
+            - { id: never, text: "The event never matters once the words are known.", feedback: "The crowd and the shaded man showed why the scene matters to a reader." }
+            - { id: invent, text: "The event matters, so you can guess the missing details.", feedback: "Context is what the sources tell you. Guessing adds to them." }
+
+recall:
+  - { id: hd-g11.u3.l10.r1, q: "What scene does Bukhari 1946 give?", a: "On a journey, a crowd around a man being shaded, and Prophet Muhammad being told that he was fasting." }
+  - { id: hd-g11.u3.l10.r2, q: "What does Ibn Hajar connect the saying with?", a: "With hardship. It is his explanation, not the report's own words." }
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns: "The report says" and "I am guessing". Put these in the right column: a crowd, a shaded man, a fast, a very long journey, a very hot day. Then write one sentence saying how Ibn Hajar explains the saying, and name him. Check: the crowd, shade and fast belong in the report column.

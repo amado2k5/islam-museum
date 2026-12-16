@@ -1,0 +1,156 @@
+id: qr-g06.u7.l26
+unit: qr-g06.u7
+number: 26
+slug: loud-or-quiet
+title: Loud or quiet
+question: Does it matter whether words are loud or quiet?
+outcome:
+  id: qr-g06.u7.o26
+  can: restate verse 67:13 and say what it says about secret and open words
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
+terms:
+  - { id: proclaim, term: proclaim, plain: "to say something openly, for others to hear" }
+  - { id: breasts, term: "in the breasts", plain: "Pickthall's words for what is inside people" }
+sources: ["q:67:13", "w:tanzil-pause-marks", "w:muqaddima-jazariyya"]
+
+steps:
+  - id: open
+    title: Two voices
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          One pupil whispers to a friend, "I am glad you came." Another says the same words so that the whole class can hear.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which words can Allah know about, do you think?
+        options:
+          - id: both
+            text: Both the whispered words and the loud ones.
+            correct: true
+            feedback: "Keep that guess and check it against the verse. Verse 67:13 names both ways of speaking."
+          - id: loud
+            text: Mainly the loud ones, since they can be heard well.
+            feedback: "People hear loud words more easily. See whether the verse gives that difference to Allah."
+          - id: quiet
+            text: Mainly the quiet ones, since they are more private.
+            feedback: "Private words can feel special. Read on and see whether the verse picks one kind."
+        unsure: "Think of what a person can hear and cannot hear. Then ask whether the verse speaks about people."
+        hint: "Picture who is able to hear each voice, then ask whether the question is about those people."
+
+  - id: read
+    title: Read the verse
+    minutes: 5
+    blocks:
+      - type: verse
+        ref: "q:67:13"
+        numbered: true
+        teach: |
+          Follow words 1 to 9. The verse speaks to people about their words. Whether they keep them secret or say them openly, He knows all that is in the breasts. In plain words: He knows even what is inside, without anyone needing to hear it.
+      - type: gloss
+        term: proclaim
+      - type: gloss
+        term: breasts
+      - type: text
+        text: |
+          So for what Allah knows, the loudness of a word makes no difference. The verse does not say that loud and quiet are the same for the people around you. A shout in a quiet room can still disturb them.
+
+          Look just after word 5. A small pause sign stands there. It means you may stop, but it is better to carry on.
+      - type: more
+        title: The pause sign
+        source: "w:tanzil-pause-marks"
+        text: "Tanzil explains this small sign as a place where stopping is allowed but continuing is preferred."
+      - type: example
+        title: A worked example
+        setup: "A pupil says quietly, inside their head, a thank you for a good day. Nobody hears a sound."
+        moves:
+          - { label: What people hear, text: "Nothing at all." }
+          - { label: What the verse says, text: "He knows what is in the breasts." }
+          - { label: What the verse does not say, text: "It does not tell us how loudly to speak." }
+      - type: safety
+        title: Allah knows, and people need to be told
+        text: |
+          Allah knows what is inside you. The people who look after you do not, unless you tell them. If someone hurts or frightens you, or asks you to keep that a secret, act on it. Tell a safe adult you trust. If they do not help, or are the one hurting you, tell another. If someone is in immediate danger, contact local emergency services when it is safe. You do not need proof.
+
+  - id: try
+    title: Secret or open
+    minutes: 3
+    blocks:
+      - type: sort
+        id: claims
+        evidence: guided
+        prompt: Does verse 67:13 say this, or not?
+        categories:
+          - { id: says, label: "The verse says it" }
+          - { id: not, label: "The verse does not say it" }
+        items:
+          - { id: secret, text: "People may keep what they say secret or say it openly, and He knows either way.", category: says, feedback: "This is the heart of the verse." }
+          - { id: inside, text: "He knows what is in the breasts.", category: says, feedback: "These words end the verse in Pickthall's English." }
+          - { id: whisper, text: "Whispering is better than speaking aloud.", category: not, feedback: "The verse names both ways and ranks neither." }
+          - { id: aloud, text: "Allah knows only the words people say aloud.", category: not, feedback: "The verse says He knows what is in the breasts, so His knowledge is not limited to spoken words." }
+        hint: "For each line, find the words in the English meaning that carry it."
+
+  - id: pattern
+    title: One echo
+    minutes: 2
+    blocks:
+      - type: verse
+        ref: "q:67:13"
+        marks:
+          - { words: [4], label: "A jim with no vowel: give it a small echo." }
+      - type: text
+        text: |
+          Word 4 is the word for proclaiming it. Listen to a reliable recording and notice the jim. Only a qualified teacher or reciter who hears you can check yours.
+      - type: more
+        title: Where the rule comes from
+        source: "w:muqaddima-jazariyya"
+        text: "Al-Muqaddima al-Jazariyya names jim as one of five letters that echo when they are said without a vowel."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Before a race, a pupil says nothing out loud but hopes inside that a nervous friend will do well.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Using verse 67:13, what is the careful thing to say about that silent hope?
+        options:
+          - id: known
+            text: Allah knows it, although no person heard a sound.
+            correct: true
+            feedback: "Yes. The verse says He knows what is in the breasts."
+          - id: lost
+            text: It cannot be known, because it was never put into words.
+            feedback: "The verse says He knows what is in the breasts. A hope inside is not hidden from Him."
+          - id: shout
+            text: It would be known much better if the pupil said it loudly.
+            feedback: "The verse says that secret or open, He knows. It does not make loud words better known."
+        reason:
+          prompt: Which words of the verse carry your answer?
+          options:
+            - { id: breasts, text: "He is Knower of all that is in the breasts.", correct: true, feedback: "Right. That covers what was never said aloud." }
+            - { id: opinion, text: "Keep your opinion secret or proclaim it, and nothing more.", feedback: "Those words give the two ways of speaking. The reason comes in the words after them." }
+            - { id: friend, text: "A friend will hear it in the end, so it does not matter.", feedback: "The verse says nothing about a friend hearing it." }
+        unsure: "Read the last part of the verse again. What is it about?"
+        hint: "Ask whose knowing the verse describes."
+        retry:
+          prompt: "A new case. A pupil writes a kind wish in a notebook and shows it to nobody. What fits verse 67:13?"
+          options:
+            - { id: knows, text: "He knows it, whether or not anyone else ever reads it.", correct: true, feedback: "Yes. Secret or open, He knows." }
+            - { id: show, text: "He knows it only after somebody has read it aloud.", feedback: "The verse says He knows what is in the breasts. No reader is needed." }
+            - { id: partly, text: "He knows the written words but not the feeling behind them.", feedback: "The verse says He knows all that is in the breasts, which is inside a person." }
+
+recall:
+  - { id: qr-g06.u7.l26.r1, q: "What does verse 67:13 say about words kept secret and words said openly?", a: "Either way, He knows, for He knows all that is in the breasts." }
+  - { id: qr-g06.u7.l26.r2, q: "What does the small pause sign after word 5 of verse 67:13 tell you?", a: "You may stop there, but it is better to carry on." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in two. Label one half "Secret" and the other "Open". Put one pretend example of kind words in each half. Draw one line under both halves and write along it: He knows what is in the breasts.

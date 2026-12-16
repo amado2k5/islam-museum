@@ -1,0 +1,341 @@
+id: hd-g09.u4
+number: 4
+slug: unit-4
+title: How reports travel
+question: What do scholars call the ways a report reached us?
+intro: A report can reach us by many routes or one, and can give the words of Prophet Muhammad or of someone else. In this unit you learn the names for these shapes, keep the Qur'an apart from a sacred hadith, and practise saying what a term does not tell you.
+lessons:
+- hd-g09.u4.l13
+- hd-g09.u4.l14
+- hd-g09.u4.l15
+- hd-g09.u4.l16
+likely_error: Thinking that a sacred hadith is part of the Qur'an.
+repair: The Qur'an is recited as revelation. A sacred hadith is a report in which Prophet Muhammad relates from his Lord.
+summary_points:
+- A widely transmitted report is carried by very many at every stage; other reports are called solitary, even with a few routes.
+- A report may be traced to Prophet Muhammad, to a companion or to a Successor.
+- A sacred hadith is a report, not a part of the Qur'an.
+- A term answers one question about a report. It is not by itself a grade unless it names one.
+key_visual: hd-g09-u4-routes
+handout:
+  title: My six-term glossary
+  task: Write six terms (mutawatir, gharib, marfu', mawquf, maqtu', hadith qudsi). For each, give the meaning in your own words and one thing the term does not tell you. For the first five, add an invented description of a chain, marked "invented". Never invent words and put them in the mouth of God, Prophet Muhammad or a companion. For hadith qudsi, write only the outline "Prophet Muhammad related from his Lord [words], [collection and number]".
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g09.u4.inv
+  title: A glossary with limits
+  minutes: 30
+  brief: Make a glossary of six terms in your own words. Give each one limit and an example (an invented description of a chain, or for hadith qudsi a blank outline). Invent no sayings. Work alone, on paper.
+  steps:
+  - id: gather
+    title: Read the term cards
+    minutes: 8
+    blocks:
+    - type: story
+      text: Six cards lie on your desk, made from the Islam Museum's records. Open each one before you write.
+    - type: inspect
+      id: cards
+      prompt: Open each card and note what the term describes.
+      clues:
+      - id: mt
+        label: Mutawatir
+        reveal: Very many chains at every stage, so that agreeing on a lie is ruled out, resting on something seen or heard, and giving knowledge.
+      - id: gh
+        label: Gharib
+        reveal: One person alone relates it at some point in the chain.
+      - id: mf
+        label: Marfu'
+        reveal: Traced to Prophet Muhammad, whether or not the chain is complete.
+      - id: mq
+        label: Mawquf
+        reveal: Goes back to a companion and stops there.
+      - id: mu
+        label: Maqtu'
+        reveal: A saying or deed traced to a Successor, someone of the generation that followed the companions.
+      - id: qd
+        label: Hadith qudsi
+        reveal: A saying Prophet Muhammad passed on from his Lord. It is not part of the Qur'an.
+  - id: draft
+    title: Write in your own words
+    minutes: 14
+    blocks:
+    - type: example
+      title: A worked entry
+      setup: Our own entry for one term, with an invented example.
+      moves:
+      - label: Meaning
+        text: A report where one person alone carries it at some stage.
+      - label: Invented example
+        text: Invented. Only one pupil passes a teacher's note to many others.
+      - label: Limit
+        text: It does not tell me whether the report is sound.
+    - type: teachback
+      id: entry
+      prompt: Write an entry for hadith qudsi with a meaning, a blank outline of how it is introduced (no invented words) and a limit.
+      model: A hadith qudsi is a saying that Prophet Muhammad passed on from his Lord. Outline, "Prophet Muhammad related from his Lord [words], [collection and number]". Limit, the name does not make it a part of the Qur'an and does not grade its chain.
+      criteria:
+      - The meaning says it is related from God by Prophet Muhammad.
+      - The outline leaves the words blank and invents nothing.
+      - The limit separates it from the Qur'an.
+  - id: check
+    title: Test your limits
+    minutes: 8
+    blocks:
+    - type: choice
+      id: claim
+      evidence: independent
+      prompt: 'An invented friend reads your glossary and says: "You wrote gharib, so you have shown the report is wrong." What do you answer?'
+      options:
+      - id: yes
+        text: Yes, a report with one carrier at a stage is shown to be wrong.
+        feedback: Ibn Hajar says singularity does not exclude soundness.
+      - id: routes
+        text: No, the word describes routes, and grading takes more study.
+        feedback: Yes. Your glossary tells what the word means, not a verdict.
+        correct: true
+      - id: change
+        text: No, since a report with one carrier is always accepted.
+        feedback: Solitary reports include accepted and rejected ones.
+      unsure: What does your glossary say gharib tells you?
+      hint: Ask what you wrote under the limit for that term.
+      retry:
+        prompt: 'Another one. A friend says: "Your entry says marfu'', so its chain is complete." What do you answer?'
+        options:
+        - id: no
+          text: No, marfu' says whom it is traced to; a gap can remain.
+          feedback: Yes.
+          correct: true
+        - id: full
+          text: Yes, a report traced to Prophet Muhammad has a full chain.
+          feedback: The tracing and the completeness of the chain are separate.
+        - id: qur
+          text: Yes, since marfu' is the name for reports graded sound.
+          feedback: A term about tracing is not a grade.
+    - type: selfcheck
+      id: last
+      prompt: Check your glossary.
+      criteria:
+      - Each of the six terms has a meaning, an example or outline, and a limit.
+      - I invented no words for God, Prophet Muhammad or a companion.
+  product: A six-term glossary with a meaning, an example or blank outline and a limit for each.
+  self_check:
+  - I wrote each meaning in my own words.
+  - Each invented description is marked invented, and no sayings are invented.
+  - Each entry says one thing the term does not tell me.
+  - My entry for hadith qudsi keeps it apart from the Qur'an.
+  paper: Copy the six cards by hand, one term to a slip. On the back of each, write your invented description or blank outline, and its limit. Shuffle the slips and say each entry aloud from the front.
+checks:
+  a:
+    id: hd-g09.u4.ca
+    title: Check A
+    items:
+    - id: hd-g09.u4.ca.1
+      goal: hd-g09.u4.o14
+      kind: recall
+      rationale: Recall of mawquf from lesson 14.
+      type: choice
+      prompt: A report is called mawquf. To whom is it traced?
+      options:
+      - id: a
+        text: To Prophet Muhammad, with a complete chain
+        feedback: A report traced to him is called marfu'.
+      - id: b
+        text: To a companion, and no further
+        feedback: Yes. It stops at a companion.
+        correct: true
+      - id: c
+        text: To a Successor of the next generation
+        feedback: That is what maqtu' describes.
+      unsure: Which of the three names stops at a companion?
+      hint: Ask where each of the three names stops.
+    - id: hd-g09.u4.ca.2
+      goal: hd-g09.u4.o13
+      kind: meaning
+      rationale: Meaning of gharib from lesson 13.
+      type: choice
+      prompt: What does it mean to call a report gharib?
+      options:
+      - id: a
+        text: Scholars have found that the report is false
+        feedback: The word describes routes, not truth.
+      - id: b
+        text: At some point one person alone relates it
+        feedback: Yes. It names the narrow point.
+        correct: true
+      - id: c
+        text: Very many people carry it at every stage
+        feedback: That is closer to mutawatir.
+      unsure: Think about the narrowest point of the chain.
+      hint: Ask what the word says about numbers.
+    - id: hd-g09.u4.ca.3
+      goal: hd-g09.u4.o15
+      kind: source
+      rationale: Keeping a shown Qur'an verse apart from a sacred hadith, lesson 15.
+      show: q:50:18
+      type: choice
+      prompt: A pupil wants to place the text shown beside a sacred hadith on a poster. What should the labels say?
+      options:
+      - id: a
+        text: Both as sacred hadith, since both concern God
+        feedback: The text shown is a verse of the Qur'an.
+      - id: b
+        text: The verse as Qur'an, the other as a report
+        feedback: Yes. The two are different kinds and are labelled so.
+        correct: true
+      - id: c
+        text: Both as Qur'an, since both come from the Lord
+        feedback: A sacred hadith is a report, not a verse.
+      unsure: Is the shown text a verse or a report about a saying?
+      hint: Ask what kind of text each one is.
+    - id: hd-g09.u4.ca.4
+      goal: hd-g09.u4.o16
+      kind: apply
+      rationale: Separating what a term tells from what it does not, lesson 16.
+      type: sort
+      prompt: An invented note calls a report marfu'. Which statements does the word support?
+      categories:
+      - id: y
+        label: Supported by the word
+      - id: n
+        label: Not supported by the word
+      items:
+      - id: x
+        text: The report is traced to Prophet Muhammad
+        category: y
+        feedback: This is what marfu' says.
+      - id: z
+        text: The chain has no gap
+        category: n
+        feedback: The word applies whether or not the chain is complete.
+      - id: s
+        text: The report is sound
+        category: n
+        feedback: Tracing is not a grade.
+      hint: Ask which single question the word answers.
+    - id: hd-g09.u4.ca.5
+      goal: transfer
+      kind: apply
+      rationale: The likely error, that a sacred hadith is a part of the Qur'an, in a new setting.
+      type: choice
+      prompt: 'An invented phone reminder shows a sacred hadith and calls it "Today''s surah". What is the best change?'
+      options:
+      - id: a
+        text: Keep the heading, since the words are related from God
+        feedback: Being related from God does not make a report part of the Qur'an.
+      - id: b
+        text: Call it a sacred hadith and give its source
+        feedback: Yes. It names the kind and how to check it.
+        correct: true
+      - id: c
+        text: Keep the heading and shorten the text to fit a surah
+        feedback: Shortening does not turn it into a surah, and it could change the meaning.
+      unsure: Is a sacred hadith a surah or a report?
+      hint: Ask what a surah is a part of.
+  b:
+    id: hd-g09.u4.cb
+    title: Check B
+    items:
+    - id: hd-g09.u4.cb.1
+      goal: hd-g09.u4.o15
+      kind: recall
+      rationale: Recall of a difference between the Qur'an and a sacred hadith, lesson 15.
+      type: choice
+      prompt: Which difference between the Qur'an and a sacred hadith do the lesson's sources give?
+      options:
+      - id: a
+        text: A sacred hadith is recited in the prayer just as a verse is
+        feedback: The article says a sacred hadith is not used in the prayer.
+      - id: b
+        text: The Qur'an is recited in the prayer and a sacred hadith is not
+        feedback: Yes. The article gives this among the differences.
+        correct: true
+      - id: c
+        text: A sacred hadith is a companion's view and is not related from God
+        feedback: A sacred hadith is what Prophet Muhammad related from his Lord.
+      unsure: Which of the two is recited as worship in the prayer?
+      hint: Think of what is said aloud in the prayer.
+    - id: hd-g09.u4.cb.2
+      goal: hd-g09.u4.o16
+      kind: meaning
+      rationale: Meaning of a term with more than one use, lesson 16.
+      type: choice
+      prompt: Why might a writer say whose use of the word mashhur they follow?
+      options:
+      - id: a
+        text: The word has more than one technical use
+        feedback: Yes. Ibn Hajar's use and the Hanafi use differ.
+        correct: true
+      - id: b
+        text: The word is Arabic, and some readers may not know it
+        feedback: Translating it helps, but does not say which use is meant.
+      - id: c
+        text: The word is a grade that each scholar awards
+        feedback: It describes how a report travelled, not a grade.
+      unsure: Think of the two uses in the lesson.
+      hint: Ask whether everyone means the same by the word.
+    - id: hd-g09.u4.cb.3
+      goal: hd-g09.u4.o14
+      kind: source
+      rationale: Telling narrator from speaker with a shown report, lesson 14.
+      show: h:bukhari-1
+      type: choice
+      prompt: Read the report shown. Whose saying is it presented as?
+      options:
+      - id: a
+        text: Umar's own view, which he does not trace further
+        feedback: Umar is the narrator; the saying is traced to Prophet Muhammad.
+      - id: b
+        text: Al-Bukhari's own summary of what people intend
+        feedback: Al-Bukhari collected the report. It is not presented as his saying.
+      - id: c
+        text: Prophet Muhammad's, passed on by Umar
+        feedback: Yes. Umar narrates it, and it is traced to Prophet Muhammad.
+        correct: true
+      unsure: Who is named as narrator, and whom does the report trace the words to?
+      hint: Ask who speaks and who passes on.
+    - id: hd-g09.u4.cb.4
+      goal: hd-g09.u4.o13
+      kind: apply
+      rationale: Finding the narrow point in invented routes, lesson 13.
+      type: sort
+      prompt: Sort these invented routes by their narrowest stage.
+      categories:
+      - id: one
+        label: One person alone at some stage
+      - id: more
+        label: More than one at every stage shown
+      items:
+      - id: x
+        text: Seven people at the start, then one, then nine
+        category: one
+        feedback: The middle stage has one person.
+      - id: y
+        text: Two people at the start, then three, then two
+        category: more
+        feedback: No stage shown has one person alone.
+      - id: z
+        text: One at the start, then thirty afterwards
+        category: one
+        feedback: The first stage has one person.
+      hint: Find the smallest number in each route.
+    - id: hd-g09.u4.cb.5
+      goal: transfer
+      kind: apply
+      rationale: The likely error, that a sacred hadith is a part of the Qur'an, in a new setting.
+      type: choice
+      prompt: 'An invented class poster puts a sacred hadith in a frame titled "From the Book of God". A visitor asks about it. What is the best answer?'
+      options:
+      - id: a
+        text: It is right, since God is named as the source of its meaning
+        feedback: The title says it is from the Qur'an, which it is not.
+      - id: b
+        text: It is a report, so the title should say sacred hadith instead
+        feedback: Yes. It is related from God, yet it is not a verse of the Book.
+        correct: true
+      - id: c
+        text: It is right, since every saying about God belongs to the Book
+        feedback: Sayings about God are not by that fact part of the Qur'an.
+      unsure: What does the title "Book of God" tell a visitor?
+      hint: Ask what kind of text the frame holds.
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }

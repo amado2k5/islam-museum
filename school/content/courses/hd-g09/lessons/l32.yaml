@@ -1,0 +1,127 @@
+id: hd-g09.u8.l32
+unit: hd-g09.u8
+number: 32
+slug: correct-without-attack
+title: Correct the claim, not the person
+question: How do you correct a mistake kindly?
+outcome:
+  id: hd-g09.u8.o32
+  can: draft a correction that states what differs and attacks nobody
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
+terms:
+  - { id: correction, term: correction, plain: "a reply that says what differs and what the source says" }
+  - { id: tone, term: tone, plain: "the attitude your words carry towards the reader" }
+sources: ["q:16:125", "q:49:6"]
+
+steps:
+  - id: open
+    title: Two replies
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On the invented app Lantern, a member called Ziad, whom Mariam knows from school, shares a shortened quotation. A pupil, Mariam, has checked it and found that part is missing. She wants to reply.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which opening is most likely to help Ziad look at the source?
+        options:
+          - { id: part-f, text: "\"I checked, and part of the report seems missing.\"", correct: true, feedback: "Yes. It names the problem and leaves room for an honest mistake." }
+          - { id: blame, text: "\"You clearly changed this to fool people, so stop it now.\"", feedback: "It accuses him of a purpose that nobody can see." }
+          - { id: vague, text: "\"Hmm, some people should be more careful about things.\"", feedback: "It hints at blame and does not say what differs." }
+        unsure: "Which reply tells Ziad what to look at?"
+        hint: "Ask what Ziad could do after reading it."
+
+  - id: read
+    title: Check, then speak with care
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:49:6"
+        teach: |
+          This verse tells believers that if an evil-liver brings them news, they should verify it, so that they do not harm people in ignorance and then regret what they did.
+        applies: |
+          The verse speaks of news brought by an evil-liver. We do not call Ziad that. We take one habit from it: check before acting or repeating.
+      - type: source
+        ref: "q:16:125"
+        teach: |
+          This verse says to call to the way of your Lord with wisdom and fair exhortation, and to reason with them in the better way. It adds that your Lord knows best who strays and who goes aright.
+        applies: |
+          The verse is about calling people to God's way. We borrow its manner for a small correction. It does not give a set form for replies.
+      - type: gloss
+        term: correction
+      - type: gloss
+        term: tone
+      - type: example
+        title: A worked example
+        setup: "Mariam's draft, in our own wording."
+        moves:
+          - { label: Claim, text: "The post says the report tells people to stay silent." }
+          - { label: Source, text: "Sahih al-Bukhari 6018, narrated by Abu Hurayrah, ties to belief in Allah and the Last Day, among other acts, saying what is good or staying silent." }
+          - { label: Kindness, text: "Short versions travel easily. Would you like the fuller one?" }
+
+  - id: try
+    title: Build a reply
+    minutes: 4
+    blocks:
+      - type: order
+        id: order-reply
+        evidence: guided
+        prompt: Put the parts of an invented correction into a helpful order.
+        items:
+          - { id: open, text: "I looked into the report you shared." }
+          - { id: differ, text: "The post keeps silence but leaves out saying what is good." }
+          - { id: source, text: "I compared it with the description of Bukhari 6018; I opened no printed edition." }
+          - { id: invite, text: "Could you check too, and tell me if you find something else?" }
+        orders:
+          - [open, differ, source, invite]
+          - [open, source, differ, invite]
+        why: "Start by saying you looked, then give the difference and where you looked in either order, and end by inviting a reply."
+        hint: "Ask what a reader needs first, and what makes the best ending."
+
+  - id: repair
+    title: Kind does not mean hidden
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A likely mistake is to make a correction so soft that the point disappears. Kindness is in the manner. The difference still has to be stated. A private message may suit some cases better than a public reply, but only to someone you know and trust, within your family's safety rules. Do not contact an unknown account. Tell a trusted adult instead.
+      - type: safety
+        title: If it turns unkind
+        text: |
+          If replies turn into insults or threats, stop answering and tell a trusted adult, and another if needed. If anyone is in immediate danger, call your local emergency number.
+
+  - id: transfer
+    title: A new case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented member posts that the club fair is on Tuesday. The current notice, which you read today, says Thursday.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reply corrects the claim kindly?
+        options:
+          - { id: good, text: "\"Today's notice says Thursday. Could you check it too?\"", correct: true, feedback: "Yes. It gives the difference and the source, and invites a check." }
+          - { id: soft, text: "\"Lovely post! Days of the week can be confusing, can't they?\"", feedback: "It is friendly, but never says which day is right or where to look." }
+          - { id: harsh, text: "\"You never read the notices, so please stop posting dates.\"", feedback: "It attacks the person and says nothing about the source." }
+        unsure: "Does the reply tell readers the day, and where it comes from?"
+        hint: "Ask what the reply says about the claim and what it says about the writer."
+        retry:
+          prompt: "Another one. A post says a book is due in one week. The loan slip, which you have, says two weeks. Which reply fits?"
+          options:
+            - { id: slip, text: "\"My loan slip says two weeks. Is yours different?\"", correct: true, feedback: "Yes. It states what you saw and leaves room for another case." }
+            - { id: careless, text: "\"Please read properly before you confuse everybody else.\"", feedback: "It blames the writer and does not give what the slip says." }
+            - { id: hint, text: "\"Loan times can be easy to mix up, so take care.\"", feedback: "A hint does not correct anything and may sting." }
+
+recall:
+  - { id: hd-g09.u8.l32.r1, q: "What habit does the lesson take from the verse 49:6?", a: "To verify news before acting on it or repeating it." }
+  - { id: hd-g09.u8.l32.r2, q: "What should a kind correction still say clearly?", a: "What differs and what source you checked." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a correction of an invented post in three sentences: what you checked, what differs, and an invitation to look. Underline any word that blames a person, and rewrite that sentence.

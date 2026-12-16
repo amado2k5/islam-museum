@@ -1,0 +1,141 @@
+id: is-g12.u2.l5
+unit: is-g12.u2
+number: 5
+slug: what-you-were-handed
+title: What you were handed
+question: What has been trusted to you when you study or work?
+outcome:
+  id: is-g12.u2.o1
+  can: name the trusts inside a task and what each one is owed
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: trust, term: trust, plain: "something put in your hands that you owe care and an honest return" }
+  - { id: deposit, term: deposit, plain: "something left with you to be given back to its owner" }
+  - { id: fit, term: fit for a task, plain: "having the knowledge, ability and honesty the task needs" }
+sources: ["q:4:58", "h:bukhari-59"]
+
+steps:
+  - id: open
+    title: A shared folder
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Rania joins a group report. She is given the shared folder, a classmate's rough notes to type up, and the job of checking the figures. Nobody will see whether she checks them or only says she did.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of these has been trusted to her?
+        options:
+          - id: all
+            text: The folder, the notes and the checking, each in a different way.
+            correct: true
+            feedback: "Yes. A thing, someone's work and a job can each be put in your hands."
+          - id: things
+            text: The folder and the notes, because they are things she could lose.
+            feedback: "Those are trusts. So is the checking, which others will rely on although nothing physical is handed over."
+          - id: seen
+            text: Only the parts that another person will later be able to inspect.
+            feedback: "Being seen does not create a trust. Others still rely on work nobody inspects."
+        unsure: "What would the group be relying on her for?"
+        hint: "Ask who is counting on her, and for what."
+
+  - id: read
+    title: Return what is owed
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:4:58"
+        teach_heading: What the verse says
+        teach: |
+          This verse says that God commands people to return deposits to their owners and, when they judge between people, to judge justly. It says this is a fine instruction and that God hears and sees.
+        applies: |
+          The verse speaks of deposits and judging. Reading study notes or a promised task as things owed back is this lesson's wider use of the idea.
+      - type: source
+        ref: "h:bukhari-59"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 59), narrated by Abu Hurayrah, is part of a longer exchange about the Hour. Prophet Muhammad says that when trust is lost the Hour should be awaited. Asked how it is lost, he says it is when authority is given to people unfit for it.
+        applies: |
+          The report speaks of authority and of the Hour, not of school work. The lesson takes only a question: am I fit for what I am taking on, and if not yet, have I said so?
+      - type: gloss
+        term: trust
+      - type: gloss
+        term: deposit
+      - type: gloss
+        term: fit
+      - type: text
+        text: |
+          For each trust, ask what is owed. A borrowed thing: care and return. Someone's words or idea: kept faithful and credited, even when you put the idea in new words. A role: the work, or an early word that you cannot do it.
+      - type: example
+        title: A worked example
+        setup: "Bilal is asked to translate a short notice for a club, in a language he half knows."
+        moves:
+          - { label: The trust, text: "The notice's meaning, which readers will rely on." }
+          - { label: What is owed, text: "An accurate version, or honesty about its limits." }
+          - { label: His step, text: "He says he is not sure of two lines and asks a fluent member to check them." }
+
+  - id: try
+    title: Match trust to what is owed
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-owed
+        evidence: guided
+        prompt: "Sort each trust in Rania's case by what it is mainly owed."
+        categories:
+          - { id: return, label: Care and return }
+          - { id: faithful, label: Kept faithful and credited }
+          - { id: done, label: "Done, or said early" }
+        items:
+          - { id: stick, text: "A memory stick a classmate lent her.", category: return, feedback: "It is a deposit: look after it and give it back." }
+          - { id: notes, text: "A classmate's notes that she types up.", category: faithful, feedback: "Typing does not make them hers; she keeps the meaning and says whose they are." }
+          - { id: figures, text: "Her promise to check the figures.", category: done, feedback: "Others will rely on it. If she cannot, they need to know in time." }
+          - { id: book, text: "A reference book borrowed from a teacher.", category: return, feedback: "It goes back to its owner in good state." }
+        hint: "Ask whether it is a thing, someone's work or a promise."
+
+  - id: repair
+    title: Saying no is allowed
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Taking on everything can look generous and still fail the people who rely on you. If you are not able to do a part, say so early and clearly. That keeps the trust better than silent, poor work. You need not share private reasons.
+
+  - id: transfer
+    title: A new task
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Jonas is offered the job of treasurer's record-keeper for a club. He cannot yet keep a simple table of sums. What keeps the trust best?"
+        options:
+          - { id: honest, text: "Say so, and accept only if someone can teach and check him.", correct: true, feedback: "Yes. Others know the limit, and the records are protected while he learns." }
+          - { id: try, text: "Accept quietly and hope to pick it up before anyone looks.", feedback: "Others would rely on records he cannot yet keep, without knowing it." }
+          - { id: friend, text: "Accept, and have a friend fill it in under his own name.", feedback: "The club trusts him. Hidden help means they do not know who keeps their records." }
+        reason:
+          prompt: Why is telling the club part of the job itself?
+          options:
+            - { id: rely, text: "They decide whom to rely on, and need the facts to do it.", correct: true, feedback: "Yes. Fitness for a task is something the people trusting you should be able to judge." }
+            - { id: blame, text: "If mistakes appear later, the blame will then fall on the club.", feedback: "The aim is not to move blame. He still owes care." }
+            - { id: modest, text: "Sounding modest makes people think better of a newcomer.", feedback: "The point is true information, not making an impression." }
+        unsure: "Who is relying on the records, and what do they believe about him?"
+        hint: "Ask what the club needs to know before it decides."
+        retry:
+          prompt: "Another one. Amara is lent a friend's annotated book and another friend asks to copy the margin notes. What fits the trust?"
+          options:
+            - { id: ask, text: "Ask the owner of the book and notes before sharing them.", correct: true, feedback: "Yes. The notes were trusted to her for her use, so sharing is the owner's say." }
+            - { id: share, text: "Share them, since copying leaves the book itself unharmed.", feedback: "Care for the object is only part of it. The notes are someone's own work." }
+            - { id: rub, text: "Refuse to all, and rub the notes out so none can be copied.", feedback: "Rubbing them out damages what was lent." }
+
+recall:
+  - { id: is-g12.u2.l5.r1, q: "What does verse 4:58 say God commands about deposits?", a: "That they be returned to their owners." }
+  - { id: is-g12.u2.l5.r2, q: "In the report in Sahih al-Bukhari (number 59), how is trust said to be lost?", a: "When authority is given to people unfit for it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Choose a made-up group task. List everything that is put in one member's hands: things, other people's work and promises. Beside each, write what is owed and one early message the member could send if they cannot do it.

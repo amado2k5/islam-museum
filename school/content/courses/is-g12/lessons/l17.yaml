@@ -1,0 +1,135 @@
+id: is-g12.u5.l17
+unit: is-g12.u5
+number: 17
+slug: where-the-hour-went
+title: Where the hour went
+question: Where did your hour go?
+outcome:
+  id: is-g12.u5.o1
+  can: record an hour online and set one purpose and one stop for the next one
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: purpose, term: purpose, plain: "the one thing you open a tool to do" }
+  - { id: stop, term: stop point, plain: "a sign, chosen beforehand, that tells you to finish" }
+sources: ["q:17:36", "h:bukhari-6464"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Idris opened his study group's page at 7:00 to find one worksheet. At 8:00 he looked up. He had read an argument under a post, watched several short clips and checked the page again and again. The worksheet was still unopened.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which change is most likely to help Idris next time?
+        options:
+          - { id: plan, text: "Decide what he is going for, and what will end the visit.", correct: true, feedback: "Yes. A purpose and a stop give him something to compare with as the hour goes." }
+          - { id: will, text: "Promise himself to be a more disciplined person from now on.", feedback: "A wish about character gives him nothing to check at 7:10. A small, visible plan does." }
+          - { id: never, text: "Stop using the group's page at all, since it wasted the hour.", feedback: "The worksheet is there, so he has a real reason to use it. The question is how." }
+        unsure: "At what moment could Idris have noticed that he had drifted? What would he have needed?"
+        hint: "Ask what Idris could check while the hour is still running."
+
+  - id: read
+    title: Read and record
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What the verse says
+        teach: |
+          This verse tells a person not to follow what they have no knowledge of. It says that hearing, sight and the heart will each be asked about it.
+        applies: |
+          The verse does not mention screens. This lesson takes a step of its own: what you watch and follow is worth noticing, so a record of an hour is one honest way to look.
+      - type: gloss
+        term: purpose
+      - type: gloss
+        term: stop
+      - type: text
+        text: |
+          Use a made-up hour, or write only general words such as "videos" or "messages": no names, message contents, accounts or searches you would not want seen. Keep the record plain: the time, what you did, and whether it served the purpose. Do not grade yourself. A clip that was a chosen rest is different from a clip that arrived while you were looking for something else.
+      - type: figure
+        asset: is-g12-u5-before-you-act
+      - type: example
+        title: A worked example
+        setup: "Hana, a fictional student, needs the date of a group meeting."
+        moves:
+          - { label: Purpose, text: "Find the meeting date and write it on paper." }
+          - { label: Stop, text: "When the date is written, or after five minutes." }
+          - { label: Record, text: "7:00 searched the page. 7:03 wrote the date. 7:04 closed it." }
+      - type: source
+        ref: "h:bukhari-6464"
+        teach_heading: A report about keeping going
+        teach: |
+          A report in Sahih al-Bukhari (number 6464), narrated by Aishah, says to aim for what is right and keep to moderation, that no one's deeds alone bring them into Paradise, and that the deed Allah loves most is the one kept up, even if it is small.
+        applies: |
+          The report is about deeds in general, not about phones. Our step from it: one small limit that you keep is better practice than a large rule you drop.
+
+  - id: try
+    title: Sort the hour
+    minutes: 4
+    blocks:
+      - type: sort
+        id: hour-sort
+        evidence: guided
+        prompt: "Maya's purpose was to download the maths worksheet and ask one question about it. Sort what she did."
+        categories:
+          - { id: served, label: Served the purpose }
+          - { id: aside, label: Did not serve it }
+        items:
+          - { id: get, text: Downloaded the worksheet, category: served, feedback: "This was half of what she came to do." }
+          - { id: ask, text: Posted one question about exercise 4, category: served, feedback: "This was the other half." }
+          - { id: clips, text: Watched clips that appeared beside the page, category: aside, feedback: "She did not come for these. A chosen rest later would be another matter." }
+          - { id: quarrel, text: Read a long quarrel about another school club, category: aside, feedback: "It may have held her attention, but it did nothing for the worksheet." }
+          - { id: reply, text: Read the reply that explained exercise 4, category: served, feedback: "Reading the answer to her own question belongs to the purpose." }
+        hint: "Hold each action against the two things she came to do."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "The hour is gone, so the plan failed." A record is for learning, not for blame. If you pass the stop, note when and why, then change one thing: a shorter visit, a paper list, or the device left in another room. A missed day is where you restart.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Sami wants to learn one recipe from a video site for a family meal. Which plan sets both a purpose and a stop?"
+        options:
+          - { id: rice, text: "Find one rice recipe; finish when the steps are on paper.", correct: true, feedback: "Yes. He knows what he came for and can tell when he has it." }
+          - { id: learn, text: "Learn about cooking; finish when he has learned enough.", feedback: "Neither part can be checked. How would he know what is enough?" }
+          - { id: timer, text: "Set a twenty-minute timer and watch whatever looks tasty.", feedback: "There is a stop, but no chosen purpose, so anything can fill the time." }
+          - { id: list, text: "Look for rice recipes and keep watching while they stay good.", feedback: "There is a topic, but the stop depends on the next clip being dull." }
+        reason:
+          prompt: Why does the stop matter as well as the purpose?
+          options:
+            - { id: sign, text: "It gives a moment to finish even when more is on offer.", correct: true, feedback: "Yes. A purpose can be met and the screen still keep offering more." }
+            - { id: proof, text: "It proves to other people that the time was spent very well.", feedback: "The stop is for Sami's own use. It proves nothing about quality." }
+            - { id: short, text: "It makes every visit short, whatever the task needs.", feedback: "A stop fits the task. Some tasks rightly take long." }
+        unsure: "For each plan, ask two things: what is he there for, and how will he know to leave?"
+        hint: "Test each plan twice: once for the aim, once for the ending."
+        retry:
+          prompt: "Another one. Zara opens a map tool to find the way to a library. Which plan sets both a purpose and a stop?"
+          options:
+            - { id: route, text: "Find the walking route; close it once the turns are noted.", correct: true, feedback: "Yes. One aim, and a clear sign that it is met." }
+            - { id: explore, text: "Look around the whole area until it stops being interesting.", feedback: "No chosen aim, and the stop depends on her mood." }
+            - { id: quick, text: "Be quick about it and try not to get lost in the map.", feedback: "A good wish, but it names no aim and no sign to finish." }
+
+recall:
+  - { id: is-g12.u5.l17.r1, q: "What two things do you set before opening a tool?", a: "A purpose, the one thing you are there to do, and a stop point, the sign that tells you to finish." }
+  - { id: is-g12.u5.l17.r2, q: "What does Qur'an 17:36 say will be asked about?", a: "The hearing, the sight and the heart. The verse tells a person not to follow what they have no knowledge of." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a student and an hour. Draw three columns: time, action, served the purpose or not. Write five lines. Under them, write one purpose and one stop for the student's next visit, and one thing to change if the stop is missed.

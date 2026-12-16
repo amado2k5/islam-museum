@@ -1,0 +1,254 @@
+id: qr-g06.u5
+number: 5
+slug: unit-5
+title: Look, and look again
+question: What do the first verses ask you to look at?
+intro: |
+  Surah al-Mulk opens by praising Allah, to whom all rule belongs. In five verses it speaks of death and life, asks who is best in conduct, and turns your eyes to the sky. You follow the verses by word number, say what each one means without adding to it, and find three patterns of sound.
+lessons: [qr-g06.u5.l17, qr-g06.u5.l18, qr-g06.u5.l19, qr-g06.u5.l20]
+likely_error: "Reading best in conduct as doing the most things, or adding to a verse something it does not say."
+repair: "Verse 2 says best, not most. Before saying what a verse means, point to the words that carry each part of your sentence."
+summary_points:
+  - "Verse 1 praises Allah: the dominion is in His hand, and He is able to do all things."
+  - "Verse 2 says He created death and life to test which of you is best in conduct, and calls Him the Mighty, the Forgiving."
+  - "Verses 3 and 4 speak of seven heavens in layers and tell the reader to look for rifts, and to look again. The sight returns weary from searching, finding no flaw."
+  - "Verse 5 speaks of lamps that beautify the nearest heaven, of their being made missiles for the devils, and of the doom of flame prepared for the devils."
+key_visual: qr-u5-five-verses
+handout:
+  title: My five-verse map
+  task: |
+    Fold a sheet into five strips and number them 1 to 5. On each strip write one sentence that says what that verse says, keeping to the verse. Under your sentence, note one thing to follow: a pause sign, a hum, an echo or an "al-" word, with its word number. Check your sentences against the meanings in the print pack.
+  needs: Paper and a pencil.
+investigation:
+  id: qr-g06.u5.inv
+  title: The careful captions
+  minutes: 20
+  brief: "A class display on the opening of Surah al-Mulk needs captions. Every caption must say what its verse says, no more and no less."
+  steps:
+    - id: first
+      title: Caption verse 1
+      minutes: 7
+      blocks:
+        - type: source
+          ref: "q:67:1"
+          teach: |
+            Read the meaning twice. It praises Allah, says where the dominion is, and says what He is able to do.
+        - type: sort
+          id: one
+          evidence: guided
+          prompt: "Which statements does verse 1 support? Together they make one full caption."
+          categories:
+            - { id: keep, label: "Supported by verse 1" }
+            - { id: change, label: "Not supported" }
+          items:
+            - { id: a, text: "Praise to Allah: all rule is in His hand.", category: keep, feedback: "This restates the praise and the first part of the verse." }
+            - { id: b, text: "He is able to do all things.", category: keep, feedback: "This restates the last part." }
+            - { id: c, text: "He can do most things.", category: change, feedback: "The verse says all things." }
+            - { id: d, text: "He rules only the heavens.", category: change, feedback: "The verse adds no such limit." }
+          hint: "Look for words that make the verse smaller."
+    - id: second
+      title: Caption verse 2
+      minutes: 8
+      blocks:
+        - type: source
+          ref: "q:67:2"
+          teach: |
+            The verse says that Allah created death and life, gives the reason, and ends with two ways of describing Him.
+        - type: choice
+          id: two
+          evidence: guided
+          prompt: Which caption should go on the display?
+          options:
+            - id: best
+              text: "Allah created death and life to test which of you is best in conduct. He is the Mighty, the Forgiving."
+              correct: true
+              feedback: "Yes. It keeps the word best and the reason the verse gives."
+            - id: most
+              text: "Death and life were created to test which of you does the most."
+              feedback: "The verse says best. Most measures a number."
+            - id: first
+              text: "Death and life were created to test which of you is first to finish."
+              feedback: "Nothing in the verse speaks of being first or of speed."
+          unsure: "Find the word in the meaning that says what kind of comparing it is."
+          hint: "Copy the kind of measure the verse uses."
+        - type: teachback
+          id: say
+          prompt: "Say your two captions aloud, or write them neatly."
+          model: |
+            Verse 1: Praise to Allah: all rule is in His hand, and He is able to do all things.
+
+            Verse 2: Allah created death and life to test which of you is best in conduct. He is the Mighty, the Forgiving.
+          criteria:
+            - "Each caption belongs to one verse."
+            - "Best is not changed to most."
+            - "Nothing is added that the verse does not say."
+    - id: sky
+      title: One for the sky
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:67:3-5"
+          teach: |
+            These verses speak of seven heavens in layers, of looking again until the sight returns weary without finding a flaw, and of lamps in the nearest heaven.
+        - type: choice
+          id: sky-caption
+          evidence: independent
+          prompt: Which caption fits verses 3 to 5?
+          options:
+            - id: fair
+              text: "Allah created seven heavens in layers. No fault can be seen in the Beneficent One's creation. Look again for any rifts, then look again and again. Sight returns humbled and weary, finding no flaw. Allah beautified the nearest heaven with lamps, made them missiles for the devils, and prepared the doom of flame for them."
+              correct: true
+              feedback: "Yes. It keeps the heavens, the looking, the returning sight and all three things verse 5 says, in Pickthall's meaning."
+            - id: count
+              text: "Look again to count the stars. Lamps beautify every heaven, and show the way to travellers."
+              feedback: "These verses do not ask for a count, name only the nearest heaven for the lamps, and do not speak of travellers."
+            - id: rest
+              text: "Look once and rest. Lamps beautify the nearest heaven, and there is nothing more to say."
+              feedback: "Verse 4 says look again and yet again, and verse 5 goes on to speak of the devils."
+          unsure: "Test each half of each caption against the verses."
+          hint: "Check what the looking is for, and which heaven is named."
+  product: "Three captions, for verse 1, verse 2 and verses 3 to 5."
+  self_check:
+    - "Each caption names no more than its verses say."
+    - "I wrote best, not most."
+    - "I can point to the words behind each part of a caption."
+  paper: "Cut three strips of card. Write a caption for verse 1, one for verse 2 and one for verses 3 to 5. Read each aloud beside the meaning in the print pack and cross out anything added."
+checks:
+  a:
+    id: qr-g06.u5.ca
+    title: Check A
+    items:
+      - id: qr-g06.u5.ca.1
+        goal: qr-g06.u5.o18
+        kind: recall
+        show: "q:67:2"
+        rationale: "Recall of the reason verse 2 gives, from lesson 18."
+        type: choice
+        prompt: "According to verse 2, what are death and life for?"
+        options:
+          - { id: test, text: "To test which of you is best in conduct.", correct: true, feedback: "Yes. These are the verse's words." }
+          - { id: rest, text: "To give each of you a time of work and rest.", feedback: "The verse does not speak of work and rest." }
+          - { id: count, text: "To see which of you gathers the most.", feedback: "The verse speaks of being best in conduct, not of gathering." }
+        unsure: "Read the meaning again and look for the words so that."
+        hint: "The reason follows the words about creating."
+      - id: qr-g06.u5.ca.2
+        goal: qr-g06.u5.o17
+        kind: meaning
+        rationale: "Meaning of dominion from lesson 17."
+        type: choice
+        prompt: "In the course's words for verse 1, what does dominion mean?"
+        options:
+          - { id: rule, text: "Rule over something.", correct: true, feedback: "Yes. Dominion is the power to govern." }
+          - { id: place, text: "Rule over the heavens only.", feedback: "The word means rule, and the verse adds no limit to the heavens." }
+          - { id: praise, text: "Words of praise for someone.", feedback: "The verse does begin with praise, with the word blessed. Dominion is another word." }
+        unsure: "Think of what a king or a leader has, and ask which answer matches that."
+        hint: "What question does the word help to answer?"
+      - id: qr-g06.u5.ca.3
+        goal: qr-g06.u5.o19
+        kind: source
+        show: "q:67:3-4"
+        rationale: "Source use from lesson 19: what the two verses say about looking."
+        type: sort
+        prompt: "Which of these do verses 3 and 4 say?"
+        categories:
+          - { id: said, label: "Said in the verses" }
+          - { id: not-said, label: "Not said here" }
+        items:
+          - { id: a, text: "Look again for rifts.", category: said, feedback: "Verse 3 says this." }
+          - { id: b, text: "The sight returns weak and dim.", category: said, feedback: "Verse 4 ends with this. Ibn Kathir explains it is weary from searching and has found no flaw." }
+          - { id: c, text: "Count every star you see.", category: not-said, feedback: "Stars are not counted or mentioned in these two verses." }
+        hint: "Point to words for each line in the two verses."
+      - id: qr-g06.u5.ca.4
+        goal: qr-g06.u5.o20
+        kind: apply
+        show: "q:67:5"
+        rationale: "Application of lesson 20: restating both parts of verse 5."
+        type: choice
+        prompt: "Your partner drafts: \"Verse 5 says the stars are lamps for travellers.\" What is the better sentence?"
+        options:
+          - { id: fair, text: "\"In Pickthall's meaning, lamps beautify the nearest heaven and are made missiles for the devils, and the doom of flame is prepared for the devils.\"", correct: true, feedback: "Yes. This keeps all three things verse 5 says." }
+          - { id: travel, text: "\"The lamps beautify the nearest heaven and help travellers find the way.\"", feedback: "Travellers are not mentioned in verse 5." }
+          - { id: all, text: "\"The lamps beautify all seven heavens and are missiles for the devils.\"", feedback: "The verse names the nearest heaven." }
+        unsure: "Check each half of the sentence against the verse shown."
+        hint: "Which heaven, and what are the lamps made to be?"
+      - id: qr-g06.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the likely error: best is not most."
+        type: choice
+        prompt: "A football team wants a motto from verse 2's idea of best in conduct. Which fits?"
+        options:
+          - { id: fair, text: "\"Play honestly, and take care over how we play.\"", correct: true, feedback: "Yes. It is about how good the conduct is. The motto is our own words, not a verse." }
+          - { id: many, text: "\"Play as often as we can, and more than any team.\"", feedback: "This counts how much. The verse's word is best." }
+          - { id: win, text: "\"Score the most goals, however we get them.\"", feedback: "This puts the number above how the game is played." }
+        unsure: "Which motto speaks about how, and which about how many?"
+        hint: "Look for the motto about the manner of acting."
+  b:
+    id: qr-g06.u5.cb
+    title: Check B
+    items:
+      - id: qr-g06.u5.cb.1
+        goal: qr-g06.u5.o17
+        kind: recall
+        show: "q:67:1"
+        rationale: "Recall of the content of verse 1, from lesson 17."
+        type: choice
+        prompt: "What does verse 1 say Allah is able to do?"
+        options:
+          - { id: all, text: "All things.", correct: true, feedback: "Yes. The verse says He is able to do all things." }
+          - { id: great, text: "Great things.", feedback: "The verse is wider than this." }
+          - { id: sky, text: "Things in the sky.", feedback: "The verse adds no limit to the sky." }
+        unsure: "Read the last words of the meaning."
+        hint: "Look at the end of the verse."
+      - id: qr-g06.u5.cb.2
+        goal: qr-g06.u5.o19
+        kind: meaning
+        rationale: "Meaning of rift from lesson 19."
+        type: choice
+        prompt: "What is a rift?"
+        options:
+          - { id: crack, text: "A crack or a split.", correct: true, feedback: "Yes. The reader is asked whether any can be seen." }
+          - { id: light, text: "A bright point of light.", feedback: "Lights in the sky are spoken of as lamps in verse 5. A rift is something else." }
+          - { id: layer, text: "One layer above another.", feedback: "The heavens are in harmony. A rift would be a break in them." }
+        unsure: "Verse 3 asks whether any can be seen, after saying there is no fault."
+        hint: "Think of what would spoil something that is meant to be whole."
+      - id: qr-g06.u5.cb.3
+        goal: qr-g06.u5.o20
+        kind: source
+        show: "q:67:5"
+        rationale: "Source use from lesson 20: who the punishment in verse 5 is prepared for."
+        type: choice
+        prompt: "In verse 5, for whom is the punishment of the flame prepared?"
+        options:
+          - { id: devils, text: "For the devils.", correct: true, feedback: "Yes. The words for them point back to the devils." }
+          - { id: stars, text: "For the lamps.", feedback: "The lamps are made missiles. The words for them refer to those the missiles are for." }
+          - { id: readers, text: "For all who look.", feedback: "Verse 5 says nothing of this. Looking is what verses 3 and 4 ask for." }
+        unsure: "Find the words for them and look at what was named just before."
+        hint: "Trace the word them back through the sentence."
+      - id: qr-g06.u5.cb.4
+        goal: qr-g06.u5.o18
+        kind: apply
+        show: "q:67:2"
+        rationale: "Application of lesson 18 to a mistaken restatement."
+        type: choice
+        prompt: "A card says: \"Verse 2: Allah tests who is busiest.\" What is the repair?"
+        options:
+          - { id: best, text: "\"Allah tests which of you is best in conduct.\"", correct: true, feedback: "Yes. Busy is about how much is going on. Best is about how good." }
+          - { id: strong, text: "\"Allah tests which of you is strongest in body.\"", feedback: "The verse speaks of conduct, not strength." }
+          - { id: clever, text: "\"Allah tests which of you knows the most facts.\"", feedback: "The verse speaks of conduct, and it says best." }
+        unsure: "Look for the two words that follow is in the meaning."
+        hint: "Use the verse's own measure."
+      - id: qr-g06.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the likely error: adding to a source."
+        type: choice
+        prompt: "A notice says: \"The garden gate closes at five.\" Which restatement follows the habit you used with verses: no more and no less?"
+        options:
+          - { id: fair, text: "\"The gate closes at five.\"", correct: true, feedback: "Yes. It says what the notice says." }
+          - { id: add, text: "\"The gate closes at five because of thieves.\"", feedback: "The notice gives no reason. That part is added." }
+          - { id: less, text: "\"The gate sometimes closes around teatime.\"", feedback: "This weakens the notice. It names a time, with no sometimes." }
+        unsure: "Which sentence could you support with the notice alone?"
+        hint: "Look for an added reason or a softened time."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }

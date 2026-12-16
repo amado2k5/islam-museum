@@ -1,0 +1,36 @@
+# Unit 1 pictures of hd-g08. Same fields as assets/register.yaml.
+assets:
+  - id: hd-g08-u1-two-columns
+    kind: diagram
+    file: hd-g08-u1-two-columns.svg
+    status: original
+    title: Two reports, two columns
+    concept: "Two parallel reports are kept side by side, each with its own reference."
+    alt_before: "A diagram with two columns. Left: Sahih al-Bukhari 13, narrator Anas, word: brother. Right: Sahih Muslim 45, narrator Anas, words: brother or neighbour. A bar below both reads: shared: love for another what you love for yourself."
+    text_equivalent:
+      - "The left column is headed Sahih al-Bukhari 13, narrated by Anas, and shows the word brother."
+      - "The right column is headed Sahih Muslim 45, narrated by Anas, and shows brother, or he said neighbour."
+      - "A bar across the bottom says the shared idea: love for another what you love for yourself."
+    caption: "A teaching diagram. It shows only the words being compared, not the full reports."
+    misconception: "That the columns are the whole text of each report, or that Muslim 45 has only one wording."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a subject scholar to confirm the wordings; a teacher to check it at phone width."
+    used_in: [hd-g08.u1, hd-g08.u1.l1]
+  - id: hd-g08-u1-two-words
+    kind: diagram
+    file: hd-g08-u1-two-words.svg
+    status: original
+    title: A choice between two words
+    concept: "Or he said keeps two possible words and does not pick one."
+    alt_before: "A diagram: a box reading loves for his, then two branches to brother and to neighbour, with the word or between them and a question mark."
+    text_equivalent:
+      - "A first box says: loves for his."
+      - "Two branches lead from it, one to the word brother and one to the word neighbour."
+      - "Between them stands: or he said, with a question mark."
+    caption: "A teaching diagram of the first wording in Sahih Muslim 45."
+    misconception: "That one branch is the right one, or that both were said together."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a subject scholar to confirm the wording; a teacher to check it at phone width."
+    used_in: [hd-g08.u1.l2]

@@ -1,0 +1,140 @@
+id: hd-g09.u7.l26
+unit: hd-g09.u7
+number: 26
+slug: marks-and-labels
+title: Marks and labels
+question: What do quotation marks and labels prove?
+outcome:
+  id: hd-g09.u7.o26
+  can: treat a label such as sahih in a post as a claim to check, naming who graded and where
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
+terms:
+  - { id: label, term: label, plain: "a short tag on a message, such as sahih, that tells you what to think of it" }
+  - { id: sahih, term: sahih, plain: "sound: a grading that scholars give to a report after study" }
+  - { id: grading, term: grading, plain: "a named scholar's or collection's judgement of how strong a report is" }
+sources: ["h:bukhari-6018", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A sure-looking card
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Bilal receives an invented image. A sentence in quotation marks says that a host must give every guest a present. Below it, in bold, it says "Sahih, al-Bukhari 6018".
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do the marks and the label prove on their own?
+        options:
+          - id: claims-a
+            text: Only what the maker of the image claims.
+            correct: true
+            feedback: "Yes. Anyone can type marks, a number and a label. Each still has to be checked."
+          - id: exact
+            text: That these are the exact words, because they are marked.
+            feedback: "Marks show that words are presented as a quotation. They cannot show that the quotation is accurate."
+          - id: checked
+            text: That someone checked it, because a number is given.
+            feedback: "A number makes checking possible. It does not show that anyone did it."
+        unsure: "Could you make such an image yourself without opening any book?"
+        hint: "Ask what a person must do before typing a label."
+
+  - id: read
+    title: Open what it points to
+    minutes: 8
+    blocks:
+      - type: source
+        ref: "h:bukhari-6018"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+        applies: |
+          The report speaks of being generous to a guest. In this description there is no present for every guest. The card's sentence claims more than the report it points to. These are our own words, not a translation.
+      - type: text
+        text: |
+          The museum's record quotes Ibn Hajar's definition of a report that is sound in itself. It asks for an upright narrator of complete accuracy, a connected chain, and freedom from hidden defect and anomaly.
+
+          This shows that sound is a judgement reached by study. You are not asked to do that study. Your task is to find who graded, and where.
+      - type: more
+        title: Where this comes from
+        text: "The definition is restated from the museum's record on the sound report, which quotes Ibn Hajar."
+        source: "w:museum-records"
+      - type: gloss
+        term: label
+      - type: gloss
+        term: sahih
+      - type: gloss
+        term: grading
+      - type: text
+        text: |
+          A label belongs to a particular text. If the words change, the old grading does not automatically travel with them. So compare the words first, then ask who gave the grading.
+      - type: example
+        title: A worked example
+        setup: "An invented post says: \"Sound! Guests must be fed three kinds of food. Bukhari 6018.\""
+        moves:
+          - { label: Words, text: "Report 6018 speaks of generosity to a guest. It lists no three foods." }
+          - { label: Place, text: "The number exists, but it does not support the extra detail." }
+          - { label: Label, text: "The word on the post cannot be passed to the added detail." }
+          - { label: Honest line, text: "The report at that number does not say this, as far as my source shows." }
+
+  - id: try
+    title: What has been shown?
+    minutes: 5
+    blocks:
+      - type: case
+        id: check
+        evidence: guided
+        prompt: "An invented post gives a saying, a collection name, a number and the word sahih. You have a few minutes. Which do you do first?"
+        branches:
+          - id: open
+            label: Open the book at that number and compare the words.
+            outcome: "A good start. You can see whether the words and the number belong together. If they differ, say what differs. Then look for who graded it and where."
+          - id: trust
+            label: Accept it, since it says sahih.
+            outcome: "The label is the thing in question. The post may be right, but you have not seen why. Go back and ask what you can open."
+          - id: ask
+            label: Ask a sender you know and trust who graded it.
+            outcome: "A fair question for someone you know and trust, within your family's safety rules. Do not contact an unknown account; ask a trusted adult. An answer is a lead, not yet a check."
+
+  - id: transfer
+    title: A label without a name
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A new invented case. Sara reads: "A report about visiting the sick. Grade: authentic." No collection, number, scholar or book is given.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What can Sara honestly say?
+        options:
+          - id: nameless
+            text: The post gives a label but no grader or place, so I cannot check it.
+            correct: true
+            feedback: "Yes. This says what is missing and claims no more than that."
+          - id: false
+            text: The report is false, since a true one would always name its book.
+            feedback: "Missing details do not show falsehood. They leave the claim unchecked."
+          - id: fine
+            text: It is sound, since very few people would dare to write a false grade.
+            feedback: "That rests on a guess about the writer. A grading needs a named person or collection."
+        unsure: "Whom would you have to find before you could repeat the label?"
+        hint: "Ask what is missing that a reader would need."
+        retry:
+          prompt: "Another one. A post says \"Graded good by a scholar\" and names a report's collection and number, but not the scholar. What is missing?"
+          options:
+            - { id: who-a, text: "The scholar, and the book or place where that grading is given.", correct: true, feedback: "Yes. A grading you can trace has a name and a place." }
+            - { id: nothing, text: "Nothing, since the collection and number are enough to show the grade.", feedback: "They help you find the report. They do not tell you who called it good." }
+            - { id: more, text: "A second label from a different post that agrees with the first one.", feedback: "Two unnamed labels do not add a name. They may come from one source." }
+
+recall:
+  - { id: hd-g09.u7.l26.r1, q: "What does a grading in a post need before you can repeat it?", a: "A named scholar or collection that gave it and the place where it is given, for the same words." }
+  - { id: hd-g09.u7.l26.r2, q: "What do quotation marks show by themselves?", a: "That the writer presents the words as someone's words. They do not show that the words are accurate." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a card with an invented post: a sentence in quotation marks, a number and the word sahih. Beside the marks, the number and the word, write what each claims and what you would have to open or ask to check it.

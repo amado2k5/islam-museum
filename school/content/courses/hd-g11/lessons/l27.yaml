@@ -1,0 +1,127 @@
+id: hd-g11.u7.l27
+unit: hd-g11.u7
+number: 27
+slug: study-advice-ruling
+title: Study, advice, ruling
+question: What makes an application responsible?
+outcome:
+  id: hd-g11.u7.o27
+  can: sort statements into study, advice and ruling, and keep an application within what was read
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
+terms:
+  - { id: application, term: application, plain: "carrying an idea from a text to a new case" }
+  - { id: advice, term: advice, plain: "a suggestion to a particular person about a choice they face" }
+  - { id: ruling, term: ruling, plain: "a religious ruling: a scholar's judgement that something is required, allowed or forbidden in the religion" }
+sources: ["h:bukhari-1427"]
+
+steps:
+  - id: open
+    title: A quick leap
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up pupil, Ola, reads a report about giving. She turns to her friend and says, "So you must give me your spare pencil. It is in the reports."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What has Ola done in one step?
+        options:
+          - { id: leap, text: "Moved from reading a report to declaring what her friend must do.", correct: true, feedback: "Yes. The step from reading to a command about one person is the leap to notice." }
+          - { id: quote, text: "Repeated exactly what the report says, and nothing more.", feedback: "A report about giving in general did not mention her friend or a pencil." }
+          - { id: silent, text: "Kept her own view out of it.", feedback: "Her own wish for the pencil is in the sentence." }
+        unsure: "Who decided that the report applies to this friend and this pencil?"
+        hint: "Look at what she adds after \"So\"."
+
+  - id: read
+    title: Read, then name the kind of statement
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-1427"
+        teach: |
+          A report in Sahih al-Bukhari (number 1427), narrated by Hakim ibn Hizam, says that the giving hand is better than the receiving one, that one begins with those one supports, that the best charity is from what remains after one's needs, and that Allah helps whoever refrains from asking. The subject is charity and money.
+        applies: |
+          It does not say what a particular person should give today, or what someone in need must do. It does not discourage asking for ordinary help, medical care or protection. Those are questions about real cases, and reading one report does not answer them.
+      - type: gloss
+        term: application
+      - type: gloss
+        term: advice
+      - type: gloss
+        term: ruling
+      - type: figure
+        asset: hd-g11-u7-three-boxes
+      - type: text
+        text: |
+          Three kinds of statement look alike. *Study* says what a text says and how scholars explain it. *Advice* suggests something to a particular person. A religious *ruling* judges what is required, allowed or forbidden in the religion, and it needs a qualified scholar. A school rule or a family request is not one, and you may report a scholar's ruling with its source.
+
+          A responsible application says which kind it is, keeps to what was read and leaves open what is open. If you carry an idea to a new case, say that you are the one carrying it, so that a reader does not mistake your idea for the words of the report.
+      - type: example
+        title: A worked example
+        setup: "One report, three sentences."
+        moves:
+          - { label: Study, text: "\"Bukhari 1427 says that the giving hand is better than the receiving one.\"" }
+          - { label: Advice, text: "\"You have two rulers. Would you like to share one?\"" }
+          - { label: Ruling, text: "\"Religion requires you to share your ruler.\" A pupil is not the one to say this." }
+
+  - id: try
+    title: Sort the sentences
+    minutes: 5
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Is each sentence study, advice or a ruling?
+        categories:
+          - { id: study, label: Study }
+          - { id: advice, label: Advice }
+          - { id: ruling, label: Ruling }
+        items:
+          - { id: s1, text: "The report says one begins with those one supports.", category: study, feedback: "It reports what the text says." }
+          - { id: s2, text: "Perhaps you could offer your brush to the new member.", category: advice, feedback: "It suggests a choice to one person." }
+          - { id: s3, text: "Religion forbids you to ask your teacher for help.", category: ruling, feedback: "It declares a ban. The report gives no such ban, and a pupil cannot issue one." }
+          - { id: s4, text: "The report speaks of charity from what remains after one's needs.", category: study, feedback: "It stays with the text." }
+          - { id: s5, text: "Religion requires everyone to give away their lunch today.", category: ruling, feedback: "It sets a duty for people. That is far beyond the report." }
+          - { id: s6, text: "If it helps, you might think about what you can spare.", category: advice, feedback: "It is a gentle suggestion, not a duty." }
+        hint: "Ask of each: does it report, suggest or command?"
+
+  - id: repair
+    title: Where study stops
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Studying a report does not give you the right to decide another person's case. If someone asks what they must do, you can tell them what you read, say that it does not settle their case, and point them to a qualified scholar.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up club member asks, \"Do I have to hand in my whole snack to the shared table?\" Another member has read Bukhari 1427. What is the responsible reply?"
+        options:
+          - { id: refer, text: "Say what the report mentions, that it does not decide this case, and suggest asking a qualified scholar.", correct: true, feedback: "Yes. It reports, marks the limit and points to someone who can judge a real case." }
+          - { id: yes, text: "Say yes, because the report praises the giving hand.", feedback: "Praise for giving does not create a duty to give everything." }
+          - { id: no, text: "Say no, because the report speaks of what remains after needs, so sharing food is never expected.", feedback: "This also turns one line into a ruling, in the other direction." }
+        unsure: "Is the question about what the text says, or about what one person must do?"
+        hint: "Check whether each reply stays study or turns into a ruling."
+        retry:
+          prompt: "Another one. A made-up friend asks, \"Am I wrong to ask for help with my bag?\" You know the report. What is fair?"
+          options:
+            - { id: fair, text: "Say this report is about charity and money, and that asking for ordinary help, care or protection is never discouraged: go ahead and ask.", correct: true, feedback: "Yes. You keep the report to its subject and do not put anyone off asking for help." }
+            - { id: wrong, text: "Say it is wrong, since Allah helps those who do not ask.", feedback: "The report speaks of help for whoever refrains. It does not call every request wrong." }
+            - { id: duty, text: "Say they must never ask anyone for anything again.", feedback: "That is a ruling that the report does not give." }
+
+recall:
+  - { id: hd-g11.u7.l27.r1, q: "What are the three kinds of statement in this lesson?", a: "Study, advice and ruling." }
+  - { id: hd-g11.u7.l27.r2, q: "What should you do when a report does not settle a person's case?", a: "Say what was read, say what it does not settle, and point to a qualified scholar." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three columns: Study, Advice, Ruling. Write one made-up sentence about sharing pencils in each. Put a mark beside the one that a pupil should not issue.

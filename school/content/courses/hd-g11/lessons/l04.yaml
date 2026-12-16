@@ -1,0 +1,197 @@
+id: hd-g11.u1.l4
+unit: hd-g11.u1
+number: 4
+slug: where-a-commentary-stops
+title: Where a commentary stops
+question: What can a commentary not do for you?
+outcome:
+  id: hd-g11.u1.o4
+  can: say what a commentary leaves open and whom to ask about a real question
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
+terms:
+- id: open
+  term: open question
+  plain: a question the sources you read have not settled
+sources:
+- w:al-minhaj-nawawi
+- w:fath-al-bari
+steps:
+- id: open
+  title: One more page
+  minutes: 3
+  blocks:
+  - type: story
+    text: In the fictional town of Larkmoor, Nadira reads two explanations about praise. She says, "Good, now I know exactly what to say to my classmate Corin, and how Corin will take it."
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Can the two commentaries tell her how Corin will take it?
+    options:
+    - id: 'no'
+      text: No. They explain reports. They do not know Corin or what will happen.
+      correct: true
+      feedback: Yes. That is one of the limits we look at next.
+    - id: 'yes'
+      text: Yes. A full commentary covers every person who will ever read it.
+      feedback: A commentary is written about texts. It cannot know a particular classmate.
+    - id: maybe
+      text: Yes, if she reads the longest one, because length covers more people.
+      feedback: More pages may explain more reports, but they still do not know Corin.
+    unsure: Ask what the commentators had in front of them when they wrote.
+    hint: Were the commentators writing about Corin, or about reports?
+- id: read
+  title: What two commentators give
+  minutes: 7
+  blocks:
+  - type: text
+    text: |-
+      Al-Nawawi, in al-Minhaj (volume 18, page 126), explains that the warning about praise concerns exaggeration or a risk of conceit. Otherwise praise can even be recommended if it encourages good.
+
+      Ibn Hajar, in Fath al-Bari (volume 10, pages 477-479), notes that Ibn Battal and al-Ghazali say similar things about when praise is harmful.
+  - type: more
+    title: The first source
+    text: The school restates al-Nawawi's passage in its own words. No scholar has checked this reading.
+    source: w:al-minhaj-nawawi
+  - type: more
+    title: The second source
+    text: The school restates Ibn Hajar's passage in its own words. No scholar has checked this reading.
+    source: w:fath-al-bari
+  - type: gloss
+    term: open
+  - type: text
+    text: |-
+      Both give a reader something real: what the warning is about. Neither can tell what a particular person will feel, or whether your words will harm or help someone today. Nobody can see into another person's heart. They also cannot tell how a situation you have not described would change things.
+
+      These are open questions. For a real personal question about religious practice, ask a qualified scholar. For a problem with safety or health, speak to a trusted adult. Leaving a question open is not a failure. It is a true statement about where the reading has reached, and it shows a reader where to go next.
+  - type: example
+    title: A worked example
+    setup: A reader wants to praise a classmate for a tidy project.
+    moves:
+    - label: What the commentary gives
+      text: The warning concerns exaggeration or a risk of conceit.
+    - label: What stays open
+      text: How this classmate will take the words, and whether they help.
+    - label: Who to ask
+      text: For a real question about religious practice, a qualified scholar.
+- id: try
+  title: Answered or open?
+  minutes: 4
+  blocks:
+  - type: sort
+    id: open
+    evidence: guided
+    prompt: Which questions do these commentators answer, and which stay open?
+    categories:
+    - id: ans
+      label: Answered here
+    - id: open
+      label: Still open
+    items:
+    - id: a
+      text: What the warning about praise concerns, in al-Nawawi's explanation.
+      category: ans
+      feedback: He says exaggeration or a risk of conceit.
+    - id: b
+      text: Whether your friend will grow proud after your words.
+      category: open
+      feedback: No commentary knows your friend.
+    - id: c
+      text: Whether praise can ever be recommended, in al-Nawawi's explanation.
+      category: ans
+      feedback: He says it can, if it encourages good and the concerns do not apply.
+    - id: d
+      text: What another person thinks about you in private.
+      category: open
+      feedback: No source here speaks of that, and nobody can see into a heart.
+    - id: e
+      text: What the right choice is in your own personal case.
+      category: open
+      feedback: A real personal question goes to a qualified scholar.
+    hint: 'Ask of each: could the commentator have known this when writing about the reports?'
+- id: repair
+  title: Repair a claim
+  minutes: 3
+  blocks:
+  - type: choice
+    id: claim
+    evidence: guided
+    prompt: Nadira writes, "The commentaries prove Corin will not mind my praise." Which repair is fair?
+    options:
+    - id: fair
+      text: The commentaries explain the warning; how Corin takes my words is not something they can tell.
+      correct: true
+      feedback: Yes. The claim now stays inside what the sources give.
+    - id: never
+      text: The commentaries say nothing useful, so I will never praise anyone again.
+      feedback: This goes too far. They do give help about what the warning concerns.
+    - id: sure
+      text: The commentaries say Corin will mind if the praise is long.
+      feedback: No commentator said anything about Corin.
+    unsure: Separate what is explained from what is predicted.
+    hint: What did the commentators write about, and what did they not?
+- id: transfer
+  title: Somewhere new
+  minutes: 3
+  blocks:
+  - type: story
+    text: A student reads a long explanation of a report about greeting. She then asks, "Should I greet my new neighbour with these exact words, and will she like them?"
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: What is the best thing to say?
+    options:
+    - id: split
+      text: The explanation can help with the report; her neighbour's liking is not something it can tell.
+      correct: true
+      feedback: Yes. It separates what a commentary gives from what stays open.
+    - id: all
+      text: A long explanation answers both, because long ones leave nothing open.
+      feedback: Length does not give a commentary knowledge of a particular neighbour.
+    - id: none
+      text: The explanation is no use because it does not mention neighbours by name.
+      feedback: It can still help with the report's meaning.
+    unsure: Split her question into two parts.
+    hint: Which part is about a text, and which is about a person?
+    reason:
+      prompt: Which part of her question stays open?
+      options:
+      - id: like
+        text: Whether the neighbour will like the words.
+        correct: true
+        feedback: Yes. That depends on a person.
+      - id: mean
+        text: What the report means to the commentator.
+        feedback: That is what the explanation speaks about.
+      - id: name
+        text: Who wrote the explanation.
+        feedback: That can be found on the page.
+    retry:
+      prompt: Another one. A man reads a commentary and asks, "Does this decide my own unusual case?" What fits?
+      options:
+      - id: ask
+        text: The commentary explains reports; for his own case he should ask a qualified scholar.
+        correct: true
+        feedback: Yes. A real case needs someone who can hear the details.
+      - id: 'yes'
+        text: Yes, a commentary decides every case on the same day it is read.
+        feedback: A commentary does not decide a reader's own case.
+      - id: 'no'
+        text: No, so he should stop reading commentaries altogether.
+        feedback: Reading helps with understanding. It just does not replace asking.
+recall:
+- id: hd-g11.u1.l4.r1
+  q: Name one thing a commentary cannot do.
+  a: It cannot tell how a particular person will take your words, or see into anyone's heart.
+- id: hd-g11.u1.l4.r2
+  q: Whom should you ask about a real question on religious practice?
+  a: A qualified scholar.
+explore:
+- title: Write an open question
+  text: Write one question that a commentary could not answer. Say why, in one sentence. Keep it about fictional people.
+  answer: A good answer names a question about a particular person or future event and says the commentary cannot know it.
+paper:
+  title: Without a screen
+  text: 'Draw two boxes: Answered and Open. Put in Answered what al-Nawawi says the warning concerns. Put in Open one question about a fictional classmate. Write whom you would ask for a real religious question.'

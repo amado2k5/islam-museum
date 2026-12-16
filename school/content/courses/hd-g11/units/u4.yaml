@@ -1,0 +1,220 @@
+id: hd-g11.u4
+number: 4
+slug: unit-4
+title: Drinking while standing
+question: "How many ways can scholars read two reports?"
+intro: "Some reports warn against drinking while standing and others tell of it being done. You read them, meet al-Nawawi's reading and several others, and learn to keep a traceable reason apart from a health claim."
+lessons: [hd-g11.u4.l13, hd-g11.u4.l14, hd-g11.u4.l15, hd-g11.u4.l16]
+likely_error: "Presenting a custom as a test of faith."
+repair: "Say who reads it how: al-Nawawi and Ibn Hajar take the warning as guidance on manners. Judge nobody's faith."
+summary_points:
+  - "Muslim 2024 and 2025 warn against it; Bukhari 1637 and 5615 tell of drinking while standing."
+  - "Al-Nawawi reads the warning as mild dislike and says the act shows permission."
+  - "Ibn Hajar records several approaches and judges mild dislike best; these lessons show a selection of the reports commentators discuss."
+  - "A claim about the body needs medical evidence, not only a report or commentary."
+key_visual: hd-g11-u4-four-approaches
+handout:
+  title: "Four approaches, one page"
+  task: "Draw four boxes named: prefer one report, replacement, read the report differently, mild dislike. Write the scholars named for each. Above the boxes, list the four report numbers in two groups. Below, write one sentence that starts: Scholars read it as."
+  needs: "Paper and a pen."
+investigation:
+  id: hd-g11.u4.inv
+  title: A table of four approaches
+  minutes: 30
+  brief: "A fictional poster has one line: drinking standing shows weak faith. You will replace it with a careful table of reports and approaches."
+  steps:
+    - id: reports
+      title: Gather the reports
+      minutes: 8
+      blocks:
+        - type: inspect
+          id: cards
+          prompt: Open each card and note the narrator.
+          clues:
+            - { id: a, label: Muslim 2024 and 2025, reveal: "Prophet Muhammad warned against drinking while standing (reports from Anas ibn Malik and Abu Said al-Khudri)." }
+            - { id: b, label: Bukhari 1637, reveal: "Ibn Abbas gave Prophet Muhammad Zamzam water and he drank it standing. Asim, who passes the report on, adds that Ikrimah swore Prophet Muhammad was on a camel that day." }
+            - { id: c, label: Bukhari 5615, reveal: "Ali drank standing, said some people dislike this, and said he had seen Prophet Muhammad do as he had done." }
+        - type: sort
+          id: kinds
+          evidence: guided
+          prompt: Which cards warn against it, and which tell of drinking standing?
+          categories:
+            - { id: ag, label: Warns against it }
+            - { id: dn, label: Tells of drinking standing }
+          items:
+            - { id: i1, text: "Muslim 2024", category: ag, feedback: "This report warns against it." }
+            - { id: i2, text: "Bukhari 5615", category: dn, feedback: "Ali drank standing." }
+            - { id: i3, text: "Muslim 2025", category: ag, feedback: "This report warns against it." }
+          hint: "Look for the words about warning or drinking."
+    - id: table
+      title: Fill the table
+      minutes: 12
+      blocks:
+        - type: text
+          text: |
+            Ibn Hajar records: preferring the permission reports (al-Athram); replacement of the warning (al-Athram, Ibn Shahin), with Ibn Hazm arguing the reverse; reading "standing" as walking (Abu al-Faraj al-Thaqafi); linking the warning to not saying God's name (al-Tahawi); and mild dislike (al-Khattabi, Ibn Battal and others), which Ibn Hajar judges best. Al-Nawawi also reads it as mild dislike.
+        - type: sort
+          id: holders
+          evidence: guided
+          prompt: Match each name to its approach.
+          categories:
+            - { id: rep, label: "One instruction replaced the other" }
+            - { id: read, label: Read the report differently }
+            - { id: mild, label: Mild dislike }
+          items:
+            - { id: j1, text: "Ibn Hazm (reverse direction)", category: rep, feedback: "He argues replacement the other way round." }
+            - { id: j2, text: "Al-Tahawi", category: read, feedback: "He links the warning to not saying God's name." }
+            - { id: j3, text: "Al-Nawawi", category: mild, feedback: "He reads it as mild dislike." }
+          hint: "Check the paragraph for each name."
+    - id: write
+      title: Rewrite the poster
+      minutes: 10
+      blocks:
+        - type: teachback
+          id: poster
+          prompt: "Write three or four sentences to replace the poster: what the reports say, that scholars read them in different ways, and who reads the warning as guidance on manners."
+          model: "Some reports warn against drinking while standing, and others tell of it being done. Scholars read them in different ways; al-Nawawi and Ibn Hajar favour reading the warning as mild dislike. They read it as guidance on manners; other scholars read the reports differently. None of this shows the state of anyone's faith."
+          criteria:
+            - "It gives both kinds of report."
+            - "It says who read them how."
+            - "It passes no judgement on any person."
+  product: "A table of four approaches with names, and a rewritten poster."
+  self_check:
+    - "My table includes both kinds of report."
+    - "Every approach has a name attached."
+    - "I wrote 'scholars read it as' where I describe a reading."
+    - "My poster judges nobody's faith."
+  paper: "Draw four columns: prefer one report, replacement, read the report differently, mild dislike. Write names in each, then write the poster below."
+checks:
+  a:
+    id: hd-g11.u4.ca
+    title: Check A
+    items:
+      - id: hd-g11.u4.ca.1
+        goal: hd-g11.u4.o1
+        kind: recall
+        rationale: "Recall of the reports from lesson 13."
+        type: choice
+        prompt: "Which report says that Ali drank water standing and referred to what he had seen Prophet Muhammad do?"
+        options:
+          - { id: b, text: "Sahih al-Bukhari 5615.", correct: true, feedback: "Yes. This is the report about Ali." }
+          - { id: a, text: "Sahih Muslim 2024.", feedback: "That report is a warning against it." }
+          - { id: c, text: "Sahih Muslim 2025.", feedback: "That is Abu Said al-Khudri's warning." }
+        unsure: "Think about which reports are from Sahih al-Bukhari."
+        hint: "Recall which reports tell of an act and which report a warning."
+      - id: hd-g11.u4.ca.2
+        goal: hd-g11.u4.o2
+        kind: meaning
+        rationale: "Meaning of mild dislike from lesson 14."
+        type: choice
+        prompt: "When al-Nawawi reads the prohibition as mild dislike, what does he mean?"
+        options:
+          - { id: mild, text: "It is advised against, but it is permitted.", correct: true, feedback: "Yes. He points to the act as showing permission." }
+          - { id: forbid, text: "It is forbidden in all cases.", feedback: "That is a stronger reading than the one you were given." }
+          - { id: none, text: "The reports of warning should be ignored.", feedback: "He rejects the claim that they are weak." }
+        unsure: "What does his reading do with the two kinds of report?"
+        hint: "Ask whether his reading keeps both reports."
+      - id: hd-g11.u4.ca.3
+        goal: hd-g11.u4.o3
+        kind: source
+        show: "h:bukhari-1637"
+        rationale: "Using a shown report with an attributed approach."
+        type: choice
+        prompt: "The report shown is used by a speaker who says, \"This proves everyone agreed there was a replacement.\" What is the best reply?"
+        options:
+          - { id: list, text: "Ibn Hajar records several approaches; replacement is only one, held by some named scholars.", correct: true, feedback: "Yes. One report does not show what everyone held." }
+          - { id: yes, text: "Yes, a report of an act always replaces a warning.", feedback: "Nothing you read says it always does." }
+          - { id: no, text: "No, because the report does not mention standing.", feedback: "Look again at the report shown: it speaks of standing." }
+        unsure: "Does one report tell you what all scholars did with it?"
+        hint: "Ask which part of the claim would need a commentary."
+      - id: hd-g11.u4.ca.4
+        goal: hd-g11.u4.o4
+        kind: apply
+        rationale: "Separating a traceable reason from a health claim, lesson 16."
+        type: choice
+        prompt: "A fictional post says, \"Drinking standing hurts your knees, as the reports show.\" What is the best response?"
+        options:
+          - { id: split, text: "The reports you read do not say this; a health claim needs medical evidence.", correct: true, feedback: "Yes. Keep the two apart." }
+          - { id: agree, text: "It follows from the warnings, so it must be true.", feedback: "A warning in a report is not a finding about knees." }
+          - { id: banned, text: "It shows that doctors should forbid standing.", feedback: "The reports do not speak about doctors at all." }
+        unsure: "Which part could a report show?"
+        hint: "Ask what kind of evidence knees would need."
+      - id: hd-g11.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "A new setting for the unit's likely error: a custom made into a test."
+        type: choice
+        prompt: "A fictional pupil says, \"Anyone who eats with the wrong table habit has weak faith.\" What is the fairest reply?"
+        options:
+          - { id: manners, text: "Say how sources read the habit if known, and do not judge anyone's faith.", correct: true, feedback: "Yes. A habit is not a measure of a person's faith." }
+          - { id: judge, text: "Agree, because habits show what is inside.", feedback: "Nobody can read faith from a habit." }
+          - { id: forget, text: "Say sources never matter for manners.", feedback: "Sources can speak about manners. The problem is the judgement about a person." }
+        unsure: "What can a habit show about a person?"
+        hint: "Separate a question of manners from a claim about a heart."
+  b:
+    id: hd-g11.u4.cb
+    title: Check B
+    items:
+      - id: hd-g11.u4.cb.1
+        goal: hd-g11.u4.o1
+        kind: recall
+        rationale: "Recall of the warning reports."
+        type: choice
+        prompt: "Which pair of reports warns against drinking while standing?"
+        options:
+          - { id: m, text: "Sahih Muslim 2024 and 2025.", correct: true, feedback: "Yes." }
+          - { id: b, text: "Sahih al-Bukhari 1637 and 5615.", feedback: "These two speak of drinking while standing." }
+          - { id: mix, text: "Sahih Muslim 2024 and Sahih al-Bukhari 1637.", feedback: "Only one of these is a warning." }
+        unsure: "Think about which collection the warnings came from."
+        hint: "Recall the two numbers from the same collection."
+      - id: hd-g11.u4.cb.2
+        goal: hd-g11.u4.o2
+        kind: meaning
+        rationale: "Meaning of naming the holder of a reading."
+        type: choice
+        prompt: "Why should a pupil write \"al-Nawawi reads it as mild dislike\" rather than \"it is mildly disliked\"?"
+        options:
+          - { id: who, text: "It shows who holds the reading, since other approaches were offered too.", correct: true, feedback: "Yes. Readers can check and see there are others." }
+          - { id: long, text: "It turns the reading into a quotation of al-Nawawi's own words.", feedback: "Naming him reports his view; it does not quote him." }
+          - { id: doubt, text: "It shows that al-Nawawi is not to be trusted.", feedback: "Naming a holder does not attack him." }
+        unsure: "What would the reader be able to check?"
+        hint: "Ask what the second version hides."
+      - id: hd-g11.u4.cb.3
+        goal: hd-g11.u4.o3
+        kind: source
+        show: "h:bukhari-5615"
+        rationale: "Matching a shown report to what a commentary can add."
+        type: choice
+        prompt: "The report shown is used by someone who says, \"Ibn Hajar's approaches are all in this one report.\" What is the best reply?"
+        options:
+          - { id: no, text: "The report says what Ali did and said; the approaches come from the commentary.", correct: true, feedback: "Yes. Keep the report and the commentary apart." }
+          - { id: yes, text: "Yes, because Ali, its main figure, listed them himself.", feedback: "A report does not contain a commentator's list." }
+          - { id: throw, text: "The report should not be used with commentaries.", feedback: "Commentaries are written to explain reports." }
+        unsure: "Where did the list of approaches come from?"
+        hint: "Ask what you would find in the report and what only in the commentary."
+      - id: hd-g11.u4.cb.4
+        goal: hd-g11.u4.o4
+        kind: apply
+        rationale: "Checking a reason by its source."
+        type: choice
+        prompt: "A fictional leaflet says, \"Ibn Hajar answered Qadi Iyad's doubts, so drinking standing is bad for your lungs.\" What is wrong?"
+        options:
+          - { id: jump, text: "The first part can be traced to a commentary, but the lungs claim does not follow from it.", correct: true, feedback: "Yes. A traceable point does not make a health claim true." }
+          - { id: all, text: "Nothing is wrong, since a commentary is cited.", feedback: "Citing a commentary supports only what it says." }
+          - { id: first, text: "Ibn Hajar never answered Qadi Iyad.", feedback: "You read that he did." }
+        unsure: "Which part of the sentence can you trace?"
+        hint: "Test the two halves separately."
+      - id: hd-g11.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "A new setting for the unit's likely error."
+        type: choice
+        prompt: "Two fictional cousins keep different customs about how to hold a cup, and one calls the other less devout. What is the best reply?"
+        options:
+          - { id: manners, text: "A custom of manners does not let anyone judge another person's devotion.", correct: true, feedback: "Yes. Describe the custom and leave people's faith alone." }
+          - { id: right, text: "The stricter cousin is surely the more devout.", feedback: "Strictness in a custom does not show what a person is like." }
+          - { id: wrong, text: "The relaxed cousin should be told they are wrong.", feedback: "That makes a custom into a test." }
+        unsure: "What would you need to know to judge devotion?"
+        hint: "Think about what a custom can and cannot show."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }

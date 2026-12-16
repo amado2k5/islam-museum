@@ -1,0 +1,154 @@
+id: is-g12.u4.l16
+unit: is-g12.u4
+number: 16
+slug: in-their-own-words
+title: In their own words
+question: "How do you state the other person's view fairly?"
+outcome:
+  id: is-g12.u4.o4
+  can: "state a view so that its holder would accept the wording, then give your own answer"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: steelman, term: strongest version, plain: "the best and fairest form of a view, as a thoughtful holder would put it" }
+  - { id: passion, term: passion, plain: "a strong wish that can pull your judgement to one side" }
+sources: ["q:4:135", "q:29:46"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Marek, 18, has no religion. He says, "I think people can choose to be good because they care about each other. They do not need God for that." Idris, his Muslim classmate, writes in his essay: "Marek believes nothing matters."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Would Marek accept Idris's sentence?
+        options:
+          - id: no
+            text: No. He said that care for others matters to him.
+            correct: true
+            feedback: "Yes. The sentence says the opposite of part of what he said."
+          - id: yes
+            text: Yes. Without God, a person can have no reason to care.
+            feedback: "That may be Idris's own argument, but it is not what Marek said he holds."
+          - id: close
+            text: Yes. It is a fair summary because it is shorter.
+            feedback: "A short summary can still reverse a view."
+        unsure: "Read Marek's words again. What does he say matters?"
+        hint: "Compare the summary with what was said."
+
+  - id: read
+    title: Read the verses
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:4:135"
+        teach_heading: Fairness even against yourself
+        teach: |
+          This verse tells believers to stand firm in justice as witnesses for Allah, even against themselves, their parents or relatives, whether the person is rich or poor. It warns them not to follow passion, so that they do not lapse from the truth.
+        applies: |
+          It speaks of justice and witness. This lesson's step is that reporting another's view truthfully, even one you reject, is part of being fair.
+      - type: source
+        ref: "q:29:46"
+        teach_heading: A better way of arguing
+        teach: |
+          This verse says not to argue with the People of the Scripture except in a better way, apart from those among them who do wrong.
+        applies: |
+          It speaks of a particular group. Borrowing its better manner for talking with Marek is a step.
+      - type: gloss
+        term: steelman
+      - type: gloss
+        term: passion
+      - type: figure
+        asset: is-g12-u4-fair-statement
+      - type: example
+        title: A worked example
+        setup: "Idris rewrites his paragraph."
+        moves:
+          - { label: His view, text: "Marek holds that care for one another is enough to lead people to choose good, with no belief in God." }
+          - { label: The check, text: "Idris asks Marek, \"Is that fair?\" Marek agrees." }
+          - { label: Own answer, text: "I agree that you care. I believe that doing good is also owed to Allah, and this is where we differ." }
+
+  - id: try
+    title: Find the fair wording
+    minutes: 4
+    blocks:
+      - type: choice
+        id: fair-wording
+        evidence: guided
+        prompt: "Esra says, \"I support quiet hours in the hall because some of us work early.\" Which report would Esra accept?"
+        options:
+          - id: true
+            text: "Esra wants quiet hours, so that people who start work early can rest."
+            correct: true
+            feedback: "Yes. Same claim, same reason, no added motive."
+          - id: fun
+            text: "Esra wants the hall silent, because she does not like others enjoying it."
+            feedback: "This invents a motive and widens quiet hours to silence."
+          - id: weak
+            text: "Esra has some feeling about noise, but no particular reason for it."
+            feedback: "She gave a reason. Leaving it out weakens her view."
+        unsure: "Which report keeps both her claim and her reason?"
+        hint: "Look for what she asked for and why."
+
+  - id: repair
+    title: Weigh an objection
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Idris might object, "If I put Marek's case well, I help him win." A strong version does make your task harder. Yet beating a weak version shows nothing about the real one. Stating it fairly is not accepting it. After that, say clearly what you believe and why, and admit what remains unsettled between you.
+
+          Qualify your certainty too. Say "he told me" for what you heard, "I think he means" for your guess, and check the guess with him before you write it down.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Kofi says, \"I think fasting is mainly about self-control.\" You believe it is first an act of worship. Which paragraph is fairest?"
+        options:
+          - id: fair
+            text: "Kofi sees fasting mainly as training in self-control. I agree it trains us, but for me it is first worship."
+            correct: true
+            feedback: "Yes. It gives his view as he put it, grants what you share and states your own."
+          - id: twist
+            text: "Kofi thinks fasting is just a diet with a fancy name and nothing more. I know that it is really an act of worship."
+            feedback: "He did not say diet. You would be answering a view nobody stated."
+          - id: merge
+            text: "Kofi and I both say the same thing about fasting, only using different words."
+            feedback: "Your emphasis differs. Calling it the same hides the disagreement."
+        reason:
+          prompt: Why is that the fairest?
+          options:
+            - { id: own, text: "He could recognise his view, and your difference is still visible.", correct: true, feedback: "Yes. Fair report, then honest answer." }
+            - { id: soft, text: "It avoids saying anything at all that he could possibly disagree with.", feedback: "Your answer does disagree, and that is fine." }
+            - { id: last, text: "It puts your view last, and the last view is the one that wins.", feedback: "Order does not decide which view is sound." }
+        unsure: "Would Kofi say, \"Yes, that is what I meant\"?"
+        hint: "Test the first sentence on the person it describes."
+        retry:
+          prompt: "Another one. Ana says, \"Gifts at festivals matter because they show people are remembered.\" Which report is fair?"
+          options:
+            - { id: kept, text: "Ana values festival gifts because they show that people are remembered.", correct: true, feedback: "Yes. Her claim and her reason are both there." }
+            - { id: greed, text: "Ana cares about festival gifts mainly because she herself likes to receive things.", feedback: "That motive is invented." }
+            - { id: cut, text: "Ana says that festivals are only about giving and getting gifts.", feedback: "She did not say only." }
+
+recall:
+  - { id: is-g12.u4.l16.r1, q: "What does Qur'an 4:135 ask of believers, even against themselves?", a: "To stand firm in justice as witnesses for Allah, and not to follow passion and so lapse from the truth." }
+  - { id: is-g12.u4.l16.r2, q: "What is a good test of whether you have stated a view fairly?", a: "Its holder would accept your wording, including their reason." }
+
+explore:
+  - title: A harder version
+    text: "Write the strongest version of a view you disagree with, in a made-up debate about a shared room. Then write the one reason you find hardest to answer, and answer it or say that you cannot yet."
+    answer: "A strong answer keeps the other person's reason, adds no motive, and admits any part of their case that you accept."
+
+paper:
+  title: Without a screen
+  text: |
+    Make up two people who disagree. Write the first person's view so that they would say "yes, that is it". Then write the second person's reply, and one point they still do not settle.

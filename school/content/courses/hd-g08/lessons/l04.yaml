@@ -1,0 +1,168 @@
+id: hd-g08.u1.l4
+unit: hd-g08.u1
+number: 4
+slug: writing-a-comparison
+title: A table anyone can check
+question: How do you write down a comparison?
+outcome:
+  id: hd-g08.u1.o4
+  can: set out a comparison with reference, narrator, what is shared, what differs and what is not known
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
+terms:
+  - { id: comparison, term: comparison, plain: "looking at two things side by side to see how they are alike and different" }
+  - { id: unknown, term: not known, plain: "something that the things you read do not settle" }
+sources: ["h:bukhari-13", "h:muslim-45"]
+
+steps:
+  - id: open
+    title: A paragraph nobody can check
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil writes one long paragraph about two reports. Halfway through, a reader cannot tell which report has the word neighbour.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which change would help the reader most?
+        options:
+          - id: table
+            text: Put the two reports in separate columns, with the same headings for each.
+            correct: true
+            feedback: "Yes. The reader can see at a glance which words belong where."
+          - id: longer
+            text: Add more sentences explaining why the two reports are both important.
+            feedback: "More sentences do not show which report has which word."
+          - id: bold
+            text: Make the word neighbour bigger and bolder wherever it appears.
+            feedback: "A bigger word still does not say which report it is from."
+        unsure: "What does the reader need to know about each word?"
+        hint: "Think about how to keep the two reports apart on the page."
+
+  - id: read
+    title: The headings
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-13"
+        teach_heading: Column one
+        teach: |
+          Sahih al-Bukhari 13, narrated by Anas ibn Malik: none of you truly has faith until they love for their brother what they love for themselves.
+      - type: source
+        ref: "h:muslim-45"
+        teach_heading: Column two
+        teach: |
+          Sahih Muslim 45, narrated by Anas ibn Malik. First wording: brother, or he said neighbour. Second wording: an oath, a servant rather than one of you, then neighbour, or he said brother.
+      - type: gloss
+        term: comparison
+      - type: gloss
+        term: unknown
+      - type: text
+        text: |
+          A table helps because it keeps each report in its own place. A reader can run a finger down one column and see only that report, then across a row and see the two answer the same question. Nothing gets blended on the way.
+
+          A good comparison has five parts: the reference, the narrator, what is shared, what differs, and what is not known. The last part is as useful as the others. It tells a reader where your knowledge stops.
+
+          Some things these two do not tell us: why the wording differs, and which of brother or neighbour was said where the doubt is kept. Writing that down is honest work, not an unfinished job. Someone who wants to know more can ask a teacher or scholar they trust, and can start from your two references.
+      - type: example
+        title: A worked example
+        setup: "A table for the two reports."
+        moves:
+          - { label: Reference and narrator, text: "Bukhari 13 and Muslim 45, both from Anas ibn Malik." }
+          - { label: Shared, text: "Loving for another what one loves for oneself." }
+          - { label: Differs, text: "Muslim 45 keeps two words, brother and neighbour, joined by or he said." }
+          - { label: Not known, text: "Why the two collections' wordings differ." }
+
+  - id: try
+    title: Fill the table
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sorting
+        evidence: guided
+        prompt: Under which heading does each line belong?
+        categories:
+          - { id: ref, label: "Reference or narrator" }
+          - { id: shared, label: "Shared" }
+          - { id: differs, label: "Differs" }
+          - { id: unknown, label: "Not known" }
+        items:
+          - { id: a, text: "Sahih al-Bukhari, number 13.", category: ref, feedback: "This says where to find a report." }
+          - { id: b, text: "Both link faith with what one wants for another.", category: shared, feedback: "This is true of both reports." }
+          - { id: c, text: "Only Muslim 45 has the word neighbour.", category: differs, feedback: "One report has it and the other does not." }
+          - { id: d, text: "What led to the two collections wording it differently.", category: unknown, feedback: "Neither report says this, so it stays open." }
+          - { id: e, text: "Only Muslim 45 includes a wording that begins with an oath.", category: differs, feedback: "Bukhari 13 has no oath." }
+          - { id: f, text: "Narrated by Anas ibn Malik.", category: ref, feedback: "The narrator goes with the reference information." }
+        hint: "Ask of each line: does it say where, what both say, what only one says, or what nobody has told us?"
+        unsure: "Start with the lines that name a place or a person."
+
+  - id: repair
+    title: Fix the guess
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "In the Not known column a pupil writes nothing, and under Differs she writes: Muslim heard it on another day. What would you do?"
+        options:
+          - id: move
+            text: Remove the claim, and record that the reason for the difference is not known.
+            correct: true
+            feedback: "Yes. Neither report says anything about a day, so it is a guess."
+          - id: keep
+            text: Keep it, because it explains the difference neatly.
+            feedback: "A neat explanation can still be made up. Look for it in the reports."
+          - id: maybe
+            text: Keep it and add the word probably in front.
+            feedback: "Probably still offers a reason that no report gives. State what is not known."
+        unsure: "Can you point to a line in either report that says this?"
+        hint: "Test the claim against what the two summaries actually say."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Two notices about a trip give different meeting places, and neither says why. What goes under Not known?"
+        options:
+          - id: why
+            text: The reason the two places differ.
+            correct: true
+            feedback: "Yes. Neither notice gives a reason."
+          - id: places
+            text: The two meeting places written on the notices.
+            feedback: "You can read those. They belong under Differs."
+          - id: exist
+            text: Whether there are two notices at all.
+            feedback: "You have both in front of you."
+        reason:
+          prompt: What should you do next before anyone travels?
+          options:
+            - id: ask
+              text: Ask the person who organises the trip.
+              correct: true
+              feedback: "Yes. Someone who can settle it should be asked."
+            - id: pick
+              text: Pick the place that seems more likely.
+              feedback: "A guess could send people to the wrong place."
+        unsure: "Separate what you can read on the notices from what you would have to ask someone."
+        hint: "Which of these can be read straight off a notice?"
+        retry:
+          prompt: "Two recipe cards give different oven times. Neither says why. Which line belongs under Not known?"
+          options:
+            - { id: why, text: "Why the two times differ.", correct: true, feedback: "Yes. No reason is given." }
+            - { id: time, text: "The time written on card one.", feedback: "That can be read on the card." }
+            - { id: cards, text: "That there are two cards.", feedback: "You can see that." }
+
+recall:
+  - { id: hd-g08.u1.l4.r1, q: "What are the five parts of a comparison in this lesson?", a: "Reference, narrator, what is shared, what differs and what is not known." }
+  - { id: hd-g08.u1.l4.r2, q: "Why include a not known part?", a: "It shows where your knowledge stops, so a guess is not passed off as fact." }
+
+paper:
+  title: Your own table
+  text: |
+    Draw two columns headed Sahih al-Bukhari 13 and Sahih Muslim 45. Add rows for reference, narrator, shared, differs and not known. Fill every row from the summaries in this lesson and write nothing you cannot point to.

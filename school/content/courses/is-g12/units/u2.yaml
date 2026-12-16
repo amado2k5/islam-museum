@@ -1,0 +1,235 @@
+id: is-g12.u2
+number: 2
+slug: unit-2
+title: Honest work
+question: What makes work honestly yours?
+intro: |
+  A shared folder, a backpack with a broken zip, a smooth answer from an AI assistant, a summary of articles nobody read. In this unit you name what has been trusted to you, ask when hiding a fault misleads, check help against its source and put a shortfall right.
+lessons: [is-g12.u2.l5, is-g12.u2.l6, is-g12.u2.l7, is-g12.u2.l8]
+likely_error: "Thinking that changing a few words of a passage makes it your own."
+repair: "An idea you took from someone is credited even when you say it in new words."
+summary_points:
+  - "In any task, name what is in your hands: a thing, someone's work, a promise, a claim. Each is owed something."
+  - "A true sentence can still mislead if you arrange things so that a fault that matters is not seen."
+  - "Check what an assistant says against its source, follow the task's rules and say what help you used."
+  - "Hand over what you say you are handing over. State a gap early and offer what you can."
+key_visual: is-g12-u2-in-my-hands
+handout:
+  title: An honesty check for a piece of work
+  task: |
+    Take a made-up essay or project. Down the page write: Whose words or ideas are in it, and are they credited? Which claims have I checked at a source? What help did I have, and have I said so? Does it give what I promised? Under each, write one change you would make.
+  needs: Paper and a pen.
+investigation:
+  id: is-g12.u2.inv
+  title: Auditing a draft
+  minutes: 30
+  brief: "A made-up student, Sofia, asks you to check her essay draft on why libraries matter before she hands it in. The task allowed an AI assistant if its use was stated."
+  steps:
+    - id: draft
+      title: Find the problems
+      minutes: 10
+      blocks:
+        - type: story
+          text: |
+            Draft paragraph: "A library gives people a calm place to work and a chance to meet ideas they did not look for. Studies show that students who use libraries get much better results."
+
+            Sofia's note: the first sentence is from a made-up pamphlet by Lakeside Readers, page 3, with "quiet" changed to "calm". The second came from an AI assistant, which named no study. The assistant also reorganised her paragraphs.
+        - type: sort
+          id: audit
+          evidence: guided
+          prompt: What is wrong with each part?
+          categories:
+            - { id: credit, label: Missing credit }
+            - { id: unchecked, label: Unchecked claim }
+            - { id: help, label: Undisclosed help }
+          items:
+            - { id: first, text: "The first sentence, with one word changed.", category: credit, feedback: "It is still the pamphlet's sentence and idea, with no marks and no source." }
+            - { id: second, text: "The claim about studies and results.", category: unchecked, feedback: "No study has been opened, so nothing supports it." }
+            - { id: order, text: "The new order of paragraphs.", category: help, feedback: "The assistant shaped the work, and the task asks for that to be said." }
+          hint: "Ask where each came from and whether anyone checked it."
+    - id: rewrite
+      title: Rewrite the paragraph
+      minutes: 12
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Another sentence: \"Gardens teach patience,\" from a made-up booklet, Green Corner, page 5."
+          moves:
+            - { label: Quoted, text: "One booklet claims that \"Gardens teach patience\" (Green Corner, p. 5)." }
+            - { label: In new words, text: "Green Corner argues that gardening can make people more patient (p. 5)." }
+        - type: teachback
+          id: rewrite-para
+          prompt: "Rewrite Sofia's paragraph so that every idea has its owner and no unchecked claim is stated as true. Add a disclosure line."
+          model: |
+            Lakeside Readers suggest that libraries offer a quiet place to work and encounters with unexpected ideas (p. 3). Whether library use changes results I have not been able to check, so I leave it out. An AI assistant suggested a new order for my paragraphs; I reviewed and chose it.
+          criteria:
+            - "The pamphlet is credited, in quotation marks or in new words with a reference."
+            - "The claim about studies is removed or marked as unchecked, with no result stated."
+            - "The disclosure line says what the assistant did and what Sofia did."
+    - id: judge
+      title: Answer Sofia
+      minutes: 8
+      blocks:
+        - type: choice
+          id: advise
+          evidence: independent
+          prompt: "Sofia says, \"I changed words, so it is mine, and everyone knows people use assistants.\" What is the best reply?"
+          options:
+            - { id: both, text: "Credit the idea, and say what help you had, as the task asks.", correct: true, feedback: "Yes. It answers both points: the idea is borrowed, and common use is not disclosure." }
+            - { id: words, text: "Change more of the words, and no credit will then be needed.", feedback: "However many words change, the idea was taken from the pamphlet." }
+            - { id: common, text: "Keep it as it is, since readers expect assistants these days.", feedback: "The task asked for use to be stated, and readers cannot know what was done." }
+          unsure: "What did she take, and what does the task ask?"
+          hint: "Take her two reasons one at a time."
+          retry:
+            prompt: "Another one. Karim says an idea from a friend needs no credit because it was spoken, not printed. What is the best reply?"
+            options:
+              - { id: thank, text: "Say whose idea it was; spoken ideas are still theirs.", correct: true, feedback: "Yes. The idea was taken from someone, so credit it." }
+              - { id: print, text: "You are right, since only printed work can be referenced.", feedback: "A conversation can be credited too, by naming the person and the date." }
+              - { id: reword, text: "Reword it well and it becomes your own idea in the end.", feedback: "Rewording changes the words, not who had the idea." }
+  product: "A rewritten paragraph with credit and no unchecked claim, a disclosure line and a short note to Sofia on what you changed."
+  self_check:
+    - "Every borrowed idea names its source, even in new words."
+    - "No claim is stated that nobody checked."
+    - "The help is described truthfully."
+    - "My note to Sofia judges the draft, not her as a person."
+  paper: "Copy the two sentences and Sofia's note. Underline each problem, label it credit, unchecked or help, then write your paragraph and disclosure below."
+checks:
+  a:
+    id: is-g12.u2.ca
+    title: Check A
+    items:
+      - id: is-g12.u2.ca.1
+        goal: is-g12.u2.o4
+        kind: recall
+        rationale: "Recall of the moves for putting a shortfall right, from lesson 8."
+        type: order
+        prompt: "Put the four moves for a shortfall in order."
+        items:
+          - { id: miss, text: "Say what is missing." }
+          - { id: done, text: "Say what was in fact done." }
+          - { id: offer, text: "Offer what you can still do by a named time." }
+          - { id: do, text: "Do it." }
+        orders:
+          - [miss, done, offer, do]
+          - [done, miss, offer, do]
+        why: "The other person needs to know the gap and what is sound before weighing your offer, and the offer comes before the doing."
+        hint: "What must the other person know before an offer makes sense?"
+      - id: is-g12.u2.ca.2
+        goal: is-g12.u2.o2
+        kind: meaning
+        rationale: "Meaning of a material fault, from lesson 6."
+        type: choice
+        prompt: "Which best describes a material fault, as used here?"
+        options:
+          - { id: change, text: "One that could change the other person's decision.", correct: true, feedback: "Yes. That is what makes silence about it matter." }
+          - { id: seen, text: "One that can be seen or touched on the object itself.", feedback: "A faulty zip or a missed step may be invisible and still matter." }
+          - { id: large, text: "One that would cost a lot of money to put right again.", feedback: "Cost is not the test. A cheap fault can still change a choice." }
+        unsure: "Why would the other person care about it?"
+        hint: "Think about what the fault does to the other person's choosing."
+      - id: is-g12.u2.ca.3
+        goal: is-g12.u2.o3
+        kind: source
+        show: "q:49:6"
+        rationale: "Reading 49:6 for what it says, from lesson 7."
+        type: choice
+        prompt: "Which statement keeps to this verse?"
+        options:
+          - { id: check, text: "News from a wrongdoer should be verified before it leads to harm.", correct: true, feedback: "Yes. It asks for verification, and gives the harm of ignorance as the reason." }
+          - { id: all, text: "All news should be refused until several people have confirmed it.", feedback: "The verse names no number and does not say to refuse." }
+          - { id: ai, text: "Answers produced by any machine are to be treated as unreliable.", feedback: "The verse says nothing about machines. That would be adding to it." }
+        unsure: "Who brings the news in the verse, and what are believers told to do?"
+        hint: "Check each statement for something the verse does not say."
+      - id: is-g12.u2.ca.4
+        goal: is-g12.u2.o1
+        kind: apply
+        rationale: "Naming a trust and what it is owed, from lesson 5."
+        type: choice
+        prompt: "Yara is given a teammate's unfinished slides to hold while the teammate is away. What does the trust ask?"
+        options:
+          - { id: keep, text: "Keep them safe and as they are, then return them.", correct: true, feedback: "Yes. They are both a thing held and someone's own work." }
+          - { id: finish, text: "Finish them and present them as the team's shared effort.", feedback: "She was asked to hold them. Finishing and relabelling takes more than was given." }
+          - { id: send, text: "Send them to the whole group so that everyone can help.", feedback: "Sharing another's unfinished work is for the owner to decide." }
+        unsure: "What was she asked to do with them?"
+        hint: "Compare what was handed to her with what each option does."
+      - id: is-g12.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: rewording as ownership."
+        type: choice
+        prompt: "In a talk, Tom puts a friend's clever argument in his own words and mentions nobody. What is the honest fix?"
+        options:
+          - { id: name, text: "Say that the argument is his friend's, then explain it.", correct: true, feedback: "Yes. The words are his, and the idea is credited." }
+          - { id: more, text: "Rephrase it further until it sounds nothing like the friend.", feedback: "Rewording does not change whose argument it is." }
+          - { id: ask, text: "Leave it, since spoken talks do not need any sources.", feedback: "A talk names its sources too. Listeners otherwise take the idea to be his." }
+        unsure: "Which part is Tom's: the words, or the thinking?"
+        hint: "Separate who worded it from who thought of it."
+  b:
+    id: is-g12.u2.cb
+    title: Check B
+    items:
+      - id: is-g12.u2.cb.1
+        goal: is-g12.u2.o3
+        kind: recall
+        rationale: "Recall of what a disclosure line records, from lesson 7."
+        type: choice
+        prompt: "What does a good disclosure line say?"
+        options:
+          - { id: help, text: "What help was used and what you did yourself.", correct: true, feedback: "Yes. A reader can then see where the work came from." }
+          - { id: blame, text: "That any errors belong to the tool that was used.", feedback: "The claims in your work stay yours." }
+          - { id: only, text: "Only the name of the tool and the date you used it.", feedback: "A name alone does not say what it did in your work." }
+        unsure: "What would a reader want to know about the help?"
+        hint: "Think of what a reader could not otherwise tell."
+      - id: is-g12.u2.cb.2
+        goal: is-g12.u2.o1
+        kind: meaning
+        rationale: "Meaning of a deposit, from lesson 5."
+        type: choice
+        prompt: "Which is a deposit, as this unit uses the word?"
+        options:
+          - { id: held, text: "A friend's key left with you to give back.", correct: true, feedback: "Yes. It is left with you and owed back." }
+          - { id: gift, text: "A pen a friend gave you to keep for good.", feedback: "A gift is yours; nothing is to be returned." }
+          - { id: shop, text: "A book you have seen and would like to own.", feedback: "Nothing has been left with you." }
+        unsure: "Is it to be given back to someone?"
+        hint: "Ask who it belongs to now."
+      - id: is-g12.u2.cb.3
+        goal: is-g12.u2.o4
+        kind: source
+        show: "q:4:135"
+        rationale: "Reading 4:135 for what it says, from lesson 8."
+        type: choice
+        prompt: "Which statement keeps to this verse?"
+        options:
+          - { id: self, text: "Stand firm for justice as witnesses, even when it goes against yourself.", correct: true, feedback: "Yes. The verse names yourselves, parents and kindred." }
+          - { id: poor, text: "Favour the poor person in a dispute, because they have less to fall back on.", feedback: "The verse names rich and poor and asks for justice either way; it gives no such favour." }
+          - { id: kin, text: "Speak for your family first, since they have the strongest claim on you.", feedback: "The verse says to be just even against parents or kindred." }
+        unsure: "Against whom may a witness have to speak?"
+        hint: "Look for who is named and what is asked in their case."
+      - id: is-g12.u2.cb.4
+        goal: is-g12.u2.o2
+        kind: apply
+        rationale: "Judging a selective presentation, from lesson 6."
+        type: sort
+        prompt: "Sort these made-up cases."
+        categories:
+          - { id: mislead, label: Likely to mislead }
+          - { id: open, label: Open selection }
+        items:
+          - { id: bike, text: "An advert for a bicycle shows it standing, and leaves out that the brakes fail.", category: mislead, feedback: "The buyer would decide differently, and would assume the brakes work." }
+          - { id: best, text: "A folder is labelled \"my three best drawings\".", category: open, feedback: "The label says it is a selection." }
+          - { id: score, text: "A report lists only the trials that went well and calls them \"the results\".", category: mislead, feedback: "Readers will think these were all the trials." }
+          - { id: some, text: "A talk says, \"I will share two of the many examples.\"", category: open, feedback: "The listeners know others exist." }
+        hint: "Would the other person know that something was left out, and would it matter to them?"
+      - id: is-g12.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, with a mixed source."
+        type: choice
+        prompt: "Amir's notes hold a sentence from a website, reworded twice. He cannot recall the site. What should his essay do?"
+        options:
+          - { id: find, text: "Find the source and credit it, or leave the idea out.", correct: true, feedback: "Yes. The idea is borrowed, so it needs an owner he can name." }
+          - { id: keep, text: "Use it as his own, since the wording has changed twice.", feedback: "Rewording does not make a borrowed idea his." }
+          - { id: vague, text: "Write \"some say\" and treat that as the whole reference.", feedback: "That tells a reader nothing they can check." }
+        unsure: "Whose idea is it, and can a reader follow the trail?"
+        hint: "Ask what a reader would think and could check."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
