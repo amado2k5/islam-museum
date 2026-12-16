@@ -142,3 +142,23 @@ jobs:
           else
             gh pr edit "$PR" --remove-label "$label" 2>/dev/null || true
           fi
+
+  # Every change carries its release note (AGENTS.md, "Canary release notes"): a new file under canary.d/, or, the older
+  # way that is still accepted, a change to CANARY.md. A job of its own, so that a missing note is reported beside the
+  # tests and the build and stops neither. The format of the notes is checked by `npm run validate` (scripts/canary.ts
+  # check). docs/engineering/15-release-notes-and-versioning.md, canary.d/README.md.
+  release-note:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # The checkout is the merge commit; its first parent is the base, so HEAD^1..HEAD is what merging would change.
+          fetch-depth: 2
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - run: npm ci --ignore-scripts
+      - name: This pull request carries its release note
+        run: npx tsx scripts/canary.ts pr-check --base HEAD^1 --head HEAD

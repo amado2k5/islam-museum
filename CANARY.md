@@ -6,10 +6,12 @@ The site build reads the version and date from the top block below and shows the
 in the footer of every page and on the changelog page (`/{lang}/changelog/`).
 
 Rules for every agent and contributor (`docs/engineering/15-release-notes-and-versioning.md`):
-append your entry under the current version block, grouped by kind — Added, Changed,
-Fixed, Removed, Performance, Tests, Data, Breaking, Rolled back. Write what changed
-and why it matters, never a bare commit message. If your change bumps the version,
-open a new block on top with the new version and today's date.
+write your entry in a new file of your own under `canary.d/` (`canary.d/README.md`), grouped
+by kind — Added, Changed, Fixed, Removed, Performance, Tests, Data, Breaking, Rolled back.
+Write what changed and why it matters, never a bare commit message. If your change bumps
+the version, say so in your note (`bump:`); the fold (`npm run canary:fold`) moves the notes
+into this file and opens the new block. Appending straight to the current version block
+below, the older way, is still accepted while the scripts that do so are moved over.
 
 ---
 
