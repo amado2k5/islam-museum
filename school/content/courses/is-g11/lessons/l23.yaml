@@ -1,0 +1,163 @@
+id: is-g11.u6.l23
+unit: is-g11.u6
+number: 23
+slug: kindness-and-justice
+title: Kindness across difference
+question: What kindness and justice does the Qur'an allow and ask toward others?
+outcome:
+  id: is-g11.u6.o23
+  can: apply 60:8 and the funeral report to fictional cases, keeping the condition that the verse states
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: justice, term: justice, plain: "giving each person what is fair" }
+  - { id: condition, term: condition, plain: "a limit that says when something applies" }
+  - { id: companion, term: Companion, plain: "a person who met Prophet Muhammad and believed in him" }
+sources: ["q:60:8", "h:bukhari-1312"]
+
+steps:
+  - id: open
+    title: A neighbour's loss
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up street, Layla's neighbour does not share her religion. The neighbour's aunt has died. Layla wonders whether it is right to show care.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect about showing kindness to someone of another faith?
+        options:
+          - id: allowed
+            text: It can be allowed, with fairness, and there may be a stated limit.
+            correct: true
+            feedback: "You will read a verse and a report and find the limit."
+          - id: none
+            text: It is only for those who share the same faith.
+            feedback: "Read the verse before deciding. It speaks directly about others."
+          - id: any
+            text: It applies to everyone in every situation, with no limit stated.
+            feedback: "The verse you will read states a condition. Watch for it."
+        unsure: "Think about whether a kind act depends on agreeing about religion."
+        hint: "Look for who the verse is about."
+
+  - id: read
+    title: A verse and a report
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:60:8"
+        teach_heading: What this verse says
+        teach: |
+          Allah does not forbid believers from showing kindness and dealing justly with those who have not fought them over religion and have not driven them from their homes. Allah loves those who deal justly.
+        applies: |
+          The verse sets a *condition* about who it describes. It allows kindness and *justice* for such people. This lesson does not discuss others.
+      - type: gloss
+        term: justice
+      - type: gloss
+        term: condition
+      - type: source
+        ref: "h:bukhari-1312"
+        teach_heading: What this report teaches
+        teach: |
+          Two Companions stood as a funeral passed, although they were told the dead person was not a Muslim. They explained that Prophet Muhammad had stood for the funeral of a Jew and asked whether it was not a living soul.
+        applies: |
+          The report shows respect for a human life at a funeral. It does not tell us every custom a visitor may take part in.
+      - type: gloss
+        term: companion
+      - type: text
+        text: |
+          The verse allows something and praises justice; the report shows respect in one setting. Neither asks a person to change belief in order to be kind.
+      - type: example
+        title: A worked example
+        setup: "Layla considers bringing a meal to her neighbour."
+        moves:
+          - { label: Source says, text: "60:8 allows kindness to people who did not fight or expel over religion." }
+          - { label: Check, text: "Nothing in the story shows such harm, so the condition is met." }
+          - { label: Limit, text: "Which mourning customs to join is a separate question for a trusted scholar." }
+
+  - id: try
+    title: What the sources give
+    minutes: 4
+    blocks:
+      - type: sort
+        id: given
+        evidence: guided
+        prompt: Is each statement supported by 60:8 or the report, or does it go further?
+        categories:
+          - { id: yes, label: "Supported" }
+          - { id: far, label: "Goes further" }
+        items:
+          - { id: q1, text: "Dealing justly with such people is not forbidden.", category: yes, feedback: "The verse says this." }
+          - { id: q2, text: "Prophet Muhammad stood for the funeral of a Jew.", category: yes, feedback: "The report says this." }
+          - { id: q3, text: "Allah loves those who deal justly.", category: yes, feedback: "The verse says this." }
+          - { id: q4, text: "A guest may join any act of another faith's worship.", category: far, feedback: "Neither source says this. Details are a question for a scholar." }
+          - { id: q5, text: "Every person of another faith is an enemy.", category: far, feedback: "The verse says nothing like this, and it speaks of kindness to those who did not fight or expel." }
+        hint: "Find the words in the verse or the report."
+
+  - id: repair
+    title: Kindness is not agreement
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Being kind does not mean agreeing with someone's beliefs. It also does not mean dropping one's own. A visitor can show care, stay honest and ask about customs.
+      - type: choice
+        id: agree
+        evidence: guided
+        prompt: "A pupil says, \"If I help them, people will think I agree with their religion.\" What is the best reply?"
+        options:
+          - id: separate
+            text: Help and belief are different things; kindness does not mean agreement.
+            correct: true
+            feedback: "Yes. The verse allows kindness without asking anyone to agree."
+          - id: avoid
+            text: Then it is safest to help only those who believe the same as you.
+            feedback: "60:8 does not forbid kindness to others who meet its condition."
+          - id: claim
+            text: Then you should say you agree, so that helping them is easier.
+            feedback: "Saying something you do not believe is not honesty, and kindness does not require it."
+        unsure: "Can you help someone carry a box without agreeing about everything?"
+        hint: "Separate what you do from what you believe."
+
+  - id: transfer
+    title: A new setting
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a made-up sports club, a player of another faith has lost a close relative. The team wants to respond well.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which response is kind and careful?
+        options:
+          - id: care
+            text: Offer condolences and practical help, and ask what support would be welcome.
+            correct: true
+            feedback: "Yes. It shows care and does not assume what their customs are."
+          - id: quiet
+            text: Say nothing, because mentioning a death across faiths could be a mistake.
+            feedback: "The report shows respect at a funeral of someone not Muslim. Silence leaves the person alone."
+          - id: lead
+            text: Run a ceremony in the club's own way, so that everyone does the same thing.
+            feedback: "That decides for them. Asking first respects their wishes."
+        unsure: "What would you want people to ask before acting on your behalf?"
+        hint: "Which response listens before acting?"
+        retry:
+          prompt: "Another one. A new family of another faith moves onto a made-up street. Which first step fits 60:8?"
+          options:
+            - { id: welcome, text: "Greet them, offer help with the move and deal fairly with them.", correct: true, feedback: "Yes. It is kind and just, and nothing in the story removes the condition." }
+            - { id: wait, text: "Wait until they show they share your beliefs before greeting them.", feedback: "The verse does not make shared belief a condition for kindness." }
+            - { id: test, text: "Question them about religion before deciding whether to help.", feedback: "Kindness does not wait on an examination of belief." }
+
+recall:
+  - { id: is-g11.u6.l23.r1, q: "What condition does 60:8 state about those it describes?", a: "That they have not fought the believers over religion and have not driven them from their homes." }
+  - { id: is-g11.u6.l23.r2, q: "What did the report say about a funeral of someone who was not a Muslim?", a: "Two Companions stood for it, because Prophet Muhammad had stood for the funeral of a Jew." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write 60:8 in your own words, keeping the condition. Then invent a fictional neighbour and list one act of kindness, one act of fair dealing and one question you would ask before acting.

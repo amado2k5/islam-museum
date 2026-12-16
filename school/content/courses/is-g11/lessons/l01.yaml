@@ -1,0 +1,157 @@
+id: is-g11.u1.l1
+unit: is-g11.u1
+number: 1
+slug: what-a-source-can-settle
+title: What the page can settle
+question: What can a verse or a report show, and what can it not settle?
+outcome:
+  id: is-g11.u1.o1
+  can: separate what a verse or report says from a scholar's conclusion and a reader's assumption
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: claim, term: claim, plain: "a statement that someone says is true, and that can be questioned" }
+  - { id: conclusion, term: conclusion, plain: "what someone works out from evidence by giving reasons" }
+  - { id: assumption, term: assumption, plain: "something taken as true without being shown" }
+sources: ["q:4:1", "h:bukhari-5991"]
+
+steps:
+  - id: open
+    title: Read a confident sentence
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the fictional town of Willowmere, a student named Tamir is preparing a talk about family. He writes on a card, "The Qur'an says every cousin must phone every other cousin each week." Under it he writes a verse number, 4:1. He feels sure the card is safe, because it has a number on it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you most want to check first?
+        options:
+          - { id: words, text: "Whether the verse's own words say anything about weekly calls.", correct: true, feedback: "Yes. A verse number tells you where to look. It does not show that the sentence above it is in the verse." }
+          - { id: number, text: "Whether the verse number is written in the correct style.", feedback: "The style helps a reader find the verse. A perfectly written number can still sit under a sentence the verse never says." }
+          - { id: agree, text: "Whether most people in his class like the idea of weekly calls.", feedback: "Liking an idea may be good to know, but it cannot show what a verse says. Look at the words." }
+        unsure: "Imagine you open the verse. What would you be looking for?"
+        hint: "Ask what a number can do for a reader, and what it cannot."
+
+  - id: read
+    title: Read a verse and a report
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:4:1"
+        teach_heading: What the verse says
+        teach: |
+          The verse addresses all people. It tells them to be careful of their duty to their Lord, who created them from a single soul, made its mate from it, and spread from the two many men and women. It says again to be careful of duty toward Allah, in whose name people claim rights of one another, and toward the wombs that bore them, meaning family ties. Allah watches over them.
+        applies: |
+          The verse gives family ties great weight. It names no visit, phone call or timetable.
+      - type: source
+        ref: "h:bukhari-5991"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 5991), narrated by Abdullah ibn Amr, says that keeping family ties is more than returning good for good. The one who truly keeps them holds on to the tie with relatives who have cut it.
+        applies: |
+          This adds something the verse shown here does not spell out. It still does not say how often, or in what form.
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: conclusion
+      - type: gloss
+        term: assumption
+      - type: text
+        text: |
+          Keep three things apart. First, what the source says. Second, what a scholar concludes, by comparing many texts and giving reasons. Third, what a reader assumes, often without noticing. A scholar's conclusion can be weighed. An assumption has not yet been tested at all.
+      - type: example
+        title: A worked example
+        setup: "A claim: \"Cousins who have stopped speaking can be ignored for good.\""
+        moves:
+          - { label: Source says, text: "Bukhari 5991 praises keeping a tie that the other side has cut." }
+          - { label: Not settled, text: "What to do where contact would be unsafe." }
+          - { label: Verdict on claim, text: "The report does not support it." }
+
+  - id: try
+    title: Sort the sentences
+    minutes: 4
+    blocks:
+      - type: figure
+        asset: is-g11-u1-three-shelves
+      - type: sort
+        id: shelves
+        evidence: guided
+        prompt: Where does each sentence belong?
+        categories:
+          - { id: says, label: "The source says this" }
+          - { id: scholar, label: "A scholar's conclusion" }
+          - { id: reader, label: "A reader's assumption" }
+        items:
+          - { id: i1, text: "People were created from a single soul (4:1).", category: says, feedback: "These words are in the verse." }
+          - { id: i2, text: "\"Having compared several texts, I conclude that ties can be kept in more than one way, and here are my reasons.\"", category: scholar, feedback: "Reasons are given from several texts, so a reader can weigh them." }
+          - { id: i3, text: "Keeping a tie goes beyond repaying good (Bukhari 5991).", category: says, feedback: "This is the point of the report." }
+          - { id: i4, text: "Of course this means a weekly phone call.", category: reader, feedback: "\"Of course\" hides a step that nobody has shown." }
+        hint: "Ask of each sentence: is it in the source, argued from sources, or just taken for granted?"
+
+  - id: repair
+    title: Repair the card
+    minutes: 3
+    blocks:
+      - type: choice
+        id: card
+        evidence: guided
+        prompt: Which new card for Tamir is honest about its evidence and its limit?
+        options:
+          - { id: limit, text: "\"4:1 asks care for family ties. It does not say how often relatives must call.\"", correct: true, feedback: "Yes. It states what the verse asks and says where the verse stops." }
+          - { id: none, text: "\"4:1 does not mention calls, so it has nothing to say about how relatives treat each other.\"", feedback: "This goes too far the other way. The verse does ask for care toward family ties." }
+          - { id: strong, text: "\"4:1 asks for care, so anyone who calls rarely has certainly broken what the verse says.\"", feedback: "The verse gives no rate of calling, and nobody can tell from this what a person has done or meant." }
+        unsure: "Look for the card that claims neither more nor less than the verse."
+        hint: "A good card has two parts. What are they?"
+      - type: safety
+        title: Ties and safety
+        text: |
+          Keeping ties never means staying silent about harm. If you are unsafe or worried at home, talk to a trusted adult straight away. You do not need proof.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On a school noticeboard someone has written, "Bukhari 5991 proves that whoever starts a family quarrel is a bad person."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the fairest comment on the notice?
+        options:
+          - { id: tie, text: "The report speaks of keeping a cut tie. It passes no judgement on who is bad.", correct: true, feedback: "Yes. The notice has moved from what a person can do to a verdict on someone, which the report does not give." }
+          - { id: agree, text: "The notice is right, because cutting a tie is the opposite of keeping one.", feedback: "Even if cutting a tie is a fault, the report does not label any quarrelling person. Read what it is about." }
+          - { id: useless, text: "The report is about family, so it cannot help with any quarrel at all.", feedback: "It can help: it encourages holding on to a tie. It just does not judge people." }
+        reason:
+          prompt: What did the notice add?
+          options:
+            - { id: verdict, text: "A verdict about a person's worth.", correct: true, feedback: "Yes. That step is the reader's own." }
+            - { id: number, text: "A collection and number for the report.", feedback: "Giving the number is helpful. The problem is what comes after it." }
+            - { id: family, text: "The idea that family ties matter.", feedback: "That idea fits the report. Look for what goes beyond it." }
+        unsure: "Compare what the report is about with what the notice is about."
+        hint: "Does the report describe an action to take, or a label to give someone?"
+        retry:
+          prompt: "Another one. A blog says, \"4:1 names the wombs, so only mothers count as family.\" What is the fairest comment?"
+          options:
+            - { id: ties, text: "The verse uses the word for family ties. It does not say only mothers count.", correct: true, feedback: "Yes. The blog has narrowed the verse." }
+            - { id: yes, text: "The blog is right, because the word points to mothers and nobody else.", feedback: "The verse also speaks of many men and women from one origin. It does not shut anyone out of family." }
+            - { id: drop, text: "The word is unclear, so the verse should not be used about family at all.", feedback: "The verse plainly asks for care here. Say what it asks and stop there." }
+
+recall:
+  - { id: is-g11.u1.l1.r1, q: "What are the three things to keep apart when reading a source?", a: "What the source says, what a scholar concludes with reasons, and what a reader assumes without showing it." }
+  - { id: is-g11.u1.l1.r2, q: "What does Bukhari 5991 add about family ties, and what does it leave open?", a: "Keeping a tie includes holding on to relatives who cut it, not only repaying good. It does not say how often or in what form." }
+
+explore:
+  - title: A second careful look
+    text: |
+      Choose any confident sentence you have seen on a poster or in a book. Without sharing anything personal, ask: what is the source, what does it say, and what has been added?
+    answer: "A good answer names the source, restates it without adding, and marks each extra step as a conclusion with reasons or as an assumption."
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a page into three columns: Source says, Scholar concludes, Reader assumes. Sort these: "People were created from a single soul." "After comparing several texts, I conclude there are several ways to keep ties." "Keeping a tie goes beyond repaying good." "Of course this means a weekly call." Then write one card for 4:1 with its claim and its limit.

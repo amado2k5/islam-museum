@@ -1,0 +1,164 @@
+id: is-g11.u5.l19
+unit: is-g11.u5
+number: 19
+slug: wrongful-gain
+title: Gain that is not allowed
+question: What does the Qur'an forbid about wrongful gain?
+outcome:
+  id: is-g11.u5.o19
+  can: state what 2:188 and 2:275 forbid, and say which questions about modern products they leave to scholars
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: wrongful, term: wrongful gain, plain: "getting property by a way that is not right" }
+  - { id: riba, term: riba, plain: "the Arabic word for usury, a kind of gain on a debt or exchange that is forbidden" }
+  - { id: scholar, term: qualified scholar, plain: "a person trained to study these questions, who can check the facts" }
+sources: ["q:2:188", "q:2:275"]
+
+steps:
+  - id: open
+    title: A shortcut
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In the made-up market town of Vale, a stall holder offers a gift to the person who judges a dispute about a boundary of stalls, hoping to win part of a neighbour's space.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect the Qur'an to say about this kind of move?
+        options:
+          - id: forbid
+            text: It is forbidden to use the judge to take what belongs to others.
+            correct: true
+            feedback: "You will find a verse that speaks directly about this."
+          - id: fine
+            text: It is allowed if the judge agrees to accept the gift.
+            feedback: "Agreement between the giver and the judge does not include the neighbour. Read the verse with them in mind."
+          - id: silent
+            text: The Qur'an says nothing about gifts or disputes.
+            feedback: "It does speak about approaching judges with property. Check the first verse below."
+        unsure: "Think of the neighbour. Who loses if the gift works?"
+        hint: "Ask who pays for the advantage."
+
+  - id: read
+    title: Two verses
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:2:188"
+        teach_heading: What this verse says
+        teach: |
+          The verse forbids people to consume one another's property in a wrong way. It also forbids using that property to reach the judges, so as to take part of others' property *wrongfully* while knowing it.
+        applies: |
+          Two things are named: taking property by wrong means, and using a judge as a route to it. The verse does not list every wrong means.
+      - type: gloss
+        term: wrongful
+      - type: source
+        ref: "q:2:275"
+        teach_heading: What this verse says
+        teach: |
+          The verse rejects the claim that trade is just like usury: Allah permits trade and forbids usury. It speaks very seriously about those who take usury. One who is warned and stops keeps what is past, and their matter rests with Allah. It warns those who return to it in the strongest terms.
+        applies: |
+          The verse sets trade apart from *riba*. It does not describe any particular modern product.
+      - type: gloss
+        term: riba
+      - type: text
+        text: |
+          Today there are many kinds of accounts, loans and payment plans. Whether a particular one involves riba depends on its exact terms. This course does not decide that. It is a question for a *qualified scholar*.
+      - type: gloss
+        term: scholar
+      - type: example
+        title: A worked example
+        setup: "A reader asks, \"Is trade forbidden, since both trade and riba make money?\""
+        moves:
+          - { label: Source says, text: "2:275 rejects that comparison: trade is permitted and usury is forbidden." }
+          - { label: So, text: "Making money is not by itself wrong." }
+          - { label: Limit, text: "The verse alone does not tell us whether a particular contract counts as usury." }
+
+  - id: try
+    title: Which verse?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: Which verse says each thing?
+        categories:
+          - { id: v188, label: "2:188" }
+          - { id: v275, label: "2:275" }
+          - { id: neither, label: "Neither" }
+        items:
+          - { id: w1, text: "Trade is permitted.", category: v275, feedback: "2:275 says so." }
+          - { id: w2, text: "Do not use property to reach judges and take from others.", category: v188, feedback: "This is in 2:188." }
+          - { id: w3, text: "Usury is forbidden.", category: v275, feedback: "2:275 says so." }
+          - { id: w4, text: "Do not consume one another's property in a wrong way.", category: v188, feedback: "This is how 2:188 begins." }
+          - { id: w5, text: "A named type of modern savings account is forbidden.", category: neither, feedback: "Neither verse names any modern product. That question goes to a qualified scholar." }
+        hint: "Ask which verse speaks of judges and which speaks of trade."
+
+  - id: repair
+    title: Principle, then question
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is tempting to jump from a principle to a verdict. Name the principle first. Then say what facts are missing, and who should be asked.
+      - type: choice
+        id: jump
+        evidence: guided
+        prompt: A pupil says, "Any payment made after a delay must be riba, so this plan is forbidden." What is the best correction?
+        options:
+          - id: terms
+            text: The verse forbids usury. Whether this plan is usury depends on its terms, so ask a qualified scholar.
+            correct: true
+            feedback: "Yes. It keeps the principle firm and leaves the judgement about one plan to someone who can read its terms."
+          - id: all-fine
+            text: A plan cannot be usury if both people agreed to it, so there is nothing to check.
+            feedback: "Agreement does not by itself answer the question. The verse forbids usury without saying that consent removes it."
+          - id: ignore
+            text: The verse is about ancient trade, so it says nothing that bears on any plan today.
+            feedback: "The lesson cannot say that. The principle stands, and applying it is exactly what needs care."
+        unsure: "Which part of the pupil's claim is in the verse, and which part did the pupil add?"
+        hint: "Separate the principle from the judgement about this plan."
+
+  - id: transfer
+    title: A new setting
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          The made-up Bramble Club keeps a shared fund. Its treasurer can spend it only as members agree. A treasurer quietly moves some of it to a friend's project.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which statement uses the verses correctly?
+        options:
+          - id: others
+            text: This takes others' property by a wrong way, which 2:188 forbids.
+            correct: true
+            feedback: "Yes. The members' property was moved without their agreement. This is what 2:188 speaks about in general."
+          - id: usury
+            text: This is riba, because money has moved and 2:275 forbids riba.
+            feedback: "Moving money is not the same as usury. Look for the verse about wrongly consuming another's property."
+          - id: nothing
+            text: Neither verse bears on it, since no judge was involved at all.
+            feedback: "2:188 has two parts. The judge is in the second. The first forbids wrongful use of one another's property."
+        unsure: "Read the first half of 2:188 again. Is a judge needed for it to apply?"
+        hint: "Ask whose money it was and who agreed."
+        retry:
+          prompt: "Another one. A seller says, \"Selling a lamp for more than I paid is riba.\" Which statement uses the verses correctly?"
+          options:
+            - { id: trade, text: "2:275 permits trade, so a profit on an honest sale is not by itself riba.", correct: true, feedback: "Yes. The verse separates trade from usury. The honesty of this sale is a separate question." }
+            - { id: any, text: "Every gain above cost is riba, so the seller is right to stop.", feedback: "That would cancel the permission of trade that the verse gives." }
+            - { id: judge, text: "Only a judge's approval can make a profit on a lamp allowed.", feedback: "Neither verse says so. 2:188 speaks of using a judge to take from others wrongly." }
+
+recall:
+  - { id: is-g11.u5.l19.r1, q: "What two things does 2:188 forbid?", a: "Consuming one another's property wrongly, and using property to reach judges so as to take from others knowingly." }
+  - { id: is-g11.u5.l19.r2, q: "What does 2:275 say about trade and usury?", a: "Allah permits trade and forbids usury. The verse does not decide whether a particular modern product counts as usury." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two short lines: one for what 2:188 forbids and one for what 2:275 permits and forbids. Then invent a fictional sale or plan, and write one question you would need answered before calling it wrong.

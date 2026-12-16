@@ -1,0 +1,141 @@
+id: is-g11.u8.l30
+unit: is-g11.u8
+number: 30
+slug: a-clause-to-keep
+title: A clause people can keep
+question: How is a clause written so that people can keep it?
+outcome:
+  id: is-g11.u8.o30
+  can: turn a value into a clear, fair clause that says who does what and how to check it
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: clause, term: clause, plain: "one numbered point in a charter or agreement" }
+  - { id: trust, term: trust, plain: "something given to you to look after" }
+  - { id: check, term: check, plain: "a way to see whether a clause was kept" }
+sources: ["q:4:58", "q:5:1"]
+
+steps:
+  - id: open
+    title: Be good to each other
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Samira's first *clause* for the made-up Willow Court says, "Everyone should be good with shared things." A week later two neighbours argue about a borrowed ladder. Each says they were being good.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why did the clause not help?
+        options:
+          - id: vague
+            text: It names no action or time, so nobody can tell whether it was kept.
+            correct: true
+            feedback: "Yes. Good words without an action cannot settle what happened."
+          - id: short
+            text: It is too short, and any long clause is always clearer.
+            feedback: "Length alone does not make a clause clear."
+          - id: kind
+            text: It should not mention good at all, since kindness has no place in rules.
+            feedback: "Kindness can stay. The trouble is that nothing says what to do."
+        unsure: "Imagine checking the clause. What would you look for?"
+        hint: "Ask what a person should actually do, and when."
+
+  - id: read
+    title: Read the sources
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:4:58"
+        teach: |
+          This verse says Allah commands people to return what is entrusted to them to its owners, and, when they judge between people, to judge with justice.
+        applies: |
+          Judging with justice matters too, when two members disagree about what happened. A borrowed ladder is a small *trust*. The verse does not set a number of days for returning it.
+      - type: source
+        ref: "q:5:1"
+        teach: |
+          This verse speaks to believers and opens by telling them to fulfil their undertakings. It then speaks about food and about hunting during the pilgrimage.
+        applies: |
+          Once members agree a clause, it is something they have undertaken. The verse does not write the clause for them.
+      - type: gloss
+        term: clause
+      - type: gloss
+        term: trust
+      - type: gloss
+        term: check
+
+  - id: try
+    title: Build the clause
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "Value: borrowed things go back to their owners."
+        moves:
+          - { label: Who, text: "Any member who borrows a tool." }
+          - { label: What and when, text: "Returns it within seven days, or tells the owner before then." }
+          - { label: Check, text: "The date is written on the tool list." }
+      - type: order
+        id: build
+        evidence: guided
+        prompt: "Put the steps of writing a clause in order, starting from the value."
+        items:
+          - { id: value, text: "Name the value and its source." }
+          - { id: action, text: "Say who does what, using that value." }
+          - { id: when, text: "Add a time for that action." }
+          - { id: test, text: "Say how someone can see whether the action happened in time." }
+        orders:
+          - [value, action, when, test]
+        why: "The value and source come first. The action serves the value, the time belongs to the action, and the check looks at both."
+        hint: "Each step builds on the one before. Which step needs nothing before it?"
+
+  - id: repair
+    title: Fair as well as clear
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A clear clause can still be unfair. "Return it in seven days or never borrow again" is easy to check, but it gives no way to explain a delay. Say what happens when someone cannot manage. That choice is the community's own, not the verse's.
+
+          Also check the source again. Does your clause ask for something the verse speaks about? A verse on returning trusts can stand behind returning a ladder. It cannot stand behind the number seven, which the members pick and may change.
+
+          Write the clause in plain words, so that a new member or someone reading in a second language can follow it. Then read it aloud and see whether one person could tell you what to do.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up study group writes "Help with notes." Which rewrite can be kept?
+        options:
+          - id: clear
+            text: "\"Each week one member, by turn, shares their notes before Friday; anyone who cannot says so.\""
+            correct: true
+            feedback: "Yes. It names who, what, when and what to do when stuck."
+          - id: strict
+            text: "\"Members must always help with every note at once.\""
+            feedback: "No one can tell when it is done, and it asks more than people can manage."
+          - id: nice
+            text: "\"Members should feel caring about notes.\""
+            feedback: "A feeling cannot be checked, and it names no action."
+        unsure: "Which one lets you say yes or no at the end of the week?"
+        hint: "Look for a person, an action and a time."
+        retry:
+          prompt: "Another one. A made-up cooking club writes \"Keep the kitchen nice.\" Which is best?"
+          options:
+            - { id: wipe, text: "\"Whoever cooks wipes the counter before leaving; the next user checks it.\"", correct: true, feedback: "Yes. There is an action, a time and a check." }
+            - { id: care, text: "\"Everyone should care about the kitchen.\"", feedback: "It is hard to see whether this was done." }
+            - { id: all, text: "\"Every member is responsible for everything, always.\"", feedback: "If everyone does everything, nobody knows what they must do." }
+
+recall:
+  - { id: is-g11.u8.l30.r1, q: "What two things does verse 4:58 ask?", a: "Return what is entrusted to its owners, and judge between people with justice." }
+  - { id: is-g11.u8.l30.r2, q: "What should a clear clause say?", a: "Who does what, when, and how someone can check it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Take one value from your list. Write a clause, then underline the person, circle the action and box the time. Add one line on what happens if someone cannot keep it.

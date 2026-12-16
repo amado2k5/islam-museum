@@ -1,0 +1,131 @@
+id: is-g11.u4.l13
+unit: is-g11.u4
+number: 13
+slug: earning-by-your-own-work
+title: Work of your own hands
+question: What do the sources say about earning by one's own work?
+outcome:
+  id: is-g11.u4.o1
+  can: connect two verses about seeking provision with a report about working with one's hands, and say what they leave open
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: provision, term: provision, plain: "what a person needs to live, such as food" }
+  - { id: bounty, term: bounty, plain: "what is given generously; in the verse, what comes from Allah" }
+sources: ["q:62:10", "q:67:15", "h:bukhari-2072"]
+
+steps:
+  - id: open
+    title: A repair table
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          At the fictional Ashford market, Tariq mends bags to earn money. His cousin says, "Work is only for money. Faith has nothing to say about it." Tariq is not sure.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect these sources to say about work?
+        options:
+          - id: link
+            text: That seeking a living and remembering Allah can go together.
+            correct: true
+            feedback: "Check the first verse, which puts them side by side."
+          - id: apart
+            text: That seeking a living pulls a person away from worship.
+            feedback: "Some people think so. Read 62:10 to see what follows prayer."
+          - id: rich
+            text: That earning much money shows that a person is more faithful.
+            feedback: "Watch for any such claim as you read. You will not be asked to judge anyone's heart."
+        unsure: "Think about what a person does after finishing a prayer."
+        hint: "Ask whether the two activities are set against each other."
+
+  - id: read
+    title: Three sources
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:62:10"
+        teach: |
+          When the prayer is ended, people are told to spread out in the land, seek Allah's bounty and remember Allah much, so that they may be successful.
+      - type: source
+        ref: "q:67:15"
+        teach: |
+          Allah is the one who made the earth subservient to people, so they may walk in its paths and eat of what He provides. To Him is the raising of the dead.
+      - type: source
+        ref: "h:bukhari-2072"
+        teach: |
+          A report in Sahih al-Bukhari (number 2072), narrated by al-Miqdam, says that no one eats a better meal than what they earned by the work of their own hands, and that Prophet Dawud ate from his work.
+        applies: |
+          These three give dignity to honest work. They do not rank jobs or set wages, and they say nothing to blame someone who cannot work or depends on others.
+      - type: text
+        text: |
+          A careful reader keeps the verses and the report apart. The first verse speaks about what follows prayer. The second speaks about the earth that people walk on. The report praises a way of earning. Putting them side by side is the lesson's own step, so say which idea comes from which. Care is also needed with words such as best or only, which a claim can add without anyone noticing.
+      - type: gloss
+        term: provision
+      - type: gloss
+        term: bounty
+      - type: example
+        title: A worked example
+        setup: "A claim: \"The report proves office work is worth less than craft work.\""
+        moves:
+          - { label: What is said, text: "It praises eating from the work of one's hands and gives Prophet Dawud as an example." }
+          - { label: What is added, text: "A comparison between two kinds of jobs." }
+          - { label: Verdict, text: "The claim goes beyond the source." }
+
+  - id: try
+    title: Connect the sources
+    minutes: 5
+    blocks:
+      - type: sort
+        id: carry
+        evidence: guided
+        prompt: Which source carries each idea most directly?
+        categories:
+          - { id: fri, label: "62:10" }
+          - { id: earth, label: "67:15" }
+          - { id: hand, label: Bukhari 2072 }
+        items:
+          - { id: a, text: "Seeking provision can follow prayer, with much remembrance.", category: fri, feedback: "This verse joins them." }
+          - { id: b, text: "The earth has been made usable for people to walk on and eat from.", category: earth, feedback: "This is the verse about the earth." }
+          - { id: c, text: "Food earned by one's own hands is praised.", category: hand, feedback: "The report says this." }
+          - { id: d, text: "A named prophet is given as an example of living by work.", category: hand, feedback: "The report names Prophet Dawud." }
+        hint: "Match each idea with the words you read."
+
+  - id: use
+    title: Try it somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A fictional student bakes bread to sell at a fair and keeps her prayers. A friend says earning is only worldly and should be avoided. Which reply is supported?
+        options:
+          - id: both
+            text: The sources praise honest work and join seeking a living with remembering Allah.
+            correct: true
+            feedback: "Yes. This says what they say and no more."
+          - id: more
+            text: The sources say the more she earns, the more she is rewarded.
+            feedback: "None of the three sets reward by amount."
+          - id: skip
+            text: The sources say work may take the place of prayer.
+            feedback: "62:10 places seeking after prayer ends. It does not replace it."
+        unsure: "What does the first verse say people do after prayer?"
+        hint: "Keep to what a verse or report actually says."
+        retry:
+          prompt: "Another one. A fictional retired man can no longer work. A friend says the report shames him. What is fair to say?"
+          options:
+            - { id: no, text: "The report praises work by one's hands but says nothing that shames a person who cannot work.", correct: true, feedback: "Yes. Praise for one thing is not blame for another." }
+            - { id: yes, text: "He should be ashamed because better food is earned.", feedback: "The report speaks of the best food, not of shaming anyone." }
+            - { id: none, text: "The sources say nothing about work at all.", feedback: "The report and verses do speak of seeking and earning." }
+
+recall:
+  - { id: is-g11.u4.l13.r1, q: "What does 62:10 tell people to do when the prayer is ended?", a: "Spread out in the land, seek Allah's bounty and remember Allah much." }
+  - { id: is-g11.u4.l13.r2, q: "Which prophet does Bukhari 2072 give as an example of eating from his work?", a: "Prophet Dawud." }
+paper:
+  title: Without a screen
+  text: |
+    Write three columns, one for each source. In each write one thing it says and one thing it does not say. Then write two sentences about a fictional worker that use only what the sources say.

@@ -1,0 +1,145 @@
+id: is-g11.u2.l5
+unit: is-g11.u2
+number: 5
+slug: everyone-a-guardian
+title: Everyone a guardian
+question: What does it mean that each person is a guardian?
+outcome:
+  id: is-g11.u2.o5
+  can: retell the report on guardians and apply it to a role without giving anyone power over another
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: guardian, term: guardian, plain: "someone trusted to look after people or things" }
+  - { id: care, term: in one's care, plain: "what a person is trusted to look after" }
+  - { id: control, term: control, plain: "forcing others to do what one wants" }
+sources: ["h:bukhari-893"]
+
+steps:
+  - id: open
+    title: A badge and a claim
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a fictional youth club, Sami is made keeper of the games cupboard. He says, "A report calls everyone a guardian. So I decide who is allowed to play."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the first thing to ask about Sami's claim?
+        options:
+          - { id: what, text: "What a guardian is responsible for, and toward whom.", correct: true, feedback: "Yes. The word guardian needs its content before anyone can draw a conclusion from it." }
+          - { id: keys, text: "Whether Sami has been given the only key to the cupboard.", feedback: "Holding a key shows who can open a door. It does not show what a report asks." }
+          - { id: many, text: "Whether most members would like Sami to make the choices.", feedback: "Popularity cannot tell you what a report says." }
+        unsure: "Which word in Sami's claim carries the most weight?"
+        hint: "Find out what the word means before using it."
+
+  - id: read
+    title: Read the report
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-893"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 893), narrated by Abdullah ibn Umar, says that everyone is a guardian with responsibility for those in their care: a ruler for the people, a man for his family, a woman for her husband's home, and a servant for the property in their charge.
+        applies: |
+          The report gives examples of people and of things. In each, the point is responsibility for what has been entrusted. The words retold here do not give anyone leave to force, shame or harm anybody.
+      - type: gloss
+        term: guardian
+      - type: gloss
+        term: care
+      - type: gloss
+        term: control
+      - type: text
+        text: |
+          "Guardian" can sound like "boss". Read it through the report's pattern: responsibility for those in one's care. A guardian can be asked, "Did you look after them well?" The wording does not say, "Did they all obey you?"
+
+          Scholars discuss what the examples ask of each person in detail. This lesson tests no single view of those details.
+      - type: example
+        title: A worked example
+        setup: "A fictional librarian is in charge of a shared study room."
+        moves:
+          - { label: In care, text: "The room, its books and the people using it." }
+          - { label: Responsible for, text: "Keeping it safe and fair for everyone." }
+          - { label: Not given, text: "A right to choose who may learn for personal reasons." }
+
+  - id: try
+    title: Care or control?
+    minutes: 4
+    blocks:
+      - type: figure
+        asset: is-g11-u2-guardian-care
+      - type: sort
+        id: care-control
+        evidence: guided
+        prompt: A fictional club treasurer can act in these ways. Which fit responsibility for what is in their care?
+        categories:
+          - { id: care, label: "Looking after what is entrusted" }
+          - { id: control, label: "Taking control over people" }
+        items:
+          - { id: i1, text: "Keeping a clear record of the club money.", category: care, feedback: "The money is entrusted, and a record helps look after it." }
+          - { id: i2, text: "Saying members may not ask where money went.", category: control, feedback: "Stopping questions protects the treasurer, not the members." }
+          - { id: i3, text: "Telling the club early when something has gone wrong.", category: care, feedback: "Honesty helps those in the club." }
+          - { id: i4, text: "Making members agree with the treasurer before they can join.", category: control, feedback: "Agreement is not what the role is about." }
+        hint: "Ask who benefits from each action: those in care, or the person in the role?"
+
+  - id: repair
+    title: Repair Sami's claim
+    minutes: 3
+    blocks:
+      - type: choice
+        id: sami
+        evidence: guided
+        prompt: Which version of Sami's claim is faithful to the report?
+        options:
+          - { id: look, text: "I am responsible for the games I hold, and should look after them fairly.", correct: true, feedback: "Yes. It names what is in his care and what he owes, without ruling others." }
+          - { id: rule, text: "I am a guardian, so the members must do whatever I decide about play.", feedback: "The report speaks of responsibility. It gives no power to order others about." }
+          - { id: none, text: "I hold only a key, so the report does not apply to anything I do.", feedback: "The report includes even a servant with property in their charge. Small trusts count." }
+        unsure: "What is it that Sami has been trusted with?"
+        hint: "Start with the things in his care."
+      - type: safety
+        title: No role permits harm
+        text: |
+          No title or role lets anyone hurt or frighten another. If you or someone else is unsafe or worried at home or anywhere, talk to a trusted adult straight away. You do not need proof.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a fictional town, a team captain says, "I guard this team, so I may read the messages on everyone's devices to check they are loyal."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which answer is most faithful?
+        options:
+          - { id: duty, text: "Guarding a team means duties to it, not a right to pry into members' messages.", correct: true, feedback: "Yes. The report speaks of responsibility, and nothing in it gives a right to pry." }
+          - { id: loyal, text: "It is fine, since a guardian should know everything members think.", feedback: "Responsibility does not mean knowing everything or searching people's things." }
+          - { id: nothing, text: "A captain is not named in the report, so the captain owes the team nothing.", feedback: "The report begins with everyone. Not being listed does not end a duty." }
+        reason:
+          prompt: Why is the captain's step mistaken?
+          options:
+            - { id: resp, text: "It turns responsibility for people into power over them.", correct: true, feedback: "Yes. That is the step to watch for." }
+            - { id: team, text: "A team is not a kind of group that needs care.", feedback: "A team can need care. The problem is the power claimed." }
+            - { id: word, text: "The word guard should never be used.", feedback: "The word is fine when it means looking after." }
+        unsure: "What does the report give to a guardian: a duty or a power?"
+        hint: "Ask whether the action looks after people or takes from them."
+        retry:
+          prompt: "Another one. An older pupil, minding a younger reading group, says, \"I am their guardian, so they must hand me their lunch money.\" Which answer is most faithful?"
+          options:
+            - { id: no, text: "The role is to look after the group, not to take what belongs to its members.", correct: true, feedback: "Yes. A guardian who takes from those in care has turned the role upside down. A trusted adult should know." }
+            - { id: yes, text: "The role means they may hold any money while the group reads.", feedback: "Nothing in the report gives a right to take members' money." }
+            - { id: small, text: "It is a small group, so the report does not matter here.", feedback: "The report starts with everyone, and small trusts count." }
+
+recall:
+  - { id: is-g11.u2.l5.r1, q: "What examples does Bukhari 893 give of guardians?", a: "A ruler for the people, a man for his family, a woman for her husband's home, and a servant for the property in their charge." }
+  - { id: is-g11.u2.l5.r2, q: "What is the difference between responsibility and control?", a: "Responsibility means looking after those or what is in one's care. Control means forcing others to do what one wants." }
+
+paper:
+  title: Without a screen
+  text: |
+    Pick an invented role, such as keeper of a shared garden shed. Write two columns: What is in my care, and What I am not given. Check that the second column has no power to hurt, shame or force anyone.

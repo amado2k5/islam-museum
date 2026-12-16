@@ -1,0 +1,141 @@
+id: is-g11.u7.l27
+unit: is-g11.u7
+number: 27
+slug: refuge-with-a-just-king
+title: Refuge with a just king
+question: How can people live under a ruler of another faith?
+outcome:
+  id: is-g11.u7.o27
+  can: retell the first migration to Abyssinia as the museum records it, and name what the story cannot settle for today
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: migration, term: migration, plain: "leaving your home to live somewhere else" }
+  - { id: refuge, term: refuge, plain: "a safe place given to someone in danger" }
+  - { id: ruler, term: ruler, plain: "a person who governs a land, such as a king" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A question of safety
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Idris reads that early Muslims found safety in a land with a king of another faith. He writes, "So this answers every question about living under any government today."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What can one old account of safety do?
+        options:
+          - id: show
+            text: Show that it happened in one case, and raise questions to study.
+            correct: true
+            feedback: "Yes. One case shows what took place then. It does not settle every later case."
+          - id: all
+            text: Settle how every person must live under every government.
+            feedback: "One account speaks of particular people, a particular king and a particular time."
+          - id: none
+            text: Show nothing at all, since it happened too long ago.
+            feedback: "It can still show that such safety was once given and accepted."
+        unsure: "Think about what a single story can show about other stories."
+        hint: "Count how many cases the story describes."
+
+  - id: read
+    title: What the museum tells
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          The Islam Museum records that when life in Makkah grew hard for the early Muslims, Prophet Muhammad told them to go to Abyssinia, where he described the king as a just ruler under whom no one was wronged. The king, called the *Negus*, was a Christian. This was a *migration* to find *refuge*.
+
+          The museum dates the first journey to about 615 CE, the fifth year of prophethood, and marks it as tradition. A first group of twelve men and four women, led by Uthman ibn Affan, with Ruqayya, a daughter of Prophet Muhammad, sailed in two merchant ships.
+
+          The museum's record of the king says that Quraysh later sent envoys to ask for the emigrants to be returned, and that he refused. In the account, the emigrants kept their own religion while living under his rule.
+
+          So the account gives one example of people of one faith living safely where the ruler held another.
+      - type: gloss
+        term: migration
+      - type: gloss
+        term: refuge
+      - type: gloss
+        term: ruler
+      - type: more
+        title: How sure are the details?
+        source: "w:museum-records"
+        text: |
+          The museum notes that reports differ on the order of the first and second journeys and on some names. It also says that the identity of the Negus is not certain, though Arabic sources name him Ashama.
+
+  - id: try
+    title: What it can settle
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A speaker says: \"The Negus was a good king, so all kings of other faiths are just.\""
+        moves:
+          - { label: What the account says, text: "This king was described as just and gave the emigrants safety." }
+          - { label: What is added, text: "A claim about all kings." }
+          - { label: Fair version, text: "In this account a ruler of another faith is praised for justice." }
+      - type: sort
+        id: limits
+        evidence: guided
+        prompt: Can the museum's account settle each question?
+        categories:
+          - { id: yes, label: "The account speaks to it" }
+          - { id: no, label: "The account does not settle it" }
+        items:
+          - { id: q1, text: "Did the early Muslims ever seek safety with a ruler of another faith?", category: yes, feedback: "It tells of exactly that." }
+          - { id: q2, text: "Why was this king trusted, in the account?", category: yes, feedback: "He is described as a just ruler under whom no one was wronged." }
+          - { id: q3, text: "What should a citizen of a country today do about a particular law?", category: no, feedback: "Nothing in the account speaks of a modern law. Ask a qualified person about a real case." }
+          - { id: q4, text: "Is every ruler of another faith just?", category: no, feedback: "The account describes one king, not all rulers." }
+        hint: "Ask whether the question is about these people or about everyone."
+
+  - id: repair
+    title: Say when and where
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The likely mistake is to treat this story as a law for today. A careful retelling says who, where and when, and adds that the story does not decide what anyone must do now. It can support a smaller point: justice may be found in a ruler who does not share your faith.
+
+          For a real question about living under any law today, ask a qualified scholar or a trusted adult.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up pupil club cites this account in a talk on fairness. Which sentence is safest to say?
+        options:
+          - id: careful
+            text: "In this account a Christian king gave safety to Muslims and is remembered as just; it was one case, long ago."
+            correct: true
+            feedback: "Yes. It gives the facts and says how far they reach."
+          - id: every
+            text: "This proves that any ruler of another faith will protect you."
+            feedback: "One case cannot prove what every ruler will do."
+          - id: rule
+            text: "Because of this account, people now must move to a land with a just ruler."
+            feedback: "That turns a story into an order. The account gives no instruction for people today."
+        unsure: "Which sentence says only what happened and marks its limit?"
+        hint: "Watch for words like every, proves and must."
+        retry:
+          prompt: "Another one. A classmate says, \"The story shows faith difference does not matter at all.\" What is fairer?"
+          options:
+            - { id: fair, text: "A king of another faith could still be just to them; their own faith still mattered to them.", correct: true, feedback: "Yes. Justice and difference can stand together." }
+            - { id: agree, text: "Yes, the emigrants stopped caring about their faith.", feedback: "The account says they left to protect their religion." }
+            - { id: none, text: "The story says nothing about justice.", feedback: "Justice is the main reason the account gives for going there." }
+
+recall:
+  - { id: is-g11.u7.l27.r1, q: "Why did Prophet Muhammad send the early Muslims to Abyssinia, according to the museum?", a: "Life in Makkah had grown hard, and the king there was described as just, with no one wronged under him." }
+  - { id: is-g11.u7.l27.r2, q: "Name one thing the account cannot settle.", a: "For example, what a person today should do about a particular law or government." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the story in four short sentences: who left, where they went, about when, and why the king was trusted. Then add one sentence that starts "This does not tell us".

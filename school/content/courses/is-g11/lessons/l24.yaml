@@ -1,0 +1,164 @@
+id: is-g11.u6.l24
+unit: is-g11.u6
+number: 24
+slug: a-better-way
+title: A better way to disagree
+question: How should a disagreement about belief be spoken?
+outcome:
+  id: is-g11.u6.o24
+  can: rewrite a harsh reply about belief into a truthful and courteous one, using 16:125 and 29:46
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: wisdom, term: wisdom, plain: "good judgement about what to say, and when and how" }
+  - { id: courtesy, term: courtesy, plain: "respectful manners" }
+  - { id: scripture, term: People of the Scripture, plain: "a Qur'an name for people given an earlier Scripture" }
+sources: ["q:16:125", "q:29:46"]
+
+steps:
+  - id: open
+    title: A quick reply
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up online book club, Ilyas reads a comment that questions what he believes. He types, "Only a fool would think that," and pauses before sending.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect the Qur'an to ask of someone in this spot?
+        options:
+          - id: better
+            text: Speak the truth in a better way, with care for how it is said.
+            correct: true
+            feedback: "You will test this against two verses."
+          - id: win
+            text: Use the strongest words possible so that the point wins.
+            feedback: "Look for words in the verses about the manner of speaking."
+          - id: agree
+            text: Give up the belief so that there is no argument at all.
+            feedback: "A better way of speaking is not the same as giving up a view."
+        unsure: "Think of a time when a harsh tone made a fair point hard to hear."
+        hint: "Ask what the verses may say about the manner, not just the content."
+
+  - id: read
+    title: Two verses
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:16:125"
+        teach_heading: What this verse says
+        teach: |
+          It tells the speaker to call to the way of their Lord with *wisdom* and fair words, and to reason in the better way. The Lord knows best who strays from His way and who goes aright.
+        applies: |
+          Calling to faith is paired with good manner, and the final judgement of a person is left with Allah.
+      - type: gloss
+        term: wisdom
+      - type: source
+        ref: "q:29:46"
+        teach_heading: What this verse says
+        teach: |
+          Do not argue with the People of the Scripture except in a better way, save with those among them who do wrong. Say: we believe in what was sent down to us and to you; our God and your God is One, and to Him we surrender.
+        applies: |
+          The verse keeps an exception and does not list here who falls under it. This lesson does not decide that.
+      - type: gloss
+        term: scripture
+      - type: text
+        text: |
+          Both verses keep truth and *courtesy* together: the speaker still says what they believe, and the manner is meant to be better.
+      - type: gloss
+        term: courtesy
+      - type: example
+        title: A worked example
+        setup: "Ilyas rewrites his reply."
+        moves:
+          - { label: Remove, text: "Take out the insult to the person." }
+          - { label: State, text: "Say what he believes, plainly, as his belief." }
+          - { label: Ask, text: "Ask what the other person means, and listen before answering." }
+
+  - id: try
+    title: Put it in order
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          The friend's note: read first, then ask, then state your view, and at the end leave judging to Allah.
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: A friend wants to answer well. Put these steps in the order the note below gives.
+        items:
+          - { id: s1, text: "Read the comment to the end." }
+          - { id: s2, text: "Ask what the writer means." }
+          - { id: s3, text: "State your own view plainly." }
+          - { id: s4, text: "Leave the judging of the writer to Allah." }
+        orders:
+          - [s1, s2, s3, s4]
+        why: "The friend's note says: read first, then ask, then state your view, and at the end do not judge the person."
+        hint: "The note says read first and judging comes last."
+  - id: repair
+    title: Courteous is not silent
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Courtesy does not mean hiding what you believe, and speaking clearly does not need insults.
+      - type: choice
+        id: rewrite
+        evidence: guided
+        prompt: "A reply says, \"You clearly never think.\" Which rewrite is best?"
+        options:
+          - id: fair
+            text: I see it differently, and here is why. What led you to your view?
+            correct: true
+            feedback: "Yes. It states a difference, gives reasons and asks."
+          - id: vague
+            text: Whatever you say is probably fine. I have no view on any of it.
+            feedback: "Politeness does not require giving up your own view."
+          - id: soft
+            text: You clearly never think, but I mean that in a kind way.
+            feedback: "A soft ending does not remove the insult."
+        unsure: "Would the person feel respected, and would your view still be there?"
+        hint: "Look for a reply that keeps both reasons and respect."
+
+  - id: transfer
+    title: A new setting
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          At a made-up school debate, Zoe hears a speaker misstate what her faith teaches about giving.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which response fits both verses?
+        options:
+          - id: correct
+            text: Calmly give the accurate point with its source, and invite a question.
+            correct: true
+            feedback: "Yes. It tells the truth and keeps a better manner."
+          - id: mock
+            text: Mock the speaker's mistake so that the audience remembers the correct point.
+            feedback: "Mockery is not wisdom or fair words."
+          - id: drop
+            text: Let the error stand, because disagreeing in public is always discourteous.
+            feedback: "Courtesy does not require silence about a mistake. A fair correction is possible."
+        unsure: "Can a correction be both accurate and gentle?"
+        hint: "Ask which reply keeps the truth and the manner."
+        retry:
+          prompt: "Another one. A classmate says your belief is silly. Which answer fits best?"
+          options:
+            - { id: calm, text: "\"I do hold it. May I explain why, and hear your reasons?\"", correct: true, feedback: "Yes. It is clear and courteous." }
+            - { id: back, text: "\"Your own beliefs are far sillier than mine, so be quiet.\"", feedback: "Returning an insult is not the better way." }
+            - { id: deny, text: "\"I do not really believe any of it, so forget I said it.\"", feedback: "Courtesy does not ask you to deny your belief." }
+
+recall:
+  - { id: is-g11.u6.l24.r1, q: "What manner does 16:125 ask for?", a: "Wisdom, fair words, and reasoning in the better way." }
+  - { id: is-g11.u6.l24.r2, q: "What exception does 29:46 keep?", a: "It excepts those among the People of the Scripture who do wrong; the verse does not list here who they are." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a harsh reply about belief between two fictional people. Rewrite it so that it keeps the speaker's view, removes insults and asks one honest question.

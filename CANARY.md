@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.9.2 — 2026-12-16
 
 ### Added
+- Islam Museum School, Grade 11 Islamic Studies: all 32 lessons and 8 units are drafted on a branch, on family and society, work and wealth, and living among many faiths. A draft, written by AI, not yet reviewed and not published.
 - Islam Museum School, Grade 11 Islamic Studies has begun: a syllabus, the verses and reports it will use, and five corrections of the English meaning to match the 1930 printing. No lesson is published yet.
 - Islam Museum School's checker now refuses any mention of a blocked organisation or its media, the rule the museum already applies to its own records. Until now nothing read the school's files for it. Every written file of the school is read against the museum's own list, drafts and saved reviews included, and a mention stops the checker and every build. The two released courses had none. Nothing is deployed, and no page changes.
 - A note for the school's later grades: the 9 to 12 teaching band needs no new machinery beyond stating lesson lengths truthfully. Documentation only.

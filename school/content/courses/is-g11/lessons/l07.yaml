@@ -1,0 +1,148 @@
+id: is-g11.u2.l7
+unit: is-g11.u2
+number: 7
+slug: duties-and-rights
+title: Two sides of a duty
+question: How do duties and rights go together?
+outcome:
+  id: is-g11.u2.o7
+  can: match a duty with what it protects for another person, and say where details are discussed
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: duty, term: duty, plain: "something a person is asked to do" }
+  - { id: right, term: right, plain: "what another person may fairly expect from someone's duty" }
+  - { id: protect, term: protect, plain: "to keep someone or something safe from loss or harm" }
+sources: ["q:4:36", "q:17:23"]
+
+steps:
+  - id: open
+    title: Only one side
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Rania, a fictional student, writes, "The verses give duties to me, so they say nothing about anyone else."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might Rania be missing?
+        options:
+          - { id: other, text: "A duty toward someone affects what that person can expect.", correct: true, feedback: "Yes. You will test this idea on two passages." }
+          - { id: only, text: "Duties are only ideas, with no effect on any other person.", feedback: "Kindness toward a neighbour reaches the neighbour. Read on." }
+          - { id: swap, text: "Every duty cancels if the other person has not done theirs.", feedback: "Nothing shown here says that a duty depends on getting it back." }
+        unsure: "If you must be kind to someone, what does that person receive?"
+        hint: "Think about who is on the other end."
+
+  - id: read
+    title: Read two verses
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:4:36"
+        teach_heading: What the verse asks
+        teach: |
+          Serve God and join no partner with Him. Show kindness to parents, near relatives, orphans, the needy, the neighbour who is a relative and the one who is not, the fellow traveller, the wayfarer, and those the translation calls slaves, people held in bondage in that age. God does not love the proud and boastful.
+        applies: |
+          The list runs from close family to strangers on the road. It names who is owed kindness, not an amount.
+      - type: source
+        ref: "q:17:23"
+        teach_heading: A closer duty
+        teach: |
+          Worship none but God and show kindness to parents. If one or both reach old age with you, say no word of contempt and do not push them away; speak graciously.
+        applies: |
+          Here a duty is spelled out in manner of speech and treatment.
+      - type: gloss
+        term: duty
+      - type: gloss
+        term: right
+      - type: gloss
+        term: protect
+      - type: text
+        text: |
+          A lesson word for the other side of a duty is *right*: what that person may fairly expect. The verses speak of what people should do; "right" is this course's way of looking from the other end. A duty of gracious speech protects a parent from contempt. Scholars discuss details, such as how much support is owed and when, and this lesson tests no single answer.
+      - type: example
+        title: A worked example
+        setup: "A duty: do not say a word of contempt to an elderly parent."
+        moves:
+          - { label: Duty, text: "Speak without contempt." }
+          - { label: Protects, text: "The parent's dignity." }
+          - { label: Not settled, text: "Every question about care and costs." }
+
+  - id: try
+    title: Match duty and right
+    minutes: 4
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: What does each duty mostly protect?
+        categories:
+          - { id: dignity, label: "Being treated with respect" }
+          - { id: help, label: "Not being left without help" }
+        items:
+          - { id: i1, text: "Saying no contemptuous word to an old parent.", category: dignity, feedback: "This is about how someone is spoken to." }
+          - { id: i2, text: "Showing kindness to an orphan.", category: help, also: [dignity], feedback: "Kindness gives support, and it also respects the child." }
+          - { id: i3, text: "Speaking graciously to parents.", category: dignity, feedback: "Gracious words honour them." }
+          - { id: i4, text: "Kindness to a traveller far from home.", category: help, also: [dignity], feedback: "A wayfarer may need help, and help can be given respectfully." }
+        hint: "Ask what would be lost if the duty were ignored."
+
+  - id: repair
+    title: Repair Rania's note
+    minutes: 3
+    blocks:
+      - type: choice
+        id: rania
+        evidence: guided
+        prompt: Which revised note is better?
+        options:
+          - { id: both, text: "A duty of mine affects others: kindness to a neighbour is something they can expect.", correct: true, feedback: "Yes. It looks at both ends of a duty." }
+          - { id: swap, text: "My duty starts only once the neighbour has been kind to me.", feedback: "The verse sets no such condition." }
+          - { id: list, text: "My duty stops at the people in my home and no others.", feedback: "4:36 goes well beyond the home: neighbours and travellers are named." }
+        unsure: "Read the list in 4:36 again. How far does it go?"
+        hint: "Look at who is named after parents."
+      - type: safety
+        title: Duty never means putting up with harm
+        text: |
+          A duty of kindness never asks anyone to accept being hurt. If you are unsafe or worried at home, talk to a trusted adult straight away. You do not need proof.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a fictional boarding hall, Hana says, "The verse mentions neighbours. So the girl in the next room has the right to use all my things."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reply is careful?
+        options:
+          - { id: kind, text: "She may expect kindness. The verse does not give her Hana's things.", correct: true, feedback: "Yes. It names a duty of kindness without inventing a right the words do not give." }
+          - { id: all, text: "Kindness to neighbours means giving whatever they ask for.", feedback: "Kindness is asked, but no list of possessions is handed over." }
+          - { id: none, text: "A room next door is not a neighbour, so nothing is owed.", feedback: "Living beside someone is the plain sense of neighbour. Do not remove the duty." }
+        reason:
+          prompt: What did Hana's first sentence add to the verse?
+          options:
+            - { id: things, text: "A claim about ownership that the verse does not make.", correct: true, feedback: "Yes. Kindness and ownership are different questions." }
+            - { id: neighbour, text: "The idea that neighbours are mentioned.", feedback: "Neighbours are mentioned in the verse." }
+            - { id: kind, text: "The idea that kindness matters.", feedback: "That is in the verse." }
+        unsure: "Does kindness to a person make your things theirs?"
+        hint: "Separate the duty the verse names from the claim added to it."
+        retry:
+          prompt: "Another one. A fictional boy says, \"17:23 asks gracious speech to parents, so parents may speak to me with contempt.\" Which reply is careful?"
+          options:
+            - { id: no, text: "The verse tells the child how to speak. It gives no one leave to show contempt.", correct: true, feedback: "Yes. A duty on one side is not a licence on the other. Anyone who is hurt should tell a trusted adult." }
+            - { id: yes, text: "Where one side owes courtesy, the other side owes nothing at all.", feedback: "Nothing shown says that. Keep to what the verse does say." }
+            - { id: drop, text: "The verse is only about old age, so speech never matters before then.", feedback: "It asks kindness to parents, and mentions old age especially." }
+
+recall:
+  - { id: is-g11.u2.l7.r1, q: "Name three groups that 4:36 asks readers to show kindness to.", a: "For example parents, orphans and neighbours. Also near relatives, the needy, travellers and others it names." }
+  - { id: is-g11.u2.l7.r2, q: "In this lesson, what is a right?", a: "What another person may fairly expect from someone's duty." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three rows with two columns, Duty and What it protects. Fill them with a duty toward a parent, an orphan and a traveller. Under the table write one detail that scholars discuss and these verses do not settle.

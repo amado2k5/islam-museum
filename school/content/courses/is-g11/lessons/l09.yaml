@@ -1,0 +1,125 @@
+id: is-g11.u3.l9
+unit: is-g11.u3
+number: 9
+slug: who-counts-as-a-neighbour
+title: Who counts as a neighbour?
+question: Who counts as a neighbour?
+outcome:
+  id: is-g11.u3.o1
+  can: use the words of Qur'an 4:36 to say who a neighbour can be, and apply a report about neighbours to a new setting
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: kin, term: kin, plain: "people who are related to you" }
+  - { id: wayfarer, term: wayfarer, plain: "a person on a journey, away from their own place" }
+sources: ["q:4:36", "h:bukhari-6014"]
+
+steps:
+  - id: open
+    title: A new flat on the stairs
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          In the fictional town of Larkfield, a building has six flats. A new family has moved in. They are not related to anyone there. Rafi, aged seventeen, says, "A neighbour is someone we already know. They are only people who rent a flat."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading, what would you expect a teaching about neighbours to include?
+        options:
+          - id: both
+            text: Neighbours who are related and neighbours who are not.
+            correct: true
+            feedback: "The verse you are about to read names both. Check the exact words as you go."
+          - id: related
+            text: Mainly neighbours who are relatives, since family ties come first.
+            feedback: "Family ties matter in the sources, but the verse does not stop at relatives. Look for the second kind of neighbour it names."
+          - id: known
+            text: Only neighbours you have known for a long time.
+            feedback: "Length of acquaintance is a natural guess. Read the verse and see whether it sets any such condition."
+        unsure: "Ask who might live next door to you without being related to you or known to you."
+        hint: "Think about which people a teaching would miss if it only covered relatives."
+
+  - id: read
+    title: The verse and the report
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:4:36"
+        teach: |
+          The verse tells people to serve Allah and set up no partner with Him. It asks for kindness to parents, near kin, orphans, the needy, the neighbour who is kin, the neighbour who is not kin, the companion on a journey, the wayfarer, and those the verse calls the slaves whom your right hands possess, people held in bondage at that time. It ends by saying Allah does not love the proud and boastful.
+        applies: |
+          Both kinds of neighbour are named. So being unrelated does not put someone outside the call to kindness. The verse does not say how far down a street a neighbour lives.
+      - type: gloss
+        term: kin
+      - type: gloss
+        term: wayfarer
+      - type: source
+        ref: "h:bukhari-6014"
+        teach: |
+          A report in Sahih al-Bukhari (number 6014), narrated by Aishah, says that Jibril, the angel, kept urging Prophet Muhammad to treat neighbours well, until he thought neighbours would be given a share of inheritance.
+        applies: |
+          The report shows how strong the urging was. It does not say that neighbours do inherit.
+      - type: example
+        title: A worked example
+        setup: "A fictional claim: \"The man in flat two is not my relative, so I owe him nothing.\""
+        moves:
+          - { label: Find the words, text: "The verse names the neighbour who is not of kin." }
+          - { label: Draw the point, text: "He is included in the call to kindness." }
+          - { label: Keep the limit, text: "The verse does not list each act. Good sense and, for hard questions, a scholar help with details." }
+
+  - id: try
+    title: Sort the claims
+    minutes: 5
+    blocks:
+      - type: sort
+        id: claims
+        evidence: guided
+        prompt: Which claims do the two sources support, and which go further than they do?
+        categories:
+          - { id: yes, label: The sources support this }
+          - { id: beyond, label: This goes further }
+        items:
+          - { id: a, text: "A neighbour who is not a relative is still to be treated kindly.", category: yes, feedback: "The verse names this neighbour." }
+          - { id: b, text: "Neighbours receive a share of an inheritance.", category: beyond, feedback: "The report says Prophet Muhammad thought they would be given a share. It does not say they were." }
+          - { id: c, text: "A traveller is among those to be treated kindly.", category: yes, feedback: "The verse names the companion on a journey and the wayfarer." }
+          - { id: d, text: "A neighbour means the person in the next door only.", category: beyond, feedback: "Neither source gives any number of doors." }
+        hint: "For each claim, ask which exact words of the verse or report would carry it."
+
+  - id: use
+    title: Try it somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: At a fictional summer camp, a tent beside yours belongs to someone you have never met, who speaks another language. A friend says the duty of kindness to neighbours cannot reach them. What is the best answer?
+        options:
+          - id: fits
+            text: The verse names neighbours who are not kin, so not knowing them is no reason to leave them out.
+            correct: true
+            feedback: "Yes. The words of the verse carry this. How to be kind in this camp is still for you to work out."
+          - id: inherit
+            text: The report shows that neighbours and relatives have the same rights in all things.
+            feedback: "The report shows strong urging. It does not make neighbours equal to relatives in every matter."
+          - id: friends
+            text: Kindness can start once you have become friends and know each other well.
+            feedback: "Neither source sets friendship as a condition. Look again at the two kinds of neighbour in the verse."
+        unsure: "Which kind of neighbour in the verse fits a stranger?"
+        hint: "Ask which words of the verse do not depend on family."
+        retry:
+          prompt: "A new example. A fictional market stall is next to yours for one day. Its owner is not related to you. A friend says this cannot count. What is the best answer?"
+          options:
+            - { id: careful, text: "The verse does not fix how long a neighbour must stay; kindness to them is fitting, and the limits of the term are not spelled out.", correct: true, feedback: "Yes. You keep to what is said and name what is not said." }
+            - { id: never, text: "A neighbour must live there, so a stall cannot count at all.", feedback: "The verse shown does not say this. Do not add a condition." }
+            - { id: rule, text: "The report sets a rule that any stall owner gets a share of your earnings.", feedback: "The report speaks of what Prophet Muhammad thought about inheritance. It sets no such rule." }
+
+recall:
+  - { id: is-g11.u3.l9.r1, q: "Which two kinds of neighbour does Qur'an 4:36 name?", a: "The neighbour who is of kin and the neighbour who is not of kin." }
+  - { id: is-g11.u3.l9.r2, q: "What does the report about Jibril show, and what does it not show?", a: "It shows that Prophet Muhammad was urged so often to treat neighbours well that he thought they would be given a share of inheritance. It does not say that they do inherit." }
+paper:
+  title: Without a screen
+  text: |
+    Draw a small map of a fictional building with six doors. Label one neighbour who is kin and one who is not. For each, write one act of kindness. Then write one sentence saying something the verse does not set out. Check: the verse does not fix a distance or a list of acts.

@@ -1,0 +1,147 @@
+id: is-g11.u7.l25
+unit: is-g11.u7
+number: 25
+slug: a-word-given
+title: A word given
+question: Why do promises matter in public life?
+outcome:
+  id: is-g11.u7.o25
+  can: apply two verses about keeping promises to a fictional pledge, and say why help in wrongdoing cannot rest on them
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: pledge, term: pledge, plain: "a promise made to others that they may rely on" }
+  - { id: public, term: public life, plain: "the things people share and do together outside their own homes" }
+  - { id: covenant, term: covenant, plain: "a solemn agreement or promise" }
+sources: ["q:5:1", "q:17:34", "q:5:2"]
+
+steps:
+  - id: open
+    title: A promise on a wall
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In a made-up town, the volunteers of the Linden reading room write a *pledge* on the wall: "We will open every Tuesday at five." For a month the door is open on time. Then one Tuesday nobody comes, and three children wait outside.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Why might this broken pledge matter beyond the one evening?
+        options:
+          - id: rely
+            text: Other people planned around it, so they may rely less on the next promise.
+            correct: true
+            feedback: "Yes. A public promise is something others build on. When it fails, trust in later ones can weaken."
+          - id: private
+            text: It matters only to the volunteers, because they were the ones who made it.
+            feedback: "Look at who was standing at the door. A promise made to others reaches them too."
+          - id: nothing
+            text: It does not matter, because a pledge on a wall is not a real promise.
+            feedback: "People read it and acted on it. That is what makes it something others rely on."
+        unsure: "Ask who changed their evening because of the words on the wall."
+        hint: "Think about the people outside the door."
+
+  - id: read
+    title: Read the verses
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:5:1"
+        teach: |
+          This verse speaks to believers. It opens by telling them to fulfil their undertakings. It then speaks about which animals may be eaten and about hunting during the pilgrimage.
+        applies: |
+          The opening words are about keeping what one has undertaken. The verse does not list which promises a modern group has made.
+      - type: source
+        ref: "q:17:34"
+        teach: |
+          This verse says not to come near an orphan's property except to improve it, until the orphan comes of age. It also says to keep the covenant, because people will be asked about it.
+        applies: |
+          The command to keep the *covenant* sits beside care for someone who could easily be wronged.
+      - type: gloss
+        term: covenant
+      - type: source
+        ref: "q:5:2"
+        teach: |
+          This verse tells believers not to treat sacred things with disrespect. Hatred of people who once stopped them from reaching the Sacred Mosque must not lead them to go beyond the limits. They are to help one another in goodness and piety, and not in sin and aggression.
+        applies: |
+          So this verse cannot support a pledge to help one another do wrong. It draws the line at what the help is for.
+      - type: gloss
+        term: pledge
+      - type: gloss
+        term: public
+
+  - id: try
+    title: Test a pledge
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A made-up club writes: \"We will all help clean the hall after meetings.\""
+        moves:
+          - { label: What is promised, text: "Help with cleaning, after meetings." }
+          - { label: Who relies on it, text: "Whoever uses the hall next." }
+          - { label: Is it help in good, text: "Yes. Nothing wrong is asked. A clear time would make it easier to keep." }
+      - type: sort
+        id: pledges
+        evidence: guided
+        prompt: Which pledges can a member rest on these verses, and which cannot be?
+        categories:
+          - { id: can, label: "A fair thing to keep" }
+          - { id: cannot, label: "Cannot be a promise to do wrong" }
+        items:
+          - { id: i1, text: "We will return the shared tools on Friday.", category: can, feedback: "This is an undertaking others can rely on, and nothing wrong is asked." }
+          - { id: i2, text: "We will hide it if one of us damages a neighbour's fence.", category: cannot, feedback: "This is a promise to help one another cover a wrong to someone else." }
+          - { id: i3, text: "We will tell the organiser if we cannot keep our shift.", category: can, feedback: "It keeps the promise honest and protects those who rely on it." }
+          - { id: i4, text: "We will keep newcomers away by spreading false stories.", category: cannot, feedback: "Harming others with lies is not help in goodness." }
+        hint: "Ask of each: who could be hurt if it is kept exactly?"
+
+  - id: repair
+    title: When a promise asks too much
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common mistake is to think that any promise must be kept, whatever it asks. Verse 5:2 forbids helping one another in sin. What a person should do about a wrong promise already made has details that scholars discuss. A trusted adult or a qualified scholar can help with a real case.
+      - type: safety
+        title: Secrets and safety
+        text: |
+          Nobody has to keep a secret that leaves them or someone else unsafe or afraid. Talk to a trusted adult straight away. You do not need proof.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up choir promises to sing at a care home on Sunday. Two singers can no longer come. Which response fits the lesson?
+        options:
+          - id: tell
+            text: Tell the home early, say what the choir can still do, and keep that part.
+            correct: true
+            feedback: "Yes. The choir takes its word seriously and does not leave people waiting."
+          - id: skip
+            text: Say nothing, since a smaller group is not the choir that made the promise.
+            feedback: "The home is still relying on someone. Silence leaves them to find out at the door."
+          - id: force
+            text: Make the two singers come even if they are ill, because a promise is a promise.
+            feedback: "Keeping a word honestly does not mean forcing a person into harm. The rest can act and be open about it."
+        unsure: "Who is waiting on Sunday, and what do they need to know?"
+        hint: "Ask what honesty toward the people who are waiting requires."
+        retry:
+          prompt: "Another one. A made-up gardening group said it would water a shared bed all summer. A dry week comes and its leader is away. What fits best?"
+          options:
+            - { id: plan, text: "Another member takes the turn, and the group says what it can manage.", correct: true, feedback: "Yes. The group looks after what it undertook and is open about it." }
+            - { id: wait, text: "Wait for the leader, since the leader made the promise.", feedback: "The group said it, and others are relying on it now." }
+            - { id: blame, text: "Stop watering and argue about who was supposed to do it.", feedback: "Arguing does not keep the undertaking or tell anyone what to expect." }
+
+recall:
+  - { id: is-g11.u7.l25.r1, q: "What do verses 5:1 and 17:34 ask about promises?", a: "Verse 5:1 tells believers to fulfil their undertakings. Verse 17:34 says to keep the covenant, because people will be asked about it." }
+  - { id: is-g11.u7.l25.r2, q: "What limit does verse 5:2 set on helping one another?", a: "Help one another in goodness and piety, not in sin and aggression. So it cannot support a pledge to do wrong." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three short pledges for a made-up group on three strips of paper. Under each, write who relies on it and whether it asks anyone to do wrong. Change one that is unclear.

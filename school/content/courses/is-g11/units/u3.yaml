@@ -1,0 +1,237 @@
+id: is-g11.u3
+number: 3
+slug: unit-3
+title: Neighbours and justice
+question: What does a community owe its neighbours and even those it disagrees with?
+intro: |
+  Who lives next door, and what do they need? In this unit you read a verse and reports about neighbours, then two verses on justice and one on helping one another. You finish by designing a fair way to handle complaints in a fictional neighbourhood.
+lessons: [is-g11.u3.l9, is-g11.u3.l10, is-g11.u3.l11, is-g11.u3.l12]
+likely_error: "Giving fairness only to friends, and treating people one dislikes by a harsher standard."
+repair: "Qur'an 4:135 asks for justice even against those close to you, and 5:8 says hatred of a people must not make you unjust. Use one standard for both."
+summary_points:
+  - "Qur'an 4:36 names both the neighbour who is kin and the neighbour who is not, along with others who need kindness."
+  - "Reports in Sahih al-Bukhari warn against harm to neighbours; this unit applies them to noise, shared space and privacy."
+  - "Justice uses one standard for those we love and those we dislike."
+  - "Joining others is good when it helps in what is right and does not help in wrong."
+key_visual: is-g11-u3-same-measure
+handout:
+  title: A one-page complaints card
+  task: |
+    Design a card for a fictional neighbourhood. Write four lines: how a complaint is made, how both sides are heard, what standard is used, and how a person who is left out or worried can get help from a responsible adult. Under each line, name a source and one thing it does not decide.
+  needs: Paper and a pen.
+investigation:
+  id: is-g11.u3.inv
+  title: Fair complaints on Willow Row
+  minutes: 30
+  brief: "Willow Row is a fictional street with a shared courtyard. Residents have complaints about noise and blocked paths. Design a fair way to hear them and record what your design cannot decide."
+  steps:
+    - id: who
+      title: Who is a neighbour here?
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            On Willow Row live an older man who is nobody's relative, two cousins next door to each other, and a family staying for one month. The courtyard is shared by all of them.
+        - type: sort
+          id: include
+          evidence: guided
+          prompt: Who should your procedure hear from if they are affected?
+          categories:
+            - { id: hear, label: Should be heard }
+            - { id: not, label: A reason that does not exclude }
+          items:
+            - { id: a, text: "The unrelated older man.", category: hear, feedback: "The verse names neighbours who are not kin." }
+            - { id: b, text: "He has lived there only a short time, so ignore him.", category: not, feedback: "Neither source makes long stay a condition." }
+            - { id: c, text: "The family staying one month.", category: hear, feedback: "They share the courtyard and can be affected." }
+            - { id: d, text: "They argue often, so their complaint does not count.", category: not, feedback: "Dislike is not a reason to deny a fair hearing." }
+          hint: "Ask whether the reason says anything about what happened."
+    - id: harms
+      title: Name the harms
+      minutes: 7
+      blocks:
+        - type: choice
+          id: rule
+          evidence: guided
+          prompt: One complaint is about a gate left open at night. What should the first line of your procedure ask?
+          options:
+            - { id: facts, text: "What happened, when, and who was troubled, before anyone is blamed.", correct: true, feedback: "Yes. Facts first, then the harm, then what to do." }
+            - { id: who, text: "Which household usually causes trouble on the row.", feedback: "That starts from reputation, not from what happened." }
+            - { id: vote, text: "Which side has more friends to support it.", feedback: "Support counts do not show what happened." }
+          unsure: "What do you need to know before you can be fair to anyone?"
+          hint: "Think about what would be true whoever complained."
+    - id: procedure
+      title: Write the procedure
+      minutes: 15
+      blocks:
+        - type: example
+          title: One step of a procedure
+          setup: "A fictional club writes a step for hearing a complaint."
+          moves:
+            - { label: Step, text: "Each side tells what happened without interruption." }
+            - { label: Source, text: "Justice with one standard, drawing on 4:135 and 5:8." }
+            - { label: Limit, text: "The verses do not set how long each side may speak." }
+        - type: teachback
+          id: write
+          prompt: "Write four steps for Willow Row. For each, name a source and one limit."
+          model: |
+            1. Say what happened and who was troubled (4:135; it sets no form). 2. Hear both sides with one standard (5:8; it gives no timetable). 3. Agree a clear action about the harm (Bukhari 6018; it names no rule about gates). 4. Ask a responsible adult for help if anyone feels unsafe (our own safeguard).
+          criteria:
+            - "Each step is an action that someone could check."
+            - "At least two steps name a source and a limit."
+            - "The same steps apply to friends and to people others dislike."
+        - type: choice
+          id: test
+          evidence: independent
+          prompt: "Test your procedure. A resident everyone dislikes complains about drumming by a popular neighbour. What should happen?"
+          options:
+            - { id: same, text: "The complaint goes through the same steps as any other.", correct: true, feedback: "Yes. Popularity changes nothing about the steps." }
+            - { id: wait, text: "Wait until a popular resident makes the same complaint.", feedback: "That makes fairness depend on who speaks." }
+            - { id: skip, text: "Skip the second step to keep the peace.", feedback: "Without hearing both, you cannot judge fairly." }
+          unsure: "Would the steps change if the names were swapped?"
+          hint: "Read your procedure with the names removed."
+          retry:
+            prompt: "The popular neighbour now complains about the disliked one. What should happen?"
+            options:
+              - { id: same, text: "The same steps, with the same standard of proof.", correct: true, feedback: "Yes. It works both ways." }
+              - { id: faster, text: "A shorter process, since people trust the popular neighbour.", feedback: "Trust is not evidence about this case." }
+              - { id: none, text: "No process; the group already knows who is right.", feedback: "Knowing people is not knowing what happened." }
+  product: "A four-step complaints procedure with a source and a limit for each step."
+  self_check:
+    - "Each step can be checked by someone else."
+    - "The same steps work for people others like and dislike."
+    - "I wrote what each source does not decide."
+    - "I included how a worried person can get help from a responsible adult."
+  paper: "Draw four boxes in a row on paper, one per step. Write the step inside, the source above and the limit below."
+checks:
+  a:
+    id: is-g11.u3.ca
+    title: Check A
+    items:
+      - id: is-g11.u3.ca.1
+        goal: is-g11.u3.o1
+        kind: recall
+        rationale: "Recall of the two kinds of neighbour in 4:36, from lesson 9."
+        type: choice
+        prompt: "Which pair of neighbours does Qur'an 4:36 name?"
+        options:
+          - { id: kin, text: "The neighbour who is of kin and the neighbour who is not.", correct: true, feedback: "Yes. Both are named." }
+          - { id: faith, text: "The neighbour of the same faith and the neighbour of another.", feedback: "That is a different distinction, and the verse as shown in the lesson does not make it." }
+          - { id: near, text: "The neighbour next door and the neighbour across the street.", feedback: "The verse gives no measure of distance." }
+        unsure: "Think about family ties and how the verse uses them for neighbours."
+        hint: "The difference the verse draws is about relationship, not place."
+      - id: is-g11.u3.ca.2
+        goal: is-g11.u3.o2
+        kind: meaning
+        rationale: "Meaning of keeping a neighbour safe from harm, from lesson 10."
+        type: choice
+        prompt: "What does keeping a neighbour safe from harm ask of a person?"
+        options:
+          - { id: avoid, text: "To avoid troubling them, including by noise, obstruction or intrusion.", correct: true, feedback: "Yes. Harm is more than injury; these are applications of the reports." }
+          - { id: never, text: "Only to avoid injuring their body.", feedback: "Injury is one harm. A neighbour can lose rest or privacy too." }
+          - { id: friends, text: "To become close friends with them.", feedback: "Friendship is good but it is not what safety from harm means." }
+        unsure: "What can be taken from a neighbour besides health?"
+        hint: "Think of harm as anything that troubles or damages."
+      - id: is-g11.u3.ca.3
+        goal: is-g11.u3.o3
+        kind: source
+        show: "q:5:8"
+        rationale: "Reading 5:8 closely, from lesson 11."
+        type: choice
+        prompt: "Which statement follows from the verse shown?"
+        options:
+          - { id: hate, text: "Hatred of a people must not lead one to be unjust.", correct: true, feedback: "Yes. The verse says this and calls for justice." }
+          - { id: agree, text: "Being just to people means agreeing with their views.", feedback: "The verse asks for just dealing. It says nothing about agreeing." }
+          - { id: like, text: "Justice is owed only after one stops disliking them.", feedback: "The verse asks for justice even while hatred is present." }
+        unsure: "Look for what the verse says about hatred."
+        hint: "Find the words about hatred and about dealing."
+      - id: is-g11.u3.ca.4
+        goal: is-g11.u3.o4
+        kind: apply
+        rationale: "Applying 5:2's limit on joint help, from lesson 12."
+        type: choice
+        prompt: "A fictional team agrees to cover for a member who broke a shared rule by telling an untruth. How does 5:2 bear on this?"
+        options:
+          - { id: no, text: "It asks for help in what is right and not in wrong, so agreeing together does not make it right.", correct: true, feedback: "Yes. A shared decision can still be help in wrong." }
+          - { id: loyal, text: "It asks members to help one another, so covering is part of the duty.", feedback: "The verse joins help to goodness. Read the second half." }
+          - { id: silent, text: "It only speaks about pilgrimage, so it says nothing about helping.", feedback: "It speaks of pilgrimage matters and also of helping one another." }
+        unsure: "What does the verse say not to help one another in?"
+        hint: "The verse sets a limit on help. Find it."
+      - id: is-g11.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: justice toward someone one dislikes, the unit's likely error."
+        type: choice
+        prompt: "A rival wins a fictional poster prize fairly. You are asked to check the count. What is just?"
+        options:
+          - { id: count, text: "Count carefully and report the result as it is.", correct: true, feedback: "Yes. The rival's result gets the same care as a friend's." }
+          - { id: recheck, text: "Recount only the rival's votes, several times, until a mistake appears.", feedback: "That applies a harsher standard to someone you dislike." }
+          - { id: skip, text: "Decline to report, since you do not want them to win.", feedback: "Holding back a true result because of dislike is unfair." }
+        unsure: "How would you count if a friend had won?"
+        hint: "Compare with what you would do for someone you like."
+  b:
+    id: is-g11.u3.cb
+    title: Check B
+    items:
+      - id: is-g11.u3.cb.1
+        goal: is-g11.u3.o3
+        kind: recall
+        rationale: "Recall of 4:135, from lesson 11."
+        type: choice
+        prompt: "Qur'an 4:135 asks for justice even against whom?"
+        options:
+          - { id: own, text: "Oneself, one's parents and relatives.", correct: true, feedback: "Yes. The verse names them, rich or poor." }
+          - { id: strangers, text: "Strangers only, because they have no claim on us.", feedback: "The verse names those closest to us, not only strangers." }
+          - { id: rich, text: "The rich only, because the poor need mercy.", feedback: "The verse says rich or poor alike." }
+        unsure: "Whom would it be hardest to speak against?"
+        hint: "The verse names people close to the speaker."
+      - id: is-g11.u3.cb.2
+        goal: is-g11.u3.o1
+        kind: meaning
+        rationale: "What the report about neighbours and inheritance does and does not show, from lesson 9."
+        type: choice
+        prompt: "A report says Prophet Muhammad thought neighbours would be given a share of inheritance, after repeated urging from Jibril. What does it show?"
+        options:
+          - { id: strong, text: "How strongly good treatment of neighbours was urged.", correct: true, feedback: "Yes. It does not say neighbours do inherit." }
+          - { id: share, text: "That neighbours now inherit a fixed part of an estate.", feedback: "The report speaks of what was thought, not of a rule given." }
+          - { id: only, text: "That neighbours matter only where there are no relatives.", feedback: "The report does not rank neighbours below in that way." }
+        unsure: "What does the thought itself tell you about the urging?"
+        hint: "Ask what the report says happened, and what it says was only thought."
+      - id: is-g11.u3.cb.3
+        goal: is-g11.u3.o2
+        kind: source
+        show: "h:bukhari-6018"
+        rationale: "Using the three parts of the report, from lesson 10."
+        type: choice
+        prompt: "Which action fits the report shown?"
+        options:
+          - { id: silent, text: "Holding back a mocking remark about a neighbour.", correct: true, feedback: "Yes. The report asks for good words or silence, and no harm to neighbours." }
+          - { id: win, text: "Winning an argument with a neighbour by saying something sharp.", feedback: "Sharp words are not what the report asks for." }
+          - { id: guest, text: "Telling guests to bring their own food.", feedback: "The report asks for generosity to a guest." }
+        unsure: "Check each part of the report against each action."
+        hint: "The report has three parts. Test each action against them."
+      - id: is-g11.u3.cb.4
+        goal: is-g11.u3.o4
+        kind: apply
+        rationale: "Applying the pact's aim and 5:2's limit, from lesson 12."
+        type: choice
+        prompt: "A fictional group pledges to help any member who is wronged. Which extra line best keeps it within good help?"
+        options:
+          - { id: check, text: "We check the facts first and will not help anyone do wrong.", correct: true, feedback: "Yes. It keeps the aim on restoring a right." }
+          - { id: always, text: "We always take our member's side.", feedback: "A member can be mistaken or at fault." }
+          - { id: secret, text: "We keep our help secret even from those responsible.", feedback: "Hiding it can let wrong go unnoticed; it adds no limit." }
+        unsure: "Which line stops the group helping in something unfair?"
+        hint: "Think about what could go wrong with a promise made in advance."
+      - id: is-g11.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: the same standard for disliked neighbours, the unit's likely error."
+        type: choice
+        prompt: "A neighbour who once insulted you asks to use the shared garden at the same hours as your friend. What is just?"
+        options:
+          - { id: same, text: "Apply the same booking rule to both.", correct: true, feedback: "Yes. An old insult does not change the rule." }
+          - { id: later, text: "Give the neighbour the least popular hours.", feedback: "That lets dislike set the rule." }
+          - { id: refuse, text: "Refuse until the neighbour apologises.", feedback: "Access under a shared rule is not a reward for an apology." }
+        unsure: "What would you do if your friend had made the same request?"
+        hint: "Ask whether the answer would change with a different name."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

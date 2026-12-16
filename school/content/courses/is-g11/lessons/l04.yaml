@@ -1,0 +1,146 @@
+id: is-g11.u1.l4
+unit: is-g11.u1
+number: 4
+slug: rest-love-and-mercy
+title: Three words in one verse
+question: How does the Qur'an describe what a marriage is meant to hold?
+outcome:
+  id: is-g11.u1.o4
+  can: state the three words of 30:21 and say what the verse does not set out
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: sign, term: sign, plain: "something that points people toward God and invites them to think" }
+  - { id: mercy, term: mercy, plain: "gentle care shown to someone, especially when they need it" }
+  - { id: reflect, term: reflect, plain: "to think slowly and seriously about something" }
+sources: ["q:30:21"]
+
+steps:
+  - id: open
+    title: One verse, one poster
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional school is preparing a display on verses that call readers to think. Lina plans a poster on 30:21 with the heading, "Everything the Qur'an says about marriage".
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would you check before the poster goes up?
+        options:
+          - { id: all, text: "Whether one verse can fairly stand for everything on a subject.", correct: true, feedback: "Yes. The word \"everything\" is a large claim. See what this verse does and does not say." }
+          - { id: colour, text: "Whether the poster's colours make the heading easy to read.", feedback: "That helps readers, but the heading could be easy to read and still claim too much." }
+          - { id: short, text: "Whether the verse is short enough to fit under the heading.", feedback: "Fitting on the page is not the problem. The heading makes a claim about content." }
+        unsure: "What is the biggest word in Lina's heading?"
+        hint: "Ask what a heading promises a reader."
+
+  - id: read
+    title: Read the verse
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:30:21"
+        teach_heading: What the verse says
+        teach: |
+          Among God's signs, the verse says, is that He created for people partners from among themselves, so that they might find rest in them, and He set love and mercy between them. In these are signs for people who reflect. The older English word "helpmeets" means companions who help, here spouses.
+        applies: |
+          The three words for this lesson are rest, love and mercy. They describe what is placed in the bond and invite thought about God. The verse speaks of a gift and a sign, not of a score for any couple.
+      - type: gloss
+        term: sign
+      - type: gloss
+        term: mercy
+      - type: gloss
+        term: reflect
+      - type: text
+        text: |
+          Notice what is not here. This verse does not set out who may marry, how a marriage is made, what each partner owes, or what happens in a serious disagreement. Other texts and qualified scholars deal with rules, and recognised schools may differ on details. A verse can give a purpose without giving a rulebook.
+
+          A word can also be read too narrowly. Rest does not mean that nothing is ever hard. Mercy suggests there will be times when someone needs gentleness.
+      - type: example
+        title: A worked example
+        setup: "A claim: \"30:21 says who should manage a couple's money.\""
+        moves:
+          - { label: What it says, text: "Rest, and love and mercy set between them." }
+          - { label: What it leaves out, text: "Nothing about who manages money." }
+          - { label: Verdict on claim, text: "The verse does not support it." }
+
+  - id: try
+    title: In or not in
+    minutes: 4
+    blocks:
+      - type: figure
+        asset: is-g11-u1-three-shelves
+      - type: sort
+        id: in-verse
+        evidence: guided
+        prompt: Is each idea in this verse?
+        categories:
+          - { id: in, label: "In 30:21" }
+          - { id: out, label: "Not set out in 30:21" }
+        items:
+          - { id: i1, text: "Finding rest.", category: in, feedback: "The verse says \"that ye might find rest\"." }
+          - { id: i2, text: "Love and mercy between partners.", category: in, feedback: "Both words are there." }
+          - { id: i3, text: "The steps of a marriage contract.", category: out, feedback: "No steps are given." }
+          - { id: i4, text: "A list of each partner's duties.", category: out, feedback: "No list appears in this verse." }
+          - { id: i5, text: "A call to think about God's signs.", category: in, feedback: "The verse ends with signs for people who reflect." }
+        hint: "Read the verse again and point to the words for each idea."
+
+  - id: repair
+    title: Repair the heading
+    minutes: 3
+    blocks:
+      - type: choice
+        id: heading
+        evidence: guided
+        prompt: Which heading is honest?
+        options:
+          - { id: three, text: "Rest, love and mercy: one verse on what marriage holds", correct: true, feedback: "Yes. It names the three words and says it is one verse." }
+          - { id: rules, text: "The rules of marriage, as given in the Qur'an's verse 30:21", feedback: "The verse gives no rules. Calling it a rulebook misleads readers." }
+          - { id: never, text: "A marriage with love and mercy never has any trouble at all", feedback: "The verse does not say this. It says what God set between partners, not that nothing goes wrong." }
+        unsure: "Which heading could a reader check against the verse line by line?"
+        hint: "Does the heading promise more than the verse gives?"
+      - type: safety
+        title: Home should be safe
+        text: |
+          Rest, love and mercy do not include fear or harm. If anyone is unsafe or worried at home, they should talk to a trusted adult straight away. Nobody needs proof first.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A speaker in a fictional debate says, "30:21 mentions love, so a marriage that goes through a cold week has failed the verse."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which response is fairest?
+        options:
+          - { id: purpose, text: "The verse names what God set between partners. It gives no test for one week.", correct: true, feedback: "Yes. A description of purpose is not a measure for judging people." }
+          - { id: fail, text: "The speaker is right: where love is named, every week must show it.", feedback: "The verse does not mention weeks or failure. That rule was added by the speaker." }
+          - { id: nolove, text: "The verse is about creation, so love has nothing to do with how people live.", feedback: "Love and mercy are named between partners. They matter, though they are not a pass or fail test." }
+        reason:
+          prompt: What did the speaker add?
+          options:
+            - { id: test, text: "A test for judging a marriage.", correct: true, feedback: "Yes. The verse gives none." }
+            - { id: love, text: "The word love.", feedback: "Love is in the verse." }
+            - { id: debate, text: "A topic for a debate.", feedback: "Debating a topic adds nothing to the verse. Look at the word \"failed\"." }
+        unsure: "Where in the verse is any word about failing?"
+        hint: "Ask whether the verse describes a purpose or gives a grade."
+        retry:
+          prompt: "Another one. A leaflet says, \"30:21 settles every question a couple could have.\" Which response is fairest?"
+          options:
+            - { id: some, text: "It names rest, love and mercy. Many practical questions are not set out there.", correct: true, feedback: "Yes. Qualified scholars and trusted adults are needed for real questions." }
+            - { id: every, text: "It does settle them, because love and mercy are enough to answer any question.", feedback: "These values may guide, but they do not give an answer to each practical question." }
+            - { id: none, text: "It settles nothing, so it has no use for a couple who are thinking about life.", feedback: "It gives a purpose worth thinking about. It just does not decide every detail." }
+
+recall:
+  - { id: is-g11.u1.l4.r1, q: "What three words from 30:21 did this lesson name?", a: "Rest, love and mercy." }
+  - { id: is-g11.u1.l4.r2, q: "Name one thing 30:21 does not set out.", a: "For example, how a marriage is made, what each partner owes, or what happens in a serious disagreement." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the words rest, love and mercy at the top of a page. Below, make a line. Under it, list two questions about marriage that this verse does not set out. Do not write about any real family.

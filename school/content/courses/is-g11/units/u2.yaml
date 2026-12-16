@@ -1,0 +1,245 @@
+id: is-g11.u2
+number: 2
+slug: unit-2
+title: Responsibility inside and beyond a home
+question: Who is responsible for whom, and how are decisions made?
+intro: |
+  A home, a club or a shared room all need people who take responsibility. You read a report about guardians and verses on counsel and kindness, then ask who is owed care, who is heard and who might be left out.
+lessons: [is-g11.u2.l5, is-g11.u2.l6, is-g11.u2.l7, is-g11.u2.l8]
+likely_error: "Reading guardian as permission to control other people."
+repair: "The report speaks of responsibility for those in one's care. Ask what a role should look after, not what it may force."
+summary_points:
+  - "Bukhari 893 calls everyone a guardian with responsibility for those in their care."
+  - "42:38 praises affairs handled by counsel. It does not set out a method."
+  - "4:36 and 17:23 ask kindness, from parents and neighbours to travellers. A duty affects what others may fairly expect."
+  - "Bukhari 6005 honours looking after an orphan. Help should keep a person's dignity."
+key_visual: is-g11-u2-guardian-care
+handout:
+  title: A consultation plan
+  task: |
+    For an invented youth centre, plan how to decide one question about its evening hours. Write: who is affected; how each can speak, including a private way; how reasons are weighed; how the choice and reasons are told. Mark which idea comes from 42:38 and which is your own design.
+  needs: Paper and a pen.
+investigation:
+  id: is-g11.u2.inv
+  title: The evening hours plan
+  minutes: 30
+  brief: "An invented youth centre must change its evening hours. Make a consultation plan that hears those affected and takes responsibility without taking control."
+  steps:
+    - id: notes
+      title: Read the notes
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            The invented Riverside Youth Centre must close earlier on some evenings. Its coordinator, Dina, is responsible for the building and for the people who use it. Three notes are on her desk.
+        - type: inspect
+          id: desk
+          prompt: Open each note.
+          clues:
+            - { id: young, label: A member's note, reveal: "\"Some of us come after a late class. An earlier close would shut us out.\"" }
+            - { id: staff, label: A helper's note, reveal: "\"We cannot staff every evening. Someone has to choose.\"" }
+            - { id: boss, label: A third note, reveal: "\"Dina is the guardian, so she may choose alone and need not explain.\"" }
+    - id: who
+      title: Care or control?
+      minutes: 8
+      blocks:
+        - type: sort
+          id: actions
+          evidence: guided
+          prompt: Which of Dina's possible actions fit responsibility for those in her care?
+          categories:
+            - { id: care, label: "Fits responsibility" }
+            - { id: control, label: "Takes control or shuts people out" }
+          items:
+            - { id: a1, text: "Ask late-class members what hours they need.", category: care, feedback: "It hears people the change will touch." }
+            - { id: a2, text: "Choose alone and refuse any question.", category: control, feedback: "Refusing questions protects the role, not the members." }
+            - { id: a3, text: "Offer a private note for those who do not like to speak in a group.", category: care, feedback: "It widens who can be heard." }
+            - { id: a4, text: "Tell members to agree or stop coming.", category: control, feedback: "This uses the centre to force agreement." }
+          hint: "Ask who each action serves."
+        - type: choice
+          id: verse
+          evidence: guided
+          prompt: What can the plan honestly say it takes from 42:38?
+          options:
+            - { id: counsel, text: "That shared affairs are praised when handled by counsel; the steps are ours.", correct: true, feedback: "Yes. It keeps the verse and the design apart." }
+            - { id: vote, text: "That the verse requires a vote of all members before any change.", feedback: "The verse sets out no voting rule." }
+            - { id: none, text: "That the verse gives nothing to a youth centre of any kind.", feedback: "The praise of counsel can inform how people decide, though it gives no method." }
+          unsure: "Which words in the verse are about shared matters?"
+          hint: "Keep the verse's praise separate from your method."
+    - id: plan
+      title: Write the plan
+      minutes: 15
+      blocks:
+        - type: example
+          title: A worked plan
+          setup: "A different invented group: a garden club choosing planting days."
+          moves:
+            - { label: Who is affected, text: "All members, and those who water the beds." }
+            - { label: How to speak, text: "A meeting, plus a box for private notes." }
+            - { label: How to decide, text: "Compare reasons; the coordinator announces the choice and why." }
+            - { label: What the verse gives, text: "Praise of counsel; the steps are the club's own." }
+        - type: teachback
+          id: plan
+          prompt: "Write your plan for the Riverside Youth Centre: who is affected, how they are heard, how the choice is made and explained."
+          model: |
+            Affected: members, including those with late classes, and helpers. Heard: a meeting and private notes. Decided: Dina compares reasons and announces the hours with why. 42:38 praises counsel; the steps are our design. Dina looks after people, and does not force them.
+          criteria:
+            - "It names everyone affected, including people who may be missed."
+            - "It gives a real way to speak and says how reasons count."
+            - "It separates the verse from the group's own steps."
+        - type: choice
+          id: last
+          evidence: independent
+          prompt: "After the plan is shared, a note says: \"A guardian decides; asking is only for show.\" What is the best answer?"
+          options:
+            - { id: resp, text: "Responsibility includes caring for those affected, and hearing them helps do it.", correct: true, feedback: "Yes. It reads guardian as responsibility, not control." }
+            - { id: show, text: "Asking is for show, because the role holds the final say.", feedback: "Holding a final say does not make views meaningless." }
+            - { id: drop, text: "Nobody should be responsible, so that no one can decide alone.", feedback: "The report speaks of responsibility. The repair is to use it well." }
+          unsure: "What does the report ask of someone who holds a role?"
+          hint: "Ask what a guardian is for."
+          retry:
+            prompt: "Another one. A note says, \"Asking people will only slow us down, so skip it.\" What is the best answer?"
+            options:
+              - { id: keep, text: "A short, honest round of views can fit; skipping it loses what members know.", correct: true, feedback: "Yes. Counsel can be brief and still real." }
+              - { id: skip, text: "Speed matters most, so the verse's praise of counsel does not apply.", feedback: "The verse praises counsel. It sets no exception for hurry in this lesson." }
+              - { id: endless, text: "Keep asking until everyone agrees, however long it takes.", feedback: "Counsel does not need total agreement." }
+  product: "A short consultation plan that names who is heard and how."
+  self_check:
+    - "My plan names people who might be missed."
+    - "My plan says how views affect the choice."
+    - "I separated the verse from my own steps."
+    - "Nothing in my plan gives anyone power to force agreement."
+  paper: "Copy the three notes onto slips, sort the possible actions into care and control, then write the plan. The unit handout sets the same task out for printing."
+checks:
+  a:
+    id: is-g11.u2.ca
+    title: Check A
+    items:
+      - id: is-g11.u2.ca.1
+        goal: is-g11.u2.o5
+        kind: recall
+        rationale: "Recall of the guardian report from lesson 5."
+        type: choice
+        prompt: "In Bukhari 893, what is each guardian said to have?"
+        options:
+          - { id: resp, text: "Responsibility for those in their care.", correct: true, feedback: "Yes. That is the point of the report." }
+          - { id: power, text: "Power to command whomever they choose.", feedback: "The report speaks of responsibility, not a free power." }
+          - { id: reward, text: "A share of what those in their care earn.", feedback: "Nothing about earnings is in the report." }
+        unsure: "Think about what a guardian must answer for."
+        hint: "Is the report's word about duty or about power?"
+      - id: is-g11.u2.ca.2
+        goal: is-g11.u2.o7
+        kind: meaning
+        rationale: "Meaning of 'right' as the other side of a duty, lesson 7."
+        type: choice
+        prompt: "As this unit uses it, what is a right?"
+        options:
+          - { id: expect, text: "What someone may fairly expect from another's duty.", correct: true, feedback: "Yes. It looks from the receiving end." }
+          - { id: claim, text: "Whatever a person says they want from others.", feedback: "Wanting something does not make it fair to expect." }
+          - { id: same, text: "Another word for a duty that a person has to do.", feedback: "A duty is what one does; a right is what the other may expect." }
+        unsure: "Look at the duty from the other person's side."
+        hint: "Who receives when a duty is done?"
+      - id: is-g11.u2.ca.3
+        goal: is-g11.u2.o6
+        kind: source
+        show: "q:42:38"
+        rationale: "Source use from lesson 6: what the verse praises and leaves open."
+        type: choice
+        prompt: "Which statement is supported by this verse?"
+        options:
+          - { id: counsel, text: "Counsel is praised among the qualities of faithful people.", correct: true, feedback: "Yes. It is listed with worship and spending." }
+          - { id: number, text: "At least five people must be asked before any choice.", feedback: "No number appears." }
+          - { id: vote, text: "A majority vote is required to settle every question.", feedback: "No voting rule appears." }
+        unsure: "Which words are about shared affairs?"
+        hint: "Point to the words before choosing."
+      - id: is-g11.u2.ca.4
+        goal: is-g11.u2.o8
+        kind: apply
+        rationale: "Application of lesson 8: help that keeps dignity."
+        type: choice
+        prompt: "A fictional sports club helps members who cannot afford kit. Which way keeps their dignity best?"
+        options:
+          - { id: private, text: "Offer it privately, and let each person accept or refuse.", correct: true, feedback: "Yes. Help without show, with a choice." }
+          - { id: board, text: "Post the names on the noticeboard so donors can see them.", feedback: "Posting names puts people on show." }
+          - { id: cheer, text: "Hand out the kit in front of the whole club with applause.", feedback: "Even kind applause can expose a need." }
+        unsure: "Who sees the person receive help?"
+        hint: "Would the person choose to be seen?"
+      - id: is-g11.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error: a role read as permission to control."
+        type: choice
+        prompt: "A fictional lift-share organiser says, \"I look after this group, so members must tell me where they spend their evenings.\" What is the best reply?"
+        options:
+          - { id: limit, text: "Looking after the group covers its safety and fairness, not members' private lives.", correct: true, feedback: "Yes. A role covers what is in its care and no more." }
+          - { id: yes, text: "A person in charge should know whatever they wish about members.", feedback: "Responsibility does not give a right to pry." }
+          - { id: no, text: "An organiser has no duties at all toward the people in the group.", feedback: "There are duties; the mistake is the claim to private information." }
+        unsure: "What is in the organiser's care, and what is not?"
+        hint: "Separate looking after from prying."
+  b:
+    id: is-g11.u2.cb
+    title: Check B
+    items:
+      - id: is-g11.u2.cb.1
+        goal: is-g11.u2.o6
+        kind: recall
+        rationale: "Recall of the qualities in 42:38."
+        type: choice
+        prompt: "Which of these is listed with counsel in 42:38?"
+        options:
+          - { id: worship, text: "Establishing worship.", correct: true, feedback: "Yes. It is in the same verse." }
+          - { id: travel, text: "Travelling to new lands.", feedback: "Travel is not named in that verse." }
+          - { id: trade, text: "Writing down every sale.", feedback: "Records of trade are not named there." }
+        unsure: "Think of the other qualities the verse lists."
+        hint: "One is about what people do toward God."
+      - id: is-g11.u2.cb.2
+        goal: is-g11.u2.o8
+        kind: meaning
+        rationale: "Meaning of dignity in helping, lesson 8."
+        type: choice
+        prompt: "What does it mean for help to keep a person's dignity?"
+        options:
+          - { id: worth, text: "It respects their worth, without putting their need on show.", correct: true, feedback: "Yes. Help and respect go together." }
+          - { id: large, text: "It gives the biggest amount that anyone can give.", feedback: "Size does not decide whether a person is respected." }
+          - { id: thanks, text: "It asks them to thank the givers in front of others.", feedback: "Public thanks can put a need on show." }
+        unsure: "Think of how you would want to be helped."
+        hint: "Look for respect, not size or display."
+      - id: is-g11.u2.cb.3
+        goal: is-g11.u2.o5
+        kind: source
+        show: "h:bukhari-893"
+        rationale: "Source use from lesson 5 applied to a new role."
+        type: choice
+        prompt: "Which conclusion is fair from this report for a person holding a small job, such as looking after tools?"
+        options:
+          - { id: tools, text: "They are responsible for what is in their charge.", correct: true, feedback: "Yes. The report includes a servant and property." }
+          - { id: none, text: "Small jobs are outside the report, as only rulers are meant.", feedback: "The report names several roles, small ones too." }
+          - { id: order, text: "They may give orders to anyone who wishes to use a tool.", feedback: "Responsibility for tools is not power over people." }
+        unsure: "Does the report start with everyone or with a few?"
+        hint: "Think about the last example in the report."
+      - id: is-g11.u2.cb.4
+        goal: is-g11.u2.o7
+        kind: apply
+        rationale: "Application of lesson 7: a duty and what it protects."
+        type: choice
+        prompt: "Which pair matches a duty with what it protects?"
+        options:
+          - { id: speech, text: "Gracious speech to an old parent protects them from contempt.", correct: true, feedback: "Yes. The duty and its effect on the parent fit." }
+          - { id: wrong, text: "Gracious speech to an old parent protects the child's savings.", feedback: "Savings are not what that duty is about." }
+          - { id: none, text: "Gracious speech protects nobody, as it is only a feeling.", feedback: "It affects how a person is treated." }
+        unsure: "Who is affected by how you speak to someone?"
+        hint: "Ask what the duty guards against."
+      - id: is-g11.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, with a new role."
+        type: choice
+        prompt: "An invented older pupil looks after a homework group and says, \"Guardians may punish anyone who disagrees with them.\" What is the best reply?"
+        options:
+          - { id: duty, text: "A guardian looks after the group. Disagreement is not a reason to be harsh.", correct: true, feedback: "Yes. The role is care. Anyone being frightened should tell a trusted adult." }
+          - { id: punish, text: "A guardian may do so when the group is small and informal.", feedback: "No size of group turns responsibility into a licence to hurt." }
+          - { id: never, text: "A pupil should never take responsibility for any group.", feedback: "Taking responsibility is fine. The problem is the claim to be harsh." }
+        unsure: "What is a guardian responsible for?"
+        hint: "Is being harsh part of looking after someone?"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

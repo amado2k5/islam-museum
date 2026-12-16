@@ -1,0 +1,159 @@
+id: is-g11.u3.l11
+unit: is-g11.u3
+number: 11
+slug: justice-for-those-we-disagree-with
+title: Justice when you disagree
+question: Must justice be given to people we disagree with?
+outcome:
+  id: is-g11.u3.o3
+  can: explain Qur'an 4:135 and 5:8 together and test a judgement against them
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: justice, term: justice, plain: "giving each person what is right, by the same standard for all" }
+  - { id: witness, term: witness, plain: "someone who tells truthfully what they know" }
+sources: ["q:4:58", "q:4:135", "q:5:8"]
+
+steps:
+  - id: open
+    title: A broken display
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          At a fictional science fair, a display board is broken. Two people were nearby: Yusra, your close friend, and Dan, who often argues with you. You did not see it happen. The organiser asks what you know.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should decide what you say about each of them?
+        options:
+          - id: same
+            text: Only what you saw or know, by the same standard for both.
+            correct: true
+            feedback: "The verses below ask for this. Check how they speak about people you love and people you dislike."
+          - id: friend
+            text: A good friend deserves the benefit of any doubt that others do not.
+            feedback: "Loyalty is natural, but see whether the verses allow it to bend justice."
+          - id: quarrel
+            text: Someone who argues a lot is more likely to be at fault.
+            feedback: "Quarrels do not show who broke the board. Hold this against the words of the verses."
+        unsure: "Ask what you actually saw, and whether your feelings add anything to it."
+        hint: "Would your answer change if the two names were swapped?"
+
+  - id: read
+    title: Three verses
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:4:58"
+        teach: |
+          The verse says Allah commands people to return what was entrusted to them to its owners and, when they judge between people, to judge justly. It says this is a good instruction and that Allah hears and sees.
+      - type: source
+        ref: "q:4:135"
+        teach: |
+          Believers are told to stand firmly for justice as witnesses for Allah, even against themselves, their parents or relatives, whether the person is rich or poor. Do not follow passion and so turn from truth. If you distort or turn away, Allah knows what you do.
+      - type: source
+        ref: "q:5:8"
+        teach: |
+          Believers are told to be steady witnesses for Allah in fairness, and not to let hatred of any people lead them to be unjust. Be just: that is nearer to duty to Allah, who is informed of what you do.
+      - type: text
+        text: |
+          Together, one verse guards against favouring those close to you, and the other against wronging those you dislike. *Justice* uses one standard for both.
+      - type: text
+        text: |
+          Fairness is easy when nothing is at stake. It is harder when a friend could be blamed, or when the other person has been rude to you. Then it helps to separate three things: what you saw, what you heard from others, and what you feel. Only the first two can be reported, and each should be labelled for what it is.
+      - type: gloss
+        term: justice
+      - type: gloss
+        term: witness
+      - type: example
+        title: A worked example
+        setup: "A fictional captain must report who arrived late. One latecomer is her cousin."
+        moves:
+          - { label: What is known, text: "Both arrived after the start." }
+          - { label: Same standard, text: "She reports both, in the same words." }
+          - { label: Limit, text: "These verses do not say what penalty, if any, is right." }
+
+  - id: try
+    title: Test a judgement
+    minutes: 5
+    blocks:
+      - type: case
+        id: judge
+        evidence: guided
+        prompt: You are asked about the board. Choose what you say.
+        branches:
+          - id: protect
+            label: Leave out that Yusra was near the board
+            outcome: "The organiser now thinks only Dan was there. The account is slanted."
+            follow:
+              type: choice
+              id: protect-fix
+              prompt: Which verse most directly speaks to this?
+              options:
+                - { id: kin, text: "4:135, which asks for justice even against those close to you.", correct: true, feedback: "Yes. It names your own side. A friend is not named there, but the verse refuses to let closeness bend testimony, and we apply that here." }
+                - { id: hate, text: "5:8, which warns against letting hatred make you unjust.", feedback: "Dan may be harmed, but your silence comes from affection for a friend. Look for the verse that names those close to you." }
+              unsure: "Why did you leave the name out?"
+              hint: "Ask which feeling pushed the answer."
+          - id: blame
+            label: Say Dan probably did it
+            outcome: "You have added a guess. The organiser may act on your dislike."
+            follow:
+              type: choice
+              id: blame-fix
+              prompt: What is the better statement?
+              options:
+                - { id: known, text: "\"Yusra and Dan were both near. I did not see it happen.\"", correct: true, feedback: "Yes. It says only what you know, about both." }
+                - { id: hint, text: "\"I will not say, but you know what Dan is like.\"", feedback: "A hint accuses without saying. It still lets dislike decide." }
+              unsure: "What did you actually see?"
+              hint: "Keep only what your own eyes gave you."
+          - id: full
+            label: Say what you saw about both
+            outcome: "The organiser has both names and knows you saw no one break it."
+            follow:
+              type: choice
+              id: full-next
+              prompt: What should happen next?
+              options:
+                - { id: hear, text: "Hear both and look for more evidence before deciding.", correct: true, feedback: "Yes. Being fair includes not deciding before you know. This goes beyond the verses' exact words, as a sensible step." }
+                - { id: split, text: "Blame both equally, to be fair.", feedback: "Sharing blame without knowing is not justice. Same standard means same need for evidence." }
+              unsure: "Does anyone yet know who broke it?"
+              hint: "Separate fairness from splitting something in half."
+
+  - id: use
+    title: Somewhere new
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A fictional club judge must rank two posters. One maker is her friend; the other once mocked her. What should she do to judge justly?
+        options:
+          - id: criteria
+            text: Use the same written criteria for both posters, or ask to step aside if she cannot.
+            correct: true
+            feedback: "Yes. A shared standard guards both ways. Stepping aside is a sensible extra, not a line from the verses."
+          - id: extra
+            text: Give the person who mocked her a few extra points, to prove she holds no grudge.
+            feedback: "That is unfair to the friend. Justice does not tilt either way."
+          - id: friend
+            text: Rank the friend first, because she knows how hard the friend worked.
+            feedback: "Private knowledge of effort favours one side. The verses warn against closeness bending judgement."
+        unsure: "Which choice would look the same if the makers swapped places?"
+        hint: "Ask what a fair judge would do without knowing either name."
+        retry:
+          prompt: "Another one. A fictional referee's brother plays on one team. A player she dislikes is on the other. What is just?"
+          options:
+            - { id: rules, text: "Apply the same rule to both teams, and tell the organiser about the family link.", correct: true, feedback: "Yes. Same rule for both, and openness about the tie." }
+            - { id: strict, text: "Be stricter with her brother so nobody can complain.", feedback: "Extra harshness is also unjust to one person." }
+            - { id: lenient, text: "Be gentle with everyone on her brother's team.", feedback: "That gives one side an advantage because of kin." }
+
+recall:
+  - { id: is-g11.u3.l11.r1, q: "Whom does 4:135 ask believers to be just against, even when it is hard?", a: "Themselves, their parents and their relatives, whether rich or poor." }
+  - { id: is-g11.u3.l11.r2, q: "What does 5:8 say hatred must not do?", a: "It must not lead believers to be unjust. They are to be just, which is nearer to duty to Allah." }
+paper:
+  title: Without a screen
+  text: |
+    Write two short testimonies about the same fictional event, one about someone you would favour and one about someone you would not. Compare them line by line and change any words that make one sound guiltier than the facts allow.

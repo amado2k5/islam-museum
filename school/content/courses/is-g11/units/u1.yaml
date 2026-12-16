@@ -1,0 +1,245 @@
+id: is-g11.u1
+number: 1
+slug: unit-1
+title: Ties of family
+question: What do the sources ask of family ties, and how far does a tie reach?
+intro: |
+  Family ties come up in many confident sentences. In this unit you read verses and reports on ties, parents, difference of faith and marriage. Each time you ask what the words say, what a scholar might conclude, and what a reader has simply assumed.
+lessons: [is-g11.u1.l1, is-g11.u1.l2, is-g11.u1.l3, is-g11.u1.l4]
+likely_error: "Turning a general verse into a ruling about one particular family."
+repair: "Say what the source says and where it stops. A question about a real family needs a scholar or a trusted adult who knows the situation."
+summary_points:
+  - "Keep apart what a source says, what a scholar concludes with reasons, and what a reader assumes."
+  - "17:23-24 asks kindness to parents, especially in old age. Bukhari 5971 stresses the mother three times, then names the father."
+  - "31:14-15 refuses obedience in giving God a partner and still asks kind company. Bukhari 2620 tells of a daughter told to keep good ties."
+  - "30:21 names rest, love and mercy in marriage. It does not set out rules."
+key_visual: is-g11-u1-three-shelves
+handout:
+  title: The evidence card
+  task: |
+    Make one card for a duty in a fictional family. Write four lines: Claim; Source and what it says; What it does not settle; Who could help with the rest. Use 17:23-24, Bukhari 5971, 4:1 or Bukhari 5991. Use invented names only.
+  needs: Paper and a pen.
+investigation:
+  id: is-g11.u1.inv
+  title: The evidence card
+  minutes: 30
+  brief: "A fictional family disagrees about what a duty to an elderly relative means. Read the file, separate what is in a source from what was added, and make one careful card."
+  steps:
+    - id: file
+      title: Read the family file
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            In the invented town of Willowmere, Grandfather Idris is now old and often alone. His grown daughter Mariam works long days. Her brother has not spoken to her for a year. A cousin has left a note in the family file.
+        - type: inspect
+          id: notes
+          prompt: Open each note.
+          clues:
+            - { id: visit, label: The cousin's note, reveal: "\"The sources say Mariam must visit every day, or she is a bad daughter.\"" }
+            - { id: brother, label: The brother's note, reveal: "\"She never answers, so I owe her no more calls.\"" }
+            - { id: idris, label: Grandfather's note, reveal: "\"I would like to hear a kind voice. I do not know what is fair to ask.\"" }
+    - id: sort
+      title: Said, or added?
+      minutes: 8
+      blocks:
+        - type: sort
+          id: said
+          evidence: guided
+          prompt: Is each sentence in a source you have met, or added by someone?
+          categories:
+            - { id: source, label: "A source says this" }
+            - { id: added, label: "Added by someone" }
+          items:
+            - { id: s1, text: "Speak graciously to parents in old age (17:23).", category: source, feedback: "The verse says this." }
+            - { id: s2, text: "A daily visit is required of every grown child.", category: added, feedback: "No source read in this unit sets a number of visits." }
+            - { id: s3, text: "Keep a tie even with a relative who has cut it (Bukhari 5991).", category: source, feedback: "This is the point of the report." }
+            - { id: s4, text: "Silence from one side ends the other side's duty.", category: added, feedback: "Bukhari 5991 speaks of holding on when the other side has cut the tie." }
+          hint: "Point to the words. If there are none, someone added it."
+        - type: choice
+          id: daughter
+          evidence: guided
+          prompt: Which statement about Mariam goes only as far as the evidence?
+          options:
+            - { id: kind, text: "She is asked to be kind and gracious to her father. A visit timetable is not given.", correct: true, feedback: "Yes. Both the request and its limit are stated." }
+            - { id: daily, text: "She is asked to visit daily, because her father is now an old man.", feedback: "Old age gets special mention, but no daily visit is named." }
+            - { id: free, text: "Her long working days remove all duty toward her father for now.", feedback: "The passage gives no such release. It is not a matter the file can settle." }
+          unsure: "Which statement could you check line by line against 17:23-24?"
+          hint: "Ask which statement adds nothing and drops nothing."
+    - id: card
+      title: Write the card
+      minutes: 15
+      blocks:
+        - type: example
+          title: A worked card
+          setup: "A different duty, in a different invented family."
+          moves:
+            - { label: Claim, text: "A tie should not be dropped just because the other side drops it." }
+            - { label: Source, text: "Bukhari 5991 praises keeping a tie that has been cut." }
+            - { label: Not settled, text: "How to do it, or what to do where contact is unsafe." }
+            - { label: Who to ask, text: "A scholar, or a trusted adult who knows the situation." }
+        - type: teachback
+          id: card
+          prompt: "Write one card for one duty in Grandfather Idris's family: claim, source, what it does not settle, and who could help."
+          model: |
+            Claim: Mariam should speak kindly to her father in his old age. Source: Qur'an 17:23 asks gracious speech and no word of contempt. Not settled: how often she visits or who pays for care. Who could help: a trusted adult or a qualified scholar who knows the family's facts.
+          criteria:
+            - "The claim goes no further than the source."
+            - "The card says what the source does not settle."
+            - "It passes no judgement on any person."
+        - type: choice
+          id: last
+          evidence: independent
+          prompt: "A new note arrives: \"Since the verse is clear, someone should order the brother to move in.\" What does your card say to this?"
+          options:
+            - { id: none, text: "No source read here orders where anyone lives. That needs those involved and advice.", correct: true, feedback: "Yes. A clear request for kindness is not an order about housing." }
+            - { id: yes, text: "The verse is clear about old age, so this order follows from it directly.", feedback: "Clear about kindness does not mean clear about where to live." }
+            - { id: never, text: "Verses about parents cannot apply when children are grown.", feedback: "Verse 23 speaks of old age with thee, so grown children are very much in view." }
+          unsure: "Does any source in the file mention where someone must live?"
+          hint: "Look for the exact thing the note asks for."
+          retry:
+            prompt: "Another one. A note says, \"The report praises the mother, so grandfather matters less than grandmother.\" What does your card say?"
+            options:
+              - { id: no, text: "The report is about a person's mother and father. It ranks no grandparents.", correct: true, feedback: "Yes. Keep the report to the people it names." }
+              - { id: yes, text: "The report ranks every woman in a family above every man in it.", feedback: "It answers a question about one's own mother and father." }
+              - { id: skip, text: "The report has nothing to do with families at all.", feedback: "It names mother and father, so it does concern family." }
+  product: "One evidence card with a claim, a source, a limit and a helper."
+  self_check:
+    - "My claim goes no further than the source."
+    - "I wrote what the source does not settle."
+    - "I used invented names and no real family."
+    - "I named who could help with the rest."
+  paper: "Copy the three notes onto slips of paper. Sort each into source or added, then write the four-line card underneath. The unit handout sets the same task out for printing."
+checks:
+  a:
+    id: is-g11.u1.ca
+    title: Check A
+    items:
+      - id: is-g11.u1.ca.1
+        goal: is-g11.u1.o2
+        kind: recall
+        rationale: "Recall of the passage about parents from lesson 2."
+        type: choice
+        prompt: "Which list matches what 17:23-24 asks toward parents in old age?"
+        options:
+          - { id: right, text: "No word of contempt, no pushing away, gracious speech, humility and prayer.", correct: true, feedback: "Yes. These are in the two verses." }
+          - { id: money, text: "A fixed share of income, a shared home and a visit on each rest day.", feedback: "The verses name no income, home or timetable." }
+          - { id: obey, text: "Agreement with each of their opinions and silence whenever they speak.", feedback: "Gracious speech is asked, not silence or agreement with everything." }
+        unsure: "Think of how the verses describe speaking and behaving."
+        hint: "Which list is about manner more than money or plans?"
+      - id: is-g11.u1.ca.2
+        goal: is-g11.u1.o4
+        kind: meaning
+        rationale: "Meaning of the verse on marriage and its limits from lesson 4."
+        type: choice
+        prompt: "What does it mean to say that 30:21 describes a purpose and not a rulebook?"
+        options:
+          - { id: purpose, text: "It names rest, love and mercy, and does not list the steps or duties.", correct: true, feedback: "Yes. It tells what the bond holds, not how every detail works." }
+          - { id: free, text: "It means that no rules of marriage can be found in any source.", feedback: "Only this verse is silent on them. Other texts and scholars deal with rules." }
+          - { id: fail, text: "It means that each marriage is tested against the three words weekly.", feedback: "The verse sets no test and no timetable." }
+        unsure: "Read the three words and ask what kind of thing they are."
+        hint: "A purpose tells what something is for. A rulebook tells what to do step by step."
+      - id: is-g11.u1.ca.3
+        goal: is-g11.u1.o1
+        kind: source
+        show: "q:4:1"
+        rationale: "Source use from lesson 1: keeping a verse apart from a reader's addition."
+        type: choice
+        prompt: "A speaker says, \"This verse tells us to respect family ties, so every uncle must be invited to every meal.\" Which part comes from the verse?"
+        options:
+          - { id: first, text: "The care for family ties. The part about meals is the speaker's addition.", correct: true, feedback: "Yes. The verse names ties and says nothing about meals." }
+          - { id: both, text: "Both parts, because a verse number would make both parts certain.", feedback: "A number only tells where to look. Read what is there." }
+          - { id: neither, text: "Neither part, because the verse does not mention ties at all.", feedback: "Look at the words about the wombs: they point to family ties." }
+        unsure: "Find the word in the verse that points to ties, then look for meals."
+        hint: "Which words would you find if you read the verse?"
+      - id: is-g11.u1.ca.4
+        goal: is-g11.u1.o3
+        kind: apply
+        rationale: "Application of lesson 3 to a new case."
+        type: choice
+        prompt: "In a story, a parent who holds another belief asks a grown child to take part in worship of a partner beside God. What does 31:15 point to?"
+        options:
+          - { id: both, text: "Not obeying that request, and still keeping the parent kind company.", correct: true, feedback: "Yes. The verse holds the two together." }
+          - { id: yield, text: "Obeying this once, so that the parent is not hurt.", feedback: "The verse says plainly not to obey in this." }
+          - { id: leave, text: "Ending all contact until the parent stops asking.", feedback: "The verse goes on to ask for kind company in this world." }
+        unsure: "What two things does the verse say, one after the other?"
+        hint: "Does the verse end with the refusal, or does it go on?"
+      - id: is-g11.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error: a general verse turned into a family ruling."
+        type: choice
+        prompt: "A person writes, \"4:1 says to care for ties, so this invented family must hold one gathering each month.\" What is the best reply?"
+        options:
+          - { id: care, text: "The verse asks care for ties. The monthly plan is a decision it does not give.", correct: true, feedback: "Yes. A family may choose a plan, but the verse does not require it." }
+          - { id: agree, text: "A monthly plan must be right, since care needs some fixed schedule.", feedback: "The verse fixes no schedule." }
+          - { id: drop, text: "The verse says nothing that could guide this family at all.", feedback: "It does guide: it asks care for ties." }
+        unsure: "Which part is general and which part is one family's plan?"
+        hint: "Ask whether the verse gives the plan or only the value behind it."
+  b:
+    id: is-g11.u1.cb
+    title: Check B
+    items:
+      - id: is-g11.u1.cb.1
+        goal: is-g11.u1.o4
+        kind: recall
+        rationale: "Recall of the three words from lesson 4."
+        type: choice
+        prompt: "Which three words did the unit draw from 30:21?"
+        options:
+          - { id: rlm, text: "Rest, love and mercy.", correct: true, feedback: "Yes. These are the three." }
+          - { id: other, text: "Duty, wealth and honour.", feedback: "Those are not the words of this verse." }
+          - { id: near, text: "Patience, truth and obedience.", feedback: "Good values, but not the verse's three words." }
+        unsure: "Think of what the verse says people find, and what God set between them."
+        hint: "One word is about finding calm."
+      - id: is-g11.u1.cb.2
+        goal: is-g11.u1.o1
+        kind: meaning
+        rationale: "Meaning of 'assumption' from lesson 1."
+        type: choice
+        prompt: "Which sentence is an assumption rather than a source's words or a reasoned conclusion?"
+        options:
+          - { id: assume, text: "\"Obviously this verse means a family must live in one house.\"", correct: true, feedback: "Yes. \"Obviously\" skips the reasons." }
+          - { id: quote, text: "\"Verse 4:1 names care for family ties.\"", feedback: "This reports what is in the verse." }
+          - { id: reason, text: "\"From these two texts, and for these reasons, I conclude that ties matter.\"", feedback: "Here reasons are offered, so it is a conclusion." }
+        unsure: "Which sentence gives no reason and no words from a source?"
+        hint: "Look for a word that hides a missing step."
+      - id: is-g11.u1.cb.3
+        goal: is-g11.u1.o3
+        kind: source
+        show: "h:bukhari-2620"
+        rationale: "Source use from lesson 3: reading a report without adding to it."
+        type: choice
+        prompt: "Which statement does this report support?"
+        options:
+          - { id: ties, text: "A daughter was told to keep good ties with a mother of another faith.", correct: true, feedback: "Yes. That is what is described." }
+          - { id: faith, text: "A daughter was told to share her mother's beliefs in order to keep ties.", feedback: "The report is about ties, not about changing belief." }
+          - { id: gift, text: "A daughter was told to give her mother a fixed sum every month.", feedback: "No sum or timetable appears in the report." }
+        unsure: "What was the question asked, and what was the answer?"
+        hint: "Keep to the question and the yes."
+      - id: is-g11.u1.cb.4
+        goal: is-g11.u1.o2
+        kind: apply
+        rationale: "Application of lesson 2: a claim, its evidence and its limit."
+        type: choice
+        prompt: "Which answer gives a claim, its evidence and its limit about speaking to parents?"
+        options:
+          - { id: full, text: "Speak graciously: 17:23 asks it. It does not say how to handle every disagreement.", correct: true, feedback: "Yes. All three parts are there." }
+          - { id: noev, text: "Speak graciously, because everyone knows that is what parents like.", feedback: "No source is given and no limit is marked." }
+          - { id: nolim, text: "17:23 asks gracious speech, so it settles every quarrel about money.", feedback: "The evidence is there but the limit is missing, and a claim about money is added." }
+        unsure: "Check for a source and a sentence about what it does not say."
+        hint: "Look for all three parts."
+      - id: is-g11.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error, with a different general source."
+        type: choice
+        prompt: "In an invented story, a neighbour says, \"Ties must be kept, so this woman has no right to protect herself from a relative who frightens her.\" What is the best reply?"
+        options:
+          - { id: safe, text: "A call to keep ties does not ask anyone to bear harm. She should get help.", correct: true, feedback: "Yes. A trusted adult or someone who can help should be told. No proof is needed first." }
+          - { id: stay, text: "The call to keep ties comes first, so she must accept whatever happens.", feedback: "No source in this unit asks a person to accept harm." }
+          - { id: wait, text: "She should wait and say nothing until she can prove the relative's intention.", feedback: "Nobody needs proof or knowledge of intentions before asking for help." }
+        unsure: "What should someone do who is frightened or unsafe?"
+        hint: "Think of the safety note in the lessons."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,165 @@
+id: is-g11.u6.l22
+unit: is-g11.u6
+number: 22
+slug: no-compulsion
+title: Choice and conviction
+question: What do the verses about choice in religion say, and what not?
+outcome:
+  id: is-g11.u6.o22
+  can: retell 2:256, 5:48 and 109:1-6 carefully, and say where scholars discuss how they apply
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: compulsion, term: compulsion, plain: "forcing someone to do or accept something" }
+  - { id: conviction, term: conviction, plain: "what a person firmly believes" }
+  - { id: retell, term: retelling, plain: "saying again in your words, without adding or cutting" }
+sources: ["q:2:256", "q:5:48", "q:109:1-6"]
+
+steps:
+  - id: open
+    title: Two summaries
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two students in a made-up study group give short summaries. One says, "The Qur'an says believe what you like, it is all the same." The other says, "Choice is never mentioned." You will check both.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think is the best way to test a summary?
+        options:
+          - id: whole
+            text: Read each whole verse and see what the summary adds or leaves out.
+            correct: true
+            feedback: "That is the method for this lesson."
+          - id: half
+            text: Find the most memorable line and judge the summary by it alone.
+            feedback: "One line can hide what comes before or after it."
+          - id: vote
+            text: Ask which summary more people in the group prefer to hear.
+            feedback: "Liking a summary does not show that it is accurate."
+        unsure: "How would you check a friend's summary of a long letter?"
+        hint: "Ask what you need to see in order to compare."
+
+  - id: read
+    title: Three passages
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:2:256"
+        teach_heading: What this verse says
+        teach: |
+          There is no *compulsion* in religion. The right way is now clear from error. Whoever rejects false deities and believes in Allah holds a firm handhold that will not break.
+      - type: source
+        ref: "q:5:48"
+        teach_heading: What this verse says
+        teach: |
+          To Prophet Muhammad it says: the Scripture confirms and watches over what came before; judge by what Allah revealed, not leaving the truth for their wishes. Each was given a law and a way. Allah could have made one community, but tests you. So compete in good works; all return to Him, who will explain your differences.
+      - type: source
+        ref: "q:109:1-6"
+        teach_heading: What this surah says
+        teach: |
+          It tells the speaker to say to those who do not believe that he does not worship what they worship, nor they what he worships. Theirs is their religion, and his is his.
+      - type: text
+        text: |
+          These verses speak of choice and difference together with firm *conviction*. None says all religions teach the same. Scholars discuss how each applies in different situations; this course does not settle that.
+      - type: gloss
+        term: compulsion
+      - type: gloss
+        term: conviction
+      - type: gloss
+        term: retell
+      - type: example
+        title: A worked example
+        setup: "Test the claim that 2:256 says belief does not matter."
+        moves:
+          - { label: Source says, text: "No compulsion, and the right way is clear from error." }
+          - { label: Compare, text: "The verse says there is a right way. It does not say belief is unimportant." }
+          - { label: Retell, text: "Nobody is to be forced, and the verse still says which way is right." }
+
+  - id: try
+    title: Which verse?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: Which passage says each thing?
+        categories:
+          - { id: a, label: "2:256" }
+          - { id: b, label: "5:48" }
+          - { id: c, label: "109:1-6" }
+        items:
+          - { id: p1, text: "There is no compulsion in religion.", category: a, feedback: "This opens 2:256." }
+          - { id: p2, text: "Compete with one another in good works.", category: b, feedback: "This is in 5:48." }
+          - { id: p3, text: "Each was given a law and a way.", category: b, feedback: "This is in 5:48." }
+          - { id: p4, text: "To you your religion, and to me mine.", category: c, feedback: "This ends Surah 109." }
+          - { id: p5, text: "The right way has become clear from error.", category: a, feedback: "This is in 2:256." }
+        hint: "Think about which passage is short and repeats the word worship."
+
+  - id: repair
+    title: Keep both halves
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A good retelling keeps both parts: no one is forced, and the verse still speaks of a right way. Cutting either half changes it.
+      - type: choice
+        id: half
+        evidence: guided
+        prompt: "Which is the most careful retelling of 2:256?"
+        options:
+          - id: both
+            text: No one is to be forced in religion; the right way is clear from error.
+            correct: true
+            feedback: "Yes. It keeps both halves and adds nothing."
+          - id: same
+            text: No one is to be forced, because every belief is equally right.
+            feedback: "The second part of the verse distinguishes right from error, so this adds a claim."
+          - id: force
+            text: The right way is clear, so anyone may be pushed to follow it.
+            feedback: "This drops the first words of the verse, which rule out compulsion."
+        unsure: "Look at each half of the verse in turn."
+        hint: "Which retelling keeps both halves?"
+
+  - id: transfer
+    title: A new setting
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up youth panel is writing a line about belief. One member proposes, "Everyone here believes the same things, so there is nothing to discuss."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which line is faithful to the passages?
+        options:
+          - id: fair
+            text: We may hold different beliefs; no one is forced, and we can compete in doing good.
+            correct: true
+            feedback: "Yes. It is careful about difference and draws on what the passages say."
+          - id: same
+            text: We all agree underneath, so differences are only about words.
+            feedback: "Surah 109 separates what each worships. The passages do not say the differences are only words."
+          - id: press
+            text: We should keep pressing each other until only one view remains here.
+            feedback: "2:256 rules out compulsion, and 5:48 speaks of difference and good works."
+        unsure: "Which line neither erases difference nor forces anyone?"
+        hint: "Test each line against the words about compulsion and about difference."
+        retry:
+          prompt: "Another one. A member writes, \"The verses show Muslims need not hold any belief firmly.\" Which correction is faithful?"
+          options:
+            - { id: firm, text: "The verses hold a firm belief and also rule out compulsion.", correct: true, feedback: "Yes. 2:256 speaks of a firm handhold, and Surah 109 is clear about worship." }
+            - { id: none, text: "The verses avoid all talk of belief, so both sides are wrong.", feedback: "All three passages speak about belief or worship." }
+            - { id: agree, text: "The line is right, since respect means having no view of your own.", feedback: "Surah 109 respects difference while stating a clear position." }
+
+recall:
+  - { id: is-g11.u6.l22.r1, q: "What two things does 2:256 say?", a: "There is no compulsion in religion, and the right way is clear from error." }
+  - { id: is-g11.u6.l22.r2, q: "What does 5:48 ask people to do given that they differ?", a: "To compete in good works, returning to Allah who will inform them of their differences." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a one-line retelling of each passage. Then, for each, write one thing it does not say. Check your retellings against the passages and cut anything you added.

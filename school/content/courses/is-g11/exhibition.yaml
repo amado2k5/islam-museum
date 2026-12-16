@@ -1,0 +1,60 @@
+id: is-g11.exhibition
+title: A community charter with evidence
+minutes: 45
+intro: |
+  This is the last piece of the course. You draft a short charter for a made-up community: a reading room, a shared garden, a youth club or another place you invent. Each clause has a claim, a source and a limit. Then you test it and revise it.
+
+  Work on paper or on this page. Nobody collects your work and nobody marks it. Use only made-up people and places. Do not write about your own family or home.
+steps:
+  - title: Choose your community.
+    text: "Name a made-up place and the people who share it, including people of different faiths and none. Say in one sentence what they need to agree about. About 5 minutes."
+  - title: Choose three values with evidence.
+    text: "Pick three source cards. For each, write the value in your own words and check it against the passage or report. About 10 minutes."
+  - title: Write three clauses.
+    text: "Turn each value into a clear, fair clause: who does what, and how someone could tell whether it was kept. About 10 minutes."
+  - title: State the limits.
+    text: "Under each clause write one thing your evidence does not settle, and who the community would ask. About 5 minutes."
+  - title: Test against three people.
+    text: "Pick three case cards. Ask whether each clause treats that person fairly, and change the clause if it does not. About 10 minutes."
+  - title: Revise and keep it.
+    text: "Read the two model clauses and the checklist. Improve one sentence, then keep your sheet in a place of your own. About 5 minutes."
+cards:
+  sources:
+    - { id: src-neighbour, label: "Kindness to neighbours", ref: "q:4:36", prompt: "Which kinds of neighbour and other people does the verse name?" }
+    - { id: src-justice, label: "Justice toward those one dislikes", ref: "q:5:8", prompt: "What must hatred not lead a believer to do?" }
+    - { id: src-trusts, label: "Returning what is trusted", ref: "q:4:58", prompt: "Which two things does the verse ask, about trusts and about judging?" }
+    - { id: src-consult, label: "Consultation", ref: "q:42:38", prompt: "What does the verse praise about how matters are decided?" }
+    - { id: src-safe, label: "Safety from a neighbour's harm", ref: "h:bukhari-6016", prompt: "What does the report say about a person whose neighbour is not safe?" }
+    - { id: src-hide, label: "Nothing hidden in a sale", ref: "h:muslim-102", prompt: "What did the seller do, and what was said about it?" }
+    - { id: src-argue, label: "Speaking of belief", ref: "q:16:125", prompt: "How does the verse ask that others be invited and reasoned with?" }
+  places:
+    - { id: place-reading, label: "A reading room", prompt: "A quiet room that many people share.", caution: "The room is only a place. The clause must be about how people treat one another in it." }
+    - { id: place-garden, label: "A shared garden", prompt: "A plot that neighbours plant together.", caution: "A garden is one example. The value behind the clause is what you carry elsewhere." }
+    - { id: place-club, label: "A youth club", prompt: "A place where young people meet, with adults in charge.", caution: "Do not write any real club. Keep adults' responsibility in the clause where safety matters." }
+  cases:
+    - { id: case-new, label: "A new member", prompt: "A person who joined last week does not know the unwritten habits." }
+    - { id: case-other, label: "A member of another faith", prompt: "A member keeps a different faith and a different day of rest." }
+    - { id: case-hard, label: "A member who owes money", prompt: "A member cannot pay the small shared fee this month." }
+    - { id: case-quiet, label: "A quiet member", prompt: "A member rarely speaks in meetings and may be missed when choices are made." }
+    - { id: case-noise, label: "A neighbour next door", prompt: "A family next door is not a member but hears the noise." }
+example:
+  theme: A reading room that is fair to all who use it
+  source: "Qur'an 5:8 asks believers to be just even toward people they are angry with."
+  place: A made-up reading room open two evenings a week.
+  case: A member who argued with another still wants to borrow books.
+  link: The rules about borrowing apply to everyone in the same way, whoever they have quarrelled with.
+models:
+  - level: clear
+    label: "Clause: members return books within two weeks. Source: Qur'an 4:58 asks that trusts be returned. Limit: the verse does not set the number of weeks."
+    comment: "Clear: the value matches the source and the limit is honest."
+  - level: strong
+    label: "Clause: members return borrowed books within two weeks; anyone who cannot may ask the organiser, without giving a reason, for one more week. Source: Qur'an 4:58 on returning trusts, and 2:280 on giving time to someone in difficulty. Limit: neither verse sets the number of weeks or speaks of a reading room; the members choose the number and may change it."
+    comment: "Strong: it protects dignity, can be checked, and says exactly what comes from the members and not from the source."
+rubric:
+  - { criterion: Claim, look: Is the value clear?, clear: "Says who does what.", strong: "Says who does what and how it can be checked." }
+  - { criterion: Evidence, look: Does the source fit?, clear: "Names a passage or report and it supports the value.", strong: "Restates it accurately, with its conditions." }
+  - { criterion: Limit, look: Is the reach honest?, clear: "Names one thing not settled.", strong: "Says what the members decided and whom to ask." }
+  - { criterion: Fairness, look: Is anyone left out?, clear: "Tests one person.", strong: "Tests several people, including one of another faith, and revises." }
+paper: "Fold a sheet into three columns headed Clause, Source and Limit. Write three rows. Turn over and list the three people you tested and what you changed."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

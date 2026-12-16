@@ -1,0 +1,140 @@
+id: is-g11.u8.l32
+unit: is-g11.u8
+number: 32
+slug: what-it-cannot-decide
+title: What a charter cannot decide
+question: What can a charter not decide?
+outcome:
+  id: is-g11.u8.o32
+  can: state what a charter leaves open and who to ask, and write a short public explanation and revise it
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: open, term: open question, plain: "something the charter does not answer" }
+  - { id: explain, term: public explanation, plain: "a short note that says to everyone what the charter does and does not do" }
+sources: ["q:42:38", "q:16:125"]
+
+steps:
+  - id: open
+    title: A charter that claims too much
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          The made-up Willow Court charter ends, "This charter settles every question among neighbours, for ever." Next month a member asks about something nobody had thought of.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should the ending say instead?
+        options:
+          - id: honest
+            text: That some questions remain, and how to raise them and whom to ask.
+            correct: true
+            feedback: "Yes. An honest charter shows its edges and gives a next step."
+          - id: more
+            text: That every possible question is listed below, so none can arise.
+            feedback: "No list can foresee every case."
+          - id: silent
+            text: Nothing, since pointing to gaps would make people distrust the whole page.
+            feedback: "Hiding gaps can mislead more than stating them."
+        unsure: "Think of a new case. Where would the member go?"
+        hint: "What happens to a question nobody planned for?"
+
+  - id: read
+    title: Read the verses
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:42:38"
+        teach: |
+          This verse describes people who answer the call of their Lord, keep up worship, settle their affairs by consulting one another and spend from what Allah has given them.
+        applies: |
+          It praises consultation as one mark of believers. It does not set out how a court must vote or who chairs a meeting.
+      - type: source
+        ref: "q:16:125"
+        teach: |
+          This verse tells the one addressed to call people to the way of the Lord with wisdom and good advice, and to reason with them in the better way. The Lord knows best who strays and who goes aright.
+        applies: |
+          Its manner, wisdom and better reasoning, can shape how a member explains a view. The verse is about inviting to Allah's way, not about writing a public note.
+      - type: gloss
+        term: open
+      - type: gloss
+        term: explain
+
+  - id: try
+    title: Name the edges
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A clause about noise needs an edge."
+        moves:
+          - { label: Clause, text: "Music in the room ends by nine." }
+          - { label: Open question, text: "What about a member whose family gathering runs late?" }
+          - { label: Who to ask, text: "The members together at the next meeting. A safety matter goes to a trusted adult." }
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: Who should each question go to?
+        categories:
+          - { id: group, label: "The members can agree it" }
+          - { id: other, label: "Needs someone qualified or trusted" }
+        items:
+          - { id: w1, text: "Which evening the garden is shared.", category: group, feedback: "This is a practical choice the members can consult on." }
+          - { id: w2, text: "Whether a member's investment is allowed in Islam.", category: other, feedback: "A ruling on a real matter needs a qualified scholar." }
+          - { id: w3, text: "A child says they are frightened at home.", category: other, feedback: "A trusted adult must be told straight away. A meeting is not the place." }
+          - { id: w4, text: "Who waters the plants in the dry weeks.", category: group, feedback: "The members can settle this together." }
+        hint: "Ask whether it is a shared practical choice or something needing knowledge or protection."
+
+  - id: repair
+    title: Write it for everyone
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A public explanation is short and plain. It says what the charter is for, which parts rest on named sources, which are the members' own choices, and what stays open. Read it as a neighbour with another faith would, then revise a line that sounds like a command to believe.
+
+          Say also when the charter will be looked at again, so that a gap can be fixed. A charter is the members' promise, not a ruling on religion or on the law of any country.
+      - type: safety
+        title: Some things are not for a meeting
+        text: |
+          If anyone is unsafe or worried at home, they should talk to a trusted adult straight away. You do not need proof.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up museum club publishes a charter. Which public line is most honest?
+        options:
+          - id: honest
+            text: "\"Some of our rules rest on named sources; the timetable is our own choice; we will revisit what we missed.\""
+            correct: true
+            feedback: "Yes. It separates support, choice and open questions."
+          - id: divine
+            text: "\"Every line here, including our timetable, comes from scripture.\""
+            feedback: "That claims more than the sources say."
+          - id: vague
+            text: "\"We are good people, and so are our rules.\""
+            feedback: "It gives no evidence and nothing a reader can check."
+        unsure: "Which line tells a reader what supports what?"
+        hint: "Look for the line that separates what comes from a source from what the group chose."
+        retry:
+          prompt: "Another one. A member of another faith reads \"All must accept our reasons.\" Which revision fits?"
+          options:
+            - { id: soft, text: "\"These are our reasons; you may hold your own and keep the shared rules with us.\"", correct: true, feedback: "Yes. It explains without forcing belief." }
+            - { id: force, text: "\"Those who do not accept our reasons may not use the room.\"", feedback: "That makes belief a condition of sharing." }
+            - { id: drop, text: "\"We have no reasons at all.\"", feedback: "Saying nothing about reasons hides them. You can give them courteously." }
+
+recall:
+  - { id: is-g11.u8.l32.r1, q: "What does verse 42:38 praise about how affairs are decided?", a: "That believers settle their affairs by consulting one another." }
+  - { id: is-g11.u8.l32.r2, q: "What should a public explanation separate?", a: "What rests on a source, what the members chose and what stays open." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a four-sentence public explanation: the charter's purpose, one part from a source, one choice of your own and one open question. Read it once as a neighbour of another faith and change one word.

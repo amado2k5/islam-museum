@@ -1,0 +1,230 @@
+id: is-g11.u8
+number: 8
+slug: unit-8
+title: Draft the charter
+question: What would a fair community charter say, and what would it leave open?
+intro: |
+  Now you put the pieces together. In this unit you choose values with evidence, write clauses that can be kept, test them on different members and say what stays open. At the end you hold a draft charter with its evidence table for a made-up community.
+lessons: [is-g11.u8.l29, is-g11.u8.l30, is-g11.u8.l31, is-g11.u8.l32]
+likely_error: "Writing a clause with a value and no evidence, or with evidence that does not support it."
+repair: "Check each clause against its source and its limit. Mark what is your community's own choice, and change any clause the source does not support."
+summary_points:
+  - "Give every value a source that speaks about it, and say what the source does not settle."
+  - "A clause people can keep says who does what, when, and how to check it."
+  - "Test each clause on different members, including someone a member disagrees with and someone of another faith."
+  - "A charter leaves some questions open. Say which, and who to ask; safety matters go to a trusted adult."
+key_visual: is-g11-u8-evidence-table
+handout:
+  title: The charter and its evidence table
+  task: |
+    Choose a made-up community. Write three clauses in a table with the columns Clause, Source, Limit and Tested on. Fill every column for each clause, mark your own choices, then write three or four sentences of public explanation.
+  needs: Paper and a pen, and the source references from the lessons.
+investigation:
+  id: is-g11.u8.inv
+  title: Draft the Willow Court charter
+  minutes: 30
+  brief: "The made-up Willow Court shares a garden and a small room. Draft three clauses, give each a source and a limit, test them and write a short note to all members."
+  steps:
+    - id: values
+      title: Choose three values
+      minutes: 7
+      blocks:
+        - type: text
+          text: |
+            Pick three from these: justice even against oneself (Qur'an 4:135), knowing one another (Qur'an 49:13), safety from a neighbour's harm (Sahih al-Bukhari 6016), returning what is entrusted (Qur'an 4:58).
+        - type: sort
+          id: support
+          evidence: guided
+          prompt: Which value does each source support?
+          categories:
+            - { id: just, label: "Justice (4:135)" }
+            - { id: know, label: "Knowing one another (49:13)" }
+            - { id: safe, label: "Safety from harm (6016)" }
+          items:
+            - { id: s1, text: "Judge the same whether a member is rich or poor.", category: just, feedback: "The verse names rich and poor." }
+            - { id: s2, text: "Learn about neighbours who come from other peoples.", category: know, feedback: "The verse speaks of nations and tribes knowing one another." }
+            - { id: s3, text: "No neighbour should be left at risk from another.", category: safe, feedback: "The report speaks of a neighbour's safety from harm." }
+          hint: "Look for the words each source uses."
+    - id: clauses
+      title: Write three clauses
+      minutes: 8
+      blocks:
+        - type: text
+          text: |
+            On paper, write one clause for each value. Say who does what, when, and how someone can check it. Verse 5:1 opens by telling believers to fulfil their undertakings, so only promise what the members can keep.
+        - type: selfcheck
+          id: clauses-check
+          prompt: Check each clause.
+          criteria:
+            - "It names who does what and when."
+            - "Someone could check whether it was kept."
+    - id: test
+      title: Test and state limits
+      minutes: 10
+      blocks:
+        - type: text
+          text: |
+            Add a column called Tested on. Try each clause on a new member, a member of another faith and a member someone disagrees with. Change any clause that treats one of them unfairly. Under Limit, write what the source does not settle and whom the members would ask.
+        - type: choice
+          id: limit-check
+          evidence: guided
+          prompt: "Which is an honest limit for a clause resting on Sahih al-Bukhari 6016 about noise?"
+          options:
+            - { id: honest, text: "The report does not say what time noise must stop; the members choose it.", correct: true, feedback: "Yes. The time is the group's own choice." }
+            - { id: nine, text: "The report says noise must stop at nine.", feedback: "The report names no time." }
+            - { id: none, text: "No limit is needed, because a report about harm covers everything.", feedback: "It does not list what counts as harm in one court." }
+          unsure: "What does the report mention, and what does it leave out?"
+          hint: "Look for a time in the report."
+    - id: note
+      title: Write to all members
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: public
+          prompt: "Write a short public explanation, then compare it with the model."
+          model: |
+            Some parts of our charter rest on named sources from our Muslim members' tradition; times and fees are our own choices. It does not decide religious rulings or safety matters. Anyone, of any faith or none, may raise a gap at the next meeting.
+          criteria:
+            - "It says what rests on a source and what the members chose."
+            - "It names at least one thing left open and whom to ask."
+            - "It does not ask anyone to believe anything in order to share the court."
+  product: "A three-clause charter with an evidence table and a public note."
+  self_check:
+    - "Every clause has a source that speaks about its value, or is marked as our own choice."
+    - "Every clause says what its source does not settle."
+    - "I tested each clause on members unlike me and revised it."
+    - "My public note does not claim more than the sources say."
+  paper: "Draw the table on a large sheet with four columns: Clause, Source, Limit and Tested on. Write the public note underneath."
+checks:
+  a:
+    id: is-g11.u8.ca
+    title: Check A
+    items:
+      - id: is-g11.u8.ca.1
+        goal: is-g11.u8.o29
+        kind: recall
+        rationale: "Recall of the parts of a charter line, taught in lesson 29."
+        type: choice
+        prompt: "Besides the value, what two things go with each line of the charter?"
+        options:
+          - { id: se, text: "A source and a limit.", correct: true, feedback: "Yes. The source supports it and the limit says how far." }
+          - { id: fp, text: "A fee and a penalty.", feedback: "The lessons did not require either." }
+          - { id: vo, text: "A vote count and a date.", feedback: "Those may be useful, but they are not the evidence and its reach." }
+        unsure: "What shows support, and what shows how far it goes?"
+        hint: "One is what you can look up. The other is what stays unsettled."
+      - id: is-g11.u8.ca.2
+        goal: is-g11.u8.o30
+        kind: meaning
+        rationale: "Meaning of a clause that can be kept, taught in lesson 30."
+        type: choice
+        prompt: "What makes a clause one that people can keep?"
+        options:
+          - { id: act, text: "It says who does what and when, with a way to check.", correct: true, feedback: "Yes. Then people know what is asked." }
+          - { id: grand, text: "It uses solemn words that show how much it matters.", feedback: "Solemn words do not tell anyone what to do." }
+          - { id: all, text: "It asks everyone to do everything at all times.", feedback: "No one could tell whether it was kept." }
+        unsure: "Imagine checking it next week. What would you need?"
+        hint: "Look for an action you could see."
+      - id: is-g11.u8.ca.3
+        goal: is-g11.u8.o32
+        kind: source
+        show: "q:42:38"
+        rationale: "Reading a verse about consultation, taught in lesson 32."
+        type: choice
+        prompt: "Which claim can rest on this verse?"
+        options:
+          - { id: praise, text: "It praises settling affairs by consulting one another.", correct: true, feedback: "Yes. That is what the verse says about affairs." }
+          - { id: vote, text: "It requires a majority vote for every choice.", feedback: "The verse names no voting method." }
+          - { id: chair, text: "It names who must lead a meeting.", feedback: "It names no leader." }
+        unsure: "Find the words about affairs and counsel."
+        hint: "Which option says no more than the verse?"
+      - id: is-g11.u8.ca.4
+        goal: is-g11.u8.o31
+        kind: apply
+        rationale: "Testing a clause for someone left out, taught in lesson 31."
+        type: choice
+        prompt: "A made-up club counts only members who attend on Sundays. Who should the clause be tested on first?"
+        options:
+          - { id: cannot, text: "A member who cannot attend on Sundays.", correct: true, feedback: "Yes. That person shows whether the rule shuts anyone out." }
+          - { id: keen, text: "The keenest Sunday attender.", feedback: "The rule already suits this person, so it shows little." }
+          - { id: chief, text: "Whoever wrote the clause.", feedback: "The writer may not see the gap." }
+        unsure: "Who would be affected most by the condition?"
+        hint: "Find the person the condition is hard for."
+      - id: is-g11.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer of the likely error to a new setting."
+        type: choice
+        prompt: "A made-up chess club writes, \"Lose with grace, as Qur'an 4:58 orders.\" What is wrong?"
+        options:
+          - { id: no, text: "Verse 4:58 speaks of returning trusts and judging justly, not of losing.", correct: true, feedback: "Yes. The source does not support the clause." }
+          - { id: grace, text: "Losing with grace is never a fair thing to ask of anyone.", feedback: "The club may choose it as its own rule." }
+          - { id: cite, text: "A charter may never name any source at all.", feedback: "It may, if the source speaks about the value." }
+        unsure: "What two things does that verse ask?"
+        hint: "Compare the clause with the words of the verse."
+  b:
+    id: is-g11.u8.cb
+    title: Check B
+    items:
+      - id: is-g11.u8.cb.1
+        goal: is-g11.u8.o31
+        kind: recall
+        rationale: "Recall of verse 5:8, taught in lesson 31."
+        type: choice
+        prompt: "What does verse 5:8 say hatred of a people must not lead a believer to do?"
+        options:
+          - { id: unjust, text: "To act unjustly.", correct: true, feedback: "Yes. They are to deal justly." }
+          - { id: speak, text: "To speak to them at all.", feedback: "The verse does not forbid speech." }
+          - { id: share, text: "To share a room with them.", feedback: "The verse is about justice." }
+        unsure: "Think about the word justly."
+        hint: "The verse pairs hatred with one duty."
+      - id: is-g11.u8.cb.2
+        goal: is-g11.u8.o29
+        kind: meaning
+        rationale: "Meaning of a limit, taught in lesson 29."
+        type: choice
+        prompt: "What is the limit written beside a clause?"
+        options:
+          - { id: not, text: "What the source behind it does not settle.", correct: true, feedback: "Yes. It shows where the support ends." }
+          - { id: max, text: "The largest number of people allowed to join.", feedback: "That is a practical rule, not the limit meant here." }
+          - { id: end, text: "The day the charter stops being used.", feedback: "That would be a date, not what the evidence leaves open." }
+        unsure: "Think of where evidence stops."
+        hint: "It is about reach, not numbers."
+      - id: is-g11.u8.cb.3
+        goal: is-g11.u8.o30
+        kind: source
+        show: "q:4:58"
+        rationale: "Reading a verse about trusts, taught in lesson 30."
+        type: choice
+        prompt: "Which clause does this verse most directly support?"
+        options:
+          - { id: back, text: "\"Members give back what they borrow to its owner.\"", correct: true, feedback: "Yes. The verse speaks of returning what is entrusted." }
+          - { id: fee, text: "\"Members pay the same fee each month.\"", feedback: "The verse says nothing of fees." }
+          - { id: time, text: "\"The room closes at nine.\"", feedback: "No time is named." }
+        unsure: "Which two things does the verse ask?"
+        hint: "Look for the action about owners."
+      - id: is-g11.u8.cb.4
+        goal: is-g11.u8.o32
+        kind: apply
+        rationale: "Saying who to ask about an open question, taught in lesson 32."
+        type: choice
+        prompt: "A made-up court charter is asked whether a member's financial arrangement is allowed in Islam. What should the charter say?"
+        options:
+          - { id: ask, text: "It is left open; ask a qualified scholar.", correct: true, feedback: "Yes. A charter does not give rulings on real matters." }
+          - { id: vote, text: "The members decide it by a show of hands.", feedback: "A meeting cannot give a ruling on a real matter." }
+          - { id: yes, text: "It is allowed, since the charter praises trust.", feedback: "A value does not decide a particular case." }
+        unsure: "Is this a shared practical choice, or something that needs expert knowledge?"
+        hint: "Ask who has the knowledge to answer."
+      - id: is-g11.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer of the likely error to a new setting."
+        type: choice
+        prompt: "A made-up library rule says \"Be fair\" and gives no source or action. What is the best revision?"
+        options:
+          - { id: both, text: "Say what fair means as an action, and name a source or mark it as a choice.", correct: true, feedback: "Yes. Readers can then check it and see its support." }
+          - { id: bold, text: "Write \"Be fair\" in bold and add an exclamation mark.", feedback: "Emphasis adds no action or support." }
+          - { id: many, text: "Add five references to the line without reading them.", feedback: "References that do not speak to it do not support it." }
+        unsure: "What could a reader check in this line?"
+        hint: "A line needs an action and honest support."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

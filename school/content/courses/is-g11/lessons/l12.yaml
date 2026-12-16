@@ -1,0 +1,126 @@
+id: is-g11.u3.l12
+unit: is-g11.u3
+number: 12
+slug: joining-to-protect
+title: Joining to protect
+question: When is it good to join others to protect someone?
+outcome:
+  id: is-g11.u3.o4
+  can: compare Qur'an 5:2 with the pact of Hilf al-Fudul and say what makes joining others good
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: pact, term: pact, plain: "an agreement that people bind themselves to keep" }
+sources: ["q:5:2", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A group forms
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          In a fictional school, a new pupil is repeatedly left to carry all the group's work. Some classmates want to make a group. One says, "If we all agree, we are doing right."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What makes a group's joint action good?
+        options:
+          - id: aim
+            text: That it helps with something right, by fair means.
+            correct: true
+            feedback: "The verse below ties help to what is right. Look for what it says about wrong."
+          - id: many
+            text: That many people agree to do it.
+            feedback: "Numbers can carry a mistake too. Look at what the verse says about helping in sin."
+          - id: loyal
+            text: That members stay loyal to one another whatever happens.
+            feedback: "Loyalty is valued by many, but a group can be loyal in a wrong. Read the verse."
+        unsure: "Could a large group ever do something unfair together?"
+        hint: "Think about what would still be wrong even if everyone agreed."
+
+  - id: read
+    title: A verse and a record
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:5:2"
+        teach: |
+          This verse speaks to believers. It tells them not to treat sacred things of the pilgrimage lightly, nor those going to the Sacred House, and it allows hunting after leaving the sacred territory. It says hatred of a people who once barred them must not push them to wrong. They are to help one another in goodness and piety, not in sin and wrongdoing, and to keep their duty to Allah, who is severe in punishment.
+      - type: text
+        text: |
+          The museum records an earlier pact, Hilf al-Fudul, at about 586 CE, a date marked as tradition. Clans in Mecca gathered in the house of Abdullah ibn Jud'an and pledged to stand with anyone wronged in Mecca, local or not, until their right was returned. Young Muhammad witnessed it, and the record says Prophet Muhammad praised it after his prophethood.
+      - type: text
+        text: |
+          A group can give a lone person courage, but it can also gather strength against someone who has no one. So two checks help. First, is the aim to restore what is right, or to get even? Second, are the means fair to everyone, including the person complained about? A group should be ready to stop if the facts turn out differently from what it first believed.
+      - type: gloss
+        term: pact
+      - type: example
+        title: Comparing the two
+        setup: "What can be compared, and what cannot."
+        moves:
+          - { label: Alike, text: "Both concern people helping one another in a good aim: the verse in goodness, the pact for the wronged." }
+          - { label: Different, text: "The verse is Qur'an addressed to believers. The pact is a historical agreement the museum records from before prophethood." }
+          - { label: Limit, text: "Nothing here says the verse was revealed about the pact, or that the pact is a law for today." }
+
+  - id: try
+    title: Put the reasoning in order
+    minutes: 5
+    blocks:
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: A fictional group wants to protect the new pupil. Follow the plan on the noticeboard, which says to find out first, then check the aim, then choose a fair way, then act and review.
+        items:
+          - { id: act, text: "Offer to share the work, and check later that it has helped." }
+          - { id: facts, text: "Ask what has actually happened and who is affected." }
+          - { id: aim, text: "Check the aim is to restore what is right, not to get back at anyone." }
+          - { id: means, text: "Choose a way that wrongs no one, such as speaking with the teacher." }
+        orders:
+          - [facts, aim, means, act]
+        why: "The noticeboard sets the order. Facts come first, so the aim rests on them; then the means; then action and review."
+        hint: "Follow the noticeboard words one by one."
+
+  - id: use
+    title: A harder case
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A fictional club wants to stand together for a member who says a helper treated him unfairly. Which plan fits both the verse's limit and the pact's aim?
+        options:
+          - id: fair
+            text: Hear what happened, support him in raising it with an adult in charge, and do nothing to humiliate the helper.
+            correct: true
+            feedback: "Yes. It aims at restoring a right and avoids helping one another in a wrong."
+          - id: ignore
+            text: Stay out, because joining others always leads to taking sides.
+            feedback: "The verse asks for help in goodness. Staying out is not the only safe way."
+          - id: shame
+            text: Post the helper's mistakes for everyone, since the whole club agrees he was wrong.
+            feedback: "Agreement does not make shaming fair. This risks helping one another in a wrong."
+        unsure: "Which plan helps the wronged person without harming someone else?"
+        hint: "Hold each plan against two questions: what is it for, and how is it done?"
+        retry:
+          prompt: "A new case. Neighbours want to help a fictional stallholder whom others have not paid. What plan is best?"
+          options:
+            - { id: talk, text: "Check the facts, then together ask for payment respectfully and seek a responsible adult if needed.", correct: true, feedback: "Yes. The aim is the right that is owed, by fair means." }
+            - { id: take, text: "Take goods from the buyer's stall to make up the amount.", feedback: "That answers a wrong with another wrong." }
+            - { id: vow, text: "Promise to back the stallholder in any claim he makes, without asking.", feedback: "A pledge without facts could support something unfair." }
+
+recall:
+  - { id: is-g11.u3.l12.r1, q: "What does 5:2 say believers help one another in, and not in?", a: "In goodness and piety, and not in sin and wrongdoing." }
+  - { id: is-g11.u3.l12.r2, q: "What did the clans in Hilf al-Fudul pledge, as the museum records it?", a: "To stand with anyone wronged in Mecca, local or not, until their right was returned." }
+explore:
+  - title: A name and a date
+    text: |
+      The museum gives the pact's date as about 586 CE and marks it as tradition. What does that label tell a careful reader about how firmly the date is known?
+    source: "w:museum-records"
+    answer: "It tells the reader that the date rests on tradition and is approximate, so it should be said with that limit."
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed verse and pact. Write two likenesses and two differences. Then design a pledge of three lines for a fictional club that would protect a member and also forbid helping in a wrong.
