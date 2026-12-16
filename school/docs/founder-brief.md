@@ -91,6 +91,8 @@ claims about Arabic wording. Going live is your deploy.
 
 ## Islamic Studies 8, 16 December 2026
 
+Hadith 10 (`hd-g10`, "How was it chosen, and how was it judged?") is released the same way.
+
 Islamic Studies for Grade 10 (`is-g10`, "Reasons, purposes and what is held in trust", 32 lessons on faith and reason,
 the purposes of the law and stewardship) is also released in the repository on its AI review. No teacher or scholar
 has reviewed it; the classical Arabic passages it restates were read in digital texts, not in the printed books, and

@@ -1,0 +1,159 @@
+id: hd-g10.u1.l1
+unit: hd-g10.u1
+number: 1
+slug: who-says-how-the-book-was-made
+title: Who says how it was made?
+question: Why read what a compiler says about his own method?
+outcome:
+  id: hd-g10.u1.o1
+  can: tell a compiler's own statement about his method from a later reader's claim about him
+minutes: 20
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
+terms:
+- id: compiler
+  term: compiler
+  plain: a scholar who gathered reports into a book
+- id: method
+  term: method
+  plain: 'the way a writer went about his work: what he put in, left out and marked'
+- id: claim
+  term: claim
+  plain: a statement that something is so, which may or may not have support
+sources:
+- w:abu-dawud-risala
+steps:
+- id: open
+  title: Two sentences about one book
+  minutes: 3
+  blocks:
+  - type: story
+    text: Maryam is preparing a short talk. She finds two sentences about a collection of reports. One is from a letter by the man who compiled it. The other is from a study note, written long after him by someone who does not say where the idea came from.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Which sentence should Maryam read first if she wants to know what the compiler set out to do?
+    options:
+    - id: a
+      text: The one from the compiler's own letter.
+      correct: true
+      feedback: Yes. He is telling you what he set out to do. That does not settle every question, but it is the place to begin.
+    - id: b
+      text: The one from the later note, since a later writer has had more time to judge.
+      feedback: A later writer may see things well, but here the note gives no support. Ask how the writer knows what the compiler intended.
+    - id: c
+      text: Either one, because both are about the same book.
+      feedback: Being about the same book does not give them the same footing. One comes from the person whose method is in question.
+    unsure: Ask who was in a position to know what the compiler was trying to do.
+    hint: 'Ask of each sentence: how could this writer know it?'
+- id: read
+  title: A compiler answers a question
+  minutes: 7
+  blocks:
+  - type: gloss
+    term: compiler
+  - type: gloss
+    term: method
+  - type: text
+    text: |-
+      Abu Dawud al-Sijistani, who died in the year 275 after the Hijrah, compiled a book of reports called the Sunan. People of Makkah wrote to ask him whether the reports in it were the soundest he knew on each topic. He answered in a letter that still survives.
+
+      The letter is valuable because it is the compiler speaking about his own work. He can tell us what he aimed at, what he chose and what he says he marked. A reader who has only the finished book has to work these out.
+  - type: gloss
+    term: claim
+  - type: text
+    text: |-
+      A later reader may also make a claim about him. Such a claim can be right. To check it, set it beside what the compiler wrote, and beside the book itself.
+
+      A compiler's statement has limits too. It tells us what he says he did. It does not by itself show that he managed it on every page. In the same letter Abu Dawud admits that there were things he sometimes did not come upon or did not understand.
+  - type: example
+    title: A worked example
+    setup: 'A study note says: "Abu Dawud put only sound reports in his Sunan."'
+    moves:
+    - label: Who is speaking
+      text: A later writer, not Abu Dawud.
+    - label: What he wrote
+      text: In his letter he says that some reports have chains that are not sound, and that he explains a report with a severe weakness.
+    - label: Result
+      text: The note says more than the compiler did. It should not be repeated as it stands.
+  - type: more
+    title: The letter
+    text: The school restates what Abu Dawud wrote and quotes none of it. It was read in a digital copy of a printed Arabic edition, and no scholar has checked the restatement.
+    source: w:abu-dawud-risala
+- id: try
+  title: Sort the sentences
+  minutes: 6
+  blocks:
+  - type: figure
+    asset: hd-g10-u1-two-voices
+  - type: sort
+    id: voices
+    evidence: guided
+    prompt: Sort each sentence. Is it something Abu Dawud says in his letter, or a later claim that someone made up for this exercise?
+    categories:
+    - id: own
+      label: Abu Dawud says it in the letter
+    - id: later
+      label: A made-up later claim
+    items:
+    - id: i1
+      text: People of Makkah asked whether the reports in the Sunan were the soundest he knew on each topic.
+      category: own
+      feedback: This is the question he reports and answers.
+    - id: i2
+      text: Every line of the Sunan is beyond question.
+      category: later
+      feedback: He speaks of weak chains and of things he did not come upon or understand. Nothing he says matches this.
+    - id: i3
+      text: Where a report has a severe weakness, he has explained it.
+      category: own
+      feedback: He states this about his own method.
+    - id: i4
+      text: He meant the Sunan to replace all other books of reports.
+      category: later
+      feedback: The lesson gave no such statement from him. It is an idea placed on him.
+    hint: For each sentence, look for it among the things the lesson said Abu Dawud wrote.
+- id: apply
+  title: Somewhere new
+  minutes: 4
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: 'A fictional scholar, Harun, left a note at the front of his recipe book: "I tested the bread recipes. I copied the sweets from my aunt." A reader writes: "Harun tested every recipe." What is the best reply?'
+    options:
+    - id: a
+      text: His note says he tested the bread ones and copied the sweets, so the reader claims too much.
+      correct: true
+      feedback: Yes. You set the claim beside the writer's own statement and saw that it goes further.
+    - id: b
+      text: The reader is probably right, since a careful writer would test all of them.
+      feedback: That is a guess about what a careful writer would do. His note says something narrower.
+    - id: c
+      text: Nobody can say anything about the book, because the writer may have made mistakes.
+      feedback: The note still tells us what he says he did. Possible mistakes are a reason to check, not to say nothing.
+    unsure: Put the two sentences side by side. Which words in the claim are missing from the note?
+    hint: Compare how much each sentence covers.
+    retry:
+      prompt: 'Another one. A gardener writes in her notebook: "I watched the herbs in spring." A friend says: "Her notebook shows how the herbs grow all year." What do you say?'
+      options:
+      - id: a
+        text: She says she watched them in spring, so "all year" goes beyond her words.
+        correct: true
+        feedback: Yes. Keep the claim to what the writer says she did.
+      - id: b
+        text: It is fair, because herbs grown in spring will carry on in the same way.
+        feedback: That adds knowledge the notebook does not give.
+      - id: c
+        text: It is false that she watched any herbs.
+        feedback: Nothing shows that. The trouble is only with "all year".
+recall:
+- id: hd-g10.u1.l1.r1
+  q: Why is a compiler's own statement a good place to start?
+  a: It tells us, from the person who did the work, what he aimed at and what he says he did.
+- id: hd-g10.u1.l1.r2
+  q: What can a compiler's statement not show by itself?
+  a: That he managed to do it on every page. The book and other study are needed for that.
+paper:
+  title: Without a screen
+  text: 'Draw two columns headed "He says" and "Someone else claims". Write one sentence about Abu Dawud''s letter in the first. Invent a claim that goes too far and write it in the second. Under it, write which words go beyond what he said. Self-check: does your first column hold only what the lesson reported from the letter?'
