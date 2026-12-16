@@ -1,0 +1,148 @@
+id: is-g12.u3.l9
+unit: is-g12.u3
+number: 9
+slug: the-half-full-bins
+title: The half-full bins
+question: "What does the Qur'an say about measure and excess?"
+outcome:
+  id: is-g12.u3.o1
+  can: "retell Qur'an 55:7-9 and 7:31 and mark where applying them to the environment is your own step"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: measure, term: measure, plain: "the due amount or balance that should be kept" }
+  - { id: prodigal, term: prodigal, plain: "using or spending wastefully, far beyond what is needed" }
+  - { id: step, term: your own step, plain: "a conclusion you draw from a text for a case the text does not mention" }
+sources: ["q:55:7-9", "q:7:31"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Kareem, 18, helps to run a shared meal for an evening study group. At the end, two bins are half full of untouched food. He starts a poster: "The Qur'an forbids pollution and waste. Verse 7:31 proves it."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read the verses, which part of the poster do you think needs the most care?
+        options:
+          - id: pollution
+            text: The word pollution, since a verse about eating may not speak of it.
+            correct: true
+            feedback: "That is the part to watch. You will see that the verse speaks of eating and drinking without excess. Pollution is a further step."
+          - id: waste
+            text: The word waste, since food thrown away has nothing to do with excess.
+            feedback: "Food taken and thrown away is closely linked to using more than is needed. Look for the word that reaches furthest from eating."
+          - id: none
+            text: Neither part, since a poster for a good cause may sum up freely.
+            feedback: "A good cause does not change what a text says. A summary should still keep to it."
+        unsure: "Ask which word on the poster is furthest from a shared meal."
+        hint: "Ask what a text would need to mention for each claim."
+
+  - id: read
+    title: Read the verses
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:55:7-9"
+        teach_heading: What these verses say
+        teach: |
+          These verses say that Allah raised the sky and set the measure, so that people should not go beyond the measure, but keep it strictly and not fall short of it.
+        applies: |
+          In the Arabic the last part asks for weighing to be kept fair. The passage does not mention rivers, air or rubbish. Reading it as a reason to care for the living world is a step the reader takes, and should be said as one.
+      - type: source
+        ref: "q:7:31"
+        teach_heading: What this verse says
+        teach: |
+          This verse addresses the children of Adam. It tells them to look to their adornment at every place of worship, and to eat and drink but not be prodigal, for Allah does not love the prodigals.
+        applies: |
+          It speaks of eating and drinking. Wasted food at a meal is close to that. Plastic in a river is further away.
+      - type: gloss
+        term: measure
+      - type: gloss
+        term: prodigal
+      - type: gloss
+        term: step
+      - type: figure
+        asset: is-g12-u3-three-layers
+      - type: example
+        title: A worked example
+        setup: "Kareem rewrites his poster in three layers."
+        moves:
+          - { label: The text says, text: "Eat and drink, but do not be prodigal (Qur'an 7:31, Pickthall, 1930)." }
+          - { label: My step, text: "So I will try to serve amounts that people will eat." }
+          - { label: Still to find out, text: "How much is left over each week, and why." }
+
+  - id: try
+    title: Sort the sentences
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-layers
+        evidence: guided
+        prompt: "Sort each sentence. Is it something one of these verses says, or a step that a reader takes?"
+        categories:
+          - { id: says, label: A verse says it }
+          - { id: step, label: A reader's step }
+        items:
+          - { id: exceed, text: People should not go beyond the measure., category: says, feedback: "Verse 55:8 says this." }
+          - { id: eat, text: Eat and drink without being prodigal., category: says, feedback: "Verse 7:31 says this." }
+          - { id: rivers, text: Factories should not put waste into rivers., category: step, feedback: "Neither passage mentions factories or rivers. A person may argue towards it, and say that they are arguing." }
+          - { id: bins, text: Our group should plan smaller servings., category: step, feedback: "This is a sensible plan drawn from the idea of excess, about a case the verse does not name." }
+        hint: "Point to the words of a verse. If you cannot, ask who added the link."
+
+  - id: repair
+    title: Weigh an objection
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A friend says, "If you call it your own step, you weaken the verse." The worry deserves an answer: a reader may rightly want their faith to shape how they treat the world. Labelling the step does not stop that. It shows which words come from the Qur'an and which come from you, so that nobody can dismiss the whole case by finding one weak link.
+
+          A practical question, such as which bin system works, also needs evidence and people who know the subject.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Farah wants a sign by a shared sink to say that the Qur'an orders everyone to close the tap while washing. Which wording is honest?"
+        options:
+          - id: layered
+            text: "Qur'an 7:31 warns against being prodigal. We apply that to water: please close the tap."
+            correct: true
+            feedback: "Yes. It reports the verse, says that applying it to water is the writers' step, and makes the request."
+          - id: order
+            text: "The Qur'an says that the tap must be closed while you wash, so please obey it and close it."
+            feedback: "Neither verse mentions taps. This puts the writer's own sentence into the Qur'an."
+          - id: silent
+            text: "The verses about excess are only about worship, so faith says nothing about this sink."
+            feedback: "Verse 7:31 also speaks of eating and drinking, and a reader may draw care from it. This claims more than the text shows in the other direction."
+        reason:
+          prompt: Why is that wording honest?
+          options:
+            - { id: seen, text: "A reader can see where the verse ends and the request begins.", correct: true, feedback: "Yes. The reader can check the first part and judge the second." }
+            - { id: polite, text: "It uses the word please, so no one can object to it.", feedback: "Courtesy helps, but the point is what the sign claims." }
+            - { id: short, text: "It is shorter than the other wordings, so fewer errors can fit.", feedback: "A short sentence can still overclaim." }
+        unsure: "Which wording lets a reader check the verse for themselves?"
+        hint: "Check what each sign says is in the Qur'an."
+        retry:
+          prompt: "Another one. A leaflet on car sharing quotes 55:8. Which line is honest?"
+          options:
+            - { id: ours, text: "The verse says not to exceed the measure. We think fewer car trips fit that aim.", correct: true, feedback: "Yes. The verse and the writers' view are kept apart." }
+            - { id: cars, text: "The verse says that one person should not drive a car alone to any place when a seat is free.", feedback: "The verse says nothing about cars." }
+            - { id: proof, text: "The verse proves by measurement that car fumes are the main cause of harm.", feedback: "A verse about measure is not a scientific measurement of fumes." }
+
+recall:
+  - { id: is-g12.u3.l9.r1, q: "What do Qur'an 55:7-9 say about the measure?", a: "Allah set the measure, so that people should not exceed it, but keep it strictly and not fall short of it." }
+  - { id: is-g12.u3.l9.r2, q: "When you apply these verses to the environment, what should you make clear?", a: "That the application is your own step from the text, and that practical questions also need evidence." }
+
+paper:
+  title: Without a screen
+  text: |
+    Choose a made-up case of waste. Draw three boxes labelled "The text says", "My step" and "Still to find out". Fill each with one sentence. Write the reference as sura and verse, then translator and year.

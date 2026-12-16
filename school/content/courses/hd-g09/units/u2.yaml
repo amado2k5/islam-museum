@@ -1,0 +1,241 @@
+id: hd-g09.u2
+number: 2
+slug: unit-2
+title: How scholars studied narrators
+question: How did scholars test who carried a report?
+intro: |
+  From within mainstream Sunni Islam, you look at the questions scholars asked about narrators and links: honesty, accuracy, gaps that show and gaps that are hidden. You then connect this care with the warning against lying about Prophet Muhammad. You grade no report.
+lessons: [hd-g09.u2.l5, hd-g09.u2.l6, hd-g09.u2.l7, hd-g09.u2.l8]
+likely_error: "If the names are famous, the link is sound."
+repair: "A link needs a sound way of receiving the report, and honesty and care in the person, and the narrator's honesty matters too. Fame answers none of these."
+summary_points:
+  - "Hadith scholars studied narrators for integrity and accuracy, and checked whether the chain was connected."
+  - "A chain is broken when a step of passing on is missing, for instance a person between two names. Overlapping lives make a meeting possible but do not prove it."
+  - "Concealment (tadlis) can hide a step in a chain or disguise who a teacher was."
+  - "Reports warn against lying about Prophet Muhammad. Checking before attributing words is a careful step."
+key_visual: hd-g09-u2-two-checks
+handout:
+  title: Link check sheet
+  task: |
+    This is an invented case. A card reads: "Elio told me that Mrs. Fenn said the hall was built in one summer." Elio lived from 1940 to 2010. Mrs. Fenn lived from 1900 to 1955. The writer was born in 1990.
+
+    Draw the chain with the three people and write their years. Beside each link write "possible from the dates" or "not possible from the dates". Add one honesty question and one accuracy question about Elio. End with one sentence on what your sheet cannot show.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g09.u2.inv
+  title: The school archive
+  minutes: 30
+  brief: "A fictional school archive holds dated cards about who first rang the school bell. Check who could have heard whom, and say what each link still needs. Work alone, on paper. Nothing is collected or marked."
+  steps:
+    - id: cards
+      title: Read the cards
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            The story on every card is the same: the first bell was rung by a pupil. Oren Vasil, a famous head of the school, lived from 1930 to 1975. All people and records here are invented.
+        - type: inspect
+          id: file
+          prompt: Open each card and note the years and what it shows.
+          clues:
+            - { id: tessa, label: Tessa Moru, reveal: "Born 1952, died 2015. Writes: Oren Vasil told me. The class register shows he taught her from 1963 to 1968." }
+            - { id: dana, label: Dana Kell, reveal: "Born 1955. Writes: from Oren Vasil. No other record connects the two." }
+            - { id: pim, label: Pim Adair, reveal: "Born 1980. Writes: Oren Vasil told me." }
+            - { id: juno, label: Juno Hale, reveal: "Born 1990. Writes: from Tessa Moru. No other record connects the two." }
+            - { id: memory, label: Archivist's note, reveal: "Tessa wrote her card in 2010 from memory. Two dates on her other cards do not match the school register." }
+    - id: links
+      title: Sort the links
+      minutes: 10
+      blocks:
+        - type: sort
+          id: sorting
+          evidence: guided
+          prompt: What do the cards show about each link?
+          categories:
+            - { id: shown, label: A meeting is shown }
+            - { id: open, label: Possible but not shown }
+            - { id: no, label: Direct hearing ruled out }
+          items:
+            - { id: a, text: "Oren Vasil to Tessa Moru", category: shown, feedback: "The class register shows that he taught her. It does not show that he told her this story." }
+            - { id: b, text: "Oren Vasil to Dana Kell", category: open, feedback: "Their lives overlap, but no record connects them." }
+            - { id: c, text: "Oren Vasil to Pim Adair", category: no, feedback: "He died five years before Pim was born, although the card says he told Pim." }
+            - { id: d, text: "Tessa Moru to Juno Hale", category: open, feedback: "Their lives overlap, but no record shows a meeting." }
+          after: "A meeting is one thing a link needs. A careful memory is another."
+          hint: "Compare years first. Then ask whether a record puts the two together."
+    - id: write
+      title: Explain your check
+      minutes: 12
+      blocks:
+        - type: example
+          title: A worked example from another archive
+          setup: "Card: \"Ula heard it from Bram.\" A club list shows both attended in 1999."
+          moves:
+            - { label: Meeting, text: "Possible, not shown: a list puts both in the same club that year." }
+            - { label: Still open, text: "Whether Bram told her this, and how well she kept it." }
+        - type: teachback
+          id: explain
+          prompt: "Draw the chains. Then write three or four sentences about Tessa's link: what is shown, what her memory note adds, and why Oren's fame does not settle it."
+          model: |
+            The register shows Oren Vasil taught Tessa, so they met. It does not show that he told her this story. She wrote it decades later from memory, and two dates on her other cards are wrong, so her accuracy needs checking. That does not show she lied or that the story is false. His fame does not show what passed between them.
+          criteria:
+            - "It separates the meeting from the telling of this story."
+            - "It treats the wrong dates as an accuracy question, not as lying."
+            - "It does not rest anything on how famous someone is."
+        - type: choice
+          id: new-card
+          evidence: independent
+          prompt: "A new card arrives, written by a well-known author born in 2000: \"Oren Vasil told me.\" How do you file the link?"
+          options:
+            - { id: gap, text: "Direct hearing ruled out: mark a gap and keep the card.", correct: true, feedback: "Yes. He died in 1975. The card may still pass on something that reached the author through others." }
+            - { id: fame, text: "Meeting shown: a well-known author would be careful about names.", feedback: "No care makes a meeting possible across these years." }
+            - { id: burn, text: "Possible but not shown: no record puts the two together.", feedback: "Look at the years: a meeting is not possible at all." }
+          unsure: "Put the author's birth year beside Oren Vasil's last year."
+          hint: "Check the years before you think about the author's name."
+          retry:
+            prompt: "Another card says \"From Juno Hale\", written by a pupil who shared a class list with Juno. How do you file it?"
+            options:
+              - { id: shown, text: "Possible but not shown: check meeting and telling.", correct: true, feedback: "Yes. A shared list shows a chance to meet, and no more." }
+              - { id: sound, text: "Link proved sound, since they appear on one class list.", feedback: "A list shows a chance to hear, not what was said or how well it was kept." }
+              - { id: gap, text: "Direct hearing ruled out, since a list is not a letter.", feedback: "A shared class list makes hearing possible." }
+  product: "A diagram of the archive's chains with each link labelled, and three or four sentences on Tessa's link."
+  self_check:
+    - "I compared the years for every link."
+    - "I kept \"could have met\" apart from \"did hear it\"."
+    - "I did not use anyone's fame as evidence."
+    - "I did not call anyone a liar."
+  paper: "Copy each person's years and clue onto a slip. Lay the slips beside Oren Vasil, join them with arrows, label each arrow and write your sentences underneath."
+checks:
+  a:
+    id: hd-g09.u2.ca
+    title: Check A
+    items:
+      - id: hd-g09.u2.ca.1
+        goal: hd-g09.u2.o5
+        kind: recall
+        rationale: "Recall of what critics studied, from lesson 5."
+        type: choice
+        prompt: "According to the museum's record on the chain, what did hadith scholars study in narrators?"
+        options:
+          - { id: both, text: "Their integrity and their accuracy.", correct: true, feedback: "Yes. They also checked whether the chain was connected." }
+          - { id: fame, text: "Their fame and the size of their following.", feedback: "Being widely known does not show that someone kept a report correctly." }
+          - { id: heart, text: "Their family line and their home town.", feedback: "Such details may be noted, but the record names integrity and accuracy." }
+        unsure: "Think of the two different ways an account can go wrong."
+        hint: "Recall the two qualities that lesson 5 kept apart."
+      - id: hd-g09.u2.ca.2
+        goal: hd-g09.u2.o6
+        kind: meaning
+        rationale: "Meaning of a broken chain, from lesson 6."
+        type: choice
+        prompt: "What does it mean to say that a chain is broken?"
+        options:
+          - { id: missing, text: "It is not connected: a step of passing on is missing.", correct: true, feedback: "Yes. It describes the route, not the content." }
+          - { id: false, text: "Its text has been shown to state something that is not true.", feedback: "A gap concerns how the report travelled. It does not test the content." }
+          - { id: liar, text: "One person named in it has been shown to have told a lie.", feedback: "That would concern a narrator's honesty. A gap can occur with honest people." }
+        unsure: "Picture the names joined by arrows. What is wrong with one arrow?"
+        hint: "Ask whether the word describes a person, the words or the route."
+      - id: hd-g09.u2.ca.3
+        goal: hd-g09.u2.o8
+        kind: source
+        show: "h:bukhari-3461"
+        rationale: "Source use from lesson 8: restating the warning with its condition."
+        type: choice
+        prompt: "Read the report. Which sentence stays with its warning?"
+        options:
+          - { id: delib, text: "It warns whoever deliberately lies about Prophet Muhammad.", correct: true, feedback: "Yes. The report names a deliberate lie." }
+          - { id: any, text: "It warns whoever makes any mistake about Prophet Muhammad.", feedback: "Read the condition again: the report speaks of lying on purpose." }
+          - { id: stop, text: "It warns people not to pass on anything from Prophet Muhammad.", feedback: "The report begins by asking for passing on." }
+        unsure: "Find the word that says what kind of act is warned against."
+        hint: "Compare each sentence with the report's own condition."
+      - id: hd-g09.u2.ca.4
+        goal: hd-g09.u2.o7
+        kind: apply
+        rationale: "Application of lesson 7: recognising a hidden step."
+        type: choice
+        prompt: "In an invented chess club, Vik often learns from Ms. Ray. A friend tells him something she said. He writes, \"From Ms. Ray.\" What is the problem?"
+        options:
+          - { id: hide, text: "The wording lets readers think he heard her himself.", correct: true, feedback: "Yes. The friend has dropped out, so nobody can ask about that step." }
+          - { id: name, text: "Her name is disguised, so readers cannot tell who she is.", feedback: "Her name is given plainly. Something else is missing." }
+          - { id: lie, text: "It shows that Ms. Ray did not say what the friend reported.", feedback: "She may well have said it. The line hides the route." }
+        unsure: "Who else stood between Ms. Ray and Vik?"
+        hint: "Compare the real route with the route a reader would picture."
+      - id: hd-g09.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: fame does not join a link."
+        type: choice
+        prompt: "An invented fan page says a famous painter learned a trick from a famous sculptor. The sculptor died in 1900 and the painter was born in 1920. What should you say?"
+        options:
+          - { id: gap, text: "The painter did not learn it from him in person.", correct: true, feedback: "Yes. The idea may have come through others, but the direct link fails." }
+          - { id: sound, text: "The link is likely, as both were leading artists of their craft.", feedback: "Their standing does not put them in the same years." }
+          - { id: none, text: "The painter must have read it in the sculptor's own notes.", feedback: "Possible, but nothing shows it. The dates rule out only a meeting." }
+        unsure: "Draw the two lives on one line."
+        hint: "Ask which evidence bears on whether two people could meet."
+  b:
+    id: hd-g09.u2.cb
+    title: Check B
+    items:
+      - id: hd-g09.u2.cb.1
+        goal: hd-g09.u2.o7
+        kind: recall
+        rationale: "Recall of the two kinds of concealment, from lesson 7."
+        type: choice
+        prompt: "Which pair matches the two kinds of concealment that Ibn al-Salah describes?"
+        options:
+          - { id: two, text: "Implying one heard what one did not, and disguising a teacher.", correct: true, feedback: "Yes. One concerns the step, the other the teller's identity." }
+          - { id: other, text: "Losing a written copy, and forgetting a report in old age.", feedback: "These are troubles of keeping reports. They are not the two kinds of concealment." }
+          - { id: text, text: "Shortening a report, and translating it into another language.", feedback: "These change the text. Concealment here concerns how it was received and from whom." }
+        unsure: "One kind hides a step. What does the other hide?"
+        hint: "Recall what a reader could not find out in each case."
+      - id: hd-g09.u2.cb.2
+        goal: hd-g09.u2.o5
+        kind: meaning
+        rationale: "Meaning of accuracy against honesty, from lesson 5."
+        type: choice
+        prompt: "A narrator is truthful. What does the question of accuracy still ask?"
+        options:
+          - { id: keep, text: "Whether the report was kept and passed on correctly.", correct: true, feedback: "Yes. Truthfulness does not prevent forgetting or confusion." }
+          - { id: mean, text: "Whether the narrator meant well when passing it on.", feedback: "That returns to intention. Accuracy is about the report itself." }
+          - { id: many, text: "Whether many people admired the narrator at the time.", feedback: "Admiration does not show that details were kept." }
+        unsure: "How can an honest person still get a detail wrong?"
+        hint: "Think about what can happen between hearing and telling."
+      - id: hd-g09.u2.cb.3
+        goal: hd-g09.u2.o8
+        kind: source
+        show: "h:bukhari-107"
+        rationale: "Source use from lesson 8: what al-Zubayr's explanation says."
+        type: choice
+        prompt: "Read the report. Which sentence gives al-Zubayr's explanation?"
+        options:
+          - { id: warn, text: "He had heard a warning about lying about Prophet Muhammad.", correct: true, feedback: "Yes. He connects his limited narrating with that warning." }
+          - { id: far, text: "He had not spent enough time near Prophet Muhammad to learn much.", feedback: "The report says he was close to him." }
+          - { id: ban, text: "He had been told that no companion should pass on any report at all.", feedback: "The report gives a warning about lies, not a ban on passing on." }
+        unsure: "Look for what follows the reason he did not often narrate."
+        hint: "Ask what he says he had heard."
+      - id: hd-g09.u2.cb.4
+        goal: hd-g09.u2.o6
+        kind: apply
+        rationale: "Application of lesson 6: reading dates in a chain."
+        type: sort
+        prompt: "In an invented orchard record, could the second person have heard the first directly?"
+        categories:
+          - { id: yes, label: Possible from the dates }
+          - { id: no, label: Not possible from the dates }
+        items:
+          - { id: p1, text: "Gil (1915 to 1970), then Hedi (born 1935)", category: yes, feedback: "Hedi was 35 when Gil died. A meeting still needs showing." }
+          - { id: p2, text: "Ines (1880 to 1925), then Jory (born 1940)", category: no, feedback: "Ines died before Jory was born." }
+          - { id: p3, text: "Koa (1960 to 2020), then Lumi (born 1985)", category: yes, feedback: "Their lives overlap for many years." }
+        hint: "Compare one person's last year with the other's first."
+      - id: hd-g09.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, in a new setting."
+        type: choice
+        prompt: "An invented cookery blog says a recipe is certain because it passed between two celebrated chefs. What would you ask first?"
+        options:
+          - { id: met, text: "Did they meet, and how well was the recipe kept?", correct: true, feedback: "Yes. Fame does not answer either question. Honesty matters too." }
+          - { id: star, text: "Were both chefs known for cooking very well?", feedback: "Skill at cooking does not show that this recipe passed between them." }
+          - { id: fans, text: "How many readers of the blog trust both of the chefs?", feedback: "Readers' trust does not show that anything passed between the two." }
+        unsure: "If both names were unknown, what would you want to know about the link?"
+        hint: "Ask what a link needs, whoever the people are."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }

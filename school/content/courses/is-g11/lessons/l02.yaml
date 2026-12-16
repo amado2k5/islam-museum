@@ -1,0 +1,149 @@
+id: is-g11.u1.l2
+unit: is-g11.u1
+number: 2
+slug: toward-parents
+title: A claim about parents
+question: What do the Qur'an and hadith ask of a child toward parents?
+outcome:
+  id: is-g11.u1.o2
+  can: state what a passage and a report ask toward parents, as a claim with its evidence and its limit
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
+terms:
+  - { id: duty, term: duty, plain: "something a person is asked to do because of who they are to someone" }
+  - { id: evidence, term: evidence, plain: "the words or facts that support a claim" }
+  - { id: limit, term: limit, plain: "the point where your evidence stops and you cannot say more" }
+sources: ["q:17:23-24", "h:bukhari-5971"]
+
+steps:
+  - id: open
+    title: A number from nowhere
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Nadia, a fictional student, reads a report about parents. She writes, "So a mother is owed exactly three quarters of a child's time." She is pleased that her sentence sounds precise.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the main thing to question about Nadia's sentence?
+        options:
+          - { id: share, text: "Whether any source gives a share of time at all.", correct: true, feedback: "Yes. A precise number needs a source that states it. You will check this below." }
+          - { id: spell, text: "Whether she spelled the words of the report correctly.", feedback: "Spelling matters for quoting, but the sentence could be perfectly spelled and still claim too much." }
+          - { id: short, text: "Whether the sentence is long enough to explain her idea.", feedback: "A longer sentence with the same number would have the same problem." }
+        unsure: "Where could a number like three quarters have come from?"
+        hint: "Ask whether the number was read or worked out."
+
+  - id: read
+    title: Read the passage and the report
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "q:17:23-24"
+        teach_heading: What the passage asks
+        teach: |
+          The passage says that the Lord has decreed that people worship none but Him, and show kindness to parents. If one or both reach old age with you, do not say "Fie" to them or repulse them, meaning no harsh rebuke. Speak to them graciously. Lower to them the wing of humility out of mercy, and pray that your Lord has mercy on them, as they cared for you when you were small.
+        applies: |
+          Old age gets special mention. The passage does not say where parents should live or who pays for what.
+      - type: source
+        ref: "h:bukhari-5971"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 5971), narrated by Abu Hurayrah, says that a man asked who most deserves his good company. Three times Prophet Muhammad answered that it was his mother, and the fourth time that it was his father.
+        applies: |
+          It gives the mother a strong emphasis and names the father too. It gives no share of time or money.
+      - type: gloss
+        term: duty
+      - type: gloss
+        term: evidence
+      - type: gloss
+        term: limit
+      - type: text
+        text: |
+          A careful answer has three parts: a claim, the evidence for it and its limit. Without the limit, readers may think the source settles more than it does.
+      - type: example
+        title: A worked example
+        setup: "A question: should a child speak gently to an elderly parent?"
+        moves:
+          - { label: Claim, text: "The passage asks for gracious speech." }
+          - { label: Evidence, text: "17:23 says to speak to them a gracious word." }
+          - { label: Limit, text: "It does not script what to say when people disagree." }
+
+  - id: try
+    title: Sort the claims
+    minutes: 4
+    blocks:
+      - type: sort
+        id: claims
+        evidence: guided
+        prompt: Which claims do the passage or report support?
+        categories:
+          - { id: yes, label: "Supported" }
+          - { id: no, label: "Goes further than these sources" }
+        items:
+          - { id: i1, text: "Harshly rebuffing an elderly parent is rejected.", category: yes, feedback: "The passage says not to repulse them." }
+          - { id: i2, text: "The report mentions the mother three times before the father.", category: yes, feedback: "That is what the report describes." }
+          - { id: i3, text: "Parents must live in the same house as their grown children.", category: no, feedback: "Neither source settles living arrangements." }
+          - { id: i4, text: "A father's company does not matter.", category: no, feedback: "The report names him as the fourth answer. Emphasis on one is not a denial of the other." }
+          - { id: i5, text: "A child may pray for mercy for parents.", category: yes, feedback: "Verse 24 gives a prayer for them." }
+        hint: "Try pointing to the words. If you cannot, it goes further."
+
+  - id: repair
+    title: Repair Nadia's sentence
+    minutes: 3
+    blocks:
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: Which rewrite is faithful to the report?
+        options:
+          - { id: emph, text: "The report stresses the mother three times, then names the father. It gives no fraction.", correct: true, feedback: "Yes. It keeps the emphasis and says clearly what is missing." }
+          - { id: equal, text: "The report names both parents, so it asks for exactly equal time with each of them.", feedback: "The report does name both, but its answers put weight on the mother, and it says nothing about equal time." }
+          - { id: only, text: "The report names the mother three times, so only she deserves good company.", feedback: "The fourth answer names the father. Do not drop him." }
+        unsure: "Count the answers. Then ask whether any answer gives a fraction."
+        hint: "Keep the emphasis, and add nothing."
+      - type: safety
+        title: Kindness and safety
+        text: |
+          The words concern how one speaks and behaves. They do not tell anyone to stay close to harm. Kindness to parents never means hiding harm. If you are unsafe, frightened or being hurt, tell a trusted adult as soon as you can. If they do not help, tell another. In immediate danger, contact local emergency services when it is safe. You do not need proof.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional youth magazine prints this: "17:23 shows that every grown child must give up their studies to look after an elderly parent."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reply is most careful?
+        options:
+          - { id: care, text: "It asks kindness and gracious speech in old age. It does not say studies must stop.", correct: true, feedback: "Yes. It states the claim the passage supports and marks its limit. A real family's choice needs the people involved and someone they trust." }
+          - { id: agree, text: "The magazine is right, since the passage says parents in old age are very important.", feedback: "Importance is not the same as one fixed action. The passage names no such step." }
+          - { id: never, text: "The passage gives only feelings, so it asks nothing at all of a grown child.", feedback: "It asks real things: no contempt, no harsh rebuff, gracious speech, humility and prayer." }
+        reason:
+          prompt: Where does the magazine go wrong?
+          options:
+            - { id: action, text: "It turns a call to kindness into one particular action for every case.", correct: true, feedback: "Yes. That step is not in the words." }
+            - { id: verse, text: "It gives the number of the verse in its own sentence.", feedback: "Giving the number helps readers check. The problem is the claim built on it." }
+            - { id: age, text: "It mentions old age, which the passage does not.", feedback: "Verse 23 does mention old age." }
+        unsure: "Look in verses 23 and 24 for any word about studies."
+        hint: "Separate the things the passage asks from the plan the magazine draws from them."
+        retry:
+          prompt: "Another one. A poster says, \"Bukhari 5971 proves fathers can be spoken to sharply.\" Which reply is most careful?"
+          options:
+            - { id: no, text: "The report names the father too, and it says nothing that allows sharpness.", correct: true, feedback: "Yes. Emphasis on the mother is not permission toward the father." }
+            - { id: yes, text: "The report puts the mother first, so a father may expect less courtesy.", feedback: "Being named after does not mean being owed rudeness. The report says no such thing." }
+            - { id: skip, text: "The report is only about mothers, so fathers are outside its subject.", feedback: "The fourth answer is the father. He is in the report." }
+
+recall:
+  - { id: is-g11.u1.l2.r1, q: "What does 17:23-24 ask toward parents who reach old age?", a: "No word of contempt and no harsh rebuff; gracious speech; humility out of mercy; and a prayer for mercy on them." }
+  - { id: is-g11.u1.l2.r2, q: "What are the three parts of a careful answer?", a: "A claim, the evidence for it and its limit." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three headings: Claim, Evidence, Limit. Fill them for this question: what does Bukhari 5971 show about a mother and a father? Then check that your limit says that the report gives no share of time or money.

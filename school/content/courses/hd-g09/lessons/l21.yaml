@@ -1,0 +1,143 @@
+id: hd-g09.u6.l21
+unit: hd-g09.u6
+number: 21
+slug: name-your-edition
+title: Which book do you mean
+question: What is an edition, and why name it?
+outcome:
+  id: hd-g09.u6.o21
+  can: write a full reference to a report, including the edition or website used and the date
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }
+terms:
+  - { id: edition, term: edition, plain: "one particular prepared version of a book, for example a printing made by a named editor" }
+  - { id: reference, term: reference, plain: "the details that let another person find the same place you used" }
+sources: ["h:bukhari-6018", "w:museum-records"]
+
+steps:
+  - id: open
+    title: One number, no book
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented class, Yusra writes on the board: Sahih al-Bukhari 6018. Her partner Idris opens a printed book on the shelf. Later he looks at a website. He wants to tell Yusra what he found, and where.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which note would help Yusra most to check what Idris saw?
+        options:
+          - { id: full, text: "Which book, which number, which edition or website, and when.", correct: true, feedback: "Yes. Each detail narrows down the place, so Yusra can go to the same one." }
+          - { id: number, text: "The number on its own, since a number is exact and short to copy.", feedback: "A number looks exact, but it belongs to some list. Ask whose list Idris used." }
+          - { id: name, text: "The collection's name, since it is a well-known book.", feedback: "The name says which work, not which version of it, or where in it." }
+        unsure: "Imagine you are Yusra. What would you need before you could open the same page?"
+        hint: "Ask what someone else needs in order to stand where you stood."
+
+  - id: read
+    title: Parts of a reference
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-6018"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, ties belief in Allah and the Last Day to three things: not harming a neighbour, being generous to a guest, and saying what is good or staying silent.
+        applies: |
+          Here we use it as our practice report. The school's record says number, narrator and subject were checked in an open dataset on 16 December 2026, and that a scholar's edition check is still pending.
+      - type: gloss
+        term: edition
+      - type: gloss
+        term: reference
+      - type: text
+        text: |
+          A *collection* name says which work you mean. An *edition* says which version of that work you opened. Editions can differ in page numbers, notes and report numbers. A website can also be updated, so write the date you looked.
+
+          A full reference in our course has: collection, number, narrator, edition or website, and date. This list is our own tool, not a rule of scholarship.
+      - type: example
+        title: A worked example
+        setup: "Idris looked up the practice report on a website, and did not open a printed book."
+        moves:
+          - { label: Work and place, text: "Sahih al-Bukhari, number 6018, narrated by Abu Hurayrah." }
+          - { label: Version, text: "He writes the website's name, and that he saw no printed edition." }
+          - { label: Date, text: "He adds the day he looked." }
+      - type: more
+        title: Care about sources is old
+        text: |
+          The museum's record on the chain of transmission draws on the Encyclopaedia of Islam. It says that under the strictest rules, a scholar wrote on a manuscript the teacher's name, how and when the reports were received, and the line of authorities. It adds that printing has largely made this unnecessary. Our reference card is a different, much smaller tool.
+        source: "w:museum-records"
+
+  - id: try
+    title: Sort the details
+    minutes: 4
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Yusra has a note with four details. Sort each by the question it answers.
+        categories:
+          - { id: work, label: Which report in which work }
+          - { id: version, label: "Which version, seen when" }
+        items:
+          - { id: coll, text: "Sahih al-Bukhari, number 6018.", category: work, feedback: "It names the work and the place in its numbering." }
+          - { id: narr, text: "Narrated by Abu Hurayrah.", category: work, feedback: "It helps confirm that the number led to the report you meant." }
+          - { id: ed, text: "The printed edition made by a named editor.", category: version, feedback: "It says which version of the work was opened." }
+          - { id: date, text: "Looked at on 16 December 2026.", category: version, feedback: "It says when, which matters if a website has changed since." }
+        hint: "Ask whether the detail points to the report, or to the copy you opened."
+
+  - id: repair
+    title: Repair a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A common slip is: the number is enough. A number without a work and an edition can send a reader to another report. It does not show that the writer was careless, only that the note is unfinished.
+      - type: choice
+        id: slip
+        evidence: guided
+        prompt: An invented card says only 6018. What is the best next step?
+        options:
+          - { id: ask-a, text: "Ask which collection and edition or website were used.", correct: true, feedback: "Yes. You fill the gap by asking the person who saw it." }
+          - { id: assume, text: "Assume it means Sahih al-Bukhari, since many people cite that one.", feedback: "A guess may be right, but then your note would claim something you did not check." }
+          - { id: false, text: "Call the card false, since it is missing details.", feedback: "Missing details do not show a claim is false. They show you cannot yet check it." }
+        unsure: "Which choice finds out, and which fills the gap by guessing?"
+        hint: "Ask where the missing detail could truly come from."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On an invented platform called Paperlane, a member called Ren posts: I checked it in a book, it is report number 12. The post gives no other detail.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What should you say you know after reading this?
+        options:
+          - { id: limits, text: "Ren says a book has it as number 12; which book and edition is unknown.", correct: true, feedback: "Yes. This reports the claim and its gap without adding or removing anything." }
+          - { id: verified, text: "The report is checked, because Ren says it was in a book.", feedback: "Ren's claim is not yet something you can check yourself. Ask which book." }
+          - { id: invented, text: "Ren made it up, because the post names no edition, date or collection at all.", feedback: "Missing details are not proof of invention. Judge the note, not the person." }
+        reason:
+          prompt: Why does the edition matter here?
+          options:
+            - { id: version, text: "Without it a reader cannot tell which list the number comes from.", correct: true, feedback: "Yes. The number only means something inside a particular version." }
+            - { id: grade, text: "Naming an edition shows that the report is sound.", feedback: "An edition tells where you looked. It does not grade a report." }
+            - { id: length, text: "A longer reference with more details is more likely to be true than a short one.", feedback: "Length is not evidence. What counts is whether each detail can be followed." }
+        unsure: "What could you not do yet with this post?"
+        hint: "Ask what a second reader would be unable to repeat."
+        retry:
+          prompt: "Another one. An invented message says: from the Sunan of Abu Dawud, number 4398, I saw it online. What is still missing for a reader to repeat the check?"
+          options:
+            - { id: site, text: "Which website, and the date it was viewed.", correct: true, feedback: "Yes. The work and number are there; the version and the day are not." }
+            - { id: work, text: "The name of the collection that the number belongs to.", feedback: "The collection is already given: the Sunan of Abu Dawud." }
+            - { id: feeling, text: "The narrator, without whom no number can be found.", feedback: "A narrator helps to confirm, but the version and date are what is missing here." }
+
+recall:
+  - { id: hd-g09.u6.l21.r1, q: "What is an edition, and why name it?", a: "One particular prepared version of a book. Naming it tells a reader which version you opened, since numbers and pages can differ." }
+  - { id: hd-g09.u6.l21.r2, q: "What five details make a full reference in this course?", a: "Collection, number, narrator, edition or website, and the date you looked. The list is our own tool." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write five headings down the page: Collection, Number, Narrator, Edition or website, Date. Fill them for Sahih al-Bukhari 6018. Where you did not see something, write not seen. Cover one line and ask what a reader could no longer do.

@@ -1,0 +1,237 @@
+id: is-g11.u4
+number: 4
+slug: unit-4
+title: Work and honest dealing
+question: What makes work and trade fair?
+intro: |
+  Earning, selling, borrowing and owing are part of ordinary life. In this unit you read verses and reports about work, honest measure, writing agreements and gentle dealing. You finish by writing a fair-dealing code for a fictional school fair.
+lessons: [is-g11.u4.l13, is-g11.u4.l14, is-g11.u4.l15, is-g11.u4.l16]
+likely_error: "Thinking a deal is fair because both people signed it."
+repair: "Consent needs the truth about what is being agreed. A signature records agreement, but it cannot tell the other person what was hidden."
+summary_points:
+  - "The sources join seeking a living with remembering Allah and praise earning by one's own work."
+  - "Deals are unfair when something that matters is hidden, even if no false word is said."
+  - "Trade rests on consent, and 2:282 asks for debts with a term to be written down."
+  - "2:280 directs that a debtor in real hardship be given more time until things ease. Forgiving the debt is a further step: encouraged as charity, not required."
+key_visual: is-g11-u4-seen-and-hidden
+handout:
+  title: A fair-stall card
+  task: |
+    Make a card for a fictional stall with four lines: what you are selling, any fault a buyer should know, how payment and return are agreed and recorded, and how you will ask gently if someone cannot pay yet. Under each line, write a source and one thing it does not settle.
+  needs: Paper and a pen.
+investigation:
+  id: is-g11.u4.inv
+  title: The Fair-Day Code
+  minutes: 30
+  brief: "A fictional school fair has stalls selling used goods and crafts. Write a fair-dealing code that keeps the truth visible, records agreements and leaves room for someone who cannot pay yet."
+  steps:
+    - id: work
+      title: What work deserves
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            At the fictional Meadow fair, one stall sells hand-made cards, another sells used games. A pupil says, "Making things yourself is good, so nothing else matters about the sale."
+        - type: choice
+          id: claim
+          evidence: guided
+          prompt: What is the best correction?
+          options:
+            - { id: both, text: "Honest work is praised, and a sale must also hide nothing that matters.", correct: true, feedback: "Yes. Work and dealing are both part of fairness." }
+            - { id: none, text: "Making things by hand makes any price and any notice fair.", feedback: "Praise for work does not remove the need for truth." }
+            - { id: skip, text: "Work has no place in a fair-dealing code.", feedback: "The sources give honest work a place." }
+          unsure: "Can a well-made thing still be sold dishonestly?"
+          hint: "Think about making and selling as two different acts."
+    - id: hidden
+      title: Find the hidden fault
+      minutes: 8
+      blocks:
+        - type: sort
+          id: notices
+          evidence: guided
+          prompt: Which stall practices belong in your code, and which break it?
+          categories:
+            - { id: in, label: Belongs in the code }
+            - { id: out, label: Breaks the code }
+          items:
+            - { id: a, text: "Faults are written on a card where buyers can see them.", category: in, feedback: "The buyer can decide knowingly." }
+            - { id: b, text: "Scratched games are placed under unmarked ones without saying so.", category: out, feedback: "It hides what the buyer needs." }
+            - { id: c, text: "Weights are checked with the scale in view.", category: in, feedback: "It helps give full measure." }
+            - { id: d, text: "A seller answers about faults only when asked twice.", category: out, feedback: "The fault stays hidden from most buyers." }
+          hint: "Ask whether the buyer knows enough before agreeing."
+    - id: code
+      title: Write and test the code
+      minutes: 15
+      blocks:
+        - type: example
+          title: One rule with its limit
+          setup: "A rule from a fictional code."
+          moves:
+            - { label: Rule, text: "Any fault that could change a buyer's choice is shown first." }
+            - { label: Source, text: "Muslim 102, about a wet heap of food." }
+            - { label: Limit, text: "It does not list every fault or price." }
+        - type: teachback
+          id: write
+          prompt: "Write four rules for the fair: about truth, measure, records and someone who cannot pay. Give a source and a limit for each."
+          model: |
+            1. Show faults (Muslim 102; no list of faults). 2. Give full measure (17:35; no rule on scales). 3. Write down any payment left for later (2:282; scholars discuss its application). 4. Give time to someone in real hardship (2:280; it sets no number of days).
+          criteria:
+            - "Each rule is an action someone can check."
+            - "Each rule names a source and what that source leaves open."
+            - "No rule treats a signature as enough when a fault is hidden."
+        - type: choice
+          id: test
+          evidence: independent
+          prompt: "Test the code. A buyer and seller both signed a note, but the seller hid that a game is missing a piece. Is the deal fair under your code?"
+          options:
+            - { id: no, text: "No. The missing piece was hidden, so the consent was not informed.", correct: true, feedback: "Yes. A signature cannot make hidden facts known." }
+            - { id: yes, text: "Yes. Both signatures are on the page.", feedback: "A signature records, but it does not tell the truth." }
+            - { id: late, text: "It is fair if the buyer finds the problem only later.", feedback: "Finding out later does not undo the hiding." }
+          unsure: "What did the buyer know when signing?"
+          hint: "Look at what was known before the signature."
+          retry:
+            prompt: "Another case. A buyer was told a game lacks a piece and agreed at a lower price, with a note. Is the deal fair on the truth question?"
+            options:
+              - { id: yes, text: "Yes. The fault was made clear before agreeing, and it was recorded.", correct: true, feedback: "Yes. Informed consent and a record." }
+              - { id: no, text: "No. Selling a faulty game is always deceit.", feedback: "Deceit is hiding. This fault was told." }
+              - { id: need, text: "No. The game must be repaired before anyone may sell it.", feedback: "Nothing shown says that. It goes beyond the sources." }
+  product: "A four-rule fair-dealing code, each rule with a source and a limit."
+  self_check:
+    - "My code keeps important faults visible."
+    - "My code records agreements that are left for later."
+    - "My code leaves room for someone who cannot pay yet."
+    - "I wrote a limit for each source."
+  paper: "Write each rule on its own card with the source on the back and the limit beneath. Deal the cards to test them on two made-up sales."
+checks:
+  a:
+    id: is-g11.u4.ca
+    title: Check A
+    items:
+      - id: is-g11.u4.ca.1
+        goal: is-g11.u4.o1
+        kind: recall
+        rationale: "Recall of 62:10, from lesson 13."
+        type: choice
+        prompt: "According to 62:10, what may people do when the Friday prayer is ended?"
+        options:
+          - { id: seek, text: "Spread out in the land, seek Allah's bounty and remember Allah much.", correct: true, feedback: "Yes. Seeking and remembering go together." }
+          - { id: stay, text: "Remember Allah in the mosque and leave seeking provision for another day.", feedback: "The verse joins remembrance with going out to seek." }
+          - { id: stop, text: "Seek their living, and leave remembering Allah for the next prayer.", feedback: "The verse asks for much remembrance alongside the seeking." }
+        unsure: "Think of two things the verse asks for."
+        hint: "It names an action in the land and an action of the heart and tongue."
+      - id: is-g11.u4.ca.2
+        goal: is-g11.u4.o2
+        kind: meaning
+        rationale: "Meaning of concealment, from lesson 14."
+        type: choice
+        prompt: "What makes a sale deceitful?"
+        options:
+          - { id: hide, text: "Keeping hidden something that matters to the buyer.", correct: true, feedback: "Yes. Words may be true while the fault stays hidden." }
+          - { id: price, text: "A price much higher than the buyer expected to see.", feedback: "A visible price is not hidden. The question is what the buyer cannot see." }
+          - { id: words, text: "Only saying something that is false.", feedback: "Hiding a fault can deceive without a false word." }
+        unsure: "What does the buyer need to know to choose well?"
+        hint: "Think about what can be true yet misleading."
+      - id: is-g11.u4.ca.3
+        goal: is-g11.u4.o3
+        kind: source
+        show: "q:4:29"
+        rationale: "Reading 4:29, from lesson 15."
+        type: choice
+        prompt: "Which condition does the verse shown place on trade?"
+        options:
+          - { id: consent, text: "That it is by mutual consent.", correct: true, feedback: "Yes. The verse says trade by mutual consent." }
+          - { id: place, text: "That both sides sign a written note.", feedback: "Writing is asked for debts with a term, in another verse." }
+          - { id: cash, text: "That the seller makes only a small gain.", feedback: "The verse names no limit on gain." }
+        unsure: "Find the words about trade."
+        hint: "Find the phrase that comes right after the word trade."
+      - id: is-g11.u4.ca.4
+        goal: is-g11.u4.o4
+        kind: apply
+        rationale: "Applying 2:280 to a new debt, from lesson 16."
+        type: choice
+        prompt: "A fictional club member owes a fee and is in real difficulty. Which response follows the verse's idea of ease?"
+        options:
+          - { id: wait, text: "Postpone payment until an easier time; letting it go as charity is better.", correct: true, feedback: "Yes. These are the two things the verse speaks of." }
+          - { id: double, text: "Keep the date and the fee as agreed, since a promise is a promise.", feedback: "The verse speaks to exactly this case and asks for time in real difficulty." }
+          - { id: force, text: "Cancel the fee, since the verse requires every such debt to be forgiven.", feedback: "The verse calls for time, and calls forgiving better. It does not require forgiving." }
+        unsure: "What does the verse say for a person in difficulty?"
+        hint: "Two responses are named; one is called better."
+      - id: is-g11.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: consent needs truth, the unit's likely error."
+        type: choice
+        prompt: "Two fictional neighbours sign a swap of jackets. One knows a zip is broken and says nothing. What is the best judgement?"
+        options:
+          - { id: unfair, text: "Signing does not make it fair, because the other did not know what was agreed.", correct: true, feedback: "Yes. The hidden fault spoils the consent." }
+          - { id: fair, text: "It is fair, because the other could have checked the zip before signing.", feedback: "Being able to check does not excuse keeping quiet about a known fault." }
+          - { id: law, text: "It is fair if the two jackets are worth about the same.", feedback: "Equal value does not tell the other person what they are getting." }
+        unsure: "Did both know what they were trading?"
+        hint: "Ask what each side knew."
+  b:
+    id: is-g11.u4.cb
+    title: Check B
+    items:
+      - id: is-g11.u4.cb.1
+        goal: is-g11.u4.o3
+        kind: recall
+        rationale: "Recall of 2:282, from lesson 15."
+        type: choice
+        prompt: "What does 2:282 ask believers to do when they make a debt for a fixed term?"
+        options:
+          - { id: write, text: "Record it in writing.", correct: true, feedback: "Yes. The verse asks for writing, with fairness." }
+          - { id: secret, text: "Have a witness remember it, with nothing written down.", feedback: "The verse asks for writing as well as witnesses." }
+          - { id: memory, text: "Write it down only when the sum is large.", feedback: "The verse says small and great debts alike." }
+        unsure: "What helps two people avoid doubt later?"
+        hint: "Think about what survives forgetting."
+      - id: is-g11.u4.cb.2
+        goal: is-g11.u4.o4
+        kind: meaning
+        rationale: "Meaning of being easy in dealing, from lesson 16."
+        type: choice
+        prompt: "What does it mean to be easy when asking for what is owed?"
+        options:
+          - { id: gentle, text: "Asking gently and allowing for difficulty while staying truthful.", correct: true, feedback: "Yes. Ease and truth go together." }
+          - { id: false, text: "Letting the matter drop without a word, to avoid awkwardness.", feedback: "Forgiving is a clear choice. Silence leaves both sides unsure." }
+          - { id: harsh, text: "Giving more time only if a small charge is added.", feedback: "A charge adds to the difficulty." }
+        unsure: "Can you be gentle and truthful at once?"
+        hint: "Look for what keeps both kindness and truth."
+      - id: is-g11.u4.cb.3
+        goal: is-g11.u4.o1
+        kind: source
+        show: "h:bukhari-2072"
+        rationale: "Reading the report about work, from lesson 13."
+        type: choice
+        prompt: "Which statement does the report shown support?"
+        options:
+          - { id: hands, text: "Food earned by the work of one's own hands is praised.", correct: true, feedback: "Yes. It also gives a prophet as an example." }
+          - { id: ban, text: "A person should never accept food that someone else earned.", feedback: "Praise of one way is not a ban on others." }
+          - { id: rank, text: "Selling goods earns less reward than making things by hand.", feedback: "The report praises earning by one's own work. It does not rank trade below craft." }
+        unsure: "What does the report praise?"
+        hint: "Find the praise and ask if it also forbids anything."
+      - id: is-g11.u4.cb.4
+        goal: is-g11.u4.o2
+        kind: apply
+        rationale: "Spotting concealment in a new sale, from lesson 14."
+        type: choice
+        prompt: "A fictional stall sells a boxed puzzle marked complete. The seller knows many pieces are missing. What should happen?"
+        options:
+          - { id: tell, text: "Say clearly on the card which pieces are missing, or sell it as spare pieces.", correct: true, feedback: "Yes. The buyer must know what is being bought." }
+          - { id: low, text: "Lower the price a little and say nothing.", feedback: "A lower price does not tell the buyer the truth." }
+          - { id: sign, text: "Ask the buyer to sign the receipt.", feedback: "A signature does not reveal what was hidden." }
+        unsure: "What would the buyer believe they are paying for?"
+        hint: "Find the fact the buyer needs."
+      - id: is-g11.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: a record with a hidden fault, the unit's likely error."
+        type: choice
+        prompt: "A written agreement for a fictional borrowed guitar is signed. The lender knew a string peg was broken and left it out. What is true?"
+        options:
+          - { id: note, text: "The record is real, but a fact that matters was hidden from the borrower.", correct: true, feedback: "Yes. Writing does not replace honesty." }
+          - { id: cover, text: "The borrower accepted the guitar, so the peg is now their concern.", feedback: "They accepted without knowing about it." }
+          - { id: fine, text: "The lender did nothing wrong, since nobody asked about the peg.", feedback: "Waiting to be asked still hides a fact that matters." }
+        unsure: "What did the borrower know when signing?"
+        hint: "Compare what was written with what was known."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }

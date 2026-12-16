@@ -1,0 +1,139 @@
+id: is-g10.u8.l30
+unit: is-g10.u8
+number: 30
+slug: cite-with-limits-and-name-differences
+title: Cite it, then say where it stops
+question: What do the sources say, and where do scholars differ?
+outcome:
+  id: is-g10.u8.o2
+  can: cite a source with what it does not say, and report a difference fairly
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }
+terms:
+  - { id: cite, term: cite, plain: "to name where a claim comes from, so that another person can check it" }
+  - { id: limit, term: limit of a source, plain: "what a source does not say about your case" }
+  - { id: fairly, term: fair report, plain: "a view described so that the people who hold it would accept the wording" }
+sources: ["q:16:90", "h:bukhari-893", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Who speaks first?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented student, Hana, leads a small story circle. The same two members always speak first, and one quiet member rarely gets a turn. Hana wants to write an analysis of what she should weigh.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Hana finds a verse that commands justice. Which sentence would be safe to write?
+        options:
+          - id: value
+            text: The verse commands justice; it does not mention turns in a circle.
+            correct: true
+            feedback: "Yes. It reports the command and marks where the verse stops."
+          - id: order
+            text: The verse commands that every member be given the same number of turns.
+            feedback: "The verse says nothing about turns. Look at what you would be adding."
+          - id: unused
+            text: The verse cannot be mentioned, since it says nothing about story circles.
+            feedback: "A general command can be cited. The writer must say what it does not settle."
+        unsure: "Which part is in the verse, and which part is Hana's own step?"
+        hint: "Compare what is stated with what is applied."
+
+  - id: read
+    title: Two sources and their limits
+    minutes: 9
+    blocks:
+      - type: source
+        ref: "q:16:90"
+        teach: |
+          This verse says that Allah enjoins justice, kindness and giving to relatives, and forbids lewdness, abomination and wickedness. He exhorts so that you may take heed.
+        applies: |
+          For Hana it gives values to weigh, justice and kindness. It does not mention turns or leaders.
+      - type: source
+        ref: "h:bukhari-893"
+        teach: |
+          A report in Sahih al-Bukhari (number 893), narrated by Abdullah ibn Umar, says that each person is a shepherd and is responsible for those in their care. It names a ruler for those he rules, a man for his family, a woman for her husband's house and a servant for his master's property.
+        applies: |
+          It supports asking what charge Hana holds. It does not name a circle leader, so applying it to her is her own reasoning, and she should say so.
+      - type: gloss
+        term: cite
+      - type: gloss
+        term: limit
+      - type: gloss
+        term: fairly
+      - type: text
+        text: |
+          A good citation has three parts: the reference, a plain restatement, and the limit.
+
+          Differences need the same care. Name who holds each view, say it in words they would accept, and do not add a winner. If you have not found a difference on your question, write that you have not found one. That is not proof that none exists.
+      - type: more
+        title: A real difference, reported
+        source: "w:museum-records"
+        text: |
+          The museum's records say that some Sunni scholars, many Hanbalis among them, criticised kalam, a method of arguing, as a blameworthy innovation. Others, among them the scholar al-Maturidi, used reasoned proof in matters of belief. Criticising that method is not the same as rejecting reason. This difference is about theology, not about Hana's circle.
+      - type: example
+        title: A worked example
+        setup: "Report the difference above in two fair sentences."
+        moves:
+          - { label: One view, text: "Some Sunni scholars, many Hanbalis among them, criticised the method of kalam as a blameworthy innovation." }
+          - { label: Another view, text: "Others, such as al-Maturidi, held that proof by reason had a place." }
+          - { label: Left out, text: "Any word such as narrow-minded or daring, and any verdict." }
+
+  - id: try
+    title: Source, limit or addition?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: "Hana drafts sentences about the report numbered 893. Sort each one."
+        categories:
+          - { id: says, label: "The report says this" }
+          - { id: limit, label: "A fair limit" }
+          - { id: added, label: "Added by Hana" }
+        items:
+          - { id: a, text: "Each person is responsible for those in their care.", category: says, feedback: "This restates the report." }
+          - { id: b, text: "The report names a ruler and a servant among its examples.", category: says, feedback: "Both are among the four it names." }
+          - { id: c, text: "The report does not mention story circles.", category: limit, feedback: "It marks what the report does not say." }
+          - { id: d, text: "So a circle leader must give equal time to all.", category: added, feedback: "Equal time is Hana's own idea. The report does not state it." }
+        hint: "Ask whether the words come from the report, mark its edge, or go past it."
+
+  - id: apply
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: An invented student writes about sharing a club's tools. He knows of no scholar's view on his exact question. What should the differences part say?
+        options:
+          - id: notfound
+            text: I have not found views on this question; that does not show there are none.
+            correct: true
+            feedback: "Yes. It reports the state of his search and no more."
+          - id: agree
+            text: All scholars agree on this question, since I have found nobody who objects.
+            feedback: "Not finding a disagreement is not finding agreement."
+          - id: invent
+            text: Some scholars say yes and others say no, as happens with most questions.
+            feedback: "These views are made up. A fair report names a view someone actually holds."
+        unsure: "What has he actually looked at, and what has he found?"
+        hint: "Report only what your search gave you."
+        retry:
+          prompt: "Now she has read two named scholars who answer differently. Which report is fair?"
+          options:
+            - { id: both, text: "Name each, give each view in terms its holder would accept, and add no winner.", correct: true, feedback: "Yes. The reader can see both and check them." }
+            - { id: best, text: "Name the one she finds more sensible, then mention the other as a mistake.", feedback: "That turns a report into a verdict." }
+            - { id: blend, text: "Join the two answers into one middle view that both would surely accept.", feedback: "A blend is a new view. Neither scholar may hold it." }
+
+recall:
+  - { id: is-g10.u8.l30.r1, q: "What three parts does a good citation have?", a: "The reference, a plain restatement, and what the source does not say about the case." }
+  - { id: is-g10.u8.l30.r2, q: "What should you write if you have not found a difference on your question?", a: "That you have not found one, and that this does not show there is none." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent a small case in an invented club. On a sheet write: a reference, what it says in your words, and one thing it does not say about the case. Use the verse 16:90 or the report in Sahih al-Bukhari numbered 893. Check that no sentence in your restatement adds to the source.

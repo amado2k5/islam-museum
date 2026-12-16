@@ -1,0 +1,159 @@
+id: is-g11.u7.l26
+unit: is-g11.u7
+number: 26
+slug: a-document-from-medina
+title: A document from Medina
+question: What does the Constitution of Medina show about shared life?
+outcome:
+  id: is-g11.u7.o26
+  can: tell what the museum's account of the Constitution of Medina says apart from what historians discuss and what the document cannot decide today
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
+terms:
+  - { id: document, term: document, plain: "a written text that records something" }
+  - { id: early, term: early sources, plain: "old books, written down after the events, that pass on what was known" }
+  - { id: debated, term: debated, plain: "discussed, with no single agreed answer" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: One old paper
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Nadia is writing rules for a made-up housing court. A friend says, "Just copy the Constitution of Medina. It is old and it worked." Nadia wants to know first what it actually says.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Nadia find out before using it?
+        options:
+          - id: when
+            text: When and where it was made, what it says, and what people still discuss.
+            correct: true
+            feedback: "Yes. These tell her how far the example can carry."
+          - id: age
+            text: Only that it is very old, because age shows it is right for any group.
+            feedback: "Age does not tell you what a text says or for whom it was made."
+          - id: copy
+            text: Only its words, because good rules fit every place in the same way.
+            feedback: "Words written for one community may answer questions another does not have."
+        unsure: "Think about a letter written to one family. What would you want to know before using it elsewhere?"
+        hint: "A rule is made for someone, somewhere, at some time."
+
+  - id: read
+    title: What the museum says
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          The Islam Museum records a *document* preserved in *early sources* that regulates relations among the Muslims and the other communities of Medina. It dates it to about 622 CE, the first year of the Islamic calendar, and marks the date as *debated*.
+
+          As the museum summarises the sources, the document called the believers one community. It also speaks of the Jews of the city, who kept their own religion and property, with help promised between the parties. People who were wronged were to be supported, and disputes were to be referred to God and to Prophet Muhammad.
+
+          Historians discuss whether it was one agreement or several.
+
+          This gives a reader something to think about. The document set out in writing how different communities would stand together and where a dispute would go. It was made for Medina and its communities, about 622 CE, not for every place.
+      - type: more
+        title: About the sources
+        source: "w:museum-records"
+        text: |
+          The museum's record gives the text as a summary from the early biography of Prophet Muhammad. It is not a copy of an original sheet of paper. This is the event record "The Constitution of Medina". It cites al-Mubarakpuri's The Sealed Nectar, Ibn Hisham's and Ibn Ishaq's life of Prophet Muhammad, W. Montgomery Watt's Muhammad at Medina and The Oxford Dictionary of Islam.
+      - type: gloss
+        term: document
+      - type: gloss
+        term: early
+      - type: gloss
+        term: debated
+
+  - id: try
+    title: Sort the claims
+    minutes: 5
+    blocks:
+      - type: example
+        title: A worked example
+        setup: "A poster says: \"The Constitution of Medina proves that every city should have the same rules.\""
+        moves:
+          - { label: What is in the account, text: "A document about one city and its communities." }
+          - { label: What is added, text: "A rule for every city." }
+          - { label: Fair version, text: "This example shows one community writing down how different groups would live together." }
+      - type: sort
+        id: claims
+        evidence: guided
+        prompt: What kind of claim is each sentence?
+        categories:
+          - { id: says, label: "The museum's account says it" }
+          - { id: discuss, label: "Historians discuss it" }
+          - { id: not, label: "The account does not say it" }
+        items:
+          - { id: c1, text: "The document regulated relations among communities in Medina.", category: says, feedback: "This is the museum's summary of what it did." }
+          - { id: c2, text: "It was one agreement rather than several.", category: discuss, feedback: "The museum records that historians discuss this." }
+          - { id: c3, text: "The Jewish communities of the city kept their own religion.", category: says, feedback: "The summary of the sources says so." }
+          - { id: c4, text: "A new town today must copy its clauses.", category: not, feedback: "Nothing in the account speaks to a new town today." }
+        hint: "Ask: is this in the summary, still argued about, or added by someone?"
+
+  - id: repair
+    title: Law for today?
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A likely mistake is to treat a historical document as a law for today. A fairer way is to say when and where it was made, what it says, and what it cannot decide. It can give an idea to think about, such as writing down how different groups will treat each other.
+
+          It cannot decide what a school, a court or a country must do now. Those who live there must decide, and may need qualified people for legal or religious questions.
+      - type: choice
+        id: fair-use
+        evidence: guided
+        prompt: Which sentence uses the document fairly?
+        options:
+          - id: idea
+            text: "An old document from Medina shows groups agreeing in writing; our court can ask what it should write down."
+            correct: true
+            feedback: "Yes. It takes an idea and says the decision is still the group's own."
+          - id: binding
+            text: "The document from Medina binds our court, so we must follow each of its clauses."
+            feedback: "It was made for one city long ago. The account does not make it a rule for your group."
+          - id: useless
+            text: "The document is old, so it can teach nothing about how people live together."
+            feedback: "An example can be worth thinking about without being a law."
+        unsure: "Look for the sentence that takes an idea and leaves the decision open."
+        hint: "Does the sentence order, or does it invite a question?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up club finds a charter written by another club fifty years ago. What is the best first step before borrowing a rule?
+        options:
+          - id: context
+            text: Find out who wrote it, for whom and when, and which problem the rule answered.
+            correct: true
+            feedback: "Yes. Then the club can judge whether the problem is still the same."
+          - id: age
+            text: Borrow the rule, since it has lasted fifty years and must suit the new club.
+            feedback: "Lasting is not the same as fitting. The new club may differ."
+          - id: ignore
+            text: Throw it away, since only rules written this year can be of any use.
+            feedback: "Old rules can raise good questions. Read them with their setting."
+        unsure: "What would you need to know to tell whether the old problem and the new one are alike?"
+        hint: "Start with the setting before the rule."
+        retry:
+          prompt: "Another one. A newspaper says a historical agreement \"shows that all neighbours always got on\". What should a careful reader do?"
+          options:
+            - { id: check, text: "Read what the agreement says and ask what it cannot show.", correct: true, feedback: "Yes. A written agreement shows what was agreed, not how everyone behaved." }
+            - { id: accept, text: "Accept it, because agreements are always kept.", feedback: "A written promise is not proof of what people later did." }
+            - { id: deny, text: "Say the agreement never existed.", feedback: "Questioning a claim about it is different from denying the text." }
+
+recall:
+  - { id: is-g11.u7.l26.r1, q: "What does the museum say the Constitution of Medina regulated, and when does it date it?", a: "Relations among the Muslims and the other communities of Medina. About 622 CE, the first year of the Islamic calendar, with the date marked as debated." }
+  - { id: is-g11.u7.l26.r2, q: "What do historians discuss about it?", a: "Whether it was one agreement or several." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into three columns headed Says, Discussed and Not said. Write one sentence from this lesson in each. Check each against the lesson.

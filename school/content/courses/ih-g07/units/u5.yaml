@@ -1,0 +1,241 @@
+id: ih-g07.u5
+number: 5
+slug: unit-5
+title: Networks
+question: How did people, goods and books travel?
+intro: |
+  Four gates named for places, markets that moved, a text about the stars and a library with gaps in its story. In this unit you draw links round Baghdad and learn to say which ones a record states, which you infer and what it leaves unsaid.
+lessons: [ih-g07.u5.l17, ih-g07.u5.l18, ih-g07.u5.l19, ih-g07.u5.l20]
+likely_error: "Thinking that we know everything about the House of Wisdom, or about what travelled to Baghdad."
+repair: "The record says what is uncertain, such as the library's system and exact place, and it is silent on much else. State what is recorded and name the gaps."
+summary_points:
+  - "A network is places or people joined by links, and each link needs a reason."
+  - "Draw a stated link solid and an inferred link dashed. The four gate names of Baghdad are recorded; a way to each place is an inference."
+  - "The record names an Indian astronomical text that reached the court around 770. It does not say by which road."
+  - "The House of Wisdom was a library in Baghdad. Al-Rashid laid its foundation and al-Mamun developed it; books were translated from Greek and Persian."
+  - "The library's system and exact place are uncertain. Not mentioned is different from not there."
+key_visual: ih-g07-u5-gates-links
+handout:
+  title: My network of Baghdad
+  task: |
+    Copy the Round City as a circle with four gates: Khurasan top right, Syria top left, Kufa bottom left, Basra bottom right. Draw a dashed line from each gate to its place. Add al-Karkh below with a solid line labelled "markets moved, 773", and al-Rusafa across the river on the right. Write one thing you know about the House of Wisdom and one thing that is uncertain. Mark your page "a sketch, not to scale".
+  needs: Paper and a pen.
+investigation:
+  id: ih-g07.u5.inv
+  title: The reporter's network
+  minutes: 20
+  brief: "A fictional pupil, Omar, has written a bold report about Baghdad's links. Check it line by line, then draw a network that shows what is recorded and what is inferred."
+  steps:
+    - id: notes
+      title: Read the fact slips
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Slip 1: the Round City had gates named Khurasan (north-east), Basra (south-east), Syria (north-west) and Kufa (south-west).
+
+            Slip 2: in 773 the markets were moved out to al-Karkh, south of the Round City.
+
+            Slip 3: around 770 an Indian astronomical text reached the court.
+
+            Slip 4: al-Rusafa, on the east bank of the Tigris, had a palace, a mosque and markets.
+        - type: sort
+          id: slips-sort
+          evidence: guided
+          prompt: "Omar's report makes these claims. Sort them using the slips."
+          categories:
+            - { id: stated, label: A slip states it }
+            - { id: inferred, label: Worked out from a slip }
+            - { id: unsaid, label: No slip supports it }
+          items:
+            - { id: karkh, text: "Markets were moved to al-Karkh.", category: stated, feedback: "Slip 2 says it." }
+            - { id: road, text: "The gate named Syria faced the way to Syria.", category: inferred, feedback: "Slip 1 gives the name and side; the way is worked out." }
+            - { id: horses, text: "Horses came in through the Khurasan gate.", category: unsaid, feedback: "No slip mentions horses or what passed a gate." }
+            - { id: text, text: "A text about the stars reached the court.", category: stated, feedback: "Slip 3 says astronomical, which means about the stars and the sky." }
+          hint: "For each claim, look for its slip."
+    - id: draw
+      title: Draw the links
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "How to draw the Kufa link."
+          moves:
+            - { label: Place, text: "Put the Kufa gate on the lower left of the circle." }
+            - { label: Line, text: "Draw a dashed line outwards to the word Kufa." }
+            - { label: Reason, text: "Write beside it: gate name, so this is inferred." }
+        - type: teachback
+          id: network-draw
+          prompt: "Draw the whole network from the slips: the four gates, al-Karkh, and al-Rusafa across the river. Then say in two sentences which lines are solid and which dashed."
+          model: |
+            Four dashed lines run from the gates to Khurasan, Basra, Syria and Kufa, because only the names suggest a way there. A solid line runs from the Round City to al-Karkh, because slip 2 states that markets moved there. Al-Rusafa is shown across the Tigris on the east bank, with no line, since no slip states a link to it. The sketch is not to scale.
+          criteria:
+            - "Each gate is on its stated side with a dashed line."
+            - "The al-Karkh line is solid and labelled with 773."
+            - "No goods or travellers have been added."
+    - id: library
+      title: One last slip
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            Slip 5: the House of Wisdom was a library in Baghdad. Al-Rashid laid its foundation and al-Mamun developed it. Books were translated from Greek and Persian, and scribes copied. Its system and exact place are uncertain.
+        - type: choice
+          id: place-it
+          evidence: independent
+          prompt: "Omar wants to put a dot for the House of Wisdom beside the palace. What is the best reply?"
+          options:
+            - { id: key, text: "Leave the dot off, and note in the key that its exact place is uncertain.", correct: true, feedback: "Yes. A dot would claim a place that slip 5 says is not settled." }
+            - { id: palace, text: "Put it beside the palace, because a caliph would want it near to him.", feedback: "That is a guess about what a ruler wanted. No slip places it there." }
+            - { id: omit, text: "Leave out the library completely, because nothing about it is known.", feedback: "Several things are recorded, such as that it was a library where scribes copied." }
+          unsure: "What does a dot on a map tell a reader?"
+          hint: "Ask what slip 5 says about where it was."
+          retry:
+            prompt: "Another one. A pupil knows a village had a well but the notes say its spot is unsure. What should the sketch do?"
+            options:
+              - { id: note, text: "Mention the well in the key and draw no dot for its spot.", correct: true, feedback: "Yes. The well stays, and no false spot is shown." }
+              - { id: middle, text: "Draw the dot in the middle, because wells are usually central.", feedback: "Usually is not evidence about this village." }
+              - { id: drop, text: "Remove the well from the notes, because its spot is unsure.", feedback: "An unsure spot does not undo the well." }
+  product: "A sketch network of Baghdad with solid and dashed links, a key and one note on what is uncertain."
+  self_check:
+    - "Every solid line has a slip that states it."
+    - "Every dashed line is marked as my inference."
+    - "I added no goods, people or places that the slips do not give."
+    - "My sketch says it is not to scale."
+  paper: "Copy the five slips onto paper. Sort Omar's four claims into three piles, then draw the circle, gates, lines and key."
+checks:
+  a:
+    id: ih-g07.u5.ca
+    title: Check A
+    items:
+      - id: ih-g07.u5.ca.1
+        goal: ih-g07.u5.o3
+        kind: recall
+        rationale: "Recall of the two caliphs' parts in the House of Wisdom, from lesson 19."
+        type: choice
+        prompt: "According to the record, which caliph laid the foundation of the House of Wisdom?"
+        options:
+          - { id: rashid, text: "Harun al-Rashid", correct: true, feedback: "Yes. Al-Mamun then developed it." }
+          - { id: mamun, text: "Al-Mamun", feedback: "Al-Mamun has a part: he developed it. Laying the foundation is the other part." }
+          - { id: mansur, text: "Al-Mansur", feedback: "Al-Mansur founded Baghdad. The record gives the library's foundation to a later caliph." }
+        unsure: "Two caliphs have two different parts. Which one came first?"
+        hint: "Ask who began it and who developed it."
+      - id: ih-g07.u5.ca.2
+        goal: ih-g07.u5.o1
+        kind: meaning
+        rationale: "Meaning of a network, from lesson 17."
+        type: choice
+        prompt: "What makes a drawing of places into a network?"
+        options:
+          - { id: links, text: "Links join the places, and there is a reason for each link.", correct: true, feedback: "Yes. The links and their reasons carry the information." }
+          - { id: near, text: "The places are drawn close together on one sheet of paper.", feedback: "Closeness on paper is the drawer's choice. It joins nothing." }
+          - { id: names, text: "Each place has its name written neatly and in large letters.", feedback: "Names help a reader, but named dots with no joining are only a list." }
+        unsure: "What would turn a list of places into something joined?"
+        hint: "Ask what is between the places, not what they look like."
+      - id: ih-g07.u5.ca.3
+        goal: ih-g07.u5.o4
+        kind: source
+        show: "q:17:36"
+        rationale: "Reading 17:36 for what it says, beside the habit of not claiming what one does not know, from lesson 20."
+        type: choice
+        prompt: "A pupil wants to draw what stood inside the House of Wisdom, though nothing read describes it. Which statement keeps to what this verse says?"
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. Both halves are in the verse." }
+          - { id: all, text: "Believe whatever you hear and see, because your ears and eyes will be asked about it.", feedback: "The verse says not to follow what you have no knowledge of. It does not say to believe all you hear." }
+          - { id: noask, text: "Do not ask about anything you do not know, because only sight and hearing can be trusted.", feedback: "The verse does not forbid asking, and it does not rank the senses as trustworthy." }
+        unsure: "Read the first part and the last part of the verse separately."
+        hint: "Ask what the verse tells a person not to do, and what it says will be asked about."
+      - id: ih-g07.u5.ca.4
+        goal: ih-g07.u5.o2
+        kind: apply
+        rationale: "Keeping to what the record names, from lesson 18."
+        type: choice
+        prompt: "A poster says, \"Through the Kufa gate, loads of dates came into Baghdad every day.\" The record names a Kufa gate and says nothing about dates. What is the fairest change?"
+        options:
+          - { id: cut, text: "Keep the gate's name and take out the dates, since the record says nothing about them.", correct: true, feedback: "Yes. The gate is recorded; the cargo is not." }
+          - { id: probably, text: "Keep the sentence and add \"probably\", since a gate facing Kufa would carry food.", feedback: "\"Probably\" does not give the claim any evidence. Nothing points to dates." }
+          - { id: gone, text: "Take out the gate too, since a gate with no cargo listed cannot be shown to exist.", feedback: "The gate is named in the record. A missing cargo list does not remove it." }
+        unsure: "Which words of the poster can you find in the record?"
+        hint: "Ask which part of the sentence the record supports."
+      - id: ih-g07.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "A new setting aimed at the unit's likely error: speaking as if everything is known."
+        type: choice
+        prompt: "A museum card about an old workshop says tools were made there and that its exact street is unsure. A guide wants to say, \"We know everything about it.\" What is better?"
+        options:
+          - { id: both, text: "\"We know tools were made there; we are not sure of the exact street.\"", correct: true, feedback: "Yes. It states what is known and names what is open." }
+          - { id: none, text: "\"We know nothing about it, since even its street has not been settled.\"", feedback: "One open point does not remove what is recorded." }
+          - { id: busy, text: "\"We know it stood in the busiest street, since tool makers need buyers.\"", feedback: "That is a guess presented as knowledge. The card says the street is unsure." }
+        unsure: "What does the card state, and what does it call unsure?"
+        hint: "Ask whether one sentence can hold both the known and the unsure."
+  b:
+    id: ih-g07.u5.cb
+    title: Check B
+    items:
+      - id: ih-g07.u5.cb.1
+        goal: ih-g07.u5.o2
+        kind: recall
+        rationale: "Recall of what the record names as reaching the court, from lesson 18."
+        type: choice
+        prompt: "What does the record of Baghdad say reached the court around 770?"
+        options:
+          - { id: text, text: "An Indian astronomical text", correct: true, feedback: "Yes. The record does not say by which road it came." }
+          - { id: greek, text: "A set of Greek medical books", feedback: "The House of Wisdom record names medicine and Greek, but gives no arrival around 770." }
+          - { id: persian, text: "A Persian book about markets", feedback: "No such book is named. Persian is named as a language books were translated from." }
+        unsure: "It was about the stars and the sky."
+        hint: "Ask which arrival the record dates to about 770."
+      - id: ih-g07.u5.cb.2
+        goal: ih-g07.u5.o4
+        kind: meaning
+        rationale: "Meaning of a silent record against an uncertain point, from lesson 20."
+        type: choice
+        prompt: "What does it mean if a record is silent about a point?"
+        options:
+          - { id: either, text: "It says nothing either way, so this record cannot settle the point.", correct: true, feedback: "Yes. Another reliable source might help." }
+          - { id: denied, text: "It shows that the thing did not happen, or it would be written there.", feedback: "Writers leave out much. Missing words are not a denial." }
+          - { id: raised, text: "It raises the point and says that people are still unsure about it.", feedback: "That is an uncertain point. A silent record does not raise it at all." }
+        unsure: "Think of chairs that a notebook never mentions."
+        hint: "Ask whether silence says yes, says no, or says nothing."
+      - id: ih-g07.u5.cb.3
+        goal: ih-g07.u5.o3
+        kind: source
+        show: "q:49:6"
+        rationale: "Reading 49:6 for what it says, beside the habit of checking before passing a claim on, from lessons 19 and 20."
+        type: choice
+        prompt: "Someone known for making things up says a neighbour has broken the garden gate. Which statement keeps to what this verse says?"
+        options:
+          - { id: check, text: "If a wrongdoer brings news, check it, so that you do not harm people in ignorance.", correct: true, feedback: "Yes. It gives the case, the action and the reason." }
+          - { id: reject, text: "If anyone at all brings news, reject it, so that you never regret believing it.", feedback: "The verse says to verify, not to reject, and it speaks of one who does wrong." }
+          - { id: pass, text: "If a wrongdoer brings news, pass it on quickly, so that others can judge it.", feedback: "The verse asks the hearers to verify it. It does not say to pass it on." }
+        unsure: "What does the verse ask the hearer to do with the news?"
+        hint: "Ask who brings the news, what to do, and why."
+      - id: ih-g07.u5.cb.4
+        goal: ih-g07.u5.o1
+        kind: apply
+        rationale: "Choosing solid and dashed links in a new set of notes, from lesson 17."
+        type: sort
+        prompt: "A note says: \"A door is called the Field Door. Benches were moved from the hall to the yard.\" Sort each link."
+        categories:
+          - { id: solid, label: "Stated, so solid" }
+          - { id: dashed, label: "Inferred, so dashed" }
+          - { id: none, label: "No reason, so left out" }
+        items:
+          - { id: benches, text: "Hall to yard", category: solid, feedback: "The note says the benches were moved between these two." }
+          - { id: field, text: "Field Door to a field", category: dashed, feedback: "Only the name suggests it." }
+          - { id: kitchen, text: "Yard to a kitchen", category: none, feedback: "The note mentions no kitchen." }
+        hint: "Ask for each: does a sentence say it, does a name suggest it, or neither?"
+      - id: ih-g07.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error: filling gaps as if they were known."
+        type: choice
+        prompt: "A pupil is writing about an old bridge. One page says who ordered it. It says nothing about its colour. The pupil wrote, \"We know it was white stone.\" What is fair?"
+        options:
+          - { id: check, text: "Remove the colour claim, or look for a reliable source that states it.", correct: true, feedback: "Yes. It does not guess, and it leaves a way to check." }
+          - { id: others, text: "Keep it, because many old bridges in pictures are made of white stone.", feedback: "Other bridges or pictures do not tell what this one was like." }
+          - { id: opposite, text: "Change it to \"it was not white stone\", because the page never says so.", feedback: "Silence does not show the opposite either." }
+        unsure: "What does the page say about colour?"
+        hint: "Ask what the page states about the point in the pupil's sentence."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g07/review-log.json" }

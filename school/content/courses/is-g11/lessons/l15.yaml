@@ -1,0 +1,135 @@
+id: is-g11.u4.l15
+unit: is-g11.u4
+number: 15
+slug: why-write-it-down
+title: Write it down
+question: Why write an agreement down?
+outcome:
+  id: is-g11.u4.o3
+  can: say what Qur'an 4:29 and 2:282 ask, and draft a short fictional agreement with consent and a record
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g11/review-log.json" }
+terms:
+  - { id: consent, term: consent, plain: "a free agreement given by someone who knows what they are agreeing to" }
+  - { id: record, term: record, plain: "a written note that can be checked later" }
+sources: ["q:4:29", "q:2:282", "h:bukhari-2079", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Who remembers what?
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          In the fictional town of Brook End, Nadia lends her cousin a camera for a week. Later, they disagree about the date and whether a lens was included. Each remembers it differently.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What could have helped most?
+        options:
+          - id: write
+            text: A short written note of what was lent and for how long, agreed by both.
+            correct: true
+            feedback: "The first verse you read next asks for writing in a debt. Its purposes are worth noting."
+          - id: trust
+            text: Trusting one another, because family members do not need notes.
+            feedback: "Trust is good, but memory can fail even among people who trust each other."
+          - id: witness
+            text: Asking a friend to guess afterwards who is right.
+            feedback: "A guess made later is not a record."
+        unsure: "What would both people be able to look at later?"
+        hint: "Think about what lasts after a conversation is forgotten."
+
+  - id: read
+    title: Consent and a record
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:4:29"
+        teach: |
+          Believers are told not to take one another's wealth by wrongful means; trade by mutual consent is different and allowed. The verse goes on to forbid killing, which commentators read to cover killing oneself and others, and says Allah is ever Merciful.
+      - type: source
+        ref: "q:2:282"
+        teach: |
+          A debt for a fixed term is to be written down fairly, the debtor dictating, or a guardian if he cannot. There are two men as witnesses, or a man and two women, so one can remind the other. Small and great debts are written: it is more equitable, surer as evidence and avoids doubt. Goods passed hand to hand need no writing, but sales have witnesses. Scribes and witnesses must not be harmed.
+        applies: |
+          Scholars have differed on whether writing and witnesses are required or recommended; Ibn Kathir records both views. This lesson tests no single view and gives no advice on a real contract.
+      - type: source
+        ref: "h:bukhari-2079"
+        teach: |
+          A report in Sahih al-Bukhari (number 2079), narrated by Hakim ibn Hizam, says buyer and seller may cancel while they have not parted; if both are truthful and make defects clear their deal is blessed, and if they lie or hide, the blessing is lost.
+      - type: more
+        title: Do the schools agree on cancelling?
+        source: "w:museum-records"
+        text: |
+          Not on this point. The museum's page on the option of the session, from the Kuwaiti Encyclopaedia of Jurisprudence, says that the Shafii and Hanbali schools affirm a right to cancel before the two part, and the Hanafi and Maliki schools deny it. Truthfulness about faults is the part this lesson uses.
+      - type: text
+        text: |
+          Memory changes, and people who meant no harm can still remember a promise differently. A written note gives both sides the same thing to look at. It should name the item, its condition, the date and what was agreed. A note cannot repair a hidden fault, so the truth comes before the signature, not after it.
+      - type: gloss
+        term: consent
+      - type: gloss
+        term: record
+      - type: example
+        title: A fictional record
+        setup: "A short agreement for a borrowed tent."
+        moves:
+          - { label: What, text: "One blue tent, with a small tear on the side." }
+          - { label: When, text: "Borrowed Friday, returned Monday." }
+          - { label: Agreed, text: "Both read it and agree, and one other person sees it signed." }
+
+  - id: try
+    title: Build the agreement
+    minutes: 5
+    blocks:
+      - type: order
+        id: draft
+        evidence: guided
+        prompt: "Put the steps in order. The fictional club's rules: nobody agrees to terms about an item whose faults they have not heard; only agreed points go into the note; nobody signs a blank page."
+        items:
+          - { id: sign, text: "Both read the note and sign it." }
+          - { id: fault, text: "The lender says the camera strap is torn." }
+          - { id: terms, text: "They agree the item, the date of return and what happens if it is late." }
+          - { id: write, text: "The agreed points are written down." }
+        orders:
+          - [fault, terms, write, sign]
+        why: "Faults come before agreement, so consent is informed; agreement comes before the note; the note comes before signing."
+        hint: "For each step, ask what it needs to exist already."
+
+  - id: use
+    title: Is it consent?
+    minutes: 5
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Two fictional pupils both sign a swap of headphones. One seller knows the left side is silent and says nothing. Is the signature enough?
+        options:
+          - id: no
+            text: No. The other person agreed without knowing something that matters, and the report asks that defects be made clear.
+            correct: true
+            feedback: "Yes. A signature records agreement; it cannot make a hidden fault known."
+          - id: yes
+            text: Yes. Both signed, so both consented to everything.
+            feedback: "Consent means knowing what you agree to. The fault was unknown to one side."
+          - id: paper
+            text: No, because every swap needs two witnesses.
+            feedback: "2:282 speaks of debts with a term, and the lesson does not say it fixes witnesses for every swap."
+        unsure: "Did both people know what they were agreeing to?"
+        hint: "Separate the record of an agreement from the truth behind it."
+        retry:
+          prompt: "Another one. A fictional buyer hears about a crack in a jug, agrees anyway, and both write it down. What holds?"
+          options:
+            - { id: fair, text: "Consent is informed about the crack, and the record shows it.", correct: true, feedback: "Yes. The defect was made clear before agreeing." }
+            - { id: no, text: "The sale is deceitful because a crack exists.", feedback: "A fault is not deceit if it is told." }
+            - { id: extra, text: "The record replaces any need to speak about the crack.", feedback: "Writing records what was agreed; the truth still has to be told." }
+
+recall:
+  - { id: is-g11.u4.l15.r1, q: "What does 4:29 allow, and what does it forbid?", a: "It allows trade by mutual consent. It forbids taking one another's wealth wrongfully, and also forbids killing, oneself included." }
+  - { id: is-g11.u4.l15.r2, q: "Name one reason 2:282 gives for writing a debt down.", a: "Any one of these: it is more equitable, surer for evidence, or the best way of avoiding doubt." }
+paper:
+  title: Without a screen
+  text: |
+    Draft a five-line note for an imaginary loan of a board game: the item, its condition, the date, what happens if it is late and how both agree. Then cover one line and say what could now be disputed.

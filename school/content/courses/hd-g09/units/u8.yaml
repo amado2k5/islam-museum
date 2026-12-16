@@ -1,0 +1,215 @@
+id: hd-g09.u8
+number: 8
+slug: unit-8
+title: Verify against a named source
+question: Can you check a quotation and report the result honestly?
+intro: |
+  This unit joins the course's skills into one piece of work. You choose what to check against, compare a quotation with a report, write a note that states its limits, and draft a correction that attacks nobody.
+lessons: [hd-g09.u8.l29, hd-g09.u8.l30, hd-g09.u8.l31, hd-g09.u8.l32]
+likely_error: "Thinking that naming a book and number shows that you have checked it."
+repair: "Name only what you actually opened, say what differs, and say what you did not check."
+summary_points:
+  - "Name the edition or website you opened, with the date, so another person can repeat your check."
+  - "Compare the whole report: look for what was added, lost or changed."
+  - "A note says what was checked, what was found and what was not checked."
+  - "Verify before repeating, then correct the claim with care and without attacking the person."
+key_visual: hd-g09-u8-note-parts
+handout:
+  title: One-page verification note
+  task: |
+    Invented post: "A hadith says stay silent. Bukhari 6018." Write five short parts: Claim, Opened, Differences, Not checked, Kind reply. Use the lesson's description of Sahih al-Bukhari 6018 or a named edition you can open, and say which.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g09.u8.inv
+  title: The guest post
+  minutes: 30
+  brief: "On your own, check one invented post against a named source and write a one-page verification note with a kind reply. Nobody collects it and nothing is marked."
+  steps:
+    - id: case
+      title: Read the post and the report
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            An invented post on the invented app Lantern says: "A hadith: a believer must be generous to a guest, and whoever forwards this will be rewarded. Bukhari 6018."
+        - type: source
+          ref: "h:bukhari-6018"
+          teach: |
+            A report in Sahih al-Bukhari (number 6018), narrated by Abu Hurayrah, says that whoever believes in Allah and the Last Day should not harm a neighbour, should be generous to a guest, and should say what is good or stay silent.
+    - id: compare
+      title: Sort the differences
+      minutes: 7
+      blocks:
+        - type: sort
+          id: inv-sort
+          evidence: guided
+          prompt: Compare the post with the description above.
+          categories:
+            - { id: added, label: "Added" }
+            - { id: lost, label: "Lost" }
+            - { id: kept, label: "Kept in meaning" }
+          items:
+            - { id: forward, text: "A reward for forwarding the post.", category: added, feedback: "The description says nothing about forwarding." }
+            - { id: lastday, text: "The words about the Last Day.", category: lost, feedback: "The post speaks of a believer but leaves out the Last Day." }
+            - { id: neighbour, text: "Not harming a neighbour.", category: lost, feedback: "It is missing from the post." }
+            - { id: guest, text: "Being generous to a guest.", category: kept, feedback: "The post keeps this." }
+          hint: "Ask of each item whether you can point to it in the post, in the description, or in both."
+    - id: draft
+      title: Write your note
+      minutes: 10
+      blocks:
+        - type: text
+          text: |
+            On paper, write: Claim, Opened (which edition or page, and the date), Differences, Not checked, and a reply of two or three sentences. If you have only this page, say that you used the school's description.
+    - id: revise
+      title: Revise once
+      minutes: 6
+      blocks:
+        - type: teachback
+          id: inv-teach
+          prompt: Revise one sentence of your note, then compare it with the model.
+          model: "Claim: a post gives Bukhari 6018 for a saying about guests and a reward for forwarding. Opened: the school's description of 6018, read 16 December 2026; no printed edition. Differences: no forwarding reward there; the post drops the Last Day, the neighbour and speech. Not checked: exact wording; next, a named edition or a teacher. Reply: The description of 6018 has no reward for forwarding, and also speaks of the Last Day, a neighbour and good speech or silence. Could you check too?"
+          criteria:
+            - "It names exactly what was opened and when."
+            - "It lists differences without calling the added line false everywhere."
+            - "The reply says what differs, invites a check and blames nobody."
+  product: "A one-page verification note with a short kind reply, revised once."
+  self_check:
+    - "Did I name only what I really opened?"
+    - "Did I list what was added, lost or changed?"
+    - "Did I say at least one thing I did not check?"
+    - "Does my reply speak about the claim and not about the person?"
+  paper: "Do it all on one folded sheet: the note on one side, the reply on the other."
+checks:
+  a:
+    id: hd-g09.u8.ca
+    title: Check A
+    items:
+      - id: hd-g09.u8.ca.1
+        goal: hd-g09.u8.o29
+        kind: recall
+        rationale: "Lesson 29: a named version lets others repeat the check."
+        type: choice
+        prompt: Why does a check record name the edition or website?
+        options:
+          - { id: repeat, text: "So others can open the same thing.", correct: true, feedback: "Yes. Then your check can be tested." }
+          - { id: prove, text: "So the report is shown to be sound.", feedback: "Naming a version records where you looked; it does not grade the report." }
+          - { id: long, text: "So readers know which version is best.", feedback: "Naming a version does not rank it. It shows where to look." }
+        unsure: "Who might need to look where you looked?"
+        hint: "Ask what a second reader can do with the name."
+      - id: hd-g09.u8.ca.2
+        goal: hd-g09.u8.o30
+        kind: meaning
+        rationale: "Lesson 30: lost means present in the source and absent from the quotation."
+        type: choice
+        prompt: In a comparison, what does it mean that something was lost?
+        options:
+          - { id: gone-b, text: "The source has it; the quotation does not.", correct: true, feedback: "Yes. The quotation dropped it." }
+          - { id: extra, text: "The quotation has it and the source does not.", feedback: "That is something added." }
+          - { id: nowhere, text: "Neither text can be found by the checker.", feedback: "Failing to find a text is a limit of the check, not a difference between two texts." }
+        unsure: "Which of the two texts is missing the part?"
+        hint: "Ask which text you start from when you say a part has gone."
+      - id: hd-g09.u8.ca.3
+        goal: hd-g09.u8.o31
+        kind: source
+        show: "h:bukhari-54"
+        rationale: "Lesson 31: state what the description shows and keep the limit."
+        type: choice
+        prompt: You have read only this description. Which line belongs under Found?
+        options:
+          - { id: mig-h, text: "Migrating for Allah and His Messenger.", correct: true, feedback: "Yes. That can be read in the description." }
+          - { id: guest, text: "It mentions being generous to a guest.", feedback: "That belongs to a different report; it is not here." }
+          - { id: print, text: "A printed edition words it the same way.", feedback: "You have not opened a printed edition, so this was not found." }
+        unsure: "Which line can you point to on the page?"
+        hint: "Ask whether the line reports what you read."
+      - id: hd-g09.u8.ca.4
+        goal: hd-g09.u8.o32
+        kind: apply
+        rationale: "Lesson 32: state the difference and the source, without blame."
+        type: choice
+        prompt: An invented post drops the neighbour from the report of 6018. Which reply is best?
+        options:
+          - { id: add, text: "\"Bukhari 6018 also speaks of not harming a neighbour.\"", correct: true, feedback: "Yes. It states what differs and where, with no attack." }
+          - { id: blame, text: "\"You cut out the neighbour on purpose, didn't you?\"", feedback: "Nothing shows a purpose, and this accuses the writer." }
+          - { id: soft, text: "\"Nice post! There is always more to learn, isn't there?\"", feedback: "The reader still does not know what was left out." }
+        unsure: "What should the reader learn from your reply?"
+        hint: "Ask whether the reply tells what differs."
+      - id: hd-g09.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: citing is not the same as having checked."
+        type: choice
+        prompt: "An invented friend says, \"I gave the book and page, so it is checked.\" They copied both from a post. What is missing?"
+        options:
+          - { id: open, text: "Opening the book and reading that page.", correct: true, feedback: "Yes. A copied reference is still a claim until someone reads it." }
+          - { id: more, text: "Adding a second page number beside the first one.", feedback: "Another copied number would still be unread." }
+          - { id: bold, text: "Writing the word checked beside the reference.", feedback: "A label does not show that anything was read." }
+        unsure: "What has the friend actually read?"
+        hint: "Ask where the reference came from and what was done with it."
+  b:
+    id: hd-g09.u8.cb
+    title: Check B
+    items:
+      - id: hd-g09.u8.cb.1
+        goal: hd-g09.u8.o31
+        kind: recall
+        rationale: "Lesson 31: a note states its limits."
+        type: choice
+        prompt: Besides what you checked and what you found, what does a verification note state?
+        options:
+          - { id: not, text: "What you did not check.", correct: true, feedback: "Yes. The reader then knows how far to rely on it." }
+          - { id: who, text: "What you think of the writer.", feedback: "A note is about a claim, not a person's character." }
+          - { id: grade, text: "Your own grading of the report.", feedback: "Grading is the work of trained scholars, and is shown only with their names." }
+        unsure: "What would stop a reader trusting your note too far?"
+        hint: "Ask what the reader cannot tell from the findings alone."
+      - id: hd-g09.u8.cb.2
+        goal: hd-g09.u8.o29
+        kind: meaning
+        rationale: "Lesson 29: a description is not a printed edition."
+        type: choice
+        prompt: You write "I used a description; I opened no printed edition." What does this tell a reader?
+        options:
+          - { id: reach, text: "How far your check went, so they can take it further.", correct: true, feedback: "Yes. It is honest about what was read." }
+          - { id: false, text: "That the quotation you checked is probably not genuine.", feedback: "The line is about your reading, not about whether the quotation is genuine." }
+          - { id: none, text: "That your note should wait until a printing is found.", feedback: "What you did read can be reported now, with its limit." }
+        unsure: "Is the sentence about the report or about your checking?"
+        hint: "Ask who or what the sentence describes."
+      - id: hd-g09.u8.cb.3
+        goal: hd-g09.u8.o32
+        kind: source
+        show: "q:49:6"
+        rationale: "Lesson 32: verify before acting on news."
+        type: choice
+        prompt: An invented member wants to forward a claim at once. Which advice draws on this verse, using it as our lesson did?
+        options:
+          - { id: verify-e, text: "Check it first, so nobody is harmed through not knowing.", correct: true, feedback: "Yes. The verse asks for checking in the case it names, and we take the habit from it." }
+          - { id: label, text: "Ask who sent it first, and trust it if you like them.", feedback: "Liking the sender is not checking the news." }
+          - { id: ignore, text: "Set it aside as untrue, since it came to them in a hurry.", feedback: "The verse asks for checking, not for dismissing without looking." }
+        unsure: "What does the verse ask someone to do with the news?"
+        hint: "Ask what comes before acting."
+      - id: hd-g09.u8.cb.4
+        goal: hd-g09.u8.o30
+        kind: apply
+        rationale: "Lesson 30: name each difference."
+        type: choice
+        prompt: "An invented rule says, \"Visitors may take photos without flash.\" A retelling says, \"Visitors may take photos.\" What happened?"
+        options:
+          - { id: lost, text: "A condition was lost: without flash.", correct: true, feedback: "Yes. The retelling allows more than the rule does." }
+          - { id: added, text: "A condition was added: with flash.", feedback: "The retelling says nothing about flash. It removed the limit." }
+          - { id: same, text: "Nothing changed, as photos are allowed.", feedback: "The rule allows photos only in a certain way." }
+        unsure: "Read both sentences part by part."
+        hint: "Ask what each sentence permits."
+      - id: hd-g09.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: report only what you opened."
+        type: choice
+        prompt: "You opened an invented atlas once, last year, and do not recall which printing. Today someone asks what it says. What do you write?"
+        options:
+          - { id: honest, text: "\"I remember reading it, but have not rechecked or noted the printing.\"", correct: true, feedback: "Yes. It separates memory from a check and states the gap." }
+          - { id: newest, text: "\"Checked in the newest printing of the atlas, as the newest is best.\"", feedback: "This names a printing you did not open." }
+          - { id: firm, text: "\"The atlas says so. I remember the page well, so this counts as checked.\"", feedback: "A good memory does not let a reader repeat the check." }
+        unsure: "What can you truthfully say you did today?"
+        hint: "Ask which sentence claims only what happened."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g09/review-log.json" }

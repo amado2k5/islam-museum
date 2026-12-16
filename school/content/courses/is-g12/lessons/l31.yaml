@@ -1,0 +1,134 @@
+id: is-g12.u8.l31
+unit: is-g12.u8
+number: 31
+slug: the-three-minutes
+title: The three minutes
+question: How do you present it in three minutes?
+outcome:
+  id: is-g12.u8.o3
+  can: draft and time a short talk that names its sources and admits its limits
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: outline, term: outline, plain: "a short list of the points of a talk, in order" }
+  - { id: cue, term: cue card, plain: "a small card with a few words to remind you what comes next" }
+  - { id: attribute, term: attribute, plain: "say whose words or idea something is" }
+sources: ["q:16:125", "q:33:70-71"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hadi has three minutes to present a plan for a shared tool shelf. His draft opens with two minutes on why sharing matters, then rushes the plan and names no source.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should he change first?
+        options:
+          - { id: front, text: "State the need and plan early, and cut the long opening.", correct: true, feedback: "Yes. Listeners need to know what is proposed before the minutes run out." }
+          - { id: fast, text: "Speak much faster, so that every sentence still fits in.", feedback: "Speed makes it harder to follow. Cut instead." }
+          - { id: deep, text: "Add more reasons why sharing is a good thing to do.", feedback: "That grows the part that is already too long." }
+        unsure: "If he were stopped at two minutes, what would the listener know?"
+        hint: "Ask what a listener must hear to reply."
+
+  - id: read
+    title: Read two passages
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:16:125"
+        teach_heading: What this verse says
+        teach: |
+          This verse says to call to the way of your Lord with wisdom and fair preaching, and to reason with people in the better way. It adds that your Lord knows best who strays and who goes right.
+      - type: source
+        ref: "q:33:70-71"
+        teach_heading: What these verses say
+        teach: |
+          These verses tell believers to keep their duty to Allah and speak words straight to the point. They say He will set their deeds right and forgive their sins, and that whoever obeys Allah and His messenger has won a great victory.
+        applies: |
+          Neither passage is about timed talks. It is this lesson's step to borrow two habits from them for speaking about your plan: say what is right and sound, say it clearly, and answer others courteously.
+      - type: gloss
+        term: outline
+      - type: gloss
+        term: cue
+      - type: gloss
+        term: attribute
+      - type: text
+        text: |
+          One useful shape: *need* (about 30 seconds), *plan* (60), *strongest objection and reply* (45), *limit, measure and sources* (45). Time it aloud alone or before a trusted adult. When you use a verse or report, attribute it, and keep your own step clearly yours.
+      - type: example
+        title: A worked example
+        setup: "Hadi's opening lines."
+        moves:
+          - { label: Need, text: "Several residents asked told me they rarely use their own tools." }
+          - { label: Plan, text: "One shelf in the staffed hall, for four weeks." }
+          - { label: Source, text: "Qur'an 33:70, Pickthall 1930, asks believers to speak to the point." }
+
+  - id: try
+    title: Put the talk in order
+    minutes: 5
+    blocks:
+      - type: order
+        id: talk-order
+        evidence: guided
+        prompt: "Put the parts of a three-minute talk in the lesson's order."
+        items:
+          - { id: need, text: "Say what need you found, and who told you." }
+          - { id: plan, text: "Say what you propose to do." }
+          - { id: object, text: "State the strongest objection and your reply." }
+          - { id: close, text: "Give the limit, the measure and the sources." }
+        orders: [[need, plan, object, close]]
+        why: "The listener meets the need before the plan, the objection once the plan is clear, and ends with what you will not promise and where your claims come from."
+        hint: "Ask what a listener must know before an objection makes sense."
+
+  - id: repair
+    title: Honest sources aloud
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A tempting shortcut is to say "Islam says we must run this shelf." The verses above do not say that. Say what a source says, then say "My step from this is..." That is honest and it lets a listener disagree with your step without disputing the source.
+      - type: safety
+        title: Practising aloud
+        text: |
+          Practise alone or with a trusted adult. Do not post a recording of yourself or anyone else to strangers.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which closing line handles sources best for a plan about a study table?"
+        options:
+          - { id: split, text: "\"Qur'an 33:70 asks for straight words. My step is to say what I can't promise.\"", correct: true, feedback: "Yes. It names the reference and keeps the source and the step apart." }
+          - { id: claim, text: "\"The Qur'an requires study tables, so this plan is a duty for all of us.\"", feedback: "It gives the source a claim it does not make, and turns a plan into a ruling." }
+          - { id: vague, text: "\"Many wise sources have long said that study matters a lot, so please support this plan.\"", feedback: "No source is named, so a listener cannot check anything." }
+        reason:
+          prompt: "Why is that line sound?"
+          options:
+            - { id: check, text: "A listener can check the verse and weigh your step.", correct: true, feedback: "Yes. Attribution and your own comment are separate." }
+            - { id: more, text: "Adding a verse number makes any talk more persuasive.", feedback: "Persuasion is not the point. Honesty about what the source says is." }
+            - { id: short, text: "It is short, and short lines are always the best.", feedback: "Short helps, but a short false claim is still false." }
+        unsure: "Which line lets you check what the source says?"
+        hint: "Ask where the source ends and the speaker begins."
+        retry:
+          prompt: "Another one. A listener objects sharply during your talk. What fits 16:125?"
+          options:
+            - { id: calm, text: "Hear it out, then answer the point courteously.", correct: true, feedback: "Yes. It reasons in a better way, without giving up your view." }
+            - { id: mock, text: "Show the room that the objection is rather foolish.", feedback: "Mocking a person is not reasoning in the better way." }
+            - { id: yield, text: "Drop your plan at once so that nobody is upset.", feedback: "Courtesy does not mean giving up without weighing the point." }
+
+recall:
+  - { id: is-g12.u8.l31.r1, q: "What does 33:70 ask of believers' speech?", a: "To keep their duty to Allah and speak words straight to the point." }
+  - { id: is-g12.u8.l31.r2, q: "Name the four parts of the three-minute shape.", a: "Need; plan; strongest objection and reply; limit, measure and sources." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make four cue cards, one for each part of the talk, with no more than a few words on each. Speak the talk aloud with a clock. If it runs long, cut from the opening first. Write the sources on the last card in the course's reference style.

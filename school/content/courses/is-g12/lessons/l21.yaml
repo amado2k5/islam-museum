@@ -1,0 +1,175 @@
+id: is-g12.u6.l21
+unit: is-g12.u6
+number: 21
+slug: four-voices-one-question
+title: Four voices, one question
+question: Who is qualified to answer?
+outcome:
+  id: is-g12.u6.o1
+  can: compare sources of advice by training, teachers, field and readiness to say they do not know
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: qualified, term: qualified, plain: "having the training and knowledge that a particular question needs" }
+  - { id: field, term: field, plain: "the area of knowledge a person has studied" }
+sources: ["h:bukhari-100", "q:16:43"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Yusuf has a question about the meaning of a verse. Four answers are on offer: a popular video host who is very sure; an uncle who trained as an engineer; an AI assistant; and a teacher who has studied Qur'an commentary with teachers for years and sometimes says, "I do not know yet."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which fact about a source should weigh most for this question?
+        options:
+          - { id: study, text: "Whether they have studied this kind of question, and from whom.", correct: true, feedback: "Yes. It asks about the knowledge the question needs and where it came from." }
+          - { id: sure, text: "Whether they sound certain and give the answer without delay.", feedback: "Confidence is a manner. A person can be very sure and wrong." }
+          - { id: known, text: "Whether a very large number of people already listen to what they say.", feedback: "A large audience shows reach, not training." }
+        unsure: "Think of what you would ask before trusting anyone's answer on a specialist matter."
+        hint: "Which fact would still matter if nobody had ever heard of them?"
+
+  - id: read
+    title: Read the sources
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "h:bukhari-100"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 100), narrated by Abdullah ibn Amr ibn al-As, says that knowledge is not taken away by being pulled out of people's hearts but by the death of the learned, until people take the ignorant as their leaders, who are asked and answer without knowledge, going astray and leading others astray.
+        applies: |
+          The report is about giving religious verdicts without knowledge, once the learned have gone. Turning it into a check you run on a source is this lesson's step.
+      - type: source
+        ref: "q:16:43"
+        teach_heading: What the verse says
+        teach: |
+          The verse says that the messengers sent before were men whom Allah inspired, and says to ask the followers of the Remembrance if you do not know.
+        applies: |
+          It was said about a question on messengers. Our wider step: asking someone who knows is a proper thing to do, not a weakness.
+      - type: gloss
+        term: qualified
+      - type: gloss
+        term: field
+      - type: text
+        text: |
+          Ask four things: what training, which teachers, which field, and will they admit the limit of what they know? No one check is enough alone.
+      - type: figure
+        asset: is-g12-u6-asking-path
+      - type: example
+        title: A worked example
+        setup: "Salma has a sore wrist from writing and wants advice."
+        moves:
+          - { label: Field, text: "This is about health, so a religious teacher's learning is not the field." }
+          - { label: Who, text: "A qualified health worker." }
+          - { label: Limit, text: "A good one says when she needs an examination." }
+
+  - id: try
+    title: Weigh each voice
+    minutes: 4
+    blocks:
+      - type: case
+        id: voices
+        evidence: guided
+        prompt: Yusuf may start with any of these for his question about a verse. See what each one gives him.
+        note: Open every choice. Nothing is marked against you.
+        branches:
+          - id: host
+            label: The popular host
+            outcome: "A quick, confident answer. The host names no teachers and no books."
+            follow:
+              type: choice
+              id: host-next
+              prompt: What should Yusuf find out before relying on it?
+              options:
+                - { id: basis, text: "What the host studied, with whom, and what it rests on.", correct: true, feedback: "Yes. Without that he cannot judge the answer." }
+                - { id: views, text: "How many people have watched the video and praised the host.", feedback: "That measures popularity, not knowledge." }
+              unsure: "What is missing from the answer he got?"
+              hint: "Ask what the answer stands on."
+          - id: assistant
+            label: The AI assistant
+            outcome: "A smooth answer that mentions a commentary. Yusuf has not seen the commentary."
+            follow:
+              type: choice
+              id: assistant-next
+              prompt: What is a sound next step?
+              options:
+                - { id: open, text: "Open the commentary, or ask a teacher, to check the claim.", correct: true, feedback: "Yes. A mention of a book is not yet a checked source." }
+                - { id: trust, text: "Accept it, since it was able to name a real-sounding commentary.", feedback: "A named book can be misreported. It has to be checked." }
+              unsure: "Has anyone actually looked at the book?"
+              hint: "Ask what has been verified and by whom."
+          - id: uncle
+            label: The uncle
+            outcome: "A thoughtful answer from a trained engineer, who says it is what he remembers hearing."
+            follow:
+              type: choice
+              id: uncle-next
+              prompt: How should Yusuf use it?
+              options:
+                - { id: lead, text: "As a lead to check, since his training is in another field.", correct: true, feedback: "Yes. He may well be right, and it still needs checking." }
+                - { id: proof, text: "As settled, because he is educated and means well.", feedback: "Good will and learning in another field do not make this checked." }
+              unsure: "What was the uncle trained in?"
+              hint: "Ask which field the question belongs to."
+          - id: teacher
+            label: The teacher of commentary
+            outcome: "She explains what she has studied, names the commentary and says one point she is not sure of."
+            follow:
+              type: choice
+              id: teacher-next
+              prompt: "What does her \"I am not sure\" tell Yusuf?"
+              options:
+                - { id: limit, text: "That she marks the limit of what she knows.", correct: true, feedback: "Yes. He can take the rest and follow up the open point." }
+                - { id: weak, text: "That the other answers, being sure, are better.", feedback: "Sureness is not evidence. Saying where knowledge stops is a good sign." }
+              unsure: "Which of the four said where their knowledge stops?"
+              hint: "Compare what each one admits."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          "I will ask until someone says what I hoped." That collects answers; it does not seek one. Choose whom to ask because of what they know, not because of what you hope to hear. Asking for reasons, or a second opinion from another qualified person, is fine; hunting for the easiest answer is not. A learned person in one field is not thereby learned in another.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Maya wants to know whether a plant in the school garden is safe to eat. Who is best placed to answer?"
+        options:
+          - { id: grower, text: "Someone trained to identify plants who can examine it.", correct: true, feedback: "Yes. It matches the field and allows the plant itself to be checked." }
+          - { id: scholar, text: "A respected scholar who knows a great deal about Qur'an.", feedback: "Real learning, but in another field." }
+          - { id: cook, text: "A confident friend who has often cooked with green leaves.", feedback: "Cooking familiar leaves is not the same as identifying an unknown one." }
+          - { id: photo, text: "Whoever replies first to a photo of it posted online.", feedback: "Speed says nothing about training, and a photo may hide what matters." }
+        reason:
+          prompt: Why is a very learned scholar not the choice here?
+          options:
+            - { id: other, text: "Deep knowledge in one field does not cover every field.", correct: true, feedback: "Yes. Match the person's study to the question asked." }
+            - { id: never, text: "Scholars are never to be asked about daily matters at all.", feedback: "People may ask them many things. The point is what this question needs." }
+            - { id: cost, text: "It takes longer to reach a scholar than to reach a friend.", feedback: "Time is not the reason. The field is." }
+        unsure: "What does a person need to know to answer this safely?"
+        hint: "Name the field of the question before looking at the people."
+        retry:
+          prompt: "Another one. Rayan asks three people why his bicycle brake squeals. Which reply shows a good sign?"
+          options:
+            - { id: limit, text: "A repairer: \"I need to see it first; I cannot tell from that.\"", correct: true, feedback: "Yes. A qualified person who admits a limit is showing care." }
+            - { id: sure, text: "A neighbour: \"It is certainly the chain. It always is the chain.\"", feedback: "Certainty without looking is a warning sign." }
+            - { id: any, text: "A classmate: \"Any answer will do, brakes are all alike.\"", feedback: "This treats a safety matter as if it did not need knowledge." }
+
+recall:
+  - { id: is-g12.u6.l21.r1, q: "What four things help you compare sources of advice?", a: "Their training, their teachers, their field, and their readiness to say that they do not know." }
+  - { id: is-g12.u6.l21.r2, q: "What does the report in Sahih al-Bukhari (number 100) warn of?", a: "A time when the learned have died and people take the ignorant as leaders, who answer without knowledge and lead others astray." }
+
+paper:
+  title: Without a screen
+  text: |
+    Invent one question and four people who might answer it. Make a table with four columns: training, teachers, field, admits limits. Fill it in. Mark whom you would ask, and write what you would still need to find out about them.

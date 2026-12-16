@@ -1,0 +1,255 @@
+id: is-g10.u2
+number: 2
+slug: unit-2
+title: Sunni theologians on reason
+question: How have Sunni scholars described what reason does beside revelation?
+intro: |
+  Some Sunni scholars argued about belief with reasons, and some distrusted such argument. In this unit you learn what theology is, then read what al-Maturidi, al-Ghazali and Ibn Taymiyya each said about reason and report. You report each one in his own terms. You do not rank them.
+lessons: [is-g10.u2.l5, is-g10.u2.l6, is-g10.u2.l7, is-g10.u2.l8]
+likely_error: "Ranking the three scholars, or turning their words into \"Sunnis are against reason\" or \"reason comes first\"."
+repair: "Report what each one said, in his own terms. Name the scholar, keep his conditions, and do not speak for all Sunnis or add a winner."
+summary_points:
+  - "Kalam studies creed with reasoned argument. Some Sunni scholars, many Hanbalis among them, criticised it; others used it."
+  - "al-Maturidi wrote that in belief, following others does not excuse without proof, since opposite views can be followed too; he named hearing and reason as two roots."
+  - "al-Ghazali described reason showing that there is a maker and that a messenger is truthful, then stepping back and accepting what it could not reach and does not judge impossible."
+  - "Ibn Taymiyya held that going against sound report is going against clear reason, and that messengers do not report what reason knows to be impossible."
+key_visual: is-g10-u2-three-scholars
+handout:
+  title: Three scholars, three columns
+  task: |
+    Draw three columns headed al-Maturidi (died 333 AH), al-Ghazali (died 505 AH) and Ibn Taymiyya (died 728 AH). In each, write what he said about reason, and what he said about report or what comes through a messenger. Under each column, write one thing your notes do not tell you about him. Then write one sentence that does not rank them.
+  needs: Paper and a pen.
+investigation:
+  id: is-g10.u2.inv
+  title: A three-column comparison
+  minutes: 30
+  brief: "An invented study group wants a fair chart of three scholars. Sort what each said, set them in time order, then write your own comparison in which each speaks in his own terms."
+  steps:
+    - id: cards
+      title: Read the three cards
+      minutes: 7
+      blocks:
+        - type: text
+          text: |
+            Each card holds only what your lessons report. Open all three before you sort. If a lesson is new to you, the card gives you enough to start.
+        - type: inspect
+          id: notes
+          prompt: Open each card and read it slowly.
+          clues:
+            - { id: maturidi, label: "al-Maturidi, died 333 AH", reveal: "Opposite views can each be followed from forebears, so in matters of belief following does not excuse, unless the one followed has a proof of reason. Religion is known by two roots: hearing and reason." }
+            - { id: ghazali, label: "al-Ghazali, died 505 AH", reveal: "Reason shows that the world has a maker and that the messenger is truthful, then steps back and accepts what he says about God and the Last Day that it could not reach and does not judge impossible. Example: reason alone cannot know that obedience leads to happiness in the next life." }
+            - { id: taymiyya, label: "Ibn Taymiyya, died 728 AH", reveal: "Whoever goes against sound report goes against clear reason. Messengers do not report what reason knows to be impossible." }
+    - id: match
+      title: Who said it?
+      minutes: 7
+      blocks:
+        - type: sort
+          id: who
+          evidence: guided
+          prompt: Which scholar's card holds each statement?
+          categories:
+            - { id: m, label: "al-Maturidi" }
+            - { id: g, label: "al-Ghazali" }
+            - { id: t, label: "Ibn Taymiyya" }
+          items:
+            - { id: s1, text: "People who disagree can each follow their forebears, so following in belief does not excuse without proof.", category: m, feedback: "This is al-Maturidi's observation." }
+            - { id: s2, text: "Reason steps back after it has shown the messenger truthful.", category: g, feedback: "This is al-Ghazali's turning point." }
+            - { id: s3, text: "Going against sound report is going against clear reason.", category: t, feedback: "This is one of Ibn Taymiyya's statements." }
+            - { id: s4, text: "Religion is known by two roots, hearing and reason.", category: m, feedback: "al-Maturidi named these two roots." }
+            - { id: s5, text: "Reason alone cannot know that obedience leads to happiness in the next life.", category: g, feedback: "This is al-Ghazali's example." }
+          hint: "Look for the card whose words are closest to the statement."
+        - type: order
+          id: time
+          evidence: guided
+          prompt: Put the three scholars in order of the year each died, earliest first.
+          items:
+            - { id: taymiyya, text: "Ibn Taymiyya, died 728 AH" }
+            - { id: maturidi, text: "al-Maturidi, died 333 AH" }
+            - { id: ghazali, text: "al-Ghazali, died 505 AH" }
+          orders:
+            - [maturidi, ghazali, taymiyya]
+          why: "333, then 505, then 728. The dates show who lived earlier. They do not show who was right, or that one answered another."
+          hint: "Compare the three numbers."
+    - id: write
+      title: Write the chart
+      minutes: 16
+      blocks:
+        - type: example
+          title: A fair sentence and an unfair one
+          setup: "Compare two ways of writing about one scholar."
+          moves:
+            - { label: Fair, text: "al-Maturidi wrote that in belief, following others without proof does not excuse, because opposite views can be followed too." }
+            - { label: Unfair, text: "Sunnis believe reason comes first." }
+            - { label: Why, text: "The first names a scholar and keeps his reason. The second speaks for all Sunnis and adds a ranking." }
+        - type: teachback
+          id: chart
+          prompt: "Make your three-column chart: one column for each scholar, with what he said about reason and about report or messengers. Under the chart, write two sentences comparing what they talk about, without ranking them."
+          model: |
+            al-Maturidi: in belief, following others without proof does not excuse; hearing and reason are two roots. al-Ghazali: reason shows a maker and a truthful messenger, then accepts what it could not reach and does not judge impossible. Ibn Taymiyya: going against sound report goes against clear reason. All three speak of reason and of what comes by report or a messenger. Each asks about it in his own way, and the chart does not decide between them.
+          criteria:
+            - "Each column names one scholar and keeps to what his card says."
+            - "No sentence speaks for all Sunnis or puts one scholar above another."
+            - "The comparison says what they discuss and does not invent agreement or a quarrel."
+        - type: choice
+          id: headline
+          evidence: independent
+          prompt: "The study group wants a headline for your chart. Which headline fits what the chart shows?"
+          options:
+            - id: each
+              text: "Three scholars on reason: what each one said"
+              correct: true
+              feedback: "Yes. It names the topic and promises only a report of each."
+            - id: first
+              text: "Why Sunni thought places reason first"
+              feedback: "The chart shows three accounts and no such ranking. It cannot speak for Sunni thought as a whole."
+            - id: against
+              text: "How Sunni scholars turned against reason"
+              feedback: "Each card gives reason a part. Some distrusted argument about creed, but the chart does not show this turn."
+          unsure: "Read your three columns. Does any of them say that reason is first, or that it is rejected?"
+          hint: "A headline should claim no more than the columns under it."
+          retry:
+            prompt: "A second headline is wanted for the card about al-Ghazali alone. Which fits?"
+            options:
+              - { id: stop, text: "al-Ghazali on what reason shows and where it stops", correct: true, feedback: "Yes. It keeps to one scholar and to the two halves of his account." }
+              - { id: none, text: "al-Ghazali on why reason has no place in religion", feedback: "His account gives reason the first step, so this is not fair to him." }
+              - { id: full, text: "al-Ghazali on how reason proves all that is revealed", feedback: "He says some things are beyond what reason can reach on its own." }
+  product: "A three-column chart of al-Maturidi, al-Ghazali and Ibn Taymiyya, with two sentences of comparison."
+  self_check:
+    - "Each column says only what that scholar's card says."
+    - "I kept words that limit a claim, such as sound and clear."
+    - "No sentence ranks the three or speaks for all Sunnis."
+    - "I wrote at least one thing my notes do not tell me."
+  paper: "Copy the three card texts onto paper, cut them apart, shuffle and match each to a name. Put the names in date order, then draw the chart. The unit handout sets out the same task."
+checks:
+  a:
+    id: is-g10.u2.ca
+    title: Check A
+    items:
+      - id: is-g10.u2.ca.1
+        goal: is-g10.u2.o1
+        kind: recall
+        rationale: "Recall from lesson 5 of why some scholars distrusted kalam."
+        type: choice
+        prompt: "Why did some Sunni scholars distrust kalam, according to the museum's records?"
+        options:
+          - { id: new, text: "They saw reasoned argument on creed as a blameworthy innovation.", correct: true, feedback: "Yes. This is the reason the records report, and only for some of them." }
+          - { id: law, text: "They saw it as taking time that was owed to the study of trade law.", feedback: "The records give no reason about trade law. The worry was about the kind of argument itself." }
+          - { id: none, text: "They saw creed as a matter that no person should ever study at all.", feedback: "The worry was about rational argument on creed, not about studying belief at all." }
+        unsure: "What was it about this kind of argument that they objected to?"
+        hint: "Ask what the objectors thought was wrong: the subject, or the way of arguing about it."
+      - id: is-g10.u2.ca.2
+        goal: is-g10.u2.o2
+        kind: meaning
+        rationale: "Meaning of reason stepping back in al-Ghazali's account, from lesson 6."
+        type: choice
+        prompt: "In al-Ghazali's account, what does it mean that reason steps back?"
+        options:
+          - { id: accept, text: "Having shown the messenger truthful, it accepts what it could not reach.", correct: true, feedback: "Yes. It accepts from him what it could not reach on its own and does not judge impossible." }
+          - { id: stop, text: "Having seen its own limits, it stops asking whether the messenger is truthful.", feedback: "Showing the messenger truthful is reason's own work. It comes before stepping back." }
+          - { id: reject, text: "Having reached its limit, it rejects whatever it cannot work out alone.", feedback: "That would reject exactly what he says reason accepts." }
+        unsure: "Which job did reason do first, and what came after it?"
+        hint: "Ask what was settled before the step back, and what changes because of it."
+      - id: is-g10.u2.ca.3
+        goal: is-g10.u2.o3
+        kind: source
+        show: "q:2:170"
+        rationale: "Reading a verse beside al-Maturidi's point from lesson 7, without saying he cited it."
+        type: choice
+        prompt: "Read the verse. The lesson does not say al-Maturidi cited it. Which statement compares the two fairly?"
+        options:
+          - { id: both, text: "Both question resting a view only on what forebears did.", correct: true, feedback: "Yes. The verse reports people who keep to what their fathers did, and asks a sharp question about that." }
+          - { id: quote, text: "The verse shows that al-Maturidi rested his argument on it.", feedback: "The lesson gives no sign of which verses he used. His argument as reported starts from what people do." }
+          - { id: fathers, text: "Both teach that what any forebear held is therefore false.", feedback: "The verse asks about fathers who lacked understanding and guidance, and al-Maturidi's point is that following alone does not show truth. Neither says forebears are always wrong." }
+        unsure: "What does the verse say the people rely on? What did al-Maturidi say about that kind of support?"
+        hint: "Ask what each one objects to, and whether either claims that all forebears erred."
+      - id: is-g10.u2.ca.4
+        goal: is-g10.u2.o4
+        kind: apply
+        rationale: "Applying Ibn Taymiyya's distinction from lesson 8 to a new claim."
+        type: choice
+        prompt: "An invented speaker says, \"I could not have discovered this by thinking, so it must be against reason.\" What would Ibn Taymiyya's distinction answer?"
+        options:
+          - { id: differ, text: "Failing to discover it is not the same as knowing it impossible.", correct: true, feedback: "Yes. He kept what reason cannot find out apart from what it knows to be impossible." }
+          - { id: agree, text: "Whatever reason cannot discover by itself is shown to be impossible.", feedback: "This joins the two things he separated." }
+          - { id: silent, text: "Reason has nothing to say about anything that a messenger reports.", feedback: "He speaks of clear reason knowing some things plainly, so reason does have something to say." }
+        unsure: "Are \"I cannot find it out\" and \"it cannot be\" the same claim?"
+        hint: "Ask what the speaker has shown, and what they have only assumed."
+      - id: is-g10.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task against ranking scholars or speaking for all Sunnis."
+        type: choice
+        prompt: "An invented essay says, \"al-Ghazali said reason has a stopping point, so Sunnis are against reason.\" Which revision is fairest?"
+        options:
+          - { id: one, text: "al-Ghazali gave reason a first task and then said where it stops.", correct: true, feedback: "Yes. It reports one scholar and keeps both halves of his account." }
+          - { id: flip, text: "al-Ghazali gave reason every task, so Sunnis place reason first.", feedback: "It reverses the ranking and still speaks for all Sunnis. His account includes a stopping point." }
+          - { id: blame, text: "al-Ghazali was stricter than other Sunnis about the use of reason.", feedback: "This ranks him against others without any comparison in front of us." }
+        unsure: "Whom does the essay speak for, and which part of al-Ghazali's account has it dropped?"
+        hint: "Ask who is being spoken for, and whether anything has been left out or ranked."
+  b:
+    id: is-g10.u2.cb
+    title: Check B
+    items:
+      - id: is-g10.u2.cb.1
+        goal: is-g10.u2.o2
+        kind: recall
+        rationale: "Recall from lesson 6 of the first step in al-Ghazali's account."
+        type: choice
+        prompt: "In al-Ghazali's account, what is shown before reason accepts anything from a messenger?"
+        options:
+          - { id: truth, text: "That miracles prove the messenger truthful.", correct: true, feedback: "Yes. This is the work reason does first." }
+          - { id: all, text: "That every statement can be proved alone.", feedback: "Some things, he says, reason could not reach on its own." }
+          - { id: none, text: "That reason has no work to do in belief.", feedback: "Reason has a clear first task in his account." }
+        unsure: "What would have to be established before trusting what someone reports?"
+        hint: "Ask what makes a report worth accepting at all."
+      - id: is-g10.u2.cb.2
+        goal: is-g10.u2.o4
+        kind: meaning
+        rationale: "Meaning of Ibn Taymiyya's statement about sound report and clear reason, from lesson 8."
+        type: choice
+        prompt: "What does Ibn Taymiyya's statement about going against sound report mean?"
+        options:
+          - { id: together, text: "Rejecting sound report also sets a person against clear reason.", correct: true, feedback: "Yes. On his account the two do not stand on opposite sides." }
+          - { id: rival, text: "Holding sound report means giving up some of what reason knows.", feedback: "That treats them as rivals, which his statement denies." }
+          - { id: any, text: "Rejecting any report at all also sets a person against reason.", feedback: "He speaks of sound report, not of every report." }
+        unsure: "Which two words limit what he said about report and about reason?"
+        hint: "Ask which kind of report and which kind of reason his statement names."
+      - id: is-g10.u2.cb.3
+        goal: is-g10.u2.o3
+        kind: source
+        show: "q:2:111"
+        rationale: "Reading a verse that asks for proof beside al-Maturidi's point from lesson 7."
+        type: choice
+        prompt: "Read the verse. The lesson does not say al-Maturidi cited it. Which statement compares it fairly with his point that proof counts?"
+        options:
+          - { id: proof, text: "Both ask for more than the claim being made.", correct: true, feedback: "Yes. The verse says to bring proof if truthful, and al-Maturidi asked for a proof that shows truth." }
+          - { id: wish, text: "Both say a wished-for claim is thereby shown false.", feedback: "Neither says this. The verse calls the claim the speakers' own desires and then asks for proof." }
+          - { id: enough, text: "Both say a sure group need offer nothing further.", feedback: "The verse asks for proof after the group has spoken, so saying it is not enough." }
+        unsure: "What is asked of the people who make the claim in the verse?"
+        hint: "Ask what comes after the claim in the verse, and what al-Maturidi asked for."
+      - id: is-g10.u2.cb.4
+        goal: is-g10.u2.o1
+        kind: apply
+        rationale: "Applying lesson 5's kinds of cause to a new statement."
+        type: choice
+        prompt: "An invented historian's note says, \"After a period of conquest, people began to think further about their beliefs.\" Which cause of kalam does this fit?"
+        options:
+          - { id: history, text: "A cause from history: reflection after the conquests.", correct: true, feedback: "Yes. The starting point is an event and the thinking that followed." }
+          - { id: text, text: "A cause from the text: the Qur'an answers rival beliefs.", feedback: "That cause begins in the text. This note begins with a period of conquest." }
+          - { id: distrust, text: "A reason for distrust: argument as an innovation.", feedback: "The note describes thinking growing. It reports no objection." }
+        unsure: "Where does the note's story begin: in a text, in an event or in an objection?"
+        hint: "Ask what starts the change the note describes."
+      - id: is-g10.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task against ranking and against speaking for all Sunnis, with a new mix of claims."
+        type: choice
+        prompt: "An invented chart title says, \"Ibn Taymiyya beat al-Ghazali on reason.\" Which replacement is fair?"
+        options:
+          - { id: both, text: "What al-Ghazali and Ibn Taymiyya each said about reason", correct: true, feedback: "Yes. It reports both and picks no winner." }
+          - { id: swap, text: "How al-Ghazali beat Ibn Taymiyya on the use of reason", feedback: "Swapping the winner still ranks them." }
+          - { id: one, text: "The single Sunni answer to every question about reason", feedback: "The unit reports different scholars in their own terms. It gives no single answer to every question." }
+        unsure: "What can a chart of two accounts show, and what would need a judge?"
+        hint: "Ask whether the title reports what was said or decides who was right."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g10/review-log.json" }

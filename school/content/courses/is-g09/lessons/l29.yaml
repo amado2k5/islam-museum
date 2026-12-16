@@ -1,0 +1,136 @@
+id: is-g09.u8.l29
+unit: is-g09.u8
+number: 29
+slug: what-both-sides-share
+title: What both sides share
+question: What do the two sides agree on?
+outcome:
+  id: is-g09.u8.o29
+  can: state what two sides share before saying where they differ
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }
+terms:
+  - { id: common-ground, term: common ground, plain: "what both sides of a disagreement would accept" }
+  - { id: position, term: position, plain: "what one side holds or does, and why, as that side would put it" }
+sources: ["q:2:285", "h:bukhari-946"]
+
+steps:
+  - id: open
+    title: Two plans for one rule
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In an invented study club, the rule says: "Leave the room ready for the next group." Both say they want to follow it. Lina thinks this means stacking the chairs. Yazan thinks it means leaving them in a circle, because the next group sits in a circle.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before explaining how Lina and Yazan differ, what would you say first?
+        options:
+          - { id: shared, text: "Both accept the rule and both mean to leave the room ready.", correct: true, feedback: "Yes. The story shows both reading the same rule and aiming at the same thing. That is where the difference starts from." }
+          - { id: chairs, text: "Lina wants the chairs stacked and Yazan wants them left in a circle.", feedback: "That is true, but it is the difference. A reader who hears only this may think the two share nothing." }
+          - { id: right, text: "Yazan has thought about the next group, so his plan is better.", feedback: "This decides the matter before explaining it. Nothing shown says that Lina forgot the next group." }
+        unsure: "Look for something that is true of both pupils, not of only one."
+        hint: "Ask what each of them would nod to if you read it aloud."
+
+  - id: read
+    title: Read the shared ground
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:2:285"
+        teach: |
+          This verse says that the messenger and the believers believe in what was sent down to him: in Allah, His angels, His scriptures and His messengers. It says they make no distinction between His messengers, and that they say they hear and obey, and ask forgiveness.
+        applies: |
+          The verse is about faith, not about how to run a discussion. We take one thing from it: before looking at a difference among Muslims, remember how much the two sides may already share.
+      - type: gloss
+        term: common-ground
+      - type: source
+        ref: "h:bukhari-946"
+        teach: |
+          A report in Sahih al-Bukhari (number 946), narrated by Ibn Umar, says that, returning from the Battle of al-Ahzab, Prophet Muhammad told the companions not to pray the afternoon prayer until they reached Banu Qurayzah. The time came on the road. Some decided to pray there, saying that delaying it was not what he had wanted of them. Others decided to wait until they arrived. When he was told, he did not blame any of them.
+        applies: |
+          We use it to practise finding what two groups shared before saying how they differed.
+      - type: gloss
+        term: position
+      - type: example
+        title: A worked example
+        setup: "Explaining the report so that the shared ground comes first."
+        moves:
+          - { label: Shared, text: "Both groups heard the same instruction from Prophet Muhammad and had to decide what to do when the time came on the road." }
+          - { label: One side, text: "Some decided to pray on the road, saying delay was not what he had wanted of them." }
+          - { label: The other, text: "Others decided to wait. Saying that they kept to the wording is our own reading." }
+      - type: figure
+        asset: is-g09-u8-four-boxes
+        caption: A teaching diagram. It is a way to lay out an explanation, not a ruling.
+
+  - id: try
+    title: Sort the sentences
+    minutes: 5
+    blocks:
+      - type: sort
+        id: sort-ground
+        evidence: guided
+        prompt: These sentences retell Sahih al-Bukhari 946. Which state something both groups share, and which state a difference?
+        categories:
+          - { id: both, label: "True of both groups" }
+          - { id: one, label: "True of only one group" }
+        items:
+          - { id: heard, text: "They had been given the same instruction.", category: both, feedback: "The report gives one instruction to the companions on the way." }
+          - { id: road, text: "They decided to pray before reaching Banu Qurayzah.", category: one, feedback: "Only some decided this. The others decided to wait." }
+          - { id: blame, text: "Prophet Muhammad did not blame them.", category: both, feedback: "The report says he did not blame any of them." }
+          - { id: waited, text: "They decided not to pray until they arrived.", category: one, feedback: "This is what the second group decided, not the first." }
+        after: "Common ground is not a soft way of hiding a difference. The two groups really did different things."
+        hint: "Ask of each sentence: could the report say this about the first group and also about the second?"
+
+  - id: repair
+    title: Common ground that is not there
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A likely mistake is to invent agreement to make things sound calm. If one side does not hold something, do not put it in the shared box. A good check is to ask whether each side would accept the sentence.
+      - type: choice
+        id: invented
+        evidence: guided
+        prompt: A pupil writes that Lina and Yazan agree the rule is about chairs only. The story shows only what each thinks about chairs. What is the fair change?
+        options:
+          - { id: trim, text: "Say that both accept the rule, and that the story shows each applying it to chairs.", correct: true, feedback: "Yes. It keeps to what the story shows and does not claim that either thinks nothing else matters." }
+          - { id: keep, text: "Keep it, because both of them happen to be talking about the chairs in the story.", feedback: "Talking about chairs does not show that either thinks the rule covers only chairs." }
+          - { id: drop, text: "Remove the common ground, because they end up doing quite different things.", feedback: "Doing different things does not remove what they share. Both accept the same rule." }
+        unsure: "Would Lina and Yazan each agree with the pupil's sentence, on what the story shows?"
+        hint: "Ask what the story shows each person thinking, and what has been added."
+
+  - id: transfer
+    title: A new case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two invented volunteers look after a shared bookshelf. A note says: "Keep the shelf in order." Both say they want to follow it. Sami sorts by author. Noor sorts by subject.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence is the best opening for a fair explanation?
+        options:
+          - { id: note, text: "Both follow the note and want the shelf to be in order; they differ about which order.", correct: true, feedback: "Yes. It gives what they share, then names the exact point of difference." }
+          - { id: method, text: "Both agree that sorting by subject is sensible, though Sami prefers to sort by author.", feedback: "Nothing shows that Sami agrees about subjects. This puts Noor's view into Sami's mouth." }
+          - { id: clash, text: "Sami and Noor have opposite ideas about books and cannot share one single shelf.", feedback: "The story shows two ways to order a shelf. It does not show that they cannot share it." }
+        unsure: "What does the note ask, and does each volunteer accept it?"
+        hint: "Ask whether both people would sign the sentence."
+        retry:
+          prompt: "Another one. A note says, \"Water the plants often.\" Both say they are following it. Ali waters them daily. Hana waters them every other day. Which opening is fair?"
+          options:
+            - { id: often, text: "Both mean to water often; they differ about how often that is.", correct: true, feedback: "Yes. It states the shared aim and the open word." }
+            - { id: daily, text: "Both know that daily is best, but Hana does not always manage it.", feedback: "Nothing shows that Hana thinks daily is best." }
+            - { id: care, text: "Ali cares about the plants and Hana cares more about her time.", feedback: "This guesses at motives that the story does not give." }
+
+recall:
+  - { id: is-g09.u8.l29.r1, q: "Why state common ground before the difference?", a: "It shows what both sides accept, so the reader can see exactly where they part." }
+  - { id: is-g09.u8.l29.r2, q: "In the report of Sahih al-Bukhari 946, what did the two groups share?", a: "They had the same instruction, and Prophet Muhammad did not blame either group. They differed over whether to pray on the road or wait until they arrived." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two circles that overlap. In the overlap, write what both groups in the report of Sahih al-Bukhari 946 share. In each outer part, write what only one group did. Then check: would each group accept every word in the overlap?
