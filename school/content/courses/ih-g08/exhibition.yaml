@@ -1,0 +1,71 @@
+id: ih-g08.exhibition
+title: Two routes, one question
+minutes: 45
+intro: |
+  This is the last piece of the course, and it is yours. You compare a route across the desert with a route by sea: the places, the evidence for each link, what local evidence adds and what is not known.
+
+  You can work on paper or with the cards on this page. Nobody collects your work. There is nothing to upload and no adult has to mark it.
+steps:
+  - title: Choose.
+    text: "Pick a source card for the desert route, another for the sea route, one place card for what local evidence shows, and one case card. About 5 minutes."
+  - title: List the places.
+    text: "For a desert route and a sea route, list the places in order and note who reports each one. About 10 minutes."
+  - title: Mark each link.
+    text: "Draw a solid line for a road or journey a source names, and a dashed line or nothing where none is named. About 10 minutes."
+  - title: Add what a place shows.
+    text: "Write what a building, a collection or a recorded ruin adds, and what it does not. About 5 minutes."
+  - title: Say what is not known.
+    text: "Write at least one thing your sources do not tell you, then compare the two routes in four or five sentences. About 10 minutes."
+  - title: Compare and revise.
+    text: "Read the models and the checklist, rewrite one claim that says more than your sources, and keep your work somewhere of your own. About 5 minutes."
+cards:
+  sources:
+    - { id: src-battuta, label: "Ibn Battuta, across the desert", ref: "w:museum-records", prompt: "Which places does the record say he passed, and when?" }
+    - { id: src-idrisi, label: "Al-Idrisi's geography", ref: "w:museum-records", prompt: "What does it say about Ghana, and could he have seen it?" }
+    - { id: src-khaldun, label: "Ibn Khaldun's history", ref: "w:museum-records", prompt: "When did he write, compared with the events he reports?" }
+    - { id: src-lee, label: "Ibn Battuta on the East African coast", ref: "w:lee-ibn-battuta-1829", prompt: "What does he report about Mogadishu, Mombasa and Kilwa?" }
+    - { id: src-salt, label: "Salt at Taghaza", ref: "w:museum-records", prompt: "What does the account say about salt and who dug it?" }
+  places:
+    - { id: place-walata, label: "Walata", prompt: "A town where Ibn Battuta says he arrived two months after leaving Sijilmasa.", caution: "A town named by one traveller does not tell us everything about it." }
+    - { id: place-timbuktu, label: "Timbuktu", prompt: "A city with mosques and a collection of manuscripts.", caution: "A building or a manuscript shows something, not the whole city." }
+    - { id: place-kilwa, label: "Kilwa", prompt: "An island city that a traveller describes and whose ruins the record mentions.", caution: "Ruins do not say who built what, or when, without more evidence." }
+    - { id: place-mogadishu, label: "Mogadishu", prompt: "A port where a traveller describes how he was welcomed.", caution: "One welcome is one experience." }
+    - { id: place-aden, label: "Aden", prompt: "A port that geographers describe as a meeting place for trade.", caution: "A description by a geographer is not a record of one voyage." }
+  cases:
+    - { id: case-line, label: "A straight line", prompt: "A classmate draws a straight line from Walata to Kilwa. What would you say?" }
+    - { id: case-famous, label: "A famous story", prompt: "Someone says a story about gold is certainly true because it is famous. How do you answer?" }
+    - { id: case-ruin, label: "A ruin and a book", prompt: "A ruin and a traveller's book seem to agree. What may you say, and what not?" }
+    - { id: case-gap, label: "A silent place", prompt: "No source used speaks about a town. What may you say?" }
+example:
+  theme: "Which parts of each route are documented?"
+  source: "Ibn Battuta, in the museum's record: he left Sijilmasa on the first day of 753 AH (1352 CE) with a caravan and reached Walata two months later."
+  place: "Walata, a town he names as a first province of the Sudan. It shows where he arrived, not everything about it."
+  case: "A straight line from Walata to Kilwa. No source used names that journey, so I would not draw it."
+  link: "Both a desert journey and a sea journey can rest on one traveller; each link is documented only as far as his report goes."
+models:
+  - level: clear
+    label: "Desert: Sijilmasa to Walata, in Ibn Battuta's report. Sea: Zayla to Mogadishu to Mombasa to Kilwa, in his account. Both are solid where he says he went. Local evidence: Kilwa has recorded ruins, which show that people built there. I do not know the exact roads or sea paths."
+    comment: "Clear. Each link names a source and states a limit."
+  - level: strong
+    label: "Desert: Sijilmasa to Walata is solid (Ibn Battuta); Walata to Timbuktu is not named directly here. Sea: Zayla to Mogadishu, Mogadishu to Mombasa and Mombasa to Kilwa are solid (his account, in an old translation). Local evidence: manuscripts and mosques at Timbuktu, recorded ruins at Kilwa; they show places were used, not who travelled a route. I changed \"he sailed the usual route\" to \"he says he went\", because I have one traveller. A second, separate account of either journey would help."
+    comment: "Strong. It separates documented from possible, says what local evidence adds and shows a revision."
+rubric:
+  - criterion: Sources
+    look: "My claims have no source."
+    clear: "Each link names who reports it."
+    strong: "I also say what that writer could and could not see."
+  - criterion: Documented or possible
+    look: "All lines look the same."
+    clear: "I mark documented and possible links differently."
+    strong: "I leave out or explain any link with no source."
+  - criterion: Local evidence
+    look: "I treat a ruin as proof of a whole story."
+    clear: "I say what a place or object adds."
+    strong: "I also say what it does not show."
+  - criterion: Limits
+    look: "I fill gaps with guesses."
+    clear: "I say what is not known."
+    strong: "I say what further evidence could help."
+paper: "Draw two rows of dots, one for a desert route and one for a sea route. Join them with solid or dashed lines, write the source beside each, and add a line saying what is not known."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }

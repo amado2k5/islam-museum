@@ -1,0 +1,165 @@
+id: ih-g08.u4.l15
+unit: ih-g08.u4
+number: 15
+slug: gold-stories
+title: Gold in Cairo
+question: What can gold stories tell us?
+outcome:
+  id: ih-g08.u4.o3
+  can: judge a famous claim about gold by who says it and how they say it
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
+terms:
+  - { id: claim, term: claim, plain: "a statement that something is so" }
+  - { id: witness, term: witness, plain: "a person who saw or heard something for themselves" }
+  - { id: mithqal, term: mithqal, plain: "a small unit of weight used to count gold" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A famous story
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil says, "I heard that a king gave away so much gold in Cairo that gold became cheap. Everyone says so."
+
+          Her friend asks, "Who says so first? And did they see it?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A story is told very often. What does that tell you?
+        options:
+          - { id: known, text: "That it is well known, though it still needs a source.", correct: true, feedback: "Yes. Fame shows that a story travels. It does not show how it was checked." }
+          - { id: proven, text: "That it must be true, because so many people repeat it.", feedback: "Many people can repeat the same unchecked line." }
+          - { id: false, text: "That it must be invented, because famous stories grow.", feedback: "Some famous stories have good sources. Look before you decide." }
+        unsure: "Think of a story you have heard many times. How would you check it?"
+        hint: "Separate how often it is told from how it began."
+
+  - id: read
+    title: Three voices about gold
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Here is what the museum's records report. The school did not open the books they cite.
+
+          First, the Encyclopaedia of Islam. It says that in Cairo, Mansa Musa *is said* to have put so much gold into the market that its value fell throughout Egypt. The words "is said" matter. The writer passes on a *claim*. The museum's record does not say how much gold, or how far the value fell.
+
+          Second, Ibn Khaldun. He says that news of the king's generosity, and of the breadth of his realm, spread after the pilgrimage. That is about fame.
+
+          Third, the traveller Ibn Battuta. He says that Mansa Musa gave a poet called al-Sahili four thousand *mithqals* in one day. Ibn Battuta reached Mali in 753 AH, under a later king, so he did not see that day. He was not a *witness* to it.
+
+          So the gold stories show what people told and remembered. To measure the gold market, we would need other evidence.
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: witness
+      - type: gloss
+        term: mithqal
+      - type: example
+        title: A worked example
+        setup: "A poster says: \"His gold made gold cheap in all Egypt.\""
+        moves:
+          - { label: Who says it, text: "The Encyclopaedia of Islam, which says it is said." }
+          - { label: How strongly, text: "As something passed on, not as something measured here." }
+          - { label: Better wording, text: "It is said that the value of gold fell in Egypt." }
+      - type: more
+        title: A name in other records
+        source: "w:museum-records"
+        text: |
+          The encyclopaedia also says that Egyptian chronicles often used the name Takrur for Mali's kingdom, and knew it as a Muslim land rich in gold.
+
+  - id: try
+    title: Judge the claim
+    minutes: 4
+    blocks:
+      - type: case
+        id: judge
+        evidence: guided
+        prompt: A museum label must mention gold. Which plan do you try first?
+        note: You can open every choice.
+        branches:
+          - id: all
+            label: Write that gold became cheap, with no speaker
+            outcome: "A visitor reads it as a measured fact. The words \"is said\" have disappeared."
+            follow:
+              type: choice
+              id: fix
+              prompt: What is the smallest fix?
+              options:
+                - { id: add, text: "Add that it is said, and name the encyclopaedia.", correct: true, feedback: "Yes. The claim stays, and its strength is clear." }
+                - { id: larger, text: "Add a very large number for the amount of gold.", feedback: "The record gives no amount. A number would be made up." }
+                - { id: cut, text: "Remove every word about gold from the label.", feedback: "The claim can be reported honestly. Removing it loses something the record does say." }
+              unsure: "What did the sentence lose?"
+              hint: "Look for the words that softened the claim."
+          - id: speaker
+            label: Name the writer and keep "is said"
+            outcome: "The label now tells the story and how sure it is."
+            follow:
+              type: choice
+              id: left
+              prompt: What does your label still not tell the visitor?
+              options:
+                - { id: amount, text: "How much gold there was and how far the value fell.", correct: true, feedback: "Yes. The record does not give these, so the label should not invent them." }
+                - { id: king, text: "Which kingdom the king in the story ruled over.", feedback: "The records do say this: he was king of Mali." }
+                - { id: city, text: "In which city the story about the gold is set.", feedback: "The record does say this: Cairo." }
+              unsure: "Which measure is missing?"
+              hint: "Think about numbers."
+  - id: repair
+    title: Fame is not proof
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common slip is to think, "It is famous, so it is certain." Fame shows a story travelled. Ask who the witness was, or whether the writer only passed it on.
+      - type: choice
+        id: witness
+        evidence: guided
+        prompt: Ibn Battuta says Mansa Musa gave al-Sahili four thousand mithqals. What can you say?
+        options:
+          - { id: report, text: "Ibn Battuta reports it, but he did not see it happen.", correct: true, feedback: "Yes. He reached Mali under a later king." }
+          - { id: saw, text: "Ibn Battuta stood by and counted the gold that day.", feedback: "He reached Mali in 753 AH, under a later king. He was not there that day." }
+          - { id: false, text: "Ibn Battuta did not see it, so it never happened.", feedback: "Not seeing it does not make it false. It means he passed on what he had learned." }
+        unsure: "When did he reach Mali, and under whom?"
+        hint: "Compare the time of the gift with the time of the visit."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A message says, "It is said that the old baker gave bread to a thousand people in one day."
+      - type: choice
+        id: baker
+        evidence: independent
+        prompt: Which sentence is the best report of this?
+        options:
+          - { id: said, text: "It is said the baker gave bread to a thousand people in a day.", correct: true, feedback: "Yes. You keep the strength of the claim as it was given." }
+          - { id: did, text: "The baker gave bread to exactly a thousand people in one day.", feedback: "This turns a passed-on claim into an exact fact." }
+          - { id: many, text: "Many people agree the baker fed a thousand people that day.", feedback: "Nothing shows that many agree. That is a new claim." }
+        reason:
+          prompt: What would help you check it?
+          options:
+            - { id: then, text: "A record written that week by someone who was there.", correct: true, feedback: "Yes. A witness close to the time helps most." }
+            - { id: repeat, text: "Hearing the same message from many more friends.", feedback: "Repeating a message adds no new witness." }
+            - { id: round, text: "Seeing that a thousand is a neat round number.", feedback: "A round number does not show it was counted." }
+        unsure: "Which words show how sure the message is?"
+        hint: "Keep them."
+        retry:
+          prompt: "Another one. A sign says, \"Some say the clock was a gift from a traveller.\" Which is best?"
+          options:
+            - { id: some, text: "Some say the clock was a gift from a traveller.", correct: true, feedback: "Yes. It keeps the words that show doubt." }
+            - { id: gift, text: "A traveller gave the clock as a gift long ago.", feedback: "This drops \"some say\" and states it as fact." }
+            - { id: saw, text: "I know that a traveller gave the clock that day.", feedback: "Nothing shows that you saw it." }
+
+recall:
+  - { id: ih-g08.u4.l15.r1, q: "What does the encyclopaedia say happened to gold in Egypt, and how strongly?", a: "It says it is said that Mansa Musa's gold made its value fall throughout Egypt. It passes the claim on." }
+  - { id: ih-g08.u4.l15.r2, q: "Was Ibn Battuta a witness to the gift to al-Sahili?", a: "No. He reached Mali under a later king, so he reported it without seeing it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three short cards: "is said: gold lost value in Egypt"; "Ibn Khaldun: news of generosity spread"; "Ibn Battuta: four thousand mithqals to al-Sahili". Under each, write who says it and whether that person saw it. Where the lesson does not tell you, write "not told".
