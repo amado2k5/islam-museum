@@ -112,6 +112,21 @@ A comparison made by hand and not by a command: the 90 Arabic verses against the
 (identical), and the 90 English verses against a scan of the 1930 printing (nine corrected). Both were made by the
 AI that revised the course; `../../rights.md` says how.
 
+### The first release build on GitHub, and the fix
+
+After the sign-off was merged (pull request #11651), "Build School" was started on `main` with the target `release`
+(run 49852176131). It **failed** at `npm run snapshot:verify`: "The snapshot differs from the records at HEAD". The
+push-triggered preview build of the same commit (run 49852136240) failed at the same step. Cause: the snapshot now
+names the commit its verses were copied from, the workflow's checkout holds one commit, and `git log` there names
+that one commit. The verses themselves matched. This had passed locally because the local checkout has the full
+history; the local run was therefore not evidence for the workflow.
+
+The fix (`src/lib/snapshot-check.mjs`, `tools/snapshot-quran.mjs`) was checked in a local clone made the way the
+workflow makes its checkout (one commit, sparse): the old tool failed there with the same message; with the fix,
+`npm run check`, `npm run snapshot:verify`, `npx tsc`, the unit tests (133 of 133), the release build and the host's
+tests (194 pass, 1 skipped) all passed in that clone. Packing was not repeated there (the clone had uncommitted
+copies of the fix, which the packer rightly refuses).
+
 ## Not tested by anyone
 
 A real screen reader, switch or voice control, braille, 200% and 400% zoom, print on paper, a cold load on a
