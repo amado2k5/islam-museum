@@ -95,7 +95,7 @@ Paths are inside `school/` unless they start with `../`. Evidence for 16 Decembe
 | R8.2 | Five workflows: CI, build, deploy to UAT, deploy by environment, deploy to production | `../.github/workflows/school-*.yml` | `../workers/school/test/workflows.test.mjs`, `workflow-steps.test.mjs`; YAML parses; 29 scripts pass `bash -n` | built; **never run on GitHub** |
 | R8.3 | Worker, packer, release checker, publisher to R2, rollback, smoke test | `../workers/school/` | `node --test workers/school/test/*.test.mjs`: 195 tests, 194 pass, 1 opt-in skip | built; **never deployed**. wrangler has never read the config. |
 | R8.4 | IndexNow for the school's own host only, only for an indexable release | `../workers/school/tools/indexnow.mjs` | mock server test | built; never submitted |
-| R8.5 | Founder-only publication: nothing starts by itself | Deploy workflows start by hand only, in the Environments `school-production` and `school-uat` | `school-front.test.ts` (triggers); `environment.test.mjs` | done on paper; the two Environments **do not exist yet** (founder creates them) |
+| R8.5 | Founder-only publication: nothing starts by itself | Deploy workflows start by hand only, in the existing Environments `production` and `uat` (shared with the open-learning programme's deploy since 16 December 2026) | `school-front.test.ts` (triggers); `environment.test.mjs`; `workflows.test.mjs` | done in code and tested; no run has yet got past its first steps |
 | R8.6 | Cloudflare runbook; rollback; what is still unproven | `docs/cloudflare-runbook.md`, `docs/release-boundary.md` section 9 | The documents | done |
 
 ## 9. Proof and hand-back

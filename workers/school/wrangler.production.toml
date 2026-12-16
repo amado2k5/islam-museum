@@ -1,14 +1,16 @@
-# The school's host. A TEMPLATE: on 16 December 2026 nothing named here exists. No Worker, no bucket, no Custom
-# Domain and no DNS record has been made (school/docs/cloudflare-runbook.md lists what the founder creates, and in
-# which order). The names are the plan's proposals; if the founder chooses others, change them here and in
+# The school's host. Deployed only by the school's own workflows (.github/workflows/school-deploy*.yml), started by
+# the founder, never by the website's, the games', DIVE's or the open-learning programme's deploy and never by an
+# agent. The Worker reads objects under school/ in the environment's bucket and nothing else.
+#
+# On 16 December 2026 the two Workers and the two Custom Domains named here have not been created: the first release
+# run of each environment creates them (school/docs/cloudflare-runbook.md). The buckets are not the school's own. By
+# the founder's instruction of 16 December 2026 the school's deploy uses the GitHub Environments, variables and
+# secrets that the open-learning programme's deploy uses, so each environment's bucket is the museum's (the
+# Environment's R2_BUCKET), and the school keeps to one folder in it, school/. The museum's clean-up tool leaves that
+# folder alone (scripts/r2-cleanup.mjs). If a name changes, change it here and in
 # workers/school/tools/environment.mjs together (test/environment.test.mjs holds the two in step).
 #
-# Deployed only by the school's own workflows (.github/workflows/school-deploy*.yml), started by the founder, never
-# by the website's, the games', DIVE's or the open-learning programme's deploy and never by an agent. The Worker
-# reads objects under school/ in the environment's bucket and nothing else.
-#
-# Production: https://school.islam.museum, Worker islam-museum-school, bucket islam-museum-school (a bucket of the
-# school's own, so the museum's clean-up tools never see school objects and the school's keys can write nowhere else).
+# Production: https://school.islam.museum, Worker islam-museum-school, bucket islam-museum-search (folder school/).
 name = "islam-museum-school"
 main = "src/index.js"
 compatibility_date = "2025-10-11"
@@ -28,7 +30,7 @@ enabled = false
 
 [[r2_buckets]]
 binding = "SCHOOL_BUCKET"
-bucket_name = "islam-museum-school"
+bucket_name = "islam-museum-search"
 
 [vars]
 # "noindex" or "allow". Every lesson is an AI-written draft that no teacher or scholar has reviewed, so no page is
@@ -42,9 +44,10 @@ INDEXNOW_KEY = ""
 
 # ---------------------------------------------------------------------------------------------
 # UAT: the same Worker code and the same release, deployed with the --env uat option as a second, independent
-# Worker islam-museum-school-uat on the UAT bucket, reached at https://uat-school.islam.museum. Bindings and vars
-# are not inherited by a wrangler environment, so they are stated again. Nothing in this section names a production
-# resource, so a UAT deploy cannot touch school.islam.museum or the bucket islam-museum-school.
+# Worker islam-museum-school-uat on the UAT bucket (islam-museum-uat, folder school/), reached at
+# https://uat-school.islam.museum. Bindings and vars are not inherited by a wrangler environment, so they are stated
+# again. Nothing in this section names a production resource, so a UAT deploy cannot touch school.islam.museum or the
+# production bucket.
 [env.uat]
 routes = [{ pattern = "uat-school.islam.museum", custom_domain = true }]
 workers_dev = false
@@ -56,7 +59,7 @@ enabled = false
 
 [[env.uat.r2_buckets]]
 binding = "SCHOOL_BUCKET"
-bucket_name = "islam-museum-school-uat"
+bucket_name = "islam-museum-uat"
 
 [env.uat.vars]
 # UAT is never offered to a search engine, whatever it serves, and never announces a page.

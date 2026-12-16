@@ -1,8 +1,9 @@
 // Pure rules of the school's host (school.islam.museum): which R2 object answers a path, and with which headers.
 // No I/O here, so every rule is unit-tested (test/route.test.mjs). The design follows the open-learning programme's
-// host (workers/university) and shares no code with it: its own host, its own Worker, its own bucket.
+// host (workers/university) and shares no code with it: its own host, its own Worker, and its own folder (school/) in
+// the environment's bucket, which it shares with the museum (founder's instruction, 16 December 2026).
 //
-// Layout in the bucket (the same in production and in UAT, each in its own bucket):
+// Layout in the bucket (the same in production and in UAT, each in its environment's bucket):
 //   school/channel.json                       the pointer: which release is live, and the one before it
 //   school/r/<release>/index.html             a plain page that sends a visitor to /en/ (the host redirects first)
 //   school/r/<release>/en/...                 the school, in its teaching language

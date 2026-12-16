@@ -44,9 +44,10 @@ test("every action is one the house already uses, at the same version", () => {
 test("no school workflow builds, tests, publishes or deploys anything of another product", () => {
   for (const name of FIVE) {
     const text = code(read(name));
-    // Nothing of the website, the games, DIVE or the open-learning programme: no folder, Worker, artifact, bucket,
-    // host, secret or script of theirs.
-    for (const forbidden of ["university", "workers/site", "workers/dive", "workers/games", "workers/graph", "gaming", "site/", "scripts/", "dist-assets", "pages deploy", "r2-sync/batch", "PAGES_PROJECT", "R2_SYNC_TOKEN", "OIE_", "dive", "games", "neo4j", "islam-museum-search", "islam-museum-uat", "islam-museum-university", "//islam.museum", "//uat.islam.museum", "npm run validate", "npm run axe"]) {
+    // Nothing of the website, the games, DIVE or the open-learning programme: no folder, Worker, artifact, host or
+    // script of theirs. The bucket alone is shared (the Environment's R2_BUCKET, founder's instruction of 16 December
+    // 2026): the school keeps to school/ in it, which publish.test.mjs holds the publisher to.
+    for (const forbidden of ["university", "workers/site", "workers/dive", "workers/games", "workers/graph", "gaming", "site/", "scripts/", "dist-assets", "pages deploy", "r2-sync/batch", "PAGES_PROJECT", "R2_SYNC_TOKEN", "OIE_", "dive", "games", "neo4j", "islam-museum-university", "//islam.museum", "//uat.islam.museum", "npm run validate", "npm run axe"]) {
       assert.ok(!text.includes(forbidden), `${name} mentions ${forbidden}`);
     }
     // No other product's workflow is called or looked up: only the school's own (school-*.yml).
@@ -172,15 +173,17 @@ test("a run aimed at the other environment's resources is refused, before the ch
   for (const guard of [
     'case "$ENVIRONMENT" in production|uat) ;; *) fail',
     'case "$ACTION" in check|release|rollback) ;; *) fail',
-    '[ "$R2_BUCKET" = "islam-museum-school" ] || fail "production publishes to islam-museum-school',
+    '[ "$R2_BUCKET" = "islam-museum-search" ] || fail "production publishes to islam-museum-search',
     '[ -z "$WRANGLER_ENV" ] || fail "production deploys the top-level wrangler environment',
-    '[ "$R2_BUCKET" = "islam-museum-school-uat" ] || fail "a uat run publishes to islam-museum-school-uat',
+    '[ "$R2_BUCKET" = "islam-museum-uat" ] || fail "a uat run publishes to islam-museum-uat',
     '[ "$WRANGLER_ENV" = "uat" ] || fail',
     '[ "$REF" = "refs/heads/main" ] || fail "production is deployed from main only',
     'node workers/school/tools/environment.mjs "$ENVIRONMENT" --bucket "$R2_BUCKET" --wrangler-env "$WRANGLER_ENV"',
   ]) assert.ok(shared.includes(guard), guard);
-  // Any name but "production" gets the UAT Environment's secrets, never production's.
-  assert.match(shared, /environment: \$\{\{ inputs\.environment == 'production' && 'school-production' \|\| 'school-uat' \}\}/);
+  // Any name but "production" gets the UAT Environment's secrets, never production's. The two Environments are the
+  // ones the open-learning programme's deploy uses: the school has none of its own.
+  assert.match(shared, /environment: \$\{\{ inputs\.environment == 'production' && 'production' \|\| 'uat' \}\}/);
+  assert.ok(!/(?<!islam-museum-)school-(production|uat)\b/.test(read("school-deploy-env.yml") + read("school-deploy.yml") + read("school-deploy-uat.yml")), "a school workflow still names an Environment of the school's own");
   // The bucket the publisher is given is the one the commit's own check printed.
   assert.match(shared, /BUCKET: \$\{\{ steps\.config\.outputs\.bucket \}\}/);
 });
