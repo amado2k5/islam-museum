@@ -15,3 +15,13 @@ course was merged when the checks marked "passed" had finished. The others are n
 
 Not checked by anyone: the teaching, by a teacher or a scholar; the reports, in a printed edition; the pages, on a
 phone by a person.
+
+## After the merge (same day)
+
+The checks still running at the merge finished: `typecheck` clean; `snapshot:verify` 99 verses; release build 174
+pages; `measure` every page inside both budgets; host tests 194 passed, 1 skipped; "Build School" run 49874114822
+passed. The browser tests gave 119 passed, 9 skipped and **2 failed**: the test "search on /en/explore/ finds
+lessons of every course" searched for a title only the first course has (it had been written against cloned
+courses). The page was not at fault. The test was corrected to search each course's own first lesson; the three
+course specs then gave 6 of 6 passed. The other 121 browser tests were not run again.
+
