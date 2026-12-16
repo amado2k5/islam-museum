@@ -1,0 +1,140 @@
+id: ih-g09.u7.l27
+unit: ih-g09.u7
+number: 27
+slug: how-malacca-grew
+title: A port on a narrow strait
+question: How did Malacca grow?
+outcome:
+  id: ih-g09.u7.o27
+  can: explain how place, trade and rule connected in Malacca, keeping uncertain dates uncertain
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
+terms:
+  - { id: strait, term: strait, plain: "a narrow stretch of sea between two lands" }
+  - { id: monsoon, term: monsoon, plain: "winds that change direction with the season" }
+  - { id: harbour-master, term: harbour master, plain: "an official in charge of matters at a port" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A busy city
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A pupil hears that a Portuguese writer wrote in high praise of one port, Malacca. She asks, "Why there, and not somewhere else along the coast?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might help a port to grow?
+        options:
+          - { id: both, text: "A useful position, and rules that traders can work with.", correct: true, feedback: "Keep this idea and test it against the record." }
+          - { id: place, text: "A good position on the sea, which is enough on its own.", feedback: "A good spot helps. Ask also how traders were treated there." }
+          - { id: ruler, text: "A strong ruler, who can make any spot a great port.", feedback: "Rule matters, but ships also need a place worth stopping at." }
+        unsure: "What would make a captain choose one harbour over another?"
+        hint: "Think about the sea and about the people on land."
+
+  - id: read
+    title: Founding, place and rule
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          Dates first. The Encyclopaedia of Islam, in the museum's record, calls Malacca's origins obscure. It gives about 802 to 803 AH, about 1400 CE, as a plausible founding date. The first reference that can be checked is from October 1403, in Chinese court records, which the school has not checked. Another museum record says a prince, Paramesvara, founded it in the mid-1390s.
+
+          Malacca lay on the narrow *strait* where ships passed between China and India, and where the *monsoon* wind systems met.
+      - type: gloss
+        term: strait
+      - type: gloss
+        term: monsoon
+      - type: figure
+        asset: ih-g09-u7-strait
+      - type: text
+        text: |
+          Rule mattered too. Malacca sought China's backing. Four *harbour masters* each stood for a group of foreign merchants. The record mentions a flat customs rate on large ships: 6 in every 100 parts of the cargo's value. It does not say this covered every merchant or all goods. By the middle of the 15th century there were written laws, including a sea code.
+
+          In 1511 the Portuguese took the city.
+      - type: gloss
+        term: harbour-master
+      - type: more
+        title: Voices about Malacca
+        source: "w:museum-records"
+        text: |
+          Tomé Pires, a Portuguese writer who later lived in Malacca, wrote that no trading port as large was known. The record also says Malay became the shared language of ports in the islands, because its speakers acted as go-betweens and it was easy to learn.
+      - type: example
+        title: A worked example
+        setup: "Question: how could the harbour masters help trade?"
+        moves:
+          - { label: Record, text: "Each of the four stood for a group of foreign merchants." }
+          - { label: Our reading, text: "Merchants from far away had someone to deal with." }
+          - { label: Limit, text: "This is our own step. The record does not measure its effect." }
+
+  - id: try
+    title: Sort the links
+    minutes: 4
+    blocks:
+      - type: sort
+        id: links
+        evidence: guided
+        prompt: Is each one about the city's place or about how it was run?
+        categories:
+          - { id: place, label: "Place" }
+          - { id: rule, label: "How it was run" }
+        items:
+          - { id: i1, text: "Ships between China and India passed through the strait.", category: place, feedback: "This is about where the city lay." }
+          - { id: i2, text: "The record mentions a set customs charge on large ships.", category: rule, feedback: "A charge is set by those who run the port." }
+          - { id: i3, text: "Monsoon wind systems met there.", category: place, feedback: "Winds belong to the place." }
+          - { id: i4, text: "A sea code set out a captain's powers.", category: rule, feedback: "A code is a set of written rules." }
+        hint: "Ask whether people could have decided it."
+
+  - id: repair
+    title: Two founding dates
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might pick one year and call it certain. The museum's records differ: mid-1390s in one, about 1400 as a plausible date in another. Write both, and say which record gives which. The 1403 mention shows Malacca was there by then.
+      - type: choice
+        id: founding
+        evidence: guided
+        prompt: Which label is the most honest?
+        options:
+          - { id: range, text: "Founded around the mid-1390s to 1400; named in 1403.", correct: true, feedback: "Yes. It keeps the doubt and the firm mention." }
+          - { id: exact, text: "Founded in 1403, when the Chinese records name it.", feedback: "A first mention is not a founding. The city was already there." }
+          - { id: blank, text: "Founding unknown, so no date of any kind can be given.", feedback: "The records do give estimates and a first mention." }
+        unsure: "What is the difference between founded and first named?"
+        hint: "Ask what each year is a date of."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          An invented port, Teluk, lies where two sea ways meet. One account says it was founded "about 1350". A letter naming it is dated 1362. Its ruler set a fixed charge on ships.
+      - type: choice
+        id: teluk
+        evidence: independent
+        prompt: Which sentence explains Teluk's growth most carefully?
+        options:
+          - { id: both, text: "Its position and fixed charge may both have helped it.", correct: true, feedback: "Yes. It links place and rule and says may." }
+          - { id: charge, text: "The fixed charge made it the richest port on the coast.", feedback: "Nothing here ranks Teluk or shows one cause did it all." }
+          - { id: date, text: "It grew because it was founded in exactly the year 1350.", feedback: "About 1350 is not exact, and a year does not explain growth." }
+        unsure: "Which two things about Teluk could matter to a captain?"
+        hint: "Keep cause words as strong as the evidence allows."
+        retry:
+          prompt: "Another one. An invented town has a fine harbour, and we know nothing about its rules. Which is best?"
+          options:
+            - { id: may, text: "The harbour may have helped; its rules are not known.", correct: true, feedback: "Yes. It says what is known and what is not." }
+            - { id: rules, text: "It grew, so its rulers must have made fair rules.", feedback: "The rules are not known. Growth does not reveal them." }
+            - { id: none, text: "The harbour cannot have mattered without a written code.", feedback: "A harbour can matter whether or not a code survives." }
+
+recall:
+  - { id: ih-g09.u7.l27.r1, q: "Give one fact about Malacca's place and one about how it was run.", a: "Place: on the narrow strait between China and India. Run: four harbour masters, or a set customs charge, or written laws." }
+  - { id: ih-g09.u7.l27.r2, q: "How sure is the founding date?", a: "Not sure. The records give the mid-1390s or about 1400; the first reference that can be checked is from 1403." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two circles that overlap: Place and Rule. Write two facts about Malacca in each. In the overlap, write one sentence of your own that joins them, using the word "may".

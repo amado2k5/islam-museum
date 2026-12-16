@@ -1,0 +1,131 @@
+id: ih-g09.u1.l2
+unit: ih-g09.u1
+number: 2
+slug: two-records-two-days
+title: Two days for one battle
+question: Why do two records sometimes give different days?
+outcome:
+  id: ih-g09.u1.o2
+  can: keep a disputed date visible, saying where each day comes from and which one the evidence shown supports
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
+terms:
+  - { id: disputed, term: disputed date, plain: "a date on which sources, or parts of one record, do not agree" }
+  - { id: field, term: date field, plain: "the place in a database entry where the date is stored" }
+  - { id: note, term: note, plain: "a comment added beside a record to explain a doubt" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Two posters
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two invented classmates make posters about the battle of Ayn Jalut. One writes "15 Ramadan". The other writes "25 Ramadan". Each says, "My source is good."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is the best first move for the class?
+        options:
+          - { id: who, text: Find out who gives each day., correct: true, feedback: "Yes. Once you know whose day is whose, you can compare the sources instead of the classmates." }
+          - { id: middle, text: "Use the twentieth, halfway between.", feedback: "No source in the story gives the twentieth. An average invents a date." }
+          - { id: older, text: Pick the poster made first., feedback: "When a poster was made says nothing about when the battle happened." }
+        unsure: "What would you want to read before choosing either day?"
+        hint: "Ask where each number came from."
+  - id: read
+    title: Check the database entry
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          The battle of Ayn Jalut was fought in Ramadan 658 AH between a Mongol army and the Mamluk army of Egypt. The museum's record on it does not agree with itself.
+
+          Its *date field* says Friday, the fifteenth of Ramadan. Its own review *note* says that the Arabic phrase in the source, the historian al-Suyuti, in fact means the twenty-fifth. The Encyclopaedia of Islam also gives Friday, the twenty-fifth, which it matches with 3 September 1260 CE, a converted day.
+
+          So these are not two witnesses of equal weight. On what the record shows, the note and the encyclopaedia give 25 Ramadan, and the 15 in the field is under review.
+
+          A *disputed date* can come from sources that differ, or from a mistake in reading or copying. Find out which. Then say what you found, and do not hide the entry that still needs correcting.
+      - type: gloss
+        term: field
+      - type: gloss
+        term: note
+      - type: gloss
+        term: disputed
+      - type: example
+        title: "A worked example: a sentence for a museum card"
+        setup: "You must put one line about the day of Ayn Jalut on a museum card."
+        moves:
+          - { label: Give the supported day, text: "25 Ramadan 658 AH (3 September 1260 CE, converted)." }
+          - { label: Say what supports it, text: "The record's review note and the Encyclopaedia of Islam." }
+          - { label: Flag the entry, text: "The record's date field still reads 15 and is under review." }
+      - type: more
+        title: One more check you can make yourself
+        source: "w:museum-records"
+        text: |
+          Our own observation: the date field pairs 15 Ramadan with 3 September 1260, while the Encyclopaedia pairs that day with 25 Ramadan. Ten days apart, they cannot both be that day. Comparing the parts of an entry is one way to catch an error.
+  - id: try
+    title: Keep or hide?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: lines
+        evidence: guided
+        prompt: Does each card line keep the doubt visible, or hide it?
+        categories:
+          - { id: keep, label: Keeps it visible }
+          - { id: hide, label: Hides it }
+        items:
+          - { id: i1, text: "25 Ramadan 658 AH; the museum's date field still reads 15 and is under review.", category: keep, feedback: "The reader gets the supported day and learns that an entry needs checking." }
+          - { id: i2, text: "The record's date field says 15 Ramadan 658; its note and the Encyclopaedia of Islam give 25.", category: keep, feedback: "Each day is shown with where it comes from." }
+          - { id: i3, text: "15 Ramadan 658 AH.", category: hide, feedback: "This copies the field and leaves out the note that questions it." }
+          - { id: i4, text: "20 Ramadan 658 AH.", category: hide, feedback: "This replaces the difference with a day that nothing here gives." }
+        hint: "Ask of each line: could a reader tell that there is more than one day?"
+  - id: repair
+    title: Different days, same event
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          It is tempting to say that if an entry has a wrong or doubtful day, the event is doubtful. But both posters still place the battle in Ramadan 658. Say exactly which part is uncertain.
+      - type: choice
+        id: part
+        evidence: guided
+        prompt: From what the lesson showed, what is the doubt about?
+        options:
+          - { id: day, text: The day of the month., correct: true, feedback: "Yes. The year and month agree." }
+          - { id: event, text: Whether a battle was fought at all., feedback: "Nothing shown doubts the battle. The question is about its day." }
+          - { id: year, text: The century it belongs to., feedback: "Both days are given in the same AH year." }
+        unsure: "Line up the two dates and mark what is different."
+        hint: "Compare day, month and year one at a time."
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          The museum's record on Ghazan, a Mongol ruler who became Muslim, reports the year 694 AH from al-Suyuti. It also says that Ibn al-Imad's book Shadharat al-Dhahab places the report under 695 AH.
+      - type: choice
+        id: ghazan
+        evidence: independent
+        prompt: Which timeline label handles this best?
+        options:
+          - { id: both, text: "694 AH (al-Suyuti); Shadharat places it under 695.", correct: true, feedback: "Yes. Both years stay, each with its source." }
+          - { id: one, text: "694 AH only, with no further comment on it.", feedback: "The second year vanishes, so the reader cannot check it." }
+          - { id: blank, text: "Leave the event off the line until the books agree.", feedback: "The record still reports the event. Show it and its doubt." }
+        unsure: "What would a later reader need in order to check both years?"
+        hint: "Ask whether the label shows each year and where it comes from."
+        retry:
+          prompt: "An invented record says a letter arrived in spring, according to one diary, and in summer, according to another. Which label is best?"
+          options:
+            - { id: both, text: "Spring or summer: the two diaries differ.", correct: true, feedback: "Yes. It names the difference and its cause." }
+            - { id: mid, text: "Late spring, a fair middle point.", feedback: "Neither diary says late spring. This splits the difference." }
+            - { id: first, text: "Spring, since that diary was read first.", feedback: "The order in which you read them is not a reason." }
+recall:
+  - { id: ih-g09.u1.l2.r1, q: "How does the museum's record on Ayn Jalut disagree with itself?", a: "Its date field says 15 Ramadan 658. Its review note says the source's phrase means the 25th, which agrees with the Encyclopaedia of Islam (3 September 1260 CE, converted). The field's 15 is under review." }
+  - { id: ih-g09.u1.l2.r2, q: "Why not split the difference between two dates?", a: "It invents a date that nothing gives and hides the question." }
+paper:
+  title: Without a screen
+  text: |
+    Write two columns headed "Where it comes from" and "Which day". Add the record's date field (15 Ramadan 658), its review note (the source's phrase means 25) and the Encyclopaedia of Islam (25, matched with 3 September 1260 CE, converted). Under the table, write one sentence for a museum card that gives the supported day and says what is still under review.

@@ -1,0 +1,137 @@
+id: ih-g09.u7.l28
+unit: ih-g09.u7
+number: 28
+slug: islam-across-the-sea
+title: More than one day
+question: How did Islam spread by sea?
+outcome:
+  id: ih-g09.u7.o28
+  can: compare explanations for the spread of Islam by sea and say which the record supports
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }
+terms:
+  - { id: explanation, term: explanation, plain: "an account of how or why something happened" }
+  - { id: supports, term: supports, plain: "gives a reason to think a claim is so, without always settling it" }
+sources: ["w:museum-records", "q:49:13"]
+
+steps:
+  - id: open
+    title: Three explanations
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented class hears three explanations: traders on sea routes; rulers who were Muslim; and one great day of arrival.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which do you expect a record to support least?
+        options:
+          - { id: day, text: "Everything changed on one great day of arrival.", correct: true, feedback: "A change in faith among many people usually takes time. Test this against the record." }
+          - { id: sea, text: "Sea routes linked coasts where Islam became known.", feedback: "Read on: the record says something close to this." }
+          - { id: rule, text: "Muslim rulers were part of how Islam spread.", feedback: "Read on: the record gives rulers a place in the account." }
+        unsure: "Which one would need the most exact evidence?"
+        hint: "Think about how long it takes for many people to change."
+
+  - id: read
+    title: What the record says
+    minutes: 7
+    blocks:
+      - type: text
+        text: |
+          For the north coast of Aceh, the museum's record follows the Encyclopaedia of Islam. Islam followed the sea route from India to China and became firmly established there from India. The article calls this coast the first point it reached in the islands of Southeast Asia. The record does not set out other routes or contacts. Some Muslims being present is not the same as most people becoming Muslim.
+
+          Time shows in the dates. Muslim rulers were at Pase in the 13th century. A traveller visited the capital in the 14th. Malacca's sultanate, in the 15th, played a key role in Islam's expansion through the islands.
+
+          The article also reports that a ruler of Pase fought people inland. It does not say this is how Islam spread.
+      - type: more
+        title: What the record does not say
+        source: "w:museum-records"
+        text: |
+          The record also says that Malacca played a key role in the expansion of Islam through the islands. It gives no count of people who became Muslim and no single day for any coast.
+      - type: source
+        ref: "q:49:13"
+        teach_heading: A verse about peoples
+        teach: "This verse tells all people that Allah made them male and female, and made them nations and tribes so that they may know one another. In Pickthall's English, the noblest in His sight is the best in conduct."
+        applies: "We read it as a reminder to know other peoples with respect. It does not tell us how Islam reached any port."
+      - type: example
+        title: A worked example
+        setup: "Explanation: Islam came to the north coast of Aceh along the sea route."
+        moves:
+          - { label: Support, text: "The record says this directly, naming India as where it came from." }
+          - { label: Reach, text: "It speaks of this coast, not of every island." }
+          - { label: Open, text: "It does not say who first carried it, or on what day." }
+      - type: gloss
+        term: explanation
+      - type: gloss
+        term: supports
+
+  - id: try
+    title: Weigh each claim
+    minutes: 4
+    blocks:
+      - type: sort
+        id: weigh
+        evidence: guided
+        prompt: What does the record do with each claim?
+        categories:
+          - { id: yes, label: "The record says it" }
+          - { id: no, label: "The record does not say it" }
+        items:
+          - { id: i1, text: "Islam reached north Aceh along a sea route, from India.", category: yes, feedback: "The record says this." }
+          - { id: i2, text: "Every port became Muslim in the same year.", category: no, feedback: "No such year is given." }
+          - { id: i3, text: "Malacca's sultanate had a key role in later expansion.", category: yes, feedback: "The record says this about the 15th century." }
+          - { id: i4, text: "Fighting inland is how most people became Muslim.", category: no, feedback: "Fighting is mentioned. The record does not link it to the spread of Islam." }
+        hint: "Point to the sentence that says it. If you cannot, choose the second box."
+
+  - id: repair
+    title: Not one day, not nothing
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "It arrived on one day" squeezes centuries into a moment. "Nothing can be known" throws away real clues. Better: change over time, routes that a source names, and open questions said out loud.
+      - type: choice
+        id: better
+        evidence: guided
+        prompt: Which sentence best replaces "Islam arrived on one day"?
+        options:
+          - { id: time, text: "It took root over time, and one sea route is named.", correct: true, feedback: "Yes. It keeps what is known and no more." }
+          - { id: two, text: "It arrived on two days, one for each of the two ports.", feedback: "Changing the number of days keeps the same mistake." }
+          - { id: never, text: "No one can say anything about when or how it came.", feedback: "The record gives a route and dated clues." }
+        unsure: "Which dates did you meet, and how far apart are they?"
+        hint: "Look for a sentence that matches several centuries."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          For an invented island chain: a traveller says one king was Muslim by 1320. A tradition says a teacher came by boat. A grave dated 1280 carries Muslim wording.
+      - type: choice
+        id: islands
+        evidence: independent
+        prompt: Which summary fits these clues best?
+        options:
+          - { id: gradual, text: "Muslims were there by 1280; the change likely took time.", correct: true, feedback: "Yes. The grave is early evidence, and likely keeps the rest open." }
+          - { id: king, text: "Islam began there in 1320, when the king is first mentioned.", feedback: "The grave is dated earlier than that." }
+          - { id: teacher, text: "One teacher brought Islam to every island in one visit.", feedback: "The tradition gives one arrival, not every island or one visit." }
+        unsure: "Put the dated clues in order first."
+        hint: "Which clue is earliest, and what can it show?"
+        retry:
+          prompt: "Another one. In an invented bay, traders' graves date from 1250 and a ruler's from 1340. Which is best?"
+          options:
+            - { id: gradual, text: "Muslims were present before that ruler; more is open.", correct: true, feedback: "Yes. It says what the order shows." }
+            - { id: ruler, text: "The ruler's grave marks the first Muslim in the bay.", feedback: "The traders' graves are older." }
+            - { id: cause, text: "The traders' graves prove the traders converted the ruler.", feedback: "Being earlier does not show who persuaded whom." }
+
+recall:
+  - { id: ih-g09.u7.l28.r1, q: "What does the record say about how Islam reached the north coast of Aceh?", a: "It followed the sea route between India and China and became established there from India." }
+  - { id: ih-g09.u7.l28.r2, q: "Why is \"one day\" a weak explanation?", a: "The clues spread over centuries, and the record gives no day of arrival." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line and mark the 13th, 14th and 15th centuries. Put one clue at each: Muslim rulers at Pase; a traveller's visit to Samudra; Malacca's role in Islam's expansion. Under the line write one thing still open.

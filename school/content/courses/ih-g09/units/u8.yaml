@@ -1,0 +1,216 @@
+id: ih-g09.u8
+number: 8
+slug: unit-8
+title: The layered timeline
+question: Can you show three regions at once and be honest about doubt?
+intro: |
+  This unit brings the course together. You choose events for a reason, show which dates are unsure, compare rows without inventing links, and revise a public entry so that it claims only what its source supports. These skills prepare you for the final exhibition.
+lessons: [ih-g09.u8.l29, ih-g09.u8.l30, ih-g09.u8.l31, ih-g09.u8.l32]
+likely_error: "Reading two events that stand close on a timeline as cause and effect."
+repair: "Say that they happened close in time. Claim a link only when a source states it, and say whose it is."
+summary_points:
+  - "Choose events for a question, and give each a source and a region."
+  - "Show the kind: approximate, converted, accounts that differ, different ways of counting a start, or not yet checked."
+  - "Rows with shared years show what was close in time, not what caused what."
+  - "Revise by checking the source, qualifying where needed and noting the change."
+key_visual: ih-g09-u8-layers
+handout:
+  title: My three-row timeline
+  task: |
+    Turn a sheet sideways. Draw three rows for West Asia, South Asia and Southeast Asia, with the same years from 1000 to 1500. Add six dated entries from the course, each with its source. Mark one doubtful date and explain the mark in a key. Write one sentence about two entries that claims time only.
+  needs: Paper and a pencil.
+investigation:
+  id: ih-g09.u8.inv
+  title: Repair the display
+  minutes: 30
+  brief: "On your own, turn a faulty draft into a three-row timeline that a visitor could check. Nobody collects it and nothing is marked."
+  steps:
+    - id: draft
+      title: Find the faults
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            An invented draft has one line with three entries. "1206: the Delhi Sultanate starts, no doubt about it." "1258: a Mongol army takes Baghdad." "1297: Islam arrives in Sumatra, because Baghdad had fallen." No sources are named.
+        - type: sort
+          id: faults
+          evidence: guided
+          prompt: Using the unit's lessons, what does each part of the draft need?
+          categories:
+            - { id: doubt, label: "Show the doubt" }
+            - { id: link, label: "Remove an unsupported link" }
+            - { id: source, label: "Name a source" }
+          items:
+            - { id: delhi, text: "The words no doubt about it, beside 1206.", category: doubt, feedback: "The unit showed two starting points: 1206 and Iltutmish from 1211." }
+            - { id: because, text: "The words because Baghdad had fallen.", category: link, feedback: "No record used in the unit states this link." }
+            - { id: baghdad, text: "The Baghdad entry, which is stated plainly and stands alone.", category: source, feedback: "The entry matches the unit, but a visitor cannot yet see where it comes from." }
+          hint: "Ask of each part: is it too sure, is it joined, or is it just uncredited?"
+    - id: rows
+      title: Draw the rows
+      minutes: 10
+      blocks:
+        - type: text
+          text: |
+            Draw three rows with the same years. Put about 1258 (656 AH) on West Asia, 1206 or 1211 as two separate points on South Asia, and 1297 on Southeast Asia, labelled as the death of Malik al-Salih. Beside each entry write the museum record it comes from: the sack of Baghdad, the Delhi Sultanate, Samudra Pasai. Draw no arrows between rows.
+    - id: add
+      title: Add and choose
+      minutes: 7
+      blocks:
+        - type: text
+          text: |
+            Write your question above the chart. Add one more entry that helps answer it, from a lesson, with its year, calendar and source. Under the chart write a key for your marks and a note saying that many events are not shown.
+    - id: explain
+      title: Explain and revise
+      minutes: 6
+      blocks:
+        - type: teachback
+          id: inv-teach
+          prompt: Write two or three sentences saying what your chart shows and what it does not. Then compare with the model.
+          model: "My chart shows events in three regions between 1200 and 1300. The start of the Delhi Sultanate has two points because it can be counted from 1206 or from Iltutmish in 1211. The rows show what was close in time. They do not show that one event caused another. I named a museum record beside each entry."
+          criteria:
+            - "It says what the rows show."
+            - "It names at least one doubt and its reason."
+            - "It claims no cause without a source."
+  product: "A one-page timeline with three rows, a question, sources, a key, one marked doubt and a short explanation."
+  self_check:
+    - "Does every entry name its source?"
+    - "Can a reader see which date is doubtful, and why?"
+    - "Is there any arrow or joining word that no source supports?"
+    - "Did I change at least one thing from the faulty draft, and can I say why?"
+  paper: "All of this can be done with paper and pencil. For the sorting task, write the three headings and place each faulty part under one."
+checks:
+  a:
+    id: ih-g09.u8.ca
+    title: Check A
+    items:
+      - id: ih-g09.u8.ca.1
+        goal: ih-g09.u8.o29
+        kind: recall
+        rationale: "Lesson 29: the course's three tests for an entry."
+        type: choice
+        prompt: "Which three things did lesson 29 ask of an event before it goes on your timeline?"
+        options:
+          - { id: tests, text: "It helps your question, has a source and has a region.", correct: true, feedback: "Yes. These are the course's three tests." }
+          - { id: fame, text: "It is well known, has a ruler and has a battle.", feedback: "An event can matter to your question without any of these." }
+          - { id: exact, text: "It has an exact day, two books about it and a map.", feedback: "Useful when found, but the lesson did not require them. Many dates are only years." }
+        unsure: "Think of what lets you say yes or no to an entry."
+        hint: "Recall what the lesson said a reader must be able to see or check."
+      - id: ih-g09.u8.ca.2
+        goal: ih-g09.u8.o30
+        kind: meaning
+        rationale: "Lesson 30: what a converted date is."
+        type: choice
+        prompt: "A label reads: 1055 CE, converted from 447 AH. What does converted tell you?"
+        options:
+          - { id: calc, text: "The CE year was calculated from the other calendar.", correct: true, feedback: "Yes. It is arithmetic on the same date." }
+          - { id: second, text: "A second writer confirmed the year independently.", feedback: "A conversion adds no new witness." }
+          - { id: changed, text: "The first year was wrong and has been corrected.", feedback: "Nothing was corrected. The same year is written in another calendar." }
+        unsure: "Where did the number 1055 come from?"
+        hint: "Ask how the second number was obtained."
+      - id: ih-g09.u8.ca.3
+        goal: ih-g09.u8.o31
+        kind: source
+        show: "q:3:140"
+        rationale: "Lesson 31: keep time and cause apart, and claim no more than a source states."
+        type: choice
+        prompt: "A pupil wants to put this verse beside a date on a timeline as proof that one empire's loss caused another's rise. What is the fair reply?"
+        options:
+          - { id: nodate, text: "The words shown name no empire or year, so they cannot show that link.", correct: true, feedback: "Yes. The verse speaks of turns of fortune among people, not of these events." }
+          - { id: turns, text: "The words speak of turns among people, so any loss caused a later rise.", feedback: "Turns following one another are not a statement that one named event caused another." }
+          - { id: after, text: "The link holds if the second event is dated soon after the first one.", feedback: "Closeness in time is not a link, and the verse dates neither event." }
+        unsure: "Look for an empire or a year in the words shown."
+        hint: "Check what the words name, and compare it with what the pupil claims."
+      - id: ih-g09.u8.ca.4
+        goal: ih-g09.u8.o32
+        kind: apply
+        rationale: "Lesson 32: check an entry against its source and qualify it."
+        type: choice
+        prompt: "An entry says: \"The well was dug in 1820.\" Its source says: \"A traveller saw the well in 1820.\" Which revision is best?"
+        options:
+          - { id: seen, text: "Seen by a traveller in 1820; the year it was dug is not given.", correct: true, feedback: "Yes. It states what the source says and marks the gap." }
+          - { id: around, text: "Dug in about the year 1820, according to a traveller of that time.", feedback: "About still turns a sighting into a digging." }
+          - { id: cited, text: "Dug in 1820. Source: a traveller's report from that year.", feedback: "Naming the source does not make it say something it does not." }
+        unsure: "What did the traveller actually report?"
+        hint: "Compare the verb in the entry with the verb in the source."
+      - id: ih-g09.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, in a new setting."
+        type: sort
+        prompt: "A club's chart has two rows and no note linking them. Row one: a chess table, 2001. Row two: an art shelf, 2002. Which sentences are safe to print?"
+        categories:
+          - { id: safe, label: "Safe to print" }
+          - { id: notsafe, label: "Not supported" }
+        items:
+          - { id: a, text: "The chess table arrived in 2001 and the art shelf in 2002.", category: safe, feedback: "It states only the dates on the chart." }
+          - { id: b, text: "The chess table made members want an art shelf.", category: notsafe, feedback: "The chart states no link." }
+          - { id: c, text: "Their recorded years are one apart.", category: safe, feedback: "This is read from the two years. Months are not given." }
+          - { id: d, text: "The art shelf was bought because of the chess table.", category: notsafe, feedback: "Because claims a cause that nothing gives." }
+        hint: "Ask of each sentence whether the two dates alone can tell you that."
+  b:
+    id: ih-g09.u8.cb
+    title: Check B
+    items:
+      - id: ih-g09.u8.cb.1
+        goal: ih-g09.u8.o32
+        kind: recall
+        rationale: "Lesson 32: the order of a revision."
+        type: choice
+        prompt: "What did lesson 32 say to do before rewriting an entry?"
+        options:
+          - { id: read, text: "Find its source and compare the two.", correct: true, feedback: "Yes. Then you know what needs changing." }
+          - { id: soften, text: "Add maybe to each part of the entry.", feedback: "Doubt belongs only where there is a reason for it." }
+          - { id: note, text: "Write the note of what you changed.", feedback: "The note comes after the change." }
+        unsure: "How would you know what is wrong with an entry?"
+        hint: "Think about what you need in front of you."
+      - id: ih-g09.u8.cb.2
+        goal: ih-g09.u8.o31
+        kind: meaning
+        rationale: "Lesson 31: what meanwhile claims."
+        type: choice
+        prompt: "A label begins with meanwhile. What does that word claim?"
+        options:
+          - { id: time, text: "That this happened in the same period as something else.", correct: true, feedback: "Yes. It speaks of time only." }
+          - { id: result, text: "That this happened as a direct result of something else.", feedback: "Result is a claim of cause, which meanwhile does not make." }
+          - { id: alike, text: "That this was the same kind of thing as something else.", feedback: "Two quite different events can happen meanwhile." }
+        unsure: "Put the word into a sentence about your own day."
+        hint: "Ask whether the word speaks of when, why or what kind."
+      - id: ih-g09.u8.cb.3
+        goal: ih-g09.u8.o30
+        kind: source
+        show: "q:30:2-4"
+        rationale: "Lesson 30: show a span as a span and not as a single point."
+        type: choice
+        prompt: "Look only at what these verses say about time. Going by Pickthall's English, which label keeps to it?"
+        options:
+          - { id: within, text: "A victory spoken of as coming within ten years; no year named.", correct: true, feedback: "Yes. That is Pickthall's wording; commentators explain the Arabic as a few years." }
+          - { id: tenth, text: "A victory spoken of as coming exactly in the tenth year, not before.", feedback: "The English says within ten years, not in the tenth. Commentators explain the Arabic as a few years." }
+          - { id: after, text: "A victory spoken of as coming at some time after ten years.", feedback: "Read the words again: they say within ten years." }
+        unsure: "Find the words about years."
+        hint: "Ask whether the words give a point, a span or nothing."
+      - id: ih-g09.u8.cb.4
+        goal: ih-g09.u8.o29
+        kind: apply
+        rationale: "Lesson 29: choose an entry that fits the question and can be checked."
+        type: choice
+        prompt: "A chart asks: when did a town get new ways to cross its river? Which entry earns a place?"
+        options:
+          - { id: ferry, text: "1910: a ferry starts. Source: the town's minute book.", correct: true, feedback: "Yes. It is a way to cross, with a year and a source." }
+          - { id: school, text: "1910: a school opens. Source: the town's minute book.", feedback: "It is sourced, but it is not about crossing the river." }
+          - { id: bridge, text: "A bridge was built at some point. No source is known.", feedback: "It fits the question but cannot be dated or checked." }
+        unsure: "Run both tests: does it fit, and can it be checked?"
+        hint: "An entry has to pass more than one test."
+      - id: ih-g09.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at treating nearness in time as cause, where one link is stated."
+        type: choice
+        prompt: "A chart shows a flood in 1931 and a new wall in 1932. A council paper says the wall was built because of the flood. What may the chart say?"
+        options:
+          - { id: stated, text: "A council paper says the wall was built because of the flood.", correct: true, feedback: "Yes. A source states the link, and the sentence says whose it is." }
+          - { id: deny, text: "No link may be shown, since two dates can never show a cause.", feedback: "The dates alone cannot, but here a paper states the link." }
+          - { id: all, text: "Floods are the reason walls were built in towns at that time.", feedback: "The paper speaks of one wall in one town." }
+        unsure: "What is new here compared with two bare dates?"
+        hint: "Look for anything besides the dates."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g09/review-log.json" }

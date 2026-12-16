@@ -1,0 +1,92 @@
+id: hd-g10.exhibition
+title: Explain an assessment and its limits
+minutes: 45
+intro: This last piece is yours. You explain how al-Tirmidhi judged one report and what Ibn Rajab asked about it, and then you say what neither of them settles for you. You work on paper or out loud. Nobody collects it. You compare it with two models and revise one claim.
+steps:
+- title: Set out the report.
+  text: Your source is al-Tirmidhi 1987; a verse card is an optional extra. Write the collection, number, narrator and teaching in your own words. The cards headed as places or objects are your evidence to examine. About 8 minutes.
+- title: Set out al-Tirmidhi's judgement.
+  text: Say what he called it, and which copy says so. About 7 minutes.
+- title: Set out the question.
+  text: Say what Ibn Rajab questioned about the chain and the grading, in your own words with the volume and page. About 10 minutes.
+- title: Say what is not settled.
+  text: List what these two judgements do not answer. Do not add a grade of your own. About 8 minutes.
+- title: Compare and revise.
+  text: Read the models and the checklist. Find a sentence that claims more than your sources say and rewrite it. About 12 minutes.
+cards:
+  sources:
+  - id: s-report
+    label: The report
+    ref: h:tirmidhi-1987
+    prompt: Your main source. What does it ask of a person?
+  - id: s-check
+    label: Check news first
+    ref: q:49:6
+    prompt: Optional extra. What does this verse ask believers to do when a wrongdoer brings news?
+  - id: s-know
+    label: Do not follow without knowledge
+    ref: q:17:36
+    prompt: Optional extra. What does this verse forbid?
+  - id: s-ask
+    label: Ask those who know
+    ref: q:16:43
+    prompt: Optional extra. What should someone do who does not know?
+  places:
+  - id: p-grade
+    label: The grading
+    prompt: Who graded it, and where?
+    caution: A grading belongs to its holder.
+  - id: p-chain
+    label: The chain
+    prompt: Which link was questioned?
+    caution: A doubt about one link is not a claim that the words are false.
+  - id: p-routes
+    label: Other routes
+    prompt: What else did Ibn Rajab report?
+    caution: Say only that he cites related words through other routes.
+  cases:
+  - id: c-post
+    label: The poster
+    prompt: A poster says the report is "definitely sahih" and names nobody.
+  - id: c-friend
+    label: The doubtful friend
+    prompt: A friend says that one scholar doubted it, so it is false.
+  - id: c-copy
+    label: Two copies
+    prompt: One printed book says hasan and another says hasan sahih.
+  - id: c-grade
+    label: Your own grade
+    prompt: Someone asks you whether you think it is sound.
+example:
+  theme: What did a scholar judge, and what did he not judge?
+  source: 'Jami al-Tirmidhi 1987. Label: the report asks a person to be mindful of God, to follow a bad deed with a good one that wipes it out, and to treat people well.'
+  place: 'The grading. Label: al-Tirmidhi''s printed book calls it hasan sahih; Ibn Rajab records hasan, with hasan sahih in some copies.'
+  case: 'The doubtful friend. Label: Ibn Rajab questioned the chain and the grading of sound, not the teaching. I would say that, and not call the report false.'
+  link: The report, its grading and the question are three different things, and I keep each with its holder.
+models:
+- level: clear
+  label: Jami al-Tirmidhi 1987 tells a person to be mindful of God, to follow a bad deed with a good one that wipes it out, and to treat people well. Al-Tirmidhi called it hasan sahih in the edition used. Ibn Rajab questioned the chain. I cannot say which judgement is right.
+  comment: 'Clear: report, grading and question are kept apart and no grade is added. To make it strong, give the copies, the page and what was not doubted.'
+- level: strong
+  label: 'Al-Tirmidhi 1987 (Shakir edition: hasan sahih): Abu Dharr is told to be mindful of God, follow a bad deed with a good one that wipes it out, and show good character. Ibn Rajab (Jami al-Ulum, vol. 1, pp. 394-395) records hasan, hasan sahih in some copies; calls sahih far-fetched; says Maymun''s hearing from any companion is not established, and al-Daraqutni preferred a sent form. Open: did Maymun hear Abu Dharr? I would send a teacher the number and pages. I cut "it is weak": he did not say that. I give no grade.'
+  comment: 'Strong: names who said what and where, keeps the doubt to its size and revises an overclaim.'
+rubric:
+- criterion: The report
+  look: I retell more than the report says.
+  clear: I give collection, number and teaching without adding.
+  strong: I also name the narrator and keep my words apart from the report.
+- criterion: The assessment
+  look: I say it is sound or weak without saying who says so.
+  clear: I name the scholar and what he said.
+  strong: I also give the edition or page and note what differs between copies.
+- criterion: The limits
+  look: I treat a doubt as proof that it is false, or a grade as proof of everything.
+  clear: I say what was doubted.
+  strong: I also say what was not doubted and what stays open.
+- criterion: My role
+  look: I add my own grade.
+  clear: I add no grade.
+  strong: I say whom I would ask and what I would send them.
+paper: Fold a sheet into four parts headed Report, Assessment, Question and Limits. Fill each. On the back copy the four lines of the checklist, mark where you stand and rewrite one claim. Keep the sheet somewhere of your own.
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }

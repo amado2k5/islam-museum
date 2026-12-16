@@ -1,0 +1,142 @@
+id: ih-g08.u4.l13
+unit: ih-g08.u4
+number: 13
+slug: how-mali-began
+title: A new power rises
+question: How did Mali begin, according to Ibn Khaldun?
+outcome:
+  id: ih-g08.u4.o1
+  can: put what Ibn Khaldun reports about the beginning of Mali in order and say whose report it is
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g08/review-log.json" }
+terms:
+  - { id: kingdom, term: kingdom, plain: "a land ruled by a king" }
+  - { id: report, term: report, plain: "what a person says or writes happened, which may or may not be something they saw" }
+  - { id: about, term: about (a date), plain: "a sign that a year is close but not certain" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A question about beginnings
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil opens a map of West Africa and reads the name Mali. "When did the old kingdom start?" she asks. "And who says so?"
+
+          Her friend says, "Someone must have written it down. Let us find out who."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, what do you expect a history book to tell about how a kingdom began?
+        options:
+          - { id: change, text: "Which power came before, and how a new ruler took over from it.", correct: true, feedback: "That is a good guess. You will check it against what Ibn Khaldun reports." }
+          - { id: whole, text: "Every single day of the first year, written down as it happened.", feedback: "A later history rarely has every day. Look for what it does say, and what it leaves out." }
+          - { id: empty, text: "That there was no one in the land until the new kingdom started.", feedback: "A new kingdom often follows an older one. Read to see what came before Mali." }
+        unsure: "Think of one question you would ask about any new ruler."
+        hint: "Ask what was there just before."
+
+  - id: read
+    title: What Ibn Khaldun reports
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Ibn Khaldun was a historian who wrote about West African kingdoms. The school did not open his book; this is what the museum's records say he reports.
+
+          Here is the story in his account. An older *kingdom*, Ghana, grew weak. A people called the Susu overpowered it. Then a leader named Mari Jata took power from the Susu. He took all they had held of Ghana's lands. So Mali began.
+
+          The museum's records give *about* 632 AH for this, and about 633 AH for Ghana's end. In CE that is about 1235: a date worked out by later reckoning, not written down by a witness. The two AH years show it is approximate.
+
+          Later, in the eighth century AH (mostly the 1300s CE), Mali reached its height. Its rule stretched from the sources of the river Niger to the ocean. He calls it the greatest Muslim kingdom in that part of West Africa.
+
+          The records' version of his account does not say how Mali ended.
+      - type: gloss
+        term: kingdom
+      - type: gloss
+        term: report
+      - type: gloss
+        term: about
+      - type: figure
+        asset: ih-g08-u4-timeline
+      - type: example
+        title: A worked example
+        setup: "A record says: \"Mari Jata overcame the Susu, about 632 AH.\""
+        moves:
+          - { label: Whose report, text: "Ibn Khaldun's, as the museum's records give it." }
+          - { label: How sure is the year, text: "It says about, so treat it as close, not exact." }
+          - { label: What it does not say, text: "It does not describe a single day or a battle." }
+      - type: more
+        title: A word about dates
+        source: "w:museum-records"
+        text: |
+          Years marked AH are counted from the Hijrah. Years marked CE are the other common count. When a record turns one count into the other, the result can be off by a little. That is why the museum calls such a year derived, and why we write "about".
+
+  - id: try
+    title: Put the story in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: rise
+        evidence: guided
+        prompt: Put what Ibn Khaldun reports in order, from first to last.
+        items:
+          - { id: weak, text: "Ghana's rule grows weak." }
+          - { id: susu, text: "The Susu overpower Ghana." }
+          - { id: jata, text: "Mari Jata takes power from the Susu." }
+          - { id: height, text: "Mali's rule reaches from the Niger's sources to the ocean." }
+        orders:
+          - [weak, susu, jata, height]
+        why: "The reading says Ghana grew weak and the Susu overpowered it. Mari Jata then took power from the Susu. Mali's widest rule came later, in the eighth century AH."
+        hint: "Start with the oldest kingdom named, and end with the one that came later."
+  - id: repair
+    title: Keep the speaker
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might say, "Mali began in 1235. That is a fact." The year is a useful one. But the events come from one historian's account, and the year is a later reckoning. So say, "According to Ibn Khaldun, about 1235 CE."
+      - type: choice
+        id: say
+        evidence: guided
+        prompt: Which sentence reports the start of Mali most carefully?
+        options:
+          - { id: careful, text: "According to Ibn Khaldun, Mari Jata took power from the Susu about 1235 CE.", correct: true, feedback: "Yes. It names the writer and keeps the word about." }
+          - { id: exact, text: "Mari Jata took power from the Susu on a known day in the year 1235 CE.", feedback: "No day is given, and the year itself is approximate." }
+          - { id: saw, text: "Ibn Khaldun watched Mari Jata take power from the Susu about 1235 CE.", feedback: "Nothing in the lesson says he saw it. It is his report in a history book." }
+        unsure: "Check two things: who is speaking, and how sure the year is."
+        hint: "Look for a sentence that claims no more than the lesson does."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A history of a school club says, "According to an old notebook, the club began about five years after the school opened."
+      - type: choice
+        id: club
+        evidence: independent
+        prompt: Which sentence is best to copy into a poster?
+        options:
+          - { id: keep, text: "An old notebook says the club began about five years after the school opened.", correct: true, feedback: "Yes. It keeps both the source and the word about." }
+          - { id: day, text: "The club began exactly five years after the school opened, to the very day.", feedback: "The notebook says about. It gives no day." }
+          - { id: drop, text: "Everyone knows the club began five years after the school first opened.", feedback: "This drops the source and the doubt, and adds a crowd that nobody mentioned." }
+        unsure: "Which words in the story show who says it, and how sure they are?"
+        hint: "Keep what the source says, and no more."
+        retry:
+          prompt: "Another one. A guide card says, \"According to a later chronicle, the bridge was built about 1900.\" Which is best?"
+          options:
+            - { id: card, text: "A later chronicle says the bridge was built about 1900.", correct: true, feedback: "Yes. It names the chronicle and keeps about." }
+            - { id: witness, text: "A builder of the bridge wrote that it was finished in 1900.", feedback: "The card does not say any builder wrote it. It says a later chronicle." }
+            - { id: sure, text: "The bridge was certainly finished in the first week of 1900.", feedback: "The card gives no week, and says about." }
+
+recall:
+  - { id: ih-g08.u4.l13.r1, q: "In Ibn Khaldun's account, from whom did Mari Jata take power?", a: "From the Susu, who had overpowered Ghana." }
+  - { id: ih-g08.u4.l13.r2, q: "Why do we write \"about 1235 CE\" for the start of Mali?", a: "It is an approximate date worked out by later reckoning, not a year a witness wrote down. The AH years 632 and 633 show this." }
+
+paper:
+  title: Without a screen
+  text: |
+    Cut four slips of paper. Write on them: Ghana grows weak; the Susu overpower Ghana; Mari Jata takes power; Mali reaches its height. Mix them and put them in order. Under the line, write "Ibn Khaldun says" and "about 1235 CE" where they belong.
