@@ -97,7 +97,7 @@ export function makeSite({ target = "preview", files = {}, build = {}, commit = 
     tree["offline/manifest.json"] = JSON.stringify({ format: "im.school.offline/1", edition: "2026.12-test.1", files: offline.map((f) => ({ path: `/${f.replace(/index\.html$/, "")}`, bytes: Buffer.byteLength(tree[f]), sha256: sha256(tree[f]), group: "core" })) });
   }
   if (!("build.json" in files)) {
-    tree["build.json"] = `${JSON.stringify({ format: "im.school.build/1", product: "school", host: "school.islam.museum", target, edition: "2026.12-test.1", schema: 1, commit, approvals_digest: "f".repeat(64), approved: release, pages: PAGES.map((p) => ({ path: p.path, updated: "2026-12-16", index: p.index && release })), ...build }, null, 1)}\n`;
+    tree["build.json"] = `${JSON.stringify({ format: "im.school.build/1", product: "school", host: "school.islam.museum", target, edition: "2026.12-test.1", schema: 1, commit, approvals_digest: "f".repeat(64), approved: release, releasable: release, pages: PAGES.map((p) => ({ path: p.path, updated: "2026-12-16", index: p.index && release })), ...build }, null, 1)}\n`;
   }
   for (const [path, body] of Object.entries(tree)) {
     mkdirSync(dirname(join(dir, path)), { recursive: true });

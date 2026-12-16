@@ -11,7 +11,7 @@ name: Deploy School to production
 # secrets are the existing ones. Start with action "check": it writes nothing.
 #
 # Search engines: the Worker is deployed with ROBOTS = "noindex" (workers/school/wrangler.production.toml), so every
-# page is closed to them, until the founder releases an approved edition and changes that one line to "allow". Only
+# page is closed to them, until the founder changes that one line to "allow" for a released edition. Only
 # then, and only for a release build, does the last job tell IndexNow which pages changed.
 on:
   workflow_dispatch:

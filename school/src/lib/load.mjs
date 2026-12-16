@@ -54,7 +54,15 @@ export function loadSite(opts = {}) {
   const approvals = exists(join(root, "reviews", "approvals.yaml")) ? read(join(root, "reviews", "approvals.yaml")) : { approvals: [] };
   const pages = exists(join(root, "content", "pages.yaml")) ? read(join(root, "content", "pages.yaml")) : {};
 
-  return { root, catalog, courses, quran, hadith, register, assets, i18n, policy, approvals, pages, problems };
+  // The AI review of each course, where one is recorded (decision D20): reviews/<course id>/review-log.json.
+  const reviews = {};
+  for (const c of courses) {
+    const file = join(root, "reviews", String(c.id), "review-log.json");
+    if (!exists(file)) continue;
+    try { reviews[c.id] = JSON.parse(readText(file)); } catch (e) { reviews[c.id] = { unreadable: e instanceof Error ? e.message : String(e) }; }
+  }
+
+  return { root, catalog, courses, quran, hadith, register, assets, i18n, policy, approvals, reviews, pages, problems };
 }
 
 const rel = (root, file) => file.startsWith(root) ? file.slice(root.length + 1) : file;

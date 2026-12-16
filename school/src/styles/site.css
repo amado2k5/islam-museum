@@ -50,8 +50,8 @@ img, svg { max-inline-size: 100%; block-size: auto; }
 
 .skip { position: absolute; inset-inline-start: 0.5rem; inset-block-start: -6rem; z-index: 50; background: var(--ink); color: #fff; padding: 0.7rem 1rem; border-radius: 0 0 8px 8px; }
 .skip:focus { inset-block-start: 0; }
-.draft-band p { margin: 0; }
-.draft-band { margin: 0; background: var(--gold-tint); color: #3d2c00; border-block-end: 1px solid var(--gold); text-align: center; padding: 0.4rem 1rem; font-size: 0.9rem; }
+.draft-band p, .review-band p { margin: 0; }
+.draft-band, .review-band { margin: 0; background: var(--gold-tint); color: #3d2c00; border-block-end: 1px solid var(--gold); text-align: center; padding: 0.4rem 1rem; font-size: 0.9rem; }
 
 /* ---- header --------------------------------------------------------------------------------- */
 .site-head { display: flex; align-items: center; gap: 0.5rem 1.25rem; flex-wrap: wrap; max-inline-size: var(--page); margin-inline: auto; padding: 0.6rem 1rem; }
@@ -451,7 +451,7 @@ html[data-classroom] [data-progress], html[data-classroom] .continue, html[data-
 @media print {
   :root { --size: 11pt; --bar: 0px; }
   body { background: #fff; color: #000; padding: 0; }
-  .site-head, .site-foot, .tabbar, .lesson-bar, .crumbs, .skip, .draft-band, .js-only, .no-print, .next-choices, .step-go, .lesson-steps, .orient, .act-btns, .pager, dialog { display: none !important; }
+  .site-head, .site-foot, .tabbar, .lesson-bar, .crumbs, .skip, .draft-band, .review-band, .js-only, .no-print, .next-choices, .step-go, .lesson-steps, .orient, .act-btns, .pager, dialog { display: none !important; }
   html.js .lesson[data-mode="steps"] .step:not(.is-current) { display: block; }
   details { border: 0; }
   details > summary { list-style: none; font-weight: 700; padding: 0; min-block-size: 0; }

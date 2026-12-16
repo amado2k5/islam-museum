@@ -13,14 +13,17 @@ export const allLessons = (c) => [...c.lessonRecords].sort((a, b) => a.number - 
 const unitOf = (c, l) => c.unitRecords.find((u) => u.id === l.unit) ?? null;
 const activitiesOf = (steps) => (steps ?? []).flatMap((s) => (s.blocks ?? []).filter((b) => ACTIVITY_TYPES.includes(b.type)));
 const mins = (ctx, n) => ctx.U("time.minutes", { n });
-const draftTag = (ctx, rec) => (rec?.review?.status !== "approved" ? ` <span class="tag tag-draft">${ctx.U("draft.tag")}</span>` : "");
+// What a page says about its record's review: nothing extra when named people approved it, "AI-reviewed" when it
+// was released on its AI review (decision D20), "Draft" otherwise. An AI review is never shown as a person's.
+const draftTag = (ctx, rec) => (rec?.review?.status === "approved" ? "" : rec?.review?.status === "released" ? ` <span class="tag tag-draft tag-ai">${ctx.U("review.tag")}</span>` : ` <span class="tag tag-draft">${ctx.U("draft.tag")}</span>`);
+const aiReviewers = (rec) => [rec?.review?.ai_review?.by].flat().filter((x) => typeof x === "string").join(", ");
 const crumbHome = (ctx) => ({ href: ctx.url("home"), html: ctx.U("nav.home") });
 const crumbCourse = (ctx, c) => ({ href: ctx.url("course", c), html: esc(c.short) });
 const crumbUnit = (ctx, c, u) => ({ href: ctx.url("unit", c, u), html: `${ctx.U("unit.n", { n: u.number })}` });
 const here = (html) => ({ html });
 const card = (href, inner, cls = "") => `<a class="card ${cls}" href="${href}">${inner}</a>`;
 const gradeOf = (ctx, c) => ctx.site.catalog.grades.find((g) => g.id === c.grade);
-const reviewNote = (ctx, rec) => `<p class="review-note">${ctx.U(rec?.review?.status === "approved" ? "review.approved" : "review.draft")} ${ctx.U("review.updated", { date: rec.updated })}</p>`;
+const reviewNote = (ctx, rec) => `<p class="review-note">${rec?.review?.status === "approved" ? ctx.U("review.approved") : rec?.review?.status === "released" ? ctx.U("review.released", { by: aiReviewers(rec) }) : ctx.U("review.draft")} ${ctx.U("review.updated", { date: rec.updated })}</p>`;
 
 // ---- home ------------------------------------------------------------------------------------
 export function homePage(ctx) {

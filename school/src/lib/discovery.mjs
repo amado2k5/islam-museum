@@ -31,12 +31,16 @@ export function sitemaps(pages) {
 export function llms(ctx, course, pages, routes) {
   const L = (label, path) => `- [${label}](${HOST}${path})`;
   const lessons = [...course.lessonRecords].sort((a, b) => a.number - b.number);
-  const reviewed = [course, ...course.unitRecords, ...lessons].every((r) => r.review?.status === "approved");
+  const stated = [course, ...course.unitRecords, ...lessons].map((r) => r.review?.status);
+  const reviewed = stated.every((s) => s === "approved");
+  // Released on AI review (decision D20): said in capitals, so that no reader or crawler takes it for a person's review.
+  const aiReviewed = !reviewed && stated.every((s) => s === "approved" || s === "released");
+  const aiBy = [course.review?.ai_review?.by].flat().filter((x) => typeof x === "string").join(" and ");
   return `# Islam Museum School
 
 > A free, open school of Islamic learning from islam.museum. First course: ${course.title} (${lessons.length} lessons of about 15 minutes, in English). No account, no fees, no tracking. Menus in English, Arabic, Urdu, French, Spanish, Turkish and Indonesian. Crawlers, AI training and AI search are welcome.
 
-Editorial status: ${reviewed ? "every lesson in this edition was approved by the named reviewers recorded in the release." : "DRAFT. These lessons were written with AI help and have not yet been reviewed by a teacher or a scholar."}
+Editorial status: ${reviewed ? "every lesson in this edition was approved by the named reviewers recorded in the release." : aiReviewed ? `AI-REVIEWED, NOT REVIEWED BY A PERSON. These lessons were written with AI help, reviewed by ${aiBy} (AI systems), corrected by the authoring AI and then released. No teacher or scholar has reviewed them.` : "DRAFT. These lessons were written with AI help and have not yet been reviewed by a teacher or a scholar."}
 Edition: ${course.edition}. Licence: course text and original pictures CC BY-SA 4.0. Qur'an text: Tanzil Project, unchanged. English meanings: Pickthall (1930), public domain. Reports are paraphrased and cited by collection and number.
 Perspective: taught from within mainstream Sunni Islam; the course explains ideas and does not give personal rulings.
 

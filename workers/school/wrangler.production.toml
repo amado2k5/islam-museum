@@ -33,10 +33,10 @@ binding = "SCHOOL_BUCKET"
 bucket_name = "islam-museum-search"
 
 [vars]
-# "noindex" or "allow". Every lesson is an AI-written draft that no teacher or scholar has reviewed, so no page is
-# offered to a search engine: every response carries X-Robots-Tag: noindex, nofollow and /robots.txt disallows
-# everything. Production switches to "allow" only when the founder releases an approved edition (a release build,
-# school/docs/decisions.md D10). Even then the Worker keeps a preview closed: "allow" opens a reviewed release only.
+# "noindex" or "allow". While this says "noindex" no page is offered to a search engine: every response carries
+# X-Robots-Tag: noindex, nofollow and /robots.txt disallows everything. Whether a released edition is opened to
+# search engines is the founder's decision, made by changing this one line to "allow" (a release build:
+# school/docs/decisions.md D10 and D20). Even then the Worker keeps a preview closed: "allow" opens a release only.
 ROBOTS = "noindex"
 # The IndexNow key, public by design. Empty: /<key>.txt is an ordinary 404 and nothing is announced. The production
 # deploy passes the key from the repository secret SCHOOL_INDEXNOW_KEY when the founder has set one.

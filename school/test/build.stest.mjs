@@ -1,5 +1,6 @@
 // The build: same inputs give the same bytes, every page keeps the product's promises, and a
-// release is impossible until named people have approved exactly what is being built.
+// release is made in one of two ways only: named people have approved exactly what is being
+// built (D10), or the course was reviewed by AI, signed off, and says so on every page (D20).
 import { test, before } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
@@ -7,7 +8,7 @@ import { join } from "node:path";
 import { buildSite } from "../src/build.mjs";
 import { sha256 } from "../src/lib/util.mjs";
 import { SECURITY_HEADERS } from "../tools/serve.mjs";
-import { makeRoot, tempDir, treeHashes, htmlPages, approveEverything, editYaml } from "./helpers.mjs";
+import { makeRoot, tempDir, treeHashes, htmlPages, approveEverything, requireApprovals, aiRelease, editYaml, readYaml } from "./helpers.mjs";
 
 const build = (root, target, out) => buildSite({ target, root, out, partial: true, quiet: true, commit: "0".repeat(40) });
 const root = makeRoot();
@@ -172,9 +173,11 @@ test("answer options are never left in the order they were written", () => {
 });
 
 // ---- the release gate ---------------------------------------------------------------------------
-test("a release stops while nobody has approved the edition, and writes nothing", async () => {
+test("where approvals are required, a release stops while nobody has approved the edition, and writes nothing", async () => {
+  const strict = makeRoot();
+  requireApprovals(strict);
   const out = join(tempDir(), "release");
-  const res = await build(root, "release", out);
+  const res = await build(strict, "release", out);
   assert.equal(res.ok, false);
   assert.equal(res.stage, "release-gate");
   assert.ok(res.errors.some((e) => /no "teacher" approval/.test(e)));
@@ -208,10 +211,164 @@ test("an edition approved by every required role builds as a release, open to se
     assert.ok(existsSync(file), `sitemap lists a page that was not built: ${u}`);
     assert.ok(!/content="noindex/.test(readFileSync(file, "utf8")), `sitemap lists a noindex page: ${u}`);
   }
-  assert.equal(JSON.parse(readFileSync(join(out, "build.json"), "utf8")).approved, true);
+  for (const { file, html } of released) assert.ok(!/review-band/.test(html), `${file}: an "unreviewed" notice on an approved edition`);
+  const info = JSON.parse(readFileSync(join(out, "build.json"), "utf8"));
+  assert.deepEqual([info.approved, info.releasable, info.release_basis, info.unreviewed], [true, true, "approvals", 0]);
 });
 
-test("one changed word after approval closes the gate again, naming the record", async () => {
+// ---- released on AI review (the founder's decision D20) --------------------------------------------
+const LESSON1 = "en/grades/6/islamic-studies/the-missing-box/index.html";
+const releaseOf = async (r) => { const out = join(tempDir(), "release"); return { out, res: await build(r, "release", out) }; };
+
+test("the school's own policy records the founder's decision, in the founder's words", () => {
+  const { release, roles } = readYaml(root, "reviews/policy.yaml");
+  assert.equal(release.approvals, "not-required");
+  assert.equal(release.route, "ai-review");
+  assert.deepEqual(release.reviewers, ["ChatGPT", "Gemini"]);
+  assert.equal(release.authorized_by, "founder");
+  assert.equal(release.date, "2026-12-16");
+  assert.match(release.statements[0], /remove the requirement to have an approver/);
+  assert.match(release.statements[0], /authorize all the courses to be released/);
+  assert.match(release.statements[1], /once all medium to critical are resolved or dealt with/);
+  assert.match(release.statements[1], /no human needed to sign off/);
+  assert.ok(roles.length >= 6, "the reviews by named people that the school still asks for are named");
+});
+
+test("with no AI review recorded a course is not released, and no human approval is asked for", async () => {
+  const { out, res } = await releaseOf(root);
+  assert.equal(res.ok, false);
+  assert.equal(res.stage, "release-gate");
+  assert.equal(res.errors.length, 1, res.errors.join("\n"));
+  assert.match(res.errors[0], /^is-g06: no AI review is recorded \(reviews\/is-g06\/review-log\.json is missing\)\. A course is released once ChatGPT and Gemini have reviewed it and every medium, high and critical finding is settled$/);
+  assert.ok(!existsSync(out), "nothing was written");
+});
+
+test("a course reviewed by ChatGPT and Gemini, settled and signed off by the AI, is released, and every page says no person reviewed it", async () => {
+  const signed = makeRoot();
+  aiRelease(signed);
+  const { out, res } = await releaseOf(signed);
+  assert.equal(res.ok, true, (res.errors ?? []).join("\n"));
+  assert.equal(res.gate.basis, "ai-review");
+  assert.equal(res.gate.reviewed, false);
+  assert.ok(res.gate.unreviewed.some((e) => /no "teacher" approval/.test(e)) && res.gate.unreviewed.some((e) => /no "scholar" approval/.test(e)), "what no person has reviewed is still counted");
+  for (const { file, html } of await htmlPages(out)) {
+    if (file === "index.html") continue;
+    assert.ok(!/draft-band/.test(html), `${file}: the preview's band in a release`);
+    assert.match(html, /<aside class="review-band"[^>]*>.*Written and checked by AI\. No teacher or scholar has reviewed these lessons yet\./s, `${file}: no notice that no person reviewed the lessons`);
+    assert.ok(!/>Reviewed\.</.test(html), `${file}: says it was reviewed`);
+  }
+  const lesson = readFileSync(join(out, LESSON1), "utf8");
+  assert.match(lesson, /class="tag tag-draft tag-ai"><span data-i18n="review\.tag">AI-reviewed</);
+  assert.match(lesson, /<p class="review-note">.*Checked by other AI systems: ChatGPT, Gemini\. Not reviewed by a teacher or a scholar\./s);
+  assert.ok(!/Draft written with AI help/.test(lesson), "a released lesson still calls itself a draft");
+  assert.match(readFileSync(join(out, "llms.txt"), "utf8"), /Editorial status: AI-REVIEWED, NOT REVIEWED BY A PERSON\. .*reviewed by ChatGPT and Gemini \(AI systems\).*No teacher or scholar has reviewed them\./);
+  assert.match(readFileSync(join(out, "robots.txt"), "utf8"), /User-agent: \*\nAllow: \//);
+  // The build's own record says which route opened the gate, names the sign-off, and never calls the edition approved.
+  const info = JSON.parse(readFileSync(join(out, "build.json"), "utf8"));
+  assert.deepEqual([info.target, info.approved, info.releasable, info.release_basis], ["release", false, true, "ai-review"]);
+  assert.ok(info.unreviewed > 0);
+  assert.deepEqual(info.ai_release, [{ course: "is-g06", reviewed_by: ["ChatGPT", "Gemini"], signed_off_by: "Fixture model (AI)", date: "2027-01-15", human_review: "none", log: "reviews/is-g06/review-log.json" }]);
+});
+
+test("an AI review does not count until every medium, high and critical finding is fixed or rejected with a reason, by both reviewers, and signed off as AI", async () => {
+  for (const [what, spoil, expected] of [
+    ["an open medium finding", (log) => { log.issues[1].decision = "open"; }, /G-M01 \(medium\) is not settled/],
+    ["a medium finding put off", (log) => { log.issues[1].decision = "deferred-low"; }, /G-M01 is rated medium and cannot be deferred/],
+    ["a rejection without a reason", (log) => { delete log.issues[1].reason; }, /G-M01 is rejected without a reason/],
+    ["a fix that does not say what changed", (log) => { delete log.issues[0].change; }, /C-H01 is marked fixed without saying what was changed/],
+    ["a finding with no decision", (log) => { delete log.issues[0].decision; }, /C-H01 \(high\) is not settled/],
+    ["one reviewer only", (log) => { log.reviews.pop(); }, /no review by Gemini is recorded/],
+    ["a reviewer who did not read the whole course", (log) => { log.reviews[0].read_whole_pdf = false; }, /ChatGPT is not recorded as having read the whole course/],
+    ["findings not kept as a file", (log) => { log.reviews[1].review_file = "reviews/is-g06/nowhere.md"; }, /the findings of Gemini are not kept as a file/],
+    ["no sign-off", (log) => { delete log.sign_off; }, /carries no sign-off/],
+    ["a sign-off that does not say it is an AI's", (log) => { log.sign_off.signed_off_by = "A teacher"; }, /must name the AI that signed it and end with \(AI\)/],
+    ["a log that claims a person's review", (log) => { log.human_review = "Read by a scholar"; }, /human_review is "Read by a scholar"/],
+  ]) {
+    const spoiled = makeRoot();
+    aiRelease(spoiled, spoil);
+    const { out, res } = await releaseOf(spoiled);
+    assert.equal(res.ok, false, what);
+    assert.ok(res.errors.some((e) => expected.test(e)), `${what}:\n${res.errors.slice(0, 4).join("\n")}`);
+    assert.ok(!existsSync(out), `${what}: something was written`);
+  }
+});
+
+test("a course is released whole: one lesson still marked as a draft stops it", async () => {
+  const partly = makeRoot();
+  aiRelease(partly);
+  editYaml(partly, "content/courses/is-g06/lessons/l02.yaml", (l) => { l.review = { status: "draft", authored_by: l.review.authored_by, human_review: "none" }; });
+  const { out, res } = await releaseOf(partly);
+  assert.equal(res.ok, false);
+  assert.equal(res.stage, "release-gate");
+  assert.deepEqual(res.errors, ['is-g06.u1.l2: review.status is "draft", not "released"']);
+  assert.ok(!existsSync(out), "nothing was written");
+});
+
+test("no page can say AI-reviewed without a signed-off review behind it, not even in a preview", async () => {
+  const claimed = makeRoot();
+  editYaml(claimed, "content/courses/is-g06/lessons/l01.yaml", (l) => { l.review = { status: "released", authored_by: l.review.authored_by, ai_review: { by: ["ChatGPT", "Gemini"], date: "2027-01-10" }, revised_by: "Fixture model (AI)", released: "2027-01-15", human_review: "none", log: "reviews/is-g06/review-log.json" }; });
+  const out = join(tempDir(), "preview");
+  const res = await build(claimed, "preview", out);
+  assert.equal(res.ok, false);
+  assert.equal(res.stage, "check");
+  assert.ok(res.errors.some((e) => /is-g06: no AI review is recorded/.test(e)), res.errors.join("\n"));
+  // And a released record may not claim a person's review.
+  const human = makeRoot();
+  aiRelease(human);
+  editYaml(human, "content/courses/is-g06/lessons/l01.yaml", (l) => { l.review.human_review = "Read by a teacher"; });
+  const again = await build(human, "preview", join(tempDir(), "preview"));
+  assert.equal(again.ok, false);
+  assert.ok(again.errors.some((e) => /is-g06\.u1\.l1: review\.human_review is "Read by a teacher": a record released on AI review says "none"/.test(e)), again.errors.join("\n"));
+});
+
+test("a decision that does not say who decided, when and in what words decides nothing: the approvals are required again", async () => {
+  const full = { approvals: "not-required", route: "ai-review", reviewers: ["ChatGPT", "Gemini"], authorized_by: "founder", date: "2026-12-16", statements: ["I authorize the release of the courses on their AI review."] };
+  for (const [release, expected] of [
+    [{ approvals: "not-required" }, /without the route "ai-review", the founder as authorized_by, a date, the statements/],
+    [{ ...full, authorized_by: "an agent" }, /without the route "ai-review", the founder as authorized_by/],
+    [{ ...full, date: "soon" }, /without the route "ai-review", the founder as authorized_by, a date/],
+    [{ ...full, statements: [] }, /the statements that were given/],
+    [{ ...full, route: "nothing" }, /without the route "ai-review"/],
+    [{ ...full, reviewers: [] }, /at least one reviewer/],
+    [{ approvals: "optional" }, /must be "required" or "not-required"/],
+  ]) {
+    const loose = makeRoot();
+    aiRelease(loose);
+    editYaml(loose, "reviews/policy.yaml", (p) => { p.release = release; });
+    const { out, res } = await releaseOf(loose);
+    assert.equal(res.ok, false, JSON.stringify(release));
+    assert.equal(res.stage, "release-gate");
+    assert.ok(res.errors.some((e) => expected.test(e)), res.errors.slice(-3).join("\n"));
+    assert.ok(res.errors.some((e) => /no "teacher" approval/.test(e)), "the approvals are required again");
+    assert.ok(!existsSync(out), "nothing was written");
+  }
+});
+
+test("an AI release never lets a record call itself approved: that still needs the named approvals", async () => {
+  const claimed = makeRoot();
+  aiRelease(claimed);
+  editYaml(claimed, "content/courses/is-g06/lessons/l01.yaml", (l) => { l.review = { status: "approved", authored_by: l.review.authored_by, human_review: "Nobody (test only)" }; });
+  const { out, res } = await releaseOf(claimed);
+  assert.equal(res.ok, false);
+  assert.equal(res.stage, "release-gate");
+  assert.ok(res.errors.some((e) => /is-g06\.u1\.l1: review\.status is "approved", and no "teacher" approval covers this text/.test(e)), res.errors.join("\n"));
+  assert.ok(res.errors.some((e) => /is-g06\.u1\.l1: review\.status is "approved", and no "scholar" approval covers this text/.test(e)));
+  assert.ok(!res.errors.some((e) => /is-g06\.u1\.l2/.test(e)), "a lesson released on its AI review is not what stops the release");
+  assert.ok(!existsSync(out), "nothing was written");
+});
+
+test("a picture whose rights are pending stops a release on either route", async () => {
+  const pending = makeRoot();
+  aiRelease(pending);
+  editYaml(pending, "assets/register.yaml", (r) => { r.assets.find((a) => a.id === "u1-empty-table").status = "pending-rights"; });
+  const { out, res } = await releaseOf(pending);
+  assert.equal(res.ok, false);
+  assert.equal(res.stage, "release-gate");
+  assert.deepEqual(res.errors, ['asset.u1-empty-table: status "pending-rights" (rights or production still pending)']);
+  assert.ok(!existsSync(out), "nothing was written");
+});
+
+test("where approvals are required, one changed word after approval closes the gate again, naming the record", async () => {
   const approved = makeRoot();
   approveEverything(approved);
   editYaml(approved, "content/courses/is-g06/lessons/l02.yaml", (l) => { l.title = "The nickname, revised"; });

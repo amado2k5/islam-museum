@@ -2,6 +2,8 @@
 
 **Update, 16 December 2026 (later the same day).** The branch below was merged to `main` as pull request #11641. The founder's first "Deploy School to production" run stopped at its second step (the Environment `school-production` had no `R2_BUCKET`), and the deploys were then moved onto the Environments, variables and secrets of the open-learning programme's deploy (`decisions.md` D14). Nothing has been published: no release is in a bucket and neither Worker exists.
 
+**Update, 16 December 2026 (release route).** The founder's first release build (run 49830127983) stopped at the release gate with 145 conditions unmet. He then decided, in chat, that no human approver is required and that a course is released on its AI review by ChatGPT and Gemini, as in the university (`decisions.md` D20, `reviews/ai-review.md`, `school/reviews/policy.yaml`). The gate, the checker, the page labels ("Draft", "AI-reviewed", "Reviewed"), the seven menu languages and the tests were changed for it. The Grade 6 course was sent to both reviewers the same day; it is released when its findings are settled and its review log is signed off, which is a separate change. Approvals by named people: still 0 of 74 records.
+
 As first written: branch `school/grade6-pilot-fable`, worktree `~/islam-museum-school` (sparse: no `data/`, `content/`, `gaming/`). Nothing is pushed, merged or deployed. An agent that resumes this work reads this file, `decisions.md` and `requirements.md` first.
 
 Statuses used here: **done** (built and checked, the check is named), **partial**, **pending** (needs a person or an asset), **unverified** (a check that could not be run), **not started**.
@@ -23,7 +25,7 @@ The requirement-by-requirement record is `requirements.md`. This file is the sho
 - [x] Project skeleton, checker, build, local server, type check.
 - [x] Unit 1 Lesson 1 complete and tested in a browser; then lessons 2 to 32, eight investigations, four
       refresher cards, 80 check prompts, 64 recall prompts, exhibition with rubric, print pack, answers page.
-- [x] Seven menu languages with key parity (349 keys); language-choice tests; right-to-left menus.
+- [x] Seven menu languages with key parity (352 keys since 16 December 2026; 349 as first written); language-choice tests; right-to-left menus.
 - [x] Optional memory, shared-device controls, offline pack.
 - [x] 15 original drawings with alt text and text equivalents.
 - [x] Podcast script, transcript, player and feed code. **No recording.**

@@ -35,6 +35,6 @@ if (args.includes("--json")) {
   if (!only) {
     console.log(`\nEdition digest (target "release"): ${edition.digest}`);
     console.log(`  approvals: ${edition.needs.map((role) => `${role} ${edition.missing.includes(role) ? "MISSING" : "ok"}`).join(", ")}`);
-    console.log(`\n${gate.ok ? "Every condition for a release is met." : `${gate.missing.length} condition(s) still stand between this edition and a release.`}`);
+    console.log(`\n${gate.ok ? "Every condition for a release is met." : `${gate.missing.length} condition(s) still stand between this edition and a release.`} Route: ${gate.basis === "ai-review" ? "AI review (decision D20): the approvals above are not required" : "approvals by named people (decision D10)"}. Approvals or conditions no person has settled: ${gate.unreviewed.length}.`);
   }
 }

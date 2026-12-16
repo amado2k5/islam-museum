@@ -3,6 +3,7 @@
 // the field. An unknown block type, an unknown field or a question without feedback is an
 // error: nothing is skipped quietly.
 import { expandVerses, words } from "./util.mjs";
+import { AI_REVIEWERS, releaseBasis, releasedBlockProblems, reviewLogProblems, reviewedRecords } from "./release.mjs";
 
 export const BLOCK_TYPES = ["story", "text", "more", "source", "gloss", "figure", "example", "compare", "sequence", "safety", "choice", "sort", "order", "case", "inspect", "listen", "teachback", "selfcheck"];
 export const ACTIVITY_TYPES = ["choice", "sort", "order", "case", "inspect", "listen", "teachback", "selfcheck"];
@@ -220,7 +221,10 @@ export function checkSite(site, opts = {}) {
     }, { min, max }).check(v, where);
     if (Array.isArray(v)) { const ids = v.map((s) => s?.id); if (new Set(ids).size !== ids.length) E(where, "two steps share an id"); }
   }
-  const review = { check: (v, w) => shape(v, w, { status: oneOf(["draft", "in-review", "approved", "withdrawn"]), authored_by: T({ max: 160 }), human_review: {}, note: opt(T({ max: 400 })) }) };
+  // "released" is the state of a course released on its AI review (decision D20). The four fields after the note
+  // belong to it; the end of this function checks them against the course's review log.
+  const review = { check: (v, w) => shape(v, w, { status: oneOf(["draft", "in-review", "released", "approved", "withdrawn"]), authored_by: T({ max: 160 }), human_review: {}, note: opt(T({ max: 400 })),
+    ai_review: opt({ check: (a, ww) => shape(a, ww, { by: {}, date: {} }) }), revised_by: opt(T({ max: 160 })), released: opt({}), log: opt(T({ max: 160 })) }) };
 
   // ---- lesson -----------------------------------------------------------------------------
   function lesson(l, course, unitIds) {
@@ -418,6 +422,16 @@ export function checkSite(site, opts = {}) {
   for (const [i, r] of (site.hadith.reports ?? []).entries()) {
     const w = `sources/hadith.yaml reports[${i}] (${r?.id})`;
     shape(r, w, { id: {}, collection: T({ max: 80 }), number: {}, in_book: opt(T({ max: 120 })), narrator: T({ max: 120 }), about: T({ max: 420 }), link: opt({}), verified: T({ max: 420 }), open_question: opt(T({ max: 600 })) });
+  }
+
+  // ---- released on AI review: the page will say so, so the claim must rest on a signed-off review ----
+  const named = releaseBasis(site).reviewers;
+  const aiReviewers = named.length ? named : AI_REVIEWERS;
+  for (const c of site.courses.filter((x) => !x.fixture)) {
+    const released = reviewedRecords(c).filter((rec) => rec.review?.status === "released");
+    if (!released.length) continue;
+    for (const p of reviewLogProblems(site, c, aiReviewers)) E("reviews", p);
+    for (const rec of released) for (const p of releasedBlockProblems(rec, c, aiReviewers)) E("reviews", p);
   }
 
   // ---- interface dictionaries: same keys everywhere, same placeholders ---------------------

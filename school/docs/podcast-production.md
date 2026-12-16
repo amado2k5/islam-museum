@@ -44,6 +44,8 @@ the founder's actions, after a release.
 ## Tests
 
 `test/podcast.stest.mjs` (9 tests) covers: no feed without an approved recording; a recording whose bytes or
-checksum do not match is refused; the feed's enclosure, duration, transcript link and stable identifier; the
-release gate staying closed while the audio is `not-recorded` or only `recorded`. The tests use 8,192 stand-in
+checksum do not match is refused; the feed's enclosure, duration, transcript link and stable identifier; where
+approvals are required, the release gate staying closed while the audio is `not-recorded` or only `recorded`;
+and, in a course released on its AI review (`decisions.md` D20), an unrecorded episode released as its script,
+with no player and no feed, on a page that says it has not been recorded. The tests use 8,192 stand-in
 bytes labelled "Fixture voices (test only)". They are not audio and are never shipped.
