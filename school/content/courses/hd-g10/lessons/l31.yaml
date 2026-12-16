@@ -1,0 +1,134 @@
+id: hd-g10.u8.l31
+unit: hd-g10.u8
+number: 31
+slug: write-what-stays-open
+title: What stays open
+question: How do you set out what it does not settle?
+outcome:
+  id: hd-g10.u8.o3
+  can: write a limits paragraph that names what an assessment leaves open, without guessing the answers
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g10/review-log.json" }
+terms:
+  - { id: limits, term: limits paragraph, plain: "a part of your explanation saying what the assessment does not decide" }
+  - { id: open, term: open question, plain: "a question your sources have not answered" }
+sources: ["h:bukhari-100", "q:16:43"]
+
+steps:
+  - id: open
+    title: The missing last paragraph
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          An invented pupil, Faris, writes two clear paragraphs about Ibn Rajab's doubt. His reader asks, "So what does this not tell us?" Faris has nothing written.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would a good answer to that reader do?
+        options:
+          - id: name
+            text: Name questions left unanswered, without answering them.
+            correct: true
+            feedback: "Read on and draft the paragraph."
+          - id: fill
+            text: Answer them with what seems most likely to Faris.
+            feedback: "Keep this guess, and ask what a reader could rely on."
+          - id: none
+            text: Say the assessment settles all that matters about it.
+            feedback: "Keep this guess, and look for any question the scholar did not address."
+        unsure: "Think of one question your reader might ask that the page does not answer."
+        hint: "Ask what kind of sentence admits a gap."
+
+  - id: read
+    title: Why say where you stop
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-100"
+        teach_heading: A warning about answers without knowledge
+        teach: |
+          A report in Sahih al-Bukhari (number 100), narrated by Abd Allah ibn Amr, says that Allah takes knowledge away through the death of scholars, until, when no scholar remains, people take ignorant leaders who, when asked, give religious verdicts without knowledge, go astray and lead others astray.
+        applies: |
+          The report speaks of religious verdicts. We borrow one caution for a writer: do not give answers you have no knowledge for. The report is not a label to put on any person or group.
+      - type: source
+        ref: "q:16:43"
+        teach_heading: Asking
+        teach: |
+          This verse says that earlier messengers were men whom God inspired, and tells listeners to ask the followers of the Remembrance, whom many commentators understand as people who knew the earlier scriptures, if they do not know.
+        applies: |
+          We apply it to open questions: they are things to ask about. The verse itself is about messengers, not about reports.
+      - type: gloss
+        term: limits
+      - type: gloss
+        term: open
+      - type: text
+        text: |
+          For the eighteenth report, you might name these. Ibn Rajab's doubt about one chain does not say the advice is false. This course has not told you how each other route he mentions is graded. It gives no ruling about what anyone must do. It does not let you choose between the scholars.
+      - type: example
+        title: A worked example
+        setup: "A weak limits sentence: there are many open questions."
+        moves:
+          - { label: Make it specific, text: "I have not learned how each related route is graded." }
+          - { label: Do not fill it, text: "Do not add that they are probably all sound." }
+          - { label: Say who could help, text: "A teacher or scholar could tell me where to look." }
+
+  - id: try
+    title: A limit or a guess?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort
+        evidence: guided
+        prompt: Which sentences state a limit honestly, and which fill a gap with a guess?
+        categories:
+          - { id: limit, label: "States a limit" }
+          - { id: guess, label: "Fills a gap" }
+        items:
+          - { id: i1, text: "I do not know how each other route is graded.", category: limit, feedback: "It names a gap and leaves it open." }
+          - { id: i2, text: "The other routes must all be sound.", category: guess, feedback: "Nothing you were shown says this." }
+          - { id: i3, text: "This does not tell me what I am required to do.", category: limit, feedback: "A grading discussion is not a ruling." }
+          - { id: i4, text: "Surely al-Tirmidhi would have changed his mind.", category: guess, feedback: "No source says what he would have done." }
+          - { id: i5, text: "I have not opened the book myself.", category: limit, feedback: "It tells the reader how far your checking went." }
+        hint: "Ask whether the sentence admits something or claims something."
+
+  - id: transfer
+    title: A limits paragraph elsewhere
+    minutes: 6
+    blocks:
+      - type: story
+        text: |
+          An invented case. A scholar's note says one chain of a report about kindness to guests has a gap. It says nothing else.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which limits paragraph is fair?
+        options:
+          - id: fair
+            text: The note concerns one chain. It does not say how other chains or the advice stand.
+            correct: true
+            feedback: "Yes. It names what the note covers and what it leaves open."
+          - id: add
+            text: The note concerns one chain. Other chains surely repair it, so the advice stands.
+            feedback: "No other chain is mentioned in the note. You would be adding one."
+          - id: deny
+            text: The note concerns one chain. So the advice on guests has no support at all.
+            feedback: "A gap in one chain says nothing about every other support."
+        unsure: "List only what the note says. Everything else is open."
+        hint: "Ask which paragraph adds no new fact."
+        retry:
+          prompt: "Another invented case. A note says two scholars disagree about one narrator, and gives no reasons. What is fair?"
+          options:
+            - { id: fair, text: "They disagree about this narrator. I have not been told why.", correct: true, feedback: "Yes. It reports the difference and admits the gap." }
+            - { id: pick, text: "They disagree, and the later of the two is probably the better.", feedback: "A date does not show who is right, and no reasons were given." }
+            - { id: none, text: "They disagree, so nothing can be said about the narrator by anyone.", feedback: "Others may know more. You only know that these two differ." }
+
+recall:
+  - { id: hd-g10.u8.l31.r1, q: "What is a limits paragraph for?", a: "To say plainly what the assessment does not decide, without guessing the answers." }
+  - { id: hd-g10.u8.l31.r2, q: "Name one thing Ibn Rajab's doubt about a chain does not show.", a: "For example, that the advice is false, or what anyone is required to do." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three sentences that each start with It does not. Use the report about being mindful of God. Then read them again and remove any sentence that sneaks in an answer. Check: each sentence should be true even if you learn nothing more.

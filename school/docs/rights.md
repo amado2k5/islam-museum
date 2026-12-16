@@ -16,7 +16,9 @@ The public version of this record is the Sources page of the school (`sources/re
 | English meaning of those verses | Marmaduke Pickthall, *The Meaning of the Glorious Koran*, London: A. A. Knopf, 1930 | Public domain in the United States (published 1930) and in countries with a term of life plus 80 years or less (Pickthall died in 1936) | Under every verse; Sources page, with the link to the scan |
 | Hadith | Sahih al-Bukhari, Sahih Muslim (classical Arabic collections) | No text of a report and no translation is reproduced: each report is cited by number and narrator and described in the school's own words | Under every report; Sources page |
 | Lessons, questions, answers, podcast script | Islam Museum (written with an AI system) | CC BY-SA 4.0, "to the extent that Islam Museum holds rights" | Footer of every page; Sources page |
-| 202 drawings (`assets/art/*.svg`: 16 in Hadith 6, 16 in Islamic History 6, 15 in Islamic Studies 6, 16 in Hadith 7, 16 in Islamic History 7, 13 in Islamic Studies 7, 13 in Hadith 8, 15 in Islamic Studies 8, 13 in Hadith 9, 15 in Islamic History 9, 12 in Islamic Studies 9, 10 in Islamic Studies 10, 8 in Hadith 11, 8 in Islamic Studies 11, 16 in Islamic Studies 12) | Islam Museum (drawn by an AI system to the school's brief, as SVG code) | The same | Sources page, per picture |
+| 238 drawings (`assets/art/*.svg`: 16 in Hadith 6, 15 in Islamic Studies 6, 16 in Hadith 7, 16 in Islamic History 7, 13 in Islamic Studies 7, 14 in Qur'an 7, 13 in Hadith 8, 10 in Islamic History 8, 15 in Islamic Studies 8, 13 in Hadith 9, 15 in Islamic History 9, 12 in Islamic Studies 9, 10 in Islamic Studies 10, 8 in Hadith 11, 8 in Islamic Studies 11, 16 in Islamic Studies 12) | Islam Museum (drawn by an AI system to the school's brief, as SVG code) | The same | Sources page, per picture |
+
+
 
 
 | Line icons and the emblem | Written by hand in `src/lib/render/shell.mjs` | MIT, with the software | Sources page ("The school's software") |
@@ -175,3 +177,13 @@ Text and drawings are the school's own (CC BY-SA 4.0). The Arabic was written fo
 grammar (1911, marked not in copyright by the archive) and some words Hava's dictionary (1899, taken to be out of
 copyright by its date), restated and not quoted. Verses are the museum's frozen Tanzil records, shown unchanged, with
 Pickthall's 1930 English. No recording is used or made.
+
+## Hadith 10 (`hd-g10`), 16 December 2026
+
+- **Text and drawings:** written and drawn (SVG as code) by an AI, Claude Sonnet 5.5; CC BY-SA 4.0. No third-party
+  picture, photograph or recording.
+- **Reports:** cited by collection and number in the school's words; no translation is reproduced.
+- **Classical Arabic works** (Muslim's introduction, Abu Dawud's letter, al-Tirmidhi's al-Ilal al-Saghir, Ibn al-Salah,
+  Nuzhat al-Nazar, Jami al-Ulum wa-al-Hikam, Tafsir Ibn Kathir): public domain works read as OpenITI digital texts of
+  named editions and restated; nothing is quoted.
+- **Qur'an:** whole verses from the frozen records; Pickthall 1930.
