@@ -9,7 +9,7 @@ outcome:
   can: revise a proposal against a checklist, record the changes and plan further study
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: revise, term: revise, plain: "change what a draft claims, plans or admits, not only its spelling" }
   - { id: changelog, term: change log, plain: "a short record of what you changed and why" }
@@ -72,7 +72,7 @@ steps:
       - type: more
         title: What comes next
         text: |
-          In Open Islamic Education (a free, non-degree programme of study), the first-year courses ISL101, THE101, ETH101, FIQ101 and SKL101 take these habits further. Any undergraduate course will expect reading with notes, references, argument and honest work. Nothing in this course or Grade 12 earns a certificate or a place anywhere.
+          In Open Islamic Education (a free, non-degree programme of study), the first-year courses ISL101, THE101, ETH101, FIQ101 and SKL101 take these habits further. Many undergraduate courses expect reading with notes, references, argument and honest work. Nothing in this course or Grade 12 earns a certificate or a place anywhere.
 
   - id: try
     title: Sort the changes
@@ -110,7 +110,7 @@ steps:
         evidence: independent
         prompt: "Tariq's talk drew the point that his food-sharing shelf may hold spoiled food. Which entry belongs in a change log?"
         options:
-          - { id: entry, text: "Sealed, dated items only, checked by staff daily, because of spoilage.", correct: true, feedback: "Yes. It says what changed and why." }
+          - { id: entry, text: "Only what kitchen staff approve and check, because of spoilage and allergies.", correct: true, feedback: "Yes. It says what changed and why." }
           - { id: fine, text: "The talk went well and several of the listeners seemed interested in the shelf.", feedback: "This records a feeling about the talk, not a change." }
           - { id: word, text: "Replaced the word \"nice\" with \"good\" in the second paragraph.", feedback: "A surface edit does not answer the safety point." }
         reason:

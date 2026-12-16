@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: relevant, term: relevant, plain: "able to change what a good answer would be" }
   - { id: vague, term: vague, plain: "so general that the listener cannot tell what is asked" }
@@ -94,7 +94,7 @@ steps:
       - type: safety
         title: Private matters
         text: |
-          Do not post a question about health, safety, money or family trouble where many can read it. Take it privately to a trusted adult or a qualified person.
+          Do not post a question about health, safety, money or family trouble where many can read it. Take it to a trusted adult, or through a school, clinic or other service you can check. A stranger online who says they are qualified may not be, and should not be messaged privately.
 
   - id: transfer
     title: Try somewhere new

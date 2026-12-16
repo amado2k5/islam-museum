@@ -9,7 +9,7 @@ outcome:
   can: "retell Qur'an 60:8 and 49:13 with their limits and apply them to a fictional street"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: justly, term: deal justly, plain: "to treat someone fairly and give what is due to them" }
   - { id: condition, term: condition, plain: "what must be true for a statement to apply" }
@@ -58,7 +58,7 @@ steps:
         teach: |
           This verse is addressed to mankind. It says that Allah created you male and female and made you nations and tribes so that you may know one another, and that the noblest of you in Allah's sight is the best in conduct.
         applies: |
-          It speaks of nations and tribes, not of faiths. Using it to encourage knowing neighbours of other faiths is this lesson's step.
+          It speaks of nations and tribes, not of faiths. The Arabic word behind "best in conduct" comes from taqwa, being mindful of Allah, so it means more than good manners. Using the verse to encourage knowing neighbours of other faiths is this lesson's step.
       - type: gloss
         term: justly
       - type: gloss
@@ -97,7 +97,7 @@ steps:
     blocks:
       - type: text
         text: |
-          The cousin's strongest point might be: "Too much closeness can blur what you believe." That is a real concern. But the answer is clarity about belief, not coldness in conduct. You can carry chairs, deal fairly and still say honestly what you do not share. Kindness to someone is not agreeing with them. Helping with chairs is not joining a rite, and a person may ask a trusted scholar where the line lies.
+          The cousin's strongest point might be: "Too much closeness can blur what you believe." That is a real concern. But the answer is clarity about belief, not coldness in conduct. You can carry chairs, deal fairly and still say honestly what you do not share. Kindness to someone is not agreeing with them. Carrying chairs is one thing and taking part in another religion's celebration is another. Scholars differ about some ways of sharing in such occasions, and this course gives no verdict: ask what will happen, and ask a trusted scholar before deciding.
 
   - id: transfer
     title: Try somewhere new

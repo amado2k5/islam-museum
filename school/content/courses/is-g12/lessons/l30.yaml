@@ -9,7 +9,7 @@ outcome:
   can: state the strongest objection to a plan and either answer it or accept it
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: objection, term: objection, plain: "a reason against a plan or a claim" }
   - { id: strongest, term: strongest objection, plain: "the reason against that would be hardest to answer and most fair to the critic" }
@@ -65,7 +65,7 @@ steps:
         setup: "Lina's objection to Amir's table."
         moves:
           - { label: Stated fairly, text: "Nobody has checked who is allergic or how food is kept." }
-          - { label: Response, text: "Concede: sealed, labelled items only, run by the canteen." }
+          - { label: Response, text: "Concede: the canteen staff decide whether and how food can be served safely; nothing starts without them." }
           - { label: Still open, text: "Who pays is not yet settled, and the proposal says so." }
 
   - id: try
@@ -75,10 +75,10 @@ steps:
       - type: sort
         id: fair-unfair
         evidence: guided
-        prompt: "Is each a fair statement of a critic's objection, or an unfair one?"
+        prompt: "Is each a reasoned objection, or an attack on the critic or on a view nobody holds?"
         categories:
-          - { id: fair, label: Fair to the critic }
-          - { id: unfair, label: Unfair to the critic }
+          - { id: fair, label: A reasoned objection }
+          - { id: unfair, label: An attack or a distortion }
         items:
           - { id: time, text: "Staff would have to arrive early, and nobody has asked them.", category: fair, feedback: "It states a real cost in words the critic could accept." }
           - { id: mean, text: "Some people just do not want students to be happy.", category: unfair, feedback: "It attacks the critic's character instead of giving a reason." }

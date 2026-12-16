@@ -9,7 +9,7 @@ outcome:
   can: "retell the report of the thirsty dog, compare it with Qur'an 6:38 and choose a kind act that is safe"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: creature, term: creature, plain: "a living being, such as an animal or a bird" }
   - { id: compare, term: compare, plain: "to set two things side by side and say what each adds" }
@@ -58,7 +58,7 @@ steps:
         teach: |
           This verse says that every animal on the earth, and every creature that flies on two wings, are peoples like you, and that they will then be gathered to their Lord. It also says that nothing has been neglected in the Book of decrees.
         applies: |
-          The verse does not give instructions about feeding or housing. It gives a reason to take animals seriously.
+          The verse does not give instructions about feeding or housing. The words "of Our decrees" are the translator's own explanation of which Book is meant, and commentators explain it in more than one way. The verse gives a reason to take animals seriously.
       - type: gloss
         term: creature
       - type: gloss
@@ -87,7 +87,7 @@ steps:
           - { id: safe, label: Kind and safe }
           - { id: risk, label: Risky }
         items:
-          - { id: bowl, text: "Set water down at a distance from the dog, where it blocks no one.", category: safe, feedback: "The dog can drink when it chooses, and Lina stays back." }
+          - { id: bowl, text: "Ask a responsible adult to put water out without going near the dog.", category: safe, feedback: "The dog can drink when it chooses, and nobody approaches it." }
           - { id: call, text: "Tell an animal rescue service where the dog is.", category: safe, feedback: "People with training can handle it." }
           - { id: lift, text: "Carry the dog home in her arms.", category: risk, feedback: "A frightened dog may bite, and it may have an owner." }
           - { id: hand, text: "Hold out food from her hand while it growls.", category: risk, feedback: "The growl is a warning to stay back." }

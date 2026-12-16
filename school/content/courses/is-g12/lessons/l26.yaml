@@ -9,7 +9,7 @@ outcome:
   can: tell help that serves a person apart from help that mainly shows off the helper
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: motive, term: motive, plain: "the reason a person has for doing something" }
   - { id: display, term: display, plain: "making sure that others see your good act and think well of you" }
@@ -43,7 +43,7 @@ steps:
         ref: "q:76:8-9"
         teach_heading: What these verses say
         teach: |
-          These verses tell of people who feed a needy person, an orphan and a prisoner, out of love of Allah. They say that they feed for the sake of Allah only, and that they wish for no reward and no thanks from those they feed.
+          These verses tell of people who feed a needy person, an orphan and a prisoner. Pickthall reads the first verse as "for love of Him"; other commentators, Ibn Kathir among them, read it as giving food although they love it themselves. They say that they feed for the sake of Allah only, and that they wish for no reward and no thanks from those they feed.
       - type: source
         ref: "q:5:2"
         teach_heading: One part of this verse
@@ -75,10 +75,10 @@ steps:
       - type: sort
         id: serve-or-show
         evidence: guided
-        prompt: "For each fictional choice, does the helper's action mainly serve the person or mainly put the helper on show?"
+        prompt: "Judge what each action does, not what the helper feels inside: does it mainly serve the person, or mainly draw attention to the helper?"
         categories:
           - { id: serve, label: Serves the person }
-          - { id: show, label: Puts the helper on show }
+          - { id: show, label: Draws attention to the helper }
         items:
           - { id: quiet, text: "Amir leaves notes from a lesson for a classmate who missed it, without mentioning it to others.", category: serve, feedback: "It meets a need and draws no notice to Amir." }
           - { id: post, text: "Samira posts a picture of herself beside the person she helped, without asking them.", category: show, feedback: "The picture makes the helper seen and ignores the other person's wishes." }
@@ -96,7 +96,7 @@ steps:
       - type: safety
         title: Before any picture
         text: |
-          Do not photograph or share anyone without their permission, and never photograph a child unless the adult responsible has agreed and the organiser allows it.
+          Do not photograph or share anyone without their permission, and never photograph a child unless the child is willing, the adult responsible has agreed and the organiser allows it. For school-age projects, the simple rule is no picture that shows who someone is.
 
   - id: transfer
     title: Try somewhere new

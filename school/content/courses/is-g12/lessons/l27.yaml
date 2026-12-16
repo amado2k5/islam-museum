@@ -9,7 +9,7 @@ outcome:
   can: ask before acting and change a plan in the light of what is said
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: consult, term: consult, plain: "ask people for their views before you decide" }
   - { id: assume, term: assume, plain: "take something to be true without having checked it" }

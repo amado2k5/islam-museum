@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: forward, term: forward, plain: "send on to others something you received" }
   - { id: repair, term: put right, plain: "do what you can to undo or reduce the harm of an act" }
@@ -76,9 +76,9 @@ steps:
         items:
           - { id: remove, text: "Delete her own copy from the group, if the app allows it." }
           - { id: say, text: "Tell the group she should not have sent it, and ask them not to pass it on." }
-          - { id: check, text: "A day later, look whether it has been sent on again, and ask once more if so." }
+          - { id: check, text: "If someone tells her it is still going round, report it to the app or a trusted adult." }
         orders: [[remove, say, check]]
-        why: "Removing it first stops new viewers. Then those who already have it are asked to stop. A later look shows whether that worked."
+        why: "Removing it first stops new viewers. Then those who already have it are asked to stop. She does not go searching for copies; if it spreads, an adult or the app can help."
         hint: "What limits the spread soonest? What can only be done afterwards?"
 
   - id: repair
@@ -87,11 +87,11 @@ steps:
     blocks:
       - type: text
         text: |
-          "I only forwarded it." Passing on is an act of one's own. You may not be able to take it all back, since others may hold copies. You can still stop, delete yours, say it was wrong, and not repeat the harm by showing the clip again as you apologise.
+          "I only forwarded it." Passing on is an act of one's own. You may not be able to take it all back, since others may hold copies. You can still stop, delete yours (which may not remove other people's copies), report it, say it was wrong, and not repeat the harm by showing the clip again as you apologise.
       - type: safety
         title: If someone may be in danger
         text: |
-          If a picture or message suggests that someone is being hurt, bullied or threatened, do not pass it on. Tell a trusted adult or a qualified person straight away.
+          If a picture or message suggests that someone is being hurt, bullied or threatened, do not pass it on. Tell a trusted adult who is not part of the problem. If they do not help, tell another. If anyone is in immediate danger, call the local emergency number. You do not need to prove anything first.
 
   - id: transfer
     title: Try somewhere new

@@ -9,7 +9,7 @@ outcome:
   can: write a reference for a verse, a report and a web page in one style, naming the edition or site read
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: reference, term: reference, plain: "the details that let a reader find exactly what you used" }
   - { id: edition, term: edition, plain: "the particular version of a work you read, such as a printing or a website's copy" }
@@ -59,7 +59,7 @@ steps:
         teach: |
           These verses call on believers to keep their duty to God and speak words straight to the point. God will then set their works right and forgive their sins, and whoever obeys God and His messenger has gained a great victory.
         applies: |
-          Applying "straight to the point" to giving exact references is this lesson's own use of it.
+          Pickthall's "straight to the point" stands for Arabic words that mean speech that is right and sound, not only brief. Applying them to exact references is this lesson's own use.
       - type: gloss
         term: reference
       - type: gloss
@@ -74,7 +74,7 @@ steps:
         setup: "Three references in the course's style. The web page is made up."
         moves:
           - { label: Verse, text: "Qur'an 33:70-71, translated by Marmaduke Pickthall, 1930." }
-          - { label: Report, text: "Sahih al-Bukhari, number 52, narrated by al-Nu'man ibn Bashir, then the edition or website you actually read." }
+          - { label: Report, text: "Sahih al-Bukhari, number 52, narrated by al-Nu'man ibn Bashir, read in the open hadith dataset of fawazahmed0, 16 December 2026." }
           - { label: Web page, text: "Hill Road Study Circle, \"Planning a study week\", then its address, read 4 May 2026." }
 
   - id: try

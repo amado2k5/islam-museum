@@ -31,7 +31,7 @@ investigation:
       blocks:
         - type: story
           text: |
-            Idris has a test in three weeks. He helps at home on four evenings, and he has a sports match on two weekends. He has asked a classmate, a cousin and an online group how to study. He liked the answer that said he could leave it all to the last week. His message to his teacher reads, "I have no time. What do I do?"
+            Idris has a test in three weeks. He helps at home on four evenings, and he has a sports match on two weekends. He has asked a classmate, a cousin and an online group how to study. One answer said he could leave it all to the last week; he liked it and decided to follow it, without asking who gave it or why. His message to his teacher reads, "I have no time. What do I do?"
         - type: choice
           id: draft-flaw
           evidence: guided
@@ -236,4 +236,4 @@ checks:
         unsure: "What was she trying to get?"
         hint: "Look at when she stopped."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }

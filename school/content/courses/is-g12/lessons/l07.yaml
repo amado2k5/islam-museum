@@ -9,7 +9,7 @@ outcome:
   can: check an assistant's claim against its source and write a short line saying how it was used
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: assistant, term: AI assistant, plain: "a computer program that writes answers in ordinary language when asked" }
   - { id: verify, term: verify, plain: "to check that something is so before relying on it" }
@@ -50,7 +50,7 @@ steps:
         ref: "q:49:6"
         teach_heading: What the verse says
         teach: |
-          This verse tells believers that if a wrongdoer (the translation says "evil-liver") brings them news, they should check it, so that they do not harm people out of ignorance and regret it later.
+          This verse tells believers that if a wrongdoer (the translation says "evil-liver", an old word for someone who does serious wrong) brings them news, they should check it, so that they do not harm people out of ignorance and regret it later.
         applies: |
           The verse tells believers to verify that news, not to refuse all reports. It does not speak of computer programs, and a program is not a wrongdoer. Checking an assistant's claims is this lesson's own step.
       - type: source

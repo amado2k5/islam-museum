@@ -108,6 +108,7 @@ checks:
         kind: recall
         rationale: "Recall of the parts of a web page reference, from lesson 3."
         type: choice
+        keep_order: true
         prompt: "Which set of details makes a complete web page reference in the course's style?"
         options:
           - { id: full, text: "Publisher, title, address and date read.", correct: true, feedback: "Yes. These let a reader find the page and know when you saw it." }
@@ -120,10 +121,11 @@ checks:
         kind: meaning
         rationale: "Meaning of paraphrase, from lesson 2."
         type: choice
+        keep_order: true
         prompt: "What makes something a paraphrase, not a comment?"
         options:
-          - { id: same, text: "It gives the source's meaning in new words.", correct: true, feedback: "Yes. Your own view or doubt goes in the comment column." }
           - { id: shorter, text: "It is shorter than the sentence it came from.", feedback: "Length does not decide. A paraphrase can be as long as the original." }
+          - { id: same, text: "It gives the source's meaning in new words.", correct: true, feedback: "Yes. Your own view or doubt goes in the comment column." }
           - { id: agree, text: "It says which part of the source you agree with.", feedback: "That is your judgement, so it is comment." }
         unsure: "Whose meaning does the note carry?"
         hint: "Ask whose thought the line reports."
@@ -133,11 +135,12 @@ checks:
         show: "q:17:36"
         rationale: "Reading 17:36 for what it says, from lesson 1."
         type: choice
+        keep_order: true
         prompt: "Which statement keeps to this verse?"
         options:
-          - { id: know, text: "Do not follow what you do not know; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives the instruction and what will be asked about." }
-          - { id: ask, text: "Whenever you do not know something, say nothing and wait until the answer comes to you.", feedback: "The verse does not tell anyone to stay silent or to wait." }
+          - { id: ask, text: "Do not repeat anything until a second person has told you the same thing.", feedback: "A second voice is not named in the verse, and two people can repeat the same mistake." }
           - { id: eyes, text: "Trust only what you have seen with your own eyes, and nothing that you have only heard.", feedback: "Hearing is named along with sight. Neither is ranked." }
+          - { id: know, text: "Do not follow what you do not know; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives the instruction and what will be asked about." }
         unsure: "Read the verse again. What is forbidden, and what is asked about?"
         hint: "Check each statement for anything the verse does not contain."
       - id: is-g12.u1.ca.4
@@ -145,10 +148,11 @@ checks:
         kind: apply
         rationale: "Restart after a missed week, from lesson 4."
         type: choice
+        keep_order: true
         prompt: "Kofi missed week three of four. His plan had one review a week. What is the best restart?"
         options:
-          - { id: keep, text: "Recall first, cut the least needed task, keep review.", correct: true, feedback: "Yes. It shows what he still holds and fits the time left." }
           - { id: all, text: "Do both weeks' tasks in week four and leave out the review.", feedback: "Cramming usually costs the review, and more than fits gets rushed." }
+          - { id: keep, text: "Recall first, cut the least needed task, keep review.", correct: true, feedback: "Yes. It shows what he still holds and fits the time left." }
           - { id: stop, text: "Leave the plan, since a missed week means it has failed.", feedback: "A missed week is information. The plan can be changed." }
         unsure: "What is still possible in one week, and what matters most?"
         hint: "Think about what to protect and what to cut."
@@ -157,6 +161,7 @@ checks:
         kind: apply
         rationale: "Aimed at the unit's likely error: unmarked copying."
         type: choice
+        keep_order: true
         prompt: "While reading, Hana copies a striking sentence into her notes, meaning to sort it later. What should she do?"
         options:
           - { id: now, text: "Add quotation marks and the page now, before reading on.", correct: true, feedback: "Yes. Later she may not remember whose words they were." }
@@ -233,4 +238,4 @@ checks:
           - { id: mine, text: "My question: how do they know? (case 4)", category: safe, feedback: "Clearly her own comment." }
         hint: "Check marks, place and the strength of each line."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }

@@ -9,7 +9,7 @@ outcome:
   can: "retell Qur'an 55:7-9 and 7:31 and mark where applying them to the environment is your own step"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: measure, term: measure, plain: "the due amount or balance that should be kept" }
   - { id: prodigal, term: prodigal, plain: "using or spending wastefully, far beyond what is needed" }
@@ -52,7 +52,7 @@ steps:
         teach: |
           These verses say that Allah raised the sky and set the measure, so that people should not go beyond the measure, but keep it strictly and not fall short of it.
         applies: |
-          The passage does not mention rivers, air or rubbish. Reading it as a reason to care for the living world is a step the reader takes, and should be said as one.
+          In the Arabic the last part asks for weighing to be kept fair. The passage does not mention rivers, air or rubbish. Reading it as a reason to care for the living world is a step the reader takes, and should be said as one.
       - type: source
         ref: "q:7:31"
         teach_heading: What this verse says

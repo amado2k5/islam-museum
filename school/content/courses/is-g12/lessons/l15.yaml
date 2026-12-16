@@ -9,7 +9,7 @@ outcome:
   can: "rewrite a pushy reply about belief as a clear and courteous one"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: compulsion, term: compulsion, plain: "forcing someone against their will" }
   - { id: courteous, term: courteous, plain: "polite and respectful in manner" }
@@ -65,7 +65,7 @@ steps:
         teach: |
           This verse says not to argue with the People of the Scripture except in a better way, apart from those among them who do wrong, and to say that we believe in what was revealed to us and to you, that our God and your God is One, and that to Him we surrender.
         applies: |
-          It speaks of a particular group. This lesson borrows its better way of arguing for other conversations; that is a step.
+          The People of the Scripture are mainly Jews and Christians. The exception does not give anyone leave to insult a person they judge to be wrong. This lesson borrows its better way of arguing for other conversations; that is a step.
       - type: gloss
         term: compulsion
       - type: gloss
@@ -80,7 +80,7 @@ steps:
       - type: safety
         title: Talking online
         text: |
-          Share no private details. You may stop or leave a chat that turns insulting or pushes you. If someone threatens you or asks to meet, tell a trusted adult.
+          Share no private details. You may stop or leave a chat that turns insulting or pushes you. If someone threatens you or asks to meet, tell a trusted adult who is not part of it; if they do not help, tell another. In immediate danger, call the local emergency number.
 
   - id: try
     title: Sort the replies
@@ -123,7 +123,7 @@ steps:
             feedback: "Yes. It states the belief plainly and leaves the other person free."
           - id: vague
             text: "No special reason really, it is just a habit I fell into some time ago, nothing to it."
-            feedback: "This is polite but hides her belief. Clarity is part of an honest answer."
+            feedback: "This gives a reason that is not true. She may politely decline to explain, but she need not invent one."
           - id: attack
             text: "Because it ruins people, and anyone who drinks should be ashamed of it."
             feedback: "This judges others and was not asked for."

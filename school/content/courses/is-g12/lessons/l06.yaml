@@ -9,7 +9,7 @@ outcome:
   can: judge when showing only the good side leads another person to believe something false
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: deceive, term: deceive, plain: "to lead someone to believe what is not so, by words, silence or arrangement" }
   - { id: conceal, term: conceal, plain: "to keep something hidden from a person" }
@@ -23,23 +23,23 @@ steps:
     blocks:
       - type: story
         text: |
-          Farah is selling a used desk lamp to another student. She photographs the side with no crack and writes, "Works well." The switch fails about half the time. Every word she has written is something she has seen happen.
+          Farah is selling a used backpack to another student. She photographs it from the side where nothing is wrong and writes, "Zips closed fine when I tried it." The main zip splits open about half the time. She did try it, and that time it closed.
       - type: choice
         id: predict
         evidence: predict
         prompt: Has she deceived the buyer if she says nothing more?
         options:
           - id: yes
-            text: Yes. The buyer is led to expect a lamp that switches on reliably.
+            text: Yes. The buyer is led to expect a bag that stays closed.
             correct: true
             feedback: "Yes. A true phrase and a chosen angle can still build a false belief."
           - id: words
             text: No. She has not written a single word that is untrue about it.
             feedback: "True words are not the whole test. Look at what the buyer will believe after reading them."
           - id: ask
-            text: No. It is the buyer's task to ask about the switch before buying.
+            text: No. It is the buyer's task to ask about the zip before buying.
             feedback: "Asking is wise. It does not undo a picture arranged to keep a fault out of sight."
-        unsure: "What does the buyer now believe about the switch?"
+        unsure: "What does the buyer now believe about the zip?"
         hint: "Look past the words to the belief they create."
 
   - id: read
@@ -52,14 +52,14 @@ steps:
         teach: |
           A report in Sahih Muslim (number 102), narrated by Abu Hurayrah, says that Prophet Muhammad put his hand into a heap of food for sale and found it wet inside. He asked why the wet part had not been put on top where people could see it, and said that whoever deceives is not one of his people.
         applies: |
-          The report concerns food for sale. Applying it to photographs, applications or a project's results is this lesson's step.
+          The words about not being one of his people are a serious warning; this course does not use them to say who is or is not a Muslim. The report concerns food for sale. Applying it to photographs, applications or a project's results is this lesson's step.
       - type: source
         ref: "q:2:42"
         teach_heading: What the verse says
         teach: |
           This verse says not to mix truth with falsehood, and not to hide the truth knowingly.
         applies: |
-          The lesson uses both halves: adding something false, and keeping back something true that you know.
+          In the Qur'an these words are part of a passage addressed to the Children of Israel. Taking them as a rule for adverts and reports is this lesson's step. It uses both halves: adding something false, and keeping back something true that you know.
       - type: gloss
         term: deceive
       - type: gloss
@@ -82,13 +82,13 @@ steps:
     minutes: 4
     blocks:
       - type: case
-        id: case-lamp
+        id: case-bag
         evidence: guided
         prompt: "Farah rethinks her advert. Choose what she does and see what follows."
         branches:
-          - { id: say, label: "Write that the switch often fails, and show it.", outcome: "The buyer can decide with the facts, perhaps at a lower price or not at all. Nothing is hidden." }
-          - { id: vague, label: "Add \"used, sold as seen\" and no more.", outcome: "The buyer learns it is used, not that the switch fails. A general warning does not tell them about a fault she knows." }
-          - { id: later, label: "Mention the switch only if asked.", outcome: "A buyer who does not think to ask pays for a belief she knows is false." }
+          - { id: say, label: "Write that the zip often splits, and show it.", outcome: "The buyer can decide with the facts, perhaps at a lower price or not at all. Nothing is hidden." }
+          - { id: vague, label: "Add \"used, sold as seen\" and no more.", outcome: "The buyer learns it is used, not that the zip splits. A general warning does not tell them about a fault she knows." }
+          - { id: later, label: "Mention the zip only if asked.", outcome: "A buyer who does not think to ask pays for a belief she knows is false." }
 
   - id: repair
     title: Honesty without cruelty to yourself

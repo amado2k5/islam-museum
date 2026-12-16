@@ -9,7 +9,7 @@ outcome:
   can: tell apart a question of fact, of source, of ruling and of personal choice, and name who can answer each
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: fact, term: question of fact, plain: "a question about what is so, settled by checking evidence or by someone who knows the field" }
   - { id: source, term: question of source, plain: "a question about what a particular text says and where it says it" }
@@ -52,7 +52,7 @@ steps:
         teach: |
           This verse tells Prophet Muhammad that the messengers sent before him were men whom God inspired. It then says: if you do not know, ask the followers of the Remembrance.
         applies: |
-          The verse speaks about earlier messengers. This lesson takes one further step of its own: when you do not know, go to someone who does.
+          The verse speaks about earlier messengers, and commentators such as Ibn Kathir report that the people to be asked there are those who knew the earlier scriptures. This lesson takes one further step of its own: when you do not know, go to someone who does.
       - type: source
         ref: "q:17:36"
         teach_heading: What the verse says

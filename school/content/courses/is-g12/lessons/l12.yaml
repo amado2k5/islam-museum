@@ -9,7 +9,7 @@ outcome:
   can: "design a small change with a starting count, a way to see whether it worked and a stated limit"
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: baseline, term: baseline, plain: "the count you take before changing anything, to compare with later" }
   - { id: limit, term: limit, plain: "what your plan cannot show or cannot do" }
@@ -126,7 +126,7 @@ steps:
           prompt: Why does that plan work as a test?
           options:
             - { id: same, text: "It compares like with like and alters one thing.", correct: true, feedback: "Yes. A difference then has fewer possible explanations." }
-            - { id: sure, text: "It proves that both-side printing will always save paper.", feedback: "Two meetings cannot show always. That is its limit." }
+            - { id: sure, text: "It proves that both-side printing will always save paper.", feedback: "Two meetings cannot show always. Fewer people or a shorter agenda could also change the number of pages." }
             - { id: kind, text: "It is the plan that members are most likely to praise.", feedback: "Praise does not show whether less paper was used." }
         unsure: "Which plan gives two numbers you could set side by side?"
         hint: "Look for a before, an after and one change."

@@ -77,7 +77,7 @@ investigation:
           id: rewrite-two
           prompt: "Answer or accept the critic and write the second round of the change log, with anything still open."
           model: |
-            Concede: nobody checks the box yet. Change: a loan sheet and one adult who checks it each week; only tools their owners agree to lend, with the risk explained to owners. Still open: what happens if a tool breaks. I will ask the manager before starting. Log: added an adult checker and a loan sheet, because loans must be traceable; admitted the breakage question as open.
+            Concede: nobody checks the box yet. Change: a loan sheet kept by one responsible adult, who also checks each tool before and after it is lent; only hand tools their owners agree to lend, with the risk explained to owners. Learners keep no residents' details and handle no damaged tool. Still open: what happens if a tool breaks. I will ask the manager before starting. Log: added an adult checker and a loan sheet, because loans must be traceable; admitted the breakage question as open.
           criteria:
             - "The objection is stated fairly, not mocked."
             - "A change to plan or admission is made."
@@ -93,7 +93,7 @@ investigation:
           unsure: "What would a reader judge differently after the change?"
           hint: "Compare the two versions for claim, plan and admission."
           retry:
-            prompt: "Another one. He adds that powered tools are excluded. What kind of change is this?"
+            prompt: "Another one. He adds that nothing will be lent to anyone under eighteen unless an adult signs for it. No draft said this before. What kind of change is this?"
             options:
               - { id: limit, text: "A revision, because it changes the limit of the plan.", correct: true, feedback: "Yes. It changes what the plan will and will not do." }
               - { id: style, text: "A surface edit, because it adds only a short sentence.", feedback: "Length does not decide it; what it changes does." }
@@ -241,4 +241,4 @@ checks:
           - { id: typo, text: "Corrects \"libary\" to \"library\".", category: surf, feedback: "A spelling fix." }
         hint: "Ask whether a claim, a plan or an admission moved."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }

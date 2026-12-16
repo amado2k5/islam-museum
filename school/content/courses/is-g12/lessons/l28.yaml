@@ -9,7 +9,7 @@ outcome:
   can: check a helping plan for safety and dignity and repair what fails the check
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: dignity, term: dignity, plain: "a person's worth, which help should protect and not wear down" }
   - { id: privacy, term: privacy, plain: "a person's say over who learns about their life" }
@@ -43,7 +43,7 @@ steps:
         ref: "h:muslim-2699"
         teach_heading: What this report says
         teach: |
-          A report in Sahih Muslim (number 2699), narrated by Abu Hurayrah, says that whoever relieves a believer's distress, eases things for someone in difficulty or covers a Muslim's fault is rewarded in kind. It says that Allah helps His servant as long as the servant helps his brother, and speaks also of seeking knowledge.
+          A report in Sahih Muslim (number 2699), narrated by Abu Hurayrah, says that whoever relieves a believer's distress, eases things for someone in difficulty or covers a Muslim's fault is answered in kind by Allah: relief from a distress of the Day of Resurrection for relief given here, ease for ease, and a fault covered for a fault covered. It says that Allah helps His servant as long as the servant helps his brother, and speaks also of seeking knowledge.
       - type: source
         ref: "h:bukhari-13"
         teach_heading: What this report says
@@ -99,7 +99,7 @@ steps:
       - type: safety
         title: If someone is in danger
         text: |
-          Tell a trusted adult or the right service straight away. You do not need proof. Do not try to deal with it alone.
+          Tell a trusted adult who is not part of the problem. If they do not help, tell another. If anyone is in immediate danger, call the local emergency number. You do not need to prove anything first. Do not try to deal with it alone.
 
   - id: transfer
     title: Try somewhere new
@@ -110,13 +110,13 @@ steps:
         evidence: independent
         prompt: "A group wants to help a classmate who has lost his books. Which plan passes both checks?"
         options:
-          - { id: quiet, text: "Ask him privately, then lend or share what he agrees to.", correct: true, feedback: "Yes. He decides, nobody is told, and nothing risky is involved." }
+          - { id: quiet, text: "Ask him privately, then lend or share what he agrees to.", correct: true, feedback: "Yes. He decides, fewer people need to know, and the risks you can see are smaller." }
           - { id: class, text: "Tell the whole class so that many can bring him books.", feedback: "More books may come, but his trouble is made public without his say." }
           - { id: bag, text: "Slip some books into his bag while he is away, without telling him.", feedback: "He may not want them, and handling his bag without asking can harm trust." }
         reason:
           prompt: "Why does it pass?"
           options:
-            - { id: say, text: "It keeps his say and his privacy, and adds no risk.", correct: true, feedback: "Yes. Both checks are met." }
+            - { id: say, text: "It keeps his say and his privacy as far as the case allows.", correct: true, feedback: "Yes. Both checks are met." }
             - { id: kind, text: "It is kind, and kind plans never need a second look.", feedback: "Good aims can still shame or endanger, which is why we check." }
             - { id: least, text: "It helps him the least, so it cannot do any harm.", feedback: "It may help him well. Size is not what makes it safe." }
         unsure: "Run the two checks on each plan in turn."

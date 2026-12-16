@@ -4,7 +4,7 @@ slug: unit-2
 title: Honest work
 question: What makes work honestly yours?
 intro: |
-  A shared folder, a lamp with a faulty switch, a smooth answer from an AI assistant, a summary of articles nobody read. In this unit you name what has been trusted to you, ask when hiding a fault misleads, check help against its source and put a shortfall right.
+  A shared folder, a backpack with a broken zip, a smooth answer from an AI assistant, a summary of articles nobody read. In this unit you name what has been trusted to you, ask when hiding a fault misleads, check help against its source and put a shortfall right.
 lessons: [is-g12.u2.l5, is-g12.u2.l6, is-g12.u2.l7, is-g12.u2.l8]
 likely_error: "Thinking that changing a few words of a passage makes it your own."
 repair: "An idea you took from someone is credited even when you say it in new words."
@@ -122,7 +122,7 @@ checks:
         prompt: "Which best describes a material fault, as used here?"
         options:
           - { id: change, text: "One that could change the other person's decision.", correct: true, feedback: "Yes. That is what makes silence about it matter." }
-          - { id: seen, text: "One that can be seen or touched on the object itself.", feedback: "A failing switch or a missed step may be invisible and still matter." }
+          - { id: seen, text: "One that can be seen or touched on the object itself.", feedback: "A faulty zip or a missed step may be invisible and still matter." }
           - { id: large, text: "One that would cost a lot of money to put right again.", feedback: "Cost is not the test. A cheap fault can still change a choice." }
         unsure: "Why would the other person care about it?"
         hint: "Think about what the fault does to the other person's choosing."
@@ -232,4 +232,4 @@ checks:
         unsure: "Whose idea is it, and can a reader follow the trail?"
         hint: "Ask what a reader would think and could check."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }

@@ -9,7 +9,7 @@ outcome:
   can: keep quotation, paraphrase and own comment apart in notes, each with a place reference
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: quotation, term: quotation, plain: "the exact words of a text, marked so that anyone can see they are copied" }
   - { id: paraphrase, term: paraphrase, plain: "the meaning of a text put into your own words, with nothing added or taken away" }

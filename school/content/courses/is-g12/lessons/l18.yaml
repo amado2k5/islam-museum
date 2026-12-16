@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: private, term: reply privately, plain: "answer one person directly, out of the group's view" }
   - { id: straight, term: straight speech, plain: "words that are honest and to the point" }
@@ -91,11 +91,11 @@ steps:
     blocks:
       - type: text
         text: |
-          "Silence is always the safe choice." It is not. A wrong date left uncorrected can cost someone. A person mocked while everyone watches may read the silence as agreement. Ask what the silence would do, as well as what the words would do.
+          "Silence is always the safe choice." It is not. A wrong date left uncorrected can cost someone. A person mocked while everyone watches may read the silence as agreement. Not adding a joke is the least; a kind private word, a calm "leave it" or telling a responsible adult may also be needed. Ask what the silence would do, as well as what the words would do.
       - type: safety
         title: If a message frightens or threatens
         text: |
-          Do not answer a threat, or anything that frightens you, on your own. Keep the message, and tell a trusted adult or a qualified person straight away. You do not need to be sure first.
+          Do not answer a threat, or anything that frightens you, on your own. Keep the message. Tell a trusted adult who is not part of the problem. If they do not help, tell another. If anyone is in immediate danger, call the local emergency number. You do not need to prove anything first.
 
   - id: transfer
     title: Try somewhere new

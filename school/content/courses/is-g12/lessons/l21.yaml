@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: qualified, term: qualified, plain: "having the training and knowledge that a particular question needs" }
   - { id: field, term: field, plain: "the area of knowledge a person has studied" }
@@ -45,7 +45,7 @@ steps:
         teach: |
           A report in Sahih al-Bukhari (number 100), narrated by Abdullah ibn Amr ibn al-As, says that knowledge is not taken away by being pulled out of people's hearts but by the death of the learned, until people take the ignorant as their leaders, who are asked and answer without knowledge, going astray and leading others astray.
         applies: |
-          The report warns about answering without knowledge. Turning it into a check you run on a source is this lesson's step.
+          The report is about giving religious verdicts without knowledge, once the learned have gone. Turning it into a check you run on a source is this lesson's step.
       - type: source
         ref: "q:16:43"
         teach_heading: What the verse says
@@ -104,6 +104,30 @@ steps:
                 - { id: trust, text: "Accept it, since it was able to name a real-sounding commentary.", feedback: "A named book can be misreported. It has to be checked." }
               unsure: "Has anyone actually looked at the book?"
               hint: "Ask what has been verified and by whom."
+          - id: uncle
+            label: The uncle
+            outcome: "A thoughtful answer from a trained engineer, who says it is what he remembers hearing."
+            follow:
+              type: choice
+              id: uncle-next
+              prompt: How should Yusuf use it?
+              options:
+                - { id: lead, text: "As a lead to check, since his training is in another field.", correct: true, feedback: "Yes. He may well be right, and it still needs checking." }
+                - { id: proof, text: "As settled, because he is educated and means well.", feedback: "Good will and learning in another field do not make this checked." }
+              unsure: "What was the uncle trained in?"
+              hint: "Ask which field the question belongs to."
+          - id: teacher
+            label: The teacher of commentary
+            outcome: "She explains what she has studied, names the commentary and says one point she is not sure of."
+            follow:
+              type: choice
+              id: teacher-next
+              prompt: "What does her \"I am not sure\" tell Yusuf?"
+              options:
+                - { id: limit, text: "That she marks the limit of what she knows.", correct: true, feedback: "Yes. He can take the rest and follow up the open point." }
+                - { id: weak, text: "That the other answers, being sure, are better.", feedback: "Sureness is not evidence. Saying where knowledge stops is a good sign." }
+              unsure: "Which of the four said where their knowledge stops?"
+              hint: "Compare what each one admits."
 
   - id: repair
     title: Meet a mistake
@@ -111,7 +135,7 @@ steps:
     blocks:
       - type: text
         text: |
-          "I will ask until someone says what I hoped." That collects answers; it does not seek one. Choose whom to ask before you hear the answer, because of what they know. A learned person in one field is not thereby learned in another.
+          "I will ask until someone says what I hoped." That collects answers; it does not seek one. Choose whom to ask because of what they know, not because of what you hope to hear. Asking for reasons, or a second opinion from another qualified person, is fine; hunting for the easiest answer is not. A learned person in one field is not thereby learned in another.
 
   - id: transfer
     title: Try somewhere new

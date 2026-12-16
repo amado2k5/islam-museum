@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: purpose, term: purpose, plain: "the one thing you open a tool to do" }
   - { id: stop, term: stop point, plain: "a sign, chosen beforehand, that tells you to finish" }
@@ -52,7 +52,7 @@ steps:
         term: stop
       - type: text
         text: |
-          Keep the record plain: the time, what you did, and whether it served the purpose. Do not grade yourself. A clip that was a chosen rest is different from a clip that arrived while you were looking for something else.
+          Use a made-up hour, or write only general words such as "videos" or "messages": no names, message contents, accounts or searches you would not want seen. Keep the record plain: the time, what you did, and whether it served the purpose. Do not grade yourself. A clip that was a chosen rest is different from a clip that arrived while you were looking for something else.
       - type: figure
         asset: is-g12-u5-before-you-act
       - type: example

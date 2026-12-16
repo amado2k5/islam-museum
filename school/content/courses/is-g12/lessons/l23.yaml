@@ -10,7 +10,7 @@ outcome:
 minutes: 20
 band: "9-12"
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
 terms:
   - { id: circumstance, term: circumstances, plain: "the facts of a person's situation" }
   - { id: sincere, term: sincere advice, plain: "advice meant honestly for the good of the one who asks" }
@@ -43,9 +43,9 @@ steps:
         ref: "h:muslim-2162"
         teach_heading: A report about advice
         teach: |
-          A report in Sahih Muslim (number 2162), narrated by Abu Hurayrah, names six things a Muslim owes a Muslim: greeting him, accepting his invitation, giving sincere advice when asked for it, asking mercy for him when he sneezes and praises Allah, visiting him when ill, and following his funeral.
+          A report in Sahih Muslim (number 2162), narrated by Abu Hurayrah, names six things a Muslim owes a Muslim: greeting him with peace when you meet, accepting his invitation, giving sincere advice when asked for it, asking mercy for him when he sneezes and praises Allah, visiting him when ill, and following his funeral.
         applies: |
-          One of the six is sincere advice when asked. Our step from it: advice given to a person who asks should be for that person, so the adviser needs to hear their facts.
+          The six are not all the same in weight, and scholars discuss when each is required; this course does not decide that. One of them is sincere advice when asked. Our step from it: advice given to a person who asks should be for that person, so the adviser needs to hear their facts.
       - type: gloss
         term: sincere
       - type: source
@@ -54,7 +54,7 @@ steps:
         teach: |
           A report in Sahih al-Bukhari (number 39), narrated by Abu Hurayrah, says that the religion is ease, and whoever tries to make it too hard on themselves is overcome by it. So aim for what is right, come as close as you can, take good heart, and seek help in the morning, the afternoon and part of the night.
         applies: |
-          The report is about religion, not revision. Taking from it that copying a heavier load than you can carry is unwise is this lesson's step. It does not let a person drop what they are asked to do.
+          The times of day are times for seeking help through worship, and the report gives good news as well as advice. It is about religion, not revision. Taking from it that copying a heavier load than you can carry is unwise is this lesson's step. It does not let a person drop what they are asked to do.
       - type: gloss
         term: circumstance
       - type: example

@@ -80,7 +80,7 @@ investigation:
           id: plan-report
           prompt: "Write Yusra's plan in four parts: the parcel, the sleep, the invitation and one sentence that states the Delas' wish for Saturday in a way they would accept."
           model: |
-            Parcel: keep it unopened and tell Mr Okafor, at a time that does not wake him. Sleep: ask the Delas about their times and ask Mr Okafor when he needs quiet, then suggest a time and place for the noisiest part. Invitation: share the meal, ask what will happen and say honestly what she will not do. Their wish: "The Delas want to celebrate with friends on Saturday afternoon."
+            Parcel: keep it unopened and tell Mr Okafor, at a time that does not wake him. Sleep: ask the Delas about their times and ask Mr Okafor when he needs quiet, then suggest a time and place for the noisiest part. Invitation: thank them, ask what the gathering involves before deciding, and ask someone qualified if it includes anything religious. Scholars differ on some forms of sharing in another religion's festival, and the course gives no verdict. Their wish: "The Delas want to celebrate with friends on Saturday afternoon."
           criteria:
             - "Each problem has a small step she can take."
             - "It asks before guessing and keeps belief clear."
@@ -145,7 +145,7 @@ checks:
         prompt: "Which statement keeps to what this verse says?"
         options:
           - { id: cond, text: "Kindness and justice are not forbidden toward those who did not fight over religion or expel.", correct: true, feedback: "Yes. It keeps the condition." }
-          - { id: all, text: "Kindness and justice are owed to every person in every situation, whatever they may have done to you.", feedback: "The verse speaks of a described group." }
+          - { id: all, text: "Kindness and justice are owed to every person in every situation, whatever they may have done to you.", feedback: "The verse speaks of a described group. That does not allow anyone to be treated unjustly: Qur'an 5:8 tells believers to be just even towards a people they hate." }
           - { id: same, text: "Faiths do not differ in any way that matters to how neighbours live.", feedback: "The verse says nothing of that kind." }
         unsure: "Who does the verse describe?"
         hint: "Find the condition in the verse."
@@ -242,4 +242,4 @@ checks:
         unsure: "Can two things both be true: difference and fair conduct?"
         hint: "Look for honesty about the difference and about conduct."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
