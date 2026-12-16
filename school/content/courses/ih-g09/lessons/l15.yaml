@@ -43,10 +43,15 @@ steps:
           Al-Suyuti, as the museum's record reports him, says the Tatars crossed the Euphrates and reached Aleppo and Damascus. The Egyptians marched out in Sha'ban under al-Muzaffar Qutuz, with Baybars leading the *vanguard*. They met at Ayn Jalut, and the Tatars were routed.
 
           The Encyclopaedia of Islam says Baybars commanded the Mamluk army and Kitbuga led the Mongols. The Mongols at first drove back the Mamluk left wing, or in other accounts the vanguard. Then the main body of the Mamluks overcame them. The battle was on Friday 25 Ramadan 658, 3 September 1260.
-      - type: source
-        ref: "w:museum-records"
-        teach: "The record's date field says 15 Ramadan and is under review. A note in the record says al-Suyuti's wording means the 25th, which agrees with the Encyclopaedia of Islam."
-        applies: "Our own use: we give 25 Ramadan and do not count 15 as a second account. A slip in copying or reading is not a disagreement between writers."
+      - type: text
+        text: |
+          The record's date field says 15 Ramadan and is under review. A note in the record says al-Suyuti's wording means the 25th, which agrees with the Encyclopaedia of Islam.
+
+          Our own use: we give 25 Ramadan and do not count 15 as a second account. A slip in copying or reading is not a disagreement between writers.
+      - type: more
+        title: Where this comes from
+        text: "These points are restated from the Islam Museum's records."
+        source: "w:museum-records"
       - type: gloss
         term: vanguard
       - type: gloss

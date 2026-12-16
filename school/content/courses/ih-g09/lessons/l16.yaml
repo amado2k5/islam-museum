@@ -49,10 +49,15 @@ steps:
           For Baghdad, al-Suyuti, as the museum's record reports him, says the Tatars were 200,000 and puts the dead at more than a million.
 
           For Hulegu's earlier campaign, the encyclopedia takes from Barthold a figure of about 129,000 men levied from the armies of the empire. That is an *estimate* about gathering troops, not a count of one battle.
-      - type: source
-        ref: "w:museum-records"
-        teach: "The record gives these numbers with their givers. It does not say how any of them counted."
-        applies: "Our own use: we repeat each number with its giver, which is to *attribute* it, and we do not average them."
+      - type: text
+        text: |
+          The record gives these numbers with their givers. It does not say how any of them counted.
+
+          Our own use: we repeat each number with its giver, which is to *attribute* it, and we do not average them.
+      - type: more
+        title: Where this comes from
+        text: "These points are restated from the Islam Museum's records."
+        source: "w:museum-records"
       - type: gloss
         term: figure
       - type: gloss

@@ -20,7 +20,7 @@ cards:
   sources:
     - { id: src-days, label: "Days that turn", ref: "q:3:140", prompt: "What does the verse say about days of fortune?" }
     - { id: src-nations, label: "Peoples that know one another", ref: "q:49:13", prompt: "What does the verse say peoples and tribes are made for?" }
-    - { id: src-records, label: "The museum's records", ref: "w:museum-records", prompt: "Which event do they date, and how sure are they?" }
+    - { id: src-span, label: "Within ten years", ref: "q:30:4", prompt: "What span of time does the verse give, and what does it not give?" }
     - { id: src-romans, label: "A defeat and a promise", ref: "q:30:2-4", prompt: "What do these verses say about the outcome later?" }
   places:
     - { id: place-baghdad, label: "Baghdad", prompt: "A city of caliphs on the Tigris.", caution: "A city layer does not show that nothing else happened elsewhere." }
