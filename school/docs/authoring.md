@@ -88,8 +88,9 @@ that needs no screen, and optionally one to three `explore` extensions.
 
 - Plain text only. `*word*` is emphasis, `**word**` is strong, a blank line starts a paragraph,
   a line beginning `>` is a quotation. No markup, no web addresses.
-- **No Arabic script, ever.** Qur'an text reaches the page only from the frozen snapshot through
-  a `source` or `listen` block. Write Arabic words in simple Latin letters without special
+- **No Arabic script in any record but the course's `vocabulary.yaml`** (section 10). Qur'an text is never
+  typed anywhere: it reaches the page only from the frozen snapshot, through a `source`, `listen` or
+  `verse` block or a vocabulary entry that points at a word of a verse. In other records write Arabic words in simple Latin letters without special
   marks: Qur'an, surah, ayah, salah, wudu, zakat, sadaqah, Ka'bah, Makkah, Madinah, Hijrah,
   Ansar, Hajj, Jibril, Ibrahim, Isma'il, Musa, Yusuf, Khadijah, Aishah.
 - **No typed honorifics.** Write exactly "Prophet Muhammad" and the page adds the honorific.
@@ -168,3 +169,90 @@ of your files. Then list, for the reviewer:
 1. the files you wrote;
 2. every fact, date or claim that is not word for word in a cited source;
 3. anything in the syllabus you could not do with the sources available, and what you did instead.
+
+## 10. Arabic words and words of a verse
+
+For courses that teach Arabic or Qur'an (decision D28). `content/courses/hd-g06` and `is-g06` use neither.
+
+### 10.1 The course vocabulary
+
+One optional file, `content/courses/<id>/vocabulary.yaml`, is the only place typed Arabic script is allowed.
+
+```yaml
+id: ar-g06.vocabulary
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (model, date)", human_review: none }
+entries:
+  - id: kitab
+    ar: "كِتَابٌ"
+    translit: kitabun
+    meaning: a book
+    note: "Optional: one short remark for the learner."
+    verified: "How this form and its vowel marks were checked, and against what."
+  - id: rabb
+    quran: "1:2"       # a verse of the snapshot, in quotation marks
+    word: 3            # the number of the word in that verse (10.4)
+    translit: rabbi
+    meaning: Lord
+    verified: "Read against the snapshot's verse 1:2."
+```
+
+- An entry has **either** `ar` (Modern Standard Arabic: a word or a short sentence the course wrote itself, at
+  most 160 characters) **or** `quran` and `word`. Never both.
+- `ar` needs a vowel mark on every word. It may not repeat **three or more words in a row** of any verse,
+  compared without vowel marks and with the forms of alef, hamza carriers, ya and ta marbutah made equal,
+  against both full Tanzil texts in `data/work/quran-source`. Two words in a row are allowed, because ordinary
+  Arabic shares many pairs with the Qur'an. The same check runs over words set side by side (`{w:a} {w:b}`)
+  and over the rows of a `words` block. It does not look across separate items or fields, so do not build a
+  verse out of sorting or ordering items.
+- No honorific sign or phrase, no Qur'an brackets. A parenthesis holding Arabic is written `\u2066(...)\u2069`
+  (the two isolate characters themselves).
+- `translit` is in Latin letters, `meaning` and `verified` in English. `verified` is not shown to learners; the
+  review PDF prints it.
+- The file is a reviewed record like any other: it needs its `review` block, and an AI release waits for it.
+
+### 10.2 The token `{w:<id>}`
+
+Lessons, units (with their investigation and checks), `bridges.yaml`, `exhibition.yaml` and `podcast.yaml` of the
+same course may write `{w:kitab}` in any text, including options, feedback, hints, sorting and ordering items.
+**Quote the YAML value** when it begins with `{`. An unknown id is an error; so is a token in `course.yaml`,
+`adults.yaml` or anywhere else.
+
+- On a page and in the print pack and answers it shows the Arabic (right to left, isolated) then the
+  transliteration in brackets. A verse entry shows **the whole verse** with the word marked, its
+  transliteration, the word's number and reference; never the word alone.
+- Titles, descriptions, the podcast script, search, `llms.txt` and JSON-LD take the transliteration only.
+  Search also finds a lesson by the meanings of the words it uses.
+- A lesson that shows a verse entry lists `q:<sura>:<aya>` under `sources`.
+
+### 10.3 The blocks `words` and `verse`
+
+```yaml
+- type: words
+  title: Words for this lesson        # optional
+  entries: [kitab, rabb]              # ids from vocabulary.yaml
+```
+
+A table of Arabic (or the whole verse, the word marked, with its English meaning), transliteration and meaning.
+
+```yaml
+- type: verse
+  ref: "q:1:2"                        # one verse
+  numbered: true                      # optional: a number under every word
+  marks:                              # optional; lettered A, B, C in this order
+    - words: [3, 4]
+      label: "The two words about whom He is Lord of."
+  teach: "Plain words about the passage."   # optional
+```
+
+`marks` or `numbered: true` is needed (to show a verse alone, use `source`). The verse is shown whole from the
+snapshot with its English meaning; marked words are underlined and lettered, and listed below by number, so
+colour is never the only cue. The lesson lists the verse under `sources`. Nothing needs a script.
+
+### 10.4 How words are numbered
+
+From 1, at the spaces of the snapshot's Uthmani text. Pause marks and the other signs that stand alone are not
+words. The line that opens a surah (in front of verse 1 in Tanzil's text) is shown and not numbered, except in
+surah 1, where it is verse 1. Words that Uthmani spelling joins count as one (for example the call "ya ayyuha"
+is one word). Look at the preview after numbering: a number past the end is an error, but a wrong number
+inside the verse is not.

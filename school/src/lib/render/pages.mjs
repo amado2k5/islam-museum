@@ -5,6 +5,7 @@ import { inline, prose, plain } from "../text.mjs";
 import { shell, icon, emblem, HOST, MUSEUM } from "./shell.mjs";
 import { renderBlocks, renderBlock, answerOf, sourceLabel, verseList, domId, shownSource } from "./blocks.mjs";
 import { ACTIVITY_TYPES } from "../schema.mjs";
+import { unitMinutes } from "../times.mjs";
 
 // ---- model helpers ---------------------------------------------------------------------------
 export const unitsOf = (c) => c.units.map((id) => c.unitRecords.find((u) => u.id === id)).filter(Boolean);
@@ -189,9 +190,9 @@ ${reviewNote(ctx, c)}`;
   };
 }
 
-/** An ISO 8601 duration: about 90 minutes a unit, and the final exhibition. */
+/** An ISO 8601 duration: every unit (lessons, investigation, one check) and the final exhibition. */
 function workload(c) {
-  const n = c.units.length * 90 + (c.exhibition?.minutes ?? 0);
+  const n = c.unitRecords.reduce((sum, u) => sum + unitMinutes(c, u), 0) + (c.exhibition?.minutes ?? 0);
   return `PT${Math.floor(n / 60) ? `${Math.floor(n / 60)}H` : ""}${n % 60 ? `${n % 60}M` : ""}`;
 }
 
@@ -203,7 +204,7 @@ export function unitPage(ctx, c, u) {
 <p class="eyebrow">${esc(c.short)} · ${U("unit.n", { n: u.number })}${draftTag(ctx, u)}</p>
 <h1>${inline(u.title)}</h1>
 <p class="lede">${inline(u.intro)}</p>
-<p class="meta">${U("unit.time")}</p>
+<p class="meta">${U("unit.time", { n: unitMinutes(c, u) })}</p>
 </header>
 ${ctx.svg(u.key_visual, { optional: true }) ? renderBlock({ type: "figure", asset: u.key_visual }, ctx).replace('class="fig"', 'class="fig unit-art"') : ""}
 <section aria-labelledby="ls-h"><h2 id="ls-h">${U("unit.lessonsHead")}</h2>
@@ -233,7 +234,7 @@ export function lessonPage(ctx, c, l) {
   const lessons = allLessons(c); const i = lessons.indexOf(l);
   const next = lessons[i + 1], prev = lessons[i - 1];
   const inUnit = lessonsOf(c, u); const pos = inUnit.indexOf(l) + 1;
-  const bctx = { ...ctx, recordId: l.id, outcomeId: l.outcome.id, terms: l.terms, h: 3 };
+  const bctx = { ...ctx, course: c, recordId: l.id, outcomeId: l.outcome.id, terms: l.terms, h: 3 };
   const total = l.steps.length;
   const unitHref = u ? ctx.url("unit", c, u) : ctx.url("course", c);
   const stepGo = (k) => {
@@ -331,7 +332,7 @@ ${contents}
 // ---- investigation -----------------------------------------------------------------------------
 export function investigationPage(ctx, c, u) {
   const { U } = ctx; const v = u.investigation;
-  const bctx = { ...ctx, recordId: v.id, outcomeId: null, terms: [], h: 3 };
+  const bctx = { ...ctx, course: c, recordId: v.id, outcomeId: null, terms: [], h: 3 };
   const main = `<article class="lesson investigation" data-record="${v.id}">
 <header class="lesson-head">
 <p class="eyebrow"><a href="${ctx.url("unit", c, u)}">${U("unit.n", { n: u.number })} · <span lang="en">${inline(u.title)}</span></a> · ${U("unit.investigation")}${draftTag(ctx, u)}</p>
@@ -443,7 +444,7 @@ ${x.models.map((m) => `<figure class="model model-${m.level}"><figcaption>${U("r
 ${reviewNote(ctx, x)}
 </article>`;
   const path = ctx.url("exhibition", c);
-  return { path, html: shell(ctx, { path, kind: "exhibition", section: "course", title: plain(x.title), desc: plain(x.intro).slice(0, 200), crumbs: [crumbHome(ctx), crumbCourse(ctx, c), here(U("course.exhibition"))], main }) };
+  return { path, html: shell(ctx, { path, kind: "exhibition", section: "course", title: plain(x.title), desc: ctx.latin(plain(x.intro)).slice(0, 200), crumbs: [crumbHome(ctx), crumbCourse(ctx, c), here(U("course.exhibition"))], main }) };
 }
 
 // ---- answers -----------------------------------------------------------------------------------
@@ -485,6 +486,7 @@ export function printPage(ctx, c) {
       case "compare": return `<table class="compare"><thead><tr><td></td>${b.columns.map((x) => `<th>${inline(x)}</th>`).join("")}</tr></thead><tbody>${b.rows.map((r) => `<tr><th>${inline(r.label)}</th>${r.cells.map((x) => `<td>${inline(x)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
       case "sequence": return `${b.title ? `<p><strong>${inline(b.title)}</strong></p>` : ""}<ol>${b.items.map((x) => `<li>${x.label ? `<strong>${inline(x.label)}</strong> ` : ""}${inline(x.text)}</li>`).join("")}</ol>`;
       case "more": return "";
+      case "verse": case "words": return renderBlock(b, { ...ctx, course: c, h: 4 });
       default: return "";
     }
   };

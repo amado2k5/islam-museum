@@ -186,3 +186,16 @@ test("a unit summary lists a word once, however many of its lessons introduce it
   const html = readFileSync(join(out, "en/grades/6/islamic-studies/unit-1/summary/index.html"), "utf8");
   assert.equal(html.split("<dt>Repeated word</dt>").length - 1, 1);
 });
+
+test("a two-digit grade has its own address and is listed after the single-digit grades", async () => {
+  const root = school();
+  cloneCourse(root, { id: "is-g10", subject: "islamic-studies" });
+  editYaml(root, "content/courses/is-g10/course.yaml", (c) => { c.grade = "g10"; });
+  cloneCourse(root, { id: "is-g09", subject: "islamic-studies" });
+  editYaml(root, "content/courses/is-g09/course.yaml", (c) => { c.grade = "g09"; });
+  const site = await build(root);
+  assert.ok(existsSync(join(site.out, "en/grades/10/index.html")));
+  assert.ok(existsSync(join(site.out, "en/grades/10/islamic-studies/the-missing-box/index.html")));
+  const cards = [...site.read("/en/").matchAll(/<a class="card[^"]*" href="\/en\/grades\/(\d+)\/islamic-studies\/">/g)].map((m) => m[1]);
+  assert.deepEqual(cards, ["6", "9", "10"]);
+});

@@ -24,6 +24,7 @@ import { SCHOOL, REPO } from "../src/lib/util.mjs";
 import { loadSite } from "../src/lib/load.mjs";
 import { makeRoutes } from "../src/lib/routes.mjs";
 import { buildSite } from "../src/build.mjs";
+import { lessonLength } from "../src/lib/times.mjs";
 
 const args = process.argv.slice(2);
 const oi = args.indexOf("--out");
@@ -101,11 +102,18 @@ pages.forEach(([heading, address, record, file], i) => {
   body += `<section class="page" id="p${i}"><p class="loc"><strong>${esc(heading)}</strong><br>Address: ${esc(address)} | Record: ${esc(record)} | File: school/${esc(file)}</p>${contentOf(address)}</section>`;
 });
 
+// The vocabulary as its author recorded it, with how each form was checked: a reviewer must see that too.
+if (course.vocabulary) {
+  const rows = course.vocabulary.entries.map((e) => `<tr><td>${esc(e.id)}</td><td>${e.ar ? `<bdi lang="ar" dir="rtl">${esc(e.ar)}</bdi>` : `Qur'an ${esc(e.quran)}, word ${esc(e.word)}`}</td><td>${esc(e.translit)}</td><td>${esc(e.meaning)}${e.note ? `<br>${esc(e.note)}` : ""}</td><td>${esc(e.verified)}</td></tr>`).join("");
+  body += `<section class="page" id="p${pages.length}"><p class="loc"><strong>Arabic vocabulary of the course</strong><br>Record: ${esc(course.id)}.vocabulary | File: school/${dir}/vocabulary.yaml</p><table><thead><tr><th>Id</th><th>Arabic</th><th>Latin letters</th><th>Meaning</th><th>How it was checked</th></tr></thead><tbody>${rows}</tbody></table></section>`;
+  toc += `<li><a href="#p${pages.length}">Arabic vocabulary of the course</a></li>`;
+}
+
 const lessons = course.lessonRecords.length, units = course.unitRecords.length;
 const cover = `<section class="cover"><h1>${esc(course.title)}</h1>
 <p><strong>Review copy, built ${today}. Not published.</strong> Islam Museum School (school.islam.museum), the free school of islam.museum.
 Grade ${grade} (ages ${grade + 5} to ${grade + 6}). Edition ${esc(course.edition)}.</p>
-<p>This is the whole course as a learner can read it: ${units} units, ${lessons} lessons of about 15 minutes, one investigation and two
+<p>This is the whole course as a learner can read it: ${units} units, ${lessons} lessons of about ${lessonLength([course])} minutes, one investigation and two
 check forms per unit, four refreshers, a final exhibition and a podcast script. Every hint, model answer and feedback panel is shown
 open. In a multiple-choice question the right option is marked "[Correct answer]" and each option is followed by the feedback a
 learner gets for choosing it. Sorting and ordering tasks show their model answer. Qur'an verses are shown from the frozen Tanzil
@@ -123,6 +131,10 @@ details{border-left:2px solid #999;margin:.3em 0 .5em;padding-left:.6em}summary{
 table{border-collapse:collapse;margin:.4em 0}td,th{border:1px solid #bbb;padding:2px 5px;font-size:9.5pt;vertical-align:top;text-align:left}
 blockquote{border-left:3px solid #999;margin:.4em 0;padding-left:.8em}
 ol.ayat{list-style:none;padding:0;margin:.3em 0}.ayah-n{font-weight:bold;font-size:9pt;margin:.5em 0 0}
+mark.qw{background:none;color:inherit;text-decoration:underline;text-underline-offset:.35em}
+.qw[data-tag]::after{content:"[" attr(data-tag) "]";font:700 7pt sans-serif;vertical-align:sub;unicode-bidi:isolate;direction:ltr;display:inline-block}
+.q-numbered .qw::after{content:attr(data-w);font:7pt sans-serif;vertical-align:sub;unicode-bidi:isolate;display:inline-block}
+.q-numbered .qw[data-tag]::after{content:attr(data-w) " [" attr(data-tag) "]"}
 [lang=ar]{font-family:"Geeza Pro","Al Bayan","Traditional Arabic",serif;font-size:13pt;line-height:1.9}
 img,svg{max-width:11cm;max-height:8cm;height:auto}figure{margin:.5em 0}figcaption{font-size:9pt;color:#333}
 .vh,.js-only,[hidden],nav,.pager,.next-choices,.step-go,.lesson-steps{display:none}a{color:inherit;text-decoration:none}
