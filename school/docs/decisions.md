@@ -96,3 +96,6 @@ A general map editor, an Arabic composition engine, public collaboration, automa
 6. The wildcard DNS record that sends unknown subdomains to GitHub Pages (takeover caveat already noted in `university/hosting/README.md`).
 7. Human recitation, English narration and the podcast recording: none exists yet. Scripts and players are ready; the media gate stays closed.
 8. Native-reader review of the six translated menus, Urdu first.
+
+**D29. The teaching band 9 to 12 needs no new machinery beyond honest lengths (16 December 2026).** The checker and the pages treat `band` as data: nothing reads it to change a lesson. What the band changes is the writing: lessons of 20 minutes (the plan says 18 to 25), core reading still 250 to 400 words, a 30-minute project done alone as the unit's investigation, source comparison, chronology, argument and self-checks with no partner. The one thing the engine had wrong was that pages said "about 15 minutes" and "about 90 minutes a unit" whatever the records said; amado2k5/islam-museum#11666 works both out from the records. A course may set `band: "9-12"` on its record; it changes nothing. Handling a two-digit grade belongs to the Grade 10 session.
+
