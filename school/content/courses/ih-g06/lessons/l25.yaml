@@ -1,0 +1,126 @@
+id: ih-g06.u7.l25
+unit: ih-g06.u7
+number: 25
+slug: news-in-madinah
+title: News in Madinah
+question: What happened when Prophet Muhammad died?
+outcome:
+  id: ih-g06.u7.o25
+  can: say what Abu Bakr told the people when Prophet Muhammad died
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
+terms:
+  - { id: companion, term: Companion, plain: "a person who met Prophet Muhammad, believed in him and died a Muslim" }
+  - { id: caliph, term: caliph, plain: "a leader of the Muslim community who came after Prophet Muhammad" }
+sources: ["h:bukhari-3667", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Hard news
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Prophet Muhammad was ill, and then he died, in Madinah. For the people who loved him, this was very hard news. Someone had to speak to them.
+
+          One of his closest Companions was Abu Bakr. What would he tell them?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, what do you think Abu Bakr told the people?
+        options:
+          - { id: truth, text: "He told them the truth of what had happened, and reminded them about Allah.", correct: true, feedback: "This is what the report describes. Read on to see two points of his speech." }
+          - { id: wait, text: "He told them to wait, because the news might not be true after all.", feedback: "It is natural to hope that hard news is wrong. The report says Abu Bakr told the people plainly that Muhammad had died." }
+          - { id: home, text: "He told them that he would now lead them, and gave them their first orders.", feedback: "The report's words about the death are not orders. The question of who would lead was discussed afterwards." }
+        unsure: "Think of a person who wants to help others through sad news. What would they need to say?"
+        hint: "Think about what helps people when they do not know what to believe."
+
+  - id: read
+    title: Read the report
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-3667"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (numbers 3667-3668), narrated by Aishah, gives two points of Abu Bakr's speech. Muhammad had died. Allah is alive and does not die.
+        applies: |
+          The same report goes on to tell how a leader was chosen. This lesson stays with the words about the death.
+      - type: gloss
+        term: companion
+      - type: gloss
+        term: caliph
+      - type: text
+        text: |
+          Abu Bakr did not hide the news. He also did not stop at the news. Muslims worship Allah. They do not worship Prophet Muhammad, who was Allah's messenger and a human being.
+
+          Later, Abu Bakr became the first caliph, the first to lead the Muslim community after Prophet Muhammad.
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: \"Abu Bakr said that nothing had changed.\" Check it against the report."
+        moves:
+          - { label: Find the words, text: "The report gives two points: Muhammad had died, and Allah is alive and does not die." }
+          - { label: Compare, text: "\"Nothing had changed\" is not one of them. Something big had changed." }
+          - { label: Write it again, text: "\"Abu Bakr told the people that Muhammad had died and that Allah does not die.\"" }
+      - type: more
+        title: When was this?
+        text: |
+          The museum's records, which use Ibn Hisham, Sahih al-Bukhari and other works, place the death in Rabi' al-Awwal of the year 11 AH, which is about June 632 CE. The CE date is converted from the Hijri date, so different ways of counting can differ by a day.
+        source: "w:museum-records"
+
+  - id: try
+    title: Two sentences, two jobs
+    minutes: 3
+    blocks:
+      - type: sort
+        id: jobs
+        evidence: guided
+        prompt: Is each sentence something the report says Abu Bakr told the people, or something it does not say?
+        categories:
+          - { id: said, label: "The report says he said it" }
+          - { id: not, label: "The report does not say it" }
+        items:
+          - { id: a, text: "Muhammad had died.", category: said, feedback: "This is the first of the two points." }
+          - { id: b, text: "Allah is alive and does not die.", category: said, feedback: "This is the second of the two points." }
+          - { id: c, text: "Nobody should feel sad.", category: not, feedback: "The report does not say this. Feeling sad when someone dies is natural." }
+          - { id: d, text: "The news should be kept secret.", category: not, feedback: "He told the people openly." }
+        after: "Two short sentences. One faces the loss. One points to what remains."
+        hint: "Go back to the report and look for each sentence's meaning there."
+      - type: safety
+        title: If this feels heavy
+        text: |
+          Reading about a death can remind people of someone they miss. That is all right. If you feel sad or worried, talk to a parent or another trusted adult.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A pupil is making a poster about the day Prophet Muhammad died. She wants one sentence under the title, and it must say no more than the report does.
+      - type: choice
+        id: poster
+        evidence: independent
+        prompt: Which sentence should she use?
+        options:
+          - { id: both, text: "Abu Bakr told the people that Muhammad had died, and that Allah lives and does not die.", correct: true, feedback: "Yes. Both parts are in the report, and nothing is added." }
+          - { id: calm, text: "Abu Bakr told the people not to cry, and every one of them became calm at once.", feedback: "The report summary does not say this. It may sound comforting, but a poster must not add it." }
+          - { id: doubt, text: "Abu Bakr told the people that nobody could be sure yet whether Muhammad had died.", feedback: "The report says the opposite: he told them that Muhammad had died." }
+        unsure: "Check each half of each sentence against the report."
+        hint: "For every part of a sentence, ask where the report says it."
+        retry:
+          prompt: "Another one. A card says: \"Aishah narrated that Abu Bakr spoke about the death.\" A friend wants to improve it. Which change still keeps to the report?"
+          options:
+            - { id: add, text: "Add that he reminded the people that Allah is alive and does not die.", correct: true, feedback: "Yes. This is in the report." }
+            - { id: long, text: "Add that he spoke for a whole day and that nobody interrupted him.", feedback: "Nothing in the report tells us how long he spoke." }
+            - { id: swap, text: "Change it to say that Aishah gave the speech to the people.", feedback: "Aishah narrated the report. The words to the people were Abu Bakr's." }
+
+recall:
+  - { id: ih-g06.u7.l25.r1, q: "What are two points of Abu Bakr's speech when Prophet Muhammad died?", a: "That Muhammad had died, and that Allah is alive and does not die." }
+  - { id: ih-g06.u7.l25.r2, q: "Who narrated this report, and in which collection is it?", a: "Aishah narrated it. It is in Sahih al-Bukhari, numbers 3667-3668." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in half. On one side write "Abu Bakr said". Under it, write the two points from the report in your own words. On the other side write "The report does not say". Put these two there: "Nobody should feel sad." "Keep the news secret." Under the sheet, write the source: Sahih al-Bukhari, 3667-3668, narrated by Aishah.

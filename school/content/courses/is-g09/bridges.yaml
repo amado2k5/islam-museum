@@ -1,0 +1,98 @@
+intro: "Four short cards for anyone who would like a quick reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back to it later. Nothing is marked."
+cards:
+  - id: is-g09.bridge.guidance
+    title: Qur'an, Sunnah and what people say about them
+    minutes: 2
+    idea: |
+      Muslims turn to two sources first: the *Qur'an*, and the *Sunnah*, the example and teaching of Prophet Muhammad, which reaches us in reports. An explanation of a verse or a report is a third thing: it is what a person says the source means. A good explanation says whose it is.
+    question:
+      id: guidance
+      prompt: "A card says: part of a report in Sahih al-Bukhari (6018) says that whoever believes in Allah and the Last Day should say what is good or stay silent, so I should never post anything online. Which part is the report?"
+      options:
+        - id: first
+          text: "The part about speaking good or staying silent."
+          correct: true
+          feedback: "Yes. The part about never posting is the writer's own step. It may be a fair thought or not, but it is not the report."
+        - id: all
+          text: "The whole sentence, since it begins by naming the book."
+          feedback: "Naming a book covers only what comes from it. The word so marks the writer's own step."
+        - id: second
+          text: "The part about never posting online."
+          feedback: "The report says nothing about online posts. It was said long before them. Look for the words that come from the report."
+      unsure: "Look for the word that shows the writer has started to draw a conclusion."
+      hint: "Ask what you would find if you opened the book."
+    example: |
+      Take the verse 49:6, which tells believers to check news brought by a wrongdoer before acting on it. "Check before you share a message" is our own step from that verse.
+    used_in: "Units 1, 5, 7 and 8."
+  - id: is-g09.bridge.reference
+    title: How to read a reference
+    minutes: 2
+    idea: |
+      A verse reference gives the surah first and the ayah after the colon: "Qur'an 4:59" is surah 4, ayah 59. A report is named by its collection and number, such as Sahih al-Bukhari 946, together with the narrator who reported it.
+    question:
+      id: reference
+      prompt: "Which gives enough to find a report again?"
+      options:
+        - id: full
+          text: "Sahih al-Bukhari, number 946, narrated by Ibn Umar."
+          correct: true
+          feedback: "Yes. Collection, number and narrator let someone else open the same report."
+        - id: name
+          text: "A hadith that a friend read somewhere."
+          feedback: "There is nothing here to open. Ask your friend which collection and number."
+        - id: topic
+          text: "The hadith about the afternoon prayer."
+          feedback: "A subject helps you search, but several reports may share it. A number fixes which one."
+      unsure: "What would a stranger need to open the same page?"
+      hint: "Ask which details point to one report and no other."
+    example: |
+      "Sahih al-Bukhari 6018, narrated by Abu Hurayrah" points to one report. "Somewhere in Bukhari" does not.
+    used_in: "Every unit."
+  - id: is-g09.bridge.community
+    title: Duties that belong to a community
+    minutes: 2
+    idea: |
+      Some duties fall on every person. Others can be carried by some people on behalf of everyone, such as learning a skill the community needs. A group that keeps a few people studying deeply helps everyone else to ask good questions.
+    question:
+      id: community
+      prompt: "A village has one person who has studied how to measure water for shared gardens. Which describes their study?"
+      options:
+        - id: serves
+          text: "It serves others, who can now ask and get a careful answer."
+          correct: true
+          feedback: "Yes. One person's careful learning can help many."
+        - id: private
+          text: "It matters only to the person who studied."
+          feedback: "Their neighbours rely on the answers, so the study reaches beyond them."
+        - id: stop
+          text: "It means nobody else needs to learn anything."
+          feedback: "Others still need enough to ask well and to notice mistakes."
+      unsure: "Who benefits when a neighbour asks a question and gets a careful answer?"
+      hint: "Ask who is helped by what this person learned."
+    example: |
+      Qur'an 9:122 speaks of not all believers going out to fight, of some gaining sound knowledge of religion and of warning their people. Translations differ on which group gains it. Lesson 7 reads it closely.
+    used_in: "Lesson 7 and unit 5."
+  - id: is-g09.bridge.exchange
+    title: Honest exchange
+    minutes: 2
+    idea: |
+      An honest exchange tells the other person what they are getting: the price, the weight, the condition. It also applies to words. An honest summary tells the reader what was said, and what is the writer's own.
+    question:
+      id: exchange
+      prompt: "You retell a classmate's view. Which is honest?"
+      options:
+        - id: marked
+          text: "Saying which sentences are theirs and which are your own comments."
+          correct: true
+          feedback: "Yes. The listener can then judge each part for what it is."
+        - id: stronger
+          text: "Making their view sound stronger than they put it, to be kind."
+          feedback: "It changes what they said. Kindness does not need a change to the content."
+        - id: merged
+          text: "Blending their words with yours so the story flows."
+          feedback: "A smooth story can hide who said what, which is where mistakes start."
+      unsure: "Could your classmate point to each sentence and say yes, I said that?"
+      hint: "Ask whether a listener can tell who said which part."
+    example: |
+      "She said the plan was too slow. I think she is partly right." The first sentence is hers, the second yours.
+    used_in: "Units 5, 7 and 8."

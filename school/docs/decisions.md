@@ -95,6 +95,8 @@ The founder's instructions for this lane are kept in `school/docs/founder-brief.
 **D35. Islamic Studies 10 reports what named scholars wrote, from their own Arabic works, and decides nothing (16 December 2026).** `is-g10` restates al-Ghazali, al-Maturidi, Ibn Rushd, Ibn Taymiyya, al-Shatibi and Ibn Kathir, cited by volume and page, read by the writing AI in the OpenITI digital texts of named editions (not the printed books), and says so on the Sources page. It ranks none of them, gives no ruling and uses the purposes of the law to settle no present-day question. Where the sources' own position needs a condition (al-Maturidi on copying, Ibn Rushd on who may interpret, al-Ghazali on benefit), the lesson states it. Grade 10 lessons are 20 minutes with a 30-minute project (D29).
 
 
+**D35. Islamic History 6 teaches from the museum's records and says where they disagree (16 December 2026).** The course `ih-g06` follows the plan's cell (late antique Arabia; the Hijrah and Madinah; treaties and early succession). Dates, places and map points come from the museum's records, with their disagreements stated; the records found wrong or doubtful while writing are not used and are listed in the founder's report. The inscription of about 552 is not identified with the Year of the Elephant. On the succession the Sunni account comes first and the Twelver Shi'i understanding is stated in its own terms, citing a Shi'i library's page, with no verdict. Maps are drawn points from recorded coordinates, with no coastlines or borders.
+
 ## 3. What is deliberately not built
 
 A general map editor, an Arabic composition engine, public collaboration, automated essay marking, accounts, any server-side code per visitor, any model call from a page, analytics of any kind.

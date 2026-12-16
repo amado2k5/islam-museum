@@ -1,0 +1,146 @@
+id: hd-g07.u8.l31
+unit: hd-g07.u8
+number: 31
+slug: the-report-and-my-example
+title: The report and my example
+question: How do you give a practical example without adding to the report?
+outcome:
+  id: hd-g07.u8.o3
+  can: give a practical example of a report and label it apart from what the report says
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g07/review-log.json" }
+terms:
+  - { id: practical, term: practical example, plain: "one real thing a person could do that shows an idea at work" }
+  - { id: label, term: label, plain: "a short heading that tells a reader what kind of thing follows" }
+sources: ["h:bukhari-6017", "h:bukhari-6019"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Maya plans to take a few dates next door. She has read a report about giving to neighbours. On her card she writes: "Sahih al-Bukhari 6017 says to take dates to your neighbour."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The report speaks of giving even a sheep's trotter, which is a foot. Is Maya's card accurate?"
+        options:
+          - id: no
+            text: Not yet. The dates are her own example, and the card should say so.
+            correct: true
+            feedback: "Yes. Her plan may be a good one, but the report does not mention dates."
+          - id: yes
+            text: Yes. Dates are a small gift, so the report can be said to mention them.
+            feedback: "Fitting an idea is not the same as being named. A reader would think dates are in the report."
+          - id: nothing
+            text: No. A report about a trotter cannot be used for any other kind of gift today.
+            feedback: "You may give an example of your own. Label it, so it is not mistaken for the report."
+        unsure: "Ask which words came from the report and which came from Maya."
+        hint: "Ask whether a reader could find the dates in the report."
+
+  - id: read
+    title: Read and label
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-6017"
+        teach_heading: About small gifts
+        teach: |
+          A report in Sahih al-Bukhari (number 6017), narrated by Abu Hurayrah, says that Prophet Muhammad told Muslim women that no neighbour should think little of a gift between neighbours, even if it is only a sheep's trotter.
+        applies: |
+          The words were addressed to Muslim women. This lesson draws an idea for any reader, that a small gift can be worth giving, and marks that step as its own.
+      - type: source
+        ref: "h:bukhari-6019"
+        teach_heading: About generosity
+        teach: |
+          A report in Sahih al-Bukhari (number 6019), narrated by Abu Shurayh, gives words of Prophet Muhammad: whoever believes in Allah and the Last Day should treat the neighbour generously, honour the guest, and say what is good or stay silent. The report also says more about hosting a guest, which a teacher can explain.
+      - type: gloss
+        term: practical
+      - type: gloss
+        term: label
+      - type: figure
+        asset: hd-g07-u8-two-labels
+      - type: example
+        title: A worked example
+        setup: "A pupil uses the report about generosity."
+        moves:
+          - { label: The report says, text: "Treat the neighbour generously (Sahih al-Bukhari 6019)." }
+          - { label: My example, text: "I could offer, with a parent's agreement, to water a neighbour's plants while they are away." }
+
+  - id: try
+    title: Sort the lines
+    minutes: 3
+    blocks:
+      - type: sort
+        id: report-or-mine
+        evidence: guided
+        prompt: "Which label does each line need? Use the two reports."
+        categories:
+          - { id: report, label: The report says }
+          - { id: mine, label: My example }
+        items:
+          - { id: little, text: "No neighbour should think little of giving to a neighbour.", category: report, feedback: "This is the point of the report in Sahih al-Bukhari 6017." }
+          - { id: soup, text: "Take a small bowl of soup next door on a cold day.", category: mine, feedback: "Neither report names soup or cold days." }
+          - { id: guest, text: "Honour the guest.", category: report, feedback: "This is in the report in Sahih al-Bukhari 6019." }
+          - { id: quiet, text: "Lower the music when the neighbour is resting.", category: mine, feedback: "It may be a good act, but these reports do not mention music." }
+        hint: "Ask whether the line names something the report names."
+      - type: safety
+        title: Before you knock
+        text: "Ask a parent or trusted adult before going to a door or giving or taking food, since some foods harm some people. If anyone makes you feel unsafe, tell a trusted adult straight away, at home or outside it, such as a teacher. If you are in danger now, call emergency help."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          An example that sounds religious can slip into the report: "The report says to visit every Friday." Check each detail. If the report does not name the day, the gift or the number of times, move that detail under *my example*.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Rayan's club is writing a leaflet on Sahih al-Bukhari (number 6019). Which entry keeps the report and the example apart?"
+        options:
+          - id: apart
+            text: "The report: be generous to the neighbour. Our example: offer to lend a garden tool."
+            correct: true
+            feedback: "Yes. The labels show which part is the report and which is the club's idea."
+          - id: inside
+            text: "The report: be generous to the neighbour by lending garden tools when they ask."
+            feedback: "The tool has moved inside the report. The report does not name tools or lending."
+          - id: replace
+            text: "The report: offer to lend a garden tool. Our example: be generous to the neighbour."
+            feedback: "The labels are the wrong way round. The general teaching is the report's and the tool is the club's."
+        reason:
+          prompt: Why does that entry work?
+          options:
+            - { id: check, text: "A reader can check the first part in the report and see that the second is ours.", correct: true, feedback: "Yes. Each part can be judged for what it is." }
+            - { id: easy, text: "An example about tools is easier to carry out than one that involves food.", feedback: "Ease does not decide whether the report has been added to." }
+            - { id: proof, text: "Placing an example next to a report turns the example into part of its teaching.", feedback: "It does not. That is the reason for the second label." }
+        unsure: "Cover the example. Is what is left still true to the report?"
+        hint: "Look at which words sit under which label."
+        retry:
+          prompt: "Another one. Zara writes: \"Bukhari 6017 says to bake bread for the family next door.\" What is the best rewrite?"
+          options:
+            - { id: split, text: "Report: do not think little of a gift, even a very small one. My example: bread.", correct: true, feedback: "Yes. The report's point stays, and the bread is marked as hers." }
+            - { id: must, text: "Report: a gift of bread is better than a gift of a sheep's trotter to a neighbour.", feedback: "The report makes no such ranking and does not name bread." }
+            - { id: plain, text: "Report: bake for neighbours, since baking is a very small thing anyone can give.", feedback: "Baking is still inside the report here, and the reason has been added too." }
+
+recall:
+  - { id: hd-g07.u8.l31.r1, q: "Which two labels keep a report and your own example apart?", a: "\"The report says\" and \"My example\"." }
+  - { id: hd-g07.u8.l31.r2, q: "What does the report in Sahih al-Bukhari (number 6017) say about giving?", a: "Prophet Muhammad told Muslim women that no neighbour should think little of a gift between neighbours, even if it is only a sheep's trotter." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a page in half. On the left write "The report says" and one point from Sahih al-Bukhari (number 6019), narrated by Abu Shurayh: treat the neighbour generously. On the right write "My example" and one small act for a made-up pupil.
+
+explore:
+  - { title: "One point, three examples", text: "Choose one point from a report in this lesson. Write three different examples for it, each under its own label. Check that none has slipped into the report." }

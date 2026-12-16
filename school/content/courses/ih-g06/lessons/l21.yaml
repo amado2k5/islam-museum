@@ -1,0 +1,170 @@
+id: ih-g06.u6.l21
+unit: ih-g06.u6
+number: 21
+slug: the-road-to-al-hudaybiyyah
+title: "The road to al-Hudaybiyyah"
+question: "What led to the meeting at al-Hudaybiyyah?"
+outcome:
+  id: ih-g06.u6.o21
+  can: "put in order the events that led to the meeting at al-Hudaybiyyah, and say where each part of the account comes from"
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
+terms:
+  - { id: umrah, term: umrah, plain: "the smaller pilgrimage: a visit to the Ka'bah in Makkah to worship Allah" }
+  - { id: envoy, term: envoy, plain: "a person one side sends to talk with the other side" }
+  - { id: treaty, term: treaty, plain: "a formal agreement between two sides, often written down" }
+sources: ["h:bukhari-2731", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A closed gate
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class walks to a garden that everyone may visit. Near the gate, the keepers say, "Not today." The class did not come to argue. What could happen next?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: One side wants to visit and the other side says no. What do you expect could happen?
+        options:
+          - id: talk
+            text: The two sides could send people to talk and look for an agreement.
+            correct: true
+            feedback: "That can happen. In the account you are about to read, people went back and forth between the two sides until an agreement was made."
+          - id: must-fight
+            text: The two sides would have to fight, because one of them said no.
+            feedback: "A refusal does not force a fight. People can also wait, turn back or talk. Read on to see what happened in this account."
+          - id: nothing
+            text: Nothing more could happen, because a refusal ends the matter for good.
+            feedback: "A first answer is not always the last one. People can send someone to talk. Read on and see."
+        unsure: "Think of a time two groups wanted different things. What can they do besides giving up or quarrelling?"
+        hint: "Ask what two sides can do after one of them says no."
+
+  - id: read
+    title: Read the account
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-2731"
+        teach: |
+          A report in Sahih al-Bukhari (numbers 2731 and 2732), narrated by al-Miswar ibn Makhramah and Marwan, gives the long account of the journey to al-Hudaybiyyah and the agreement made there.
+        applies: |
+          This lesson does not retell the whole report. The steps below follow the Islam Museum's records, which draw on this report, on the Encyclopaedia of Islam, on The Sealed Nectar (a modern biography) and on Ibn Hisham.
+      - type: gloss
+        term: umrah
+      - type: text
+        text: |
+          In the month of Dhu al-Qa'dah, year 6 after the Hijrah, Prophet Muhammad set out from Madinah to make *umrah*. About 1,400 people went with him. They took animals to offer in worship. They were not seeking war.
+
+          On the way, news came that the Quraysh, the leading people of Makkah, had gathered to stop them. The Muslims took a rough road and halted at al-Hudaybiyyah, at the edge of the sacred area around Makkah.
+      - type: gloss
+        term: envoy
+      - type: text
+        text: |
+          Envoys from the Quraysh came to talk, one after another. At last the Quraysh sent Suhayl ibn Amr to settle an agreement of peace. This agreement is called the Treaty of al-Hudaybiyyah.
+      - type: gloss
+        term: treaty
+      - type: example
+        title: A worked example
+        setup: "Which events led to a meeting? Try it with two neighbours and one parking space."
+        moves:
+          - { label: First, text: "Both neighbours want to use the same space." }
+          - { label: Next, text: "One puts a chair there, and the other cannot use it." }
+          - { label: Then, text: "They send messages, and agree to sit down together." }
+          - { label: The meeting, text: "The meeting comes out of these steps. Each step helps to explain the next one." }
+      - type: more
+        title: Where the date and numbers come from
+        text: |
+          The Islam Museum's records give Dhu al-Qa'dah, year 6 after the Hijrah, which is about March to April 628 CE. The CE date is a converted one. The records give about 1,400 people. Ibn Hisham's book also passes on a smaller number, which you meet in the lesson about the pledge.
+        source: "w:museum-records"
+
+  - id: order
+    title: Put the steps in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: Put the events in the order of the account.
+        items:
+          - { id: suhayl, text: "The Quraysh send Suhayl ibn Amr to settle an agreement." }
+          - { id: halt, text: "The Muslims take a rough road and halt at al-Hudaybiyyah." }
+          - { id: setout, text: "Prophet Muhammad sets out from Madinah to make umrah." }
+          - { id: news, text: "News comes that the Quraysh have gathered to stop them." }
+        orders:
+          - [setout, news, halt, suhayl]
+        why: "The journey began in Madinah. The news came on the way. So the Muslims took another road and halted. Envoys came and went, and Suhayl ibn Amr was sent to settle the agreement."
+        hint: "Ask of each event: what had to happen before it could happen?"
+        unsure: "Start with the place the journey began. Then find what was heard on the way."
+      - type: choice
+        id: aim
+        evidence: guided
+        prompt: According to the account, why did Prophet Muhammad set out from Madinah?
+        options:
+          - id: visit
+            text: To make umrah, and not to seek war.
+            correct: true
+            feedback: "Yes. The account says he set out for umrah. The meeting came about because the way was barred."
+          - id: sign
+            text: To sign a treaty that had already been arranged with the Quraysh.
+            feedback: "No treaty had been arranged when he set out. It was made after the way was barred and envoys had talked."
+          - id: battle
+            text: To fight the Quraysh and take the city of Makkah from them.
+            feedback: "The records say the Muslims were not seeking war. Look again at what they set out to do, and at the animals they took."
+        unsure: "Read the first part of the account again. Which word names what they set out to make?"
+        hint: "Ask what the people set out to do, before they heard any news."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A choir booked the hall for Monday and walked there to practise. At the door they learned that a painting group also had a booking for Monday. The two groups could not both use the hall, so each sent one member to talk. The two members then called a meeting.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which answer best tells what led to the meeting?
+        options:
+          - id: chain
+            text: The choir came to practise, found another booking for the same day, and both groups sent someone to talk.
+            correct: true
+            feedback: "Yes. You gave the aim of the journey, what got in the way, and the talking that led to the meeting."
+          - id: end-only
+            text: The meeting happened because two members decided, at that moment, that meetings are a good thing.
+            feedback: "This leaves out what came before. Why were two members talking at all? Look for the events that set things going."
+          - id: blame
+            text: The painting group wanted to spoil the choir's practice, so there had to be a meeting about it.
+            feedback: "The story says both had a booking. It does not say anyone wanted to spoil anything. Keep to what the story tells you."
+        reason:
+          prompt: What makes that a good account of what led to the meeting?
+          options:
+            - id: steps
+              text: It keeps the events in order and adds nothing that the story does not say.
+              correct: true
+              feedback: "Right. Order, and no additions: the same care you gave to al-Hudaybiyyah."
+            - id: long
+              text: It uses the most words, so it must have the most truth in it.
+              feedback: "Length does not make an account true. Check each part against the story."
+            - id: side
+              text: It shows which of the two groups is the better one.
+              feedback: "The question was what led to the meeting, not who is better. The story does not judge them."
+        unsure: "Ask: what did the choir want, what got in the way, and what did the groups do then?"
+        hint: "Look for the answer that you could check, part by part, against the story."
+        retry:
+          prompt: "Another one. Two families planned a picnic at the same table. Both arrived at noon and saw the problem. A grown-up from each family sat down to talk. What led to the talk?"
+          options:
+            - { id: same, text: "Both planned to use one table, and both arrived at the same time.", correct: true, feedback: "Yes. The plan and the arrival are the events that led to the talk." }
+            - { id: rude, text: "One family was rude and pushed the other one away.", feedback: "The story does not say that anyone was rude. Do not add events." }
+            - { id: after, text: "The picnic went well after the grown-ups had talked.", feedback: "That would come after the talk, and the story does not say it. The question asks what came before." }
+
+recall:
+  - { id: ih-g06.u6.l21.r1, q: "What did Prophet Muhammad and the Muslims set out from Madinah to do in year 6 after the Hijrah?", a: "To make umrah, a visit to the Ka'bah in Makkah. They were not seeking war." }
+  - { id: ih-g06.u6.l21.r2, q: "What led from that journey to a meeting at al-Hudaybiyyah?", a: "News came that the Quraysh had gathered to stop them. The Muslims halted at al-Hudaybiyyah, envoys came to talk, and Suhayl ibn Amr was sent to settle an agreement." }
+
+paper:
+  title: Without a screen
+  text: |
+    Cut four slips of paper. Write one event on each: set out from Madinah; news that the way will be barred; halt at al-Hudaybiyyah; Suhayl ibn Amr comes to settle an agreement. Mix them, then lay them in order. Under the line write the date: year 6 after the Hijrah, about March 628 CE (converted), from the Islam Museum's records.

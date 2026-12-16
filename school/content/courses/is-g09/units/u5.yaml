@@ -1,0 +1,233 @@
+id: is-g09.u5
+number: 5
+slug: unit-5
+title: Differing fairly
+question: How do you speak about people whose school or tradition is not yours?
+intro: |
+  Most people meet views they do not share. In this unit you name three Muslim legal traditions outside the four Sunni schools, test whether a summary is fair, look at what two verses ask of an argument, and learn when to stop and ask together.
+lessons: [is-g09.u5.l17, is-g09.u5.l18, is-g09.u5.l19, is-g09.u5.l20]
+likely_error: "Thinking that a fair summary means saying that both sides are equally right."
+repair: "Fairness is accuracy about what each side holds and why. You can report a view so that its holder would sign it, without saying whether you agree."
+summary_points:
+  - "The Ibadi, Ja'fari and Zaydi traditions are outside the four Sunni schools. Aim to describe each in terms its followers would recognise; this unit relies on the museum's records, not their own books."
+  - "Test a summary: is the claim theirs, is their reason there, and are there loaded words?"
+  - "Qur'an 16:125 names wisdom, good exhortation and reasoning in the better way."
+  - "When points only repeat, turn personal or need knowledge nobody has, write a shared question and consult."
+key_visual: is-g09-u5-sign-test
+handout:
+  title: The signature test
+  task: |
+    Choose an invented disagreement about a club, a garden or a game. Write one sentence for each side, giving what that side wants and why. Under each sentence write three words: claim, reason, words. Tick each only if it passes. Rewrite any sentence that fails, then write one question both sides could ask together.
+  needs: Paper and a pen.
+investigation:
+  id: is-g09.u5.inv
+  title: Two summaries, two signatures
+  minutes: 30
+  brief: "An invented neighbourhood reading room has one spare table. Two members disagree about its use. You write one fair summary for each side and test both."
+  steps:
+    - id: listen
+      title: Hear both sides
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            Hana says, "Keep the spare table for quiet study. People with no quiet place at home need it."
+
+            Tariq says, "Use it for a homework help corner. People who are stuck give up when nobody can explain."
+        - type: sort
+          id: parts
+          evidence: guided
+          prompt: Whose words or reasons does each sentence report?
+          categories:
+            - { id: hana, label: Hana }
+            - { id: tariq, label: Tariq }
+            - { id: neither, label: Neither said this }
+          items:
+            - { id: p1, text: "Some people have no quiet place to study.", category: hana, feedback: "This is the reason Hana gives." }
+            - { id: p2, text: "The table should be a homework help corner.", category: tariq, feedback: "This is Tariq's claim." }
+            - { id: p3, text: "Helping others is a waste of time.", category: neither, feedback: "Neither said it. Wanting quiet is not the same as rejecting help." }
+            - { id: p4, text: "The table should be kept for quiet study.", category: hana, feedback: "This is Hana's claim." }
+            - { id: p5, text: "Stuck learners give up without an explanation.", category: tariq, feedback: "This is the reason Tariq gives." }
+          hint: "Keep each claim beside its own reason."
+    - id: write
+      title: Write two summaries
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A different quarrel: one member wants posters on the door, another on the wall."
+          moves:
+            - { label: Side one, text: "\"She wants posters on the door, because everyone passes it.\"" }
+            - { label: Side two, text: "\"He wants them on the wall, because the door is often left open.\"" }
+        - type: teachback
+          id: two
+          prompt: "Write one or two sentences for Hana and the same for Tariq. Give each claim and reason."
+          model: |
+            Hana wants the spare table kept for quiet study, because some people have no quiet place at home. Tariq wants it used as a homework help corner, because people who are stuck give up when nobody can explain.
+          criteria:
+            - "Each side has its own claim and its own reason."
+            - "No loaded word is used about either person."
+            - "Neither side is called right, wrong or equally right."
+    - id: test
+      title: Test and consult
+      minutes: 12
+      blocks:
+        - type: choice
+          id: sentence
+          evidence: independent
+          prompt: "Someone offers to add a last line to your two summaries. Which line keeps them fair?"
+          options:
+            - { id: open, text: "\"Still to find out: when each use would be needed.\"", correct: true, feedback: "Yes. It names something open without choosing a side or ruling one out." }
+            - { id: equal, text: "\"Both are equally right, so there is nothing to discuss.\"", feedback: "This is a verdict neither summary supports, and it closes a question that is still open." }
+            - { id: tilt, text: "\"Of course, a kind person would want to help.\"", feedback: "This favours Tariq and suggests that Hana is unkind. Her reason is also about helping people." }
+          unsure: "Which line could both Hana and Tariq accept?"
+          hint: "Ask whether the line decides something that neither has settled."
+        - type: selfcheck
+          id: sign
+          prompt: "A fairness check, not proof: read each summary as if you were that person. Would you sign it?"
+          criteria:
+            - "The claim is mine."
+            - "My reason is there."
+            - "I would not object to any word."
+            - "I can see one question we could ask together."
+  product: "A half-page with two tested summaries and one shared question."
+  self_check:
+    - "Each summary gives a claim and a reason."
+    - "I removed any word the holder would not use about themselves."
+    - "My page does not declare a winner or call the views equal."
+    - "My shared question can be answered by finding something out."
+  paper: "Fold a sheet down the middle. Put Hana on the left and Tariq on the right. Write each summary, tick claim, reason and words under it, and write the shared question across the bottom."
+checks:
+  a:
+    id: is-g09.u5.ca
+    title: Check A
+    items:
+      - id: is-g09.u5.ca.1
+        goal: is-g09.u5.o17
+        kind: recall
+        rationale: "Recall of the three traditions from lesson 17."
+        type: choice
+        prompt: "Which tradition is the law school of Twelver Shi'a Muslims?"
+        options:
+          - { id: jafari, text: "The Ja'fari school", correct: true, feedback: "Yes. It is named for Ja'far al-Sadiq." }
+          - { id: zaydi, text: "The Zaydi school", feedback: "Zaydis are Shi'a too, but their name comes from Zayd ibn Ali and they have their own school." }
+          - { id: ibadi, text: "The Ibadi tradition", feedback: "The Ibadi tradition takes its usual name from Abdallah ibn Ibad and is distinct from the Shi'a schools." }
+        unsure: "Think about whose name each tradition carries."
+        hint: "Recall what the reading said about each of the three, one at a time."
+      - id: is-g09.u5.ca.2
+        goal: is-g09.u5.o18
+        kind: meaning
+        rationale: "Meaning of the signature test from lesson 18."
+        type: choice
+        prompt: "What does it mean if the holder of a view would sign your summary?"
+        options:
+          - { id: accurate, text: "They accept it as what they hold and why.", correct: true, feedback: "Yes. It is a test of accuracy." }
+          - { id: agree, text: "You and they now agree about the question.", feedback: "You can report a view accurately and still disagree with it." }
+          - { id: true, text: "Their view has been shown to be correct.", feedback: "A faithful report says nothing about whether the view is right." }
+        unsure: "Whose words is the signature about?"
+        hint: "Ask what a signature under a report of your own view would confirm."
+      - id: is-g09.u5.ca.3
+        goal: is-g09.u5.o19
+        kind: source
+        show: "q:16:125"
+        rationale: "Reading of Qur'an 16:125 from lesson 19 without adding to it."
+        type: choice
+        prompt: "Which statement keeps to the verse shown?"
+        options:
+          - { id: keep, text: "It asks for wisdom and good exhortation, and reasoning in the better way.", correct: true, feedback: "Yes. These are named in the verse." }
+          - { id: win, text: "It asks the caller to keep arguing until the other person comes to agree.", feedback: "The verse names a manner. It does not ask for agreement to be forced, and it says your Lord knows best who goes aright." }
+          - { id: avoid, text: "It asks believers to avoid reasoning with people who differ from them.", feedback: "The verse tells the one addressed to reason with them, in the better way." }
+        unsure: "Look for the verbs: what is the one addressed told to do?"
+        hint: "Check each statement against the verse for an action it names and a manner it names."
+      - id: is-g09.u5.ca.4
+        goal: is-g09.u5.o20
+        kind: apply
+        rationale: "Application of lesson 20's signs and shared question."
+        type: choice
+        prompt: "Two pupils have repeated their points about how a word is spelt and now disagree loudly. What is a good next step?"
+        options:
+          - { id: dict, text: "Agree to ask what a good dictionary gives, and look together.", correct: true, feedback: "Yes. It is a shared question with a way to answer it." }
+          - { id: louder, text: "Let each explain once more, with more force than before.", feedback: "Nothing new enters the talk this way." }
+          - { id: friends, text: "Ask their friends to vote for the spelling they like better.", feedback: "A vote shows what friends like, not how the word is spelt." }
+        unsure: "What could settle this that neither of them has used yet?"
+        hint: "Ask where knowledge about the question could be found."
+      - id: is-g09.u5.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: fairness is not saying both are equally right."
+        type: choice
+        prompt: "A report on two ways to water a school garden must be fair. Which sentence does that job?"
+        options:
+          - { id: each, text: "\"One prefers mornings so less water dries up; one prefers evenings, when helpers are free.\"", correct: true, feedback: "Yes. Each view appears with its reason and no verdict." }
+          - { id: equal, text: "\"Both ways are exactly as good as each other, so either person may simply choose.\"", feedback: "Nobody has shown they are equally good, and both reasons are missing." }
+          - { id: best, text: "\"One gives a sensible reason about water, and the other merely thinks of convenience.\"", feedback: "\"Sensible\" and \"merely\" pick a winner." }
+        unsure: "Would each gardener find their own reason in the sentence?"
+        hint: "Ask whether the sentence reports the views or grades them."
+  b:
+    id: is-g09.u5.cb
+    title: Check B
+    items:
+      - id: is-g09.u5.cb.1
+        goal: is-g09.u5.o17
+        kind: recall
+        rationale: "Recall of a second tradition from lesson 17."
+        type: choice
+        prompt: "Which tradition takes its name from Zayd ibn Ali?"
+        options:
+          - { id: zaydi, text: "The Zaydi school", correct: true, feedback: "Yes." }
+          - { id: ibadi, text: "The Ibadi tradition", feedback: "The usual name Ibadi comes from Abdallah ibn Ibad." }
+          - { id: jafari, text: "The Ja'fari school", feedback: "The Ja'fari school is named for Ja'far al-Sadiq." }
+        unsure: "Say each name aloud and think of the person it points to."
+        hint: "Ask which person each of the three names comes from."
+      - id: is-g09.u5.cb.2
+        goal: is-g09.u5.o18
+        kind: meaning
+        rationale: "Meaning of a loaded word from lesson 18."
+        type: choice
+        prompt: "Which sentence contains a loaded word?"
+        options:
+          - { id: cling, text: "\"Rana still clings to the idea of meeting on Fridays.\"", correct: true, feedback: "Yes. \"Clings\" suggests she is stubborn, while seeming only to report." }
+          - { id: prefer, text: "\"Rana prefers meeting on Fridays, as the room is free.\"", feedback: "This gives her choice and reason in plain words." }
+          - { id: says, text: "\"Rana says that Friday is the day she is able to come.\"", feedback: "\"Says\" passes no judgement on her." }
+        unsure: "Which sentence tells you what the writer thinks of Rana?"
+        hint: "Try each verb on yourself. Would you choose it for your own view?"
+      - id: is-g09.u5.cb.3
+        goal: is-g09.u5.o20
+        kind: source
+        show: "h:bukhari-2410"
+        rationale: "Keeping the report about two recitations to what it says, from lesson 20."
+        type: choice
+        prompt: "Which statement keeps to the report shown?"
+        options:
+          - { id: recite, text: "Two recitations of a verse differed, and both reciters were told they had done well.", correct: true, feedback: "Yes. It stays with what the report is about." }
+          - { id: all, text: "In a quarrel between two people, each of them should be told they are right.", feedback: "The report concerns reciting a verse. It does not speak of every quarrel." }
+          - { id: stop, text: "People should not ask questions on hearing something that differs from what they know.", feedback: "The report shows a difference being heard and answered. It does not forbid asking." }
+        unsure: "What exactly was different between the two people?"
+        hint: "Compare how wide each statement is with how wide the report is."
+      - id: is-g09.u5.cb.4
+        goal: is-g09.u5.o19
+        kind: apply
+        rationale: "Application of the better way from lesson 19."
+        type: choice
+        show: "q:16:125"
+        prompt: "A teammate says your plan for the stall will never work. Which reply and reason best follow the verse shown?"
+        options:
+          - { id: ask, text: "\"Which part worries you?\", because the verse says to reason in the better way.", correct: true, feedback: "Yes. It asks for a reason to answer, and does so without attack." }
+          - { id: jab, text: "\"Yours failed last time, remember?\", because the verse says to reason with them.", feedback: "The verse says in the better way. This turns to the person and answers nothing about this plan." }
+          - { id: drop, text: "\"Fine, do as you like then.\", because the verse says your Lord knows best.", feedback: "Those words do not tell anyone to stop reasoning. This ends the talk in anger." }
+        unsure: "Which reply could lead to a reason you can answer?"
+        hint: "Ask what each reply invites the other person to do next."
+      - id: is-g09.u5.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, applied to revising a summary."
+        type: choice
+        prompt: "Your summary says, \"Both are right.\" The two people disagree about which bus stop is nearer. How should you revise it?"
+        options:
+          - { id: state, text: "State what each says and why, and that the distance is not yet checked.", correct: true, feedback: "Yes. It is accurate about both and honest about what is open." }
+          - { id: keep, text: "Keep it, because saying that both are right is the fairest thing to do.", feedback: "It reports neither view, and two different stops cannot both be assumed nearer." }
+          - { id: pick, text: "Choose the stop you like and say the other person is mistaken.", feedback: "Liking a stop is not a measurement, and the summary's job is to report." }
+        unsure: "Does your summary tell a reader what either person actually holds?"
+        hint: "Ask what a reader would know about each view after reading it."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }

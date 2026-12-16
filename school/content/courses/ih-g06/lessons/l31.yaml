@@ -1,0 +1,170 @@
+id: ih-g06.u8.l31
+unit: ih-g06.u8
+number: 31
+slug: numbers-in-order
+title: Numbers that tell time
+question: How does a map show order and time?
+outcome:
+  id: ih-g06.u8.o31
+  can: number places in order of time and write their dates, without treating the numbers as one road
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ih-g06/review-log.json" }
+terms:
+  - { id: sequence, term: sequence, plain: "things put in order, first, next and last" }
+  - { id: ah, term: AH, plain: "a year in the Muslim calendar, counted from the Hijrah" }
+  - { id: ce, term: CE, plain: "a year in the calendar widely used around the world" }
+sources: ["h:bukhari-3934", "w:museum-records"]
+
+steps:
+  - id: open
+    title: Which came first?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A map shows three dots with names and nothing else. A visitor asks, "Which of these happened first?" The map cannot answer.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would best show the order on the map?
+        options:
+          - id: nums
+            text: A number and a date beside each dot.
+            correct: true
+            feedback: "Yes. The numbers show the order at a glance, and the dates show when."
+          - id: size
+            text: A bigger dot for places that are famous.
+            feedback: "Size might show how well known a place is. It does not show when anything happened."
+          - id: north
+            text: A list of the places from north to south.
+            feedback: "That shows where places are compared with each other, not which event came first."
+        unsure: "The visitor asks about time. Which choice says something about time?"
+        hint: "Position shows where. Think about what else is needed to show when."
+
+  - id: read
+    title: Order and dates
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: sequence
+      - type: gloss
+        term: ah
+      - type: gloss
+        term: ce
+      - type: source
+        ref: "h:bukhari-3934"
+        teach_heading: Where the calendar starts
+        teach: |
+          Sahl ibn Sad reports that the Companions did not count the calendar from the day Prophet Muhammad was sent, or from his death, but from his arrival in Madinah.
+        applies: |
+          So an AH date on your map counts years from that move. Write the CE year beside it.
+      - type: text
+        text: |
+          Prophet Muhammad reached Quba in September 622, in Rabi' al-Awwal. That falls in year 1 AH. Year 1 starts at the first month of that year, not on the day of arrival.
+
+          Number your places by date. A number shows order of time. It does not say that one traveller went from each point to the next.
+      - type: example
+        title: A worked example
+        setup: "Three events from the museum's records, to number on a map."
+        moves:
+          - { label: "1", text: "Mina: a pledge to Prophet Muhammad, June 622, the traditional date." }
+          - { label: "2", text: "Madinah: he moves into the town after reaching Quba, 622 (1 AH)." }
+          - { label: "3", text: "Al-Hudaybiyyah: an agreement, March 628 (6 AH)." }
+      - type: more
+        title: Why some years say about
+        source: "w:museum-records"
+        text: |
+          The museum's records, using The Sealed Nectar, Ibn Hisham and other works, place these events as above, mostly as traditional dates. A Hijri year does not line up with a CE year. For example, 9 AH covers parts of both 630 and 631. So when only a Hijri year is known, write the CE years as converted. Converting the date of one event does not make two whole years the same.
+
+  - id: try
+    title: Put them in order
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          A sequence needs one rule. Here the rule is time: the earliest event gets number 1. Write the year beside each number so a reader can check your order.
+
+          A number belongs to an event, not just to a town. One town can see many events in different years. So say what happened there, for example arrival, pledge or agreement.
+
+          Events from different places can share one map. That does not make them one journey.
+      - type: order
+        id: events
+        evidence: guided
+        prompt: Number these from earliest to latest.
+        items:
+          - { id: tabuk, text: "Tabuk: a written agreement with the people of Ayla is made there, 630 CE (9 AH)." }
+          - { id: aksum, text: "Aksum: some early Muslims take refuge in that land, about 615 CE." }
+          - { id: madinah, text: "Madinah: Prophet Muhammad arrives, 622 CE." }
+          - { id: hud, text: "Al-Hudaybiyyah: an agreement is made, March 628 CE (6 AH)." }
+        orders:
+          - [aksum, madinah, hud, tabuk]
+        why: "About 615, then 622, then 628, then 630. The dates give the order. The places are not stops on one journey."
+        hint: "Compare the CE years, smallest first."
+      - type: figure
+        asset: ih-u8-map
+        caption: "A sketch from the museum's place records. Not to scale. It shows no borders."
+
+  - id: repair
+    title: Numbers are not a road
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Look at the map. The numbers 1 to 4 follow the years 622, 622, 628 and 630. Numbers 1 and 2 share a year, so the order between them comes from the journey: Makkah was left before Madinah was reached.
+
+          Only those two are joined, by a dashed sketch line. Al-Hudaybiyyah is number 3, though it lies close to Makkah. Tabuk is number 4, far away to the north.
+      - type: choice
+        id: road
+        evidence: guided
+        prompt: "A pupil says, \"The numbers 1 to 4 show one long trip from Makkah to Tabuk.\" What is the best reply?"
+        options:
+          - id: time
+            text: The numbers show the order of the years, which run from 622 to 630.
+            correct: true
+            feedback: "Yes. The four labels belong to different times. Only 1 and 2 are joined, by a sketch line."
+          - id: trip
+            text: That is right, because numbers on a map always mark the stops of a trip.
+            feedback: "Numbers can show many kinds of order. Read the years on the map."
+          - id: dist
+            text: The numbers show how far each place is from Makkah, nearest first.
+            feedback: "Al-Hudaybiyyah is numbered 3 but lies close to Makkah. The numbers do not show distance."
+        unsure: "Look at the year beside each number."
+        hint: "Read the years on the map before deciding what the numbers mean."
+
+  - id: transfer
+    title: A new sequence
+    minutes: 3
+    blocks:
+      - type: choice
+        id: newseq
+        evidence: independent
+        prompt: "A club map shows: the pond, cleaned in 2019; the garden, opened in 2016; the hut, painted in 2021. How should they be numbered to show order of time?"
+        options:
+          - id: right
+            text: Garden 1, pond 2, hut 3, with the year beside each.
+            correct: true
+            feedback: "Yes. 2016 comes first, then 2019, then 2021, and the years let a reader check."
+          - id: listed
+            text: Pond 1, garden 2, hut 3, with the year beside each.
+            feedback: "This follows the order of the sentence. Compare the years."
+          - id: back
+            text: Hut 1, pond 2, garden 3, with the year beside each.
+            feedback: "This starts with the latest year. Order of time here runs from earliest."
+        unsure: "Write the three years in a row from smallest to largest."
+        hint: "Order of time starts with the earliest year."
+        retry:
+          prompt: "Another one. A library was built in 2004, a bridge in 1998 and a playground in 2012. Which numbering shows order of time?"
+          options:
+            - { id: ok, text: "Bridge 1, library 2, playground 3, with each year.", correct: true, feedback: "Yes. 1998, 2004, 2012." }
+            - { id: lib, text: "Library 1, bridge 2, playground 3, with each year.", feedback: "The bridge is older than the library." }
+            - { id: play, text: "Playground 1, library 2, bridge 3, with each year.", feedback: "That runs from the newest to the oldest." }
+
+recall:
+  - { id: ih-g06.u8.l31.r1, q: "What do numbers beside dated places show on a history map?", a: "The order of time. They do not have to be the stops of one journey." }
+  - { id: ih-g06.u8.l31.r2, q: "According to the report of Sahl ibn Sad, from what did the Companions start the calendar?", a: "From Prophet Muhammad's arrival in Madinah, not from the day he was sent or from his death." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write four cards: "Aksum, refuge, about 615 CE"; "Madinah, arrival, 622 CE"; "Al-Hudaybiyyah, agreement, 628 CE"; "Tabuk, agreement with Ayla, 630 CE". Mix them, lay them in order of time and number them. Say aloud why the numbers are not one road.

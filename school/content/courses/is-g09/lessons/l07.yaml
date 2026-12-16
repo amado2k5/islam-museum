@@ -1,0 +1,172 @@
+id: is-g09.u2.l7
+unit: is-g09.u2
+number: 7
+slug: who-can-reason-from-the-sources
+title: Who can work it out?
+question: Who is in a position to reason from the sources?
+outcome:
+  id: is-g09.u2.o7
+  can: list what a qualified answer needs and spot an unqualified one without judging the person's heart
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }
+terms:
+  - { id: qualified, term: qualified, plain: "having the training and skill that a task needs" }
+  - { id: mujtahid, term: mujtahid, plain: "a jurist qualified to work out rulings from their sources" }
+  - { id: ruling, term: ruling, plain: "a statement of what religious law asks in a case" }
+sources: ["q:4:83", "q:9:122", "h:bukhari-100", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A confident post
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          On an invented site called Lantern, a user named Dano answers a question about religious practice: "Easy. The rule is obvious. Anyone who says otherwise has not thought about it." Dano gives no source and no reason. Many people agree.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would most help you decide whether to rely on it?
+        options:
+          - id: basis
+            text: What the writer knows and which evidence the answer rests on.
+            correct: true
+            feedback: "Yes. A ruling is only as sound as the knowledge and evidence behind it. We will look at what that knowledge includes."
+          - id: tone
+            text: How sure the writer sounds, how quickly the reply came and how plainly it was put.
+            feedback: "A sure voice and a fast reply tell you about style, not about evidence."
+          - id: crowd
+            text: How many readers have agreed with the reply so far.
+            feedback: "Agreement shows interest. It does not show that anyone checked."
+        unsure: "Ask what you would need to see to check the answer."
+        hint: "Think about what would let someone else test the reply."
+
+  - id: read
+    title: Study and authority
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:4:83"
+        teach: |
+          This verse speaks of people who spread news of safety or fear. Had they referred it to the Messenger and to those in authority, those among them able to think the matter out would have known it.
+        applies: |
+          Our own use: some matters need people able to work them out. The verse is about news, not a list of qualifications.
+      - type: source
+        ref: "q:9:122"
+        teach: |
+          In the rendering shown here, not all believers should go out to fight: a party from each troop goes, so that those left behind may gain sound knowledge of religion and warn the others on their return. Translators differ: another translation the museum holds gives that knowledge to those who go out. Either way, the verse sets some people to learn and share.
+        applies: |
+          Our own use of either reading: a community needs some who study religion deeply and share it.
+      - type: source
+        ref: "h:bukhari-100"
+        teach: |
+          A report in Sahih al-Bukhari (number 100), narrated by Abd Allah ibn Amr, says Allah does not take knowledge away by pulling it from people, but through the deaths of scholars. When none remains, people take ignorant leaders who, when asked, answer without knowledge, go astray and lead others astray.
+        applies: |
+          This concerns religious knowledge, not safety. If a post could hurt someone, tell a trusted adult.
+      - type: gloss
+        term: qualified
+      - type: gloss
+        term: mujtahid
+      - type: gloss
+        term: ruling
+      - type: text
+        text: |
+          The museum's record, drawing on the scholar al-Shawkani, lists what a mujtahid needs: knowledge of the Qur'an and Sunnah texts about rulings, of where there is consensus, of Arabic, of the principles of jurisprudence, and of which texts replace earlier ones.
+      - type: more
+        title: Where the list comes from
+        text: |
+          The museum's record on ijtihad summarises al-Shawkani's conditions. It also reports that scholars disagreed about some further requirements.
+        source: "w:museum-records"
+      - type: example
+        title: A worked check
+        setup: "A speaker says, \"I read one verse in translation, so here is the rule.\""
+        moves:
+          - { label: What is there, text: "One verse, read in translation." }
+          - { label: What is missing, text: "Other texts, agreement among scholars, Arabic and method." }
+          - { label: What to do, text: "Treat it as a starting question and take it to someone trained." }
+
+  - id: try
+    title: Sort the signs
+    minutes: 5
+    blocks:
+      - type: sort
+        id: signs
+        evidence: guided
+        prompt: Does each item belong to what the list above says a mujtahid needs?
+        categories:
+          - { id: need, label: "On the list" }
+          - { id: no, label: "Not on the list" }
+        items:
+          - { id: i1, text: "Knowing the texts about rulings.", category: need, feedback: "This comes first in the list." }
+          - { id: i2, text: "Having many followers online.", category: no, feedback: "Popularity is not knowledge." }
+          - { id: i3, text: "Knowing Arabic well.", category: need, feedback: "The sources are in Arabic, and the list names it." }
+          - { id: i4, text: "Speaking with great confidence.", category: no, feedback: "Confidence is a manner, not training." }
+          - { id: i5, text: "Knowing where scholars agree.", category: need, feedback: "The list names consensus." }
+          - { id: i6, text: "Being able to reply within a minute.", category: no, feedback: "Speed is not on the list, and careful work can take time." }
+        hint: "Compare each item with the list, one at a time."
+
+  - id: repair
+    title: Not just anyone's view
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Scholars may differ, but that does not make every opinion equal. A difference between trained people comes from evidence and method. A person who says "my view is as good" has given neither.
+      - type: choice
+        id: equal
+        evidence: guided
+        prompt: A friend says, "Scholars disagree, so my guess counts too." What is the best reply?
+        options:
+          - id: method
+            text: Their disagreement rests on evidence and method, which a guess lacks.
+            correct: true
+            feedback: "Yes. Difference among qualified people does not open the door to any answer."
+          - id: silent
+            text: Then people who are not scholars should not talk about religion.
+            feedback: "Talking and learning are good. The limit is on presenting your own guess as a ruling."
+          - id: agree
+            text: True, because once there is a disagreement there is no wrong answer.
+            feedback: "A disagreement between reasoned views does not make every claim reasoned."
+        unsure: "What do the differing scholars have that a guess does not?"
+        hint: "Ask what stands behind each view."
+
+  - id: transfer
+    title: Two replies
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Tariq asks about an invented case. Reply one, from an unnamed account: "Definitely allowed. Trust me." Reply two, from a teacher of law: "Before I answer, I need two more facts. Scholars have discussed similar cases, and I will show you where."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What gives the second reply more weight?
+        options:
+          - id: signs
+            text: It asks for facts and shows where the discussion can be checked.
+            correct: true
+            feedback: "Yes. These are signs that the answer will rest on evidence. They still do not make it certain."
+          - id: slow
+            text: It takes longer to arrive, and a slower answer is the sounder one.
+            feedback: "Time alone proves nothing. A slow answer can also be a guess."
+          - id: polite
+            text: It sounds modest, and a modest speaker is likely to be correct.
+            feedback: "A polite manner is welcome, but it is not evidence. Do not judge the person from tone."
+        unsure: "If you doubted each reply, what could you do next?"
+        hint: "Picture Tariq an hour later. What has each reply given him to work with?"
+        retry:
+          prompt: "Another. One voice says, \"Just do it, it's fine.\" A second says, \"I am not trained in this; let us ask someone who is, and bring the details.\" Which is more reliable as a guide?"
+          options:
+            - { id: ask, text: "The second, because it sends the question to someone trained.", correct: true, feedback: "Yes. Knowing the limit of your own knowledge protects others." }
+            - { id: quick, text: "The first, because it gives a clear answer at once and does not send anyone elsewhere.", feedback: "An answer without a basis can mislead, however quickly it comes." }
+            - { id: none, text: "Neither, because a ruling is not something people can know.", feedback: "Trained people can work from evidence. The second voice points to them." }
+
+recall:
+  - { id: is-g09.u2.l7.r1, q: "Name three things the museum record lists for a mujtahid.", a: "Any three of: the relevant Qur'an and Sunnah texts, where there is consensus, Arabic, the principles of jurisprudence, and which texts replace earlier ones." }
+  - { id: is-g09.u2.l7.r2, q: "What does the report in Sahih al-Bukhari (100) warn about?", a: "That Allah takes knowledge away through the deaths of scholars, and people then take ignorant leaders who answer without knowledge, go astray and lead others astray." }
+
+paper:
+  title: A checklist
+  text: |
+    Write the five items from the list on separate lines. Beside each, write one short question you could ask about an answer, such as "Which texts does it rest on?" Do not use it to judge any real person.

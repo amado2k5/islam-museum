@@ -384,7 +384,8 @@ export function checkPage(ctx, c, u, which) {
 // ---- unit summary ------------------------------------------------------------------------------
 export function summaryPage(ctx, c, u) {
   const { U } = ctx; const ls = lessonsOf(c, u);
-  const terms = ls.flatMap((l) => l.terms.map((t) => ({ ...t, lesson: l })));
+  // A word that several lessons of a unit introduce is listed once, with its first meaning.
+  const terms = ls.flatMap((l) => l.terms.map((t) => ({ ...t, lesson: l }))).filter((t, i, all) => all.findIndex((o) => o.term.toLowerCase() === t.term.toLowerCase()) === i);
   const sources = [...new Set(ls.flatMap((l) => l.sources))];
   const main = `<article class="summary">
 <header class="page-head"><p class="eyebrow"><a href="${ctx.url("unit", c, u)}">${U("unit.n", { n: u.number })} · <span lang="en">${inline(u.title)}</span></a>${draftTag(ctx, u)}</p>
