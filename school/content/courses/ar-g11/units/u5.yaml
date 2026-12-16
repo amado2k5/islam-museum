@@ -1,0 +1,321 @@
+id: ar-g11.u5
+number: 5
+slug: unit-5
+title: Not, whoever, whatever
+question: How do you say "if not", "whoever" and "whatever"?
+intro: Some conditions say "not". Some speak of anyone or anything. Some hide inside a command. In this unit you read in lam, law lam, man, mahma and the command with a result, and you always begin by marking the first word and the verb form.
+lessons:
+- ar-g11.u5.l17
+- ar-g11.u5.l18
+- ar-g11.u5.l19
+- ar-g11.u5.l20
+likely_error: Mixing up the verb form and the meaning, for example reading every past form as past.
+repair: Mark the opening word first, then the verb form. The opening word tells you how to take the time and the meaning of the verbs.
+summary_points:
+- in lam keeps a "not" condition open; law lam imagines the opposite of what happened.
+- man means "whoever" and picks people; mahma means "whatever" or "however" and covers every case.
+- A command followed by a jussive verb can carry a condition and its result.
+- An answer that is a command, a nominal sentence, or begins with sa-, qad or lan takes fa.
+key_visual: ar-g11-u5-openers
+handout:
+  title: Four openers
+  task: Fold a sheet into four boxes headed in lam, man, mahma and command plus result. In each box write one rule for an imaginary club, in English, and one Arabic sentence you have read in this unit that has the same shape. Circle the word or verb that tells you the shape.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g11.u5.inv
+  title: Club rules as conditionals
+  minutes: 30
+  brief: An imaginary reading club needs five rules. Turn each idea into a sentence with a condition, choose the right opener, and check the parts.
+  steps:
+  - id: read
+    title: Read the model rules
+    minutes: 8
+    blocks:
+    - type: story
+      text: The reading club of an imaginary school keeps its rules on a card. You will add your own rules beneath the three sample ones.
+    - type: words
+      title: Three model rules
+      entries:
+      - s17
+      - u5-man-cmd
+      - u5-lam-qad
+    - type: sort
+      id: open-word
+      evidence: guided
+      prompt: Sort each model rule by its opener.
+      categories:
+      - id: man
+        label: Opens with man
+      - id: in
+        label: Opens with in lam
+      items:
+      - id: x1
+        text: '"Whoever wants to take part, let them register their name today."'
+        category: man
+        feedback: The opener is man.
+      - id: x2
+        text: '"If you do not write down the appointment, you may forget it."'
+        category: in
+        feedback: The opener is in lam.
+      - id: x3
+        text: '"Whoever finds a pen, let them give it to the teacher."'
+        category: man
+        feedback: The opener is man.
+      hint: Look at the first word of each Arabic sentence.
+  - id: build
+    title: Choose the opener for five ideas
+    minutes: 10
+    blocks:
+    - type: text
+      text: 'Start with two ideas. Anyone who is late joins quietly. The meeting does not start without a leader. For each, ask: is it about a person, or is it a "not" condition that could still happen? Later you will add ideas about any kind of book, about bringing a book and about asking questions.'
+    - type: choice
+      id: no-leader
+      evidence: guided
+      prompt: Which opener fits "If the leader does not come, we will not start", said before the meeting?
+      options:
+      - id: in
+        text: in lam
+        correct: true
+        feedback: Yes. The leader may still come, and lam says "not".
+      - id: law
+        text: law lam
+        feedback: law lam imagines the opposite of what happened. The meeting is ahead.
+      - id: man
+        text: man
+        feedback: man is for whoever. This sentence is about one event that may not happen.
+      unsure: Has the meeting happened yet?
+      hint: Decide whether the event is open or finished.
+  - id: write
+    title: Write and check your card
+    minutes: 12
+    blocks:
+    - type: example
+      title: A worked example
+      setup: 'An idea: "Latecomers enter quietly."'
+      moves:
+      - label: Person
+        text: It is about whoever is late, so man.
+      - label: Condition
+        text: Whoever comes late.
+      - label: Answer
+        text: 'Let them enter quietly: a command, so fa comes first.'
+    - type: teachback
+      id: card
+      prompt: Write your five rules in English. Beside each, name the opener, the condition, the answer and whether the answer takes fa.
+      model: Whoever is late, let them enter quietly (man; command, fa). Whatever book you bring, you are welcome (mahma; nominal sentence, fa). If the leader does not come, we will not start (in lam; answer with lan, fa). Ask questions and you will learn (command with result, no fa).
+      criteria:
+      - Each rule names its opener.
+      - Condition and answer are marked for each.
+      - Each fa is explained by the kind of answer.
+  product: A card with five club rules, each labelled with opener, condition, answer and fa.
+  self_check:
+  - I marked the opening word in every rule.
+  - I used man for people and mahma for things or degrees.
+  - I gave a reason wherever I wrote fa.
+  paper: 'Do all of it on one sheet: list the five ideas down the left and write the labels beside each rule.'
+checks:
+  a:
+    id: ar-g11.u5.ca
+    title: Check A
+    items:
+    - id: ar-g11.u5.ca.1
+      goal: ar-g11.u5.o1
+      kind: recall
+      rationale: Recall of in lam and law lam from lesson 17.
+      type: choice
+      prompt: Which pair of words opens a "not" condition about something that can still happen?
+      options:
+      - id: a
+        text: in lam
+        correct: true
+        feedback: Yes. in keeps it possible; lam negates.
+      - id: b
+        text: law lam
+        feedback: law lam imagines the opposite of what did happen.
+      - id: c
+        text: lan alone
+        feedback: lan says "will not"; it does not open a condition.
+      unsure: Which opener marks what is possible?
+      hint: One opener marks what is possible and one what did not happen.
+    - id: ar-g11.u5.ca.2
+      goal: ar-g11.u5.o2
+      kind: meaning
+      rationale: Meaning of man from lesson 18.
+      type: choice
+      prompt: 'A club card says: "Whoever brings a drawing may show it." What does "whoever" do here?'
+      options:
+      - id: a
+        text: It covers anyone who brings a drawing.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: It points to one pupil who has not been named yet.
+        feedback: It stands for any person who fits, not one hidden person.
+      - id: c
+        text: It makes everyone bring a drawing.
+        feedback: It does not order anyone. It says what follows for those who do.
+      unsure: Who is included, and who is not?
+      hint: Ask what makes a person belong.
+    - id: ar-g11.u5.ca.3
+      goal: ar-g11.u5.o3
+      kind: source
+      rationale: Reading a man sentence in a verse, lesson 18, without adding to it.
+      show: q:99:7
+      type: choice
+      prompt: Which statement keeps to what this verse says?
+      options:
+      - id: a
+        text: Whoever does good the weight of an atom will see it.
+        correct: true
+        feedback: Yes. That is the verse's condition and answer.
+      - id: b
+        text: Only great deeds of good will be seen.
+        feedback: The verse speaks of even an atom's weight.
+      - id: c
+        text: Whoever means to do good will see it, even if they do not act.
+        feedback: The verse speaks of doing good, not only meaning to.
+      unsure: What must the person do, and how small may it be?
+      hint: 'Read the whole verse: who, how much, and what follows.'
+    - id: ar-g11.u5.ca.4
+      goal: ar-g11.u5.o4
+      kind: apply
+      rationale: A command with a result, lesson 20.
+      type: choice
+      prompt: 'A sign says: "Label your box and you will find it quickly." Which "if" sentence unpacks it?'
+      options:
+      - id: a
+        text: If you label your box, you will find it quickly.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: If you find your box quickly, you will label it.
+        feedback: This reverses condition and result.
+      - id: c
+        text: If you had labelled your box, you would have found it.
+        feedback: The sign looks ahead, not back.
+      unsure: Which part comes first in time?
+      hint: Ask which part depends on the other.
+    - id: ar-g11.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: reading the opener and form together, not the form alone.'
+      type: choice
+      prompt: In "{w:u5-man-visit}", both verbs are past forms. What does the sentence most likely mean?
+      options:
+      - id: a
+        text: Anyone who visits the exhibition loves it, now or later.
+        correct: true
+        feedback: Yes. After man, a past form can carry present or future sense.
+      - id: b
+        text: A certain person visited once and loved it.
+        feedback: man speaks of whoever fits, not one person in the past.
+      - id: c
+        text: Nobody will visit the exhibition.
+        feedback: There is no negative word.
+      unsure: What does the first word do to the verbs after it?
+      hint: Look at the first word before the verbs.
+  b:
+    id: ar-g11.u5.cb
+    title: Check B
+    items:
+    - id: ar-g11.u5.cb.1
+      goal: ar-g11.u5.o1
+      kind: recall
+      rationale: Recall of law lam from lesson 17.
+      type: choice
+      prompt: '"If you had not helped me, I would not have finished." Which opener does this need?'
+      options:
+      - id: a
+        text: law lam
+        correct: true
+        feedback: Yes. The help was given, so the condition is unreal.
+      - id: b
+        text: in lam
+        feedback: That would keep the matter open.
+      - id: c
+        text: mahma
+        feedback: mahma means whatever or however.
+      unsure: Did the help happen?
+      hint: Ask whether the event is open or finished.
+    - id: ar-g11.u5.cb.2
+      goal: ar-g11.u5.o2
+      kind: meaning
+      rationale: Meaning of mahma from lesson 19.
+      type: choice
+      prompt: '"However late the bus is, we will wait." What does the first part do?'
+      options:
+      - id: a
+        text: It covers every degree of lateness.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: It names one lateness that may or may not happen.
+        feedback: That would be in with one condition.
+      - id: c
+        text: It says the bus is never late.
+        feedback: It does not deny lateness. It allows any amount of it.
+      unsure: Are any cases left out?
+      hint: Ask how many cases the first word covers.
+    - id: ar-g11.u5.cb.3
+      goal: ar-g11.u5.o3
+      kind: source
+      rationale: Reading a man sentence in a verse, lesson 18.
+      show: q:99:8
+      type: choice
+      prompt: In this verse, which part is the answer?
+      options:
+      - id: a
+        text: That the person will see it.
+        correct: true
+        feedback: Yes. It is what follows for whoever does the deed.
+      - id: b
+        text: The doing of ill of an atom's weight.
+        feedback: That is the condition.
+      - id: c
+        text: The small size of the atom.
+        feedback: The size is part of the condition.
+      unsure: What follows for the person described?
+      hint: Separate what the person does from what follows.
+    - id: ar-g11.u5.cb.4
+      goal: ar-g11.u5.o4
+      kind: apply
+      rationale: A command followed by a result, lesson 20.
+      type: choice
+      prompt: Which sentence has a command that works as a condition?
+      options:
+      - id: a
+        text: '"{w:u5-imp-notes}"'
+        correct: true
+        feedback: Yes. The result, remembering, follows the command.
+      - id: b
+        text: '"{w:s4}"'
+        feedback: Here in opens the condition and the command is the answer.
+      - id: c
+        text: '"{w:s10}"'
+        feedback: The condition begins with idha and the command is the answer.
+      unsure: Which sentence starts with the command itself?
+      hint: Find where the command stands.
+    - id: ar-g11.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer: verb form and meaning kept apart.'
+      type: choice
+      prompt: A leaflet says, "Whatever you find, tell the organiser." A reader thinks it is about something found last week. What is the better reading?
+      options:
+      - id: a
+        text: It covers any find, now or later.
+        correct: true
+        feedback: Yes. The sense is present or future.
+      - id: b
+        text: It reports one past find.
+        feedback: The words give a standing instruction, not a report.
+      - id: c
+        text: It applies only to valuable finds.
+        feedback: '"Whatever" leaves no kind of thing out.'
+      unsure: Does the leaflet report or instruct?
+      hint: Ask which cases the first word covers.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

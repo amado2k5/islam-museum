@@ -1,0 +1,210 @@
+id: ar-g11.u8.l31
+unit: ar-g11.u8
+number: 31
+slug: for-classmates
+title: Speaking to classmates
+question: What changes for classmates?
+outcome:
+  id: ar-g11.u8.o3
+  can: give a plainer version for classmates without changing the claim or reason
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: plainer
+  term: plainer style
+  plain: simpler and less formal language that is still clear and correct
+- id: address
+  term: address form
+  plain: the words you use to greet or name your listeners
+sources:
+- w:wright-grammar-v2
+steps:
+- id: open
+  title: The same speech, another room
+  minutes: 3
+  blocks:
+  - type: story
+    text: The speaker who greeted governors now turns to classmates at a fictional school. The draft still says
+      "honoured audience".
+  - type: text
+    text: The claim and reason the speaker gave the governors are the same ones the classmates need to hear.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: How might classmates hear that greeting?
+    options:
+    - id: stiff
+      text: It may sound stiff and distant.
+      correct: true
+      feedback: Yes. A plainer greeting fits friends better.
+    - id: wrong
+      text: It would be a lie about who they are.
+      feedback: It is not a false claim. It is a matter of fit.
+    - id: same
+      text: They would hear it exactly as governors did.
+      feedback: Different listeners take the same words differently.
+    unsure: Would you greet a friend that way?
+    hint: Think about the relationship between speaker and listeners.
+- id: read
+  title: A plainer style
+  minutes: 7
+  blocks:
+  - type: text
+    text: The *plainer style* uses simpler phrases and is still Modern Standard Arabic, not a dialect. The *address
+      form* names the listeners as classmates. These labels are the course's guidance, not a rule of grammar.
+  - type: gloss
+    term: plainer
+  - type: gloss
+    term: address
+  - type: words
+    title: Words for this lesson
+    entries:
+    - zumala
+    - sauhaddith
+    - u8-topic
+    - aydan
+    - lidhalika
+    - akhiran
+  - type: example
+    title: The classmate version
+    setup: The same library claim, spoken to classmates.
+    moves:
+    - label: Greeting
+      text: '{w:zumala}, {w:sauhaddith} {w:u8-topic}.'
+    - label: Claim
+      text: '{w:s5}'
+    - label: Link and reason
+      text: '{w:aydan}, {w:u7-reason}'
+    - label: Close
+      text: '{w:akhiran}, {w:u8-ask}'
+  - type: text
+    text: Compare it with the formal version. {w:aydan} takes the place of {w:ilawa}, and {w:akhiran} takes the
+      place of {w:khitam}. The claim, the reason and the request are untouched.
+  - type: text
+    text: Plainer does not mean careless. The sentences stay clear and the same facts are given.
+  - type: text
+    text: 'Plainer does not mean shorter at any cost. Classmates still deserve a greeting, a claim, a reason and
+      a clear end. The difference is in the choice of words: a warm greeting, a simple connector such as also, and
+      a close that sounds like one person speaking to friends.'
+  - type: more
+    title: Why the claim is unchanged
+    text: The claim is a condition with a nominal answer, so it keeps its fa in both versions. Register changes
+      style, not this grammar.
+    source: w:wright-grammar-v2
+- id: try
+  title: Pair them
+  minutes: 4
+  blocks:
+  - type: sort
+    id: pair
+    evidence: guided
+    prompt: Is each phrase formal or plainer in this course?
+    categories:
+    - id: formal
+      label: Formal
+    - id: plain
+      label: Plainer
+    items:
+    - id: i1
+      text: '{w:ayyuha}'
+      category: formal
+      feedback: The course labels it formal.
+    - id: i2
+      text: '{w:zumala}'
+      category: plain
+      feedback: The course labels it plainer.
+    - id: i3
+      text: '{w:ilawa}'
+      category: formal
+      feedback: The course labels it formal.
+    - id: i4
+      text: '{w:aydan}'
+      category: plain
+      feedback: The course labels it plainer.
+    - id: i5
+      text: '{w:lidhalika}'
+      category: plain
+      feedback: The course labels it plainer.
+    hint: Think about which greeting or connector you met in each version.
+- id: repair
+  title: Keep the reason
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A speaker may shorten the classmate version and lose the reason: "Friends, support the library!" It is
+      lively, but it asks for support without saying why.'
+  - type: text
+    text: Say the line to yourself as if a friend were listening. If the friend would ask why, the reason has gone
+      missing.
+  - type: text
+    text: The words change, but the speaker stays honest with both groups.
+  - type: choice
+    id: keep
+    evidence: guided
+    prompt: Which classmate line keeps the reason?
+    options:
+    - id: reason
+      text: '{w:zumala}, {w:u7-reason}'
+      correct: true
+      feedback: Yes. The greeting is plain and the reason is kept.
+    - id: cheer
+      text: '{w:zumala}, the library is the best!'
+      feedback: This praises but gives no reason.
+    - id: formal
+      text: '{w:ayyuha}, {w:u7-reason}'
+      feedback: The reason is there, but the greeting is formal.
+    unsure: Look for both a fitting greeting and a real reason.
+    hint: Check each line for who is greeted and what supports the claim.
+- id: new
+  title: The garden team
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'A pupil asks classmates to help in a fictional garden: "We should water on Fridays, because the soil
+      gets dry."'
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Which opening fits classmates and keeps the claim?
+    options:
+    - id: plain
+      text: '{w:zumala}, let us water on Fridays, because the soil gets dry.'
+      correct: true
+      feedback: Yes. It is plain and keeps claim and reason.
+    - id: formal
+      text: '{w:ayyuha}, we should water on Fridays.'
+      feedback: The greeting is formal and the reason is missing.
+    - id: new
+      text: '{w:zumala}, water on Fridays and you will get top marks.'
+      feedback: It adds a claim the pupil never made.
+    unsure: Is each claim and reason still there?
+    hint: Check the greeting, the claim and the reason one by one.
+    retry:
+      prompt: Another one. "We should start a lost-property box, because items go missing." Which line fits classmates?
+      options:
+      - id: ok
+        text: '{w:zumala}, let us start a box, because items go missing.'
+        correct: true
+        feedback: Yes. Plain greeting, same claim and reason.
+      - id: stiff
+        text: '{w:ayyuha}, we esteem your attention on boxes.'
+        feedback: It is stiff for classmates and gives no reason.
+      - id: change
+        text: '{w:zumala}, let us buy a new locker.'
+        feedback: This changes the claim.
+recall:
+- id: ar-g11.u8.l31.r1
+  q: Name one plainer connector and its formal partner.
+  a: '{w:aydan} is plainer; {w:ilawa} is formal.'
+- id: ar-g11.u8.l31.r2
+  q: What must not change for classmates?
+  a: The claim and the reason.
+paper:
+  title: Rewrite for friends
+  text: Take a two-line formal speech about a fictional museum. Rewrite the greeting, one connector and the close
+    for classmates. Read both and check that the claim and reason match.

@@ -1,0 +1,207 @@
+id: ar-g11.u6.l24
+unit: ar-g11.u6
+number: 24
+slug: closing-two-ways
+title: Ending well
+question: How do you close?
+outcome:
+  id: ar-g11.u6.o4
+  can: close an argument for a formal and a plainer audience with a clear result
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: close
+  term: close
+  plain: the last part of a speech, which ties it up
+sources:
+- q:41:34
+steps:
+- id: open
+  title: The last sentence
+  minutes: 3
+  blocks:
+  - type: story
+    text: Yusra has argued that the school library should open longer. Now she must end. For adults at a formal meeting she begins her last sentence with "In closing." For classmates she begins with "And finally."
+  - type: text
+    text: The end of a speech is the part many listeners remember. It is the last chance to be clear.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should a last part do?
+    options:
+    - id: tie
+      text: Draw the points together and leave a clear message.
+      correct: true
+      feedback: Yes. A close ties up, it does not start something new.
+    - id: new
+      text: Bring in a new reason that was not mentioned.
+      feedback: A new reason at the end has no time to be explained.
+    - id: stop
+      text: Simply stop without a signal.
+      feedback: A signal helps listeners know the talk is ending.
+    unsure: What should listeners carry away when the talk stops?
+    hint: Ask what a listener needs at the very end.
+- id: read
+  title: Read two endings
+  minutes: 6
+  blocks:
+  - type: gloss
+    term: close
+  - type: text
+    text: A *close* signals the end and shows the result. Two signals say "I am ending"; two say "so".
+  - type: words
+    title: Signals for the end
+    entries:
+    - khitam
+    - akhiran
+  - type: words
+    title: Words for "so"
+    entries:
+    - thumma
+    - lidhalika
+  - type: text
+    text: '{w:khitam} and {w:thumma} belong to the formal layer. {w:akhiran} and {w:lidhalika} belong to the plainer layer. Which word is formal and which plainer is this course''s guidance, not a rule of grammar, and no Arabic teacher has checked it.'
+  - type: example
+    title: A worked example
+    setup: Yusra's two closes.
+    moves:
+    - label: Formal signal
+      text: In closing, for the adults.
+    - label: Formal "so"
+      text: And therefore, the longer hours deserve a trial.
+    - label: Plainer signal
+      text: And finally, for her classmates.
+    - label: Plainer "so"
+      text: So let us ask for a trial.
+  - type: text
+    text: A close may also thank the listeners. The two sentences below do that in two layers. Choose one that matches the address and opening you used, so the speech keeps one register from start to end.
+  - type: words
+    title: Thanks at the end
+    entries:
+    - u6-thanks-formal
+    - u6-thanks-plain
+  - type: text
+    text: The words "so" and "therefore" point back. They tell the listener that the next claim follows from what was said. Because of that, a close that uses them must rest on reasons given earlier, and it should not slip in a new one.
+- id: try
+  title: Keep the layers together
+  minutes: 4
+  blocks:
+  - type: sort
+    id: layers
+    evidence: guided
+    prompt: Which layer does each closing piece belong to?
+    categories:
+    - id: formal
+      label: Formal
+    - id: plain
+      label: Plainer
+    items:
+    - id: x1
+      text: '"{w:khitam}"'
+      category: formal
+      feedback: It is the formal "in closing".
+    - id: x2
+      text: '"{w:lidhalika}"'
+      category: plain
+      feedback: It is the plainer "so".
+    - id: x3
+      text: '"{w:thumma}"'
+      category: formal
+      feedback: It is the formal "and therefore".
+    - id: x4
+      text: '"{w:akhiran}"'
+      category: plain
+      feedback: It is the plainer "and finally".
+    hint: Recall which two the lesson placed in each layer.
+- id: repair
+  title: The "so" needs support
+  minutes: 3
+  blocks:
+  - type: text
+    text: A close that says "so" promises that the reasons came first. If the talk gave none, the word "therefore" cannot stand in for them.
+  - type: text
+    text: A practical test is to read the last sentence with the word "because" in front of the earlier reason. If "because the library is often full, it should open longer" makes sense, the "so" is earned.
+  - type: choice
+    id: repair-so
+    evidence: guided
+    prompt: A talk says "The library is nice. And therefore it must open at midnight." What is wrong?
+    options:
+    - id: reason
+      text: The talk gives no reason that leads to midnight.
+      correct: true
+      feedback: Yes. A "so" sentence needs support.
+    - id: formal
+      text: The connector is too formal.
+      feedback: A formal word is not the problem. The link is missing.
+    - id: short
+      text: The close is too short.
+      feedback: Short closes are fine. The missing reason is the trouble.
+    unsure: Does anything before "therefore" lead to its claim?
+    hint: Look for the reason before the "so".
+- id: new
+  title: A new setting
+  minutes: 4
+  blocks:
+  - type: choice
+    id: new-close
+    evidence: independent
+    prompt: A pupil ends a talk to a meeting of adults about a museum corner. Her reasons have been given. Which close keeps one layer?
+    options:
+    - id: formal
+      text: '{w:khitam}, then the formal "and therefore", then the formal thanks.'
+      correct: true
+      feedback: Yes. All three belong to the formal layer and the result follows her reasons.
+    - id: mixed
+      text: '{w:khitam}, then the plainer "so", then the plainer thanks.'
+      feedback: This starts formal and drops into the plainer layer.
+    - id: plain
+      text: '{w:akhiran}, then {w:lidhalika}, then the plainer thanks.'
+      feedback: It is consistent, but for adults at a meeting the formal layer fits.
+    unsure: Who is listening, and do the pieces match each other?
+    hint: Check each piece against the listeners.
+    reason:
+      prompt: What makes a close coherent?
+      options:
+      - id: one
+        text: One layer, chosen for the listeners, with a result that follows the reasons.
+        correct: true
+        feedback: Right.
+      - id: fancy
+        text: As many formal words as possible.
+        feedback: Piling up formal words does not help listeners.
+      - id: new
+        text: A surprising new claim.
+        feedback: New claims at the end have no support.
+    retry:
+      prompt: She repeats the ending for her own classmates. Which fits?
+      options:
+      - id: plain
+        text: '{w:akhiran}, then {w:lidhalika}, then the plainer thanks.'
+        correct: true
+        feedback: Yes.
+      - id: formal
+        text: '{w:khitam}, then {w:thumma}, then the formal thanks.'
+        feedback: That is the formal layer; her classmates call for the plainer one.
+      - id: mix
+        text: '{w:akhiran}, then {w:thumma}, then the formal thanks.'
+        feedback: The layers are mixed.
+recall:
+- id: ar-g11.u6.l24.r1
+  q: Which pair closes formally, and which plainly?
+  a: 'Formal: khitam with thumma. Plainer: akhiran with lidhalika.'
+- id: ar-g11.u6.l24.r2
+  q: What must come before a "therefore"?
+  a: A reason that leads to it.
+explore:
+- title: A better way
+  text: 'Read this verse: it says good and evil deeds are not alike, to repel evil with what is better, and that an enemy may then become like a close friend. It is not about speeches. What might it suggest about how a speaker ends when some disagree?'
+  source: q:41:34
+  answer: A speaker could end without attacking those who disagree. That is a reflection on the verse's idea of answering with what is better; the verse does not speak about speech closings.
+paper:
+  title: Without a screen
+  text: Write two endings for the same made-up argument about a school library, one formal and one plainer, in English. Mark the signal, the "so" word and the thanks in each. Check the "so" has a reason before it.

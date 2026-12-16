@@ -1,0 +1,131 @@
+id: ar-g11.u3.l12
+unit: ar-g11.u3
+number: 12
+slug: law-in-a-verse
+title: Law in a verse
+question: How does a verse use *law*?
+outcome:
+  id: ar-g11.u3.o4
+  can: find the condition and the answer in Qur'an 67:10 and read its law as unreal
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: unreal, term: unreal condition, plain: "an 'if' about something that did not happen, or is unlikely to happen" }
+sources: ["q:67:10", "w:wright-grammar-v2"]
+
+steps:
+  - id: open
+    title: Looking back
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In this lesson you read one verse for its grammar. The verse reports speakers who look back at what they did not do. Before you read it, think about the Arabic word for an unreal "if".
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which word would you expect for looking back at something that was not done?"
+        options:
+          - { id: law, text: "law", correct: true, feedback: "Yes. *Law* carries the idea that it did not happen." }
+          - { id: in, text: "in", feedback: "*In* usually leaves the matter open. These speakers look back." }
+          - { id: idha, text: "idha", feedback: "*Idha* points to what is expected. Think about a thing that did not take place." }
+        unsure: "Which word of the three is for what did not happen?"
+        hint: "Think of the three words and what each says about how likely the event is."
+
+  - id: read
+    title: Read the whole verse
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: unreal
+      - type: verse
+        ref: "q:67:10"
+        marks:
+          - { words: [2], label: "Law: the word that opens the condition." }
+          - { words: [3, 4], label: "Condition: a past form, kunna, with a second verb beside it." }
+          - { words: [7, 8], label: "Answer: ma and a past verb." }
+        teach: "In this verse the speakers say that had they been used to listening or using their reason, they would not have been among the people of the blazing fire."
+      - type: text
+        text: |
+          The condition has two activities joined by "or": listening, and having sense. The answer opens with *ma*, so it is negative. There is no *la-* here. In the course, *la-* often opens a positive answer, while *ma* can open a negative one.
+      - type: text
+        text: |
+          Look at the verb beside *kunna*. *Kunna* is a past form and can be read "we were". The verb after it, *nasma'u*, is about listening. Together they suggest a habit that was not there: being people who listen.
+
+          The word "or" offers two paths, listening or having sense. The verse says that with either one, the answer would not have come about.
+      - type: example
+        title: A worked example
+        setup: "Take the verse apart in order."
+        moves:
+          - { label: Opener, text: "*Law*, so the speakers did not do what follows." }
+          - { label: Condition, text: "Being people who listen or have sense." }
+          - { label: Answer, text: "Then they would not have been where they say they are." }
+      - type: text
+        text: |
+          Notice the order. The condition comes first, and the answer follows it. In reading, mark the word *law*, then look further on for *ma*. The two words help you find the two halves even before you understand every word.
+      - type: more
+        title: Where this comes from
+        text: "The reading of *law* here follows an old Arabic grammar. No Arabic teacher has checked these lessons. This lesson reads the grammar only."
+        source: "w:wright-grammar-v2"
+
+  - id: try
+    title: Find the parts
+    minutes: 5
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: "Put each piece of the verse's English into its part."
+        categories:
+          - { id: condition, label: "The condition" }
+          - { id: answer, label: "The answer" }
+        items:
+          - { id: v1, text: "been wont to listen", category: condition, feedback: "This is what the speakers say they did not do." }
+          - { id: v2, text: "had sense", category: condition, feedback: "It is the second choice, joined by 'or'." }
+          - { id: v3, text: "not been among the dwellers in the flames", category: answer, feedback: "This is what would have followed." }
+        hint: "Ask of each piece: is it what was not done, or what would have followed?"
+
+  - id: repair
+    title: Repair a common mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The past verbs do not say that they listened. After *law* they do the opposite. "Wont to" means "used to", an old English phrase.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A fictional museum guide writes a line about a visit that went wrong.
+      - type: words
+        entries: [u3-file]
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "This line has the same two shapes as the verse: law, then an answer with ma. What does it say?"
+        options:
+          - { id: lost, text: "The file was not saved, and it was lost.", correct: true, feedback: "Yes. Both halves are turned round, just as in the verse." }
+          - { id: kept, text: "The file was saved, and it was not lost.", feedback: "That takes the line as a report. *Law* says the imagined case did not happen." }
+          - { id: will, text: "Save the file, or it will be lost.", feedback: "That is advice about the future. The line looks back." }
+        unsure: "Turn each half round, then check the meaning of ma."
+        hint: "Which half does *ma* make negative, and what does *law* do to both?"
+        retry:
+          prompt: "Another one. In {w:u3-list} which part is the answer?"
+          options:
+            - { id: ans, text: "The part from ma to the end.", correct: true, feedback: "Yes. It begins with *ma* and says what would have followed." }
+            - { id: cond, text: "The part from law up to ma.", feedback: "That part is the condition, the thing that did not happen." }
+            - { id: all, text: "The whole line, since it has no answer.", feedback: "A conditional sentence has two parts. Find the second." }
+
+recall:
+  - { id: ar-g11.u3.l12.r1, q: "In Qur'an 67:10, what does ma do?", a: "It opens the answer and makes it negative: they would not have been among those in the flames." }
+  - { id: ar-g11.u3.l12.r2, q: "What two things does the condition name?", a: "Listening or having sense." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy the English of the verse from this lesson's page. Underline the condition once and the answer twice. Write one sentence in your own words saying what the speakers did not do. Do not add anything the verse does not say.

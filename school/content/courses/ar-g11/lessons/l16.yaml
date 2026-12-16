@@ -1,0 +1,137 @@
+id: ar-g11.u4.l16
+unit: ar-g11.u4
+number: 16
+slug: check-an-answer
+title: Check an answer
+question: Can you check an answer?
+outcome:
+  id: ar-g11.u4.o4
+  can: find a missing fa- by naming what kind of answer a sentence has
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: prohibition, term: prohibition, plain: "a command not to do something: 'do not'" }
+sources: ["q:31:15", "w:wright-grammar-v2"]
+
+steps:
+  - id: open
+    title: Before the verse
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          In this lesson you check the grammar of one verse. It has a condition, then an answer that says "do not". Think about what that kind of answer needs.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "The answer of a condition is a 'do not' command. What should it begin with?"
+        options:
+          - { id: fa, text: "fa-", correct: true, feedback: "Yes. A prohibition is on the list." }
+          - { id: la, text: "la-, the marker of law", feedback: "*La-* goes with the answer of *law*, which imagines what did not happen." }
+          - { id: none, text: "Nothing at all", feedback: "Think of the list of answers that need a prefix." }
+        unsure: "Is a 'do not' on the list of answers that need fa-?"
+        hint: "Recall the kinds of answer that need the prefix."
+
+  - id: read
+    title: Read the whole verse
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: prohibition
+      - type: source
+        ref: "q:31:15"
+        teach_heading: What the verse says
+        teach: |
+          The verse speaks to one person about two who strive to make that person give Allah a partner, something of which the person has no knowledge. The person is then not to obey them, but to keep their company kindly in this world and follow the path of the one who turns to Allah. Afterwards the return is to Allah, who will tell them what they used to do.
+        applies: |
+          For grammar, look at two words: *wa-in* opens the condition, and *fa-la* opens the answer. The verse shows why the check matters: the answer is a "do not", and it carries *fa-*. This lesson reads the grammar and gives no ruling.
+      - type: text
+        text: |
+          To check any sentence, work in three moves. First, find where the condition ends and the answer begins. Second, say what kind of answer it is. Third, look at its first letters. If the kind is on the list and *fa-* is not there, add it.
+
+          Notice that the verse also goes on after the answer. Those later words are further commands and statements, not the answer you are checking here.
+      - type: words
+        entries: [q-in-3115, q-fala-3115]
+      - type: example
+        title: A worked example
+        setup: "Check the answer in the verse."
+        moves:
+          - { label: Condition, text: "It opens with *wa-in*, and if." }
+          - { label: Kind of answer, text: "A prohibition: do not obey them." }
+          - { label: Check, text: "A prohibition needs *fa-*, and it has it." }
+      - type: more
+        title: Where this comes from
+        text: "The course checked the list in an old Arabic grammar. No Arabic teacher has checked these lessons."
+        source: "w:wright-grammar-v2"
+      - type: safety
+        title: If home feels unsafe
+        text: |
+          This verse mentions two people close to the person spoken to. If anyone, at home or elsewhere, frightens or hurts you, tell a trusted adult straight away; you do not need proof. If they do not help, tell another. In immediate danger, contact local emergency services when safe.
+
+  - id: try
+    title: Name the kind
+    minutes: 5
+    blocks:
+      - type: sort
+        id: diagnose
+        evidence: guided
+        prompt: "Each sentence is written in Latin letters. Is something missing?"
+        categories:
+          - { id: ok, label: "Nothing missing" }
+          - { id: miss, label: "fa- is missing" }
+        items:
+          - { id: d1, text: "in wajadta khata'an akhbirni (tell me)", category: miss, feedback: "A command answer needs *fa-*." }
+          - { id: d2, text: "in sabarta najahta (you will succeed)", category: ok, feedback: "A plain past verb answer stands without it." }
+          - { id: d3, text: "in ghibta l-yawma la taqlaq (do not worry)", category: miss, feedback: "A prohibition needs *fa-*." }
+          - { id: d4, text: "in zurta l-mathafa fa-d-dukhulu majjaniyyun (entry is free)", category: ok, feedback: "A nominal answer already has *fa-*." }
+        hint: "Name the kind of answer first: command, noun-first, or a plain verb?"
+
+  - id: repair
+    title: Repair a common mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Do not check only the first half. Read on to the answer and ask what it is. Commands and "do not" are the answers most easily left without *fa-*.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A fictional pupil drafts a line for the class board: "in ta'akhkhartum sa-nantazirukum" (if you are late, we will wait for you).
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which correction is right?"
+        options:
+          - { id: add, text: "Write fa- before sa-, because the answer begins with sa-.", correct: true, feedback: "Yes. *Sa-* is on the list." }
+          - { id: law, text: "Change in to law, so no prefix is needed.", feedback: "That changes the meaning to something that did not happen." }
+          - { id: drop, text: "Remove sa-, so that nothing is missing.", feedback: "The meaning 'will' is wanted. Keep the word and add what it needs." }
+        unsure: "Which word opens the answer, and is it on the list?"
+        hint: "Name the first word of the answer."
+        retry:
+          prompt: "Another one. 'in sa'adtana lan nansa fadlaka' (if you help us, we will not forget your kindness). What is wrong?"
+          options:
+            - { id: add, text: "fa- is missing before lan.", correct: true, feedback: "Yes. *Lan* needs *fa-*." }
+            - { id: none, text: "Nothing is wrong: fa- is optional before lan.", feedback: "It is optional with *la* or *lam*, not with *lan*." }
+            - { id: cond, text: "The condition needs fa- instead.", feedback: "*Fa-* opens answers, not the condition." }
+
+recall:
+  - { id: ar-g11.u4.l16.r1, q: "In Qur'an 31:15, what kind of answer does fa- open?", a: "A prohibition: do not obey them, in the verse's own setting." }
+  - { id: ar-g11.u4.l16.r2, q: "What one question helps you find a missing fa-?", a: "What kind of answer is this?" }
+
+explore:
+  - title: The verse before
+    text: |
+      The verse before this one speaks about parents. Read it, then say in one sentence what it asks about them.
+    source: "q:31:14"
+    answer: "It speaks of a mother bearing the child in weakness, of weaning, and of giving thanks to Allah and to parents."
+
+paper:
+  title: Without a screen
+  text: |
+    Copy four Latin-letter lines from this unit and cross out the fa- in two of them. Swap papers with yourself after a break: find the two missing ones by naming the kind of each answer.

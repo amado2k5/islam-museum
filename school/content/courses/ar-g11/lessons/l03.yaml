@@ -1,0 +1,132 @@
+id: ar-g11.u1.l3
+unit: ar-g11.u1
+number: 3
+slug: past-that-looks-ahead
+title: A past that looks ahead
+question: How can a past form point to the future?
+outcome:
+  id: ar-g11.u1.o3
+  can: explain what time a past-form verb means after in, and when kana keeps a past meaning
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: past, term: past form, plain: "the verb shape Arabic often uses for what already happened (also called the perfect)" }
+  - { id: sense, term: sense, plain: "the time or meaning the sentence has, whatever the verb looks like" }
+  - { id: kana, term: kana, plain: "an Arabic verb meaning was, which can hold a past meaning after in" }
+sources: ["w:wright-grammar-v2"]
+
+steps:
+  - id: open
+    title: A puzzle in the hall
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A sign in a made-up hall says: {w:u1-in-wasala} A new pupil knows that wasala looks like a past verb and says, "The guests have arrived."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Do you think the guests have arrived?
+        options:
+          - { id: no, text: "Not necessarily. The sign speaks of a case that may still come.", correct: true, feedback: "Yes. The opening word changes what the past form means here." }
+          - { id: yes, text: "Yes. A past verb always means it happened.", feedback: "That is the trap of this lesson. Look at the first word before you read the verb." }
+          - { id: not, text: "No. The sign says they will never come.", feedback: "Nothing on the sign rules it out." }
+        unsure: "Look at the word before wasala."
+        hint: "Ask what word opens the sentence."
+
+  - id: read
+    title: Shape and sense
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: past
+      - type: gloss
+        term: sense
+      - type: gloss
+        term: kana
+      - type: words
+        title: Words for this lesson
+        entries: [in, u1-wasala, u1-in-wasala, s20]
+      - type: text
+        text: |
+          On its own, {w:u1-wasala} reports something that happened: the guests arrived.
+
+          Put {w:in} in front, and the verb keeps its *past form* but takes a present or future *sense*. So the same verb now means that the guests may arrive.
+
+          The verb *kana* is different: it keeps a past meaning. In {w:s20} (if the rain has stopped, let us go out to the garden), kana with qad looks back at something that may already have happened. The answer is a request for now.
+
+          So do not judge a sentence by the verb shape alone. Check the word that opens it, then check for kana.
+      - type: example
+        title: A worked example
+        setup: "Read {w:s2} It means: if you study the map, you will know the way."
+        moves:
+          - { label: Verb shape, text: "Darasta and 'arafta are both past forms." }
+          - { label: Opening word, text: "The sentence opens with in." }
+          - { label: Sense, text: "Now or later: studying has not been reported." }
+      - type: more
+        title: Where this comes from
+        text: "W. Wright's Arabic grammar explains how a past form after in refers to present or future time, and how kana keeps a past meaning."
+        source: "w:wright-grammar-v2"
+
+  - id: try
+    title: Which way does it look?
+    minutes: 5
+    blocks:
+      - type: sort
+        id: time
+        evidence: guided
+        prompt: "Sort each sentence by the time of its first part."
+        categories:
+          - { id: before, label: Looks back }
+          - { id: later, label: Now or later }
+        items:
+          - { id: i1, text: "{w:u1-darasta} (you studied the map)", category: before, feedback: "No condition word, so the past form reports the past." }
+          - { id: i2, text: "{w:u1-fatahta} (if you open the window, the air comes in)", category: later, feedback: "The past forms follow in, so they look to now or later." }
+          - { id: i3, text: "{w:u1-kana} (if the lesson has ended, let us go back)", category: before, feedback: "Kana with qad keeps a past meaning: the question is whether it has ended." }
+          - { id: i4, text: "{w:u1-zaraa} (if you plant the seed, it sprouts)", category: later, feedback: "The past form follows in and speaks of a case that may come." }
+        hint: "First look for a word that opens a condition, then look for kana."
+
+  - id: repair
+    title: Why it matters
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A reader who takes every past form as past can get a notice badly wrong. On the hall sign, that reader would look for guests who may not have come.
+
+          Two questions guard against it. What word opens the sentence? Is there a kana that looks back? Ask them in that order. If no word opens a condition, a past form reports what happened. If in opens it, the past form can speak of now or later. If kana is there with its past meaning, the condition looks back.
+
+          These are grammar questions only. They do not tell you whether the case is true.
+
+  - id: elsewhere
+    title: A message on the desk
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A note on a desk reads: {w:u1-kana} It means: if the lesson has ended, let us go back. A pupil wonders when the ending is meant to happen.
+      - type: choice
+        id: note
+        evidence: independent
+        prompt: What is the writer unsure about?
+        options:
+          - { id: ended, text: "Whether the lesson has already ended.", correct: true, feedback: "Yes. Kana keeps a past meaning, so the condition looks back." }
+          - { id: future, text: "Whether the lesson will ever start again.", feedback: "The note says nothing about starting again." }
+          - { id: certain, text: "Nothing: the lesson has ended for certain.", feedback: "The word in treats it as open. The writer has not confirmed it." }
+        unsure: "Look for kana and ask what it does to the time."
+        hint: "Ask whether the condition looks back or forward."
+        retry:
+          prompt: "Another note says: {w:u1-taktub} It means: if you write your notes, you will remember the lesson. When is the writing?"
+          options:
+            - { id: later, text: "Now or later, and it may not happen.", correct: true, feedback: "Yes. These jussive verbs after in look forward." }
+            - { id: done, text: "It has already happened.", feedback: "There is no kana here and no report that anybody wrote." }
+            - { id: always, text: "Only on one day, long ago.", feedback: "Nothing in the sentence gives a date in the past." }
+
+recall:
+  - { id: ar-g11.u1.l3.r1, q: "What time does a past-form verb after in usually speak of?", a: "The present or the future, although it looks past." }
+  - { id: ar-g11.u1.l3.r2, q: "Which verb keeps a past meaning after in?", a: "Kana, as in in kana l-mataru qad tawaqqafa (if the rain has stopped)." }
+paper:
+  title: Two columns
+  text: "Draw two columns headed Looks back and Now or later. Copy the transliterations of {w:u1-darasta}, {w:s2} and {w:s20} into the right column, and write beside each what decided it."

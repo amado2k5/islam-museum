@@ -1,0 +1,203 @@
+id: ar-g11.u8.l29
+unit: ar-g11.u8
+number: 29
+slug: keep-claim-and-reason
+title: What stays
+question: What stays the same?
+outcome:
+  id: ar-g11.u8.o1
+  can: keep the claim and the reason the same when adapting an argument
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: claim
+  term: claim
+  plain: what you want listeners to accept
+- id: core
+  term: core
+  plain: the part that stays the same in every version
+sources:
+- w:wright-grammar-v2
+steps:
+- id: open
+  title: Two listeners
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'A pupil at a fictional school must speak about the library twice: once to parents and once to classmates.
+      A friend says, "Just invent a new argument for each."'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What should change between the two talks?
+    options:
+    - id: words
+      text: The way of speaking, while the claim and reason stay.
+      correct: true
+      feedback: Yes. Listeners differ, but the argument stays the same.
+    - id: claim
+      text: The claim, so each group hears what it likes.
+      feedback: If the claim changes, the two groups are not being told the same thing.
+    - id: nothing
+      text: Nothing at all, not even the greeting.
+      feedback: A greeting that suits parents may sound strange to classmates.
+    unsure: What would happen if the two groups compared notes?
+    hint: Think about what an honest speaker owes both groups.
+- id: read
+  title: The core
+  minutes: 7
+  blocks:
+  - type: text
+    text: 'Every version of one argument shares a *core*: the *claim* and the reason. The course calls the other
+      parts the dress: greeting, opening, connectors and close. The words change to suit the listener.'
+  - type: gloss
+    term: claim
+  - type: gloss
+    term: core
+  - type: words
+    title: Words for this lesson
+    entries:
+    - s5
+    - u7-reason
+    - ayyuha
+    - zumala
+  - type: example
+    title: One core, two dresses
+    setup: A fictional speaker adapts one argument.
+    moves:
+    - label: Core claim
+      text: '{w:s5}'
+    - label: Core reason
+      text: '{w:u7-reason}'
+    - label: For adults
+      text: '{w:ayyuha}, then the core.'
+    - label: For classmates
+      text: '{w:zumala}, then the core.'
+  - type: text
+    text: The core sentences do not change. Only the address at the start differs. A speaker who changes the claim
+      for one group is no longer adapting one argument but making two.
+  - type: text
+    text: Why hold the core still? Listeners from the two groups may later talk to each other. If parents heard
+      one reason and classmates heard another, someone may feel misled. Keeping one claim and one reason means both
+      groups can discuss the same idea, even though they heard it in different words.
+  - type: more
+    title: Why this claim has fa
+    text: The claim is a conditional sentence whose answer is nominal, so the answer begins with fa, one of the
+      cases the course checked.
+    source: w:wright-grammar-v2
+- id: try
+  title: Core or dress?
+  minutes: 4
+  blocks:
+  - type: sort
+    id: core
+    evidence: guided
+    prompt: Sort each change.
+    categories:
+    - id: core
+      label: Changes the core
+    - id: dress
+      label: Changes only the dress
+    items:
+    - id: i1
+      text: Saying the library helps more, instead of the pitch.
+      category: core
+      feedback: The claim has been swapped.
+    - id: i2
+      text: Greeting adults more formally.
+      category: dress
+      feedback: Only the address differs.
+    - id: i3
+      text: Saying the library is closed at break, instead of open.
+      category: core
+      feedback: The reason has changed.
+    - id: i4
+      text: Using a plainer word for also.
+      category: dress
+      feedback: A connector is a matter of style.
+    - id: i5
+      text: Ending with a different polite phrase.
+      category: dress
+      feedback: The close differs, not the argument.
+    hint: 'Ask: would a listener now be told something different?'
+- id: repair
+  title: A tempting shortcut
+  minutes: 3
+  blocks:
+  - type: text
+    text: A speaker may be tempted to promise classmates something to win them over, such as free time in the library,
+      that was never part of the argument. That adds a new claim, and the adults never heard it.
+  - type: text
+    text: A useful habit is to write the claim and reason on a card before you write either version, and to keep
+      that card beside you while you work.
+  - type: choice
+    id: same
+    evidence: guided
+    prompt: Which version keeps the core for classmates?
+    options:
+    - id: keep
+      text: Start with a plain greeting, then give the same claim and reason.
+      correct: true
+      feedback: Yes. Only the greeting is new.
+    - id: add
+      text: Add that pupils will never have homework if they support the library.
+      feedback: This is a new, unsupported claim.
+    - id: drop
+      text: Give the greeting only, and leave the reason out.
+      feedback: Without the reason, the argument is incomplete.
+    unsure: Which choice says the same thing to both groups?
+    hint: Compare what each version would make a listener believe.
+- id: new
+  title: Somewhere else
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'A guide at a fictional museum argues: "We should open a quiet room, because some visitors need a place
+      to sit." She will speak to donors and then to young volunteers.'
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: What should stay the same in both talks?
+    options:
+    - id: core
+      text: The request for a quiet room and the need to sit.
+      correct: true
+      feedback: Yes. Those are the claim and the reason.
+    - id: greet
+      text: The exact greeting she uses for the donors.
+      feedback: A greeting may change with the listener.
+    - id: extra
+      text: A promise that more visitors will come.
+      feedback: She never claimed that, so it is not part of the core.
+    unsure: Which words are the argument itself?
+    hint: Find what the guide wants and why.
+    retry:
+      prompt: Another one. "We should repair the bird table, so that children can watch birds." She speaks to parents
+        and to children. What stays?
+      options:
+      - id: core
+        text: The repair and the reason about watching birds.
+        correct: true
+        feedback: Yes. That is the claim and reason.
+      - id: open
+        text: The same opening words for both groups.
+        feedback: The opening can change.
+      - id: new
+        text: A new claim that birds will sing every day.
+        feedback: That was never argued.
+recall:
+- id: ar-g11.u8.l29.r1
+  q: What is the core of an argument?
+  a: The claim and the reason.
+- id: ar-g11.u8.l29.r2
+  q: What can change between audiences?
+  a: The greeting, opening, connectors and close.
+paper:
+  title: One core, two sheets
+  text: Write a claim and a reason about a fictional garden at the top of a page. Below, write two greetings, one
+    for adults and one for classmates, without changing the claim or the reason.

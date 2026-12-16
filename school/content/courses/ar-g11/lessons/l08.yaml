@@ -1,0 +1,132 @@
+id: ar-g11.u2.l8
+unit: ar-g11.u2
+number: 8
+slug: in-or-idha
+title: In or idha?
+question: "Which would you choose: in or idha?"
+outcome:
+  id: ar-g11.u2.o8
+  can: choose in or idha for a situation by asking how likely the speaker takes the event to be
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: likelihood, term: likelihood, plain: "how likely the speaker takes something to be" }
+  - { id: remote, term: remote chance, plain: "something that could happen but that nobody looks for" }
+  - { id: context, term: context, plain: "the situation around a sentence that shows what the speaker knows" }
+sources: ["w:wright-grammar-v2"]
+
+steps:
+  - id: open
+    title: Two cards
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up team writes two cards. One is about finishing a library book, which every borrower is expected to do. The other is about a classmate who might ask a question.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which card is more open to doubt?
+        options:
+          - { id: ask, text: "The classmate asking a question.", correct: true, feedback: "Yes. Someone may ask or may not." }
+          - { id: finish, text: "Finishing the book.", feedback: "The writer expects borrowers to finish. The doubtful one is the question." }
+          - { id: equal, text: "Both are equally doubtful.", feedback: "Think about what the writer looks for in each." }
+        unsure: "Ask what the writer expects to happen."
+        hint: "Ask which event the writer is waiting for."
+
+  - id: read
+    title: Ask how likely
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: likelihood
+      - type: gloss
+        term: remote
+      - type: gloss
+        term: context
+      - type: words
+        title: Words for this lesson
+        entries: [in, idha, s4, s9]
+      - type: text
+        text: |
+          Before you choose, ask about *likelihood*. Does the speaker expect it? Then {w:idha}. Is it only possible? Then {w:in}.
+
+          {w:s4} means: if a classmate asks you, answer calmly. Nobody knows whether the question comes. {w:s9} means: when you finish the book, put it back. The writer expects you to finish.
+
+          A *remote chance* should not take idha. A lost key is not something you look for, so a note about finding one does better with in.
+
+          *Context* helps. The same event can be expected by one speaker and doubtful for another.
+      - type: example
+        title: A worked example
+        setup: "A note says what to do on finding a key in the corridor."
+        moves:
+          - { label: How likely, text: "Finding a key is possible but not expected." }
+          - { label: Word, text: "In." }
+          - { label: Sentence, text: "{w:u2-miftah}" }
+      - type: more
+        title: Where this comes from
+        text: "W. Wright's grammar distinguishes in, for what is possible, from idha, for what is expected."
+        source: "w:wright-grammar-v2"
+
+  - id: try
+    title: Sort the situations
+    minutes: 5
+    blocks:
+      - type: sort
+        id: situations
+        evidence: guided
+        prompt: "Choose the opening word for each situation."
+        categories:
+          - { id: idha, label: idha }
+          - { id: in, label: in }
+        items:
+          - { id: i1, text: "The last lesson of the day ends, as it does every day.", category: idha, feedback: "It is expected, so idha." }
+          - { id: i2, text: "A visitor might ask to see the club room.", category: in, feedback: "It may or may not happen, so in." }
+          - { id: i3, text: "The sun sets this evening.", category: idha, feedback: "The speaker looks for it." }
+          - { id: i4, text: "Someone may find a lost glove in the hall.", category: in, feedback: "Only possible, so in." }
+        hint: "Ask whether the speaker waits for it or only allows for it."
+
+  - id: repair
+    title: A chance that is small
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A likely mistake is to write idha for something nobody looks for, because it "could happen". Could happen is not the same as expected.
+
+          Try the question on each note: would the writer be surprised if it never happened? If not, the writer does not expect it, and in suits it. If the writer is waiting for it, idha suits it. The test is a study aid, not a rule of grammar.
+
+          The key note above shows this. A key may turn up, but nobody is waiting for it, so the note begins with in.
+
+  - id: elsewhere
+    title: Choose for a new note
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A made-up museum volunteer writes two notes. The museum opens its doors every morning. One day a visitor could, though it is unlikely, ask to see the store room.
+      - type: choice
+        id: notes
+        evidence: independent
+        prompt: Which choice fits the two notes?
+        options:
+          - { id: good, text: "idha for the doors opening; in for the store room request", correct: true, feedback: "Yes. The doors are expected; the request is only possible." }
+          - { id: idhaboth, text: "idha for both, so that the notes sound alike", feedback: "Matching sound is not a reason. Idha would treat the rare request as expected." }
+          - { id: swap, text: "in for the doors opening; idha for the store room request", feedback: "That reverses the chance: the doors are the sure event." }
+        unsure: "Ask how likely each event is, one at a time."
+        hint: "Ask which event the writer is looking for."
+        retry:
+          prompt: "A club note: the meeting will start, as it always does, and a guest might join. Which choice fits?"
+          options:
+            - { id: good, text: "idha for the meeting starting; in for the guest", correct: true, feedback: "Yes. The meeting is expected; the guest only possible." }
+            - { id: inboth, text: "in for both, because nothing is ever certain", feedback: "The word shows what the speaker expects, and the writer expects the meeting." }
+            - { id: swap, text: "in for the meeting; idha for the guest", feedback: "That treats the usual meeting as doubtful." }
+
+recall:
+  - { id: ar-g11.u2.l8.r1, q: "What one question helps you choose between in and idha?", a: "How likely does the speaker take the event to be?" }
+  - { id: ar-g11.u2.l8.r2, q: "Why does a remote chance not suit idha?", a: "Idha marks what is expected, and a remote chance is not looked for." }
+paper:
+  title: Two notes
+  text: "Write two English notes for an imagined room, one that begins with When and one with If. Beside each, write which Arabic word you would use and why."

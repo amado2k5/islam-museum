@@ -1,0 +1,133 @@
+id: ar-g11.u4.l15
+unit: ar-g11.u4
+number: 15
+slug: fa-before-a-command
+title: A command in the answer
+question: How is *fa-* used with a command?
+outcome:
+  id: ar-g11.u4.o3
+  can: add fa- before a command in the answer, including a command for someone else
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: command, term: command, plain: "words that tell someone to do something" }
+  - { id: letcommand, term: let command, plain: "a command about another person: 'let them register'" }
+sources: ["w:wright-grammar-v2"]
+
+steps:
+  - id: open
+    title: Notes on a door
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A fictional library posts two notes. One speaks straight to you. The other speaks about whoever wants to join a reading day.
+      - type: words
+        entries: [s9, s17]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What kind of thing do both answers do?"
+        options:
+          - { id: tell, text: "They tell someone to do something.", correct: true, feedback: "Yes. Both answers are commands, one direct and one about another person." }
+          - { id: report, text: "They report what has already happened.", feedback: "Read the English: 'put it back' and 'let them register' are not reports." }
+          - { id: ask, text: "They ask a question.", feedback: "Neither answer asks for information." }
+        unsure: "Say each answer in English. Is it news, a question or a request to act?"
+        hint: "Look at the first words of each English answer."
+
+  - id: read
+    title: Commands need fa-
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: command
+      - type: gloss
+        term: letcommand
+      - type: text
+        text: |
+          A command in the answer takes *fa-*. That is true of *idha*, *in* and *man*.
+
+          A direct command speaks to you: *fa-a'idhu*, "then put it back". A *let* command speaks about another person: *fa-l-yusajjili*, "then let them register". Both begin with *fa-*.
+      - type: text
+        text: |
+          Compare the two notes. The first starts with "when you finish", so the reader knows the action comes after. The answer then says what to do. The second starts with "whoever wants to take part", and the answer tells that person to register.
+
+          In *fa-l-yusajjili* the small *l* after *fa-* is part of the let command. You only need to recognise it here: it is still a command, so it still takes *fa-*. Notices in a library, a club or a museum often use this way of speaking because it speaks to no one in particular.
+      - type: example
+        title: A worked example
+        setup: "Read {w:s9}"
+        moves:
+          - { label: Condition, text: "When you finish the book, with *idha* and a past verb." }
+          - { label: Answer, text: "Put it back on the shelf, a command." }
+          - { label: Join, text: "Command in the answer, so *fa-* goes in front." }
+      - type: text
+        text: |
+          Before you write, decide who must act. If it is the reader, use a direct command. If it is whoever fits the condition, a let command works well.
+
+          Read the answer on its own. Does it tell someone to do something? Then check for *fa-*, whether the person is "you" or someone else. A *let* command is polite and general, and it often appears on notices.
+      - type: more
+        title: Where this comes from
+        text: "The course checked commands after *fa-* in an old Arabic grammar. No Arabic teacher has checked these lessons."
+        source: "w:wright-grammar-v2"
+
+  - id: try
+    title: Sort the answers
+    minutes: 5
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: "Is each answer a command to you, or a command about someone else?"
+        categories:
+          - { id: you, label: "To you" }
+          - { id: other, label: "About someone else" }
+        items:
+          - { id: c1, text: "fa-akhbirni (tell me)", category: you, feedback: "It speaks straight to the listener." }
+          - { id: c2, text: "fa-l-yusajjili (let them register)", category: other, feedback: "It speaks about whoever wants to take part." }
+          - { id: c3, text: "fa-ntazirni (wait for me)", category: you, feedback: "A direct command." }
+        hint: "Ask whether 'you' is the one told to act."
+
+  - id: repair
+    title: Repair a common mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          The easiest slip is to leave *fa-* off a command. Before you finish, ask: what kind of answer is this? If it tells anyone to act, add *fa-*. The same goes for "do not".
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A fictional science club writes a rule for meetings.
+      - type: words
+        entries: [u4-pen]
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Why does this sentence have fa- before its answer?"
+        options:
+          - { id: cmd, text: "The answer is a command: take mine.", correct: true, feedback: "Yes. A command takes *fa-*, whatever the condition says." }
+          - { id: neg, text: "The condition has a 'not' in it.", feedback: "A 'not' in the condition does not decide it. Look at the answer." }
+          - { id: past, text: "The answer is a past verb.", feedback: "The answer tells someone to act. It is not a past verb." }
+        unsure: "Cover the condition. What does the answer do?"
+        hint: "Decide from the answer, not from the condition."
+        retry:
+          prompt: "Another one. 'If you are away today, do not worry.' Which answer fits?"
+          options:
+            - { id: fa, text: "fa-la taqlaq", correct: true, feedback: "Yes. A 'do not' command needs *fa-*." }
+            - { id: nofa, text: "la taqlaq", feedback: "A 'do not' command is a prohibition, so *fa-* is needed here." }
+            - { id: lan, text: "fa-lan taqlaqa", feedback: "That says 'you will not worry', a statement, not a command." }
+
+recall:
+  - { id: ar-g11.u4.l15.r1, q: "What goes in front of a command in the answer?", a: "Fa-." }
+  - { id: ar-g11.u4.l15.r2, q: "What is a let command?", a: "A command about another person, such as let them register." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three English "if" or "when" notes for a fictional club room, each ending with something to do. Mark where fa- would go in Arabic. Then turn one into a "let them" note about another person.

@@ -1,0 +1,136 @@
+id: ar-g11.u1.l4
+unit: ar-g11.u1
+number: 4
+slug: conditions-in-two-verses
+title: Conditions in two verses
+question: Where does a conditional sentence appear in the Qur'an?
+outcome:
+  id: ar-g11.u1.o4
+  can: point to the words of a condition and its answer in a verse
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: verse, term: verse, plain: "a numbered passage of a surah of the Qur'an" }
+  - { id: condition, term: condition, plain: "the part that says if something happens" }
+  - { id: answer, term: answer, plain: "the part that says what follows then" }
+sources: ["q:2:280", "q:31:15", "w:wright-grammar-v2"]
+
+steps:
+  - id: open
+    title: An English if
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A reader in a made-up study group finds the word "if" in the English meaning of a verse. They ask, "Is there a condition and an answer in the Arabic too?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think helps you find them?
+        options:
+          - { id: word, text: "The small word that opens the condition, and what follows it.", correct: true, feedback: "Yes. Find the opening word, then look for the part that answers it." }
+          - { id: length, text: "Counting which part of the verse is longer.", feedback: "Length does not tell you which part is which." }
+          - { id: last, text: "The last words of the verse are always the answer.", feedback: "Verses often go on after the answer. Read for the link." }
+        unsure: "Think about how you found the two parts in an ordinary sentence."
+        hint: "Ask what comes right after if."
+
+  - id: read
+    title: Read the whole verse
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: verse
+      - type: gloss
+        term: condition
+      - type: gloss
+        term: answer
+      - type: verse
+        ref: "q:2:280"
+        marks:
+          - { words: [1], label: "The word wa-in, and if, opens the condition." }
+          - { words: [5], label: "The answer begins here with fa-: then there is to be a delay." }
+        teach: |
+          This verse says: if the debtor is in difficulty, there is to be delay until a time of ease. It then adds that giving up the debt as charity would be better, if you knew. So there are two conditions. The second sits at the end, on the word in.
+      - type: verse
+        ref: "q:31:15"
+        marks:
+          - { words: [1], label: "The word wa-in, and if, opens the condition." }
+          - { words: [12, 13], label: "The answer: fa-, then do not obey them." }
+        teach: |
+          The condition is long: if two people strive to make the one addressed set up with Allah a partner of which he has no knowledge. The answer is: do not obey them. The verse goes on: keep their company in this world kindly, follow the path of the one who turns to Allah, and return is to Allah, who will tell you what you used to do. The verse before speaks of parents. This lesson studies the grammar, not anyone's situation.
+      - type: example
+        title: A worked example
+        setup: "Look at 31:15 and its English meaning."
+        moves:
+          - { label: Opening word, text: "Word 1 is wa-in: and if." }
+          - { label: Condition, text: "It runs from word 1 up to word 11." }
+          - { label: Answer, text: "Words 12 and 13 begin with fa- and say not to obey them." }
+      - type: safety
+        title: If home does not feel safe
+        text: "Grammar lessons do not decide what anyone should do at home. If anyone is hurting or frightening you, tell a trusted adult straight away; you do not need proof. If they do not help, tell another. In immediate danger, contact local emergency services when safe."
+      - type: more
+        title: A note on fa-
+        text: "Some answers begin with fa-. W. Wright's grammar lists the kinds, such as an answer that is a command or a prohibition, or one made of a noun sentence."
+        source: "w:wright-grammar-v2"
+
+  - id: try
+    title: Find the parts
+    minutes: 4
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: Is each piece part of a condition or part of an answer?
+        categories:
+          - { id: cond, label: Condition }
+          - { id: ans, label: Answer }
+        items:
+          - { id: i1, text: "If the debtor is in difficulty", category: cond, feedback: "It opens with the word for and if." }
+          - { id: i2, text: "then there is to be delay until ease", category: ans, feedback: "It begins with fa- and says what follows." }
+          - { id: i3, text: "If they strive to make you set up a partner with Allah", category: cond, feedback: "It opens with wa-in and sets up the case." }
+          - { id: i4, text: "then do not obey them", category: ans, feedback: "It begins with fa- and says what follows." }
+        hint: "Ask which piece starts from if and which piece follows from it."
+
+  - id: repair
+    title: Keep the whole verse
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A short quotation can leave out something that changes the sense. Here the verse 31:15 asks two things together: not to obey in that one matter, and to keep their company kindly in this world. Reading only the answer would drop the second.
+
+          When you name a condition and an answer, say what else the verse adds, too.
+
+  - id: elsewhere
+    title: A second if
+    minutes: 4
+    blocks:
+      - type: verse
+        ref: "q:2:280"
+        marks:
+          - { words: [12, 13, 14], label: "A second condition, at the end of the verse." }
+      - type: choice
+        id: second
+        evidence: independent
+        prompt: "Words 12 to 14 mean: if you knew. Which part of the meaning do they depend on as a condition?"
+        options:
+          - { id: better, text: "That giving up the debt as charity would be better for you.", correct: true, feedback: "Yes. The condition comes after the statement it belongs to. The verse ends with it." }
+          - { id: delay, text: "That there is to be delay until ease.", feedback: "That answers the first condition, which opens the verse." }
+          - { id: debt, text: "That the debtor is in difficulty.", feedback: "That is the first condition, not the statement beside the second one." }
+        unsure: "Read the English from the middle of the verse to the end."
+        hint: "Look at the words just before if you knew."
+        retry:
+          prompt: "Think of 31:15. Which words answer the condition at the start?"
+          options:
+            - { id: notobey, text: "Then do not obey them.", correct: true, feedback: "Yes. It begins with fa- and follows from the case set up." }
+            - { id: kindly, text: "Then keep their company kindly in the world.", feedback: "The verse does say this, joined by and. The part that begins with fa- is the direct answer." }
+            - { id: return, text: "Then unto Me will be your return.", feedback: "This is a later part of the verse, not the answer to the first condition." }
+
+recall:
+  - { id: ar-g11.u1.l4.r1, q: "Which words in 31:15 begin the answer, and how?", a: "The words after the long condition begin with fa-: then do not obey them." }
+  - { id: ar-g11.u1.l4.r2, q: "In 2:280, how many conditions are there?", a: "Two: if the debtor is in difficulty, and at the end, if you knew." }
+paper:
+  title: Mark a verse
+  text: "Write the English meaning of 2:280 as two lines, one for the first condition and one for its answer. On a third line, write the second condition and the statement it goes with. Do not copy the Arabic by hand."

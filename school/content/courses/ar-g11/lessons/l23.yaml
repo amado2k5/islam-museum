@@ -1,0 +1,200 @@
+id: ar-g11.u6.l23
+unit: ar-g11.u6
+number: 23
+slug: formal-connectors
+title: Linking ideas
+question: Which connectors sound formal?
+outcome:
+  id: ar-g11.u6.o3
+  can: match formal and plainer connectors and use them in an argument for the right listeners
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: connector
+  term: connector
+  plain: a word or phrase that links one idea to the next
+sources:
+- q:33:70
+steps:
+- id: open
+  title: The same link, twice
+  minutes: 3
+  blocks:
+  - type: story
+    text: Sara wants to add a second reason to her talk about a library. For parents she writes "In addition to that." For classmates she writes "And also."
+  - type: text
+    text: Connectors are small words, but they steer the listener. They say whether the next idea backs up the last one or goes against it.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What do the two phrases share?
+    options:
+    - id: add
+      text: Both add one more idea.
+      correct: true
+      feedback: Yes. They do the same job in different registers.
+    - id: contrast
+      text: Both turn against the earlier idea.
+      feedback: Turning against an idea is the job of "but" or "however".
+    - id: end
+      text: Both end the speech.
+      feedback: Neither one closes a talk.
+    unsure: What comes after each phrase in a talk?
+    hint: Ask what the speaker is doing with the next idea.
+- id: read
+  title: Read two pairs
+  minutes: 6
+  blocks:
+  - type: gloss
+    term: connector
+  - type: text
+    text: 'A *connector* shows how ideas relate. Two jobs matter here: adding and contrasting.'
+  - type: words
+    title: Adding
+    entries:
+    - ilawa
+    - aydan
+  - type: words
+    title: Contrasting
+    entries:
+    - bayda
+    - lakinna
+  - type: text
+    text: For adding, {w:ilawa} is the formal choice and {w:aydan} the plainer one. For contrasting, {w:bayda} is formal and {w:lakinna} is the everyday word for "but", the plainer one in this course. Which word is formal and which plainer is this course's guidance, not a rule of grammar, and no Arabic teacher has checked it.
+  - type: example
+    title: A worked example
+    setup: 'Sara''s parents'' version has two claims: the library is busy, and it needs longer hours.'
+    moves:
+    - label: Add a reason
+      text: She uses the formal phrase for "in addition to that".
+    - label: Admit a limit
+      text: '"However, longer hours need helpers." The formal "however" fits.'
+    - label: For classmates
+      text: She swaps in the plainer "and also" and "but".
+  - type: text
+    text: Adding and contrasting are different jobs. Choose the job first, then choose the register. If you pick a connector for its sound and not for its job, the listeners may think you agree with a point you meant to answer.
+  - type: text
+    text: A contrast is not a sign of weakness. A speaker who names a difficulty and then answers it shows that they have thought about it. The connector warns the listener that a turn is coming.
+- id: try
+  title: Sort by job
+  minutes: 4
+  blocks:
+  - type: sort
+    id: jobs
+    evidence: guided
+    prompt: What job does each connector do?
+    categories:
+    - id: add
+      label: Adds an idea
+    - id: turn
+      label: Contrasts
+    items:
+    - id: x1
+      text: '"{w:ilawa}"'
+      category: add
+      feedback: It brings in another reason.
+    - id: x2
+      text: '"{w:aydan}"'
+      category: add
+      feedback: It means "and also".
+    - id: x3
+      text: '"{w:bayda}"'
+      category: turn
+      feedback: It means "however".
+    - id: x4
+      text: '"{w:lakinna}"'
+      category: turn
+      feedback: It means "but".
+    hint: Ask whether the next idea agrees with the earlier one or pushes against it.
+- id: repair
+  title: Register cannot fix the job
+  minutes: 3
+  blocks:
+  - type: text
+    text: A formal connector does not help if it does the wrong job. "In addition" cannot introduce a problem with your own plan.
+  - type: text
+    text: 'Test a connector by replacing it with its plain English meaning: "also" or "but". If the sentence now sounds wrong, the job is wrong, whatever the register.'
+  - type: choice
+    id: repair-job
+    evidence: guided
+    prompt: 'A talk says: "The library is quiet. ____ the hours are short." The speaker means this as a problem. Which formal word fits?'
+    options:
+    - id: bayda
+      text: '{w:bayda}'
+      correct: true
+      feedback: Yes. It turns to a problem in a formal way.
+    - id: ilawa
+      text: '{w:ilawa}'
+      feedback: This adds support. Here the speaker turns to a problem.
+    - id: lakinna
+      text: '{w:lakinna}'
+      feedback: The job is right, but this is the plainer word and the speaker wants a formal one.
+    unsure: Does the second sentence support the first or push against it?
+    hint: First name the job, then the register.
+- id: new
+  title: A new setting
+  minutes: 4
+  blocks:
+  - type: choice
+    id: new-team
+    evidence: independent
+    prompt: 'A pupil tells her own project team: "We have a good plan. ____ we have little time." Which connector fits best?'
+    options:
+    - id: lakinna
+      text: '{w:lakinna}'
+      correct: true
+      feedback: Yes. It contrasts, and it is the plainer choice for a team.
+    - id: bayda
+      text: '{w:bayda}'
+      feedback: It contrasts, but it is formal for a familiar team.
+    - id: aydan
+      text: '{w:aydan}'
+      feedback: This adds; the sentence turns against the plan.
+    unsure: What is the job, and who is listening?
+    hint: Decide the job first.
+    reason:
+      prompt: What two questions choose a connector?
+      options:
+      - id: two
+        text: What job does it do, and who is listening?
+        correct: true
+        feedback: Right.
+      - id: one
+        text: Only how formal it sounds.
+        feedback: A formal word can do the wrong job.
+      - id: length
+        text: How long is it?
+        feedback: Length does not choose a connector.
+    retry:
+      prompt: 'For visiting adults she says: "We have a good plan. ____ the report explains why it helps." The next idea supports the first. Which fits?'
+      options:
+      - id: ilawa
+        text: '{w:ilawa}'
+        correct: true
+        feedback: Yes. It adds, formally.
+      - id: aydan
+        text: '{w:aydan}'
+        feedback: It adds, but it is the plainer choice for visiting adults.
+      - id: bayda
+        text: '{w:bayda}'
+        feedback: It contrasts. This idea supports the plan.
+recall:
+- id: ar-g11.u6.l23.r1
+  q: Which connectors add, and which contrast?
+  a: 'Adding: ilawa (formal) and aydan (plainer). Contrasting: bayda (formal) and lakinna (plainer).'
+- id: ar-g11.u6.l23.r2
+  q: What do you decide before the register?
+  a: 'The job: adding or contrasting.'
+explore:
+- title: Straight words
+  text: This verse calls believers to guard their duty to Allah and speak words straight to the point. How could that bear on linking ideas in a talk? It does not say anything about Arabic connectors.
+  source: q:33:70
+  answer: It asks for speech that is straight to the point. A speaker might take care that each link shows the real relation between ideas. The verse does not name connectors or registers.
+paper:
+  title: Without a screen
+  text: Write four cards, one for each connector, with its meaning. Put them in two piles for job and then two piles for register. Then write an English sentence pair about a school museum that each card could link.

@@ -1,0 +1,208 @@
+id: ar-g11.u8.l30
+unit: ar-g11.u8
+number: 30
+slug: for-adults
+title: Speaking to adults
+question: What changes for adults?
+outcome:
+  id: ar-g11.u8.o2
+  can: raise the register for adult listeners with a formal greeting, opening and connector
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: register
+  term: register
+  plain: the level of formality in how you speak or write
+- id: connector
+  term: connector
+  plain: a word or phrase that links one idea to the next
+sources:
+- w:wright-grammar-v2
+steps:
+- id: open
+  title: A new room
+  minutes: 3
+  blocks:
+  - type: story
+    text: A pupil will address governors and parents at a fictional school. The draft begins with "my classmates".
+  - type: text
+    text: The listeners are now adults who run the school, and the speaker wants them to take the request seriously.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Why should the greeting change?
+    options:
+    - id: fit
+      text: It should fit the people who are listening.
+      correct: true
+      feedback: Yes. Address forms are part of how the listener is respected.
+    - id: longer
+      text: Formal greetings make a speech longer and therefore better.
+      feedback: Length is not the aim. Fit is.
+    - id: 'true'
+      text: The claim becomes truer with a formal greeting.
+      feedback: A greeting does not change whether a claim is true.
+    unsure: Who is in the room?
+    hint: Think about who the words are spoken to.
+- id: read
+  title: A higher register
+  minutes: 7
+  blocks:
+  - type: text
+    text: '*Register* is the level of formality. For adults in a meeting, this course suggests a formal greeting,
+      a formal opening and a formal *connector*. These labels are the course''s guidance, not a rule of grammar.'
+  - type: gloss
+    term: register
+  - type: gloss
+    term: connector
+  - type: words
+    title: Words for this lesson
+    entries:
+    - ayyuha
+    - yasurruni
+    - ilawa
+    - thumma
+    - khitam
+  - type: example
+    title: The formal version
+    setup: The library claim, spoken to adults.
+    moves:
+    - label: Greeting
+      text: '{w:ayyuha}, {w:yasurruni}.'
+    - label: Claim
+      text: '{w:s5}'
+    - label: Link and reason
+      text: '{w:ilawa}, {w:u7-reason}'
+    - label: Close
+      text: '{w:khitam}, {w:u8-ask}'
+  - type: text
+    text: The claim and reason are the same as before. The greeting, opening, connector and close have moved up.
+      The connector {w:ilawa} adds a point formally. The closing word {w:khitam} announces the end.
+  - type: text
+    text: A formal version does more than add long words. It greets the audience as a group, says politely that
+      the speaker is pleased to speak, and marks each new step with a clear connector. Adults in a meeting then
+      hear where the argument is going. None of this changes the facts.
+  - type: more
+    title: A conditional stays a conditional
+    text: Raising the register does not change the grammar of the condition. The answer of the claim still begins
+      with fa, because it is a nominal sentence.
+    source: w:wright-grammar-v2
+- id: try
+  title: Match the job
+  minutes: 4
+  blocks:
+  - type: sort
+    id: jobs
+    evidence: guided
+    prompt: Which job does each formal phrase do?
+    categories:
+    - id: open
+      label: Greets or opens
+    - id: link
+      label: Links ideas
+    - id: end
+      label: Ends
+    items:
+    - id: i1
+      text: '{w:ayyuha}'
+      category: open
+      feedback: It addresses the audience.
+    - id: i2
+      text: '{w:yasurruni}'
+      category: open
+      feedback: It says the speaker is pleased to speak.
+    - id: i3
+      text: '{w:ilawa}'
+      category: link
+      feedback: It adds another idea.
+    - id: i4
+      text: '{w:thumma}'
+      category: link
+      feedback: It links a result.
+    - id: i5
+      text: '{w:khitam}'
+      category: end
+      feedback: It announces the close.
+    hint: Read the meaning of each phrase and ask where in a speech it would sit.
+- id: repair
+  title: Formal is not always better
+  minutes: 3
+  blocks:
+  - type: text
+    text: A formal phrase helps with adults at a meeting. It can sound stiff among friends. The aim is to fit the
+      listener, not to use the grandest words.
+  - type: text
+    text: Read your formal version aloud. If you cannot find the reason quickly, take out a phrase or two until
+      the argument stands out.
+  - type: text
+    text: These listeners may not know the speaker, so a clear and polite shape helps them follow from the first
+      word.
+  - type: choice
+    id: fit
+    evidence: guided
+    prompt: A speaker fills every sentence with formal phrases. What is the problem?
+    options:
+    - id: stiff
+      text: The speech can become heavy, and the reason gets lost.
+      correct: true
+      feedback: Yes. Phrases should serve the argument.
+    - id: wrong
+      text: Formal phrases are ungrammatical in Arabic.
+      feedback: They are good phrases. Using too many is a matter of style.
+    - id: short
+      text: The speech becomes too short to be heard.
+      feedback: Adding phrases makes it longer, not shorter.
+    unsure: What happens to the reason among many phrases?
+    hint: Think about what the listener has to find.
+- id: new
+  title: A museum report
+  minutes: 3
+  blocks:
+  - type: story
+    text: A speaker addresses the adult board of a fictional museum about adding a ramp.
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Which opening fits best?
+    options:
+    - id: formal
+      text: '{w:sayyidat}, {w:yasurruni}.'
+      correct: true
+      feedback: Yes. It greets adults formally and opens politely.
+    - id: plain
+      text: '{w:zumala}, {w:sauhaddith} ...'
+      feedback: This suits classmates, not an adult board.
+    - id: none
+      text: The ramp is good and that is that.
+      feedback: It has no greeting and sounds abrupt.
+    unsure: Who are the listeners?
+    hint: Look at which greeting names adults.
+    retry:
+      prompt: Another one. A speaker addresses parents at a fictional fair. Which close fits best?
+      options:
+      - id: formal
+        text: '{w:khitam}, we thank you for your time.'
+        correct: true
+        feedback: Yes. A formal close suits them.
+      - id: casual
+        text: Right, that's me done, see you.
+        feedback: This is very casual for parents.
+      - id: none
+        text: Stop speaking without any closing words.
+        feedback: Listeners may not know that you have finished.
+recall:
+- id: ar-g11.u8.l30.r1
+  q: What is register?
+  a: The level of formality in how you speak or write.
+- id: ar-g11.u8.l30.r2
+  q: Is a formal version truer than a plain one?
+  a: No. The claim and reason are the same; only the style changes.
+paper:
+  title: Upgrade a greeting
+  text: Write a plain greeting about a fictional club. Then write a formal one, using {w:ayyuha} or {w:sayyidat}.
+    Under each, write who it suits.

@@ -1,0 +1,98 @@
+intro: "Four short cards for anyone who would like a quick reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back to it later. Nothing is marked."
+cards:
+  - id: ar-g11.bridge.parts
+    title: Condition and answer
+    minutes: 2
+    idea: |
+      A conditional sentence has a *condition* and an *answer*. In English: "If you read daily, your language improves." The first part is the condition and the second is the answer.
+    question:
+      id: parts
+      prompt: "In \"When the bell rings, students go out\", which part is the answer?"
+      options:
+        - id: go
+          text: Students go out.
+          correct: true
+          feedback: "Yes. It says what happens in that case."
+        - id: bell
+          text: When the bell rings.
+          feedback: "That part sets the case, so it is the condition."
+        - id: all
+          text: The whole sentence.
+          feedback: "The sentence has two parts with different jobs."
+      unsure: "Ask which part tells you what follows."
+      hint: "One part sets the case and the other says what follows."
+    example: |
+      "If it rains, we stay in." Condition: if it rains. Answer: we stay in.
+    used_in: "Units 1 to 5."
+  - id: ar-g11.bridge.translit
+    title: Reading the transliteration
+    minutes: 2
+    idea: |
+      This course writes Arabic words in Latin letters beside the script. A long vowel is written as the vowel alone in this course, and an apostrophe marks a glottal stop or the letter ayn. The Latin letters are a help; the Arabic is the word.
+    question:
+      id: help
+      prompt: What is the transliteration for?
+      options:
+        - id: say
+          text: To help you say and follow the word.
+          correct: true
+          feedback: "Yes. It helps a reader who is still learning the script."
+        - id: replace
+          text: To replace the Arabic.
+          feedback: "It is a help, not the word itself."
+        - id: meaning
+          text: To give the English meaning.
+          feedback: "The meaning is given separately."
+      unsure: "Ask what the Latin letters give you that the meaning does not."
+      hint: "Think about sound."
+    example: |
+      You see an Arabic word, then its sound in Latin letters, then what it means.
+    used_in: "Every lesson."
+  - id: ar-g11.bridge.relative
+    title: Relative clauses, in one line
+    minutes: 2
+    idea: |
+      A *relative clause* describes a noun, such as "the student who reads". It tells which one you mean. A condition is different: it sets a case.
+    question:
+      id: rel
+      prompt: Which sentence has a relative clause and not a condition?
+      options:
+        - id: rel
+          text: The student who reads daily improves.
+          correct: true
+          feedback: "Yes. \"Who reads daily\" says which student."
+        - id: cond
+          text: If a student reads daily, they improve.
+          feedback: "\"If\" sets a case, so this is conditional."
+        - id: cmd
+          text: Read daily.
+          feedback: "That is a command."
+      unsure: "Which one says which student, and which one sets a case?"
+      hint: "Look for the word that sets a case."
+    example: |
+      "The book that you lent me is here." The clause says which book.
+    used_in: "Unit 5, where words like man join a condition to a person."
+  - id: ar-g11.bridge.register
+    title: Register in one line
+    minutes: 2
+    idea: |
+      *Register* is how formal your words are. You choose it for the listener and the occasion.
+    question:
+      id: reg
+      prompt: Who would you most likely speak to in a plainer register?
+      options:
+        - id: mates
+          text: Your classmates.
+          correct: true
+          feedback: "Yes. Familiar listeners usually get plainer words."
+        - id: formal
+          text: A hall of invited adults at a ceremony.
+          feedback: "That occasion usually calls for a more formal register."
+        - id: none
+          text: Nobody, because register does not change.
+          feedback: "Speakers change register all the time."
+      unsure: "Think of how you speak to a friend and to a visitor."
+      hint: "Ask who the listener is."
+    example: |
+      "Hi all" and "Ladies and gentlemen" greet the same people in different registers.
+    used_in: "Units 6 to 8."

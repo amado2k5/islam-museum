@@ -1,0 +1,132 @@
+id: ar-g11.u2.l7
+unit: ar-g11.u2
+number: 7
+slug: idha-in-a-verse
+title: When you judge
+question: How does a verse use idha?
+outcome:
+  id: ar-g11.u2.o7
+  can: point to idha and the verb after it in a verse and say what the verse asks at that moment
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: verse, term: verse, plain: "a numbered passage of a surah of the Qur'an" }
+  - { id: deposit, term: deposit, plain: "something left with a person to look after" }
+  - { id: judge, term: judge, plain: "to decide between people" }
+sources: ["q:4:58", "w:wright-grammar-v2"]
+
+steps:
+  - id: open
+    title: A word inside a verse
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A reader in a made-up study group meets the Arabic word {w:idha} inside a long verse. The English meaning they read uses "if". They ask, "Is that the word for expected events?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should the reader check first?
+        options:
+          - { id: word, text: "Which Arabic word it is, and the verb that follows it.", correct: true, feedback: "Yes. Look at the Arabic word itself, then the verb. English can choose if for it." }
+          - { id: english, text: "Only the English word, because it settles the Arabic.", feedback: "A translation may choose another English word. Look at the Arabic." }
+          - { id: number, text: "The number of the verse.", feedback: "The number finds the verse; it does not explain a word." }
+        unsure: "Ask where the word idha sits in the Arabic."
+        hint: "Ask what kind of thing you can compare."
+
+  - id: read
+    title: Read the whole verse
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: verse
+      - type: gloss
+        term: deposit
+      - type: gloss
+        term: judge
+      - type: verse
+        ref: "q:4:58"
+        marks:
+          - { words: [9], label: "wa-idha: and when. It opens the moment." }
+          - { words: [10], label: "hakamtum: you judge. A past form after idha." }
+        teach: |
+          This verse says that Allah commands you to give back deposits to their owners, and, when you judge between people, to judge justly. It then calls what Allah admonishes excellent and says that Allah hears and sees. The verb after wa-idha looks past in shape, but it speaks of a moment that is expected to come.
+      - type: text
+        text: |
+          Notice how Pickthall's English says "if ye judge". The Arabic word is wa-idha. A translator may choose "if" or "when".
+
+          The request "judge justly" comes after the moment. It depends on the command at the start of the verse, so this lesson does not treat it as an ordinary answer with fa-.
+
+          This lesson reads the words. It decides nothing about any real dispute.
+      - type: example
+        title: A worked example
+        setup: "Follow the words marked in 4:58."
+        moves:
+          - { label: Opening word, text: "Word 9 is wa-idha: and when." }
+          - { label: Verb after it, text: "Word 10 is hakamtum: you judge. It is a past form." }
+          - { label: What is asked, text: "To judge justly." }
+      - type: more
+        title: Where the grammar comes from
+        text: "W. Wright's grammar says that the past form is usual after idha."
+        source: "w:wright-grammar-v2"
+
+  - id: try
+    title: Order the verse's ideas
+    minutes: 4
+    blocks:
+      - type: order
+        id: ideas
+        evidence: guided
+        prompt: Put these four ideas in the order they come in the verse.
+        items:
+          - { id: deposits, text: "Give deposits back to their owners." }
+          - { id: judge, text: "When you judge between people, judge justly." }
+          - { id: excellent, text: "What Allah admonishes is excellent." }
+          - { id: hears, text: "Allah hears and sees." }
+        orders:
+          - [deposits, judge, excellent, hears]
+        why: "The verse names deposits first, then judging, then praises the admonition, and ends by saying that Allah hears and sees."
+        hint: "Use the English meaning above and read it from the start."
+
+  - id: repair
+    title: Read what is there
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Two mistakes are easy here. One is to think the past shape means the judging is over. The other is to trust the English word alone. A careful reader looks at the Arabic word, then the verb, then what the verse asks.
+
+          Keep also to what the verse says. It names giving back deposits to their owners, and judging justly between people. It does not describe any one case, and this lesson does not add one.
+
+  - id: elsewhere
+    title: Another moment
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Two pupils discuss the words wa-idha hakamtum. One says it means the judging already happened long ago.
+      - type: choice
+        id: time
+        evidence: independent
+        prompt: Which reply fits what the lesson showed?
+        options:
+          - { id: expected, text: "The past form comes after idha, so it speaks of an expected moment.", correct: true, feedback: "Yes. The shape is past, but idha opens a moment the speaker expects." }
+          - { id: past, text: "The verb is past, so the judging is over.", feedback: "After idha the past form is usual even when the sentence is not about the past." }
+          - { id: never, text: "Idha shows that the judging can never happen.", feedback: "Idha marks what is expected, not what cannot happen." }
+        unsure: "Think of the bell or the sunset sentence, where the verb also looked past."
+        hint: "Ask what idha does to the time of the verb."
+        retry:
+          prompt: "A pupil says the English word if proves that the Arabic word is in. What is the best reply?"
+          options:
+            - { id: check, text: "Look at the Arabic: here the word is wa-idha, though the English says if.", correct: true, feedback: "Yes. The English word does not settle which Arabic word was used." }
+            - { id: agree, text: "Yes, if always means in.", feedback: "This verse shows otherwise: the English says if and the Arabic says idha." }
+            - { id: ignore, text: "The Arabic word does not matter to the meaning.", feedback: "It does: idha marks an expected moment, and in a possible one." }
+
+recall:
+  - { id: ar-g11.u2.l7.r1, q: "What does the verb after wa-idha in 4:58 look like, and what time does it point to?", a: "It is a past form, but it speaks of an expected moment: when you judge." }
+  - { id: ar-g11.u2.l7.r2, q: "What does 4:58 ask of those who judge between people?", a: "To judge justly." }
+paper:
+  title: Two lines for a verse
+  text: "Write the English meaning of the part about judging. Underline the moment and circle what is asked. Beside it, write which English word the translator chose for the Arabic word."

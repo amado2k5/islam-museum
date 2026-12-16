@@ -1,0 +1,239 @@
+id: ar-g11.u3
+number: 3
+slug: unit-3
+title: "Unreal: law"
+question: How do you say what did not happen?
+intro: |
+  Some sentences look back at a choice that was not made. In this unit you read them with law, learn what their answers look like, meet lawla and law anna, and read one verse that uses law.
+lessons: [ar-g11.u3.l9, ar-g11.u3.l10, ar-g11.u3.l11, ar-g11.u3.l12]
+likely_error: "Using la- before lam, or reading the past verbs after law as things that happened."
+repair: "La- never goes before lam. After law, ask what really happened: the imagined case did not."
+summary_points:
+  - "Law marks what did not happen or is unlikely. After law, both verbs are usually past."
+  - "The answer of law often takes la-. A negative answer can begin with ma. La- never goes before lam."
+  - "Lawla is followed by a noun. Law anna is followed by a clause that begins with a noun."
+  - "Qur'an 67:10 has law for its condition and ma for its negative answer."
+key_visual: ar-g11-u3-two-worlds
+handout:
+  title: Two worlds
+  task: |
+    Fold a sheet in half. Label the sides "what was real" and "what law imagines". For each of these, write one line on each side: a missed train, a lost file, a team that did not win. Then write one of them as an Arabic pattern in Latin letters, using law, lawla or law anna.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g11.u3.inv
+  title: Rewrite three events
+  minutes: 30
+  brief: "A fictional community library had three small mishaps. Rewrite each one as a sentence about what did not happen."
+  steps:
+    - id: events
+      title: Put the events in order
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            The library volunteers left three notes. The first: nobody read the notice, so the visitors did not know the time. The second: nobody checked the list, so a chair was forgotten. The third: the file was not saved, so it was lost.
+        - type: order
+          id: steps
+          evidence: guided
+          prompt: "Put the steps of building a law sentence in order."
+          items:
+            - { id: real, text: "Say what really happened." }
+            - { id: turn, text: "Turn it round: imagine the opposite of the cause." }
+            - { id: cond, text: "Write law and a past verb for the imagined cause." }
+            - { id: ans, text: "Write the answer, choosing la- or ma to fit its meaning." }
+          orders:
+            - [real, turn, cond, ans]
+          why: "You cannot turn something round before you know it. The condition comes before its answer in these sentences."
+          hint: "Begin with the facts, and finish with the second half of the sentence."
+    - id: build
+      title: Build the answers
+      minutes: 8
+      blocks:
+        - type: sort
+          id: shape
+          evidence: guided
+          prompt: "The imagined cause is in place. Does each answer want la- or ma?"
+          categories:
+            - { id: la, label: "Positive: la-" }
+            - { id: ma, label: "Negative: ma" }
+          items:
+            - { id: k1, text: "the visitors would have known the time", category: la, feedback: "A positive answer, so *la-* with a past verb." }
+            - { id: k2, text: "we would not have forgotten the chair", category: ma, feedback: "Negative, so *ma* with a past verb." }
+            - { id: k3, text: "the file would not have been lost", category: ma, feedback: "Negative again." }
+            - { id: k4, text: "we would have found the book", category: la, feedback: "Positive." }
+          hint: "Look for the word 'not' in the English."
+    - id: write
+      title: Write your three sentences
+      minutes: 14
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "The notice note."
+          moves:
+            - { label: Real, text: "Nobody read the notice, and nobody knew the time." }
+            - { label: Arabic, text: "{w:u3-notice}" }
+            - { label: Check, text: "Law, then a past verb, then la- with a past verb." }
+        - type: teachback
+          id: rewrite
+          prompt: "On paper, rewrite the chair note and the file note in the same way, in English and in Latin letters. Then add one sentence with lawla about something that helped the library."
+          model: |
+            Law raja'na l-qa'imata ma nasina l-kursiyya (if we had checked the list, we would not have forgotten the chair). Law hafizta l-milaffa ma da'a (if you had saved the file, it would not have been lost). Lawla l-kharitatu la-ta'akhkharna (were it not for the map, we would have been late).
+          criteria:
+            - "Each sentence has a condition with law and a clear answer."
+            - "Negative answers use ma, and la- never stands before lam."
+            - "The lawla sentence names one thing that helped."
+        - type: choice
+          id: check
+          evidence: independent
+          prompt: "A new note says: 'We did not label the boxes, so we opened the wrong one.' Which English line does the law sentence need?"
+          options:
+            - { id: ok, text: "If we had labelled the boxes, we would not have opened the wrong one.", correct: true, feedback: "Yes. The cause is turned round and the answer is negative." }
+            - { id: flat, text: "If we label the boxes, we will not open the wrong one.", feedback: "That is a plan for the future, not a look back." }
+            - { id: half, text: "If we had not labelled the boxes, we would have opened the right one.", feedback: "The cause is not turned round correctly: the boxes were not labelled." }
+          unsure: "What really happened? Turn both halves round."
+          hint: "Change the cause to its opposite first, then the result."
+          retry:
+            prompt: "Another one. 'We were late because the sign was missing.' Which line fits?"
+            options:
+              - { id: ok, text: "If the sign had been there, we would not have been late.", correct: true, feedback: "Yes." }
+              - { id: flat, text: "If the sign is there, we are not late.", feedback: "This is not about what did not happen." }
+              - { id: flip, text: "Were it not for the sign, we would have been late.", feedback: "That says the sign was there and helped, which is not what the note says." }
+  product: "Three sentences about what did not happen, checked against the two rules."
+  self_check:
+    - "Each sentence turns a real event round."
+    - "My answers use la- for a positive result and ma for a negative one."
+    - "I never put la- before lam."
+  paper: "Copy the three notes. Write the real event, then the imagined sentence, under each one."
+checks:
+  a:
+    id: ar-g11.u3.ca
+    title: Check A
+    items:
+      - id: ar-g11.u3.ca.1
+        goal: ar-g11.u3.o2
+        kind: recall
+        rationale: "Recall of the answer marker from lesson 10."
+        type: choice
+        prompt: "Which prefix often opens the answer of law?"
+        options:
+          - { id: la, text: "la-", correct: true, feedback: "Yes. It often opens the answer, though never before *lam*." }
+          - { id: sa, text: "sa-", feedback: "*Sa-* marks a future verb. The answer of *law* looks back." }
+          - { id: fa, text: "fa-", feedback: "*Fa-* belongs to answers of some other conditions, not the course's usual answer of *law*." }
+        unsure: "Think of the line about catching a train."
+        hint: "Which prefix does the lesson on the answer of law teach you?"
+      - id: ar-g11.u3.ca.2
+        goal: ar-g11.u3.o1
+        kind: meaning
+        rationale: "Meaning of an unreal past from lesson 9."
+        type: choice
+        prompt: "Read {w:u3-call} What does it say about the past?"
+        options:
+          - { id: not, text: "Nobody called, and nothing was told.", correct: true, feedback: "Yes. *Law* shows that neither part happened." }
+          - { id: did, text: "Someone called, and the speakers told them.", feedback: "After *law* the past verbs describe a case that did not happen." }
+          - { id: may, text: "Someone may call soon, and the speakers will tell them.", feedback: "A possible future would use a different opener." }
+        unsure: "What does law say about whether the event happened?"
+        hint: "Ask what the opening word tells you before you read the verbs."
+      - id: ar-g11.u3.ca.3
+        goal: ar-g11.u3.o4
+        kind: source
+        show: "q:67:10"
+        rationale: "Source use from lesson 12: the two parts of the verse."
+        type: choice
+        prompt: "In the verse shown, what would not have happened if the speakers had listened or had sense?"
+        options:
+          - { id: among, text: "They would not have been among the dwellers in the flames.", correct: true, feedback: "Yes. That is the answer of the condition, opened with *ma*." }
+          - { id: warner, text: "No one would have come to warn them.", feedback: "This verse does not say that. Read what follows the word for 'not'." }
+          - { id: listen, text: "They would not have listened to anyone.", feedback: "Listening is in the condition, not in what would have followed." }
+        unsure: "Find the part of the English that begins 'we had not been'."
+        hint: "Separate the condition from the answer in the English."
+      - id: ar-g11.u3.ca.4
+        goal: ar-g11.u3.o3
+        kind: apply
+        rationale: "Application of lesson 11: choosing lawla for a single helpful thing."
+        type: choice
+        prompt: "You want to say: 'Were it not for the signs, we would have gone the wrong way.' Which opening fits?"
+        options:
+          - { id: lawla, text: "lawla l-'alamatu ... (were it not for the signs)", correct: true, feedback: "Yes. *Lawla* takes a noun, here the signs." }
+          - { id: law, text: "law ittaba'na l-'alamati ... (if we had followed the signs)", feedback: "That asks about following them, which is not the idea of 'were it not for'." }
+          - { id: in, text: "in kanati l-'alamatu ... (if the signs are)", feedback: "*In* leaves a future open. This sentence looks back." }
+        unsure: "Which opener takes just a noun?"
+        hint: "One pattern names a single thing. Which one?"
+      - id: ar-g11.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the likely error: la- before lam."
+        type: choice
+        prompt: "A pupil writes an answer that begins la-lam in a fictional sentence about a missed bus. What is wrong?"
+        options:
+          - { id: lam, text: "La- never goes before lam, so leave la- off.", correct: true, feedback: "Yes. That is the rule of this unit." }
+          - { id: fa, text: "La- should be swapped for fa- before lam.", feedback: "The rule is not to swap the prefix. It is to leave *la-* off." }
+          - { id: law, text: "Law cannot be followed by a negative answer at all.", feedback: "A negative answer is possible: the unit showed one with *ma*." }
+        unsure: "Think of the one word la- never stands before."
+        hint: "Look at the first two sounds of that answer and recall the rule about them."
+  b:
+    id: ar-g11.u3.cb
+    title: Check B
+    items:
+      - id: ar-g11.u3.cb.1
+        goal: ar-g11.u3.o3
+        kind: recall
+        rationale: "Recall of what follows lawla, from lesson 11."
+        type: choice
+        prompt: "What usually follows lawla?"
+        options:
+          - { id: noun, text: "A noun", correct: true, feedback: "Yes. Lawla means 'were it not for' something." }
+          - { id: verb, text: "A command", feedback: "*Lawla* names a thing that existed, not an order." }
+          - { id: lan, text: "A verb after lan", feedback: "*Lan* is about the future. *Lawla* names something." }
+        unsure: "Think of the note about advice."
+        hint: "What kind of word names the thing that saved the day?"
+      - id: ar-g11.u3.cb.2
+        goal: ar-g11.u3.o1
+        kind: meaning
+        rationale: "Meaning of law with an unlikely present, from lesson 10."
+        type: choice
+        prompt: "Read {w:u3-tall} What does this tell you about the speaker?"
+        options:
+          - { id: not, text: "The speaker is not taller, and cannot reach the shelf that way.", correct: true, feedback: "Yes. *Law* can mark what is unlikely or unreal." }
+          - { id: is, text: "The speaker is taller and reaches the shelf every day.", feedback: "If so, there would be no need for *law*." }
+          - { id: will, text: "The speaker will grow and reach the shelf next week.", feedback: "That is a sure plan, which *law* does not express." }
+        unsure: "Does law suggest this is true now?"
+        hint: "Ask how likely the condition is."
+      - id: ar-g11.u3.cb.3
+        goal: ar-g11.u3.o4
+        kind: source
+        show: "q:67:10"
+        rationale: "Source use from lesson 12: the condition of the verse."
+        type: choice
+        prompt: "In the verse shown, which pair does the condition name?"
+        options:
+          - { id: hear, text: "Listening, or having sense", correct: true, feedback: "Yes. The verse joins these with 'or'." }
+          - { id: both, text: "Listening and giving charity", feedback: "Charity is not in this verse." }
+          - { id: flames, text: "Being warned and being in the flames", feedback: "The flames belong to the answer, and a warning is not named here." }
+        unsure: "Look for the two things before the word 'or' and after it."
+        hint: "Read the English up to the comma."
+      - id: ar-g11.u3.cb.4
+        goal: ar-g11.u3.o2
+        kind: apply
+        rationale: "Application of lesson 10: ma for a negative answer."
+        type: choice
+        prompt: "Law raja'ta d-darsa ... (If you had revised the lesson ...). You mean: 'you would not have forgotten it'. Which answer?"
+        options:
+          - { id: ma, text: "ma nasitahu", correct: true, feedback: "Yes. *Ma* with a past verb." }
+          - { id: la, text: "la-nasitahu", feedback: "This says you would have forgotten, the opposite of what you mean." }
+          - { id: lan, text: "lan tansahu", feedback: "That is a promise about the future." }
+        unsure: "Which choice says 'not' about the past?"
+        hint: "You need a negative idea that looks back."
+      - id: ar-g11.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the likely error of reading past verbs as events."
+        type: choice
+        prompt: "A fictional museum sign reads, in English: 'If the lights had stayed on, the hall would have been open.' What was real?"
+        options:
+          - { id: off, text: "The lights went off, and the hall was not open.", correct: true, feedback: "Yes. A law sentence imagines the opposite of what happened." }
+          - { id: on, text: "The lights stayed on, and the hall was open.", feedback: "That reads an imagined past as a report." }
+          - { id: future, text: "The lights may go off, so the hall may close.", feedback: "The sign looks back at a day that has passed." }
+        unsure: "Turn both halves round."
+        hint: "The imagined case did not happen. So what did?"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

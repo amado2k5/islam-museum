@@ -1,0 +1,148 @@
+id: ar-g11.u4.l14
+unit: ar-g11.u4
+number: 14
+slug: fa-sawfa-and-fa-lan
+title: Will and will not
+question: How do *fa-sawfa* and *fa-lan* work?
+outcome:
+  id: ar-g11.u4.o2
+  can: build a future or negative answer with fa-sawfa, fa-sa- or fa-lan
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: sawfa, term: sawfa, plain: "a word for 'will', about something later; sa- is a shorter form joined to the verb" }
+  - { id: lan, term: lan, plain: "a word for 'will not'" }
+sources: ["w:wright-grammar-v2"]
+
+steps:
+  - id: open
+    title: A garden plan
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Members of a fictional garden project write two plans. One is hopeful. The other warns what happens if nobody plants.
+      - type: words
+        entries: [s7, s3]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Which answer says that something will not happen?"
+        options:
+          - { id: lan, text: "The one that begins fa-lan", correct: true, feedback: "Yes. *Lan* means 'will not'." }
+          - { id: sawfa, text: "The one that begins fa-sawfa", feedback: "*Sawfa* says 'will', about something later. Look at the other line." }
+          - { id: both, text: "Both of them", feedback: "Only one has a word meaning 'not' in its answer." }
+        unsure: "Compare the meanings of the two English answers."
+        hint: "Find the English answer that has 'nothing' or 'not' in it."
+
+  - id: read
+    title: Future answers
+    minutes: 6
+    blocks:
+      - type: gloss
+        term: sawfa
+      - type: gloss
+        term: lan
+      - type: text
+        text: |
+          *In* marks what is possible, so the answer often looks ahead. An answer that begins with *sawfa* or *sa-* takes *fa-*. So does an answer that begins with *lan*.
+
+          Write them as one piece: *fa-sawfa*, *fa-sa-*, *fa-lan*. The condition keeps its own shape. In the second plan it is *in lam*, "if ... not".
+      - type: text
+        text: |
+          Compare the two plans. In the first, the condition is "if we start early". Its answer says what will happen: the work will finish before noon. The answer starts *fa-sawfa*.
+
+          In the second, the condition is "if we do not plant the garden now". Its answer says what will not happen: there will be nothing to harvest in summer. It starts *fa-lan*.
+
+          Both answers look ahead, and both sit after *in*, which marks what is still possible. The difference lies only in "will" or "will not".
+      - type: example
+        title: A worked example
+        setup: "Build an answer for: if you are late, we will wait for you."
+        moves:
+          - { label: Condition, text: "in ta'akhkhartum, if you are late." }
+          - { label: Answer, text: "nantazirukum, we wait for you, with *sa-* for 'will'." }
+          - { label: Add fa-, text: "Result: {w:u4-wait}" }
+      - type: text
+        text: |
+          *Sa-* is the short form of "will". It is joined directly to the verb, as in *nantazirukum* becoming *sa-nantazirukum*. Then *fa-* goes in front of both: *fa-sa-nantazirukum*. Writing it as one word helps you see that nothing has been left out.
+
+          Use *lan* only for "will not". For a past "did not", other words are used.
+      - type: more
+        title: Where this comes from
+        text: "The course checked these answers in an old Arabic grammar. No Arabic teacher has checked these lessons."
+        source: "w:wright-grammar-v2"
+
+  - id: try
+    title: Put them in order
+    minutes: 5
+    blocks:
+      - type: order
+        id: build
+        evidence: guided
+        prompt: "Put the steps for building a fa- answer about the future in order."
+        items:
+          - { id: cond, text: "Write the condition with in and its verb." }
+          - { id: word, text: "Choose sawfa, sa- or lan by the meaning you want." }
+          - { id: fa, text: "Join fa- to the front of the answer." }
+          - { id: check, text: "Read the whole sentence: does 'will' or 'will not' match?" }
+        orders:
+          - [cond, word, fa, check]
+        why: "The condition comes first. You need to choose the answer's first word before you can put *fa-* on it, and the check comes last."
+        hint: "Start at the beginning of the sentence and end with a reading of it."
+      - type: sort
+        id: pick
+        evidence: guided
+        prompt: "Which first word fits each idea?"
+        categories:
+          - { id: sawfa, label: "fa-sawfa or fa-sa-" }
+          - { id: lan, label: "fa-lan" }
+        items:
+          - { id: m1, text: "we will finish", category: sawfa, feedback: "A plain 'will'." }
+          - { id: m2, text: "we will not forget", category: lan, feedback: "A 'will not'." }
+          - { id: m3, text: "we will try", category: sawfa, feedback: "A plain 'will'." }
+        hint: "Look for the word 'not'."
+
+  - id: repair
+    title: Repair a common mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Do not put *la* or *lam* where you mean "will not". For that, use *lan*, and keep *fa-* in front. Drop neither part.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A fictional youth centre thanks its helpers in advance.
+      - type: words
+        entries: [u4-kindness]
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "What would be wrong if the fa- on the answer were removed?"
+        options:
+          - { id: lan, text: "An answer that begins with lan needs fa-.", correct: true, feedback: "Yes. *Lan* is on the list, so the prefix cannot be dropped." }
+          - { id: opt, text: "Nothing: fa- is optional with any negative word.", feedback: "It is optional with *la* or *lam*, not with *lan*." }
+          - { id: cond, text: "The condition would lose its meaning.", feedback: "The fa- belongs to the answer, not to the condition." }
+        unsure: "Which negative words does the list name for fa-?"
+        hint: "Sort the negative word in the answer: is it on the list or among the optional ones?"
+        retry:
+          prompt: "Another one. You want: 'If you ask me, I will help you.' Which answer fits after the condition?"
+          options:
+            - { id: sa, text: "fa-sa-usa'iduka", correct: true, feedback: "Yes. A *sa-* verb takes *fa-*." }
+            - { id: none, text: "sa-usa'iduka", feedback: "A *sa-* answer needs *fa-* after *in*." }
+            - { id: lan, text: "fa-lan usa'idaka", feedback: "That means 'I will not help you'." }
+
+recall:
+  - { id: ar-g11.u4.l14.r1, q: "Which prefix joins sawfa and lan in an answer?", a: "Fa-: fa-sawfa and fa-lan." }
+  - { id: ar-g11.u4.l14.r2, q: "How do you say 'will not' in an answer?", a: "With lan, and fa- in front of it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Think of a fictional class fair. Write two conditions with "if" in English. Give one a hopeful answer and one a negative answer. Beside each, note whether its Arabic answer would begin fa-sawfa or fa-lan.

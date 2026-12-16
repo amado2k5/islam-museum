@@ -1,0 +1,240 @@
+id: ar-g11.u4
+number: 4
+slug: unit-4
+title: When the answer needs fa-
+question: Which answers begin with fa-?
+intro: |
+  Some answers need a small prefix, fa-. In this unit you learn which kinds do, build answers about the future, add fa- before commands, and check sentences for a missing one.
+lessons: [ar-g11.u4.l13, ar-g11.u4.l14, ar-g11.u4.l15, ar-g11.u4.l16]
+likely_error: "Forgetting fa- before a command in the answer."
+repair: "Ask what kind of answer it is. A command, including 'do not', takes fa-."
+summary_points:
+  - "After words such as in and idha, fa- opens a nominal answer, a command, a prohibition or a wish."
+  - "It also opens an answer beginning with sa-, sawfa, qad, ma, lan or laysa."
+  - "With la or lam meaning 'not', fa- is optional. A plain past or jussive verb answer takes none."
+  - "Qur'an 31:15 opens its 'do not' answer with fa-."
+key_visual: ar-g11-u4-fa-chart
+handout:
+  title: The fa- check card
+  task: |
+    Make a card with three boxes: "noun or command or wish", "sa-, sawfa, qad, ma, lan, laysa", and "plain verb". Under each box write one English example. Then use the card to check three "if" sentences you write yourself.
+  needs: Paper and a pen.
+investigation:
+  id: ar-g11.u4.inv
+  title: The error-fixing sheet
+  minutes: 30
+  brief: "A fictional club's notice sheet has lines with and without fa-. Find the errors and repair them."
+  steps:
+    - id: kinds
+      title: Name each answer
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            The notice sheet lists plans for a fictional reading day. Before fixing anything, name the kind of each answer.
+        - type: sort
+          id: name
+          evidence: guided
+          prompt: "What kind of answer is each one?"
+          categories:
+            - { id: noun, label: "Noun-first" }
+            - { id: cmd, label: "Command" }
+            - { id: future, label: "sa-, sawfa or lan" }
+          items:
+            - { id: n1, text: "the entry is free", category: noun, feedback: "It begins with a noun." }
+            - { id: n2, text: "wait for me", category: cmd, feedback: "It tells someone to act." }
+            - { id: n3, text: "we will wait for you", category: future, feedback: "It says 'will'." }
+            - { id: n4, text: "we will not forget it", category: future, feedback: "It says 'will not', with *lan*." }
+          hint: "Ask: does it start with a thing, tell someone to act, or speak of the future?"
+    - id: repair
+      title: Order the repair
+      minutes: 7
+      blocks:
+        - type: order
+          id: steps
+          evidence: guided
+          prompt: "Put the steps for repairing a line in order."
+          items:
+            - { id: split, text: "Find where the condition ends and the answer begins." }
+            - { id: kind, text: "Name the kind of answer." }
+            - { id: decide, text: "Decide whether that kind needs fa-." }
+            - { id: reread, text: "Write the line again and read it through." }
+          orders:
+            - [split, kind, decide, reread]
+          why: "You cannot name an answer before you find it, or decide before you name it. Reading through comes last."
+          hint: "Start by separating the two halves."
+    - id: sheet
+      title: Make your sheet
+      minutes: 15
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "Line: in zurta l-mathafa d-dukhulu majjaniyyun."
+          moves:
+            - { label: Split, text: "Condition: in zurta l-mathafa. Answer: ad-dukhulu majjaniyyun." }
+            - { label: Kind, text: "It starts with a noun." }
+            - { label: Fix, text: "Add fa-: {w:u4-free}" }
+        - type: teachback
+          id: fix
+          prompt: "Fix these two on paper, and say why: 'idha wasalta ila l-maktabati ntazirni' and 'in bada'ta l-ana laysa l-waqtu muta'akhkhiran'."
+          model: |
+            Idha wasalta ila l-maktabati fa-ntazirni: the answer is a command, so it needs fa-. In bada'ta l-ana fa-laysa l-waqtu muta'akhkhiran: the answer begins with laysa, so it needs fa-.
+          criteria:
+            - "Each fixed line has fa- in front of the answer."
+            - "Each reason names the kind of answer or its first word."
+            - "The condition is left unchanged."
+        - type: choice
+          id: check
+          evidence: independent
+          prompt: "A new line reads: 'in sabarta najahta'. Should you add fa-?"
+          options:
+            - { id: no, text: "No. The answer is a plain past verb.", correct: true, feedback: "Yes. It is not on the list." }
+            - { id: yes, text: "Yes. Every answer after in takes fa-.", feedback: "Only some kinds do. A plain past verb is not one." }
+            - { id: cmd, text: "Yes. The answer is a command.", feedback: "It does not tell anyone to act. It says what happens." }
+          unsure: "Name the answer's kind, then look for it on the list."
+          hint: "Ask whether the answer is a noun, a command, a future word or a plain verb."
+          retry:
+            prompt: "Another one. 'in tazurna nukrimka' (if you visit us, we will welcome you well). Add fa-?"
+            options:
+              - { id: no, text: "No. The answer is a plain jussive verb.", correct: true, feedback: "Yes." }
+              - { id: yes, text: "Yes. It speaks of the future.", feedback: "The meaning may look ahead, but there is no *sa-*, *sawfa* or *lan* here." }
+              - { id: noun, text: "Yes. It is a nominal answer.", feedback: "It begins with a verb." }
+  product: "A sheet of repaired lines, each with a short reason."
+  self_check:
+    - "I named the kind of each answer before changing it."
+    - "Every command answer on my sheet has fa-."
+    - "I left plain verb answers without fa-."
+  paper: "Copy the lines onto strips. Sort them into two piles, then add fa- where the pile needs it."
+checks:
+  a:
+    id: ar-g11.u4.ca
+    title: Check A
+    items:
+      - id: ar-g11.u4.ca.1
+        goal: ar-g11.u4.o1
+        kind: recall
+        rationale: "Recall of the list from lesson 13."
+        type: choice
+        prompt: "Which of these answers needs fa- after in?"
+        options:
+          - { id: noun, text: "A nominal sentence", correct: true, feedback: "Yes. It is on the list." }
+          - { id: past, text: "A plain past verb", feedback: "This one stands without it." }
+          - { id: juss, text: "A plain jussive verb", feedback: "This one also stands without it." }
+        unsure: "Which of the three starts with a noun?"
+        hint: "Recall which answers are on the list."
+      - id: ar-g11.u4.ca.2
+        goal: ar-g11.u4.o2
+        kind: meaning
+        rationale: "Meaning of fa-lan from lesson 14."
+        type: choice
+        prompt: "What does an answer beginning fa-lan say?"
+        options:
+          - { id: willnot, text: "Something will not happen.", correct: true, feedback: "Yes. *Lan* means 'will not'." }
+          - { id: did, text: "Something did not happen in the past.", feedback: "*Lan* is about what will not be, not about the past." }
+          - { id: must, text: "Someone is told to stop.", feedback: "A command to stop is a prohibition, made with a different word." }
+        unsure: "Is it about past or future?"
+        hint: "Think about the garden plan and what it warned."
+      - id: ar-g11.u4.ca.3
+        goal: ar-g11.u4.o4
+        kind: source
+        show: "q:31:15"
+        rationale: "Source use from lesson 16: the answer of the verse's condition."
+        type: choice
+        prompt: "In the verse shown, what follows the condition as its 'do not' answer?"
+        options:
+          - { id: obey, text: "Then obey them not.", correct: true, feedback: "Yes. It is the prohibition that opens with *fa-la*." }
+          - { id: company, text: "Consort with them kindly.", feedback: "This comes next and is a positive command. It is not the 'do not'." }
+          - { id: avoid, text: "Then keep away from them.", feedback: "The verse does not say this. It goes on to speak of keeping their company kindly." }
+        unsure: "Find the words after 'then' in the English."
+        hint: "Look for the 'not' that follows the word 'then'."
+      - id: ar-g11.u4.ca.4
+        goal: ar-g11.u4.o3
+        kind: apply
+        rationale: "Application of lesson 15 to a command answer."
+        type: choice
+        prompt: "Complete: 'idha sami'ta l-jarasa ...' (when you hear the bell, ... go to the hall)."
+        options:
+          - { id: fa, text: "fa-dhhab ila l-qa'ati", correct: true, feedback: "Yes. A command answer takes *fa-*." }
+          - { id: nofa, text: "idhhab ila l-qa'ati", feedback: "The command needs *fa-* in front of it." }
+          - { id: la, text: "la-dhahabta ila l-qa'ati", feedback: "*La-* and a past verb belong to an unreal *law* answer." }
+        unsure: "What kind of answer is it?"
+        hint: "First name the kind of answer, then recall what it needs."
+      - id: ar-g11.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at forgetting fa- before a command."
+        type: choice
+        prompt: "A fictional sign says: 'in kunta musta'jilan khudh al-bitaqata' (if you are in a hurry, take the card). What should change?"
+        options:
+          - { id: add, text: "Add fa- before khudh.", correct: true, feedback: "Yes. The answer is a command." }
+          - { id: lan, text: "Add lan before khudh.", feedback: "That would turn it into 'will not take'." }
+          - { id: law, text: "Change in to law.", feedback: "That changes the meaning to an unreal one." }
+        unsure: "What is the answer asking someone to do?"
+        hint: "Decide what kind of answer this is."
+  b:
+    id: ar-g11.u4.cb
+    title: Check B
+    items:
+      - id: ar-g11.u4.cb.1
+        goal: ar-g11.u4.o3
+        kind: recall
+        rationale: "Recall of commands and fa- from lesson 15."
+        type: choice
+        prompt: "What goes in front of a command that is the answer of a condition?"
+        options:
+          - { id: fa, text: "fa-", correct: true, feedback: "Yes." }
+          - { id: la, text: "la-", feedback: "*La-* is for the answer of *law*." }
+          - { id: qad, text: "qad", feedback: "*Qad* is a different word that also needs *fa-*. It does not make a command." }
+        unsure: "Think of the note about putting a book back."
+        hint: "It is the prefix this unit is about."
+      - id: ar-g11.u4.cb.2
+        goal: ar-g11.u4.o1
+        kind: meaning
+        rationale: "Meaning of 'optional' with la and lam, from lesson 13."
+        type: choice
+        prompt: "A condition is followed by a plain statement with lam meaning 'did not'. What does the course say about fa-?"
+        options:
+          - { id: opt, text: "It is optional.", correct: true, feedback: "Yes. With *la* or *lam* meaning 'not', it may be used or left out." }
+          - { id: must, text: "It is required, as with lan.", feedback: "*Lan* is on the required list. *Lam* is not." }
+          - { id: never, text: "It is never used.", feedback: "Optional means both are allowed." }
+        unsure: "Is lam on the required list?"
+        hint: "Compare what the lesson said about two kinds of 'not'."
+      - id: ar-g11.u4.cb.3
+        goal: ar-g11.u4.o4
+        kind: source
+        show: "q:31:15"
+        rationale: "Source use from lesson 16: the condition of the verse."
+        type: choice
+        prompt: "In the verse shown, what is the condition about?"
+        options:
+          - { id: strive, text: "Two people striving to make the listener put partners with Allah", correct: true, feedback: "Yes. It opens with 'But if they strive with thee'." }
+          - { id: kind, text: "Keeping their company kindly in the world", feedback: "That comes after the answer, as a command." }
+          - { id: return, text: "The return to Allah at the end", feedback: "That closes the verse. It is not the condition." }
+        unsure: "Read the first words of the English: 'But if ...'"
+        hint: "The condition starts with 'if'. Read up to 'then'."
+      - id: ar-g11.u4.cb.4
+        goal: ar-g11.u4.o2
+        kind: apply
+        rationale: "Application of lesson 14 to a future answer."
+        type: choice
+        prompt: "'in ijtahadta ...' (if you work hard, ... you will not regret it). Which answer fits?"
+        options:
+          - { id: lan, text: "fa-lan tandama", correct: true, feedback: "Yes. *Lan* says 'will not', and it takes *fa-*." }
+          - { id: nofa, text: "lan tandama", feedback: "A *lan* answer needs *fa-*." }
+          - { id: law, text: "la-ma nadimta", feedback: "That is shaped like an unreal answer, not a future one." }
+        unsure: "Which choice says 'will not' and is shaped for in?"
+        hint: "Find the word for 'will not' and check what stands before it."
+      - id: ar-g11.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the likely error with a 'do not' command."
+        type: choice
+        prompt: "A fictional club card reads: 'if the door is shut, do not knock'. Its Arabic answer is 'la tatruqhu'. What is missing?"
+        options:
+          - { id: fa, text: "fa- in front, because it is a prohibition", correct: true, feedback: "Yes. A 'do not' needs *fa-*." }
+          - { id: none, text: "Nothing, because la makes fa- optional", feedback: "That optional rule is for a plain 'not'. A prohibition is on the list." }
+          - { id: lan, text: "lan in front, because it is about later", feedback: "That would turn a command into a statement." }
+        unsure: "Is this a statement or a command not to act?"
+        hint: "Ask whether someone is being told not to do something."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

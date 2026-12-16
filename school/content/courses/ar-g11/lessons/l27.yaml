@@ -1,0 +1,201 @@
+id: ar-g11.u7.l27
+unit: ar-g11.u7
+number: 27
+slug: answering-a-worry
+title: Answering a worry
+question: How do you answer a worry?
+outcome:
+  id: ar-g11.u7.o3
+  can: answer a listener's worry with a condition, using in and fa where the answer needs it
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: worry
+  term: worry
+  plain: a doubt or concern a listener may have about your point
+- id: reply
+  term: reply
+  plain: what you say to meet the worry
+sources:
+- w:wright-grammar-v2
+steps:
+- id: open
+  title: A hand goes up
+  minutes: 3
+  blocks:
+  - type: story
+    text: A pupil speaks in favour of a fictional school library. A teacher says, "I worry that it will be noisy."
+  - type: text
+    text: The teacher does not say the library is a bad idea. The teacher asks about one problem, and the speaker
+      now has a chance to answer it.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is the best first move?
+    options:
+    - id: meet
+      text: Take the worry seriously and say what would happen if it came true.
+      correct: true
+      feedback: Yes. A condition lets you meet the worry without denying it.
+    - id: deny
+      text: Say that there is no chance of any noise at all.
+      feedback: You cannot know that, and the teacher may stop trusting you.
+    - id: skip
+      text: Ignore the question and repeat your point more loudly.
+      feedback: The worry stays unanswered, so listeners still have it.
+    unsure: What would you want if you had raised the worry?
+    hint: Think about which reply shows that the speaker heard the question.
+- id: read
+  title: In, then fa
+  minutes: 7
+  blocks:
+  - type: text
+    text: 'A *worry* is a doubt a listener may have. A good *reply* starts from it: if this happens, then that follows.
+      Use {w:in} for what is possible. The answer part takes {w:fa} when it is a nominal sentence, a command, or
+      one of a few other kinds.'
+  - type: gloss
+    term: worry
+  - type: gloss
+    term: reply
+  - type: words
+    title: Words for this lesson
+    entries:
+    - u7-worry
+    - s4
+    - fa
+  - type: example
+    title: Two replies
+    setup: A speaker answers two worries.
+    moves:
+    - label: Noise
+      text: '{w:u7-worry} The answer is a nominal sentence, so it starts with fa.'
+    - label: A classmate asks
+      text: '{w:s4} The answer is a command, so it starts with fa.'
+  - type: text
+    text: Notice the first reply. It does not promise silence. It offers one thing the listener can use if the worry
+      comes true.
+  - type: text
+    text: A worry is not an attack. A listener who asks about noise, seats or time is often thinking about how your
+      idea would work. If you answer in a calm voice and name a step, the listener can see that you have thought
+      about it, even if they still disagree.
+  - type: more
+    title: When the answer needs fa
+    text: 'The course lists the cases: a nominal sentence, a command, prohibition or wish, a start with sa, sawfa,
+      qad, ma, lan or laysa, or a frozen verb. With la or lam it is optional.'
+    source: w:wright-grammar-v2
+- id: try
+  title: Choose the reply
+  minutes: 4
+  blocks:
+  - type: sort
+    id: needs
+    evidence: guided
+    prompt: Does each answer part need fa?
+    categories:
+    - id: 'yes'
+      label: Needs fa
+    - id: 'no'
+      label: Not one of the listed cases
+    items:
+    - id: i1
+      text: 'The answer is a nominal sentence: the hall is quiet.'
+      category: 'yes'
+      feedback: A nominal sentence takes fa.
+    - id: i2
+      text: 'The answer is a command: sit near the door.'
+      category: 'yes'
+      feedback: A command takes fa.
+    - id: i3
+      text: 'The answer begins with sawfa: we will help.'
+      category: 'yes'
+      feedback: Sawfa is one of the listed openings.
+    - id: i4
+      text: 'The answer is a plain past verb after in: we were pleased.'
+      category: 'no'
+      feedback: A plain past verb is not in the list of cases that take fa.
+    - id: i5
+      text: 'The answer begins with lan: we will not stop.'
+      category: 'yes'
+      feedback: Lan is one of the listed openings.
+    hint: Check the first word and the kind of sentence against the list.
+    after: The list is the thing to check. Do not add fa by habit.
+- id: repair
+  title: A reply that dodges
+  minutes: 3
+  blocks:
+  - type: text
+    text: 'A reply can sound clever and miss the worry: "If you dislike noise, libraries are very old." The answer
+      has nothing to do with noise. A good reply stays on the same subject.'
+  - type: text
+    text: Check the reply against the worry word by word. If the listener spoke of seats, your answer should speak
+      of seats. If you do not know the answer, say so and say how you would find out.
+  - type: choice
+    id: onsubject
+    evidence: guided
+    prompt: 'A listener worries: "If many pupils come, will there be enough seats?" Which reply stays on subject?'
+    options:
+    - id: seats
+      text: If all seats are taken, we can plan a second session at break.
+      correct: true
+      feedback: Yes. It meets the seating worry with a possible step, without promising too much.
+    - id: books
+      text: If pupils love books, the covers will look bright.
+      feedback: This changes the subject to covers.
+    - id: never
+      text: The room will never be full, so there is no problem.
+      feedback: The speaker cannot know this.
+    unsure: What exactly is the worry about?
+    hint: Look for the reply that talks about the same thing as the worry.
+- id: new
+  title: A garden worry
+  minutes: 3
+  blocks:
+  - type: story
+    text: A volunteer asks listeners to join a fictional garden project. A neighbour says, "What if I cannot come
+      every week?"
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Which reply meets the worry honestly?
+    options:
+    - id: once
+      text: If you can come once a month, you are welcome to join.
+      correct: true
+      feedback: Yes. It addresses the worry and offers a real option.
+    - id: must
+      text: If you cannot come weekly, you are not a real member.
+      feedback: This pushes the listener away and does not answer the worry.
+    - id: plants
+      text: If the plants are green, the garden looks lovely.
+      feedback: This is pleasant but leaves the question unanswered.
+    unsure: What is the neighbour really asking about?
+    hint: Check which reply speaks to how often the neighbour can come.
+    retry:
+      prompt: Another one. A listener asks, "What if it rains on the clean-up day?" Which reply fits?
+      options:
+      - id: move
+        text: If it rains, we will move to the next dry day.
+        correct: true
+        feedback: Yes. It names a plan for the case that worries them.
+      - id: sure
+        text: It will not rain, so please do not worry.
+        feedback: The speaker cannot know the weather.
+      - id: tools
+        text: If we have tools, the day will be fun.
+        feedback: It does not mention rain.
+recall:
+- id: ar-g11.u7.l27.r1
+  q: Why answer a worry with a condition?
+  a: It takes the doubt seriously and says what would happen if it came true.
+- id: ar-g11.u7.l27.r2
+  q: Name two kinds of answer that take fa.
+  a: For example a nominal sentence and a command.
+paper:
+  title: A worry card
+  text: Write a point about a fictional museum plan. Under it write one worry a visitor might have. Then write one
+    reply that begins with if and stays on the same subject.

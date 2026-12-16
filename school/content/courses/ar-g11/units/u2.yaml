@@ -1,0 +1,242 @@
+id: ar-g11.u2
+number: 2
+slug: unit-2
+title: "Expected: idha"
+question: When do you say "when" instead of "if"?
+intro: |
+  Arabic has one word for a possible case and another for an expected one. In this unit you meet idha, build instructions with it, read it in a verse, and choose between in and idha. No Arabic teacher has checked the language.
+lessons: [ar-g11.u2.l5, ar-g11.u2.l6, ar-g11.u2.l7, ar-g11.u2.l8]
+likely_error: "Using idha for a remote chance."
+repair: "Ask how likely the speaker takes the event to be. Keep idha for what is expected, and use in for what is only possible."
+summary_points:
+  - "In marks what is possible; idha marks what is expected."
+  - "After idha the past form is usual, though the sentence speaks of now or later."
+  - "A command in the answer takes fa- in front, as in idha-instructions."
+  - "In 4:58 wa-idha with a past form opens the moment of judging."
+key_visual: ar-g11-u2-expected
+handout:
+  title: The class guide leaflet
+  task: |
+    Fold a sheet in three. On the first panel write "When" instructions for things the class expects, and on the second write "If" notes for things that only might happen. On the third panel, write for each line which Arabic word (idha or in) you would use and why.
+  needs: A sheet of paper and a pen.
+investigation:
+  id: ar-g11.u2.inv
+  title: A class guide leaflet
+  minutes: 30
+  brief: "A made-up class needs a one-page guide. Decide which events the class expects, build the instructions, and draft the leaflet."
+  steps:
+    - id: events
+      title: Expected or possible?
+      minutes: 8
+      blocks:
+        - type: story
+          text: |
+            The guide covers the end of lessons, entering the library, finding a lost key and not finding a pen. The class expects the first two every week. The other two happen now and then, and nobody looks for them.
+        - type: sort
+          id: events
+          evidence: guided
+          prompt: Which word fits each event?
+          categories:
+            - { id: idha, label: idha (expected) }
+            - { id: in, label: in (possible) }
+          items:
+            - { id: e1, text: "The lesson ends.", category: idha, feedback: "The class expects it." }
+            - { id: e2, text: "Someone enters the library.", category: idha, feedback: "The class expects it every week." }
+            - { id: e3, text: "Someone finds a lost key.", category: in, feedback: "Nobody looks for it." }
+            - { id: e4, text: "Someone does not have a pen.", category: in, feedback: "It may happen or not; nobody looks for it." }
+          hint: "The story tells you how the class sees each one."
+    - id: build
+      title: Build instructions
+      minutes: 12
+      blocks:
+        - type: inspect
+          id: models
+          prompt: Open the model sentences.
+          clues:
+            - { id: a, label: End of the lesson, reveal: "{w:u2-karasi} (when the lesson ends, put the chairs back)" }
+            - { id: b, label: The library, reveal: "{w:u2-maktaba} (when you enter the library, lower your voice)" }
+            - { id: c, label: A lost key, reveal: "{w:u2-miftah} (if you find a key, give it to the teacher)" }
+        - type: choice
+          id: pattern
+          evidence: guided
+          prompt: What do the three answers have in common?
+          options:
+            - { id: fa, text: "They are commands with fa- in front.", correct: true, feedback: "Yes. Each answer tells someone to act and begins with fa-." }
+            - { id: past, text: "They are all past-form verbs.", feedback: "The answers here tell someone what to do; the past forms are in the first part." }
+            - { id: none, text: "They have no verbs.", feedback: "Each answer has a command verb." }
+          unsure: "Look at the second part of each sentence."
+          hint: "Look at the front of each answer."
+    - id: leaflet
+      title: Draft the leaflet
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "For the garden tools, the class expects to finish digging."
+          moves:
+            - { label: Word, text: "idha, because finishing is expected." }
+            - { label: Moment, text: "When you finish digging." }
+            - { label: Command with fa-, text: "Then clean the tool (the command takes fa-)." }
+        - type: teachback
+          id: leaflet
+          prompt: "Write four short leaflet lines in English, two with When (idha) and two with If (in). Give each a moment and a command."
+          model: "When the lesson ends, put the chairs back. When you enter the library, lower your voice. If you find a key, give it to the teacher. If you do not have a pen, ask a classmate."
+          criteria:
+            - "Expected events use When; possible ones use If."
+            - "Each line has a moment and an instruction."
+            - "A reader can tell what to do without asking anyone."
+        - type: choice
+          id: fifth
+          evidence: independent
+          prompt: "A fifth line is about a fire drill that the class knows will happen this term. Which word fits, and why?"
+          options:
+            - { id: idha, text: "idha, because the class expects it.", correct: true, feedback: "Yes. It is looked for, even though the day is unknown." }
+            - { id: in, text: "in, because the day is unknown.", feedback: "Not knowing the day is not the same as doubting that it happens." }
+            - { id: either, text: "Either; the word makes no difference.", feedback: "The word tells the reader whether the speaker looks for it." }
+          unsure: "Ask whether the class doubts the event or only its date."
+          hint: "Ask what the class is sure about."
+          retry:
+            prompt: "A sixth line is about a snowfall that almost never happens here. Which word fits?"
+            options:
+              - { id: in, text: "in, because it is a remote chance.", correct: true, feedback: "Yes. Nobody looks for it." }
+              - { id: idha, text: "idha, because snow does fall sometimes.", feedback: "Sometimes is not expected. A remote chance takes in here." }
+              - { id: none, text: "No word, because it cannot be said.", feedback: "Arabic can say it as a possible case." }
+  product: "A one-page leaflet of four instruction lines."
+  self_check:
+    - "Each line uses the word that matches how likely the event is."
+    - "No rare event is written as expected."
+    - "Each instruction is clear about what to do."
+  paper: "Write the four lines on four slips. Sort them into two piles, When and If, and copy them onto one sheet."
+checks:
+  a:
+    id: ar-g11.u2.ca
+    title: Check A
+    items:
+      - id: ar-g11.u2.ca.1
+        goal: ar-g11.u2.o5
+        kind: recall
+        rationale: "Recall of what idha marks, from lesson 5."
+        type: choice
+        prompt: "Which event does idha mark?"
+        options:
+          - { id: expected, text: "One the speaker expects.", correct: true, feedback: "Yes. Idha looks for the event." }
+          - { id: possible, text: "One the speaker only treats as possible.", feedback: "That is what in does." }
+          - { id: unreal, text: "One that did not happen.", feedback: "Idha points to what is looked for, not to what never happened." }
+        unsure: "Picture the speaker waiting for something."
+        hint: "Ask how sure the speaker is."
+      - id: ar-g11.u2.ca.2
+        goal: ar-g11.u2.o6
+        kind: meaning
+        rationale: "Meaning of an instruction with idha, from lesson 6."
+        type: choice
+        prompt: "{w:u2-c1} Which English sentence gives its meaning?"
+        options:
+          - { id: when, text: "When you finish the drawing, clean the brush.", correct: true, feedback: "Yes. An expected moment, then a command." }
+          - { id: had, text: "If you had finished the drawing, you would have cleaned the brush.", feedback: "The sentence gives an instruction; it does not look back at what did not happen." }
+          - { id: report, text: "You finished the drawing and cleaned the brush.", feedback: "It does not report. It tells you what to do at a moment." }
+        unsure: "Find the word idha and the fa- in the answer."
+        hint: "Ask whether it reports or instructs."
+      - id: ar-g11.u2.ca.3
+        goal: ar-g11.u2.o7
+        kind: source
+        show: "q:62:10"
+        rationale: "Reading an expected moment in a verse's meaning, from lesson 7."
+        type: choice
+        prompt: "In the verse shown, what is asked at the moment 'when the prayer is ended'?"
+        options:
+          - { id: disperse, text: "Disperse, seek Allah's bounty and remember Allah much.", correct: true, feedback: "Yes. The meaning shown gives these after the moment." }
+          - { id: stay, text: "Stay where you are and do nothing.", feedback: "The meaning shown says to disperse in the land." }
+          - { id: only, text: "Only remember Allah, with nothing else.", feedback: "Read all the parts: dispersing and seeking bounty are there too." }
+        unsure: "Read the meaning from the word when."
+        hint: "Ask what follows the moment, and read to the end."
+      - id: ar-g11.u2.ca.4
+        goal: ar-g11.u2.o8
+        kind: apply
+        rationale: "Choosing by likelihood, from lesson 8."
+        type: choice
+        prompt: "A note is about a rare case: a visitor who might ask for a map. Which word fits best?"
+        options:
+          - { id: in, text: "in", correct: true, feedback: "Yes. The case is only possible." }
+          - { id: idha, text: "idha", feedback: "Idha would say the request is looked for, but it is rare." }
+          - { id: none, text: "Neither can be used for a visitor.", feedback: "In suits a case that may or may not happen." }
+        unsure: "Ask how likely the case is."
+        hint: "Ask whether the speaker waits for it."
+      - id: ar-g11.u2.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Choosing both words in a new setting, from the whole unit."
+        type: choice
+        prompt: "A baker's note: the oven gets hot every time it is switched on, and on rare days the timer fails. Which pair fits?"
+        options:
+          - { id: good, text: "idha for the oven getting hot; in for the timer failing", correct: true, feedback: "Yes. One is expected, the other only possible." }
+          - { id: swap, text: "in for the oven; idha for the timer", feedback: "That treats the sure thing as doubtful and the rare one as expected." }
+          - { id: both, text: "idha for both, since both concern the oven", feedback: "The topic does not decide the word; the chance does." }
+        unsure: "Take the two events one at a time."
+        hint: "Ask which of the two the writer expects."
+  b:
+    id: ar-g11.u2.cb
+    title: Check B
+    items:
+      - id: ar-g11.u2.cb.1
+        goal: ar-g11.u2.o6
+        kind: recall
+        rationale: "Recall of fa- before a command, from lesson 6."
+        type: choice
+        prompt: "In an idha instruction, what goes in front of a command answer?"
+        options:
+          - { id: fa, text: "fa-", correct: true, feedback: "Yes. A command answer takes fa-." }
+          - { id: in, text: "in", feedback: "In opens a condition; it does not sit before the answer." }
+          - { id: nothing, text: "Nothing is ever added.", feedback: "A command in the answer takes a short word in front." }
+        unsure: "Think about what joins the instruction to the moment."
+        hint: "Ask what kind of answer it is."
+      - id: ar-g11.u2.cb.2
+        goal: ar-g11.u2.o5
+        kind: meaning
+        rationale: "Meaning of idha with a past form, from lesson 5."
+        type: choice
+        prompt: "{w:u2-c2} The verb futiha looks past. What does the sentence say?"
+        options:
+          - { id: expect, text: "When the door is opened, which the speaker expects, the visitors come in.", correct: true, feedback: "Yes. After idha the past form is usual." }
+          - { id: done, text: "The door was opened and the visitors came in.", feedback: "Idha opens a moment to come; it is not a report." }
+          - { id: doubt, text: "The door may or may not be opened.", feedback: "That is the sense of in, not idha." }
+        unsure: "Look at the first word."
+        hint: "Ask what idha does to the time and to the chance."
+      - id: ar-g11.u2.cb.3
+        goal: ar-g11.u2.o7
+        kind: source
+        show: "q:2:170"
+        rationale: "Reading a moment and what follows it in a verse's meaning, from lesson 7."
+        type: choice
+        prompt: "In the English meaning shown, what do they say when it is said to them to follow what Allah has revealed?"
+        options:
+          - { id: fathers, text: "That they follow what they found their fathers doing.", correct: true, feedback: "Yes. That is the reply given after the moment." }
+          - { id: agree, text: "That they will follow what was revealed.", feedback: "Read again: their reply points to their fathers instead." }
+          - { id: silent, text: "Nothing at all.", feedback: "The meaning shown records a reply." }
+        unsure: "Read from the word when."
+        hint: "Find the words that follow 'they say'."
+      - id: ar-g11.u2.cb.4
+        goal: ar-g11.u2.o8
+        kind: apply
+        rationale: "Choosing by likelihood in a new setting, from lesson 8."
+        type: choice
+        prompt: "A card for a swimming club says what to do at the closing time that comes every day. Which word fits?"
+        options:
+          - { id: idha, text: "idha", correct: true, feedback: "Yes. Closing time is expected." }
+          - { id: in, text: "in", feedback: "In would treat the daily closing as doubtful." }
+          - { id: none, text: "No word, because times are never conditions.", feedback: "Idha suits an expected moment." }
+        unsure: "Ask whether closing time is in doubt."
+        hint: "Ask how sure the speaker is."
+      - id: ar-g11.u2.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Repairing idha used for a remote chance, from the whole unit."
+        type: choice
+        prompt: "A pupil writes a note with idha about finding a very old coin in the school yard, which nobody has ever done. What is the best comment?"
+        options:
+          - { id: change, text: "Use in: the case is possible but not expected.", correct: true, feedback: "Yes. Idha would say the writer looks for it." }
+          - { id: keep, text: "Keep idha: it is a polite word.", feedback: "Politeness is not what decides the word here." }
+          - { id: drop, text: "No sentence can be written about something that has not happened.", feedback: "In lets you speak of a possible case." }
+        unsure: "Ask how likely the find is."
+        hint: "Ask what idha tells a reader about the writer."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

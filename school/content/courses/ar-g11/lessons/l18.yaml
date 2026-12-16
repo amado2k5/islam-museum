@@ -1,0 +1,215 @@
+id: ar-g11.u5.l18
+unit: ar-g11.u5
+number: 18
+slug: whoever
+title: Whoever it is
+question: What does *man* do?
+outcome:
+  id: ar-g11.u5.o2
+  can: build and read sentences with man, meaning "whoever", and name the condition and the answer
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: condition
+  term: condition
+  plain: the part that says what must be so
+- id: answer
+  term: answer
+  plain: the part that says what follows
+sources:
+- w:wright-grammar-v2
+- q:99:7
+- q:99:8
+steps:
+- id: open
+  title: A notice with no name
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'A notice on the sports hall door says: "Whoever wants to take part, let them register their name today." No one is named. The notice speaks to any pupil who meets its condition.'
+  - type: text
+    text: The word "whoever" is useful for rules, invitations and advice, because the writer does not need to know who will read it. It lets one sentence reach many people, as long as they meet the condition.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Who is the notice speaking to?
+    options:
+    - id: any
+      text: Any pupil who wants to take part.
+      correct: true
+      feedback: 'Yes. The condition picks the people: those who want to take part.'
+    - id: all
+      text: Every pupil, whether they want to or not.
+      feedback: The first part limits it. It speaks to whoever wants to take part.
+    - id: one
+      text: One pupil whose name the writer left out.
+      feedback: '"Whoever" does not point to one hidden person. It stands for anyone who fits.'
+    unsure: Read the first half again. What must be true of a person?
+    hint: Look for the part that tells you which people are meant.
+- id: read
+  title: Read man
+  minutes: 6
+  blocks:
+  - type: gloss
+    term: condition
+  - type: gloss
+    term: answer
+  - type: text
+    text: '{w:man} means "whoever". It does two jobs at once: it names an open set of people and it opens a condition. After {w:man}, a past form can carry present or future sense, as it does after {w:in}. Both parts can also be jussive.'
+  - type: words
+    title: Two sentences with man
+    entries:
+    - s16
+    - s17
+  - type: verse
+    ref: q:99:7
+    marks:
+    - words:
+      - 1
+      label: '"Whoever": man, with a joining fa in front.'
+    - words:
+      - 2
+      label: The verb of the condition.
+    - words:
+      - 6
+      label: The verb of the answer.
+    teach: This verse says that whoever does good the weight of an atom will see it. The first word begins with a fa that joins this verse to what came before. It is not the fa of an answer.
+  - type: example
+    title: A worked example
+    setup: 'Take the sentence: {w:s17}'
+    moves:
+    - label: Opening word
+      text: man, so the sentence is about whoever fits.
+    - label: Condition
+      text: 'arada: a past form, here meaning "wants".'
+    - label: Answer
+      text: A command, so fa comes before it.
+  - type: more
+    title: The two patterns
+    text: man can have a jussive in both parts, or a past form in both parts, or one of each. When the answer is a command, a wish, a nominal sentence, or starts with sa-, sawfa, qad, ma, lan or laysa, it takes fa.
+    source: w:wright-grammar-v2
+  - type: text
+    text: Look for two parts after {w:man}. The first says what a person does or wants. The second says what then applies to that person. In {w:s16} the person practises regularly, and the result is that they gain confidence.
+- id: try
+  title: Find the parts
+  minutes: 4
+  blocks:
+  - type: sort
+    id: parts
+    evidence: guided
+    prompt: Sort each piece into the part of the sentence it belongs to.
+    categories:
+    - id: cond
+      label: Condition
+    - id: ans
+      label: Answer
+    items:
+    - id: x1
+      text: '"{w:man} ... practises regularly" in the first sentence'
+      category: cond
+      feedback: It tells which people are meant.
+    - id: x2
+      text: '"gains confidence"'
+      category: ans
+      feedback: It tells what follows for those people.
+    - id: x3
+      text: '"wants to take part" in the notice'
+      category: cond
+      feedback: This is the test a person must meet.
+    - id: x4
+      text: '"let them register their name today"'
+      category: ans
+      feedback: This is what follows, here as a command.
+    hint: Ask which piece says who is meant and which says what happens to them.
+- id: repair
+  title: The past form is not always past
+  minutes: 3
+  blocks:
+  - type: text
+    text: A past form after {w:man} can mislead you into reading "whoever wanted". In the notice, the registering is today, so the wanting is now. Check which word opens the sentence before you fix the time.
+  - type: text
+    text: Another check is to add the words "any person who" in English. If the sentence still makes sense as a general statement, you have read {w:man} well. "Any person who comes early finds a place" is general. "One person came early yesterday" is a report, and it needs different words.
+  - type: choice
+    id: repair-past
+    evidence: guided
+    prompt: What does "{w:u5-man-past}" mean?
+    options:
+    - id: general
+      text: Whoever comes early finds a place.
+      correct: true
+      feedback: Yes. Here the past forms speak of present or future events.
+    - id: once
+      text: One person came early once and found a place.
+      feedback: man does not name one person from the past. It speaks of anyone who does this.
+    - id: never
+      text: Whoever came early will never find a place.
+      feedback: There is no negative word in the sentence.
+    unsure: Which word starts the sentence, and what does it do to the verbs after it?
+    hint: The first word changes how you read the verbs.
+- id: new
+  title: A new setting
+  minutes: 4
+  blocks:
+  - type: choice
+    id: new-museum
+    evidence: independent
+    prompt: 'A museum''s volunteer club writes: "Whoever arrives first, open the windows." The arrival has not happened. Which Arabic structure fits?'
+    options:
+    - id: man
+      text: man with a condition, then fa before the command.
+      correct: true
+      feedback: Yes. man picks whoever arrives, and a command answer takes fa.
+    - id: mahma
+      text: mahma, because anyone could arrive.
+      feedback: mahma means "whatever" or "however". For people, use man.
+    - id: nofa
+      text: man with the command straight after, with no fa.
+      feedback: A command answer needs fa in front of it.
+    unsure: 'Ask two things: is it about a person, and what kind of answer is it?'
+    hint: 'What kind of word is the answer: a statement or an order?'
+    reason:
+      prompt: Why does this answer take fa?
+      options:
+      - id: cmd
+        text: Because it is a command.
+        correct: true
+        feedback: Right.
+      - id: long
+        text: Because the sentence has two parts.
+        feedback: Every conditional has two parts. fa depends on the kind of answer.
+      - id: person
+        text: Because it is about a person.
+        feedback: fa depends on how the answer begins, not on who it is about.
+    retry:
+      prompt: 'Another: "Whoever asks, we will help." The answer starts with sa-, "will". What goes in front of it?'
+      options:
+      - id: fa
+        text: fa, because the answer begins with sa-.
+        correct: true
+        feedback: Yes.
+      - id: la
+        text: la-, because it is a promise.
+        feedback: la- belongs to the answer of law, not of man.
+      - id: none
+        text: Nothing, because no command is given.
+        feedback: sa- also calls for fa.
+recall:
+- id: ar-g11.u5.l18.r1
+  q: What does man do in a conditional sentence?
+  a: 'It means "whoever": it names an open set of people and opens a condition.'
+- id: ar-g11.u5.l18.r2
+  q: When does the answer to man take fa?
+  a: For example when it is a command, a nominal sentence, or begins with sa-, qad or lan.
+explore:
+- title: The verse that follows
+  text: The next verse (99:8) begins the same way. Read it in the passage and find what changes.
+  source: q:99:8
+  answer: It speaks of whoever does ill an atom's weight, and that person will see it. The opening pattern is the same, with a different deed.
+paper:
+  title: Without a screen
+  text: Copy the notice about taking part. Underline the condition once and the answer twice. Then write two "whoever" rules of your own for an imaginary club, in English, and label the parts the same way.
