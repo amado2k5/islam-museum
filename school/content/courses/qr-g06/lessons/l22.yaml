@@ -1,0 +1,143 @@
+id: qr-g06.u6.l22
+unit: qr-g06.u6
+number: 22
+slug: did-no-warner-come
+title: Did no warner come?
+question: What question are they asked?
+outcome:
+  id: qr-g06.u6.o22
+  can: report the question in verse 8 and the answer given in verse 9, keeping who says what
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
+terms:
+  - { id: warner, term: warner, plain: "someone who brings a warning" }
+  - { id: deny, term: deny, plain: "to say that something is not true" }
+sources: ["q:67:8-9", "w:tafsir-ibn-kathir-abridged", "w:muqaddima-jazariyya"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil missed the last bus. A friend asks, "Did no one tell you the time had changed?" The pupil says, "Someone did. I did not believe it."
+
+          In verses 8 and 9 there is also a question and an answer, about something far more serious.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The wardens ask those thrown in one question. What might it be about?
+        options:
+          - id: warned
+            text: Whether anyone came to warn them.
+            correct: true
+            feedback: "Yes. Read the two verses and find the question and its answer."
+          - id: names
+            text: What their names are.
+            feedback: "Read verse 8 and see what the wardens want to know."
+          - id: wealth
+            text: How much they owned.
+            feedback: "Read verse 8 and see what the wardens want to know."
+        unsure: "Verses before this spoke of a warning. What might someone ask about a warning?"
+        hint: "Think about the friend's question about the bus."
+
+  - id: read
+    title: Read who says what
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:67:8-9"
+        teach: |
+          In verse 8 the wardens ask: did no *warner* come to you? Verse 9 gives the answer. Yes, a warner did come. But they *denied*, and said that Allah had revealed nothing. They also told those they were speaking to that they were in great error.
+        applies: |
+          Keep the two speakers apart: the wardens ask, and the people thrown in answer. The words "Allah had revealed nothing" are what they say they once said. The Qur'an reports them; it does not agree with them.
+      - type: gloss
+        term: warner
+      - type: gloss
+        term: deny
+      - type: more
+        title: What one commentary explains
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: |
+          Ibn Kathir explains that the wardens' question shows that people are not punished before a warner has come to them.
+      - type: verse
+        ref: "q:67:9"
+        numbered: true
+      - type: text
+        text: |
+          Listen for two echoes in verse 9 as you read on. Word 3 ends in a dal with no vowel. Inside word 6 there is a ba with no vowel. Each gets a small bounce. A reliable recording shows how it sounds; only a qualified teacher or reciter who hears your reading can check your pronunciation.
+      - type: more
+        title: Where the echo rule comes from
+        source: "w:muqaddima-jazariyya"
+        text: |
+          Ibn al-Jazari's poem on recitation names five echo letters. Dal and ba are two of them.
+      - type: text
+        text: |
+          Who speaks matters. If you cut the words "They say" away from verse 9, a reader may not know whose words these are. A fair restatement keeps the speaker with the words every time, first the question, then the answer.
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: \"The wardens say that a warner came.\""
+        moves:
+          - { label: Who speaks in verse 8, text: "The wardens ask the question." }
+          - { label: Who speaks in verse 9, text: "The people who were asked give the answer." }
+          - { label: Repair, text: "\"The people thrown in say that a warner came to them.\"" }
+
+  - id: try
+    title: Match speaker and words
+    minutes: 4
+    blocks:
+      - type: sort
+        id: speakers
+        evidence: guided
+        prompt: Who says each thing?
+        categories:
+          - { id: wardens, label: "The wardens" }
+          - { id: asked, label: "Those who are asked" }
+        items:
+          - { id: a, text: "Did no warner come to you?", category: wardens, feedback: "This is the question in verse 8." }
+          - { id: b, text: "Yes, a warner came to us.", category: asked, feedback: "This begins the answer in verse 9." }
+          - { id: c, text: "We denied.", category: asked, feedback: "They say this about themselves." }
+          - { id: d, text: "We said that Allah had revealed nothing.", category: asked, feedback: "They report what they once said." }
+        hint: "Find where the question ends and the answer begins."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Idris is making two cards for a reading guide: one for the question and one for the answer.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which pair of cards is fair to verses 8 and 9?
+        options:
+          - id: fair
+            text: "Card 1: the wardens ask if no warner came. Card 2: they say one did, and they denied."
+            correct: true
+            feedback: "Yes. Question and answer each have the right speaker."
+          - id: swapped
+            text: "Card 1: those thrown in ask if a warner came. Card 2: the wardens say one did."
+            feedback: "The speakers have changed places. Read verse 8 again: who asks?"
+          - id: excused
+            text: "Card 1: the wardens ask if no warner came. Card 2: they say none ever did."
+            feedback: "Verse 9 begins with yes. A warner did come to them."
+        unsure: "Put a finger on the word in verse 9's meaning that answers yes or no."
+        hint: "Check the speaker on each card, then the answer."
+        retry:
+          prompt: "Another one. A poster says: the Qur'an teaches that Allah has revealed nothing, see verse 9. What has gone wrong?"
+          options:
+            - { id: report, text: "These are words the verse reports from people who say they denied.", correct: true, feedback: "Yes. Cutting the speaker away turns a report into the opposite of the passage." }
+            - { id: number, text: "Only the verse number is wrong: the words are taught in verse 8.", feedback: "Verse 8 does not teach them either. Ask who is speaking." }
+            - { id: fine, text: "Nothing is wrong, since every word in the Qur'an can be quoted alone.", feedback: "Words quoted without their speaker can mislead. Say who says them." }
+
+recall:
+  - { id: qr-g06.u6.l22.r1, q: "What question do the wardens ask in verse 8?", a: "Whether no warner came to them." }
+  - { id: qr-g06.u6.l22.r2, q: "What do those who are asked answer in verse 9?", a: "That a warner did come, but they denied, said Allah had revealed nothing, and told those they spoke to that they were in great error." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in two. On the left write "Asked by the wardens" and on the right "Answered". Write the question and the answer in your own words. Then check them against the print pack's meaning of verses 8 and 9.

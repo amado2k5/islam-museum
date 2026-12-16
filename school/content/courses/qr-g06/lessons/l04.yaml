@@ -1,0 +1,138 @@
+id: qr-g06.u1.l4
+unit: qr-g06.u1
+number: 4
+slug: a-small-practice
+title: A small practice routine
+question: How do you practise a short passage?
+outcome:
+  id: qr-g06.u1.o4
+  can: practise a short passage in small steps, from listening to coming back later
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
+terms:
+  - { id: routine, term: routine, plain: "a few steps you do in the same order each time" }
+  - { id: revisit, term: revisit, plain: "to come back to something on another day" }
+sources: ["q:103:1-3"]
+
+steps:
+  - id: open
+    title: All at once?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend wants to learn al-Asr and reads all three verses again and again, very fast. After a while your friend says, "It's a blur."
+
+          Short, calm steps can help more than rushing.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which is a helpful way to begin?
+        options:
+          - { id: listen, text: "Listen to the verses before trying to say them.", correct: true, feedback: "Yes. Hearing it first gives your reading something to copy." }
+          - { id: speed, text: "Say them as fast as you can, many times over.", feedback: "Speed hides mistakes. Slow practice lets you notice them." }
+          - { id: skip, text: "Start with the last verse and never read the others.", feedback: "Each verse of this short surah belongs to the whole. Go through them in order." }
+        unsure: "Think about how you learn a tune. What comes before singing it?"
+        hint: "Ask what a learner needs before trying to say something new."
+
+  - id: read
+    title: Six small steps
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: routine
+      - type: gloss
+        term: revisit
+      - type: listen
+        id: asr
+        ref: "q:103:1-3"
+        intro: Listen with a teacher, or with a recitation your family already uses. Follow each verse with your finger.
+        phrases:
+          - { ref: "q:103:1", gist: "An oath by the declining day, or by time." }
+          - { ref: "q:103:2", gist: "People are in loss." }
+          - { ref: "q:103:3", gist: "Except those who believe, do good works, and urge one another to truth and to patience." }
+      - type: text
+        text: |
+          Each step has a job. Listening gives your ear something to copy. Following links the sound to the words on the page. Pausing gives you time to notice. Repeating lets you try it yourself. Explaining checks that the words are not only sounds to you. Revisiting helps you find out what stayed.
+
+          You do not have to do the whole surah at once. One verse is enough to begin.
+      - type: sequence
+        title: The routine
+        items:
+          - { label: Listen, text: "Hear the passage once through." }
+          - { label: Follow, text: "Hear it again, with a finger under the words." }
+          - { label: Pause, text: "Stop at the end of a verse." }
+          - { label: Repeat, text: "Say that verse back, slowly." }
+          - { label: Explain, text: "Say what it means in your own words." }
+          - { label: Revisit, text: "Come back to it on another day." }
+      - type: text
+        text: |
+          Al-Asr is short, with three verses. Verse 1 is an oath by the declining day, or by time. Verse 2 says that people are in a state of loss. Verse 3 names those who are not.
+
+          For the explaining step, use your own words and keep to what the verses say. If you cannot say what a part means, leave it and ask.
+      - type: figure
+        asset: qr-u1-ladder
+      - type: example
+        title: A worked example
+        setup: "A pupil works on verse 103:2."
+        moves:
+          - { label: Listen and follow, text: "The pupil hears it and points to each word from the right." }
+          - { label: Pause and repeat, text: "At the end of the verse the pupil stops and says it back, slowly." }
+          - { label: Explain and revisit, text: "The pupil says that people are in loss, and tries again tomorrow." }
+
+  - id: try
+    title: Put it in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: routine-order
+        evidence: guided
+        prompt: Put these steps in the order of the routine.
+        items:
+          - { id: rep, text: "Say the verse back slowly." }
+          - { id: back, text: "Return to it on another day." }
+          - { id: hear, text: "Hear the passage once through." }
+          - { id: meaning, text: "Say what it means." }
+          - { id: finger, text: "Hear it again, pointing to the words." }
+          - { id: halt, text: "Stop at the end of a verse." }
+        orders:
+          - [hear, finger, halt, rep, meaning, back]
+        why: "First you hear it, then you follow it, pause, repeat, explain, and much later revisit."
+        hint: "Think about what you need before you can say something back."
+      - type: text
+        text: |
+          This routine works with any short passage. A teacher can change the order for you, and that is fine. The six steps are a helpful habit, not a ruling.
+      - type: text
+        text: |
+          If a verse is still hard, stay with it. Nobody is timing you. A teacher can listen and help with the sounds.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A pupil has a short new verse and a little time today. Which plan follows the routine?
+        options:
+          - { id: a, text: "Hear it, follow it, stop, say it back, explain it, return later.", correct: true, feedback: "Yes. All six steps are there, and they are in order." }
+          - { id: b, text: "Say it back first, then hear it, then close the page for good.", feedback: "Saying comes after hearing and following, and there is no return here." }
+          - { id: c, text: "Hear it again and again, but never say it or explain it.", feedback: "Listening is the start. Saying and explaining show you what you can do." }
+        unsure: "Go through the six steps one by one and see which plan has them."
+        hint: "Count the steps each plan keeps."
+        retry:
+          prompt: "Another one. A pupil did all the steps yesterday. Today the words feel unsure. What fits the routine?"
+          options:
+            - { id: a, text: "Come back to it: listen, follow and repeat again.", correct: true, feedback: "Yes. Revisiting is part of the routine, not a sign of failure." }
+            - { id: b, text: "Decide that the verse is too hard and leave it alone.", feedback: "Feeling unsure the next day is normal. Coming back is the step for it." }
+            - { id: c, text: "Read it faster, so the unsure parts are hidden.", feedback: "Speed hides what needs attention. Slow down and listen again." }
+
+recall:
+  - { id: qr-g06.u1.l4.r1, q: "What are the six steps of the routine?", a: "Listen, follow, pause, repeat, explain, revisit." }
+  - { id: qr-g06.u1.l4.r2, q: "Why come back on another day?", a: "To practise again and notice what is still unsure. It is part of learning." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the six steps as a ladder, from the bottom up. Tick each step as you practise verse 103:1, with a teacher or a family recitation.

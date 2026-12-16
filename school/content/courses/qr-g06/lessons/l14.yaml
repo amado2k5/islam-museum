@@ -1,0 +1,169 @@
+id: qr-g06.u4.l14
+unit: qr-g06.u4
+number: 14
+slug: words-about-others
+title: Words about others
+question: How can words about others do harm?
+outcome:
+  id: qr-g06.u4.o14
+  can: choose kind speech about others and get help when someone is being hurt
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g06/review-log.json" }
+terms:
+  - { id: suspicion, term: suspicion, plain: "thinking something bad about someone without knowing it" }
+  - { id: backbite, term: backbite, plain: "to say about a person who is not there something true that they would dislike; if that harmful allegation is untrue, it is slander" }
+  - { id: repent, term: repent, plain: "to be sorry for a wrong, stop it and turn back to Allah" }
+sources: ["q:104:1", "q:49:12"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A group is talking about a pupil who is away. Someone says, "I bet she copied her project." Nobody has seen anything.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What could these words do?
+        options:
+          - { id: name, text: "Harm her good name, though nothing is known.", correct: true, feedback: "Yes. Others may now believe it, and she is not there to answer." }
+          - { id: nothing, text: "Do nothing, because she cannot hear them.", feedback: "Those who hear can think differently about her afterwards." }
+          - { id: help, text: "Help her, by warning others to watch her.", feedback: "Nobody knows she did anything wrong. Watching her for a guess can hurt her more." }
+        unsure: "Think about the listeners tomorrow. What might they believe?"
+        hint: "Think about what the listeners carry away with them."
+
+  - id: read
+    title: Read two verses
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:104:1"
+        teach_heading: A warning
+        teach: |
+          This verse warns against putting others down and mocking them, by words or gestures, as the commentaries describe. Telling a safe adult about harm is not that.
+      - type: source
+        ref: "q:49:12"
+        teach_heading: What believers are told
+        teach: |
+          Believers are told to avoid much suspicion, because some suspicion is a sin. They are told not to spy and not to backbite one another. The verse compares backbiting to something anyone would hate. It tells them to keep their duty to Allah, and says Allah is Relenting and Merciful.
+      - type: text
+        text: |
+          Words about a person who is away are easy to say and hard to take back. A guess can sound like a fact once three people have repeated it. Before you speak, you can ask yourself: do I know this, and would it hurt if the person heard me?
+      - type: gloss
+        term: suspicion
+      - type: gloss
+        term: backbite
+      - type: gloss
+        term: repent
+      - type: text
+        text: |
+          Relenting means that Allah turns in mercy to those who repent. So a person who has spoken badly is not stuck. They can stop, be sorry, ask Allah's forgiveness and try to put things right.
+      - type: example
+        title: A worked example
+        setup: "You said, \"I think he took my ruler,\" and then found it in your own bag."
+        moves:
+          - { label: Own it, text: "\"I was wrong. I found it.\"" }
+          - { label: Put it right, text: "Say this to the people who heard the guess." }
+          - { label: Next time, text: "Look first, and ask kindly before naming anyone." }
+      - type: safety
+        title: Telling is not backbiting
+        text: |
+          If you or someone else is being hurt, frightened or mocked, get help. Tell a safe adult you trust. If they do not help, or are the one hurting you, tell another. If someone is in immediate danger, contact local emergency services when it is safe. You do not need proof. That is getting help. It is not backbiting or telling tales.
+
+      - type: text
+        text: |
+          Sometimes you must talk about someone who is away, for example to get help. The difference is the aim and the listener. Tell the person who can help, tell what happened, what you noticed or what worries you, and say what you are unsure about. You do not have to investigate or prove it.
+  - id: try
+    title: Choose your step
+    minutes: 3
+    blocks:
+      - type: case
+        id: case
+        evidence: guided
+        prompt: A friend says something unkind about a pupil who is away. What do you do?
+        note: Open any choice. Nothing is marked against you.
+        branches:
+          - id: change
+            label: Say gently that you would rather not talk about her
+            outcome: "The talk stops growing. Your friend may think again."
+            follow:
+              type: choice
+              id: f1
+              prompt: Which words could you use?
+              options:
+                - { id: kind, text: "\"She isn't here. Let's talk about something else.\"", correct: true, feedback: "Yes. It is calm and it does not shame your friend." }
+                - { id: attack, text: "\"You are a horrible person for saying that.\"", feedback: "This attacks your friend. You can stop the talk without hurting anyone." }
+              unsure: "Choose words that protect both people."
+              hint: "Think how each reply would feel to hear."
+          - id: join
+            label: Add a story of your own
+            outcome: "Now two unkind stories travel together, and she cannot answer either."
+            follow:
+              type: choice
+              id: f2
+              prompt: What could you do afterwards?
+              options:
+                - { id: stop, text: "Tell those who heard that your part was not true, say sorry, ask them not to pass it on, and tell a safe adult if it goes on.", correct: true, feedback: "Yes. It takes back your part and asks others to stop. The story may still travel, so get help if it goes on." }
+                - { id: hide, text: "Say nothing and hope everyone forgets.", feedback: "Some may remember. Taking your words back helps more." }
+              unsure: "Who heard your story, and what do they need to hear now?"
+              hint: "A story keeps moving until someone takes it back."
+          - id: hurt
+            label: You see she is being picked on again and again
+            outcome: "This is more than talk. She may need help."
+            follow:
+              type: choice
+              id: f3
+              prompt: Who should hear about it?
+              options:
+                - { id: adult, text: "A safe adult you trust, who can help to keep her safe. If that adult does not help, tell another.", correct: true, feedback: "Yes. Telling is getting help, not backbiting." }
+                - { id: chat, text: "The whole class chat, so that everyone knows about it.", feedback: "This spreads the hurt. Tell someone who can help." }
+              unsure: "Who is able to act?"
+              hint: "Ask who can make it stop."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"I must not tell the teacher, because that is backbiting.\" What is right?"
+        options:
+          - { id: help, text: "\"Getting help for someone who is hurt is not backbiting.\"", correct: true, feedback: "Yes. Tell a safe adult you trust." }
+          - { id: quiet, text: "\"Right, stay quiet so nobody is talked about.\"", feedback: "Staying quiet can leave someone unsafe. Telling a safe adult you trust is help." }
+          - { id: later, text: "\"Wait until you can prove every detail first.\"", feedback: "You do not need proof to ask for help. The adult can find out." }
+        unsure: "What is the aim of telling: to spoil a name, or to keep someone safe?"
+        hint: "Think about why the words are being said."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: On a football team, a player is away. Two others start to guess unkind reasons. Which choice fits the verse best?
+        options:
+          - { id: nope, text: "Say you don't know the reason, and you would rather not guess.", correct: true, feedback: "Yes. It avoids suspicion and backbiting." }
+          - { id: agree, text: "Agree quietly, so that you do not feel left out of the group.", feedback: "Agreeing adds weight to a guess about someone who cannot answer." }
+          - { id: find, text: "Follow the player after school to find out the real reason.", feedback: "The verse also says not to spy. It is not your task to follow anyone." }
+        unsure: "Which choice adds no guess and no spying?"
+        hint: "The verse you read names more than one thing to avoid."
+        retry:
+          prompt: "In art club someone says, \"I think that new pupil is rude,\" after one quiet morning. What fits best?"
+          options:
+            - { id: wait, text: "\"We don't know yet. Let's say hello and find out kindly.\"", correct: true, feedback: "Yes. It leaves the suspicion and treats the new pupil kindly." }
+            - { id: watch, text: "\"Let's watch the new pupil closely and note mistakes.\"", feedback: "This looks for faults and comes close to spying." }
+            - { id: spread, text: "\"Let's warn the others before they meet the new pupil.\"", feedback: "A guess would travel before the pupil has a chance." }
+
+recall:
+  - { id: qr-g06.u4.l14.r1, q: "Name three things Qur'an 49:12 tells believers to avoid.", a: "Much suspicion, spying and backbiting one another." }
+  - { id: qr-g06.u4.l14.r2, q: "Is telling a safe adult you trust that someone is being hurt the same as backbiting?", a: "No. It is getting help, and you do not need proof first." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three cards headed "Suspicion", "Spying" and "Backbiting". On the back of each, write one made-up example and one kind choice instead. Use no real names. Then write on a fourth card who you could tell if someone were being hurt, such as a parent or teacher. Keep it to yourself.
