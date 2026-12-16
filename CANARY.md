@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.9.2 — 2026-12-16
 
 ### Added
+- A browser test of the school's search was corrected: it looked for a lesson only one course has. No page changed.
 - Four event pages from the records' own sides and dates: معركة فيغا غرناطة سنة 1319م بين مملكة غرناطة وتاج قشتالة; معركة قره دره سنة 1336م بين الدولة الآق قويونلو والدولة القره قويونلو; معركة إهتمان سنة 1355م بين الدولة العثمانية والإمبراطورية البلغارية الثانية; معركة ساوران سنة 1376م بين خانية القبيلة الذهبية والدولة التيمورية. Record regions for geographic spread: andalus-europe, anatolia-balkans, persia-central-asia. The corpus has no location/country field on event records, so regions (the record's own field) are quoted instead of present-day countries.
 - Islam Museum School has its second course in the repository: Hadith for Grade 6 (32 lessons on finding a report, the hadith of Jibril, intentions, speech, and how a report travelled). It was written by an AI, reviewed by ChatGPT and Gemini, corrected and released; no teacher or scholar has reviewed it. It is not live until the founder deploys the school.
 - CANARY
