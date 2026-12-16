@@ -1,0 +1,159 @@
+id: qr-g07.u3.l12
+unit: qr-g07.u3
+number: 12
+slug: before-ra-and-lam
+title: Merging without the nose
+question: What happens before ra and lam?
+outcome:
+  id: qr-g07.u3.o4
+  can: tag merging without a nasal sound before ra and lam
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: idgham, term: idgham, plain: "merging: the n sound joins into the letter that follows" }
+  - { id: ghunnah, term: nasal sound, plain: "a sound that comes through the nose; in Arabic, ghunnah" }
+  - { id: sakinah, term: nun sakinah, plain: "a nun that has no vowel" }
+sources: ["q:67:15", "q:67:20", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: Two friends disagree
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two friends are tagging verses. One says, "When the n merges, there is always a nasal sound." The other says, "I am not sure that is true for every letter. Let us look at what comes next."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect about the nasal sound when the n merges?
+        options:
+          - { id: depends, text: "It depends on which letter the n merges into.", correct: true, feedback: "That is the idea to test. Two letters behave differently from the others." }
+          - { id: every, text: "Every merging letter keeps the nasal sound.", feedback: "Keep that guess and test it against the two verses below." }
+          - { id: never, text: "No merging letter keeps the nasal sound.", feedback: "Keep that guess and test it. Some merging letters do keep it." }
+        unsure: "Guess either way. You will check it."
+        hint: "Ask: could the next letter change how the merging is done?"
+
+  - id: read
+    title: Read the two cases
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A nun sakinah is a nun with no vowel, and tanwin is an added n sound. When the next sound follows without a stop, merging happens before six letters. With ya, nun, mim and waw there is a nasal sound. Before ra and lam there is none.
+      - type: gloss
+        term: sakinah
+      - type: gloss
+        term: idgham
+      - type: gloss
+        term: ghunnah
+      - type: text
+        text: |
+          So one rule, merging, has two forms. To choose the form you only need the next letter. Ask first whether it is one of the six, and then whether it is ra or lam.
+      - type: words
+        title: The two letters of this lesson
+        entries: [l-ra, l-lam]
+      - type: verse
+        ref: "q:67:15"
+        numbered: true
+        marks:
+          - { words: [11, 12], label: "A nun sakinah ends word 11, and ra begins word 12." }
+        teach: |
+          The n merges into ra, with no nasal sound. In this printed text the nun has no small round sign and the ra carries a doubling mark.
+      - type: verse
+        ref: "q:67:20"
+        numbered: true
+        marks:
+          - { words: [5, 6], label: "A tanwin ends word 5, and lam begins word 6." }
+        teach: |
+          The n merges into lam, again with no nasal sound. Listen with a teacher or a recitation your family uses.
+      - type: figure
+        asset: qr-g07-u3-next-letter
+      - type: more
+        title: Where the rule is listed
+        source: "w:tuhfat-al-atfal"
+        text: "A short poem on recitation by Sulayman al-Jamzuri lists six letters for merging, and says lam and ra take no nasal sound. Merging happens across two words, not inside one."
+      - type: text
+        text: |
+          Look closely at both cases. In each one the two words stay separate on the page, but the n sound joins the letter that follows. Word 5 of verse 67:20 also has a nun inside it. That is a different case with a different next letter, so do not mix the two tags.
+      - type: example
+        title: A worked example
+        setup: "Tag words 11 and 12 of verse 67:15."
+        moves:
+          - { label: Spot, text: "Word 11 ends in a nun with no vowel." }
+          - { label: Look ahead, text: "Word 12 starts with ra." }
+          - { label: Tag, text: "Write: idgham without a nasal sound." }
+
+  - id: try
+    title: With or without?
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Say each letter name to yourself before you place it. You are choosing by the letter, not by how the word around it looks or what it means.
+      - type: sort
+        id: nasal
+        evidence: guided
+        prompt: A nun sakinah is read straight on into each letter. Is there a nasal sound in the merging?
+        categories:
+          - { id: with, label: "Merging with a nasal sound" }
+          - { id: without, label: "Merging without it" }
+        items:
+          - { id: ra, text: "{w:l-ra}", category: without, feedback: "Ra is one of the two letters with no nasal sound." }
+          - { id: lam, text: "{w:l-lam}", category: without, feedback: "Lam is one of the two letters with no nasal sound." }
+          - { id: ya, text: "{w:l-ya}", category: with, feedback: "Ya is one of the four with a nasal sound." }
+          - { id: waw, text: "{w:l-waw}", category: with, feedback: "Waw is one of the four with a nasal sound." }
+          - { id: mim, text: "{w:l-mim}", category: with, feedback: "Mim is one of the four with a nasal sound." }
+        hint: "Ask: is this letter one of the pair ra and lam?"
+
+  - id: repair
+    title: Fix a tag
+    minutes: 2
+    blocks:
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "A friend's tag for verse 67:20, words 5 and 6, says \"tanwin, lam, merging with a nasal sound\". What needs to change?"
+        options:
+          - { id: nasal, text: "The rule: before lam the n merges with no nasal sound.", correct: true, feedback: "Yes. The letters were found correctly; only the nasal sound was added by mistake." }
+          - { id: letter, text: "The letter: the next sound is waw, not lam, in word 6.", feedback: "Word 6 begins with lam. Look at the verse's mark again." }
+          - { id: kind, text: "The start: word 5 has a nun sakinah and no tanwin at all.", feedback: "Word 5 does contain a nun sakinah inside it, but the sound that meets word 6 is the tanwin at its end." }
+        unsure: "Which letter begins word 6, and which pair does it belong to?"
+        hint: "Ask: is the next letter one of the two that take no nasal sound?"
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A teacher's card shows a tanwin read straight on into {w:l-ra}. Which tag is right?"
+        options:
+          - { id: without, text: "Merging into ra, with no nasal sound.", correct: true, feedback: "Yes. Ra takes merging without the nasal sound, after tanwin as after nun sakinah." }
+          - { id: with, text: "Merging into ra, with a nasal sound.", feedback: "That belongs to ya, nun, mim and waw. Ra is different." }
+          - { id: clear, text: "A clear n before ra, with no merging.", feedback: "Ra is one of the six merging letters." }
+        reason:
+          prompt: What decides your tag?
+          options:
+            - { id: letter, text: "The next letter, ra, which is one of the pair ra and lam.", correct: true, feedback: "Yes. The next letter decides." }
+            - { id: tanwin, text: "The tanwin, since tanwin never takes a nasal sound.", feedback: "Tanwin can merge with a nasal sound, for example before waw." }
+            - { id: word, text: "The meaning of the word that comes after the tanwin.", feedback: "The rule is chosen by the next letter, not by meaning." }
+        unsure: "Think of the two letters that are different from the other four."
+        hint: "Ask: what is the next letter, and which group is it in?"
+        retry:
+          prompt: "Another card shows a nun sakinah read straight on into {w:l-waw}. Which tag is right?"
+          options:
+            - { id: with, text: "Merging into waw, with a nasal sound.", correct: true, feedback: "Yes. Waw is one of the four that keep the nasal sound." }
+            - { id: without, text: "Merging into waw, with no nasal sound.", feedback: "Only ra and lam leave it out. Is waw one of them?" }
+            - { id: turn, text: "Turning the n into a mim before waw.", feedback: "The turn into mim is for ba only." }
+
+recall:
+  - { id: qr-g07.u3.l12.r1, q: "Which two letters take merging without a nasal sound?", a: "Ra and lam." }
+  - { id: qr-g07.u3.l12.r2, q: "Name one case before ra and one before lam in verses 67:15 to 67:20.", a: "Before ra: 67:15, words 11 and 12. Before lam: 67:20, words 5 and 6." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two boxes headed "Nasal sound" and "No nasal sound". Put the six merging letters in the right box, using their names. Then copy the two tags from this lesson, with verse and word numbers, into the second box. Check them against a printed copy, and listen with a teacher or a recitation your family uses.

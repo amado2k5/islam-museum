@@ -1,0 +1,37 @@
+# Qur'an 7, unit 7 pictures. Same fields as assets/register.yaml. Both were drawn for this course.
+assets:
+  - id: qr-g07-u7-three-endings
+    kind: diagram
+    file: qr-g07-u7-three-endings.svg
+    status: original
+    title: How the surah ends
+    concept: "The last three verses of Surah al-Mulk as a simple theme map: a question, words of belief and trust, a question."
+    alt_before: "A diagram of three boxes, one under the other, joined by arrows. Verse 28: A question, who will protect? Verse 29: Words of belief and trust. Verse 30: A question, who could bring water?"
+    text_equivalent:
+      - "The first box says: Verse 28, a question, who will protect?"
+      - "The second box says: Verse 29, words of belief and trust."
+      - "The third box says: Verse 30, a question, who could bring water?"
+      - "Arrows lead from each box to the next, in verse order."
+    caption: "A teaching sketch of the themes. The labels are short reminders, not the words of the verses."
+    misconception: "That the three short labels are the verses themselves or say all that the verses say."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by an AI system (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a subject scholar to confirm the three labels; a teacher to confirm they can be read at phone width."
+    used_in: [qr-g07.u7]
+  - id: qr-g07-u7-stop-check
+    kind: diagram
+    file: qr-g07-u7-stop-check.svg
+    status: original
+    title: Check for a stop first
+    concept: "Before choosing a nun or tanwin rule, ask whether the reader stops."
+    alt_before: "A flow chart. The top box asks: nun sakinah or tanwin, is there a stop? The branch marked Yes leads to a shaded box: no rule applies here. The branch marked No leads to a dashed box: look at the next letter."
+    text_equivalent:
+      - "The first question is: after the nun sakinah or tanwin, is there a stop?"
+      - "If yes, no rule applies there."
+      - "If no, look at the next letter to choose the rule."
+    caption: "A teaching sketch. It does not say where a reader should pause."
+    misconception: "That the chart tells a reader where to stop. It only says what follows if there is a stop."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by an AI system (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: a reciting teacher to confirm the statement about stopping; a teacher to check the chart at phone width."
+    used_in: [qr-g07.u7.l28]

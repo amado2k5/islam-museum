@@ -1,0 +1,90 @@
+intro: "Four short cards for anyone who would like a quick reminder. Each takes about two minutes and asks one question. You can skip a card or come back to it. Nothing is marked."
+cards:
+  - id: qr-g07.bridge.surah
+    title: "Where we are"
+    minutes: 2
+    idea: "**Al-Mulk** is surah 67 of the Qur'an. It has 30 verses. This course reads verses 15 to 30. Verses 1 to 14 speak of who holds all power and of what He knows."
+    question:
+      id: surah
+      prompt: "Which verses does this course read closely?"
+      options:
+        - id: later
+          text: "Verses 15 to 30 of al-Mulk."
+          correct: true
+          feedback: "Yes. The second half of the surah."
+        - id: first
+          text: "Verses 1 to 14 of al-Mulk."
+          feedback: "Those are summed up only to connect the two halves."
+        - id: all
+          text: "Every verse of the Qur'an."
+          feedback: "The course reads one passage of one surah."
+      unsure: "Which half is this?"
+      hint: "Think of the numbers in the course title."
+    example: "Verse 15 speaks of the earth."
+    used_in: "Every unit."
+  - id: qr-g07.bridge.vowel
+    title: "Vowels and no vowel"
+    minutes: 2
+    idea: "Arabic writes short vowels as small marks. A letter with **no vowel** is closed: you go from it straight to the next sound. A small round mark, **sukun**, can show this."
+    question:
+      id: vowel
+      prompt: "What does it mean for a nun to have no vowel?"
+      options:
+        - id: closed
+          text: "No short vowel follows it before the next sound."
+          correct: true
+          feedback: "Yes. That is a nun sakinah."
+        - id: silent
+          text: "The letter is never said at all."
+          feedback: "It is still there. Rules describe how it sounds."
+        - id: long
+          text: "It is held for a long time with a vowel."
+          feedback: "With no vowel there is nothing long to hold."
+      unsure: "Is there a vowel after it?"
+      hint: "Ask what follows the letter."
+    example: "The letter shown as {w:l-nun} carries a short a, so it is not sakinah."
+    used_in: "Units 1 to 7."
+  - id: qr-g07.bridge.next
+    title: "Look at the next letter"
+    minutes: 2
+    idea: "The rules in this course are decided by **the next letter that is sounded**, even when it starts the next word. If you stop, there is no next letter and no rule applies."
+    question:
+      id: next
+      prompt: "A word ends in a tanwin and you read on. Which letter decides the rule?"
+      options:
+        - id: first
+          text: "The first sounded letter of the next word."
+          correct: true
+          feedback: "Yes. The sound joins across the space."
+        - id: last
+          text: "The letter before the tanwin in the same word."
+          feedback: "The rule looks forward, not back."
+        - id: any
+          text: "Any letter of the next word that you choose."
+          feedback: "It is the first sounded one."
+      unsure: "Which way does the rule look?"
+      hint: "Think about what your voice meets next."
+    example: "In a joined reading, the next word begins the next sound."
+    used_in: "Units 2 to 8."
+  - id: qr-g07.bridge.meaning
+    title: "The meaning and the Arabic"
+    minutes: 2
+    idea: "The English beside a verse is a **translation of its meaning**, by Pickthall, printed in 1930. The Arabic is the Qur'an. A translation is one careful attempt to say it in another language."
+    question:
+      id: meaning
+      prompt: "What is the English beside a verse?"
+      options:
+        - id: attempt
+          text: "A translation of the meaning, made by a person."
+          correct: true
+          feedback: "Yes. It helps you understand; it is not the Arabic text."
+        - id: same
+          text: "The Qur'an itself, only in English letters."
+          feedback: "The Qur'an is the Arabic. English carries its meaning."
+        - id: notes
+          text: "The school's own notes on what to do."
+          feedback: "It is Pickthall's translation, with a few printed words restored."
+      unsure: "Who wrote the English?"
+      hint: "Look at the name under a verse."
+    example: "Some English words are old, such as hath and ye."
+    used_in: "Every lesson with a verse."

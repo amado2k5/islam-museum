@@ -1,0 +1,204 @@
+id: qr-g07.u8.l30
+unit: qr-g07.u8
+number: 30
+slug: the-opening-leads-on
+title: The opening leads on
+question: How do verses 1 to 14 lead into them?
+outcome:
+  id: qr-g07.u8.o2
+  can: say in a sentence or two what the opening verses say and name a link from them to verses 15 to 30
+minutes: 15
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: sovereignty
+  term: sovereignty
+  plain: rule and ownership over everything
+- id: link
+  term: link
+  plain: a point where two verses speak of the same thing
+- id: observation
+  term: observation
+  plain: something you can point to in the words themselves
+sources:
+- q:67:1-4
+- q:67:12-14
+- q:67:15
+- q:67:19
+- q:67:30
+steps:
+- id: open
+  title: Before you read
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pupil starts the course at verse 15. A classmate says the surah began earlier, and that the first verses
+      help with the later ones.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What might the opening of a surah give a reader of its later verses?
+    options:
+    - id: ground
+      text: Ideas that the later verses can be heard alongside.
+      correct: true
+      feedback: Yes. An opening can set out ideas that later verses touch again. Now check.
+    - id: repeat
+      text: The very same sentences, repeated in the same order.
+      feedback: A surah may return to an idea without repeating the sentences. Look for shared ideas.
+    - id: nothing
+      text: Nothing, since each verse is read entirely by itself.
+      feedback: Verses sit in a surah together. Read and see whether ideas connect.
+    unsure: Think how the start of a talk helps you follow the middle.
+    hint: Ask what an opening is for.
+- id: read
+  title: Read the opening
+  minutes: 5
+  blocks:
+  - type: source
+    ref: q:67:1-4
+    teach_heading: Power and creation
+    teach: The surah opens by blessing Allah, in Whose hand is the sovereignty and Who is able to do all things.
+      He created death and life to try who is best in conduct, and seven heavens in harmony. The reader is told
+      to look, and look again, for any fault.
+  - type: source
+    ref: q:67:12-14
+    teach_heading: Secret and known
+    teach: These verses promise forgiveness and a great reward to those who fear their Lord in secret. He knows
+      what is in the breasts, whether words are hidden or said aloud. He knows what He created.
+  - type: gloss
+    term: sovereignty
+  - type: gloss
+    term: link
+  - type: gloss
+    term: observation
+  - type: text
+    text: This lesson shows only some of verses 1 to 14. The links below are observations made by this course. You
+      can check each one against the words. They are not quoted from a commentary.
+  - type: source
+    ref: q:67:19
+    teach_heading: A later verse to compare
+    teach: This verse asks whether people have not seen the birds, and says that nothing holds them up but the Beneficent,
+      Who sees all things.
+  - type: example
+    title: A worked example
+    setup: Is there a link between verses 3 and 4 and verse 19?
+    moves:
+    - label: Point to words
+      text: Verses 3 and 4 tell the reader to look. Verse 19 asks about seeing the birds.
+    - label: State the link
+      text: Both call a person to look carefully at what Allah has made.
+    - label: Stop there
+      text: The words do not say the two verses are only about each other.
+- id: try
+  title: Find the link
+  minutes: 4
+  blocks:
+  - type: source
+    ref: q:67:15
+    teach_heading: Another later verse
+    teach: This verse says Allah made the earth serve people, so they walk in it and eat of what He provides, and
+      that the dead will be raised to Him.
+  - type: source
+    ref: q:67:30
+    teach_heading: The last verse
+    teach: It asks who could bring flowing water if people's water sank into the earth.
+  - type: sort
+    id: links
+    evidence: guided
+    prompt: Can you point to words for this link?
+    categories:
+    - id: 'yes'
+      label: The words show it
+    - id: 'no'
+      label: The words do not show it
+    items:
+    - id: a
+      text: Verse 1 speaks of power over all things, and verse 15 of the earth made to serve.
+      category: 'yes'
+      feedback: The earth is one of the things, and verse 15 says He made it serve.
+    - id: b
+      text: Verse 14 speaks of His knowing, and verse 19 of His seeing all things.
+      category: 'yes'
+      feedback: Both speak of nothing being hidden from Him.
+    - id: c
+      text: Verse 2 speaks of life and death, and verse 15 of the dead being raised.
+      category: 'yes'
+      feedback: Both speak of death and what Allah does.
+    - id: d
+      text: Verse 3 tells how many days the birds were given to learn to fly.
+      category: 'no'
+      feedback: Verse 3 is about the heavens. No verse here counts days.
+    - id: e
+      text: Verse 12 gives the date on which verse 30 will happen.
+      category: 'no'
+      feedback: Neither verse gives a date.
+    hint: Find the words in both verses before you agree.
+- id: apply
+  title: Somewhere new
+  minutes: 4
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A reader wants one link between verse 1 and verse 30. Which sentence is supported?
+    options:
+    - id: power
+      text: Verse 1 says He can do all things, and verse 30 asks who else could bring water.
+      correct: true
+      feedback: Yes. Both point to what only Allah can do.
+    - id: rain
+      text: Verse 1 says when rain falls, and verse 30 says how deep the water will go.
+      feedback: Neither verse gives a time of rain or a depth.
+    - id: same
+      text: Verses 1 and 30 use one and the same sentence, so they are simply repeats.
+      feedback: Read both. Their sentences differ, though an idea connects them.
+    unsure: What does each verse say about who is able?
+    hint: Ask which idea you can point to in both verses.
+    reason:
+      prompt: Why is that link a safe one to say?
+      options:
+      - id: words
+        text: Each half can be checked against the words of its verse.
+        correct: true
+        feedback: Yes. That is what makes it an observation you can show.
+      - id: sounds
+        text: It sounds wise, so most listeners would probably accept it.
+        feedback: Sounding wise is not a check. Point to the words.
+      - id: first
+        text: The first verse of a surah decides what every later verse means.
+        feedback: The opening helps, but each verse still says its own thing.
+    retry:
+      prompt: Another reader links verses 13 and 23. Which sentence is supported?
+      options:
+      - id: gifts
+        text: Verse 13 says He knows what is in the breasts; verse 23 says He gave hearts.
+        correct: true
+        feedback: Yes. He who gave hearts knows what is within them, as verse 13 says.
+      - id: judge
+        text: Verses 13 and 23 let us tell which of our classmates has a thankless heart.
+        feedback: Neither verse hands us that knowledge. Verse 13 says Allah knows it.
+      - id: secret
+        text: Verse 23 says that ears and eyes should be kept secret, as verse 13 says.
+        feedback: Verse 13 is about words and what is in the breasts. Verse 23 names gifts.
+recall:
+- id: qr-g07.u8.l30.r1
+  q: What do verses 13 and 14 say about Allah's knowledge?
+  a: He knows what is in the breasts, whether words are hidden or said aloud, and He knows what He created.
+- id: qr-g07.u8.l30.r2
+  q: What makes a link between verses safe to say?
+  a: You can point to words in both verses that show it.
+paper:
+  title: Without a screen
+  text: Draw two columns headed Opening and Later. Write one short idea from verses 1 to 4 or 12 to 14 in the first,
+    and a later verse number that touches it in the second. Do this twice. Under each pair, copy no verse; say the
+    link in your own words.
+explore:
+- title: Look for one more link
+  text: Read verse 2 and then verse 24. Say what each one says. Is there a link you can point to? Say where it stops.
+  source: q:67:2
+  answer: Verse 2 speaks of death, life and a test of conduct. Verse 24 says people will be gathered to Allah. You
+    can say both concern life before Him. Neither gives a time.

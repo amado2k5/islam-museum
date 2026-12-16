@@ -1,0 +1,144 @@
+id: qr-g07.u4.l16
+unit: qr-g07.u4
+number: 16
+slug: merging-in-verses-16-to-23
+title: A merging hunt
+question: Where does merging happen in verses 16 to 23?
+outcome:
+  id: qr-g07.u4.o4
+  can: find and tag the merging cases in verses 16 to 23, with or without a nasal sound
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms: []
+sources: ["q:67:16", "q:67:17", "q:67:21", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: Before the hunt
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Tariq wants a map of every place where a nun or tanwin merges between verse 16 and verse 23. He will look at each join between words.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "What do you expect about these merging cases?"
+        options:
+          - { id: mostly, text: "Most of them keep a nasal sound, and a few may not.", correct: true, feedback: "A good idea to test. Count as you go." }
+          - { id: none, text: "None of them keep a nasal sound in these verses.", feedback: "Check the cases that begin with ya, mim or waw." }
+          - { id: all, text: "All of them keep a nasal sound in these verses.", feedback: "Lam and ra take no nasal sound. Look out for one of them." }
+        unsure: "Guess, then count."
+        hint: "Ask which of the six letters keep a nasal sound."
+
+  - id: read
+    title: The method
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Hunt in order. Go through the words one at a time and stop at each nun with no vowel or tanwin. Name the letter that follows. Only then choose a tag.
+
+          Merging happens when a nun with no vowel, or a tanwin, is followed by ya, ra, mim, lam, waw or nun in the next word, and the reader carries on. Ya, nun, mim and waw keep a nasal sound. Lam and ra do not.
+      - type: text
+        text: |
+          Verses 16 to 23 hold nine merging cases in this course's table. Only one has no nasal sound. Verse 18 has no merging case at all, so an empty line on your map can be right.
+      - type: verse
+        ref: "q:67:16"
+        marks:
+          - { words: [5, 6], label: "A nun with no vowel, then ya in the next word." }
+        teach: |
+          The verse asks whether people feel safe that He who is in heaven will not cause the earth to swallow them as it shakes. Merging with a nasal sound is at words 5 and 6.
+      - type: verse
+        ref: "q:67:17"
+        marks:
+          - { words: [6, 7], label: "A nun with no vowel, then ya in the next word." }
+        teach: |
+          The verse asks whether people feel safe that He will not send a hurricane on them, and says they will know what His warning is like. Merging is at words 6 and 7.
+      - type: example
+        title: A worked example
+        setup: "Tariq tags words 5 and 6 of verse 16."
+        moves:
+          - { label: Find, text: "Word 5 ends in a nun with no vowel." }
+          - { label: Look next, text: "Word 6, a new word, begins with ya." }
+          - { label: Tag, text: "Ya is one of the six and keeps a nasal sound: idgham with a nasal sound." }
+      - type: more
+        title: The rule's source
+        text: "The rules follow a short poem on recitation by al-Jamzuri. A teacher can let you hear them."
+        source: "w:tuhfat-al-atfal"
+
+  - id: try
+    title: Map the cases
+    minutes: 3
+    blocks:
+      - type: sort
+        id: hunt
+        evidence: guided
+        prompt: "These are cases from verses 19 to 23. Which keep a nasal sound?"
+        categories:
+          - { id: with, label: With a nasal sound }
+          - { id: without, label: Without a nasal sound }
+        items:
+          - { id: nineteen, text: "Verse 19, words 6 and 7: a tanwin, then waw.", category: with, feedback: "Waw keeps the nasal sound." }
+          - { id: twenty, text: "Verse 20, words 5 and 6: a tanwin, then lam.", category: without, feedback: "Lam takes no nasal sound." }
+          - { id: one, text: "Verse 21, words 11 and 12: a tanwin, then waw.", category: with, feedback: "Waw again." }
+          - { id: two, text: "Verse 22, words 11 and 12: a tanwin, then mim.", category: with, feedback: "Mim keeps the nasal sound." }
+          - { id: three, text: "Verse 23, words 10 and 11: a tanwin, then mim.", category: with, feedback: "Mim again." }
+        hint: "For each, ask: is the next letter lam or ra?"
+
+  - id: repair
+    title: Two easy slips
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "Sami tags verse 21, words 1 and 2, a nun then ha (the soft h), as merging because it sits across two words. What is the best reply?"
+        options:
+          - { id: letter, text: "Ha is not one of the six, so two words are not enough.", correct: true, feedback: "Yes. Ha is a throat letter, so the n is said clearly." }
+          - { id: keep, text: "He is right, since every join between two words merges.", feedback: "Only six letters merge. Check the letter." }
+          - { id: nasal, text: "He is right, but he should add the nasal sound to it.", feedback: "No merging happens here, so there is no merging sound to add." }
+        unsure: "Is ha among ya, ra, mim, lam, waw and nun?"
+        hint: "Ask about the letter first, then the words."
+
+  - id: transfer
+    title: Check a new verse
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:67:21"
+        numbered: true
+        teach: |
+          The verse asks who could provide for people if He withheld His providence.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In verse 21 only one pair of words merges. Which is it?"
+        options:
+          - { id: eleven, text: "Words 11 and 12: a tanwin, then waw, with a nasal sound.", correct: true, feedback: "Yes. Waw is a merging letter and keeps the nasal sound." }
+          - { id: one, text: "Words 1 and 2: a nun, then ha (the soft h), with a nasal sound.", feedback: "Ha is a throat letter. The n is said clearly there." }
+          - { id: five, text: "Words 5 and 6: a nun, then hamza, with no nasal sound.", feedback: "Hamza is a throat letter, so that n is also clear." }
+        reason:
+          prompt: Why that pair?
+          options:
+            - { id: waw, text: "The next letter is waw, one of the six, in a new word.", correct: true, feedback: "Yes. The letter and the word break both fit." }
+            - { id: end, text: "It is the last pair of words that the verse happens to hold.", feedback: "The place in the verse does not decide the rule. The letter does." }
+            - { id: tanwin, text: "A tanwin always merges, whichever letter comes after it.", feedback: "A tanwin before a throat letter does not merge." }
+        unsure: "Go through the pairs and name the next letter each time."
+        hint: "Ask which next letter is one of the six."
+        retry:
+          prompt: "Another one. In verse 17, word 6 is a nun with no vowel and word 7 begins with ya. Words 9 and 10 are a tanwin and then fa. Which pair merges?"
+          options:
+            - { id: six, text: "Words 6 and 7, with a nasal sound.", correct: true, feedback: "Yes. Ya merges and keeps the nasal sound." }
+            - { id: nine, text: "Words 9 and 10, with a nasal sound.", feedback: "Fa is not one of the six, even though the pair is across two words." }
+            - { id: both, text: "Both pairs, with a nasal sound.", feedback: "Only one next letter is in the six. Check fa against them." }
+
+recall:
+  - { id: qr-g07.u4.l16.r1, q: "Which merging case in verses 16 to 23 has no nasal sound?", a: "Verse 20, words 5 and 6: a tanwin, then lam." }
+  - { id: qr-g07.u4.l16.r2, q: "Name a merging case with a nasal sound in verse 16.", a: "Words 5 and 6: a nun with no vowel, then ya." }
+
+paper:
+  title: Without a screen
+  text: |
+    Number a list from 16 to 23. Using a printed Qur'an, read each verse with a teacher or a recitation your family uses. Beside each number, write the word numbers of any merging case and whether it keeps a nasal sound. Verse 18 should stay empty.

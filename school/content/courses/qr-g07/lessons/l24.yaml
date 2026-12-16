@@ -1,0 +1,147 @@
+id: qr-g07.u6.l24
+unit: qr-g07.u6
+number: 24
+slug: tags-in-the-question-verses
+title: Tags in verses 25 to 27
+question: What do you tag in verses 25 to 27?
+outcome:
+  id: qr-g07.u6.o4
+  can: tag the nun sakinah and tanwin cases in verses 67:25 to 27 by naming the next letter and the rule
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: tag, term: tag, plain: "to mark a case and write its next letter and rule" }
+  - { id: ikhfa, term: ikhfa, plain: "the hiding rule: the n is neither fully clear nor merged, and a nasal sound is heard" }
+  - { id: idgham, term: idgham, plain: "the merging rule: the n joins the next letter" }
+sources: ["q:67:25", "q:67:26", "q:67:27", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: Before you tag
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil tags a line by looking only for a small round sukun on a nun. She finds none and writes that there is nothing to tag.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Could there still be a case on her line?
+        options:
+          - { id: yes, text: "Yes. A nun with no vowel is often written bare.", correct: true, feedback: "Yes. In this text the small sukun shows mainly before throat letters." }
+          - { id: no, text: "No. A nun with no vowel always carries a sukun.", feedback: "In this printed text the nun is usually bare before other letters." }
+          - { id: end, text: "Only at the last word, where a reader stops.", feedback: "Stopping at the end of a verse applies no rule there. Cases sit inside the line too." }
+        unsure: "Guess, then look closely at verse 25."
+        hint: "Think about what a nun with no mark at all might be."
+
+  - id: read
+    title: Find and name
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A nun sakinah is a nun with no vowel. Tanwin is an added n sound written as a doubled vowel mark. The next letter decides the rule when reading carries on. A throat letter: izhar, clear. Ya, nun, mim or waw: idgham with a nasal sound. Lam or ra: idgham without it. Ba: iqlab, a change to a mim sound. Any other letter: ikhfa. These rules are summarised from al-Jamzuri's short poem.
+      - type: more
+        title: Where the rules come from
+        text: "The four rules and their letter groups are set out in a short poem on recitation by al-Jamzuri."
+        source: "w:tuhfat-al-atfal"
+      - type: gloss
+        term: tag
+      - type: gloss
+        term: ikhfa
+      - type: gloss
+        term: idgham
+      - type: text
+        text: |
+          Tag in four moves. First find each nun with no vowel and each tanwin. Then ask whether reading carries on. Next look at the very next letter. Last, name the rule. Keep the verse and word number beside each tag so that someone else can check it.
+      - type: words
+        title: Letters you will meet
+        entries: [l-kaf, l-ta, l-dal, l-sin, l-mim]
+      - type: figure
+        asset: qr-g07-u6-tag-flow
+      - type: verse
+        ref: "q:67:25"
+        numbered: true
+        marks:
+          - { words: [5, 6], label: "A nun sakinah ends word 5 and kaf begins word 6: ikhfa." }
+          - { words: [6], label: "Inside word 6, a nun sakinah comes before ta: ikhfa." }
+      - type: example
+        title: A worked example
+        setup: "Tag words 5 and 6 of verse 25."
+        moves:
+          - { label: Find, text: "Word 5 ends in a nun with no vowel, written bare." }
+          - { label: Next letter, text: "Word 6 begins with kaf." }
+          - { label: Name, text: "Kaf is not a throat letter, one of the six that merge, or ba. So it is ikhfa." }
+
+  - id: try
+    title: Tag verse 26
+    minutes: 4
+    blocks:
+      - type: verse
+        ref: "q:67:26"
+        numbered: true
+        teach: |
+          Look at word 4, then at words 8 and 9.
+      - type: sort
+        id: tag26
+        evidence: guided
+        prompt: Choose the rule for each place in verse 26.
+        categories:
+          - { id: ikhfa, label: "Ikhfa" }
+          - { id: merge, label: "Idgham with nasal sound" }
+          - { id: none, label: "No rule if you stop" }
+        items:
+          - { id: w4, text: "Word 4: a nun sakinah before dal, inside the word.", category: ikhfa, feedback: "Dal is one of the fifteen letters that hide the nun." }
+          - { id: w89, text: "Words 8 and 9: tanwin before mim.", category: merge, feedback: "Mim merges with a nasal sound. In this text the mim of word 9 also carries a shadda." }
+          - { id: end, text: "Word 9: tanwin on the last word of the verse.", category: none, feedback: "A reader who stops at the end of the verse applies no rule there." }
+        hint: "Name the next letter first. If there is none, ask what happens when you stop."
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Not every nun is a case. A nun that carries a vowel is not sakinah. Word 7 of verse 25 ends in a nun with a vowel, so we leave it. Listen with a teacher or a recitation your family uses. This course cannot check your reading.
+
+  - id: transfer
+    title: Verse 27
+    minutes: 2
+    blocks:
+      - type: verse
+        ref: "q:67:27"
+        numbered: true
+        teach: |
+          Tag words 3 and 4, and word 11.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which tagging of words 3 and 4 of verse 27 is right?"
+        options:
+          - { id: ikh, text: "Tanwin on word 3, next letter sin, ikhfa.", correct: true, feedback: "Yes. Sin is one of the fifteen letters that hide the n." }
+          - { id: clear, text: "Tanwin on word 3, next letter sin, izhar.", feedback: "Izhar is for the six throat letters. Sin is not one of them." }
+          - { id: merge, text: "Tanwin on word 3, next letter sin, idgham.", feedback: "Idgham is for ya, ra, mim, lam, waw and nun. Sin is not among them." }
+        reason:
+          prompt: What decides the rule?
+          options:
+            - { id: next, text: "The letter that begins the following word.", correct: true, feedback: "Yes. Here it is sin." }
+            - { id: last, text: "The last letter written before the tanwin mark.", feedback: "Look forward, not back. The next letter decides." }
+            - { id: sense, text: "What the two words mean in the English line.", feedback: "Meaning does not decide the rule. The next letter does." }
+        unsure: "Which letter begins word 4? Which list is it in?"
+        hint: "Check the throat letters, the six that merge and ba, in turn."
+        retry:
+          prompt: "Now word 11 of verse 27: a nun sakinah before ta, inside one word. Which rule?"
+          options:
+            - { id: ikh, text: "Ikhfa, the hiding rule.", correct: true, feedback: "Yes. Ta is one of the fifteen." }
+            - { id: clear, text: "Izhar, the clear rule.", feedback: "Ta is not a throat letter." }
+            - { id: merge, text: "Idgham, the merging rule.", feedback: "Ta is not one of the six that merge, and merging does not happen inside a word." }
+
+recall:
+  - { id: qr-g07.u6.l24.r1, q: "Which rule applies where a nun sakinah or tanwin meets kaf, dal, sin or ta?", a: "Ikhfa, the hiding rule." }
+  - { id: qr-g07.u6.l24.r2, q: "What happens to a tanwin on the last word if you stop at the end of the verse?", a: "No rule applies there." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a table with columns "Verse and word", "Next letter" and "Rule". Fill one row for each case in verses 25 to 27: two in verse 25, two in verse 26 and two in verse 27. Add one note for the last word of verse 26.

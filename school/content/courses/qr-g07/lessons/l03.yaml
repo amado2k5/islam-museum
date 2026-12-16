@@ -1,0 +1,162 @@
+id: qr-g07.u1.l3
+unit: qr-g07.u1
+number: 3
+slug: the-doubled-mark
+title: The doubled mark
+question: What is a tanwin?
+outcome:
+  id: qr-g07.u1.o3
+  can: find a tanwin and tell it apart from a nun sakinah
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: tanwin, term: tanwin, plain: "an added n sound at the end of a word, written as a doubled vowel mark" }
+  - { id: doubled, term: doubled vowel mark, plain: "two of the same short vowel marks together on the last letter that carries a mark" }
+sources: ["q:67:15", "q:67:20", "q:67:30", "q:67:22", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: A sound with no letter
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil circles every nun in a verse. His friend points at a word with no nun letter at all and says, "This one belongs on our list too."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Could a word with no nun letter still belong on a list of n sounds?
+        options:
+          - { id: mark, text: "Yes, if a mark at its end adds an n sound.", correct: true, feedback: "Yes. You are about to meet that mark." }
+          - { id: letter, text: "No, an n sound always needs the nun letter.", feedback: "Read on. Some n sounds are written with marks instead of a letter." }
+          - { id: all, text: "Yes, every word ending in a vowel adds an n.", feedback: "A single vowel mark does not add an n sound. Look for something special about the mark." }
+        unsure: "Guess, and then read about the mark."
+        hint: "Think about marks as well as letters."
+
+  - id: read
+    title: Find the doubled mark
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A **tanwin** is an added n sound written as a **doubled vowel mark**. It can be doubled above the letter as two slanting strokes, doubled below, or doubled in a looped shape above. No nun letter is written for the added sound.
+
+          In a doubled mark above with two strokes, an alif letter often follows, as in word 6 of verse 67:15.
+      - type: gloss
+        term: tanwin
+      - type: gloss
+        term: doubled
+      - type: verse
+        ref: "q:67:15"
+        numbered: true
+        marks:
+          - { words: [6], label: "A doubled mark above." }
+        teach: |
+          The verse says that the earth was made subservient to people.
+      - type: verse
+        ref: "q:67:20"
+        numbered: true
+        marks:
+          - { words: [5], label: "A doubled mark at the end, and a nun sakinah inside." }
+          - { words: [15], label: "A doubled mark below, at the end of the verse." }
+        teach: |
+          This verse asks who could help you instead of the Beneficent. Word 5 is worth a slow look: it holds both kinds.
+      - type: more
+        title: Where the rules come from
+        text: "The rules that come after finding a tanwin are restated from al-Jamzuri's poem Tuhfat al-Atfal. They apply to tanwin and to a nun sakinah in the same way."
+        source: "w:tuhfat-al-atfal"
+      - type: text
+        text: |
+          Read the marks at the end of each word before you move on. A nun letter is not the only place an n sound can hide from a quick eye.
+      - type: example
+        title: A worked example
+        setup: "Look at word 5 of verse 67:20."
+        moves:
+          - { label: Inside, text: "The nun in the middle has no vowel mark, so it is a nun sakinah." }
+          - { label: At the end, text: "The last letter has a doubled mark, so there is also a tanwin." }
+          - { label: Count, text: "This one word gives two places to tag." }
+      - type: text
+        text: |
+          Sometimes a nun letter itself carries a doubled mark at the end of a word, as in the last word of verse 67:30. The mark is a vowel, so that nun is not sakinah. It is a tanwin.
+
+  - id: try
+    title: Sort the words
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:67:20"
+        numbered: true
+        teach: |
+          Use this verse again for the sort below.
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: "What does each word of verse 67:20 hold?"
+        categories:
+          - { id: nun, label: "Nun sakinah only" }
+          - { id: tan, label: "Tanwin only" }
+          - { id: both, label: "Both" }
+          - { id: neither, label: "Neither" }
+        items:
+          - { id: a, text: "Word 1", category: nun, feedback: "Its nun has a sukun, and there is no doubled mark." }
+          - { id: b, text: "Word 5", category: both, feedback: "There is a bare nun inside and a doubled mark at the end." }
+          - { id: c, text: "Word 9", category: neither, feedback: "Its nun has a vowel mark, and there is no doubled mark." }
+          - { id: d, text: "Word 15", category: tan, feedback: "It has a doubled mark below and no nun letter." }
+        hint: "Check for a doubled mark first, then look for a bare or sukun nun."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A classmate says, \"Tanwin is just a nun sakinah letter, so I will look for the letter.\" What is a good reply?"
+        options:
+          - { id: mark, text: "\"Look for the doubled mark. The n sound has no letter of its own.\"", correct: true, feedback: "Yes. The mark is the clue for tanwin." }
+          - { id: letter, text: "\"Yes. Only a word with a nun letter can carry a tanwin.\"", feedback: "Word 15 of verse 67:20 has a doubled mark and no nun letter." }
+          - { id: every, text: "\"Look for any vowel mark at the end of a word.\"", feedback: "A single vowel mark is not tanwin. The mark has to be doubled." }
+        unsure: "Where is the n sound written in word 15 of verse 67:20?"
+        hint: "Ask what you can see on the page that shows the added sound."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:67:30"
+        numbered: true
+        teach: |
+          This verse asks who could bring you flowing water if yours sank away. Look at the marks.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In verse 67:30, which words carry a tanwin?"
+        options:
+          - { id: three, text: "Words 6, 9 and 10, each with a doubled mark.", correct: true, feedback: "Yes. Word 10 ends in a nun letter that carries the doubled mark." }
+          - { id: two, text: "Words 6 and 9, which end in no nun letter.", feedback: "Word 10 ends in a nun, but its doubled mark still makes it a tanwin." }
+          - { id: nuns, text: "Words 3 and 7, which each show an n letter.", feedback: "Those are nun letters with no vowel, not a doubled mark." }
+          - { id: all, text: "Words 3, 6, 7, 9 and 10, every n sound.", feedback: "Some of these are nun sakinah. Tanwin is only where the mark is doubled." }
+        unsure: "Look only for doubled marks first."
+        hint: "Ask which words have two matching marks together."
+        retry:
+          prompt: "Now use verse 67:22, shown below. Which words carry a tanwin?"
+          options:
+            - { id: right, text: "Words 3, 9, 11 and 12.", correct: true, feedback: "Yes. Each has a doubled mark." }
+            - { id: nun, text: "Words 1 and 7, the two bare nuns.", feedback: "Those are nun sakinah. Tanwin needs the doubled mark." }
+            - { id: some, text: "Words 1, 3, 7 and 9.", feedback: "This mixes the two kinds, and misses words 11 and 12." }
+      - type: verse
+        ref: "q:67:22"
+        numbered: true
+        teach: |
+          This verse is for the second try. It compares one who goes groping on his face with one who walks upright on a beaten road.
+
+recall:
+  - { id: qr-g07.u1.l3.r1, q: "What is a tanwin?", a: "An added n sound written as a doubled vowel mark." }
+  - { id: qr-g07.u1.l3.r2, q: "How can one word hold both a nun sakinah and a tanwin?", a: "It can have a nun with no vowel inside and a doubled mark at its end." }
+
+paper:
+  title: Without a screen
+  text: |
+    On a printed copy of verse 67:20, circle each doubled mark in one colour or shape and each nun with no vowel in another. Beside each, write the word number. Ask a teacher to listen if you want to practise the sound.

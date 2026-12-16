@@ -1,0 +1,213 @@
+id: qr-g07.u8.l31
+unit: qr-g07.u8
+number: 31
+slug: tag-a-verse-start-to-end
+title: Tag from start to end
+question: How do you tag a passage from start to end?
+outcome:
+  id: qr-g07.u8.o3
+  can: tag every nun sakinah and tanwin case in a verse with its words, next letter and rule, and leave the stop
+    untagged
+minutes: 15
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: tag
+  term: tag
+  plain: a short note that gives the words, the next letter and the rule
+- id: stop
+  term: stop
+  plain: a pause where the reader does not carry on into the next sound
+- id: case
+  term: case
+  plain: one place where a nun with no vowel, or a tanwin, appears
+sources:
+- q:67:19
+- q:67:22
+- q:67:28
+- q:67:30
+- w:tuhfat-al-atfal
+steps:
+- id: open
+  title: Before you read
+  minutes: 2
+  blocks:
+  - type: story
+    text: Two pupils tag the same verse. One jumps about and marks what catches the eye. The other begins at word
+      1 and moves along word by word.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: Who is less likely to miss a case?
+    options:
+    - id: order
+      text: The one who goes word by word from the first word.
+      correct: true
+      feedback: Yes. A steady path checks every place once.
+    - id: jump
+      text: The one who marks the places that look the most unusual first.
+      feedback: Cases that are printed without any special sign are easy to pass over this way.
+    - id: same
+      text: Both are equally safe, as long as each knows the four rules.
+      feedback: Knowing the rules helps to name a case. It does not help you find one you skipped.
+    unsure: Which way visits every word?
+    hint: Ask which method could leave a word unvisited.
+- id: read
+  title: The steady path
+  minutes: 5
+  blocks:
+  - type: text
+    text: 'Go through a verse from word 1. At each nun with no vowel, or tanwin, ask: do I stop here? If you stop,
+      no rule applies. If you carry on, the next letter decides.'
+  - type: text
+    text: 'Throat letters (hamza, soft h, ayn, strong h, ghayn, kha): izhar, the n is clear. Ya, ra, mim, lam, waw,
+      nun across two words: idgham, merging, with a nasal sound before ya, nun, mim and waw and without it before
+      lam and ra. Ba: iqlab, a change to a hidden mim sound with a nasal sound. The other fifteen letters: ikhfa,
+      a hidden n with a nasal sound.'
+  - type: figure
+    asset: qr-g07-u8-tag-steps
+  - type: gloss
+    term: tag
+  - type: gloss
+    term: stop
+  - type: gloss
+    term: case
+  - type: source
+    ref: q:67:19
+    teach_heading: What verse 19 says
+    teach: The verse asks whether people have not seen the birds above them spreading and closing their wings. It
+      says nothing holds them up but the Beneficent, Who sees all things.
+  - type: text
+    text: Look at the print for help. Before a throat letter the nun carries a small round sukun. In other cases
+      it is usually written bare, and the next letter sometimes carries a shadda. A small mim shows the change before
+      ba.
+  - type: more
+    title: Where these four rules come from
+    text: The letter groups follow the teaching poem Tuhfat al-Atfal by al-Jamzuri, for the reading of Hafs from
+      Asim. The nasal sound in ikhfa is standard teaching.
+    source: w:tuhfat-al-atfal
+  - type: verse
+    ref: q:67:19
+    numbered: true
+    teach: Find words 6 and 7, then 14 and 15, then word 15 by itself.
+  - type: example
+    title: A worked example
+    setup: Tag verse 19.
+    moves:
+    - label: Words 6 and 7
+      text: 'Tanwin, then waw: idgham with a nasal sound.'
+    - label: Words 14 and 15
+      text: 'Tanwin, then ba: iqlab. A small mim in the print shows the change.'
+    - label: Word 15
+      text: Tanwin on the last word. If you stop here, no rule applies.
+  - type: text
+    text: Listen with a teacher or a recitation your family uses. This course cannot check anyone's reading.
+- id: try
+  title: Tag verse 30
+  minutes: 4
+  blocks:
+  - type: verse
+    ref: q:67:30
+    numbered: true
+  - type: sort
+    id: tag30
+    evidence: guided
+    prompt: Name what happens at each place, for a reader who stops at the end of the verse.
+    categories:
+    - id: clear
+      label: Izhar
+    - id: merge
+      label: Idgham
+    - id: hide
+      label: Ikhfa
+    - id: none
+      label: No rule
+    items:
+    - id: a
+      text: 'Words 3 and 4: nun sakinah, then hamza.'
+      category: clear
+      feedback: Hamza is a throat letter.
+    - id: b
+      text: 'Words 6 and 7: tanwin, then fa.'
+      category: hide
+      feedback: Fa is one of the fifteen.
+    - id: c
+      text: 'Words 7 and 8: nun sakinah, then ya.'
+      category: merge
+      feedback: Ya merges, with a nasal sound.
+    - id: d
+      text: 'Words 9 and 10: tanwin, then mim.'
+      category: merge
+      feedback: Mim merges, with a nasal sound.
+    - id: e
+      text: 'Word 10: tanwin at the end of the verse.'
+      category: none
+      feedback: The reader stops, so nothing follows.
+    hint: For each, ask whether a sound follows, then which group its letter is in.
+- id: apply
+  title: A verse of your own
+  minutes: 4
+  blocks:
+  - type: verse
+    ref: q:67:28
+    numbered: true
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Which tag is right for verse 28?
+    options:
+    - id: ayn
+      text: 'Words 13 and 14: nun sakinah, then ayn, so izhar.'
+      correct: true
+      feedback: Yes. Ayn is a throat letter, so the n is clear.
+    - id: mim
+      text: 'Words 6 and 7: nun sakinah, then mim, so ikhfa.'
+      feedback: Mim is one of the six merging letters, so this is idgham with a nasal sound.
+    - id: end
+      text: 'Word 15: tanwin, then nothing, so izhar at the stop.'
+      feedback: Izhar needs a next throat letter. A reader who stops applies no rule.
+    unsure: Find the words, then name the letter that follows.
+    hint: Ask which group the next letter belongs to.
+    reason:
+      prompt: What decides the rule once you carry on?
+      options:
+      - id: next
+        text: The letter that comes next after the nun or tanwin.
+        correct: true
+        feedback: Yes. The next letter puts the case in one of the four groups.
+      - id: first
+        text: The first letter of the word that holds the nun.
+        feedback: The first letter of that word does not decide it. Look at what follows the n sound.
+      - id: length
+        text: How long the word is that holds the nun or tanwin.
+        feedback: Word length plays no part. Look at what follows.
+    retry:
+      prompt: Now verse 22, shown below. Which tag is right?
+      options:
+      - id: waj
+        text: 'Words 11 and 12: tanwin, then mim, so idgham with a nasal sound.'
+        correct: true
+        feedback: Yes. Mim merges with a nasal sound.
+      - id: ayn
+        text: 'Words 3 and 4: tanwin, then ayn, so idgham without a nasal sound.'
+        feedback: Ayn is a throat letter, so this one is izhar.
+      - id: last
+        text: 'Word 12: tanwin on the last word, so idgham into the next verse.'
+        feedback: A reader who stops at the end of the verse applies no rule there.
+  - type: verse
+    ref: q:67:22
+    numbered: true
+recall:
+- id: qr-g07.u8.l31.r1
+  q: In what order do you check a case?
+  a: First, do I stop here? If not, which letter comes next? Then name the rule.
+- id: qr-g07.u8.l31.r2
+  q: Which rule comes before ba?
+  a: 'Iqlab: the n turns into a hidden mim sound with a nasal sound.'
+paper:
+  title: Without a screen
+  text: 'Write 1 to 5 down the side of a page. For made-up practice, write beside each a next letter: ayn, ra, ba,
+    sad, ya. Name the rule for each. Then add a sixth line, a tanwin at a stop, and write what happens.'

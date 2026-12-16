@@ -1,0 +1,151 @@
+id: qr-g07.u2.l6
+unit: qr-g07.u2
+number: 6
+slug: two-questions-and-a-reminder
+title: Two questions and a reminder
+question: What do verses 16 to 18 ask?
+outcome:
+  id: qr-g07.u2.o2
+  can: restate the two questions and the reminder in verses 67:16 to 67:18 calmly and without adding
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: security, term: take security, plain: "to feel sure that no harm can reach you" }
+  - { id: deny, term: deny, plain: "to reject something as untrue" }
+  - { id: forbearing, term: forbearing, plain: "patient, and not quick to punish" }
+sources: ["q:67:16", "q:67:17", "q:67:18", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Verse 15 says that the earth serves people, so they walk on it and eat from what Allah provides. The next three verses ask them to think again about that ground, and about the sky.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: After a verse about the earth's help, what might the next verses ask?
+        options:
+          - { id: sure, text: "Whether people can feel sure the earth and sky will always be safe.", correct: true, feedback: "Yes. Verses 16 and 17 ask about feeling secure. Read them now." }
+          - { id: thank, text: "Whether people have thanked their neighbours for the food they share.", feedback: "Thanks matter, but read the verses to see whom they speak about." }
+          - { id: count, text: "Whether people can count how many paths there are across the earth.", feedback: "The next verses do not ask for any counting. Look for the questions they ask." }
+        unsure: "Make any guess. You will check it."
+        hint: "Ask what a person might take for granted about the ground."
+
+  - id: read
+    title: Read the three verses
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:67:16"
+        teach_heading: The first question
+        teach: |
+          The first question asks whether people feel sure that He Who is in the heaven will not cause the earth to swallow them as it shakes.
+      - type: source
+        ref: "q:67:17"
+        teach_heading: The second question
+        teach: |
+          The second asks whether they feel sure that He will not send a hurricane against them. It adds that they will know what His warning is like.
+      - type: source
+        ref: "q:67:18"
+        teach_heading: The reminder
+        teach: |
+          People before them denied. The verse says to see how His anger with them was.
+        applies: |
+          These verses warn. They do not name a person today, and no storm or earthquake tells us that someone is being punished.
+      - type: gloss
+        term: security
+      - type: gloss
+        term: deny
+      - type: gloss
+        term: forbearing
+      - type: text
+        text: |
+          Ibn Kathir explains that these verses are a warning, while Allah is forbearing and gives people time.
+      - type: text
+        text: |
+          Notice the shape of each verse. Verses 16 and 17 are questions: they ask their hearers how sure they are. Verse 18 looks back to people who came before. When you restate a question, keep it a question. When you restate a reminder, do not turn it into a forecast.
+
+          The two questions name different dangers: the earth in verse 16 and a hurricane in verse 17. Both ask whether people feel secure from Him Who is in the heaven.
+      - type: more
+        title: Where the explanation comes from
+        text: "Ibn Kathir's commentary, read in its shortened English form, is the source of the point about forbearance and time. The school restates it in its own words."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: figure
+        asset: qr-g07-u2-verse-map
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: verse 16 says an earthquake will happen tomorrow."
+        moves:
+          - { label: Find the form, text: "Verse 16 asks a question. It gives no day." }
+          - { label: Restate, text: "It asks whether people feel sure that the earth will not swallow them." }
+
+  - id: try
+    title: Choose what fits
+    minutes: 4
+    blocks:
+      - type: case
+        id: cards
+        evidence: guided
+        prompt: "A group is making a calm card for verses 16 to 18. Which sentence would you like to test?"
+        branches:
+          - id: questions
+            label: "The verses ask if people are sure they are safe, and recall others who denied."
+            outcome: "This keeps to all three verses: two questions and a reminder. It names no person and no date."
+          - id: named
+            label: "The verses say which people living today will face a storm."
+            outcome: "No verse here names anyone living today. Go back to the three verses and remove the addition."
+          - id: nothing
+            label: "The verses say that people can feel completely safe on the earth."
+            outcome: "The verses ask whether people can feel that sure, so this turns a question into its opposite."
+      - type: order
+        id: three-verses
+        evidence: guided
+        prompt: Put the ideas in the order of verses 16, 17 and 18.
+        items:
+          - { id: before, text: "People before them denied." }
+          - { id: swallow, text: "A question about the earth swallowing people." }
+          - { id: wind, text: "A question about a hurricane, and knowing the warning." }
+        orders:
+          - [swallow, wind, before]
+        why: "Verse 16 speaks of the earth, verse 17 of a hurricane and verse 18 of those before."
+        hint: "Ask which question comes from the ground and which from above, then where the reminder sits."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "After a strong wind, a classmate says, \"That was for the people on that street.\" Which reply keeps to verses 16 to 18?"
+        options:
+          - { id: none, text: "The verses warn and ask us to reflect; they do not say who a wind is for.", correct: true, feedback: "Yes. It keeps the warning and judges no one." }
+          - { id: agree, text: "The verses say a hurricane falls on the worst people, so you may be right.", feedback: "The verse asks a question about feeling secure. It gives no list of who is worst." }
+          - { id: drop, text: "The verses are only about the past, so they have nothing to say to anyone.", feedback: "Verses 16 and 17 put questions to their hearers now; verse 18 looks back." }
+        reason:
+          prompt: Why is that reply fair?
+          options:
+            - { id: named, text: "The verses name no one, so we cannot place a warning on a person.", correct: true, feedback: "Yes. We do not decide who is meant or judge a heart." }
+            - { id: kind, text: "A kind reply is always the one that leaves the warning out.", feedback: "The reply keeps the warning. It only refuses to point at people." }
+            - { id: wind, text: "Winds are natural, so the verses cannot be speaking about them.", feedback: "Verse 17 does speak of a hurricane. The point is that it names no street." }
+        unsure: "Check the classmate's words against the three verses."
+        hint: "Ask whom the verses name."
+        retry:
+          prompt: "Another one. Someone says, \"Verse 18 tells us exactly what happened to each earlier people.\" What fits?"
+          options:
+            - { id: brief, text: "It says they denied and speaks of His anger, without giving those details here.", correct: true, feedback: "Yes. It restates the verse and adds nothing." }
+            - { id: list, text: "It lists the names of those peoples and how each one of them came to an end.", feedback: "The verse gives no names and no account of each." }
+            - { id: none, text: "It says nothing about earlier people, only about those who are listening now.", feedback: "Verse 18 speaks of those before them." }
+
+recall:
+  - { id: qr-g07.u2.l6.r1, q: "What do verses 67:16 and 67:17 ask about?", a: "Whether people feel sure that the earth will not swallow them, and that a hurricane will not be sent against them." }
+  - { id: qr-g07.u2.l6.r2, q: "What does verse 67:18 remind its hearers of?", a: "That people before them denied, and what His anger with them was like." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into three parts. Head them 16, 17 and 18. In each, write one short sentence that restates the verse. Read your sheet and cross out anything that names a person, a place or a date.

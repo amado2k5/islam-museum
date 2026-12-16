@@ -1,0 +1,136 @@
+id: qr-g07.u7.l25
+unit: qr-g07.u7
+number: 25
+slug: who-will-protect
+title: A question about protection
+question: What is the reply in verse 28?
+outcome:
+  id: qr-g07.u7.o1
+  can: restate calmly what verse 28 tells Prophet Muhammad to ask, keeping to its words
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: perish, term: perish, plain: "to die or be destroyed" }
+  - { id: mercy, term: mercy, plain: "kindness that spares or helps someone" }
+  - { id: disbeliever, term: disbeliever, plain: "a person who does not believe; here, the word the verse uses" }
+sources: ["q:67:28", "w:tafsir-ibn-kathir-abridged", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Noor is making a card about how Surah al-Mulk ends. Just before verse 28, the surah has been dealing with a question about when a promise will be fulfilled. Noor sees that verse 28 begins with "Say".
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The verse gives words to say, and they begin by asking listeners whether they have thought. What do you expect next?
+        options:
+          - { id: ask, text: "A question for the listeners to think about.", correct: true, feedback: "Yes. The words lead to a question. Now read what it asks." }
+          - { id: date, text: "The date on which the promise will be fulfilled.", feedback: "That is a natural hope after a question about when. Read on and see whether any date is given." }
+          - { id: names, text: "The names of the people who asked about the day.", feedback: "Some stories would name them. Read on and check whether this verse names anyone who asked." }
+        unsure: "Make any guess. You will check it in the next step."
+        hint: "Ask what usually follows an invitation to think."
+
+  - id: read
+    title: Read verse 28
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:67:28"
+        teach_heading: What this verse says
+        teach: |
+          Prophet Muhammad is told to put a question. Suppose Allah let him and those with him perish, or had mercy on them: either way, who will protect the disbelievers from a painful punishment?
+        applies: |
+          Ibn Kathir explains that verses 28 and 29 tell the messenger to say that believers trust in Allah. The verse does not tell us to decide who around us is meant.
+      - type: gloss
+        term: perish
+      - type: gloss
+        term: mercy
+      - type: gloss
+        term: disbeliever
+      - type: text
+        text: |
+          Look at the shape of the question. It names two things that could happen to the speaker and those with him. It does not say which one will happen. Then it turns to the listeners: whichever it is, who will protect them?
+      - type: text
+        text: |
+          To restate a verse calmly, keep its shape. This one is a question, so your sentence should stay a question, or say clearly that the verse asks one. Do not turn a possibility into an event. Do not add a time, a place or a person that the verse does not name. The word disbelievers is the verse's own word. This lesson does not use it about anyone you know.
+      - type: verse
+        ref: "q:67:28"
+        marks:
+          - { words: [13, 14], label: "A nun with no vowel before ayn, a throat letter: izhar, the clear sound." }
+        teach: |
+          Listen with a teacher or a recitation your family uses. In this printed text, the nun of word 13 carries a small round sukun.
+      - type: example
+        title: A worked example
+        setup: "Noor checks one sentence for her card: \"Verse 28 says the speaker will perish.\""
+        moves:
+          - { label: Look, text: "The verse says whether Allah lets them perish or has mercy on them." }
+          - { label: Notice, text: "Two possibilities are named, and neither is chosen." }
+          - { label: Repair, text: "Noor writes that the verse asks who will protect the disbelievers, whichever happens." }
+
+      - type: more
+        title: Ibn Kathir on verses 28 and 29
+        text: "Ibn Kathir explains that in these verses the messenger is told to say that believers trust in Allah."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: more
+        title: Where the rule comes from
+        text: "The four rules for nun sakinah and tanwin follow the poem Tuhfat al-Atfal, for the reading of Hafs from Asim."
+        source: "w:tuhfat-al-atfal"
+
+  - id: try
+    title: Keep to the verse
+    minutes: 3
+    blocks:
+      - type: sort
+        id: keep
+        evidence: guided
+        prompt: Which sentences keep to verse 28, and which add something?
+        categories:
+          - { id: keeps, label: Keeps to the verse }
+          - { id: adds, label: Adds something }
+        items:
+          - { id: two, text: "It names two possibilities for the speaker and those with him.", category: keeps, feedback: "Yes: that they perish, or that they receive mercy." }
+          - { id: who, text: "It asks who will protect the disbelievers from punishment.", category: keeps, feedback: "Yes. This is the question the verse ends with." }
+          - { id: when, text: "It says how soon the punishment will come to them.", category: adds, feedback: "No time is given in this verse." }
+          - { id: town, text: "It says which town the listeners came from.", category: adds, feedback: "No place is named." }
+        hint: "For each one, ask: which words of the meaning say this?"
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A pupil says, \"If mercy comes to the believers, verse 28 means the others are safe too.\" Which reply keeps to the verse?"
+        options:
+          - { id: still, text: "The question stays for them: either way, who will protect them?", correct: true, feedback: "Yes. The verse asks it after naming both possibilities." }
+          - { id: share, text: "Mercy to one group is a promise of the same mercy to every group.", feedback: "The verse does not say that. It goes on to ask who will protect the disbelievers." }
+          - { id: none, text: "The verse says that nobody at all will ever receive any mercy.", feedback: "Mercy is one of the two possibilities the verse itself names." }
+        reason:
+          prompt: Why does that reply fit?
+          options:
+            - { id: either, text: "The question follows both possibilities, so neither one removes it.", correct: true, feedback: "Yes. What happens to the speaker does not supply a protector for the listeners." }
+            - { id: later, text: "The verse comes near the end of the surah, so it cancels earlier ones.", feedback: "Where a verse stands does not cancel others. Look at how this one sentence is built." }
+            - { id: short, text: "The verse is a question, and a question never tells us anything.", feedback: "A question can make a point strongly. Ask what this one leaves the listeners to face." }
+        unsure: "Find the two possibilities. Where does the question about protection come?"
+        hint: "Ask whether the question depends on which possibility happens."
+        retry:
+          prompt: "Another one. A card says, \"Verse 28 tells us which of the two Allah chose.\" What do you write instead?"
+          options:
+            - { id: open, text: "It names both and asks a question that stands either way.", correct: true, feedback: "Yes. No choice between them is stated in this verse." }
+            - { id: perish, text: "It says that the speaker and those with him were destroyed.", feedback: "That is one of two possibilities in a question. It is not reported as something that happened." }
+            - { id: mercy, text: "It says that the listeners have already been given mercy.", feedback: "The mercy named is for the speaker and those with him, and as a possibility." }
+
+recall:
+  - { id: qr-g07.u7.l25.r1, q: "What question does verse 67:28 end with?", a: "Who will protect the disbelievers from a painful punishment?" }
+  - { id: qr-g07.u7.l25.r2, q: "Which two possibilities does the verse name for the speaker and those with him?", a: "That Allah lets them perish, or has mercy on them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two short paths that meet. Label one "perish" and the other "mercy". Where they meet, write the question of verse 28 in your own words. Add one line saying what the verse does not tell you.

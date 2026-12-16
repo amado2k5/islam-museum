@@ -1,0 +1,196 @@
+id: qr-g07.u8.l32
+unit: qr-g07.u8
+number: 32
+slug: explain-it-to-a-listener
+title: Explain it to a listener
+question: How do you explain the passage to someone?
+outcome:
+  id: qr-g07.u8.o4
+  can: give a short explanation of verses 15 to 30 that keeps to the verses and says whose explanation is added
+minutes: 15
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: restate
+  term: restate
+  plain: to say what a text says in your own words, adding nothing
+- id: commentary
+  term: commentary
+  plain: a book that explains the verses
+- id: context
+  term: context
+  plain: the verses around a verse that help you understand it
+sources:
+- q:67:15
+- q:67:19
+- q:67:22
+- q:67:30
+- w:tafsir-ibn-kathir-abridged
+steps:
+- id: open
+  title: Before you read
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pupil is asked by a parent what al-Mulk 15 to 30 is about. The pupil has two minutes.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What makes the best two-minute explanation?
+    options:
+    - id: map
+      text: Name the main ideas in order, then give one verse as an example of each.
+      correct: true
+      feedback: Yes. A listener hears the shape and can follow the examples.
+    - id: one
+      text: Explain the verse the pupil knows best and say the rest is much the same.
+      feedback: The verses are not all the same. A listener would miss birds, hearing, time and water.
+    - id: all
+      text: Read out every rule tag in the passage so that nothing at all is left out.
+      feedback: Tags show how to read. The question was what the passage says.
+    unsure: What would you want to hear first?
+    hint: Ask what the listener wants to know.
+- id: read
+  title: Three layers
+  minutes: 5
+  blocks:
+  - type: text
+    text: Build an explanation in three layers. First, what the verse says. Second, what a commentary explains,
+      with its name. Third, what you take from it, said as your own thought.
+  - type: source
+    ref: q:67:15
+    teach_heading: Layer one
+    teach: The verse says Allah made the earth serve people, so they walk its paths and eat of what He provides,
+      and that the dead will be raised to Him.
+    applies: This is your restatement. Do not add a promise or a rule that is not there.
+  - type: text
+    text: Ibn Kathir explains of verse 15 that people may travel through the earth's regions for their living, and
+      that making an effort goes with relying on Allah. That is layer two, so you name him.
+  - type: gloss
+    term: restate
+  - type: gloss
+    term: commentary
+  - type: gloss
+    term: context
+  - type: more
+    title: Ibn Kathir's commentary
+    text: The abridged Tafsir of Ibn Kathir is the commentary this course names when it says Ibn Kathir explains.
+    source: w:tafsir-ibn-kathir-abridged
+  - type: source
+    ref: q:67:22
+    teach_heading: A likeness
+    teach: 'The verse asks who is better guided: one who goes groping on his face, or one who walks upright on a
+      beaten road.'
+    applies: Ibn Kathir explains it as a likeness of a disbeliever and a believer. Do not place any real person
+      on either side.
+  - type: example
+    title: A worked example
+    setup: Explain verse 30 in three layers.
+    moves:
+    - label: Verse
+      text: It asks who could bring gushing water if yours sank into the earth.
+    - label: Commentary
+      text: Ibn Kathir explains that none but Allah could bring flowing water.
+    - label: Own thought
+      text: 'I might say: I can notice water as something I did not make.'
+  - type: source
+    ref: q:67:30
+    teach_heading: The verse in the example
+    teach: 'The verse tells Prophet Muhammad to ask: if all your water sank into the earth, who could bring you
+      gushing water?'
+  - type: text
+    text: Context helps too. Read the verses before and after the one you explain, so a listener does not take it
+      as if it stood alone.
+- id: try
+  title: Which layer?
+  minutes: 4
+  blocks:
+  - type: source
+    ref: q:67:19
+    teach_heading: Check the verse
+    teach: The verse asks whether people have not seen the birds above them spreading and closing their wings, and
+      says nothing holds them up but the Beneficent.
+    applies: Ibn Kathir explains that the birds are held by His mercy.
+  - type: sort
+    id: layers
+    evidence: guided
+    prompt: Put each sentence in its layer.
+    categories:
+    - id: verse
+      label: The verse says
+    - id: comm
+      label: Ibn Kathir explains
+    - id: own
+      label: My own thought
+    items:
+    - id: a
+      text: Nothing holds the birds up except the Beneficent.
+      category: verse
+      feedback: Verse 19 says this.
+    - id: b
+      text: The birds are held by His mercy.
+      category: comm
+      feedback: The verse names the Beneficent. The sentence about mercy is the commentary's explanation.
+    - id: c
+      text: Next time I see a bird, I will try to remember this verse.
+      category: own
+      feedback: It is the speaker's own plan.
+    - id: d
+      text: The birds spread out their wings and close them.
+      category: verse
+      feedback: Verse 19 says this.
+    - id: e
+      text: I find this a good reason to look up more often.
+      category: own
+      feedback: It is a personal response, so say it as your own.
+    hint: 'Ask who is speaking: the verse, the commentary, or you.'
+- id: apply
+  title: Somewhere new
+  minutes: 4
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A speaker explains verse 27 to a younger group. Which version is best?
+    options:
+    - id: calm
+      text: When those who disbelieve see it near, their faces will be awry and they are told this is what they
+        called for.
+      correct: true
+      feedback: Yes. It keeps to the verse, calmly, and names no one.
+    - id: name
+      text: When it comes near, the people in our town who do not pray will be the ones whose faces change.
+      feedback: This names a group of real people. We do not judge anyone's heart.
+    - id: soft
+      text: When it comes near, everyone will be glad, because the warning was only meant to be kind.
+      feedback: The verse says something hard about those who disbelieve. Do not change it to make it softer.
+    unsure: Which version adds no one and takes nothing away?
+    hint: Compare each version with the verse for something added or lost.
+    retry:
+      prompt: Now a speaker explains verse 26. Which version is best?
+      options:
+      - id: know
+        text: The knowledge is with Allah only, and Prophet Muhammad is told to say he is a plain warner.
+        correct: true
+        feedback: Yes. It keeps both parts of the verse.
+      - id: soon
+        text: The knowledge is with Allah, but it must be very soon, since people were asking about it.
+        feedback: The people's asking does not show when. The verse gives no time.
+      - id: skip
+        text: The verse says nobody at all knows anything, so there is no point in asking questions.
+        feedback: The verse says the knowledge of this is with Allah. It does not speak against asking questions.
+recall:
+- id: qr-g07.u8.l32.r1
+  q: What are the three layers of an explanation?
+  a: What the verse says, what a named commentary explains, and your own thought.
+- id: qr-g07.u8.l32.r2
+  q: Why name a commentary when you use it?
+  a: So the listener can tell the explanation apart from the verse.
+paper:
+  title: Without a screen
+  text: Choose one verse from 15 to 30. Draw three lines headed Verse, Commentary, My thought. Write one sentence
+    on each. If you know no commentary point for that verse, leave the second line empty. Read it aloud to a parent
+    or trusted adult if you like.

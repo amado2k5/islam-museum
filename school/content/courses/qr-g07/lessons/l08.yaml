@@ -1,0 +1,149 @@
+id: qr-g07.u2.l8
+unit: qr-g07.u2
+number: 8
+slug: hunting-ikhfa-near-the-warning
+title: Hunting ikhfa in four verses
+question: Where is ikhfa in verses 15 to 18?
+outcome:
+  id: qr-g07.u2.o4
+  can: find and tag the ikhfa cases in verses 67:15 to 67:18 and say which next letter decides each
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: tag, term: tag, plain: "a short note that says where a case is, what it is, the next letter and the rule" }
+  - { id: inside, term: inside one word, plain: "the nun and its next letter are both in the same word" }
+sources: ["q:67:15", "q:67:16", "q:67:17", "q:67:18", "q:67:20"]
+
+steps:
+  - id: open
+    title: Before you hunt
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil looks only for a nun at the end of a word and finds no others. Some nuns sit in the middle of a word. A tanwin can also meet a letter in the next word.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Where can a nun sakinah meet its next letter?
+        options:
+          - { id: both, text: "Inside one word, or across the end of one word and the start of the next.", correct: true, feedback: "Yes. You will see both in these verses." }
+          - { id: ends, text: "Only across two words, because a nun in the middle is always said clearly.", feedback: "A nun in the middle can also be hidden. Look at word 1 of verse 16." }
+          - { id: mid, text: "Only inside one word, because a new word always begins the sound again.", feedback: "When you do not stop, the next word's first letter counts." }
+        unsure: "Think of a nun at the end of a word when the reader carries on."
+        hint: "Ask where the next letter can be."
+
+  - id: read
+    title: Find the cases
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Ikhfa is the rule where a nun sakinah or tanwin is followed, without a stop, by one of fifteen letters. The n is neither fully clear nor merged, and a nasal sound is heard. To find it, look for every nun with no vowel and every doubled vowel mark. Then look at the letter that comes next, even if it starts a new word.
+
+          In this printed text a nun before an ikhfa letter is usually written bare, without a small round sukun. So do not search for the round mark alone. Search for the nun and ask whether it carries a vowel.
+
+          The fifteen include fa, qaf, ta, dal and kaf. The others are tha, jim, dhal, zay, sin, shin, sad, dad, emphatic ta and za.
+      - type: verse
+        ref: "q:67:16"
+        numbered: true
+        marks:
+          - { words: [1], label: "Inside one word: nun sakinah before ta." }
+          - { words: [2, 3], label: "Across two words: nun sakinah before fa." }
+          - { words: [5, 6], label: "Not ikhfa: the next letter is ya, which merges." }
+        teach: |
+          The first two cases are ikhfa. Ta and fa are both among the fifteen. The third is idgham with a nasal sound, because ya is one of the six merging letters.
+      - type: verse
+        ref: "q:67:17"
+        numbered: true
+        marks:
+          - { words: [2], label: "Inside one word: nun sakinah before ta." }
+          - { words: [3, 4], label: "Nun sakinah before fa." }
+          - { words: [9, 10], label: "Tanwin before fa." }
+      - type: verse
+        ref: "q:67:15"
+        numbered: true
+        marks:
+          - { words: [6, 7], label: "Tanwin before fa." }
+      - type: verse
+        ref: "q:67:18"
+        numbered: true
+        marks:
+          - { words: [4, 5], label: "Nun sakinah before qaf." }
+      - type: gloss
+        term: tag
+      - type: gloss
+        term: inside
+      - type: example
+        title: A worked example
+        setup: "Tag the case in verse 67:18, words 4 and 5."
+        moves:
+          - { label: Where, text: "Verse 18, words 4 and 5." }
+          - { label: What, text: "A nun sakinah ends word 4." }
+          - { label: Next letter, text: "Word 5 begins with qaf." }
+          - { label: Rule, text: "Qaf is one of the fifteen letters, so it is ikhfa." }
+      - type: text
+        text: |
+          Verses 15 to 18 have three cases that are not ikhfa. Verse 15, words 11 and 12, meet ra. Verse 16, words 5 and 6, and verse 17, words 6 and 7, meet ya. All three merge.
+
+  - id: try
+    title: Sort the tags
+    minutes: 3
+    blocks:
+      - type: sort
+        id: hunt
+        evidence: guided
+        prompt: "Decide for each case, using the next letter."
+        categories:
+          - { id: yes, label: Ikhfa }
+          - { id: no, label: Not ikhfa }
+        items:
+          - { id: a, text: "67:15, words 6 and 7: tanwin before fa.", category: yes, feedback: "Fa is one of the fifteen." }
+          - { id: b, text: "67:15, words 11 and 12: nun sakinah before ra.", category: no, feedback: "Before ra the nun merges, with no nasal sound." }
+          - { id: c, text: "67:17, word 2: nun sakinah before ta, inside one word.", category: yes, feedback: "Ta is one of the fifteen, and being inside a word does not stop ikhfa." }
+          - { id: d, text: "67:17, words 6 and 7: nun sakinah before ya.", category: no, feedback: "Before ya the nun merges, with a nasal sound." }
+        hint: "Ask which group each next letter belongs to."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: verse
+        ref: "q:67:20"
+        numbered: true
+        marks:
+          - { words: [8, 9], label: "A nun sakinah ends word 8. Word 9 begins with dal." }
+        teach: |
+          Here is a verse from later in the surah.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which tag is correct for words 8 and 9 of verse 67:20?"
+        options:
+          - { id: ikh, text: "Nun sakinah, next letter dal, rule ikhfa.", correct: true, feedback: "Yes. Dal is one of the fifteen letters." }
+          - { id: idg, text: "Nun sakinah, next letter dal, rule idgham.", feedback: "Idgham needs one of ya, ra, mim, lam, waw or nun. Dal is not one." }
+          - { id: izh, text: "Nun sakinah, next letter dal, rule izhar.", feedback: "Izhar needs one of the six throat letters. Dal is not one." }
+        reason:
+          prompt: What decides it?
+          options:
+            - { id: next, text: "The letter that follows the nun when you carry on.", correct: true, feedback: "Yes. The next letter decides the rule." }
+            - { id: vowel, text: "The vowel on the letter that stands before the nun.", feedback: "The rules look ahead, at the next letter." }
+            - { id: len, text: "The number of letters in the word that holds the nun.", feedback: "Word length plays no part in these rules." }
+        unsure: "Find dal in the lists of the rules."
+        hint: "Ask which letter comes next."
+        retry:
+          prompt: "Another one. In verse 67:16, word 1, a nun with no vowel is followed by ta inside the word. Which rule?"
+          options:
+            - { id: ikh, text: "Ikhfa, because ta is one of the fifteen letters.", correct: true, feedback: "Yes. The same rule works inside a word." }
+            - { id: none, text: "No rule, because a nun inside a word has none.", feedback: "Inside one word ikhfa still applies. Only idgham is kept from happening inside one word." }
+            - { id: izh, text: "Izhar, because the nun is not at the end of a word.", feedback: "Izhar depends on a throat letter coming next, not on the place in the word." }
+
+recall:
+  - { id: qr-g07.u2.l8.r1, q: "Name two places in verses 15 to 18 where ikhfa is inside one word.", a: "Verse 16, word 1, and verse 17, word 2. In both the next letter is ta." }
+  - { id: qr-g07.u2.l8.r2, q: "What four things does a tag say?", a: "Where the case is, whether it is nun sakinah or tanwin, the next letter and the rule." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a table with four columns: place, nun or tanwin, next letter, rule. Using a printed or family copy of the Qur'an, or this lesson's list, fill in one row for each ikhfa case in verses 15 to 18. There are seven.

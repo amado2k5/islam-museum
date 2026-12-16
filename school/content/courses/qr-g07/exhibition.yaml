@@ -1,0 +1,67 @@
+id: qr-g07.exhibition
+title: Tag it and explain it
+minutes: 45
+intro: |
+  This is the last piece of the course. You choose a short run of verses from al-Mulk 15 to 30, tag what happens to each nun with no vowel and each tanwin, and explain the passage in your own words.
+
+  Nobody collects your work and there is nothing to upload. At the end you compare it with two models and improve one claim.
+steps:
+  - title: Choose your verses.
+    text: "Pick two or three verses in a row. About 5 minutes."
+  - title: Find the cases.
+    text: "Mark each nun with no vowel and each tanwin by verse and word number. About 10 minutes."
+  - title: Name the rule.
+    text: "For each, write the next letter and the rule. Note where you would stop. About 10 minutes."
+  - title: Explain the passage.
+    text: "In four or five sentences say what the verses say. Keep the translation and any commentary apart. About 12 minutes."
+  - title: Check and revise.
+    text: "Read the models and the checklist. Change one claim that says more than the verse. About 8 minutes."
+cards:
+  sources:
+    - { id: src-earth, label: "The earth", ref: "q:67:15", prompt: "What does this verse say about the earth and what people do on it?" }
+    - { id: src-birds, label: "The birds", ref: "q:67:19", prompt: "What are people asked to look at, and what is said about them?" }
+    - { id: src-walkers, label: "Two walkers", ref: "q:67:22", prompt: "What two walkers are compared?" }
+    - { id: src-water, label: "Water", ref: "q:67:30", prompt: "What question closes the surah?" }
+  places:
+    - { id: place-start, label: "Start of a passage", prompt: "Where does your passage begin, and what came just before it?", caution: "Say only what the earlier verses say." }
+    - { id: place-stop, label: "A verse end", prompt: "Where will you stop? Which case then has no rule?", caution: "Only at a stop." }
+    - { id: place-inside, label: "Inside one word", prompt: "Is there a case inside a single word in your verses?", caution: "Check the word number." }
+    - { id: place-across, label: "Across two words", prompt: "Is there a case that runs from one word to the next?", caution: "Look at the first sounded letter." }
+  cases:
+    - { id: case-friend, label: "A friend's tag", prompt: "A friend tags a rule but cannot say which letter decides it." }
+    - { id: case-claim, label: "A big claim", prompt: "A classmate says your tags prove your reading is correct." }
+    - { id: case-add, label: "An added idea", prompt: "A summary says a verse gives a date for the Day of Judgement." }
+    - { id: case-alone, label: "One verse alone", prompt: "Someone explains verse 30 without the verses before it." }
+example:
+  theme: "How can a reader follow and understand a short passage?"
+  source: "q:67:30 asks who could bring gushing water if it disappeared into the earth."
+  place: "The verse ends the surah, so a reader stops there and the last tanwin takes no rule."
+  case: "A friend says tags prove a good recitation; they do not, since no page can listen."
+  link: "I can name what the text shows and what it says, and say what I cannot check."
+models:
+  - level: clear
+    label: "Verse 67:30: word 3 has a nun with no vowel before hamza, so it is clear. The verse asks who could bring water if it sank away. I am not sure about my sound, so I will ask someone to listen."
+    comment: "Clear. One case is right and the meaning is kept. To make it strong, tag every case and say where you stop."
+  - level: strong
+    label: "Verse 67:30, tagged: words 3 and 4, nun before hamza, clear; words 6 and 7, tanwin before fa, hidden; words 7 and 8, nun before ya, merged with a nasal sound; words 9 and 10, tanwin before mim, merged with a nasal sound; word 10, end of the verse, no rule when I stop. The verse asks who could bring gushing water if it disappeared. Ibn Kathir explains that none but Allah could. My tags do not check my sound."
+    comment: "Strong. Every case has its letter and rule, the meaning and the commentary are kept apart, and the limit is stated."
+rubric:
+  - criterion: Finding
+    look: "I missed cases or added some."
+    clear: "I found most cases."
+    strong: "Every case has its word numbers."
+  - criterion: Rule
+    look: "I named a rule with no letter."
+    clear: "Each rule has its next letter."
+    strong: "I also mark where stopping removes a rule."
+  - criterion: Meaning
+    look: "I added ideas to the verse."
+    clear: "My sentences keep to the translation."
+    strong: "I name who explains anything beyond it."
+  - criterion: Honesty
+    look: "I claim my reading is correct."
+    clear: "I say a listener is needed."
+    strong: "I write one question to ask that listener."
+paper: "Write your verses' numbers down one side of a sheet, one line for each case, and the explanation underneath."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

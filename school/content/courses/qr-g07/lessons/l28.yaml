@@ -1,0 +1,142 @@
+id: qr-g07.u7.l28
+unit: qr-g07.u7
+number: 28
+slug: stop-or-carry-on
+title: Stop or carry on?
+question: What happens at the end of a verse?
+outcome:
+  id: qr-g07.u7.o4
+  can: decide whether a nun or tanwin rule applies by checking first for a stop
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: stop, term: stop, plain: "a break in the reading, so the next sound does not follow straight on" }
+  - { id: tanwin, term: tanwin, plain: "the added n sound written as a doubled vowel mark" }
+  - { id: carry, term: carry straight on, plain: "to read the next sound with no break" }
+sources: ["q:67:30", "q:67:28", "q:67:29", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: Before you decide
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Maya is tagging verses 28 to 30. The last word of verse 30 has tanwin and a small letter mim above it. She wonders which rule to write.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Maya find out before she writes a rule for the last word of a verse?
+        options:
+          - { id: stops, text: "Whether the reader stops there or carries straight on.", correct: true, feedback: "Yes. The rules need a next sound that follows without a stop." }
+          - { id: meaning, text: "Whether the last word belongs to a warning or a question.", feedback: "Meaning matters for explaining the verse. The sound rules look at something else." }
+          - { id: length, text: "Whether the verse has more than ten words or fewer than ten.", feedback: "The length of a verse does not decide a rule. Think about what comes after the word." }
+        unsure: "A rule looks from one sound to the next. What might come between them?"
+        hint: "Ask what has to happen after the word for a rule to work."
+
+  - id: read
+    title: The rule about stopping
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Nun sakinah (a nun with no vowel) and tanwin have four rules: clear, merging, changing and hiding. The next letter decides. All four need that next sound to follow without a stop. If a reader stops at the end of a verse, no rule applies there.
+      - type: text
+        text: |
+          You may meet the same point at other verse ends in this passage. The last word of verse 28 has tanwin. So does the last word of verse 29. If you stop at either place, write that no rule applies if you stop here. Do not choose a rule just because the word has tanwin.
+      - type: gloss
+        term: stop
+      - type: gloss
+        term: tanwin
+      - type: gloss
+        term: carry
+      - type: verse
+        ref: "q:67:30"
+        marks:
+          - { words: [9, 10], label: "A rule inside the verse: tanwin before mim, merging with a nasal sound." }
+          - { words: [10], label: "The last word: it has tanwin. If you stop here, no rule applies." }
+        teach: |
+          Listen with a teacher or a recitation your family uses. The small mim on word 10 shows what happens only if a reader carries straight on into what follows.
+      - type: text
+        text: |
+          Before ba, the n turns into a mim sound. That rule is iqlab, and the small mim is its sign. Here the sign is printed, but it does nothing for a reader who stops.
+      - type: figure
+        asset: qr-g07-u7-stop-check
+      - type: example
+        title: A worked example
+        setup: "Maya looks at the last word of verse 29, which has tanwin, and plans to stop there."
+        moves:
+          - { label: Find, text: "Word 13 ends in tanwin." }
+          - { label: Check for a stop, text: "She stops at the end of the verse." }
+          - { label: Write, text: "No rule applies if I stop here." }
+      - type: text
+        text: |
+          Good tagging therefore asks two questions in this order. Does the reading go straight on? If so, what is the next letter? Where to pause while reading is something to learn with a teacher.
+
+      - type: more
+        title: Where the rule comes from
+        text: "The four rules for nun sakinah and tanwin follow the poem Tuhfat al-Atfal, for the reading of Hafs from Asim."
+        source: "w:tuhfat-al-atfal"
+
+  - id: try
+    title: Sort the places
+    minutes: 3
+    blocks:
+      - type: sort
+        id: places
+        evidence: guided
+        prompt: "Each place has a nun sakinah or a tanwin. Does a rule apply there?"
+        categories:
+          - { id: yes, label: A rule applies }
+          - { id: no, label: No rule applies }
+        items:
+          - { id: a, text: "Verse 28, words 14 and 15, read straight on.", category: yes, feedback: "Tanwin meets hamza with no stop: izhar." }
+          - { id: b, text: "Verse 28, word 15, with a stop after it.", category: no, feedback: "The reader stops, so nothing follows straight on." }
+          - { id: c, text: "Verse 29, words 12 and 13, read straight on.", category: yes, feedback: "Tanwin meets mim: merging with a nasal sound." }
+          - { id: d, text: "Verse 30, word 10, with a stop after it.", category: no, feedback: "The small mim is printed, but the reader stops." }
+        hint: "Look first for the stop, then for the next letter."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Tariq says, \"A small mim is printed on the last word of verse 30, so I must use it even when I stop.\" Which reply is right?"
+        options:
+          - { id: carry, text: "It applies only if you carry straight on into what follows.", correct: true, feedback: "Yes. With a stop, no rule applies there." }
+          - { id: always, text: "A printed sign always applies, whether you stop or carry on.", feedback: "This sign depends on a next sound. Stopping removes that next sound." }
+          - { id: never, text: "A small mim on a last word is only decoration and means nothing.", feedback: "It does mean something: it shows the change for a reader who carries straight on." }
+        reason:
+          prompt: Why?
+          options:
+            - { id: next, text: "The rule needs a next sound that follows with no stop.", correct: true, feedback: "Yes. That is true of all four rules." }
+            - { id: verse30, text: "The rules are switched off everywhere inside verse 30.", feedback: "Verse 30 has rules inside it, such as words 9 and 10." }
+            - { id: last, text: "Tanwin on any word of this surah is left without a rule.", feedback: "Many words with tanwin in this surah take a rule when read on." }
+        unsure: "What would follow the word if the reader stops?"
+        hint: "Ask whether there is a next sound."
+        retry:
+          prompt: "Another one. A reader carries straight on from word 6 to word 7 of verse 30, then stops after word 10. What should be tagged?"
+          options:
+            - { id: right, text: "A rule at words 6 and 7, and no rule after word 10.", correct: true, feedback: "Yes. Word 6 runs into word 7, and after word 10 there is a stop." }
+            - { id: none, text: "No rule at either place, because the reader stops later.", feedback: "A later stop does not undo a join that happened earlier in the verse." }
+            - { id: both, text: "A rule at words 6 and 7, and another after word 10.", feedback: "After word 10 the reader stops, so there is nothing to join to." }
+
+recall:
+  - { id: qr-g07.u7.l28.r1, q: "If a reader stops at the end of a verse, which nun or tanwin rule applies there?", a: "None. The rules need the next sound to follow without a stop." }
+  - { id: qr-g07.u7.l28.r2, q: "What does the small mim on the last word of 67:30 show?", a: "What happens only if a reader carries straight on into what follows." }
+
+explore:
+  - title: The end of verse 28
+    text: "Find the last word of verse 28. Decide what you would write if a reader stops there."
+    source: "q:67:28"
+  - title: The end of verse 29
+    text: "Find the last word of verse 29 and do the same. Listen with a teacher or a recitation your family uses."
+    source: "q:67:29"
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a flow chart with one question at the top: "Is there a stop?" From "yes" write "no rule". From "no" write "look at the next letter". Test it on word 10 of verse 30 and on words 9 and 10.

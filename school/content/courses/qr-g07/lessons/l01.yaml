@@ -1,0 +1,144 @@
+id: qr-g07.u1.l1
+unit: qr-g07.u1
+number: 1
+slug: what-a-page-cannot-hear
+title: What a page cannot hear
+question: What can this course do, and what can it not?
+outcome:
+  id: qr-g07.u1.o1
+  can: say what this course can help with and what needs a qualified listener
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: tag, term: tag, plain: "a short note that marks one place in a text and says what you found there" }
+  - { id: recitation, term: recitation, plain: "reading the Qur'an aloud" }
+  - { id: listener, term: qualified listener, plain: "a teacher with training in recitation who can hear you and correct you" }
+sources: ["q:67:15", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: A question about a page
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil opens a course about surah al-Mulk. She reads a verse aloud at the table and then asks the page, "Did I say that correctly?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect this course to be able to tell her?
+        options:
+          - { id: print, text: "What to look for in the printed text, but not whether her voice was right.", correct: true, feedback: "Yes. A page can show you what is printed. It cannot hear you." }
+          - { id: voice, text: "Whether each sound was right, if she reads slowly enough.", feedback: "Reading slowly does not let a page hear. This course has no recording of you and cannot check a voice." }
+          - { id: none, text: "Nothing at all, because recitation cannot be written about.", feedback: "Some things can be seen in print, such as marks and letters. Ask what a page can show and what it cannot." }
+        unsure: "Think about which senses a page has. Then read on."
+        hint: "Ask what reaches the page: her voice, or only her eyes on it."
+
+  - id: read
+    title: What the course does
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          This course helps you find places in the printed text of al-Mulk 15 to 30, write a **tag** for each, and restate what the verses mean. These verses follow the first fourteen, which speak of Allah's rule over everything, His creation, and His knowledge of what people hide or say.
+
+          It cannot check your **recitation**. It has no recording, and nobody qualified has checked what it says about recitation. Listen with a teacher, or with a recitation your family uses. A **qualified listener** can tell you whether your reading is sound.
+      - type: gloss
+        term: tag
+      - type: gloss
+        term: recitation
+      - type: gloss
+        term: listener
+      - type: verse
+        ref: "q:67:15"
+        numbered: true
+        marks:
+          - { words: [6], label: "A place you will learn to find in this unit." }
+          - { words: [11], label: "Another place you will learn to find." }
+        teach: |
+          This verse says that He is the One who made the earth subservient to people. It tells them to walk in its paths and eat of His provision. It says that the raising of the dead will be to Him.
+      - type: text
+        text: |
+          A tag records only what you can see. When you want to know how a place should sound, take your question to someone who can listen.
+
+          The text follows one recognised reading, Hafs from Asim. There are other recognised readings, and this course does not judge between them.
+      - type: more
+        title: Where the rules come from
+        text: "The four rules that this course teaches, starting in unit 2, are restated from a short poem by al-Jamzuri, Tuhfat al-Atfal. An AI read the poem. No reciter or teacher has checked how the school restates it."
+        source: "w:tuhfat-al-atfal"
+      - type: example
+        title: A worked example
+        setup: "A pupil has a question: what is printed at word 11 of verse 67:15? A second question is: did I say it well?"
+        moves:
+          - { label: Sort, text: "The first question is about the page. The second is about a voice." }
+          - { label: Answer, text: "Look at word 11 for the first. Ask a qualified listener for the second." }
+
+  - id: try
+    title: Page or listener?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: Who can help with each question?
+        categories:
+          - { id: page, label: "I can look at the printed page" }
+          - { id: ear, label: "I need someone who hears me" }
+        items:
+          - { id: a, text: "Which word in this verse comes sixth?", category: page, feedback: "You can count the words on the page." }
+          - { id: b, text: "Is the sound I make at this place sound?", category: ear, feedback: "It is about your voice. A page cannot hear it." }
+          - { id: c, text: "Which letter starts the next word?", category: page, feedback: "The letter is printed, so you can look at it." }
+          - { id: d, text: "Am I pausing in a good way as I read aloud?", category: ear, feedback: "Someone needs to hear you to tell." }
+        hint: "Ask whether the answer is on the paper or in your voice."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A pupil says, \"I tagged every place correctly, so my recitation must be correct.\" What is a good reply?"
+        options:
+          - { id: ear, text: "\"Tags show what you saw. Someone still needs to hear how you say it.\"", correct: true, feedback: "Yes. Finding a place and saying it well are two different skills." }
+          - { id: done, text: "\"Right. If each tag matches the page, the voice will match too.\"", feedback: "A person can know where a mark is and still say it in a way that needs correcting. A tag is about the page." }
+          - { id: skip, text: "\"Then you can stop listening to others and trust the tags.\"", feedback: "Tags do not replace listening. A qualified listener hears things a page cannot." }
+        unsure: "Which of the two can be checked on paper?"
+        hint: "Ask what a tag records: what you saw, or what you said."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A boy has a printed list of tags and wants to know if his reading at home is sound. What is the safest next step?"
+        options:
+          - { id: ask, text: "Read to a qualified teacher and use the list to ask about places.", correct: true, feedback: "Yes. The list helps him ask; the teacher can hear him." }
+          - { id: list, text: "Check his list twice and treat that as checking his voice.", feedback: "Checking the list checks the page, not the voice." }
+          - { id: guess, text: "Decide it is sound because it seems smooth to him.", feedback: "Sounding smooth to yourself is not a check. Ask who can hear and correct." }
+        unsure: "Think about which step brings in a person who can hear."
+        hint: "Ask who can hear him."
+        reason:
+          prompt: "Why is this step safe?"
+          options:
+            - { id: hear, text: "A trained person can hear him, which a list cannot do.", correct: true, feedback: "Yes. That is the gap the course cannot fill." }
+            - { id: more, text: "A teacher will agree with whatever his list says.", feedback: "A teacher may correct him or the list. The point is that the teacher can hear." }
+            - { id: easy, text: "Asking means he never has to look at the text again.", feedback: "He still looks at the text. The listener adds what the text cannot." }
+        retry:
+          prompt: "A girl wants to know which word of a verse carries a mark, and also whether she says it well. Which plan fits?"
+          options:
+            - { id: both, text: "Find the word on the page, then read it to a qualified listener.", correct: true, feedback: "Yes. Each question goes to what can answer it." }
+            - { id: page, text: "Ask the page both questions and accept the printed answer.", feedback: "The page shows the word, but it cannot hear her." }
+            - { id: ear, text: "Skip the page and guess the mark from how it sounded.", feedback: "The mark can be seen. Look at the word first." }
+
+recall:
+  - { id: qr-g07.u1.l1.r1, q: "What can this course not do with your recitation?", a: "It cannot check it. It has no recording, so a qualified listener is needed." }
+  - { id: qr-g07.u1.l1.r2, q: "What does this course help you do with the printed text of al-Mulk 15 to 30?", a: "Find places, tag them and restate what the verses mean." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "I can see it" and "Someone must hear me". Write two questions in each about reading a verse. Then write the name of a person you could ask, such as a teacher, without writing anything private.

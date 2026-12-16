@@ -1,0 +1,216 @@
+id: qr-g07.u8.l29
+unit: qr-g07.u8
+number: 29
+slug: five-threads-in-the-passage
+title: Five threads
+question: What themes run from verse 15 to verse 30?
+outcome:
+  id: qr-g07.u8.o1
+  can: group verses 15 to 30 of al-Mulk into themes and say which verses carry each one
+minutes: 15
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+terms:
+- id: theme
+  term: theme
+  plain: a main idea that several verses return to
+- id: group
+  term: group
+  plain: to put verses together because they share a subject
+- id: provider
+  term: provider
+  plain: one who gives what is needed to live
+sources:
+- q:67:15-18
+- q:67:19-21
+- q:67:22-24
+- q:67:25-27
+- q:67:28-30
+steps:
+- id: open
+  title: Before you read
+  minutes: 2
+  blocks:
+  - type: story
+    text: A pupil has sixteen verses to explain. She writes one note for each verse on sixteen slips of paper. Now
+      the slips lie in a heap, and she cannot say what the passage is about.
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What would help her most?
+    options:
+    - id: group
+      text: Put slips that share a subject together and give each pile a name.
+      correct: true
+      feedback: Yes. A few named groups show how the verses belong together.
+    - id: short
+      text: Make every slip shorter so that all sixteen are easier to learn by heart.
+      feedback: Short notes help memory, but sixteen loose notes still do not show what belongs together.
+    - id: pick
+      text: Keep only the slip she likes best and explain the passage from that one.
+      feedback: One verse cannot carry the whole passage. The others would be left out.
+    unsure: Think about how you sort many things into a few boxes.
+    hint: Ask what would show how the slips are connected.
+- id: read
+  title: Read in five groups
+  minutes: 6
+  blocks:
+  - type: source
+    ref: q:67:15-18
+    teach_heading: Earth and warning
+    teach: These verses say Allah made the earth serve people, who walk its paths and eat of what He provides, and
+      that the dead will be raised to Him. Then they ask whether people are sure that He will not let the earth
+      swallow them or send a hurricane, and say that earlier people denied.
+  - type: source
+    ref: q:67:19-21
+    teach_heading: Birds, help and provision
+    teach: These verses point to birds that spread and close their wings, held up by none but the Beneficent. They
+      ask who else could help people or provide for them.
+  - type: source
+    ref: q:67:22-24
+    teach_heading: Two walkers and gifts
+    teach: These verses compare a person groping on his face with one walking upright on a beaten road. They name
+      ears, eyes and hearts, and say people will be gathered to Allah.
+  - type: source
+    ref: q:67:25-27
+    teach_heading: The question of when
+    teach: These verses report people asking when the promise will come. The answer is that the knowledge is with
+      Allah, and the messenger is a plain warner. When those who disbelieve see it near, they are told it is what
+      they called for.
+  - type: source
+    ref: q:67:28-30
+    teach_heading: Trust and water
+    teach: In these verses Prophet Muhammad is told to ask who will protect the disbelievers, to say that believers
+      trust in the Beneficent, and to ask who could bring flowing water if people's water sank away.
+  - type: gloss
+    term: theme
+  - type: gloss
+    term: group
+  - type: gloss
+    term: provider
+  - type: figure
+    asset: qr-g07-u8-theme-map
+  - type: text
+    text: The five groups are a study aid made by this course. The verses are not printed with these headings, and
+      another reader might draw the lines a little differently.
+  - type: example
+    title: A worked example
+    setup: Where does verse 21 belong?
+    moves:
+    - label: Read
+      text: It asks who could provide if Allah held back what He gives.
+    - label: Compare
+      text: Verse 20 asks who could help instead of Him.
+    - label: Group
+      text: Both ask about help from anyone else, so verse 21 sits with 19 to 21.
+- id: try
+  title: Sort the verses
+  minutes: 3
+  blocks:
+  - type: sort
+    id: threads
+    evidence: guided
+    prompt: Put each description in its group.
+    categories:
+    - id: earth
+      label: Earth and warning
+    - id: help
+      label: Birds, help and provision
+    - id: trust
+      label: Trust and water
+    items:
+    - id: a
+      text: The earth is made to serve people.
+      category: earth
+      feedback: That is verse 15.
+    - id: b
+      text: Birds are held up as they fly.
+      category: help
+      feedback: That is verse 19.
+    - id: c
+      text: Believers put their trust in the Beneficent.
+      category: trust
+      feedback: That is verse 29.
+    - id: d
+      text: People are asked whether they are safe from a hurricane.
+      category: earth
+      feedback: That is verse 17.
+    - id: e
+      text: Water that sank away could not be brought back by others.
+      category: trust
+      feedback: That is verse 30.
+    - id: f
+      text: No army can help in place of the Beneficent.
+      category: help
+      feedback: That is verse 20.
+    hint: Ask which verse says it, then which group holds that verse.
+- id: repair
+  title: One verse is not the whole
+  minutes: 2
+  blocks:
+  - type: choice
+    id: repair
+    evidence: guided
+    prompt: A friend says, "Verse 15 tells us to walk and eat, so the passage is only about food." What is a fair
+      reply?
+    options:
+    - id: around
+      text: '"Read on: verse 15 also speaks of raising the dead, and warnings follow it."'
+      correct: true
+      feedback: Yes. The verse itself and the verses after it say more than food.
+    - id: 'yes'
+      text: '"That is right, because the first verse of a passage gives all of its meaning."'
+      feedback: A first verse opens a passage. Later verses add birds, hearing, a question about time and water.
+    - id: skip
+      text: '"Food is not in verse 15, so you should leave that verse out altogether."'
+      feedback: Verse 15 does speak of eating of what Allah provides. The trouble is stopping there.
+    unsure: Check what else verse 15 says, and what comes next.
+    hint: Ask what the neighbouring verses add.
+- id: apply
+  title: Somewhere new
+  minutes: 2
+  blocks:
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: A reader writes one heading over verses 25 to 27. Which heading keeps to them?
+    options:
+    - id: when
+      text: A question about when, and who has that knowledge.
+      correct: true
+      feedback: Yes. Verse 25 asks when, and verse 26 says the knowledge is with Allah.
+    - id: date
+      text: The signs that let people work out when it will be.
+      feedback: The verses give no way to work it out. Verse 26 says where the knowledge is.
+    - id: birds
+      text: The birds in the sky and what keeps them in the air.
+      feedback: That is verse 19, in an earlier group.
+    unsure: What is asked in verse 25?
+    hint: Ask what the first verse of the group asks and how the next one answers.
+    retry:
+      prompt: Another reader adds verse 23 to a group. Which choice fits best?
+      options:
+      - id: gifts
+        text: With the verses on the two walkers and on being gathered.
+        correct: true
+        feedback: 'Yes. Verses 22 to 24 sit together: a likeness, gifts and gathering.'
+      - id: water
+        text: With the verse about water, because both speak of daily needs.
+        feedback: Shared need is a loose link. Verse 23 sits between verse 22 and verse 24.
+      - id: alone
+        text: In a group alone, because no other verse speaks about ears.
+        feedback: A verse can join its neighbours without using the same words.
+recall:
+- id: qr-g07.u8.l29.r1
+  q: Name the five groups of this lesson.
+  a: Earth and warning; birds, help and provision; two walkers and gifts; the question of when; trust and water.
+- id: qr-g07.u8.l29.r2
+  q: Why read the verses around a verse?
+  a: One verse does not carry the whole passage. Its neighbours show what it belongs with.
+paper:
+  title: Without a screen
+  text: 'Cut a sheet into five strips. On each, write a heading and its verse numbers: 15 to 18, 19 to 21, 22 to
+    24, 25 to 27, 28 to 30. Mix them, then put them back in order. Say one sentence for each without adding anything.'

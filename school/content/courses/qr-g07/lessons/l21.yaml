@@ -1,0 +1,147 @@
+id: qr-g07.u6.l21
+unit: qr-g07.u6
+number: 21
+slug: when-will-the-promise-be
+title: A question about when
+question: What is asked in verse 25?
+outcome:
+  id: qr-g07.u6.o1
+  can: say what is asked in verse 67:25 and keep apart what the verse states and what it does not
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: promise, term: promise, plain: "here, something foretold that is said to be coming" }
+  - { id: truthful, term: truthful, plain: "saying what is true" }
+  - { id: infer, term: infer, plain: "to work something out that the words do not say directly" }
+sources: ["q:67:25", "q:67:26", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your class has heard that a visit is planned, but no day has been given. One pupil asks again and again, "When is it?" Another pupil announces a day, although nobody has told him one.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Verse 25 of al-Mulk holds a question. What do you expect it may ask about?
+        options:
+          - { id: when, text: "When something that was promised will happen.", correct: true, feedback: "Yes. The verse asks about the time of a promise. Now read it." }
+          - { id: who, text: "Who was the first person to be given the promise.", feedback: "That is a fair thing to wonder about. The question in this verse is about time." }
+          - { id: why, text: "Why the promise was made to these people at all.", feedback: "People do ask why. This verse, though, asks a question that starts with when." }
+        unsure: "Make any guess you like. You will check it in a moment."
+        hint: "Think about the word the pupil in the story keeps using."
+
+  - id: read
+    title: Read the verse
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:67:25"
+        teach_heading: What this verse says
+        teach: |
+          This verse reports that people ask when this promise will be fulfilled. Their question ends with a condition: if those they are speaking to are truthful. The verse gives the question. The answer comes in the next verse.
+        applies: |
+          The verse does not give a date, and it does not name anyone living today. We do not add either.
+      - type: gloss
+        term: promise
+      - type: gloss
+        term: truthful
+      - type: gloss
+        term: infer
+      - type: text
+        text: |
+          The verses just before speak of people being gathered to Allah. Verses 16 to 18 gave a warning. So a reader can infer that the promise has to do with what was warned of and foretold. Ibn Kathir explains verses 25 and 26 together: nobody knows the time except Allah.
+
+          A careful reader does not rush past this difference. If you tell someone that the verse says something when you only worked it out, they may repeat it as part of the verse. So say which one you are giving.
+
+          Keep two piles apart. *Stated*: what you can point to in the verse. *Inferred*: what you work out from the verses around it.
+      - type: more
+        title: Ibn Kathir's commentary
+        text: "Ibn Kathir explains verses 25 and 26 together: none knows the time except Allah."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "Check the sentence: The people in verse 25 ask when the promise will be fulfilled."
+        moves:
+          - { label: Find, text: "Look for the question in the verse. It begins with when." }
+          - { label: Compare, text: "The sentence asks the same thing and adds no date or name." }
+          - { label: Label, text: "Stated. You can point to it in the verse." }
+
+  - id: try
+    title: Sort the sentences
+    minutes: 4
+    blocks:
+      - type: sort
+        id: piles
+        evidence: guided
+        prompt: Sort each sentence about verse 25. Look back at the verse as often as you like.
+        categories:
+          - { id: said, label: "Stated in verse 25" }
+          - { id: not, label: "Not in verse 25" }
+        items:
+          - { id: ask, text: "People ask when the promise will be.", category: said, feedback: "This is the question the verse reports." }
+          - { id: cond, text: "The question has the condition: if you are truthful.", category: said, feedback: "The end of the verse carries this condition." }
+          - { id: date, text: "The promise will come after many years.", category: not, feedback: "The verse gives no length of time, short or long." }
+          - { id: names, text: "The people asking are named one by one.", category: not, feedback: "The verse says that they ask, and names none of them." }
+        hint: "For each sentence, ask: which words of the verse would I point to?"
+
+  - id: repair
+    title: Meet a mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "Sami says, \"The verse asks when, so it must give the date a little later. I will work it out.\" What is a good reply?"
+        options:
+          - { id: none, text: "A question about when is not a date. Read the answer in verse 26.", correct: true, feedback: "Yes. Verse 26 says the knowledge is with Allah only." }
+          - { id: count, text: "Count the words in the verses. The number may point to the date.", feedback: "Nothing in these verses says that counting words gives a time." }
+          - { id: guess, text: "Guess a date, as long as you say clearly that it is only your guess.", feedback: "Calling it a guess does not give you knowledge the next verse places with Allah only." }
+        unsure: "Read what comes straight after a question. What does it need?"
+        hint: "Ask who the next verse says has the knowledge."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A pupil writes for a display: \"Verse 25 asks when the promise will be, and it will be soon.\" What should happen to the sentence?"
+        options:
+          - { id: cut, text: "Keep the first part and remove the words about soon.", correct: true, feedback: "Yes. The first part is stated. Verse 25 says nothing about soon." }
+          - { id: keep, text: "Keep it all, because a warning usually means soon.", feedback: "That is an inference about time that the verse does not state." }
+          - { id: far, text: "Change soon to a very long time from now, to be calm.", feedback: "A far-off time is a guess too. The verse gives no time at all." }
+        reason:
+          prompt: Why?
+          options:
+            - { id: text, text: "Verse 25 reports a question and gives no time.", correct: true, feedback: "Yes. Say what is there and stop." }
+            - { id: polite, text: "Words about time can sound unkind to readers.", feedback: "The trouble is not tone. The verse does not state a time." }
+            - { id: short, text: "A shorter sentence is always the better one.", feedback: "Length is not the test. Ask whether the verse says it." }
+        unsure: "Point to each part of the sentence in the verse. Can you?"
+        hint: "Ask which words of the sentence the verse supports."
+        retry:
+          prompt: "Another card says: \"In verse 25 people ask where the promise will happen.\" What should happen to it?"
+          options:
+            - { id: when, text: "Change where to when, to match the question.", correct: true, feedback: "Yes. The question in the verse is about time." }
+            - { id: stay, text: "Leave it, because where and when mean nearly the same.", feedback: "Where asks for a place and when asks for a time." }
+            - { id: both, text: "Write where and when, so that nothing is left out.", feedback: "That adds a question about place that the verse does not ask." }
+
+recall:
+  - { id: qr-g07.u6.l21.r1, q: "In the English meaning, what do people ask in verse 67:25?", a: "When the promise will be fulfilled, if those they speak to are truthful." }
+  - { id: qr-g07.u6.l21.r2, q: "What is the difference between stated and inferred?", a: "Stated is what you can point to in the words. Inferred is what you work out from them or from the verses around them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed "Stated in verse 25" and "Not stated". Under the first, write the question and its condition in your own words. Under the second, write three things a reader might wish to know, such as a day. Leave each one unanswered.
+
+explore:
+  - title: Questions that wait for an answer
+    text: "Read verse 26 and say which part of verse 25 it replies to."
+    source: "q:67:26"
+    answer: "It replies to the question of when: the knowledge is with Allah only."

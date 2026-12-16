@@ -1,0 +1,357 @@
+id: qr-g07.u8
+number: 8
+slug: unit-8
+title: The whole passage
+question: Can you tag it and explain it?
+intro: |
+  This last unit brings al-Mulk 15 to 30 together. You group its verses, notice links with the opening of the surah, tag a verse from its first word to its last, and give a short explanation that keeps to the text. If you start here, each lesson restates what it needs.
+lessons:
+- qr-g07.u8.l29
+- qr-g07.u8.l30
+- qr-g07.u8.l31
+- qr-g07.u8.l32
+likely_error: Explaining one verse as if it stood alone.
+repair: Read the verses before and after it, and ask which idea they share. Then say what the verse itself says.
+summary_points:
+- 'Verses 15 to 30 can be studied in five groups: earth and warning, birds and provision, two walkers and gifts,
+  the question of when, and trust and water.'
+- Verses 1 to 4 and 12 to 14 speak of Allah's power and knowledge. Later verses can be heard alongside them.
+- To tag, go word by word. At a stop apply no rule; otherwise the next letter decides.
+- 'Explain in layers: what the verse says, what a named commentary explains, and your own thought.'
+key_visual: qr-g07-u8-theme-map
+handout:
+  title: My passage sheet
+  task: Draw five rows headed with the verse groups 15 to 18, 19 to 21, 22 to 24, 25 to 27 and 28 to 30. In each
+    row write one sentence that keeps to the verses. Under the rows, tag one case with its words, next letter and
+    rule. Finish with one link to verses 1 to 4 or 12 to 14.
+  needs: Paper, a pen and the verses.
+investigation:
+  id: qr-g07.u8.inv
+  title: A guide for a new reader
+  minutes: 20
+  brief: A new reader joins and asks what al-Mulk 15 to 30 says. Make a one-page guide with its themes, one link
+    to the opening and one tagged verse.
+  steps:
+  - id: themes
+    title: Name the themes
+    minutes: 8
+    blocks:
+    - type: source
+      ref: q:67:15-30
+      teach_heading: The passage
+      teach: Read the sixteen verses. Write five headings down your page, for verses 15 to 18, 19 to 21, 22 to 24,
+        25 to 27 and 28 to 30.
+    - type: sort
+      id: inv-themes
+      evidence: guided
+      prompt: Which group does each idea belong to?
+      categories:
+      - id: a
+        label: Verses 15 to 18
+      - id: b
+        label: Verses 22 to 24
+      - id: c
+        label: Verses 28 to 30
+      items:
+      - id: '1'
+        text: The earth is made to serve people.
+        category: a
+        feedback: Verse 15.
+      - id: '2'
+        text: People are given ears, eyes and hearts.
+        category: b
+        feedback: Verse 23.
+      - id: '3'
+        text: Water that sank away is asked about.
+        category: c
+        feedback: Verse 30.
+      - id: '4'
+        text: Earlier people denied.
+        category: a
+        feedback: Verse 18.
+      hint: Find the verse that says it first.
+  - id: link
+    title: Add a link
+    minutes: 7
+    blocks:
+    - type: source
+      ref: q:67:12-14
+      teach_heading: From the opening half
+      teach: These verses speak of those who fear their Lord in secret, and of His knowing what is in the breasts
+        and what He created.
+    - type: choice
+      id: inv-link
+      evidence: guided
+      prompt: Which link to verse 19 can you show from the words?
+      options:
+      - id: know
+        text: Verse 14 speaks of His knowing His creation, and verse 19 of His seeing all things.
+        correct: true
+        feedback: Yes. Both speak of nothing being hidden from Him.
+      - id: bird
+        text: Verse 14 says how birds fly, and verse 19 repeats the same explanation of flight.
+        feedback: Verse 14 does not mention birds or flight.
+      - id: time
+        text: Verse 14 gives the hour of the promise, and verse 19 says birds will announce it.
+        feedback: Neither verse gives an hour or says birds announce anything.
+      unsure: Look for a shared idea about Allah.
+      hint: Ask what both verses say about Him.
+  - id: tag
+    title: Tag one verse
+    minutes: 5
+    blocks:
+    - type: verse
+      ref: q:67:16
+      numbered: true
+      teach: Tag word 1, then words 2 and 3, then words 5 and 6, and write them on your page.
+    - type: choice
+      id: inv-tag
+      evidence: independent
+      prompt: Which tag is right for words 5 and 6?
+      options:
+      - id: merge
+        text: 'Nun sakinah, then ya: idgham with a nasal sound.'
+        correct: true
+        feedback: Yes. Ya is one of the merging letters with a nasal sound.
+      - id: hide
+        text: 'Nun sakinah, then ya: ikhfa with a nasal sound.'
+        feedback: Ya is one of the six merging letters, so it is not hidden.
+      - id: clear
+        text: 'Nun sakinah, then ya: izhar, with a clear n.'
+        feedback: Izhar is only before the six throat letters.
+      unsure: Which group holds ya?
+      hint: Ask which list the next letter is in.
+      retry:
+        prompt: 'Words 2 and 3 of verse 16: nun sakinah, then fa. Which tag is right?'
+        options:
+        - id: hide
+          text: Ikhfa, the n hidden with a nasal sound.
+          correct: true
+          feedback: Yes. Fa is one of the fifteen.
+        - id: merge
+          text: Idgham, the n merged into the fa.
+          feedback: Fa is not one of the six merging letters.
+        - id: turn
+          text: Iqlab, the n turned into a mim sound.
+          feedback: Iqlab happens only before ba.
+  product: A one-page guide with five themes, one link to the opening verses and three tags from verse 16.
+  self_check:
+  - Each theme sentence keeps to its verses.
+  - My link can be shown from words in both verses.
+  - Each tag names the words, the next letter and the rule.
+  - I judged no real person and drew no picture of punishment.
+  paper: 'Fold a sheet into three: themes, one link, three tags. Work from a copy of the verses.'
+checks:
+  a:
+    id: qr-g07.u8.ca
+    title: Check A
+    items:
+    - id: qr-g07.u8.ca.1
+      goal: qr-g07.u8.o3
+      kind: recall
+      rationale: Recall of the stop, from lesson 31.
+      type: choice
+      prompt: A tanwin sits on the last word of a verse and the reader stops there. What happens?
+      options:
+      - id: none
+        text: No rule is applied at that place, as nothing follows.
+        correct: true
+        feedback: Yes. The four rules need a next sound.
+      - id: hide
+        text: The n is hidden with a nasal sound, ready for what comes.
+        feedback: Ikhfa needs one of fifteen letters to follow. At a stop nothing follows.
+      - id: clear
+        text: The rule of izhar is applied, because it is the clear one.
+        feedback: Izhar needs a throat letter next. A stop gives no next letter.
+      unsure: Is there a next sound?
+      hint: Ask what the four rules depend on.
+    - id: qr-g07.u8.ca.2
+      goal: qr-g07.u8.o4
+      kind: meaning
+      rationale: Meaning of restating, from lesson 32.
+      type: choice
+      prompt: What does it mean to restate a verse?
+      options:
+      - id: same
+        text: To say what it says in your own words and add nothing to it.
+        correct: true
+        feedback: Yes. The meaning stays the same.
+      - id: add
+        text: To say what it says and then add what you think it must also mean.
+        feedback: Adding your own idea goes beyond restating. Say it separately as your own.
+      - id: short
+        text: To cut it down to the part you like and leave the rest unsaid.
+        feedback: Leaving out a part changes what the listener hears.
+      unsure: Think about what must stay the same.
+      hint: Ask whether anything is gained or lost.
+    - id: qr-g07.u8.ca.3
+      goal: qr-g07.u8.o1
+      kind: source
+      rationale: Grouping from lesson 29, read from the source.
+      show: q:67:19-21
+      type: choice
+      prompt: Read verses 19 to 21. Which heading fits all three?
+      options:
+      - id: help
+        text: Who holds up, helps and provides.
+        correct: true
+        feedback: Yes. Birds are held, then the verses ask about help and provision.
+      - id: walk
+        text: Which of two walkers is better guided.
+        feedback: That is verse 22, which comes after these.
+      - id: when
+        text: When the promise will be fulfilled.
+        feedback: That question is in verse 25.
+      unsure: What does each of the three point to?
+      hint: Ask what the three verses share.
+    - id: qr-g07.u8.ca.4
+      goal: qr-g07.u8.o2
+      kind: apply
+      rationale: Links between the opening and the passage, from lesson 30.
+      type: sort
+      prompt: Verse 1 says He is able to do all things. Which sentences can you show from the words?
+      categories:
+      - id: 'yes'
+        label: Shown
+      - id: 'no'
+        label: Not shown
+      items:
+      - id: a
+        text: Verse 19 says nothing holds up the birds but the Beneficent.
+        category: 'yes'
+        feedback: This speaks of what He does that no other does.
+      - id: b
+        text: Verse 30 asks who could bring water if it sank away.
+        category: 'yes'
+        feedback: The question points to what others cannot do.
+      - id: c
+        text: Verse 30 says that water will certainly sink away next year.
+        category: 'no'
+        feedback: The verse says if, and gives no time.
+      hint: Check each sentence against its verse.
+    - id: qr-g07.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer against the likely error: a verse explained alone.'
+      type: choice
+      prompt: A poster shows only the words of the translation about walking in the paths of the earth, and a caption
+        says the surah is about hiking. What is the fair fix?
+      options:
+      - id: whole
+        text: Say the verse also speaks of His provision and raising the dead, and read what follows.
+        correct: true
+        feedback: Yes. The whole verse and its neighbours change the picture.
+      - id: keep
+        text: Keep the caption, since walking is named and one part of a verse gives its meaning.
+        feedback: A single part does not give the meaning of the verse, still less of the surah.
+      - id: drop
+        text: Remove the verse, because a verse about walking has nothing to teach a reader.
+        feedback: The verse does teach. The problem is cutting it away from the rest.
+      unsure: What did the poster leave out?
+      hint: Ask what the rest of the verse and the next verses say.
+  b:
+    id: qr-g07.u8.cb
+    title: Check B
+    items:
+    - id: qr-g07.u8.cb.1
+      goal: qr-g07.u8.o1
+      kind: recall
+      rationale: Recall of the groups from lesson 29.
+      type: choice
+      prompt: Which verses of al-Mulk carry the question of when, and its answer?
+      options:
+      - id: mid
+        text: Verses 25 to 27.
+        correct: true
+        feedback: Yes. The question is in verse 25 and the answer follows.
+      - id: early
+        text: Verses 16 to 18.
+        feedback: Those verses carry a warning.
+      - id: late
+        text: Verses 28 to 30.
+        feedback: Those verses are about trust and water.
+      unsure: Recall where people ask when.
+      hint: Think of the order of the five groups.
+    - id: qr-g07.u8.cb.2
+      goal: qr-g07.u8.o3
+      kind: meaning
+      rationale: Meaning of a tag, from lesson 31.
+      type: choice
+      prompt: What should a full tag of a case give?
+      options:
+      - id: all
+        text: The words, what is there, the next letter and the rule.
+        correct: true
+        feedback: Yes. Another reader can then check it.
+      - id: rule
+        text: The name of the rule only, since the rest is easy to guess.
+        feedback: Without the words and letter, nobody can check the rule.
+      - id: feel
+        text: The words and how the reader felt on reading them aloud.
+        feedback: A tag records what is on the page and the rule it leads to.
+      unsure: What would someone need to check your work?
+      hint: Ask what another reader must see.
+    - id: qr-g07.u8.cb.3
+      goal: qr-g07.u8.o4
+      kind: source
+      rationale: Using the three layers with a source, from lesson 32.
+      show: q:67:23
+      type: choice
+      prompt: Read verse 23. Which sentence is layer one, what the verse says?
+      options:
+      - id: says
+        text: Allah gave people ears, eyes and hearts, and they give small thanks.
+        correct: true
+        feedback: Yes. It restates the verse.
+      - id: comm
+        text: The hearts named here are the powers of understanding that people have.
+        feedback: This is an explanation reported from Ibn Kathir, so it needs his name.
+      - id: own
+        text: I should be more thankful for my hearing before the day is over.
+        feedback: This is a personal response, not what the verse says.
+      unsure: Which sentence adds nothing?
+      hint: Ask whose sentence each one is.
+    - id: qr-g07.u8.cb.4
+      goal: qr-g07.u8.o2
+      kind: apply
+      rationale: A second link between opening and passage, from lesson 30.
+      type: choice
+      prompt: Verse 3 and verse 4 tell the reader to look again. Which later verse also asks about seeing?
+      options:
+      - id: '19'
+        text: Verse 19, about the birds above.
+        correct: true
+        feedback: Yes. It asks whether they have not seen the birds.
+      - id: '26'
+        text: Verse 26, about where knowledge lies.
+        feedback: Verse 26 is about knowledge of the time, and asks no one to look.
+      - id: '29'
+        text: Verse 29, about putting trust in Him.
+        feedback: Verse 29 is about belief and trust.
+      unsure: Which verse mentions seeing something?
+      hint: Ask which verse points your eyes at something.
+    - id: qr-g07.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer against the likely error, in a new setting.
+      type: choice
+      prompt: A speaker reads only verse 22 and says it is advice about good posture while walking. What should
+        a listener suggest?
+      options:
+      - id: ctx
+        text: Read it with the verses around it, which speak of Allah's gifts and of being gathered to Him.
+        correct: true
+        feedback: Yes. The context and the likeness show it is about being guided.
+      - id: agree
+        text: Accept it, because the verse speaks of walking upright and nothing more is needed.
+        feedback: The verse asks who is better guided. Posture is not its subject.
+      - id: guess
+        text: Ask each listener which walker their neighbour is, so that the likeness becomes clear.
+        feedback: The likeness is not for judging people near us.
+      unsure: What does the verse ask about the two walkers?
+      hint: Ask what the question in the verse is about.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

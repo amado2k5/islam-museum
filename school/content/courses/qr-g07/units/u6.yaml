@@ -1,0 +1,252 @@
+id: qr-g07.u6
+number: 6
+slug: unit-6
+title: When will it be?
+question: What question do verses 25 to 27 answer, and what is left unknown?
+intro: |
+  Verses 25 to 27 of al-Mulk carry a question about when a promise will happen, an answer, and a warning. In this unit you keep apart what the verses say from what they leave unknown, restate the warning calmly, and tag the nun and tanwin cases in these three verses.
+lessons: [qr-g07.u6.l21, qr-g07.u6.l22, qr-g07.u6.l23, qr-g07.u6.l24]
+likely_error: "Guessing a time, or saying who is meant today."
+repair: "Verse 26 says the knowledge is with Allah only. Restate the verses as they stand, give no date and name no living person."
+summary_points:
+  - "In 67:25 people ask when the promise will be fulfilled, if those they speak to are truthful."
+  - "In 67:26 the messenger is told to say that the knowledge is with Allah only and that he is only a plain warner."
+  - "Verse 67:27 says that when they see it near, disbelievers' faces will be awry and they will be told this is what they used to call for."
+  - "In these verses the cases before kaf, ta, dal and sin are ikhfa, and the tanwin before mim merges with a nasal sound."
+  - "Guess no time, and decide nothing about who is meant today."
+key_visual: qr-g07-u6-known-map
+handout:
+  title: Question, answer, warning
+  task: |
+    Fold a sheet into three columns headed "Question" (verse 25), "Answer" (verse 26) and "Warning" (verse 27). Write one short sentence in each that adds nothing. Below, list the cases in these verses with verse, word number, next letter and rule. End with one thing the verses do not tell us.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g07.u6.inv
+  title: A card that stops where the verses stop
+  minutes: 20
+  brief: "A fictional class display needs a card on verses 25 to 27. It must say what is asked and answered, and be honest about what is left unknown."
+  steps:
+    - id: asked
+      title: What is asked
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:67:25"
+          teach: |
+            People ask when the promise will be fulfilled, if those they speak to are truthful. Note the question in your own words.
+        - type: sort
+          id: asked-sort
+          evidence: guided
+          prompt: Which lines may go under the heading "What is asked"?
+          categories:
+            - { id: yes, label: "In the verse" }
+            - { id: no, label: "Not in the verse" }
+          items:
+            - { id: when, text: "When will the promise be?", category: yes, feedback: "This is the question." }
+            - { id: cond, text: "A condition: if you are truthful.", category: yes, feedback: "The question carries this condition." }
+            - { id: where, text: "Where will it take place?", category: no, feedback: "The verse asks about time, not place." }
+            - { id: who, text: "A list of the people who asked.", category: no, feedback: "The verse names none." }
+          hint: "Look for each line in the verse."
+    - id: answered
+      title: What is answered
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:67:26"
+          teach: |
+            The messenger is told to say that the knowledge is with Allah only, and that he is only a plain warner.
+        - type: choice
+          id: answer-line
+          evidence: guided
+          prompt: Which line belongs on the card under "The answer"?
+          options:
+            - { id: faithful, text: "The knowledge of when is with Allah only; the messenger warns plainly.", correct: true, feedback: "Yes. Both parts of the verse are kept." }
+            - { id: date, text: "The messenger knows when, but has been told to keep it to himself.", feedback: "The verse says the knowledge is with Allah only." }
+            - { id: never, text: "The question has no answer, so the card should leave this part empty.", feedback: "Verse 26 does answer: it says who has the knowledge." }
+          unsure: "Which words of verse 26 speak of the knowledge?"
+          hint: "Check each line against both parts of the verse."
+    - id: unknown
+      title: What is left unknown
+      minutes: 5
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A card line reads: The day is not given."
+          moves:
+            - { label: Look, text: "Neither verse gives a day." }
+            - { label: Keep, text: "The line says what is not told and adds no guess." }
+            - { label: Put it under, text: "The heading for what is left unknown." }
+        - type: teachback
+          id: unknown-say
+          prompt: "Write your card so far: what is asked, what is answered, and one thing left unknown."
+          model: |
+            Asked: when will the promise be fulfilled? Answered: the knowledge is with Allah only, and the messenger is only a plain warner. Unknown to us: the time.
+          criteria:
+            - "The question and answer keep to verses 25 and 26."
+            - "No date or period is guessed."
+            - "No living person is named."
+    - id: check
+      title: Check an addition
+      minutes: 5
+      blocks:
+        - type: choice
+          id: addition
+          evidence: independent
+          prompt: "Someone adds a line to your card: \"So it must be coming in our own lifetime.\" What do you do?"
+          options:
+            - { id: remove, text: "Remove it, since verses 25 and 26 give no time to anyone.", correct: true, feedback: "Yes. The knowledge is with Allah only." }
+            - { id: soften, text: "Change must to might, so that the line is fair and careful.", feedback: "Softening a guess still adds a guess the verses do not make." }
+            - { id: keep, text: "Keep it, since a warning is only useful when it is close.", feedback: "That is an opinion about warnings, not something these verses say." }
+          unsure: "Where in the two verses is a lifetime mentioned?"
+          hint: "Ask what verse 26 says about the knowledge."
+          retry:
+            prompt: "Another addition: \"The people asking are the ones who live on our street.\" What do you do?"
+            options:
+              - { id: remove, text: "Remove it, since the verses name nobody on any street.", correct: true, feedback: "Yes. We do not decide who is meant today." }
+              - { id: some, text: "Keep it for any neighbour who often asks hard questions.", feedback: "Asking questions does not make someone the people in the verse." }
+              - { id: ask, text: "Keep it, but add that they can change their minds later.", feedback: "It still names living people, which the verses do not." }
+  product: "A card with three short parts: what is asked, what is answered and what is left unknown."
+  self_check:
+    - "Each line on my card can be found in verse 25 or 26, or says what is not told."
+    - "I guessed no time."
+    - "I named no living person."
+  paper: "Cut three slips headed Asked, Answered and Unknown. Write one sentence on each and lay them in order."
+checks:
+  a:
+    id: qr-g07.u6.ca
+    title: Check A
+    items:
+      - id: qr-g07.u6.ca.1
+        goal: qr-g07.u6.o1
+        kind: recall
+        rationale: "Recall of the question in verse 25, from lesson 21."
+        type: choice
+        prompt: "What do people ask in verse 67:25?"
+        options:
+          - { id: when, text: "When the promise will be fulfilled.", correct: true, feedback: "Yes. The question is about time." }
+          - { id: where, text: "Where the promise will be fulfilled.", feedback: "The question begins with when, not where." }
+          - { id: who, text: "For whom the promise will be fulfilled.", feedback: "The verse does not ask who it is for." }
+        unsure: "Think of the word that opens the question."
+        hint: "Ask what kind of information the askers want."
+      - id: qr-g07.u6.ca.2
+        goal: qr-g07.u6.o2
+        kind: meaning
+        rationale: "Meaning of warner, from lesson 22."
+        type: choice
+        prompt: "What is a warner, as used in this unit?"
+        options:
+          - { id: tell, text: "Someone who tells of a danger ahead so people can take care.", correct: true, feedback: "Yes. Warning is about taking care in time." }
+          - { id: fix, text: "Someone who sets the day on which a danger ahead will come.", feedback: "Warning of something is not the same as deciding or knowing when it comes." }
+          - { id: punish, text: "Someone who gives out punishment after people have done wrong.", feedback: "A warner speaks before, to help people take care." }
+        unsure: "Think of someone who calls out before a step that is broken."
+        hint: "Ask whether the word is about telling, timing or punishing."
+      - id: qr-g07.u6.ca.3
+        goal: qr-g07.u6.o3
+        kind: source
+        show: "q:67:27"
+        rationale: "Reading 67:27 for what it says, from lesson 23."
+        type: choice
+        prompt: "Which sentence keeps to this verse?"
+        options:
+          - { id: keep, text: "When they see it near, disbelievers' faces will be awry and they will be told this is what they used to call for.", correct: true, feedback: "Yes. Both parts are there and nothing is added." }
+          - { id: date, text: "Very soon, disbelievers' faces will be awry and they will be told this is what they used to call for.", feedback: "The verse says when they see it near. It does not say very soon from now." }
+          - { id: all, text: "When they see it near, everyone's face will be awry and all will be told this is what they used to call for.", feedback: "The verse speaks of those who disbelieve, not of everyone." }
+        unsure: "Check who is spoken of and when."
+        hint: "Compare each sentence with the verse one part at a time."
+      - id: qr-g07.u6.ca.4
+        goal: qr-g07.u6.o4
+        kind: apply
+        show: "q:67:25"
+        rationale: "Tagging a case in verse 25, from lesson 24."
+        type: choice
+        prompt: "Words 5 and 6: a bare nun ends word 5. Which letter decides the rule, and what is the rule?"
+        options:
+          - { id: kaf, text: "Kaf, which begins word 6: ikhfa.", correct: true, feedback: "Yes. Kaf is one of the fifteen letters that hide the n." }
+          - { id: ta, text: "Ta, further inside word 6: ikhfa.", feedback: "The rule is decided by the letter straight after the nun, not by a later one." }
+          - { id: clear, text: "Kaf, which begins word 6: izhar.", feedback: "Izhar belongs to the throat letters. Kaf is not one of them." }
+        unsure: "Which letter comes straight after the nun?"
+        hint: "Find the very next letter, then ask which list it belongs to."
+      - id: qr-g07.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, guessing a time."
+        type: choice
+        prompt: "In a discussion group someone says, \"I have worked out the year from these verses.\" What is a fair reply?"
+        options:
+          - { id: with, text: "Verse 26 places that knowledge with Allah only, so no year can be taken from it.", correct: true, feedback: "Yes. It keeps to what the answer says." }
+          - { id: check, text: "Show your working, and if the sums are right we can accept the year you found.", feedback: "Careful sums cannot supply what the verse places with Allah only." }
+          - { id: later, text: "Choose a later year, so that nobody in the group is worried by what you say.", feedback: "A later year is still a claim to know the time." }
+        unsure: "Who does verse 26 say has the knowledge?"
+        hint: "Ask whether working something out can change what the verse says."
+  b:
+    id: qr-g07.u6.cb
+    title: Check B
+    items:
+      - id: qr-g07.u6.cb.1
+        goal: qr-g07.u6.o3
+        kind: recall
+        rationale: "Recall of what is said in verse 27, from lesson 23."
+        type: choice
+        prompt: "In verse 67:27, what are those who disbelieve told?"
+        options:
+          - { id: call, text: "That this is what they used to call for.", correct: true, feedback: "Yes. It points back to what they asked about." }
+          - { id: late, text: "That this is what they were never told of.", feedback: "A warner had told them. The verse points to what they used to call for." }
+          - { id: date, text: "That this is the day they had all been given.", feedback: "No day was given. Verse 26 places that knowledge with Allah only." }
+        unsure: "Think back to the question in verse 25."
+        hint: "Ask how the words connect to what people had been asking."
+      - id: qr-g07.u6.cb.2
+        goal: qr-g07.u6.o1
+        kind: meaning
+        rationale: "Stated against inferred, from lesson 21."
+        type: choice
+        prompt: "Which of these is inferred, not stated, about verse 67:25?"
+        show: "q:67:25"
+        options:
+          - { id: link, text: "That the promise is linked to the warnings in the verses before.", correct: true, feedback: "Yes. It is a fair reading of the surroundings, but verse 25 does not say it itself." }
+          - { id: ask, text: "That people ask when this promise will be fulfilled.", feedback: "This is stated: you can point to it in the verse." }
+          - { id: cond, text: "That the question has a condition about being truthful.", feedback: "This is stated at the end of the verse." }
+        unsure: "Which one can you not point to inside verse 25?"
+        hint: "Ask where you would have to look to support each one."
+      - id: qr-g07.u6.cb.3
+        goal: qr-g07.u6.o4
+        kind: source
+        show: "q:67:26"
+        rationale: "Tagging in verse 26, from lesson 24."
+        type: sort
+        prompt: "Sort these places in verse 26 by what applies."
+        categories:
+          - { id: ikhfa, label: "Ikhfa" }
+          - { id: merge, label: "Idgham with nasal sound" }
+          - { id: none, label: "No rule" }
+        items:
+          - { id: w4, text: "Word 4: nun sakinah before dal.", category: ikhfa, feedback: "Dal is one of the fifteen." }
+          - { id: w8, text: "Words 8 and 9: tanwin before mim.", category: merge, feedback: "Mim is one of the four that merge with a nasal sound." }
+          - { id: w9, text: "Word 9: tanwin, and you stop there.", category: none, feedback: "Stopping at the end of the verse means no rule applies." }
+          - { id: w7, text: "Word 7: a nun that carries a vowel.", category: none, feedback: "It is not sakinah, so it is not a case." }
+        hint: "First ask if it is a case at all, then look at the next letter."
+      - id: qr-g07.u6.cb.4
+        goal: qr-g07.u6.o2
+        kind: apply
+        rationale: "Restating verse 26 in a new setting, from lesson 22."
+        type: choice
+        prompt: "Maya is asked for one sentence on verse 26 for a younger class. Which is faithful?"
+        options:
+          - { id: keep, text: "Only Allah knows when; the messenger is told to say he warns plainly.", correct: true, feedback: "Yes. Both parts are kept and nothing is added." }
+          - { id: some, text: "Only Allah knows when, though the messenger can give a rough idea.", feedback: "The verse says the knowledge is with Allah only." }
+          - { id: stop, text: "Only Allah knows when, so the messenger need not say anything at all.", feedback: "He is a plain warner, which is something he does." }
+        unsure: "Keep two things: who knows, and what the messenger is."
+        hint: "Check each sentence against both halves of the verse."
+      - id: qr-g07.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, saying who is meant today."
+        type: choice
+        prompt: "A pupil says after reading verse 27, \"I know which people this means today.\" What is a fair reply?"
+        options:
+          - { id: none, text: "The verse names no living person, and it is not for us to decide who it falls on.", correct: true, feedback: "Yes. We restate the verse and leave judging alone." }
+          - { id: proof, text: "Give your reasons first, and if they seem strong we can agree on which people.", feedback: "Strong-sounding reasons do not let us judge what is in someone's heart." }
+          - { id: some, text: "It can only be said about people we know well and have watched for a long while.", feedback: "Knowing someone well does not let us decide who a warning falls on." }
+        unsure: "Does the verse name anyone living?"
+        hint: "Ask what the verse says and who has the right to judge a heart."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -1,0 +1,251 @@
+id: qr-g07.u7
+number: 7
+slug: unit-7
+title: Trust and water
+question: How does the surah end?
+intro: |
+  Surah al-Mulk closes with three verses that each begin, in the translation, with "Say". A question about protection, words of belief and trust, and a question about water. In this unit you restate them calmly, keep the verse apart from an explanation, and learn why a stop changes what you tag.
+lessons: [qr-g07.u7.l25, qr-g07.u7.l26, qr-g07.u7.l27, qr-g07.u7.l28]
+likely_error: "Applying a rule across a stop."
+repair: "Check for a stop before looking at the next letter. If the reader stops at the end of a verse, no nun or tanwin rule applies there."
+summary_points:
+  - "Verse 28 tells Prophet Muhammad to ask who will protect the disbelievers from a painful punishment, whether he and those with him perish or receive mercy."
+  - "Verse 29 tells him to say that they believe in Allah and put their trust in Him."
+  - "Verse 30 asks who could bring gushing water if your water disappeared. Ibn Kathir explains that none but Allah could."
+  - "A nun or tanwin rule needs the next sound to follow without a stop."
+key_visual: qr-g07-u7-three-endings
+handout:
+  title: How the surah ends
+  task: |
+    Fold a sheet into three columns headed 28, 29 and 30. In each, write one sentence that restates the verse and adds nothing. Below, write "Stop or carry on?" and show what you would tag at word 10 of verse 30 in each case.
+  needs: Paper and a pen.
+investigation:
+  id: qr-g07.u7.inv
+  title: An ending card
+  minutes: 20
+  brief: "A reading corner needs one card for the last three verses of Surah al-Mulk. It should say what each verse says, add nothing, and mark one place where a stop changes the tag."
+  steps:
+    - id: protect
+      title: Verse 28
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:67:28"
+          teach: |
+            The verse tells Prophet Muhammad to ask: whether he and those with him perish or receive mercy, who will protect the disbelievers from a painful punishment?
+        - type: sort
+          id: v28-sort
+          evidence: guided
+          prompt: Which sentences belong on the card?
+          categories:
+            - { id: yes, label: Keeps to the verse }
+            - { id: no, label: Adds or decides }
+          items:
+            - { id: ask, text: "A question is asked about who will protect the disbelievers.", category: yes, feedback: "This is what the verse asks." }
+            - { id: two, text: "Perishing and mercy are both named as possibilities.", category: yes, feedback: "Both are named, and neither is chosen." }
+            - { id: chose, text: "The verse announces that the speaker has perished.", category: no, feedback: "It puts a possibility in a question. It reports no event." }
+            - { id: us, text: "The verse tells us which people today are meant.", category: no, feedback: "It names no one today." }
+          hint: "Check each sentence against the meaning above."
+    - id: trust
+      title: Verse 29
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:67:29"
+          teach: |
+            The verse tells him to say: He is the Beneficent, we believe in Him and trust in Him, and you will soon know who is clearly in the wrong.
+        - type: choice
+          id: v29-line
+          evidence: guided
+          prompt: Which line should go on the card for verse 29?
+          options:
+            - { id: trust, text: "We believe in the Beneficent and put our trust in Him.", correct: true, feedback: "Yes. It keeps belief and trust as the verse gives them." }
+            - { id: still, text: "Those who trust Him have no need to do anything more.", feedback: "The verse does not say that trusting means doing nothing." }
+            - { id: point, text: "We can now point out who around us is in the wrong.", feedback: "The verse says the listeners will know. It gives us no list of people." }
+          unsure: "What do the speakers say they do?"
+          hint: "Look for the line that says only what the verse says."
+    - id: water
+      title: Verse 30
+      minutes: 5
+      blocks:
+        - type: source
+          ref: "q:67:30"
+          teach: |
+            The verse tells him to ask: if all your water disappeared into the earth, who could bring you gushing water?
+        - type: teachback
+          id: v30-say
+          prompt: "Write two sentences: what the verse asks, and what Ibn Kathir explains about it: that none but Allah could bring flowing water."
+          model: |
+            The verse asks who could bring gushing water if all your water disappeared into the earth. Ibn Kathir explains that none but Allah could bring flowing water then.
+          criteria:
+            - "The first sentence keeps the word if and the question."
+            - "The explanation is named as Ibn Kathir's."
+            - "No picture, date or method is added."
+    - id: stop
+      title: Mark the stop
+      minutes: 5
+      blocks:
+        - type: verse
+          ref: "q:67:30"
+          marks:
+            - { words: [10], label: "The last word, with tanwin and a small mim." }
+          teach: |
+            A nun or tanwin rule needs the next sound to follow without a stop. Listen with a teacher or a recitation your family uses.
+        - type: choice
+          id: stop-tag
+          evidence: independent
+          prompt: "Your card shows a reader who stops after word 10 of verse 30. What do you write beside that word?"
+          options:
+            - { id: none, text: "No rule applies here, because the reader stops.", correct: true, feedback: "Yes. There is no next sound following straight on." }
+            - { id: mim, text: "Apply the change to mim, because a small mim is printed.", feedback: "The small mim is for a reader who carries straight on." }
+            - { id: clear, text: "Apply the clear rule, because the verse has ended.", feedback: "The end of a verse with a stop does not select the clear rule. No rule applies." }
+          unsure: "Is there a next sound?"
+          hint: "Check for the stop before the letter."
+          retry:
+            prompt: "Another one. A reader stops after word 13 of verse 29. What do you write?"
+            options:
+              - { id: none, text: "No rule applies after word 13.", correct: true, feedback: "Yes. The stop comes right after the tanwin." }
+              - { id: hide, text: "Hide the n, since hiding has the most letters.", feedback: "With a stop there is no next letter to choose by." }
+              - { id: merge, text: "Merge the n with a nasal sound.", feedback: "Merging needs a next sound straight after. The reader has stopped." }
+  product: "A card with one sentence for each of verses 28, 29 and 30, and a note on the stop at word 10 of verse 30."
+  self_check:
+    - "Each sentence keeps to its verse."
+    - "I kept an explanation apart from the verse."
+    - "I applied no rule across a stop."
+    - "No real person is named or judged."
+  paper: "Write the three verse numbers on three slips. Write one sentence on each from the meanings above, then add a fourth slip that says what you tag if a reader stops after word 10 of verse 30."
+checks:
+  a:
+    id: qr-g07.u7.ca
+    title: Check A
+    items:
+      - id: qr-g07.u7.ca.1
+        goal: qr-g07.u7.o1
+        kind: recall
+        rationale: "Recall of the question in verse 28, from lesson 25."
+        type: choice
+        prompt: "What does the question at the end of verse 67:28 ask about?"
+        options:
+          - { id: protect, text: "Who will protect the disbelievers from a painful punishment.", correct: true, feedback: "Yes. It asks this whichever of the two possibilities happens." }
+          - { id: time, text: "When the promise will be fulfilled for the listeners.", feedback: "The time is asked about earlier in the passage. This question is about something else." }
+          - { id: water, text: "Who could bring water if it sank into the earth.", feedback: "That question comes two verses later, in verse 30." }
+        unsure: "Think of what follows the two possibilities, perishing and mercy."
+        hint: "Ask what the listeners would need if a punishment came."
+      - id: qr-g07.u7.ca.2
+        goal: qr-g07.u7.o2
+        kind: meaning
+        rationale: "Meaning of putting trust in Allah, from lesson 26."
+        type: choice
+        prompt: "What does it mean to put your trust in someone, as the words of verse 29 use it?"
+        options:
+          - { id: rely, text: "To rely on them.", correct: true, feedback: "Yes. The verse says the speakers rely on Allah." }
+          - { id: agree, text: "To agree with them.", feedback: "Agreeing is about an opinion. Trust is about relying." }
+          - { id: praise, text: "To praise them.", feedback: "Praise is speaking well of someone. It is not the same as relying." }
+        unsure: "Think of someone you would count on."
+        hint: "Ask what you do with someone you count on."
+      - id: qr-g07.u7.ca.3
+        goal: qr-g07.u7.o3
+        kind: source
+        show: "q:67:30"
+        rationale: "Reading verse 30 for what it says, from lesson 27."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: if, text: "It asks who could bring water if yours sank away.", correct: true, feedback: "Yes. It keeps both the if and the question." }
+          - { id: will, text: "It says that the listeners' water will surely sink.", feedback: "The verse begins with if. It states no certainty." }
+          - { id: save, text: "It tells the listeners to use less water each day.", feedback: "Saving water may be wise, but this verse does not say it." }
+        unsure: "Look for the word that comes before the water disappears."
+        hint: "Ask whether the verse states, commands or asks."
+      - id: qr-g07.u7.ca.4
+        goal: qr-g07.u7.o4
+        kind: apply
+        rationale: "Deciding by the stop, from lesson 28."
+        type: sort
+        prompt: "Each place has a nun sakinah or a tanwin. Does a rule apply there?"
+        categories:
+          - { id: yes, label: A rule applies }
+          - { id: no, label: No rule applies }
+        items:
+          - { id: a, text: "Verse 30, words 6 and 7, read straight on.", category: yes, feedback: "The reading goes on, so the next letter decides." }
+          - { id: b, text: "Verse 28, words 13 and 14, read straight on.", category: yes, feedback: "Nun sakinah meets ayn with no stop." }
+          - { id: c, text: "Verse 30, word 10, with a stop after it.", category: no, feedback: "A stop follows, so no rule applies." }
+        hint: "First ask about a stop."
+      - id: qr-g07.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error, with a stop in a new place."
+        type: choice
+        prompt: "While practising, a reader stops between word 6 and word 7 of verse 30. What happens to the rule listed for that pair?"
+        options:
+          - { id: none, text: "It is not applied, because a stop separates the two.", correct: true, feedback: "Yes. The rule needs word 7 to follow straight on. Where to pause is something to learn with a teacher." }
+          - { id: same, text: "It is applied as usual, because both words are in one verse.", feedback: "Being in one verse does not join them if the reader stops between." }
+          - { id: end, text: "It moves to the end of the verse and is applied there.", feedback: "Rules do not travel. Each depends on the sound that follows straight away." }
+        unsure: "Does word 7 follow word 6 without a break here?"
+        hint: "Ask what the rule needs to happen next."
+  b:
+    id: qr-g07.u7.cb
+    title: Check B
+    items:
+      - id: qr-g07.u7.cb.1
+        goal: qr-g07.u7.o4
+        kind: recall
+        rationale: "Recall of what the small mim on the last word shows, from lesson 28."
+        type: choice
+        prompt: "What does the small mim on the last word of 67:30 show?"
+        options:
+          - { id: carry, text: "What happens only if the reader carries straight on.", correct: true, feedback: "Yes. A reader who stops applies no rule there." }
+          - { id: stop, text: "What happens only if the reader stops at that word.", feedback: "It is the other way round: a stop leaves no next sound." }
+          - { id: end, text: "That the surah has ended and nothing more is read.", feedback: "The sign is about a sound change, not about where a surah ends." }
+        unsure: "Think of the sound that a change before ba needs."
+        hint: "Ask whether the sign needs a next sound."
+      - id: qr-g07.u7.cb.2
+        goal: qr-g07.u7.o1
+        kind: meaning
+        rationale: "Meaning of the word perish as used for verse 28, from lesson 25."
+        type: choice
+        prompt: "In the translation of verse 28, what does it mean to perish?"
+        options:
+          - { id: die, text: "To die or be destroyed.", correct: true, feedback: "Yes. It is one of the two possibilities the verse names." }
+          - { id: flee, text: "To run away or hide.", feedback: "Escaping is different. Perishing means coming to an end." }
+          - { id: spare, text: "To be spared or helped.", feedback: "That is closer to mercy, the other possibility in the verse." }
+        unsure: "It is named as the opposite of receiving mercy."
+        hint: "Compare it with the other possibility, mercy."
+      - id: qr-g07.u7.cb.3
+        goal: qr-g07.u7.o2
+        kind: source
+        show: "q:67:29"
+        rationale: "Reading verse 29 for what it says, from lesson 26."
+        type: choice
+        prompt: "Which statement keeps to what this verse says?"
+        options:
+          - { id: both, text: "The speakers believe in the Beneficent and trust Him.", correct: true, feedback: "Yes. Belief and trust are both there." }
+          - { id: name, text: "The speakers name the people who are clearly in error.", feedback: "The verse says the listeners will soon know. No name is given." }
+          - { id: wait, text: "The speakers say that trusting Him replaces all effort.", feedback: "The verse says nothing about leaving effort out." }
+        unsure: "Which two things do the speakers say they do?"
+        hint: "Match each statement to a part of the verse."
+      - id: qr-g07.u7.cb.4
+        goal: qr-g07.u7.o3
+        kind: apply
+        rationale: "Keeping the verse apart from an explanation, from lesson 27, on a new card."
+        type: choice
+        prompt: "A pupil's poster reads, \"If water sank away, none but Allah could bring flowing water.\" How should it be labelled?"
+        options:
+          - { id: ibn, text: "As Ibn Kathir's explanation of the question in verse 30.", correct: true, feedback: "Yes. The verse asks; this answer is the explanation." }
+          - { id: words, text: "As the exact statement printed in the meaning of verse 30.", feedback: "The meaning of the verse is a question. It does not print this statement." }
+          - { id: mine, text: "As a new idea that no source in the lessons has given.", feedback: "Lesson 27 gives it as Ibn Kathir's explanation." }
+        unsure: "Is the poster's sentence a question or a statement?"
+        hint: "Compare the poster with the form of the verse."
+      - id: qr-g07.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, with a classmate's claim about verse 29."
+        type: choice
+        prompt: "A classmate stops after verse 29 and says the tanwin on word 13 must still be merged or hidden. What is the best reply?"
+        options:
+          - { id: stop, text: "You stopped, so no nun or tanwin rule applies there.", correct: true, feedback: "Yes. The rules need the next sound to follow straight on." }
+          - { id: merge, text: "Merge it anyway, as tanwin must always be followed by a rule.", feedback: "Tanwin takes a rule only when a next sound follows without a stop." }
+          - { id: hide, text: "Hide it, as hiding is the rule to use when nothing follows.", feedback: "There is no rule for nothing following. No rule applies." }
+        unsure: "What comes straight after word 13 if she stops?"
+        hint: "Check for a stop before choosing any rule."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

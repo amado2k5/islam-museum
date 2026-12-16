@@ -1,0 +1,148 @@
+id: qr-g07.u3.l10
+unit: qr-g07.u3
+number: 10
+slug: help-and-providence
+title: If help and food stopped
+question: Who helps and who provides?
+outcome:
+  id: qr-g07.u3.o2
+  can: restate the two questions of verses 67:20 and 67:21 without adding to them or judging anyone today
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: providence, term: providence, plain: "here, what Allah gives for living, such as food" }
+  - { id: withhold, term: withhold, plain: "to keep something back and not give it" }
+  - { id: froward, term: frowardness, plain: "an old word for stubbornly going against what one is told" }
+sources: ["q:67:20", "q:67:21", "q:67:15", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: A question on the board
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          On the board a teacher writes, "Who helps you, and who gives you what you eat?" A pupil answers, "Many people: a cook, a farmer, a friend." The teacher says, "Good. Now read the questions that surah al-Mulk asks."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect these verses to ask about help and food?
+        options:
+          - { id: instead, text: "Whether anyone could help or provide in place of Allah.", correct: true, feedback: "That is what you will find. Read the two verses and check the exact questions." }
+          - { id: jobs, text: "Which kind of worker does the most to feed a town each day.", feedback: "That could be a class question. The verses ask about something larger than any one job." }
+          - { id: share, text: "How much food each person ought to give to a neighbour.", feedback: "Sharing matters, but these verses ask who can help and provide at all." }
+        unsure: "Guess, then check the guess against the verses."
+        hint: "Ask: what would these verses want a listener to think about?"
+
+  - id: read
+    title: Read the two questions
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:67:20"
+        teach_heading: The question about help
+        teach: |
+          The verse asks who could be an army to help you instead of the Beneficent. It says that the disbelievers are in nothing but illusion, which means something that seems real and is not.
+      - type: source
+        ref: "q:67:21"
+        teach_heading: The question about provision
+        teach: |
+          The verse asks who could provide for you if He withheld His providence. It then says that they are set in pride and frowardness.
+        applies: |
+          These words speak of people who turned away. They do not let us name anyone today or say what is in a heart.
+      - type: gloss
+        term: providence
+      - type: gloss
+        term: withhold
+      - type: gloss
+        term: froward
+      - type: text
+        text: |
+          Ibn Kathir explains that there is no helper or provider besides Allah, and that this was said to people who worshipped others.
+      - type: figure
+        asset: qr-g07-u3-three-questions
+      - type: more
+        title: Ibn Kathir's commentary
+        source: "w:tafsir-ibn-kathir-abridged"
+        text: "Ibn Kathir explains these two verses as saying that no one besides Allah can help or provide, in answer to people who worshipped others."
+      - type: text
+        text: |
+          Notice the shape of both verses. Each begins by asking who could do something instead of Allah, or if He held back. A question like this invites a listener to think. When you restate it, keep it a question, or give only the point that Ibn Kathir explains.
+      - type: example
+        title: A worked example
+        setup: "A pupil writes about verse 67:21: \"The verse says nobody should ever cook for another person.\""
+        moves:
+          - { label: Find the question, text: "It asks who could provide if Allah withheld His providence." }
+          - { label: Compare, text: "Nothing in it speaks against cooking or giving food." }
+          - { label: Repair, text: "Write: no one could provide if He held back what He gives." }
+
+  - id: try
+    title: Keep to the words
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Check each sentence against the words. A sentence adds something when it goes further than the verses do, even if it sounds wise or kind.
+      - type: sort
+        id: keeps
+        evidence: guided
+        prompt: Does each sentence keep to verses 67:20 and 67:21?
+        categories:
+          - { id: keep, label: "Keeps to the verses" }
+          - { id: add, label: "Adds something" }
+        items:
+          - { id: a, text: "No army could help you in place of the Beneficent.", category: keep, feedback: "This restates the first question's point." }
+          - { id: b, text: "No one could provide for you if He withheld what He gives.", category: keep, feedback: "This restates the second question's point." }
+          - { id: c, text: "Anyone who feels unsure one day has stubborn pride.", category: add, feedback: "The verse does not say this, and we do not judge what is inside a person." }
+          - { id: d, text: "Because Allah provides, nobody needs to make any effort.", category: add, feedback: "These verses do not say this. Verse 67:15 tells people to walk in the earth's paths." }
+        hint: "Ask: which words of verse 67:20 or 67:21 give this?"
+
+  - id: repair
+    title: Effort and trust
+    minutes: 2
+    blocks:
+      - type: source
+        ref: "q:67:15"
+        teach: |
+          An earlier verse tells people to walk in the paths of the earth and eat of His providence. Ibn Kathir explains that making an effort goes with relying on Allah.
+      - type: choice
+        id: effort
+        evidence: guided
+        prompt: "A friend says, \"If only Allah provides, then thanking the cook or doing my chores is pointless.\" What is a good reply?"
+        options:
+          - { id: both, text: "\"We can work and thank people, and still know that what we have comes from Allah.\"", correct: true, feedback: "Yes. Verse 67:15 puts walking and eating beside His providence, and the commentary joins effort to reliance." }
+          - { id: stop, text: "\"You are right, since the verses teach that effort changes nothing and can be left to others.\"", feedback: "Verse 67:15 tells people to walk in the earth's paths. Ask whether that is doing nothing." }
+          - { id: self, text: "\"In fact a hard worker is the true provider, so these two questions no longer apply.\"", feedback: "Verse 67:21 asks who could provide if Allah withheld. Work does not remove that question." }
+        unsure: "Read verse 67:15 again: what are people told to do?"
+        hint: "Ask: which reply fits both verse 67:15 and verse 67:21?"
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A class grows beans in pots. They water them and the beans grow. Which sentence fits what verses 67:15 and 67:21 teach together?"
+        options:
+          - { id: care, text: "We do our part by watering, and what we are given to eat is Allah's providence.", correct: true, feedback: "Yes. Effort and reliance stand together." }
+          - { id: ours, text: "We watered them, so the beans are provided by us and by nobody else at all.", feedback: "Verse 67:21 asks who could provide if He withheld His providence." }
+          - { id: none, text: "Watering shows too little trust, so a careful class should leave the pots dry.", feedback: "Verse 67:15 speaks of walking and eating. Effort is not a lack of trust." }
+        unsure: "Which sentence keeps both the doing and the giving?"
+        hint: "Ask: does the sentence keep effort and also keep who provides?"
+        retry:
+          prompt: "A pupil studies hard and then does well. Which sentence fits the same two ideas?"
+          options:
+            - { id: both, text: "Studying was my effort, and I rely on Allah and thank Him for what I have.", correct: true, feedback: "Yes. Both the effort and the reliance are there." }
+            - { id: alone, text: "Studying did it all, so there is nothing for me to thank Allah or anyone for.", feedback: "That leaves out who provides, which these verses ask about." }
+            - { id: idle, text: "Studying makes no difference, so next time it is better not to open a book.", feedback: "The teaching does not remove effort. Look back at verse 67:15." }
+
+recall:
+  - { id: qr-g07.u3.l10.r1, q: "What two things do verses 67:20 and 67:21 ask about?", a: "Who could help instead of the Beneficent, and who could provide if He withheld His providence." }
+  - { id: qr-g07.u3.l10.r2, q: "According to Ibn Kathir, to whom were these questions said?", a: "To people who worshipped others besides Allah." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet in half. On one side write the question of verse 67:20 in your own words, and on the other the question of verse 67:21. Under each, write one sentence that adds nothing to the verse. At the bottom, name one effort a person can make, without writing anyone's name.

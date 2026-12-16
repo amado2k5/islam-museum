@@ -1,0 +1,138 @@
+id: qr-g07.u5.l18
+unit: qr-g07.u5
+number: 18
+slug: spread-then-gathered
+title: Spread and gathered
+question: Where does verse 24 say people are gathered?
+outcome:
+  id: qr-g07.u5.o2
+  can: say what verse 24 tells about people in the earth and to whom they will be gathered
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: multiply, term: multiply, plain: "to make something become many" }
+  - { id: gathered, term: gathered, plain: "brought together" }
+sources: ["q:67:24", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class map has pins in many places, one for each language a pupil could name. "People are so spread out," says one pupil. "What could bring them all together?" asks another.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Verse 24 speaks of people in the earth and of being gathered. To whom or where do you expect it to say they are gathered?
+        options:
+          - { id: him, text: "To Allah.", correct: true, feedback: "Yes. The verse says it is to Him that you will be gathered. Now read it." }
+          - { id: city, text: "To one city.", feedback: "That is a fair guess about a meeting. Read whether the verse names a city." }
+          - { id: land, text: "To the richest land.", feedback: "Verse 15 speaks of the earth and its provision. See what verse 24 names." }
+        unsure: "Guess, then check the last words of the verse."
+        hint: "Look for who the verse is speaking about."
+
+  - id: read
+    title: Read the verse
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:67:24"
+        teach_heading: What verse 24 says
+        teach: |
+          Prophet Muhammad is told to say that Allah is the one who has made people many in the earth, and that it is to Him that they will be gathered.
+        applies: |
+          The verse names no city or land as the place of gathering. It says to whom. This lesson does not add a place, a time or a scene.
+      - type: gloss
+        term: multiply
+      - type: gloss
+        term: gathered
+      - type: verse
+        ref: "q:67:24"
+        numbered: true
+        marks:
+          - { words: [6], label: "The word for the earth." }
+          - { words: [7, 8], label: "And to Him you will be gathered." }
+        teach: |
+          Words 7 and 8 answer the lesson's question. Listen with a teacher or a recitation your family uses.
+      - type: text
+        text: |
+          Ibn Kathir explains that Allah spread people over the earth, with their different languages and colours, and that they will be gathered. The verse has two halves that fit together: people are spread, and then all are gathered to the same One.
+      - type: more
+        title: Ibn Kathir's commentary
+        text: "Ibn Kathir explains that people were spread over the earth, with different languages and colours, and that they will be gathered."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: example
+        title: A worked example
+        setup: "A pupil wants to restate verse 24 without adding to it."
+        moves:
+          - { label: First half, text: "Allah made people many in the earth." }
+          - { label: Second half, text: "To Him they will be gathered." }
+          - { label: Check, text: "No new place, date or description has been added. Ibn Kathir's point about languages and colours is given as his, not as words of the verse." }
+
+  - id: try
+    title: Verse or commentary?
+    minutes: 3
+    blocks:
+      - type: sort
+        id: who-says
+        evidence: guided
+        prompt: Where does each statement come from in this lesson?
+        categories:
+          - { id: verse, label: In the verse }
+          - { id: kathir, label: Ibn Kathir's explanation }
+          - { id: neither, label: Neither of them }
+        items:
+          - { id: many, text: "Allah made people many in the earth.", category: verse, feedback: "This is the first half of the verse." }
+          - { id: gather, text: "People will be gathered to Him.", category: verse, feedback: "This is the second half of the verse." }
+          - { id: tongues, text: "People were spread with different languages and colours.", category: kathir, feedback: "The verse does not mention languages or colours. The lesson reports this as Ibn Kathir's explanation." }
+          - { id: date, text: "The gathering will be next century.", category: neither, feedback: "Neither gives any date." }
+        hint: "Look back at the verse first. What it does not say may still be in the explanation."
+
+  - id: repair
+    title: Fix a common mix-up
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "Gathered" can sound like a school meeting in a hall. The verse does not describe a hall or a land. When you are asked "Where?", answer with what the text gives: to Him, that is, to Allah.
+
+          A careful answer can also say what is not given. You can say, "The verse tells to whom. It does not tell me where on a map, or when." Saying this is not a weak answer. It shows that you read closely.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A friend says, \"Verse 24 is about how people moved to different countries, and nothing else.\" What is the best reply?"
+        options:
+          - { id: both, text: "It speaks of people in the earth, and also of being gathered to Allah.", correct: true, feedback: "Yes. It keeps both halves of the verse." }
+          - { id: only, text: "You are right, since the second half is only about meeting other people.", feedback: "The second half says \"unto Whom\": people are gathered to Him. It is not about meeting one another." }
+          - { id: place, text: "It is mainly about the land where all people will one day come to live.", feedback: "The verse names no land. It says to whom people will be gathered." }
+        reason:
+          prompt: Why does that reply work?
+          options:
+            - { id: halves, text: "A fair restatement keeps every main part that the verse has.", correct: true, feedback: "Yes. Dropping a half changes what the verse says." }
+            - { id: long, text: "A longer reply is more likely to be right than a shorter one.", feedback: "Length does not settle it. Compare the reply with the verse." }
+            - { id: maps, text: "Maps show that people live in many countries across the world.", feedback: "That supports only the first half. The reply must also match the second." }
+        unsure: "Count the things the verse says. Did your friend keep them all?"
+        hint: "Ask what the last two words add."
+        retry:
+          prompt: "Another one. A card reads, \"Allah made people many in the earth, and they will all be gathered in one great city.\" What should be changed?"
+          options:
+            - { id: to, text: "Say they will be gathered to Him, and take out the city.", correct: true, feedback: "Yes. The verse says to whom, and names no city." }
+            - { id: size, text: "Say the city will be very large, so that everyone fits.", feedback: "That adds even more that the verse does not say." }
+            - { id: cut, text: "Take out the gathering, and keep only the words about the earth.", feedback: "The gathering is in the verse. Only the city was added." }
+
+recall:
+  - { id: qr-g07.u5.l18.r1, q: "What two things does verse 24 say about people?", a: "Allah made them many in the earth, and to Him they will be gathered." }
+  - { id: qr-g07.u5.l18.r2, q: "What does Ibn Kathir add when explaining verse 24?", a: "That people were spread over the earth with different languages and colours, and will be gathered." }
+
+paper:
+  title: Without a screen
+  text: |
+    On the left of a page, draw many small dots spread out and label them "made many in the earth". On the right, draw an arrow and write "gathered to Him". Under it, write one thing the verse does not say.

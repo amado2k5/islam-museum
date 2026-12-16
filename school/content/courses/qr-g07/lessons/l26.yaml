@@ -1,0 +1,139 @@
+id: qr-g07.u7.l26
+unit: qr-g07.u7
+number: 26
+slug: where-trust-is-placed
+title: Where trust is placed
+question: What does trust mean in verse 29?
+outcome:
+  id: qr-g07.u7.o2
+  can: explain what verse 29 says about belief and trust, and keep effort and trust together
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: trust, term: put trust in, plain: "to rely on someone" }
+  - { id: beneficent, term: Beneficent, plain: "the translation's word for Allah as the One full of kindness and mercy" }
+  - { id: manifest, term: manifest, plain: "clear, plain to see" }
+sources: ["q:67:29", "q:67:15", "w:tafsir-ibn-kathir-abridged", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami has agreed to look after the seed box in his class. He has water and a sunny shelf. A classmate says, "If you trust Allah, you need not water them."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Does relying on Allah mean that Sami can leave out his own job?
+        options:
+          - { id: both, text: "No. He can do his job and rely on Allah as well.", correct: true, feedback: "Yes. The lesson will show how a well-known explanation joins the two." }
+          - { id: leave, text: "Yes. Doing anything more would show that he has little trust.", feedback: "That is a common idea. Hold it, and compare it with the explanation in the next step." }
+          - { id: alone, text: "No. Only his own work counts, so relying does not come into it.", feedback: "His work matters, and the verse you are about to read also speaks of relying." }
+        unsure: "Think about what Sami agreed to do, and what he cannot make happen himself."
+        hint: "Ask which things are Sami's job and which are beyond him."
+
+  - id: read
+    title: Read verse 29
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:67:29"
+        teach_heading: What this verse says
+        teach: |
+          Prophet Muhammad is told to say: He is the Beneficent; we believe in Him and we put our trust in Him; and you will soon know who is clearly in the wrong.
+        applies: |
+          The verse does not ask a reader to name anyone as being in the wrong.
+      - type: gloss
+        term: trust
+      - type: gloss
+        term: beneficent
+      - type: gloss
+        term: manifest
+      - type: text
+        text: |
+          The words move in order: who He is, then what the speakers do (believe and trust), then what the listeners will come to know.
+      - type: text
+        text: |
+          Earlier in the passage, on verse 15, Ibn Kathir explains that making an effort goes with relying on Allah. So in this lesson, trust does not mean sitting still.
+      - type: text
+        text: |
+          Restating this verse means keeping all of it in view. It says who He is, what the speakers do, and what the listeners will come to know. A sentence that keeps only the last part turns it into a way of pointing at others, and the verse gives no list of names. A sentence that keeps only the word trust may forget that the speakers also say they believe.
+      - type: verse
+        ref: "q:67:29"
+        marks:
+          - { words: [12, 13], label: "Tanwin before mim: idgham, merging, with a nasal sound." }
+        teach: |
+          Listen with a teacher or a recitation your family uses. The rule joins word 12 to word 13 when the reader goes straight on.
+      - type: example
+        title: A worked example
+        setup: "Maya is in charge of returning the class library books."
+        moves:
+          - { label: Her part, text: "Collect the books and take them back on time." }
+          - { label: Beyond her, text: "She cannot control everything that may happen on the way." }
+          - { label: Together, text: "She does her part carefully and relies on Allah." }
+
+      - type: more
+        title: Effort and reliance
+        text: "Ibn Kathir explains, on verse 15, that people may travel through the regions of the earth for their living, and that making an effort goes with relying on Allah."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: more
+        title: Where the rule comes from
+        text: "The four rules for nun sakinah and tanwin follow the poem Tuhfat al-Atfal, for the reading of Hafs from Asim."
+        source: "w:tuhfat-al-atfal"
+
+  - id: try
+    title: Follow each choice
+    minutes: 3
+    blocks:
+      - type: case
+        id: seeds
+        evidence: guided
+        prompt: "Sami's seed box is dry. Choose what he does, and read what follows from the lesson's point."
+        branches:
+          - { id: wait, label: "Waits, and says trust is enough", outcome: "His agreed job is left undone. The explanation of verse 15 joins effort with reliance, so this leaves out half." }
+          - { id: water, label: "Waters them and relies on Allah", outcome: "He does what he can and relies on Allah for what he cannot control. Both halves are there." }
+          - { id: sure, label: "Waters them and says success is certain", outcome: "His effort is good. But watering does not put the result in his hands, and verse 29 speaks of relying on Allah." }
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Hana will read a short talk to her class tomorrow. Which plan shows the idea of this lesson?"
+        options:
+          - { id: ready, text: "Practise the talk, then rely on Allah about how it goes.", correct: true, feedback: "Yes. She does her part and relies on Allah for the rest." }
+          - { id: skip, text: "Skip practising, so that her trust in Allah can be clearer.", feedback: "Leaving her own part undone is not what the explanation of verse 15 describes." }
+          - { id: self, text: "Practise until she is sure that nothing can go wrong at all.", feedback: "Practice is good, but she cannot control everything. Where is the relying?" }
+        reason:
+          prompt: Why does that plan fit?
+          options:
+            - { id: two, text: "It keeps her own effort and her reliance on Allah together.", correct: true, feedback: "Yes. Neither one replaces the other." }
+            - { id: easy, text: "It is the plan that asks the least time and work from her.", feedback: "Saving work is not the point. Ask which plan keeps both halves." }
+            - { id: mark, text: "It guarantees that everyone listening will enjoy the talk.", feedback: "No plan guarantees that, and neither the verse nor the explanation promises it." }
+        unsure: "Which part of the day is Hana's to do?"
+        hint: "Ask whether each plan has both an effort and a reliance."
+        retry:
+          prompt: "Another one. Zara has lost a borrowed ruler. Which plan shows the idea?"
+          options:
+            - { id: look, text: "Look for it, tell the owner, and rely on Allah.", correct: true, feedback: "Yes. There is action on her side and reliance with it." }
+            - { id: sit, text: "Do nothing and rely on Allah to bring it back.", feedback: "Her part is missing: looking, and being honest with the owner." }
+            - { id: hide, text: "Say nothing and hope that the owner forgets it.", feedback: "That leaves out both honesty and effort. Ask what is hers to do." }
+
+recall:
+  - { id: qr-g07.u7.l26.r1, q: "According to verse 67:29, what do the speakers do with regard to Allah?", a: "They believe in Him and put their trust in Him." }
+  - { id: qr-g07.u7.l26.r2, q: "What does Ibn Kathir explain, on verse 15, about effort and reliance?", a: "Making an effort goes with relying on Allah." }
+
+explore:
+  - title: Read verse 15
+    text: "Open verse 15 and find what it says about the earth and provision. Then read again how Ibn Kathir joins effort with relying on Allah."
+    source: "q:67:15"
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed "My part" and "Beyond me". Choose a made-up pupil with a small job. Fill both columns. Under them write one sentence about verse 29 and trust, without naming any real person.

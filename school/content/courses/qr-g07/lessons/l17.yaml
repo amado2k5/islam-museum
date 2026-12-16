@@ -1,0 +1,142 @@
+id: qr-g07.u5.l17
+unit: qr-g07.u5
+number: 17
+slug: ears-eyes-and-hearts
+title: Ears, eyes and hearts
+question: What gifts does verse 23 name?
+outcome:
+  id: qr-g07.u5.o1
+  can: name what verse 23 says people were given and what it says about thanks
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: assign, term: assign, plain: "to give something to someone" }
+  - { id: understanding, term: understanding, plain: "the power to think about something and grasp what it means" }
+  - { id: thanks, term: thanks, plain: "showing that you know you have been given something good" }
+sources: ["q:67:23", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A science club is listing what helps a person find things out. One pupil writes "a ruler" and "a torch". Another says, "You have left out what you were using before you picked up any tool."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Verse 23 of al-Mulk names gifts that people were given. What do you expect it to name?
+        options:
+          - { id: senses, text: "Ways to hear, see and understand.", correct: true, feedback: "Yes. The verse names ears, eyes and hearts. Now read it." }
+          - { id: food, text: "Food and water to stay alive.", feedback: "Those are gifts too, and other verses nearby speak of provision and water. Read what this verse names." }
+          - { id: homes, text: "Homes and roads on the earth.", feedback: "Verse 15 speaks of paths on the earth. This verse turns to something closer to each person." }
+        unsure: "Make a guess. The verse will settle it."
+        hint: "Think about what the second pupil might mean."
+
+  - id: read
+    title: Read the verse
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:67:23"
+        teach_heading: What verse 23 says
+        teach: |
+          Prophet Muhammad is told to say that Allah is the one who gave people their being. He gave them ears, eyes and hearts. The verse ends by saying that the thanks people give are small.
+        applies: |
+          The verse speaks about these gifts and about thanks. It does not give a list of every gift, and it does not tell us to measure another person's thanks.
+      - type: gloss
+        term: assign
+      - type: verse
+        ref: "q:67:23"
+        numbered: true
+        marks:
+          - { words: [7], label: "The word for hearing, given in the English meaning as ears." }
+          - { words: [8], label: "The word for sight, given as eyes." }
+          - { words: [9], label: "The word for hearts." }
+        teach: |
+          Keep a finger under words 7, 8 and 9 as you listen with a teacher or a recitation your family uses.
+      - type: text
+        text: |
+          Ibn Kathir explains that the verse speaks of hearing, sight and hearts, and that the hearts here are powers of understanding. He also notes what the verse says: people give little thanks for them.
+      - type: more
+        title: Ibn Kathir's commentary
+        text: "Ibn Kathir explains this verse as speaking of hearing, sight and hearts, meaning powers of understanding, and of how little thanks is given."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: gloss
+        term: understanding
+      - type: gloss
+        term: thanks
+      - type: example
+        title: A worked example
+        setup: "A pupil hears a bird, looks up, and works out that it has a nest in the hedge."
+        moves:
+          - { label: Hearing, text: "The pupil hears the call." }
+          - { label: Sight, text: "The pupil sees the bird fly into the hedge." }
+          - { label: Understanding, text: "The pupil joins the clues and thinks, \"There may be a nest.\" That is a guess to check from a distance." }
+
+  - id: try
+    title: Sort the clues
+    minutes: 3
+    blocks:
+      - type: sort
+        id: gifts
+        evidence: guided
+        prompt: Which gift from the verse is mainly doing the work in each moment?
+        categories:
+          - { id: ear, label: Hearing }
+          - { id: eye, label: Sight }
+          - { id: heart, label: Understanding }
+        items:
+          - { id: bell, text: "Noticing that a bell has started to ring.", category: ear, feedback: "A ring reaches us as a sound." }
+          - { id: colour, text: "Noticing that a sign is painted blue.", category: eye, feedback: "Colour is something we see." }
+          - { id: why, text: "Working out why the bell rang at that time.", category: heart, feedback: "Working out a reason goes beyond the sound. It uses understanding." }
+          - { id: meaning, text: "Grasping what the words on the sign ask people to do.", category: heart, feedback: "The eyes take in the letters. Grasping what they ask is understanding." }
+        hint: "Ask: is this taking something in, or working something out?"
+
+  - id: repair
+    title: Keep to the verse
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might say, "Verse 23 says people never thank Allah." The English says the thanks are small. That is not the same as none. Keep the words you restate as strong as the text, no stronger and no weaker.
+
+          Also notice who is spoken about. The verse is not a list for judging one classmate. It is a reminder that anyone who reads it can think about quietly.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A class poster will sum up verse 23 in one sentence. Which sentence keeps to the verse?"
+        options:
+          - { id: keep, text: "Allah gave people ears, eyes and hearts, and they give little thanks.", correct: true, feedback: "Yes. It names the three gifts and keeps the words about thanks." }
+          - { id: none, text: "Allah gave people ears, eyes and hearts, and they give no thanks.", feedback: "The verse says the thanks are small. \"No thanks\" says more than the text does." }
+          - { id: earn, text: "People get ears, eyes and hearts as a reward after they give thanks.", feedback: "The verse says Allah gave these, then speaks of thanks. It does not make the gifts a reward for thanks." }
+        reason:
+          prompt: Why is that the sentence to choose?
+          options:
+            - { id: text, text: "It says what the verse says about both the gifts and the thanks.", correct: true, feedback: "Yes. Check each part of a summary against the verse." }
+            - { id: kind, text: "It sounds gentler, so people reading the poster will like it better.", feedback: "Liking it is not the test. The test is whether it matches the verse." }
+            - { id: short, text: "It is short, and a short sentence is the safest way to restate.", feedback: "A short sentence can still add or drop something. Compare it with the verse." }
+        unsure: "Check the three gifts first, then the last part about thanks."
+        hint: "Ask whether each sentence says more, less or the same as the verse."
+        retry:
+          prompt: "Another one. A pupil explains the word \"hearts\" in verse 23 to a younger child. Which explanation follows Ibn Kathir as this lesson reports him?"
+          options:
+            - { id: mind, text: "Here it points to the power to understand.", correct: true, feedback: "Yes. That is the explanation the lesson reports." }
+            - { id: beat, text: "Here it means only the part that beats and pumps.", feedback: "The lesson reports that Ibn Kathir explains the hearts as powers of understanding." }
+            - { id: mood, text: "Here it means only being fond of someone.", feedback: "English sometimes uses \"heart\" that way. The explanation reported here is about understanding." }
+
+recall:
+  - { id: qr-g07.u5.l17.r1, q: "What three gifts does verse 23 name, after saying Allah gave people their being?", a: "Ears (hearing), eyes (sight) and hearts." }
+  - { id: qr-g07.u5.l17.r2, q: "How does Ibn Kathir explain the hearts in verse 23?", a: "As powers of understanding." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes headed Hearing, Sight and Understanding. In each, write one made-up moment at school. Under the boxes, write one sentence that says what verse 23 says about these gifts and about thanks.

@@ -1,0 +1,176 @@
+id: qr-g07.u1.l4
+unit: qr-g07.u1
+number: 4
+slug: the-four-part-tag
+title: The four-part tag
+question: How do I tag what I find?
+outcome:
+  id: qr-g07.u1.o4
+  can: write a tag with the place, what was found and the next letter, or note that a stop means no rule
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: next-letter, term: next letter, plain: "the first letter that comes after the nun or tanwin in the reading" }
+  - { id: stop, term: stop, plain: "pausing without carrying the sound on into what follows" }
+sources: ["q:67:15", "q:67:20", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: Two notes about one place
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils note the same place in a verse. One writes, "nun here." The other writes the verse, the word numbers, what they saw and the letter that comes next.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which note will help them more in a later lesson about rules?
+        options:
+          - { id: full, text: "The longer note, because it records what comes next.", correct: true, feedback: "Yes. The next letter decides what happens to the n sound." }
+          - { id: short, text: "The shorter note, because it is quicker to write.", feedback: "Quick to write, but someone would have to find the place again and check the next letter." }
+          - { id: same, text: "Either one, because the letter after makes no difference.", feedback: "It makes a difference. The next letter is what decides the rule." }
+        unsure: "Think about what you would need to know later."
+        hint: "Ask which note lets you find the place and check it again."
+
+  - id: read
+    title: Write the tag
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A tag has four parts: the place (verse and word numbers), what you found (nun sakinah or tanwin), the **next letter**, and the rule. Four rules exist, chosen by the next letter. You will learn them in units 2 to 5, so for now write "later".
+
+          The next letter may begin the following word, or it may sit later in the same word as the nun. Look closely at which.
+
+          Rules apply only when the next sound follows without a **stop**. If you stop at the end of a verse, the last word has no rule.
+      - type: gloss
+        term: next-letter
+      - type: gloss
+        term: stop
+      - type: figure
+        asset: qr-g07-u1-tag-card
+      - type: verse
+        ref: "q:67:15"
+        numbered: true
+        marks:
+          - { words: [6, 7], label: "A tanwin, then the next word." }
+          - { words: [11, 12], label: "A nun sakinah, then the next word." }
+        teach: |
+          The verse says He made the earth subservient to people, so they walk in its paths and eat of His provision.
+      - type: example
+        title: A worked example
+        setup: "Tag the first marked place in verse 67:15."
+        moves:
+          - { label: Place, text: "Verse 67:15, words 6 and 7." }
+          - { label: What, text: "A tanwin at the end of word 6." }
+          - { label: Next letter, text: "{w:l-fa} at the start of word 7. The alif at the end of word 6 is not the next letter." }
+          - { label: Rule, text: "Later." }
+      - type: text
+        text: |
+          Words 11 and 12 give a second tag: nun sakinah, next letter {w:l-ra}. A nun inside a word is tagged with one word number, and the next letter is the one after it in that word.
+      - type: text
+        text: |
+          Keep your tags short and complete. A tag that records what you saw can be checked again by you or by a classmate.
+      - type: more
+        title: Where the rules come from
+        text: "The rules are restated from al-Jamzuri's poem Tuhfat al-Atfal. They cover a nun sakinah and a tanwin when the next sound follows without a stop."
+        source: "w:tuhfat-al-atfal"
+
+  - id: try
+    title: Which tag is right?
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:67:20"
+        numbered: true
+        teach: |
+          Use this verse for the cases below. It asks who could help you instead of the Beneficent.
+      - type: case
+        id: places
+        evidence: guided
+        prompt: "Pick a place in verse 67:20 and see how to tag it."
+        branches:
+          - id: inside
+            label: "The nun inside word 7"
+            outcome: "Word 7 has a nun with no vowel. The next letter is in the same word."
+            follow:
+              type: choice
+              id: seven
+              prompt: "What is the next letter after that nun?"
+              options:
+                - { id: sad, text: "{w:l-sad}", correct: true, feedback: "Yes. It follows the nun inside word 7." }
+                - { id: mim, text: "{w:l-mim}", feedback: "That letter starts word 8, but word 7 goes on after its nun." }
+                - { id: ya, text: "{w:l-ya}", feedback: "That letter begins word 7. It comes before the nun." }
+              unsure: "Look just after the nun, inside the word."
+              hint: "The next letter comes right after the nun."
+          - id: across
+            label: "The nun at the end of word 8"
+            outcome: "Word 8 ends in a bare nun, so the next letter is in word 9."
+            follow:
+              type: choice
+              id: eight
+              prompt: "Which tag is complete?"
+              options:
+                - { id: full, text: "67:20, words 8 and 9, nun sakinah, next letter {w:l-dal}, rule later.", correct: true, feedback: "Yes. All four parts are there." }
+                - { id: short, text: "67:20, word 8, nun sakinah, rule later.", feedback: "The next letter is missing." }
+                - { id: wrong, text: "67:20, words 8 and 9, tanwin, next letter {w:l-dal}, rule later.", feedback: "Word 8 has a nun letter with no vowel, not a doubled mark." }
+              unsure: "Check the four parts one at a time."
+              hint: "Look for all four parts."
+
+  - id: repair
+    title: Fix a common mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A tag says: 67:20, word 15, tanwin, next letter needed. The reader will stop there. What is a good fix?"
+        options:
+          - { id: stop, text: "\"Write: no rule applies if I stop at the end of this verse.\"", correct: true, feedback: "Yes. It is the last word, and a stop means no rule." }
+          - { id: invent, text: "\"Borrow the first letter of verse 67:20 as the next letter.\"", feedback: "That is the start of this verse, not what follows its last word." }
+          - { id: delete, text: "\"Delete the tag, as the doubled mark does not count here.\"", feedback: "The tanwin is still there. The tag records it and says no rule applies if you stop." }
+        unsure: "What comes after the last word if you stop?"
+        hint: "Think about what a stop does."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: verse
+        ref: "q:67:15"
+        numbered: true
+        teach: |
+          Return to verse 67:15 for this task.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which tag for words 11 and 12 of verse 67:15 is complete and matches the page?"
+        options:
+          - { id: ra, text: "67:15, words 11 and 12, nun sakinah, next letter {w:l-ra}, rule later.", correct: true, feedback: "Yes. It has the place, the kind, the next letter and room for the rule." }
+          - { id: tan, text: "67:15, words 11 and 12, tanwin, next letter {w:l-ra}, rule later.", feedback: "There is no doubled mark in word 11. It ends in a nun letter." }
+          - { id: kaf, text: "67:15, words 11 and 12, nun sakinah, next letter {w:l-mim}, rule later.", feedback: "That is the nun's own neighbour before it. Look at the start of word 12." }
+        unsure: "Check word 12's first letter."
+        hint: "Which letter comes right after the nun?"
+        reason:
+          prompt: "Why does the tag name the next letter?"
+          options:
+            - { id: decides, text: "Because the next letter decides which rule applies.", correct: true, feedback: "Yes. That is why it is worth writing down." }
+            - { id: longer, text: "Because a tag must be long to be correct.", feedback: "Length is not the point. Each part is there for a use." }
+            - { id: vowel, text: "Because it shows whether the nun had a vowel.", feedback: "Vowel marks sit on the nun itself. The next letter is for the rule." }
+        retry:
+          prompt: "A pupil tags word 5 of verse 67:20 once: tanwin. What should she add?"
+          options:
+            - { id: nun, text: "A second tag for the nun sakinah inside the word.", correct: true, feedback: "Yes. One word can give two places." }
+            - { id: none, text: "Nothing, because one word can have only one tag.", feedback: "Word 5 has a bare nun inside as well as the doubled mark." }
+            - { id: vowel, text: "A tag for every letter that has a vowel mark.", feedback: "Tags are for nun sakinah and tanwin only." }
+
+recall:
+  - { id: qr-g07.u1.l4.r1, q: "What are the four parts of a tag?", a: "The place, what you found, the next letter and the rule." }
+  - { id: qr-g07.u1.l4.r2, q: "What do you write when you stop on the last word of a verse?", a: "That no rule applies if you stop there." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make four columns: place, what I found, next letter, rule. Tag the two places in words 6 to 12 of verse 67:15 and write "later" under rule. Take your card to a teacher or a qualified listener if you have questions about the sound.

@@ -1,0 +1,255 @@
+id: qr-g07.u1
+number: 1
+slug: unit-1
+title: One thing to notice
+question: How do I find a nun sakinah or a tanwin?
+intro: |
+  Before you can name a rule, you have to find the place it applies to. In this unit you learn what the course can and cannot do, spot a nun that has no vowel, spot a tanwin, and write each find as a tag. You work from verses 67:15 and 67:20, and check yourself on other verses.
+lessons: [qr-g07.u1.l1, qr-g07.u1.l2, qr-g07.u1.l3, qr-g07.u1.l4]
+likely_error: "Looking for a written sukun only, or counting a nun that carries a vowel."
+repair: "Ask of every nun: does it carry a vowel mark? If not, it is sakinah, with or without a sukun. Then look for doubled marks."
+summary_points:
+  - "This course helps you find and tag places in print. It cannot check your recitation; listen with a teacher or a recitation your family uses."
+  - "A nun sakinah is a nun with no vowel. In this text it has a sukun before throat letters and is usually bare before others."
+  - "A tanwin is an added n sound written as a doubled vowel mark, with no nun letter for the added sound."
+  - "A tag gives the place, what you found, the next letter and, later, the rule. A stop at the end of a verse means no rule."
+key_visual: qr-g07-u1-tag-card
+handout:
+  title: My first tag sheet
+  task: |
+    Draw four columns: place, nun sakinah or tanwin, next letter, rule. Tag two places in verse 67:15 and four in verse 67:20. Write "later" for the rule, or "no rule if I stop" for a last word. Under the table, write one question you would ask a qualified listener.
+  needs: Paper, a pen and a printed copy of verses 67:15 and 67:20.
+investigation:
+  id: qr-g07.u1.inv
+  title: A card of places
+  minutes: 20
+  brief: "A study group wants one card that shows where to look in verses 67:15 and 67:20, and what the card cannot tell them."
+  steps:
+    - id: limits
+      title: What the card can do
+      minutes: 4
+      blocks:
+        - type: sort
+          id: limits-sort
+          evidence: guided
+          prompt: Which statements may go on the card?
+          categories:
+            - { id: yes, label: "The page can show it" }
+            - { id: no, label: "The card cannot promise it" }
+          items:
+            - { id: a, text: "Where a nun with no vowel is printed.", category: yes, feedback: "You can look at the page." }
+            - { id: b, text: "That everyone who reads the card will recite soundly.", category: no, feedback: "A card cannot hear anyone." }
+            - { id: c, text: "Which letter is printed after a place.", category: yes, feedback: "It is visible in the text." }
+            - { id: d, text: "That your own voice is correct at each place.", category: no, feedback: "A qualified listener is needed for that." }
+          hint: "Ask whether it is printed or spoken."
+    - id: fifteen
+      title: Verse 67:15
+      minutes: 5
+      blocks:
+        - type: verse
+          ref: "q:67:15"
+          numbered: true
+          marks:
+            - { words: [9, 11, 14], label: "Three words with a nun." }
+          teach: |
+            Decide which of the marked nuns has no vowel. Write its word number on your card.
+        - type: choice
+          id: fifteen-choice
+          evidence: guided
+          prompt: "Which of words 9, 11 and 14 has a nun sakinah?"
+          options:
+            - { id: eleven, text: "Word 11 only.", correct: true, feedback: "Yes. Its nun has no vowel mark." }
+            - { id: nine, text: "Words 9 and 11.", feedback: "Word 9's nun carries a vowel mark." }
+            - { id: all, text: "Words 9, 11 and 14.", feedback: "Words 9 and 14 have vowels on their nuns." }
+          unsure: "Check above and below each nun."
+          hint: "Ask which nun has nothing written for a vowel."
+    - id: twenty
+      title: Verse 67:20
+      minutes: 6
+      blocks:
+        - type: verse
+          ref: "q:67:20"
+          numbered: true
+          marks:
+            - { words: [1, 5, 7, 8, 9], label: "Words with a nun to check." }
+          teach: |
+            List the nuns with no vowel. A sukun may or may not be written.
+        - type: choice
+          id: twenty-choice
+          evidence: guided
+          prompt: "Which words of the marked ones have a nun sakinah?"
+          options:
+            - { id: right, text: "Words 1, 5, 7 and 8.", correct: true, feedback: "Yes. Word 9's nun has a vowel mark below." }
+            - { id: sukun, text: "Word 1 only, because it has the round mark.", feedback: "Other nuns are bare and still have no vowel." }
+            - { id: all, text: "Words 1, 5, 7, 8 and 9.", feedback: "Word 9's nun carries a vowel." }
+          unsure: "Check each nun for a vowel mark."
+          hint: "A sukun is not the only sign."
+    - id: finish
+      title: Add tanwin and finish
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: card-say
+          prompt: "A tanwin is an added n sound written as a doubled vowel mark. Add the tanwin places of both verses to your card and say what the card cannot tell you."
+          model: |
+            Verse 67:15 has a tanwin at word 6. Verse 67:20 has tanwin at words 5 and 15. The card cannot tell me whether my reading aloud is sound.
+          criteria:
+            - "Tanwin places are listed by word number."
+            - "A doubled mark is not confused with a single one."
+            - "The card says it cannot check recitation."
+        - type: choice
+          id: extra
+          evidence: independent
+          prompt: "A friend wants to add \"nun in word 9\" of verse 67:20 to the card. What do you do?"
+          options:
+            - { id: leave, text: "Leave it out, because that nun has a vowel.", correct: true, feedback: "Yes. A vowel means it is not sakinah." }
+            - { id: add, text: "Add it, because every nun needs a tag.", feedback: "Tags are for nun sakinah and tanwin, not every nun." }
+            - { id: bare, text: "Add it, because no round mark is written.", feedback: "A missing sukun is not enough. It carries a vowel mark." }
+          unsure: "Look under that nun."
+          hint: "Ask whether the nun has a vowel."
+          retry:
+            prompt: "Another friend wants to leave out word 8 of verse 67:20 because it has no sukun. What do you do?"
+            options:
+              - { id: keep, text: "Keep it, because its nun has no vowel mark.", correct: true, feedback: "Yes. It is a nun sakinah even though it is bare." }
+              - { id: drop, text: "Drop it, because a sukun must be written.", feedback: "Many nun sakinah are printed bare." }
+              - { id: tan, text: "Keep it, but call it a tanwin.", feedback: "Word 8 has a nun letter and no doubled mark." }
+  product: "A card listing the nun sakinah and tanwin places of verses 67:15 and 67:20, with one line on what it cannot tell."
+  self_check:
+    - "Every nun with a vowel mark is left out."
+    - "Bare nuns with no vowel are included."
+    - "Tanwin places are found by their doubled marks."
+    - "The card does not promise to check anyone's voice."
+  paper: "Write each verse number on a line. Under it, write word numbers for nun sakinah, then for tanwin. Finish with one sentence about what a page cannot hear."
+checks:
+  a:
+    id: qr-g07.u1.ca
+    title: Check A
+    items:
+      - id: qr-g07.u1.ca.1
+        goal: qr-g07.u1.o1
+        kind: recall
+        rationale: "Recall of the course's limits, from lesson 1."
+        type: choice
+        prompt: "Which of these is something this course cannot do?"
+        options:
+          - { id: hear, text: "Tell you whether your recitation is sound.", correct: true, feedback: "Yes. It has no recording and cannot hear you." }
+          - { id: find, text: "Help you find places in the printed verses.", feedback: "It can do that. Think about what needs a voice." }
+          - { id: mean, text: "Help you restate what the verses say.", feedback: "It does that in plain words. Think about hearing." }
+        unsure: "Which one needs ears?"
+        hint: "Ask which choice needs someone to listen."
+      - id: qr-g07.u1.ca.2
+        goal: qr-g07.u1.o2
+        kind: meaning
+        rationale: "Meaning of nun sakinah, from lesson 2."
+        type: choice
+        prompt: "What does nun sakinah mean?"
+        options:
+          - { id: vowel, text: "A nun that has no vowel after it.", correct: true, feedback: "Yes. A sukun may or may not be written on it." }
+          - { id: mark, text: "A nun that has a round mark written.", feedback: "Some have one, but many are bare. Ask what is missing." }
+          - { id: end, text: "A nun that stands at the end of a word.", feedback: "It can also sit inside a word. Ask about its vowel." }
+        unsure: "Think about what the nun does not have."
+        hint: "Ask what the definition is about: a mark, a place or a vowel."
+      - id: qr-g07.u1.ca.3
+        goal: qr-g07.u1.o3
+        kind: source
+        show: "q:67:20"
+        rationale: "Using the verse to find tanwin, from lesson 3."
+        type: choice
+        prompt: "In verse 67:20, what does the last word hold?"
+        options:
+          - { id: tan, text: "A tanwin, written as a doubled mark below.", correct: true, feedback: "Yes. It has no nun letter; the doubled mark gives the n sound." }
+          - { id: nun, text: "A nun sakinah, with a sukun written on it.", feedback: "The last word has no nun letter. Look at its marks." }
+          - { id: single, text: "A single vowel mark and no n sound added.", feedback: "Look closely under the last letter: the mark is doubled." }
+        unsure: "Look at the marks on the last letter."
+        hint: "Count the marks under the last letter."
+      - id: qr-g07.u1.ca.4
+        goal: qr-g07.u1.o4
+        kind: apply
+        rationale: "Writing a tag, from lesson 4."
+        type: choice
+        prompt: "A pupil tags words 6 and 7 of verse 67:15. Which tag matches the page?"
+        options:
+          - { id: tan, text: "Words 6 and 7, tanwin, next letter {w:l-fa}, rule later.", correct: true, feedback: "Yes. Word 6 has a doubled mark, and word 7 starts with that letter." }
+          - { id: alif, text: "Words 6 and 7, tanwin, next letter alif, rule later.", feedback: "The alif after the doubled mark is not the next letter." }
+          - { id: nun, text: "Words 6 and 7, nun sakinah, next letter {w:l-fa}, rule later.", feedback: "Word 6 has no nun letter. It has a doubled mark." }
+        unsure: "Look at the end of word 6 and the start of word 7."
+        hint: "What is found, and what letter begins the next word?"
+      - id: qr-g07.u1.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: a search for sukun only."
+        type: choice
+        prompt: "A pupil searches verse 67:17 only for the round sukun on a nun, and finds none. What should she do next?"
+        options:
+          - { id: bare, text: "Check each nun for a vowel mark, as bare nuns count.", correct: true, feedback: "Yes. A nun sakinah can be bare. The absence of a vowel is the test." }
+          - { id: stop, text: "Conclude that the verse has no nun sakinah at all.", feedback: "Sukun is written mainly before throat letters. Bare nuns may still be sakinah." }
+          - { id: every, text: "Tag every nun, whether or not it has a vowel.", feedback: "A nun with a vowel is not sakinah." }
+        unsure: "What is the test for a nun sakinah?"
+        hint: "Ask what is missing from a sakinah nun."
+  b:
+    id: qr-g07.u1.cb
+    title: Check B
+    items:
+      - id: qr-g07.u1.cb.1
+        goal: qr-g07.u1.o2
+        kind: recall
+        rationale: "Recall of when a sukun is printed, from lesson 2."
+        type: choice
+        prompt: "In this printed text, how is a nun sakinah often written before letters that are not throat letters?"
+        options:
+          - { id: bare, text: "Bare, with no vowel mark and no sukun.", correct: true, feedback: "Yes. The round mark is written mainly before throat letters." }
+          - { id: sukun, text: "With a round sukun, the same as before throat letters.", feedback: "Here it is usually bare. The round mark goes with throat letters." }
+          - { id: vowel, text: "With a short vowel mark added above it.", feedback: "Then it would have a vowel and not be sakinah." }
+        unsure: "Think of where the round mark tends to appear."
+        hint: "Ask which letters the round mark goes with."
+      - id: qr-g07.u1.cb.2
+        goal: qr-g07.u1.o3
+        kind: meaning
+        rationale: "Meaning of tanwin, from lesson 3."
+        type: choice
+        prompt: "What is a tanwin?"
+        options:
+          - { id: added, text: "An added n sound written as a doubled mark.", correct: true, feedback: "Yes. It has no nun letter of its own." }
+          - { id: letter, text: "A nun letter written with a small round mark.", feedback: "That describes a nun sakinah with a sukun." }
+          - { id: vowel, text: "A short vowel sound at the end of a word.", feedback: "A single vowel mark adds no n. The mark must be doubled." }
+        unsure: "Think about the marks, not the letters."
+        hint: "Ask how the n sound shows on the page."
+      - id: qr-g07.u1.cb.3
+        goal: qr-g07.u1.o4
+        kind: source
+        show: "q:67:20"
+        rationale: "Finding the next letter from the verse, from lesson 4."
+        type: choice
+        prompt: "In verse 67:20, which letter follows the nun of word 8 in the reading?"
+        options:
+          - { id: dal, text: "{w:l-dal} at the start of word 9.", correct: true, feedback: "Yes. The nun ends word 8, so look at the next word." }
+          - { id: mim, text: "{w:l-mim} at the start of word 8.", feedback: "That letter comes before the nun, not after it." }
+          - { id: nun, text: "{w:l-nun} later in word 9.", feedback: "The first letter of word 9 comes before it." }
+        unsure: "Start at the nun and move on one letter."
+        hint: "What is the first letter after the nun?"
+      - id: qr-g07.u1.cb.4
+        goal: qr-g07.u1.o1
+        kind: apply
+        rationale: "Applying the course's limits, from lesson 1."
+        type: choice
+        prompt: "A pupil made a neat tag card and asks if he now recites correctly. What should you say?"
+        options:
+          - { id: ask, text: "Have a qualified listener hear you; the card shows only what is printed.", correct: true, feedback: "Yes. The card cannot hear him." }
+          - { id: neat, text: "Yes, since a neat and complete card proves your reading is sound.", feedback: "A card shows places, not voices." }
+          - { id: skip, text: "There is no need to listen, since the tags give each sound.", feedback: "Tags do not teach how to say a sound. Listening is needed." }
+        unsure: "What can a card check?"
+        hint: "Ask who can hear him."
+      - id: qr-g07.u1.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error, in a verse the unit does not teach."
+        type: choice
+        prompt: "A pupil says verse 67:16 has no nun sakinah because no nun has a round mark. Which answer is right?"
+        options:
+          - { id: three, text: "It has three: the bare nuns in words 1, 2 and 5.", correct: true, feedback: "Yes. None of those nuns has a vowel mark, so each is sakinah." }
+          - { id: none, text: "She is right: a nun sakinah needs a written sukun.", feedback: "A nun sakinah may be bare. Check for a vowel mark." }
+          - { id: tan, text: "She is right: those words carry tanwin instead.", feedback: "Those words have nun letters with no doubled mark." }
+        unsure: "Look for each nun letter and check its marks."
+        hint: "Ask whether those nuns carry any vowel mark."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

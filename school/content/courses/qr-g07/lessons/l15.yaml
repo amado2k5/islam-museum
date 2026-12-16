@@ -1,0 +1,148 @@
+id: qr-g07.u4.l15
+unit: qr-g07.u4
+number: 15
+slug: six-merging-letters
+title: Six letters that merge
+question: Which letters merge, and when do they not?
+outcome:
+  id: qr-g07.u4.o3
+  can: decide whether a nun or tanwin merges, from the next letter, the word break and whether the reader stops
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: inside, term: inside one word, plain: "when the nun and the letter after it belong to the same word" }
+  - { id: stop, term: a stop, plain: "a pause at which the reader does not carry on into the next sound" }
+sources: ["q:67:20", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: Is one letter enough?
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Maya has learnt that some letters pull a nun into them. She says, "So whenever one of those letters comes after a nun, I merge." Tariq asks her to check more than the letter.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Besides the next letter, what else might matter?"
+        options:
+          - { id: word, text: "Whether the nun and that letter are in one word or in two.", correct: true, feedback: "That is worth testing. It is one of the checks in this lesson." }
+          - { id: size, text: "Whether the word that comes next is a long one or a short one.", feedback: "Length is not one of the checks. Think about where the word break falls." }
+          - { id: start, text: "Whether the nun is near the beginning of the verse or near the end.", feedback: "Where it sits in the verse does not decide merging, though stopping at the end matters. Read on." }
+        unsure: "Think about two letters that meet inside one word, and two that meet across a space."
+        hint: "Ask what separates two letters besides their names."
+
+  - id: read
+    title: The full merging rule
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Merging is called idgham: the n sound runs into the next letter. A nun with no vowel or a tanwin merges before six letters: ya, ra, mim, lam, waw and nun. Before ya, nun, mim and waw there is a nasal sound, called ghunnah. Before lam and ra there is none.
+      - type: words
+        title: The six letters
+        entries: [l-ya, l-ra, l-mim, l-lam, l-waw, l-nun]
+      - type: gloss
+        term: inside
+      - type: text
+        text: |
+          Merging does not happen inside one word. The poem's examples are the words for "world" and for "palms from one root". No such word is in verses 15 to 30.
+      - type: gloss
+        term: stop
+      - type: text
+        text: |
+          At the end of a verse, a reader who stops applies no rule. A small mark may show what would happen if a reader carried straight on, but it does not apply to someone who stops.
+
+          So check in order. First the sign: a nun with no vowel, or a tanwin. Then the letter that follows. Then the word break. Last, whether the reader carries on. A nun that has a vowel is not part of these rules at all.
+      - type: more
+        title: Where the rule comes from
+        text: "These checks follow a short poem on recitation by al-Jamzuri, in the reading of Hafs from Asim. Listen with a teacher to hear how they sound."
+        source: "w:tuhfat-al-atfal"
+      - type: figure
+        asset: qr-g07-u4-merge-checks
+      - type: verse
+        ref: "q:67:20"
+        marks:
+          - { words: [5, 6], label: "Word 5 ends in tanwin and word 6 begins with lam." }
+        teach: |
+          The verse asks who could be an army to help people instead of the Beneficent, and says that the disbelievers are only in illusion. At words 5 and 6 the tanwin merges into lam, with no nasal sound.
+      - type: example
+        title: A worked example
+        setup: "Words 5 and 6 of verse 20."
+        moves:
+          - { label: Next letter, text: "Lam, one of the six." }
+          - { label: Two words, text: "Yes: the tanwin ends word 5 and lam begins word 6." }
+          - { label: Carry on, text: "The reader carries on, so it merges. Lam takes no nasal sound." }
+
+  - id: try
+    title: Follow the branches
+    minutes: 3
+    blocks:
+      - type: case
+        id: checks
+        evidence: guided
+        prompt: "Maya meets a tanwin at the end of a word. Choose what she finds when she looks further."
+        branches:
+          - id: carry
+            label: Ra begins the next word and she carries on.
+            outcome: "Ra is one of the six, the letters are in two words and there is no stop. The tanwin merges, with no nasal sound."
+          - id: stop
+            label: The tanwin ends a verse and she stops there.
+            outcome: "She applies no rule, because she does not carry on into the next sound."
+          - id: fa
+            label: The next word begins with fa.
+            outcome: "Fa is not one of the six, so this is not merging. Another rule covers it."
+
+  - id: repair
+    title: Fix the mistake
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "Maya says, \"A nun with no vowel meets a waw inside one word, so I merge them.\" What is the best reply?"
+        options:
+          - { id: two, text: "Merging happens across two words, so inside one word it does not.", correct: true, feedback: "Yes. The letter is right for merging, but the two letters are not in two words." }
+          - { id: ok, text: "Waw is one of the six, so merging is right wherever it appears.", feedback: "The letter alone is not enough. Check whether the two letters are in one word." }
+          - { id: quiet, text: "Merge them, but leave out the nasal sound because it is one word.", feedback: "Inside one word there is no merging at all, with or without the nasal sound." }
+        unsure: "Are the two letters in one word or in two?"
+        hint: "Ask where the word break is."
+
+  - id: transfer
+    title: A new set of cases
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Which of these cases merges?"
+        options:
+          - { id: two, text: "A nun with no vowel ends a word, the next word begins with ra, and you carry on.", correct: true, feedback: "Yes. A merging letter, two words and no stop." }
+          - { id: one, text: "A nun with no vowel is followed by ya, both inside one word, and you carry on.", feedback: "Both letters are in one word, so there is no merging." }
+          - { id: fa, text: "A nun with no vowel ends a word, the next word begins with fa, and you carry on.", feedback: "Fa is not one of the six." }
+          - { id: vowel, text: "A nun with a vowel ends a word, the next word begins with mim, and you carry on.", feedback: "The rules are for a nun with no vowel or a tanwin. A nun with a vowel is not one." }
+        reason:
+          prompt: Which checks did you make?
+          options:
+            - { id: all, text: "The nun or tanwin, the next letter, two words and no stop.", correct: true, feedback: "Yes. All of these have to hold." }
+            - { id: letter, text: "The next letter only, since it decides every rule by itself.", feedback: "The letter picks the rule, but you also check what comes before it and where the words break." }
+            - { id: mark, text: "The round sukun only, since it shows which nun will merge.", feedback: "A merging nun is usually written bare in this text." }
+        unsure: "Run each case through the checks, one at a time."
+        hint: "Ask four things: what kind of nun, which letter next, one word or two, stop or carry on."
+        retry:
+          prompt: "Another one. A verse ends on a tanwin and you stop there. What do you tag?"
+          options:
+            - { id: none, text: "No rule, because you do not carry on into the next sound.", correct: true, feedback: "Yes. A stop means no rule applies." }
+            - { id: merge, text: "Merging, because the next verse happens to begin with waw.", feedback: "You stopped, so what comes next is not joined to it." }
+            - { id: nasal, text: "Merging with a nasal sound, because a tanwin always carries one.", feedback: "A tanwin does not always take a nasal sound, and a stop means no rule at all." }
+
+recall:
+  - { id: qr-g07.u4.l15.r1, q: "Name the six merging letters, and the two among them that take no nasal sound.", a: "Ya, ra, mim, lam, waw and nun; lam and ra take no nasal sound." }
+  - { id: qr-g07.u4.l15.r2, q: "Name two situations in which a nun or tanwin does not merge.", a: "Any two of: the letter is not one of the six; the two letters are inside one word; the reader stops." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make a short checklist: Is it a nun with no vowel or a tanwin? Is the next letter one of ya, ra, mim, lam, waw, nun? Are they in two words? Do I carry on? Test it on words 5 and 6 of verse 67:20 in a printed Qur'an.

@@ -1,0 +1,154 @@
+id: qr-g07.u4.l13
+unit: qr-g07.u4
+number: 13
+slug: the-two-walkers
+title: The two walkers
+question: What picture do the two walkers give?
+outcome:
+  id: qr-g07.u4.o1
+  can: say what verse 22 compares, keeping the verse, a commentary and your own idea apart
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: likeness, term: likeness, plain: "a comparison that uses one thing to help you understand another" }
+  - { id: upright, term: upright, plain: "standing and walking straight, not bent over" }
+  - { id: grope, term: grope, plain: "to feel your way because you cannot see where you are going" }
+sources: ["q:67:22", "w:tafsir-ibn-kathir-abridged"]
+
+steps:
+  - id: open
+    title: Two ways to walk
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil crosses a dark hall with no lamp, bent low and feeling for the wall. Later the pupil walks along a clear, well-used path in daylight, head up.
+
+          Think about which walk feels safer, and what makes the difference. You will meet a verse that uses two ways of walking.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A verse compares two ways of walking. What might it be helping people to think about?
+        options:
+          - { id: guidance, text: "Which way of going through life is better guided.", correct: true, feedback: "That is a good thought to test. Now read the verse and see what it asks." }
+          - { id: speed, text: "Which way of walking gets a person there faster.", feedback: "A sensible guess about walking. Look for whether the verse mentions speed or something else." }
+          - { id: strength, text: "Which way of walking shows the stronger body.", feedback: "Keep that in mind as you read. Check which word the verse uses to compare the two." }
+        unsure: "Make any guess. You will check it against the verse."
+        hint: "Ask what a clear path helps a walker to do."
+
+  - id: read
+    title: Read the verse
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "q:67:22"
+        teach_heading: What the verse asks
+        teach: |
+          The verse asks a question. Who is more rightly guided: one who goes groping on his face, or one who walks upright on a beaten road? A beaten road is one worn clear by many feet.
+        applies: |
+          This lesson keeps to the comparison. It does not say which real person is which walker.
+      - type: gloss
+        term: likeness
+      - type: gloss
+        term: grope
+      - type: gloss
+        term: upright
+      - type: text
+        text: |
+          Ibn Kathir explains that this is a likeness of a believer and a disbeliever. The upright walker on a clear path stands for the believer.
+
+          Keep three things apart: what the verse says, what a commentary explains, and what you think yourself. Each needs its own label.
+      - type: text
+        text: |
+          Here is a safe way to restate the verse. First, say it is a question. Next, give both walkers. Then give only the details you can find: groping on the face, walking upright, a beaten road.
+
+          If you want to say why the verse compares them, name who explains it. If it is your own thought, begin with "I think".
+      - type: more
+        title: Where this explanation comes from
+        text: "The explanation of the likeness is given in the abridged commentary of Ibn Kathir. The school restates it and quotes none of it."
+        source: "w:tafsir-ibn-kathir-abridged"
+      - type: compare
+        title: The two walkers
+        columns: ["First walker", "Second walker"]
+        rows:
+          - { label: How he goes, cells: ["Groping on his face", "Walking upright"] }
+          - { label: The way, cells: ["The verse names no road", "A beaten road"] }
+          - { label: In Ibn Kathir's explanation, cells: ["The disbeliever", "The believer"] }
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: the second walker has a clear road, so he is happier every day."
+        moves:
+          - { label: Check the verse, text: "It names upright walking and a beaten road. It does not mention happiness." }
+          - { label: Label it, text: "\"Happier every day\" is the pupil's own idea, not the verse or the commentary." }
+          - { label: Repair, text: "Write instead that the verse asks which walker is more rightly guided." }
+
+  - id: try
+    title: Sort the sentences
+    minutes: 3
+    blocks:
+      - type: sort
+        id: whose-words
+        evidence: guided
+        prompt: Where does each idea come from?
+        categories:
+          - { id: verse, label: The verse says it }
+          - { id: commentary, label: Ibn Kathir explains it }
+          - { id: neither, label: Neither says it }
+        items:
+          - { id: road, text: "One walker goes upright on a beaten road.", category: verse, feedback: "You can find this in the verse." }
+          - { id: stand, text: "The two walkers are a likeness of a disbeliever and a believer.", category: commentary, feedback: "The verse gives the two walkers; the commentary explains whom they stand for." }
+          - { id: faster, text: "The upright walker will reach home before the other one.", category: neither, feedback: "Nothing about speed or home appears in either." }
+          - { id: ask, text: "A question is asked about which walker is better guided.", category: verse, feedback: "The verse puts it as a question." }
+        hint: "For each sentence, ask whether you can point to it in the verse."
+
+  - id: repair
+    title: Judge no one
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "Sami says, \"So the pupil who sits alone must be the groping walker.\" What is a fair reply?"
+        options:
+          - { id: no, text: "The verse names nobody here, and we cannot see anyone's heart.", correct: true, feedback: "Yes. The likeness helps us think. It is not a label to put on a classmate." }
+          - { id: maybe, text: "Perhaps, if that pupil often seems unsure about what to do next.", feedback: "Seeming unsure tells nothing about what a person believes. The verse names no classmate." }
+          - { id: ask, text: "It is better to find out what that pupil believes and then decide.", feedback: "Deciding which walker someone is would still be judging a person. Keep the likeness as a likeness." }
+        unsure: "Does the verse give the name of anyone in your story?"
+        hint: "Ask what you can and cannot see about another person."
+
+  - id: transfer
+    title: A new sentence
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A class display needs one sentence about verse 22. Which one keeps to the verse and adds nothing?"
+        options:
+          - { id: asks, text: "It asks who is better guided: the groping walker or the upright one on a beaten road.", correct: true, feedback: "Yes. It gives the question and both walkers, with nothing added." }
+          - { id: reward, text: "It says the upright walker will get every good thing he hopes for on the road.", feedback: "The verse speaks of being rightly guided. It does not promise what this walker will get." }
+          - { id: blind, text: "It says the first walker cannot see because his eyes have been taken away.", feedback: "The verse says he goes groping on his face. It gives no cause like this." }
+        reason:
+          prompt: How did you check the sentence?
+          options:
+            - { id: each, text: "I looked for every part of it in the verse.", correct: true, feedback: "Yes. A part you cannot find there needs another label or comes out." }
+            - { id: nice, text: "I chose the sentence that sounded most hopeful to me.", feedback: "Hopeful wording can still add to a verse. Check each part." }
+            - { id: long, text: "I chose the sentence that gave the most detail.", feedback: "More detail can mean more that was added. Check each part." }
+        unsure: "Take one sentence and point to each part of it in the verse."
+        hint: "Ask which parts of each sentence you can find in the verse."
+        retry:
+          prompt: "Another one. Which sentence is correctly labelled as a commentary's explanation?"
+          options:
+            - { id: ik, text: "Ibn Kathir explains that the upright walker stands for a believer.", correct: true, feedback: "Yes. It names who explains and keeps to that explanation." }
+            - { id: verse, text: "The verse names the upright walker as a believer from our own town.", feedback: "The verse names no town and no person." }
+            - { id: me, text: "Ibn Kathir explains that the upright walker never makes a mistake.", feedback: "That is not part of the explanation given in this lesson." }
+
+recall:
+  - { id: qr-g07.u4.l13.r1, q: "What question does verse 67:22 ask?", a: "Who is more rightly guided: one who goes groping on his face, or one who walks upright on a beaten road?" }
+  - { id: qr-g07.u4.l13.r2, q: "What does Ibn Kathir explain about the two walkers?", a: "They are a likeness of a believer and a disbeliever; the upright walker on a clear path stands for the believer." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make three boxes: "The verse says", "A commentary explains" and "My idea". Read verse 67:22 in English and put one sentence in each box. Check that nothing in the first box was added by you, and name no real person.

@@ -1,0 +1,138 @@
+id: qr-g07.u5.l19
+unit: qr-g07.u5
+number: 19
+slug: six-throat-letters
+title: Six throat letters
+question: What is izhar, the clear sound?
+outcome:
+  id: qr-g07.u5.o3
+  can: use the next letter to decide whether a nun sakinah or tanwin takes izhar
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: izhar, term: izhar, plain: "the clear rule: the n sound of a nun sakinah or tanwin is said clearly" }
+  - { id: throat, term: throat letters, plain: "the six letters made in the throat: hamza, soft h, ayn, strong h, ghayn and kha" }
+sources: ["q:67:28", "w:tuhfat-al-atfal"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils are tagging a verse. One finds a nun with no vowel and writes "clear" at once. "How do you know?" asks the other. "It is the easiest one to remember," comes the answer.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think should decide whether the n sound is said clearly?
+        options:
+          - { id: next, text: "The letter that comes next.", correct: true, feedback: "Yes. The next letter decides. Now see which letters give the clear rule." }
+          - { id: place, text: "The place in the verse.", feedback: "Stopping at a verse end matters, but while you read on, position in the verse does not choose the rule." }
+          - { id: easy, text: "The rule you know best.", feedback: "Knowing a rule well does not make it apply. Something in the text has to settle it." }
+        unsure: "Guess, then check the rule below."
+        hint: "Think about what comes straight after the nun."
+
+  - id: read
+    title: Meet the rule
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          A nun sakinah is a nun with no vowel. Tanwin is an added n sound written as a doubled vowel mark. When the next sound follows without a stop, four rules are possible. One of them is izhar. It applies before six letters.
+      - type: text
+        text: |
+          Why does the next letter matter? A nun sakinah or tanwin may sit anywhere in a verse. The same small sign can be followed by many different letters. So the tag cannot be chosen from the nun alone. You look one step ahead, to the next letter, and then you know which group you are in.
+      - type: gloss
+        term: izhar
+      - type: words
+        title: The six throat letters
+        entries: [l-hamza, l-ha-soft, l-ayn, l-ha-strong, l-ghayn, l-kha]
+      - type: gloss
+        term: throat
+      - type: figure
+        asset: qr-g07-u5-clear-path
+      - type: verse
+        ref: "q:67:28"
+        marks:
+          - { words: [13, 14], label: "A nun sakinah, then ayn: izhar." }
+          - { words: [14, 15], label: "A tanwin, then hamza: izhar." }
+          - { words: [6, 7], label: "A nun sakinah, then mim: not izhar." }
+        teach: |
+          Look at pair A. In this printed text, a nun sakinah before a throat letter carries a small round sukun. In the other cases it is usually written bare.
+      - type: example
+        title: A worked example
+        setup: "Tag pair A, words 13 and 14."
+        moves:
+          - { label: Find, text: "Word 13 ends in a nun with no vowel." }
+          - { label: Look ahead, text: "Word 14 begins with ayn." }
+          - { label: Decide, text: "Ayn is a throat letter, so the tag is izhar: the n is said clearly." }
+      - type: more
+        title: Where the list comes from
+        text: "The school follows the short poem Tuhfat al-Atfal by al-Jamzuri for the four rules, in the reading of Hafs from Asim. This course cannot check anyone's recitation."
+        source: "w:tuhfat-al-atfal"
+
+  - id: try
+    title: Sort the next letters
+    minutes: 3
+    blocks:
+      - type: sort
+        id: next-letters
+        evidence: guided
+        prompt: A nun sakinah is followed by each letter. Does izhar apply?
+        categories:
+          - { id: yes, label: Izhar }
+          - { id: no, label: Not izhar }
+        items:
+          - { id: ghayn, text: "{w:l-ghayn}", category: yes, feedback: "Ghayn is one of the six throat letters." }
+          - { id: ha, text: "{w:l-ha-strong}", category: yes, feedback: "The strong h is one of the six." }
+          - { id: ba, text: "{w:l-ba}", category: no, feedback: "Ba is not among the six. It belongs to another rule." }
+          - { id: lam, text: "{w:l-lam}", category: no, feedback: "Lam is not among the six. It belongs to the merging group." }
+        hint: "Check each letter against the list of six."
+
+  - id: repair
+    title: When you are not sure
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Izhar is not a safe choice to fall back on. It is one rule out of four, with its own six letters. If you are not sure, find the next letter again and check which list holds it. If you still cannot tell, write "to check" and ask a teacher.
+
+          A tag is also not a claim about how you sound. To hear it, listen with a teacher or a recitation your family uses. A qualified listener can tell you about your reading; this course cannot.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "In a practice line, a tanwin is followed, with no stop, by a word beginning with kha. What is the tag, and why?"
+        options:
+          - { id: yes, text: "Izhar, because kha is one of the six throat letters.", correct: true, feedback: "Yes. The next letter settles it, for tanwin as for nun sakinah." }
+          - { id: onlynun, text: "No izhar, because izhar belongs only to a written nun.", feedback: "The rules cover both a nun sakinah and tanwin." }
+          - { id: mark, text: "No tag yet, because a tanwin is a vowel mark and has no n sound.", feedback: "Tanwin is an added n sound, written as a doubled vowel mark." }
+        reason:
+          prompt: What did you check to decide?
+          options:
+            - { id: letter, text: "Whether the next letter is in the list of six.", correct: true, feedback: "Yes. That is the test for izhar." }
+            - { id: first, text: "Whether izhar was the first of the rules I learned.", feedback: "The order you learned them in does not choose the rule." }
+            - { id: word, text: "Whether the tanwin and the kha are inside one word.", feedback: "Here the kha begins the next word. What decides izhar is which letter comes next." }
+        unsure: "Say the six letters to yourself. Is the next one there?"
+        hint: "Ask which letter follows."
+        retry:
+          prompt: "Another one. A nun sakinah is followed by a word beginning with ya. A pupil is unsure and writes izhar. What should the pupil do?"
+          options:
+            - { id: change, text: "Change the tag, as ya is not one of the six letters.", correct: true, feedback: "Yes. Ya is in the group that merges." }
+            - { id: keep, text: "Keep izhar, as a clear n can never lose any of the text.", feedback: "Izhar is not a fallback. It applies before the six throat letters." }
+            - { id: both, text: "Write two tags and let the reader pick the one they like.", feedback: "The next letter decides one rule here. Ya belongs with merging." }
+
+recall:
+  - { id: qr-g07.u5.l19.r1, q: "Name the six letters before which izhar applies.", a: "Hamza, the soft h, ayn, the strong h, ghayn and kha." }
+  - { id: qr-g07.u5.l19.r2, q: "What should you do if you are not sure of a rule?", a: "Find the next letter and check which group holds it. If still unsure, mark it to check and ask a teacher. Do not pick izhar by default." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the names of the six throat letters on one card: hamza, soft h, ayn, strong h, ghayn, kha. On six other scraps write ba, lam, ya, mim, ayn and kha. Turn the scraps over one at a time and say "izhar" or "not izhar".
