@@ -1,0 +1,169 @@
+id: is-g09.u6.l22
+unit: is-g09.u6
+number: 22
+slug: asking-to-come-in
+title: Asking to come in
+question: What can asking permission to enter teach about shared spaces?
+outcome:
+  id: is-g09.u6.o22
+  can: apply the idea of asking permission to an invented group chat, and say that this is our own step
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g09/review-log.json" }
+terms:
+  - { id: permission, term: permission, plain: "a clear yes from the person who may give it" }
+  - { id: space, term: shared space, plain: "a place, real or digital, that other people use or live in" }
+  - { id: analogy, term: our own step, plain: "a use we draw from a source that the source does not itself say" }
+sources: ["q:24:27-28", "h:bukhari-6245"]
+
+steps:
+  - id: open
+    title: A new member
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Lina runs an invented chat for a small study group. A friend asks to add his cousin. Lina has not asked the other members. They have shared questions there that they would not put on a public board.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect a careful organiser to do first?
+        options:
+          - id: ask
+            text: Ask the members before the cousin is added.
+            correct: true
+            feedback: "That is our suggestion. The members used the chat expecting a certain circle of readers."
+          - id: add
+            text: Add him, since one member vouches for him.
+            feedback: "One member's trust is real, but the others wrote there too. Think about who expected whom to read."
+          - id: after
+            text: Add him and tell the others afterwards.
+            feedback: "Telling later leaves them no chance to say no. Ask when a yes is still possible."
+        unsure: "Who has something at stake if a new person can read the chat?"
+        hint: "Ask who has already written there, expecting whom to read it."
+
+  - id: read
+    title: Read the sources
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:24:27-28"
+        teach_heading: What the verses say
+        teach: |
+          These verses speak to believers about houses that are not their own. They are not to enter without first announcing themselves and greeting the people with peace. If they find no one there, they are still not to enter until permission is given. If they are told to go back, they should go back.
+        applies: |
+          The verses speak about houses. Using them for a chat or a shared folder is our own step, not a ruling about phones.
+      - type: source
+        ref: "h:bukhari-6245"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 6245), narrated by Abu Said al-Khudri, tells of Abu Musa. He asked three times to enter, got no answer and left. He said Prophet Muhammad had taught that someone who asks three times and is not given leave should go back. Umar asked for a witness to this, and one was found.
+      - type: text
+        text: |
+          So silence was not treated as a yes, and a claim was checked.
+      - type: gloss
+        term: permission
+      - type: gloss
+        term: space
+      - type: gloss
+        term: analogy
+      - type: example
+        title: A worked example
+        setup: "Tariq wants to add a photo of the study group to the group's public page."
+        moves:
+          - { label: What the source says, text: "Verses about entering houses ask for notice and permission." }
+          - { label: Our own step, text: "A person's picture is also something others have a say over." }
+          - { label: What Tariq does, text: "He asks a trusted adult whether posting is safe, and each person in the photo. He adds no names or identifying details. Without a clear yes, he does not post, and he does not pressure anyone." }
+
+  - id: try
+    title: Put it in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: steps
+        evidence: guided
+        prompt: Put the events of the report about Abu Musa in order.
+        items:
+          - { id: ask, text: "Abu Musa asks to enter three times." }
+          - { id: leave, text: "Receiving no answer, he leaves." }
+          - { id: explain, text: "He explains the teaching he acted on." }
+          - { id: witness, text: "Umar asks for a witness, and one is found." }
+        orders:
+          - [ask, leave, explain, witness]
+        why: "The asking comes first and no answer leads to leaving. The explanation is what the witness is then asked to support."
+        hint: "Ask which event each one depends on."
+      - type: choice
+        id: silence
+        evidence: guided
+        prompt: Lina asks the group about the new member. One person says nothing. Which reading takes our step from the report carefully?
+        options:
+          - id: notyes
+            text: Silence is not a yes. Lina does not add him, and does not pressure the member to answer.
+            correct: true
+            feedback: "Yes. In the report, no answer did not open the door. Carrying that into a chat is our own step."
+          - id: yes
+            text: Silence means the person does not mind the new member, so Lina goes ahead and adds him.
+            feedback: "In the report, Abu Musa did not enter when no answer came. Silence did not count as leave."
+          - id: three
+            text: Lina must send exactly three messages asking, and after that she may add him to the group.
+            feedback: "Three tries in the report end in going back, not in going in. Do not turn a limit on asking into a way of getting a yes."
+        unsure: "What did Abu Musa do after the third unanswered request?"
+        hint: "Ask where the asking led in the report."
+
+  - id: repair
+    title: Repair a mistake
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A tempting claim is: it is our group, so I may share what is in it. Belonging to a space lets you use it. It does not give you a yes on behalf of everyone else who is in it.
+      - type: safety
+        title: Unwanted entry
+        text: |
+          If someone keeps messaging you after you say no, or enters your accounts or spaces without leave and you feel unsafe, tell a trusted adult. You do not need proof first.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Hana's invented art club shares a folder. A member wants to show a teacher from another school one of the folder's pages, which holds another member's poem.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What fits our step from the verses?
+        options:
+          - id: writer
+            text: Ask the writer first, and do not show it if she says no.
+            correct: true
+            feedback: "Yes. The writer has the say over her poem. This is our application, not a ruling."
+          - id: praise
+            text: Show it, because the reason is to praise the writer.
+            feedback: "A kind purpose does not replace her yes. She may have reasons you do not know."
+          - id: member
+            text: Show it, because the member can already open the folder.
+            feedback: "Being able to open a folder is not leave to take its contents elsewhere."
+        reason:
+          prompt: Why should you say that this is our own step?
+          options:
+            - { id: honest, text: "The verses speak about houses, not folders.", correct: true, feedback: "Yes. Saying so keeps the source's words apart from our use of them." }
+            - { id: weak, text: "It means that the idea can safely be ignored.", feedback: "Our own step can still be sensible. It is labelled so that others can check it." }
+            - { id: rule, text: "It turns the idea into a religious ruling.", feedback: "A label of our own step does the opposite. A ruling is for qualified scholars." }
+        unsure: "What exactly do the verses talk about?"
+        hint: "Ask what the verses name, and what we added."
+        retry:
+          prompt: "Another one. A group member wants to forward a voice note another member recorded for the group. What do you suggest?"
+          options:
+            - { id: ask, text: "Ask the speaker before it goes anywhere else.", correct: true, feedback: "Yes. It was recorded for the group, and the speaker can say yes or no." }
+            - { id: short, text: "Forward only a short part, which needs no leave.", feedback: "A part of her voice is still hers. Ask who has a say over it." }
+            - { id: late, text: "Forward it, and delete it if she objects.", feedback: "Once it has been sent on, it may already have been copied. Ask before." }
+
+recall:
+  - { id: is-g09.u6.l22.r1, q: "What do Qur'an 24:27 and 24:28 ask of someone at another person's house?", a: "To announce themselves and greet the people, not to enter without permission, even if nobody seems to be there, and to go back if told to." }
+  - { id: is-g09.u6.l22.r2, q: "What should you say when you apply these verses to a group chat?", a: "That it is our own step: the verses speak about houses, and they give no ruling about chats here." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three things a study group might share: a photo, a voice note, a draft. For each, write who has a say and how you would ask. Then write one sentence starting "This is our own step, because" and finish it in your own words.
