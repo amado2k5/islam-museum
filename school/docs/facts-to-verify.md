@@ -452,3 +452,16 @@ No person has checked any of these. Arabic works are cited only through the muse
 - **Lee's translation:** old and made from an abridgement; the Mogadishu welcome, Mombasa, Kilwa.
 - **Museum records that look wrong** (not edited by the school): `polity/ghana-empire` gives Ghana a first Muslim king, Barmandana, whom reviewers place with Mali; `place/gao` identifies Ibn Battuta's city of Mali with Gao; the English of `event/mansa-musa-hajj-724` says "attendants" where the Arabic says concubines; the giraffe embassy's sender differs between `person/mansa-musa` and `event/mali-giraffe-embassy-762`.
 
+## Arabic 6 (`ar-g06`), 16 December 2026: for an Arabic teacher
+
+No person has checked any of these.
+
+- **Forms worked out from a rule:** every verb table except that of kataba, most imperatives, madkhal and makhraj,
+  the doer words and the sentences of the word list. Each entry of `vocabulary.yaml` says how it was built.
+- **Explanations:** case endings (unit 1), the helping vowel of commands and the article, masculine and feminine,
+  the future with sa-.
+- **Words:** shubbak for window (Thatcher; Wiktionary marks the sense dialectal and gives nafidha), maktub for a
+  letter, murshid for a museum guide.
+- **Latin letters:** long vowels and emphatic letters as typed by an AI.
+- **Sources:** Thatcher (1911) and Hava (1899) are old; Wright and Lane were not opened; Hans Wehr was not opened.
+
