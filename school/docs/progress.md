@@ -115,3 +115,10 @@ reviews are still wanted (`reviews/how-to-approve.md`); none is recorded.
 ## The blocked-names rule (session of 16 December 2026, Claude Fable 5.2)
 
 - 16 Dec: the checker now refuses any mention of a blocked organisation in the school's written files (decision D30). The school as it stood had none, and neither had the working folders of the six course sessions when they were read. Every session gets the rule when it merges `main`; a branch whose draft names one will stop at `node tools/check.mjs`.
+
+## Grade 11 (session of 16 December 2026, Claude Sonnet 5.5)
+
+Order: `is-g11`, `hd-g11`, `ih-g11`, `qr-g11`, `ar-g11`, one branch and pull request each.
+
+- Islamic Studies 11 (`is-g11`): **released in the repository** on its AI review; `reviews/is-g11/`,
+  `docs/evidence/2026-12-16/checks-is-g11.md`. Next: Hadith (`hd-g11`).
