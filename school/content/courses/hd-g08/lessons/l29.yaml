@@ -1,0 +1,149 @@
+id: hd-g08.u8.l29
+unit: hd-g08.u8
+number: 29
+slug: two-reports-on-gentleness
+title: Two reports on gentleness
+question: What do two reports from Aishah say about gentleness?
+outcome:
+  id: hd-g08.u8.o1
+  can: say what each of two reports from Aishah says about gentleness, and give each its number
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: gentleness, term: gentleness, plain: "treating someone or something with care, not roughly" }
+  - { id: harshness, term: harshness, plain: "being rough or severe" }
+  - { id: reference, term: reference, plain: "the collection and number that let a reader find a report" }
+sources: ["h:muslim-2593", "h:muslim-2594"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Lina is making a wall card about gentleness. She has two numbers from Sahih Muslim on a slip of paper: 2593 and 2594. Both reports are narrated by Aishah. Her friend says, "Same narrator, same topic. Write one sentence and put both numbers after it."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading either report, what can Lina tell from the slip?
+        options:
+          - id: find
+            text: Where to look, and who narrated. Not yet what each one says.
+            correct: true
+            feedback: "Yes. The slip gives two references and a narrator. The words still have to be read."
+          - id: same
+            text: That the two reports say the same thing in slightly different words.
+            feedback: "A shared narrator and topic do not show that. You would have to read both."
+          - id: joined
+            text: That the two reports are two halves of one longer saying.
+            feedback: "Numbers next to each other do not show that either. Read each one first."
+        unsure: "Look at what is written on the slip. Are any words of the reports on it?"
+        hint: "List what is on the slip. Then ask what is missing from it."
+
+  - id: read
+    title: Read the two reports
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:muslim-2593"
+        teach_heading: What report 2593 says
+        teach: |
+          A report in Sahih Muslim (number 2593), narrated by Aishah, has Prophet Muhammad speaking to her by name. It says that Allah is gentle and loves gentleness. It says that He gives for gentleness what He does not give for harshness or for anything else.
+      - type: source
+        ref: "h:muslim-2594"
+        teach_heading: What report 2594 says
+        teach: |
+          A report in Sahih Muslim (number 2594), narrated by Aishah, says that Prophet Muhammad spoke of what gentleness does. It is not found in anything without making it beautiful. It is not taken from anything without spoiling it. A further telling under the same number adds a short story.
+        applies: |
+          In this lesson we read the saying itself. Report 2593 speaks about Allah and what He gives. Report 2594 speaks about what gentleness does to a thing. We keep each with its own number.
+      - type: gloss
+        term: gentleness
+      - type: gloss
+        term: harshness
+      - type: gloss
+        term: reference
+      - type: example
+        title: A worked example
+        setup: "A pupil wants to write one line from report 2594 on a card."
+        moves:
+          - { label: Reference, text: "Sahih Muslim 2594, narrated by Aishah." }
+          - { label: In my own words, text: "Gentleness makes a thing beautiful, and taking it away spoils the thing." }
+          - { label: Check, text: "Is every part of my line in this report? Yes, and I added nothing from 2593." }
+
+  - id: try
+    title: Which report says it?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: which
+        evidence: guided
+        prompt: Put each sentence with the report that says it.
+        categories:
+          - { id: a, label: Muslim 2593 }
+          - { id: b, label: Muslim 2594 }
+          - { id: none, label: In neither }
+        items:
+          - { id: s1, text: "Allah loves gentleness.", category: a, feedback: "Report 2593 says this." }
+          - { id: s2, text: "Removing gentleness from a thing spoils it.", category: b, feedback: "Report 2594 says this." }
+          - { id: s3, text: "A gentle person will always get what they want.", category: none, feedback: "Neither report promises this. Report 2593 speaks of what Allah gives, not of getting whatever you want." }
+          - { id: s4, text: "Allah is gentle.", category: a, feedback: "Report 2593 says this." }
+          - { id: s5, text: "Gentleness makes a thing beautiful.", category: b, feedback: "Report 2594 says this." }
+        hint: "For each sentence, ask: is it about Allah and what He gives, about what gentleness does to a thing, or is it something I have not read?"
+
+  - id: repair
+    title: Repair the card
+    minutes: 2
+    blocks:
+      - type: choice
+        id: merged
+        evidence: guided
+        prompt: "Lina's draft reads: Allah loves gentleness because it makes things beautiful (Muslim 2593 and 2594). What is wrong?"
+        options:
+          - id: link
+            text: The word "because" joins the two reports in a way neither one states.
+            correct: true
+            feedback: "Yes. Each half comes from a report, but the reason that links them was added."
+          - id: order
+            text: The smaller number should be written after the larger one.
+            feedback: "The order of numbers is not the trouble. Look at the word that connects the two halves."
+          - id: topic
+            text: Two reports on one topic should never be placed on the same card.
+            feedback: "They can share a card. Give each sentence its own reference."
+        unsure: "Find the word that connects the two halves. Which report did it come from?"
+        hint: "Check the whole sentence against each report, not only its two halves."
+      - type: safety
+        title: Gentle does not mean silent about harm
+        text: |
+          This is the course's own advice, not a line from these reports. If someone is hurting or frightening you or another child, tell a trusted adult straight away. You can speak calmly or not; either way, tell.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: newcard
+        evidence: independent
+        prompt: "A library display needs one line with the reference Sahih Muslim 2593. Which line fits it?"
+        options:
+          - { id: gives, text: "Allah gives for gentleness what He does not give for harshness.", correct: true, feedback: "Yes. This is part of what report 2593 says, in our words." }
+          - { id: beauty, text: "Gentleness makes beautiful whatever thing it is found in.", feedback: "That is from report 2594. With 2593 beside it, a reader would look in the wrong place." }
+          - { id: easy, text: "Allah makes life easy for every person who is gentle.", feedback: "Neither report you read says this. It adds a promise about an easy life." }
+        unsure: "What is report 2593 about: Allah and what He gives, or what gentleness does to things?"
+        hint: "Match the line to the report named beside it, not only to the topic."
+        retry:
+          prompt: "Now the display needs a line for Sahih Muslim 2594. Which fits?"
+          options:
+            - { id: spoil, text: "Take gentleness away from a thing and the thing is spoiled.", correct: true, feedback: "Yes. Report 2594 says this." }
+            - { id: love, text: "Allah is gentle and He loves people to be gentle.", feedback: "Allah being gentle and loving gentleness is in report 2593." }
+            - { id: more, text: "Gentleness matters more than telling the truth.", feedback: "Neither report compares gentleness with truth." }
+
+recall:
+  - { id: hd-g08.u8.l29.r1, q: "What does Sahih Muslim 2593 say about gentleness?", a: "That Allah is gentle and loves gentleness, and gives for it what He does not give for harshness or for anything else." }
+  - { id: hd-g08.u8.l29.r2, q: "What does Sahih Muslim 2594 say gentleness does?", a: "It beautifies whatever it is in, and whatever it is taken from is spoiled." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two cards, headed Muslim 2593 and Muslim 2594, both narrated by Aishah. From memory, write each saying in your own words. Then check each card against the lesson and cross out anything that belongs on the other card or on neither.

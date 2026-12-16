@@ -1,0 +1,98 @@
+intro: "Four short cards for anyone who would like a quick reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back to it later. Nothing is marked."
+cards:
+  - id: hd-g08.bridge.reference
+    title: How to read a reference
+    minutes: 2
+    idea: |
+      A reference to a report names a collection and a number, for example Sahih al-Bukhari 6136. The *narrator* is a person who passed the report on. The *compiler* gathered many reports into a book. Sahih al-Bukhari and Sahih Muslim are two well-known collections.
+    question:
+      id: reference
+      prompt: "A card says: \"Sahih Muslim 2593, narrated by Aishah.\" What is 2593?"
+      options:
+        - id: number
+          text: The number of the report in that collection.
+          correct: true
+          feedback: "Yes. The collection comes first, then the report's number."
+        - id: page
+          text: The page of a printed book.
+          feedback: "Pages change between printings. A report number is used instead."
+        - id: year
+          text: The year the report was collected.
+          feedback: "A reference does not give a year. It gives where to find the report."
+      unsure: "What would you need to find the report again?"
+      hint: "Think about what stays the same from one printed copy to another."
+    example: |
+      "Sahih al-Bukhari 11, narrated by Abu Musa": the collection is Sahih al-Bukhari, the number is 11, and Abu Musa passed the report on.
+    used_in: "Every lesson that cites a report."
+  - id: hd-g08.bridge.speaker
+    title: Speaker, narrator, compiler
+    minutes: 2
+    idea: |
+      In a report there can be three different jobs. The *speaker* is the person whose words are reported. The *narrator* passes the report on. The *compiler* puts it in a collection. In many reports of this course the speaker is Prophet Muhammad.
+    question:
+      id: speaker
+      prompt: "A report in Sahih al-Bukhari says that Abu Hurayrah narrated words of Prophet Muhammad. Whose words are they reported as?"
+      options:
+        - id: prophet
+          text: The words of Prophet Muhammad.
+          correct: true
+          feedback: "Yes. Abu Hurayrah passed them on, and al-Bukhari collected them."
+        - id: narrator
+          text: The words of Abu Hurayrah himself.
+          feedback: "He is the narrator. The report says whose words they are."
+        - id: compiler
+          text: The words of al-Bukhari.
+          feedback: "Al-Bukhari gathered the report into his collection."
+      unsure: "Who spoke, who passed it on and who collected it?"
+      hint: "Match each name to its job."
+    example: |
+      When you retell a report, you can say: "A report in Sahih al-Bukhari, narrated by Abu Hurayrah, says that Prophet Muhammad said..." and then say it in your own words.
+    used_in: "Units 1 to 4, where narrators matter."
+  - id: hd-g08.bridge.quote
+    title: Quote or retell?
+    minutes: 2
+    idea: |
+      A *quotation* gives the words as they are, and only words you have in front of you. A *retelling* says the meaning in your own words. This course retells reports and does not put a translation inside quotation marks.
+    question:
+      id: quote
+      prompt: "You remember a report roughly but not its words. What is honest?"
+      options:
+        - id: retell
+          text: Say what you remember it is about, and that you have not checked the wording.
+          correct: true
+          feedback: "Yes. You have said exactly how sure you are."
+        - id: invent
+          text: Write it inside quotation marks, in the words that sound best.
+          feedback: "Quotation marks claim exact words. You do not have them."
+        - id: silent
+          text: Never mention any report you have not learnt by heart.
+          feedback: "You can mention it honestly, saying what you are not sure of, and check it."
+      unsure: "What do quotation marks promise a reader?"
+      hint: "Ask what you can point to."
+    example: |
+      "I think there is a report about speaking good or keeping silent. I have not checked the number."
+    used_in: "Unit 7 and every comparison you write."
+  - id: hd-g08.bridge.compare
+    title: Same and different
+    minutes: 2
+    idea: |
+      To compare two reports, keep each one beside its own reference. Then list what they share and what differs. A difference is something to describe, not a mistake to fix.
+    question:
+      id: compare
+      prompt: "Two reports share two points and each has one other. What do you write?"
+      options:
+        - id: both
+          text: The two shared points, then each report's own point with its reference.
+          correct: true
+          feedback: "Yes. A reader can see where each part comes from."
+        - id: merge
+          text: All four points together as one report.
+          feedback: "Neither report says all four. A merged sentence hides that."
+        - id: drop
+          text: The shared points, leaving the others out as mistakes.
+          feedback: "A different point is still part of that report."
+      unsure: "Could your reader tell which report said what?"
+      hint: "Think about the references."
+    example: |
+      "Both lists include honouring the guest. One also speaks of the neighbour; the other of relatives."
+    used_in: "Every unit of the course."

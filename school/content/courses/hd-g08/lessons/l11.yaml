@@ -1,0 +1,147 @@
+id: hd-g08.u3.l11
+unit: hd-g08.u3
+number: 11
+slug: does-a-number-close-the-list
+title: Only five?
+question: Does a number close the list?
+outcome:
+  id: hd-g08.u3.o3
+  can: say what a number in one report does and does not rule out
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: rule-out, term: rule out, plain: "to show that something cannot be so" }
+sources: ["h:bukhari-1240", "h:muslim-2162-six"]
+
+steps:
+  - id: open
+    title: A notice on the wall
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Someone has pinned up a notice: "Islam has exactly five rights between Muslims." Under it is a reference to Sahih al-Bukhari, number 1240. A visitor to the display has also seen a card that says six.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The notice cites a report that says five. What might the word "exactly" claim beyond it?
+        options:
+          - id: nomore
+            text: That no other report anywhere names a further right.
+            correct: true
+            feedback: "Yes. That is a claim about every other report, and one report cannot settle it."
+          - id: count
+            text: That the report cited gives the number five.
+            feedback: "That is what the report does say. Think about what \"exactly\" adds."
+          - id: names
+            text: That the report cited names the items it counts.
+            feedback: "It does name them. The word \"exactly\" reaches further than the items on this one list."
+        unsure: "Could you check the word \"exactly\" by reading only number 1240?"
+        hint: "Ask what you would need to read before you could say there is nothing else."
+
+  - id: read
+    title: Two numbers
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-1240"
+        teach_heading: One report says five
+        teach: |
+          A report in Sahih al-Bukhari (number 1240), narrated by Abu Hurayrah, says that a Muslim has five rights over another Muslim: returning the greeting, visiting the sick, following the funeral, accepting an invitation and replying to someone who sneezes.
+      - type: source
+        ref: "h:muslim-2162-six"
+        teach_heading: Another says six
+        teach: |
+          A report in Sahih Muslim (number 2162), also narrated by Abu Hurayrah, says six. Asked what they are, Prophet Muhammad named greeting on meeting, accepting an invitation, sincere advice when asked, replying to a sneezer who praises Allah, visiting the ill and following the funeral.
+        applies: |
+          Sincere advice is in the list of six and not in this list of five. So, in our reading, the number five cannot be used to say that advice is left out of what Muslims owe one another.
+      - type: gloss
+        term: rule-out
+      - type: text
+        text: |
+          A number in a report tells you how many items that report names. It does not by itself *rule out* other items named elsewhere. The same care applies to six: it is not shown here that nothing else could be added. Neither report says why the numbers differ.
+      - type: example
+        title: A worked example
+        setup: "A note from a teacher says: \"Bring three things on Friday.\" A second note from the same teacher names a fourth thing."
+        moves:
+          - { label: What the first note shows, text: "It names three things." }
+          - { label: What it does not show, text: "That no other note asks for anything more." }
+          - { label: What I do, text: "I read both notes, and ask if I am unsure which applies." }
+
+  - id: try
+    title: What follows?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: claims
+        evidence: guided
+        prompt: Sort each sentence using only the two reports above.
+        categories:
+          - { id: shown, label: "The reports show this" }
+          - { id: beyond, label: "Goes beyond them" }
+        items:
+          - { id: c1, text: "Bukhari 1240 gives the number five.", category: shown, feedback: "This is stated in the report." }
+          - { id: c2, text: "Muslim 2162 also has a report that gives the number six.", category: shown, feedback: "You read it above." }
+          - { id: c3, text: "Nothing outside the five is owed by one Muslim to another.", category: beyond, feedback: "The report of six names advice, so this cannot be read off the five." }
+          - { id: c4, text: "Six is the full and final total of such rights.", category: beyond, feedback: "A report naming six does not say that no other exists." }
+          - { id: c5, text: "Sincere advice appears in the report of six.", category: shown, feedback: "It is named there, when asked for." }
+        after: "Each report can tell you what it names. A claim about everything needs more than one report."
+        hint: "For each sentence, ask whether you can point to the words that show it."
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: Which wording repairs the notice best?
+        options:
+          - id: scoped
+            text: "\"A report in Sahih al-Bukhari (1240) names five rights a Muslim has over another.\""
+            correct: true
+            feedback: "Yes. It says which report gives the number and claims no more."
+          - id: bigger
+            text: "\"Islam has exactly six rights between Muslims, as Sahih Muslim (2162) shows.\""
+            feedback: "Changing five to six keeps the same mistake: one report is made to speak for everything."
+          - id: vague
+            text: "\"Muslims owe one another some things, though nobody can know which.\""
+            feedback: "This throws away what the reports do say. Both name clear items."
+        unsure: "Which wording names its report and stops there?"
+        hint: "A good repair keeps what is true and drops what is not shown."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A pupil reads a report that speaks of four things. A friend says, "So there can never be a fifth, anywhere."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the careful reply?
+        options:
+          - id: check
+            text: "\"This report names four. I would check other reports before saying there is no fifth.\""
+            correct: true
+            feedback: "Yes. It keeps what the report gives and leaves the rest open until checked."
+          - id: agree
+            text: "\"That is right, because a number that is stated closes the list for good.\""
+            feedback: "A number counts what this report names. It does not show what others say."
+          - id: guess
+            text: "\"There must be a fifth, since reports with numbers always leave some out.\""
+            feedback: "That swaps one unchecked claim for another. You have not seen a fifth."
+        unsure: "Have you seen a fifth? Have you shown that there is none?"
+        hint: "Two claims could be unsupported here, one in each direction."
+        retry:
+          prompt: "Another one. A sign says: \"The report names three virtues, so these are the only ones Muslims care about.\" What do you do?"
+          options:
+            - { id: narrow, text: "Keep the three, name the report and remove the word \"only\".", correct: true, feedback: "Yes. The three may be exactly what the report names. \"Only\" reaches further." }
+            - { id: delete, text: "Remove the whole sign, since a number cannot be trusted at all.", feedback: "The number can be fine as a count of what the report names. The problem is the word \"only\"." }
+            - { id: add, text: "Add two virtues of your own so that the list is complete.", feedback: "Adding items puts your words in the report. Keep to what you can point to." }
+
+recall:
+  - { id: hd-g08.u3.l11.r1, q: "What does the number five in Bukhari 1240 tell you?", a: "That this report names five rights. It does not by itself show that no other right is named anywhere." }
+  - { id: hd-g08.u3.l11.r2, q: "Why is changing the notice to \"exactly six\" not a repair?", a: "Because one report is still made to speak for everything. Neither report says it is the whole list of all rights." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write "Islam has exactly five rights between Muslims" on a slip. Underline the word that claims more than one report shows. Rewrite the sentence so that it names its reference and says only what that report gives.

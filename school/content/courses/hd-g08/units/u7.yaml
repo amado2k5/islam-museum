@@ -1,0 +1,234 @@
+id: hd-g08.u7
+number: 7
+slug: unit-7
+title: Quoting with restraint
+question: How much can you honestly say?
+intro: |
+  It is easy to make a report sound bigger than it is. In this unit you hold back: you read what a report warns against, pass on only what you can trace, mark where your own comment begins, and say when you are not sure of the words.
+lessons: [hd-g08.u7.l25, hd-g08.u7.l26, hd-g08.u7.l27, hd-g08.u7.l28]
+likely_error: "Adding words to a report to make it sound stronger."
+repair: "Quote less and say where to read it. Keep your own explanation outside the report and mark it as yours."
+summary_points:
+  - "A report in Bukhari 107 warns that whoever tells lies about Prophet Muhammad should expect a place in the Fire."
+  - "Bukhari 3461 asks people to pass on even one verse from him, and warns against lying about him on purpose."
+  - "Keep the report and your comment apart, with a signpost such as I think."
+  - "If you are not sure of the wording, say so, and check where it can be read."
+key_visual: hd-g08-u7-three-parts
+handout:
+  title: The quotation card
+  task: |
+    Make a card with three boxes: Reference, The report, My comment. Choose Bukhari 3461. Fill the first box. In the second, write in your own words only what the unit says the report says. In the third, add one example of your own, starting with I think or For example. Read the card to a partner and ask which box each sentence is in.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g08.u7.inv
+  title: Repair the poster
+  minutes: 20
+  brief: "A club poster about passing things on says more than its source. Compare it with the report and repair it."
+  steps:
+    - id: read
+      title: Read the poster and the source
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            A poster in the club room cites Sahih al-Bukhari number 3461. Under the number it has five lines. Some keep to the report; some go further.
+        - type: inspect
+          id: file
+          prompt: Open both and compare.
+          clues:
+            - { id: source, label: "The report as this unit restates it", reveal: "Bukhari 3461, narrated by Abdullah ibn Amr: pass on from Prophet Muhammad even one verse; telling things from the Children of Israel is allowed; whoever lies about him on purpose should expect a place in the Fire." }
+            - { id: poster, label: "The poster's five lines", reveal: "1. Pass on even one verse. 2. Pass on every day. 3. Whoever does not pass on has no excuse. 4. Whoever lies about him on purpose should expect a place in the Fire. 5. Share this poster to prove that you care." }
+    - id: sort
+      title: In the report or added?
+      minutes: 7
+      blocks:
+        - type: sort
+          id: lines
+          evidence: guided
+          prompt: Which poster lines can you find in the report, and which were added?
+          categories:
+            - { id: in, label: In the report }
+            - { id: added, label: Added by the poster }
+          items:
+            - { id: l1, text: "Pass on even one verse.", category: in, feedback: "The report asks this." }
+            - { id: l2, text: "Pass on every day.", category: added, feedback: "The report gives no number of days." }
+            - { id: l3, text: "Whoever does not pass on has no excuse.", category: added, feedback: "The report says nothing about excuses, and this judges people." }
+            - { id: l4, text: "Whoever lies about him on purpose should expect a place in the Fire.", category: in, feedback: "The report ends with this warning." }
+            - { id: l5, text: "Share this poster to prove that you care.", category: added, feedback: "The report mentions no poster and no proof of caring." }
+          hint: "Set each line beside the report's parts one at a time."
+    - id: repair
+      title: Rewrite it
+      minutes: 8
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A different poster says a sign asks us to keep the room tidy, and adds that untidy people are lazy."
+          moves:
+            - { label: Keep, text: "The sign asks us to keep the room tidy." }
+            - { label: Remove, text: "The claim that untidy people are lazy, which the sign does not say." }
+            - { label: Add your own, text: "A marked suggestion: For example, we could put chairs back after use." }
+        - type: teachback
+          id: rewrite
+          prompt: "Write a repaired poster in three parts: the reference, what the report says, and one suggestion marked as your own."
+          model: |
+            Sahih al-Bukhari 3461. Part of what it says: the report asks people to pass on from Prophet Muhammad even one verse, and warns against lying about him on purpose. My suggestion: before you share a saying, find where it can be read.
+          criteria:
+            - "It names the collection and number."
+            - "It adds nothing to what the report says, and says if it gives only part of it."
+            - "It marks the suggestion as the writer's own."
+        - type: choice
+          id: judge
+          evidence: independent
+          prompt: "A classmate wants to keep the line Pass on every day because it sounds more urgent. What is the fair reply?"
+          options:
+            - { id: drop, text: "Remove it from the report. If we want a daily habit, write it as our own idea.", correct: true, feedback: "The idea can stay, but not under the report's name." }
+            - { id: keep, text: "Keep it, because urgency helps people act.", feedback: "Urgency does not make words part of a report." }
+            - { id: small, text: "Keep it in small print inside the report's lines.", feedback: "Small print still places the words in the report." }
+          unsure: "Could you point to those words in the report?"
+          hint: "Ask whose words the daily idea is."
+          retry:
+            prompt: "Another: a friend wants to shorten the report to Pass on, and drop the warning. What is fair?"
+            options:
+              - { id: full, text: "Say that it is only part of the report, or include the warning too.", correct: true, feedback: "A short part is fine if readers are told it is a part, so it is not taken for the whole." }
+              - { id: short, text: "Drop the warning, since short posters are better.", feedback: "Readers may think the report says only that." }
+              - { id: none, text: "Never shorten anything from any report.", feedback: "A short part can be quoted, if you say it is a part and give the reference." }
+  product: "A repaired poster with a reference, the report's content and one marked suggestion."
+  self_check:
+    - "My poster names the collection and number."
+    - "Nothing in the report part goes beyond the report."
+    - "My own suggestion is marked as mine."
+    - "If I quoted only part, I said it is a part."
+  paper: "Copy the five poster lines onto slips and the report's parts onto one sheet. Sort the slips into two piles, then write the repaired poster by hand."
+checks:
+  a:
+    id: hd-g08.u7.ca
+    title: Check A
+    items:
+      - id: hd-g08.u7.ca.1
+        goal: hd-g08.u7.o1
+        kind: recall
+        rationale: "Recall of the warning in Bukhari 107, lesson 25."
+        type: choice
+        prompt: "What does al-Zubayr say he heard Prophet Muhammad warn about?"
+        options:
+          - { id: lies, text: "That whoever tells lies about him should expect a place in the Fire.", correct: true, feedback: "Yes. This is the warning al-Zubayr repeats." }
+          - { id: speak, text: "That no one should ever tell anything about him to others.", feedback: "The warning is about lies, not about all speaking." }
+          - { id: forget, text: "That whoever forgets a report will be punished for it.", feedback: "The report does not mention forgetting." }
+        unsure: "Think about the son's question and the father's answer."
+        hint: "Ask what kind of speaking the father is careful about."
+      - id: hd-g08.u7.ca.2
+        goal: hd-g08.u7.o4
+        kind: meaning
+        rationale: "Meaning of saying one is unsure, lesson 28."
+        type: choice
+        prompt: "A pupil says: I am not sure of the wording. What does that tell the listener?"
+        options:
+          - { id: limit, text: "The pupil may know the idea but has not confirmed the exact words.", correct: true, feedback: "Yes. It marks the limit of what was checked." }
+          - { id: false, text: "The report is probably not real.", feedback: "Being unsure of the words says nothing about whether a report exists." }
+          - { id: nothing, text: "The pupil knows nothing about the report.", feedback: "The pupil may remember much; only the exact words are unsure." }
+        unsure: "What is uncertain: the report, or the pupil's memory of it?"
+        hint: "Ask what the sentence is about."
+      - id: hd-g08.u7.ca.3
+        goal: hd-g08.u7.o2
+        kind: source
+        show: "h:bukhari-3461"
+        rationale: "Reading what Bukhari 3461 asks, lesson 26."
+        type: choice
+        prompt: "Which sentence keeps to the report shown?"
+        options:
+          - { id: keep, text: "It asks people to pass on even one verse, and warns against lying about him on purpose.", correct: true, feedback: "Yes. Both parts are in the report." }
+          - { id: more, text: "It asks people to pass on one verse to every person they meet.", feedback: "The report does not say to whom or how many." }
+          - { id: less, text: "It asks people to pass on only if they have memorised a whole chapter.", feedback: "It speaks of even one verse, not a whole chapter." }
+        unsure: "Read the report and look for numbers and conditions."
+        hint: "Check every condition in an option against the report."
+      - id: hd-g08.u7.ca.4
+        goal: hd-g08.u7.o3
+        kind: apply
+        rationale: "Separating report from comment, lesson 27."
+        type: choice
+        prompt: "A speaker says: A report asks people to pass on even one verse. That is why I memorise during the bus ride. Which part is the comment?"
+        options:
+          - { id: bus, text: "The sentence about memorising on the bus.", correct: true, feedback: "Yes. It is the speaker's own habit." }
+          - { id: verse, text: "The words about even one verse.", feedback: "Those are what the report says." }
+          - { id: both, text: "Neither, since both are about learning.", feedback: "Sharing a topic does not make both parts of the report." }
+        unsure: "Which part could you find in the report?"
+        hint: "Look for the speaker speaking about themselves."
+      - id: hd-g08.u7.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the unit's likely error: adding words to strengthen a message."
+        type: choice
+        prompt: "A rule on a bus says: Keep your seat while the bus is moving. A friend retells it as: Keep your seat at all times, or you are reckless. What should you say?"
+        options:
+          - { id: trim, text: "The rule speaks of a moving bus. At all times and reckless are added.", correct: true, feedback: "Yes. The addition makes the rule wider and judges people." }
+          - { id: fine, text: "It is fine, because a stronger version keeps people safer.", feedback: "A stronger version is no longer what the rule says." }
+          - { id: wrong, text: "The whole retelling is wrong, so ignore the rule.", feedback: "The rule itself is there. Only the additions should be removed." }
+        unsure: "Compare the two sentences word by word."
+        hint: "Look for words that appear only in the retelling."
+  b:
+    id: hd-g08.u7.cb
+    title: Check B
+    items:
+      - id: hd-g08.u7.cb.1
+        goal: hd-g08.u7.o2
+        kind: recall
+        rationale: "Recall of the parts of Bukhari 3461, lesson 26."
+        type: choice
+        prompt: "Which three things are in the report from Abdullah ibn Amr (Bukhari 3461)?"
+        options:
+          - { id: three, text: "Pass on even one verse, telling from the Children of Israel is allowed, and lying about him on purpose is warned against.", correct: true, feedback: "Yes. Those are its three parts." }
+          - { id: rewards, text: "Pass on even one verse, expect a reward for each person told, and do not lie about him.", feedback: "The report names no reward for each person told." }
+          - { id: daily, text: "Pass on one verse daily, write it down, and do not lie about him.", feedback: "No daily task or writing is mentioned." }
+        unsure: "Recall the middle part of the report, about another people."
+        hint: "One of its parts speaks of another people."
+      - id: hd-g08.u7.cb.2
+        goal: hd-g08.u7.o3
+        kind: meaning
+        rationale: "Meaning of comment, lesson 27."
+        type: choice
+        prompt: "What is a comment, in the sense used in this unit?"
+        options:
+          - { id: added, text: "Something a person adds, such as an example or an opinion.", correct: true, feedback: "Yes. It should be marked as the person's own." }
+          - { id: shorter, text: "A shorter way of saying the report.", feedback: "Shortening a report is still passing it on, not adding to it." }
+          - { id: ref, text: "The collection and number where it is written.", feedback: "That is the reference, which shows where to read." }
+        unsure: "Whose words are a comment?"
+        hint: "Think about who speaks."
+      - id: hd-g08.u7.cb.3
+        goal: hd-g08.u7.o1
+        kind: source
+        show: "h:bukhari-107"
+        rationale: "Reading Bukhari 107, lesson 25."
+        type: choice
+        prompt: "Which sentence keeps to the report shown?"
+        options:
+          - { id: keep, text: "A son asks his father about narrating, and the father gives a warning he heard.", correct: true, feedback: "Yes. The report is a question and an answer." }
+          - { id: stop, text: "A father forbids his son to ever narrate.", feedback: "The report does not forbid the son anything." }
+          - { id: never, text: "A father says he never heard Prophet Muhammad speak.", feedback: "He says he did not stay away from him, and that he heard the warning." }
+        unsure: "Read the report as a question and an answer."
+        hint: "Ask who speaks first and what is answered."
+      - id: hd-g08.u7.cb.4
+        goal: hd-g08.u7.o4
+        kind: apply
+        rationale: "Choosing an honest step when unsure, lesson 28."
+        type: choice
+        prompt: "A teammate asks for the wording of a report for a speech. You half remember it. What do you do?"
+        options:
+          - { id: check, text: "Say you are unsure, and find the collection and number together.", correct: true, feedback: "Yes. You are honest and there is a way to check." }
+          - { id: polish, text: "Polish your memory into a clear sentence and offer it as the quotation.", feedback: "Polishing a guess does not confirm the wording." }
+          - { id: refuse, text: "Refuse to talk about the report at all.", feedback: "You can share what you remember while saying it is unchecked." }
+        unsure: "What can you truthfully say now, and what still needs doing?"
+        hint: "An honest answer has a limit and a next step."
+      - id: hd-g08.u7.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task on the unit's likely error, with a new setting."
+        type: choice
+        prompt: "A recipe says: Add a little salt. A cook tells others it says: Always add plenty of salt. What is the fair correction?"
+        options:
+          - { id: back, text: "Say the recipe says a little, and if you like more, call that your choice.", correct: true, feedback: "Yes. The source keeps its words and the preference stays yours." }
+          - { id: more, text: "Keep plenty, because it makes the advice sound confident.", feedback: "Confidence does not change what the recipe says." }
+          - { id: hide, text: "Stop mentioning the recipe, and keep saying plenty as a rule.", feedback: "A rule with no source and changed words is still a claim to check." }
+        unsure: "Which words are the recipe's, and which are the cook's?"
+        hint: "Compare little with the word in the retelling."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

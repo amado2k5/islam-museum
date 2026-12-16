@@ -1,0 +1,151 @@
+id: hd-g08.u3.l9
+unit: hd-g08.u3
+number: 9
+slug: name-the-five
+title: Name the five
+question: What are the five?
+outcome:
+  id: hd-g08.u3.o1
+  can: name the five rights as two collections report them, and say what differs in their order
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: collection, term: collection, plain: "a book in which someone gathered many reports" }
+  - { id: right, term: right, plain: "here, something one Muslim is owed by another" }
+sources: ["h:bukhari-1240", "h:muslim-2162-five"]
+
+steps:
+  - id: open
+    title: Two lists on two cards
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils are making a display. Each has a card about the rights one Muslim has over another. Both cards begin with the number five, but the items are not written in the same order. One pupil says, "One of us must have copied wrongly." The other is not so sure.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The two lists start with "five" and run in different orders. What would you check first?
+        options:
+          - id: items
+            text: Whether each item on one card also appears on the other card.
+            correct: true
+            feedback: "Yes. Order is one thing and content is another. Matching the items one by one shows whether the lists name the same things."
+          - id: first
+            text: Which card puts the most important item at the top of its list.
+            feedback: "Nothing on the cards says that the top item matters most. Check what each card names before you read meaning into the order."
+          - id: copier
+            text: Which pupil is usually more careful when copying from a book.
+            feedback: "A careful pupil can still differ from another for a good reason. Compare the lists with their sources instead."
+        unsure: "Think about what would have to be true for the two cards to say the same thing."
+        hint: "Two lists can differ in more than one way. Which difference would change what they say?"
+
+  - id: read
+    title: Read the two reports
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Each card gives a reference. One points to Sahih al-Bukhari, the other to Sahih Muslim. Both are *collections*. In both reports the narrator, the person who passes the words on, is Abu Hurayrah.
+      - type: gloss
+        term: collection
+      - type: source
+        ref: "h:bukhari-1240"
+        teach_heading: The first list
+        teach: |
+          A report in Sahih al-Bukhari (number 1240), narrated by Abu Hurayrah, says that a Muslim has five rights over another Muslim. In this order they are: returning the greeting of peace, visiting the sick, following the funeral, accepting an invitation and replying to someone who sneezes.
+      - type: source
+        ref: "h:muslim-2162-five"
+        teach_heading: The second list
+        teach: |
+          A report in Sahih Muslim (number 2162), also narrated by Abu Hurayrah, names five as well: returning the greeting, replying to one who sneezes, accepting an invitation, visiting the sick and following the funeral.
+        applies: |
+          We lay the two lists side by side to practise comparing. Neither of these two reports says why the order differs, so we leave that unanswered.
+      - type: gloss
+        term: right
+      - type: example
+        title: A worked example
+        setup: "Match one item across the two reports: visiting the sick."
+        moves:
+          - { label: In Bukhari 1240, text: "It is named second in the list." }
+          - { label: In Muslim 2162, text: "It is named fourth in the list." }
+          - { label: What I can say, text: "Both reports name it. Its place in the list is different." }
+
+  - id: try
+    title: Match the lists
+    minutes: 4
+    blocks:
+      - type: sort
+        id: match
+        evidence: guided
+        prompt: Put each item where it belongs, using the two reports of five.
+        categories:
+          - { id: both, label: "Named in both" }
+          - { id: neither, label: "Named in neither" }
+        items:
+          - { id: greet, text: "Returning the greeting", category: both, feedback: "Both reports name it first." }
+          - { id: gift, text: "Giving a present", category: neither, feedback: "It is a kind act, but neither of these two lists names it." }
+          - { id: sneeze, text: "Replying to someone who sneezes", category: both, feedback: "Bukhari names it last. Muslim names it second." }
+          - { id: funeral, text: "Following the funeral", category: both, feedback: "Both name it, at different places in the list." }
+          - { id: lend, text: "Lending money", category: neither, feedback: "Neither of these two lists mentions lending." }
+          - { id: invite, text: "Accepting an invitation", category: both, feedback: "Both name it. Its place differs." }
+        after: "The same five items appear in both reports. The order is what differs."
+        hint: "Read each list again and tick the item when you find it."
+      - type: choice
+        id: say
+        evidence: guided
+        prompt: Which sentence about the two reports says no more than they do?
+        options:
+          - id: same
+            text: Both name the same five items, in a different order.
+            correct: true
+            feedback: "Yes. You matched all five, and you saw that the places change."
+          - id: ranked
+            text: Both rank the five items from most to least important.
+            feedback: "Neither report says that its order is a ranking. A list can run in some order without ranking anything."
+          - id: copied
+            text: Both were copied from one written list and then mixed up.
+            feedback: "Neither report tells us this. It is a guess about how the difference arose."
+        unsure: "Which sentence could you show by pointing at the two lists?"
+        hint: "Test each sentence: can you point to the words in a report that show it?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A club newsletter prints the five from one reference. A helper reads it beside a second note and sees that "visiting the sick" sits in a different place. The helper wants to cross out one of them.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the fair thing to tell the helper?
+        options:
+          - id: compare
+            text: Check each note against its own reference before changing anything.
+            correct: true
+            feedback: "Yes. A different place in a list does not show a mistake. Each note can be checked against the report it points to."
+          - id: keepfirst
+            text: Keep the order of whichever note was printed first in the newsletter.
+            feedback: "Being printed first tells you nothing about what either report says. Check each note against its reference."
+          - id: merge
+            text: Make one new order from the two notes so that readers are not confused.
+            feedback: "A new order belongs to neither report. Keep each list beside its own reference."
+        unsure: "What would you need to open to know whether a note is right?"
+        hint: "Ask what each note claims to be copying."
+        retry:
+          prompt: "Another one. A note that cites Sahih al-Bukhari 1240 lists \"giving a present\" where \"accepting an invitation\" should be. What do you say?"
+          options:
+            - { id: fix, text: "That item does not match the report cited. Check number 1240 and correct the note.", correct: true, feedback: "Yes. This is a difference in content, not just in order, and the reference shows what to check." }
+            - { id: order, text: "It is only a change of order, because both notes still have five items in them.", feedback: "Count is not enough. A present is not an invitation, so an item has changed." }
+            - { id: allow, text: "Keep it, because being kind with a present is close enough in meaning.", feedback: "The note claims to give the report's list. A kind idea of your own cannot stand in that list." }
+
+recall:
+  - { id: hd-g08.u3.l9.r1, q: "Which five items do Bukhari 1240 and the report of five in Muslim 2162 both name?", a: "Returning the greeting, visiting the sick, following the funeral, accepting an invitation and replying to someone who sneezes." }
+  - { id: hd-g08.u3.l9.r2, q: "What differs between those two lists, and do they say why?", a: "The order of the items differs. Neither report says why." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed "Bukhari 1240" and "Muslim 2162". Write each list in its own order: greeting, sick, funeral, invitation, sneeze for the first; greeting, sneeze, invitation, sick, funeral for the second. Draw a line from each item to its partner. Below, write one sentence on what matches and one on what differs.

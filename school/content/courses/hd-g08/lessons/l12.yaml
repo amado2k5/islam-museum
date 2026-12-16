@@ -1,0 +1,141 @@
+id: hd-g08.u3.l12
+unit: hd-g08.u3
+number: 12
+slug: explain-to-a-friend
+title: Two sentences for a friend
+question: How do you explain the difference to a friend?
+outcome:
+  id: hd-g08.u3.o4
+  can: write two fair sentences that say what the reports of five and six share, what differs and what is not known
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: fair, term: fair explanation, plain: "one that says what each report says and admits what you do not know" }
+sources: ["h:bukhari-1240", "h:muslim-2162-six"]
+
+steps:
+  - id: open
+    title: A friend asks
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Your friend has seen the display. "You have a five and a six," they say. "Which one is right?" You have one minute before the bell, and you want to be both short and honest.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should a short answer do first?
+        options:
+          - id: both
+            text: Say what each report names, with its reference.
+            correct: true
+            feedback: "Yes. Start with what can be checked, then point to the difference."
+          - id: pick
+            text: Pick the bigger number, since it includes more.
+            feedback: "A longer list is not shown to be more right. Your friend asked, but the question itself assumes one must be wrong."
+          - id: reason
+            text: Give a reason why the numbers differ.
+            feedback: "Neither report gives a reason. Offering one would be a guess."
+        unsure: "Which of these could you show your friend on the page?"
+        hint: "Think about what your friend could check for themselves."
+
+  - id: read
+    title: Put them side by side
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-1240"
+        teach_heading: The report of five
+        teach: |
+          A report in Sahih al-Bukhari (number 1240), narrated by Abu Hurayrah, names five: returning the greeting, visiting the sick, following the funeral, accepting an invitation and replying to someone who sneezes.
+      - type: source
+        ref: "h:muslim-2162-six"
+        teach_heading: The report of six
+        teach: |
+          A report in Sahih Muslim (number 2162), narrated by Abu Hurayrah, names six. It has greeting someone on meeting them, and replying when they sneeze and praise Allah. It adds sincere advice when asked. It also names accepting an invitation, visiting the ill and following the funeral.
+        applies: |
+          The two share most of their subjects. We treat greeting on meeting and returning a greeting as close in subject, but not the same act. Neither report says why the numbers differ.
+      - type: gloss
+        term: fair
+      - type: text
+        text: |
+          Good explanations often use three moves: what is shared, what differs, and what is not known. You can fit them into two sentences if each move stays short. Avoid words that rank, such as "better", "stronger" or "missing". A ranking word answers a question that your friend may not have asked on purpose, and that the two reports do not answer. It is fine to say, "I do not know why." An honest gap is part of a good explanation.
+      - type: example
+        title: A worked example
+        setup: "A friend asks about two other notes: one lists pens and paper, the other pens, paper and a ruler."
+        moves:
+          - { label: Shared, text: "Both notes list pens and paper." }
+          - { label: Differs, text: "The second also lists a ruler." }
+          - { label: Not known, text: "Neither note says why, so I would ask the writer." }
+
+  - id: try
+    title: Draft and test
+    minutes: 4
+    blocks:
+      - type: teachback
+        id: draft
+        prompt: Write or say two sentences for your friend about the report of five and the report of six.
+        model: |
+          Both Bukhari 1240 and Muslim 2162 pass on words from Abu Hurayrah about visiting the sick, following funerals, accepting invitations, sneezes and greetings, though the last two are worded differently. The report of six in Muslim also names giving sincere advice when asked, and neither report says why one counts five and the other six.
+        criteria:
+          - "It names both references and what the two share."
+          - "It says what the report of six adds, with no ranking word."
+          - "It says that the reason for the difference is not given."
+      - type: choice
+        id: check
+        evidence: guided
+        prompt: "A draft reads: \"Bukhari left out advice.\" What is the trouble?"
+        options:
+          - id: grade
+            text: It treats the report of five as if something had been lost from it.
+            correct: true
+            feedback: "Yes. A report says what it says. \"Left out\" claims a mistake or a choice that neither report mentions."
+          - id: long
+            text: It is too short to count as one of the two sentences.
+            feedback: "Length is not the problem. Look at what the verb \"left out\" claims."
+          - id: name
+            text: It should have named Abu Hurayrah at the start.
+            feedback: "Naming the narrator helps, but the verb would still claim something that is not shown."
+        unsure: "What would have to be true for something to be \"left out\"?"
+        hint: "Look closely at the verb."
+
+  - id: transfer
+    title: Choose the fair one
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Another pupil offers three versions to put on the display card.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which version is fair to both reports?
+        options:
+          - id: fairone
+            text: "\"Muslim 2162 also names advice when asked, and words the greeting differently from Bukhari 1240. Why they differ is not said.\""
+            correct: true
+            feedback: "Yes. It names both, says what differs and stops where the reports stop."
+          - id: rank
+            text: "\"Muslim 2162 gives the complete list, and Bukhari 1240 gives a shorter version of it.\""
+            feedback: "\"Complete\" and \"shorter version\" rank one report and guess how they are related. Neither report says this."
+          - id: cause
+            text: "\"The numbers differ because one was said first and the other was added later.\""
+            feedback: "Neither report gives a date or an order between them. This is a guess."
+        unsure: "Which version could you defend by pointing only at the two reports?"
+        hint: "Test each one for a ranking word or a reason that the reports do not give."
+        retry:
+          prompt: "Another one. Two notes about the same outing list different items. One has a torch and a coat. The other has a torch, a coat and a map. Which sentence is fair?"
+          options:
+            - { id: plain, text: "\"The second note also asks for a map. I do not know why the notes differ.\"", correct: true, feedback: "Yes. It says what differs and admits what is unknown." }
+            - { id: careless, text: "\"The first writer forgot the map, so the second note is the better one.\"", feedback: "Nothing shows that anyone forgot, or which note is better." }
+            - { id: merged, text: "\"Both notes ask for a torch, a coat and a map.\"", feedback: "Only one of them mentions a map. Keep each note's words with that note." }
+
+recall:
+  - { id: hd-g08.u3.l12.r1, q: "What are the three moves in a fair explanation of two differing reports?", a: "Say what is shared, say what differs and say what is not known." }
+  - { id: hd-g08.u3.l12.r2, q: "Why avoid the words \"left out\" when comparing the five and the six?", a: "Because they claim that something was dropped. Neither report says so." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write two sentences on a card for a friend. Underline the reference in each. Then read them once more and cross out any word that ranks or gives a reason the reports do not state.

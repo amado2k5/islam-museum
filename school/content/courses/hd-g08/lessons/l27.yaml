@@ -1,0 +1,141 @@
+id: hd-g08.u7.l27
+unit: hd-g08.u7
+number: 27
+slug: report-and-comment
+title: Report, then comment
+question: Where does the quotation end and the comment begin?
+outcome:
+  id: hd-g08.u7.o3
+  can: mark the line between what a source says and what a person adds to it
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: report, term: report, plain: "an account passed on of what someone said or did" }
+  - { id: comment, term: comment, plain: "what a person adds: an explanation, an example or an opinion" }
+sources: ["q:33:70-71", "h:bukhari-3461"]
+
+steps:
+  - id: open
+    title: One long paragraph
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil reads out a paragraph: A report says to pass on even one verse, so every person must send a message every day. The voice never changes, and the listeners cannot tell where the report stops.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which part do you think might be the pupil's own addition?
+        options:
+          - { id: daily, text: "That every person must send a message every day.", correct: true, feedback: "Hold that idea. You will compare it with the report next." }
+          - { id: verse, text: "That the report speaks of even one verse.", feedback: "Compare that with the report below and see whether you find it there." }
+          - { id: name, text: "The words a report says, at the start.", feedback: "Those words only introduce what follows. Look for a claim." }
+        unsure: "Which claim sounds most like a rule someone worked out after reading?"
+        hint: "Look for the part that draws a conclusion."
+
+  - id: read
+    title: Read and separate
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:33:70-71"
+        teach_heading: What the verses say
+        teach: |
+          These verses speak to believers. They tell them to guard their duty to Allah and to speak words straight to the point. Then Allah will adjust their works and forgive their sins, and whoever obeys Allah and His messenger has gained a great victory.
+        applies: |
+          We take one idea for this lesson: straight words. One way to speak straight is to show which words come from a source and which are ours. This is our use of the verses, not a rule they give about quoting.
+      - type: source
+        ref: "h:bukhari-3461"
+        teach_heading: The report in the story
+        teach: |
+          A report in Sahih al-Bukhari (number 3461), narrated by Abdullah ibn Amr, asks people to pass on from Prophet Muhammad even one verse. It also allows telling things from the Children of Israel and warns against lying about him on purpose. It gives no number of messages and no daily task.
+      - type: figure
+        asset: hd-g08-u7-three-parts
+      - type: gloss
+        term: report
+      - type: gloss
+        term: comment
+      - type: example
+        title: A worked example
+        setup: "A speaker says: A report in Sahih al-Bukhari (3461) asks people to pass on even one verse. I think a short note to a friend could be a start."
+        moves:
+          - { label: The report, text: "The part about passing on even one verse." }
+          - { label: The signpost, text: "The words I think tell the listener that the next part is the speaker's." }
+          - { label: The comment, text: "The short note to a friend is the speaker's example." }
+
+  - id: try
+    title: Mark the line
+    minutes: 3
+    blocks:
+      - type: sort
+        id: line
+        evidence: guided
+        prompt: Is each sentence from Bukhari 3461 or a comment about it?
+        categories:
+          - { id: report, label: From the report }
+          - { id: comment, label: A comment }
+        items:
+          - { id: s1, text: "Pass on from Prophet Muhammad even one verse.", category: report, feedback: "This is what the report asks." }
+          - { id: s2, text: "A good start is to share one verse at the dinner table.", category: comment, feedback: "The report mentions no dinner table. This is an example someone adds." }
+          - { id: s3, text: "Whoever lies about him on purpose should expect a place in the Fire.", category: report, feedback: "The report ends with this warning." }
+          - { id: s4, text: "So a person who never sends anything has failed.", category: comment, feedback: "The report does not say this. Someone concluded it, and it judges people." }
+          - { id: s5, text: "I find this report encouraging.", category: comment, feedback: "This is a person's reaction." }
+        after: "A signpost such as I think or for example helps a listener find the line."
+        hint: "Ask whether you could point to each sentence in the report's summary above."
+
+  - id: repair
+    title: Keep a comment honest
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          A comment can be useful. The trouble comes when it is spoken as if it were part of the report, especially a comment with words such as every, always or must that the report does not use. Say where the report ends, then speak for yourself.
+      - type: choice
+        id: rewrite
+        evidence: guided
+        prompt: "Which rewrite of the pupil's paragraph keeps the line clear?"
+        options:
+          - { id: clear, text: "Bukhari 3461 asks people to pass on even one verse. My idea is that I could share one now and then.", correct: true, feedback: "The reference and the report come first, and My idea marks the pupil's own part." }
+          - { id: merged, text: "Bukhari 3461 asks people to pass on even one verse every day.", feedback: "The words every day are not in the report, yet they sit inside it." }
+          - { id: none, text: "People should pass things on, as everyone knows.", feedback: "Now there is no report to check, and as everyone knows adds no source." }
+        unsure: "Where could a listener tell that the pupil is now speaking for themselves?"
+        hint: "Listen for a signpost between the two parts."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A library sign reads: Please return books on time. A pupil tells a friend: The sign says to return books on time, so anyone who is late does not care about others.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Where does the sign's message end?
+        options:
+          - { id: after, text: "After return books on time. The claim about caring is the pupil's.", correct: true, feedback: "The word so starts the pupil's conclusion, which also judges people." }
+          - { id: whole, text: "At the end, because the pupil mentioned the sign first.", feedback: "Mentioning the sign covers only the words that come from it." }
+          - { id: none, text: "Nowhere, because the pupil did not use quotation marks.", feedback: "Marks can help, but you can still compare the words with the sign." }
+        reason:
+          prompt: How can you tell?
+          options:
+            - { id: compare, text: "By comparing each part with the sign's own words.", correct: true, feedback: "Comparing shows which part you can point to." }
+            - { id: tone, text: "By noticing how sure the pupil sounds.", feedback: "Sounding sure does not show where words come from." }
+        unsure: "Which words could you find on the sign?"
+        hint: "Read the sign, then the pupil's sentence, one piece at a time."
+        retry:
+          prompt: "A notice says: The hall is closed on Friday. A pupil says: The hall is closed on Friday, which means the whole school is closed. Which part is the pupil's?"
+          options:
+            - { id: school, text: "The part about the whole school being closed.", correct: true, feedback: "The notice speaks only of the hall. The rest is a conclusion." }
+            - { id: friday, text: "The part about Friday.", feedback: "The notice does mention Friday." }
+            - { id: hall, text: "The part about the hall.", feedback: "The hall is exactly what the notice is about." }
+
+recall:
+  - { id: hd-g08.u7.l27.r1, q: "What is the difference between a report and a comment?", a: "A report passes on what someone said or did. A comment is what a person adds, such as an example or opinion." }
+  - { id: hd-g08.u7.l27.r2, q: "What helps a listener find the line?", a: "Naming the reference, saying the report first, then using a signpost such as I think or for example." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three sentences about Bukhari 3461 on paper: one that is from the report as you read it in this lesson, one example of your own, and one opinion of your own. Draw a line under the report sentence. Start each of the other two with a signpost so a reader can see that it is yours.

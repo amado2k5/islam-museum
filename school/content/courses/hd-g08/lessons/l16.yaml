@@ -1,0 +1,137 @@
+id: hd-g08.u4.l16
+unit: hd-g08.u4
+number: 16
+slug: with-no-question
+title: With and without a question
+question: How does the report of the tongue and hand appear without a question?
+outcome:
+  id: hd-g08.u4.o4
+  can: compare a saying with an answer to a question, without inventing a question for the saying
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: saying, term: saying, plain: "words given in a report without a question before them" }
+  - { id: reference, term: reference, plain: "the collection and number that say where to read a report" }
+sources: ["h:bukhari-10", "h:bukhari-11"]
+
+steps:
+  - id: open
+    title: Nearly the same words
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sami has copied a line about tongue and hand. It has no question before it. His friend Noor has a line with the same idea, but it starts with a question. Sami says: Mine must be a cut copy of yours.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Sami check before saying that?
+        options:
+          - id: refs
+            text: Where each line is from, and what each report contains.
+            correct: true
+            feedback: "Yes. Two lines can share words and still be separate reports."
+          - id: length
+            text: Whether his line is shorter than Noor's line.
+            feedback: "A line being shorter does not show that it was cut from another one."
+          - id: order
+            text: Which of them copied their line first.
+            feedback: "When a pupil copied it says nothing about the reports."
+        unsure: "What could show that two lines come from the same report?"
+        hint: "Think about what a card needs so that a reader can find its words."
+
+  - id: read
+    title: Read both
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-10"
+        teach_heading: A saying
+        teach: |
+          Sahih al-Bukhari (number 10), narrated by Abdullah ibn Amr, says that a Muslim is one from whose tongue and hand other Muslims are safe, and one who migrates is one who leaves what Allah has forbidden. The report gives no question.
+      - type: source
+        ref: "h:bukhari-11"
+        teach_heading: An answer
+        teach: |
+          Sahih al-Bukhari (number 11), narrated by Abu Musa: asked whose islam is best, Prophet Muhammad answered that it is the one from whose tongue and hand the Muslims are safe.
+      - type: gloss
+        term: saying
+      - type: gloss
+        term: reference
+      - type: text
+        text: |
+          Shared: the idea of others being safe from one's tongue and hand.
+
+          Different: the narrator; a question in one and none in the other; and number 10 goes on to speak about migrating.
+
+          That number 10 gives no question does not show that nobody ever asked. It only means this report does not give one. Do not borrow the question from number 11 and put it in front of number 10.
+
+          When you write about them, say which words are in which report and give each its own number. Then a reader can open either one and check what you said.
+      - type: example
+        title: A worked example
+        setup: "Two notes about the same idea lie in a drawer."
+        moves:
+          - { label: Note one, text: "Wash your hands before cooking. No question is written." }
+          - { label: Note two, text: "How do we keep food clean? Wash your hands." }
+          - { label: Fair sentence, text: "Both mention hand washing. Only the second shows a question." }
+
+  - id: try
+    title: Place each feature
+    minutes: 3
+    blocks:
+      - type: sort
+        id: features
+        evidence: guided
+        prompt: Where does each feature belong?
+        categories:
+          - { id: ten, label: Only Bukhari 10 }
+          - { id: eleven, label: Only Bukhari 11 }
+          - { id: both, label: Both }
+        items:
+          - { id: f1, text: "Mentions the tongue and the hand.", category: both, feedback: "Each report speaks of safety from tongue and hand." }
+          - { id: f2, text: "Begins with people asking a question.", category: eleven, feedback: "Number 11 has the question about whose islam is best." }
+          - { id: f3, text: "Speaks about one who migrates.", category: ten, feedback: "Only number 10 goes on to this." }
+          - { id: f4, text: "Is narrated by Abu Musa.", category: eleven, feedback: "Number 10 is narrated by Abdullah ibn Amr." }
+        hint: "Go back to the two source notes and point to where each feature appears."
+      - type: safety
+        title: Words and hands can hurt
+        text: |
+          If someone is hurting you or another person with words or with hands, tell a trusted adult. Do not wait until you are sure.
+
+  - id: new
+    title: Write it fairly
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which sentence about Bukhari 10 and 11 keeps to what the reports show?
+        options:
+          - id: fair
+            text: "Both speak of tongue and hand; 11 answers a question, while 10 gives none."
+            correct: true
+            feedback: "Yes. It names what is shared and the difference you can see."
+          - id: cutcopy
+            text: "Number 10 is number 11 with the question taken away by its narrator."
+            feedback: "Neither report says this. They have different narrators, and number 10 also goes further."
+          - id: same
+            text: "Both were replies to the same question about whose islam is best."
+            feedback: "Only number 11 gives that question. Putting it before number 10 would add to the report."
+        unsure: "Which parts can you point to in each report?"
+        hint: "Test each part of each sentence against number 10 and then against number 11."
+        retry:
+          prompt: "Another one. A note says: Be on time. Another says: What helps a team most? Being on time. Which sentence is fair?"
+          options:
+            - { id: ok, text: "Both mention being on time; only the second shows a question.", correct: true, feedback: "Yes. It does not invent a question for the first note." }
+            - { id: inv, text: "The first note was also answering what helps a team.", feedback: "The first note shows no question, so you cannot give it one." }
+            - { id: cut, text: "The first note is the second one with words removed.", feedback: "Similar words do not show that one was made from the other." }
+
+recall:
+  - { id: hd-g08.u4.l16.r1, q: "What do Bukhari 10 and 11 share, and what differs?", a: "Both speak of safety from tongue and hand. Number 11 is an answer to a question; number 10 gives no question, adds a line about migrating and has a different narrator." }
+  - { id: hd-g08.u4.l16.r2, q: "Why should you not add number 11's question to number 10?", a: "Number 10 does not give it, and the two are separate reports with different narrators." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two cards, one for Bukhari 10 and one for Bukhari 11, in your own words with the references. On the card with no question write: No question given here. Place the cards side by side and underline what they share.

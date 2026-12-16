@@ -1,0 +1,142 @@
+id: hd-g08.u6.l22
+unit: hd-g08.u6
+number: 22
+slug: four-traits
+title: Three and four
+question: What are the four?
+outcome:
+  id: hd-g08.u6.o22
+  can: compare two reports by saying what they share, what each one has and what is not known
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: trait, term: trait, plain: "a way of behaving that can be noticed" }
+  - { id: foul, term: behaving foully, plain: "acting badly and unfairly, for example in an argument" }
+sources: ["h:bukhari-34", "h:bukhari-33"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils read about the same topic. One found a report that names three signs. The other found a report that speaks of four traits. Each thinks the other has copied it wrongly.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before reading the second report, what is the safest expectation?
+        options:
+          - { id: check, text: "Some parts may match and others may not, so read both and compare.", correct: true, feedback: "Good. You cannot know how they compare until you have read both." }
+          - { id: plus, text: "The four must be the same three with one extra added.", feedback: "It could look like that, but nothing tells you yet. Check every part against both reports." }
+          - { id: error, text: "One of the two pupils must have made a copying mistake.", feedback: "A different number does not prove a mistake. Check where each pupil read it." }
+        unsure: "Ask what you would need to see before saying how two lists compare."
+        hint: "You have seen only one side so far."
+
+  - id: read
+    title: Read both
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-34"
+        teach_heading: The report of four
+        teach: |
+          A report in Sahih al-Bukhari (number 34), narrated by Abdullah ibn Amr, says that whoever has four traits is a pure hypocrite. Whoever has one of them has a trait of hypocrisy until giving it up. The four are betraying a trust, lying when speaking, breaking an agreement and behaving foully in a quarrel.
+      - type: source
+        ref: "h:bukhari-33"
+        teach_heading: The report of three
+        teach: |
+          A report in Sahih al-Bukhari (number 33), narrated by Abu Hurayrah, says that the signs of a hypocrite are three: lying when speaking, breaking a promise and betraying a trust.
+      - type: gloss
+        term: trait
+      - type: gloss
+        term: foul
+      - type: example
+        title: A worked example
+        setup: "Take one act: lying when speaking."
+        moves:
+          - { label: In report 33, text: "Named as one of the three signs." }
+          - { label: In report 34, text: "Named as one of the four traits." }
+          - { label: Conclusion, text: "It is shared. You can say so and point to both numbers." }
+
+  - id: try
+    title: Sort the wording
+    minutes: 4
+    blocks:
+      - type: sort
+        id: compare
+        evidence: guided
+        prompt: Go by the words each report uses. Where does each item belong?
+        categories:
+          - { id: both, label: In both reports }
+          - { id: three, label: Only in number 33 }
+          - { id: four, label: Only in number 34 }
+        items:
+          - { id: i1, text: "Betraying a trust.", category: both, feedback: "Both name it." }
+          - { id: i2, text: "Breaking a promise.", category: three, feedback: "Number 33 uses the word promise. Number 34 speaks of an agreement. They are close, but the words differ." }
+          - { id: i3, text: "Breaking an agreement.", category: four, feedback: "Number 34 has this wording. It is close to a broken promise, and it is fair to say so while keeping the two wordings apart." }
+          - { id: i4, text: "Behaving foully in a quarrel.", category: four, feedback: "Only number 34 names it." }
+          - { id: i5, text: "A person keeps one trait of hypocrisy until giving it up.", category: four, feedback: "Number 34 says this. Number 33 does not speak about giving a trait up." }
+          - { id: i6, text: "Lying when speaking.", category: both, feedback: "Both name it." }
+        hint: "Check each item against report 33 first, then report 34."
+
+  - id: repair
+    title: Say what is unknown
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A fair comparison has three parts. First, say what both reports name. Next, say what each one names for itself, using its own words. Last, say what you cannot tell from them.
+
+          Both reports are in Sahih al-Bukhari, and each has its own number and narrator. Giving those details lets a reader open both and check your comparison. It also stops you from mixing one report's words into the other's.
+
+          Why does one report count three and the other four? Neither of these two reports says. So the honest answer is that we do not know from these two. A report that does not mention something has not said it is untrue.
+      - type: figure
+        asset: hd-g08-u6-two-lists
+      - type: choice
+        id: why
+        evidence: guided
+        prompt: "A pupil says, \"Number 33 is wrong, because number 34 has four.\" What is the best reply?"
+        options:
+          - { id: fair, text: "Each says what it says. These two do not tell us why the numbers differ.", correct: true, feedback: "Yes. You describe both and stop where the evidence stops. Both are in Sahih al-Bukhari, and judging them is not your task." }
+          - { id: merge, text: "Add them together to make seven, so that nothing is lost.", feedback: "Two items are in both lists, so adding the numbers counts them twice. It also makes a new list that neither report gives." }
+          - { id: newer, text: "Report 34 must be later, so it replaces report 33.", feedback: "Neither report says which was said first. The book numbers do not show that." }
+        unsure: "Look for a sentence in either report that explains the number. Is there one?"
+        hint: "Separate what the reports say from what someone guessed about them."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A display needs one sentence comparing the two reports. Which is fair?
+        options:
+          - { id: fair, text: "Both name lying and betraying trust; 33 adds a broken promise, and 34 a broken agreement and foul quarrelling.", correct: true, feedback: "Yes. It gives what is shared and what each one has, using their words." }
+          - { id: same, text: "The two reports name the same things, but one counts them differently.", feedback: "They do not name exactly the same things. Quarrelling appears in only one of them." }
+          - { id: more, text: "Number 34 is the fuller report, so number 33 can be left off the display.", feedback: "Calling one fuller and dropping the other ranks them. A comparison shows both." }
+        reason:
+          prompt: What does a fair comparison do?
+          options:
+            - { id: show, text: "Shows what is shared and what is each report's own, with references.", correct: true, feedback: "Right. A reader can check each part." }
+            - { id: pick, text: "Picks the report with more items as the main one.", feedback: "Counting items does not tell you which report matters more." }
+            - { id: blend, text: "Blends both into one new list in your own words.", feedback: "A blended list belongs to no report. Readers could not check it." }
+        unsure: "Test each sentence against both lists, item by item."
+        hint: "Look for a sentence that a reader could check in both reports."
+        retry:
+          prompt: "A second sentence says: \"Both reports say a person with one trait should give it up.\" What is wrong?"
+          options:
+            - { id: one, text: "Only number 34 speaks of giving a trait up.", correct: true, feedback: "Yes. Number 33 lists three signs and does not speak about giving them up." }
+            - { id: none, text: "Neither report mentions giving anything up.", feedback: "Read number 34 again, after the words about having one trait." }
+            - { id: fine, text: "Nothing, because giving it up is obviously meant in both.", feedback: "It may seem sensible, but a comparison reports what each one says. Do not give one report the other's words." }
+
+recall:
+  - { id: hd-g08.u6.l22.r1, q: "What are the four traits in Sahih al-Bukhari number 34?", a: "Betraying a trust, lying when speaking, breaking an agreement and behaving foully in a quarrel. The narrator is Abdullah ibn Amr." }
+  - { id: hd-g08.u6.l22.r2, q: "Which two acts are shared by reports 33 and 34, and why do the numbers differ?", a: "Lying when speaking and betraying a trust. These two reports do not say why the numbers differ." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two circles that overlap. Label one "Bukhari 33" and the other "Bukhari 34". Write the shared acts in the middle and each report's own wording on its own side. Under the circles, write one sentence beginning "These two reports do not say".

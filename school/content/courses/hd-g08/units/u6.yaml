@@ -1,0 +1,243 @@
+id: hd-g08.u6
+number: 6
+slug: unit-6
+title: Three signs or four
+question: How do you read a warning without labelling anyone?
+intro: |
+  Two reports in Sahih al-Bukhari warn about hypocrisy. One names three signs and one speaks of four traits. In this unit you name them, compare their wording, and turn the warning towards acts, starting with your own. You never decide what any person is.
+lessons: [hd-g08.u6.l21, hd-g08.u6.l22, hd-g08.u6.l23, hd-g08.u6.l24]
+likely_error: "Using the report to call a classmate a hypocrite."
+repair: "The reports describe traits. No learner judges what is in a heart. Speak about an act, check it first, and begin with your own."
+summary_points:
+  - "Sahih al-Bukhari 33, narrated by Abu Hurayrah, names three signs: lying when speaking, breaking a promise and betraying a trust."
+  - "Sahih al-Bukhari 34, narrated by Abdullah ibn Amr, names four traits: betraying a trust, lying when speaking, breaking an agreement and behaving foully in a quarrel."
+  - "The two share lying and betraying a trust. These two reports do not say why one counts three and the other four."
+  - "A warning is about an act and leaves room to change. A label claims to say what a person is."
+  - "Use the warning on your own acts, quietly and kindly. Tell a trusted adult if someone is being hurt."
+key_visual: hd-g08-u6-two-lists
+handout:
+  title: Two lists, one warning
+  task: |
+    Draw two overlapping circles for Sahih al-Bukhari 33 and 34 and fill them with each report's wording. Below, write one sentence about what these two reports do not say. Then write one warning about an act, using "we", with no names and no labels.
+  needs: Paper and a pencil.
+investigation:
+  id: hd-g08.u6.inv
+  title: The group chat
+  minutes: 20
+  brief: "In an invented group chat a report is being used against one pupil. Work out what is known, fix the use of the report and write a fair reply."
+  steps:
+    - id: clues
+      title: Open the chat
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            A pupil called here only "R" did not bring the poster paper on the day of a group task. Then messages began.
+        - type: inspect
+          id: chat
+          prompt: Open each message and read it slowly.
+          clues:
+            - { id: first, label: Message 1, reveal: "\"R said yesterday: I'll bring the paper. R didn't bring it.\"" }
+            - { id: second, label: Message 2, reveal: "\"Three signs, Bukhari 33! R is a hypocrite. Share this.\"" }
+            - { id: third, label: Message 3, reveal: "\"R told me this morning the bus was very late and the paper is still at home.\"" }
+    - id: check
+      title: Check the use
+      minutes: 5
+      blocks:
+        - type: sort
+          id: known
+          evidence: guided
+          prompt: Which sentences does the chat or the report support, and which do they not show?
+          categories:
+            - { id: yes, label: "Supported" }
+            - { id: no, label: "Not shown" }
+          items:
+            - { id: s1, text: "One message says R said they would bring the paper.", category: "yes", feedback: "Message 1 says so." }
+            - { id: s2, text: "R meant to break the promise.", category: "no", feedback: "Nothing shows what R meant to do." }
+            - { id: s3, text: "Report 33 names breaking a promise as a sign.", category: "yes", feedback: "It is one of the three." }
+            - { id: s4, text: "Report 33 says R is a hypocrite.", category: "no", feedback: "The report names no modern person. Message 2 applied the label." }
+            - { id: s5, text: "R gave a reason about a late bus, according to message 3.", category: "yes", feedback: "Message 3 reports it. Whether it is correct can be asked privately." }
+          hint: "For each sentence, find the message or the report that says it."
+    - id: reply
+      title: Write a fair reply
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked example
+          setup: "A different chat said: \"Someone forgot to return the ball, so they are a thief.\""
+          moves:
+            - { label: The act, text: "The ball is not back yet." }
+            - { label: The unknown, text: "Why, and whether it was forgotten." }
+            - { label: The reply, text: "\"Let's ask them quietly and not call anyone a thief.\"" }
+        - type: teachback
+          id: fair
+          prompt: "Write a reply of up to three sentences to the group chat. Say what is known, ask people to stop the label and say who can help."
+          model: |
+            We only know that R said they would bring the paper and did not, and R has given a reason about the bus. The report in Sahih al-Bukhari (number 33) warns about acts; it does not tell us what R is, so please delete that message. If this keeps going, let's tell the teacher.
+          criteria:
+            - "It says what is known without adding a motive."
+            - "It asks for the label to stop and names nobody as a hypocrite."
+            - "It names a fair way to sort it out, or a trusted adult."
+        - type: choice
+          id: after
+          evidence: independent
+          prompt: "Another message arrives: \"But the report says it, so it's fine to say it about R.\" What is the best answer?"
+          options:
+            - id: traits
+              text: "\"The report describes acts to watch for. It does not tell us what is in R's heart.\""
+              correct: true
+              feedback: "Yes. It corrects the use without attacking the sender and without denying the report."
+            - id: wrong
+              text: "\"That report is not true, so you cannot use it at all.\""
+              feedback: "The problem is the use, not the report. Keep the report and drop the label."
+            - id: flip
+              text: "\"You are the real hypocrite for sharing that.\""
+              feedback: "This puts the same label on someone else."
+          unsure: "What does the report name, and what did the message add?"
+          hint: "Look for an answer that corrects the use and labels nobody."
+          retry:
+            prompt: "Another one: \"R has broken two promises now, so it is proven.\" What is the best answer?"
+            options:
+              - { id: acts, text: "\"Even if promises were broken, we speak about the act. We can ask R or a teacher.\"", correct: true, feedback: "Yes. A count of acts does not give anyone the right to name what a person is." }
+              - { id: count, text: "\"Wait until there are three, then we can say it.\"", feedback: "No number of chat claims lets a classmate judge what someone is." }
+              - { id: join, text: "\"Fine, but only say it in a private group.\"", feedback: "A private label still hurts and is still unchecked." }
+  product: "A three-sentence reply that says what is known and labels nobody."
+  self_check:
+    - "My reply keeps to what the messages show."
+    - "I did not call anyone a hypocrite, and no motive is added."
+    - "I said what the report names, with its reference."
+    - "I named a safe way to sort it out."
+  paper: "Copy the three messages onto cards. Sort claims about R into supported and not shown. Then write the three-sentence reply underneath. No screen is needed."
+checks:
+  a:
+    id: hd-g08.u6.ca
+    title: Check A
+    items:
+      - id: hd-g08.u6.ca.1
+        goal: hd-g08.u6.o21
+        kind: recall
+        rationale: "Recall of the three signs from lesson 21."
+        type: choice
+        prompt: Which list matches the three signs in Sahih al-Bukhari 33?
+        options:
+          - { id: right, text: "Lying, breaking a promise, betraying a trust.", correct: true, feedback: "Yes. These are the three." }
+          - { id: quarrel, text: "Lying, breaking a promise, behaving foully in a quarrel.", feedback: "Foul behaviour in a quarrel belongs to the other report, number 34." }
+          - { id: boast, text: "Lying, boasting about good deeds, betraying a trust.", feedback: "Boasting is not one of the three in this report." }
+        unsure: "Think of three moments: speaking, promising and being trusted."
+        hint: "Each sign begins with a moment. Which moments were they?"
+      - id: hd-g08.u6.ca.2
+        goal: hd-g08.u6.o23
+        kind: meaning
+        rationale: "Meaning of a warning against a label, lesson 23."
+        type: choice
+        prompt: Which sentence is a warning rather than a label?
+        options:
+          - { id: warn, text: "\"Let's keep our word when we say we will help.\"", correct: true, feedback: "Yes. It is about an act and includes the speaker." }
+          - { id: label, text: "\"Some people in here just cannot be trusted.\"", feedback: "It names a kind of person, even without names." }
+          - { id: soft, text: "\"You might be the kind of person who breaks promises.\"", feedback: "\"Might\" softens it, but it still says what kind of person someone is." }
+        unsure: "What is each sentence about: an act or a person?"
+        hint: "Ask whether the sentence could still be said to yourself."
+      - id: hd-g08.u6.ca.3
+        goal: hd-g08.u6.o22
+        kind: source
+        show: "h:bukhari-34"
+        rationale: "Reading report 34 and keeping its wording apart from report 33, lesson 22."
+        type: choice
+        prompt: Read the report shown. Which statement does it support?
+        options:
+          - { id: until, text: "A person with one of the four traits has a trait of hypocrisy until giving it up.", correct: true, feedback: "Yes. The report says this." }
+          - { id: once, text: "A person who has one of the four traits once is a pure hypocrite.", feedback: "The report separates having the four from having one of them." }
+          - { id: promise, text: "The report names breaking a promise as one of the four.", feedback: "The wording here is breaking an agreement. A promise is the wording of report 33." }
+        unsure: "Look at what is said about having all four and about having one."
+        hint: "Read each part of the report and match it to one statement."
+      - id: hd-g08.u6.ca.4
+        goal: hd-g08.u6.o24
+        kind: apply
+        rationale: "Using the warning on one's own act, lesson 24."
+        type: choice
+        prompt: An invented pupil let out a friend's secret. Which is the best private use of the warning?
+        options:
+          - { id: mend, text: "Admit it to the friend, say sorry and keep the next one; get an adult if anyone is in danger.", correct: true, feedback: "Yes. It mends the act, plans better and keeps safety in view." }
+          - { id: hide, text: "Say nothing and tell yourself that everyone does it.", feedback: "That avoids the act. The friend was trusting you." }
+          - { id: list, text: "Tell the class you are a hypocrite so that you learn a lesson.", feedback: "A public label is not needed, and it pulls others into it." }
+        unsure: "Which choice changes something for the friend?"
+        hint: "Look for an act you could do, not a name to take."
+      - id: hd-g08.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: a report used to name a classmate."
+        type: choice
+        prompt: A classmate is late for a promised rehearsal and someone says "Bukhari 34, hypocrite!" What should you do?
+        options:
+          - { id: stop, text: "Ask people to drop the label and ask the classmate what happened.", correct: true, feedback: "Yes. It protects the classmate and checks the act." }
+          - { id: agree, text: "Agree, since the report is in Sahih al-Bukhari.", feedback: "Where a report is found does not let anyone judge a classmate's heart." }
+          - { id: count, text: "Count how many of the four traits the classmate has shown.", feedback: "Counting traits on a person is exactly the labelling to avoid." }
+        unsure: "What is known so far: the lateness, or anything about who the classmate is?"
+        hint: "Think about what would protect the person being talked about."
+  b:
+    id: hd-g08.u6.cb
+    title: Check B
+    items:
+      - id: hd-g08.u6.cb.1
+        goal: hd-g08.u6.o22
+        kind: recall
+        rationale: "Recall of the shared acts, lesson 22."
+        type: choice
+        prompt: Which two acts are named in both report 33 and report 34?
+        options:
+          - { id: right, text: "Lying and betraying a trust.", correct: true, feedback: "Yes. Both reports name them." }
+          - { id: quarrel, text: "Lying and behaving foully in a quarrel.", feedback: "Quarrelling is only in report 34." }
+          - { id: agree, text: "Betraying a trust and breaking an agreement.", feedback: "The agreement wording is in report 34 only. Report 33 speaks of a promise." }
+        unsure: "Run through each list and tick what appears twice."
+        hint: "Compare the words, not just the general idea."
+      - id: hd-g08.u6.cb.2
+        goal: hd-g08.u6.o24
+        kind: meaning
+        rationale: "Meaning of 'giving up' a trait, lesson 24."
+        type: choice
+        prompt: What does it mean to give up a trait such as breaking agreements?
+        options:
+          - { id: stop, text: "To stop doing it, starting with the next agreement.", correct: true, feedback: "Yes. Giving up means stopping, and it shows in what you do next." }
+          - { id: say, text: "To say you are a bad person every time it happens.", feedback: "Calling yourself names does not stop the act." }
+          - { id: avoid, text: "To never agree to anything again.", feedback: "That avoids agreements rather than keeping them." }
+        unsure: "What would be different the next time?"
+        hint: "Think about what changes, not what is said."
+      - id: hd-g08.u6.cb.3
+        goal: hd-g08.u6.o21
+        kind: source
+        show: "h:bukhari-33"
+        rationale: "Reading report 33 without adding to it, lesson 21."
+        type: choice
+        prompt: Read the report shown. Which act does it name?
+        options:
+          - { id: trust, text: "Betraying a trust when trusted.", correct: true, feedback: "Yes. It is one of the three signs." }
+          - { id: quarrel, text: "Behaving foully in a quarrel.", feedback: "This report does not name it. It is in number 34." }
+          - { id: gossip, text: "Speaking about someone who is absent.", feedback: "That is not named here, even if it can be harmful." }
+        unsure: "Find each option in the report shown."
+        hint: "Pick only what you can point to in this report."
+      - id: hd-g08.u6.cb.4
+        goal: hd-g08.u6.o23
+        kind: apply
+        rationale: "Turning a label into a warning about an act, lesson 23."
+        type: choice
+        prompt: "A note says, \"You lied about the homework, so you're a liar.\" Which rewrite is best?"
+        options:
+          - { id: act, text: "\"I think something about the homework was not right. Can we check it together?\"", correct: true, feedback: "Yes. It speaks about an act and leaves it open to checking." }
+          - { id: soft, text: "\"You're not always a liar, but this time you were.\"", feedback: "It still calls the person a liar and states something unchecked." }
+          - { id: public, text: "\"Let's ask the class whether you told the truth.\"", feedback: "Making it public shames the person and does not check anything." }
+        unsure: "Which rewrite leaves room for an answer?"
+        hint: "Check which one says what happened and which one says what someone is."
+      - id: hd-g08.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer to an invented team setting, the likely error."
+        type: choice
+        prompt: A team poster says "Real members never quarrel. Quarrellers are hypocrites." What is the best change?
+        options:
+          - { id: warn, text: "Say: When we disagree, we speak fairly and do not insult anyone.", correct: true, feedback: "Yes. It warns about foul behaviour in an argument and labels nobody." }
+          - { id: list, text: "Add the names of members who argued last week.", feedback: "Naming people turns a poster into a public judgement." }
+          - { id: ref, text: "Write Sahih al-Bukhari 34 under it and keep the words.", feedback: "The report speaks of behaving foully in a quarrel, not of every quarrel, and the poster would still label people." }
+        unsure: "What does the report name: every quarrel, or behaving foully in one?"
+        hint: "Compare the poster's words with the report's wording."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

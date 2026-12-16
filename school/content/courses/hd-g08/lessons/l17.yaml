@@ -1,0 +1,160 @@
+id: hd-g08.u5.l17
+unit: hd-g08.u5
+number: 17
+slug: both-halves
+title: Both halves
+question: What did Anas report?
+outcome:
+  id: hd-g08.u5.o1
+  can: restate the report of Anas with both halves, keeping each "do" with its "do not"
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: restate, term: restate, plain: "to say the meaning again in your own words, without presenting it as a quotation" }
+  - { id: half, term: half, plain: "here, one of the two pairs in the report: a thing to do and a thing not to do" }
+sources: ["h:bukhari-69"]
+
+steps:
+  - id: open
+    title: A poster with a gap
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil is making a poster for the homework club. At the top she writes, in her own words: "Anas reported: make things easy." Her partner asks, "Is that the whole report? It looks short." Neither of them has read it yet.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, what is the best thing for the two of them to do?
+        options:
+          - id: read
+            text: Find the reference and read the report before they finish the poster.
+            correct: true
+            feedback: "Yes. Nobody can tell from the poster whether something is missing. Reading the report can."
+          - id: keep
+            text: Keep the line, because a short sentence is easier to remember.
+            feedback: "It may be easy to remember and still be only part of the report. Length does not show whether it is complete."
+          - id: lengthen
+            text: Add a second sentence that sounds as if it belongs with the first one.
+            feedback: "A sentence that sounds right is still a guess. It would put words under Anas's name that the pupil made up."
+        unsure: "Ask what either pupil could point to if someone asked where the line came from."
+        hint: "Ask how they could find out what is, and is not, in the report."
+
+  - id: read
+    title: Read the report
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-69"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 69), narrated by Anas ibn Malik, says that Prophet Muhammad said to make things easy and not to make them hard, and to give good news and not to drive people away.
+        applies: |
+          This report does not say who was being spoken to, or when. We read it as it stands and add no scene to it.
+      - type: gloss
+        term: restate
+      - type: gloss
+        term: half
+      - type: text
+        text: |
+          The report has two *halves*. Each half has two sides: something to do, and something not to do.
+
+          The first half is about making things easy or hard. The second half is about what you bring to people: good news, or a push that sends them away.
+
+          When you *restate* it, keep all four parts. Do not use quotation marks, because these are your words about the report, not a translation of it.
+      - type: example
+        title: A worked example
+        setup: "A pupil restates the report as: \"Give good news.\""
+        moves:
+          - { label: Compare, text: "Lay the four parts of the report beside the sentence. Only one of them is there." }
+          - { label: Name what is missing, text: "Not driving people away, and the whole half about ease and hardship." }
+          - { label: Repair, text: "In Bukhari 69, Anas reports that Prophet Muhammad told people to make things easy, not hard, and to give good news, not drive others away." }
+
+  - id: try
+    title: Sort the parts
+    minutes: 3
+    blocks:
+      - type: sort
+        id: halves
+        evidence: guided
+        prompt: A pupil has cut a restatement into pieces. Which half of the report does each piece belong to, if any?
+        categories:
+          - { id: ease, label: "Ease and hardship" }
+          - { id: news, label: "Good news and driving away" }
+          - { id: none, label: "Not in this report" }
+        items:
+          - { id: i1, text: "Do not make things hard.", category: ease, feedback: "This is the \"do not\" side of the first half." }
+          - { id: i2, text: "Bring people good news.", category: news, feedback: "This is the \"do\" side of the second half." }
+          - { id: i3, text: "Make things easy.", category: ease, feedback: "This is the \"do\" side of the first half." }
+          - { id: i4, text: "Do not push people away.", category: news, feedback: "This restates not driving people away, in the second half." }
+          - { id: i5, text: "Smile at everyone you meet.", category: none, feedback: "A friendly idea, but the report does not mention it." }
+          - { id: i6, text: "Keep your lessons short.", category: none, feedback: "Someone might think this makes things easy. The report does not say anything about lessons." }
+        hint: "Look for each idea in the report's four parts. Can you point to it?"
+
+  - id: repair
+    title: Repair the poster
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          The partner now suggests: "Anas reported: make things easy and give good news." This keeps both "do" sides but leaves out both "do not" sides.
+
+          Shortening is sometimes needed. Then say that you are giving only part, and give the reference so that a reader can find the rest.
+      - type: choice
+        id: repair-poster
+        evidence: guided
+        prompt: The poster has room for one line under the reference. Which line is fair?
+        options:
+          - id: all
+            text: "Make it easy, not hard; bring good news; drive nobody away."
+            correct: true
+            feedback: "Yes. It is short and it keeps all four parts, without quotation marks."
+          - id: positive
+            text: "Make things easy for people and always bring them good news."
+            feedback: "Both \"do not\" sides have gone, and \"always\" is a word the line adds."
+          - id: merged
+            text: "Be easy to get on with, and people will come to you with good news."
+            feedback: "This turns two instructions into a promise about what will happen to you. The report makes no such promise."
+        unsure: "Count the four parts in each line, then look for any word that adds something."
+        hint: "Check two things: is anything missing, and is anything new?"
+
+  - id: somewhere-new
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A boy is telling his cousin about the report on the phone. He cannot see it, and he says, "I remember something about good news." His cousin wants to write it down for a talk.
+      - type: choice
+        id: phone
+        evidence: independent
+        prompt: What should the boy say?
+        options:
+          - id: check
+            text: "\"I remember only a part. Look up Bukhari 69 and check all of it before you write.\""
+            correct: true
+            feedback: "Yes. He says honestly how much he remembers and sends his cousin to the report."
+          - id: fill
+            text: "\"It was: give good news, and so be cheerful and never talk about problems.\""
+            feedback: "He has filled the gap with his own idea. The report says nothing about never talking about problems."
+          - id: confident
+            text: "\"It was just: give good news. That is the whole report, so write that down.\""
+            feedback: "He has one part of four. Saying it is the whole report would mislead his cousin."
+        unsure: "How sure is the boy, and what can his cousin look at?"
+        hint: "Ask what he really knows, and how his cousin could learn the rest."
+        retry:
+          prompt: "Another one. A girl recalls only \"do not make things hard\" from Anas's report and is asked to read it out at a club. What should she do?"
+          options:
+            - { id: open, text: "Open the reference and give both halves in her own words.", correct: true, feedback: "Yes. With the report in front of her she can restate all of it and say where it is." }
+            - { id: guess, text: "Say the opposite of each part she knows, to build up the rest.", feedback: "Guessing from patterns can invent words. Only the report can show what it says." }
+            - { id: alone, text: "Read out the part she knows and call it the report of Anas.", feedback: "That part is in it, but she would present one quarter as the whole." }
+
+recall:
+  - { id: hd-g08.u5.l17.r1, q: "What are the two halves of the report of Anas in Bukhari 69?", a: "Make things easy and do not make them hard; give good news and do not drive people away." }
+  - { id: hd-g08.u5.l17.r2, q: "Why should a restatement of a report have no quotation marks?", a: "Because it is your own wording of the meaning, not the report's exact words or a translation of them." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a square with four boxes. In the top row write the two sides of the ease half; in the bottom row the two sides of the good news half. Under the square write the reference: Sahih al-Bukhari 69, narrated by Anas ibn Malik. Then write one sentence that restates all four boxes without quotation marks.

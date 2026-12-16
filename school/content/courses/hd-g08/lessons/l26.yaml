@@ -1,0 +1,137 @@
+id: hd-g08.u7.l26
+unit: hd-g08.u7
+number: 26
+slug: what-passing-on-asks
+title: What passing on asks
+question: What does passing on ask?
+outcome:
+  id: hd-g08.u7.o2
+  can: say what a report asks about passing on, and pass on only what can be traced
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: pass-on, term: pass on, plain: "to tell someone else what you have received" }
+  - { id: trace, term: trace, plain: "to follow something back to a place where it can be checked" }
+sources: ["h:bukhari-3461", "q:17:36"]
+
+steps:
+  - id: open
+    title: The message in the group
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil receives a message: it says that Prophet Muhammad told people something, and it asks every reader to send it to ten others. No collection or number is given. The pupil likes the idea and wants to help.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should the pupil think about before passing it on?
+        options:
+          - { id: where, text: "Whether the words can be followed back to a place to check them.", correct: true, feedback: "Good. Passing on is more careful when the start of the trail can be found." }
+          - { id: friends, text: "Whether ten friends will enjoy reading it.", feedback: "Enjoying a message does not tell anyone whether the words are right." }
+          - { id: nice, text: "Whether the idea sounds good enough to be true.", feedback: "A kind-sounding idea can still be given words that nobody said." }
+        unsure: "If someone asked the pupil where it came from, could the pupil answer?"
+        hint: "Think about a question a careful friend might ask."
+
+  - id: read
+    title: Read the report and the verse
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:bukhari-3461"
+        teach_heading: What the report says
+        teach: |
+          A report in Sahih al-Bukhari (number 3461), narrated by Abdullah ibn Amr, says that Prophet Muhammad asked people to pass on from him even one verse. It allows telling things from the Children of Israel. It warns that whoever lies about him on purpose should expect a place in the Fire.
+        applies: |
+          The report joins an invitation to pass on with a warning about lying. We use it to say that passing on comes with a duty of honesty. It does not say that every message must be forwarded.
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What the verse says
+        teach: |
+          This verse tells a person not to follow what they have no knowledge of. It says that hearing, sight and the heart will each be asked about.
+      - type: gloss
+        term: pass-on
+      - type: gloss
+        term: trace
+      - type: text
+        text: |
+          The report speaks about passing on, and the verse speaks about not following what one does not know. Our own step joins them: pass on only what you can trace. Neither one gives that sentence in these words. If you cannot trace a message, you can wait, ask, or leave it unsent.
+      - type: example
+        title: A worked example
+        setup: "You want to pass on a saying you heard at an assembly."
+        moves:
+          - { label: Trace it, text: "Ask the speaker for the collection and number, or look for them." }
+          - { label: Compare, text: "Read the report and compare the words you remember." }
+          - { label: Pass on, text: "Send the reference with your message, so that the next reader can check it too." }
+
+  - id: try
+    title: Follow the trail
+    minutes: 3
+    blocks:
+      - type: order
+        id: trail
+        evidence: guided
+        prompt: A careful pupil receives a line with no source. Put these steps in order.
+        items:
+          - { id: get, text: "The line arrives with no collection or number." }
+          - { id: ask, text: "The pupil asks the sender where it can be read." }
+          - { id: read, text: "The pupil opens the place named in the answer and reads it." }
+          - { id: send, text: "Now that the words match, the pupil sends the line with its reference." }
+        orders:
+          - [get, ask, read, send]
+        why: "The pupil can only open a place after learning its name, and can only say the words match after reading it."
+        hint: "Ask which step needs information from an earlier one."
+
+  - id: repair
+    title: Is one verse small enough to skip the check?
+    minutes: 3
+    blocks:
+      - type: choice
+        id: small
+        evidence: guided
+        prompt: "Someone says: the report speaks of one verse, so short messages need no checking. Is that right?"
+        options:
+          - { id: no, text: "No. The report also warns about lying, so a short message still needs care.", correct: true, feedback: "The report speaks of even one verse and, in the same report, warns against lying about him." }
+          - { id: yes, text: "Yes. Short messages are unlikely to contain a mistake.", feedback: "A short line can have a wrong word, or a name it should not carry." }
+          - { id: ban, text: "No. It means nothing should ever be passed on unless a scholar sends it.", feedback: "That adds a rule the report does not state. It asks people to pass on from him, and warns against lying." }
+        unsure: "Read the report's three parts again. Which one speaks about honesty?"
+        hint: "Look at everything the report says, not only its first part."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A younger cousin asks you to help send a saying to the family. He heard it from a friend and says it is about helping neighbours. Neither of you knows where it is written.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best help to give?
+        options:
+          - { id: find, text: "Help him find the report first, and send it with its reference, or wait.", correct: true, feedback: "Waiting is allowed, and a reference lets the family check too." }
+          - { id: send, text: "Send it now, since helping neighbours is a good idea either way.", feedback: "A good idea can be shared in your own words. Putting it under his name needs a checked source." }
+          - { id: change, text: "Send it now but change the wording a little, so that it is safer.", feedback: "Changing words does not show where they came from." }
+        reason:
+          prompt: Why is that the best help?
+          options:
+            - { id: honest, text: "The family will take it as his words, so the source matters.", correct: true, feedback: "The name carries a claim, and the claim should be one you can point to." }
+            - { id: long, text: "Longer messages are more trusted than short ones.", feedback: "Length does not show whether words are right." }
+        unsure: "What would you say if a relative asked where it is written?"
+        hint: "Think about what the family will believe when they read it."
+        retry:
+          prompt: "A club leader asks you to put a saying under his name on a sign-up sheet. You have a number but have not opened the collection. What do you do?"
+          options:
+            - { id: open, text: "Open the collection at that number and compare the words before using them.", correct: true, feedback: "A number is a place to check, and checking means reading it." }
+            - { id: number, text: "Use the line at once, because it already has a number.", feedback: "A number can be copied wrongly, or attached to other words. Read the place it points to." }
+            - { id: drop, text: "Keep the line and remove the number, so nobody can be confused.", feedback: "Without the number, readers cannot check the words at all." }
+
+recall:
+  - { id: hd-g08.u7.l26.r1, q: "What does the report from Abdullah ibn Amr ask people to pass on, and what does it warn against?", a: "To pass on from Prophet Muhammad even one verse, and it warns against lying about him on purpose." }
+  - { id: hd-g08.u7.l26.r2, q: "What is our course's own step about passing on?", a: "Pass on only what you can trace: find where the words can be read, or wait and ask." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a trail of four circles on paper and label them: who told me, where it can be read, what I read there, what I send. Think of a message about kindness with no source. Fill only the circles you can honestly fill. Under the last circle, write what you would do if the second circle stays empty.

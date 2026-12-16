@@ -1,0 +1,237 @@
+id: hd-g08.u4
+number: 4
+slug: unit-4
+title: The question comes first
+question: How does a question shape an answer?
+intro: |
+  Three reports in Sahih al-Bukhari sit next to one another, numbers 10, 11 and 12. In this unit you keep each answer beside its question, compare two answers, repair a line that lost its question, and meet words that appear with no question at all.
+lessons: [hd-g08.u4.l13, hd-g08.u4.l14, hd-g08.u4.l15, hd-g08.u4.l16]
+likely_error: "Treating one answer as the only best, as if it were given with no question in front of it."
+repair: "Read the question first. Each answer is kept with what was asked, and neither report says that its answer cancels another."
+summary_points:
+  - "Keep a question beside its answer: it shows what the answer is about."
+  - "Bukhari 11 and 12 give different answers to similar questions. The two reports do not say why."
+  - "A short line cut from its question can look like a claim about everything. Restore the question and add nothing."
+  - "Bukhari 10 gives words about tongue and hand with no question. Do not borrow one from another report."
+key_visual: hd-g08-u4-question-cards
+handout:
+  title: Question, answer, reference
+  task: |
+    Make three strips, one each for Bukhari 10, 11 and 12. On each, write the question if the report gives one, or write No question given here. Then write the answer or saying in your own words and the narrator's name. Under the strips, write one sentence about what these reports do not tell you.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g08.u4.inv
+  title: Three cards without their questions
+  minutes: 20
+  brief: "Three cards have been copied without any first lines. Find which card had a question, restore it, and leave the others as they are."
+  steps:
+    - id: cards
+      title: Open the cards
+      minutes: 5
+      blocks:
+        - type: inspect
+          id: file
+          prompt: Open the three cards, then the three reference notes.
+          clues:
+            - { id: a, label: Card A, reveal: "The one from whose tongue and hand the Muslims are safe." }
+            - { id: b, label: Card B, reveal: "That you give food, and greet those you know and those you do not know." }
+            - { id: c, label: Card C, reveal: "A Muslim is one from whose tongue and hand other Muslims are safe, and one who migrates is one who leaves what Allah has forbidden." }
+            - { id: n11, label: Note on Bukhari 11, reveal: "Narrated by Abu Musa. People asked whose islam is best; the answer is about safety from tongue and hand." }
+            - { id: n12, label: Note on Bukhari 12, reveal: "Narrated by Abdullah ibn Amr. A man asked which islam is good; the answer is about food and greeting." }
+            - { id: n10, label: Note on Bukhari 10, reveal: "Narrated by Abdullah ibn Amr. It gives words about tongue and hand, and about migrating, with no question." }
+    - id: restore
+      title: Restore the questions
+      minutes: 5
+      blocks:
+        - type: sort
+          id: match
+          evidence: guided
+          prompt: Which question, if any, goes with each card?
+          categories:
+            - { id: best, label: Whose islam is best? }
+            - { id: good, label: Which islam is good? }
+            - { id: none, label: No question given }
+          items:
+            - { id: a, text: "Card A, the short line about tongue and hand.", category: best, feedback: "It matches the answer in the note on Bukhari 11." }
+            - { id: b, text: "Card B, food and greeting.", category: good, feedback: "It matches the answer in the note on Bukhari 12." }
+            - { id: c, text: "Card C, tongue and hand and then migrating.", category: none, feedback: "It matches the note on Bukhari 10, which gives no question." }
+          hint: "Compare each card with the three notes, word by word. Do not stop at the first match."
+    - id: write
+      title: Write the file note
+      minutes: 10
+      blocks:
+        - type: teachback
+          id: note
+          prompt: Write or say a short note that a new reader could use for the three cards.
+          model: |
+            Card A answers the question whose islam is best (Bukhari 11). Card B answers which islam is good (Bukhari 12). Card C is from Bukhari 10, which gives no question. The reports do not say why the two answers differ, and neither cancels the other.
+          criteria:
+            - "Each question is placed before its own answer, with a reference."
+            - "Card C is left with no question, not given a borrowed one."
+            - "It says what the reports do not tell and ranks no answer."
+        - type: choice
+          id: limit
+          evidence: independent
+          prompt: A pupil says Card A and Card B clash, so one must be wrong. What do you reply?
+          options:
+            - id: separate
+              text: They reply to differently worded questions; neither report says the other is wrong.
+              correct: true
+              feedback: "Yes. Two answers can stand beside one another. The reports give no reason to drop either."
+            - id: first
+              text: Keep the one with the smaller number, since it comes first in the collection.
+              feedback: "A report number is a place in the collection. It does not rank answers."
+            - id: mix
+              text: Join them into one answer, so that the difference goes away.
+              feedback: "A joined answer is a new sentence that no report here gives. Keep each with its reference."
+          unsure: "Read each question again. Are they worded the same?"
+          hint: "Look at what was asked in each, before you look at the answers."
+          retry:
+            prompt: "Another one. A pupil says that since Card B speaks of food, tongue and hand no longer matter. What do you reply?"
+            options:
+              - { id: stand, text: "Card B answers its own question and says nothing against Card A.", correct: true, feedback: "Yes. Nothing in Bukhari 12 cancels another report." }
+              - { id: newer, text: "Card B is the newer one, so it takes over.", feedback: "Nothing shows which was said first, and the reports do not say one takes over." }
+              - { id: less, text: "Card A is shorter, so it counts for less.", feedback: "Length does not measure worth." }
+  product: "A file note placing each card with its question, or with none, and its reference."
+  self_check:
+    - "Every question in my note comes from the report it sits with."
+    - "I left one card without a question."
+    - "I did not rank the answers."
+    - "Each card has a reference."
+  paper: "Copy the three cards and three notes onto paper. Match them on a table, then write the file note underneath."
+checks:
+  a:
+    id: hd-g08.u4.ca
+    title: Check A
+    items:
+      - id: hd-g08.u4.ca.1
+        goal: hd-g08.u4.o1
+        kind: recall
+        rationale: "Recall of the question in Bukhari 11, taught in lesson 13."
+        type: choice
+        prompt: In Bukhari 11, what were the people asking about before the answer on tongue and hand?
+        options:
+          - { id: best, text: "Whose islam is best.", correct: true, feedback: "Yes. That is the question the answer replies to." }
+          - { id: good, text: "Which islam is good.", feedback: "That wording is in Bukhari 12, where one man asks and the answer is about food and greeting." }
+          - { id: migrate, text: "Who is one that migrates.", feedback: "Bukhari 10 speaks about migrating, and it gives no question." }
+        unsure: "Think of which report has people asking."
+        hint: "Recall who asked in each of the three reports."
+      - id: hd-g08.u4.ca.2
+        goal: hd-g08.u4.o3
+        kind: meaning
+        rationale: "Meaning of cutting a question, from lesson 15."
+        type: choice
+        prompt: What does it mean to say that a quotation has lost its question?
+        options:
+          - { id: lost, text: "The reply is passed on without what it was replying to.", correct: true, feedback: "Yes. A reader may then take the reply to be about something else." }
+          - { id: invented, text: "The reply was never said by anyone at all.", feedback: "A cut quotation can keep real words. The problem is what is missing." }
+          - { id: translated, text: "The reply has been put into another language.", feedback: "Changing language is not the same as leaving out the question." }
+        unsure: "Think of the poster about food and greeting."
+        hint: "Think about what a reader can no longer tell."
+      - id: hd-g08.u4.ca.3
+        goal: hd-g08.u4.o4
+        kind: source
+        show: "h:bukhari-10"
+        rationale: "Reading Bukhari 10 as lesson 16 does: no question is given, and none is to be added."
+        type: choice
+        prompt: Look at the report shown. Which statement does it support?
+        options:
+          - { id: noq, text: "It speaks of tongue and hand and gives no question before the words.", correct: true, feedback: "Yes. It goes straight to the words." }
+          - { id: asked, text: "It answers a man who asked which islam is good.", feedback: "That question belongs to Bukhari 12, not to the report shown." }
+          - { id: nobody, text: "It shows that nobody had ever asked about this.", feedback: "A report that gives no question does not show that no one asked." }
+        unsure: "Look at the start of the report. What comes before the words about tongue and hand?"
+        hint: "Check each statement against only what is shown."
+      - id: hd-g08.u4.ca.4
+        goal: hd-g08.u4.o2
+        kind: apply
+        rationale: "Applying lesson 14: saying what is not known about different answers."
+        type: choice
+        prompt: "Two cooks are asked how to make soup better. One says add salt, the other says cook it longer. No reason is given. Which note is fair?"
+        options:
+          - { id: unk, text: "The cooks gave different answers; we were not told why.", correct: true, feedback: "Yes. It reports the difference and no more." }
+          - { id: taste, text: "The first cook likes salty food, so he said salt.", feedback: "Nothing told you his taste. That is a guess." }
+          - { id: wrong, text: "One cook must be mistaken, because soup has one answer.", feedback: "Two answers to a question can both be offered. Nothing shows either is wrong." }
+        unsure: "What did you actually hear from each cook?"
+        hint: "Ask which note says only what was heard."
+      - id: hd-g08.u4.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: one answer is not the only best."
+        type: choice
+        prompt: "A friend is asked what makes a good neighbour and replies: keep quiet at night. Someone posts that the only good neighbour is a quiet one. What is wrong?"
+        options:
+          - { id: only, text: "The post turns one reply into the only one.", correct: true, feedback: "Yes. One reply to one question does not say nothing else counts." }
+          - { id: quiet, text: "Being quiet is not a good thing for a neighbour.", feedback: "The reply offered it as good. The problem is the word only." }
+          - { id: asked, text: "A question should never be answered with one thing.", feedback: "A short answer is fine. The trouble comes when others add only to it." }
+        unsure: "Which word in the post did your friend not say?"
+        hint: "Compare the post with the reply, word by word."
+  b:
+    id: hd-g08.u4.cb
+    title: Check B
+    items:
+      - id: hd-g08.u4.cb.1
+        goal: hd-g08.u4.o1
+        kind: recall
+        rationale: "Recall of the question and answer pair in Bukhari 12, met in lessons 14 and 15."
+        type: choice
+        prompt: In Bukhari 12, a man asks which islam is good. What is the answer about?
+        options:
+          - { id: food, text: "Giving food and greeting people, known or not.", correct: true, feedback: "Yes. That is the answer in Bukhari 12." }
+          - { id: tongue, text: "Others being safe from tongue and hand.", feedback: "That is the answer in Bukhari 11, and the words of Bukhari 10." }
+          - { id: migrate, text: "Leaving what Allah has forbidden.", feedback: "That is part of Bukhari 10, about one who migrates." }
+        unsure: "Think of the poster in the corridor."
+        hint: "Match each answer with its report number in your head."
+      - id: hd-g08.u4.cb.2
+        goal: hd-g08.u4.o4
+        kind: meaning
+        rationale: "Meaning of a saying given without a question, from lesson 16."
+        type: choice
+        prompt: A report gives a teaching with no question before it. What can you say?
+        options:
+          - { id: none, text: "This report does not give a question for it.", correct: true, feedback: "Yes. That is a fact about the report, and it goes no further." }
+          - { id: never, text: "Nobody ever asked about this teaching.", feedback: "The report's silence does not show that." }
+          - { id: cut, text: "Someone must have cut the question away.", feedback: "Nothing shows that. A report can simply give words with no question." }
+        unsure: "What do you know from the report itself?"
+        hint: "Separate what the report shows from what you might imagine."
+      - id: hd-g08.u4.cb.3
+        goal: hd-g08.u4.o3
+        kind: source
+        show: "h:bukhari-12"
+        rationale: "Using the shown report to repair a cut line, as in lesson 15."
+        type: choice
+        prompt: A card says only that you should greet people. Using the report shown, what should be added to repair it?
+        options:
+          - { id: both, text: "The question, the part about food, and the reference.", correct: true, feedback: "Yes. The card dropped the question and half of the answer, and it needs to say where to read it." }
+          - { id: known, text: "A note that greeting is for people you know.", feedback: "The report shown speaks of those you know and those you do not." }
+          - { id: more, text: "A list of other good deeds you can think of.", feedback: "Those are not in the report shown. A repair adds only what it says." }
+        unsure: "Compare the card with the report. What is missing?"
+        hint: "Read the report and tick off what the card already has."
+      - id: hd-g08.u4.cb.4
+        goal: hd-g08.u4.o2
+        kind: apply
+        rationale: "Applying lesson 14: a comparison that keeps the differences and reasons apart."
+        type: sort
+        prompt: "A club leader is asked twice how to help. Once she says tidy the room, once she says welcome new members. Sort these."
+        categories:
+          - { id: heard, label: We were told }
+          - { id: guess, label: A guess }
+        items:
+          - { id: s1, text: "She gave two different answers.", category: heard, feedback: "You heard both answers." }
+          - { id: s2, text: "The first asker was untidy.", category: guess, feedback: "Nobody said anything about the asker." }
+          - { id: s3, text: "One answer was about welcoming.", category: heard, feedback: "That was part of what she said." }
+          - { id: s4, text: "She thinks tidying matters most.", category: guess, feedback: "No answer ranked the two." }
+        hint: "Ask of each: did anyone say this?"
+      - id: hd-g08.u4.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the likely error: keeping both answers, each with its question."
+        type: choice
+        prompt: "A poster lists a teacher's advice: asked how to revise, she said practise daily; asked how to stay calm, she said rest. A pupil wants to keep only one. What is best?"
+        options:
+          - { id: keep, text: "Keep both, each beside its question.", correct: true, feedback: "Yes. The questions differ, so each answer has its own place." }
+          - { id: one, text: "Keep the first, because it was asked first.", feedback: "Being first does not make it the only one, and the other was about a different thing." }
+          - { id: blend, text: "Write one line saying to practise and rest.", feedback: "The line drops both questions, so a reader cannot tell which advice is for what." }
+        unsure: "What was each answer replying to?"
+        hint: "Look at the two questions before the two answers."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

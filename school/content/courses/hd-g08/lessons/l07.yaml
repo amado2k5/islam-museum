@@ -1,0 +1,144 @@
+id: hd-g08.u2.l7
+unit: hd-g08.u2
+number: 7
+slug: a-third-narrator
+title: A third narrator
+question: What does a third narrator add?
+outcome:
+  id: hd-g08.u2.o7
+  can: read a longer report and say which parts are new beside the two shorter ones
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: narrator, term: narrator, plain: "a person who passes a report on" }
+  - { id: detail, term: detail, plain: "a small part that tells you more about a point" }
+  - { id: due, term: due, plain: "what someone ought to be given" }
+sources: ["h:bukhari-6019", "h:bukhari-6136", "h:bukhari-6138"]
+
+steps:
+  - id: open
+    title: A longer telling
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two reports from Abu Hurayrah speak of honouring a guest, in few words. A third report comes from another narrator, Abu Shurayh al-Adawi. It is longer.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A report is longer than two others. What can that tell you before you read it?
+        options:
+          - id: read
+            text: Only that it has more words. I must read it to know what they add.
+            correct: true
+            feedback: "Yes. Length is something you can see. What the extra words say you learn by reading."
+          - id: better
+            text: That it is the best of the three, because it says the most.
+            feedback: "Length is not a grade. A short report and a long one are each read for what they say."
+          - id: contains
+            text: That it holds every point found in the two shorter ones.
+            feedback: "A longer report need not contain everything. Check each point one by one."
+        unsure: "Think of a long message and two short ones. Does the long one have to repeat all of the short ones?"
+        hint: "Separate what you can count from what you must read."
+
+  - id: read
+    title: Read the third report
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-6136"
+        teach_heading: A reminder of 6136
+        teach: "Abu Hurayrah narrates: do not harm a neighbour, honour a guest, say good or stay silent."
+      - type: source
+        ref: "h:bukhari-6138"
+        teach_heading: A reminder of 6138
+        teach: "Abu Hurayrah narrates: honour a guest, keep ties with relatives, say good or stay silent."
+      - type: source
+        ref: "h:bukhari-6019"
+        teach_heading: What Bukhari 6019 says
+        teach: |
+          Abu Shurayh says his ears heard and his eyes saw Prophet Muhammad say this. Whoever believes in Allah and the Last Day should honour a neighbour, and honour a guest with what is due. Asked what is due, the answer is a day and a night. Hosting is three days, and what is beyond that is charity. Then comes speaking good or staying silent.
+      - type: gloss
+        term: narrator
+      - type: gloss
+        term: detail
+      - type: gloss
+        term: due
+      - type: text
+        text: |
+          Set it beside Bukhari 6136 and 6138. All three speak of a guest and of saying good or staying silent.
+
+          What does 6019 *add*? Three things. The narrator says how he received the words. A question is asked about what the guest is due. The answer gives a day and a night, three days of hosting, and charity beyond that.
+
+          It also speaks of the neighbour, as 6136 does, but the wording differs: honour here, do not harm there. It does not mention ties with relatives.
+      - type: example
+        title: A worked example
+        setup: "Test one phrase from 6019: honour a neighbour."
+        moves:
+          - { label: In 6136, text: "A neighbour is there, with the words do not harm." }
+          - { label: In 6138, text: "No neighbour is named." }
+          - { label: Write it, text: "Neighbour is not a new topic, but honour is a different wording from 6136." }
+
+  - id: try
+    title: New or already there?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: parts
+        evidence: guided
+        prompt: Compare 6019 with 6136 and 6138. Which of these parts of 6019 are already in one of the shorter two?
+        categories:
+          - { id: there, label: Topic already in a shorter report }
+          - { id: new, label: Found in 6019 only }
+        items:
+          - { id: i1, text: "A guest is to be honoured.", category: there, feedback: "Both shorter reports say this." }
+          - { id: i2, text: "Say what is good or stay silent.", category: there, feedback: "Both shorter reports have this too." }
+          - { id: i3, text: "Someone asks what the guest is due.", category: new, feedback: "Neither shorter report has a question." }
+          - { id: i4, text: "Hosting is for three days.", category: new, feedback: "The shorter reports give no number of days." }
+          - { id: i5, text: "The narrator says his ears heard and his eyes saw.", category: new, feedback: "This is how Abu Shurayh opens. The others do not say it." }
+        hint: "Take each sentence and look for it in 6136, then in 6138."
+      - type: safety
+        title: Guests and safety
+        text: |
+          This is the course's own advice, not part of the report. A child does not decide alone who comes in at the door. Ask a trusted adult. If a visitor makes you feel unsafe, tell one straight away.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          Mina's note says: "Rehearsal Friday. Bring your script." Omar's note says: "Rehearsal Friday. Bring your script. Someone asked which pages. Answer: pages two to six."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What does Omar's note add to Mina's?
+        options:
+          - id: pages
+            text: A question about which pages, and the answer, two to six.
+            correct: true
+            feedback: "Yes. The day and the script are in both. The question and its answer are only in Omar's."
+          - id: all
+            text: Friday, the script, a question and the pages.
+            feedback: "Friday and the script are already in Mina's note, so they are not additions."
+          - id: fix
+            text: A correction, because Mina's note was wrong about the script.
+            feedback: "Omar's note says the same about the script and tells more. Nothing corrects Mina's."
+        unsure: "Cross out whatever both notes say. What is left?"
+        hint: "An addition is something one note has and the other has not."
+        retry:
+          prompt: "Another one. Note A says: \"Feed the cat.\" Note B says: \"I saw the vet write this: feed the cat, two small meals.\" What does B add?"
+          options:
+            - { id: more, text: "How the writer got the message, and the number of meals.", correct: true, feedback: "Yes. Both say to feed the cat. The rest is only in B." }
+            - { id: cat, text: "That the cat must be fed at all.", feedback: "Note A already says that." }
+            - { id: proof, text: "Proof that note A was copied carelessly.", feedback: "A shorter note is not shown to be careless. It simply says less." }
+
+recall:
+  - { id: hd-g08.u2.l7.r1, q: "Who narrates Bukhari 6019, and how does he say he received the words?", a: "Abu Shurayh al-Adawi. He says his ears heard and his eyes saw Prophet Muhammad speak." }
+  - { id: hd-g08.u2.l7.r2, q: "What does Bukhari 6019 say a guest is due, and how long is hosting?", a: "A day and a night is what is due, hosting is three days, and what is beyond that is charity." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns: "In a shorter report too" and "Only in 6019". Place these: guest; good words or silence; the question about what is due; three days; the narrator's ears and eyes. Check your columns against the lesson.

@@ -1,0 +1,145 @@
+id: hd-g08.u8.l30
+unit: hd-g08.u8
+number: 30
+slug: shared-and-own
+title: Shared, and each one's own
+question: What is shared, and what is each report's own?
+outcome:
+  id: hd-g08.u8.o2
+  can: separate the idea two reports share from what only one of them says
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: shared, term: shared, plain: "found in both reports" }
+  - { id: own, term: own point, plain: "something one report says and the other does not" }
+sources: ["h:muslim-2593", "h:muslim-2594"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Omar reads two reports narrated by Aishah, both in Sahih Muslim. Both speak well of gentleness. He says, "Good, they are the same. I only need to remember one."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might Omar lose if he keeps only one?
+        options:
+          - id: points
+            text: Anything that only the other report says.
+            correct: true
+            feedback: "That is the thing to check. Two reports on one topic can each say something of their own."
+          - id: nothing
+            text: Nothing, since both of them speak well of gentleness.
+            feedback: "Sharing a topic does not mean sharing every point. Read both and see."
+          - id: truth
+            text: The proof that the report he keeps is a sound one.
+            feedback: "This course does not ask you to judge soundness. Ask what each report says."
+        unsure: "Can two sentences praise the same thing and still tell you different facts?"
+        hint: "Think of two people praising the same friend. Must they say the same things?"
+
+  - id: read
+    title: Lay them side by side
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "h:muslim-2593"
+        teach: |
+          A report in Sahih Muslim (number 2593), narrated by Aishah, has Prophet Muhammad speaking to her by name. It says that Allah is gentle and loves gentleness, and gives for gentleness what He does not give for harshness or for anything else.
+      - type: source
+        ref: "h:muslim-2594"
+        teach: |
+          A report in Sahih Muslim (number 2594), narrated by Aishah, says that Prophet Muhammad spoke of gentleness: it is not found in anything without making it beautiful, and is not taken from anything without spoiling it.
+      - type: gloss
+        term: shared
+      - type: gloss
+        term: own
+      - type: text
+        text: |
+          First find what is *shared*. Both reports praise gentleness. Then find each *own point*. Report 2593 tells us about Allah and what He gives. Report 2594 tells us what gentleness does to a thing. A second telling of 2594 also adds a story, which is the subject of another lesson.
+
+          A difference is not a disagreement. Two reports disagree only if one says something that the other denies. Here neither denies the other. One speaks of Allah and the other of things, so both can stand side by side.
+
+          When you are unsure whether a point is shared, read each report again on its own. Do not let one report finish the other's sentence.
+      - type: example
+        title: A worked example
+        setup: "Two notes about a school garden. Note A: The garden is lovely, and it opens on Monday. Note B: The garden is lovely, and it has a pond."
+        moves:
+          - { label: Shared, text: "Both say the garden is lovely." }
+          - { label: Own point of A, text: "It opens on Monday." }
+          - { label: Own point of B, text: "It has a pond." }
+
+  - id: try
+    title: Shared or own?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sorting
+        evidence: guided
+        prompt: Where does each sentence belong?
+        categories:
+          - { id: both, label: Shared by both }
+          - { id: a, label: Only 2593 }
+          - { id: b, label: Only 2594 }
+        items:
+          - { id: s1, text: "Gentleness is something good.", category: both, feedback: "Each report praises gentleness, in its own way." }
+          - { id: s2, text: "Allah loves it.", category: a, feedback: "Only report 2593 speaks about what Allah loves." }
+          - { id: s3, text: "A thing without it is spoiled.", category: b, feedback: "Report 2594 speaks of what happens when gentleness is taken away." }
+          - { id: s4, text: "Something is given for it that is not given for harshness.", category: a, feedback: "This is report 2593, about what Allah gives." }
+          - { id: s5, text: "It makes a thing beautiful.", category: b, feedback: "This is report 2594." }
+        hint: "A sentence is shared only if you can point to it in both reports, even in different words."
+
+  - id: repair
+    title: Keep the own points
+    minutes: 2
+    blocks:
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: Omar now writes that the two reports are "different, so one must be mistaken". What should he change?
+        options:
+          - id: both
+            text: Say that each makes its own point, and that both praise gentleness.
+            correct: true
+            feedback: "Yes. A different point is not a clash. Nothing in one report denies the other."
+          - id: pick
+            text: Say which of the two seems clearer and set the other one aside.
+            feedback: "Clearer to whom? Choosing a winner throws away what the other report says."
+          - id: mix
+            text: Blend the two into one new sentence so that no difference shows.
+            feedback: "Then a reader cannot tell which report says what. Keep each with its number."
+        unsure: "Does either report say the opposite of the other?"
+        hint: "Being different and being against each other are not the same. Test for the second."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: summary
+        evidence: independent
+        prompt: A younger pupil asks what the two reports have in common. Which answer keeps to what they share?
+        options:
+          - { id: praise, text: "Each one speaks of gentleness as something good.", correct: true, feedback: "Yes. You can point to this in both, and it claims no more." }
+          - { id: loves, text: "Each one says that Allah loves gentleness very much.", feedback: "Report 2593 says Allah loves gentleness. The saying in 2594 does not say this." }
+          - { id: beauty, text: "Each one says that gentleness makes things beautiful.", feedback: "That is report 2594's own point. Report 2593 does not speak of beauty." }
+        unsure: "Test each answer twice: once against 2593, then against 2594."
+        hint: "An answer about both must survive a check against each one separately."
+        retry:
+          prompt: "Two other notes. Note C: Bring water, the walk is long. Note D: Bring water, the day will be hot. What do they share?"
+          options:
+            - { id: water, text: "Both ask the reader to bring water.", correct: true, feedback: "Yes. The reasons differ: a long walk in one, a hot day in the other." }
+            - { id: long, text: "Both say that the walk will be long.", feedback: "Only Note C says this." }
+            - { id: hot, text: "Both say that the day will be hot.", feedback: "Only Note D says this." }
+
+recall:
+  - { id: hd-g08.u8.l30.r1, q: "What do Sahih Muslim 2593 and 2594 share?", a: "Both speak of gentleness as something good." }
+  - { id: hd-g08.u8.l30.r2, q: "Name one own point of each report.", a: "2593: Allah loves gentleness. 2594: gentleness makes a thing beautiful." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes: Shared, Only 2593, Only 2594. Write these in the right boxes: gentleness is good; Allah loves it; it beautifies; Allah gives for it what He does not give for harshness; taking it away spoils. Check each shared sentence against both reports.

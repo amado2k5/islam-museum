@@ -1,0 +1,147 @@
+id: hd-g08.u2.l8
+unit: hd-g08.u2
+number: 8
+slug: a-combined-list
+title: A combined list
+question: Can the lists be added together?
+outcome:
+  id: hd-g08.u2.o8
+  can: make a combined list that keeps each point's reference, and say that no single report gives it
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: combined, term: combined list, plain: "a list that you make by gathering points from more than one place" }
+  - { id: reference, term: reference, plain: "the collection and number that let you find a report" }
+sources: ["h:bukhari-6136", "h:bukhari-6138"]
+
+steps:
+  - id: open
+    title: One big list
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil writes a poster: "A report says: do not harm a neighbour, honour a guest, keep ties with relatives, and speak good or stay silent." Under it he writes one number, 6136.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you expect to find when you open Bukhari 6136?
+        options:
+          - id: three
+            text: Possibly not all four points. I would check which ones are there.
+            correct: true
+            feedback: "Yes. One number stands for one report. Whether it holds all four is something to check."
+          - id: four
+            text: All four points, because the poster gives the number.
+            feedback: "A number on a poster shows where the writer says to look. It does not show what is there."
+          - id: none
+            text: None of them, because a poster cannot be trusted at all.
+            feedback: "A poster can be partly right. Check point by point instead of rejecting it all."
+        unsure: "Count the points on the poster. Then ask how many reports the writer may have used."
+        hint: "Ask what one reference can cover."
+
+  - id: read
+    title: Read and combine
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:bukhari-6136"
+        teach_heading: Bukhari 6136
+        teach: |
+          Abu Hurayrah narrates: whoever believes in Allah and the Last Day should not harm a neighbour, should honour a guest, and should say what is good or stay silent.
+      - type: source
+        ref: "h:bukhari-6138"
+        teach_heading: Bukhari 6138
+        teach: |
+          Abu Hurayrah narrates: whoever believes in Allah and the Last Day should honour a guest, should keep ties with relatives, and should say what is good or stay silent.
+      - type: gloss
+        term: combined
+      - type: gloss
+        term: reference
+      - type: figure
+        asset: hd-g08-u2-combined
+      - type: text
+        text: |
+          You may gather the points into a *combined list*. It helps you study. It gives four points: neighbour, guest, relatives, and good words or silence.
+
+          But the list is yours. Neither of these two reports says all four. So do not write "a report says" above it. Write "gathered from Bukhari 6136 and 6138", and put a number beside each point.
+
+          A combined list also hides things: which points came together, and in what order. Keep the two reports nearby, and open them when you need the whole of a point.
+      - type: example
+        title: A worked example
+        setup: "Label one line of a combined list."
+        moves:
+          - { label: Point, text: "Keep ties with relatives." }
+          - { label: Reference, text: "Bukhari 6138 only." }
+          - { label: Heading, text: "My combined list, gathered from two reports." }
+
+  - id: try
+    title: Choose the heading
+    minutes: 4
+    blocks:
+      - type: choice
+        id: heading
+        evidence: guided
+        prompt: Which heading is honest for the four-point list?
+        options:
+          - id: gathered
+            text: "Points gathered from Bukhari 6136 and Bukhari 6138"
+            correct: true
+            feedback: "Yes. A reader learns that two reports were used and can look at both."
+          - id: says
+            text: "What Prophet Muhammad said, in Bukhari 6136"
+            feedback: "6136 does not mention ties with relatives, so this puts a point under the wrong number."
+          - id: both
+            text: "Four points that Bukhari 6136 and 6138 each give"
+            feedback: "Each report gives three. Not every point is in both."
+        unsure: "Could a reader open the one number in the heading and find all four points?"
+        hint: "Ask what the word each promises to a reader."
+
+  - id: repair
+    title: Repair the poster
+    minutes: 1
+    blocks:
+      - type: text
+        text: |
+          The pupil changes his heading to "Gathered from Bukhari 6136 and 6138" and writes a number beside every line. Now nobody is told that one report said it all.
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Sami has two messages about a garden day. From the organiser: bring gloves and water. From his aunt: bring water and a hat.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Sami writes "gloves, water, hat". Which line should go above it?
+        options:
+          - id: mine
+            text: "My list, made from the organiser's and my aunt's messages"
+            correct: true
+            feedback: "Yes. It says who made the list and where its points came from."
+          - id: org
+            text: "The organiser's list for garden day"
+            feedback: "The organiser did not mention a hat. This gives her a point she did not send."
+          - id: agreed
+            text: "What both messages ask us to bring"
+            feedback: "Only water is in both. The heading promises more than that."
+        unsure: "Did any one sender ask for all three things?"
+        hint: "Who put the three things together?"
+        retry:
+          prompt: "Another one. One sign says: walk, no food. Another says: no food, no ball games. You list all three rules. Which heading is honest?"
+          options:
+            - { id: two, text: "Rules I gathered from two signs", correct: true, feedback: "Yes. It tells a reader that the list joins two signs." }
+            - { id: first, text: "Rules on the first sign", feedback: "The first sign says nothing about ball games." }
+            - { id: all, text: "Rules written on each of the signs", feedback: "Only the food rule is on both." }
+
+recall:
+  - { id: hd-g08.u2.l8.r1, q: "Does Bukhari 6136 or 6138 give all four points of the combined list?", a: "No. Each gives three. The four-point list is made by gathering from both." }
+  - { id: hd-g08.u2.l8.r2, q: "What two things make a combined list honest?", a: "A heading that says it was gathered, and a reference beside each point." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write the four points down the middle of a page. Beside each write 6136, 6138 or both. Give the page a heading that says who gathered it and from where. Fold the page and ask: could someone find every point from my numbers?

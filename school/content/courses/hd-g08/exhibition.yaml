@@ -1,0 +1,76 @@
+id: hd-g08.exhibition
+title: Explain a difference
+minutes: 45
+intro: |
+  This is the last piece of the course, and it is yours. You choose a pair of reports, give both references and narrators, say what they share and what differs, say what you do not know, and quote nothing you cannot point to. You do not say which report is better.
+
+  You can work on paper or with the cards on this page. Nobody collects your work. There is nothing to upload and no adult has to mark it.
+steps:
+  - title: Choose a pair.
+    text: "Pick one pair card. Read what each report says, in the school's words, and note its reference and narrator. About 10 minutes."
+  - title: Shared and different.
+    text: "Make two lists: what both reports say, and what only one says. Keep each difference beside its own reference. About 10 minutes."
+  - title: Say what you do not know.
+    text: "Write one sentence about something these two reports do not tell you, such as why the wording differs. About 5 minutes."
+  - title: Explain it.
+    text: "Write or say an explanation of four to six sentences for someone who has not read either report. Use no quotation marks. About 10 minutes."
+  - title: Compare and revise.
+    text: "Read the two model explanations and the checklist. Find one sentence of yours that says more than the reports, and rewrite it. About 5 minutes."
+  - title: Keep it.
+    text: "Put your sheet somewhere of your own. Nobody has to see it. About 5 minutes."
+cards:
+  sources:
+    - { id: src-13, label: "Loving for another (Bukhari)", ref: "h:bukhari-13", prompt: "What does this report say a person should love for their brother?" }
+    - { id: src-45, label: "Loving for another (Muslim)", ref: "h:muslim-45", prompt: "Where does this report keep a doubt about the wording?" }
+    - { id: src-6136, label: "Three sayings, one ending", ref: "h:bukhari-6136", prompt: "Which three things does this report name?" }
+    - { id: src-6138, label: "Three sayings, another", ref: "h:bukhari-6138", prompt: "Which three things does this report name?" }
+    - { id: src-five, label: "Five rights", ref: "h:muslim-2162-five", prompt: "Name the five." }
+    - { id: src-six, label: "Six rights", ref: "h:muslim-2162-six", prompt: "What is the added item?" }
+    - { id: src-69, label: "Make things easy", ref: "h:bukhari-69", prompt: "What are the two halves of this report?" }
+    - { id: src-1732, label: "Sent on a task", ref: "h:muslim-1732", prompt: "What setting does the narrator give?" }
+    - { id: src-2593, label: "Gentleness (1)", ref: "h:muslim-2593", prompt: "What does this report say about Allah and gentleness?" }
+    - { id: src-2594, label: "Gentleness (2)", ref: "h:muslim-2594", prompt: "What does this report say gentleness does?" }
+  places:
+    - { id: pair-love, label: "Pair A: loving for another", prompt: "Sahih al-Bukhari 13 and Sahih Muslim 45.", caution: "One report keeps a doubt between two words. Do not choose one for it." }
+    - { id: pair-guest, label: "Pair B: three sayings", prompt: "Sahih al-Bukhari 6136 and 6138, both narrated by Abu Hurayrah.", caution: "A list from one report is not a list from the other." }
+    - { id: pair-rights, label: "Pair C: five and six", prompt: "The two narrations of Sahih Muslim 2162.", caution: "Do not say that either number is the only one." }
+    - { id: pair-ease, label: "Pair D: make it easy", prompt: "Sahih al-Bukhari 69 and Sahih Muslim 1732.", caution: "One gives a setting and one does not. A setting is not a reason for a different order unless a report says so." }
+    - { id: pair-gentle, label: "Pair E: gentleness", prompt: "Sahih Muslim 2593 and 2594, both narrated by Aishah.", caution: "Two sayings can share an idea and still be two sayings." }
+  cases:
+    - { id: case-friend, label: "A friend's question", prompt: "A friend asks, \"Which one is right?\" What can you honestly answer?" }
+    - { id: case-poster, label: "A poster", prompt: "A poster merges both reports into one sentence. How would you repair it?" }
+    - { id: case-short, label: "A shorter report", prompt: "Someone says the shorter report left something out by mistake. What would you say?" }
+    - { id: case-why, label: "Why?", prompt: "Someone asks why the two differ. Which sentence can you say from these two reports alone?" }
+example:
+  theme: "How do I explain two tellings of one teaching?"
+  source: "Sahih al-Bukhari 13, narrated by Anas ibn Malik, and Sahih Muslim 45, narrated by Anas ibn Malik."
+  place: "Pair A. Shared: a person does not truly believe until they love for another what they love for themselves. Different: the second keeps a doubt between brother and neighbour."
+  case: "A friend asks which one is right. I would say I am not grading them. Each is a report in its collection."
+  link: "I can explain both with their references, say exactly where the wording differs and say that these two reports do not tell me why."
+models:
+  - level: clear
+    label: "Sahih al-Bukhari 13 and Sahih Muslim 45 are both narrated by Anas ibn Malik. Both say that faith includes loving for another what you love for yourself. Muslim 45 keeps a doubt: brother, or neighbour. I do not know from these two why. I have not quoted either."
+    comment: "Clear. Both references and narrators are given, shared and different are separate, and a limit is stated."
+  - level: strong
+    label: "Bukhari 13 and Muslim 45, both from Anas ibn Malik, say that a person does not truly believe until they love for their brother what they love for themselves. Muslim 45 records a narrator's doubt whether the word was brother or neighbour, and keeps both. That is what it tells me; why the doubt arose is not told here. I first wrote \"the second is the better wording\", and removed it: I am describing, not ranking."
+    comment: "Strong. It shows where the doubt is, says what is not known and shows a revised sentence."
+rubric:
+  - criterion: References
+    look: "My explanation says \"Islam says\" or gives no number."
+    clear: "I give both collections, numbers and narrators."
+    strong: "I keep every point beside its own reference."
+  - criterion: Shared and different
+    look: "I merge the two into one sentence."
+    clear: "I say what is shared and what differs."
+    strong: "I also keep any doubt the report keeps."
+  - criterion: Limits
+    look: "I give a reason neither report gives."
+    clear: "I say what I do not know."
+    strong: "I say what would be needed to know more, such as a scholar or another report."
+  - criterion: Restraint
+    look: "I put words in quotation marks that I have not seen."
+    clear: "I retell in my own words."
+    strong: "I mark my comment apart from the report."
+paper: "Fold a sheet into three columns headed Shared, Only in the first and Only in the second. Write both references at the top. Under the columns write one thing you do not know."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

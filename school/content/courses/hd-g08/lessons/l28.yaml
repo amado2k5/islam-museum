@@ -1,0 +1,148 @@
+id: hd-g08.u7.l28
+unit: hd-g08.u7
+number: 28
+slug: not-sure-of-the-words
+title: Not sure of the words
+question: What do you say when you are not sure?
+outcome:
+  id: hd-g08.u7.o4
+  can: say honestly that you are not sure of a wording, and take a step to check it
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: wording, term: wording, plain: "the exact words used to say something" }
+  - { id: check, term: check, plain: "to compare with a place where the words can be read" }
+sources: ["q:17:36", "q:39:17-18"]
+
+steps:
+  - id: open
+    title: Put on the spot
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          In a study group someone asks you: What did the report about neighbours say, exactly? You remember the general idea but not the words. Everyone is waiting.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What answer is honest and still helpful?
+        options:
+          - { id: unsure, text: "I am not sure of the wording. Let me check where it is written.", correct: true, feedback: "This tells the group what you know, what you do not, and what you will do." }
+          - { id: invent, text: "Say it confidently in the words that sound most likely.", feedback: "The group would take your guess to be the report's words." }
+          - { id: silent, text: "Say nothing and hope that someone else answers.", feedback: "Silence hides what you do know and gives the group no next step." }
+        unsure: "Which answer would you trust if a classmate gave it to you?"
+        hint: "Think about what the group will believe after each answer."
+
+  - id: read
+    title: Read the verses
+    minutes: 4
+    blocks:
+      - type: source
+        ref: "q:17:36"
+        teach_heading: What the first verse says
+        teach: |
+          This verse tells a person not to follow what they have no knowledge of. It says that hearing, sight and the heart will each be asked about.
+      - type: source
+        ref: "q:39:17-18"
+        teach_heading: What these verses say
+        teach: |
+          These verses speak of people who turn away from false gods and turn to Allah, and say there are good tidings for them. They go on to describe servants who listen to what is said and follow the best of it, and call them people of understanding.
+        applies: |
+          We use one idea from these verses: listen with care before you choose what to follow. The verses are not only about quoting reports, and this lesson does not say they are.
+      - type: gloss
+        term: wording
+      - type: gloss
+        term: check
+      - type: text
+        text: |
+          Saying I am not sure is not the same as knowing nothing. You can give the idea, say that it comes from your memory, and then check it. Do not put your guess inside quotation marks or present it as the exact words.
+      - type: example
+        title: A worked example
+        setup: "A friend asks for the words of a report you heard in class."
+        moves:
+          - { label: Say what you know, text: "I remember it is about good treatment of neighbours." }
+          - { label: Say what you do not, text: "I am not sure of the wording." }
+          - { label: Check, text: "Let us look for the collection and number and read it together." }
+
+  - id: try
+    title: Choose an answer
+    minutes: 3
+    blocks:
+      - type: case
+        id: case
+        evidence: guided
+        prompt: Your friend asks for the exact words. What do you do?
+        note: You can open every choice and change your mind. Nothing is marked against you.
+        branches:
+          - id: guess
+            label: Give your best guess as the exact words
+            outcome: "Your friend writes it down as a quotation. Later, neither of you can say where it came from."
+            follow:
+              type: choice
+              id: after-guess
+              prompt: What can you do now?
+              options:
+                - { id: say, text: "Tell your friend it was your memory, not checked, and look it up together.", correct: true, feedback: "You take back the claim without blaming anyone and give it a place to be checked." }
+                - { id: keep, text: "Leave it, since it was probably close enough.", feedback: "Close enough has not been checked, and your friend may repeat it." }
+              unsure: "Ask which choice tells your friend the truth about your memory."
+              hint: "Think about what your friend believes now."
+          - id: idea
+            label: Give the idea and say you are unsure of the words
+            outcome: "Your friend knows what you remember and knows it still needs checking."
+          - id: check
+            label: Say you will check, then look it up
+            outcome: "You both read the report from a named place and compare it with what you remembered."
+
+  - id: repair
+    title: Is saying unsure a weakness?
+    minutes: 3
+    blocks:
+      - type: choice
+        id: weak
+        evidence: guided
+        prompt: A classmate says that a good student always knows the exact words. What is a fair reply?
+        options:
+          - { id: fair, text: "Knowing where to check, and saying what you are unsure of, is honest study.", correct: true, feedback: "It values care over appearing certain, which keeps the report's words as they are." }
+          - { id: agree, text: "Yes, so it is better to sound sure even when you are not.", feedback: "That would put guesses in place of words that can be checked." }
+          - { id: never, text: "No one can ever know the words of any report.", feedback: "Words can be read in the collections. The point is to read them, not to give up." }
+        unsure: "Which reply keeps a report's words as they are written?"
+        hint: "Compare what each reply does to the words of a report."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          You are asked to add a line from a report to a card for a new pupil. You have the idea but only part of the wording, and the printer closes in an hour.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: What is the best thing to do?
+        options:
+          - { id: own, text: "Write the welcome in your own words, with no quotation, or add the report once checked.", correct: true, feedback: "You can be warm without claiming words. A checked line can come later." }
+          - { id: fill, text: "Fill the gap with words that fit, so that the card is ready on time.", feedback: "A deadline does not check the words. The card would present your guess as the report." }
+          - { id: half, text: "Print the part you remember as a full quotation.", feedback: "Half a line in quotation marks can change what it means and may not be the true wording." }
+        reason:
+          prompt: Why is that best?
+          options:
+            - { id: honest, text: "It does not claim more than you have checked.", correct: true, feedback: "Honest limits are part of quoting with care." }
+            - { id: fast, text: "It is the quickest way to finish the card.", feedback: "Speed is not the reason. Honesty about the words is." }
+        unsure: "What would the new pupil believe on reading a line in quotation marks?"
+        hint: "Separate what you want to say from what you can claim."
+        retry:
+          prompt: "You are asked in a quiz for the exact words of a report you only partly recall. What do you answer?"
+          options:
+            - { id: part, text: "Give the part you are confident of, and say the rest is uncertain.", correct: true, feedback: "You show what you know and mark the limit of it." }
+            - { id: complete, text: "Complete it smoothly so it sounds like a full quotation.", feedback: "A smooth ending that you made up is not the report's wording." }
+            - { id: random, text: "Give a different report you know well, without saying so.", feedback: "That answers another question and may confuse two reports." }
+
+recall:
+  - { id: hd-g08.u7.l28.r1, q: "What can you say when you are not sure of a wording?", a: "That you are not sure of the wording, what you do remember, and that you will check it." }
+  - { id: hd-g08.u7.l28.r2, q: "What do the verses 39:17-18 say some servants do with what they hear?", a: "They listen to what is said and follow the best of it." }
+
+paper:
+  title: Without a screen
+  text: |
+    On a card write three lines: what I remember, what I am not sure of, and how I will check. Practise saying them aloud for a report you think you half know. Do not put quotation marks around the first line. Keep the card until you have read the report in a named collection, then write the collection and number on it.

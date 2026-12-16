@@ -1,0 +1,233 @@
+id: hd-g08.u3
+number: 3
+slug: unit-3
+title: Five rights or six
+question: What do you say when two numbers differ?
+intro: |
+  One report names five rights a Muslim has over another. A second names six. In this unit you name the items, find the one that is added, test what a number can and cannot close off, and write a short explanation that is fair to both reports.
+lessons: [hd-g08.u3.l9, hd-g08.u3.l10, hd-g08.u3.l11, hd-g08.u3.l12]
+likely_error: "Reading one number as the whole teaching."
+repair: "Name the report that gives the number, and check for others."
+summary_points:
+  - "Bukhari 1240 and a report in Muslim 2162 name the same five items in a different order."
+  - "Another report in Muslim 2162 names six. It adds sincere advice when asked, and words the greeting and sneeze items differently."
+  - "A number tells you how many items a report names. It does not by itself show that no other is named elsewhere."
+  - "Neither report says why the numbers differ, so say so."
+key_visual: hd-g08-u3-five-and-six
+handout:
+  title: Five and six, side by side
+  task: |
+    Make a two-column table. Head one column "Five: Bukhari 1240" and the other "Six: Muslim 2162". Write one item per row and put items about the same subject on the same row. Mark any change of wording. Under the table, write two sentences: what is shared and what differs, and what you do not know.
+  needs: Paper and a pen.
+investigation:
+  id: hd-g08.u3.inv
+  title: The exactly-five notice
+  minutes: 20
+  brief: "A notice says Islam has exactly five rights between Muslims. Check what its reference really shows, find what a second report adds and rewrite the notice."
+  steps:
+    - id: look
+      title: Read the notice
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The notice reads: "Islam has exactly five rights between Muslims. Sahih al-Bukhari 1240." A volunteer has two report cards on the table.
+        - type: inspect
+          id: cards
+          prompt: Open each card.
+          clues:
+            - { id: five, label: "Card A: Bukhari 1240", reveal: "Narrated by Abu Hurayrah. Five rights: returning the greeting, visiting the sick, following the funeral, accepting an invitation, replying to a sneeze." }
+            - { id: six, label: "Card B: Muslim 2162", reveal: "Narrated by Abu Hurayrah. Six, after being asked what they are: greet on meeting, accept an invitation, advise when asked, reply to a sneezer who praises Allah, visit the ill, follow the funeral." }
+        - type: choice
+          id: first
+          evidence: predict
+          prompt: Which word in the notice reaches beyond Card A?
+          options:
+            - { id: exactly, text: "\"exactly\"", correct: true, feedback: "Yes. Card A gives five, but not that nothing else is named anywhere." }
+            - { id: five, text: "\"five\"", feedback: "Card A does give five." }
+            - { id: muslims, text: "\"Muslims\"", feedback: "Card A speaks of Muslims. Look for the word that closes the list." }
+          unsure: "Which word would stay true even if a sixth were named elsewhere?"
+          hint: "Read the notice word by word against Card A."
+    - id: compare
+      title: Compare the cards
+      minutes: 10
+      blocks:
+        - type: sort
+          id: match
+          evidence: guided
+          prompt: Sort the items on Card B.
+          categories:
+            - { id: a, label: "Subject also on Card A" }
+            - { id: onlyb, label: "Subject only on Card B" }
+          items:
+            - { id: greet, text: "Greeting on meeting", category: a, feedback: "Card A has returning the greeting, so the subject is shared but the wording differs." }
+            - { id: advise, text: "Advising when asked", category: onlyb, feedback: "Card A has no item about advice." }
+            - { id: sneeze, text: "Replying to a sneezer who praises Allah", category: a, feedback: "Card A has replying to a sneeze. Card B adds the praising." }
+            - { id: ill, text: "Visiting the ill", category: a, feedback: "Card A has visiting the sick." }
+            - { id: funeral, text: "Following the funeral", category: a, feedback: "Both cards name it." }
+          hint: "Match subjects first, and note wording separately."
+        - type: choice
+          id: close
+          evidence: guided
+          prompt: What can you now say about the notice?
+          options:
+            - { id: scoped, text: "Card A names five, and Card B names a further one, so \"exactly\" is not shown.", correct: true, feedback: "Yes. Card A still says five. The notice's closing word is the problem." }
+            - { id: wrong-a, text: "Card A is wrong about five, because Card B shows that there are six.", feedback: "A report that names five is not made wrong by another that names six." }
+            - { id: allsix, text: "Six is the true total, so the notice only needs the number changed.", feedback: "Card B does not say that nothing else exists either." }
+          unsure: "What does each card say on its own?"
+          hint: "Keep what each card says apart from what the notice adds."
+    - id: rewrite
+      title: Rewrite the notice
+      minutes: 5
+      blocks:
+        - type: teachback
+          id: notice
+          prompt: Write a new notice of no more than three sentences.
+          model: |
+            A report in Sahih al-Bukhari (1240) names five rights a Muslim has over another. A report in Sahih Muslim (2162) names six, including sincere advice when asked. Neither report says why the numbers differ.
+          criteria:
+            - "It gives the reference for each number."
+            - "It does not say that either list is the whole teaching."
+            - "It does not give a reason for the difference that the reports do not give."
+  product: "A rewritten notice of no more than three sentences."
+  self_check:
+    - "Each number in my notice has its reference."
+    - "I did not write \"only\" or \"exactly\"."
+    - "I did not say that one report is better."
+  paper: "Copy the notice and the two cards. Draw lines between matching items, circle the one with no partner and write your new notice underneath."
+checks:
+  a:
+    id: hd-g08.u3.ca
+    title: Check A
+    items:
+      - id: hd-g08.u3.ca.1
+        goal: hd-g08.u3.o1
+        kind: recall
+        rationale: "Recall of the five items in Bukhari 1240, from lesson 9."
+        type: choice
+        prompt: Which set is named in Bukhari 1240?
+        options:
+          - { id: right, text: "Return greetings, visit the sick, follow funerals, accept invitations, reply to sneezes.", correct: true, feedback: "Yes. These are the five the report names." }
+          - { id: gifts, text: "Return greetings, visit the sick, follow funerals, give presents, reply to sneezes.", feedback: "One item here is not in the report. Which one was swapped?" }
+          - { id: advise, text: "Return greetings, visit the sick, follow funerals, accept invitations, give advice.", feedback: "Advice belongs to the report of six, not to this list of five." }
+        unsure: "Think of the five: a greeting, someone ill, someone who has died, being invited and one small sound."
+        hint: "Count the items you remember before you read the options."
+      - id: hd-g08.u3.ca.2
+        goal: hd-g08.u3.o3
+        kind: meaning
+        rationale: "Meaning of a number in a report, from lesson 11."
+        type: choice
+        prompt: "What does the number six in a report in Muslim 2162 tell you?"
+        options:
+          - { id: names, text: "How many rights that report names.", correct: true, feedback: "Yes. It counts what that report names." }
+          - { id: total, text: "How many rights exist, with no other possible.", feedback: "A single report's number does not show that nothing else is named elsewhere." }
+          - { id: better, text: "That this report is better than one saying five.", feedback: "A number is a count. It does not rank the reports." }
+        unsure: "Ask what a count can count."
+        hint: "A number belongs to the list it sits in."
+      - id: hd-g08.u3.ca.3
+        goal: hd-g08.u3.o2
+        kind: source
+        show: "h:muslim-2162-six"
+        rationale: "Reading the report of six for its added item, from lesson 10."
+        type: choice
+        prompt: According to this report, when is sincere advice given?
+        options:
+          - { id: asked, text: "When the other person asks for it.", correct: true, feedback: "Yes. The report ties advice to being asked." }
+          - { id: meeting, text: "Each time the two people meet.", feedback: "Meeting goes with greeting in this report, not with advice." }
+          - { id: ill, text: "When the other person is ill.", feedback: "Illness goes with visiting. Look at the advice item again." }
+        unsure: "Read the list and find the word about advice."
+        hint: "Each item has its own occasion. Find the one for advice."
+      - id: hd-g08.u3.ca.4
+        goal: hd-g08.u3.o4
+        kind: apply
+        rationale: "Applying the fair explanation of lesson 12 to a new pair of sentences."
+        type: choice
+        prompt: A friend asks why one report says five and another six. What do you answer?
+        options:
+          - { id: unknown, text: "\"The six also name advice. Neither report says why the numbers differ.\"", correct: true, feedback: "Yes. It states the difference and admits the unknown." }
+          - { id: forgot, text: "\"The narrator of the five probably forgot the item about advice.\"", feedback: "Nothing in either report says anyone forgot." }
+          - { id: twice, text: "\"The two were said on different days to different people.\"", feedback: "Neither report says this. It may sound likely, but it is a guess." }
+        unsure: "Which answer can you support from the two reports?"
+        hint: "Look for a claim about something neither report mentions."
+      - id: hd-g08.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: one number read as the whole, in a new setting."
+        type: choice
+        prompt: "A leaflet says: \"Our library rule lists three things, so nothing else is ever expected.\" What is the problem?"
+        options:
+          - { id: close, text: "A count of one list is being used to rule out everything else.", correct: true, feedback: "Yes. Other notices may ask more. The list alone does not show there is nothing else." }
+          - { id: three, text: "Three is too small a number to be a real list.", feedback: "A list can be any size. The problem is the conclusion drawn from it." }
+          - { id: library, text: "Lists about libraries cannot be compared with reports.", feedback: "The same care works for any list. Look at what the word \"nothing\" claims." }
+        unsure: "What would you need to see before saying nothing else is expected?"
+        hint: "Look at the second half of the sentence."
+  b:
+    id: hd-g08.u3.cb
+    title: Check B
+    items:
+      - id: hd-g08.u3.cb.1
+        goal: hd-g08.u3.o2
+        kind: recall
+        rationale: "Recall of the added item from lesson 10."
+        type: choice
+        prompt: Which item appears in the report of six but not in the report of five?
+        options:
+          - { id: advice, text: "Giving sincere advice when asked", correct: true, feedback: "Yes. Advice is the added subject." }
+          - { id: funeral, text: "Following the funeral", feedback: "Both lists name it." }
+          - { id: sick, text: "Visiting someone who is ill", feedback: "Both lists name it, in slightly different words." }
+        unsure: "Match the lists item by item."
+        hint: "One subject in the six has no partner."
+      - id: hd-g08.u3.cb.2
+        goal: hd-g08.u3.o4
+        kind: meaning
+        rationale: "Meaning of a fair explanation, from lesson 12."
+        type: choice
+        prompt: Which is part of a fair explanation of two differing reports?
+        options:
+          - { id: unsaid, text: "Saying which reason for the difference neither report gives.", correct: true, feedback: "Yes. Being open about what is not said keeps it fair." }
+          - { id: winner, text: "Saying which report a reader should trust more.", feedback: "This course does not ask you to rank reports." }
+          - { id: blend, text: "Joining the two into one list so it reads smoothly.", feedback: "Joining hides which words came from which report." }
+        unsure: "A fair explanation keeps each report's words with its own reference."
+        hint: "Think about what the reader can still check afterwards."
+      - id: hd-g08.u3.cb.3
+        goal: hd-g08.u3.o1
+        kind: source
+        show: "h:muslim-2162-five"
+        rationale: "Comparing order between two reports of five, from lesson 9."
+        type: choice
+        prompt: "Bukhari 1240 names, in order: greeting, sick, funeral, invitation, sneeze. How does the report shown compare?"
+        options:
+          - { id: order, text: "It names the same subjects in a different order.", correct: true, feedback: "Yes. The same five, in different places." }
+          - { id: fewer, text: "It names fewer subjects than Bukhari 1240 does.", feedback: "Count the items in the report shown." }
+          - { id: advise, text: "It swaps one subject for giving advice when asked.", feedback: "No advice item appears in this report of five." }
+        unsure: "Match each item of the shown report with one in the list in the question."
+        hint: "Count first, then compare places."
+      - id: hd-g08.u3.cb.4
+        goal: hd-g08.u3.o3
+        kind: apply
+        rationale: "Applying what a number rules out, from lesson 11."
+        type: sort
+        prompt: A pupil reads one report naming five rights. Sort each sentence.
+        categories:
+          - { id: ok, label: "Safe to say" }
+          - { id: far, label: "Too far" }
+        items:
+          - { id: s1, text: "This report names five rights.", category: ok, feedback: "That is what you read." }
+          - { id: s2, text: "No report names any other right.", category: far, feedback: "You have only read one report." }
+          - { id: s3, text: "I can list the five from this report.", category: ok, feedback: "The report names them, so you can." }
+          - { id: s4, text: "Kindness outside these five does not count.", category: far, feedback: "The report gives no such limit." }
+        hint: "Ask which sentences need more than this one report."
+      - id: hd-g08.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: repairing a claim that treats one count as complete."
+        type: choice
+        prompt: "A display card about a sports rule reads: \"There are exactly two ways to be a good teammate.\" One handbook page lists two. What is the best repair?"
+        options:
+          - { id: cite, text: "\"One handbook page lists two ways to be a good teammate.\"", correct: true, feedback: "Yes. It names where the number comes from and stops there." }
+          - { id: many, text: "\"There are really many more than two ways to be one.\"", feedback: "That may be so, but the page does not show it." }
+          - { id: strong, text: "\"Every good handbook says there are exactly two ways.\"", feedback: "One page cannot show what every handbook says." }
+        unsure: "Which sentence could you prove with only that page?"
+        hint: "Name the source of the number."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

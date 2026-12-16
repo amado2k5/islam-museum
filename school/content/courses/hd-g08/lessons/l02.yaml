@@ -1,0 +1,153 @@
+id: hd-g08.u1.l2
+unit: hd-g08.u1
+number: 2
+slug: or-he-said
+title: Keeping the doubt
+question: Why would a narrator say "or he said"?
+outcome:
+  id: hd-g08.u1.o2
+  can: keep the doubt a report keeps, without choosing one word for it
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: wording, term: wording, plain: "the particular words a report uses" }
+  - { id: doubt, term: doubt, plain: "not being sure which of two things is right" }
+sources: ["h:muslim-45"]
+
+steps:
+  - id: open
+    title: A message with two words
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil has to carry a message from his teacher to the art room. He remembers that it was about brushes or paints, but not which. A classmate says, "Just say paints. It sounds better."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which message is the most honest to carry?
+        options:
+          - id: both
+            text: He asked for the brushes, or he may have said the paints.
+            correct: true
+            feedback: "It says exactly what the messenger knows, and where he is unsure."
+          - id: one
+            text: He asked for the paints, which is the more likely of the two.
+            feedback: "Sounding better or likely is not the same as knowing. Ask what the pupil actually remembers."
+          - id: none
+            text: He asked for something, but it is not worth saying which.
+            feedback: "This drops what the pupil does remember. Both words are part of what he knows."
+        unsure: "What does the pupil know for certain, and what does he not?"
+        hint: "Compare each message with what the pupil said he remembers."
+
+  - id: read
+    title: Read the report
+    minutes: 5
+    blocks:
+      - type: source
+        ref: "h:muslim-45"
+        teach_heading: A report that keeps two words
+        teach: |
+          A report in Sahih Muslim (number 45), narrated by Anas ibn Malik, says that none of you truly believes until he loves for his brother, or he said for his neighbour, what he loves for himself.
+        applies: |
+          The same number also gives a second wording. It starts with an oath, names the neighbour first, and then says or he said, his brother.
+      - type: gloss
+        term: wording
+      - type: gloss
+        term: doubt
+      - type: text
+        text: |
+          The words *or he said* stand inside the report. We read them as a sign that someone who passed it on was not sure which word had been used, and kept both. This is the course's reading. The report does not name who was unsure, and it does not say why.
+
+          Keeping the doubt can feel untidy. A neat sentence with one word is easier to remember and nicer on a poster. But a neat sentence that says more than we know would mislead a reader, who has no way to see that a choice was made for them.
+
+          So we do the same. We do not cross out one word or pick the one we like. We do not claim that both were said one after the other either: the word is *or*.
+      - type: figure
+        asset: hd-g08-u1-two-words
+      - type: example
+        title: A worked example
+        setup: "You want to tell a friend what the first wording says."
+        moves:
+          - { label: Keep both, text: "It speaks of loving for your brother, or he said your neighbour." }
+          - { label: Say what you do not know, text: "I do not know from this report which word it was." }
+          - { label: Give the place, text: "Sahih Muslim 45, narrated by Anas ibn Malik." }
+
+  - id: try
+    title: Which keeps the doubt?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sorting
+        evidence: guided
+        prompt: Does each sentence keep the doubt that the report keeps?
+        categories:
+          - { id: keeps, label: "Keeps the doubt" }
+          - { id: drops, label: "Drops or changes it" }
+        items:
+          - { id: a, text: "It says brother, or he said neighbour.", category: keeps, feedback: "Both words stay, joined by or." }
+          - { id: b, text: "It says neighbour.", category: drops, feedback: "One word has vanished, and with it the doubt." }
+          - { id: c, text: "It says brother and neighbour.", category: drops, feedback: "And turns two possible words into two certain ones." }
+          - { id: d, text: "I am not sure from this report whether the word was brother or neighbour.", category: keeps, feedback: "This states the doubt openly." }
+          - { id: e, text: "The real word is brother; neighbour is a slip.", category: drops, feedback: "Nothing in the report says which is right or that either is a mistake." }
+        hint: "Look at the little word that joins brother and neighbour in the report."
+        unsure: "For each sentence, ask whether a reader would still know that the word was not settled."
+
+  - id: repair
+    title: Fix the tidy version
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair
+        evidence: guided
+        prompt: "A poster says: love for your brother (Sahih Muslim 45). A reader opens the report and finds two words. What would repair the poster?"
+        options:
+          - id: restore
+            text: Show both words as the report does, with the same reference.
+            correct: true
+            feedback: "Yes. The poster then claims no more certainty than the report."
+          - id: swap
+            text: Change brother to neighbour, since neighbour comes second.
+            feedback: "That drops a word again, only a different one. Order alone does not settle which was said."
+          - id: remove
+            text: Take away the reference so nobody compares.
+            feedback: "Without a reference, the words cannot be checked at all."
+        unsure: "What did the poster leave out that the report kept?"
+        hint: "Set the poster beside the report's first wording and compare."
+
+  - id: transfer
+    title: Somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A note from a club leader reads: bring a ruler, or she said a set square. You must pass it on. What do you write?"
+        options:
+          - id: keep
+            text: Bring a ruler, or she may have said a set square.
+            correct: true
+            feedback: "Yes. You pass on both words and the doubt."
+          - id: ruler
+            text: Bring a ruler, because it is the word written first.
+            feedback: "Coming first does not make a word certain. The note says or."
+          - id: both
+            text: Bring a ruler and a set square.
+            feedback: "Bringing both may be a sensible plan, but the message then says she asked for both, and the note does not."
+        unsure: "What is certain in the note, and what is left open?"
+        hint: "Compare your message with the note word by word."
+        retry:
+          prompt: "A recipe note says: add a spoon of honey, or was it sugar. How do you pass it on?"
+          options:
+            - { id: open, text: "Add a spoon of honey or sugar: the note was not sure which.", correct: true, feedback: "Yes. The reader learns both the choice of words and that it is unsettled." }
+            - { id: honey, text: "Add a spoon of honey.", feedback: "The doubt has gone. A reader would think the note was certain." }
+            - { id: two, text: "Add a spoon of honey and a spoon of sugar.", feedback: "Or has turned into and. That changes what the note says." }
+
+recall:
+  - { id: hd-g08.u1.l2.r1, q: "Which two words does the report in Sahih Muslim 45 keep, joined by or he said?", a: "Brother and neighbour." }
+  - { id: hd-g08.u1.l2.r2, q: "What do we do with a doubt a report keeps?", a: "We keep it. We do not choose a word or turn or into and." }
+
+paper:
+  title: Keep the doubt
+  text: |
+    Write three short messages of your own that contain two possible words joined by or. Under each, write a careless version that drops the doubt, and circle what was lost.
