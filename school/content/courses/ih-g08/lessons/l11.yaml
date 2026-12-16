@@ -1,0 +1,130 @@
+id: ih-g08.u3.l11
+unit: ih-g08.u3
+number: 11
+slug: two-books-one-city
+title: Two books, one city
+question: Why do two books describe a city differently?
+outcome:
+  id: ih-g08.u3.o11
+  can: compare two descriptions of one city, keep what the books say apart from guesses about why, and not pick a winner
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: compare, term: compare, plain: "to set two things side by side and notice what is alike and what differs" }
+  - { id: purpose, term: purpose, plain: "what a writer is trying to do with a book" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Two pages, one place
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Sami reads two books about the old city of Ghana. One talks about traders and a palace. The other talks about kings and how the kingdom ended. He asks which book is wrong.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Two books tell different things about one city. What follows from that alone?
+        options:
+          - { id: maybe, text: "Nothing yet. Both may be telling parts of the story.", correct: true, feedback: "Yes. Telling different things is not the same as disagreeing. First look at what each says." }
+          - { id: one, text: "At least one of them must be wrong.", feedback: "A book can mention a palace while another does not, and both can be right. Check whether they really clash." }
+          - { id: older, text: "The older book must be the true one.", feedback: "Age can help, but it does not settle the matter by itself." }
+        unsure: "If you and a friend describe your street, must one of you be wrong if you mention different things?"
+        hint: "Is saying something different the same as saying the opposite?"
+
+  - id: read
+    title: Side by side
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Al-Idrisi wrote a geography book. Ibn Khaldun wrote a history. The museum's records report what each says about Ghana. The school did not open either book. The table keeps to those reports.
+      - type: compare
+        title: What each reports about Ghana
+        columns: ["Al-Idrisi", "Ibn Khaldun"]
+        rows:
+          - { label: "The city", cells: ["Two cities on the two banks of a sweet-water river", "Two cities on the banks of the river"] }
+          - { label: "Size", cells: ["Largest of the lands of the Sudan, most people, widest trade", "Among the largest cities in the world"] }
+          - { label: "Religion", cells: ["Its people are Muslims", "Muslim from early times"] }
+          - { label: "Salih", cells: ["The king is said to descend from Salih", "The Banu Salih held Ghana; Ibn Hazm did not mention it"] }
+          - { label: "Only in this one", cells: ["Traders, a palace, gold, the king hearing complaints", "The first Muslim king, and the takeover by the Susu and Mali"] }
+      - type: text
+        text: |
+          The two agree on much: two cities by a river, great size, Muslims, a link with Salih. They differ mainly in what they choose to tell.
+
+          Why? We can only suggest reasons, and they are ours, not the books'. A geography book describes places. A history follows rulers and changes over time. The two men also wrote at different times: al-Idrisi after 1116 and Ibn Khaldun after 1360. What reached each of them may also have been different.
+
+          So there is no need to choose a winner. Report both, and name who says what.
+      - type: text
+        text: |
+          Comparing helps in two ways. Where two reports agree, a reader has more than one voice for a point, although one writer may have used the other or the same teller. Where only one report speaks, say so: this comes from al-Idrisi, or from Ibn Khaldun. A reader can then judge how far to lean on it, and can look for a building or another writing that might add to it.
+      - type: gloss
+        term: compare
+      - type: gloss
+        term: purpose
+      - type: example
+        title: A worked example
+        setup: "One book mentions a palace. The other does not."
+        moves:
+          - { label: What is seen, text: "Only al-Idrisi's report mentions a palace." }
+          - { label: What is not shown, text: "It does not show that Ibn Khaldun thought there was none." }
+          - { label: A fair sentence, text: "Al-Idrisi describes a palace; our records show nothing from Ibn Khaldun about it." }
+
+  - id: try
+    title: In the books or a guess?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: guesses
+        evidence: guided
+        prompt: Is each sentence something the reports above say, or a guess about the writers?
+        categories:
+          - { id: said, label: "The reports say this" }
+          - { id: guess, label: "A guess" }
+        items:
+          - { id: palace, text: "Al-Idrisi describes a palace on the river bank.", category: said, feedback: "This is in the report of al-Idrisi." }
+          - { id: king, text: "Ibn Khaldun names Barmandana as the first Muslim king.", category: said, feedback: "This is in the report of Ibn Khaldun." }
+          - { id: care, text: "Al-Idrisi did not care about history.", category: guess, feedback: "What a writer leaves out of one passage does not show what he cared about." }
+          - { id: heard, text: "Ibn Khaldun had never heard of the gold.", category: guess, feedback: "Not telling a thing does not show a writer never heard it." }
+          - { id: both, text: "Both report that the city stood on river banks.", category: said, feedback: "This is in both reports." }
+        hint: "Ask whether you can point to it in the table, or whether you are reading someone's mind."
+        after: "Silence in a book is easy to misread."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "Nadia notes today that a market has fish stalls. A made-up book twenty years older says the same market sells cloth. What is the fair thing to write?"
+        options:
+          - { id: both, text: "Each account, with who wrote it and when.", correct: true, feedback: "Yes. A market can sell both, or change in twenty years. Naming writer and time keeps both reports." }
+          - { id: nadia, text: "Only Nadia's note, because she is the newer one.", feedback: "Newer does not mean the older was wrong. The market may have changed." }
+          - { id: book, text: "Only the book, because it is printed.", feedback: "Print does not make it truer than a note from someone who was there." }
+        unsure: "Can both be true? What would let a reader judge?"
+        hint: "Think about what changes in twenty years."
+        retry:
+          prompt: "Another one. One made-up guide says a town has a tall tower. A second describes its river and never mentions a tower. What can you say?"
+          options:
+            - { id: one, text: "One guide mentions a tower, and the other says nothing about it.", correct: true, feedback: "Yes. Saying nothing is not saying there is none." }
+            - { id: none, text: "The second guide shows that there was no tower.", feedback: "Leaving something out does not deny it." }
+            - { id: wrong, text: "The first guide must have added the tower.", feedback: "Nothing shows that. The second writer may have been writing about something else." }
+
+recall:
+  - { id: ih-g08.u3.l11.r1, q: "Name two things al-Idrisi and Ibn Khaldun agree on about Ghana.", a: "For example: two cities on river banks, and a very large size." }
+  - { id: ih-g08.u3.l11.r2, q: "A book does not mention something. Does that show it was not there?", a: "No. A writer can leave a thing out for many reasons." }
+
+explore:
+  - title: A gap between writers
+    text: |
+      Al-Idrisi wrote after 1116 and Ibn Khaldun after 1360. Write one thing that could have changed in a city between those dates, and say whether any report here tells you it did.
+    source: "w:museum-records"
+    answer: "Many things could change, such as who ruled. The records here give a takeover about 1235, from Ibn Khaldun. They do not tell how the city itself changed."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw two columns headed al-Idrisi and Ibn Khaldun. Put under each one thing only he reports, and across the middle one thing both report. Then write one sentence that names who says what without choosing a winner. The answers are on the answer page for this lesson.

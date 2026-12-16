@@ -1,0 +1,126 @@
+id: ih-g08.u8.l30
+unit: ih-g08.u8
+number: 30
+slug: a-fair-wind
+title: When the wind is fair
+question: 'What does "when the wind is fair" tell?'
+outcome:
+  id: ih-g08.u8.o30
+  can: say what a travel time with a condition tells and what it does not tell
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: condition, term: condition, plain: "something that has to be so for the rest of a sentence to hold" }
+  - { id: fair-wind, term: fair wind, plain: "a wind that helps a ship go the way it wants" }
+sources: ["w:lee-ibn-battuta-1829", "w:museum-records"]
+
+steps:
+  - id: open
+    title: How long to India?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A pupil is making a poster. She writes: "The journey from Zafar to India always took one month." Her source says something a little different. It adds four words: when the wind is fair.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think those four words change?
+        options:
+          - { id: depends, text: "The month depends on having a helpful wind.", correct: true, feedback: "Yes. The time comes with a condition. Read on to see what else is left open." }
+          - { id: nothing, text: "Nothing. They are only decoration in the sentence.", feedback: "Try reading the sentence with and without them. One version promises more than the other." }
+          - { id: season, text: "They tell us the month of the year when ships left.", feedback: "The words speak of the wind. They name no month." }
+        unsure: "Say the sentence aloud with the four words, then without them."
+        hint: "Ask what must happen for the number to be true."
+
+  - id: read
+    title: Read the condition
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: condition
+      - type: gloss
+        term: fair-wind
+      - type: text
+        text: |
+          In Samuel Lee's translation, Ibn Battuta says that people carry horses from Zafar to India, and that when the wind is fair they reach the Indian shores in a full month.
+
+          This tells us that the wind mattered for this crossing, and it gives a time for a good crossing. He does not say how long it took with a poor wind. He does not say which month or season ships left. He does not name the Indian port, or the line a ship followed.
+      - type: text
+        text: |
+          He is also speaking about what people there do. The sentence does not say that he made this crossing from Zafar himself.
+
+          A careful writer keeps the condition with the number every time. Without it, a reader may plan on a month that the source never promised.
+
+          Sailors and merchants may have known much more about winds than one sentence holds. A lesson can use only what its source gives. A missing detail means "not told here", not "did not exist".
+      - type: more
+        title: A sheltered bay
+        source: "w:museum-records"
+        text: |
+          The museum's records cite Yaqut about Siraf, a port on the coast of Fars. He says ships anchored at a bay between two mountains, some way from the town, safe from every wind. The records cite his book; the school did not open it.
+      - type: more
+        title: The old translation
+        source: "w:lee-ibn-battuta-1829"
+        text: |
+          The sentence about a fair wind is on a page about Zafar in Samuel Lee's translation of 1829. It was made from shortened Arabic copies, so a fuller copy might word it differently.
+      - type: example
+        title: A worked example
+        setup: "Sentence to test: A ship from Zafar reached India in one month."
+        moves:
+          - { label: Find the condition, text: "The source says: when the wind is fair." }
+          - { label: Repair the sentence, text: "Ibn Battuta says that, with a fair wind, ships from Zafar reached India in a full month." }
+          - { label: Mark the gap, text: "The time with a poor wind is not given." }
+
+  - id: practise
+    title: Told or not told
+    minutes: 4
+    blocks:
+      - type: sort
+        id: told
+        evidence: guided
+        prompt: Does the sentence about Zafar tell us this?
+        categories:
+          - { id: told, label: "Told" }
+          - { id: not, label: "Not told" }
+        items:
+          - { id: i1, text: "Horses were carried to India.", category: told, feedback: "The account says so." }
+          - { id: i2, text: "A fair wind gave a crossing of a full month.", category: told, feedback: "This keeps both the time and the condition." }
+          - { id: i3, text: "Ships left in a certain month of the year.", category: not, feedback: "No month or season is named." }
+          - { id: i4, text: "A slow crossing took two months.", category: not, feedback: "No time is given for a poor wind." }
+          - { id: i5, text: "The ships landed at a named Indian port.", category: not, feedback: "Only the Indian shores are mentioned." }
+        after: "Writing what is not told stops a reader from filling the gap with a guess."
+        hint: "Point to the words in the account that say it."
+
+  - id: transfer
+    title: Another sea, another condition
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          The museum's records cite Yaqut about Siraf, a port on the coast of Fars in Persia. From Siraf to Basra was seven days when the weather was fine.
+      - type: choice
+        id: siraf
+        evidence: independent
+        prompt: Which sentence is fairest?
+        options:
+          - { id: cond, text: "Yaqut gives seven days from Siraf to Basra in fine weather.", correct: true, feedback: "Yes. It names the writer, the two places, the time and the condition." }
+          - { id: always, text: "Ships from Siraf reached Basra in seven days all year round.", feedback: "The condition has gone. Fine weather is part of the statement." }
+          - { id: bad, text: "In bad weather the journey took fourteen days.", feedback: "No number is given for bad weather. Doubling it is a guess." }
+        unsure: "What has to be so for the seven days to hold?"
+        hint: "Check each sentence for something added and something lost."
+        retry:
+          prompt: "Another one. A note says, 'The walk takes one hour if the path is dry.' It has rained all night. What can you say?"
+          options:
+            - { id: unknown, text: "The note does not tell how long the walk takes today.", correct: true, feedback: "Yes. The condition is not met, and the note gives no other time." }
+            - { id: hour, text: "The walk will still take one hour.", feedback: "The hour was given for a dry path." }
+            - { id: never, text: "The walk cannot be done today.", feedback: "The note does not say that a wet path cannot be walked." }
+
+recall:
+  - { id: ih-g08.u8.l30.r1, q: "What condition goes with the month from Zafar to India?", a: "A fair wind." }
+  - { id: ih-g08.u8.l30.r2, q: "Name two things that sentence does not tell.", a: "Any two of: the season, the time with a poor wind, the Indian port, the line the ship followed." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a sheet into two columns headed "Told" and "Not told". Copy this sentence above them: with a fair wind, ships from Zafar reached the Indian shores in a full month. Write three lines in each column.

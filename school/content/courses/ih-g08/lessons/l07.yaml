@@ -1,0 +1,161 @@
+id: ih-g08.u2.l7
+unit: ih-g08.u2
+number: 7
+slug: why-salt-mattered
+title: Salt that could buy things
+question: Why did salt matter?
+outcome:
+  id: ih-g08.u2.o3
+  can: explain what Ibn Battuta says about salt, and mark which part is your own inference
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: mithqal, term: mithqal, plain: "a weight used for gold; the account counts prices in it" }
+  - { id: money, term: money, plain: "something people accept in exchange for other things" }
+  - { id: inference, term: inference, plain: "an idea you work out from clues, which the source does not say itself" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil holds a packet of kitchen salt. "Why would anyone carry this across a desert?" he asks. His friend says, "Let us see what a traveller saw."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "A traveller reports salt prices at two places. One is nearer to the salt mine, one is farther. What would you expect?"
+        options:
+          - id: farther
+            text: It may cost more farther away, but I need the figures to know.
+            correct: true
+            feedback: "A sensible guess, held loosely. Now check it against what he reports."
+          - id: same
+            text: It must cost the same everywhere, because it is the same salt.
+            feedback: "Prices can differ from place to place. Read the figures before deciding."
+          - id: free
+            text: It must be free far away, because nobody there digs it.
+            feedback: "Not digging a thing does not make it free to get. Someone has to bring it."
+        unsure: "Think about who has to carry it, and how far."
+        hint: "What has to happen before salt reaches a far town?"
+
+  - id: read
+    title: Read about salt
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: mithqal
+      - type: gloss
+        term: money
+      - type: gloss
+        term: inference
+      - type: text
+        text: |
+          Ibn Battuta describes Taghaza, the salt village, as a place with nothing good in it. Its houses and mosque are built of blocks of salt and roofed with camel hides.
+
+          He says one camel-load of this salt sells at Walata for between eight and ten *mithqals*. In the city of Mali it sells for twenty to thirty, and sometimes forty.
+
+          He also says that the people of the Sudan, the lands south of the desert, use salt as *money*, as others use gold and silver. On the road beyond Walata, he says, a traveller carries no food and no coin. He carries pieces of salt, glass beads and a few sweet-smelling goods, and buys food from village women.
+      - type: text
+        text: |
+          So salt mattered in two ways in this account. It was a thing people traded, with a higher price far from Taghaza. It was also a thing people paid with. He does not say why the price rose, or how much a trader earned after costs.
+      - type: figure
+        asset: ih-g08-u2-salt-prices
+      - type: more
+        title: Where this comes from
+        source: "w:museum-records"
+        text: |
+          The museum's records cite Ibn Battuta's Arabic book. The school did not open it. The prices are what he reports for his own time, not for every year.
+      - type: example
+        title: A worked example
+        setup: "A pupil says: \"Salt cost more in the city of Mali because it was carried farther.\""
+        moves:
+          - { label: What he says, text: "A load cost more in the city of Mali than at Walata." }
+          - { label: What is inferred, text: "The extra distance made the price higher. That is a reason the pupil worked out." }
+          - { label: Fair wording, text: "\"The price was higher in Mali. I think carrying it farther may be one reason.\"" }
+
+  - id: try
+    title: Said or worked out?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: said
+        evidence: guided
+        prompt: Is each sentence in the account, or worked out by a reader?
+        categories:
+          - { id: says, label: "Ibn Battuta says it" }
+          - { id: worked, label: "A reader worked it out" }
+        items:
+          - { id: a, text: "The mosque at Taghaza is built of blocks of salt.", category: says, feedback: "This is in his description of the village." }
+          - { id: b, text: "A load of salt sells at Walata for eight to ten mithqals.", category: says, feedback: "He gives this price." }
+          - { id: c, text: "Merchants must have become rich by carrying salt south.", category: worked, feedback: "A higher price is not proof of profit. The account here gives no costs." }
+          - { id: d, text: "People used salt as money.", category: says, feedback: "He says they use it as others use gold and silver." }
+          - { id: e, text: "Salt was more precious than gold.", category: worked, feedback: "He compares how salt is used with how gold is used. He does not say it was worth more." }
+        hint: "Point to the sentence in the reading. If you cannot, someone worked it out."
+
+  - id: repair
+    title: Repair a big claim
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair-price
+        evidence: guided
+        prompt: "A poster says: \"A load of salt always cost forty mithqals in Mali.\" Which repair is best?"
+        options:
+          - id: range
+            text: "\"He reports twenty to thirty mithqals, and sometimes forty.\""
+            correct: true
+            feedback: "Yes. It keeps the range and the word \"sometimes\", and names whose report it is."
+          - id: top
+            text: "\"He reports forty mithqals, the highest price that salt could reach.\""
+            feedback: "He says it was sometimes forty. He does not say it could never go higher."
+          - id: walata
+            text: "\"He reports eight to ten mithqals in the city of Mali and in Walata.\""
+            feedback: "Eight to ten is the price he gives for Walata only."
+        unsure: "Which figure is for which place, and how often?"
+        hint: "Look for the words that say how often a price happened."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: rope
+        evidence: independent
+        prompt: "A made-up diary says: \"Rope costs 2 coins at the harbour and 6 coins in the hill town.\" Which sentence is fair?"
+        options:
+          - id: fair
+            text: "The diary gives a higher price in the hill town. The reason is not stated."
+            correct: true
+            feedback: "Yes. It reports the figures and says what is missing."
+          - id: carry
+            text: "The diary says rope costs more in the hill town because it is carried uphill."
+            feedback: "Carrying may be a reason, but the diary does not say so. It would be your inference."
+          - id: better
+            text: "The diary shows that the hill town sold better rope than the harbour."
+            feedback: "Nothing in the diary speaks about the quality of the rope."
+        reason:
+          prompt: What would you need before giving a reason?
+          options:
+            - { id: more, text: "A statement, from this or another source, about why prices differed.", correct: true, feedback: "Yes. Without it, a reason is your own idea, and you should say so." }
+            - { id: again, text: "The same two figures read a second time.", feedback: "Reading them again is wise, but they still give no reason." }
+        unsure: "What does the diary give: figures, a reason, or both?"
+        hint: "Read the diary's sentence and count what it tells you."
+        retry:
+          prompt: "Another one. \"In the village people pay for bread with cloth.\" Which sentence is fair?"
+          options:
+            - { id: used, text: "This writer reports that cloth was used to buy bread in the village.", correct: true, feedback: "Yes. It keeps to the village and to bread." }
+            - { id: all, text: "Cloth was the only money in the whole country.", feedback: "The sentence speaks of one village and one purchase." }
+            - { id: gold, text: "The village had no gold or silver at all.", feedback: "Paying with cloth does not show that there was no metal." }
+
+recall:
+  - { id: ih-g08.u2.l7.r1, q: "What does Ibn Battuta say salt was used as, south of the desert?", a: "As money, the way other people use gold and silver." }
+  - { id: ih-g08.u2.l7.r2, q: "What prices does he give for a camel-load of salt?", a: "Eight to ten mithqals at Walata; twenty to thirty, sometimes forty, in the city of Mali." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns: "He says" and "I work out". Put these in: "Houses of salt blocks." "Higher price in the city of Mali." "Carrying farther raised the price." "Salt used as money." Check: only the third is your own inference.

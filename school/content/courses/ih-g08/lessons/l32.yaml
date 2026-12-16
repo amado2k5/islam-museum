@@ -1,0 +1,140 @@
+id: ih-g08.u8.l32
+unit: ih-g08.u8
+number: 32
+slug: desert-and-sea
+title: Desert road and sea road
+question: How do a desert route and a sea route compare?
+outcome:
+  id: ih-g08.u8.o32
+  can: compare a desert route and a sea route by places, evidence for links, local evidence and unknowns
+minutes: 20
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: local-evidence, term: local evidence, plain: "something that comes from a place itself, such as a building, a ruin or writings kept there" }
+  - { id: fair-comparison, term: fair comparison, plain: "asking the same questions of both sides" }
+sources: ["w:museum-records", "w:lee-ibn-battuta-1829"]
+
+steps:
+  - id: open
+    title: Which is better known?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Two pupils argue. One says the desert route is better known because the account names a salt village. The other says the sea route is better known because it has more ports. Their teacher asks them to use the same questions for both.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which plan gives a fair comparison?
+        options:
+          - { id: same, text: "For each route, ask about places, evidence for each link, local evidence and unknowns.", correct: true, feedback: "Yes. The same four questions let you see where each route is strong or thin." }
+          - { id: count, text: "Count the places on each route and choose the longer list.", feedback: "A long list says nothing about how well each link is shown." }
+          - { id: detail, text: "Choose the route with the most surprising detail.", feedback: "A striking detail can be memorable and still tell little about the links." }
+        unsure: "Imagine marking two pieces of work with different rules."
+        hint: "Ask what would make the judgement even-handed."
+
+  - id: read
+    title: Two routes side by side
+    minutes: 7
+    blocks:
+      - type: figure
+        asset: ih-g08-u8-two-routes
+      - type: gloss
+        term: local-evidence
+      - type: gloss
+        term: fair-comparison
+      - type: text
+        text: |
+          *Desert.* Ibn Battuta says he left Sijilmasa in 753 AH (1352 CE) with a caravan. After twenty-five days he reached Taghaza, a salt village. Later came ten days of desert with almost no water. He reached Walata two months after setting out.
+      - type: text
+        text: |
+          *Sea.* His account, in Lee's translation, goes from Aden to Zayla in four days, to Mogadishu in fifteen, then to Mombasa, Kilwa and Zafar. Lee places this after 1328 CE (729 AH), some years before the desert journey.
+
+          At Mombasa, he says, he stayed one night. A short stay limits what a visitor can see. On the desert side, he says a camel-load of Taghaza salt sold at Walata and, for more, in the city of Mali. That is a link by goods, stated by the same traveller.
+      - type: compare
+        title: The same questions
+        columns: ["Desert", "Sea"]
+        rows:
+          - { label: Places, cells: ["Sijilmasa, Taghaza, Walata", "Aden, Zayla, Mogadishu, Mombasa, Kilwa, Zafar"] }
+          - { label: Evidence for links, cells: ["Ibn Battuta's own report", "Ibn Battuta's own report"] }
+          - { label: Local evidence in what we read, cells: ["None for the crossing itself", "Ruins at Kilwa, not dated or tied to his visit here"] }
+          - { label: Not known from these, cells: ["The exact track", "The exact course; day counts after Mogadishu"] }
+      - type: text
+        text: |
+          Local evidence can add that a place was there and was built on. The museum's record says Kilwa has ruins listed as World Heritage. Timbuktu, away from the crossing reported here, keeps many manuscripts. Neither fact, by itself, shows which path a caravan or ship took.
+
+          So a comparison can be firm about some things and open about others. Both routes have named places and a reported order. Neither has a drawn track from the traveller.
+      - type: more
+        title: What the dates mean
+        source: "w:museum-records"
+        text: |
+          Lee's translation places the East African journey after 1328 CE (729 AH). The museum's records place the coast in the part of his travels that ends at the Indus in 734 AH (1333 CE). They give 1352 CE (753 AH) for the start from Sijilmasa. Conditions could change between those years, so the comparison is of two journeys, not of two roads at one moment.
+      - type: more
+        title: The sea account
+        source: "w:lee-ibn-battuta-1829"
+        text: |
+          Samuel Lee translated the sea journey in 1829 from shortened Arabic copies. It gives day counts for the first two sea legs only, so the other legs stay without a number here.
+      - type: example
+        title: A worked example
+        setup: "Claim: the ruins at Kilwa prove that Ibn Battuta stayed there."
+        moves:
+          - { label: What the ruins can show, text: "People built at Kilwa. The record used here does not date each ruin." }
+          - { label: What the account shows, text: "Ibn Battuta says he went to Kilwa, and describes wooden houses and its king." }
+          - { label: Fair sentence, text: "His report names the visit. The ruins are evidence about the town, not about his stay." }
+
+  - id: practise
+    title: Which column, which question
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sorting
+        evidence: guided
+        prompt: Which question does each statement answer?
+        categories:
+          - { id: link, label: "Evidence for a link" }
+          - { id: local, label: "Local evidence" }
+          - { id: unknown, label: "Not known" }
+        items:
+          - { id: i1, text: "Ibn Battuta says he sailed from Aden to Zayla in four days.", category: link, feedback: "It is a report of a journey between two places." }
+          - { id: i2, text: "There are ruins at Kilwa.", category: local, feedback: "They are at the place itself." }
+          - { id: i3, text: "No number of days is given from Mombasa to Kilwa in Lee's translation.", category: unknown, feedback: "This is a gap to write down." }
+          - { id: i4, text: "He says a caravan took him from Sijilmasa towards Walata.", category: link, feedback: "It reports a journey." }
+          - { id: i5, text: "Timbuktu has collections of manuscripts.", category: local, feedback: "They are kept in the city. They are not a record of this crossing." }
+        hint: "Ask whether it reports a journey, shows something at a place, or names a gap."
+
+  - id: transfer
+    title: Judge a finished comparison
+    minutes: 6
+    blocks:
+      - type: choice
+        id: judge
+        evidence: independent
+        prompt: Which conclusion is fairest?
+        options:
+          - { id: balanced, text: "Both rest mainly on one traveller's report; each leaves the exact way unknown; local finds speak about places, not paths.", correct: true, feedback: "Yes. It says what both share and where the limits lie." }
+          - { id: sea, text: "The sea route is proved, since it names six places and the desert route names three.", feedback: "More names do not give a second witness or an exact course." }
+          - { id: desert, text: "The desert route is proved, since its account gives days and a salt village.", feedback: "Detail helps, but it still comes from one traveller, and the track is not given." }
+        unsure: "Look at the second row of the table. Who is the reporter on each side?"
+        hint: "Ask what each conclusion claims beyond the table."
+        reason:
+          prompt: What would make either route better supported?
+          options:
+            - { id: second, text: "A separate source that reports the same link.", correct: true, feedback: "Yes. A second witness is something new to weigh." }
+            - { id: copies, text: "Many copies of the same account.", feedback: "Copies repeat one witness. They do not add another." }
+            - { id: draw, text: "A neater map with thicker lines.", feedback: "Drawing changes how it looks, not what is known." }
+        retry:
+          prompt: "Another one. A label says, 'These ruins show the road merchants took to reach the town.' The ruins are houses inside the town. What is wrong?"
+          options:
+            - { id: path, text: "Houses show building at the town, not the road taken to it.", correct: true, feedback: "Yes. The claim goes further than the object." }
+            - { id: useless, text: "Ruins are never evidence for anything.", feedback: "They are evidence about the place. The mistake is stretching them to a road." }
+            - { id: old, text: "Old houses prove that no merchants came.", feedback: "The houses give no such proof." }
+
+recall:
+  - { id: ih-g08.u8.l32.r1, q: "What four questions make the comparison fair?", a: "Which places, what evidence for each link, what local evidence adds, and what is not known." }
+  - { id: ih-g08.u8.l32.r2, q: "Why is Ibn Battuta on both routes a limit?", a: "Both comparisons rest mainly on one person's report, so a separate witness would help." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a table with two columns, Desert and Sea, and four rows: places, evidence for links, local evidence, not known. Fill it from memory, then check it against the lesson. Write one sentence that is true of both routes.

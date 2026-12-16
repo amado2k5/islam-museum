@@ -1,0 +1,143 @@
+id: ih-g08.u4.l14
+unit: ih-g08.u4
+number: 14
+slug: mansa-musa-hajj
+title: A king sets out
+question: What happened on Mansa Musa's hajj?
+outcome:
+  id: ih-g08.u4.o2
+  can: say what is reported about Mansa Musa's hajj and who reports each part
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: hajj, term: Hajj, plain: "the pilgrimage to Makkah" }
+  - { id: procession, term: procession, plain: "a large group of people travelling together in order" }
+  - { id: chronicle, term: chronicle, plain: "a book that tells events in the order of time" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A long journey
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil says, "I read that a king of Mali travelled to Makkah with a huge group. Is it true?"
+
+          His friend says, "Let us ask who told us, and when they wrote."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A king travels far with many people. Who might later write about it?
+        options:
+          - { id: many, text: "Writers in different places and times, not all of whom saw it.", correct: true, feedback: "That is a good guess. Some may write close to the time, others long after." }
+          - { id: one, text: "Only the king himself, because nobody else would be allowed to.", feedback: "Other people can write too. Read to see who did." }
+          - { id: none, text: "Nobody, because a journey leaves nothing behind that lasts.", feedback: "Journeys can leave reports, though some details are lost." }
+        unsure: "Think of who might hear about a large group passing through."
+        hint: "Think about places along the way."
+
+  - id: read
+    title: Who tells what
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Mansa Musa was a king of Mali. *Mansa* is a title, and Ibn Battuta says it means sultan. The *Hajj* is the pilgrimage to Makkah.
+
+          Ibn Khaldun, in the museum's records, says Mansa Musa made the Hajj in 724 AH. His *procession* had more than twelve thousand attendants in brocade and Yemeni silk. News of his generosity spread afterwards. The number is Ibn Khaldun's. We cannot count it ourselves.
+
+          The Encyclopaedia of Islam, as the museum's records report it, dates the journey to 1324 CE. It says he left a deputy to rule and travelled by way of Timbuktu. It says the journey made a deep impression on the Egyptians.
+      - type: text
+        text: |
+          It also mentions Timbuktu *chronicles* from the seventeenth century. They speak of thousands of companions. Their writers relied heavily on stories passed on by mouth, and they wrote more than two hundred years later.
+
+          Small differences remain. One article of the encyclopaedia places his return in 724 AH. Another dates the journey to 725 AH.
+      - type: gloss
+        term: hajj
+      - type: gloss
+        term: procession
+      - type: gloss
+        term: chronicle
+      - type: example
+        title: A worked example
+        setup: "A card says: \"Thousands went with the king.\""
+        moves:
+          - { label: Who says it, text: "The Timbuktu chronicles, as an encyclopaedia reports them." }
+          - { label: When they wrote, text: "In the seventeenth century, long after the journey." }
+          - { label: What to add, text: "They relied heavily on spoken stories, so treat the detail with care." }
+      - type: more
+        title: An older custom
+        source: "w:museum-records"
+        text: |
+          The encyclopaedia's article on Mali says that royal pilgrimage was an older habit of West African rulers. It names two earlier kings, Uli and Sakura, and calls Musa the most famous of the royal pilgrims.
+
+  - id: try
+    title: Match the report to the reporter
+    minutes: 4
+    blocks:
+      - type: sort
+        id: who
+        evidence: guided
+        prompt: According to the reading, who reports each statement?
+        categories:
+          - { id: khaldun, label: "Ibn Khaldun" }
+          - { id: ency, label: "Encyclopaedia of Islam, its own statement" }
+          - { id: chron, label: "Timbuktu chronicles" }
+        items:
+          - { id: i1, text: "More than twelve thousand attendants wore brocade and silk.", category: khaldun, feedback: "The reading gives this figure as Ibn Khaldun's." }
+          - { id: i2, text: "He left a deputy to rule while he was away.", category: ency, feedback: "The reading gives this as the encyclopaedia's statement." }
+          - { id: i3, text: "He travelled by way of Timbuktu.", category: ency, feedback: "The encyclopaedia says he went by way of Timbuktu." }
+          - { id: i4, text: "Writers in the 1600s, using spoken stories, told of thousands of companions.", category: chron, feedback: "These are the chronicles, written long after." }
+          - { id: i5, text: "News of his generosity spread afterwards.", category: khaldun, feedback: "The reading gives this in Ibn Khaldun's account." }
+        hint: "Look in the reading for each sentence and see whose name stands near it."
+  - id: repair
+    title: Two years, not a mistake to hide
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might say, "The years differ, so nothing can be trusted." Not so. The records give 724 AH and 725 AH for parts of the same journey. A careful reader reports the difference and says which article gives which.
+      - type: choice
+        id: years
+        evidence: guided
+        prompt: What is the best thing to write when two articles give different years?
+        options:
+          - { id: both, text: "Give both years and say which article gives each one.", correct: true, feedback: "Yes. The reader can see the difference and where it comes from." }
+          - { id: pick, text: "Choose the earlier year and leave the other one out.", feedback: "Nothing in the lesson says the earlier year is better. Leaving one out hides the difference." }
+          - { id: drop, text: "Say that no one knows whether the journey ever happened.", feedback: "A small difference in years does not cancel the journey that several writers report." }
+        unsure: "What would help the next reader check for themselves?"
+        hint: "Think about what gets lost if you keep only one."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A school fair was long ago. A newsletter written that week says it had a stall of books. A pupil's memory, told many years later, says it had thousands of books.
+      - type: choice
+        id: fair
+        evidence: independent
+        prompt: Which report about the fair is fairest?
+        options:
+          - { id: both, text: "Say the newsletter reports a book stall, and a later memory speaks of thousands.", correct: true, feedback: "Yes. Each claim stays with its speaker and its time." }
+          - { id: big, text: "Say there were thousands of books, because that memory has the larger number.", feedback: "A larger number is not a better one. The memory came long after." }
+          - { id: none, text: "Say there was no book stall, because the two reports do not sound alike.", feedback: "They can both be about a book stall. The number is what differs in detail." }
+        unsure: "Which report was made closer to the time?"
+        hint: "Keep each claim with the person who made it."
+        retry:
+          prompt: "Another one. A note from the day says, \"We planted a tree.\" A story told years later says, \"We planted a whole forest.\" What do you write?"
+          options:
+            - { id: fair, text: "The note says a tree was planted; a later story speaks of a forest.", correct: true, feedback: "Yes. Both are shown, with their times." }
+            - { id: forest, text: "A forest was planted, since the story is the one people remember.", feedback: "Remembering a story does not make its size right." }
+            - { id: nothing, text: "Nothing was planted, since the story and the note do not agree.", feedback: "They agree that something was planted. They differ about how much." }
+
+recall:
+  - { id: ih-g08.u4.l14.r1, q: "What does Ibn Khaldun report about Mansa Musa's procession?", a: "More than twelve thousand attendants in brocade and Yemeni silk, on a Hajj in 724 AH." }
+  - { id: ih-g08.u4.l14.r2, q: "Why treat the Timbuktu chronicles' details with care here?", a: "They were written in the seventeenth century and relied heavily on spoken stories." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw three columns: Ibn Khaldun, Encyclopaedia of Islam, Timbuktu chronicles. Put each of these in the right column: more than twelve thousand attendants; travelled by way of Timbuktu; left a deputy; thousands of companions, written in the 1600s. Then write one line about the two years, 724 and 725 AH.

@@ -1,0 +1,127 @@
+id: ih-g08.u3.l12
+unit: ih-g08.u3
+number: 12
+slug: how-sure-is-a-date
+title: How sure is a date?
+question: How sure can we be about a date?
+outcome:
+  id: ih-g08.u3.o12
+  can: read a date marked about or derived and say how sure it is
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: about, term: about, plain: "close to this year, not exactly" }
+  - { id: derived, term: derived, plain: "worked out from something else, such as another calendar" }
+  - { id: estimate, term: rough estimate, plain: "a careful guess that may be far out" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A word before a number
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          At a museum case, Lina reads a label: Made about 900. Her friend says it must have been made in the year 900 exactly.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does the word about tell Lina?
+        options:
+          - { id: near, text: "The year is near 900, but not fixed.", correct: true, feedback: "Yes. About is an honest warning that the year is not fixed." }
+          - { id: exact, text: "The year is 900, said in a friendly way.", feedback: "If the year were sure, the label would not need the word about." }
+          - { id: none, text: "Nobody knows anything about the date.", feedback: "About 900 still says something: not 1500, for instance. It just is not exact." }
+        unsure: "When you say you will arrive about six, what do you mean?"
+        hint: "Compare it with how you use the word at home."
+
+  - id: read
+    title: Three kinds of date
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Two calendars appear here. CE counts years of the common calendar. AH counts years from the Hijrah, using moon months. An AH year is shorter, so one AH year often covers parts of two CE years.
+
+          A writer may state a year. Al-Idrisi gives AH 510 for the palace of Ghana's king. Changing it to 1116 or 1117 CE is working it out.
+      - type: text
+        text: |
+          The museum's record puts the end of Ghana's rule about 1235 CE, about AH 633, and marks it derived. The record for Mali says Mari Jata took over about AH 632, also derived. These two records tell of the same change and give neighbouring years. That is why the word about matters.
+
+          For Ghana's start, the record gives only about 300 CE, to the century. It says more evidence is needed. That is a rough estimate.
+      - type: text
+        text: |
+          A dated claim card keeps four things together: the claim, the date with its warning words, who says it, and how sure you can be. When you copy a date, copy the warning too. A number that loses the word about looks surer than it was.
+      - type: figure
+        asset: ih-g08-u3-timeline
+      - type: gloss
+        term: about
+      - type: gloss
+        term: derived
+      - type: gloss
+        term: estimate
+      - type: example
+        title: A worked example
+        setup: "Make a dated claim card for the takeover."
+        moves:
+          - { label: Claim, text: "Ghana's old rule was taken over by the Susu, then by Mali." }
+          - { label: Date, text: "About 1235 CE (about AH 633), derived." }
+          - { label: Who says it, text: "Ibn Khaldun tells the takeover; the museum's record works out the year." }
+          - { label: How sure, text: "Near, not exact. Do not write it as a day or a fixed year." }
+
+  - id: try
+    title: Sort the dates
+    minutes: 4
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Where does each date come from?
+        categories:
+          - { id: stated, label: "A writer states this year" }
+          - { id: worked, label: "Worked out or estimated" }
+        items:
+          - { id: palace, text: "AH 510, al-Idrisi's year for the palace.", category: stated, feedback: "Al-Idrisi gives this year in his report." }
+          - { id: ce, text: "1116 or 1117 CE, changed from AH 510.", category: worked, feedback: "This comes from changing one calendar into the other." }
+          - { id: embassy, text: "AH 762, Ibn Khaldun's year for an embassy to Fez.", category: stated, feedback: "Ibn Khaldun gives this year." }
+          - { id: end, text: "About 1235 CE, marked derived, for the end of Ghana's rule.", category: worked, feedback: "The record says derived and about." }
+          - { id: start, text: "About 300 CE, to the century, for Ghana's start.", category: worked, feedback: "This is a rough estimate, and the record asks for more evidence." }
+        hint: "Look for words that show working out, and for a year a writer is said to give."
+        after: "A year a writer states can still be wrong. It is only a different kind of date."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up label says a well was dug about 900, derived. Which sentence is honest?
+        options:
+          - { id: near, text: "The well was dug near 900; the year was worked out.", correct: true, feedback: "Yes. It keeps both warnings: near, and worked out." }
+          - { id: fixed, text: "The well was dug in 900, as the label shows.", feedback: "This drops the word about. A number without the warning looks surer than it is." }
+          - { id: wrong, text: "The date is derived, so it is probably wrong.", feedback: "Working out a date is not guessing wildly. It simply is not a stated, fixed year." }
+        unsure: "Which words on the label must not be dropped?"
+        hint: "Count the warnings on the label."
+        retry:
+          prompt: "Another one. A record says an old road was used about 1100, a rough estimate. Which is fair to write?"
+          options:
+            - { id: fair, text: "A rough estimate puts its use around 1100.", correct: true, feedback: "Yes. It passes the warning on with the number." }
+            - { id: day, text: "Travellers first used it in the year 1100.", feedback: "The record says nothing about first use, and its year is not fixed." }
+            - { id: never, text: "Nothing at all can be said about when it was used.", feedback: "A rough estimate still says something. Say it, with its warning." }
+
+recall:
+  - { id: ih-g08.u3.l12.r1, q: "What does derived mean beside a date?", a: "It was worked out from something else, for example by changing calendars." }
+  - { id: ih-g08.u3.l12.r2, q: "Why might one change be given as AH 632 in one record and 633 in another?", a: "Both say about, and both are worked out, so they are near, not exact." }
+
+explore:
+  - title: Two records, two years
+    text: |
+      One record gives about AH 632 and another about AH 633 for Mali taking over. Write one sentence that reports both without saying either is exact.
+    source: "w:museum-records"
+    answer: "For example: the museum's records place the takeover around AH 632 to 633, both worked out."
+
+paper:
+  title: Without a screen
+  text: |
+    Make a card with four lines: claim, date, who says it, how sure. Fill it for the palace of Ghana's king (AH 510, al-Idrisi). Then write a second card for the start of Ghana (about 300, rough estimate). The answers are on the answer page for this lesson.

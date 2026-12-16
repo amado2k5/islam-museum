@@ -1,0 +1,131 @@
+id: ih-g08.u5.l19
+unit: ih-g08.u5
+number: 19
+slug: what-he-disliked
+title: Saw it, or judged it?
+question: What did he dislike, and why be careful?
+outcome:
+  id: ih-g08.u5.o3
+  can: separate a traveller's opinion from what he reports happening
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: opinion, term: opinion, plain: "what someone thinks about a thing, which others may see differently" }
+  - { id: custom, term: custom, plain: "the usual way people in a place do something" }
+sources: [ "w:museum-records" ]
+
+steps:
+  - id: open
+    title: Two sentences
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A made-up trip diary says: "We ate millet. The meal was poor." Your friend says both sentences are facts, because the writer was there.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What do you think of your friend's idea?
+        options:
+          - { id: split, text: "The first tells what was eaten; the second tells what the writer thought of it.", correct: true, feedback: "Yes. Being there does not turn a judgement into a fact everyone must share." }
+          - { id: both, text: "Both are facts, because an eyewitness wrote both.", feedback: "Another person at the same meal might have liked it." }
+          - { id: none, text: "Neither can be used, because diaries are only opinions.", feedback: "A diary can report real events as well as views." }
+        unsure: "Ask: would two people at the meal have to agree on each sentence?"
+        hint: "Look at the word 'poor'."
+
+  - id: read
+    title: Read his complaints
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          At Walata, Ibn Battuta says, the ruler's deputy showed disdain for the visiting merchants, and he at first regretted coming. A reception turned out to be crushed millet with a little honey and milk, and he says the hospitality was meagre. In the city of Mali he calls the sultan, Mansa Sulayman, a miser from whom no great gift could be hoped for.
+
+          Each of these has something that happened and something he thought about it. We keep them apart.
+      - type: more
+        title: Where this comes from
+        text: What he did not like.
+        source: w:museum-records
+      - type: gloss
+        term: opinion
+      - type: text
+        text: |
+          He also did not approve of some customs of the Massufa at Walata. Women and men who were not relatives spent friendly time together. He judged this by the custom of his own land. He was surprised too that only a sister's sons inherited.
+      - type: gloss
+        term: custom
+      - type: text
+        text: |
+          Why be careful? A visitor compares a new place with home. In the same report he says these people kept the prayers and studied. His dislike is one view from one journey. It does not tell us what is right for them, and it is no reason to look down on anyone.
+
+          The museum's record also says that material quoted by the historian Ibn Khaldun calls Mansa Sulayman's rule firm and says the kingdom grew wider. That is a different kind of statement from "a miser". The two do not cancel each other.
+      - type: example
+        title: A worked example
+        setup: "Split this: the sultan's meal was in memory of another ruler, and the sultan was a miser."
+        moves:
+          - { label: Reported event, text: "Ibn Battuta says Mansa Sulayman gave a meal in memory of the Marinid sultan Abu al-Hasan." }
+          - { label: Judgement, text: "Ibn Battuta calls Mansa Sulayman a miser." }
+          - { label: Careful sentence, text: "Ibn Battuta judged him a miser; material in Ibn Khaldun speaks of firm rule." }
+
+  - id: sort
+    title: Saw or judged
+    minutes: 3
+    blocks:
+      - type: figure
+        asset: ih-g08-u5-saw-judged
+      - type: sort
+        id: split
+        evidence: guided
+        prompt: Which column does each sentence belong in?
+        categories:
+          - { id: happened, label: "He reports it happening" }
+          - { id: judged, label: "He judges it" }
+        items:
+          - { id: millet, text: "The reception was crushed millet with honey and milk.", category: happened, feedback: "This tells what was served." }
+          - { id: meagre, text: "The hospitality was meagre.", category: judged, feedback: "'Meagre' says what he thought of it." }
+          - { id: meal, text: "The sultan gave a memorial meal.", category: happened, feedback: "This is an event." }
+          - { id: miser, text: "The sultan was a miser.", category: judged, feedback: "This is his view of the man." }
+        hint: "Could someone at the same place see it differently?"
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 5
+    blocks:
+      - type: story
+        text: |
+          A made-up visitor writes: "In this town people eat supper after dark. It is a silly habit."
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which line can go in a museum's "what happened" column?
+        options:
+          - { id: eat, text: "The visitor reports that people ate supper after dark.", correct: true, feedback: "Yes. This keeps the event and names the reporter." }
+          - { id: silly, text: "The town had a silly habit.", feedback: "'Silly' is the visitor's judgement, not an event." }
+          - { id: all, text: "The people there did not know how to plan a day.", feedback: "That judges the people and adds what the note never says." }
+        reason:
+          prompt: Why leave "silly" out of that column?
+          options:
+            - { id: view, text: "It is the visitor's view, which others may not share.", correct: true, feedback: "Right. It may go in the judged column, with their name." }
+            - { id: rude, text: "Museums may never show what visitors thought.", feedback: "A museum can show a view, if it says whose it is." }
+            - { id: wrong, text: "The visitor must be wrong about the time of supper.", feedback: "Nothing shows they were wrong about that." }
+        unsure: "Cross out the words that say how the writer felt. What is left?"
+        hint: "Which words would a person from that town perhaps argue with?"
+        retry:
+          prompt: "Another one. \"The market closed at noon, which was very lazy.\" Which belongs in the \"what happened\" column?"
+          options:
+            - { id: noon, text: "The writer reports that the market closed at noon.", correct: true, feedback: "Yes." }
+            - { id: lazy, text: "The traders were lazy.", feedback: "That is a judgement, and it is about people." }
+            - { id: early, text: "The market closed much too early.", feedback: "'Too early' compares it with what the writer expected." }
+      - type: safety
+        title: Views about people
+        text: |
+          Calling a whole group of people bad because of one report can hurt others. If someone is being picked on for where they come from or how they live, tell a trusted adult.
+
+recall:
+  - { id: ih-g08.u5.l19.r1, q: "Give one thing Ibn Battuta disliked, and mark it as his view.", a: "For example: he says the hospitality at Walata was meagre, or he calls Mansa Sulayman a miser. These are his judgements." }
+  - { id: ih-g08.u5.l19.r2, q: "Why be careful with a traveller's dislike?", a: "It is one visitor's view, measured against what he knew at home. It does not settle what a whole people is like." }
+
+paper:
+  title: Without a screen
+  text: |
+    Fold a page into two columns, "Saw" and "Judged". Place these: crushed millet was served; the meal was meagre; the sultan gave a memorial meal; the sultan was a miser. Write "Ibn Battuta says" at the top of the page. The answers are on the answer page for this lesson.

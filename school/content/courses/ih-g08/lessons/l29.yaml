@@ -1,0 +1,125 @@
+id: ih-g08.u8.l29
+unit: ih-g08.u8
+number: 29
+slug: ports-across-the-sea
+title: Ports across the water
+question: How did the sea link distant ports?
+outcome:
+  id: ih-g08.u8.o29
+  can: name ports on a sea journey and say what an account reports about each
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: port, term: port, plain: "a town where ships stop to load, unload or shelter" }
+  - { id: link, term: link, plain: "a connection between two places, such as a journey or goods that moved" }
+sources: ["w:lee-ibn-battuta-1829", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A port with no water
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Imagine a large town on the shore. It has no fields and no trees, and people collect rain to drink. Yet rich merchants live there, and ships from India sometimes arrive.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What might let people live and trade in a town like this?
+        options:
+          - { id: sea, text: "Ships can bring people and goods that the land there does not give.", correct: true, feedback: "That is a good idea to test. The account speaks of ships and merchants. It does not list everything the ships carried." }
+          - { id: farms, text: "Large farms around the town feed the merchants.", feedback: "The description says the town has no fields or trees. Look for another way goods could arrive." }
+          - { id: river, text: "A wide river brings water and boats from inland.", feedback: "People there collect rain to drink. No river appears in this description." }
+        unsure: "Think about what a town on the shore can reach that a town with good fields may not need."
+        hint: "Ask where things could come from if the ground gives little."
+
+  - id: read
+    title: Two writers on the ports
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: port
+      - type: gloss
+        term: link
+      - type: text
+        text: |
+          Ibn Battuta was a traveller from Tangier. Samuel Lee's English translation of his travels, printed in 1829, places this sea journey after 1328 CE (729 AH).
+
+          Ibn Battuta says Aden stands on the shore, with no seed, water or tree. People keep rain water in tanks. Vessels from India arrive there from time to time. He sailed from Aden to Zayla in four days, and from Zayla to Mogadishu in fifteen. Later he sailed to Mombasa and Kilwa, and then to Zafar.
+      - type: text
+        text: |
+          The museum's records cite a geography dictionary by Yaqut. There Aden is a harbour for boats where merchants gather, a trading town with no water or pasture of its own.
+
+          The records also say that Ibn Battuta describes cloth made in Mogadishu and sent to Egypt and elsewhere. That is a link by goods. It does not say which ships carried the cloth, or by what way.
+      - type: more
+        title: Where this comes from
+        source: "w:lee-ibn-battuta-1829"
+        text: |
+          The sea journey is from Samuel Lee's English translation of 1829, made from shortened Arabic copies. It is old, and some names are spelled differently from today. The museum's records cite Arabic works that the school did not open.
+      - type: example
+        title: A worked example
+        setup: "Claim to check: Mombasa was linked to other places by trade in food."
+        moves:
+          - { label: What is reported, text: "Ibn Battuta says no grain grows on the island, and that grain is brought from other places." }
+          - { label: What it shows, text: "Food reached Mombasa from outside. That is a link." }
+          - { label: What it leaves out, text: "He does not name the places the grain came from." }
+
+  - id: practise
+    title: Put the stops in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: stops
+        evidence: guided
+        prompt: Put these stops in the order Ibn Battuta reached them on this journey.
+        items:
+          - { id: aden, text: "Aden" }
+          - { id: zayla, text: "Zayla" }
+          - { id: mog, text: "Mogadishu" }
+          - { id: momb, text: "Mombasa" }
+          - { id: zafar, text: "Zafar" }
+        orders:
+          - [aden, zayla, mog, momb, zafar]
+        why: "He sailed from Aden to Zayla, then to Mogadishu, later to Mombasa and Kilwa, and then to Zafar."
+        hint: "Read the second paragraph about him again and follow the word then."
+        unsure: "Start with the town that has rain tanks."
+
+  - id: transfer
+    title: Which claim holds?
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Ibn Battuta says Zafar stands on the shore of the Indian sea, and that people there carry horses to India. He calls it the farthest city of Yemen.
+      - type: choice
+        id: claim
+        evidence: independent
+        prompt: Which claim does this support?
+        options:
+          - { id: horses, text: "The account reports a link between Zafar and India by the carrying of horses.", correct: true, feedback: "Yes. It names both ends and the goods, and it stays with what is reported." }
+          - { id: allships, text: "Every ship that left Zafar was carrying horses to India.", feedback: "The sentence says horses are carried. It does not say that every ship did this." }
+          - { id: aden, text: "The horses went to India by way of Aden.", feedback: "Aden is not named in this statement about horses. Adding it would draw a road no one reported." }
+        unsure: "Find the two places and the thing that is carried."
+        hint: "Ask which words in each option the story does not give."
+        retry:
+          prompt: "Another one. Ibn Battuta says the greatest gift people there give is ivory, and that gold is seldom given. He is speaking of the East African coast. Which claim holds?"
+          options:
+            - { id: gift, text: "He reports ivory as a great gift there.", correct: true, feedback: "Yes. It says what he reports about gifts and no more." }
+            - { id: nogold, text: "There was no gold trade anywhere on that coast.", feedback: "His sentence is about gifts, and says gold is seldom given. It says nothing about all trade." }
+            - { id: india, text: "All of that ivory was shipped to India.", feedback: "The sentence names no destination for ivory." }
+
+recall:
+  - { id: ih-g08.u8.l29.r1, q: "Which two sea journeys on this route does Ibn Battuta give a number of days for?", a: "Aden to Zayla, four days, and Zayla to Mogadishu, fifteen days." }
+  - { id: ih-g08.u8.l29.r2, q: "Why is grain brought to Mombasa a link?", a: "It shows food reached the island from other places, though the account does not name them." }
+
+explore:
+  - title: A later fleet
+    text: |
+      A museum record, citing Britannica, says a Chinese fleet under Zheng He left China in 1413. Part of it visited Aden and a place the record calls Dhofar, and the fleet called at towns on the east coast of Africa. This is a different witness, many years after Ibn Battuta. It does not prove what he saw. It does show that these coasts were still reached from far away.
+    source: "w:museum-records"
+
+paper:
+  title: Without a screen
+  text: |
+    Write Aden, Zayla, Mogadishu, Mombasa and Zafar on five slips. Lay them in the order Ibn Battuta reached them. Under each slip, write one thing he or another writer reports about that port, or write "nothing given here".

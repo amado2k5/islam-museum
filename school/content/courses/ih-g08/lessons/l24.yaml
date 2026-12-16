@@ -1,0 +1,113 @@
+id: ih-g08.u6.l24
+unit: ih-g08.u6
+number: 24
+slug: what-the-manuscripts-can-tell
+title: What the manuscripts can tell
+question: What do the manuscripts tell, and not tell?
+outcome:
+  id: ih-g08.u6.o4
+  can: say what a catalogue count of manuscripts can and cannot show
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: manuscript, term: manuscript, plain: "a text written by hand" }
+  - { id: catalogue, term: catalogue, plain: "a list that records the items in a collection" }
+  - { id: estimate, term: estimate, plain: "a number judged roughly, not counted one by one" }
+sources: ["w:museum-records"]
+steps:
+  - id: open
+    title: A big number
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A poster says: "Hundreds of thousands of books prove that everyone in old Timbuktu could read." A pupil is impressed by the number and wants to copy it.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which part of the poster worries you most?
+        options:
+          - { id: everyone, text: "That everyone could read, because a count of books does not count readers.", correct: true, feedback: "A sharp doubt. Keep it, and check what the records count." }
+          - { id: old, text: "That the city is called old, because Timbuktu cannot have a past.", feedback: "The records give dates for the city's past. Look at the claim about people." }
+          - { id: books, text: "That books are mentioned, because books never tell us about a city.", feedback: "Books can tell us something. The question is what, and how much." }
+        unsure: "Which part of the poster goes further than counting?"
+        hint: "Ask what was counted and what was not."
+  - id: read
+    title: What was counted
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          The museum's records call Timbuktu's family libraries rich in *manuscripts*, on subjects such as law, astronomy and medicine.
+
+          One record uses an open *catalogue* listing by the Hill Museum and Manuscript Library, dated 9 November 2026. It records 102,304 manuscripts and parts of manuscripts from Timbuktu, in 26 libraries.
+      - type: gloss
+        term: manuscript
+      - type: gloss
+        term: catalogue
+      - type: text
+        text: |
+          The record warns that these are counts of catalogue entries, not of different works. The listing does not give their languages. Another record gives a larger *estimate* for the city's private libraries, about 400,000.
+      - type: gloss
+        term: estimate
+      - type: more
+        title: Two numbers
+        text: "A listed count and an estimate answer different questions, so do not add them or swap them. Neither one says how old each manuscript is."
+        source: "w:museum-records"
+      - type: text
+        text: |
+          A manuscript is evidence you can examine for yourself or through a careful description. It can show what was written on its pages and that someone took the trouble to copy it. A collection can show which kinds of writing a family or library kept.
+
+          But a list is not the same as reading every item. The listing used here tells us how many entries there are and in how many libraries. It does not tell us who wrote each text, who read it, or whether it was written in Timbuktu. To answer those, a researcher would need to look at the items and at other evidence.
+      - type: example
+        title: A museum label, step by step
+        setup: "An invented label: a handwritten law book in a family library."
+        moves:
+          - { label: What it is, text: "A handwritten book about law." }
+          - { label: What it shows, text: "Someone wrote or copied this text, and the library keeps it." }
+          - { label: What it cannot show, text: "How many people read it, or what the whole city knew." }
+  - id: try
+    title: Can the list show it?
+    minutes: 4
+    blocks:
+      - type: sort
+        id: can-show
+        evidence: guided
+        prompt: "Use only the catalogue listing described above. Can it show each sentence?"
+        categories:
+          - { id: yes, label: The listing shows it }
+          - { id: no, label: The listing cannot show it }
+        items:
+          - { id: a, text: "Entries from Timbuktu are recorded in 26 libraries.", category: yes, feedback: "The listing gives this number." }
+          - { id: b, text: "Every entry is a different work.", category: no, feedback: "The record says the counts are of entries, not of different works." }
+          - { id: c, text: "Most of the manuscripts are in one named language.", category: no, feedback: "The listing does not give languages." }
+          - { id: d, text: "More than 100,000 manuscripts and parts from Timbuktu are listed.", category: yes, feedback: "102,304 is more than 100,000." }
+        hint: "Ask what the list writes down, and what it leaves out."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: recipe
+        evidence: independent
+        prompt: "An invented museum has a list of 300 handwritten letters from one town. Which label is fair?"
+        options:
+          - { id: fair, text: "The list records 300 letters from this town. It does not tell us how many townspeople could write.", correct: true, feedback: "Yes. It states the count and the limit." }
+          - { id: writers, text: "The list records 300 letters, so 300 different townspeople knew how to write.", feedback: "One person can write many letters, and someone can write for another." }
+          - { id: busy, text: "The list records 300 letters, so this was surely the most learned town of its time.", feedback: "There is no list here from any other town to compare." }
+        unsure: "What was counted? Was it letters or people?"
+        hint: "Check whether each label counts the same thing as the list."
+        retry:
+          prompt: "A second invented list records 50 handwritten song sheets from one house. Which label is fair?"
+          options:
+            - { id: fair, text: "Fifty song sheets are listed from this house. The list alone does not show who sang them.", correct: true, feedback: "Yes. What is listed is stated, and so is one limit." }
+            - { id: singers, text: "Fifty singers lived in this house, one for each of the listed sheets.", feedback: "Sheets are not singers." }
+            - { id: all, text: "These are all the songs that the people of the town ever knew.", feedback: "One house's sheets cannot show all the songs of a town." }
+recall:
+  - { id: ih-g08.u6.l24.r1, q: "What does the figure of 102,304 count?", a: "Manuscripts and parts of manuscripts from Timbuktu recorded in an open catalogue listing of 9 November 2026. It does not count different works or readers." }
+  - { id: ih-g08.u6.l24.r2, q: "Name two things a museum label should say about a manuscript.", a: "What it is, then what it shows. A careful label also says what it cannot show." }
+paper:
+  title: Without a screen
+  text: |
+    Fold a card in three. On the first part write what an invented manuscript is. On the second write what it shows. On the third write one thing it cannot show.

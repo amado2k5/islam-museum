@@ -1,0 +1,142 @@
+id: ih-g08.u5.l17
+unit: ih-g08.u5
+number: 17
+slug: when-and-why-he-went
+title: A date on the road
+question: When and why did he go?
+outcome:
+  id: ih-g08.u5.o1
+  can: date Ibn Battuta's visit to Mali and name his route from his report
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: caravan, term: caravan, plain: "a group that travels together, often with animals carrying goods" }
+  - { id: ah, term: AH, plain: "a year counted in the Muslim calendar, which starts from the Hijrah" }
+  - { id: dictate, term: dictate, plain: "to say words aloud so that another person writes them down" }
+sources: [ "w:museum-records" ]
+
+steps:
+  - id: open
+    title: A label with no date
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil is making a wall label: "A man from Tangier visited Mali." Her partner asks, "When? By which road? How do you know?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Before you read, which fact would a traveller's own report be best placed to give?
+        options:
+          - { id: stops, text: "The places he says he passed through, in order.", correct: true, feedback: "Yes. A traveller can tell where he went. We still need to read it with care." }
+          - { id: all, text: "Everything that happened in Mali that year.", feedback: "One visitor sees only some places and meets only some people." }
+          - { id: after, text: "What happened in Mali long after he left.", feedback: "He was not there to see it." }
+        unsure: "Think of your own trip somewhere. What could you tell, and what would you have no way to know?"
+        hint: "Ask what a person can know from being there."
+
+  - id: read
+    title: Read the report
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Ibn Battuta was born in Tangier in 703 AH (1304 CE). His travel book is called the Rihla. In it he says that he left Sijilmasa, on the northern side of the desert, on the first day of 753 AH (1352 CE), with a caravan.
+
+          We use his report as the account of a man who was there. The school did not open the Arabic book itself.
+      - type: more
+        title: Where this comes from
+        text: What the museum's records say.
+        source: w:museum-records
+      - type: gloss
+        term: caravan
+      - type: gloss
+        term: ah
+      - type: text
+        text: |
+          He names his stops. After twenty-five days he reached Taghaza, a village where salt was dug. After a further desert crossing he reached Walata, two months after leaving Sijilmasa. He says he stayed there about fifty days. Then he took a guide and set out for the city of Mali. On the way he passed a village called Zaghari and a great river. He calls the river the Nile; a modern editor says it is the Niger.
+
+          He reached the city of Mali in 753 AH and left it in 754 AH (about 1353 CE).
+      - type: figure
+        asset: ih-g08-map-desert
+      - type: text
+        text: |
+          *Why* did he go? The museum's record, following a modern reference work, says he went at a sultan's command. It gives no more about his reasons.
+      - type: gloss
+        term: dictate
+      - type: text
+        text: |
+          Back in Fez, the sultan Abu Inan ordered him to *dictate* his travels. A writer, Ibn Juzayy, put them into a book, finished in 756 AH.
+      - type: example
+        title: A worked example
+        setup: "A claim for a label: \"Ibn Battuta was in Walata in 753 AH.\""
+        moves:
+          - { label: Who says it, text: "Ibn Battuta, in his own travel book." }
+          - { label: How he could know, text: "He says he was there himself." }
+          - { label: What the label should say, text: "Ibn Battuta says he reached Walata in 753 AH." }
+
+  - id: order
+    title: Put the road in order
+    minutes: 3
+    blocks:
+      - type: order
+        id: route
+        evidence: guided
+        prompt: Put the stops of the outward journey in the order he reports.
+        items:
+          - { id: sij, text: "Sijilmasa, where the caravan set out" }
+          - { id: tag, text: "Taghaza, the salt village" }
+          - { id: wal, text: "Walata" }
+          - { id: zag, text: "Zaghari" }
+          - { id: mal, text: "The city of Mali" }
+        orders:
+          - [ sij, tag, wal, zag, mal ]
+        why: "He left Sijilmasa, reached Taghaza, then Walata, then passed Zaghari on the way to the city of Mali."
+        hint: "Start with the place he left, then follow the words 'after' and 'on the way'."
+
+  - id: repair
+    title: Repair a sentence
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A likely mistake is to write, "Ibn Battuta went to Mali to study its people." The record used here does not say that. If you do not know a reason, say what the record does say and stop.
+
+  - id: transfer
+    title: Try a new traveller
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A made-up diary says: "I left the harbour in spring. I reached the hill town after nine days." It does not say why the writer travelled.
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which label sentence keeps to the diary?
+        options:
+          - { id: keep, text: "The writer says they reached the hill town nine days after leaving.", correct: true, feedback: "Yes. It gives the speaker and only what the diary says." }
+          - { id: trade, text: "The writer travelled to the hill town to sell goods there.", feedback: "The diary gives no reason for the journey." }
+          - { id: fast, text: "The road to the hill town always takes nine days.", feedback: "One journey took nine days. Another might take more or less." }
+        reason:
+          prompt: Why is that sentence the safe one?
+          options:
+            - { id: says, text: "It adds no reason and no rule that the diary does not give.", correct: true, feedback: "Right." }
+            - { id: short, text: "It is the shortest of the sentences.", feedback: "Length does not decide it. A short sentence can still add something." }
+            - { id: sure, text: "Diaries are always right about dates.", feedback: "A diary can be wrong. The sentence only says what the writer says." }
+        unsure: "Underline what the diary states. What is left out?"
+        hint: "Which sentence could you point to in the diary?"
+        retry:
+          prompt: "Another one. A made-up letter says: \"We crossed the valley in three days.\" Which sentence keeps to it?"
+          options:
+            - { id: keep, text: "The letter says the writers crossed the valley in three days.", correct: true, feedback: "Yes." }
+            - { id: easy, text: "The valley was easy to cross.", feedback: "The letter does not say how hard it was." }
+            - { id: far, text: "The valley is very wide.", feedback: "Three days tells the time taken, not the width." }
+
+recall:
+  - { id: ih-g08.u5.l17.r1, q: "In which year, AH, does Ibn Battuta say he set out from Sijilmasa for Mali?", a: "753 AH (1352 CE). He left the city of Mali in 754 AH." }
+  - { id: ih-g08.u5.l17.r2, q: "What does the museum's record say about why he went?", a: "It says he went at a sultan's command, following a modern reference work, and gives no more about his reasons." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write five cards: Sijilmasa, Taghaza, Walata, Zaghari, the city of Mali. Lay them in the order of the journey. Under Sijilmasa write 753 AH. Under the city of Mali write "left 754 AH". Add one card saying who reports all this. The answers are on the answer page for this lesson.

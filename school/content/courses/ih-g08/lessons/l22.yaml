@@ -1,0 +1,113 @@
+id: ih-g08.u6.l22
+unit: ih-g08.u6
+number: 22
+slug: a-change-of-rule
+title: A change of rule
+question: How did Songhay take the city?
+outcome:
+  id: ih-g08.u6.o2
+  can: state when Songhay took Timbuktu and who ruled before, and say where the records differ
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: rule, term: change of rule, plain: "when a place passes from one ruling power to another" }
+  - { id: chronicle, term: chronicle, plain: "a history that tells events in order of time" }
+sources: ["w:museum-records"]
+steps:
+  - id: open
+    title: Two dates on two cards
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Two pupils make cards about Timbuktu. One card says Songhay took the city in 1468. The other says 1469. Each pupil says, "I copied mine correctly."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Both pupils copied correctly. What would you guess?
+        options:
+          - { id: differ, text: "They used records that give different years, one year apart.", correct: true, feedback: "That is worth checking. The next step shows the two records." }
+          - { id: twice, text: "The city was certainly taken twice, once in each of the two years.", feedback: "Two dates can be two records of one event. We need more than the dates to say it happened twice." }
+          - { id: wrong, text: "One pupil is wrong, so the other card must be completely right.", feedback: "Perhaps, but copying can be correct while the records themselves differ." }
+        unsure: "Think about where a date on a card comes from."
+        hint: "Ask what each pupil was reading."
+  - id: read
+    title: Read the change
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Before Songhay, the city had passed out of the hands of Mali. One museum record says the Tuareg held it after Mali withdrew. It says their chief, Umar, asked Songhay for protection in 1469. The Songhay ruler, Sonni Ali, then took the city.
+
+          Another museum record, which cites a later history, gives 873 AH, or 1468 CE, and says the city passed to Songhay as Mali declined.
+      - type: gloss
+        term: rule
+      - type: text
+        text: |
+          The first record also says Sonni Ali treated the city's scholars harshly, because he linked them with the Tuareg. It reports too that a later Timbuktu *chronicle* credits him with kindness to some scholars.
+      - type: gloss
+        term: chronicle
+      - type: more
+        title: Who wrote against him
+        text: "The record notes that the Timbuktu chroniclers wrote for the Askia rulers, who overthrew Sonni Ali's family. That is a reason to read their complaints with care. It does not show they are false."
+        source: "w:museum-records"
+      - type: text
+        text: |
+          A chronicle is useful, but think about who wrote it and for whom. A writer who serves new rulers may describe the old ones sharply. A praising remark in the same book is worth noticing too.
+
+          When two records give different years, do not choose the one you like. Say what both agree on: the city passed to Songhay, and Sonni Ali was its ruler. Then show the difference: 1468 in one, 1469 in the other. The museum marks its CE year, 1468, as worked out from the AH year.
+      - type: example
+        title: A worked example
+        setup: "Write one careful sentence about the date."
+        moves:
+          - { label: Agreed, text: "Both records say Songhay took the city, under Sonni Ali." }
+          - { label: Different, text: "One gives 1468 and one gives 1469." }
+          - { label: Sentence, text: "\"Songhay, under Sonni Ali, took Timbuktu in 1468 or 1469.\"" }
+      - type: safety
+        title: If something worries you
+        text: "This lesson speaks of people treated harshly long ago. If anyone is treating you or someone else harshly now, tell a trusted adult."
+  - id: try
+    title: Put the change in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: rule-order
+        evidence: guided
+        prompt: "Use the first record. Put these in the order it gives."
+        items:
+          - { id: mali, text: "Mali withdraws from the city." }
+          - { id: tuareg, text: "The Tuareg hold the city." }
+          - { id: ask, text: "Umar asks Songhay for protection." }
+          - { id: take, text: "Sonni Ali takes the city." }
+        orders:
+          - [mali, tuareg, ask, take]
+        why: "The record says the Tuareg held the city after Mali withdrew, then their chief asked for protection, then Sonni Ali took it."
+        hint: "Start with who had the city before the Tuareg."
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: two-records
+        evidence: independent
+        prompt: "Invented records about a town: one says a new ruler took it in 1402. Another says 1403. Both name the same ruler. What is the best label?"
+        options:
+          - { id: both, text: "Taken by this ruler in 1402 or 1403; the two records differ by a year.", correct: true, feedback: "Yes. It states what agrees and shows what differs." }
+          - { id: first, text: "Taken by this ruler in 1402, because the earlier year is the better one.", feedback: "An earlier year is not better by itself. Nothing shown says which record is stronger." }
+          - { id: none, text: "The ruler never took the town, because the records do not agree on the year.", feedback: "Both records say the ruler took it. They differ only on the year." }
+        unsure: "What do the two records share? What do they not share?"
+        hint: "A good label keeps both what agrees and what does not."
+        retry:
+          prompt: "Another pair of invented records: both say a bridge was opened by the same governor. One says in spring, one says in summer. What is the best label?"
+          options:
+            - { id: both, text: "Opened by this governor, in spring or summer; the records differ.", correct: true, feedback: "Yes. The shared part is stated and the difference is visible." }
+            - { id: pick, text: "Opened by this governor in summer, since that is the later report.", feedback: "Being later does not make a report right." }
+            - { id: twice, text: "Opened twice by this governor, first in spring and again in summer.", feedback: "Two dates do not show two openings." }
+recall:
+  - { id: ih-g08.u6.l22.r1, q: "In which years do the two museum records put Songhay's taking of Timbuktu, and under which ruler?", a: "In 1468 (873 AH) or 1469, under Sonni Ali." }
+  - { id: ih-g08.u6.l22.r2, q: "Why read the chroniclers' complaints about Sonni Ali with care?", a: "The museum's record says they wrote for the Askia rulers, who overthrew his family. Care does not mean the complaints are false." }
+paper:
+  title: Without a screen
+  text: |
+    Draw three boxes in a row: Mali, Tuareg, Songhay. Add arrows. Under the last arrow write "1468 or 1469". Below the boxes, write one sentence about what the two records agree on and one about how they differ.

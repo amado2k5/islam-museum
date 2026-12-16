@@ -1,0 +1,133 @@
+id: ih-g08.u7.l25
+unit: ih-g08.u7
+number: 25
+slug: where-is-the-swahili-coast
+title: Three ports on one coast
+question: Where is the Swahili coast?
+outcome:
+  id: ih-g08.u7.o1
+  can: locate Mogadishu, Mombasa and Kilwa and say what the sketch map can and cannot show
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: coast, term: coast, plain: "the land along the edge of a sea" }
+  - { id: port, term: port, plain: "a town or city where ships stop to load and unload" }
+  - { id: equator, term: equator, plain: "the imagined line round the middle of the Earth, halfway between north and south" }
+sources: ["w:museum-records", "w:lee-ibn-battuta-1829"]
+
+steps:
+  - id: open
+    title: Three names, one sea
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil has three name cards: *Mogadishu*, *Mombasa* and *Kilwa*. She knows that all three were places on the East African side of the Indian Ocean. She wants to lay the cards on a map, from north to south.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would help her most to put the three places in order from north to south?
+        options:
+          - { id: position, text: "A recorded position for each place, north or south of the equator.", correct: true, feedback: "Yes. A position tells you where each place is, so the three can be compared in the same way." }
+          - { id: alphabet, text: "The names put in the order of the alphabet, from A to Z.", feedback: "The alphabet sorts words. It tells you nothing about where a place is." }
+          - { id: story, text: "The order in which a traveller's book happens to mention them.", feedback: "A book may follow a journey, but a journey can turn and go back. Look for something that records position." }
+        unsure: "What would you need to know about a place to say it is north of another?"
+        hint: "Ask what kind of information is about position."
+
+  - id: read
+    title: Find the places
+    minutes: 4
+    blocks:
+      - type: gloss
+        term: coast
+      - type: gloss
+        term: port
+      - type: text
+        text: |
+          The museum's record describes the *Swahili coast* as the coast of Kenya, Tanzania and northern Mozambique, in southeastern Africa. Kenya, Tanzania and Mozambique are modern countries. We name them only to show where places are.
+
+          The museum's records call Mombasa a Swahili port city of Kenya, and Kilwa a Swahili island city off Tanzania. They call Mogadishu a port city on the Somali coast, which Ibn Battuta visited. So Mogadishu lies to the north of the area that the Swahili coast record describes. This unit reads all three together as ports of the East African coast.
+      - type: gloss
+        term: equator
+      - type: text
+        text: |
+          The records give each city a position. Mogadishu is about 2 degrees north of the *equator*. Mombasa is about 4 degrees south of it, and Kilwa about 9 degrees south.
+      - type: figure
+        asset: ih-g08-map-coast
+      - type: text
+        text: |
+          On this sketch a solid line joins places where a report names a journey between them. Ibn Battuta says he sailed to Mogadishu from Zayla, went on from there to Mombasa, and then to Kilwa. A line is not the path of his ship. The report does not draw one.
+      - type: example
+        title: A worked example
+        setup: "Where does Aden go, compared with Mogadishu? Aden is a port in southern Yemen."
+        moves:
+          - { label: Find both, text: "Both names are on the sketch map." }
+          - { label: Compare, text: "Aden is drawn higher up the page than Mogadishu, and north is at the top." }
+          - { label: Say it carefully, text: "Aden is north of Mogadishu. This does not say how long a voyage between them took." }
+      - type: more
+        title: Where these facts come from
+        source: "w:museum-records"
+        text: |
+          The positions and short descriptions come from the Islam Museum's place records. Some of those records are still drafts, and no historian has checked them for this course.
+      - type: more
+        title: The traveller's journey
+        source: "w:lee-ibn-battuta-1829"
+        text: |
+          The names of the journeys come from Samuel Lee's 1829 English translation of Ibn Battuta. Lee spells the places Makdashu, Mambasa and Kulwa. He worked from a shortened Arabic text.
+
+  - id: try
+    title: North to south
+    minutes: 4
+    blocks:
+      - type: order
+        id: north-south
+        evidence: guided
+        prompt: Use the positions or the map. Put these from north to south.
+        items:
+          - { id: kilwa, text: "Kilwa" }
+          - { id: mogadishu, text: "Mogadishu" }
+          - { id: mombasa, text: "Mombasa" }
+        orders:
+          - [mogadishu, mombasa, kilwa]
+        why: "Mogadishu is north of the equator. Mombasa and Kilwa are south of it, and Kilwa is further south than Mombasa."
+        hint: "Start with the one place that is north of the equator."
+        unsure: "Look at the degrees. Which are north, which are south, and how far?"
+
+  - id: repair
+    title: What a line cannot say
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Someone might say, "The straight line shows where the ship went." It does not. The line only says that a report names a journey between two places. It does not show turns, stops or distance travelled. Say *documented journey* for what a report names, and do not call the drawn line a route.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up sketch map shows towns called Reed, Salt and Fig, with north at the top. Reed is highest, Fig is lowest. A report names a boat journey from Reed to Salt, shown by a solid line. What can you fairly say?"
+        options:
+          - { id: fair, text: "Reed is north of Fig, and a report names a journey from Reed to Salt.", correct: true, feedback: "Yes. The first comes from the positions and the second from the report. Neither adds anything." }
+          - { id: straight, text: "The boat from Reed to Salt went straight along the drawn line.", feedback: "The line joins the two places. No report here gives the path the boat took." }
+          - { id: fig, text: "Nobody ever travelled to Fig, because no line reaches it.", feedback: "No line means no report on this sketch names a journey there. It does not mean that no one went." }
+        unsure: "Which statements come from positions, and which from a report? What is added by guessing?"
+        hint: "Ask where each part of a sentence comes from."
+        retry:
+          prompt: "Another one. A made-up sketch shows Hill above Lake, with north at the top, and no line between them. What can you fairly say?"
+          options:
+            - { id: fair, text: "Hill is north of Lake. The sketch shows no named journey between them.", correct: true, feedback: "Yes. It keeps to the positions and to what is drawn." }
+            - { id: never, text: "No one could travel between Hill and Lake at all.", feedback: "A missing line is silence. It does not show that travel was impossible." }
+            - { id: near, text: "Hill and Lake are only a short walk apart.", feedback: "The sketch gives no distance and no time. That would be a guess." }
+
+recall:
+  - { id: ih-g08.u7.l25.r1, q: "Name the three cities from north to south.", a: "Mogadishu, then Mombasa, then Kilwa." }
+  - { id: ih-g08.u7.l25.r2, q: "What does a solid line on this sketch map show?", a: "That a report names a journey between two places. It does not show the path the ship took." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line down a page for the coast, with north at the top and a line across marked "equator". Place Mogadishu just above it, then Mombasa and Kilwa below, Kilwa lowest. Write under your sketch: "A sketch. Not to scale." Then write one thing the sketch does not tell you.

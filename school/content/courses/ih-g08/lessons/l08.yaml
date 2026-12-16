@@ -1,0 +1,159 @@
+id: ih-g08.u2.l8
+unit: ih-g08.u2
+number: 8
+slug: who-else-crossed
+title: People the record barely shows
+question: Who else crossed, and at what cost?
+outcome:
+  id: ih-g08.u2.o4
+  can: say what the account tells about the people around the crossing, enslaved people included, and what it leaves out
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: enslaved, term: enslaved person, plain: "a person held as property and made to work, without freedom to leave" }
+  - { id: partial, term: partial record, plain: "a record that shows some things and leaves out others" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A class list of "people on the desert road" has only two lines: "a traveller" and "merchants". The teacher asks, "Who else was there, and how would we know?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "If a traveller's account names few workers, what can we say?"
+        options:
+          - id: missing
+            text: Others may have been there, but we must look for what he does say.
+            correct: true
+            feedback: "Yes. A short mention is a clue, and silence is not proof that nobody was there."
+          - id: nobody
+            text: Nobody else was there, or he would have listed every person.
+            feedback: "Travellers do not list everyone. Leaving someone out does not show they were absent."
+          - id: invent
+            text: We can describe the workers from our own imagination and call it history.
+            feedback: "Imagined details may help a story, but they are not evidence."
+        unsure: "Think about a letter about a trip. Does it name every person the writer passed?"
+        hint: "Ask what silence in a text can and cannot show."
+
+  - id: read
+    title: Read what is there
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: enslaved
+      - type: gloss
+        term: partial
+      - type: text
+        text: |
+          Ibn Battuta names people in his crossing of 753 AH (about 1352 CE). There is the caravan's leader, merchants of Sijilmasa, and later a guide and three companions.
+
+          At the salt village of Taghaza he says something else. The only people living there, he says, were *enslaved people* of the Massufa. They dug the salt. They lived on dates and meat that were brought to them.
+
+          This is one short passage from one visitor. It is a *partial record*. In what the museum's record gives, we do not hear their names or words. We do not learn how they came to be there or what happened to them.
+
+          Their work matters to the story of salt. A price on a distant market rested partly on hard work by people who were not free. The second sentence is this course's own reading, not Ibn Battuta's words.
+      - type: more
+        title: Where this comes from
+        source: "w:museum-records"
+        text: |
+          The museum's records cite Ibn Battuta's Arabic book, which the school did not open. The records used here do not tell us how many people were enslaved at Taghaza.
+      - type: example
+        title: A worked example
+        setup: "A sentence says: \"Enslaved people dug salt at Taghaza.\" How far can it go?"
+        moves:
+          - { label: Supported, text: "Ibn Battuta says enslaved people of the Massufa dug salt there." }
+          - { label: Not supported here, text: "Their number, their homes, their names and their feelings." }
+          - { label: Fair question, text: "Is there any source that lets them speak? We do not have one here." }
+      - type: safety
+        title: If this worries you
+        text: |
+          Slavery takes away a person's freedom. It is a hard subject. If it upsets you, or if you know of someone who is being forced to work or kept from leaving today, tell a trusted adult. You do not need proof first.
+
+  - id: try
+    title: Sort the record
+    minutes: 4
+    blocks:
+      - type: sort
+        id: record
+        evidence: guided
+        prompt: Is each point told in the account as given here, or left out?
+        categories:
+          - { id: told, label: "Told" }
+          - { id: out, label: "Not told here" }
+        items:
+          - { id: a, text: "Enslaved people of the Massufa dug salt at Taghaza.", category: told, feedback: "Ibn Battuta says this." }
+          - { id: b, text: "What food they lived on.", category: told, feedback: "Dates and meat brought to them." }
+          - { id: c, text: "Their names.", category: out, feedback: "No name is given in the reading." }
+          - { id: d, text: "How they came to be at Taghaza.", category: out, feedback: "The reading does not say." }
+          - { id: e, text: "What they thought about their work.", category: out, feedback: "We hear a visitor describe them. We do not hear them." }
+        hint: "Find the two sentences about Taghaza. What do they actually say?"
+
+  - id: repair
+    title: Repair a label
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair-label
+        evidence: guided
+        prompt: "A museum label says: \"Traders happily crossed the desert, and salt workers were content.\" Which is the best change?"
+        options:
+          - id: truthful
+            text: Say that enslaved people dug salt, and that the account does not give their own words.
+            correct: true
+            feedback: "Yes. It states what is reported and is honest about the gap."
+          - id: delete
+            text: Leave out the salt workers, because we know too little about them.
+            feedback: "Knowing little is not a reason to remove them. Say the little that is known."
+          - id: story
+            text: Add a worker's speech about feeling sad, so visitors understand.
+            feedback: "An invented speech would look like evidence. No source here gives their words."
+        unsure: "Which words in the label could nobody know from the account?"
+        hint: "Look for words about how people felt."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: quarry
+        evidence: independent
+        prompt: "A made-up account says: \"Stone for the hall came from the quarry, where unfree workers cut it.\" Which note is fair?"
+        options:
+          - id: fair
+            text: "The writer reports unfree workers cutting stone. Their own view is not given."
+            correct: true
+            feedback: "Yes. It states the report and marks the silence."
+          - id: many
+            text: "The writer reports hundreds of unfree workers who cut stone day and night."
+            feedback: "The sentence gives no number and no hours."
+          - id: fine
+            text: "Since the writer makes no complaint, the workers were well treated."
+            feedback: "Silence about harm is not proof that there was none. Being unfree is itself a serious matter."
+        reason:
+          prompt: Why is the record partial?
+          options:
+            - { id: voice, text: "It tells about the workers without giving their own words.", correct: true, feedback: "Yes. We see them only through the writer." }
+            - { id: false, text: "A short record must be false.", feedback: "A short report can be accurate and still leave much out." }
+        unsure: "Whose words are you reading? Whose are missing?"
+        hint: "Count what the sentence says about the workers."
+        retry:
+          prompt: "Another one. \"A ship's log lists the captain and the goods.\" What can you say about other people on board?"
+          options:
+            - { id: may, text: "Others may have been aboard, but this log does not say who.", correct: true, feedback: "Yes. It leaves the question open, which is honest." }
+            - { id: none, text: "Only the captain sailed, because he is the only one named.", feedback: "A log can name one person and leave out many." }
+            - { id: crew, text: "There were surely twenty sailors and two cooks aboard.", feedback: "Those numbers come from nowhere in the log." }
+
+recall:
+  - { id: ih-g08.u2.l8.r1, q: "Whom does Ibn Battuta describe digging salt at Taghaza?", a: "Enslaved people of the Massufa, who lived on dates and meat brought to them." }
+  - { id: ih-g08.u2.l8.r2, q: "What makes this record partial?", a: "It is a short report by a visitor. It gives no names, no words of the enslaved people and no story of how they came there." }
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a table with two columns: "The account tells" and "The account does not tell". Place these: dates and meat; names; digging salt; their own words. Then write one sentence about the people at Taghaza that stays inside the first column.

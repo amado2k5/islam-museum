@@ -1,0 +1,133 @@
+id: ih-g08.u1.l2
+unit: ih-g08.u1
+number: 2
+slug: what-the-traveller-saw
+title: He was there, but not for everything
+question: What can a traveller's own account show?
+outcome:
+  id: ih-g08.u1.o2
+  can: "say what an eyewitness can and cannot report"
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: account, term: account, plain: "a person's telling of what happened or what they found" }
+  - { id: hearsay, term: hearsay, plain: "something a writer was told by others and did not see" }
+  - { id: judgement, term: judgement, plain: "an opinion about how good or bad something was" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A trip and a tale
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Omar returns from a school visit and says: "The old mill was dark inside. The guide said it was built by a rich family. I think it is the best building in town."
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which part of what Omar says did he see for himself?
+        options:
+          - { id: dark, text: "It was dark inside the mill.", correct: true, feedback: "Yes. He was there and could see that." }
+          - { id: rich, text: "A rich family built the mill.", feedback: "He heard that from the guide. He did not watch it being built." }
+          - { id: best, text: "It is the best building in town.", feedback: "That is his opinion. Another pupil might think differently." }
+        unsure: "Sort the three: saw, was told, thinks."
+        hint: "Which could only be known by being there at that moment?"
+
+  - id: read
+    title: Read the traveller
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: account
+      - type: gloss
+        term: hearsay
+      - type: gloss
+        term: judgement
+      - type: text
+        text: |
+          Ibn Battuta says he left Sijilmasa on the first day of the year 753 AH (1352 CE) with a caravan. After twenty-five days he reached Taghaza, a village where salt was dug and houses were built of salt blocks. He reached Walata two months after setting out, and stayed there about fifty days.
+
+          Later, in the city of Mali, he reports that the earlier ruler Mansa Musa had given the poet al-Sahili a great sum of gold in one day. Musa had died before he came. Ibn Battuta says he heard this from men he trusted.
+      - type: text
+        text: |
+          His book was made after he returned to Morocco. He spoke, and Ibn Juzayy wrote it, sometimes in his own words. Ibn Juzayy says that he did not test whether the reports were true.
+
+          So one book holds several things: sights, things heard from others, and opinions about rulers. An eyewitness can speak of what was in front of him during his visit. He cannot see before he arrived, after he left, or inside another person's mind.
+      - type: more
+        title: Where this comes from
+        text: "The Islam Museum records cite the traveller's book in Arabic editions. The school did not open them."
+        source: w:museum-records
+      - type: example
+        title: A worked example
+        setup: "Ibn Battuta describes a road lined with huge trees on the way to Mali, and says Mansa Sulayman was not generous."
+        moves:
+          - { label: Sight, text: "The huge trees along the road: he was there." }
+          - { label: Judgement, text: "Not generous: his opinion, after his own visit." }
+          - { label: Limit, text: "Neither tells us what the road or ruler were like in other years." }
+
+  - id: try
+    title: Saw, heard or judged
+    minutes: 3
+    blocks:
+      - type: sort
+        id: three
+        evidence: guided
+        prompt: Put each line where it belongs. The lines follow what the record says he reports.
+        categories:
+          - { id: saw, label: He saw it }
+          - { id: heard, label: He was told it }
+          - { id: judged, label: He judged it }
+        items:
+          - { id: i1, text: "In Taghaza, houses were built of salt blocks.", category: saw, feedback: "He passed through Taghaza on his way." }
+          - { id: i2, text: "Before he arrived, Mansa Musa gave the poet gold in one day.", category: heard, feedback: "Musa had died before Ibn Battuta came. He says trusted men told him." }
+          - { id: i3, text: "Mansa Sulayman was a ruler who gave little.", category: judged, feedback: "This is his opinion of the ruler's giving." }
+          - { id: i4, text: "He stayed at Walata about fifty days.", category: saw, feedback: "This is about his own stay." }
+        hint: "Ask: was he there for it, was he told, or is it his view of someone?"
+
+  - id: repair
+    title: Seeing is not knowing everything
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          "He was there" is strong for some things and weak for others. It helps with what was in front of him. It does not make his opinions facts, or his hearsay sights.
+      - type: choice
+        id: limit
+        evidence: guided
+        prompt: "Which question could Ibn Battuta's own eyes not settle?"
+        options:
+          - { id: before, text: "What the city of Mali was like when Mansa Musa ruled.", correct: true, feedback: "Yes. That was before his visit, so he needed others for it." }
+          - { id: taghaza, text: "What the houses in Taghaza were made of when he passed.", feedback: "He was there, so this is something he could see." }
+          - { id: stay, text: "Roughly how long he himself stayed in Walata.", feedback: "He lived through that time, so he could report it, though memory can slip." }
+        unsure: "Which one happened when he was somewhere else, or not yet on the road?"
+        hint: "Think about when he arrived."
+
+  - id: new
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: apply
+        evidence: independent
+        prompt: "A made-up diary: \"We sailed into Palm Bay. Sailors told me the old harbour sank long ago. The people here are lazy.\" Which sentence can be used as an eyewitness fact?"
+        options:
+          - { id: sail, text: "The writer sailed into Palm Bay.", correct: true, feedback: "Yes. It reports the writer's own arrival." }
+          - { id: sunk, text: "The old harbour sank long ago.", feedback: "The writer was told this. It could be right, but the diary shows only that sailors said it." }
+          - { id: lazy, text: "The people here are lazy.", feedback: "That is an opinion about people from one visit. It is not a fact about them." }
+        unsure: "Find the part where the writer was doing the thing."
+        hint: "Separate what was done, what was heard and what was judged."
+        retry:
+          prompt: "Another diary: \"I saw two boats tied at the pier. A man said the pier was new.\" What can you say from the writer's own sight?"
+          options:
+            - { id: boats, text: "Two boats were tied at the pier when the writer was there.", correct: true, feedback: "Yes. That is the writer's sight, for that moment." }
+            - { id: newpier, text: "The pier had been built only a short time before.", feedback: "A man said so. The diary does not show that the writer checked it." }
+            - { id: always, text: "Boats are always tied at that pier.", feedback: "One visit shows one moment, not every day." }
+
+recall:
+  - { id: ih-g08.u1.l2.r1, q: "What can an eyewitness usually report well?", a: "What was in front of them during the visit." }
+  - { id: ih-g08.u1.l2.r2, q: "What does Ibn Juzayy say about testing the reports?", a: "He says he did not test whether they were true." }
+paper:
+  title: Saw, told, judged
+  text: "Draw three columns headed Saw, Told and Judged. Write one line in each about a trip you invent. Ask a partner to move your lines into columns without seeing the headings."

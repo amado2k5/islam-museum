@@ -1,0 +1,210 @@
+id: ih-g08.u8
+number: 8
+slug: unit-8
+title: Two roads, the same questions
+question: How can two routes be compared fairly?
+intro: |
+  This unit goes by sea, then sets the sea beside the desert. You follow ports, read a travel time that comes with a condition, mark which links a source names, and compare two routes with the same questions.
+lessons: [ih-g08.u8.l29, ih-g08.u8.l30, ih-g08.u8.l31, ih-g08.u8.l32]
+likely_error: "Drawing a road that no source names."
+repair: "Draw it dashed and say it is possible, or leave it out. A source you can point to makes a line solid."
+summary_points:
+  - "Ibn Battuta reports sailing from Aden to Zayla, to Mogadishu, and on to Mombasa, Kilwa and Zafar."
+  - "A month from Zafar to India is given for a fair wind. No season and no time for a poor wind are given there."
+  - "A documented link is one a source names. A possible link is not proved and not disproved."
+  - "Compare routes with the same questions: places, evidence for links, local evidence and unknowns."
+key_visual: ih-g08-u8-two-routes
+handout:
+  title: The two-route table
+  task: |
+    Draw two columns, Desert and Sea. In rows, write the places, the evidence for each link, what local evidence adds and what is not known. Then write three sentences: one thing both routes share, one difference, and one question a new source could answer.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g08.u8.inv
+  title: Build a comparison map
+  minutes: 20
+  brief: "A display needs one sketch of a desert route and a sea route. Only links that a report names may be solid."
+  steps:
+    - id: cards
+      title: Read the evidence cards
+      minutes: 6
+      blocks:
+        - type: inspect
+          id: file
+          prompt: Open each card.
+          clues:
+            - { id: desert, label: "Card A · desert", reveal: "Ibn Battuta, in the museum's records: from Sijilmasa with a caravan in 1352 CE, to Taghaza, then to Walata." }
+            - { id: sea, label: "Card B · sea", reveal: "Ibn Battuta, in Lee's translation: Aden to Zayla, four days; Zayla to Mogadishu, fifteen days." }
+            - { id: cloth, label: "Card C · goods", reveal: "The museum's records give his report that cloth from Mogadishu was sent to Egypt and elsewhere. No way is described." }
+            - { id: ruins, label: "Card D · local", reveal: "The museum's record says Kilwa has ruins listed as World Heritage. It does not say here which way ships came." }
+    - id: draw
+      title: Decide what to draw
+      minutes: 7
+      blocks:
+        - type: sort
+          id: lines
+          evidence: guided
+          prompt: How should each item appear on the map?
+          categories:
+            - { id: solid, label: "Solid travel line" }
+            - { id: note, label: "A written note, not a travel line" }
+          items:
+            - { id: s1, text: "Sijilmasa to Taghaza.", category: solid, feedback: "Card A reports this journey." }
+            - { id: s2, text: "Aden to Zayla.", category: solid, feedback: "Card B reports this journey." }
+            - { id: s3, text: "Mogadishu cloth reaching Egypt.", category: note, feedback: "Card C gives a link by goods but no way. A travel line would invent one." }
+            - { id: s4, text: "The ruins at Kilwa.", category: note, feedback: "They belong to one place. They are not a journey." }
+          hint: "Ask whether the card names a journey from one place to another."
+    - id: explain
+      title: Explain your map
+      minutes: 7
+      blocks:
+        - type: teachback
+          id: explain
+          prompt: "Write three sentences for the display: what is documented, what local evidence adds, and what is not known."
+          model: |
+            Ibn Battuta reports a caravan journey from Sijilmasa to Walata and sea journeys from Aden to Zayla and on to Mogadishu. Ruins at Kilwa are evidence about that town, but not about the way ships came. The exact desert track and sea course are not given.
+          criteria:
+            - "It says who reports the journeys."
+            - "It does not turn a local object into a route."
+            - "It names at least one thing that is not known."
+  product: "A sketch with solid lines, notes for other evidence and a three-sentence explanation."
+  self_check:
+    - "Every solid line has a named reporter."
+    - "No line was added because two places seem close."
+    - "Gaps are written down."
+  paper: "Copy the four cards onto slips. Draw dots for Sijilmasa, Taghaza, Walata, Aden, Zayla, Mogadishu and Kilwa, then add lines and notes by hand."
+checks:
+  a:
+    id: ih-g08.u8.ca
+    title: Check, form A
+    items:
+      - id: ih-g08.u8.ca.1
+        goal: ih-g08.u8.o29
+        kind: recall
+        rationale: "Recall from lesson 29: the report on Aden."
+        type: choice
+        prompt: What does Ibn Battuta say people in Aden drank?
+        options:
+          - { id: rain, text: "Rain water kept in tanks.", correct: true, feedback: "Yes. He says they collected rain water." }
+          - { id: river, text: "Water from a river through the town.", feedback: "His description names no river." }
+          - { id: ship, text: "Water brought by ships from India.", feedback: "Ships from India are mentioned, but not as carrying water." }
+        unsure: "Think of a town that he says has no water of its own."
+        hint: "What can fall on a dry town and be stored?"
+      - id: ih-g08.u8.ca.2
+        goal: ih-g08.u8.o30
+        kind: meaning
+        rationale: "Meaning of a condition on a travel time."
+        type: choice
+        prompt: "What does 'a full month when the wind is fair' mean?"
+        options:
+          - { id: good, text: "A month is the time given for a crossing with a helpful wind.", correct: true, feedback: "Yes. The time and the condition go together." }
+          - { id: every, text: "Every crossing took a month, whatever the wind.", feedback: "This drops the condition." }
+          - { id: start, text: "Ships could leave in one month of the year only.", feedback: "No month of sailing is named." }
+        unsure: "Which words limit the number?"
+        hint: "Ask what has to be so for the time to hold."
+      - id: ih-g08.u8.ca.3
+        goal: ih-g08.u8.o31
+        kind: source
+        show: "q:17:36"
+        rationale: "Source use from lesson 31: what the verse says not to do."
+        type: choice
+        prompt: What does the verse shown tell a person not to do?
+        options:
+          - { id: follow, text: "Follow what they have no knowledge of.", correct: true, feedback: "Yes. That is the first sentence of the verse in this translation." }
+          - { id: travel, text: "Travel to places they do not know.", feedback: "The verse speaks of following without knowledge, not of travel." }
+          - { id: ask, text: "Ask questions about things they do not know.", feedback: "The verse does not forbid asking." }
+        unsure: "Read the first sentence again. 'Whereof thou hast no knowledge' means 'what you do not know'."
+        hint: "Find the words that come after 'not'."
+      - id: ih-g08.u8.ca.4
+        goal: ih-g08.u8.o32
+        kind: apply
+        rationale: "Apply the comparison questions to local evidence."
+        type: choice
+        prompt: A pupil has a photo of an old wall in a port. What can it add to a route comparison?
+        options:
+          - { id: place, text: "Something about building at that place, once its date is checked.", correct: true, feedback: "Yes. It speaks about the place, and its date needs checking." }
+          - { id: route, text: "The sea course that ships followed to the port.", feedback: "A wall does not show a course over water." }
+          - { id: visit, text: "That a certain traveller came to the port.", feedback: "A wall alone names no visitor." }
+        unsure: "What is in the photo, and what is not?"
+        hint: "Ask what a wall could show about the ground it stands on."
+      - id: ih-g08.u8.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: documented and possible links."
+        type: sort
+        prompt: "A diary says: 'I took the boat from the harbour to the island. Next spring I saw the mountain.' Sort these."
+        categories:
+          - { id: doc, label: "Documented" }
+          - { id: not, label: "Not documented" }
+        items:
+          - { id: a, text: "A boat trip from the harbour to the island.", category: doc, feedback: "The diary names both ends." }
+          - { id: b, text: "A boat trip from the island to the mountain.", category: not, feedback: "No such trip is described." }
+          - { id: c, text: "A walk from the harbour to the mountain.", category: not, feedback: "The diary names no walk." }
+        hint: "Which journey has a start and an end in the words?"
+  b:
+    id: ih-g08.u8.cb
+    title: Check, form B
+    items:
+      - id: ih-g08.u8.cb.1
+        goal: ih-g08.u8.o29
+        kind: recall
+        rationale: "Recall from lesson 29: the longer sea leg with a day count."
+        type: choice
+        prompt: How long does Ibn Battuta give for the sea journey from Zayla to Mogadishu?
+        options:
+          - { id: fifteen, text: "Fifteen days.", correct: true, feedback: "Yes. Fifteen days by sea." }
+          - { id: four, text: "Four days.", feedback: "Four days is the time he gives from Aden to Zayla." }
+          - { id: month, text: "A full month.", feedback: "A full month is given for Zafar to India with a fair wind." }
+        unsure: "There are two day counts near the start of the journey."
+        hint: "Which leg came second?"
+      - id: ih-g08.u8.cb.2
+        goal: ih-g08.u8.o30
+        kind: meaning
+        rationale: "Meaning of a gap in a source."
+        type: choice
+        prompt: A source gives no season for a voyage. What does this mean?
+        options:
+          - { id: untold, text: "The season is not told here.", correct: true, feedback: "Yes. It is a gap in this source." }
+          - { id: any, text: "Ships sailed equally well in every season.", feedback: "Silence does not say that." }
+          - { id: none, text: "Sailors did not think about seasons.", feedback: "One source leaving it out does not show what sailors knew." }
+        unsure: "Separate what a source says from what it leaves out."
+        hint: "Does a missing detail tell you what happened?"
+      - id: ih-g08.u8.cb.3
+        goal: ih-g08.u8.o31
+        kind: source
+        show: "q:17:36"
+        rationale: "Source use from lesson 31: what the verse names after its first sentence."
+        type: choice
+        prompt: According to the verse shown, what will be asked about?
+        options:
+          - { id: three, text: "The hearing, the sight and the heart.", correct: true, feedback: "Yes. The verse names these three." }
+          - { id: roads, text: "The roads, the ships and the goods.", feedback: "The verse does not name these." }
+          - { id: speech, text: "Only the words a person has spoken aloud.", feedback: "The verse names three other things." }
+        unsure: "Read the sentence after 'Lo!'."
+        hint: "Find the list in the second half."
+      - id: ih-g08.u8.cb.4
+        goal: ih-g08.u8.o32
+        kind: apply
+        rationale: "Apply a fair comparison."
+        type: choice
+        prompt: A table lists evidence for links on one route but only surprising stories for the other. What should be changed?
+        options:
+          - { id: same, text: "Ask for the evidence for links on both routes.", correct: true, feedback: "Yes. A fair comparison asks both the same question." }
+          - { id: stories, text: "Add more surprising stories to the first route.", feedback: "That matches the stories, not the evidence." }
+          - { id: drop, text: "Keep it, since stories are easier to remember.", feedback: "Easy to remember does not make a comparison fair." }
+        unsure: "Are both columns answering the same question?"
+        hint: "Think about what makes a comparison even."
+      - id: ih-g08.u8.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer: weighing copies and separate witnesses."
+        type: choice
+        prompt: Three posters repeat one visitor's sentence about a path. How many witnesses to the path do they give?
+        options:
+          - { id: one, text: "One, the visitor.", correct: true, feedback: "Yes. The posters repeat one report." }
+          - { id: three, text: "Three, one for each poster.", feedback: "Repeating is not witnessing." }
+          - { id: four, text: "Four, the visitor and the posters.", feedback: "The posters saw nothing for themselves." }
+        unsure: "Who actually reports seeing the path?"
+        hint: "Ask where each poster got its sentence."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

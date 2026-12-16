@@ -1,0 +1,116 @@
+id: ih-g08.u6.l21
+unit: ih-g08.u6
+number: 21
+slug: the-city-near-the-river
+title: The city near the river
+question: Where is Timbuktu and why there?
+outcome:
+  id: ih-g08.u6.o1
+  can: place Timbuktu by the river and the desert, and keep reported facts apart from your own reasons
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: governor, term: governor, plain: "a person who runs a town or area for a ruler or a state" }
+  - { id: inference, term: inference, plain: "an idea you work out from the facts; the source does not state it" }
+  - { id: crossroads, term: crossroads, plain: "a place where routes meet" }
+sources: ["w:museum-records"]
+steps:
+  - id: open
+    title: A place on the edge
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil is making a travel poster for a history room. She writes "Timbuktu" and asks: why would a city grow just there?
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Timbuktu lies on the edge of a desert and near a great river. Which idea would you like to test?
+        options:
+          - { id: meet, text: "It could be a meeting place for people who travel by land and by water.", correct: true, feedback: "A sensible idea to test. The next step shows what the records say and what is still our own idea." }
+          - { id: gold, text: "It must have been built on top of a gold mine, so people came to dig there.", feedback: "Nothing here mentions a mine. Start with what the place is next to." }
+          - { id: far, text: "People chose it because it was far from all routes, so nobody would pass.", feedback: "Keep this in mind and read on: the museum's record speaks of routes that reached the city." }
+        unsure: "Think about what can move along a river and across a desert."
+        hint: "Ask what lies on each side of the city, and who might use it."
+  - id: read
+    title: What the records say
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          Timbuktu is a city in present-day Mali, on the southern edge of the Sahara desert, near the Niger River. The Islam Museum's record says it was thriving from the 11th century CE and became a great *crossroads* for trade and learning, linked to caravan routes across the desert.
+      - type: gloss
+        term: crossroads
+      - type: figure
+        asset: ih-g08-map-desert
+      - type: text
+        text: |
+          Ibn Battuta, a traveller from Morocco, saw the city in 754 AH (about 1353 CE). He says it lay about four miles from the Niger. He says most of its people were Masufa, who wore veils, and that its *governor* was called Farba Musa. He then travelled down the river to Kawkaw, which is Gao.
+      - type: gloss
+        term: governor
+      - type: more
+        title: Where this comes from
+        text: "The school read the museum's records. They cite Ibn Battuta's Arabic travel book, which the school did not open."
+        source: "w:museum-records"
+      - type: text
+        text: |
+          Ibn Battuta also notes a tomb in the city, that of Abu Ishaq al-Sahili, a poet from Granada, in Spain.
+
+          These facts tell you where the city lay and some of what a visitor noticed there. They do not tell you why the first people settled on that spot. When you give a reason, say that it is yours.
+      - type: example
+        title: A worked example
+        setup: "A pupil writes: \"Timbuktu grew because river boats and desert caravans met there.\""
+        moves:
+          - { label: Reported, text: "The city is near the Niger, on the edge of the desert, and linked to caravan routes." }
+          - { label: Worked out, text: "That this meeting of routes is why it grew. This is an inference." }
+          - { label: Fair wording, text: "\"Its place between river and desert may help to explain its trade.\"" }
+      - type: gloss
+        term: inference
+  - id: try
+    title: Sort fact and idea
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-place
+        evidence: guided
+        prompt: Sort each sentence. Is it reported in the text above, or is it an idea someone worked out?
+        categories:
+          - { id: said, label: Reported above }
+          - { id: idea, label: Worked out or added }
+        items:
+          - { id: a, text: "The city lay about four miles from the Niger.", category: said, feedback: "Ibn Battuta says this." }
+          - { id: b, text: "The people chose the spot to keep their boats safe from floods.", category: idea, feedback: "Nothing above gives any reason for choosing the spot, or speaks of floods." }
+          - { id: c, text: "The governor was called Farba Musa.", category: said, feedback: "Ibn Battuta names him." }
+          - { id: d, text: "Every caravan across the desert stopped at Timbuktu.", category: idea, feedback: "The record speaks of links to caravan routes. It does not say every caravan stopped there." }
+        hint: "For each sentence, try to point to the words above that say it."
+      - type: text
+        text: |
+          On the map, a solid line marks a journey a report names. A dashed line marks a possible link. Neither shows the road taken.
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: new-town
+        evidence: independent
+        prompt: "An invented record says only: \"The town of Sero stood beside a lake, and salt was sold in its market.\" Which sentence is fair to write?"
+        options:
+          - { id: fair, text: "Sero stood beside a lake and sold salt. The lake may have helped its trade, but the record does not say so.", correct: true, feedback: "Yes. It keeps the report and marks your idea as an idea." }
+          - { id: dug, text: "Sero stood beside a lake and got rich because its people dug salt out of that lake.", feedback: "The record says salt was sold there. It does not say where the salt came from, or that anyone got rich." }
+          - { id: nothing, text: "Nothing can be said about Sero, because the record does not tell us why it was built.", feedback: "The record still tells two things: where the town stood and what was sold. Keep those." }
+        unsure: "Find the two things the record states. Then ask what you would be adding."
+        hint: "Ask which words of each answer the record can carry."
+        retry:
+          prompt: "Another invented record: \"Travellers crossed the hills to reach Dalu, where there was a well.\" Which sentence is fair?"
+          options:
+            - { id: fair, text: "Travellers reached Dalu across the hills, and it had a well. The well may have drawn them, but this is an inference.", correct: true, feedback: "Yes. The report and your idea are kept apart." }
+            - { id: must, text: "Travellers came to Dalu only to drink at its well, and for no other reason.", feedback: "The record gives no reason for their journey." }
+            - { id: city, text: "Dalu was a huge city, because travellers from far away crossed the hills to it.", feedback: "The record says nothing about how big Dalu was." }
+recall:
+  - { id: ih-g08.u6.l21.r1, q: "Where does Ibn Battuta place Timbuktu, and whom does he name as governor?", a: "About four miles from the Niger. The governor he names is Farba Musa." }
+  - { id: ih-g08.u6.l21.r2, q: "What is the difference between a report and an inference?", a: "A report is what a source states. An inference is an idea worked out from facts, which the source does not state." }
+paper:
+  title: Without a screen
+  text: |
+    Draw a river and, a little way from it, a dot for Timbuktu. Shade one side as desert. Write three reported facts in one box and one inference in another. Start the inference with "It may be that".

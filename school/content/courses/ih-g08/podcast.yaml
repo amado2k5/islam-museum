@@ -1,0 +1,133 @@
+# The companion episode for Islamic History 8: one episode for the whole course.
+# This is an episode PACKET and a SCRIPT. No audio exists yet, and the page says so.
+id: ih-g08.podcast
+episode: IH-G08-EN-01
+course_edition: "2026.12-draft.1"
+title: "Solid line, dashed line"
+language: en
+target_minutes: 8
+question: Which part of a route do we really know?
+summary: |
+  Two voices walk through the course in about eight minutes: kinds of evidence, crossing the desert, Ghana, Mali and Mansa Musa, a traveller in Mali, Timbuktu, the East African coast and the Indian Ocean. You are asked to pause twice.
+key_ideas:
+  - Say who reports a claim, and whether they could have seen it.
+  - A line on a map joins places. A solid one rests on a source; a dashed one is only possible.
+  - A building or a manuscript shows something, not the whole story.
+pause_questions:
+  - A writer describes a city he did not visit. How would you weigh what he says?
+  - Which link on a route would you leave dashed, and why?
+voices:
+  - id: guide
+    role: Guide
+  - id: learner
+    role: Learner
+audio:
+  status: not-recorded
+rights: |
+  Script: Islam Museum School, CC BY-SA 4.0. Voices: to be recorded by two adult performers under a written release, or made with a licensed synthetic voice that is disclosed as such; no real pupil's voice. No music is used.
+chapters:
+  - id: ih-g08.podcast.c1
+    start: "0:00"
+    title: Who saw it?
+    action: Name a source and ask whether its writer saw the thing.
+    lessons: [ih-g08.u1.l1, ih-g08.u1.l3]
+    lines:
+      - who: guide
+        text: Welcome to Islam Museum School. This is the companion to Islamic History 8, Routes across sand and sea. It lasts about eight minutes. The course is history. It says what sources report and how sure anyone can be. It teaches from within mainstream Sunni Islam and says so.
+      - who: learner
+        text: What do you mean by evidence? Is it only books?
+      - who: guide
+        text: Books are one kind. A traveller's account is another, and so is a geography written far away, a later history, a building or a collection of old writings. Each answers some questions and not others. A building can show that people built in a place. It cannot tell you who walked a road.
+      - who: learner
+        text: If an old book says something happened, is that not enough?
+      - who: guide
+        text: Ask who wrote it and how they could know. A traveller can report what he saw. A geographer far away may pass on what others said. Both help, and both can be wrong or leave things out.
+      - who: learner
+        text: And a map? Surely a map shows what happened.
+      - who: guide
+        text: A map is a set of choices by the person who drew it. On our sketches a solid line is a road or journey that a source names, and a dashed line is a link with no direct journey named. No line shows the exact path, and no coastline or border is drawn.
+      - who: guide
+        text: Pause. A writer describes a city he did not visit. How would you weigh what he says?
+  - id: ih-g08.podcast.c2
+    start: "1:30"
+    title: Across the desert
+    action: Put the places of a crossing in order.
+    lessons: [ih-g08.u2.l5, ih-g08.u2.l6, ih-g08.u2.l7]
+    lines:
+      - who: learner
+        text: How did people cross the desert?
+      - who: guide
+        text: Ibn Battuta, in the museum's record, says he left Sijilmasa with a caravan in 753 AH, 1352 CE, and reached Walata two months later. On the way he describes a salt village, Taghaza. He says salt was used as money in the lands beyond, and that enslaved people worked the salt. That is said plainly, and we say it too.
+      - who: learner
+        text: Did he see everything about the desert?
+      - who: guide
+        text: No. One traveller sees one crossing. He can tell us what he met and what he was told. He cannot tell us about every caravan, or about the people who left no account. We keep that gap in view and do not fill it with guesses.
+  - id: ih-g08.podcast.c3
+    start: "3:00"
+    title: Ghana and Mali
+    action: Say who tells a story about gold.
+    lessons: [ih-g08.u3.l9, ih-g08.u4.l14, ih-g08.u4.l15]
+    lines:
+      - who: learner
+        text: I have heard that Ghana and Mali were famous for gold.
+      - who: guide
+        text: Al-Idrisi describes a great city of Ghana and tells of a large gold nugget. Later writers tell of Mansa Musa of Mali and his pilgrimage in 724 AH, about 1324 CE. Enjoy the stories, and keep the teller's name beside them.
+      - who: learner
+        text: Why keep the name? A good story is a good story.
+      - who: guide
+        text: Because the teller may be writing long after the events, or passing on what others said. Ibn Khaldun wrote about Mali as a later historian. Ibn Battuta visited it and reported what he saw and what he disliked. The two are different kinds of witness, and a careful listener keeps them apart.
+  - id: ih-g08.podcast.c4
+    start: "4:20"
+    title: Timbuktu
+    action: Say what a manuscript can show.
+    lessons: [ih-g08.u6.l21, ih-g08.u6.l24]
+    lines:
+      - who: guide
+        text: Timbuktu lies near the Niger at the desert's edge. It has old mosques and many manuscripts. A manuscript shows that someone wrote or copied it. On its own it does not show what a whole city was like.
+      - who: learner
+        text: And the city's history?
+      - who: guide
+        text: The records say Songhay took the city in the later fifteenth century, and that scholars worked there under its rulers. We give the date as the source gives it and say when a year is converted from the Islamic calendar.
+  - id: ih-g08.podcast.c5
+    start: "5:30"
+    title: The East African coast
+    action: Compare two short descriptions.
+    lessons: [ih-g08.u7.l26, ih-g08.u7.l27]
+    lines:
+      - who: learner
+        text: Did the same traveller reach East Africa?
+      - who: guide
+        text: Yes. In an old English translation from 1829, Ibn Battuta describes his welcome at Mogadishu, then a night at the island of Mombasa, and then Kilwa. A short stay gives a short view.
+      - who: learner
+        text: So what can a port tell us?
+      - who: guide
+        text: It tells us that ships and people met there, and what one visitor noticed. It does not tell us every route they sailed. The record also mentions ruins at Kilwa. Ruins show that people built there, not what a particular traveller saw.
+  - id: ih-g08.podcast.c6
+    start: "6:40"
+    title: Solid and dashed
+    action: Choose which link to leave dashed.
+    lessons: [ih-g08.u8.l31, ih-g08.u8.l32]
+    lines:
+      - who: guide
+        text: On our maps a solid line is a road or journey a source names, and a dashed line is only possible. Neither shows the path taken. Pause. Which link would you leave dashed, and why?
+      - who: learner
+        text: The one no source names. And I will say what I do not know.
+      - who: guide
+        text: Good. When you compare a desert route with a sea route, list the places, name the source for each link, say what local evidence adds, and end with what is not known. Thank you for listening.
+pronunciation:
+  - { term: "Sijilmasa", say: "si-jil-MAA-sa" }
+  - { term: "Walata", say: "wa-LAA-ta" }
+  - { term: "Battuta", say: "bat-TOO-ta" }
+  - { term: "Idrisi", say: "id-REE-see" }
+prohibited:
+  - No voice plays Prophet Muhammad, any prophet, a Companion or a scholar.
+  - No real pupil is recorded or imitated.
+  - No modern political group or conflict is mentioned.
+  - No number, date or detail is added that the lessons do not source.
+  - No request to comment, subscribe, sign in or send anything. No music or sound without a written licence.
+sources:
+  - "w:museum-records"
+  - "w:lee-ibn-battuta-1829"
+disclosure: This script was drafted with AI help and has not been reviewed by a teacher, a historian or a scholar. No recording exists yet. When one is made, this page will say who performed it, whether any voice is synthetic, and who reviewed the final audio against the transcript.
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

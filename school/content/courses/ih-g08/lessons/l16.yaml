@@ -1,0 +1,145 @@
+id: ih-g08.u4.l16
+unit: ih-g08.u4
+number: 16
+slug: buildings-and-reports
+title: A mosque and its report
+question: What was built afterwards?
+outcome:
+  id: ih-g08.u4.o4
+  can: link a building to the report about it and say what that report does not show
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: mosque, term: mosque, plain: "a building where Muslims pray together" }
+  - { id: architect, term: architect, plain: "a person who plans buildings" }
+  - { id: link, term: link, plain: "a join between two things, such as a building and what a writer says about it" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A building and a book
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil sees a picture of an old mosque in Timbuktu. "Mansa Musa built this," he says. His friend asks, "Which report says so, and what does it say exactly?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A writer says a building was raised in a certain year. What can that tell you?
+        options:
+          - { id: claim, text: "What the writer reports about the start, not all that happened since.", correct: true, feedback: "Good. A report about a beginning does not describe later changes." }
+          - { id: same, text: "That every stone you see today was placed in that very year.", feedback: "A report of the start says nothing about later repairs or changes." }
+          - { id: nothing, text: "Nothing at all, because only a photograph can show a building.", feedback: "A report can still tell us who is said to have built it and when." }
+        unsure: "What could change about a building over a long time?"
+        hint: "Think about what a report of a beginning covers."
+
+  - id: read
+    title: Reports about Timbuktu
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          Timbuktu is a city at the edge of the desert, near the river Niger. Ibn Battuta says it lies about four miles from the river.
+
+          On the Hajj, Mansa Musa met an Andalusian poet and *architect*, Abu Ishaq al-Sahili. The museum's record, citing Ibn Khaldun, says al-Sahili came back with him and built the Djinguereber *mosque* at Timbuktu about 1327 CE.
+
+          The Encyclopaedia of Islam reports something a little different. A friend of Ibn Khaldun said that al-Sahili built an elaborately domed building for the king. The article, as reported, does not say it was Djinguereber. We should not join the two without saying so.
+      - type: text
+        text: |
+          Another record, citing a modern history of Islam, says the Sankore mosque was raised about 1330 CE and calls it a great school of learning.
+
+          Ibn Battuta notes the tomb of al-Sahili at Timbuktu. That shows al-Sahili was remembered there. It does not show who built which mosque.
+
+          These records do not tell us what either mosque looked like then, or what has changed since.
+      - type: gloss
+        term: mosque
+      - type: gloss
+        term: architect
+      - type: gloss
+        term: link
+      - type: figure
+        asset: ih-g08-map-desert
+        caption: "Find Timbuktu and Gao. A line on this sketch is not the road taken."
+      - type: example
+        title: A worked example
+        setup: "A label says: \"Djinguereber mosque, about 1327.\""
+        moves:
+          - { label: The building, text: "The Djinguereber mosque at Timbuktu." }
+          - { label: The report, text: "The museum's record, citing Ibn Khaldun." }
+          - { label: The limit, text: "It does not show what the mosque looked like then." }
+      - type: more
+        title: What "raised about 1330" rests on
+        source: "w:museum-records"
+        text: |
+          The date of Sankore comes from a modern history by Hasan Ibrahim Hasan, as the museum's record gives it. It is an approximate year, and a later writer's statement, not an eyewitness report.
+
+  - id: try
+    title: Link building and report
+    minutes: 4
+    blocks:
+      - type: sort
+        id: links
+        evidence: guided
+        prompt: Does the reading support each sentence?
+        categories:
+          - { id: yes, label: "The reading says this" }
+          - { id: no, label: "The reading does not say this" }
+        items:
+          - { id: i1, text: "A record says al-Sahili built the Djinguereber mosque about 1327.", category: "yes", feedback: "The museum's record, citing Ibn Khaldun, says this." }
+          - { id: i2, text: "A friend of Ibn Khaldun said al-Sahili built a domed building for the king.", category: "yes", feedback: "The encyclopaedia reports this." }
+          - { id: i3, text: "The domed building in that story was the Djinguereber mosque.", category: "no", feedback: "That story, as reported, does not name the building." }
+          - { id: i4, text: "Ibn Battuta notes al-Sahili's tomb at Timbuktu.", category: "yes", feedback: "The reading gives this as Ibn Battuta's note." }
+          - { id: i5, text: "The mosques look today just as they did when first built.", category: "no", feedback: "No record here compares then and now." }
+        hint: "Look for the words in the reading. Two different reports should not be joined."
+  - id: repair
+    title: One report, one building
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          It is easy to join two reports: "a domed building" and "a mosque". They may be about the same thing, or not. Say that they might be, and keep each report's own words until a source joins them.
+      - type: choice
+        id: join
+        evidence: guided
+        prompt: Which sentence treats the two reports fairly?
+        options:
+          - { id: might, text: "They might be the same building, but neither report here says so.", correct: true, feedback: "Yes. It leaves the question open honestly." }
+          - { id: are, text: "They are the same building, since both involve al-Sahili's work.", feedback: "The same builder can work on more than one building." }
+          - { id: never, text: "They are surely different, since the words used are not alike.", feedback: "Different words do not prove different buildings." }
+        unsure: "Does any sentence in the reading say they are one building?"
+        hint: "Ask what would be needed to join them."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          A town has a fountain. A newspaper from the year it opened says, "A new fountain was built by the baker's family." A later guide says, "An artist designed a stone basin for the family."
+      - type: choice
+        id: fountain
+        evidence: independent
+        prompt: Which sentence is fairest?
+        options:
+          - { id: open, text: "The family built a fountain; whether the basin is that fountain is not shown.", correct: true, feedback: "Yes. You link each report to what it names and leave the open part open." }
+          - { id: joined, text: "The artist designed this fountain for the family, as both texts tell us.", feedback: "Only the guide mentions an artist, and it speaks of a basin." }
+          - { id: none, text: "The guide is later, so it cannot tell anything about the family at all.", feedback: "A later text can still report something. It just needs care." }
+        unsure: "Do the two texts name the same object?"
+        hint: "Compare the object each one names."
+        retry:
+          prompt: "Another one. An old letter says a club built a hut. A later story says a carpenter made a bench for the club. Which is fairest?"
+          options:
+            - { id: two, text: "The club built a hut; the carpenter's bench is a separate report.", correct: true, feedback: "Yes. A hut and a bench are not shown to be one thing." }
+            - { id: same, text: "The carpenter built the hut, because he worked for the club.", feedback: "Working on a bench does not show he built the hut." }
+            - { id: drop, text: "Neither text can be used, because they name different things.", feedback: "Each can be used for what it says." }
+
+recall:
+  - { id: ih-g08.u4.l16.r1, q: "Which mosque does the museum's record link to al-Sahili, and about when?", a: "The Djinguereber mosque at Timbuktu, about 1327 CE, citing Ibn Khaldun." }
+  - { id: ih-g08.u4.l16.r2, q: "Why not say the domed building was the Djinguereber mosque?", a: "The report of the domed building, as given, does not name it." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two cards. Card one: "Djinguereber, about 1327, record citing Ibn Khaldun." Card two: "A domed building for the king, told by a friend of Ibn Khaldun." Draw a dashed line between them and write "not shown". On each card add one thing the report does not tell you.

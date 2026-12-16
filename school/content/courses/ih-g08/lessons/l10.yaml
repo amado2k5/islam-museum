@@ -1,0 +1,132 @@
+id: ih-g08.u3.l10
+unit: ih-g08.u3
+number: 10
+slug: written-long-after
+title: Written long after
+question: What did Ibn Khaldun write later?
+outcome:
+  id: ih-g08.u3.o10
+  can: report what Ibn Khaldun says about Ghana and notice the time between an event and its writer
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: gap, term: gap of time, plain: "the years between an event and the person writing about it" }
+  - { id: history, term: history book, plain: "a book that tells what happened over a stretch of time" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: A story from long ago
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Omar's great-aunt tells him about a bridge in her town. She says it fell before her own grandmother was born, and that she heard about it from others.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: A writer tells of something that ended more than a hundred years before he wrote. What can you expect?
+        options:
+          - { id: relies, text: "He must depend on what reached him from others.", correct: true, feedback: "Yes. Someone who was not there has to learn it from people or writings. That can be good, but it is a chain." }
+          - { id: false, text: "What he writes about it is probably made up.", feedback: "Distance in time does not make a report false. It means we should ask where he got it." }
+          - { id: better, text: "He knows it better than people who lived then.", feedback: "Later writers may collect more, but they did not see it. We cannot assume they know it better." }
+        unsure: "Think of Omar's great-aunt. How did she come to know about the bridge?"
+        hint: "Ask how a person learns about a time before they were alive."
+
+  - id: read
+    title: What Ibn Khaldun reports
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Ibn Khaldun wrote a long history in Arabic. The museum's records report what he says about Ghana. The school did not open the book itself.
+
+          He calls Ghana the greatest kingdom of the Sudan in old times. Its capital, also called Ghana, was two cities on the banks of the river, among the largest cities in the world. He says it had been Muslim from early times. Its first king to accept Islam was Barmandana, who went on Hajj, and later kings followed him in this.
+      - type: text
+        text: |
+          Later, he says, the kingdom grew weak. A people called the Susu overpowered it, and then the people of Mali. The museum's record puts this about 1235 CE (about AH 633), a date it marks as worked out.
+
+          Ibn Khaldun also reports that a family called the Banu Salih held Ghana. He notes that a scholar named Ibn Hazm did not mention this.
+      - type: figure
+        asset: ih-g08-u3-timeline
+      - type: gloss
+        term: gap
+      - type: gloss
+        term: history
+      - type: text
+        text: |
+          Ibn Khaldun also tells of an embassy from Mali that reached the city of Fez in AH 762 (1360 or 1361 CE). So he was writing after that year. That is more than a hundred years after about 1235.
+      - type: example
+        title: A worked example
+        setup: "Find the gap of time for the takeover of Ghana."
+        moves:
+          - { label: The event, text: "The takeover, about 1235 CE." }
+          - { label: The writer, text: "Ibn Khaldun, writing after 1360 CE." }
+          - { label: The gap, text: "More than 120 years. He cannot have seen it." }
+          - { label: The next question, text: "Who or what told him? Our records do not say for this point." }
+
+  - id: try
+    title: Put it in order
+    minutes: 4
+    blocks:
+      - type: order
+        id: timeline
+        evidence: guided
+        prompt: Put these in the order they happened.
+        items:
+          - { id: first, text: "Barmandana accepts Islam and goes on Hajj." }
+          - { id: over, text: "The Susu, then Mali, take over the old kingdom." }
+          - { id: embassy, text: "An embassy from Mali reaches Fez in AH 762." }
+          - { id: now, text: "A pupil today reads what Ibn Khaldun wrote." }
+        orders:
+          - [first, over, embassy, now]
+        why: "Ibn Khaldun puts the first Muslim king before the kingdom grew weak. The takeover is about 1235, the embassy is 1360 or 1361, and reading it today comes last."
+        hint: "Begin with the earliest thing in Ibn Khaldun's account of Ghana."
+      - type: choice
+        id: gapq
+        evidence: guided
+        prompt: Barmandana came before the takeover. What does that tell you about the gap between his time and Ibn Khaldun's writing?
+        options:
+          - { id: longer, text: "It is at least as long as the gap to the takeover.", correct: true, feedback: "Yes. An earlier event is even further from a later writer. Our records give no year for Barmandana." }
+          - { id: shorter, text: "It is shorter, because he names the king.", feedback: "Giving a name does not move an event closer in time." }
+          - { id: known, text: "It is exactly 125 years.", feedback: "No year for Barmandana is given, so no exact gap can be counted." }
+        unsure: "If one event is older than another, which is further from today?"
+        hint: "Draw the two events and the writer on one line."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A made-up book written in 1400 says a bridge fell in 1250. What is the best question to ask about this?
+        options:
+          - { id: source, text: "Where did the writer learn it, since he was not there?", correct: true, feedback: "Yes. The writer lived long after, so the trail back to 1250 is what matters." }
+          - { id: discard, text: "Should we ignore it, because it is so old?", feedback: "Old or late does not mean useless. Ask how it reached the writer." }
+          - { id: neat, text: "Is the year a round number, so that it sounds right?", feedback: "How a number sounds tells nothing about how it was learned." }
+        unsure: "How many years lie between the event and the writing?"
+        hint: "Ask about the path from the event to the page."
+        retry:
+          prompt: "Another one. A made-up letter from 1500 says a school opened in a town in 1320. What should you ask first?"
+          options:
+            - { id: path, text: "How did the letter writer learn about 1320?", correct: true, feedback: "Yes. 180 years lie between, so the path to the fact matters." }
+            - { id: size, text: "Was the school large or small?", feedback: "That is interesting, but it does not test whether the writer could know the year." }
+            - { id: nice, text: "Is it a pleasant thing to believe?", feedback: "Liking a claim does not show how it was learned." }
+
+recall:
+  - { id: ih-g08.u3.l10.r1, q: "What does Ibn Khaldun say happened to Ghana?", a: "Its rule grew weak, and the Susu, then the people of Mali, took over." }
+  - { id: ih-g08.u3.l10.r2, q: "Why does a gap of time matter?", a: "A later writer did not see the events, so we ask where the information came from." }
+
+explore:
+  - title: A doubt on the page
+    text: |
+      Ibn Khaldun reports that the Banu Salih held Ghana and notes that Ibn Hazm did not mention it. Why might a writer say that someone did not mention a thing?
+    source: "w:museum-records"
+    answer: "It can warn the reader that another scholar who might have been expected to know it says nothing. That is a reason for care, not proof that it is false."
+
+paper:
+  title: Without a screen
+  text: |
+    Draw a line. Mark, from left to right: Barmandana accepts Islam (no year given), the takeover (about 1235), the embassy to Fez (1360 or 1361), and today. Under the takeover, write how many years pass before 1360. The answers are on the answer page for this lesson.

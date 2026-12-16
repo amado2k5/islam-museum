@@ -1,0 +1,132 @@
+id: ih-g08.u3.l9
+unit: ih-g08.u3
+number: 9
+slug: a-city-on-two-banks
+title: A city on two banks
+question: What did al-Idrisi describe?
+outcome:
+  id: ih-g08.u3.o9
+  can: list what al-Idrisi says about Ghana and separate what a visitor could see from what needs more than looking
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: claim, term: claim, plain: "a sentence that says something is so" }
+  - { id: stage, term: stage, plain: "one leg of a journey, from one stopping place to the next" }
+sources: ["q:17:36", "w:museum-records"]
+
+steps:
+  - id: open
+    title: A page about a far city
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Hana is doing a project on old cities. She finds a page about a book that describes a great city called Ghana. The page says the book tells of its river banks, its traders, its king and a palace.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which of these could a visitor standing in a city check just by looking?
+        options:
+          - { id: palace, text: "Whether a palace stands on the river bank.", correct: true, feedback: "Yes. A building on a bank can be seen. The other two need more than eyes: counting over a long time, or a family history." }
+          - { id: traders, text: "How many traders came over a whole year.", feedback: "A visitor sees the traders present that day. A year's total would need counting over a year." }
+          - { id: family, text: "Who the king's distant ancestor was.", feedback: "Nobody can see a long-dead ancestor. This must be told or written by someone." }
+        unsure: "Picture yourself there for one afternoon. Which of the three would be in front of you?"
+        hint: "Ask how you would find out each one."
+
+  - id: read
+    title: Read what al-Idrisi says
+    minutes: 6
+    blocks:
+      - type: text
+        text: |
+          Al-Idrisi wrote a book of geography in Arabic. We use what the museum's records say it reports. The school did not open the book itself.
+
+          Al-Idrisi describes Ghana as two cities on the two banks of a sweet-water river. The museum's record takes the river to be the Niger. He says it was the largest of the lands of the Sudan, with the most people and the widest trade. (The Sudan here is an old name for lands south of the desert, not the modern country.) Rich traders came from the lands around and from the far west of North Africa.
+      - type: text
+        text: |
+          He says its people were Muslims. Its king was said to descend from a man named Salih. The king had a well-built palace on the river bank, built in AH 510 (1116 or 1117 CE). Al-Idrisi relates that the king had a natural lump of gold weighing thirty ratls, an old unit of weight, and tied his horse to it. He also tells that the king walked the lanes of the city, and anyone with a complaint could bring it to him until it was settled.
+
+          From the city of Mill to Ghana, he says, was about twelve stages across sand with no water.
+      - type: figure
+        asset: ih-g08-map-desert
+        caption: "Ghana's dot comes from the museum's record. The line from Sijilmasa follows Yaqut's mention of a road towards Ghana, not a traveller's report."
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: stage
+      - type: source
+        ref: "q:17:36"
+        teach_heading: One idea for readers
+        teach: |
+          This verse tells a person not to follow what they have no knowledge of. It adds that hearing, sight and the heart will each be asked about.
+        applies: |
+          We use one idea here: say what you know, and say when you only heard it. The verse is not about al-Idrisi.
+      - type: example
+        title: A worked example
+        setup: "Take one claim: the palace stood on the river bank."
+        moves:
+          - { label: Who says it, text: "Al-Idrisi, as the museum's records report him." }
+          - { label: Could a visitor see it, text: "Yes. A building by a river can be seen." }
+          - { label: Does that prove al-Idrisi saw it, text: "No. Our records do not say he went to Ghana." }
+
+  - id: try
+    title: Sort the claims
+    minutes: 4
+    blocks:
+      - type: sort
+        id: seen
+        evidence: guided
+        prompt: These are al-Idrisi's claims. Could a visitor in Ghana check each one just by looking?
+        categories:
+          - { id: eyes, label: "Looking could check it" }
+          - { id: more, label: "Needs more than looking" }
+        items:
+          - { id: banks, text: "Two cities stand on the two banks of a river.", category: eyes, feedback: "Both banks can be seen by someone there." }
+          - { id: palace, text: "A palace stands on the river bank.", category: eyes, feedback: "A building can be looked at." }
+          - { id: walks, text: "The king goes through the lanes and hears complaints.", category: eyes, feedback: "Someone in the lanes on the right day could watch this." }
+          - { id: salih, text: "The king's family goes back to a man named Salih.", category: more, feedback: "A family line cannot be seen. It has to be told or written." }
+          - { id: year, text: "The palace was built in AH 510.", category: more, feedback: "Looking at a finished palace does not show the year it was built. Someone has to say." }
+          - { id: largest, text: "Ghana is the largest of the lands of the Sudan.", category: more, feedback: "To compare, you need to know about all the other lands too, not only this one." }
+        hint: "Imagine being there for one day. What would be in front of you, and what would someone have to tell you?"
+        after: "A claim a visitor could check is still not proof that the writer checked it."
+      - type: text
+        text: |
+          Even a claim about something visible can reach a writer by word of mouth. Ask two questions: could it be seen, and who says it was?
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: A book written far from a town says it has a market by a lake, and that its ruler's grandfather came from the east. Which of the two could a visitor check by looking?
+        options:
+          - { id: market, text: "The market by the lake.", correct: true, feedback: "Yes. A market and a lake can be seen. Where a grandfather came from has to be told or found in records." }
+          - { id: grandfather, text: "Where the grandfather came from.", feedback: "Looking at the ruler today does not show where his grandfather came from." }
+          - { id: both, text: "Both, because one book says both.", feedback: "Sharing a page does not make two claims the same kind. Test each one on its own." }
+        unsure: "Which of the two is in front of a visitor now, and which happened long before?"
+        hint: "Test each claim by itself."
+        retry:
+          prompt: "Another one. A letter says a town has a wall with two gates, and that the wall was first planned by a wise queen. Which part could you check by looking?"
+          options:
+            - { id: gates, text: "That the wall has two gates.", correct: true, feedback: "Yes. You can walk round and count the gates. A plan made long ago needs a record or a teller." }
+            - { id: queen, text: "That a wise queen first planned it.", feedback: "A wall does not show who planned it unless something records that." }
+            - { id: wise, text: "That the queen was wise.", feedback: "Wise is a judgement about a person, not something a wall can show." }
+
+recall:
+  - { id: ih-g08.u3.l9.r1, q: "What did al-Idrisi say Ghana looked like?", a: "Two cities on the two banks of a sweet-water river, very large and full of people and trade." }
+  - { id: ih-g08.u3.l9.r2, q: "If a claim could be seen, does that prove the writer saw it?", a: "No. A writer can report something visible that someone else told them." }
+
+explore:
+  - title: A gold story
+    text: |
+      Al-Idrisi relates that the king of Ghana had a single natural lump of gold of thirty ratls and tied his horse to it. Write down who tells this. Then write one thing you would need before calling its weight a measurement.
+    source: "w:museum-records"
+    answer: "Al-Idrisi tells it. To treat the weight as a measurement you would need to know who weighed it, how, and how the writer learned of it."
+
+paper:
+  title: Without a screen
+  text: |
+    Write six claims on slips of paper: two river cities, a palace on the bank, the king hearing complaints in the lanes, his descent from Salih, the palace built in AH 510, Ghana the largest of the lands of the Sudan. Make two piles: looking could check it, or needs more than looking. The answers are on the answer page for this lesson.

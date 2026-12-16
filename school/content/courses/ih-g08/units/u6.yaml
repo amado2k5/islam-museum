@@ -1,0 +1,234 @@
+id: ih-g08.u6
+number: 6
+slug: unit-6
+title: Timbuktu and Songhay
+question: What shows that Timbuktu was a place of learning?
+intro: |
+  A city near a river and a desert, a change of rulers, a king who supported scholars, and many handwritten books. You ask what each piece of evidence shows, and where it stops.
+lessons: [ih-g08.u6.l21, ih-g08.u6.l22, ih-g08.u6.l23, ih-g08.u6.l24]
+likely_error: "Thinking that one old book, or one big number, proves what a whole city knew."
+repair: "Say what the thing is first. Then say what it shows. Then say what it cannot show."
+summary_points:
+  - "Ibn Battuta places Timbuktu about four miles from the Niger. Why the city grew there is partly our inference."
+  - "Songhay, under Sonni Ali, took Timbuktu in 1468 or 1469: the museum's records differ by a year."
+  - "Askia Muhammad supported scholars and founded schools. The records show that learning was there before his reign."
+  - "A catalogue count records listed items. It does not count different works or readers."
+key_visual: ih-g08-u6-dated-records
+handout:
+  title: A label for a manuscript
+  task: |
+    Invent a handwritten book kept in a family library and mark it "invented". Write its label in three parts: what it is, what it shows, what it cannot show. Then add one dated fact about Timbuktu from this unit, and say which source it comes from.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g08.u6.inv
+  title: What can this label say?
+  minutes: 20
+  brief: "You are writing a small museum display about Timbuktu. Check what each fact can carry, then write one label."
+  steps:
+    - id: facts
+      title: Read the desk notes
+      minutes: 5
+      blocks:
+        - type: story
+          text: |
+            The notes are the museum's records in the school's words. The manuscript in this task is invented, for practice only.
+        - type: inspect
+          id: notes
+          prompt: Open each note.
+          clues:
+            - { id: place, label: Note A, reveal: "Ibn Battuta says the city lay about four miles from the Niger." }
+            - { id: rule, label: Note B, reveal: "Songhay under Sonni Ali took the city in 1468 or 1469." }
+            - { id: school, label: Note C, reveal: "The Sankore mosque was raised about 1330, when the city belonged to Mali." }
+            - { id: book, label: Note D (invented), reveal: "A handwritten book of law. A line at the end names a copyist and the year 880 AH." }
+    - id: weigh
+      title: Weigh the claims
+      minutes: 7
+      blocks:
+        - type: sort
+          id: claims
+          evidence: guided
+          prompt: Which sentences do the notes support?
+          categories:
+            - { id: yes, label: A note supports it }
+            - { id: no, label: No note shows it }
+          items:
+            - { id: s1, text: "The city was some distance from the Niger.", category: yes, feedback: "Note A gives about four miles." }
+            - { id: s2, text: "The invented book carries a written year.", category: yes, feedback: "Note D says a year is written at the end." }
+            - { id: s3, text: "Everyone in the city could read law books.", category: no, feedback: "One book does not count readers." }
+            - { id: s4, text: "The invented book was studied at Sankore.", category: no, feedback: "Note D does not mention Sankore." }
+          hint: "For each sentence, name the note letter. If you cannot, it is not shown."
+        - type: example
+          title: A worked label
+          setup: "For an invented letter:"
+          moves:
+            - { label: What it is, text: "A handwritten letter, with a name and a year." }
+            - { label: What it shows, text: "The letter names that writer and that year." }
+            - { label: What it cannot show, text: "How other people in the town lived." }
+    - id: write
+      title: Write your label
+      minutes: 8
+      blocks:
+        - type: teachback
+          id: label
+          prompt: "Write or say a three-sentence label for the invented book in note D."
+          model: "This is a handwritten book of law, invented for practice. A line at the end gives a copyist's name and the year 880 AH. It cannot show how many people read it or what the whole city knew."
+          criteria:
+            - "It says what the object is first."
+            - "It states only what note D shows."
+            - "It names one thing the book cannot show."
+        - type: choice
+          id: second
+          evidence: independent
+          prompt: "A visitor asks, \"So this book proves Timbuktu was full of schools?\" What is the best answer?"
+          options:
+            - { id: more, text: "No. One book shows that it exists and what is written in it. Questions about schools need other evidence.", correct: true, feedback: "Yes. You keep the book's limits and point to more evidence." }
+            - { id: yes, text: "Yes. A law book is so serious that there must have been many schools around it.", feedback: "The kind of book does not count the schools." }
+            - { id: never, text: "No. Old books can never help anyone learn anything about the schools of a city.", feedback: "Books can help, together with other evidence. One book alone is not enough." }
+          unsure: "What is on the object itself, and what would you need from elsewhere?"
+          hint: "Ask what one object can carry on its own."
+          retry:
+            prompt: "Another visitor asks whether the year on the book shows when Sankore was built. What do you say?"
+            options:
+              - { id: no, text: "No. That year is about the invented book; the date for Sankore comes from a different record.", correct: true, feedback: "Yes. Each date belongs to its own thing." }
+              - { id: yes, text: "Yes. Any year written in a Timbuktu book also dates the mosques.", feedback: "A year on one book says nothing about when a building went up." }
+  product: "A three-sentence museum label."
+  self_check:
+    - "I said what the object is before I said what it shows."
+    - "I named at least one thing it cannot show."
+    - "I marked the book as invented."
+  paper: "Copy notes A to D on four cards. Mark each of your sentences with a note letter, then write the label."
+checks:
+  a:
+    id: ih-g08.u6.ca
+    title: Check A
+    items:
+      - id: ih-g08.u6.ca.1
+        goal: ih-g08.u6.o2
+        kind: recall
+        rationale: "Recall of lesson 22: the change of rule and the two years."
+        type: choice
+        prompt: "Which sentence matches the museum's records about Songhay and Timbuktu?"
+        options:
+          - { id: right, text: "Sonni Ali took the city in 1468 or 1469.", correct: true, feedback: "Yes. The records differ by a year and name the same ruler." }
+          - { id: askia, text: "Askia Muhammad first took the city from the Tuareg in 1493.", feedback: "In 1493 Askia Muhammad came to power over Songhay. The city had been taken earlier, by Sonni Ali." }
+          - { id: mali, text: "Mali took the city from Songhay in 1469.", feedback: "The change went the other way: Songhay gained it as Mali declined." }
+        unsure: "Which ruler came first, Sonni Ali or Askia Muhammad?"
+        hint: "Ask who ruled Songhay before 1492."
+      - id: ih-g08.u6.ca.2
+        goal: ih-g08.u6.o1
+        kind: meaning
+        rationale: "Meaning of inference, from lesson 21."
+        type: choice
+        prompt: "What makes a sentence about a city an inference?"
+        options:
+          - { id: worked, text: "It is worked out from facts, and the source does not state it.", correct: true, feedback: "Yes. It may be sensible, but it should be marked as your idea." }
+          - { id: false, text: "It is something that has been proved to be false.", feedback: "An inference can be right. It is just not stated by the source." }
+          - { id: quote, text: "It is copied from the source without any change.", feedback: "That is what a source states, not what you work out." }
+        unsure: "Think of the sentence about why river and desert might matter."
+        hint: "Ask where the idea comes from: the source or your own reasoning."
+      - id: ih-g08.u6.ca.3
+        goal: ih-g08.u6.o4
+        kind: source
+        show: "q:49:6"
+        rationale: "Using 49:6 for the habit of verifying, applied to the unit's claims about a count. The verse is not about manuscripts."
+        type: choice
+        prompt: "Read the verse. A wrongdoer brings news that a library holds a million books. What does the verse tell believers to do with such news?"
+        options:
+          - { id: verify, text: "Verify it before acting on it, so that nobody is harmed through not knowing.", correct: true, feedback: "Yes. The verse says to verify, and gives the reason." }
+          - { id: refuse, text: "Refuse it at once, because nothing from such a person can be checked.", feedback: "The verse says to verify it. It does not say it cannot be checked." }
+          - { id: spread, text: "Pass it to others quickly and let them decide whether it is true.", feedback: "The verse tells those who receive the news to verify it." }
+        unsure: "Which action word does the verse use for the news?"
+        hint: "Look for what comes after the word if."
+      - id: ih-g08.u6.ca.4
+        goal: ih-g08.u6.o3
+        kind: apply
+        rationale: "Applies lesson 23: support in a reign does not show a first beginning."
+        type: choice
+        prompt: "An invented note says: \"A sultan gave money to scholars in a city that had a famous school a century before him.\" Which summary is fair?"
+        options:
+          - { id: fair, text: "He supported learning that already had a history there.", correct: true, feedback: "Yes. Both the support and the earlier school are kept." }
+          - { id: began, text: "He was the person who started learning in that city.", feedback: "A school was there a century before him." }
+          - { id: ended, text: "His money shows that the earlier school had closed.", feedback: "The note does not say that the school closed." }
+        unsure: "Which came first, the school or the sultan's money?"
+        hint: "Ask what the note says was there already."
+      - id: ih-g08.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer of the unit's likely error to a single object."
+        type: choice
+        prompt: "One old coin with a ruler's name is found in a town. What can you say from the coin alone?"
+        options:
+          - { id: name, text: "It carries that ruler's name and was found there.", correct: true, feedback: "Yes. That is what the object and the find show." }
+          - { id: ruled, text: "Everyone in the town obeyed that ruler.", feedback: "Coins travel, and one coin cannot show what people did." }
+          - { id: rich, text: "The town was the richest in its region.", feedback: "One coin gives no way to compare towns." }
+        unsure: "What is on the coin, and what do you know about where it was found?"
+        hint: "Say what the object is before what it might mean."
+  b:
+    id: ih-g08.u6.cb
+    title: Check B
+    items:
+      - id: ih-g08.u6.cb.1
+        goal: ih-g08.u6.o1
+        kind: recall
+        rationale: "Recall of lesson 21: what Ibn Battuta says about the city."
+        type: choice
+        prompt: "What does Ibn Battuta report about where Timbuktu lay?"
+        options:
+          - { id: niger, text: "About four miles from the Niger.", correct: true, feedback: "Yes. That is his report." }
+          - { id: sea, text: "About four miles from the sea.", feedback: "The water he names is the Niger River." }
+          - { id: onriver, text: "On both banks of the Niger.", feedback: "He places it a little way from the river." }
+        unsure: "Think of the river he travelled down after leaving."
+        hint: "Picture the dot and the river from the lesson."
+      - id: ih-g08.u6.cb.2
+        goal: ih-g08.u6.o4
+        kind: meaning
+        rationale: "Meaning of a catalogue count, from lesson 24."
+        type: choice
+        prompt: "A catalogue lists 500 manuscripts and parts of manuscripts. What does the number count?"
+        options:
+          - { id: entries, text: "Items recorded in the list.", correct: true, feedback: "Yes. It counts what was written into the list." }
+          - { id: works, text: "Five hundred different works.", feedback: "Two entries can be copies or parts of one work." }
+          - { id: readers, text: "People who have read the items.", feedback: "A catalogue of items does not count readers." }
+        unsure: "What does a catalogue write down?"
+        hint: "Ask what one line of such a list stands for."
+      - id: ih-g08.u6.cb.3
+        goal: ih-g08.u6.o2
+        kind: source
+        show: "q:17:36"
+        rationale: "Using 17:36 for care about what one knows, applied to two differing dates. The verse is not about Timbuktu."
+        type: choice
+        prompt: "Read the verse. Which statement keeps to what it says?"
+        options:
+          - { id: know, text: "Do not follow what you have no knowledge of; hearing, sight and heart will be asked about.", correct: true, feedback: "Yes. It gives the instruction and what will be asked about." }
+          - { id: seen, text: "Follow only what you have seen yourself; nothing that you hear counts.", feedback: "The verse names hearing beside sight. It does not say hearing does not count." }
+          - { id: many, text: "When you do not know, follow what most people around you say.", feedback: "The verse says nothing about following most people." }
+        unsure: "Which three things does the verse name at the end?"
+        hint: "Read the first part for the instruction and the second part for what is asked about."
+      - id: ih-g08.u6.cb.4
+        goal: ih-g08.u6.o3
+        kind: apply
+        rationale: "Applies lesson 23: sorting what a record places before a reign and during it."
+        type: sort
+        prompt: "An invented record: \"A library was built in 1300. A queen ruled from 1350 to 1370 and paid for new copyists.\" Sort each event."
+        categories:
+          - { id: before, label: Before her reign }
+          - { id: during, label: In her reign }
+        items:
+          - { id: a, text: "The library is built.", category: before, feedback: "1300 is earlier than 1350." }
+          - { id: b, text: "New copyists are paid.", category: during, feedback: "The record links this to the queen." }
+          - { id: c, text: "Her rule begins.", category: during, feedback: "1350 is the first year of her reign." }
+        hint: "Compare each event with the year 1350."
+      - id: ih-g08.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer of the unit's likely error to a big number about a place."
+        type: choice
+        prompt: "A sign says: \"This village has 40 wells, so everyone here was rich.\" What is wrong?"
+        options:
+          - { id: count, text: "Counting wells does not show how much each person owned.", correct: true, feedback: "Yes. The count is about wells, and the claim is about people's wealth." }
+          - { id: number, text: "The number 40 is too small to be worth writing down.", feedback: "The size of the number is not the fault. The jump to wealth is." }
+          - { id: wells, text: "Wells can never tell us anything about a village.", feedback: "They show that there were wells. That is something, though not wealth." }
+        unsure: "What was counted, and what was claimed?"
+        hint: "Put the thing counted beside the thing claimed."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

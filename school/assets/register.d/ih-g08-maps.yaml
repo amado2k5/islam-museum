@@ -1,0 +1,37 @@
+# Two maps for Islamic History 8, drawn as SVG code from coordinates in the museum's place records
+# (equirectangular: positions are proportional to latitude and longitude). No coastlines or borders are drawn.
+assets:
+  - id: ih-g08-map-desert
+    kind: map
+    file: ih-g08-map-desert.svg
+    status: original
+    title: Places across the desert
+    concept: "Positions of places named in the lessons, and which links a report names."
+    alt_before: "A sketch map headed Places across the desert, with dots for Fez, Sijilmasa, Walata, Ghana, Timbuktu and Gao. Solid lines join Fez to Sijilmasa, Sijilmasa to Walata, Sijilmasa to Ghana, and Timbuktu to Gao. A dashed line joins Walata to Timbuktu."
+    text_equivalent:
+      - "Fez is at the north; Sijilmasa is south of it."
+      - "Walata, Ghana, Timbuktu and Gao lie far to the south, across the desert; Gao is the furthest east."
+      - "Solid lines, roads or journeys a source names: Fez to Sijilmasa, Sijilmasa to Walata, Sijilmasa to Ghana, and Timbuktu to Gao."
+      - "Dashed line, a possible link with no direct journey named here: Walata to Timbuktu."
+    caption: "A sketch from recorded coordinates. No coastline or border is drawn, and a line is not the road taken."
+    misconception: "That a line shows the exact path, or that the places are all from the same year."
+    rights: "Drawn for this course by an AI system, to the school's brief, from coordinates in the museum's records (CC0). To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Generated as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party map or image."
+    reviewer: "Pending: a historian to confirm positions and links."
+  - id: ih-g08-map-coast
+    kind: map
+    file: ih-g08-map-coast.svg
+    status: original
+    title: Red Sea and East African coast
+    concept: "Positions of ports and cities named in the lessons, and which links a report names."
+    alt_before: "A sketch map headed Red Sea and East African coast, with dots for Cairo, Mecca, Aden, Zayla, Mogadishu, Mombasa and Kilwa. Solid lines join Aden to Zayla, Zayla to Mogadishu, Mogadishu to Mombasa and Mombasa to Kilwa. Dashed lines join Cairo to Mecca and Mecca to Aden."
+    text_equivalent:
+      - "Cairo is at the north; Mecca, Aden and Zayla lie to its south east."
+      - "Mogadishu, Mombasa and Kilwa run down the East African coast, Kilwa furthest south."
+      - "Solid lines, journeys a source names: Aden to Zayla, Zayla to Mogadishu, Mogadishu to Mombasa, Mombasa to Kilwa."
+      - "Dashed lines, possible links with no direct journey named here: Cairo to Mecca, Mecca to Aden."
+    caption: "A sketch from recorded coordinates. No coastline or border is drawn, and a line is not the sea route taken."
+    misconception: "That a straight line shows where a ship sailed."
+    rights: "Drawn for this course by an AI system, to the school's brief, from coordinates in the museum's records (CC0). To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Generated as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party map or image."
+    reviewer: "Pending: a historian to confirm positions and links."

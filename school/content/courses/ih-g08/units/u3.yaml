@@ -1,0 +1,230 @@
+id: ih-g08.u3
+number: 3
+slug: unit-3
+title: Ghana
+question: What do we know about the old kingdom of Ghana?
+intro: |
+  Ghana was an old kingdom south of the desert. Here you read what two writers report about it, al-Idrisi and Ibn Khaldun, as the museum's records report them. You ask who tells each thing, how long after, and how sure a date is. This old kingdom is not the same as the modern country called Ghana.
+lessons: [ih-g08.u3.l9, ih-g08.u3.l10, ih-g08.u3.l11, ih-g08.u3.l12]
+likely_error: "Reading a wonder story as a measurement."
+repair: "Say who tells it and how they could know. A story about a great gold lump tells what a writer related. It is not a weighing that anyone here has checked."
+summary_points:
+  - "Al-Idrisi describes Ghana as two cities on the two banks of a river, large and busy with traders, with Muslim people and a palace for the king."
+  - "Ibn Khaldun, writing much later, calls Ghana the greatest kingdom of the Sudan in old times and tells how the Susu, then Mali, took over."
+  - "Two books can tell different parts of a story. Report both, say who says what, and do not choose a winner just because they differ."
+  - "Words like about and derived warn that a date is near or worked out. Keep the warning when you copy the date."
+  - "A claim that could be seen is not proof that the writer saw it."
+key_visual: ih-g08-u3-timeline
+handout:
+  title: A dated claim card
+  task: |
+    Choose one claim about Ghana: the two cities on the river, the palace built in AH 510, the takeover about 1235, or the king's gold. Make a card with four lines: the claim, the date with any warning words (write no date if none is given), who says it, and how sure you can be and why. Then add one question you would still ask.
+  needs: Paper and a pen.
+investigation:
+  id: ih-g08.u3.inv
+  title: A dated claim card
+  minutes: 20
+  brief: "A museum desk has four notes about Ghana. Sort what each one can tell you, then make one honest card with a claim, a date, a speaker and a level of sureness."
+  steps:
+    - id: notes
+      title: Read the notes
+      minutes: 5
+      blocks:
+        - type: inspect
+          id: file
+          prompt: Open each note and read it slowly. Each one is a short summary of the museum's records.
+          clues:
+            - { id: idrisi, label: "Note A · al-Idrisi", reveal: "Ghana is two cities on the two banks of a sweet-water river. The king's palace on the bank was built in AH 510." }
+            - { id: gold, label: "Note B · al-Idrisi", reveal: "He relates that the king had a natural lump of gold of thirty ratls and tied his horse to it." }
+            - { id: khaldun, label: "Note C · Ibn Khaldun", reveal: "The kingdom grew weak, and the Susu, then the people of Mali, took over. The museum's record works this out as about 1235 CE, derived." }
+            - { id: later, label: "Note D · time of writing", reveal: "Ibn Khaldun tells of an event of AH 762 (1360 or 1361 CE), so he wrote after that year." }
+    - id: judge
+      title: What kind of note?
+      minutes: 7
+      blocks:
+        - type: sort
+          id: kinds
+          evidence: guided
+          prompt: Which sentences do the notes support, and which go further than the notes?
+          categories:
+            - { id: held, label: "The notes say this" }
+            - { id: far, label: "Goes further than the notes" }
+          items:
+            - { id: s1, text: "Al-Idrisi reports two cities on two banks of a river.", category: held, feedback: "Note A says this." }
+            - { id: s2, text: "The king's gold was weighed and found to be thirty ratls.", category: far, feedback: "Note B says al-Idrisi relates the weight. No note tells of anyone weighing it." }
+            - { id: s3, text: "Ibn Khaldun wrote after the year AH 762.", category: held, feedback: "Note D gives this." }
+            - { id: s4, text: "Ibn Khaldun saw the takeover.", category: far, feedback: "He wrote more than a hundred years after about 1235." }
+            - { id: s5, text: "The takeover happened about 1235, a worked-out date.", category: held, feedback: "Note C gives the date with both warnings." }
+          hint: "Find the note that says it. If no note does, it goes further."
+        - type: order
+          id: line
+          evidence: guided
+          prompt: Put these events in time order.
+          items:
+            - { id: palace, text: "The palace on the river bank is built (AH 510)." }
+            - { id: over, text: "The Susu, then Mali, take over (about 1235)." }
+            - { id: event, text: "The embassy to Fez that Ibn Khaldun reports (AH 762)." }
+          orders:
+            - [palace, over, event]
+          why: "AH 510 is 1116 or 1117 CE. It comes before about 1235, which comes before AH 762, or 1360 or 1361 CE."
+          hint: "Change the AH years to CE before you compare them."
+    - id: card
+      title: Make your card
+      minutes: 8
+      blocks:
+        - type: example
+          title: A worked card
+          setup: "Here is a card for the palace."
+          moves:
+            - { label: Claim, text: "The king had a well-built palace on the river bank." }
+            - { label: Date, text: "Built AH 510, which is 1116 or 1117 CE, worked out from the AH year." }
+            - { label: Who says it, text: "Al-Idrisi, as the museum's records report him." }
+            - { label: How sure, text: "He gives a year. Our records do not say he saw the building." }
+        - type: teachback
+          id: card
+          prompt: "Now write or say a card for the gold lump: the claim, who tells it, how sure you are and why."
+          model: |
+            Claim: the king had a natural lump of gold of thirty ratls and tied his horse to it. Who tells it: al-Idrisi relates it. How sure: we know that he told it. We do not know who weighed it or whether he saw it. So it is a report, not a measurement.
+          criteria:
+            - "It says that al-Idrisi relates the story."
+            - "It does not treat the weight as something measured and checked."
+            - "It does not call the story false either."
+  product: "One dated or sourced claim card with a claim, a speaker and a level of sureness."
+  self_check:
+    - "My card says who tells the claim."
+    - "If it has a date, it keeps words such as about or derived."
+    - "I did not add anything that no note says."
+  paper: "Copy the four notes onto slips. Sort them into what the notes say and what goes further, put the three dates in order, then write your card. The unit handout has the card task for printing."
+checks:
+  a:
+    id: ih-g08.u3.ca
+    title: Check A
+    items:
+      - id: ih-g08.u3.ca.1
+        goal: ih-g08.u3.o9
+        kind: recall
+        rationale: "Recall of al-Idrisi's account of Ghana from lesson 9."
+        type: choice
+        prompt: "Which of these does al-Idrisi report about Ghana?"
+        options:
+          - { id: banks, text: "Two cities on the two banks of a river.", correct: true, feedback: "Yes. That is how lesson 9 reports his words." }
+          - { id: wall, text: "One city inside a ring of high walls.", feedback: "No wall is mentioned in the report. Think about the river and its banks." }
+          - { id: port, text: "A city on the coast with ships from the sea.", feedback: "The report speaks of a river of sweet water, not the sea." }
+        unsure: "What did he say about water and about the number of cities?"
+        hint: "Picture what he says lies next to the city."
+      - id: ih-g08.u3.ca.2
+        goal: ih-g08.u3.o12
+        kind: meaning
+        rationale: "Meaning of 'derived' from lesson 12."
+        type: choice
+        prompt: "A date is marked derived. What does that mean?"
+        options:
+          - { id: worked, text: "It was worked out from something else.", correct: true, feedback: "Yes, for example by changing one calendar into another." }
+          - { id: seen, text: "A writer saw it happen on that day.", feedback: "Seeing is another thing. Derived is about how the number was obtained." }
+          - { id: false, text: "It has been shown to be mistaken.", feedback: "Derived does not mean wrong. It means worked out." }
+        unsure: "Think of changing AH 510 into a CE year."
+        hint: "Ask how the number was obtained."
+      - id: ih-g08.u3.ca.3
+        goal: ih-g08.u3.o11
+        kind: source
+        show: "q:17:36"
+        rationale: "Using the verse from lesson 9 to judge a careless statement."
+        type: choice
+        prompt: "A pupil says: I never read about it, but Ghana's king surely had a thousand palaces. Which choice fits the verse shown?"
+        options:
+          - { id: stop, text: "Do not state what you have no knowledge of.", correct: true, feedback: "Yes. The verse tells a person not to follow what they have no knowledge of." }
+          - { id: guess, text: "Say it, but add that it is only a guess.", feedback: "Marking a guess is honest in other settings, but this pupil has nothing to base the claim on. Look at what the verse says first." }
+          - { id: count, text: "Check how many friends agree with it.", feedback: "Friends agreeing does not give anyone knowledge of it." }
+        unsure: "What does the verse say not to follow?"
+        hint: "Read the first words of the verse's meaning."
+      - id: ih-g08.u3.ca.4
+        goal: ih-g08.u3.o10
+        kind: apply
+        rationale: "Applying the gap of time from lesson 10 to Ibn Khaldun."
+        type: choice
+        prompt: "Ibn Khaldun wrote after 1360 about a takeover of about 1235. What should a reader note?"
+        options:
+          - { id: gapn, text: "Many years lie between, so ask how he learned it.", correct: true, feedback: "Yes. He cannot have seen it, so the path to him matters." }
+          - { id: witness, text: "He is a witness, since he wrote about it in detail.", feedback: "Detail does not make someone a witness. He was writing more than a century later." }
+          - { id: useless, text: "He is no use, since he lived too late to know it.", feedback: "Late writers can still pass on what others told or wrote. Ask how." }
+        unsure: "Count the years between the event and the writing."
+        hint: "Ask whether he could have been there."
+      - id: ih-g08.u3.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task aimed at the unit's likely error: a wonder story read as a measurement."
+        type: choice
+        prompt: "A made-up old book says a giant tree in a town was two hundred steps high. What is the honest note?"
+        options:
+          - { id: tells, text: "The writer tells that it was; no measuring is recorded.", correct: true, feedback: "Yes. It reports what was told and says what is missing." }
+          - { id: exact, text: "The tree measured two hundred steps high.", feedback: "That turns a story into a measurement. Who measured it?" }
+          - { id: lie, text: "The writer made up the whole story.", feedback: "Not being checked does not show it is invented." }
+        unsure: "Who counted the steps, according to the book?"
+        hint: "Separate what was told from what was checked."
+  b:
+    id: ih-g08.u3.cb
+    title: Check B
+    items:
+      - id: ih-g08.u3.cb.1
+        goal: ih-g08.u3.o10
+        kind: recall
+        rationale: "Recall of Ibn Khaldun's account from lesson 10."
+        type: choice
+        prompt: "Who does Ibn Khaldun say took over from Ghana's old kingdom?"
+        options:
+          - { id: susu, text: "The Susu, and then the people of Mali.", correct: true, feedback: "Yes. Lesson 10 gives this order." }
+          - { id: fez, text: "The rulers of the city of Fez.", feedback: "Fez appears in the lesson for an embassy, not as the taker of Ghana." }
+          - { id: salih, text: "The family called the Banu Salih.", feedback: "Ibn Khaldun says this family held Ghana. That is a different report from who took over later." }
+        unsure: "Which people does the lesson name after the kingdom grew weak?"
+        hint: "Think of what came after the weakness."
+      - id: ih-g08.u3.cb.2
+        goal: ih-g08.u3.o11
+        kind: meaning
+        rationale: "Meaning of comparing without picking a winner from lesson 11."
+        type: choice
+        prompt: "What does it mean to compare two descriptions of a city fairly?"
+        options:
+          - { id: note, text: "Note what matches and what differs, with who says it.", correct: true, feedback: "Yes. That keeps both voices and hides neither." }
+          - { id: winner, text: "Decide which writer is right and drop the other.", feedback: "Differing does not show that one is wrong." }
+          - { id: blend, text: "Mix them into one account without names.", feedback: "Then a reader cannot tell who reported what." }
+        unsure: "What would a reader need in order to judge for themselves?"
+        hint: "Ask whether the reader can still tell the writers apart."
+      - id: ih-g08.u3.cb.3
+        goal: ih-g08.u3.o9
+        kind: source
+        show: "q:17:36"
+        rationale: "Using the verse to check a guess about a writer's silence, from lessons 9 and 11."
+        type: choice
+        prompt: "A pupil says Ibn Khaldun had never heard of Ghana's gold, because our records show nothing from him on it. What fits the verse shown?"
+        options:
+          - { id: unknown, text: "Say we do not know what he had heard.", correct: true, feedback: "Yes. A silence gives no knowledge of what he heard, and the verse warns against following what one does not know." }
+          - { id: heard, text: "Say he must have heard it, being well read.", feedback: "That is also a claim without knowledge." }
+          - { id: agree, text: "Agree, since silence shows he did not know.", feedback: "Not mentioning a thing does not show ignorance of it." }
+        unsure: "What does anyone actually know about what he heard?"
+        hint: "Ask what knowledge the pupil has for this sentence."
+      - id: ih-g08.u3.cb.4
+        goal: ih-g08.u3.o12
+        kind: apply
+        rationale: "Applying the reading of about and derived from lesson 12."
+        type: choice
+        prompt: "A record says a road fell out of use about 1400, derived. Which sentence is fair?"
+        options:
+          - { id: around, text: "It fell out of use around 1400, by a worked-out date.", correct: true, feedback: "Yes. The warnings stay with the number." }
+          - { id: exact, text: "It fell out of use in the year 1400 exactly.", feedback: "The word about has been dropped." }
+          - { id: none, text: "No one can say anything about when it stopped.", feedback: "About 1400 still says something. Say it with its warning." }
+        unsure: "Which warning words are on the record?"
+        hint: "Keep the words that come with the number."
+      - id: ih-g08.u3.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer task for the likely error, with a new kind of wonder."
+        type: choice
+        prompt: "A made-up traveller's friend says a well's water could feed a whole army, as told in an old tale. How should a card report it?"
+        options:
+          - { id: teller, text: "As a tale someone told, with no measurement given.", correct: true, feedback: "Yes. It names it as a tale and does not turn it into a figure." }
+          - { id: fact, text: "As the amount of water the well held.", feedback: "No one measured it, so it is not an amount." }
+          - { id: drop, text: "As nonsense to be left out of every record.", feedback: "A tale can still show what people said. Keep it, labelled as a tale." }
+        unsure: "Who says it, and did anyone measure?"
+        hint: "Think about what kind of sentence this is."
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

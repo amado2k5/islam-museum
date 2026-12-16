@@ -1,0 +1,134 @@
+id: ih-g08.u1.l4
+unit: ih-g08.u1
+number: 4
+slug: solid-and-dashed-lines
+title: Solid line, dashed line
+question: When is a line on a map honest?
+outcome:
+  id: ih-g08.u1.o4
+  can: "mark documented and possible links differently on a map"
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: documented, term: documented link, plain: "a link between places that a named report says was travelled" }
+  - { id: possible, term: possible link, plain: "a link that could have been used, without a report shown for it here" }
+  - { id: legend, term: legend, plain: "the key on a map that says what its marks mean" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Two lines
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Yusuf draws a map. He joins two towns with a firm line because they look close. His sister asks, "Who says anyone went that way?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would make Yusuf's map more honest?
+        options:
+          - { id: two, text: "Using one style for reported journeys and another for guesses.", correct: true, feedback: "Yes. A reader can then see which lines rest on a report." }
+          - { id: thick, text: "Drawing every line thicker so that the routes are clear.", feedback: "Thick lines look more certain. They do not say what is known." }
+          - { id: all, text: "Joining every pair of towns so that nothing is left out.", feedback: "That adds links no report supports and hides the real ones." }
+        unsure: "Ask what the reader cannot tell from one kind of line."
+        hint: "Think about what a reader needs to know about each line."
+
+  - id: read
+    title: Read the sketch
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: documented
+      - type: gloss
+        term: possible
+      - type: gloss
+        term: legend
+      - type: figure
+        asset: ih-g08-map-desert
+      - type: text
+        text: |
+          Read the *legend* first. A solid line is a road or journey that a source names. Ibn Battuta says he went from Sijilmasa to Walata, and from Timbuktu down the Niger to a city he calls Kukah, which this course reads as Gao. Al-Idrisi's geography says caravans went by way of Fez to Sijilmasa, and Yaqut places Sijilmasa on the road of those bound for Ghana. A line joins places; it does not show the road or river bends.
+
+          The dashed line is a possible link: here no source used names a direct journey between those two places. That is not the same as saying nobody went.
+      - type: text
+        text: |
+          A solid line can rest on different things. One is a traveller saying "I went". Another is a geographer describing a road that others used. A careful reader asks which it is, and which source stands behind each line.
+
+          The dots come from recorded places. No coastline or border is drawn. The sketch also mixes places from different times, so it is not a picture of one year.
+      - type: more
+        title: Where this comes from
+        text: "The dots and lines rest on the Islam Museum records, which cite Arabic works that the school did not open."
+        source: w:museum-records
+      - type: example
+        title: A worked example
+        setup: "A mapmaker wants to join Walata to Timbuktu."
+        moves:
+          - { label: Ask, text: "Is there a report here of someone going that way?" }
+          - { label: Find, text: "This sketch shows none for that pair." }
+          - { label: Draw, text: "Dashed, and the legend says why. Or leave it out." }
+
+  - id: try
+    title: Mark the links
+    minutes: 3
+    blocks:
+      - type: sort
+        id: mark
+        evidence: guided
+        prompt: "Using the sketch's legend, how is each link drawn?"
+        categories:
+          - { id: solid, label: Solid }
+          - { id: dashed, label: Dashed }
+        items:
+          - { id: i1, text: "Sijilmasa to Walata", category: solid, feedback: "The sketch marks it as a journey a report names: Ibn Battuta's." }
+          - { id: i2, text: "Timbuktu to Gao", category: solid, feedback: "Ibn Battuta says he went down the Niger from Timbuktu." }
+          - { id: i3, text: "Walata to Timbuktu", category: dashed, feedback: "No report is shown for this pair here." }
+          - { id: i4, text: "Sijilmasa to Ghana", category: solid, feedback: "Yaqut places Sijilmasa on the road of those bound for Ghana." }
+        hint: "Find each pair of dots and look at the style of the line."
+
+  - id: repair
+    title: Dashed does not mean false
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Some readers think a dashed line means "this did not happen". It only means the map does not have the evidence in front of it. Others think a solid line shows the exact path. It does not.
+      - type: choice
+        id: mean
+        evidence: guided
+        prompt: "What may you say about the dashed line from Walata to Timbuktu?"
+        options:
+          - { id: open, text: "No direct journey is named here, so check other sources.", correct: true, feedback: "Yes. The sources used may simply not give one." }
+          - { id: never, text: "No one ever travelled between the two towns.", feedback: "A dashed line does not prove that. A report may be missing from the sketch." }
+          - { id: proven, text: "The line shows the path that the caravans followed.", feedback: "A straight line joins two dots. It is not the road taken, and here it is dashed." }
+        unsure: "Look at the legend again and ask what it is silent about."
+        hint: "Separate what the line style says from what it leaves open."
+
+  - id: new
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: apply
+        evidence: independent
+        prompt: "A made-up map: a trader's letter says she went from Oak to Ash. Nothing is found about going from Ash to Elm, though the two are close. How should the map look?"
+        options:
+          - { id: split, text: "Solid from Oak to Ash, and dashed or blank from Ash to Elm.", correct: true, feedback: "Yes. The first rests on a report. The second is only possible." }
+          - { id: both, text: "Solid for both, because the towns are close together.", feedback: "Being close does not show that anyone went." }
+          - { id: neither, text: "Dashed for both, since one letter cannot show anything.", feedback: "The letter does report one journey, so that link can be marked as reported." }
+        unsure: "Which link has someone saying they made it?"
+        hint: "Ask of each link: who says?"
+        retry:
+          prompt: "Later a second made-up note turns up: a carter says he drove from Ash to Elm. What changes?"
+          options:
+            - { id: now, text: "Ash to Elm can now be marked as reported, naming the note.", correct: true, feedback: "Yes. New evidence changes the mark, and the note says where it came from." }
+            - { id: same, text: "Nothing, because a map should never be changed once drawn.", feedback: "Maps should follow evidence, and be changed openly when it changes." }
+            - { id: road, text: "The line now shows the exact road the carter drove.", feedback: "A note that he drove there does not give every turn." }
+
+recall:
+  - { id: ih-g08.u1.l4.r1, q: "What does a solid line mean on this course's sketch?", a: "A road or journey that a source names. It is not the road taken." }
+  - { id: ih-g08.u1.l4.r2, q: "What does a dashed line leave open?", a: "Whether people went. The sketch shows no report for it, which is not proof that nobody did." }
+paper:
+  title: Draw it honestly
+  text: "Draw three made-up towns. Invent one note that reports a journey between two of them. Draw the reported link solid and any other link dashed, and write a legend that says what each style means."

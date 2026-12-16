@@ -1,0 +1,165 @@
+id: ih-g08.u2.l5
+unit: ih-g08.u2
+number: 5
+slug: where-the-desert-roads-began
+title: A town at the desert's edge
+question: Where did the desert roads begin?
+outcome:
+  id: ih-g08.u2.o1
+  can: say what is reported about Sijilmasa and its roads, and keep each claim with its writer
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: caravan, term: caravan, plain: "a group of travellers who cross together, with animals carrying goods" }
+  - { id: stage, term: stage, plain: "one leg of a journey, from one stopping place to the next" }
+  - { id: sudan, term: the Sudan, plain: "in these old books, lands south of the great desert, not the country with that name today" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: Before you read
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A pupil is making a map of old journeys across the Sahara, the great desert of northern Africa. She draws one arrow from the north to the south and writes "the desert road". Her friend asks, "Which town does your arrow start from, and who says so?"
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What would best show that a town was a starting point for desert journeys?
+        options:
+          - id: writer
+            text: A writer says that caravans went south from it.
+            correct: true
+            feedback: "Yes. It is a claim about journeys, and you can name who made it. Then you can ask how that writer knew."
+          - id: big
+            text: The town was large and had many gardens.
+            feedback: "A large town with gardens may have been rich. That alone does not say that anyone set out from it across the desert."
+          - id: north
+            text: The town lies north of the desert on a modern map.
+            feedback: "Many places lie north of the desert. A position shows where a town is, not who travelled from it."
+        unsure: "Ask yourself: what would have to be said about travellers, and by whom?"
+        hint: "Think about what a starting point is for, and who could tell you about it."
+
+  - id: read
+    title: Read about Sijilmasa
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: caravan
+      - type: gloss
+        term: stage
+      - type: gloss
+        term: sudan
+      - type: text
+        text: |
+          The museum's records give reports about a town called Sijilmasa. The geographer al-Idrisi calls it the *caravan* route to *the Sudan*. He describes a large, busy city with gardens and orchards, standing along a river that rose in summer. He says it had no fortress.
+
+          Yaqut wrote a dictionary of places. He puts Sijilmasa in the south of the Maghrib, the western part of North Africa, ten days south of Fez. He says it stands on the road of people going to Ghana, which he calls a source of gold.
+
+          Ibn Battuta was a traveller. He says he left Sijilmasa with a caravan at the start of the year 753 AH (about 1352 CE). This is one real journey that a writer says he made himself.
+
+          So the reports name Sijilmasa as a place where southward journeys began or passed. They do not say that every desert road began there.
+      - type: more
+        title: Where this comes from
+        source: "w:museum-records"
+        text: |
+          The museum's records cite the Arabic works of al-Idrisi, Yaqut and Ibn Battuta. The school did not open those works. It reports what the records say they say.
+      - type: example
+        title: A worked example
+        setup: "A note says: \"Sijilmasa had many palm trees, and Yaqut says it was on the road to Ghana.\" Check each part."
+        moves:
+          - { label: Palms, text: "Yaqut describes gardens and palms along the river. Al-Idrisi also names palms and dates." }
+          - { label: Road to Ghana, text: "This is Yaqut's claim. The note names him, which is good." }
+          - { label: What is missing, text: "Neither part says how long the journey to Ghana took. Do not add a number." }
+      - type: figure
+        asset: ih-g08-map-desert
+        caption: "Find Sijilmasa. A line joins places. It is not the road taken."
+      - type: text
+        text: |
+          On this map, a solid line stands for a road or journey that a source names. A geographer describing a road is not the same as one traveller saying they took it. A dashed line marks a link with no direct journey named here.
+
+  - id: try
+    title: Keep the writers apart
+    minutes: 4
+    blocks:
+      - type: sort
+        id: who-says
+        evidence: guided
+        prompt: Put each claim with the writer who makes it in this lesson.
+        categories:
+          - { id: idrisi, label: "Al-Idrisi" }
+          - { id: yaqut, label: "Yaqut" }
+          - { id: battuta, label: "Ibn Battuta" }
+        items:
+          - { id: a, text: "The city had no fortress.", category: idrisi, feedback: "Al-Idrisi says this in his description of the city." }
+          - { id: b, text: "The town is ten days south of Fez.", category: yaqut, feedback: "Yaqut gives this distance in his dictionary of places." }
+          - { id: c, text: "He left the town with a caravan in 753 AH, on his own journey.", category: battuta, feedback: "This is the traveller telling of his own journey." }
+          - { id: d, text: "It is on the road of those going to Ghana.", category: yaqut, feedback: "Yaqut says this. Al-Idrisi writes of the route to the Sudan in general." }
+        after: "Only one of these writers is telling you about a journey he says he made."
+        hint: "Look back at the three paragraphs. Each one begins with its writer."
+
+  - id: repair
+    title: Repair a sentence
+    minutes: 2
+    blocks:
+      - type: choice
+        id: repair-road
+        evidence: guided
+        prompt: "A label says: \"All desert roads started at Sijilmasa.\" Which repair keeps to the reports?"
+        options:
+          - id: some
+            text: "\"Writers name Sijilmasa as a place on routes south. They do not say it was the only one.\""
+            correct: true
+            feedback: "Yes. It keeps what the reports say and marks where they stop."
+          - id: none
+            text: "\"Sijilmasa had nothing to do with desert travel, because we cannot be sure.\""
+            feedback: "That throws away real reports. Ibn Battuta says he set out from there."
+          - id: first
+            text: "\"Sijilmasa was the first town from which anyone ever crossed the desert.\""
+            feedback: "No report here says who crossed first. \"First ever\" is a new claim."
+        unsure: "Which word in the label claims more than three writers could know?"
+        hint: "Look for the smallest word that makes the claim very big."
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 2
+    blocks:
+      - type: choice
+        id: new-town
+        evidence: independent
+        prompt: "A made-up town, Qasr, has two notes. Writer A: \"Qasr has many wells.\" Writer B: \"I set out east from Qasr with traders.\" Which report sentence is fair?"
+        options:
+          - id: fair
+            text: "B says a journey east began at Qasr. A describes its water."
+            correct: true
+            feedback: "Yes. Each claim stays with its writer, and neither is stretched."
+          - id: main
+            text: "Both writers show that Qasr was the main starting point for the east."
+            feedback: "A says nothing about journeys, and one trip does not make a town the main one."
+          - id: water
+            text: "A shows that traders set out from Qasr because of its wells."
+            feedback: "A mentions wells but no traders. The link between them is added."
+        reason:
+          prompt: Which note is about a journey?
+          options:
+            - { id: b, text: "Writer B's note.", correct: true, feedback: "Yes. B says who set out and from where." }
+            - { id: a, text: "Writer A's note.", feedback: "A's note describes the town. No one in it goes anywhere." }
+        unsure: "Ask of each note: does anyone travel in it?"
+        hint: "Say each note in your own words before you choose."
+        retry:
+          prompt: "Another one. Writer C: \"Traders from many lands come to Dar.\" Writer D: \"Dar stands by a lake.\" What can you say about where journeys began?"
+          options:
+            - { id: come, text: "C says traders come to Dar. Neither note says a journey began there.", correct: true, feedback: "Yes. Arriving somewhere is not the same as setting out from it." }
+            - { id: start, text: "Journeys began at Dar, since traders from many lands were there.", feedback: "C says they come to Dar. It does not say where their journeys began." }
+            - { id: boat, text: "Journeys began at Dar by boat, since it stands by a lake.", feedback: "No note mentions boats or journeys from the lake." }
+
+recall:
+  - { id: ih-g08.u2.l5.r1, q: "Which three writers in this lesson speak about Sijilmasa?", a: "Al-Idrisi the geographer, Yaqut in his dictionary of places, and Ibn Battuta the traveller." }
+  - { id: ih-g08.u2.l5.r2, q: "Why should you not say that all desert roads began at Sijilmasa?", a: "The reports name it on routes south, but none says it was the only starting place." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write three headings: Al-Idrisi, Yaqut, Ibn Battuta. Under each, copy one claim: "No fortress." "Ten days south of Fez." "He says he left with a caravan in 753 AH." Then put a star beside the claim about a journey the writer says he made. Write one sentence on what none of them says.

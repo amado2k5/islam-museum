@@ -1,0 +1,148 @@
+id: ih-g08.u1.l1
+unit: ih-g08.u1
+number: 1
+slug: four-kinds-of-evidence
+title: Four things on the table
+question: What kinds of evidence speak about a route?
+outcome:
+  id: ih-g08.u1.o1
+  can: "tell an eyewitness account, a geography book, a later history and a building apart"
+minutes: 15
+updated: "2026-12-16"
+review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+terms:
+  - { id: evidence, term: evidence, plain: "something you can read, see or check that bears on a question" }
+  - { id: eyewitness, term: eyewitness, plain: "a person who saw a thing for themselves" }
+  - { id: route, term: route, plain: "a way from one place to another" }
+sources: ["w:museum-records"]
+
+steps:
+  - id: open
+    title: One question, four things
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Samira's class asks: how do we know that people travelled across the desert long ago? Her teacher puts four cards on the table: a traveller's book, a book of geography, a history book and a photograph of an old building.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which card could tell you what one person saw on a journey across the desert?
+        options:
+          - id: traveller
+            text: The book by someone who made the journey.
+            correct: true
+            feedback: "Yes. Someone who went can say what they saw on the way, though not everything."
+          - id: geography
+            text: The book of geography that describes many places.
+            feedback: "A geography book describes places. It may not tell you that its writer went to any of them."
+          - id: building
+            text: The photograph of the old building.
+            feedback: "A building shows that something was made. It does not tell the story of one person's journey."
+        unsure: "Ask which card could have been made by someone who was on the road."
+        hint: "Ask who was present, and for which part."
+
+  - id: read
+    title: Meet the four
+    minutes: 5
+    blocks:
+      - type: gloss
+        term: evidence
+      - type: gloss
+        term: route
+      - type: gloss
+        term: eyewitness
+      - type: figure
+        asset: ih-g08-u1-four-kinds
+      - type: text
+        text: |
+          Ibn Battuta, a traveller from Tangier, says he left Sijilmasa with a caravan in 753 AH (1352 CE) and reached Walata two months later. This is an *eyewitness* account: he was on that road. He later spoke it aloud to a writer, Ibn Juzayy, who made it into a book.
+
+          Al-Idrisi wrote a *geography* book. He describes Sijilmasa as a large town with many gardens, and the road from it to other towns. The museum record we use does not say he went there.
+      - type: text
+        text: |
+          Ibn Khaldun wrote *history*. He tells how the kingdom of Mali took over the lands of old Ghana, about 633 AH (1235 CE). He was alive in the 1350s, more than a hundred years after that change, so he could not have watched it.
+
+          At Gao stands a *building*, a stepped tomb of mud brick. The museum record links it to Askia Muhammad, who ruled Songhay from 1493 to 1528 CE, with care: one reference says he is only supposed to be buried there. A building shows what was made and how. It does not tell a journey.
+      - type: more
+        title: Where this comes from
+        text: "These facts come from the Islam Museum records, told in the school's words. The records cite Arabic works that the school did not open."
+        source: w:museum-records
+      - type: example
+        title: A worked example
+        setup: "A card says: \"Ibn Khaldun writes that Ghana was taken over.\" What kind of evidence is it?"
+        moves:
+          - { label: Who wrote, text: "Ibn Khaldun, a historian." }
+          - { label: When, text: "Long after the change he describes." }
+          - { label: Kind, text: "A later history. It can tell us what he had learned, not what he saw." }
+
+  - id: try
+    title: Sort the cards
+    minutes: 3
+    blocks:
+      - type: sort
+        id: kinds
+        evidence: guided
+        prompt: Put each description with its kind of evidence.
+        categories:
+          - { id: eye, label: Eyewitness account }
+          - { id: geo, label: Geography book }
+          - { id: later, label: Later history }
+          - { id: build, label: Building }
+        items:
+          - { id: i1, text: "A man tells of the caravan he travelled with.", category: eye, feedback: "He was on the journey he tells." }
+          - { id: i2, text: "A book lists towns, rivers and the roads between them.", category: geo, feedback: "It describes places and ways, not one person's trip." }
+          - { id: i3, text: "A writer explains how one kingdom replaced another, over a century before his writing.", category: later, feedback: "He writes about events he could not have watched." }
+          - { id: i4, text: "A tomb of mud brick still stands in Gao.", category: build, feedback: "It is a made thing that can be looked at." }
+        hint: "Ask of each: is it someone's journey, a description of places, a story of past events, or a made thing?"
+
+  - id: repair
+    title: An old book is not a camera
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          A common mistake is to think that an old book saw everything it says. A book can repeat what others said, or describe a place its writer never visited. Old age does not make every line a sight. Ask two things: who saw this, and when?
+      - type: choice
+        id: repair-q
+        evidence: guided
+        prompt: "A pupil says: \"Ibn Khaldun's book is very old, so he saw Ghana fall.\" What is the best reply?"
+        options:
+          - { id: when, text: "Check when he wrote. He wrote long after, so he did not watch it.", correct: true, feedback: "Yes. An old book can still be later than the events it tells." }
+          - { id: false, text: "Then nothing in his book can be true, since he was not there.", feedback: "Not seeing does not make it false. It means we ask how he knew, and compare." }
+          - { id: agree, text: "Yes, since a serious historian only writes what he has seen.", feedback: "Historians often write about times before their own. That is part of their work." }
+        unsure: "Compare the date of the change with the time the writer was working."
+        hint: "Set two dates side by side before you decide."
+
+  - id: new
+    title: Somewhere new
+    minutes: 3
+    blocks:
+      - type: choice
+        id: apply
+        evidence: independent
+        prompt: "A made-up case. You study an old road from Reed Town to Salt Hill. Which item is an eyewitness account of a journey on it?"
+        options:
+          - { id: letter, text: "A woman's note: \"I walked to Salt Hill last spring and found the well dry.\"", correct: true, feedback: "Yes. She was on the road and says what she found." }
+          - { id: list, text: "A school atlas showing Reed Town and Salt Hill with a road between them.", feedback: "An atlas describes places. It does not show that its maker walked there." }
+          - { id: arch, text: "A stone arch at Salt Hill that was built in an earlier time.", feedback: "The arch shows that something was built. It does not report a journey." }
+        unsure: "Which item speaks of something the writer did?"
+        hint: "Look for someone who was on the way and says so."
+        reason:
+          prompt: Why did you choose it?
+          options:
+            - { id: went, text: "The writer says she made the journey and what she found.", correct: true, feedback: "Yes. Presence on the journey is what makes it an eyewitness account." }
+            - { id: age, text: "It is the item that looks the oldest of the three.", feedback: "Age does not show that anyone made a journey." }
+        retry:
+          prompt: "A second made-up case. A history written by a teacher says Salt Hill traders stopped using the road in his grandfather's day. What kind of evidence is it?"
+          options:
+            - { id: later, text: "A later history, told after the time it describes.", correct: true, feedback: "Yes. The teacher writes about an earlier day." }
+            - { id: eyew, text: "An eyewitness account, since the teacher lives near Salt Hill.", feedback: "Living nearby does not let him see his grandfather's day." }
+            - { id: bld, text: "A building, since it speaks about a place.", feedback: "A building is a made structure. This is a written account." }
+
+recall:
+  - { id: ih-g08.u1.l1.r1, q: "Name four kinds of evidence met in this lesson.", a: "A traveller's eyewitness account, a geography book, a later history and a building." }
+  - { id: ih-g08.u1.l1.r2, q: "What two things should you ask about an old book?", a: "Who saw this, and when. A book can tell things its writer did not see." }
+paper:
+  title: Four cards
+  text: "Make four cards: traveller's book, geography book, later history, building. On each, write one thing it can tell about a route and one thing it cannot. Then turn them over and name each from its two lines."
