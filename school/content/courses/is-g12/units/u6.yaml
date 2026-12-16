@@ -1,0 +1,239 @@
+id: is-g12.u6
+number: 6
+slug: unit-6
+title: Asking someone qualified
+question: Who should answer, and what does the answer cover?
+intro: |
+  A very sure video host, a three-word message, a borrowed study plan, two teachers who differ. In this unit you choose whom to ask, ask well, see why an answer fits the facts it was given, and report a disagreement fairly.
+lessons: [is-g12.u6.l21, is-g12.u6.l22, is-g12.u6.l23, is-g12.u6.l24]
+likely_error: "Collecting answers until one is pleasing."
+repair: "Choose whom to ask for their competence, give the facts honestly, and follow up with them."
+summary_points:
+  - "Compare sources by training, teachers, field and readiness to say they do not know."
+  - "A good question gives the facts that can change the answer and leaves out private details that cannot."
+  - "An answer is fitted to the facts it was given. Ask about your own case."
+  - "A report says a judge who strives has two rewards if right and one if mistaken. Set out each reason fairly and do not invent a winner."
+key_visual: is-g12-u6-asking-path
+handout:
+  title: My question sheet
+  task: |
+    For a made-up student, write whom they will ask and why that person knows the field, the question in three sentences, the facts that matter, and what they will do if the answer does not work. Leave one line for "What I still do not know".
+  needs: Paper and a pen.
+investigation:
+  id: is-g12.u6.inv
+  title: A question sheet for a busy month
+  minutes: 30
+  brief: "A fictional student, Idris, has a busy month and wants to ask a teacher about study. Prepare his question sheet: whom to ask, what to say and how to follow up."
+  steps:
+    - id: draft
+      title: Read his first try
+      minutes: 7
+      blocks:
+        - type: story
+          text: |
+            Idris has a test in three weeks. He helps at home on four evenings, and he has a sports match on two weekends. He has asked a classmate, a cousin and an online group how to study. One answer said he could leave it all to the last week; he liked it and decided to follow it, without asking who gave it or why. His message to his teacher reads, "I have no time. What do I do?"
+        - type: choice
+          id: draft-flaw
+          evidence: guided
+          prompt: "What is the main weakness in how Idris has gone about this?"
+          options:
+            - { id: pleasing, text: "He kept the answer he liked, not one chosen for who gave it.", correct: true, feedback: "Yes. It was chosen for comfort. Competence should choose the source." }
+            - { id: many, text: "He asked other people about studying before he asked his teacher.", feedback: "Friends can help. The trouble is how he chose among the answers." }
+            - { id: busy, text: "He has too many duties at home to be able to study well.", feedback: "His duties are facts to tell the teacher, not a fault." }
+          unsure: "Why did he prefer one answer?"
+          hint: "Look at the sentence that says which answer he liked."
+    - id: facts
+      title: Which facts go in
+      minutes: 8
+      blocks:
+        - type: sort
+          id: idris-facts
+          evidence: guided
+          prompt: Sort what Idris could tell his teacher.
+          categories:
+            - { id: in, label: Tell the teacher }
+            - { id: out, label: Leave out }
+          items:
+            - { id: date, text: The test is in three weeks, category: in, feedback: "Time left shapes any plan." }
+            - { id: eves, text: He is free three evenings a week, category: in, feedback: "It says how much time a plan can use." }
+            - { id: matches, text: Two weekends have matches, category: in, feedback: "It shows which days are taken." }
+            - { id: hard, text: He finds chapter four hardest, category: in, feedback: "It shows where help is needed." }
+            - { id: cousin, text: His cousin's opinion of the teacher, category: out, feedback: "It changes nothing about the plan and is another person's talk." }
+          hint: "Would the teacher's advice change if this fact did?"
+    - id: differ
+      title: If two answers differ
+      minutes: 5
+      blocks:
+        - type: choice
+          id: two-teachers
+          evidence: guided
+          prompt: "A second teacher suggests something different from the first. What should Idris do?"
+          options:
+            - { id: reasons, text: "Note each reason, tell them about the difference and ask.", correct: true, feedback: "Yes. He follows up with the people who know and hides nothing." }
+            - { id: easy, text: "Follow whichever plan asks him for the fewest hours.", feedback: "That collects answers until one pleases." }
+            - { id: third, text: "Keep asking more people until one of the plans wins a vote.", feedback: "A count of opinions is not a reason." }
+          unsure: "What is different about the reasons behind the two plans?"
+          hint: "Ask what would show which fits him."
+    - id: sheet
+      title: Write the sheet
+      minutes: 10
+      blocks:
+        - type: example
+          title: A worked line
+          setup: "Turning a complaint into a question."
+          moves:
+            - { label: Before, text: "I have no time." }
+            - { label: After, text: "I have three free evenings and a test in three weeks. What should I study first?" }
+        - type: teachback
+          id: sheet-report
+          prompt: "Write Idris's sheet: whom he asks and why, his question with the facts that matter, what he will do if it does not work, and the strongest reason for a different plan."
+          model: |
+            Ask the teacher of this subject, who knows the test and its content. "My test is in three weeks. I am free three evenings a week and two weekends have matches. Chapter four is hardest. What should I study first, and how often should I review?" After one week, report what I managed and ask again. The strongest other view: start with easier chapters to build a habit; ask the teacher why that would or would not suit me.
+          criteria:
+            - "The person asked is chosen for knowledge of the matter."
+            - "The facts given could change the answer, and no private detail is added that could not."
+            - "It says how Idris will follow up and states another view fairly."
+  product: "A one-page question sheet: whom to ask, the question, the facts, the follow-up and one other view stated fairly."
+  self_check:
+    - "I chose the person for what they know, not for what they are likely to say."
+    - "I gave the facts that could change the answer, including the inconvenient ones."
+    - "I planned to go back to the same person with what happened."
+    - "I stated another view so that its holder would accept it."
+  paper: "Write the facts on slips, keep those that could change the advice, and copy the question and follow-up on one sheet."
+checks:
+  a:
+    id: is-g12.u6.ca
+    title: Check A
+    items:
+      - id: is-g12.u6.ca.1
+        goal: is-g12.u6.o1
+        kind: recall
+        rationale: "Recall of the four checks on a source of advice, from lesson 21."
+        type: choice
+        prompt: "Which set of checks did this unit use to compare sources of advice?"
+        options:
+          - { id: four, text: "Training, teachers, field, and readiness to say \"I do not know\".", correct: true, feedback: "Yes. These ask what they know and where their limit lies." }
+          - { id: show, text: "Followers, speed of reply, confidence of tone, and length of the answer.", feedback: "None of these shows knowledge of the matter." }
+          - { id: like, text: "Age, friendliness, agreement with you, and how near they live.", feedback: "Kindness is welcome but does not show competence." }
+        unsure: "Think about what a person has to know."
+        hint: "Which set would still help for a stranger?"
+      - id: is-g12.u6.ca.2
+        goal: is-g12.u6.o2
+        kind: meaning
+        rationale: "Meaning of a relevant detail, from lesson 22."
+        type: choice
+        prompt: "When is a detail relevant to a question?"
+        options:
+          - { id: change, text: "When it could change what a good answer would be.", correct: true, feedback: "Yes. That is the test." }
+          - { id: true, text: "When it is true and concerns the person who asks.", feedback: "Plenty of true things about you change nothing." }
+          - { id: long, text: "When it makes the question seem more serious.", feedback: "Appearing serious is not the aim." }
+        unsure: "Imagine the answer with and without it."
+        hint: "Think about what the listener does with the detail."
+      - id: is-g12.u6.ca.3
+        goal: is-g12.u6.o4
+        kind: source
+        show: "h:bukhari-7352"
+        rationale: "Reading Bukhari 7352 for what it says, from lesson 24."
+        type: choice
+        prompt: "Which statement keeps to what this report says?"
+        options:
+          - { id: two, text: "A judge who strives has two rewards if right, one if wrong.", correct: true, feedback: "Yes, and it says nothing more than this about rewards." }
+          - { id: right, text: "Each judge who strives hard is certain to reach the truth.", feedback: "The report allows that the judge may be mistaken." }
+          - { id: anyone, text: "Anyone at all who gives an opinion is rewarded for it.", feedback: "The report speaks of a judge who strives." }
+        unsure: "Look for who is named and what happens if he errs."
+        hint: "Check each statement against who the report is about."
+      - id: is-g12.u6.ca.4
+        goal: is-g12.u6.o3
+        kind: apply
+        rationale: "A changed fact and a changed answer, from lesson 23."
+        type: choice
+        prompt: "A nurse told a fictional runner with a sore knee to rest. A friend with no soreness copies the advice. What is the best comment?"
+        options:
+          - { id: fact, text: "The reason for resting was the knee, which the friend lacks.", correct: true, feedback: "Yes. The friend can ask about her own situation." }
+          - { id: nurse, text: "The nurse was mistaken, as rest cannot suit two people.", feedback: "Nothing shows the advice was wrong for the runner." }
+          - { id: copy, text: "Advice from a qualified person applies to everyone who later hears it.", feedback: "It was given in answer to particular facts." }
+        unsure: "What fact did the advice rest on?"
+        hint: "Compare the two people's situations."
+      - id: is-g12.u6.ca.5
+        goal: transfer
+        kind: apply
+        rationale: "Aimed at the unit's likely error: collecting answers until one is pleasing."
+        type: choice
+        prompt: "Noor wants to drop a hard subject. Two teachers advise against it; she keeps asking until a classmate agrees with her. What would be better?"
+        options:
+          - { id: back, text: "Ask the teachers for their reasons and tell them her own.", correct: true, feedback: "Yes. She chooses by competence, gives facts and follows up." }
+          - { id: enough, text: "Stop at the classmate, as one agreeing voice is sufficient.", feedback: "Agreement is what she sought, not knowledge of the matter." }
+          - { id: avoid, text: "Say nothing more to the teachers, and drop it quietly.", feedback: "That avoids the reasons she has not yet weighed." }
+        unsure: "How did she choose whom to believe?"
+        hint: "Look at what made her stop asking."
+  b:
+    id: is-g12.u6.cb
+    title: Check B
+    items:
+      - id: is-g12.u6.cb.1
+        goal: is-g12.u6.o3
+        kind: recall
+        rationale: "Recall of the sixfold duties in Muslim 2162, from lesson 23."
+        type: choice
+        prompt: "Among the six things a Muslim owes a Muslim in the report in Sahih Muslim (number 2162), which concerns advice?"
+        options:
+          - { id: asked, text: "Giving sincere advice when he asks for it.", correct: true, feedback: "Yes. It is one of the six." }
+          - { id: always, text: "Giving advice at every chance, asked or not.", feedback: "The report speaks of when he asks." }
+          - { id: same, text: "Giving the same advice to all who ask.", feedback: "The report says nothing of this." }
+        unsure: "The report ties advice to a moment."
+        hint: "Recall when advice is mentioned."
+      - id: is-g12.u6.cb.2
+        goal: is-g12.u6.o4
+        kind: meaning
+        rationale: "Meaning of a fair summary, from lesson 24."
+        type: choice
+        prompt: "What makes a summary of another person's view fair?"
+        options:
+          - { id: accept, text: "That person would accept the wording as their view.", correct: true, feedback: "Yes. That is the test this unit used." }
+          - { id: agree, text: "It agrees with the view rather than disagreeing.", feedback: "You can state a view fairly and still not share it." }
+          - { id: brief, text: "It is shorter than your statement of your own view.", feedback: "Length does not make it accurate." }
+        unsure: "Who should recognise the wording?"
+        hint: "Think about the person being summarised."
+      - id: is-g12.u6.cb.3
+        goal: is-g12.u6.o1
+        kind: source
+        show: "h:bukhari-100"
+        rationale: "Reading Bukhari 100 for what it says, from lesson 21."
+        type: choice
+        prompt: "Which statement keeps to what this report says?"
+        options:
+          - { id: leaders, text: "Ignorant leaders are asked and answer without knowledge.", correct: true, feedback: "Yes. It says they go astray and lead others astray." }
+          - { id: books, text: "Knowledge vanishes because books are taken from shelves.", feedback: "The report speaks of the death of the learned." }
+          - { id: hearts, text: "Knowledge is pulled out of the hearts of the learned.", feedback: "The report says it is not taken that way." }
+        unsure: "How does the report say knowledge is taken?"
+        hint: "Read what happens after the learned are gone."
+      - id: is-g12.u6.cb.4
+        goal: is-g12.u6.o2
+        kind: apply
+        rationale: "Choosing relevant details, from lesson 22."
+        type: sort
+        prompt: "Tariq will ask a bicycle repairer why his brake squeals. Sort the details."
+        categories:
+          - { id: keep, label: Put in }
+          - { id: out, label: Leave out }
+        items:
+          - { id: when, text: The squeal began after riding in heavy rain, category: keep, feedback: "Timing may point to a cause." }
+          - { id: which, text: It is the rear brake, category: keep, feedback: "It tells the repairer where to look." }
+          - { id: stop, text: The bike now takes longer to stop, category: keep, feedback: "This matters for safety." }
+          - { id: exam, text: He is worried about an exam next week, category: out, feedback: "It does not change the diagnosis." }
+          - { id: friend, text: A friend's opinion of the repairer, category: out, feedback: "It says nothing about the brake." }
+        hint: "Would the repairer use this?"
+      - id: is-g12.u6.cb.5
+        goal: transfer
+        kind: apply
+        rationale: "Transfer aimed at the unit's likely error, with an AI assistant."
+        type: choice
+        prompt: "Zara asks an AI assistant the same question five times, rewording it until the reply says her plan is fine. What is wrong?"
+        options:
+          - { id: hunt, text: "She hunted for approval instead of checking with someone qualified.", correct: true, feedback: "Yes. Choose by competence and give the facts honestly." }
+          - { id: times, text: "Asking any question more than once is always dishonest.", feedback: "Rewording to be clearer can be good. Her aim was approval." }
+          - { id: tool, text: "An AI assistant may never be used for any question at all about a plan.", feedback: "The lesson does not say that. Its claims need checking." }
+        unsure: "What was she trying to get?"
+        hint: "Look at when she stopped."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }

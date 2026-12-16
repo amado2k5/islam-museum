@@ -145,3 +145,11 @@ are the museum's frozen Tanzil records; no recording is used and no picture of a
   wa-al-Naql, al-Muwafaqat, Tafsir Ibn Kathir): public domain works, read as OpenITI digital texts of named
   editions and restated; no editor's note, translation or verbatim passage is reproduced.
 - **Museum records:** facts on theology, pasture reserves and endowments, CC0.
+
+## Islamic Studies 12 (`is-g12`), 16 December 2026
+
+Same rules as above. Reports: al-Bukhari 13, 39, 52, 59, 100, 893, 2320, 2363, 2442, 6014, 6016, 6018, 6022, 6464,
+7352; Muslim 102, 2162, 2699. All are cited by number and described in the school's words; no translation is
+reproduced. The new verses of the Pickthall English were compared with the 1930 scan (5:2 and 29:46 are shown as
+printed). Ibn Kathir (abridged) on quran.com was read for 16:43 and 76:8 and nothing is quoted from it. 16 drawings
+were written as SVG code by an AI system. No recording exists. This is not legal advice.

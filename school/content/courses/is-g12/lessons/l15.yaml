@@ -1,0 +1,152 @@
+id: is-g12.u4.l15
+unit: is-g12.u4
+number: 15
+slug: the-reply-at-midnight
+title: The reply at midnight
+question: "How can you explain what you believe without forcing it?"
+outcome:
+  id: is-g12.u4.o3
+  can: "rewrite a pushy reply about belief as a clear and courteous one"
+minutes: 20
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g12/review-log.json" }
+terms:
+  - { id: compulsion, term: compulsion, plain: "forcing someone against their will" }
+  - { id: courteous, term: courteous, plain: "polite and respectful in manner" }
+sources: ["q:16:125", "q:2:256", "q:29:46"]
+
+steps:
+  - id: open
+    title: Open the case
+    minutes: 3
+    blocks:
+      - type: story
+        text: |
+          Late at night, Jonah, 18, asks in a study group chat, "Why do you fast?" Sami types: "If you had any sense you would know. Read about it and stop being blind." His thumb is over the send button.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is wrong with the draft, first of all?
+        options:
+          - id: insult
+            text: It attacks Jonah instead of answering his question.
+            correct: true
+            feedback: "Yes. He asked why, and got an insult and no reason."
+          - id: long
+            text: It is too short to set out every point about fasting.
+            feedback: "A short answer can be good. Look at what it says about Jonah."
+          - id: faith
+            text: It mentions belief at all, which should be kept private.
+            feedback: "He was asked, so answering is fine. The manner is the problem."
+        unsure: "Imagine receiving it. What would you take from it?"
+        hint: "Ask what Jonah learns from the message."
+
+  - id: read
+    title: Read three verses
+    minutes: 6
+    blocks:
+      - type: source
+        ref: "q:16:125"
+        teach_heading: The manner of calling
+        teach: |
+          This verse says to call to the way of your Lord with wisdom and fair exhortation, and to reason with people in the better way. It adds that your Lord knows best who strays from His way and who goes aright.
+        applies: |
+          Sami can give his reason calmly and leave the judging of hearts to Allah.
+      - type: source
+        ref: "q:2:256"
+        teach_heading: No forcing
+        teach: |
+          This verse says there is no compulsion in religion, and that the right direction is now distinct from error. It goes on to speak of the firm handhold grasped by one who rejects false deities and believes in Allah.
+        applies: |
+          The verse does not say that all beliefs are the same. It says faith is not forced.
+      - type: source
+        ref: "q:29:46"
+        teach_heading: With the People of the Scripture
+        teach: |
+          This verse says not to argue with the People of the Scripture except in a better way, apart from those among them who do wrong, and to say that we believe in what was revealed to us and to you, that our God and your God is One, and that to Him we surrender.
+        applies: |
+          The People of the Scripture are mainly Jews and Christians. The exception does not give anyone leave to insult a person they judge to be wrong. This lesson borrows its better way of arguing for other conversations; that is a step.
+      - type: gloss
+        term: compulsion
+      - type: gloss
+        term: courteous
+      - type: example
+        title: A rewrite
+        setup: "Sami deletes the draft and starts again."
+        moves:
+          - { label: Answer, text: "I fast in Ramadan because I believe Allah asks it of me." }
+          - { label: Own it, text: "That is my reason. I can tell you more if you like." }
+          - { label: Leave room, text: "You do not have to agree." }
+      - type: safety
+        title: Talking online
+        text: |
+          Share no private details. You may stop or leave a chat that turns insulting or pushes you. If someone threatens you or asks to meet, tell a trusted adult who is not part of it; if they do not help, tell another. In immediate danger, call the local emergency number.
+
+  - id: try
+    title: Sort the replies
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-replies
+        evidence: guided
+        prompt: "Which replies explain, and which push?"
+        categories:
+          - { id: explain, label: Explains }
+          - { id: push, label: Pushes }
+        items:
+          - { id: reason, text: "For me, fasting is an act of obedience to Allah.", category: explain, feedback: "It gives a reason as his own, without demanding agreement." }
+          - { id: ask, text: "What made you curious? I can say what it means to me.", category: explain, feedback: "It invites and leaves the choice with Jonah." }
+          - { id: shame, text: "Only someone careless would not fast.", category: push, feedback: "It shames a person instead of giving a reason." }
+          - { id: press, text: "You have to try it this week or we cannot stay friends.", category: push, feedback: "This uses friendship to force a choice." }
+        hint: "Ask whether Jonah is left free to disagree."
+
+  - id: repair
+    title: Weigh the other view
+    minutes: 3
+    blocks:
+      - type: text
+        text: |
+          Someone may say, "If I believe something is true, being gentle means being weak." Verse 16:125 asks for wisdom and fair exhortation, which is not weakness. You can be clear: "I believe this." Courtesy changes how you say it, not what you believe. It also does not mean agreeing that the other person is right.
+
+  - id: transfer
+    title: Try somewhere new
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "At a lunch table Noor, 18, is asked why she does not drink alcohol. Which reply is clear and courteous?"
+        options:
+          - id: clear
+            text: "My faith asks me not to. That is my choice to keep, and I am happy to say more."
+            correct: true
+            feedback: "Yes. It states the belief plainly and leaves the other person free."
+          - id: vague
+            text: "No special reason really, it is just a habit I fell into some time ago, nothing to it."
+            feedback: "This gives a reason that is not true. She may politely decline to explain, but she need not invent one."
+          - id: attack
+            text: "Because it ruins people, and anyone who drinks should be ashamed of it."
+            feedback: "This judges others and was not asked for."
+        reason:
+          prompt: Why is that the better reply?
+          options:
+            - { id: both, text: "It is honest about belief and leaves the listener free.", correct: true, feedback: "Yes. Neither clarity nor courtesy is given up." }
+            - { id: stop, text: "It ends the talk so that no one can ask a harder question.", feedback: "She offered to say more." }
+            - { id: win, text: "It is the reply most likely to bring the others round.", feedback: "The aim is to answer truthfully, not to win." }
+        unsure: "Check each reply for honesty, then for manner."
+        hint: "Ask what each reply says, and what it does to the listener."
+        retry:
+          prompt: "Another one. A friend says, \"I do not believe any of that.\" What fits?"
+          options:
+            - { id: hear, text: "\"I see. I do believe it. I am glad to talk if you want to.\"", correct: true, feedback: "Yes. It keeps your belief clear and leaves the choice to them." }
+            - { id: force, text: "\"You will believe it once I have shown you every argument tonight.\"", feedback: "Pressing until they give in is not reasoning in the better way." }
+            - { id: fold, text: "\"You are probably right, it hardly matters what anyone believes.\"", feedback: "This gives up your own view to avoid a difference." }
+
+recall:
+  - { id: is-g12.u4.l15.r1, q: "What does Qur'an 16:125 ask for when calling to the way of your Lord?", a: "Wisdom, fair exhortation and reasoning in the better way." }
+  - { id: is-g12.u4.l15.r2, q: "What does Qur'an 2:256 say about compulsion?", a: "There is no compulsion in religion, and the right direction is now distinct from error." }
+
+paper:
+  title: Without a screen
+  text: |
+    Write a pushy reply a made-up pupil might send. Cross out every insult and demand. Then write it again in three lines: the reason, that it is your reason, and room for the other person.
