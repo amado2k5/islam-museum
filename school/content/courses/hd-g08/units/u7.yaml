@@ -7,7 +7,7 @@ intro: |
   It is easy to make a report sound bigger than it is. In this unit you hold back: you read what a report warns against, pass on only what you can trace, mark where your own comment begins, and say when you are not sure of the words.
 lessons: [hd-g08.u7.l25, hd-g08.u7.l26, hd-g08.u7.l27, hd-g08.u7.l28]
 likely_error: "Adding words to a report to make it sound stronger."
-repair: "Quote less and say where to read it. Keep your own explanation outside the report and mark it as yours."
+repair: "Add less and say where to read it. Keep your own explanation outside the report and mark it as yours."
 summary_points:
   - "A report in Bukhari 107 warns that whoever tells lies about Prophet Muhammad should expect a place in the Fire."
   - "Bukhari 3461 asks people to pass on even one verse from him, and warns against lying about him on purpose."
@@ -15,7 +15,7 @@ summary_points:
   - "If you are not sure of the wording, say so, and check where it can be read."
 key_visual: hd-g08-u7-three-parts
 handout:
-  title: The quotation card
+  title: The three-box card
   task: |
     Make a card with three boxes: Reference, The report, My comment. Choose Bukhari 3461. Fill the first box. In the second, write in your own words only what the unit says the report says. In the third, add one example of your own, starting with I think or For example. Read the card to a partner and ask which box each sentence is in.
   needs: Paper and a pen.
@@ -91,7 +91,7 @@ investigation:
             options:
               - { id: full, text: "Say that it is only part of the report, or include the warning too.", correct: true, feedback: "A short part is fine if readers are told it is a part, so it is not taken for the whole." }
               - { id: short, text: "Drop the warning, since short posters are better.", feedback: "Readers may think the report says only that." }
-              - { id: none, text: "Never shorten anything from any report.", feedback: "A short part can be quoted, if you say it is a part and give the reference." }
+              - { id: none, text: "Never shorten anything from any report.", feedback: "A short part can be passed on, if you say it is a part and give the reference." }
   product: "A repaired poster with a reference, the report's content and one marked suggestion."
   self_check:
     - "My poster names the collection and number."
@@ -176,7 +176,7 @@ checks:
         type: choice
         prompt: "Which three things are in the report from Abdullah ibn Amr (Bukhari 3461)?"
         options:
-          - { id: three, text: "Pass on even one verse, telling from the Children of Israel is allowed, and lying about him on purpose is warned against.", correct: true, feedback: "Yes. Those are its three parts." }
+          - { id: three, text: "Pass on even one verse, telling from the Children of Israel is allowed, and lying about him on purpose is warned against.", correct: true, feedback: "Yes. Those are its three parts. In our reading, being allowed to tell a story does not make it true." }
           - { id: rewards, text: "Pass on even one verse, expect a reward for each person told, and do not lie about him.", feedback: "The report names no reward for each person told." }
           - { id: daily, text: "Pass on one verse daily, write it down, and do not lie about him.", feedback: "No daily task or writing is mentioned." }
         unsure: "Recall the middle part of the report, about another people."
@@ -231,4 +231,4 @@ checks:
         unsure: "Which words are the recipe's, and which are the cook's?"
         hint: "Compare little with the word in the retelling."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }

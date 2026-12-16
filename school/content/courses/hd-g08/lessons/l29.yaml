@@ -9,7 +9,7 @@ outcome:
   can: say what each of two reports from Aishah says about gentleness, and give each its number
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: gentleness, term: gentleness, plain: "treating someone or something with care, not roughly" }
   - { id: harshness, term: harshness, plain: "being rough or severe" }
@@ -116,7 +116,7 @@ steps:
       - type: safety
         title: Gentle does not mean silent about harm
         text: |
-          This is the course's own advice, not a line from these reports. If someone is hurting or frightening you or another child, tell a trusted adult straight away. You can speak calmly or not; either way, tell.
+          This is the course's own advice, not a line from these reports. If someone is hurting or frightening you or another child, tell a trusted adult straight away. If they do not help, tell another. You can speak calmly or not; either way, tell.
 
   - id: transfer
     title: Try somewhere new

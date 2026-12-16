@@ -9,7 +9,7 @@ outcome:
   can: mark the shared and differing words of two tellings without merging them
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: telling, term: telling, plain: "one way a report is worded as it is passed on" }
   - { id: shared, term: shared, plain: "found in both of the things you compare" }
@@ -54,7 +54,7 @@ steps:
         ref: "h:muslim-45"
         teach_heading: Sahih Muslim 45
         teach: |
-          Anas ibn Malik narrates the same teaching. The first wording has brother, or he said neighbour. The second starts with an oath and has neighbour, or he said brother.
+          Anas ibn Malik narrates the same teaching. The first wording has brother, or he said neighbour. The second starts with an oath, speaks of a servant, and has neighbour, or he said brother.
       - type: gloss
         term: telling
       - type: gloss
@@ -63,7 +63,7 @@ steps:
         text: |
           To compare, go through one telling a piece at a time and look for each piece in the other. Write down what you find in both. Then write down what you find in only one. Do not count a gap as a fault: a telling says what it says.
 
-          First, a trap. Faith and believes are our English. In Arabic, Bukhari 13 and the first wording in Muslim 45 use the same words there. Apart from the added *or he said neighbour*, we read the same Arabic in both.
+          First, a trap. Faith and believes are our English. In the Arabic text we read in the open dataset, Bukhari 13 and the first wording in Muslim 45 use the same words there. Apart from the added *or he said neighbour*, we read the same Arabic in both.
 
           So the pupil should cross out the mark she made. Her two summaries differ there, but the reports do not.
 
@@ -128,9 +128,9 @@ steps:
         prompt: "Notice A says: the library closes at four on Friday. Notice B says: on Friday the library closes at four or maybe five. Which description is fair?"
         options:
           - id: fair
-            text: Both give Friday and four. Only B adds that it may be five.
+            text: Both mention Friday and four. A gives four as certain; B is unsure between four and five.
             correct: true
-            feedback: "Yes. You say what is shared, then what only one has, and keep the doubt."
+            feedback: "Yes. You say what is shared, then how they differ, and keep the doubt."
           - id: merge
             text: The library closes at five on Friday, according to both notices.
             feedback: "A does not mention five, and B does not settle it."

@@ -9,7 +9,7 @@ outcome:
   can: keep the question of a report together with its answer
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: narrator, term: narrator, plain: "a person who passes a report on" }
   - { id: context, term: context, plain: "what surrounds some words and helps you understand them, such as the question they answer" }
@@ -94,7 +94,7 @@ steps:
       - type: safety
         title: If someone is being hurt
         text: |
-          If anyone's words or actions are hurting you or someone else, tell a trusted adult straight away. You do not need proof first.
+          If anyone's words or actions are hurting you or someone else, act. Tell a trusted adult. If they do not help, tell another. If you or someone else is in immediate danger, contact emergency services when it is safe. You do not need proof, and you do not have to confront anyone.
 
   - id: new
     title: Try somewhere new

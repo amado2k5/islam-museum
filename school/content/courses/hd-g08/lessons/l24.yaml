@@ -9,7 +9,7 @@ outcome:
   can: choose a private and kind way to use a warning on your own behaviour
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: private, term: private, plain: "kept to yourself; nobody else is asked to see it" }
   - { id: give-up, term: give up, plain: "to stop doing something" }
@@ -38,11 +38,14 @@ steps:
     title: Read the report
     minutes: 4
     blocks:
+      - type: text
+        text: |
+          Ibn Kathir's commentary on the Qur'an says that hypocrisy has types: hypocrisy in belief and hypocrisy in deeds differ, and the second is a serious sin. These reports warn about conduct. Doing one of these things does not take a Muslim outside Islam, and the warning is to change it.
       - type: source
         ref: "h:bukhari-34"
         teach_heading: What the report says
         teach: |
-          A report in Sahih al-Bukhari (number 34), narrated by Abdullah ibn Amr, says that four traits make someone a pure hypocrite, and that whoever has one of them has a trait of hypocrisy until giving it up. The four are betraying a trust, lying when speaking, breaking an agreement and behaving foully in a quarrel.
+          A report in Sahih al-Bukhari (number 34), narrated by Abdullah ibn Amr, says that four traits make someone a pure hypocrite, and that whoever has one of them has a trait of hypocrisy until giving it up. The four are betraying a trust, lying when speaking, acting treacherously after making an agreement and behaving foully in a quarrel. Failing for a reason you could not avoid is not treachery, and disagreeing is not the trait.
         applies: |
           Our own use: the words about giving a trait up point to something a person can do. We turn the report towards our own acts. We do not use it to say what anyone else is.
       - type: gloss
@@ -84,15 +87,15 @@ steps:
         evidence: guided
         prompt: Which private note uses the report kindly and honestly?
         options:
-          - { id: step, text: "\"I broke our agreement about the slides. Today I will tell the group and finish my part.\"", correct: true, feedback: "Yes. It names one act honestly and gives a next step. It does not call anyone anything." }
-          - { id: crush, text: "\"I broke our agreement. I am just a bad person and always will be.\"", feedback: "Honest about the act, but then it adds a label that no one can check, and no next step." }
-          - { id: excuse, text: "\"I broke our agreement, but the others did worse, so mine does not count.\"", feedback: "Comparing with others does not change what you did. Keep your eyes on your own act." }
+          - { id: step, text: "\"I agreed to do the slides, then secretly chose not to. Today I will tell the group and do my part.\"", correct: true, feedback: "Yes. It names one act honestly and gives a next step. It does not call anyone anything." }
+          - { id: crush, text: "\"I went back on our agreement on purpose. I am just a bad person and always will be.\"", feedback: "Honest about the act, but then it adds a label that no one can check, and no next step." }
+          - { id: excuse, text: "\"I went back on our agreement on purpose, but the others did worse, so mine does not count.\"", feedback: "Comparing with others does not change what you did. Keep your eyes on your own act." }
         unsure: "Look for a note with an act and a next step, and without a name for anyone."
         hint: "Ask of each note: what will be different tomorrow?"
       - type: safety
         title: When to get help
         text: |
-          Saying sorry is good when it is safe. If someone has hurt or frightened you, or you feel very low about yourself, tell a trusted adult. You do not have to sort it out alone.
+          Saying sorry is good when it is safe. If someone has hurt or frightened you, or you feel very low about yourself, you do not have to sort it out alone. Tell a trusted adult. If they do not help, tell another. If you or someone else is in immediate danger, contact emergency services when it is safe. You do not need proof, and you do not have to confront anyone.
 
   - id: transfer
     title: Try somewhere new
@@ -101,11 +104,11 @@ steps:
       - type: choice
         id: transfer
         evidence: independent
-        prompt: A pupil notices that a friend often breaks small agreements. The pupil also remembers breaking one. Which choice fits this course's use of the report?
+        prompt: A pupil notices that a friend often agrees to small jobs and then chooses not to do them. The pupil remembers doing that once. Which choice fits this course's use of the report?
         options:
-          - { id: own, text: "Mend the agreement the pupil broke, and, if the friend's habit causes trouble, speak to the friend privately about that act.", correct: true, feedback: "Yes. Own act first, then, only if needed, a private word about a specific act, with no label." }
+          - { id: own, text: "Put right what the pupil did, and, if the friend's habit causes trouble, speak to the friend privately about that act.", correct: true, feedback: "Yes. Own act first, then, only if needed, a private word about a specific act, with no label." }
           - { id: send, text: "Send the friend the report with no other words, so they can work it out.", feedback: "The friend will probably read it as a label. It is also not clear which act is meant." }
-          - { id: ignore, text: "Say nothing and never think about either case, since judging is not allowed.", feedback: "Not judging a person does not mean ignoring acts. Your own broken agreement can still be mended." }
+          - { id: ignore, text: "Say nothing and never think about either case, since judging is not allowed.", feedback: "Not judging a person does not mean ignoring acts. What you did yourself can still be put right." }
         reason:
           prompt: Why start with your own act?
           options:

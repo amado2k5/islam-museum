@@ -9,7 +9,7 @@ outcome:
   can: change a sentence that labels a person into a warning about an act
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: label, term: label, plain: "a name stuck on a person that claims to say what they are" }
   - { id: warning, term: warning, plain: "words that tell people what to watch out for" }
@@ -49,9 +49,9 @@ steps:
         ref: "q:49:6"
         teach_heading: Check before acting
         teach: |
-          This verse tells believers that if a wrongdoer brings them news, they are to check it, so that they do not harm people without knowing and later regret it.
+          This verse tells believers that if a wrongdoer brings them news, they are to check it, so that they do not harm people without knowing and later regret it. In Pickthall's older English, *evil-liver* means a wrongdoer and *smite* means harm.
         applies: |
-          We use one idea here: check before you act on what you hear. Nobody in our case is like the person in the verse.
+          We use one idea here: check before you act on what you hear. We are not applying the verse's description of a person to anyone here.
       - type: text
         text: |
           Words about an act can be checked: did it happen, and why? Words about what a person is are much harder to check, because nobody in the chat can see inside them. A warning can also include the speaker. "Let us keep our word" speaks to everyone, including the one who says it.
@@ -81,7 +81,7 @@ steps:
           - { id: label, label: Labels a person }
           - { id: act, label: Warns about an act }
         items:
-          - { id: i1, text: "\"Sharing a secret that was left with you breaks a trust.\"", category: act, feedback: "It is about an act and names nobody." }
+          - { id: i1, text: "\"Spoiling a friend's surprise that you agreed to keep breaks a trust.\"", category: act, feedback: "It is about an act and names nobody. It means a harmless surprise. A secret about harm, threats, abuse or feeling unsafe is different: tell a trusted adult, even if you promised not to." }
           - { id: i2, text: "\"You're obviously a hypocrite.\"", category: label, feedback: "It claims to know what a person is." }
           - { id: i3, text: "\"Before we promise to help, let's check that we can.\"", category: act, feedback: "It is about promising, and it includes the speaker." }
           - { id: i4, text: "\"That whole team can never be trusted.\"", category: label, feedback: "It puts a name on a group and says it will never change." }
@@ -106,7 +106,7 @@ steps:
       - type: safety
         title: If messages are hurting someone
         text: |
-          If someone is being called names again and again, or feels frightened to come to class, tell a trusted adult straight away. You do not need proof first, and you do not need to argue in the chat.
+          If someone is being called names or feels frightened, act now; do not wait for it to happen again. Tell a trusted adult. If they do not help, tell another. If you or someone else is in immediate danger, contact emergency services when it is safe. You do not need proof, and you do not have to confront anyone. Keeping a secret is never a duty when it is about harm, threats, abuse or something that makes you feel unsafe: tell, even if you promised not to. You have done nothing wrong.
 
   - id: transfer
     title: Try somewhere new
@@ -131,9 +131,9 @@ steps:
         retry:
           prompt: "Another draft says, \"Anyone who tells a secret is a traitor.\" Which replacement warns about the act?"
           options:
-            - { id: keep, text: "\"A secret left with you is a trust. Keep it, and ask an adult if it could hurt someone.\"", correct: true, feedback: "Yes. It warns about the act and keeps the door open to safety: a secret that could hurt someone should go to a trusted adult." }
+            - { id: keep, text: "\"Keep a harmless surprise. Tell a trusted adult any secret about harm or feeling unsafe.\"", correct: true, feedback: "Yes. It speaks about acts and puts safety first: a secret about harm, threats, abuse or feeling unsafe is never one you must keep, even if you promised." }
             - { id: list, text: "\"Traitors are people we know by name, so be careful around them.\"", feedback: "It keeps the label and adds suspicion of particular people." }
-            - { id: never, text: "\"Never tell any secret to anyone, whatever happens.\"", feedback: "Some secrets involve danger. Those must go to a trusted adult." }
+            - { id: never, text: "\"Never tell any secret to anyone, whatever happens.\"", feedback: "Harmless surprises can be kept. Secrets about harm, threats, abuse or feeling unsafe should go to a trusted adult." }
 
 recall:
   - { id: hd-g08.u6.l23.r1, q: "What is the difference between a label and a warning?", a: "A label claims to say what a person is. A warning tells people what act to watch out for." }

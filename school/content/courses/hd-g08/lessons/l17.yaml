@@ -9,7 +9,7 @@ outcome:
   can: restate the report of Anas with both halves, keeping each "do" with its "do not"
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: restate, term: restate, plain: "to say the meaning again in your own words, without presenting it as a quotation" }
   - { id: half, term: half, plain: "here, one of the two pairs in the report: a thing to do and a thing not to do" }

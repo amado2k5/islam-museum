@@ -9,7 +9,7 @@ outcome:
   can: notice that two reports give the two halves in a different order, record it, and not invent a reason
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: order, term: order, plain: "which part comes first and which comes after" }
   - { id: observation, term: observation, plain: "something you can see for yourself in the text" }

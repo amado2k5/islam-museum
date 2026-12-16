@@ -9,7 +9,7 @@ outcome:
   can: make a combined list that keeps each point's reference, and say that no single report gives it
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: combined, term: combined list, plain: "a list that you make by gathering points from more than one place" }
   - { id: reference, term: reference, plain: "the collection and number that let you find a report" }
@@ -31,7 +31,7 @@ steps:
           - id: three
             text: Possibly not all four points. I would check which ones are there.
             correct: true
-            feedback: "Yes. One number stands for one report. Whether it holds all four is something to check."
+            feedback: "Yes. A number shows where to look. One number can hold more than one telling, and editions may number differently. Whether all four points are there is something to check."
           - id: four
             text: All four points, because the poster gives the number.
             feedback: "A number on a poster shows where the writer says to look. It does not show what is there."

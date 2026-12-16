@@ -9,11 +9,11 @@ outcome:
   can: name the five rights as two collections report them, and say what differs in their order
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: collection, term: collection, plain: "a book in which someone gathered many reports" }
   - { id: right, term: right, plain: "here, something one Muslim is owed by another" }
-sources: ["h:bukhari-1240", "h:muslim-2162-five"]
+sources: ["h:bukhari-1240", "h:muslim-2162-five", "h:bukhari-6224"]
 
 steps:
   - id: open
@@ -59,17 +59,29 @@ steps:
         ref: "h:muslim-2162-five"
         teach_heading: The second list
         teach: |
-          A report in Sahih Muslim (number 2162), also narrated by Abu Hurayrah, names five as well: returning the greeting, replying to one who sneezes, accepting an invitation, visiting the sick and following the funeral.
+          A report in Sahih Muslim (number 2162.01), also narrated by Abu Hurayrah, names five as well: returning the greeting, replying to one who sneezes, accepting an invitation, visiting the sick and following the funeral.
         applies: |
           We lay the two lists side by side to practise comparing. Neither of these two reports says why the order differs, so we leave that unanswered.
       - type: gloss
         term: right
+      - type: text
+        text: |
+          Replying to a sneeze has a set meaning: the one who sneezes praises Allah, and the other asks Allah to have mercy on them.
+      - type: more
+        title: What is said after a sneeze
+        source: "h:bukhari-6224"
+        text: |
+          A report in Sahih al-Bukhari (number 6224), narrated by Abu Hurayrah, says that the one who sneezes is to praise Allah, and a brother or companion answers by asking Allah to have mercy on him. The one who sneezed then asks Allah to guide them and set their affairs right.
+      - type: safety
+        title: How these apply
+        text: |
+          Scholars discuss how each of these applies in detail. Accepting an invitation or visiting someone needs a parent's or carer's agreement, and no one must accept an unsafe invitation or contact.
       - type: example
         title: A worked example
         setup: "Match one item across the two reports: visiting the sick."
         moves:
           - { label: In Bukhari 1240, text: "It is named second in the list." }
-          - { label: In Muslim 2162, text: "It is named fourth in the list." }
+          - { label: In Muslim 2162.01, text: "It is named fourth in the list." }
           - { label: What I can say, text: "Both reports name it. Its place in the list is different." }
 
   - id: try
@@ -142,10 +154,10 @@ steps:
             - { id: allow, text: "Keep it, because being kind with a present is close enough in meaning.", feedback: "The note claims to give the report's list. A kind idea of your own cannot stand in that list." }
 
 recall:
-  - { id: hd-g08.u3.l9.r1, q: "Which five items do Bukhari 1240 and the report of five in Muslim 2162 both name?", a: "Returning the greeting, visiting the sick, following the funeral, accepting an invitation and replying to someone who sneezes." }
+  - { id: hd-g08.u3.l9.r1, q: "Which five items do Bukhari 1240 and the report of five in Muslim 2162.01 both name?", a: "Returning the greeting, visiting the sick, following the funeral, accepting an invitation and replying to someone who sneezes." }
   - { id: hd-g08.u3.l9.r2, q: "What differs between those two lists, and do they say why?", a: "The order of the items differs. Neither report says why." }
 
 paper:
   title: Without a screen
   text: |
-    Make two columns headed "Bukhari 1240" and "Muslim 2162". Write each list in its own order: greeting, sick, funeral, invitation, sneeze for the first; greeting, sneeze, invitation, sick, funeral for the second. Draw a line from each item to its partner. Below, write one sentence on what matches and one on what differs.
+    Make two columns headed "Bukhari 1240" and "Muslim 2162.01". Write each list in its own order: greeting, sick, funeral, invitation, sneeze for the first; greeting, sneeze, invitation, sick, funeral for the second. Draw a line from each item to its partner. Below, write one sentence on what matches and one on what differs.

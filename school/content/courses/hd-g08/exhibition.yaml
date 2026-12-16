@@ -24,8 +24,8 @@ cards:
     - { id: src-45, label: "Loving for another (Muslim)", ref: "h:muslim-45", prompt: "Where does this report keep a doubt about the wording?" }
     - { id: src-6136, label: "Three sayings, one ending", ref: "h:bukhari-6136", prompt: "Which three things does this report name?" }
     - { id: src-6138, label: "Three sayings, another", ref: "h:bukhari-6138", prompt: "Which three things does this report name?" }
-    - { id: src-five, label: "Five rights", ref: "h:muslim-2162-five", prompt: "Name the five." }
-    - { id: src-six, label: "Six rights", ref: "h:muslim-2162-six", prompt: "What is the added item?" }
+    - { id: src-five, label: "Five rights (2162.01)", ref: "h:muslim-2162-five", prompt: "Name the five." }
+    - { id: src-six, label: "Six rights (2162.02)", ref: "h:muslim-2162-six", prompt: "What is the added item?" }
     - { id: src-69, label: "Make things easy", ref: "h:bukhari-69", prompt: "What are the two halves of this report?" }
     - { id: src-1732, label: "Sent on a task", ref: "h:muslim-1732", prompt: "What setting does the narrator give?" }
     - { id: src-2593, label: "Gentleness (1)", ref: "h:muslim-2593", prompt: "What does this report say about Allah and gentleness?" }
@@ -33,7 +33,7 @@ cards:
   places:
     - { id: pair-love, label: "Pair A: loving for another", prompt: "Sahih al-Bukhari 13 and Sahih Muslim 45.", caution: "One report keeps a doubt between two words. Do not choose one for it." }
     - { id: pair-guest, label: "Pair B: three sayings", prompt: "Sahih al-Bukhari 6136 and 6138, both narrated by Abu Hurayrah.", caution: "A list from one report is not a list from the other." }
-    - { id: pair-rights, label: "Pair C: five and six", prompt: "The two narrations of Sahih Muslim 2162.", caution: "Do not say that either number is the only one." }
+    - { id: pair-rights, label: "Pair C: five and six", prompt: "Sahih Muslim 2162.01 and 2162.02, both narrated by Abu Hurayrah.", caution: "Do not say that either number is the only one." }
     - { id: pair-ease, label: "Pair D: make it easy", prompt: "Sahih al-Bukhari 69 and Sahih Muslim 1732.", caution: "One gives a setting and one does not. A setting is not a reason for a different order unless a report says so." }
     - { id: pair-gentle, label: "Pair E: gentleness", prompt: "Sahih Muslim 2593 and 2594, both narrated by Aishah.", caution: "Two sayings can share an idea and still be two sayings." }
   cases:
@@ -44,15 +44,15 @@ cards:
 example:
   theme: "How do I explain two tellings of one teaching?"
   source: "Sahih al-Bukhari 13, narrated by Anas ibn Malik, and Sahih Muslim 45, narrated by Anas ibn Malik."
-  place: "Pair A. Shared: a person does not truly believe until they love for another what they love for themselves. Different: the second keeps a doubt between brother and neighbour."
+  place: "Pair A. Shared: a person does not truly believe until they love for another what they love for themselves. Different: Sahih al-Bukhari 13 says brother; the first wording of Sahih Muslim 45 keeps a doubt between brother and neighbour."
   case: "A friend asks which one is right. I would say I am not grading them. Each is a report in its collection."
   link: "I can explain both with their references, say exactly where the wording differs and say that these two reports do not tell me why."
 models:
   - level: clear
-    label: "Sahih al-Bukhari 13 and Sahih Muslim 45 are both narrated by Anas ibn Malik. Both say that faith includes loving for another what you love for yourself. Muslim 45 keeps a doubt: brother, or neighbour. I do not know from these two why. I have not quoted either."
+    label: "Sahih al-Bukhari 13 and Sahih Muslim 45 are both narrated by Anas ibn Malik. Both say that faith includes loving for another what you love for yourself. Bukhari 13 says brother. The first wording of Muslim 45 keeps a doubt: brother, or neighbour. I do not know from these two why. I have not quoted either."
     comment: "Clear. Both references and narrators are given, shared and different are separate, and a limit is stated."
   - level: strong
-    label: "Bukhari 13 and Muslim 45, both from Anas ibn Malik, say that a person does not truly believe until they love for their brother what they love for themselves. Muslim 45 records a narrator's doubt whether the word was brother or neighbour, and keeps both. That is what it tells me; why the doubt arose is not told here. I first wrote \"the second is the better wording\", and removed it: I am describing, not ranking."
+    label: "Bukhari 13 and the first wording of Muslim 45, both from Anas ibn Malik, say that a person does not truly believe until they love for another what they love for themselves. Bukhari 13 says brother. That wording of Muslim 45 keeps a doubt, brother or neighbour, and keeps both. That is what it tells me; why the doubt is there is not told here. I first wrote \"the second is the better wording\", and removed it: I am describing, not ranking."
     comment: "Strong. It shows where the doubt is, says what is not known and shows a revised sentence."
 rubric:
   - criterion: References
@@ -64,7 +64,7 @@ rubric:
     clear: "I say what is shared and what differs."
     strong: "I also keep any doubt the report keeps."
   - criterion: Limits
-    look: "I give a reason neither report gives."
+    look: "I make up a reason."
     clear: "I say what I do not know."
     strong: "I say what would be needed to know more, such as a scholar or another report."
   - criterion: Restraint
@@ -73,4 +73,4 @@ rubric:
     strong: "I mark my comment apart from the report."
 paper: "Fold a sheet into three columns headed Shared, Only in the first and Only in the second. Write both references at the top. Under the columns write one thing you do not know."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }

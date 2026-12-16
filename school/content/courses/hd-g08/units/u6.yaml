@@ -10,10 +10,10 @@ likely_error: "Using the report to call a classmate a hypocrite."
 repair: "The reports describe traits. No learner judges what is in a heart. Speak about an act, check it first, and begin with your own."
 summary_points:
   - "Sahih al-Bukhari 33, narrated by Abu Hurayrah, names three signs: lying when speaking, breaking a promise and betraying a trust."
-  - "Sahih al-Bukhari 34, narrated by Abdullah ibn Amr, names four traits: betraying a trust, lying when speaking, breaking an agreement and behaving foully in a quarrel."
-  - "The two share lying and betraying a trust. These two reports do not say why one counts three and the other four."
-  - "A warning is about an act and leaves room to change. A label claims to say what a person is."
-  - "Use the warning on your own acts, quietly and kindly. Tell a trusted adult if someone is being hurt."
+  - "Sahih al-Bukhari 34, narrated by Abdullah ibn Amr, names four traits: betraying a trust, lying when speaking, acting treacherously after making an agreement and behaving foully in a quarrel."
+  - "The two share lying and betraying a trust. They do not say why the numbers differ. Ibn Kathir's commentary separates hypocrisy in deeds from hypocrisy in belief."
+  - "The reports warn about conduct to change; doing one of these does not take a Muslim outside Islam. A label claims to say what a person is."
+  - "Use the warning on your own acts, quietly and kindly. Tell a trusted adult if someone is being hurt, and another if they do not help."
 key_visual: hd-g08-u6-two-lists
 handout:
   title: Two lists, one warning
@@ -32,7 +32,7 @@ investigation:
       blocks:
         - type: story
           text: |
-            A pupil called here only "R" did not bring the poster paper on the day of a group task. Then messages began.
+            A group task needed poster paper, and a pupil called here only "R" was expected to bring it. Then messages began.
         - type: inspect
           id: chat
           prompt: Open each message and read it slowly.
@@ -73,9 +73,9 @@ investigation:
           id: fair
           prompt: "Write a reply of up to three sentences to the group chat. Say what is known, ask people to stop the label and say who can help."
           model: |
-            We only know that R said they would bring the paper and did not, and R has given a reason about the bus. The report in Sahih al-Bukhari (number 33) warns about acts; it does not tell us what R is, so please delete that message. If this keeps going, let's tell the teacher.
+            One message claims that R did not bring the paper as expected. Another gives R's reason about a late bus. We do not know all that happened. The report in Sahih al-Bukhari (number 33) warns about acts; it does not tell us what R is, so please delete that message. Let's tell a teacher now, without waiting for it to happen again.
           criteria:
-            - "It says what is known without adding a motive."
+            - "It says what the messages claim without treating it as proven or adding a motive."
             - "It asks for the label to stop and names nobody as a hypocrite."
             - "It names a fair way to sort it out, or a trusted adult."
         - type: choice
@@ -143,11 +143,11 @@ checks:
         show: "h:bukhari-34"
         rationale: "Reading report 34 and keeping its wording apart from report 33, lesson 22."
         type: choice
-        prompt: Read the report shown. Which statement does it support?
+        prompt: "Ibn Kathir's commentary separates hypocrisy in deeds from hypocrisy in belief, so read this as a warning about conduct. Which statement does the report support?"
         options:
-          - { id: until, text: "A person with one of the four traits has a trait of hypocrisy until giving it up.", correct: true, feedback: "Yes. The report says this." }
+          - { id: until, text: "A person with one of the four traits has a trait of hypocrisy until giving it up.", correct: true, feedback: "Yes. The report says this. It is a warning to change; it does not put a Muslim outside Islam." }
           - { id: once, text: "A person who has one of the four traits once is a pure hypocrite.", feedback: "The report separates having the four from having one of them." }
-          - { id: promise, text: "The report names breaking a promise as one of the four.", feedback: "The wording here is breaking an agreement. A promise is the wording of report 33." }
+          - { id: promise, text: "The report names breaking a promise as one of the four.", feedback: "The wording here is acting treacherously after making an agreement. A promise is the wording of report 33." }
         unsure: "Look at what is said about having all four and about having one."
         hint: "Read each part of the report and match it to one statement."
       - id: hd-g08.u6.ca.4
@@ -155,9 +155,9 @@ checks:
         kind: apply
         rationale: "Using the warning on one's own act, lesson 24."
         type: choice
-        prompt: An invented pupil let out a friend's secret. Which is the best private use of the warning?
+        prompt: An invented pupil spoiled a friend's harmless surprise after agreeing to keep it. Which is the best private use of the warning?
         options:
-          - { id: mend, text: "Admit it to the friend, say sorry and keep the next one; get an adult if anyone is in danger.", correct: true, feedback: "Yes. It mends the act, plans better and keeps safety in view." }
+          - { id: mend, text: "Admit it to the friend, say sorry and take more care next time.", correct: true, feedback: "Yes. It mends the act and plans better. A secret about harm, threats, abuse or feeling unsafe is different: tell a trusted adult even if you promised not to. You have done nothing wrong." }
           - { id: hide, text: "Say nothing and tell yourself that everyone does it.", feedback: "That avoids the act. The friend was trusting you." }
           - { id: list, text: "Tell the class you are a hypocrite so that you learn a lesson.", feedback: "A public label is not needed, and it pulls others into it." }
         unsure: "Which choice changes something for the friend?"
@@ -187,7 +187,7 @@ checks:
         options:
           - { id: right, text: "Lying and betraying a trust.", correct: true, feedback: "Yes. Both reports name them." }
           - { id: quarrel, text: "Lying and behaving foully in a quarrel.", feedback: "Quarrelling is only in report 34." }
-          - { id: agree, text: "Betraying a trust and breaking an agreement.", feedback: "The agreement wording is in report 34 only. Report 33 speaks of a promise." }
+          - { id: agree, text: "Betraying a trust and acting treacherously after making an agreement.", feedback: "The wording about an agreement is in report 34 only. Report 33 speaks of a promise." }
         unsure: "Run through each list and tick what appears twice."
         hint: "Compare the words, not just the general idea."
       - id: hd-g08.u6.cb.2
@@ -195,9 +195,9 @@ checks:
         kind: meaning
         rationale: "Meaning of 'giving up' a trait, lesson 24."
         type: choice
-        prompt: What does it mean to give up a trait such as breaking agreements?
+        prompt: What does it mean to give up a trait such as acting treacherously after making an agreement?
         options:
-          - { id: stop, text: "To stop doing it, starting with the next agreement.", correct: true, feedback: "Yes. Giving up means stopping, and it shows in what you do next." }
+          - { id: stop, text: "To stop doing it, starting with the next agreement.", correct: true, feedback: "Yes. It shows in what you do next. Ibn Kathir's commentary separates hypocrisy in deeds from hypocrisy in belief: this is conduct to change, not being outside Islam." }
           - { id: say, text: "To say you are a bad person every time it happens.", feedback: "Calling yourself names does not stop the act." }
           - { id: avoid, text: "To never agree to anything again.", feedback: "That avoids agreements rather than keeping them." }
         unsure: "What would be different the next time?"
@@ -234,10 +234,10 @@ checks:
         type: choice
         prompt: A team poster says "Real members never quarrel. Quarrellers are hypocrites." What is the best change?
         options:
-          - { id: warn, text: "Say: When we disagree, we speak fairly and do not insult anyone.", correct: true, feedback: "Yes. It warns about foul behaviour in an argument and labels nobody." }
+          - { id: warn, text: "Say: When we disagree, we speak fairly and do not insult anyone.", correct: true, feedback: "Yes. It warns about foul behaviour in an argument and labels nobody. Disagreeing is not the trait." }
           - { id: list, text: "Add the names of members who argued last week.", feedback: "Naming people turns a poster into a public judgement." }
           - { id: ref, text: "Write Sahih al-Bukhari 34 under it and keep the words.", feedback: "The report speaks of behaving foully in a quarrel, not of every quarrel, and the poster would still label people." }
         unsure: "What does the report name: every quarrel, or behaving foully in one?"
         hint: "Compare the poster's words with the report's wording."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }

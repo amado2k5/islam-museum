@@ -9,7 +9,7 @@ outcome:
   can: find the item added in the report of six and the question that leads to the list
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: advice, term: sincere advice, plain: "honest help about what to do, given for the other person's good" }
   - { id: lead, term: lead-in, plain: "the words that come just before a list and open it" }
@@ -22,7 +22,7 @@ steps:
     blocks:
       - type: story
         text: |
-          The display team already has cards with five items. A new card says six, and it gives a reference in Sahih Muslim with the same number, 2162, as one of the cards of five. A pupil frowns: "How can one number hold both?"
+          The display team already has cards with five items. A new card says six, and it gives a reference in Sahih Muslim numbered 2162.02. One of the cards of five cites 2162.01. A pupil frowns: "How can number 2162 hold both?"
       - type: choice
         id: predict
         evidence: predict
@@ -49,7 +49,7 @@ steps:
         ref: "h:muslim-2162-six"
         teach_heading: A question, then a list
         teach: |
-          A report in Sahih Muslim (number 2162), narrated by Abu Hurayrah, says that Prophet Muhammad said a Muslim has six rights over another. He was asked what they are. He named: greet them when you meet them, accept their invitation, give sincere advice when they ask for it, reply when they sneeze and praise Allah, visit them when ill, and follow their funeral.
+          A report in Sahih Muslim (number 2162.02), narrated by Abu Hurayrah, says that Prophet Muhammad said a Muslim has six rights over another. He was asked what they are. He named: greet them when you meet them, accept their invitation, give sincere advice when they ask for it, reply when they sneeze and praise Allah, visit them when ill, and follow their funeral.
         applies: |
           The report does not name the person who asked. We match items by what they are about, and that matching is the course's own reading.
       - type: gloss
@@ -63,7 +63,7 @@ steps:
         ref: "h:muslim-2162-five"
         teach_heading: The five, to compare
         teach: |
-          Another report under the same number names five: returning the greeting, replying to one who sneezes, accepting an invitation, visiting the sick and following the funeral.
+          Another telling, 2162.01, names five. One number can hold more than one telling, and editions may number differently. It names: returning the greeting, replying to one who sneezes, accepting an invitation, visiting the sick and following the funeral.
       - type: example
         title: A worked example
         setup: "Compare the greeting item in the two reports."
@@ -89,6 +89,7 @@ steps:
           - { id: meet, text: "Greeting on meeting", category: partner, feedback: "Its partner is returning the greeting. The wording differs, so note that too." }
           - { id: ill, text: "Visiting when ill", category: partner, feedback: "The five name visiting the sick." }
           - { id: die, text: "Following the funeral", category: partner, feedback: "The five name it too." }
+          - { id: sneeze, text: "Replying to a sneezer who praises Allah", category: partner, feedback: "Its partner is replying to a sneeze. This report adds that the person praises Allah." }
         after: "Sincere advice is the added item. The greeting and sneeze items are also worded differently."
         hint: "For each item, look for a line about the same subject in the five."
       - type: choice
@@ -111,7 +112,7 @@ steps:
       - type: safety
         title: Advice has limits
         text: |
-          If a friend asks your advice about being hurt, unsafe or frightened, do not try to solve it alone. Tell a trusted adult straight away. You do not need proof first.
+          If a friend asks your advice about being hurt, unsafe or frightened, do not try to solve it alone. Tell a trusted adult. If they do not help, tell another. If you or someone else is in immediate danger, contact emergency services when it is safe. You do not need proof, and you do not have to confront anyone.
 
   - id: transfer
     title: Try somewhere new
@@ -119,7 +120,7 @@ steps:
     blocks:
       - type: story
         text: |
-          A poster for a youth group says, citing Sahih Muslim 2162: "Give every Muslim your advice whenever you can."
+          A poster for a youth group says, citing Sahih Muslim 2162.02: "Give every Muslim your advice whenever you can."
       - type: choice
         id: transfer
         evidence: independent

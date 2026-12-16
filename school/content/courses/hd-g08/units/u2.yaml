@@ -110,7 +110,7 @@ checks:
         options:
           - { id: each, text: "The point can be found in each of them.", correct: true, feedback: "Yes. It stands in the first and in the second." }
           - { id: place, text: "The point stands in the same place in each list.", feedback: "Its place may differ. The shared guest point is second in one and first in the other." }
-          - { id: any, text: "The point can be found in either one of them.", feedback: "A point found in only one of them is not shared." }
+          - { id: any, text: "The point appears in only one of the two.", feedback: "A point found in only one of them is not shared." }
         unsure: "Think of the guest point in 6136 and 6138."
         hint: "Ask how many of the two must contain it."
       - id: hd-g08.u2.ca.3
@@ -216,4 +216,4 @@ checks:
         unsure: "What can you see on the signs, and what would you have to ask?"
         hint: "Ask what a count of rules can and cannot show."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }

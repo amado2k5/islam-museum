@@ -9,7 +9,7 @@ outcome:
   can: compare two reports by saying what they share, what each one has and what is not known
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: trait, term: trait, plain: "a way of behaving that can be noticed" }
   - { id: foul, term: behaving foully, plain: "acting badly and unfairly, for example in an argument" }
@@ -38,11 +38,14 @@ steps:
     title: Read both
     minutes: 4
     blocks:
+      - type: text
+        text: |
+          Ibn Kathir's commentary on the Qur'an says that hypocrisy has types: hypocrisy in belief and hypocrisy in deeds differ, and the second is a serious sin. These reports warn about conduct. Doing one of these things does not take a Muslim outside Islam, and the warning is to change it.
       - type: source
         ref: "h:bukhari-34"
         teach_heading: The report of four
         teach: |
-          A report in Sahih al-Bukhari (number 34), narrated by Abdullah ibn Amr, says that whoever has four traits is a pure hypocrite. Whoever has one of them has a trait of hypocrisy until giving it up. The four are betraying a trust, lying when speaking, breaking an agreement and behaving foully in a quarrel.
+          A report in Sahih al-Bukhari (number 34), narrated by Abdullah ibn Amr, says that whoever has four traits is a pure hypocrite. Whoever has one of them has a trait of hypocrisy until giving it up. The four are betraying a trust, lying when speaking, acting treacherously after making an agreement and behaving foully in a quarrel. Being unable to keep an agreement for a reason you could not avoid is not treachery. Disagreeing is not the trait; behaving foully while you do it is.
       - type: source
         ref: "h:bukhari-33"
         teach_heading: The report of three
@@ -74,8 +77,8 @@ steps:
           - { id: four, label: Only in number 34 }
         items:
           - { id: i1, text: "Betraying a trust.", category: both, feedback: "Both name it." }
-          - { id: i2, text: "Breaking a promise.", category: three, feedback: "Number 33 uses the word promise. Number 34 speaks of an agreement. They are close, but the words differ." }
-          - { id: i3, text: "Breaking an agreement.", category: four, feedback: "Number 34 has this wording. It is close to a broken promise, and it is fair to say so while keeping the two wordings apart." }
+          - { id: i2, text: "Breaking a promise.", category: three, feedback: "Number 33 uses the word promise. Number 34 speaks of treachery after an agreement. They are related, but not the same." }
+          - { id: i3, text: "Acting treacherously after making an agreement.", category: four, feedback: "Number 34 has this wording. It is not every failure to keep an agreement, and it is worded differently from a broken promise." }
           - { id: i4, text: "Behaving foully in a quarrel.", category: four, feedback: "Only number 34 names it." }
           - { id: i5, text: "A person keeps one trait of hypocrisy until giving it up.", category: four, feedback: "Number 34 says this. Number 33 does not speak about giving a trait up." }
           - { id: i6, text: "Lying when speaking.", category: both, feedback: "Both name it." }
@@ -114,8 +117,8 @@ steps:
         evidence: independent
         prompt: A display needs one sentence comparing the two reports. Which is fair?
         options:
-          - { id: fair, text: "Both name lying and betraying trust; 33 adds a broken promise, and 34 a broken agreement and foul quarrelling.", correct: true, feedback: "Yes. It gives what is shared and what each one has, using their words." }
-          - { id: same, text: "The two reports name the same things, but one counts them differently.", feedback: "They do not name exactly the same things. Quarrelling appears in only one of them." }
+          - { id: fair, text: "Both name lying and betraying trust; 33 adds a broken promise, and 34 treachery after an agreement and foul behaviour in a quarrel.", correct: true, feedback: "Yes. It gives what is shared and what each one has, using their words." }
+          - { id: same, text: "The two reports name the same things, but one counts them differently.", feedback: "They do not name exactly the same things. Behaving foully in a quarrel appears only in number 34." }
           - { id: more, text: "Number 34 is the fuller report, so number 33 can be left off the display.", feedback: "Calling one fuller and dropping the other ranks them. A comparison shows both." }
         reason:
           prompt: What does a fair comparison do?
@@ -133,7 +136,7 @@ steps:
             - { id: fine, text: "Nothing, because giving it up is obviously meant in both.", feedback: "It may seem sensible, but a comparison reports what each one says. Do not give one report the other's words." }
 
 recall:
-  - { id: hd-g08.u6.l22.r1, q: "What are the four traits in Sahih al-Bukhari number 34?", a: "Betraying a trust, lying when speaking, breaking an agreement and behaving foully in a quarrel. The narrator is Abdullah ibn Amr." }
+  - { id: hd-g08.u6.l22.r1, q: "What are the four traits in Sahih al-Bukhari number 34?", a: "Betraying a trust, lying when speaking, acting treacherously after making an agreement and behaving foully in a quarrel. The narrator is Abdullah ibn Amr. They warn about conduct to change." }
   - { id: hd-g08.u6.l22.r2, q: "Which two acts are shared by reports 33 and 34, and why do the numbers differ?", a: "Lying when speaking and betraying a trust. These two reports do not say why the numbers differ." }
 
 paper:

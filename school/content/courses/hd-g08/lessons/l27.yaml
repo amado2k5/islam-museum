@@ -9,7 +9,7 @@ outcome:
   can: mark the line between what a source says and what a person adds to it
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: report, term: report, plain: "an account passed on of what someone said or did" }
   - { id: comment, term: comment, plain: "what a person adds: an explanation, an example or an opinion" }
@@ -42,14 +42,16 @@ steps:
         ref: "q:33:70-71"
         teach_heading: What the verses say
         teach: |
-          These verses speak to believers. They tell them to guard their duty to Allah and to speak words straight to the point. Then Allah will adjust their works and forgive their sins, and whoever obeys Allah and His messenger has gained a great victory.
+          These verses speak to believers. They tell them to guard their duty to Allah and to speak the truth, straightforwardly and without distortion. That is how Ibn Kathir's commentary explains the words Pickthall gives as straight to the point. Then Allah will adjust their works and forgive their sins, and whoever obeys Allah and His messenger has gained a great victory.
         applies: |
-          We take one idea for this lesson: straight words. One way to speak straight is to show which words come from a source and which are ours. This is our use of the verses, not a rule they give about quoting.
+          We take one idea for this lesson: truthful, straight words. One way to do this is to show which words come from a source and which are ours. This is our use of the verses, not a rule they give about quoting.
       - type: source
         ref: "h:bukhari-3461"
         teach_heading: The report in the story
         teach: |
           A report in Sahih al-Bukhari (number 3461), narrated by Abdullah ibn Amr, asks people to pass on from Prophet Muhammad even one verse. It also allows telling things from the Children of Israel and warns against lying about him on purpose. It gives no number of messages and no daily task.
+        applies: |
+          In our reading, being allowed to tell something does not make it true or part of the religion. Ask a scholar before treating such a story as fact.
       - type: figure
         asset: hd-g08-u7-three-parts
       - type: gloss

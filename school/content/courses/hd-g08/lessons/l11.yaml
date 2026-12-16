@@ -9,7 +9,7 @@ outcome:
   can: say what a number in one report does and does not rule out
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: rule-out, term: rule out, plain: "to show that something cannot be so" }
 sources: ["h:bukhari-1240", "h:muslim-2162-six"]
@@ -53,7 +53,7 @@ steps:
         ref: "h:muslim-2162-six"
         teach_heading: Another says six
         teach: |
-          A report in Sahih Muslim (number 2162), also narrated by Abu Hurayrah, says six. Asked what they are, Prophet Muhammad named greeting on meeting, accepting an invitation, sincere advice when asked, replying to a sneezer who praises Allah, visiting the ill and following the funeral.
+          A report in Sahih Muslim (number 2162.02), also narrated by Abu Hurayrah, says six. Asked what they are, Prophet Muhammad named greeting on meeting, accepting an invitation, sincere advice when asked, replying to a sneezer who praises Allah, visiting the ill and following the funeral.
         applies: |
           Sincere advice is in the list of six and not in this list of five. So, in our reading, the number five cannot be used to say that advice is left out of what Muslims owe one another.
       - type: gloss
@@ -82,7 +82,7 @@ steps:
           - { id: beyond, label: "Goes beyond them" }
         items:
           - { id: c1, text: "Bukhari 1240 gives the number five.", category: shown, feedback: "This is stated in the report." }
-          - { id: c2, text: "Muslim 2162 also has a report that gives the number six.", category: shown, feedback: "You read it above." }
+          - { id: c2, text: "Muslim 2162.02 is a report that gives the number six.", category: shown, feedback: "You read it above." }
           - { id: c3, text: "Nothing outside the five is owed by one Muslim to another.", category: beyond, feedback: "The report of six names advice, so this cannot be read off the five." }
           - { id: c4, text: "Six is the full and final total of such rights.", category: beyond, feedback: "A report naming six does not say that no other exists." }
           - { id: c5, text: "Sincere advice appears in the report of six.", category: shown, feedback: "It is named there, when asked for." }
@@ -98,7 +98,7 @@ steps:
             correct: true
             feedback: "Yes. It says which report gives the number and claims no more."
           - id: bigger
-            text: "\"Islam has exactly six rights between Muslims, as Sahih Muslim (2162) shows.\""
+            text: "\"Islam has exactly six rights between Muslims, as Sahih Muslim (2162.02) shows.\""
             feedback: "Changing five to six keeps the same mistake: one report is made to speak for everything."
           - id: vague
             text: "\"Muslims owe one another some things, though nobody can know which.\""

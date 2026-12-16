@@ -9,15 +9,16 @@ lessons: [hd-g08.u3.l9, hd-g08.u3.l10, hd-g08.u3.l11, hd-g08.u3.l12]
 likely_error: "Reading one number as the whole teaching."
 repair: "Name the report that gives the number, and check for others."
 summary_points:
-  - "Bukhari 1240 and a report in Muslim 2162 name the same five items in a different order."
-  - "Another report in Muslim 2162 names six. It adds sincere advice when asked, and words the greeting and sneeze items differently."
+  - "Bukhari 1240 and a report in Muslim 2162.01 name the same five items in a different order."
+  - "Another report, Muslim 2162.02, names six. It adds sincere advice when asked, and words the greeting and sneeze items differently."
   - "A number tells you how many items a report names. It does not by itself show that no other is named elsewhere."
   - "Neither report says why the numbers differ, so say so."
+  - "Scholars discuss how each right applies. Visits and invitations need a parent's or carer's agreement, and no one must accept an unsafe one."
 key_visual: hd-g08-u3-five-and-six
 handout:
   title: Five and six, side by side
   task: |
-    Make a two-column table. Head one column "Five: Bukhari 1240" and the other "Six: Muslim 2162". Write one item per row and put items about the same subject on the same row. Mark any change of wording. Under the table, write two sentences: what is shared and what differs, and what you do not know.
+    Make a two-column table. Head one column "Five: Bukhari 1240" and the other "Six: Muslim 2162.02". Write one item per row and put items about the same subject on the same row. Mark any change of wording. Under the table, write two sentences: what is shared and what differs, and what you do not know.
   needs: Paper and a pen.
 investigation:
   id: hd-g08.u3.inv
@@ -37,7 +38,7 @@ investigation:
           prompt: Open each card.
           clues:
             - { id: five, label: "Card A: Bukhari 1240", reveal: "Narrated by Abu Hurayrah. Five rights: returning the greeting, visiting the sick, following the funeral, accepting an invitation, replying to a sneeze." }
-            - { id: six, label: "Card B: Muslim 2162", reveal: "Narrated by Abu Hurayrah. Six, after being asked what they are: greet on meeting, accept an invitation, advise when asked, reply to a sneezer who praises Allah, visit the ill, follow the funeral." }
+            - { id: six, label: "Card B: Muslim 2162.02", reveal: "Narrated by Abu Hurayrah. Six, after being asked what they are: greet on meeting, accept an invitation, advise when asked, reply to a sneezer who praises Allah, visit the ill, follow the funeral." }
         - type: choice
           id: first
           evidence: predict
@@ -61,6 +62,7 @@ investigation:
             - { id: onlyb, label: "Subject only on Card B" }
           items:
             - { id: greet, text: "Greeting on meeting", category: a, feedback: "Card A has returning the greeting, so the subject is shared but the wording differs." }
+            - { id: invite, text: "Accepting an invitation", category: a, feedback: "Both cards name it." }
             - { id: advise, text: "Advising when asked", category: onlyb, feedback: "Card A has no item about advice." }
             - { id: sneeze, text: "Replying to a sneezer who praises Allah", category: a, feedback: "Card A has replying to a sneeze. Card B adds the praising." }
             - { id: ill, text: "Visiting the ill", category: a, feedback: "Card A has visiting the sick." }
@@ -84,7 +86,7 @@ investigation:
           id: notice
           prompt: Write a new notice of no more than three sentences.
           model: |
-            A report in Sahih al-Bukhari (1240) names five rights a Muslim has over another. A report in Sahih Muslim (2162) names six, including sincere advice when asked. Neither report says why the numbers differ.
+            A report in Sahih al-Bukhari (1240) names five rights a Muslim has over another. A report in Sahih Muslim (2162.02) names six, including sincere advice when asked. Neither report says why the numbers differ.
           criteria:
             - "It gives the reference for each number."
             - "It does not say that either list is the whole teaching."
@@ -117,7 +119,7 @@ checks:
         kind: meaning
         rationale: "Meaning of a number in a report, from lesson 11."
         type: choice
-        prompt: "What does the number six in a report in Muslim 2162 tell you?"
+        prompt: "What does the number six in a report in Muslim 2162.02 tell you?"
         options:
           - { id: names, text: "How many rights that report names.", correct: true, feedback: "Yes. It counts what that report names." }
           - { id: total, text: "How many rights exist, with no other possible.", feedback: "A single report's number does not show that nothing else is named elsewhere." }
@@ -230,4 +232,4 @@ checks:
         unsure: "Which sentence could you prove with only that page?"
         hint: "Name the source of the number."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }

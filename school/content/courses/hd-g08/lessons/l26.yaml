@@ -9,7 +9,7 @@ outcome:
   can: say what a report asks about passing on, and pass on only what can be traced
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: pass-on, term: pass on, plain: "to tell someone else what you have received" }
   - { id: trace, term: trace, plain: "to follow something back to a place where it can be checked" }
@@ -44,7 +44,7 @@ steps:
         teach: |
           A report in Sahih al-Bukhari (number 3461), narrated by Abdullah ibn Amr, says that Prophet Muhammad asked people to pass on from him even one verse. It allows telling things from the Children of Israel. It warns that whoever lies about him on purpose should expect a place in the Fire.
         applies: |
-          The report joins an invitation to pass on with a warning about lying. We use it to say that passing on comes with a duty of honesty. It does not say that every message must be forwarded.
+          The report joins an invitation to pass on with a warning about lying. We use it to say that passing on comes with a duty of honesty. It does not say that every message must be forwarded. In our reading, being allowed to tell something does not make it true or part of the religion. Ask a scholar before treating such a story as fact.
       - type: source
         ref: "q:17:36"
         teach_heading: What the verse says
@@ -57,6 +57,8 @@ steps:
       - type: text
         text: |
           The report speaks about passing on, and the verse speaks about not following what one does not know. Our own step joins them: pass on only what you can trace. Neither one gives that sentence in these words. If you cannot trace a message, you can wait, ask, or leave it unsent.
+
+          Look in a reliable source. Outside Sahih al-Bukhari and Sahih Muslim, also ask what qualified scholars say about the report. Never present a doubtful report as established.
       - type: example
         title: A worked example
         setup: "You want to pass on a saying you heard at an assembly."

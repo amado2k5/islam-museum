@@ -9,7 +9,7 @@ outcome:
   can: name the point that differs between two reports without calling either report wrong
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: differ, term: differ, plain: "to be not the same" }
   - { id: wording, term: wording, plain: "the words a report uses" }
@@ -98,7 +98,7 @@ steps:
       - type: safety
         title: If a tie does not feel safe
         text: |
-          This is the course's own advice, not part of the reports. If any person, a relative included, hurts or frightens you, tell a trusted adult straight away. You do not need proof.
+          This is the course's own advice, not part of the reports. If any person, a relative included, hurts or frightens you, tell a trusted adult straight away. If they do not help, tell another. If you or someone else is in immediate danger, contact emergency services when it is safe. You do not need proof, and you do not have to confront anyone.
 
   - id: transfer
     title: Somewhere new

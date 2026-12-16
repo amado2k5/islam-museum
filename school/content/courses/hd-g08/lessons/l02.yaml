@@ -9,7 +9,7 @@ outcome:
   can: keep the doubt a report keeps, without choosing one word for it
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: wording, term: wording, plain: "the particular words a report uses" }
   - { id: doubt, term: doubt, plain: "not being sure which of two things is right" }
@@ -51,7 +51,7 @@ steps:
         teach: |
           A report in Sahih Muslim (number 45), narrated by Anas ibn Malik, says that none of you truly believes until he loves for his brother, or he said for his neighbour, what he loves for himself.
         applies: |
-          The same number also gives a second wording. It starts with an oath, names the neighbour first, and then says or he said, his brother.
+          The same number also gives a second wording. It starts with an oath, speaks of a servant rather than one of you, names the neighbour first, and then says or he said, his brother.
       - type: gloss
         term: wording
       - type: gloss

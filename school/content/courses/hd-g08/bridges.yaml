@@ -4,7 +4,7 @@ cards:
     title: How to read a reference
     minutes: 2
     idea: |
-      A reference to a report names a collection and a number, for example Sahih al-Bukhari 6136. The *narrator* is a person who passed the report on. The *compiler* gathered many reports into a book. Sahih al-Bukhari and Sahih Muslim are two well-known collections.
+      A reference to a report names a collection and a number, for example Sahih al-Bukhari 6136. The *narrator* is a person who passed the report on. The *compiler* gathered many reports into a book. Sahih al-Bukhari and Sahih Muslim are two well-known collections. One number can hold more than one telling, and editions may number reports differently.
     question:
       id: reference
       prompt: "A card says: \"Sahih Muslim 2593, narrated by Aishah.\" What is 2593?"
@@ -20,7 +20,7 @@ cards:
           text: The year the report was collected.
           feedback: "A reference does not give a year. It gives where to find the report."
       unsure: "What would you need to find the report again?"
-      hint: "Think about what stays the same from one printed copy to another."
+      hint: "Think about what helps a reader find the report in a collection."
     example: |
       "Sahih al-Bukhari 11, narrated by Abu Musa": the collection is Sahih al-Bukhari, the number is 11, and Abu Musa passed the report on.
     used_in: "Every lesson that cites a report."
@@ -52,7 +52,7 @@ cards:
     title: Quote or retell?
     minutes: 2
     idea: |
-      A *quotation* gives the words as they are, and only words you have in front of you. A *retelling* says the meaning in your own words. This course retells reports and does not put a translation inside quotation marks.
+      A *quotation* gives the words as they are, and only words you have in front of you. A *retelling*, or paraphrase, says the meaning in your own words. This course retells reports and does not put a translation inside quotation marks.
     question:
       id: quote
       prompt: "You remember a report roughly but not its words. What is honest?"

@@ -9,7 +9,7 @@ outcome:
   can: separate the idea two reports share from what only one of them says
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: shared, term: shared, plain: "found in both reports" }
   - { id: own, term: own point, plain: "something one report says and the other does not" }
@@ -87,7 +87,7 @@ steps:
         items:
           - { id: s1, text: "Gentleness is something good.", category: both, feedback: "Each report praises gentleness, in its own way." }
           - { id: s2, text: "Allah loves it.", category: a, feedback: "Only report 2593 speaks about what Allah loves." }
-          - { id: s3, text: "A thing without it is spoiled.", category: b, feedback: "Report 2594 speaks of what happens when gentleness is taken away." }
+          - { id: s3, text: "Taking gentleness away from a thing spoils it.", category: b, feedback: "Report 2594 speaks of what happens when gentleness is taken away." }
           - { id: s4, text: "Something is given for it that is not given for harshness.", category: a, feedback: "This is report 2593, about what Allah gives." }
           - { id: s5, text: "It makes a thing beautiful.", category: b, feedback: "This is report 2594." }
         hint: "A sentence is shared only if you can point to it in both reports, even in different words."

@@ -11,7 +11,7 @@ repair: "Describe each report with its reference. Say what is shared, what each 
 summary_points:
   - "Sahih Muslim 2593 says that Allah is gentle, loves gentleness and gives for it what He does not give for harshness or anything else."
   - "Sahih Muslim 2594 says that gentleness beautifies what it is in, and that a thing it is taken from is spoiled."
-  - "A further telling of 2594 adds Aishah on a difficult camel, told to be gentle. The story stays with that telling."
+  - "A further telling of 2594 adds that Aishah was turning a difficult camel back and forth and was told to be gentle. The story stays with that telling."
   - "A fair explanation names the references, what is shared, what is each one's own and what is not known. It ranks neither."
 key_visual: hd-g08-u8-compare-card
 handout:
@@ -128,7 +128,7 @@ checks:
         type: choice
         prompt: "Which statement can you take from the story of the camel?"
         options:
-          - { id: told, text: "Aishah was told to be gentle while on a difficult camel.", correct: true, feedback: "Yes. That is what the further telling reports." }
+          - { id: told, text: "Aishah was told to be gentle while on a difficult camel.", correct: true, feedback: "Yes. The further telling reports this, and that she was turning the camel back and forth." }
           - { id: only, text: "The saying about gentleness applies only to riding.", feedback: "The saying speaks of anything. One setting does not limit it." }
           - { id: first, text: "The camel was why the saying was first spoken.", feedback: "No telling says it was the first time or gives that as the cause." }
         unsure: "Which statement is in the words, without adding a limit or a first time?"
@@ -223,4 +223,4 @@ checks:
         unsure: "What does Note 1 say on its own?"
         hint: "Read Note 1 by itself before reading Note 2."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }

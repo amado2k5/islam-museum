@@ -9,7 +9,7 @@ outcome:
   can: compare two answers to similar questions and say what the reports do not tell
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: compare, term: compare, plain: "to set two things side by side and say what is shared and what differs" }
   - { id: inference, term: inference, plain: "an idea you work out from what you read, which the text does not state" }
@@ -22,7 +22,7 @@ steps:
     blocks:
       - type: story
         text: |
-          Two cards lie side by side. One answer speaks of safety from another person's tongue and hand. The other speaks of giving food and greeting people. A pupil says: These cannot both be answers to the same kind of question.
+          Two cards lie side by side. One answer speaks of safety from another person's tongue and hand. The other speaks of giving food and offering the greeting of peace. A pupil says: These cannot both be answers to the same kind of question.
       - type: choice
         id: predict
         evidence: predict
@@ -54,7 +54,7 @@ steps:
         ref: "h:bukhari-12"
         teach_heading: The second report
         teach: |
-          Sahih al-Bukhari (number 12), narrated by Abdullah ibn Amr: a man asked which islam is good. Prophet Muhammad answered that you give food, and greet those you know and those you do not know.
+          Sahih al-Bukhari (number 12), narrated by Abdullah ibn Amr: a man asked which islam is good. Prophet Muhammad answered that you give food, and offer the greeting of peace to people you know and people you do not know.
       - type: gloss
         term: compare
       - type: gloss
@@ -63,7 +63,7 @@ steps:
         text: |
           Shared: both are questions about islam, and Prophet Muhammad answers both.
 
-          Different: the narrator, who asked (people in one, a man in the other), the wording of the question (best in one, good in the other) and the answer.
+          Both questions ask about excellent qualities of Islam. Different: the narrator, who asked (people in one, a man in the other), the wording of the question and the answer.
 
           Why are the answers different? These two reports do not say. A guess about the people who asked would be an inference, and the reports do not give it to us.
 
@@ -123,7 +123,7 @@ steps:
             - { id: only, text: "Sharing notes is the only thing that matters now.", feedback: "The Friday answer does not cancel the Monday one." }
 
 recall:
-  - { id: hd-g08.u4.l14.r1, q: "Name two differences between Bukhari 11 and Bukhari 12.", a: "Any two of: the narrator (Abu Musa, Abdullah ibn Amr); who asked (people, a man); the wording of the question (best, good); the answer." }
+  - { id: hd-g08.u4.l14.r1, q: "Name two differences between Bukhari 11 and Bukhari 12.", a: "Any two of: the narrator (Abu Musa, Abdullah ibn Amr); who asked (people, a man); the wording of the question; the answer." }
   - { id: hd-g08.u4.l14.r2, q: "What can you say about why the answers differ?", a: "These two reports do not say why. A reason you work out yourself is an inference and should be marked as one, or left out." }
 
 paper:

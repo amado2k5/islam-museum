@@ -9,7 +9,7 @@ outcome:
   can: explain a difference between two reports without ranking them, and say what is not known
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: rank, term: rank, plain: "to put one thing above another as better or more correct" }
   - { id: describe, term: describe, plain: "to say what is there, without judging which is better" }
@@ -52,10 +52,10 @@ steps:
       - type: source
         ref: "h:muslim-2594"
         teach: |
-          A report in Sahih Muslim (number 2594), narrated by Aishah, says that gentleness beautifies whatever it is in, and that taking it away spoils a thing. A further telling adds that Aishah, riding a difficult camel, was told to be gentle.
+          A report in Sahih Muslim (number 2594), narrated by Aishah, says that gentleness beautifies whatever it is in, and that taking it away spoils a thing. A further telling adds that Aishah, turning a difficult camel back and forth, was told to be gentle.
       - type: text
         text: |
-          A fair explanation has four parts. First, give the references and narrators. Second, say what is shared. Third, say what each report says of its own. Fourth, say what you do not know. Leave out any winner, and give a reason only if a report states it.
+          A fair explanation has four parts. First, give the references and narrators. Second, say what is shared. Third, say what each report says of its own. Fourth, say what you do not know. Leave out any winner. In these exercises do not invent a reason. A reason from another reliable source, named, may be added, saying how sure it is.
       - type: gloss
         term: rank
       - type: gloss
@@ -81,14 +81,14 @@ steps:
         categories:
           - { id: describe, label: Describes }
           - { id: rank, label: Ranks }
-          - { id: reason, label: Gives an unreported reason }
+          - { id: reason, label: Gives a reason with no source }
         items:
           - { id: s1, text: "Report 2593 speaks about Allah and what He gives.", category: describe, feedback: "You can point to this in the report." }
           - { id: s2, text: "Report 2594 is the stronger way to say it.", category: rank, feedback: "\"Stronger\" places one above the other." }
           - { id: s3, text: "The two differ because Aishah forgot part of one.", category: reason, feedback: "Neither report says anything of the kind." }
           - { id: s4, text: "Report 2593 is the one that really matters.", category: rank, feedback: "This picks a winner." }
           - { id: s5, text: "Report 2594 speaks about what gentleness does to a thing.", category: describe, feedback: "This stays with the report's words." }
-        hint: "Ask two questions: does it pick a winner, and does it say why, when the reports do not?"
+        hint: "Ask two questions: does it pick a winner, and does it say why, with no source for it?"
       - type: teachback
         id: own
         prompt: "Explain the difference between Muslim 2593 and 2594 to your group in three or four sentences."
@@ -122,7 +122,7 @@ steps:
         reason:
           prompt: What makes a sentence about a reason acceptable here?
           options:
-            - { id: said, text: "A report itself states the reason.", correct: true, feedback: "Yes. Without that, say the reason is not known from these two." }
+            - { id: said, text: "A report, or another reliable source that you name, gives it, and you say how sure it is.", correct: true, feedback: "Yes. With no source, do not invent one: say the reason is not known from these two." }
             - { id: likely, text: "The reason sounds likely to most listeners.", feedback: "Sounding likely is not the same as being reported." }
             - { id: kind, text: "The reason is kind to both narrators.", feedback: "A kind guess is still a guess." }
         unsure: "Check each option for a winner, then for a reason nobody reported."
@@ -136,9 +136,9 @@ steps:
 
 recall:
   - { id: hd-g08.u8.l32.r1, q: "What four parts does a fair explanation have?", a: "The references and narrators, what is shared, what each has of its own, and what is not known." }
-  - { id: hd-g08.u8.l32.r2, q: "When may you say why two wordings differ?", a: "Only when a report itself says why. Otherwise say it is not known from these two." }
+  - { id: hd-g08.u8.l32.r2, q: "When may you say why two wordings differ?", a: "When a report says why, or another reliable source that you name does, saying how sure it is. Do not invent a reason." }
 
 paper:
   title: Without a screen
   text: |
-    On one sheet write four headings: References and narrators, Shared, Each one's own, Not known. Fill them in for Sahih Muslim 2593 and 2594. Read it through and cross out any word that picks a winner or gives a reason that neither report states.
+    On one sheet write four headings: References and narrators, Shared, Each one's own, Not known. Fill them in for Sahih Muslim 2593 and 2594. Read it through and cross out any word that picks a winner or gives a reason with no named source.

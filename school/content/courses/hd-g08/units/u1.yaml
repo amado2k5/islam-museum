@@ -10,7 +10,7 @@ likely_error: "Merging two tellings into one sentence."
 repair: "Keep each wording beside its own reference. A reader can then check both, and nothing is added or lost."
 summary_points:
   - "In this course, parallel reports carry largely the same teaching. The wording may differ."
-  - "Sahih al-Bukhari 13 and Sahih Muslim 45, both narrated by Anas ibn Malik, link faith with loving for another what one loves for oneself."
+  - "Sahih al-Bukhari 13 and Sahih Muslim 45, both narrated by Anas ibn Malik, link faith with loving for another what one loves for oneself. The course reads this as wanting good things, not as a test of who is a Muslim."
   - "Muslim 45 keeps brother and neighbour joined by or he said. Do not pick one for it."
   - "Some differences come only from the English of a summary. Check before you mark them."
   - "A comparison names reference, narrator, what is shared, what differs and what is not known."
@@ -39,7 +39,7 @@ investigation:
           clues:
             - { id: b, label: "Sahih al-Bukhari 13", reveal: "None of you truly has faith until they love for their brother what they love for themselves. Narrated by Anas ibn Malik." }
             - { id: m1, label: "Sahih Muslim 45, first wording", reveal: "None of you truly believes until he loves for his brother, or he said for his neighbour, what he loves for himself. Narrated by Anas ibn Malik." }
-            - { id: m2, label: "Sahih Muslim 45, second wording", reveal: "It starts with an oath and names the neighbour first, then says or he said, his brother." }
+            - { id: m2, label: "Sahih Muslim 45, second wording", reveal: "It starts with an oath, speaks of a servant rather than one of you and names the neighbour first, then says or he said, his brother." }
     - id: trace
       title: Trace each part
       minutes: 5
@@ -64,7 +64,7 @@ investigation:
           id: card
           prompt: "Write or say a new card with two parts, one for each collection, each with its own reference. Add one line on what differs and one on what is not known."
           model: |
-            Sahih al-Bukhari 13, from Anas ibn Malik: none of you truly has faith until they love for their brother what they love for themselves. Sahih Muslim 45, from Anas ibn Malik: the same, with brother, or he said neighbour; a second wording begins with an oath and puts neighbour first. Not known from these: why the wordings differ.
+            Sahih al-Bukhari 13, from Anas ibn Malik: none of you truly has faith until they love for their brother what they love for themselves. Sahih Muslim 45, from Anas ibn Malik: the same, with brother, or he said neighbour; a second wording begins with an oath, speaks of a servant and puts neighbour first. Not known from these: why the wordings differ.
           criteria:
             - "Each wording stands beside its own reference."
             - "It keeps or he said where the report does."
@@ -78,12 +78,12 @@ investigation:
               text: The oath goes under Muslim 45, where it is found.
               correct: true
               feedback: "Yes. A reference has to lead to the words above it."
-            - id: stronger
-              text: Fine, because a stronger card makes people care more.
-              feedback: "Making words stronger by moving them gives a reader something Bukhari 13 does not say."
-            - id: drop
-              text: Never use a wording that has an oath.
-              feedback: "The oath is part of one telling and may be quoted from there, with its own reference."
+            - id: both
+              text: Keep the oath and add Muslim 45 beside Bukhari 13, under the whole sentence.
+              feedback: "A reader still could not tell which words come from which report, and might think Bukhari 13 has the oath."
+            - id: shared
+              text: Keep it under Bukhari 13, because the two reports share the same central teaching.
+              feedback: "Sharing a teaching does not mean sharing every word. Check which record has the oath."
           unsure: "Which record has the oath?"
           hint: "Find the oath in the three records first."
           retry:
@@ -235,4 +235,4 @@ checks:
         unsure: "What would a reader lose with each choice?"
         hint: "Check that nothing is added to or taken from either message."
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }

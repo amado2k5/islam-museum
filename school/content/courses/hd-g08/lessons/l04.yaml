@@ -9,7 +9,7 @@ outcome:
   can: set out a comparison with reference, narrator, what is shared, what differs and what is not known
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: comparison, term: comparison, plain: "looking at two things side by side to see how they are alike and different" }
   - { id: unknown, term: not known, plain: "something that the things you read do not settle" }
@@ -54,7 +54,7 @@ steps:
         ref: "h:muslim-45"
         teach_heading: Column two
         teach: |
-          Sahih Muslim 45, narrated by Anas ibn Malik. First wording: brother, or he said neighbour. Second wording: an oath, then neighbour, or he said brother.
+          Sahih Muslim 45, narrated by Anas ibn Malik. First wording: brother, or he said neighbour. Second wording: an oath, a servant rather than one of you, then neighbour, or he said brother.
       - type: gloss
         term: comparison
       - type: gloss

@@ -9,7 +9,7 @@ outcome:
   can: apply the words to a new case, mark that step as your own, and say what the words do not permit
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: apply, term: apply, plain: "to use a teaching in a new case that the report does not mention" }
   - { id: own-step, term: own step, plain: "the part of an answer that comes from your reasoning, not from the report" }
@@ -60,7 +60,7 @@ steps:
         text: |
           When you *apply* a report, say three things: what it says, the setting it gives, and your own step.
 
-          The words do not list their limits. But "do not drive people away" is about how others are treated. Neither half says that a duty may be dropped. So "make things easy" is not the same as "do whatever I like". This is the course's reading; for your own duties, ask a teacher or scholar you trust.
+          The words do not list their limits. But "do not drive people away" is about how others are treated. Neither half says that a duty may be dropped. So "make things easy" is not the same as "do whatever I like". Nor do these reports remove any allowance the religion itself gives, or shrink to good manners alone. This is the course's reading; ask a teacher about your own duties.
       - type: example
         title: A worked example
         setup: "The pupil wants to use the report while showing the new member round."
@@ -121,7 +121,7 @@ steps:
       - type: safety
         title: If someone is being pushed out
         text: |
-          If a newcomer is being mocked, shut out or hurt, do not only try kinder words. Tell a trusted adult straight away. You do not need proof first.
+          If a newcomer is being mocked, shut out or hurt, do not only try kinder words. Tell a trusted adult. If they do not help, tell another. If you or someone else is in immediate danger, contact emergency services when it is safe. You do not need proof, and you do not have to confront anyone.
 
   - id: somewhere-new
     title: Somewhere new
@@ -162,7 +162,7 @@ steps:
 
 recall:
   - { id: hd-g08.u5.l20.r1, q: "What three things do you say when you apply a report to a new case?", a: "What the report says, the setting it gives, and your own step." }
-  - { id: hd-g08.u5.l20.r2, q: "Does \"make things easy\" in this report let you drop a duty?", a: "Nothing in the report says so. In this course's reading it is about how you treat people and help them, not permission to do whatever you like." }
+  - { id: hd-g08.u5.l20.r2, q: "Does \"make things easy\" in this report let you drop a duty?", a: "Nothing in the report says so. In this course's reading it is not permission to do whatever you like. Nor does it remove any allowance the religion itself gives, or shrink to manners alone." }
 
 paper:
   title: Without a screen

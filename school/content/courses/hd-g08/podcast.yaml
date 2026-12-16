@@ -2,7 +2,7 @@
 # This is an episode PACKET and a SCRIPT. No audio exists yet, and the page says so.
 id: hd-g08.podcast
 episode: HD-G08-EN-01
-course_edition: "2026.12-draft.1"
+course_edition: "2026.12-ai.1"
 title: "Five or six? Reading two tellings"
 language: en
 target_minutes: 8
@@ -37,7 +37,7 @@ chapters:
       - who: learner
         text: I found two reports about wishing for others what you wish for yourself. Are they the same?
       - who: guide
-        text: Look at both. In Sahih al-Bukhari, number 13, narrated by Anas ibn Malik, a person does not truly believe until they love for their brother what they love for themselves. Sahih Muslim, number 45, also from Anas, keeps a doubt. It says brother, or he said neighbour. We keep that doubt and do not pick a word for it.
+        text: Look at both. In Sahih al-Bukhari, number 13, narrated by Anas ibn Malik, a person does not truly believe until they love for their brother what they love for themselves. The first wording in Sahih Muslim, number 45, also from Anas, keeps a doubt. It says brother, or he said neighbour. We keep that doubt and do not pick a word for it.
       - who: learner
         text: Why keep a doubt? Would it not be tidier to choose one word?
       - who: guide
@@ -55,7 +55,7 @@ chapters:
       - who: learner
         text: And the rights of a Muslim? Five or six?
       - who: guide
-        text: Sahih Muslim, number 2162, gives a telling with five and a telling with six. The sixth is giving sincere advice when asked. A number in one report tells you what that report lists. Do not say that either number closes the matter.
+        text: In Sahih Muslim, number 2162.01 gives five and number 2162.02 gives six. Both are from Abu Hurayrah. The sixth is giving sincere advice when asked. A number in one report tells you what that report lists. Do not say that either number closes the matter.
       - who: learner
         text: So a short list is not a wrong list?
       - who: guide
@@ -71,7 +71,7 @@ chapters:
       - who: learner
         text: Someone quoted an answer without its question. Does it matter?
       - who: guide
-        text: It can. In Sahih al-Bukhari, number 12, a man asks which Islam is good, and the answer is to give food and to greet those you know and those you do not. In number 11, people ask whose Islam is best, and the answer is the one from whose tongue and hand Muslims are safe. Two questions, two answers. Read the question first.
+        text: It can. In Sahih al-Bukhari, number 12, a man asks which Islam is good, and the answer is to give food and to offer the greeting of peace to those you know and those you do not. In number 11, people ask whose Islam is best, and the answer is the one from whose tongue and hand Muslims are safe. Two questions, two answers. Read the question first.
       - who: learner
         text: And setting?
       - who: guide
@@ -85,7 +85,7 @@ chapters:
       - who: learner
         text: One report lists three signs of a hypocrite, another four. Can I say my classmate is one?
       - who: guide
-        text: No. The reports, Sahih al-Bukhari 33 and 34, warn about acts such as lying, breaking a promise and betraying a trust. Nobody can see what is in another heart. Use the warning on yourself, quietly.
+        text: No. The reports, Sahih al-Bukhari 33 and 34, warn about acts such as lying, breaking a promise and betraying a trust. Ibn Kathir's commentary says that hypocrisy in belief and hypocrisy in deeds differ. These reports warn about conduct. Doing one of these things does not take a Muslim outside Islam, and the warning is to change it. Nobody can see what is in another heart. Use the warning on yourself, quietly.
       - who: guide
         text: Pause. What can a warning about lying be used for, and what should it never be used for?
   - id: hd-g08.podcast.c5
@@ -97,7 +97,7 @@ chapters:
       - who: learner
         text: I think I heard a report about this. Can I put it on a poster in quotation marks?
       - who: guide
-        text: Only words you have in front of you belong in quotation marks. A report in Sahih al-Bukhari, number 107, warns strongly against saying that Prophet Muhammad said what he did not say. It is better to say you are not sure, and then to look it up.
+        text: Only words you have in front of you belong in quotation marks. A report in Sahih al-Bukhari, number 107, warns strongly against lying about Prophet Muhammad. An honest mistake is different, and checking helps you avoid one. Say you are not sure, and then look it up.
       - who: learner
         text: And where does my own comment go?
       - who: guide
@@ -111,7 +111,7 @@ chapters:
       - who: learner
         text: Here are two sayings about gentleness, both from Aishah.
       - who: guide
-        text: In Sahih Muslim, number 2593, Allah is gentle, loves gentleness and gives for it what He does not give for harshness. In number 2594, gentleness makes a thing beautiful where it is found and spoils it where it is taken away. They share an idea and each says its own thing. Keep each with its reference, and do not rank them. Thank you for listening.
+        text: In Sahih Muslim, number 2593, Allah is gentle, loves gentleness and gives for it what He does not give for harshness or for anything else. In number 2594, gentleness makes something beautiful, and taking gentleness away from it spoils it. They share an idea and each says its own thing. Keep each with its reference, and do not rank them. Thank you for listening.
 pronunciation:
   - { term: "Hurayrah", say: "hu-RAY-rah" }
   - { term: "Aishah", say: "AA-i-shah" }
@@ -141,4 +141,4 @@ sources:
   - "h:muslim-2594"
 disclosure: This script was drafted with AI help and has not been reviewed by a teacher or a scholar. No recording exists yet. When one is made, this page will say who performed it, whether any voice is synthetic, and who reviewed the final audio against the transcript.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }

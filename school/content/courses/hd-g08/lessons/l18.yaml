@@ -9,7 +9,7 @@ outcome:
   can: say when the words were said according to the report of Abu Musa, and what that setting leaves unsaid
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: setting, term: setting, plain: "what a report itself tells about when or to whom words were said" }
   - { id: inference, term: inference, plain: "a step you reason out from what you read, which the text does not state" }
@@ -78,15 +78,15 @@ steps:
         evidence: guided
         prompt: Read the report's restatement again. Where does each sentence belong?
         categories:
-          - { id: stated, label: "The report states it" }
-          - { id: infer, label: "An inference a reader might make" }
-          - { id: not, label: "Nothing in the report gives it" }
+          - { id: stated, label: "Stated in the report" }
+          - { id: infer, label: "A reasonable but unconfirmed inference" }
+          - { id: not, label: "An unsupported guess" }
         items:
           - { id: i1, text: "The words were said when a Companion was sent on a task.", category: stated, feedback: "This is the setting the report gives." }
           - { id: i2, text: "He used to say them on such occasions.", category: stated, feedback: "\"He would say\" reports something repeated at these sendings." }
           - { id: i3, text: "The person sent would probably meet people while doing the task.", category: infer, feedback: "It is likely, and the words mention people, but the report does not describe the task." }
-          - { id: i4, text: "The task was to collect money in a town.", category: not, feedback: "No task is named." }
-          - { id: i5, text: "It happened in the last year of his life.", category: not, feedback: "No date or year is given." }
+          - { id: i4, text: "The task was to collect money in a town.", category: not, feedback: "No task is named, and nothing points to this one." }
+          - { id: i5, text: "It happened in the last year of his life.", category: not, feedback: "No date or year is given, and nothing points to this one." }
         after: "Only the first pile can be said without \"I think\"."
         hint: "For each sentence, try to put your finger on words in the restatement."
 
@@ -153,4 +153,4 @@ recall:
 paper:
   title: Without a screen
   text: |
-    Divide a page into three columns: "The report states", "I infer" and "Not given". Use Sahih Muslim 1732, narrated by Abu Musa: when Prophet Muhammad sent one of his Companions on a task, he would say words about good news and ease. Write at least one line in each column.
+    Divide a page into three columns: "Stated in the report", "A reasonable but unconfirmed inference" and "An unsupported guess". Use Sahih Muslim 1732, narrated by Abu Musa: when Prophet Muhammad sent one of his Companions on a task, he would say words about good news and ease. Write at least one line in each column.

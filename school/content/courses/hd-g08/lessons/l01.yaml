@@ -9,7 +9,7 @@ outcome:
   can: say what makes two reports parallel and give the reference of each one
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: parallel, term: parallel reports, plain: "in this course, two reports that carry largely the same teaching" }
   - { id: narrator, term: narrator, plain: "a person who passes a report on to others" }
@@ -65,6 +65,8 @@ steps:
       - type: text
         text: |
           These two are *parallel reports*. The idea at the centre is the same in both: a person's faith is linked to wanting for another what one wants for oneself.
+
+          The course reads this as wanting good things for another, not every wish. It also does not use the report as a test of who is a Muslim.
 
           When you meet two reports like this, resist two quick moves. The first is to treat them as one and keep only the sentence you like. The second is to treat them as two unrelated sayings because a word or two differs. Reading them side by side avoids both.
 

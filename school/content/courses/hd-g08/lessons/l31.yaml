@@ -9,7 +9,7 @@ outcome:
   can: keep a story with the telling that reports it, and say what it shows and what it does not
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g08/review-log.json" }
 terms:
   - { id: telling, term: telling, plain: "one way a report is passed on, with its own wording" }
   - { id: inference, term: inference, plain: "what you work out from the words, beyond what they say outright" }
@@ -48,7 +48,7 @@ steps:
       - type: source
         ref: "h:muslim-2594"
         teach: |
-          A report in Sahih Muslim (number 2594), narrated by Aishah, has two tellings. The first gives the saying: gentleness makes a thing beautiful, and taking it away spoils the thing. The further telling adds that Aishah was riding a difficult camel, and Prophet Muhammad told her to be gentle. It then refers to the saying.
+          A report in Sahih Muslim (number 2594), narrated by Aishah, has two tellings. The first gives the saying: gentleness makes a thing beautiful, and taking it away spoils the thing. The further telling adds that Aishah was riding a difficult camel and began turning it back and forth, and Prophet Muhammad told her to be gentle. It then refers to the saying.
       - type: source
         ref: "h:muslim-2593"
         teach: |
@@ -59,7 +59,7 @@ steps:
         term: inference
       - type: text
         text: |
-          The story shows one setting in which Aishah was told to be gentle: she was on a difficult camel. We may make the *inference* that the advice was about how she was handling it. It does not tell us that the saying is only about animals, or when report 2593 was said.
+          The story shows one setting in which Aishah was told to be gentle: she was turning a difficult camel back and forth. The telling does not say how she felt. We may make the *inference* that the advice was about how she was handling it. It does not tell us that the saying is only about animals, or when report 2593 was said.
 
           A story can help you picture a saying. Still, the story and the saying do different jobs. The story shows one moment. The saying speaks of anything that has gentleness in it, or has it taken away. Keep the two apart, and say which telling you are using.
       - type: example
@@ -83,9 +83,9 @@ steps:
           - { id: infer, label: Worked out from it }
           - { id: guess, label: Nothing supports it }
         items:
-          - { id: s1, text: "Aishah was riding a difficult camel.", category: said, feedback: "The telling states this." }
+          - { id: s1, text: "Aishah turned a difficult camel back and forth.", category: said, feedback: "The telling states this." }
           - { id: s2, text: "The advice had to do with how she was handling the camel.", category: infer, feedback: "He told her to be gentle while she was on a difficult camel. Linking the two is reasonable, but it is our step." }
-          - { id: s3, text: "Aishah had been riding all day and was tired.", category: guess, feedback: "The telling says nothing about how long she rode or how she felt." }
+          - { id: s3, text: "Aishah was tired or cross.", category: guess, feedback: "The telling says what she did, not how she felt." }
           - { id: s4, text: "Prophet Muhammad told her to be gentle.", category: said, feedback: "The telling states this." }
           - { id: s5, text: "The camel had been hurt by someone.", category: guess, feedback: "Nothing in the telling says so." }
         hint: "First look for the words. If they are not there, ask whether something that is there leads to it."
@@ -136,10 +136,10 @@ steps:
             - { id: never, text: "Message 1 shows that no goat ever got out.", feedback: "Saying nothing about a goat is not saying there was none." }
 
 recall:
-  - { id: hd-g08.u8.l31.r1, q: "What does the further telling of Sahih Muslim 2594 add?", a: "That Aishah was riding a difficult camel and Prophet Muhammad told her to be gentle." }
+  - { id: hd-g08.u8.l31.r1, q: "What does the further telling of Sahih Muslim 2594 add?", a: "That Aishah was riding a difficult camel, turning it back and forth, and Prophet Muhammad told her to be gentle." }
   - { id: hd-g08.u8.l31.r2, q: "What does that story not tell you?", a: "For example, that the saying is only about animals, or when report 2593 was said." }
 
 paper:
   title: Without a screen
   text: |
-    Draw three columns: Said, Worked out, Not supported. Place these: Aishah was on a difficult camel; she was told to be gentle; the advice was about her handling of the camel; she was tired. Then write one caption that names the report the story comes from.
+    Draw three columns: Said, Worked out, Not supported. Place these: Aishah turned a difficult camel back and forth; she was told to be gentle; the advice was about her handling of the camel; she was tired. Then write one caption that names the report the story comes from.
