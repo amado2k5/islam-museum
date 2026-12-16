@@ -384,3 +384,14 @@ any of it.
 - **History:** the 586 date for Hilf al-Fudul, twelve men and four women to Abyssinia, and the summary of the
   Constitution of Medina are the museum's records; the books they cite were not opened.
 - **Fictional cases and safety advice** are the course's own.
+
+## Hadith 11 (`hd-g11`), 16 December 2026
+
+Written by AI workers (Claude Sonnet 5.5). Nothing below is word for word in a cited source; no person has checked
+any of it.
+
+- **Commentary:** al-Nawawi and Ibn Hajar are restated from online editions read by an AI; page numbers and
+  attributions on fasting, drinking standing, writing, praise and accepting wealth want a scholar's check first.
+- **Method:** the order "reconcile, abrogation, preference, suspend" is given as Ibn Hajar's, from the museum's
+  record of mukhtalif al-hadith. The plain definition of a Companion was not checked against a source.
+- **Course framing:** the definitions of study, advice, ruling and caveat; all fictional cases and safety advice.

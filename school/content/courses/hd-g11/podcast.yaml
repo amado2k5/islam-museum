@@ -1,7 +1,7 @@
 # The companion episode for Hadith 11: a script only. No audio exists, and the page says so.
 id: hd-g11.podcast
 episode: HD-G11-EN-01
-course_edition: "2026.12-draft.1"
+course_edition: "2026.12-ai.1"
 title: "Two reports and a question"
 language: en
 target_minutes: 6
@@ -106,4 +106,4 @@ prohibited:
 sources: ["h:bukhari-1943", "h:bukhari-1946", "h:bukhari-1947", "h:muslim-2024", "h:bukhari-1637", "h:muslim-3004", "h:bukhari-2434", "h:bukhari-2662", "h:bukhari-6062", "h:bukhari-1472", "h:bukhari-1473", "w:fath-al-bari", "w:al-minhaj-nawawi"]
 disclosure: This episode was written by an AI system and checked by other AI systems. No teacher or scholar has reviewed it, and no recording exists yet.
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
