@@ -114,7 +114,7 @@ steps:
         evidence: independent
         prompt: "A class poster will sum up verse 23 in one sentence. Which sentence keeps to the verse?"
         options:
-          - { id: keep, text: "Allah gave people ears, eyes and hearts, and they give little thanks.", correct: true, feedback: "Yes. It names the three gifts and keeps the words about thanks." }
+          - { id: keep, text: "Allah brought people into being with ears, eyes and hearts, and they give little thanks.", correct: true, feedback: "Yes. It names the three gifts and keeps the words about thanks." }
           - { id: none, text: "Allah gave people ears, eyes and hearts, and they give no thanks.", feedback: "The verse says the thanks are small. \"No thanks\" says more than the text does." }
           - { id: earn, text: "People get ears, eyes and hearts as a reward after they give thanks.", feedback: "The verse says Allah gave these, then speaks of thanks. It does not make the gifts a reward for thanks." }
         reason:

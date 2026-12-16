@@ -12,7 +12,7 @@ summary_points:
   - "This course helps you find and tag places in print. It cannot check your recitation; listen with a teacher or a recitation your family uses."
   - "A nun sakinah is a nun with no vowel. In this text it has a sukun before throat letters and is usually bare before others."
   - "A tanwin is an added n sound written as a doubled vowel mark, with no nun letter for the added sound."
-  - "A tag gives the place, what you found, the next letter and, later, the rule. A stop at the end of a verse means no rule."
+  - "A tag gives the place, what you found, the next letter and, later, the rule. A stop at the end of a verse means none of these four rules applies."
 key_visual: qr-g07-u1-tag-card
 handout:
   title: My first tag sheet
@@ -179,7 +179,7 @@ checks:
         kind: apply
         rationale: "Transfer aimed at the likely error: a search for sukun only."
         type: choice
-        prompt: "A pupil searches verse 67:17 only for the round sukun on a nun, and finds none. What should she do next?"
+        prompt: "A pupil searches verse 67:17 only for the sukun mark on a nun, and finds none. What should she do next?"
         options:
           - { id: bare, text: "Check each nun for a vowel mark, as bare nuns count.", correct: true, feedback: "Yes. A nun sakinah can be bare. The absence of a vowel is the test." }
           - { id: stop, text: "Conclude that the verse has no nun sakinah at all.", feedback: "Sukun is written mainly before throat letters. Bare nuns may still be sakinah." }
@@ -198,7 +198,7 @@ checks:
         prompt: "In this printed text, how is a nun sakinah often written before letters that are not throat letters?"
         options:
           - { id: bare, text: "Bare, with no vowel mark and no sukun.", correct: true, feedback: "Yes. The round mark is written mainly before throat letters." }
-          - { id: sukun, text: "With a round sukun, the same as before throat letters.", feedback: "Here it is usually bare. The round mark goes with throat letters." }
+          - { id: sukun, text: "With a sukun mark, the same as before throat letters.", feedback: "Here it is usually bare. That mark goes with throat letters." }
           - { id: vowel, text: "With a short vowel mark added above it.", feedback: "Then it would have a vowel and not be sakinah." }
         unsure: "Think of where the round mark tends to appear."
         hint: "Ask which letters the round mark goes with."

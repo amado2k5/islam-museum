@@ -27,7 +27,7 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: What do you expect the small mim might be telling a reader?
+        prompt: What do you expect the small mim on a tanwin might be telling a reader?
         options:
           - { id: change, text: "That a sound changes because of the letter that follows.", correct: true, feedback: "That is the idea to test. Now find out which letter brings the change." }
           - { id: extra, text: "That the whole word should be read a second time over.", feedback: "Nothing in this lesson repeats a word. Think about what one letter can do to the sound before it." }
@@ -100,16 +100,16 @@ steps:
         ref: "q:67:30"
         numbered: true
         marks:
-          - { words: [10], label: "The last word, which ends in tanwin and carries a small mim." }
+          - { words: [10], label: "The last word of the surah, which ends in tanwin. No word follows it here." }
         teach: |
-          The small mim here shows what happens only if a reader carries straight on into what follows. A reader who stops at the end of the verse applies no rule there.
+          Word 10 ends in tanwin and closes the surah. A reader who stops there applies none of the four rules. This printing also has a small mark after it, which this course does not explain: ask a teacher who recites.
       - type: choice
         id: stop
         evidence: guided
         prompt: "A pupil reads to the end of verse 67:30 and stops. What should his tag say about word 10?"
         options:
           - { id: none, text: "Tanwin at the end: no rule applies, because he stops.", correct: true, feedback: "Yes. A rule needs the next sound to follow without a stop." }
-          - { id: always, text: "Iqlab, because a printed small mim applies in every reading.", feedback: "This mim speaks of reading straight on. Ask whether he read on." }
+          - { id: always, text: "Iqlab, because a small mark is printed after the last word.", feedback: "Iqlab needs a ba that follows. Within this verse nothing follows word 10." }
           - { id: back, text: "Iqlab, because of the first letter of the verse he has just read.", feedback: "A rule looks ahead to the next sound, not back to the start of the verse." }
         unsure: "Is any sound following without a stop?"
         hint: "Ask: did the reader carry on or stop?"

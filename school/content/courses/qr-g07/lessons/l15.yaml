@@ -128,15 +128,15 @@ steps:
           options:
             - { id: all, text: "The nun or tanwin, the next letter, two words and no stop.", correct: true, feedback: "Yes. All of these have to hold." }
             - { id: letter, text: "The next letter only, since it decides every rule by itself.", feedback: "The letter picks the rule, but you also check what comes before it and where the words break." }
-            - { id: mark, text: "The round sukun only, since it shows which nun will merge.", feedback: "A merging nun is usually written bare in this text." }
+            - { id: mark, text: "The sukun mark only, since it shows which nun will merge.", feedback: "A merging nun is usually written bare in this text." }
         unsure: "Run each case through the checks, one at a time."
         hint: "Ask four things: what kind of nun, which letter next, one word or two, stop or carry on."
         retry:
           prompt: "Another one. A verse ends on a tanwin and you stop there. What do you tag?"
           options:
-            - { id: none, text: "No rule, because you do not carry on into the next sound.", correct: true, feedback: "Yes. A stop means no rule applies." }
+            - { id: none, text: "No rule, because you do not carry on into the next sound.", correct: true, feedback: "Yes. A stop means none of these four rules applies." }
             - { id: merge, text: "Merging, because the next verse happens to begin with waw.", feedback: "You stopped, so what comes next is not joined to it." }
-            - { id: nasal, text: "Merging with a nasal sound, because a tanwin always carries one.", feedback: "A tanwin does not always take a nasal sound, and a stop means no rule at all." }
+            - { id: nasal, text: "Merging with a nasal sound, because a tanwin always carries one.", feedback: "A tanwin does not always take a nasal sound, and a stop means none of these four rules." }
 
 recall:
   - { id: qr-g07.u4.l15.r1, q: "Name the six merging letters, and the two among them that take no nasal sound.", a: "Ya, ra, mim, lam, waw and nun; lam and ra take no nasal sound." }

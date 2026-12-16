@@ -10,7 +10,7 @@ likely_error: "Applying a rule across a stop."
 repair: "Check for a stop before looking at the next letter. If the reader stops at the end of a verse, no nun or tanwin rule applies there."
 summary_points:
   - "Verse 28 tells Prophet Muhammad to ask who will protect the disbelievers from a painful punishment, whether he and those with him perish or receive mercy."
-  - "Verse 29 tells him to say that they believe in Allah and put their trust in Him."
+  - "Verse 29 tells him to say that He is the Beneficent, that they believe and trust in Him, and that the others will come to know who is clearly in error."
   - "Verse 30 asks who could bring gushing water if your water disappeared. Ibn Kathir explains that none but Allah could."
   - "A nun or tanwin rule needs the next sound to follow without a stop."
 key_visual: qr-g07-u7-three-endings
@@ -88,7 +88,7 @@ investigation:
         - type: verse
           ref: "q:67:30"
           marks:
-            - { words: [10], label: "The last word, with tanwin and a small mim." }
+            - { words: [10], label: "The last word, which ends in tanwin." }
           teach: |
             A nun or tanwin rule needs the next sound to follow without a stop. Listen with a teacher or a recitation your family uses.
         - type: choice
@@ -97,7 +97,7 @@ investigation:
           prompt: "Your card shows a reader who stops after word 10 of verse 30. What do you write beside that word?"
           options:
             - { id: none, text: "No rule applies here, because the reader stops.", correct: true, feedback: "Yes. There is no next sound following straight on." }
-            - { id: mim, text: "Apply the change to mim, because a small mim is printed.", feedback: "The small mim is for a reader who carries straight on." }
+            - { id: mim, text: "Apply the change to mim, because a small mark is printed.", feedback: "That change needs a ba that follows. The verse ends here." }
             - { id: clear, text: "Apply the clear rule, because the verse has ended.", feedback: "The end of a verse with a stop does not select the clear rule. No rule applies." }
           unsure: "Is there a next sound?"
           hint: "Check for the stop before the letter."
@@ -189,11 +189,11 @@ checks:
       - id: qr-g07.u7.cb.1
         goal: qr-g07.u7.o4
         kind: recall
-        rationale: "Recall of what the small mim on the last word shows, from lesson 28."
+        rationale: "Recall of the stop at the end of the surah, from lesson 28."
         type: choice
-        prompt: "What does the small mim on the last word of 67:30 show?"
+        prompt: "A reader stops after word 10 of 67:30. What applies to its tanwin?"
         options:
-          - { id: carry, text: "What happens only if the reader carries straight on.", correct: true, feedback: "Yes. A reader who stops applies no rule there." }
+          - { id: carry, text: "None of the four rules, because the reader stops.", correct: true, feedback: "Yes. A rule needs a next letter read without a stop." }
           - { id: stop, text: "What happens only if the reader stops at that word.", feedback: "It is the other way round: a stop leaves no next sound." }
           - { id: end, text: "That the surah has ended and nothing more is read.", feedback: "The sign is about a sound change, not about where a surah ends." }
         unsure: "Think of the sound that a change before ba needs."

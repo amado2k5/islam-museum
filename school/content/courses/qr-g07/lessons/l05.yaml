@@ -121,7 +121,7 @@ steps:
         retry:
           prompt: "Another card says: Verse 15 tells us that the earth belongs to whoever walks on it first. What is the best change?"
           options:
-            - { id: serve, text: "Say Allah made the earth serve people, to walk its paths and eat from His providence.", correct: true, feedback: "Yes. This keeps to the verse and drops the claim about owning." }
+            - { id: serve, text: "Say Allah made the earth serve people, to walk its paths and eat from His providence, and the dead are raised to Him.", correct: true, feedback: "Yes. This keeps to the verse and drops the claim about owning." }
             - { id: share, text: "Say Allah made the earth so that each family gets an equal piece of land.", feedback: "Shares of land are not in the verse." }
             - { id: keep, text: "Keep the card, because walking somewhere first shows that you may own it.", feedback: "The verse says nothing about who owns land." }
 

@@ -83,11 +83,11 @@ steps:
         prompt: Where does each sentence come from?
         categories:
           - { id: watch, label: "You can observe it" }
-          - { id: verse, label: "The verse teaches it" }
+          - { id: verse, label: "The verse says it" }
           - { id: added, label: "Someone added it" }
         items:
-          - { id: a, text: "The wings of a bird in the sky are spread out wide.", category: watch, feedback: "Your eyes can check this. The verse mentions it too." }
-          - { id: b, text: "The wings of a bird in the sky are folded in again.", category: watch, feedback: "This is a movement you can watch." }
+          - { id: a, text: "A pigeon over the yard flapped its wings twice.", category: watch, feedback: "This is one thing seen at one time. The verse does not report it." }
+          - { id: b, text: "That pigeon then landed on the fence.", category: watch, feedback: "You could watch this happen. The verse does not report it." }
           - { id: c, text: "Nothing upholds the birds except the Beneficent.", category: verse, feedback: "This is what the verse says about what you see." }
           - { id: d, text: "Allah is the Seer of all things.", category: verse, feedback: "The verse ends with this." }
           - { id: e, text: "Only large birds are meant by this verse.", category: added, feedback: "The verse speaks of the birds above them and picks out no size." }

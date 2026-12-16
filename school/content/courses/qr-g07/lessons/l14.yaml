@@ -104,10 +104,10 @@ steps:
       - type: choice
         id: repair
         evidence: guided
-        prompt: "Rayan says, \"There is no round sukun on the nun, so there is no nun with no vowel to tag.\" What is the best reply?"
+        prompt: "Rayan says, \"There is no sukun mark on the nun, so there is no nun with no vowel to tag.\" What is the best reply?"
         options:
-          - { id: bare, text: "In this text a merging nun is usually written bare, so check the next letter.", correct: true, feedback: "Yes. The round sukun appears before throat letters. A bare nun with no vowel still needs a tag." }
-          - { id: skip, text: "That is right, since only a nun carrying a round sukun has no vowel.", feedback: "A nun can have no vowel and be written bare. Words 1 and 2 of verse 22 are a case." }
+          - { id: bare, text: "In this text a merging nun is usually written bare, so check the next letter.", correct: true, feedback: "Yes. The sukun mark appears before throat letters. A bare nun with no vowel still needs a tag." }
+          - { id: skip, text: "That is right, since only a nun carrying a sukun mark has no vowel.", feedback: "A nun can have no vowel and be written bare. Words 1 and 2 of verse 22 are a case." }
           - { id: shadda, text: "Only tag it when the next letter carries a shadda, the sign of doubling.", feedback: "The next letter sometimes carries a shadda, but not always. The rule goes by which letter follows." }
         unsure: "Look again at words 1 and 2 of verse 22."
         hint: "Ask what decides the rule: a mark on the nun, or the next letter?"

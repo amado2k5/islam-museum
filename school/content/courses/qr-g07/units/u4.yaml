@@ -91,7 +91,7 @@ investigation:
           unsure: "Name the first letter of word 4."
           hint: "Ask whether word 4 begins with one of the six."
           retry:
-            prompt: "Another line says: \"Words 7 and 8 do not merge, since there is no round sukun.\" What do you do?"
+            prompt: "Another line says: \"Words 7 and 8 do not merge, since there is no sukun mark.\" What do you do?"
             options:
               - { id: fix, text: "Change it, since a bare nun with no vowel before ya still merges.", correct: true, feedback: "Yes. In this text a merging nun is usually written bare." }
               - { id: keep, text: "Keep it, since merging needs a written mark on the nun itself.", feedback: "The next letter decides, not a mark on the nun." }

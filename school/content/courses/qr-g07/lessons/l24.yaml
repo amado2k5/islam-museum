@@ -23,7 +23,7 @@ steps:
     blocks:
       - type: story
         text: |
-          A pupil tags a line by looking only for a small round sukun on a nun. She finds none and writes that there is nothing to tag.
+          A pupil tags a line by looking only for a small sukun mark on a nun. She finds none and writes that there is nothing to tag.
       - type: choice
         id: predict
         evidence: predict

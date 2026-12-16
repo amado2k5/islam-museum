@@ -57,10 +57,10 @@ steps:
           - { words: [9, 10], label: "A rule inside the verse: tanwin before mim, merging with a nasal sound." }
           - { words: [10], label: "The last word: it has tanwin. If you stop here, no rule applies." }
         teach: |
-          Listen with a teacher or a recitation your family uses. The small mim on word 10 shows what happens only if a reader carries straight on into what follows.
+          Listen with a teacher or a recitation your family uses. This printing has a small mark after word 10. This course does not explain it: ask a teacher who recites.
       - type: text
         text: |
-          Before ba, the n turns into a mim sound. That rule is iqlab, and the small mim is its sign. Here the sign is printed, but it does nothing for a reader who stops.
+          Reading straight on is different. For example, word 15 of verse 19 ends in tanwin and verse 20 begins with hamza, so a reader who carries on says the n clearly (izhar). A reader who stops there applies none of the four rules.
       - type: figure
         asset: qr-g07-u7-stop-check
       - type: example
@@ -94,7 +94,7 @@ steps:
           - { id: a, text: "Verse 28, words 14 and 15, read straight on.", category: yes, feedback: "Tanwin meets hamza with no stop: izhar." }
           - { id: b, text: "Verse 28, word 15, with a stop after it.", category: no, feedback: "The reader stops, so nothing follows straight on." }
           - { id: c, text: "Verse 29, words 12 and 13, read straight on.", category: yes, feedback: "Tanwin meets mim: merging with a nasal sound." }
-          - { id: d, text: "Verse 30, word 10, with a stop after it.", category: no, feedback: "The small mim is printed, but the reader stops." }
+          - { id: d, text: "Verse 30, word 10, with a stop after it.", category: no, feedback: "The reader stops, so none of the four rules applies." }
         hint: "Look first for the stop, then for the next letter."
 
   - id: transfer
@@ -104,11 +104,11 @@ steps:
       - type: choice
         id: transfer
         evidence: independent
-        prompt: "Tariq says, \"A small mim is printed on the last word of verse 30, so I must use it even when I stop.\" Which reply is right?"
+        prompt: "Tariq says, \"The last word of verse 30 has tanwin, so I must apply a rule even when I stop.\" Which reply is right?"
         options:
-          - { id: carry, text: "It applies only if you carry straight on into what follows.", correct: true, feedback: "Yes. With a stop, no rule applies there." }
+          - { id: carry, text: "A rule needs a next letter read without a stop, so none applies.", correct: true, feedback: "Yes. With a stop, none of the four rules applies there." }
           - { id: always, text: "A printed sign always applies, whether you stop or carry on.", feedback: "This sign depends on a next sound. Stopping removes that next sound." }
-          - { id: never, text: "A small mim on a last word is only decoration and means nothing.", feedback: "It does mean something: it shows the change for a reader who carries straight on." }
+          - { id: never, text: "Tanwin on a last word is only a decoration and means nothing.", feedback: "It does mean something: it is an added n sound, and reading on would give it a rule." }
         reason:
           prompt: Why?
           options:
@@ -126,7 +126,7 @@ steps:
 
 recall:
   - { id: qr-g07.u7.l28.r1, q: "If a reader stops at the end of a verse, which nun or tanwin rule applies there?", a: "None. The rules need the next sound to follow without a stop." }
-  - { id: qr-g07.u7.l28.r2, q: "What does the small mim on the last word of 67:30 show?", a: "What happens only if a reader carries straight on into what follows." }
+  - { id: qr-g07.u7.l28.r2, q: "What do you write for the tanwin on the last word of 67:30 if you stop?", a: "That none of the four rules applies across the stop." }
 
 explore:
   - title: The end of verse 28

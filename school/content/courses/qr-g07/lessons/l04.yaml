@@ -44,7 +44,7 @@ steps:
 
           The next letter may begin the following word, or it may sit later in the same word as the nun. Look closely at which.
 
-          Rules apply only when the next sound follows without a **stop**. If you stop at the end of a verse, the last word has no rule.
+          Rules apply only when the next sound follows without a **stop**. If you stop at the end of a verse, none of these four rules applies to the last word; a teacher can show you how that word is said at a stop.
       - type: gloss
         term: next-letter
       - type: gloss
@@ -128,7 +128,7 @@ steps:
         evidence: guided
         prompt: "A tag says: 67:20, word 15, tanwin, next letter needed. The reader will stop there. What is a good fix?"
         options:
-          - { id: stop, text: "\"Write: no rule applies if I stop at the end of this verse.\"", correct: true, feedback: "Yes. It is the last word, and a stop means no rule." }
+          - { id: stop, text: "\"Write: no rule applies if I stop at the end of this verse.\"", correct: true, feedback: "Yes. It is the last word, and a stop means none of these four rules applies." }
           - { id: invent, text: "\"Borrow the first letter of verse 67:20 as the next letter.\"", feedback: "That is the start of this verse, not what follows its last word." }
           - { id: delete, text: "\"Delete the tag, as the doubled mark does not count here.\"", feedback: "The tanwin is still there. The tag records it and says no rule applies if you stop." }
         unsure: "What comes after the last word if you stop?"

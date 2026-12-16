@@ -12,7 +12,7 @@ updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
 terms:
   - { id: vowel-mark, term: vowel mark, plain: "a small mark above or below a letter that shows a short vowel after it" }
-  - { id: sukun, term: sukun, plain: "a small round mark that shows a letter has no vowel" }
+  - { id: sukun, term: sukun, plain: "a small mark that shows a letter has no vowel; its shape differs between printings" }
   - { id: nun-sakinah, term: nun sakinah, plain: "a nun that has no vowel" }
 sources: ["q:67:15", "q:67:20", "q:67:18", "q:67:25"]
 
@@ -41,7 +41,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A **nun sakinah** is a nun with no vowel. A nun with any **vowel mark**, above or below, is not one.
+          A **nun sakinah** is a nun with no vowel. A nun with any **vowel mark**, above or below, is not one. A nun with a shadda is doubled and has its own rule, so it is not one either.
 
           In this printed text a nun sakinah carries a small round **sukun** before six letters made in the throat. Before other letters it is usually bare. So you must check for a missing vowel mark, not just look for a sukun.
       - type: text
