@@ -14,7 +14,7 @@ terms:
   - { id: caliphate, term: caliphate, plain: "a state led by a caliph, a ruler over the Muslim community" }
   - { id: dynasty, term: dynasty, plain: "a line of rulers from one family" }
   - { id: capital, term: capital, plain: "the city a state is ruled from" }
-sources: ["w:museum-umayyads"]
+sources: [ "w:museum-umayyads" ]
 
 steps:
   - id: open
@@ -48,11 +48,12 @@ steps:
     title: Read the record
     minutes: 4
     blocks:
-      - type: source
-        ref: "w:museum-umayyads"
-        teach_heading: What the museum record says
-        teach: |
-          The Umayyad caliphate ruled from 41 to 132 AH, which is 661 to 750 CE. It was centred in Syria, and its capital was Damascus. Its founder was Muawiya, who ruled from 661 to 680. At its widest the state reached from al-Andalus, in Iberia, to Central Asia.
+      - type: text
+        text: The Umayyad caliphate ruled from 41 to 132 AH, which is 661 to 750 CE. It was centred in Syria, and its capital was Damascus. Its founder was Muawiya, who ruled from 661 to 680. At its widest the state reached from al-Andalus, in Iberia, to Central Asia.
+      - type: more
+        title: What the museum record says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-umayyads
       - type: gloss
         term: caliphate
       - type: gloss

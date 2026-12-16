@@ -14,7 +14,7 @@ terms:
   - { id: round-city, term: Round City, plain: "the circular city that al-Mansur built at Baghdad" }
   - { id: ditch, term: ditch, plain: "a long narrow hollow dug in the ground" }
   - { id: record, term: record, plain: "here, the written account that our facts are taken from" }
-sources: ["w:museum-baghdad"]
+sources: [ "w:museum-baghdad" ]
 
 steps:
   - id: open
@@ -48,13 +48,12 @@ steps:
     title: Read the record
     minutes: 4
     blocks:
-      - type: source
-        ref: "w:museum-baghdad"
-        teach_heading: What the record says
-        teach: |
-          Al-Mansur founded Baghdad on the Tigris river. Work began in 762 CE (145 AH). The palace, mosque and offices were finished by 763, and the Round City by 766. It was called Madinat al-Salam. It had a ditch, walls and four gates spaced equally. The caliph's palace and the great mosque stood at the centre.
-        applies: |
-          We use these facts to draw a sketch. The record as used here gives no colours, heights or trees, so the sketch does not claim any.
+      - type: text
+        text: Al-Mansur founded Baghdad on the Tigris river. Work began in 762 CE (145 AH). The palace, mosque and offices were finished by 763, and the Round City by 766. It was called Madinat al-Salam. It had a ditch, walls and four gates spaced equally. The caliph's palace and the great mosque stood at the centre. We use these facts to draw a sketch. The record as used here gives no colours, heights or trees, so the sketch does not claim any.
+      - type: more
+        title: What the record says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-baghdad
       - type: gloss
         term: round-city
       - type: gloss

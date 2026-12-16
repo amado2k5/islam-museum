@@ -14,7 +14,7 @@ terms:
   - { id: recorded, term: recorded, plain: "written in a source that you can name" }
   - { id: inferred, term: worked out, plain: "not written directly, but reached by reasoning from what is written" }
   - { id: choice, term: drawing choice, plain: "something the drawer had to decide, such as a size or a colour, with no record behind it" }
-sources: ["w:museum-baghdad", "w:museum-cordoba-mosque"]
+sources: [ "w:museum-baghdad", "w:museum-cordoba-mosque" ]
 
 steps:
   - id: open
@@ -46,11 +46,12 @@ steps:
     title: Three kinds of statement
     minutes: 4
     blocks:
-      - type: source
-        ref: "w:museum-baghdad"
-        teach_heading: A record to test
-        teach: |
-          The museum's record says the Round City was finished by 766 and that al-Karkh, where markets moved in 773, lay south of it. It says Harun al-Rashid rebuilt the Round City mosque in 807.
+      - type: text
+        text: The museum's record says the Round City was finished by 766 and that al-Karkh, where markets moved in 773, lay south of it. It says Harun al-Rashid rebuilt the Round City mosque in 807.
+      - type: more
+        title: A record to test
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-baghdad
       - type: gloss
         term: recorded
       - type: gloss
@@ -69,11 +70,12 @@ steps:
           A worked-out statement can be strong, but show your steps. To check one safely, open the source named on the map, or ask a teacher or librarian to help you find it. A guess should be labelled as a guess, or left out.
 
           The same sketch can hold all three kinds. A gate's position is recorded. Its size on the page is a drawing choice. A reader who knows which is which will not learn something false from a neat drawing.
-      - type: source
-        ref: "w:museum-cordoba-mosque"
-        teach_heading: One from Córdoba
-        teach: |
-          The record says Córdoba lies on the right bank of the Guadalquivir. It does not tell this course the size of the city in 800, so the outline on the sketch is a drawing choice.
+      - type: text
+        text: The record says Córdoba lies on the right bank of the Guadalquivir. It does not tell this course the size of the city in 800, so the outline on the sketch is a drawing choice.
+      - type: more
+        title: One from Córdoba
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-cordoba-mosque
       - type: figure
         asset: ih-g07-u7-cordoba-800
 

@@ -14,7 +14,7 @@ terms:
   - { id: observe, term: observation, plain: "something you can see or read directly in what is in front of you" }
   - { id: infer, term: inference, plain: "something you work out from clues, which could turn out wrong" }
   - { id: equal, term: equally spaced, plain: "with the same distance between each one and the next" }
-sources: ["w:museum-baghdad", "w:lestrange-baghdad-1900"]
+sources: [ "w:museum-baghdad", "w:lestrange-baghdad-1900" ]
 
 steps:
   - id: open
@@ -46,13 +46,12 @@ steps:
     title: Read about the gates
     minutes: 4
     blocks:
-      - type: source
-        ref: "w:museum-baghdad"
-        teach_heading: What the record says
-        teach: |
-          The record says the Round City had four equally spaced gates. Each had a name: Khurasan, Basra, Syria and Kufa. The Khurasan gate was to the north-east and the Syria gate to the north-west. The Basra and Kufa gates were on the southern side.
-        applies: |
-          The record used here does not describe the roads or say how far they went. So this lesson treats each destination as something to work out, then check.
+      - type: text
+        text: "The record says the Round City had four equally spaced gates. Each had a name: Khurasan, Basra, Syria and Kufa. The Khurasan gate was to the north-east and the Syria gate to the north-west. The Basra and Kufa gates were on the southern side. The record used here does not describe the roads or say how far they went. So this lesson treats each destination as something to work out, then check."
+      - type: more
+        title: What the record says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-baghdad
       - type: gloss
         term: equal
       - type: gloss

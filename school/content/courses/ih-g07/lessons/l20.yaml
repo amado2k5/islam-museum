@@ -14,7 +14,7 @@ terms:
   - { id: uncertain, term: uncertain, plain: "not settled: the evidence does not let us say for sure" }
   - { id: silent, term: silent, plain: "of a record: it says nothing either way about a point" }
   - { id: check, term: check, plain: "to look for good evidence before saying something is so" }
-sources: ["w:museum-bayt-al-hikma"]
+sources: [ "w:museum-bayt-al-hikma" ]
 
 steps:
   - id: open
@@ -46,13 +46,12 @@ steps:
     title: Read for the gaps
     minutes: 4
     blocks:
-      - type: source
-        ref: "w:museum-bayt-al-hikma"
-        teach_heading: What the record says, and what it leaves open
-        teach: |
-          The House of Wisdom was a library in Baghdad. Al-Rashid laid its foundation and al-Mamun developed it. Books on medicine and other subjects were translated, from Greek and Persian, and scribes copied. The record says that its system and exact place are uncertain.
-        applies: |
-          The record does not mention a round hall, a door colour or desks. That does not show there were none.
+      - type: text
+        text: The House of Wisdom was a library in Baghdad. Al-Rashid laid its foundation and al-Mamun developed it. Books on medicine and other subjects were translated, from Greek and Persian, and scribes copied. The record says that its system and exact place are uncertain. The record does not mention a round hall, a door colour or desks. That does not show there were none.
+      - type: more
+        title: What the record says, and what it leaves open
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-bayt-al-hikma
       - type: gloss
         term: uncertain
       - type: gloss

@@ -14,7 +14,7 @@ terms:
   - { id: records, term: government records, plain: "the written notes a government keeps to do its work" }
   - { id: generation, term: generation, plain: "the people of about one age; children belong to the next one" }
   - { id: change, term: gradual change, plain: "change that happens little by little, over a long time" }
-sources: ["w:museum-umayyads"]
+sources: [ "w:museum-umayyads" ]
 
 steps:
   - id: open
@@ -46,11 +46,12 @@ steps:
     title: Read the record
     minutes: 4
     blocks:
-      - type: source
-        ref: "w:museum-umayyads"
-        teach_heading: What the museum record says
-        teach: |
-          In the time of Abd al-Malik, who ruled from 685 to 705, and al-Walid I, from 705 to 715, the first properly Islamic coins appeared and government records began to be kept in Arabic. The Dome of the Rock was built in 691 to 692. The mosques of Damascus and Madinah date from this time.
+      - type: text
+        text: In the time of Abd al-Malik, who ruled from 685 to 705, and al-Walid I, from 705 to 715, the first properly Islamic coins appeared and government records began to be kept in Arabic. The Dome of the Rock was built in 691 to 692. The mosques of Damascus and Madinah date from this time.
+      - type: more
+        title: What the museum record says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-umayyads
       - type: gloss
         term: records
       - type: text

@@ -14,7 +14,7 @@ terms:
   - { id: translate, term: translate, plain: "to put words from one language into another" }
   - { id: scribe, term: scribe, plain: "a person whose work is writing and copying by hand" }
   - { id: caliph, term: caliph, plain: "here, the title of the Abbasid ruler" }
-sources: ["w:museum-bayt-al-hikma"]
+sources: [ "w:museum-bayt-al-hikma" ]
 
 steps:
   - id: open
@@ -46,13 +46,12 @@ steps:
     title: What the record says
     minutes: 4
     blocks:
-      - type: source
-        ref: "w:museum-bayt-al-hikma"
-        teach_heading: What the record says
-        teach: |
-          The House of Wisdom was a library in Baghdad. The caliph Harun al-Rashid laid its foundation, and the caliph al-Mamun, who ruled 813 to 833, developed it. Books on medicine and other subjects were translated, from Greek and Persian, and scribes copied. Its system and exact place are uncertain.
-        applies: |
-          Keep to these points. The record does not give the number of books or workers, or the year the library began.
+      - type: text
+        text: The House of Wisdom was a library in Baghdad. The caliph Harun al-Rashid laid its foundation, and the caliph al-Mamun, who ruled 813 to 833, developed it. Books on medicine and other subjects were translated, from Greek and Persian, and scribes copied. Its system and exact place are uncertain. Keep to these points. The record does not give the number of books or workers, or the year the library began.
+      - type: more
+        title: What the record says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-bayt-al-hikma
       - type: gloss
         term: caliph
       - type: gloss

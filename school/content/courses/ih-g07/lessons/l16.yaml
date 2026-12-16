@@ -14,7 +14,7 @@ terms:
   - { id: bank, term: bank, plain: "the land along one side of a river" }
   - { id: quarter, term: quarter, plain: "a named part of a city" }
   - { id: rusafa, term: al-Rusafa, plain: "al-Mahdi's quarter, which grew on the east bank of the Tigris" }
-sources: ["w:museum-baghdad"]
+sources: [ "w:museum-baghdad" ]
 
 steps:
   - id: open
@@ -46,13 +46,12 @@ steps:
     title: Follow the dates
     minutes: 4
     blocks:
-      - type: source
-        ref: "w:museum-baghdad"
-        teach_heading: What the record says
-        teach: |
-          The Round City stood on the west bank of the Tigris and was finished by 766. On the east bank, al-Mahdi's quarter, al-Rusafa, grew from 768 to 773, with a palace, a mosque and markets. In 773 the markets of the Round City moved out to al-Karkh, to the south.
-        applies: |
-          So by 800 a sketch of Baghdad needs more than the circle.
+      - type: text
+        text: The Round City stood on the west bank of the Tigris and was finished by 766. On the east bank, al-Mahdi's quarter, al-Rusafa, grew from 768 to 773, with a palace, a mosque and markets. In 773 the markets of the Round City moved out to al-Karkh, to the south. So by 800 a sketch of Baghdad needs more than the circle.
+      - type: more
+        title: What the record says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-baghdad
       - type: gloss
         term: bank
       - type: gloss
@@ -87,7 +86,7 @@ steps:
           - { id: mosque, text: "The Round City mosque is rebuilt (807)." }
           - { id: samarra, text: "The caliphs begin living at Samarra (836)." }
         orders:
-          - [work, round, karkh, mosque, samarra]
+          - [ work, round, karkh, mosque, samarra ]
         why: "A smaller year comes earlier. The first three fall before 800 and the last two after it."
         hint: "Compare the years, one pair at a time."
 

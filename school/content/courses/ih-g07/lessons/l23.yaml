@@ -13,7 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: line, term: line, plain: "rulers of one family who follow one another over time" }
   - { id: independent, term: independent, plain: "ruling on its own, not under another ruler's command" }
-sources: ["w:museum-cordoba-mosque", "w:museum-umayyads", "w:museum-abbasids"]
+sources: [ "w:museum-cordoba-mosque", "w:museum-umayyads", "w:museum-abbasids" ]
 
 steps:
   - id: open
@@ -45,23 +45,24 @@ steps:
     title: Who he was
     minutes: 4
     blocks:
-      - type: source
-        ref: "w:museum-umayyads"
-        teach_heading: Before 756
-        teach: |
-          The Umayyad caliphate ruled from 661 to 750, centred in Syria. Rule entered Iberia in 711.
-      - type: source
-        ref: "w:museum-abbasids"
-        teach_heading: A new family
-        teach: |
-          In 750 the Abbasids, another family, replaced the Umayyads as caliphs.
-      - type: source
-        ref: "w:museum-cordoba-mosque"
-        teach_heading: Abd al-Rahman I
-        teach: |
-          Abd al-Rahman I, a member of the Umayyad family, came to al-Andalus and ruled from 756. His line ruled independently of the Abbasids until the early 11th century. The record gives 1013 or 1031.
-        applies: |
-          This lesson uses it to check Jo's arrow. The facts used here do not tell how he travelled or what he was like, and this course does not judge either family.
+      - type: text
+        text: The Umayyad caliphate ruled from 661 to 750, centred in Syria. Rule entered Iberia in 711.
+      - type: more
+        title: Before 756
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-umayyads
+      - type: text
+        text: In 750 the Abbasids, another family, replaced the Umayyads as caliphs.
+      - type: more
+        title: A new family
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-abbasids
+      - type: text
+        text: Abd al-Rahman I, a member of the Umayyad family, came to al-Andalus and ruled from 756. His line ruled independently of the Abbasids until the early 11th century. The record gives 1013 or 1031. This lesson uses it to check Jo's arrow. The facts used here do not tell how he travelled or what he was like, and this course does not judge either family.
+      - type: more
+        title: Abd al-Rahman I
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-cordoba-mosque
       - type: gloss
         term: line
       - type: gloss
@@ -88,7 +89,7 @@ steps:
           - { id: abbasid, text: "The Abbasids replace the Umayyads as caliphs." }
           - { id: caliphate, text: "The Umayyad caliphate begins." }
         orders:
-          - [caliphate, iberia, abbasid, abd]
+          - [ caliphate, iberia, abbasid, abd ]
         why: "The years are 661, 711, 750 and 756. So an Umayyad family member ruled in al-Andalus six years after the Abbasids replaced his family as caliphs."
         hint: "Find the year for each event before you move anything."
 

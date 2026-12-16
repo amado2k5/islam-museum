@@ -14,7 +14,7 @@ terms:
   - { id: record, term: record, plain: "here, what the museum's page about a subject says" }
   - { id: observe, term: observation, plain: "something you can point to in the source itself" }
   - { id: infer, term: inference, plain: "something you work out from clues, which the source does not say outright" }
-sources: ["w:museum-baghdad"]
+sources: [ "w:museum-baghdad" ]
 
 steps:
   - id: open
@@ -48,13 +48,12 @@ steps:
     blocks:
       - type: gloss
         term: record
-      - type: source
-        ref: "w:museum-baghdad"
-        teach_heading: What the record says
-        teach: |
-          The Round City had gates named Khurasan, Basra, Syria and Kufa. Around 770 an Indian astronomical text reached the court. In 773 the markets were moved out to al-Karkh, south of the Round City. Al-Rusafa, a quarter on the east bank, had a palace, a mosque and markets.
-        applies: |
-          Astronomical means about the stars and the sky. The record does not say by which road or gate the text came, or what was sold in the markets. About the site itself it does say more: it names the road to Khurasan and caravan routes meeting there, with monthly fairs.
+      - type: text
+        text: "The Round City had gates named Khurasan, Basra, Syria and Kufa. Around 770 an Indian astronomical text reached the court. In 773 the markets were moved out to al-Karkh, south of the Round City. Al-Rusafa, a quarter on the east bank, had a palace, a mosque and markets. Astronomical means about the stars and the sky. The record does not say by which road or gate the text came, or what was sold in the markets. About the site itself it does say more: it names the road to Khurasan and caravan routes meeting there, with monthly fairs."
+      - type: more
+        title: What the record says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-baghdad
       - type: gloss
         term: observe
       - type: gloss

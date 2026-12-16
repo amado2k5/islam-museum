@@ -14,7 +14,7 @@ terms:
   - { id: market, term: market, plain: "a place where people come to buy and sell" }
   - { id: karkh, term: al-Karkh, plain: "the area south of the Round City where the markets went" }
   - { id: guess, term: possible reason, plain: "an idea about why something happened that has not yet been shown" }
-sources: ["w:museum-baghdad"]
+sources: [ "w:museum-baghdad" ]
 
 steps:
   - id: open
@@ -46,13 +46,12 @@ steps:
     title: Read what happened
     minutes: 4
     blocks:
-      - type: source
-        ref: "w:museum-baghdad"
-        teach_heading: What the record says
-        teach: |
-          The record says that in 773 CE the markets were moved out to al-Karkh, south of the Round City. The Round City had been finished by 766, so this was some years later.
-        applies: |
-          The record as used here says when and where. It does not give a reason. So this lesson does not give one as fact.
+      - type: text
+        text: The record says that in 773 CE the markets were moved out to al-Karkh, south of the Round City. The Round City had been finished by 766, so this was some years later. The record as used here says when and where. It does not give a reason. So this lesson does not give one as fact.
+      - type: more
+        title: What the record says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-baghdad
       - type: gloss
         term: market
       - type: gloss

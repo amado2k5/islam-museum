@@ -13,7 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: minaret, term: minaret, plain: "a tower of a mosque, from which the call to prayer can be given" }
   - { id: enlarge, term: enlarge, plain: "to make bigger by adding to it" }
-sources: ["w:museum-cordoba-mosque", "w:museum-cordoba"]
+sources: [ "w:museum-cordoba-mosque", "w:museum-cordoba" ]
 
 steps:
   - id: open
@@ -45,13 +45,12 @@ steps:
     title: The stages
     minutes: 4
     blocks:
-      - type: source
-        ref: "w:museum-cordoba-mosque"
-        teach_heading: Begun and completed
-        teach: |
-          Abd al-Rahman I began the Great Mosque in 787 to 788; the writer al-Maqqari says 785. His son Hisham I, who ruled from 788 to 796, completed it and built the minaret.
-        applies: |
-          Later rulers enlarged it: Abd al-Rahman II, al-Hakam II and al-Mansur. This al-Mansur is a later ruler in al-Andalus, not the al-Mansur who founded Baghdad.
+      - type: text
+        text: "Abd al-Rahman I began the Great Mosque in 787 to 788; the writer al-Maqqari says 785. His son Hisham I, who ruled from 788 to 796, completed it and built the minaret. Later rulers enlarged it: Abd al-Rahman II, al-Hakam II and al-Mansur. This al-Mansur is a later ruler in al-Andalus, not the al-Mansur who founded Baghdad."
+      - type: more
+        title: Begun and completed
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-cordoba-mosque
       - type: gloss
         term: minaret
       - type: gloss
@@ -61,11 +60,12 @@ steps:
           Notice two dates for the start: the record gives 787 to 788, and al-Maqqari's account says 785. Show both, or say which you use. Do not average them.
 
           The record also speaks of the Alcázar, a palace west of the mosque, when describing the middle of the 9th century. That tells you it is recorded then. It does not tell you that it stood in 800.
-      - type: source
-        ref: "w:museum-cordoba"
-        teach_heading: A much later palace-city
-        teach: |
-          Later writers describe libraries and a palace-city, Madinat al-Zahra, built in the 10th century.
+      - type: text
+        text: Later writers describe libraries and a palace-city, Madinat al-Zahra, built in the 10th century.
+      - type: more
+        title: A much later palace-city
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-cordoba
       - type: figure
         asset: ih-g07-u6-mosque-stages
       - type: example

@@ -14,7 +14,7 @@ terms:
   - { id: tradition, term: tradition, plain: "what has been handed down and told over a long time" }
   - { id: account, term: account, plain: "a telling of what happened, spoken or written" }
   - { id: judgement, term: judgement, plain: "a view about whether something or someone was good or bad" }
-sources: ["w:museum-umayyads"]
+sources: [ "w:museum-umayyads" ]
 
 steps:
   - id: open
@@ -46,11 +46,12 @@ steps:
     title: Read the record
     minutes: 4
     blocks:
-      - type: source
-        ref: "w:museum-umayyads"
-        teach_heading: What the museum record says
-        teach: |
-          The image of this dynasty in Muslim tradition is largely negative, with milder voices: for example, Umar II, one of its rulers, is often praised. Historians note that most surviving accounts were written later.
+      - type: text
+        text: "The image of this dynasty in Muslim tradition is largely negative, with milder voices: for example, Umar II, one of its rulers, is often praised. Historians note that most surviving accounts were written later."
+      - type: more
+        title: What the museum record says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-umayyads
       - type: gloss
         term: tradition
       - type: gloss

@@ -14,7 +14,7 @@ terms:
   - { id: sketch, term: sketch map, plain: "a simple drawing that shows a few chosen places and how they sit beside each other" }
   - { id: scale, term: to scale, plain: "drawn so that sizes and distances on paper match the real ones" }
   - { id: feature, term: feature, plain: "one thing marked on a map, such as a river, a gate or a market" }
-sources: ["w:museum-baghdad", "w:museum-bayt-al-hikma"]
+sources: [ "w:museum-baghdad", "w:museum-bayt-al-hikma" ]
 
 steps:
   - id: open
@@ -46,11 +46,12 @@ steps:
     title: Read the record
     minutes: 4
     blocks:
-      - type: source
-        ref: "w:museum-bayt-al-hikma"
-        teach_heading: What the record says about the library
-        teach: |
-          The museum's record says that the House of Wisdom was a library in Baghdad. Harun al-Rashid, caliph from 786 to 809, laid its foundation, and al-Mamun, caliph from 813 to 833, developed it. Its system and exact place are uncertain.
+      - type: text
+        text: The museum's record says that the House of Wisdom was a library in Baghdad. Harun al-Rashid, caliph from 786 to 809, laid its foundation, and al-Mamun, caliph from 813 to 833, developed it. Its system and exact place are uncertain.
+      - type: more
+        title: What the record says about the library
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-bayt-al-hikma
       - type: gloss
         term: sketch
       - type: figure

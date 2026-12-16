@@ -13,7 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: observation, term: observation, plain: "something the record or the evidence in front of you actually says or shows" }
   - { id: inference, term: inference, plain: "something you work out or suppose from what you have seen" }
-sources: ["w:museum-damascus", "w:museum-umayyads"]
+sources: [ "w:museum-damascus", "w:museum-umayyads" ]
 
 steps:
   - id: open
@@ -47,16 +47,18 @@ steps:
     title: Read the records
     minutes: 4
     blocks:
-      - type: source
-        ref: "w:museum-damascus"
-        teach_heading: What the record on Damascus says
-        teach: |
-          Damascus is a very old city in Syria. It was the Umayyad capital from 661 to 750. The Great Mosque there was built by al-Walid I.
-      - type: source
-        ref: "w:museum-umayyads"
-        teach_heading: What the record on the caliphate says
-        teach: |
-          The Umayyad caliphate was centred in Syria. Its founder, Muawiya, ruled from 661 to 680. Al-Walid I ruled from 705 to 715.
+      - type: text
+        text: Damascus is a very old city in Syria. It was the Umayyad capital from 661 to 750. The Great Mosque there was built by al-Walid I.
+      - type: more
+        title: What the record on Damascus says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-damascus
+      - type: text
+        text: The Umayyad caliphate was centred in Syria. Its founder, Muawiya, ruled from 661 to 680. Al-Walid I ruled from 705 to 715.
+      - type: more
+        title: What the record on the caliphate says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-umayyads
       - type: gloss
         term: observation
       - type: gloss

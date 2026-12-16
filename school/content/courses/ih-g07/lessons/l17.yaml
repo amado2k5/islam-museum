@@ -14,7 +14,7 @@ terms:
   - { id: network, term: network, plain: "a set of places or people joined to each other by links" }
   - { id: link, term: link, plain: "one joining between two places or people, which you can give a reason for" }
   - { id: infer, term: infer, plain: "to work something out from clues, when it has not been said outright" }
-sources: ["w:museum-baghdad", "w:museum-abbasids"]
+sources: [ "w:museum-baghdad", "w:museum-abbasids" ]
 
 steps:
   - id: open
@@ -50,16 +50,18 @@ steps:
         term: network
       - type: gloss
         term: link
-      - type: source
-        ref: "w:museum-baghdad"
-        teach_heading: What the record of Baghdad says
-        teach: |
-          Al-Mansur's Round City had four gates, named Khurasan (north-east), Basra (south-east), Syria (north-west) and Kufa (south-west); the sides of the last two follow the historian Le Strange. In 773 the markets were moved out to al-Karkh, south of the Round City.
-      - type: source
-        ref: "w:museum-abbasids"
-        teach_heading: What the record of the Abbasids says
-        teach: |
-          Before Baghdad was founded, the Abbasid movement was directed from Kufa and aimed at Khurasan. In 750 the Abbasids replaced the Umayyads.
+      - type: text
+        text: Al-Mansur's Round City had four gates, named Khurasan (north-east), Basra (south-east), Syria (north-west) and Kufa (south-west); the sides of the last two follow the historian Le Strange. In 773 the markets were moved out to al-Karkh, south of the Round City.
+      - type: more
+        title: What the record of Baghdad says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-baghdad
+      - type: text
+        text: Before Baghdad was founded, the Abbasid movement was directed from Kufa and aimed at Khurasan. In 750 the Abbasids replaced the Umayyads.
+      - type: more
+        title: What the record of the Abbasids says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-abbasids
       - type: gloss
         term: infer
       - type: example

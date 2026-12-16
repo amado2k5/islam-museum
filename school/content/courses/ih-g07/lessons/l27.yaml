@@ -13,7 +13,7 @@ review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December
 terms:
   - { id: dashed, term: dashed line, plain: "a line made of short pieces with gaps, used here to say: do not read this as known" }
   - { id: alcazar, term: Alcázar, plain: "the name in this record for a palace in Córdoba, west of the Great Mosque" }
-sources: ["w:museum-cordoba-mosque", "w:museum-cordoba"]
+sources: [ "w:museum-cordoba-mosque", "w:museum-cordoba" ]
 
 steps:
   - id: open
@@ -45,24 +45,27 @@ steps:
     title: Read the record
     minutes: 4
     blocks:
-      - type: source
-        ref: "w:museum-cordoba-mosque"
-        teach_heading: What the record says
-        teach: |
+      - type: text
+        text: |-
           The museum's record says Córdoba lies on the right bank of the Guadalquivir. Abd al-Rahman I began the Great Mosque in 787-788 (al-Maqqari says 785). His son Hisham I, who ruled from 788 to 796, completed it and built the minaret.
 
           When it describes the middle of the 9th century, the record speaks of the Alcázar, a palace west of the mosque.
+      - type: more
+        title: What the record says
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-cordoba-mosque
       - type: figure
         asset: ih-g07-u7-cordoba-800
       - type: gloss
         term: dashed
       - type: gloss
         term: alcazar
-      - type: source
-        ref: "w:museum-cordoba"
-        teach_heading: The bridge and the palace-city
-        teach: |
-          Al-Maqqari's account mentions the famous mosque and the bridge over the river. Our record gives no date for the bridge. Later writers describe a palace-city, Madinat al-Zahra, built in the 10th century.
+      - type: text
+        text: Al-Maqqari's account mentions the famous mosque and the bridge over the river. Our record gives no date for the bridge. Later writers describe a palace-city, Madinat al-Zahra, built in the 10th century.
+      - type: more
+        title: The bridge and the palace-city
+        text: These facts are from the Islam Museum record, told in the school's words.
+        source: w:museum-cordoba
       - type: example
         title: A worked example
         setup: "Deciding how to draw the Great Mosque."
