@@ -24,6 +24,7 @@ method: >-
   and are shown as the digital file has them.
 also_checked:
   - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI). No person has repeated this check.", verses: "2:285, 4:148, 17:36, 33:21, 33:70-71, 50:18, 76:3, 98:5", how: "Compared word by word with the text layer of the same scan. 2:285 differed and was then read on the page image." }
+  - { date: "2026-12-16", by: "Claude Sonnet 5.5 (AI), writing Islamic Studies 9. No person has repeated this check.", verses: "2:286, 4:58-59, 4:83, 5:8, 9:122, 16:43, 16:125, 20:114, 24:27-28, 29:46, 39:18, 42:38, 58:11, 59:7", how: "Compared word by word with the text layer of the same scan, then each difference read on the page image. 4:83, 5:8, 29:46 and 58:11 differed." }
 corrections:
   - { ref: "1:4", file: "Master of the Day", print: "Owner of the Day", page: 21, leaf: 33 }
   - { ref: "2:125", file: "(at Makka) a resort for mankind and sanctuary", print: "(at Mecca) a resort for mankind and a sanctuary", page: 39, leaf: 51 }
@@ -35,6 +36,11 @@ corrections:
   - { ref: "49:11", file: "not let women", print: "nor let women", page: 534, leaf: 546 }
   - { ref: "83:3", file: "or weight for them", print: "or weigh for them", page: 640, leaf: 652 }
   - { ref: "103:2", file: "man is a state of loss", print: "man is in a state of loss", page: 667, leaf: 679 }
+  - { ref: "4:83", file: "and to such of them", print: "and such of them", page: 103, leaf: 115 }
+  - { ref: "4:83", file: "grace of Allah upon you and His mercy", print: "grace of Allah and His mercy", page: 104, leaf: 116 }
+  - { ref: "5:8", file: "steadfast", print: "stedfast", page: 120, leaf: 132 }
+  - { ref: "29:46", file: "our Allah and your Allah", print: "our God and your God", page: 408, leaf: 420 }
+  - { ref: "58:11", file: "when it is said unto you, Make room!", print: "when it is said, Make room!", page: 572, leaf: 584 }
 # Read on the page and left as the digital file has it.
 not_changed:
   - { ref: "2:129", page: 40, note: "The printed page repeats \"the\" across a line break (\"art the / the Mighty, Wise\"), a slip of the printer. The digital file's single \"the\" is kept." }
