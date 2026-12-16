@@ -1,0 +1,58 @@
+id: hd-g11.exhibition
+title: A comparison with caveats
+minutes: 45
+intro: |
+  This is the last piece of the course. You compare two reports that look as if they pull in different directions, say how named commentators read them, and state your caveats.
+
+  Work on paper or on this page. Nobody collects your work and nobody marks it. Use only made-up people in any example, and do not write about your own family.
+steps:
+  - title: Choose a pair.
+    text: "Choose one pair from the source cards; each names two reports and where the commentators discuss them. Note the collection, number and narrator of each. About 5 minutes."
+  - title: Retell each report.
+    text: "Write what each says in your own words, adding nothing and dropping nothing. About 10 minutes."
+  - title: Add context.
+    text: "What differs: the situation, the act or the person? Say only what the reports show. About 5 minutes."
+  - title: Attribute two readings.
+    text: "Write how al-Nawawi or Ibn Hajar explains them, naming who holds each view. About 10 minutes."
+  - title: Write your caveats.
+    text: "Say what you checked and did not, that this is not a ruling, and what your role is. About 5 minutes."
+  - title: Check and revise.
+    text: "Read the two models and the checklist. Change one sentence, then keep your page somewhere private. About 10 minutes."
+cards:
+  sources:
+    - { id: src-fast, label: "Fasting: 1946 and 1947", ref: "h:bukhari-1946", prompt: "Card: Bukhari 1946 (Jabir) with 1947 (Anas: neither group faulted the other). Commentary: Fath al-Bari 4/183-185; al-Minhaj 7/229-230. How do they differ?" }
+    - { id: src-choice, label: "Fasting: 1943 and 1946", ref: "h:bukhari-1943", prompt: "Card: Bukhari 1943 (Aishah: a choice) with 1946 (Jabir: a shaded man). Commentary: Fath al-Bari 4/183-185; al-Minhaj 7/229-230. How do they differ?" }
+    - { id: src-drink, label: "Drinking: Muslim 2024 and Bukhari 1637", ref: "h:muslim-2024", prompt: "Card: Muslim 2024 (Anas: a warning) with Bukhari 1637 (Ibn Abbas: drunk standing). Commentary: Fath al-Bari 10/82-84; al-Minhaj 13/195-196." }
+    - { id: src-write, label: "Writing: Muslim 3004 and Bukhari 2434", ref: "h:muslim-3004", prompt: "Card: Muslim 3004 (Abu Said: do not write) with Bukhari 2434 (Abu Hurayrah: write for Abu Shah). Commentary: Fath al-Bari 1/208; al-Minhaj 18/129-130." }
+    - { id: src-praise, label: "Praise: Bukhari 6061 and 6062", ref: "h:bukhari-6061", prompt: "Card: Bukhari 6061 (Abu Bakrah: a warning) with 6062 (Ibn Umar: a good word to Abu Bakr). Commentary: Fath al-Bari 10/477-479; al-Minhaj 18/126." }
+    - { id: src-wealth, label: "Wealth: Bukhari 1472 and 1473", ref: "h:bukhari-1472", prompt: "Card: Bukhari 1472 (Hakim: a vow to take nothing) with 1473 (Umar: take what comes unasked). Commentary: Fath al-Bari 3/336-338; al-Minhaj 7/134-135." }
+  places:
+    - { id: place-note, label: "A study notebook", prompt: "A page where you keep each source apart.", caution: "A notebook only keeps notes. It does not make a claim true." }
+    - { id: place-circle, label: "A study circle", prompt: "A made-up group that reads together.", caution: "A group can help you check, but agreement is not evidence." }
+    - { id: place-library, label: "A library shelf", prompt: "Where books of reports and commentaries are kept.", caution: "A book on a shelf has not been read until you open the passage." }
+  cases:
+    - { id: case-post, label: "A confident post", prompt: "A made-up post says one report about drinking proves everyone who drinks standing is wrong." }
+    - { id: case-trip, label: "A trip question", prompt: "A made-up friend asks whether they must fast on a long journey next month." }
+    - { id: case-talk, label: "A talk on writing", prompt: "A made-up speaker says nobody ever wrote reports, citing one of them." }
+    - { id: case-compliment, label: "A compliment", prompt: "A made-up club wants to praise a member at its yearly meeting." }
+example:
+  theme: Two reports about fasting on a journey
+  source: "Sahih al-Bukhari 1946 and 1947."
+  place: A made-up study circle.
+  case: A friend asks which report to follow.
+  link: The setting of one report changes how it is read, and the friend's own case goes to a scholar.
+models:
+  - level: clear
+    label: "Bukhari 1946 (Jabir): not goodness to fast on a journey. 1947 (Anas): neither group faulted the other. Ibn Hajar ties 1946 to hardship; most hold fasting better if easy, while Ahmad holds breaking it better. Caveats: I read this course's words and graded nothing; this is no ruling; I am a learner."
+    comment: "Clear: both reports are cited, two readings have holders and three limits are stated."
+  - level: strong
+    label: "Sahih al-Bukhari 1946 (Jabir): a crowd round a shaded man who was fasting; he said it is not part of goodness to fast on a journey. 1947 (Anas): neither group faulted the other. Ibn Hajar ties 1946 to hardship and records that most scholars hold fasting better for one who finds it easy, while others, including Ahmad, hold breaking it better. Al-Nawawi and Ibn Hajar favour the majority. Caveats: I read this course's words and graded nothing; this is not a ruling; I am a learner; a real trip is a question for a qualified scholar, and health for a doctor."
+    comment: "Strong: the situation, the attributed views and the limits are all visible."
+rubric:
+  - { criterion: Words, look: Are the reports retold faithfully?, clear: "Both retold with numbers.", strong: "Conditions and setting kept." }
+  - { criterion: Context, look: Is the difference explained from the reports?, clear: "Names one difference.", strong: "Shows why it matters." }
+  - { criterion: Readings, look: Are views attributed?, clear: "Names one commentator.", strong: "Names who holds each view." }
+  - { criterion: Caveats, look: Is the reach honest?, clear: "States one limit.", strong: "Says what was not read and whom to ask." }
+paper: "Fold a sheet into four: Reports, Context, Readings, Caveats. Fill each and check the numbers against the source cards."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }

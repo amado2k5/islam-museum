@@ -1,0 +1,326 @@
+id: hd-g11.u2
+number: 2
+slug: unit-2
+title: When two reports seem to disagree
+question: What should a careful reader do first?
+intro: |
+  Two honest reports can look opposed. In this unit you compare their time, people, situations and words, learn the name of the study of seeming conflicts and the order Ibn Hajar describes, and notice when two reports are simply about different acts.
+lessons:
+- hd-g11.u2.l5
+- hd-g11.u2.l6
+- hd-g11.u2.l7
+- hd-g11.u2.l8
+likely_error: Calling every difference a contradiction.
+repair: Check the act, the person and the situation before naming a conflict.
+summary_points:
+- Before calling two reports opposed, compare time, person, situation and wording.
+- 'Mukhtalif al-hadith studies seeming conflicts. Ibn Hajar describes the order: reconcile, abrogation, preference, suspend judgement.'
+- A fair record asks both reports the same questions and marks what is not said.
+- Reports about different acts, such as asking and accepting, need not clash.
+key_visual: hd-g11-u2-order-of-steps
+handout:
+  title: The two-column record
+  task: 'Choose two made-up notices that seem to disagree. Draw two columns with the rows act, person, situation, wording and not said. Fill them, then write one sentence: is a clash shown?'
+  needs: Paper and a pen.
+investigation:
+  id: hd-g11.u2.inv
+  title: A comparison chart of two reports
+  minutes: 30
+  brief: Set two reports side by side with the same rows, mark what each does not say, and only then ask whether they clash.
+  steps:
+  - id: read
+    title: Read two reports
+    minutes: 10
+    blocks:
+    - type: source
+      ref: h:bukhari-1946
+      teach_heading: Report one
+      teach: A report in Sahih al-Bukhari (number 1946), narrated by Jabir ibn Abdullah, says that on a journey Prophet Muhammad saw a crowd around a man who was being shaded, and was told he was fasting. Prophet Muhammad said that it is not part of goodness to fast on a journey.
+      applies: Put this in column one.
+    - type: source
+      ref: h:bukhari-1943
+      teach_heading: Report two
+      teach: A report in Sahih al-Bukhari (number 1943), narrated by Aishah, says that Hamzah ibn Amr, who fasted often, asked whether to fast while travelling. Prophet Muhammad told him to fast if he wished and not to fast if he wished.
+      applies: Put this in column two.
+  - id: rows
+    title: Fill the rows
+    minutes: 8
+    blocks:
+    - type: sort
+      id: rows
+      evidence: guided
+      prompt: Which column does each entry belong in?
+      categories:
+      - id: a
+        label: Report 1946
+      - id: b
+        label: Report 1943
+      items:
+      - id: a
+        text: A crowd around a man being shaded.
+        category: a
+        feedback: This is the scene in report 1946.
+      - id: b
+        text: A man who fasted often asks a question.
+        category: b
+        feedback: This is Hamzah in report 1943.
+      - id: c
+        text: A choice to fast or not is given.
+        category: b
+        feedback: This is the answer in report 1943.
+      - id: d
+        text: A remark that fasting on a journey is not part of goodness.
+        category: a
+        feedback: This is in report 1946.
+      hint: Ask where you read each entry.
+  - id: conclude
+    title: State what you can
+    minutes: 12
+    blocks:
+    - type: teachback
+      id: chart
+      prompt: Write your chart with the rows person, situation, wording and not said. Then add one sentence about whether a clash is shown.
+      model: 'Person: an observed man; Hamzah, who fasted often. Situation: a crowd and shade; a question about travelling. Wording: not part of goodness to fast on a journey; fast if you wish. Not said: whether it was the same journey. A difference of situation is visible, so I do not call it a contradiction. Reading how scholars reconcile them is a later step.'
+      criteria:
+      - Both reports answer the same rows.
+      - At least one gap is marked as not said.
+      - I do not claim which report prevails.
+    - type: choice
+      id: fair
+      evidence: independent
+      prompt: A classmate says your chart proves that one report cancels the other. What do you answer?
+      options:
+      - id: a
+        text: My chart lists differences; it does not show that either report cancels the other.
+        correct: true
+        feedback: Yes. A comparison is not a ruling.
+      - id: b
+        text: Yes, the one with more detail cancels the one with less.
+        feedback: Detail does not cancel a report.
+      - id: c
+        text: Yes, because the answers are not identical.
+        feedback: Different answers can belong to different situations.
+      unsure: What has your chart actually shown?
+      hint: Compare your rows with the claim about cancelling.
+      retry:
+        prompt: Another one. A classmate says, "Both speak of fasting, so they say the same thing." What do you answer?
+        options:
+        - id: a
+          text: They share a topic, but the people, situations and words differ.
+          correct: true
+          feedback: Yes. Same topic is not same report.
+        - id: b
+          text: Yes, any two reports on one topic are the same.
+          feedback: Read the rows again.
+        - id: c
+          text: Yes, since both are in the same collection.
+          feedback: Being in one collection does not make two reports identical.
+  product: A two-column comparison chart with a row for what is not said.
+  self_check:
+  - My columns answer the same rows.
+  - I wrote not said where needed.
+  - I did not say which report prevails.
+  paper: 'Draw two columns for reports 1946 and 1943 with rows: person, situation, wording, not said. Fill them and add one careful sentence.'
+checks:
+  a:
+    id: hd-g11.u2.ca
+    title: Check A
+    items:
+    - id: hd-g11.u2.ca.1
+      goal: hd-g11.u2.o6
+      kind: recall
+      rationale: Recall of the order of steps from lesson 6.
+      type: choice
+      prompt: Which order does Ibn Hajar describe for two acceptable reports that seem to conflict?
+      options:
+      - id: a
+        text: Reconcile, consider abrogation, consider preference, suspend judgement.
+        correct: true
+        feedback: Yes. Reconciling comes first because it keeps both.
+      - id: b
+        text: Consider preference, reconcile, consider abrogation, suspend judgement.
+        feedback: Choosing one over the other is not the first thing tried.
+      - id: c
+        text: Suspend judgement, consider abrogation, reconcile, consider preference.
+        feedback: Holding back comes last, after the other steps.
+      unsure: Which step keeps both reports?
+      hint: Start with the step that loses nothing.
+    - id: hd-g11.u2.ca.2
+      goal: hd-g11.u2.o5
+      kind: meaning
+      rationale: Meaning of a difference of situation, from lesson 5.
+      type: choice
+      prompt: '"Rest after climbing" and "Keep walking to the finish" differ mainly in what way?'
+      options:
+      - id: a
+        text: 'Situation: one is after a climb, the other on the way to the finish.'
+        correct: true
+        feedback: Yes. What is going on differs.
+      - id: b
+        text: 'Person: one is for beginners and the other for experts.'
+        feedback: Neither sentence says who it is for. Do not add that.
+      - id: c
+        text: There is no difference, because both are about walking.
+        feedback: Sharing a topic does not remove the difference.
+      unsure: What is happening when each sentence is used?
+      hint: Ask when each would be said.
+    - id: hd-g11.u2.ca.3
+      goal: hd-g11.u2.o7
+      kind: source
+      rationale: 'Source use from lesson 7: reading a report''s content.'
+      show: h:bukhari-1943
+      type: choice
+      prompt: Which entry for the report shown is fair?
+      options:
+      - id: a
+        text: A traveller asked about fasting, and was told he could fast or not as he wished.
+        correct: true
+        feedback: Yes. It keeps to what the report says.
+      - id: b
+        text: A traveller was told that fasting on a journey is required of everyone.
+        feedback: The answer left a choice. It did not require anything of everyone.
+      - id: c
+        text: A traveller was told that no one should ever fast while travelling.
+        feedback: The answer gave a choice and did not forbid it.
+      unsure: Look at the answer the man was given.
+      hint: Did the answer give one choice or two?
+    - id: hd-g11.u2.ca.4
+      goal: hd-g11.u2.o8
+      kind: apply
+      rationale: 'Application of lesson 8: telling acts apart.'
+      type: choice
+      prompt: One rule says "Do not ask for a second helping". Another says "Accept a helping offered to you". Do they clash?
+      options:
+      - id: a
+        text: No, one is about asking and the other about accepting an offer.
+        correct: true
+        feedback: Yes. The acts differ.
+      - id: b
+        text: Yes, because both are about food.
+        feedback: A shared topic does not make a clash.
+      - id: c
+        text: Yes, unless one of the rules is older.
+        feedback: Age does not matter when the acts differ.
+      unsure: Name the act in each rule.
+      hint: What does the person do in each sentence?
+    - id: hd-g11.u2.ca.5
+      goal: transfer
+      kind: apply
+      rationale: 'Transfer aimed at the unit''s likely error: calling every difference a contradiction.'
+      type: choice
+      prompt: 'A pupil finds two sentences about a museum: "The hall is closed on Mondays" and "The hall is open for school visits." She says they contradict. What is the best reply?'
+      options:
+      - id: a
+        text: Check first whether they concern different days or different visitors.
+        correct: true
+        feedback: Yes. Only then can you say whether they clash.
+      - id: b
+        text: Agree, since one says closed and the other says open.
+        feedback: The words differ, but the days and visitors may too.
+      - id: c
+        text: Say the newer sentence wins and ignore the other.
+        feedback: Nothing shows which is newer or that one replaced the other.
+      unsure: What do you not yet know about when and for whom each applies?
+      hint: Compare the days and the people.
+  b:
+    id: hd-g11.u2.cb
+    title: Check B
+    items:
+    - id: hd-g11.u2.cb.1
+      goal: hd-g11.u2.o5
+      kind: recall
+      rationale: Recall of the four comparisons from lesson 5.
+      type: choice
+      prompt: Which set of things should you compare before calling two reports opposed?
+      options:
+      - id: a
+        text: Time, person, situation and wording.
+        correct: true
+        feedback: Yes. Any of these may separate them.
+      - id: b
+        text: Collection, report number, length and narrator.
+        feedback: These help you find a report. They do not show whether two reports are opposed.
+      - id: c
+        text: Topic, shared words, collection and chapter.
+        feedback: A shared topic or chapter does not show a clash.
+      unsure: Think of what can differ between two honest sentences.
+      hint: Who, when, what was happening, and which words.
+    - id: hd-g11.u2.cb.2
+      goal: hd-g11.u2.o6
+      kind: meaning
+      rationale: Meaning of reconciling, from lesson 6.
+      type: choice
+      prompt: What does it mean to reconcile two reports?
+      options:
+      - id: a
+        text: To show that both can stand, without forcing them.
+        correct: true
+        feedback: Yes. That is the first step.
+      - id: b
+        text: To decide that one of them replaced the other.
+        feedback: That is the idea of abrogation, a later step.
+      - id: c
+        text: To give up and say that nobody can know.
+        feedback: That is closer to suspending judgement, the last step.
+      unsure: Which choice keeps both?
+      hint: Does the step remove a report?
+    - id: hd-g11.u2.cb.3
+      goal: hd-g11.u2.o8
+      kind: source
+      rationale: 'Source use from lesson 8: what the report says about acting.'
+      show: h:bukhari-1473
+      type: choice
+      prompt: What does the report shown say about money or goods that come without asking or craving?
+      options:
+      - id: a
+        text: Take them; do not chase what does not come.
+        correct: true
+        feedback: Yes. It speaks of an unasked gift.
+      - id: b
+        text: Refuse them, because it is better never to accept anything.
+        feedback: The report tells the man to take what comes this way.
+      - id: c
+        text: Ask for more once the first gift has arrived.
+        feedback: The report does not encourage asking.
+      unsure: Look for what is said about not asking.
+      hint: What was the man told to do?
+    - id: hd-g11.u2.cb.4
+      goal: hd-g11.u2.o7
+      kind: apply
+      rationale: 'Application of lesson 7: a fair two-column record.'
+      type: choice
+      prompt: You compare two club messages. Only one says which day. What goes in the other day cell?
+      options:
+      - id: a
+        text: Not said.
+        correct: true
+        feedback: Yes. A gap should be marked, not guessed.
+      - id: b
+        text: The same day as the first message.
+        feedback: Nothing says they share a day.
+      - id: c
+        text: Friday, since clubs often meet then.
+        feedback: A usual habit is not what the message says.
+      unsure: What does the second message itself tell you?
+      hint: If it is silent, how do you show that?
+    - id: hd-g11.u2.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Transfer aimed at the unit's likely error with a new example.
+      type: choice
+      prompt: '"Do not borrow without asking" and "Take the spare pencils on the table." A pupil calls this a contradiction. Which reply is fair?'
+      options:
+      - id: a
+        text: The second may be an offer to anyone, which is a different situation from borrowing from a person.
+        correct: true
+        feedback: Yes. The act and situation need checking before any clash.
+      - id: b
+        text: It is a clash, because one limits taking and the other allows it.
+        feedback: The limit is about borrowing without asking. The table is offering.
+      - id: c
+        text: It cannot be discussed until a scholar rules on pencils.
+        feedback: These are ordinary notices. You can compare their acts yourself.
+      unsure: Ask whether the pencils on the table were offered.
+      hint: Is borrowing from someone the same as taking what is offered?
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }

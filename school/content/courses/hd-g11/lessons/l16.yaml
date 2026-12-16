@@ -1,0 +1,133 @@
+id: hd-g11.u4.l16
+unit: hd-g11.u4
+number: 16
+slug: which-reasons-can-you-check
+title: Checking the reasons
+question: "Which reasons can you check?"
+outcome:
+  id: hd-g11.u4.o4
+  can: separate a reason that can be traced to a source from a health claim that needs other evidence
+minutes: 20
+band: "9-12"
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
+terms:
+  - { id: claim, term: claim, plain: "something said to be true" }
+  - { id: trace, term: trace, plain: "to follow a statement back to where it can be checked" }
+sources: ["w:fath-al-bari", "h:bukhari-5615"]
+
+steps:
+  - id: open
+    title: A post about health
+    minutes: 4
+    blocks:
+      - type: story
+        text: |
+          A fictional post says: "Never drink standing up. It harms your body, and the reports prove it." Many pupils share it. Huda wants to check before she does.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What should Huda separate first?
+        options:
+          - id: two
+            text: What the reports say, and the health claim added to them.
+            correct: true
+            feedback: "Yes. They need different kinds of checking."
+          - id: one
+            text: Nothing, because the post says the reports prove both.
+            feedback: "The post saying so does not show it. Check what the reports actually say."
+          - id: share
+            text: Whether many pupils have already shared it.
+            feedback: "Sharing does not check a claim."
+        unsure: "Does a report about an instruction tell you what happens inside a body?"
+        hint: "Think about which part a source could settle and which part it could not."
+
+  - id: read
+    title: Reasons you can follow back
+    minutes: 7
+    blocks:
+      - type: source
+        ref: "h:bukhari-5615"
+        teach: |
+          A report in Sahih al-Bukhari (number 5615), from al-Nazzal about Ali ibn Abi Talib, says that Ali drank water standing, said that some people dislike this, and said he had seen Prophet Muhammad do as he had done.
+      - type: text
+        text: |
+          **What the commentary says**
+
+          Ibn Hajar (Fath al-Bari, volume 10, pages 82 to 84) records that Qadi Iyad questioned the reports that warn against drinking standing, and Ibn Hajar answers him. He also judges the reading of mild dislike best.
+
+          These points can be traced: a named scholar, a named commentary, volume and pages. Tracing shows who said something. It does not make a health claim true.
+      - type: more
+        title: "Where this comes from"
+        source: "w:fath-al-bari"
+        text: "This is restated in the school's words from Ibn Hajar, in Fath al-Bari. No scholar has checked the reading."
+      - type: gloss
+        term: claim
+      - type: gloss
+        term: trace
+      - type: text
+        text: |
+          A reason from a report or commentary can be traced. A claim about the body needs medical evidence, which a hadith lesson does not give. If a commentator mentioned a health reason, that would still not be medical proof. Huda should ask a doctor about health and keep the religious question for a qualified scholar.
+
+          Tracing does not need you to agree with anyone. It only asks: who said this, where, and can another person look? A sentence with no name and no place cannot be traced. A sentence can be traceable and still be only one scholar's judgement.
+      - type: example
+        title: A worked example
+        setup: "A fictional sentence: \"Ali did it, so it is good for your stomach.\""
+        moves:
+          - { label: Trace the first part, text: "Number 5615 tells of Ali drinking standing." }
+          - { label: Spot the jump, text: "The report says nothing about a stomach." }
+          - { label: Repair, text: "Keep the report. Drop the health claim unless medical evidence shows it." }
+
+  - id: try
+    title: Traceable or health claim
+    minutes: 5
+    blocks:
+      - type: sort
+        id: reasons
+        evidence: guided
+        prompt: Which statements can be traced to what you read, and which are health claims needing other evidence?
+        categories:
+          - { id: trace, label: Traceable to what you read }
+          - { id: health, label: A health claim }
+        items:
+          - { id: a, text: "Ali said some people dislike drinking while standing.", category: trace, feedback: "Sahih al-Bukhari 5615 says this." }
+          - { id: b, text: "Drinking standing damages the kidneys.", category: health, feedback: "Nothing you read says this. It would need medical evidence." }
+          - { id: c, text: "Ibn Hajar judges mild dislike best.", category: trace, feedback: "This is in Fath al-Bari, as you read." }
+          - { id: d, text: "Drinking sitting down helps you digest.", category: health, feedback: "This is about the body. The reports you read do not settle it." }
+        hint: "Ask whether the sentence is about who said what, or about what happens in a body."
+
+  - id: use
+    title: Reply to the post
+    minutes: 4
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: Which reply should Huda send?
+        options:
+          - id: fair
+            text: "Al-Nawawi and Ibn Hajar read the warning as guidance on manners. I have not seen medical evidence for the health claim, so ask a doctor about that."
+            correct: true
+            feedback: "Yes. It separates the two and says where each can be checked."
+          - id: proof
+            text: "It is true, since the reports warn against standing."
+            feedback: "A warning in a report does not show a health effect."
+          - id: false
+            text: "It is false, because Ali drank standing."
+            feedback: "Ali's act does not settle a health question either way."
+        unsure: "Which part of the post can a report settle?"
+        hint: "Think about what you know and what you do not."
+        retry:
+          prompt: "A new example. A fictional leaflet says, \"A commentator gave a health reason, so doctors agree.\" What do you say?"
+          options:
+            - { id: not, text: "A commentator's reason is not a finding of doctors, so that needs its own evidence.", correct: true, feedback: "Yes. One source cannot stand in for the other." }
+            - { id: yes, text: "Accept it, since a commentator is learned.", feedback: "Learning in commentary does not show what doctors have found." }
+            - { id: none, text: "Say the commentary must be wrong about everything.", feedback: "The question is what counts as medical evidence. That does not make the commentary useless." }
+
+recall:
+  - { id: hd-g11.u4.l16.r1, q: "What is the difference between a traceable reason and a health claim?", a: "A traceable reason can be followed to a named source. A claim about the body needs medical evidence." }
+  - { id: hd-g11.u4.l16.r2, q: "Who did Ibn Hajar answer about the reports that warn?", a: "Qadi Iyad, who had questioned them." }
+paper:
+  title: Without a screen
+  text: |
+    Write a fictional post about drinking while standing that has one traceable sentence and one health claim. Underline the first and box the second. Beside each, write where it could be checked. Check: the box points to a doctor, not to a report.

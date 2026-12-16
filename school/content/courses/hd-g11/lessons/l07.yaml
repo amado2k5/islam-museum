@@ -1,0 +1,191 @@
+id: hd-g11.u2.l7
+unit: hd-g11.u2
+number: 7
+slug: two-columns-side-by-side
+title: Two columns, side by side
+question: How do you lay two reports side by side fairly?
+outcome:
+  id: hd-g11.u2.o7
+  can: set two reports side by side in a fair two-column record with their context
+minutes: 20
+band: 9-12
+updated: '2026-12-16'
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/hd-g11/review-log.json" }
+terms:
+- id: record
+  term: two-column record
+  plain: a table with one column for each report and the same questions in each row
+sources:
+- h:bukhari-1943
+- h:bukhari-1947
+steps:
+- id: open
+  title: An unfair table
+  minutes: 3
+  blocks:
+  - type: story
+    text: 'In the fictional town of Eastmere, Dara makes a table of two reports. In one column he writes a long, careful summary. In the other he writes one word: "Same."'
+  - type: choice
+    id: predict
+    evidence: predict
+    prompt: What is unfair about Dara's table?
+    options:
+    - id: rows
+      text: The two reports do not get the same questions and the same care.
+      correct: true
+      feedback: Yes. A fair table asks both the same things.
+    - id: long
+      text: The long column is too long to be read by anyone.
+      feedback: Length alone is not the trouble. The two sides are treated differently.
+    - id: table
+      text: A table can never be used to compare reports.
+      feedback: A table is a good tool when both columns answer the same questions.
+    unsure: Look at what Dara asked of each report.
+    hint: Did both reports get the same questions?
+- id: read
+  title: Two reports to lay out
+  minutes: 7
+  blocks:
+  - type: source
+    ref: h:bukhari-1943
+    teach_heading: Column one
+    teach: A report in Sahih al-Bukhari (number 1943), narrated by Aishah, says that Hamzah ibn Amr, who fasted often, asked whether to fast while travelling. Prophet Muhammad told him to fast if he wished and not to fast if he wished.
+    applies: Here one man asks a question and gets an answer.
+  - type: source
+    ref: h:bukhari-1947
+    teach_heading: Column two
+    teach: A report in Sahih al-Bukhari (number 1947), narrated by Anas ibn Malik, says that when they travelled with Prophet Muhammad, neither the travellers who fasted nor those who did not found fault with the other.
+    applies: Here the report shows how companions treated one another on journeys.
+  - type: gloss
+    term: record
+  - type: text
+    text: 'A fair record uses the same rows for both: source and number, who is involved, what is said or done, the situation, and what the report does not say. Use "not said" instead of filling a gap with a guess. Write what each report says in plain words, and copy the number so that someone can check it. Keep your own opinion out of the columns. If you have one, put it below the table and label it as yours. A table like this does not say which report is stronger. It only shows what each one tells you, so that the next question is a fair one.'
+  - type: example
+    title: A worked example
+    setup: A record row called "What it does not say".
+    moves:
+    - label: Report 1943
+      text: Which journey Hamzah meant.
+    - label: Report 1947
+      text: How often anyone fasted.
+    - label: Both
+      text: Each gap is written down rather than filled.
+- id: try
+  title: Fill the record
+  minutes: 4
+  blocks:
+  - type: sort
+    id: cells
+    evidence: guided
+    prompt: Which column does each fact belong in?
+    categories:
+    - id: a
+      label: Report 1943
+    - id: b
+      label: Report 1947
+    items:
+    - id: a
+      text: A man who fasted often asked a question.
+      category: a
+      feedback: This is Hamzah ibn Amr in report 1943.
+    - id: b
+      text: Neither those who fasted nor those who did not found fault.
+      category: b
+      feedback: This is what report 1947 describes.
+    - id: c
+      text: Narrated by Aishah.
+      category: a
+      feedback: Report 1943 is narrated by Aishah.
+    - id: d
+      text: Narrated by Anas ibn Malik.
+      category: b
+      feedback: Report 1947 is narrated by Anas ibn Malik.
+    - id: e
+      text: Prophet Muhammad says the man may fast or not as he wishes.
+      category: a
+      feedback: This is the answer in report 1943.
+    hint: 'Ask of each fact: which report did you read it in?'
+- id: repair
+  title: Fix a gap
+  minutes: 3
+  blocks:
+  - type: choice
+    id: gap
+    evidence: guided
+    prompt: The record has no journey named for report 1943. What should the cell say?
+    options:
+    - id: ns
+      text: Not said.
+      correct: true
+      feedback: Yes. An honest gap is better than a guess.
+    - id: same
+      text: The same journey as report 1947.
+      feedback: Nothing in the two descriptions says it was the same journey.
+    - id: long
+      text: A long journey to a far place.
+      feedback: Neither description tells the distance or the place.
+    unsure: Ask what the report itself tells you.
+    hint: If a report does not say something, what should a fair record show?
+- id: transfer
+  title: Somewhere new
+  minutes: 3
+  blocks:
+  - type: story
+    text: Two notices about a school trip are being compared. One says, "Bring a coat." The other says, "Coats were lent to pupils who had none."
+  - type: choice
+    id: transfer
+    evidence: independent
+    prompt: Which table would be fair?
+    options:
+    - id: same
+      text: 'Both columns answer the same rows: what it says, who it is about, and what it leaves out.'
+      correct: true
+      feedback: Yes. That treats each notice alike.
+    - id: one
+      text: One column has details; the other says only that it agrees.
+      feedback: Then the second notice is not being read on its own terms.
+    - id: merge
+      text: One column with both notices mixed into a single summary.
+      feedback: Mixing hides which notice said what.
+    unsure: A fair table asks the same things of both.
+    hint: What must be true of the rows?
+    reason:
+      prompt: Why use "not said"?
+      options:
+      - id: gap
+        text: It marks what a source does not tell, without guessing.
+        correct: true
+        feedback: Yes. Honesty about gaps is part of fairness.
+      - id: fill
+        text: It fills a gap with the writer's best idea.
+        feedback: 'It does the opposite: it refuses to guess.'
+      - id: hide
+        text: It hides a fact the writer dislikes.
+        feedback: It only marks what is missing from the source.
+    retry:
+      prompt: Another one. A table compares two reviews of a play, but one row asks "who liked it" for one review only. What is the repair?
+      options:
+      - id: ask
+        text: Ask the same row of both reviews, writing not said where needed.
+        correct: true
+        feedback: Yes. Same questions for both.
+      - id: cut
+        text: Delete the whole row for both reviews.
+        feedback: The row may be useful if both are asked.
+      - id: guess
+        text: Make up an answer for the second review so the row is full.
+        feedback: A guess is not evidence.
+recall:
+- id: hd-g11.u2.l7.r1
+  q: What makes a two-column record fair?
+  a: Both columns answer the same questions, and gaps are marked as not said.
+- id: hd-g11.u2.l7.r2
+  q: What does report 1943 say?
+  a: Hamzah ibn Amr asked about fasting while travelling, and Prophet Muhammad told him to fast if he wished and not to if he wished.
+explore:
+- title: A pair of your own
+  text: Invent two short messages about a picnic. Make a table with the same three rows for both.
+  answer: A good table gives both messages the same rows and marks missing facts as not said.
+paper:
+  title: Without a screen
+  text: 'Draw two columns headed 1943 and 1947. Add rows: narrator, who is involved, what is said or done, what is not said. Fill them from memory, then check.'

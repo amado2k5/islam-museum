@@ -2,7 +2,7 @@
 // its feedback and answer through native <details>, and the browser scripts only add to that.
 import { esc, expandVerses } from "../util.mjs";
 import { inline, prose } from "../text.mjs";
-import { verseSpans } from "../words.mjs";
+import { verseHtml, verseSpans } from "../words.mjs";
 
 export const domId = (id) => String(id).replace(/[^a-zA-Z0-9_-]+/g, "-");
 
@@ -50,7 +50,7 @@ function sourceQuran(b, ctx) {
   const id = `src-${domId(b.ref)}-${ctx.seq()}`;
   // The number is real text, not a list marker: a lesson that says "verse 12" must be able to point at it.
   const rows = verses.map((v) => `<li class="ayah" value="${v.aya}"><p class="ayah-n">${v.sura}:${v.aya}</p>
-<p class="ar quran" lang="ar" dir="rtl">${esc(v.text)}</p>
+<p class="ar quran" lang="ar" dir="rtl">${verseHtml(v, ctx.site.quran)}</p>
 ${openingNote(v, ctx)}<p class="tr">${esc(v.en)}</p></li>`).join("\n");
   return `<figure class="source source-quran" aria-labelledby="${id}">
 <figcaption id="${id}"><span class="source-ref">${esc(label)}</span> <span class="source-sura">${U("source.surah")} ${esc(sura)}</span></figcaption>
@@ -273,7 +273,7 @@ ${b.note ? `<p class="act-how">${inline(b.note)}</p>` : `<p class="act-how">${U(
     const phrases = b.phrases.map((p) => {
       const { verses, label } = verseList(p.ref, ctx);
       return `<li class="phrase"><p class="phrase-ref">${esc(label)}</p>
-${verses.map((v) => `${verses.length > 1 ? `<p class="ayah-n">${v.sura}:${v.aya}</p>` : ""}<p class="ar quran" lang="ar" dir="rtl">${esc(v.text)}</p>${openingNote(v, ctx)}<p class="tr">${esc(v.en)}</p>`).join("\n")}
+${verses.map((v) => `${verses.length > 1 ? `<p class="ayah-n">${v.sura}:${v.aya}</p>` : ""}<p class="ar quran" lang="ar" dir="rtl">${verseHtml(v, ctx.site.quran)}</p>${openingNote(v, ctx)}<p class="tr">${esc(v.en)}</p>`).join("\n")}
 <p class="gist"><span class="about-label">${U("listen.gist")}</span> ${inline(p.gist)}</p></li>`;
     }).join("\n");
     return `<section class="act act-listen" role="group" ${attrs} aria-labelledby="${dom}-q">

@@ -1,0 +1,100 @@
+intro: "Four short cards for anyone who would like a quick reminder before a lesson or in the middle of one. Each takes about two minutes and asks one question. You can skip a card, do it again or come back to it later. Nothing is marked."
+cards:
+  - id: hd-g11.bridge.parts
+    title: What a report has
+    minutes: 2
+    idea: |
+      A *report* (hadith) tells what Prophet Muhammad said, did or approved. It has a *chain*, the names of those who passed it on, and a *text*, what they passed on. A *collection* is the book where a scholar gathered reports.
+    question:
+      id: parts
+      prompt: "In \"Sahih Muslim 3001, narrated by Abu Musa\", what is Sahih Muslim?"
+      options:
+        - id: book
+          text: The collection that holds the report.
+          correct: true
+          feedback: "Yes. The collection is the book, and the number finds the report inside it."
+        - id: speaker
+          text: The person who first said the words.
+          feedback: "The compiler of a collection gathered reports. He is not the speaker."
+        - id: narrator
+          text: The person who saw and passed it on first.
+          feedback: "That is the narrator, named here as Abu Musa."
+      unsure: "Look at which part is a book and which parts are people."
+      hint: "A collection is something you can open to a number."
+    example: |
+      Read "Sahih al-Bukhari 113, narrated by Abu Hurayrah" in three parts: the collection, the number and the narrator.
+    used_in: "Every lesson that cites a report."
+  - id: hd-g11.bridge.collect
+    title: How reports were gathered
+    minutes: 2
+    idea: |
+      Reports were remembered, sometimes written, passed from teacher to student, and gathered by scholars into collections. Scholars studied the chains and the texts and gave names to the strength of reports.
+
+      This course uses only Sahih al-Bukhari and Sahih Muslim, which Sunni scholars rank as the most reliable collections. No pupil grades a report here.
+    question:
+      id: grade
+      prompt: Who judges whether a report is sound?
+      options:
+        - id: scholars
+          text: Trained scholars who study chains and texts.
+          correct: true
+          feedback: "Yes. It is specialist work."
+        - id: any
+          text: Any reader, by how the report feels.
+          feedback: "A feeling about a report is not a study of its chain and text."
+        - id: age
+          text: Nobody, since reports are old.
+          feedback: "Old reports have been studied closely for centuries."
+      unsure: "Think about the kind of work needed to check a long chain."
+      hint: "It takes training."
+    example: |
+      A made-up post says "I can tell this report is weak because it sounds odd." A careful reader says: that is not how scholars study reports.
+    used_in: "Units 1 and 8."
+  - id: hd-g11.bridge.attribute
+    title: Who said what
+    minutes: 2
+    idea: |
+      *Attribution* means naming where a claim comes from. A report's words, a commentator's explanation and your own idea are three different things.
+    question:
+      id: three
+      prompt: "\"Ibn Hajar says the warning is tied to hardship.\" What kind of sentence is this?"
+      options:
+        - id: comm
+          text: A commentator's explanation, attributed to him.
+          correct: true
+          feedback: "Yes. It names who explains."
+        - id: report
+          text: The words of a report.
+          feedback: "The sentence says what a commentator says about a report."
+        - id: own
+          text: The reader's own idea.
+          feedback: "The sentence names someone else as its source."
+      unsure: "Find the name in the sentence and ask whose idea follows."
+      hint: "Look for who is speaking about whom."
+    example: |
+      Report: a warning. Commentator: what he says it covers. You: what you would now check.
+    used_in: "Every unit."
+  - id: hd-g11.bridge.caveat
+    title: Caveats
+    minutes: 2
+    idea: |
+      A *caveat* is an honest limit added to a claim: what you have not read, what is disputed, and what your comparison does not decide.
+    question:
+      id: limit
+      prompt: Which caveat is honest about a comparison of two reports?
+      options:
+        - id: good
+          text: I read two reports and two commentators; other scholars may add more.
+          correct: true
+          feedback: "Yes. It says what was read and leaves room."
+        - id: all
+          text: This settles the matter for everyone.
+          feedback: "Two reports and two readings cannot settle every case."
+        - id: none
+          text: There is nothing to add.
+          feedback: "Saying there is nothing to add hides what was not read."
+      unsure: "What would someone still want to know after reading your comparison?"
+      hint: "A good caveat names a limit."
+    example: |
+      "I compared two reports about writing. I read al-Nawawi and Ibn Hajar on them. I did not read other commentators."
+    used_in: "Unit 7, unit 8 and the final demonstration."
