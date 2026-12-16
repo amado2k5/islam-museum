@@ -1,0 +1,38 @@
+# The English meaning shown beside each verse is Marmaduke Pickthall's, first printed in 1930. The
+# course takes it from the museum's passage records, which took it from the Tanzil Project's digital
+# file en.pickthall. That file has slips of the keyboard. Where a word of the file differs from the
+# printed book, the course shows the printed book's word, and this file is the record of each case.
+#
+# Nothing here touches the Arabic text, the museum's records or quran.snapshot.json, which stays an
+# unchanged copy of those records. The loader applies each correction to the English only, and the
+# checker fails if the words under `file` are not found exactly once in that verse of the snapshot
+# (so a correction can never be applied to a text it was not made for).
+#
+# A new correction is added only after its words have been read on the page image of a printed
+# edition that is in the public domain. Never from memory, another website or a reviewer's say-so.
+work: "pickthall-1930"
+edition: "Marmaduke Pickthall, The Meaning of the Glorious Koran. London: A. A. Knopf, 1930."
+scan: "https://archive.org/details/MN40248ucmf_9"
+checked: "2026-12-16"
+checked_by: "Claude Fable 5.2 (AI). No person has repeated this check."
+method: >-
+  All 90 verses in quran.snapshot.json were compared word by word with the text layer of the scan,
+  ignoring capital letters, punctuation, hyphens and line breaks. 66 matched at once. The other 24
+  were read one by one: in 15 the only differences were page breaks, footnote marks and errors of
+  the scan's text layer. In the nine below a word of the digital file differs from the printed page,
+  and each was then read on the page image itself. Capital letters and punctuation were not compared
+  and are shown as the digital file has them.
+corrections:
+  - { ref: "1:4", file: "Master of the Day", print: "Owner of the Day", page: 21, leaf: 33 }
+  - { ref: "2:125", file: "(at Makka) a resort for mankind and sanctuary", print: "(at Mecca) a resort for mankind and a sanctuary", page: 39, leaf: 51 }
+  - { ref: "4:135", file: "(them ye are)", print: "(than ye are)", page: 111, leaf: 123 }
+  - { ref: "5:6", file: "wash you faces", print: "wash your faces", page: 119, leaf: 131 }
+  - { ref: "12:90", file: "for lo! Allah loseth not", print: "for verily Allah loseth not", page: 245, leaf: 257 }
+  - { ref: "28:26", file: "canst hire in the strong", print: "canst hire is the strong", page: 397, leaf: 409 }
+  - { ref: "49:11", file: "not let women", print: "nor let women", page: 534, leaf: 546 }
+  - { ref: "83:3", file: "or weight for them", print: "or weigh for them", page: 640, leaf: 652 }
+  - { ref: "103:2", file: "man is a state of loss", print: "man is in a state of loss", page: 667, leaf: 679 }
+# Read on the page and left as the digital file has it.
+not_changed:
+  - { ref: "2:129", page: 40, note: "The printed page repeats \"the\" across a line break (\"art the / the Mighty, Wise\"), a slip of the printer. The digital file's single \"the\" is kept." }
+  - { ref: "28:8", page: 394, note: "The printed page has a full stop after \"sorrow\" where the digital file has a comma. Punctuation is not corrected." }

@@ -9,10 +9,10 @@ outcome:
   can: put consulting, deciding and relying on Allah in order for a shared task, and explain why planning and trust belong together
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: consult, term: consult, plain: "to ask other people for their ideas before deciding" }
-  - { id: rely, term: rely, plain: "to put your trust in someone; here, to trust Allah with how things turn out" }
+  - { id: rely, term: rely, plain: "to put your trust in someone; here, to trust Allah while you do your part and with how things turn out" }
   - { id: accountable, term: accountable, plain: "having to answer for what you did and what you left undone" }
 sources: ["q:3:159", "q:67:12-14"]
 
@@ -23,7 +23,7 @@ steps:
     blocks:
       - type: story
         text: |
-          On Friday Zayd's class will run a book swap in the playground. Zayd is leading his group.
+          On Friday Zayd's class will run a book swap in the playground. Zayd leads his group.
 
           On Monday he says, "I trust Allah. It will go well. We don't need a list."
 
@@ -39,7 +39,7 @@ steps:
             feedback: "Hold on to that. The verse in this lesson puts planning and trust into one sentence, and you will see the order it gives."
           - id: zayd
             text: Zayd. If you really trust Allah, you do not need a plan.
-            feedback: "Many people think this. But look for what the verse tells Prophet Muhammad to do before the word trust appears. Trust comes into the verse after some work."
+            feedback: "Many people think this. But look at what else the verse tells Prophet Muhammad to do: to consult and to decide. Trust is named together with that work, not in place of it."
           - id: hana
             text: Hana. A complete plan makes sure that nothing goes wrong.
             feedback: "A good list helps a great deal. But can a list control the weather, or who comes? Something is left over that no plan can reach."
@@ -53,9 +53,9 @@ steps:
       - type: source
         ref: "q:3:159"
         teach: |
-          This verse speaks to Prophet Muhammad. It says that by Allah's mercy he was gentle with the people around him, and that they would have left him if he had been harsh. It tells him to pardon them, to ask forgiveness for them and to consult them. Then, once he has decided, he is to put his trust in Allah. Allah loves those who trust Him.
+          This verse tells Prophet Muhammad that by Allah's mercy he was gentle with the people around him, and that they would have left him if he had been harsh. It tells him to pardon them, to ask forgiveness for them and to consult them. Then, once he has decided, he is to put his trust in Allah. Allah loves those who trust Him.
         applies: |
-          The verse speaks to Prophet Muhammad about the people he led at one particular time. We borrow its order for a classroom job: consult, decide, then rely on Allah. It does not say that a plan will turn out as people hope.
+          The verse is about the people Prophet Muhammad led at one particular time. We borrow its order for a classroom job: consult, decide, then rely on Allah. It does not say that a plan will turn out as people hope.
       - type: gloss
         term: consult
       - type: gloss
@@ -64,14 +64,14 @@ steps:
         text: |
           Look at the order: gentleness and consulting, then a decision, then trust in Allah.
 
-          Consulting and trust are not a choice here. Prophet Muhammad is told to do both.
+          Consulting and trust are not a choice: Prophet Muhammad is told to do both. Nor does trust wait for the last step. A person can rely on Allah throughout.
       - type: example
         title: A worked example
         setup: "Two pupils must keep the class plant alive through a two-week holiday."
         moves:
           - { label: Consult, text: "They ask the caretaker how much water it needs." }
           - { label: Decide, text: "One will water on Mondays, the other on Thursdays." }
-          - { label: Rely, text: "Each does their turn and trusts Allah with the rest. They cannot control a heatwave or a cracked pot." }
+          - { label: Rely, text: "Each does their turn, relying on Allah throughout. They cannot control a heatwave or a cracked pot." }
           - { label: Not reliance, text: "Leaving the plant dry and saying, \"Allah will look after it.\" That skips their own part." }
 
   - id: try
@@ -85,12 +85,12 @@ steps:
         items:
           - { id: act, text: "Do the job you were given: collect books, make labels, set out the tables." }
           - { id: consult, text: "Ask everyone in the group for ideas, and listen to the quiet ones too." }
-          - { id: rely, text: "Trust Allah with what is not in your hands, such as the weather and who comes." }
+          - { id: rely, text: "Go forward relying on Allah, and leave to Him what is not in your hands, such as the weather and who comes." }
           - { id: decide, text: "Choose one plan together and share out the jobs." }
         orders:
           - [consult, decide, act, rely]
           - [consult, decide, rely, act]
-        why: "The verse gives the order: consult, then decide, then rely on Allah. Doing your job and trusting Allah carry on together after the decision, so either of those two may come third. What cannot come first is deciding alone, or trusting in place of doing."
+        why: "The verse names its steps in this order: consult, then decide, then rely on Allah. Doing your job and trusting Allah carry on together after the decision, so either may come third. This is the order of the verse's instructions, not the moment trust begins: you can rely on Allah from the first step. What cannot come first is deciding alone, or trusting in place of doing."
         hint: "Find the step in which nobody has decided anything yet."
       - type: choice
         id: rain
@@ -116,7 +116,7 @@ steps:
     blocks:
       - type: text
         text: |
-          Zayd promised to make the labels for the book boxes. Nobody will look at them before Friday, so nobody would know if he left them. Here a second passage helps.
+          Zayd promised to make the labels for the book boxes. Until Friday, nobody would know if he left them. Here a second passage helps.
       - type: source
         ref: "q:67:12-14"
         teach: |
@@ -174,13 +174,13 @@ steps:
             - id: parts
               text: Practice is the part Lina answers for. The result is not in her hands.
               correct: true
-              feedback: "Right. One is hers to do. The other is hers to trust Allah with."
+              feedback: "Right. Practice is hers to do, relying on Allah as she does it. The result is hers to leave with Him."
             - id: win
               text: Because enough practice makes winning certain.
               feedback: "No amount of practice controls the other team, the referee or the weather."
             - id: last
               text: Because relying on Allah is only for people who have not practised.
-              feedback: "In the verse, trust follows consulting and deciding. It is for people who do their part, not a replacement for it."
+              feedback: "In the verse, trust is named together with consulting and deciding. It goes with doing your part. It does not replace it."
         unsure: "What can Lina do before the match? What can she not control during it?"
         hint: "Split the week into two lists: Lina's to do, and not Lina's to decide."
         retry:
@@ -192,7 +192,7 @@ steps:
 
 recall:
   - { id: is-g06.u2.l8.r1, q: "In Qur'an 3:159, what is Prophet Muhammad told to do before he decides, and what once he has decided?", a: "Before: to pardon the people around him, ask forgiveness for them and consult them. Once he has decided: to put his trust in Allah." }
-  - { id: is-g06.u2.l8.r2, q: "A friend says, \"I trust Allah, so I don't need a plan.\" What is missing?", a: "The friend's own part. The verse puts consulting and deciding before trust. You do your part and are accountable for it, and you trust Allah with the result, which no plan can guarantee." }
+  - { id: is-g06.u2.l8.r2, q: "A friend says, \"I trust Allah, so I don't need a plan.\" What is missing?", a: "The friend's own part. The verse names consulting and deciding together with trust, not trust in their place. You rely on Allah throughout, you do your part and are accountable for it, and you trust Him with the result, which no plan can guarantee." }
 
 explore:
   - title: Gentleness comes first

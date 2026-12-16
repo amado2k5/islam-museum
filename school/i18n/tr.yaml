@@ -34,7 +34,7 @@ foot:
   promise: "Herkes için ücretsiz; kayıt yok, reklam yok, izleme yok. Her ders herkese açık."
   english: "İngilizce kurs"
   edition: "Sürüm {edition}"
-  licence: "Kaynak göstererek serbestçe paylaşılabilir (CC BY-SA 4.0)"
+  licence: "Ders metinleri ve resimleri: kaynak göstererek serbestçe paylaşılabilir (CC BY-SA 4.0). Kur’an metni ve İngilizce anlamı kendi koşullarına tabidir: Kaynaklar sayfasına bakın."
 draft:
   band: "Taslak önizlemesi. Bu dersleri henüz hiçbir öğretmen veya âlim incelemedi. Öğretim için değildir."
   fixture: "Test sürümü. Bu kayıtlar kurgusaldır ve yalnızca test için vardır."
@@ -187,7 +187,8 @@ fig:
 source:
   surah: "Sure"
   arabicCredit: "Arapça metin: Tanzil Project, Osmani hatlı metin, değiştirilmeden gösterilmiştir,"
-  translationCredit: "İngilizce anlamı: Marmaduke Pickthall, 1930 (kamu malı)."
+  translationCredit: "İngilizce anlamı: Marmaduke Pickthall, 1930."
+  opening: "Arapça metin, sureyi açan besmeleyle başlar. Aşağıdaki İngilizce anlam onu tekrar etmez."
   teach: "Bu bize ne öğretebilir"
   applies: "Burada nasıl kullanıyoruz"
   noRecitation: "Bu sayfa için henüz bir tilavet kaydedilmedi. Güzel okuyan birinden sana okumasını iste."
@@ -333,8 +334,8 @@ state:
   visited: "Ziyaret edildi"
   finished: "Bitti"
   practice: "Yardımla çalışıldı"
-  explain: "Açıklayabiliyorsun"
-  apply: "Uygulayabiliyorsun"
+  explain: "Yardımsız yanıtladın"
+  apply: "Yeni bir durumda kullandın"
   later: "Sonradan hatırladın"
 continue:
   label: "Devam et"

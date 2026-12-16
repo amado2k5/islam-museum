@@ -9,10 +9,10 @@ outcome:
   can: connect a small, quiet act of service to Surah al-Ma'un and Surah al-Asr, and improve a first answer using ideas from the whole course
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: kindness, term: small kindness, plain: "a little help that costs you almost nothing, such as lending, sharing or tidying" }
-  - { id: heedless, term: heedless, plain: "not paying attention to what really matters in what you are doing" }
+  - { id: heedless, term: heedless, plain: "neglecting something important, as if it did not matter" }
   - { id: revise, term: revise, plain: "to go back to an earlier answer and make it better" }
 sources: ["q:107:1-7", "q:103:1-3"]
 
@@ -23,7 +23,7 @@ steps:
     blocks:
       - type: story
         text: |
-          The lunch club has ended. Chairs are scattered, a little juice has been spilt by the door, and a pencil that somebody borrowed is lying on the floor. Everyone is leaving. No adult is in the room, and nobody will ever know who tidied up. You have two minutes before the bell.
+          The lunch club has ended. Chairs are scattered, a little juice has been spilt by the door, and a pencil that somebody borrowed is lying on the floor. Everyone is leaving, and nobody will ever know who tidied up. You have two minutes before the bell.
       - type: choice
         id: predict
         evidence: predict
@@ -38,7 +38,7 @@ steps:
             feedback: "It can look that way from the doorway. Now picture the first person through the door after the bell, walking towards the spilt juice. Is it small to them?"
           - id: seen
             text: Only if a teacher finds out who did it, so that it goes on your record.
-            feedback: "Then the praise would matter more than the tidy room. Ask who is helped when the chairs are stacked. Does that change if nobody finds out?"
+            feedback: "Then the praise would matter more than the tidy room. Ask who is helped when the chairs are back in place. Does that change if nobody finds out?"
         unsure: "Think about the next people to use the room. What will be different for them?"
         hint: "Count who benefits, not who watches."
 
@@ -55,16 +55,24 @@ steps:
           - { ref: "q:107:1-3", gist: "Have you noticed the person who denies the religion? That person pushes the orphan away and does not encourage feeding the needy." }
           - { ref: "q:107:4-5", gist: "A warning to people who pray but are careless about their prayer." }
           - { ref: "q:107:6-7", gist: "They want to be seen, and yet they hold back small kindnesses." }
-        note: "The surah describes a pattern of behaviour. It does not describe any group of people, and it is not a tool for deciding what is in another person's heart. In this lesson you look only at your own small actions."
+        note: "The surah describes ways of behaving. It names no person and no group of people, and it is not a tool for deciding what is in another person's heart. Muslim scholars explain that its warning about prayer is for neglecting the prayer itself, not for a slip or a thought that wanders for a moment."
       - type: gloss
         term: kindness
       - type: gloss
         term: heedless
       - type: text
         text: |
-          Look at what the surah puts side by side: how someone treats a person in need, how they pray, and whether they will do a *small kindness*. It ends with little things.
+          Look at what the surah puts side by side: how someone treats a person in need, how they pray, and whether they will do a *small kindness*. That is one way Muslim scholars explain its last word.
 
           The words about being seen need care. Ask one question, and only about yourself: *Would I still do this if nobody knew?* If you are not sure, do the kind act anyway. You cannot see inside anyone else. Help given in front of everybody is still help.
+      - type: more
+        title: What scholars explain about two phrases
+        text: |
+          **Careless about their prayer.** Muslim scholars explain that this warning is for people who neglect the prayer itself, as if it did not matter to them. They point out that the surah speaks of being careless *of* the prayer, not of a mind that wanders *during* a prayer. So an honest slip, or a thought that wanders for a moment, is not what they say this warning is about. Scholars explain the details in more than one way.
+
+          **The last word.** The surah is named after its last word, *al-ma'un*. Muslim scholars explain that word in more than one way. Some explain it as zakat, the required share of wealth. Others explain it as the small, useful things that people lend one another. This lesson follows the English meaning on this page, small kindnesses. It is not the only explanation.
+
+          If anything in the surah worries you, talk to a parent, a teacher or an imam you trust.
       - type: source
         ref: "q:103:1-3"
         teach_heading: What this can teach us
@@ -93,7 +101,7 @@ steps:
           - { id: now, label: "Do it quietly now" }
           - { id: adult, label: "Tell an adult first" }
         items:
-          - { id: j1, text: "Stack four light chairs by the wall.", category: now, feedback: "Light, safe and quick. The next class can walk straight in." }
+          - { id: j1, text: "Push four chairs back under their tables.", category: now, feedback: "Light and quick, with nothing lifted. The next class can walk straight in. Stacking or carrying chairs is different: that waits until an adult has said yes." }
           - { id: j2, text: "Wipe up a small spill of juice with a paper towel.", category: now, feedback: "A minute's work, and nobody slips." }
           - { id: j3, text: "Pick up the pieces of a broken glass.", category: adult, feedback: "Broken glass can cut. Keep others away and fetch an adult. Here, telling is the helpful act." }
           - { id: j4, text: "Put the borrowed pencil back on its owner's desk.", category: now, feedback: "A small thing that was lent, returned without fuss." }
@@ -104,7 +112,7 @@ steps:
       - type: safety
         title: Small and safe go together
         text: |
-          A small kindness never needs a risk. Broken glass, electricity, heavy things and anything that worries you are for a trusted adult. Telling that adult is the kind act.
+          A small kindness never needs a risk. Broken glass, electricity, heavy things, stacking furniture and anything that worries you are for a trusted adult. Telling that adult is the kind act.
 
   - id: repair
     title: Repair the idea
@@ -196,7 +204,7 @@ steps:
           - "It uses at least three ideas from the course, and says only what is known."
 
 recall:
-  - { id: is-g06.u8.l32.r1, q: "In Surah al-Ma'un, what do the people it warns hold back?", a: "Small kindnesses. The surah also describes pushing the orphan away, not encouraging the feeding of the needy, and praying but being careless about the prayer." }
+  - { id: is-g06.u8.l32.r1, q: "In Surah al-Ma'un, what do the people it warns hold back?", a: "In the English meaning, small kindnesses. Muslim scholars also explain the surah's last word in other ways, such as zakat. The surah also describes pushing the orphan away, not encouraging the feeding of the needy, and praying but being careless about the prayer." }
   - { id: is-g06.u8.l32.r2, q: "Name three things the whole course adds to the first answer, \"check before you pass it on\".", a: "Any three of these: choose helpful words; keep the source apart from what someone added; protect people's dignity and keep names out; be fair even to people you do not know; a small, quiet action counts." }
 
 explore:

@@ -9,7 +9,7 @@ outcome:
   can: connect the four parts of Surah al-Asr to everyday decisions
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: surah, term: surah, plain: "a chapter of the Qur'an" }
   - { id: patience, term: patience, plain: "staying steady in doing what is right, even when it is hard" }
@@ -29,20 +29,20 @@ steps:
       - type: choice
         id: predict
         evidence: predict
-        prompt: "You are about to read a surah that names four things which keep a person from loss. Two are about yourself. What do you think the other two are about?"
+        prompt: "You are about to read a surah that names four things which keep a person from loss. The first two are believing and doing good deeds. What do you think the other two are about?"
         options:
           - id: others
-            text: How people help one another.
+            text: How people encourage one another.
             correct: true
-            feedback: "Yes. Two of the four are things people do for each other. Read on to see which."
+            feedback: "Yes. The last two are things people encourage one another towards. Read on to see which."
           - id: money
             text: How much a person earns.
             feedback: "The surah does not measure loss in money. Read it and see what it counts."
           - id: speed
             text: How fast a person finishes.
             feedback: "Speed is not in the surah. A fast afternoon can still be a lost one."
-        unsure: "Look at the Saturday again. Which of the four moments involve another person?"
-        hint: "Two of the Saturday moments involve a friend or a neighbour."
+        unsure: "Look at the Saturday again. In which moments could you say something that helps another person?"
+        hint: "At the sale, two moments give you the chance to say something to another person."
 
   - id: read
     title: Read and listen
@@ -66,7 +66,7 @@ steps:
         term: patience
       - type: text
         text: |
-          The last verse links four things: *faith*, *good deeds*, *truth* and *patience*. The first two are about what a person believes and does. The last two need other people: the verse speaks of encouraging *one another*.
+          The last verse links four things: *faith*, *good deeds*, *truth* and *patience*. The first two are believing and doing good deeds. The last two are about people encouraging *one another*: to truth, and to patience. The four belong together. Encouraging someone is itself a good deed, and a good deed is often done for someone else.
 
           Notice what the surah leaves out. It does not say that busy people are safe from loss, or that a quiet afternoon is a wasted one. A question we can take from it is this: what was the time used for?
       - type: example
@@ -85,19 +85,19 @@ steps:
       - type: sort
         id: four-parts
         evidence: guided
-        prompt: Go back to Saturday. Which part of the surah does each moment show?
+        prompt: Go back to Saturday. Which part of the surah does each moment show most clearly?
         categories:
           - { id: faith, label: "Faith" }
           - { id: deeds, label: "Good deeds" }
           - { id: truth, label: "Truth" }
           - { id: patience, label: "Patience" }
         items:
-          - { id: i1, text: "You remember that a promise matters to Allah, even if nobody would notice.", category: faith, feedback: "What you believe matters when no one is looking. That is where the afternoon turns." }
+          - { id: i1, text: "You remember that a promise matters to Allah, even if nobody would notice.", category: faith, feedback: "This moment is about what you believe: a promise matters to Allah when no one is looking. That is where the afternoon turns. The doing comes next." }
           - { id: i2, text: "You close the game and go to set up the tables.", category: deeds, feedback: "The promise becomes something done." }
-          - { id: i3, text: "You say: \"Nobody has checked that. Let's ask the organiser about the tablecloths.\"", category: truth, feedback: "You are encouraging someone to keep to what is known." }
-          - { id: i4, text: "You tell your friend: \"Ten more chairs. I'll do them with you.\"", category: patience, also: [deeds], feedback: "You are helping someone stay steady in a good task. It is a good deed too, so either answer is fair." }
+          - { id: i3, text: "You say: \"Nobody has checked that. Let's ask the organiser about the tablecloths.\"", category: truth, also: [deeds], feedback: "You are encouraging someone to keep to what is known. Truth is the closest match. Encouraging someone is a good deed too, so that answer is accepted as well." }
+          - { id: i4, text: "You tell your friend: \"Ten more chairs. I'll do them with you.\"", category: patience, also: [deeds], feedback: "You are helping someone stay steady in a good task. Patience is the closest match. It is a good deed too, so that answer is accepted as well." }
           - { id: i5, text: "You carry boxes for a stallholder who is struggling.", category: deeds, feedback: "A plain good deed. Someone needed help and you gave it." }
-        after: "One afternoon, four small decisions. None of them was difficult to understand. Each was easy to skip."
+        after: "One afternoon, four small decisions. None of them was difficult to understand. Each was easy to skip. The four parts of the surah are linked, so one moment can show more than one of them."
         hint: "Look for the moments where you speak to another person. Those are the two \"one another\" parts."
 
   - id: repair
@@ -187,4 +187,4 @@ explore:
 paper:
   title: Without a screen
   text: |
-    Draw a clock face. Around it write four things you could do this afternoon, one for each part of the surah: something you believe matters, a good deed, a moment to keep to the truth, and a task to stay steady in. Keep the page for yourself.
+    Draw a clock face. Around it write four things a person could do in one afternoon, one for each part of the surah: a moment of faith, such as remembering that a promise matters to Allah; a good deed; a way to encourage someone to keep to the truth; and a way to encourage someone to stay steady in a good task. Keep the page for yourself.

@@ -9,7 +9,7 @@ outcome:
   can: explain what a buyer needs to know for an exchange to be fair, and spot an unclear label or a short measure
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: exchange, term: exchange, plain: "when two people each give something and each get something back" }
   - { id: measure, term: measure, plain: "an agreed amount, such as a cup, a length or a weight" }
@@ -72,7 +72,7 @@ steps:
         term: short-measure
       - type: text
         text: |
-          The seller can see everything: the cup, the bag, the scale. The buyer usually cannot check. They rely on the label and the *measure*. So the buyer's concern is simple: *Am I getting what I was told I would get?* An exchange is fair when both sides can answer yes.
+          The seller can see everything: the cup, the bag, the scale. The buyer usually cannot check. They rely on the label and the *measure*. So the buyer's concern is simple: *Am I getting what I was told I would get?* An exchange cannot be fair unless both sides can answer yes. That is one part of fair trade, not the whole of it.
       - type: example
         title: A worked example
         setup: "Another stall sells ribbon. Its sign says: \"1 token for a length.\" The seller cuts each piece without measuring. Some buyers get a long piece and some a short one."
@@ -99,9 +99,9 @@ steps:
           - { id: t2, text: "Label: \"BIG BAG: special price!\" No amount and no price.", category: unclear, feedback: "A buyer cannot tell what they would get or what it costs." }
           - { id: t3, text: "The sign says a full cup. The seller shakes some out before pouring.", category: short, feedback: "The promise was clear. What was handed over was less." }
           - { id: t4, text: "Sign: \"Juice: small 1 token, large 2 tokens.\" Both cups stand on the counter.", category: clear, feedback: "You can see both sizes before you choose, and the prices are written down." }
-          - { id: t5, text: "Label: \"Mystery mix: about a handful.\"", category: unclear, feedback: "Whose hand? The amount changes with whoever is serving." }
-          - { id: t6, text: "The scale already shows a weight before anything is put on it.", category: short, feedback: "Every buyer pays for a little weight that is not there. They cannot see it unless they look at the empty scale." }
-        after: "Unclear labels and short measures are different problems with the same result: the buyer cannot be sure of getting what was promised."
+          - { id: t5, text: "Label: \"Mystery mix: about a handful.\"", category: unclear, feedback: "Whose hand? The amount changes with whoever is serving. And \"mystery\" hides what is in the mix, which a buyer needs to know before eating it." }
+          - { id: t6, text: "The empty scale already shows a small weight. The seller does not set it back to zero, and charges each buyer by what it shows.", category: short, feedback: "Every buyer pays for a little weight that is not there. They cannot see it unless they look at the empty scale." }
+        after: "Unclear labels and short measures are different problems with the same result: the buyer cannot be sure of getting what was promised. With food, a buyer also needs to know what is in it. If you are not sure a food is safe for you, ask a trusted adult before you eat it."
         hint: "Ask two questions. Is the promise clear? Was the promise kept?"
 
   - id: repair
@@ -138,21 +138,25 @@ steps:
         id: fix
         evidence: guided
         multiple_ok: true
-        prompt: How could the popcorn stall put things right? More than one answer works.
+        prompt: "The seller wants to put things right, for the next buyers and for those already served. Which of these help? More than one answer works."
         options:
           - id: fill
-            text: Fill every cup to the rim, as the sign says.
+            text: From now on, fill every cup to the rim, as the sign says.
             correct: true
-            feedback: "This keeps the promise on the sign."
+            feedback: "This keeps the promise on the sign for every buyer from now on. It does not reach the earlier buyers, who paid for a full cup and were given less. They need a step of their own."
           - id: resign
-            text: "Change the sign to \"Three-quarters of a cup: 2 tokens\", and mark that level on the cup."
+            text: "From now on, change the sign to \"Three-quarters of a cup: 2 tokens\", and mark that level on the cup."
             correct: true
-            feedback: "This changes the promise to match what is really given. The buyer can now see what they will get, and decide."
+            feedback: "This changes the promise to match what is given. The next buyer sees the amount and the price before agreeing, and can decide. It does not reach the earlier buyers, who were promised a full cup. They need a step of their own."
+          - id: topup
+            text: Offer a top-up to anyone who was sold a short cup under the old sign.
+            correct: true
+            feedback: "Yes. Those buyers paid for a full cup, so the missing part is still owed to them. A full cup or an honest sign from now on helps only the next buyer. If the seller cannot find the earlier ones, the adult who runs the fair can help decide what to do."
           - id: smile
             text: Keep the cup and the sign as they are, and be extra friendly to buyers.
             feedback: "Friendliness is good, but the cup still does not match the sign. The buyer's concern has not been answered."
-        unsure: "A fair exchange needs the promise and the cup to match. Which choices make them match?"
-        hint: "You can change what is given, or change what is promised."
+        unsure: "A fair exchange needs the promise and the cup to match. Which choices make them match from now on? Which one reaches the buyers who have already paid?"
+        hint: "For the next sale, you can change what is given or change what is promised. Earlier buyers need something more."
       - type: more
         title: What can the buyer do?
         text: |
@@ -173,9 +177,9 @@ steps:
         prompt: What do you do with the three short packets?
         options:
           - id: relabel
-            text: "Cross out \"20\", write \"12 seeds\" on those three, and charge less for them."
+            text: "Cross out \"20\" and write \"12 seeds\" on those three, so that buyers can see it before they pay."
             correct: true
-            feedback: "Yes. The label now tells the truth and the price matches. The buyer knows exactly what they are getting and can choose."
+            feedback: "Yes. The label now tells the truth. A buyer can see the amount and the price before agreeing, and can choose. Your class may well ask fewer tokens for the smaller packets. That is a choice about price. The true label is what the buyer cannot do without."
           - id: sell
             text: Sell them as they are, for the usual price. Nobody counts the seeds in a packet.
             feedback: "Nobody counts them, and that is the point. The buyer has only your label to go on, so the label has to be right."
@@ -219,4 +223,4 @@ explore:
 paper:
   title: Without a screen
   text: |
-    Draw the stall from the description: a sign that says "FULL CUP: 2 tokens", a cup that is three-quarters full, and a bag marked "BIG BAG: special price!" Circle anything unclear in one colour and anything short in another. Then rewrite the sign and the bag label so that a buyer knows exactly what they will get. Finish this sentence: "The buyer needs to know…" The answers are on the answer page for this lesson.
+    Draw the stall from the description: a sign that says "FULL CUP: 2 tokens", a cup that is three-quarters full, and a bag marked "BIG BAG: special price!" Circle anything unclear in one colour and anything short in another. Then rewrite the sign and the bag label so that a buyer knows exactly what they will get. Write one thing the stall could offer the buyers who were already given a short cup. Finish this sentence: "The buyer needs to know…" The answers are on the answer page for this lesson.

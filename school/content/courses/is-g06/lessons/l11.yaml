@@ -9,7 +9,7 @@ outcome:
   can: say in plain words what each verse of Surah al-Fatihah is about, and match its verses to praise, worship and the request for guidance
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: fatihah, term: al-Fatihah, plain: "the opening surah, or chapter, of the Qur'an, which Muslims recite in their daily prayers" }
   - { id: praise, term: praise, plain: "words that say how great and how good someone is" }
@@ -38,7 +38,7 @@ steps:
           - id: praise
             text: Praise of Allah first, and then a request.
             correct: true
-            feedback: "You can check this in a moment. As you read, count how many verses pass before anything is asked for."
+            feedback: "You can check this in a moment. As you read, count how many verses pass before the request for guidance."
           - id: rules
             text: A list of rules to follow.
             feedback: "The Qur'an does contain instructions, so this is a reasonable guess. But read the seven verses and look for a rule. You may be surprised by what is there instead."
@@ -56,7 +56,7 @@ steps:
         id: fatihah
         ref: "q:1:1-7"
         intro: |
-          Read al-Fatihah one verse at a time. After each verse, read the idea in plain words before you go on. Do not hurry: seven verses, seven stops. Printed copies do not all number these verses in the same way.
+          Read al-Fatihah one verse at a time. After each verse, read the idea in plain words before you go on. Do not hurry: seven verses, seven stops. Scholars agree that the surah has seven verses. They differ on whether its opening line is counted as verse 1, as it is here, so printed copies do not all number the verses in the same way.
         phrases:
           - { ref: "q:1:1", gist: "The surah begins in the name of Allah, the Most Gracious, the Most Merciful." }
           - { ref: "q:1:2", gist: "All praise belongs to Allah, the Lord of all the worlds." }
@@ -78,7 +78,7 @@ steps:
 
           Verse 5 turns and speaks *to* Allah. It says whom the reader worships and whom the reader asks for help: Allah alone.
 
-          Verses 6 and 7 ask for one thing: guidance on the straight path.
+          Verses 6 and 7 then say what is asked for: guidance on the straight path.
 
           Notice two small words in verses 5 and 6: *we* and *us*. The reader does not speak for one person only.
       - type: example
@@ -105,13 +105,14 @@ steps:
           - { id: worship, label: "Worship and help: Allah alone" }
           - { id: guide, label: "A request for guidance" }
         items:
+          - { id: v1, text: "The surah begins in the name of Allah, the Most Gracious, the Most Merciful.", category: praise, feedback: "Verse 1. It names Allah and His mercy, and asks for nothing." }
           - { id: v2, text: "All praise belongs to Allah, the Lord of all the worlds.", category: praise, feedback: "Verse 2. It says something about Allah and asks for nothing." }
           - { id: v3, text: "The Most Gracious, the Most Merciful.", category: praise, feedback: "Verse 3. Two names of mercy. Naming them is praise." }
           - { id: v4, text: "Master of the Day of Judgement.", category: praise, feedback: "Verse 4. It is still about Allah." }
           - { id: v5, text: "You alone we worship, and You alone we ask for help.", category: worship, feedback: "Verse 5. The reader now speaks to Allah and says whom they worship and rely on." }
-          - { id: v6, text: "Guide us on the straight path.", category: guide, feedback: "Verse 6. This is the first thing the surah asks for." }
-          - { id: v7, text: "The path of those You have favoured.", category: guide, feedback: "Verse 7 carries on the request by describing the path." }
-        after: "Three slips of praise come before the one request. That is the shape of the surah."
+          - { id: v6, text: "Guide us on the straight path.", category: guide, feedback: "Verse 6. Here the request for guidance begins." }
+          - { id: v7, text: "The path of those You have favoured, not of those who earn anger, nor of those who go astray.", category: guide, feedback: "Verse 7 carries on the request. It describes the path that is asked for, and names two paths that are not." }
+        after: "Seven slips, one for each verse. Four slips of praise come first. Then one slip says who is worshipped and asked for help. The last two hold the request for guidance. That is the shape of the surah."
         hint: "Ask of each slip: is it about Allah, is it saying who is worshipped, or is it asking for something?"
 
   - id: repair
@@ -129,16 +130,16 @@ steps:
         prompt: Which reply fits the surah best?
         options:
           - id: shape
-            text: "\"Not quite. It begins with praise and mercy, then says that we worship Allah alone, and only then asks for one thing: guidance.\""
+            text: "\"Not quite. It begins with praise and mercy, then says that we worship Allah alone and ask Him alone for help, and only then makes its request: guidance.\""
             correct: true
-            feedback: "Yes. Five verses pass before the request, and the request is a single one. A wish list would start asking straight away."
+            feedback: "Yes. Four verses of praise come first. Verse 5 says that Allah alone is worshipped and asked for help. Only then, in verse 6, does the surah spell out its request: guidance. A wish list would start asking straight away."
           - id: every
             text: "\"Yes. Every verse asks for something different.\""
             feedback: "Look again at verses 1 to 4. None of them asks for anything. They praise Allah and name His mercy."
           - id: never
             text: "\"No. It never asks for anything at all.\""
             feedback: "Verse 6 does ask: for guidance on the straight path. The surah has both praise and a request, in that order."
-        unsure: "How many verses come before the first request?"
+        unsure: "How many verses come before the request for guidance?"
         hint: "Find the verse in which the reader asks to be guided."
       - type: text
         text: |
@@ -164,7 +165,7 @@ steps:
             feedback: "Yes. Praise, then worship and help, then the request for guidance: all three parts, in the surah's own order, with nothing added."
           - id: needs
             text: "\"It asks Allah for whatever each person needs that day, such as health, food and a safe journey home.\""
-            feedback: "People do ask Allah for many things at other times. This surah asks for one thing, guidance, and only after praise. Keep to what the seven verses say."
+            feedback: "People do ask Allah for many things at other times. The request this surah spells out is for guidance, and it comes only after praise. Keep to what the seven verses say."
           - id: rules
             text: "\"It lists the main rules that Muslims must follow. Each of the seven verses gives one rule.\""
             feedback: "No rule is listed in these seven verses. They praise Allah, speak of worship and help, and ask for guidance."
@@ -192,7 +193,7 @@ steps:
 
 recall:
   - { id: is-g06.u3.l11.r1, q: "What are the three parts of Surah al-Fatihah?", a: "Praise of Allah, with His names of mercy, His lordship and the Day of Judgement (verses 1 to 4). Worship of Allah alone and asking Him alone for help (verse 5). A request for guidance on the straight path (verses 6 and 7)." }
-  - { id: is-g06.u3.l11.r2, q: "What one thing does al-Fatihah ask for, and in which verse does the asking begin?", a: "Guidance on the straight path. The request begins in verse 6, after the praise." }
+  - { id: is-g06.u3.l11.r2, q: "In which verse of al-Fatihah does the request for guidance begin, and what does verse 5 say just before it?", a: "The request for guidance on the straight path begins in verse 6 and carries on in verse 7. Just before it, verse 5 says that Allah alone is worshipped and Allah alone is asked for help." }
 
 explore:
   - title: We and us

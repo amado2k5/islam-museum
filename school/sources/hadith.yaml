@@ -7,21 +7,24 @@
 # with this narrator on this subject. That is a check of numbering and subject only. The Arabic
 # wording, the attribution and any teaching drawn from the report still need a subject scholar
 # with a printed scholarly edition. sunnah.com could not be read by an automated client that day.
+# Reports 1, 3, 1117 and Sahih Muslim 8 were also read in full in that dataset on the same day,
+# after ChatGPT and Gemini reviewed the course, and their descriptions below were corrected to
+# say no more and no less than the report does. No scholar has checked any of them.
 reports:
   - id: bukhari-1
     collection: Sahih al-Bukhari
     number: "1"
     in_book: "Book 1 (Revelation), report 1"
     narrator: "Umar ibn al-Khattab"
-    about: "Actions are judged by the intentions behind them, and each person receives what they intended."
+    about: "Actions are judged by the intentions behind them, and each person receives according to what they intended. The report goes on to an example about what a person migrated for."
     verified: "Number, narrator and subject checked in the open dataset, 16 Dec 2026. Edition check by a scholar: pending."
   - id: bukhari-3
     collection: Sahih al-Bukhari
     number: "3"
     in_book: "Book 1 (Revelation), report 3"
     narrator: "Aishah"
-    about: "The beginning of revelation, and how Khadijah reassured Prophet Muhammad by reminding him of his own good character."
-    verified: "Number, narrator and subject checked in the open dataset and against the museum record passage/bukhari-api-3, 16 Dec 2026. Edition check by a scholar: pending."
+    about: "The beginning of revelation, and how Khadijah reassured Prophet Muhammad: she said, with an oath, that Allah would never disgrace him, and reminded him of what he did for other people."
+    verified: "Number, narrator and subject checked in the open dataset and against the museum record passage/bukhari-api-3, 16 Dec 2026. Read in full there, in Arabic and English, the same day: its chain runs from al-Bukhari through five narrators to Aishah. Edition check by a scholar: pending."
   - id: bukhari-1117
     collection: Sahih al-Bukhari
     number: "1117"
@@ -60,8 +63,8 @@ reports:
   - id: muslim-8
     collection: Sahih Muslim
     number: "8"
-    in_book: "Book of Faith, opening report"
-    narrator: "Umar ibn al-Khattab"
-    about: "A stranger asks Prophet Muhammad about islam, iman and ihsan; afterwards the Companions are told that the questioner was Jibril, who came to teach them their religion."
-    verified: "Subject checked against the museum record passage/muslim-0008, 16 Dec 2026. Not checked in the open dataset: its numbering of Sahih Muslim differs. Edition check by a scholar: pending."
-    open_question: "The museum's own record for Muslim 8 shows wording that belongs to the shorter version narrated by Abu Hurayrah, beside a summary of the longer version narrated by Umar. Before release a scholar should fix which version and which numbering the lesson follows, and the lesson wording should be checked against it."
+    in_book: "Book of Faith, first report (also numbered 8a)"
+    narrator: "Umar ibn al-Khattab, reported by his son Abdullah ibn Umar"
+    about: "A stranger asks Prophet Muhammad about islam, iman and ihsan; afterwards Prophet Muhammad tells Umar that the questioner was Jibril, who came to teach them their religion."
+    verified: "Read in full, in English, in the open dataset on 16 Dec 2026, where it is the first report of the Book of Faith (Arabic number 8, the dataset's running number 93). The lessons follow this longer report narrated by Umar. Edition check by a scholar: pending."
+    open_question: "The museum's own record for Muslim 8 quotes words from a different, shorter report narrated by Abu Hurayrah, beside a summary of this one. The lessons do not use that record's wording. The record itself has been reported to the museum's editors and is not yet corrected."

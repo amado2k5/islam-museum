@@ -9,7 +9,7 @@ outcome:
   can: explain why Muslims in different places face different compass directions in prayer, and tell the direction of prayer apart from the One who is worshipped
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: qiblah, term: qiblah, plain: "the direction Muslims face when they pray" }
   - { id: kabah, term: "Ka'bah", plain: "the cube-shaped building inside the Sacred Mosque in Makkah" }
@@ -46,7 +46,7 @@ steps:
             feedback: "It is a sensible first thought: one rule, one direction. But the cousins are standing in three different places. Look at the diagram and follow each arrow."
           - id: none
             text: None of them. The direction does not matter.
-            feedback: "The verse you are about to read does name a direction, so it matters. The puzzle is how one direction can look like three. Follow the arrows in the diagram."
+            feedback: "The verse you are about to read does name a place to turn toward, so the direction matters. The puzzle is how one place can give three compass directions. Follow the arrows in the diagram."
         unsure: "Imagine three people standing around one tree, each pointing at it. Do their arms all point the same way?"
         hint: "Think about where each cousin is standing."
       - type: figure
@@ -95,6 +95,14 @@ steps:
           The Earth is round, and our diagram is flat. On the real Earth, working out the direction from a far-away town takes careful measuring. That is why people ask their local mosque or a trusted adult, and do not guess from a drawing.
 
           The towns in the diagram are made up. Do not use the diagram to find a real direction.
+      - type: more
+        title: Details a teacher can explain
+        text: |
+          This lesson describes what Muslims normally do: turn toward the Ka'bah when they pray.
+
+          Muslim scholars also explain a few special cases, such as some voluntary prayers made while riding on a journey. And they discuss how exact the direction has to be for someone far from Makkah. The Sunni schools of law do not all describe that in the same way.
+
+          A lesson cannot settle these details. A teacher or a local imam can explain them.
 
   - id: try
     title: Travel with Aya
@@ -137,7 +145,7 @@ steps:
                 - id: local
                   text: People who live there already know the direction from that town.
                   correct: true
-                  feedback: "Yes. The direction belongs to the place you are in. Local people, or the local mosque, have worked it out for exactly that spot."
+                  feedback: "Yes. The direction belongs to the place you are in. Local people, or the local mosque, have worked it out for that town."
                 - id: guest
                   text: Because a guest must always copy the host.
                   feedback: "Good manners matter, but they are not the reason here. Salma's family know the direction from Harbour Town. That knowledge is what Aya needs."
@@ -157,13 +165,13 @@ steps:
                 - id: still
                   text: Being somewhere new does not remove the direction. She needs to find it for this town.
                   correct: true
-                  feedback: "Yes. The direction applies in every place. What Aya has to find out is which way it lies from here."
+                  feedback: "Yes. Being in a new town does not remove the direction. What Aya has to find out is which way it lies from here."
                 - id: free
                   text: That away from home there is no direction.
-                  feedback: "The verse says the opposite. Wherever a person is, there is a direction to turn toward."
+                  feedback: "The verse says the opposite: it tells the Muslims to turn toward the Sacred Mosque wherever they are. Scholars explain what to do in special cases, such as when someone cannot find the direction. Aya can find it here by asking."
                 - id: home
                   text: That she should face the way she faces at home.
-                  feedback: "The verse names a place to face, not a compass direction to carry around. From a new town the same place lies a different way."
+                  feedback: "The verse names a place to face, not a compass direction to carry around. From Harbour Town the same place lies a different way than it did from River Town."
               unsure: "Does the verse name a compass point, or a place?"
               hint: "A place can be faced from anywhere, but not by pointing the same way everywhere."
           - id: unsure
@@ -172,17 +180,17 @@ steps:
             follow:
               type: sort
               id: changes
-              prompt: When a person travels to a new town, what changes and what stays the same?
+              prompt: Aya has travelled from River Town to Harbour Town in our diagram. What has changed, and what has stayed the same?
               categories:
                 - { id: changes, label: "Changes" }
                 - { id: stays, label: "Stays the same" }
               items:
-                - { id: t1, text: "The compass direction they face in prayer.", category: changes, feedback: "It depends on where they are standing." }
-                - { id: t2, text: "The place they turn toward.", category: stays, feedback: "It is the Sacred Mosque in Makkah, from every town." }
-                - { id: t3, text: "The wall of the room that they face.", category: changes, feedback: "Every room is built differently." }
-                - { id: t4, text: "The One they worship.", category: stays, feedback: "Muslims worship Allah alone, in every place." }
+                - { id: t1, text: "The compass direction she faces in prayer.", category: changes, feedback: "In the diagram it was east from River Town and it is north from Harbour Town. Two other towns could share a direction: it depends on where each one lies." }
+                - { id: t2, text: "The place she turns toward.", category: stays, feedback: "It is the Sacred Mosque in Makkah, from every town." }
+                - { id: t3, text: "The town she is standing in.", category: changes, feedback: "She has moved from River Town to Harbour Town. That is why the direction has to be found again." }
+                - { id: t4, text: "The One she worships.", category: stays, feedback: "Muslims worship Allah alone, in every place." }
               after: "Now go back to the choices. Which one helps Aya to find the direction from Harbour Town?"
-              hint: "Picture the traveller in two different towns. Is this the same in both?"
+              hint: "Picture Aya in River Town, and then in Harbour Town. Is this the same in both?"
 
   - id: repair
     title: Repair a mix-up
@@ -210,7 +218,7 @@ steps:
           - id: face
             text: "\"Muslims face the Ka'bah when they pray, and they worship Allah alone.\""
             correct: true
-            feedback: "Yes. It keeps the two things apart: a direction to face, and the One who is worshipped. The Ka'bah gives every Muslim the same direction. Nobody prays to it."
+            feedback: "Yes. It keeps the two things apart: a direction to face, and the One who is worshipped. The Ka'bah gives Muslims one place to turn toward, from wherever they stand. Nobody prays to it."
           - id: building
             text: "\"Muslims worship the Ka'bah because it is very old.\""
             feedback: "The Ka'bah is honoured, but it is not worshipped. It is a building that people turn toward. Worship is for Allah alone."
@@ -248,7 +256,7 @@ steps:
             feedback: "The old arrow was not pointing at windows. It pointed toward the Ka'bah, and the window wall happened to be on that side. In this room the windows look out the opposite way."
           - id: four
             text: Put an arrow on every wall, so that everyone is right.
-            feedback: "The verse gives one place to turn toward. From this room only one direction leads there. Four arrows would hide it."
+            feedback: "The verse gives one place to turn toward. Arrows that point four different ways cannot all lead there, so they would hide the way. One arrow, placed with the help of an adult who knows, shows it."
         reason:
           prompt: What must be the same in the old room and the new one?
           options:

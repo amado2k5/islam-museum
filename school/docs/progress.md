@@ -1,5 +1,7 @@
 # School lane: progress and continuation record
 
+**Update, 16 December 2026 (the Grade 6 course is signed off and released in the repository).** ChatGPT and Gemini each reviewed the whole course from one PDF of 448 pages, and then every branch of the 11 branching activities, which that PDF could not show. Their findings are saved as they gave them (`reviews/is-g06/chatgpt-review-2026-12-16.md`, `gemini-review-2026-12-16.md`), and what was done about each one is in `reviews/is-g06/review-log.json`: every finding rated medium or high is fixed or rejected with its reason (neither reviewer rated anything critical), and low findings were not acted on, as the founder asked. All 43 records of the course are marked `released` with `human_review: none`. No person has reviewed the course, and every page says so. The same change carries a rights audit (`rights.md`): nine English verses now read as the 1930 book prints them, each verse shows its number, licence statements say exactly what they cover, the fonts ship with their licence texts, and one font was dropped. Not done by this change: no deploy (the founder's step); the released host stays closed to search engines (`ROBOTS = "noindex"`); the museum's links to the school stay off (`SCHOOL_IS_LIVE = false`); the podcast has no recording; the six translated menus are unread by a native speaker; the browser tests (`npm run e2e`) were not re-run on this change.
+
 **Update, 16 December 2026 (later the same day).** The branch below was merged to `main` as pull request #11641. The founder's first "Deploy School to production" run stopped at its second step (the Environment `school-production` had no `R2_BUCKET`), and the deploys were then moved onto the Environments, variables and secrets of the open-learning programme's deploy (`decisions.md` D14). Nothing has been published: no release is in a bucket and neither Worker exists.
 
 **Update, 16 December 2026 (release route).** The founder's first release build (run 49830127983) stopped at the release gate with 145 conditions unmet. He then decided, in chat, that no human approver is required and that a course is released on its AI review by ChatGPT and Gemini, as in the university (`decisions.md` D20, `reviews/ai-review.md`, `school/reviews/policy.yaml`). The gate, the checker, the page labels ("Draft", "AI-reviewed", "Reviewed"), the seven menu languages and the tests were changed for it. The Grade 6 course was sent to both reviewers the same day; it is released when its findings are settled and its review log is signed off, which is a separate change. Approvals by named people: still 0 of 74 records.
@@ -25,7 +27,7 @@ The requirement-by-requirement record is `requirements.md`. This file is the sho
 - [x] Project skeleton, checker, build, local server, type check.
 - [x] Unit 1 Lesson 1 complete and tested in a browser; then lessons 2 to 32, eight investigations, four
       refresher cards, 80 check prompts, 64 recall prompts, exhibition with rubric, print pack, answers page.
-- [x] Seven menu languages with key parity (352 keys since 16 December 2026; 349 as first written); language-choice tests; right-to-left menus.
+- [x] Seven menu languages with key parity (353 keys since 16 December 2026; 349 as first written); language-choice tests; right-to-left menus.
 - [x] Optional memory, shared-device controls, offline pack.
 - [x] 15 original drawings with alt text and text equivalents.
 - [x] Podcast script, transcript, player and feed code. **No recording.**
@@ -41,6 +43,8 @@ The requirement-by-requirement record is `requirements.md`. This file is the sho
 ### Not done
 - [ ] Every human review: scholar, teacher, safeguarding, health educator, accessibility, six languages,
       historian, privacy and operations, founder. **Approvals recorded: 0 of 74 records.**
+      Since the founder's decision of 16 December 2026 (D20) these no longer hold a release back; they are
+      still asked for, and still the only thing that makes a page say "Reviewed".
 - [ ] A podcast recording, and the reciter's licence.
 - [ ] PNG app icons and a podcast cover.
 - [ ] A separate five-perspective review of the plan (`reviews/plan-review.md`), and stand-alone `schema.md`
@@ -70,5 +74,6 @@ section 4 and `founder-brief.md`.
 
 ## Next action
 
-The founder reads `founder-brief.md`, reviews the uncommitted changes, and decides whether to commit them and
-open pull requests. Then the human reviews begin, with `reviews/how-to-approve.md`.
+As of 16 December 2026: the founder starts "Build School" with the target `release` and then "Deploy School"
+(UAT first, then production), by hand. The next course follows `reviews/ai-review.md` from step 1. The human
+reviews are still wanted (`reviews/how-to-approve.md`); none is recorded.

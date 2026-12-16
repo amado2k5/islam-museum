@@ -34,7 +34,7 @@ foot:
   promise: "Gratuit pour tout le monde, sans inscription, sans publicité et sans pistage. Chaque leçon est ouverte à tout le monde."
   english: "Cours en anglais"
   edition: "Édition {edition}"
-  licence: "Partage libre en citant la source (CC BY-SA 4.0)"
+  licence: "Textes et images du cours : partage libre en citant la source (CC BY-SA 4.0). Le texte du Coran et son sens en anglais gardent leurs propres conditions : voir Sources."
 draft:
   band: "Aperçu d’un brouillon. Aucun enseignant ni aucun savant n’a encore relu ces leçons. À ne pas utiliser pour enseigner."
   fixture: "Version de test. Ces données sont fictives et servent uniquement aux tests."
@@ -190,7 +190,8 @@ fig:
 source:
   surah: "Sourate"
   arabicCredit: "Texte arabe : Tanzil Project, texte othmanien, affiché sans modification,"
-  translationCredit: "Sens en anglais : Marmaduke Pickthall, 1930 (domaine public)."
+  translationCredit: "Sens en anglais : Marmaduke Pickthall, 1930."
+  opening: "Le texte arabe commence par la formule qui ouvre la sourate : « Au nom d’Allah… ». Le sens en anglais ci-dessous ne la répète pas."
   teach: "Ce que cela peut nous apprendre"
   applies: "Comment nous l’utilisons ici"
   noRecitation: "Aucune récitation n’a encore été enregistrée pour cette page. Demande à quelqu’un qui récite bien de te la lire."
@@ -337,8 +338,8 @@ state:
   visited: "Visitée"
   finished: "Terminée"
   practice: "Entraînement avec aide"
-  explain: "Tu sais expliquer"
-  apply: "Tu sais appliquer"
+  explain: "Répondu sans aide"
+  apply: "Utilisé dans une situation nouvelle"
   later: "Retenu plus tard"
 continue:
   label: "Continuer"

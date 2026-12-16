@@ -9,7 +9,7 @@ outcome:
   can: identify the evidence Khadijah used to reassure Prophet Muhammad, and tell reassurance with evidence apart from kind words alone
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: revelation, term: revelation, plain: "a message from Allah given to a prophet" }
   - { id: reassure, term: reassure, plain: "to help someone feel steady again when they are worried or afraid" }
@@ -27,7 +27,7 @@ steps:
 
           Friend A: "Don't be silly, you'll be fine!"
 
-          Friend B: "You practised every day this week. You helped me with my lines on Tuesday. You have never let the class down."
+          Friend B: "You practised every day this week. You helped me with my lines on Tuesday. Whatever happens tomorrow, you have done the work."
       - type: choice
         id: predict
         evidence: predict
@@ -58,24 +58,27 @@ steps:
       - type: source
         ref: "h:bukhari-3"
         teach: |
-          A report in Sahih al-Bukhari (number 3), narrated by Aishah, tells how revelation first came to Prophet Muhammad. It then tells how his wife Khadijah reassured him. She did it by reminding him of his own good character.
+          A report in Sahih al-Bukhari (number 3), narrated by Aishah, tells how revelation first came to Prophet Muhammad. It says he told his wife Khadijah what had happened, and that he feared for himself. She answered, with an oath by Allah, that Allah would never disgrace him. Then she named things he did for other people.
         applies: |
-          The report is long. We are looking at one part of it: what Khadijah pointed to. This lesson does not describe the first revelation itself.
+          The report is long. We are looking at one part of it: Khadijah's answer. This lesson does not describe the first revelation itself.
       - type: gloss
         term: reassure
       - type: gloss
         term: character
       - type: sequence
-        title: What Khadijah pointed to, according to the report
+        title: "What Khadijah pointed to: our summary of the report"
         items:
           - { text: "He kept good ties with his relatives." }
-          - { text: "He helped the weak and the poor." }
+          - { text: "He carried the burdens of people who could not manage alone." }
+          - { text: "He gave to people who had nothing." }
           - { text: "He was generous to guests." }
           - { text: "He helped people who had been struck by hardship." }
-        note: "These are given in our own words and grouped into four points. The report is not quoted here."
+        note: "The report lists five things. This is our summary of them, in our own words. The report is not quoted here, and an English version of it may word them differently or join two of them."
       - type: text
         text: |
-          Notice what kind of things these are. None of them is a wish or a promise. Each is something he did, again and again, for other people. That is evidence of character.
+          Khadijah's answer has two parts. First she spoke of Allah: with an oath, she said that Allah would never disgrace him. Then came her reasons. Each is something he did, again and again, for other people. That is evidence of character.
+
+          Her words about Allah were said about Prophet Muhammad. They are not a pattern for promising a friend a good mark or a win. A friend can copy the second part: true things, already done.
       - type: example
         title: A worked example
         setup: "A friend is afraid she will be a poor team captain. Turn a kind wish into reassurance with evidence."
@@ -92,23 +95,24 @@ steps:
       - type: sort
         id: pointed
         evidence: guided
-        prompt: Which of these did Khadijah point to, according to the report?
+        prompt: "Look back at our summary of the report. Which of these does it say Khadijah pointed to?"
         categories:
-          - { id: in, label: "The report describes this" }
-          - { id: out, label: "Not in the report" }
+          - { id: in, label: "In our summary of the report" }
+          - { id: out, label: "Not in our summary" }
         items:
-          - { id: e1, text: "He kept good ties with his relatives.", category: in, feedback: "Yes. This is one of the four things she reminded him of." }
-          - { id: e2, text: "He was wealthy and powerful.", category: out, feedback: "She did not point to wealth or power. Her evidence was about how he treated people." }
-          - { id: e3, text: "He helped the weak and the poor.", category: in, feedback: "Yes. It is something he did for others, again and again." }
-          - { id: e4, text: "Nothing difficult would ever happen to him.", category: out, feedback: "That would be a promise about the future, and nobody can check a promise in advance. Her evidence was about what he had already done." }
-          - { id: e5, text: "He was generous to guests.", category: in, feedback: "Yes. This is another of the four." }
-          - { id: e6, text: "He helped people who had been struck by hardship.", category: in, feedback: "Yes. This completes the four." }
-        after: "All four pieces of evidence are about how he treated other people."
+          - { id: e1, text: "He kept good ties with his relatives.", category: in, feedback: "Yes. This is the first of the five things in the summary." }
+          - { id: e2, text: "He was wealthy and powerful.", category: out, feedback: "Wealth and power are not in the summary. The five things are about what he did for other people." }
+          - { id: e3, text: "He carried the burdens of people who could not manage alone.", category: in, feedback: "Yes. It is something he did for others, again and again." }
+          - { id: e4, text: "Nothing difficult would ever happen to him.", category: out, feedback: "The summary does not say this. It says she said that Allah would never disgrace him, which is a different thing. Her evidence was about what he had already done." }
+          - { id: e5, text: "He was generous to guests.", category: in, feedback: "Yes. This is another of the five." }
+          - { id: e6, text: "He helped people who had been struck by hardship.", category: in, feedback: "Yes. This is the last of the five." }
+          - { id: e7, text: "He gave to people who had nothing.", category: in, feedback: "Yes. The summary lists this as its own point, next to carrying other people's burdens." }
+        after: "All five pieces of evidence are about what he did for other people."
         hint: "Her evidence looked back at things he had already done."
       - type: choice
         id: common
         evidence: guided
-        prompt: What do the four things have in common?
+        prompt: What do the five things have in common?
         options:
           - id: done
             text: They are things he had really done, again and again, for other people.
@@ -116,12 +120,12 @@ steps:
             feedback: "Yes. That is what makes them evidence of character. They look back at what was done. They do not guess at what is to come."
           - id: future
             text: They are promises about what would happen next.
-            feedback: "Not one of them is about the future. Read the list again and look at the verbs: kept, helped, was generous."
+            feedback: "Not one of the five is about the future. Read the list again and look at the verbs: kept, carried, gave, was generous, helped."
           - id: status
             text: They show that he was important in his city.
-            feedback: "The four things are not about rank. They are about kindness to relatives, the poor, guests and people in trouble."
+            feedback: "The five things are not about rank. They are about what he did for relatives, people in need, guests and people in trouble."
         unsure: "Look at the verbs in the list. Are they about the past or the future? About himself or about others?"
-        hint: "Each one names a group of people he was good to."
+        hint: "Each one names people he was good to."
 
   - id: repair
     title: Repair the idea
@@ -129,7 +133,7 @@ steps:
     blocks:
       - type: text
         text: |
-          A common mistake is to think that reassuring someone means telling them their fear is silly, or only promising that all will be well. The report says Khadijah reminded Prophet Muhammad of his own good character. That is an answer with evidence.
+          A common mistake is to think that reassuring someone means telling them their fear is silly, or only promising that all will be well. In the report, Khadijah gave reasons: things Prophet Muhammad had really done. That is an answer with evidence.
       - type: choice
         id: neither
         evidence: guided
@@ -198,7 +202,7 @@ steps:
 
 recall:
   - { id: is-g06.u7.l25.r1, q: "In the report about the beginning of revelation, who reassured Prophet Muhammad, and who narrated the report?", a: "His wife Khadijah reassured him. The report is narrated by Aishah. It is number 3 in Sahih al-Bukhari." }
-  - { id: is-g06.u7.l25.r2, q: "What evidence did Khadijah point to?", a: "His own good character: he kept ties with his relatives, helped the weak and the poor, was generous to guests, and helped people struck by hardship." }
+  - { id: is-g06.u7.l25.r2, q: "In the lesson's summary of the report, what did Khadijah say about Allah, and what evidence did she point to?", a: "She said, with an oath, that Allah would never disgrace him. Her evidence was his own good character: he kept ties with his relatives, carried the burdens of people who could not manage alone, gave to people who had nothing, was generous to guests, and helped people struck by hardship." }
 
 explore:
   - title: Two names, two jobs
@@ -210,4 +214,4 @@ explore:
 paper:
   title: Without a screen
   text: |
-    Fold a sheet in half. On the left write "Kind words only" and on the right write "Evidence". Copy Friend A's message and Friend B's message into the correct halves. Under "Evidence", list the four things Khadijah pointed to. Then invent a friend who is nervous before a race, and write one reassuring sentence that uses two things the friend has really done in your story.
+    Fold a sheet in half. On the left write "Kind words only" and on the right write "Evidence". Copy Friend A's message and Friend B's message into the correct halves. Under "Evidence", list the five things in the lesson's summary of what Khadijah pointed to. Then invent a friend who is nervous before a race, and write one reassuring sentence that uses two things the friend has really done in your story.

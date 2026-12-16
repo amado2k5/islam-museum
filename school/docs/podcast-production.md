@@ -1,7 +1,8 @@
 # The podcast: from script to a released episode
 
 **Status, 16 December 2026: a script exists; no episode exists.** `content/courses/is-g06/podcast.yaml` holds a
-1,720-word script in seven chapters (about twelve minutes), its transcript, credits and production rules. Its
+1,842-word script in seven chapters (about fourteen minutes; it was 1,720 words and twelve minutes before the
+AI review of 16 December 2026), its transcript, credits and production rules. Its
 `audio.status` is `not-recorded`. The podcast page shows the transcript and says the recording has not been
 made. There is no feed: `podcasts/feed.xml` is written only into a release that has an approved recording.
 Nothing has been uploaded anywhere.
@@ -23,14 +24,14 @@ Nothing has been uploaded anywhere.
 
 ## Steps
 
-1. Record or produce the audio as one MP3 (mono or stereo, 44.1 kHz, about 96 to 128 kbit/s; a twelve-minute
-   episode is roughly 9 to 12 MB).
+1. Record or produce the audio as one MP3 (mono or stereo, 44.1 kHz, about 96 to 128 kbit/s; a fourteen-minute
+   episode is roughly 10 to 14 MB).
 2. Put the file at `school/media/is-g06-en-01.mp3`. Keep the signed releases and licences outside the
    repository; record in the credits who holds them.
 3. In `podcast.yaml` fill in `audio`: `status: recorded`, `file`, `bytes`, `sha256`, `seconds`, `published`
    (a date), `performers`, and the real chapter start times. The build refuses a recording whose size or SHA-256 does
    not match the record, chapters out of time order or starting after the target length, and a script faster
-   than 175 words a minute. It warns outside 90 to 150 words a minute (the script is at 143).
+   than 175 words a minute. It warns outside 90 to 150 words a minute (the script is at 132).
 4. Listen to the whole episode against the transcript. Correct the transcript to what was actually said.
 5. Reviewers approve the podcast record in `reviews/approvals.yaml` (`docs/reviews/how-to-approve.md`), and the
    founder sets `audio.status: approved`.
@@ -43,7 +44,7 @@ the founder's actions, after a release.
 
 ## Tests
 
-`test/podcast.stest.mjs` (9 tests) covers: no feed without an approved recording; a recording whose bytes or
+`test/podcast.stest.mjs` (10 tests) covers: no feed without an approved recording; a recording whose bytes or
 checksum do not match is refused; the feed's enclosure, duration, transcript link and stable identifier; where
 approvals are required, the release gate staying closed while the audio is `not-recorded` or only `recorded`;
 and, in a course released on its AI review (`decisions.md` D20), an unrecorded episode released as its script,

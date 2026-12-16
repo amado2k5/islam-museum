@@ -10,6 +10,8 @@ export function robots(target) {
   if (target !== "release") return "# Preview build of school.islam.museum. Not the public school: nothing here is to be indexed.\nUser-agent: *\nDisallow: /\n";
   return [
     "# Islam Museum School welcomes every crawler: search engines, AI training, AI search and research bots alike.",
+    "# What the school can offer is its own text and pictures (CC BY-SA 4.0). The Qur'an text shown in the lessons is the",
+    "# Tanzil Project's and keeps its own terms: verbatim copies only, with the source named (see /en/sources/).",
     "User-agent: *", "Allow: /",
     ...AI_AGENTS.flatMap((a) => [`User-agent: ${a}`, "Allow: /"]),
     "Content-Signal: ai-train=yes, search=yes, ai-input=yes",
@@ -38,10 +40,10 @@ export function llms(ctx, course, pages, routes) {
   const aiBy = [course.review?.ai_review?.by].flat().filter((x) => typeof x === "string").join(" and ");
   return `# Islam Museum School
 
-> A free, open school of Islamic learning from islam.museum. First course: ${course.title} (${lessons.length} lessons of about 15 minutes, in English). No account, no fees, no tracking. Menus in English, Arabic, Urdu, French, Spanish, Turkish and Indonesian. Crawlers, AI training and AI search are welcome.
+> A free, open school of Islamic learning from islam.museum. First course: ${course.title} (${lessons.length} lessons of about 15 minutes, in English). No account, no fees, no tracking. Menus in English, Arabic, Urdu, French, Spanish, Turkish and Indonesian. Crawlers, AI training and AI search are welcome to the school's own text and pictures; the Qur'an text is the Tanzil Project's and keeps its own terms (verbatim copies only, with the source named).
 
 Editorial status: ${reviewed ? "every lesson in this edition was approved by the named reviewers recorded in the release." : aiReviewed ? `AI-REVIEWED, NOT REVIEWED BY A PERSON. These lessons were written with AI help, reviewed by ${aiBy} (AI systems), corrected by the authoring AI and then released. No teacher or scholar has reviewed them.` : "DRAFT. These lessons were written with AI help and have not yet been reviewed by a teacher or a scholar."}
-Edition: ${course.edition}. Licence: course text and original pictures CC BY-SA 4.0. Qur'an text: Tanzil Project, unchanged. English meanings: Pickthall (1930), public domain. Reports are paraphrased and cited by collection and number.
+Edition: ${course.edition}. Licence: the school's own text and pictures, CC BY-SA 4.0 (the pictures were drawn by an AI system; the licence covers whatever rights the museum holds in them). Qur'an text: Tanzil Project, shown unchanged, under Tanzil's own terms. English meanings: Marmaduke Pickthall, 1930 (public domain in the United States and in countries with a term of life plus 80 years or less). Reports are described in the school's own words and cited by collection and number.
 Perspective: taught from within mainstream Sunni Islam; the course explains ideas and does not give personal rulings.
 
 ## Start

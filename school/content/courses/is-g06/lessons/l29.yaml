@@ -9,9 +9,9 @@ outcome:
   can: judge a small dispute by what happened and not by who is involved, even when a close friend is on one side
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
-  - { id: justice, term: justice, plain: "treating people fairly, by the same rule for everyone" }
+  - { id: justice, term: justice, plain: "giving each person what is fair and due to them, whoever they are, whether that is one rule for all in a dispute or help for a person who needs it" }
   - { id: witness, term: witness, plain: "someone who says truthfully what they saw or heard" }
   - { id: bias, term: bias, plain: "leaning towards one side before you have looked at what happened" }
 sources: ["q:4:135"]
@@ -56,7 +56,7 @@ steps:
         teach: |
           This verse tells believers to stand firmly for justice, as witnesses for Allah. It says to do so even against themselves, their parents or their relatives, and whether the person is rich or poor, for Allah is nearer to both. It warns against following your own wishes and so turning away from what is true.
         applies: |
-          The verse is about being a truthful witness, a serious matter. A line call is small. We use one idea from it: say what is true by the same rule for everyone. The verse names yourselves, parents and relatives. Taking the idea across to a close friend is our step.
+          The verse is about being a truthful witness, a serious matter. A line call is small. We take one part of justice from it: say what is true by the same rule for everyone. The verse names yourselves, parents and relatives. Taking the idea across to a close friend is our step.
       - type: gloss
         term: justice
       - type: gloss
@@ -131,9 +131,9 @@ steps:
               prompt: "What did \"I didn't see it\" really do?"
               options:
                 - id: cost
-                  text: It kept you comfortable, and left Jon's team without the true call that only you could give.
+                  text: It kept you comfortable, and left Jon's team without the fair call you were asked to give.
                   correct: true
-                  feedback: "Right. Staying silent is also a choice, and here the team that was in the right lost a point because of it. A witness is needed most when speaking is awkward."
+                  feedback: "Right. You did see, so \"I didn't see it\" was not staying out of it. It was saying something untrue, and the team that was in the right lost a point because of it. A witness is needed most when speaking is awkward."
                 - id: neutral
                   text: It was the fair thing to do, because it took nobody's side and left the two teams to decide.
                   feedback: "It sounds neutral. But one team was right and one was mistaken, so refusing to say left the mistake standing. It was also untrue: you did see."
@@ -144,21 +144,21 @@ steps:
               hint: "A true call was owed to someone."
           - id: unsure
             label: I am unsure
-            outcome: "That is an honest place to start. Weigh the reasons first. Some are about what happened. Some are about who is involved."
+            outcome: "That is an honest place to start. Weigh the reasons first. Some count for the call. Some do not."
             follow:
               type: sort
               id: weigh
               prompt: Put each reason where it belongs.
               categories:
-                - { id: what, label: "About what happened" }
-                - { id: who, label: "About who is involved" }
+                - { id: what, label: "Counts for the call" }
+                - { id: who, label: "Does not count for the call" }
               items:
                 - { id: r1, text: "The ball landed outside the line.", category: what, feedback: "You saw this. Anyone standing where you stood would have seen it too." }
                 - { id: r2, text: "Mina is my closest friend.", category: who, feedback: "True, and it matters to you. It does not move the ball." }
-                - { id: r3, text: "The rule says a ball that lands outside the line is out.", category: what, feedback: "A rule that both teams agreed on before the game is part of what happened." }
+                - { id: r3, text: "The rule says a ball that lands outside the line is out.", category: what, feedback: "The rule both teams agreed on before the game is what the call is measured by." }
                 - { id: r4, text: "I hardly know Jon.", category: who, feedback: "How well you know someone does not change what they are owed in a fair game." }
-                - { id: r5, text: "Mina's team is losing, and a point would cheer her up.", category: who, feedback: "A kind wish, but it is about Mina and not about the ball. There are other ways to cheer up a friend." }
-              after: "A fair call uses only the first pile. Now go back to the choices."
+                - { id: r5, text: "A point would cheer Mina up.", category: who, feedback: "A kind wish, but it is about Mina and not about the ball. There are other ways to cheer up a friend." }
+              after: "A fair call uses only the first pile: what happened and the agreed rule, not who is involved. Now go back to the choices."
               hint: "Ask of each reason: would it still be true if two strangers were playing?"
 
   - id: repair

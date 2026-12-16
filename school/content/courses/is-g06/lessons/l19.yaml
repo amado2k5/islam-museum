@@ -9,7 +9,7 @@ outcome:
   can: name the two qualities Qur'an 28:26 identifies, and point to the reported actions that come before them without claiming more than the passage says
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: trustworthy, term: trustworthy, plain: "able to be relied on to do what is right with what you are given, even when nobody is checking" }
   - { id: quality, term: quality, plain: "something about the way a person acts that others can count on, such as honesty or patience" }
@@ -23,7 +23,7 @@ steps:
     blocks:
       - type: story
         text: |
-          A youth club needs someone to carry the trip money to the bus station and hand it in. The leader asks the group, "Who should we trust with it?"
+          A youth club keeps its games in a big bag. After each meeting, one member is to help the leader check the bag against the list. The leader asks the group, "Who should we trust with the job?"
 
           "Zara," says one. "Everybody likes her." "Emre," says another. "He says he is the most honest person here." A third says, "Mina. Last week she found a purse in the hall and handed it straight in. She didn't wait to be thanked."
       - type: choice
@@ -40,7 +40,7 @@ steps:
             feedback: "Being liked is pleasant. It does not show what Zara does with something that is not hers. Which reason describes an action?"
           - id: says
             text: That Emre says he is honest.
-            feedback: "He may well be. But what a person says about themselves is not evidence. Which of the three reasons is something a person was seen to do?"
+            feedback: "He may well be. But what a person says about themselves is weak evidence, because nobody else can check it. Which of the three reasons is something a person was seen to do?"
         unsure: "Which of the three could you have watched happening?"
         hint: "One reason is a feeling, one is a claim and one is an action."
 
@@ -125,12 +125,12 @@ steps:
                 - { id: a2, text: "He turned aside into the shade and prayed.", category: says, feedback: "Verse 24." }
                 - { id: a3, text: "One of the women called him strong and trustworthy.", category: says, feedback: "Verse 26." }
                 - { id: a4, text: "She chose those words because of how he had helped.", category: infer, feedback: "The passage gives her words but not her reasons. This is a fair inference, and it should be labelled as one." }
-                - { id: a5, text: "He did not want a reward.", category: infer, feedback: "The passage reports no request to the women for payment. What he wanted is not stated, so this is an inference." }
-              after: "A good caption can use an inference. It just has to say so."
+                - { id: a5, text: "He was tired after his journey.", category: infer, feedback: "The passage reports his journey to Midian and that he turned aside into the shade. It does not say he was tired. This is a fair inference, and it should be labelled as one." }
+              after: "A good caption can use an inference when the passage gives a reason for it. It just has to say that it is one."
               hint: "Look for a verse you could point to. If there is none, it is an inference."
           - id: stone
             label: "\"He lifted a huge stone off the well by himself. That showed it.\""
-            outcome: "Search verses 22 to 28. There is water, a crowd, two women, a flock and some shade. There is no stone, and in this translation the word is water, not well."
+            outcome: "Search verses 22 to 28. There is water, a crowd, two women, a flock and some shade. There is no stone. This translation says the water of Midian, and some other translators write the well."
             follow:
               type: choice
               id: source
@@ -208,15 +208,15 @@ steps:
         prompt: Which note is the best evidence that a pupil can be trusted with the key?
         options:
           - id: acts
-            text: Note 3. It reports what Dewi did when nobody was checking.
+            text: Note 3. It records what Dewi did, twice, and the count was right both times.
             correct: true
-            feedback: "Yes. It is an action, it happened more than once and the result could be checked."
+            feedback: "Yes. It is an action, it happened more than once and the result was checked by counting. That is stronger evidence than a claim."
           - id: tall
             text: Note 1. A strong, fast pupil can look after a key better than anyone.
             feedback: "Strength is one quality. Keeping a key safe needs the other one: being reliable. Note 1 says nothing about that."
           - id: told
             text: Note 2. Farah knows herself better than anyone.
-            feedback: "She may be right. But her own claim is not evidence that someone else can check. Look for a note that reports an action."
+            feedback: "She may be right. But a person's own claim is weaker evidence than a record of what she did, because nobody else can check it. Look for a note that reports an action."
         reason:
           prompt: What does Note 3 still not prove?
           options:
@@ -237,19 +237,19 @@ steps:
           options:
             - { id: did, text: "\"Last month Arda carried the bag to every match, and it was never left behind.\"", correct: true, feedback: "Yes. It is a record of what he did, over several matches." }
             - { id: fast, text: "\"Arda is the fastest runner on the team, so he can fetch the bag quicker than anyone.\"", feedback: "Speed is useful in a match. It says nothing about remembering a bag." }
-            - { id: promise, text: "\"Arda says he would never forget it, and he sounds very sure.\"", feedback: "A promise is about the future. Evidence is about what has already been done." }
+            - { id: promise, text: "\"Arda says he would never forget it, and he sounds very sure.\"", feedback: "A promise is about the future, and it is his own claim. A record of what he has already done is stronger evidence." }
 
 recall:
   - { id: is-g06.u5.l19.r1, q: "Which two qualities does Qur'an 28:26 name?", a: "Strong and trustworthy. One of the two women says that the best person to hire is the strong, the trustworthy." }
   - { id: is-g06.u5.l19.r2, q: "The passage gives her words. Does it give her reasons?", a: "No. It reports what Musa did before she spoke: he watered the flock, stepped aside and prayed. Joining those actions to her words is the reader's inference." }
 
 explore:
-  - title: Water, not well
+  - title: Water or well?
     text: |
-      Read verse 23 again. In this translation he comes to *the water* of Midian. Many retellings say *the well*.
+      Read verse 23 again. In this translation he comes to *the water* of Midian. Some other translators write *the well* of Midian. A translator chooses English words for the Arabic, and two translators do not always choose the same one.
 
-      Which word would you put on the "passage says" side of a display, and where would the other one go?
-    answer: "\"Water\" goes on the \"passage says\" side, because it is the word in the verse as we have it here. \"Well\" may be a reasonable idea, but it belongs under \"I infer\" unless you can show a source for it."
+      Whichever word is used, what does the verse tell you about the place? What does it leave out?
+    answer: "Both words are translators' choices for the same verse, so neither is a reader's own inference. With either word, the verse reports a place with water where men were watering. It does not describe how the place was built or how it looked. A display can use the word of the translation it quotes, and name that translation."
 
 paper:
   title: Without a screen

@@ -9,7 +9,7 @@ outcome:
   can: say what two sources teach about not wasting and about planting, and tell a modern project apart from the original teaching
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: waste, term: waste, plain: "using more than is needed, or letting something useful be lost" }
   - { id: sadaqah, term: sadaqah, plain: "charity: something good given or done for others, hoping for reward from Allah" }
@@ -88,13 +88,13 @@ steps:
         evidence: guided
         prompt: You want to help. Put these steps in a sensible order.
         items:
-          - { id: water, text: "Pour the caught water onto the seedling's dry soil." }
-          - { id: tell, text: "Tell the caretaker about the dripping tap, and ask whether you may use the bucket." }
+          - { id: water, text: "While the bucket is still light, pour the caught water onto the seedling's dry soil." }
+          - { id: tell, text: "Tell the caretaker about the dripping tap. Ask whether you may use the bucket, and where it can stand safely." }
           - { id: look, text: "Come back in a week. Is the tap mended? Is the soil damp?" }
-          - { id: catch, text: "Stand the bucket under the tap to catch the drips." }
+          - { id: catch, text: "With the caretaker's yes, stand the bucket under the tap, where nobody will trip over it." }
         orders:
           - [tell, catch, water, look]
-        why: "Asking comes first. The tap and the bucket belong to the school, and the caretaker is the person who can get the tap mended. Then the water has to be caught before it can be used. Looking again after a week is how you find out whether the plan helped."
+        why: "Asking comes first. The tap and the bucket belong to the school. The caretaker can get the tap mended, and decides whether a bucket may stand there, where it is out of the way, and who empties it. Then the water has to be caught before it can be used. It is for the soil, not for drinking, and a light bucket is safe to carry. Looking again after a week shows whether the plan helped."
         hint: "Which step needs an adult's yes before anything else can happen?"
       - type: figure
         asset: u8-tap-and-seedling
@@ -131,12 +131,12 @@ steps:
           - { id: project, label: "A modern project" }
         items:
           - { id: o1, text: "Eat and drink, but do not be wasteful.", category: source, feedback: "This is what Qur'an 7:31 says." }
-          - { id: o2, text: "A water-saving club that puts buckets under dripping taps.", category: project, feedback: "A good plan made by people today. The verse does not mention clubs or buckets." }
+          - { id: o2, text: "A water-saving club that puts buckets under dripping taps.", category: project, feedback: "A good plan made by people today, once the caretaker agrees where the buckets stand. The verse does not mention clubs or buckets." }
           - { id: o3, text: "When a Muslim plants and a bird, a person or an animal eats from it, that counts as charity.", category: source, feedback: "This is what the report in Sahih al-Bukhari (2320) says." }
           - { id: o4, text: "A rota (a list of turns), so that each class waters the seedling for one week.", category: project, feedback: "A fair, practical plan. The report speaks about planting. The rota is a way of caring for what was planted." }
           - { id: o5, text: "A recycling bin for paper in every classroom.", category: project, feedback: "Recycling bins are a modern way to waste less. Neither source mentions them." }
           - { id: o6, text: "Allah does not love those who waste.", category: source, feedback: "This is how Qur'an 7:31 ends." }
-        after: "A modern project can be excellent. It goes wrong only when someone says that the source itself commands it."
+        after: "A modern project can be excellent. Like any plan, it still has to be safe, useful and agreed with the adults in charge. The mistake to watch for in this lesson is saying that the source itself commands it."
         hint: "Ask of each line: could I point to this in the verse or the report?"
 
   - id: transfer
@@ -160,7 +160,7 @@ steps:
             feedback: "The report mentions no schools and gives no order about them. It says that planting which others eat from counts as charity for the Muslim who planted. The leaflet added \"every school must\"."
           - id: nothing
             text: The leaflet is wrong. The report does not mention schools at all, so a school garden has nothing to do with what the report teaches.
-            feedback: "A garden is a fine way to act on the report. The leaflet's only mistake is saying that the report itself demands one."
+            feedback: "A garden is a fine way to act on the report. The leaflet's mistake is saying that the report itself demands one."
         reason:
           prompt: What did the leaflet add to the report?
           options:

@@ -9,7 +9,7 @@ outcome:
   can: explain why Ramadan comes about eleven days earlier each solar year, and say what purpose the Qur'an gives for fasting
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: lunar, term: lunar month, plain: "a month counted by the Moon, from one new crescent to the next: 29 or 30 days" }
   - { id: solar, term: solar year, plain: "the time the Earth takes to go once round the Sun: about 365 days" }
@@ -86,12 +86,15 @@ steps:
       - type: listen
         id: passage
         ref: "q:2:183-185"
-        intro: "The calendar tells you *when* Ramadan comes. The Qur'an tells you *why* Muslims fast in it. Read the three verses slowly. The English is from 1930, so each verse has its idea in plain words underneath."
+        intro: |
+          The calendar tells you *when* Ramadan comes. The Qur'an tells you *why* Muslims fast in it. Read the three verses slowly. The English is from 1930, so each verse has its idea in plain words underneath.
+
+          In Islamic teaching the duty to fast comes with growing up, and children's situations differ. Nobody should press a child to fast.
         phrases:
           - { ref: "q:2:183", gist: "Fasting is set down for believers, as it was for people before them. The verse gives the purpose: so that they guard themselves against wrong. Teachers explain this as becoming mindful of Allah." }
-          - { ref: "q:2:184", gist: "The fast lasts a set number of days. Someone who is ill or on a journey fasts the same number of days later. The verse also speaks of feeding a person in need. Who that applies to is a question for a teacher or scholar." }
+          - { ref: "q:2:184", gist: "The fast lasts a set number of days. Someone ill or on a journey fasts the same number later. The \"ransom\" is feeding a person in need. Scholars explain that it is for people who cannot fast, such as the very old, not a choice for those who can." }
           - { ref: "q:2:185", gist: "Ramadan is the month in which the Qur'an was sent down as guidance. Whoever is present fasts the month. Allah wants ease for people, not hardship, and wants them to complete the days, to glorify Him and to be thankful." }
-        note: "This lesson uses verse 183 for the purpose of fasting and verse 185 for the name of the month. It does not teach the detailed rules of fasting."
+        note: "This lesson uses verse 183 for the purpose of fasting and verse 185 for the name of the month. It does not teach the detailed rules of fasting. A question about your own fasting is for a parent, a carer or another adult you trust, and anything about your health is for them and a doctor."
       - type: gloss
         term: mindful
       - type: text
@@ -145,7 +148,7 @@ steps:
         text: |
           Tariq's cousin Yara lives in another city. This year her family began Ramadan one day after Tariq's family. Tariq wonders whether one family made a mistake.
 
-          Neither did. A lunar month begins with the new crescent moon, and Muslim communities confirm the new moon in different ways. So two communities can begin a day apart. Each family follows its own local community.
+          A day's difference does not prove a mistake. A lunar month begins with the new crescent moon, and Muslim communities confirm it in different ways. So two communities can begin a day apart. Each family follows its own local community.
       - type: more
         title: Different ways of confirming the new moon
         text: |
@@ -158,9 +161,9 @@ steps:
         prompt: Tariq wants to tell Yara what he has worked out. Which message is fair?
         options:
           - id: both
-            text: "\"We started a day apart because our communities confirm the new moon in different ways.\""
+            text: "\"Starting a day apart doesn't prove that either of us got it wrong. Communities confirm the new moon in different ways.\""
             correct: true
-            feedback: "Yes. It explains the difference and does not make either family wrong. Which way of confirming the moon is best is a question for scholars, not for this lesson."
+            feedback: "Yes. It explains how a difference can happen and does not make either family wrong. Which way of confirming the moon is best is a question for scholars, not for this lesson."
           - id: wrong
             text: "\"Your city got it wrong. Ramadan started on our day.\""
             feedback: "A one-day difference does not show that anyone made a mistake. Communities confirm the new moon in different ways, and each family follows its own."

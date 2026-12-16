@@ -9,7 +9,7 @@ outcome:
   can: tell what a message shows apart from what someone guessed, and choose a safe way to check
 minutes: 15
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Fable 5.2), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Fable 5.2 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g06/review-log.json" }
 terms:
   - { id: evidence, term: evidence, plain: "what you can see, hear or read for yourself" }
   - { id: guess, term: guess, plain: "an idea about what happened that nobody has checked yet" }
@@ -25,7 +25,7 @@ steps:
         text: |
           The blue donation box has gone from the hall. A friend sends you a picture of the empty table and writes, "Someone took the money!"
 
-          You know your friend well. You also know the picture was taken this morning.
+          You know your friend well. You also know the picture is real: your friend took it this morning.
       - type: figure
         asset: u1-empty-table
         state: before
@@ -33,13 +33,13 @@ steps:
         id: clues
         prompt: Look closely. What can you find in the picture?
         clues:
-          - { id: time, label: The time in the corner, reveal: "The photo was taken at 8:05 this morning." }
+          - { id: time, label: The time in the corner, reveal: "The time on the photo says 8:05 this morning." }
           - { id: mark, label: The pale shape on the table, reveal: "A pale rectangle on the cloth shows where something stood for a long time." }
           - { id: words, label: The words under the photo, reveal: "Your friend wrote: \"Someone took the money!\" Those words are not in the photo. Your friend added them." }
       - type: choice
         id: predict
         evidence: predict
-        prompt: What does the picture actually prove?
+        prompt: You know the picture is real. What does it actually show?
         options:
           - id: gone
             text: The box isn't on the table.
@@ -62,7 +62,7 @@ steps:
         ref: "q:49:6"
         teach_heading: What this can teach us
         teach: |
-          This verse speaks to believers. If someone who cannot be trusted brings them news, they are to check it before they act on it. If they do not check, they might hurt people by mistake and feel sorry afterwards.
+          This verse speaks to believers. If a wrongdoer brings them news, they are to check it before they act on it. If they do not check, they might hurt people by mistake and feel sorry afterwards. The verse's word for this person is a strong one. Muslim scholars explain it as a sinful or wicked person, which is more than someone who simply gets things wrong.
         applies: |
           Nobody in our case is like the person in the verse. Your friend may be completely honest. We are using one idea from the verse here: check first, because acting on a mistake can hurt someone.
       - type: gloss
@@ -74,6 +74,8 @@ steps:
       - type: text
         text: |
           Your friend may be telling you exactly what they saw. The empty table is *evidence*. The part about the money is still a *guess*. A guess that is passed from person to person is called a rumour.
+
+          A picture is not proof by itself. It can be old, cropped or changed, and the time on it can be wrong. Here you know the picture is real and when it was taken. When you do not know that, the picture needs checking too.
       - type: example
         title: A worked example
         setup: "A message says: \"The library is closed for ever. The door was locked at lunch.\""
@@ -109,7 +111,7 @@ steps:
                   feedback: "It means well, but it says the name three more times. People who had not heard the name have heard it now."
                 - id: delete
                   text: Delete your message, say nothing, and hope that people soon forget about it.
-                  feedback: "Deleting helps a little. The people who already read it still believe it. They need to hear that it was only a guess."
+                  feedback: "Deleting helps a little. Some of the people who already read it may still believe it. They need to hear that it was only a guess."
               unsure: "Think about who was hurt. Which message takes the claim back without pointing at anyone again?"
               hint: "Think about someone who has not heard any name yet. What would each message tell them?"
           - id: ask
@@ -129,7 +131,7 @@ steps:
                   feedback: "The note says the sealed box was moved. It does not say anyone counted what is inside. Keep to what the note tells you."
                 - id: lied
                   text: Your friend lied about the photo and made up the empty table.
-                  feedback: "The photo was real: the table was empty at 8:05. Your friend reported what they saw and then added a guess. That is a mistake, not a lie."
+                  feedback: "The photo was real: the table was empty at 8:05. Your friend reported what they saw and then added a guess. Nothing here shows that your friend meant to mislead anyone."
               unsure: "Compare the two times: 7:40 on the note and 8:05 on the photo. Which came first?"
               hint: "The note tells you one thing happened. Pick the sentence that says only that."
           - id: silent
@@ -208,7 +210,7 @@ steps:
         prompt: Does the organiser's note prove that every coin is still in the box?
         options:
           - id: "no"
-            text: No. It confirms the box was moved. It says nothing about what is inside.
+            text: No. It says the box was moved. It says nothing about what is inside.
             correct: true
             feedback: "Exactly. If you now told everyone \"all the money is safe\", you would be swapping one unchecked claim for another."
           - id: "yes"
@@ -266,7 +268,7 @@ steps:
             - { id: ignore, text: "Ignore it, because voice messages are always wrong.", feedback: "They are not always wrong. This one might be right. You simply do not know yet, so check." }
 
 recall:
-  - { id: is-g06.u1.l1.r1, q: "A friend sends a photo and an explanation. Which of the two is evidence?", a: "The photo. It shows one place at one moment. The explanation is a guess until someone checks it." }
+  - { id: is-g06.u1.l1.r1, q: "A friend sends a photo and an explanation. Which of the two is evidence?", a: "The photo, when you know it is real and when it was taken. It shows one place at one moment. The explanation is a guess until someone checks it." }
   - { id: is-g06.u1.l1.r2, q: "What does it mean to verify a message, and who should you ask?", a: "To check whether it is true. Ask the person responsible, or look at the official source, before passing it on." }
 
 explore:

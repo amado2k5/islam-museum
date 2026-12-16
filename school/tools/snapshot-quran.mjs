@@ -43,12 +43,16 @@ function notice() {
 }
 
 const refs = readYaml(join(SCHOOL, "sources", "quran.refs.yaml")).passages.flatMap(expandVerses);
+// The last commit that changed any record the snapshot copies, or the notice. The records are frozen,
+// so this does not move when the rest of the repository does, and --verify stays true at any later commit.
+const lastChange = () => git("log", "-1", "--format=%H", rev, "--", NOTICE_PATH, ...refs.map((r) => `data/passage/quran-${r.replace(":", "-")}.yaml`)).trim();
 const verses = Object.fromEntries(refs.map((r) => [r, record(r)]));
 const snapshot = {
   format: "im.school.quran-snapshot/1",
   source: {
     repository: "amado2k5/islam-museum",
     records: "data/passage/quran-<sura>-<aya>.yaml",
+    commit: lastChange(),
     text: "Tanzil Project, Uthmani text v1.1, unchanged",
     link: "https://tanzil.net",
     notice_file: NOTICE_PATH,

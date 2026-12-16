@@ -38,6 +38,9 @@ export function checkSite(site, opts = {}) {
   const assetIds = new Map((site.assets.assets ?? []).map((a) => [a.id, a]));
   const hadithIds = new Map((site.hadith.reports ?? []).map((r) => [r.id, r]));
   const workIds = new Map((site.register.works ?? []).map((w) => [w.id, w]));
+  // The Sources page tells a reader which commit of the museum's records the verses were copied from.
+  // A snapshot that cannot say so is not shown: run tools/snapshot-quran.mjs to write it again.
+  if (Object.keys(site.quran.verses ?? {}).length && !/^[0-9a-f]{40}$/.test(String(site.quran.source?.commit ?? ""))) E("sources/quran.snapshot.json", "does not record the commit of the museum's records it was copied from (source.commit): run tools/snapshot-quran.mjs");
 
   // ---- text rules -------------------------------------------------------------------------
   function text(value, where, { required = true, max = 1200 } = {}) {
@@ -272,8 +275,12 @@ export function checkSite(site, opts = {}) {
       (form?.items ?? []).forEach((it, i) => {
         const ww = `${w}.items[${i}]`;
         if (!it || typeof it !== "object") return E(ww, "must be a check item");
-        const { id, goal, kind, rationale, ...blk } = it;
+        const { id, goal, kind, rationale, show, ...blk } = it;
         claimId(id, ww);
+        // `show` puts a source in front of the question. A question that says it reads a source has to
+        // show one: without it the pupil is recalling what a lesson said, which is a different skill.
+        if (show !== undefined) { sourceRef(show, `${ww}.show`); if (typeof show === "string" && show.startsWith("w:")) E(`${ww}.show`, "shows a verse (q:) or a report (h:), not a work"); }
+        else if (kind === "source") E(`${ww}.show`, "a \"source\" question must show its source (show: \"q:sura:aya\" or \"h:id\")");
         if (id !== `${form.id}.${i + 1}`) E(`${ww}.id`, `must be "${form.id}.${i + 1}"`);
         if (!CHECK_KINDS.includes(kind)) E(`${ww}.kind`, `"${kind}" is not one of ${CHECK_KINDS.join(", ")}`); else kinds.push(kind);
         if (goal !== "transfer" && !outcomeIds.includes(goal)) soft(`${ww}.goal`, `"${goal}" is not one of this unit's four lesson outcomes or "transfer"`); else goals.push(goal);
