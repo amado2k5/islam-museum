@@ -139,8 +139,8 @@ checks:
         prompt: "An invented family says, \"We will lock the door and trust Allah.\" A classmate says these two cannot go together. What fits verse 67?"
         options:
           - { id: both, text: "A step and trust can be in one speech, as in verse 67.", correct: true, feedback: "Yes. You use the pattern without adding a ruling." }
-          - { id: lock, text: "Locking the door shows that they do not really trust Allah at all.", feedback: "The father planned and stated trust together." }
-          - { id: trust, text: "Trust means they should leave the door open.", feedback: "He did not stop his advice because he trusted Allah." }
+          - { id: lock, text: "Locking fits, but only if the lock is what keeps them safe in the end.", feedback: "Verse 67 says the decision rests with Allah, not with the step taken." }
+          - { id: trust, text: "Trust comes first, so a step may be added only after harm appears.", feedback: "The father gives his advice before anything has happened." }
         unsure: "What did the father do as well as say?"
         hint: "Ask whether verse 67 has one half or two."
   b:

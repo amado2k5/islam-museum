@@ -189,9 +189,9 @@ checks:
         type: choice
         prompt: Which things does verse 12:6 say the Lord will do for Yusuf?
         options:
-          - { id: three, text: "Choose him, teach him about events, and grace him and Jacob's family.", correct: true, feedback: "Yes. Pickthall writes prefer for choose here." }
-          - { id: king, text: "Choose him, teach him about events, and grace him but not Jacob's family.", feedback: "Read verse 6 again: the family of Jacob is included." }
-          - { id: brothers, text: "Choose him, teach him about events, and set him over his brothers.", feedback: "Rule over his brothers is raised in commentary, not named in verse 6." }
+          - { id: three, text: "Choose him, teach him to interpret events, and grace him and Jacob's family.", correct: true, feedback: "Yes. Pickthall writes prefer for choose here." }
+          - { id: king, text: "Choose him, teach him to interpret events, and grace him but not Jacob's family.", feedback: "Read verse 6 again: the family of Jacob is included." }
+          - { id: brothers, text: "Choose him, teach him to interpret events, and set him over his brothers.", feedback: "Rule over his brothers is raised in commentary, not named in verse 6." }
         unsure: "Think of the verbs in verse 6."
         hint: "Ask what is promised about teaching."
       - id: qr-g09.u1.cb.3

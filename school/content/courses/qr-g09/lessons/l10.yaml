@@ -108,7 +108,7 @@ steps:
         prompt: A class wall chart needs a caption for 12:21. Which one keeps the two voices apart?
         options:
           - { id: a, text: "The man hopes for help or a son; then the verse tells of Allah's purpose.", correct: true, feedback: "Yes. His hope stays his, and the purpose is not put into his mouth." }
-          - { id: b, text: "The man says he will settle Joseph in the land and teach him about events.", feedback: "Settling and teaching are said after his words, by \"We\"." }
+          - { id: b, text: "The man says he will settle Joseph in the land and teach him to interpret events.", feedback: "Settling and teaching are said after his words, by \"We\"." }
           - { id: c, text: "The man adopts Joseph, and then the verse tells of Allah's purpose.", feedback: "The verse gives a hope of adopting, not an adoption." }
         unsure: "Ask two things of each caption: who says it, and is it a hope or an event?"
         hint: "Look at where the man stops speaking and at the word \"perchance\"."

@@ -142,8 +142,8 @@ checks:
         prompt: "An invented note says, \"Like Yusuf in verse 55, the club treasurer must...\" Which ending matches the two qualities he names?"
         options:
           - { id: both, text: "guard what is kept and have knowledge for the task.", correct: true, feedback: "Yes. These are guarding and knowing." }
-          - { id: strong, text: "be strong and quick at counting.", feedback: "Verse 55 names guarding and knowing." }
-          - { id: popular, text: "be liked by everyone and speak well.", feedback: "Neither is one of the two words." }
+          - { id: strong, text: "guard what is kept and be known for generosity.", feedback: "Guarding is one of the two. Generosity is not the other word he uses." }
+          - { id: popular, text: "have knowledge and be firm in giving orders.", feedback: "Knowledge is one of the two. Giving orders is not the other." }
         unsure: "Think of the two marked words in verse 55."
         hint: "Recall what Pickthall's \"skilled custodian\" holds together."
       - id: qr-g09.u5.ca.5
