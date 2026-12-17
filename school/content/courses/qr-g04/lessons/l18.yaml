@@ -40,6 +40,8 @@ steps:
     title: Read the verse
     minutes: 3
     blocks:
+      - { type: figure, asset: qr-g04-pic-summer-field, caption: "Summer, the other season in verse 2." }
+      - { type: figure, asset: qr-g04-pic-winter-sky, caption: "Winter, one of the two seasons in verse 2." }
       - type: source
         ref: "q:106:2"
         teach: |

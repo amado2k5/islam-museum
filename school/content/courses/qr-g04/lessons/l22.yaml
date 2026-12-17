@@ -19,6 +19,7 @@ steps:
     title: A circle hunt
     minutes: 2
     blocks:
+      - { type: figure, asset: is-g04-pic-book-stand, caption: "A picture to look at." }
       - type: story
         text: |
           Sami has a pencil and a small card. His aunt says, verse 2 has some small circles. Count the words that have one.
@@ -87,6 +88,7 @@ steps:
     title: Point it out
     minutes: 2
     blocks:
+      - { type: figure, asset: is-g04-pic-reed-pen, caption: "A picture to look at." }
       - type: choice
         id: list
         evidence: independent

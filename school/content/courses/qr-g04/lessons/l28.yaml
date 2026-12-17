@@ -53,6 +53,7 @@ steps:
   title: Read the verse
   minutes: 3
   blocks:
+  - { type: figure, asset: is-g04-pic-stepping-stones, caption: "A picture to look at." }
   - type: source
     ref: q:73:4
     teach_heading: What this means
@@ -91,6 +92,7 @@ steps:
   title: Choose a pace
   minutes: 2
   blocks:
+  - { type: figure, asset: is-g04-pic-book-stand, caption: "A picture to look at." }
   - type: choice
     id: pace
     evidence: guided

@@ -27,6 +27,7 @@ steps:
   title: Who can hear it?
   minutes: 2
   blocks:
+  - { type: figure, asset: qr-g04-pic-helper-chairs, caption: "A quiet seat for a helper." }
   - type: story
     text: 'Rayan reads a verse alone. He thinks it sounds right.
 
@@ -53,6 +54,7 @@ steps:
   title: Read with care
   minutes: 3
   blocks:
+  - { type: figure, asset: is-g04-pic-red-notebook, caption: "A picture to look at." }
   - type: source
     ref: q:73:4
     teach_heading: What this means
