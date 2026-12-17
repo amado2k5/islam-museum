@@ -274,3 +274,5 @@ Grade 1, 17 December 2026: **`ar-g01` released** on the AI review route (D20); l
 - Grade 2, 17 December 2026: Hadith 2 (`hd-g02`) **released in the repository** on its AI review (ChatGPT 6.2 Sol High and Gemini "Hydrogen", both said all 311 pages); `reviews/hd-g02/`. 95 findings: 84 fixed, 5 rejected with reasons, 6 low deferred. No teacher or scholar has reviewed it and no child has tried it. Next: Islamic History (`ih-g02`).
 
 **Grade 3, Islamic History (`ih-g03`), released in the repository on 17 December 2026.** 8 units, 32 lessons, reviewed by ChatGPT and Gemini (`reviews/ih-g03/`); ChatGPT did not check the revised copy. No teacher or scholar has reviewed it and no child has tried it. Not deployed.
+
+**Grade 3, Qur'an (`qr-g03`), released in the repository on 17 December 2026.** 8 units, 32 lessons, reviewed by ChatGPT and Gemini (`reviews/qr-g03/`); neither checked the revised copy. No teacher, reciter or scholar has reviewed it and no child has tried it. Not deployed.
