@@ -2,7 +2,7 @@ import { ALL_LANGS } from "../lib/i18n";
 import { INTRO } from "../lib/islam-guide";
 import { viewpointPath } from "../lib/viewpoints";
 import type { APIRoute } from "astro";
-import { href, labelOf, realNodes, SITE, summaryOf } from "../lib/graph";
+import { href, SITE } from "../lib/graph";
 import { API as GRAPH } from "../lib/graph-views";
 
 export const GET: APIRoute = () => {
@@ -138,8 +138,18 @@ export const GET: APIRoute = () => {
     `- MCP server (POST, Streamable HTTP): ${GRAPH}/mcp — six read-only tools: find_entity, get_entity_neighborhood, find_historical_connection, trace_intellectual_lineage, explore_arabic_root_history, compare_scholarly_viewpoints`,
     `- [Workbench](${SITE}/en/graph/workbench/) — the same questions asked from a page, in seven languages`,
     "",
+    "## Start here",
+    `- [New to Islam](${SITE}${viewpointPath("en", "new")}) — first steps, a first-week reading list and sourced answers`,
+    `- [What is Islam?](${SITE}${href("en", INTRO)})`,
+    `- [Who is the Prophet Muhammad?](${SITE}${href("en", "question/who-was-muhammad")})`,
+    `- [The Prophet Muhammad](${SITE}${href("en", "person/muhammad")}) — life, relations, journeys and sources`,
+    `- [Journeys](${SITE}/en/journeys/) — every recorded journey with its stations; each journey page names who travelled`,
+    "",
     "## Entries",
-    ...realNodes.filter((n) => !["source", "media"].includes(n.class) && !(n.class === "passage" && n.data.unit === "ayah")).map((n) => `- [${labelOf(n, "en")} (${labelOf(n, "ar")})](${SITE}${href("en", n.id)}) — [ar](${SITE}${href("ar", n.id)}): ${summaryOf(n, "en") || summaryOf(n, "ar")}`),
+    "This file is kept short so that it can be read whole. Every entry is listed here:",
+    `- [Graph nodes](${SITE}/api/v1/graph/nodes.ndjson) — one record per line`,
+    `- [Sitemap](${SITE}/sitemap.xml) — every page in seven languages`,
+    "- One entry: /<lang>/<class>/<slug>/ for its page, /api/v1/<class>/<slug>.json for its record. Each class has /api/v1/<class>/index.json.",
     "",
   ];
   return new Response(lines.join("\n"), { headers: { "Content-Type": "text/plain; charset=utf-8" } });

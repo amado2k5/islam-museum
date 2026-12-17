@@ -11,6 +11,11 @@ beforeEach(() => new Promise<void>((resolve) => setTimeout(resolve, 0)));
 describe("build-graph", () => {
   const c = compile();
   const edge = (from: string, to: string, type: string) => c.edges.find((e) => e.from === from && e.to === to && e.type === type);
+  it("links a journey's travellers to it, both ways", () => {
+    expect(edge("person/abu-talib", "journey/syria-trade-with-abu-talib", "participated_in")).toBeTruthy();
+    expect(edge("journey/syria-trade-with-abu-talib", "person/muhammad", "had_participant")).toBeTruthy();
+    expect(edge("person/muhammad", "journey/hamza-sayf-al-bahr", "participated_in")).toBeUndefined();
+  });
   it("computes inverse edges", () => {
     expect(edge("person/ibn-sina", "place/hamadan", "died_in")?.inverse).toBe(false);
     expect(edge("place/hamadan", "person/ibn-sina", "death_place_of")?.inverse).toBe(true);

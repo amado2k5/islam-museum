@@ -238,6 +238,31 @@ export function deriveQuoteEdges(
 }
 
 /**
+ * Journeys name who travelled in `travelers[]`; each becomes a `participated_in` edge, so a person's page, the API and the
+ * graph service can answer who travelled with whom. A relation written by hand comes first and keeps its role.
+ */
+export function deriveTravelerEdges(
+  entities: Entity[],
+  predicates: Record<string, Predicate>,
+  nodeIds: ReadonlySet<string>,
+  canon: (id: string) => string,
+): Edge[] {
+  const predicate = predicates.participated_in;
+  if (!predicate) return [];
+  const edges: Edge[] = [];
+  for (const entity of entities) {
+    if (entity.class !== "journey") continue;
+    for (const person of new Set<string>((entity.travelers ?? []).map(canon))) {
+      if (!nodeIds.has(person)) continue;
+      const meta = { derived: true, sources: entity.sources };
+      edges.push({ from: person, to: entity.id, type: "participated_in", inverse: false, ...meta });
+      edges.push({ from: entity.id, to: person, type: predicate.inverse, inverse: true, ...meta });
+    }
+  }
+  return edges;
+}
+
+/**
  * The repository's own history, counted at build time (audit of 13 November 2026, S16: Backstage printed 17,314 commits
  * and 4,388 pull requests, typed into a string weeks before). `commits` is every commit reachable from HEAD. `pulls` is
  * the distinct pull-request numbers named by a merge commit ("Merge pull request #N") or a squash subject ("… (#N)").
@@ -361,6 +386,7 @@ export function compile(opts: { prose?: boolean } = {}): Compiled {
   const nodeIds = new Set(nodes.keys());
   for (const edge of deriveInventionEdges(entities, predicates, nodeIds)) add(edge);
   for (const edge of deriveQuoteEdges(entities, predicates, nodeIds)) add(edge);
+  for (const edge of deriveTravelerEdges(entities, predicates, nodeIds, canon)) add(edge);
   for (const edge of deriveHonourEdges(entities, predicates, nodeIds)) {
     const k = `${edge.from}|${edge.to}|${edge.type}|${edge.start?.edtf ?? ""}|${edge.note ?? ""}`;
     if (!edges.has(k)) edges.set(k, edge);
