@@ -1,0 +1,161 @@
+id: ih-g02.u1.l2
+unit: ih-g02.u1
+number: 2
+slug: valley-no-farms
+title: A valley with no farms
+question: Who came to a valley with no farms?
+outcome:
+  id: ih-g02.u1.o2
+  can: retell Ibrahim asking for fruit for his family
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:14:37
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A field has no plants. What can grow there easily?
+    options:
+    - id: a
+      text: Very little.
+      correct: true
+      feedback: Yes. It is dry.
+    - id: b
+      text: Big orchards at once.
+      feedback: A dry valley has little.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think what plants need.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-dry-valley
+  - type: story
+    text: 'The Qur''an tells of Prophet Ibrahim praying.
+
+
+      He had settled some of his family in a valley.
+
+
+      No crops grew in that valley.
+
+
+      The valley was near Allah''s sacred House.
+
+
+      Prophet Ibrahim asked Allah for his family.
+
+
+      He asked that they keep up prayer.
+
+
+      He asked that people''s hearts turn towards them.
+
+
+      He asked Allah to give them fruits.
+
+
+      He hoped they would be thankful.
+
+
+      Today, Lina looks at a picture of dry land.
+
+
+      She sees rocks and sand.
+
+
+      She remembers the prayer for fruit.'
+  - type: source
+    ref: q:14:37
+    teach_heading: What it says
+    teach: This verse shows Ibrahim asking for fruit for his family.
+  - type: example
+    title: Watch how
+    setup: Watch how Lina thinks.
+    moves:
+    - label: See
+      text: A dry valley.
+    - label: Remember
+      text: Ibrahim asked Allah to help.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What did Prophet Ibrahim ask Allah for?
+    options:
+    - id: a
+      text: Fruit and care for his family.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A boat to sail away.
+      feedback: He asked for fruits for his family.
+    - id: c
+      text: Camels to ride.
+      feedback: The verse speaks of fruits, not camels.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think what a family needs to eat.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A family moves to a dry place. What might they ask?
+    options:
+    - id: a
+      text: Help and food.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: More toys.
+      feedback: Toys are fun, but people need food first.
+    - id: c
+      text: Nothing at all.
+      feedback: It is good to ask for help.
+    unsure: That is fine. Look at the pictures again.
+    hint: What do people need every day?
+    retry:
+      prompt: A garden has no water. What can people do?
+      options:
+      - id: a
+        text: Ask Allah and share water.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Wait and do nothing.
+        feedback: Asking and sharing are better than only waiting.
+      - id: c
+        text: Each keep water to themselves.
+        feedback: Sharing helps everyone in a dry place.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Ibrahim asked Allah."
+  - type: figure
+    asset: ih-g02-dry-valley
+recall:
+- id: ih-g02.u1.l2.r1
+  q: Who left family in a valley?
+  a: Prophet Ibrahim.
+- id: ih-g02.u1.l2.r2
+  q: Did the valley have farms?
+  a: No.
+paper:
+  title: Dry valley
+  text: Draw sand and three rocks.
+adult_note: Make a dry valley with sand or paper.

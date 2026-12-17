@@ -1,0 +1,167 @@
+id: ih-g02.u5.l19
+unit: ih-g02.u5
+number: 19
+slug: sharing-home
+title: Sharing a home
+question: What does sharing look like?
+outcome:
+  id: ih-g02.u5.o3
+  can: choose sharing a home and food
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:59:9
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Friends have one spare bed. What can they do?
+    options:
+    - id: a
+      text: Offer it to a guest.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Keep it empty.
+      feedback: A guest could rest there.
+    unsure: That is fine. Look at the pictures again.
+    hint: What does a guest need at night?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-bed
+  - type: story
+    text: 'The helpers in Madinah welcomed the newcomers.
+
+
+      A verse says they put others first.
+
+
+      They did this even when they had little.
+
+
+      Today, we can share too.
+
+
+      Sharing can be food.
+
+
+      Sharing can be a place to sit or rest.
+
+
+      A share does not need to be big.
+
+
+      Today, Lina has two cushions.
+
+
+      Her cousin comes to visit and feels tired.
+
+
+      Lina gives one cushion to her cousin.
+
+
+      Her cousin rests on it.
+
+
+      Lina is glad she shared.'
+  - type: source
+    ref: q:59:9
+    teach_heading: What it says
+    teach: The verse praises those who shared even when they had little.
+  - type: example
+    title: Watch how
+    setup: Watch how Lina shares today.
+    moves:
+    - label: See
+      text: Her cousin is tired.
+    - label: Give
+      text: She gives a cushion.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the shares.
+    categories:
+    - id: place
+      label: A place
+    - id: food
+      label: Food
+    items:
+    - id: i1
+      text: A spare bed
+      category: place
+      feedback: Yes.
+    - id: i2
+      text: A loaf
+      category: food
+      feedback: Yes.
+    - id: i3
+      text: A cushion
+      category: place
+      feedback: Yes. It is for resting.
+    hint: Is it for eating or resting?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A cousin needs somewhere to rest. What helps?
+    options:
+    - id: a
+      text: Share a cushion.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Keep both cushions.
+      feedback: Sharing one helps.
+    - id: c
+      text: Ask them to play tag.
+      feedback: They need rest first.
+    unsure: That is fine. Look at the pictures again.
+    hint: What helps a body rest?
+    retry:
+      prompt: Your friend has no lunch. What is kind?
+      options:
+      - id: a
+        text: Ask a grown-up to share.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Eat yours quickly.
+        feedback: Your friend is still hungry.
+      - id: c
+        text: Say they should remember next time.
+        feedback: Help them now.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Make room for someone.
+  - type: figure
+    asset: is-g02-bed
+recall:
+- id: ih-g02.u5.l19.r1
+  q: Name one thing to share.
+  a: Food or a place.
+- id: ih-g02.u5.l19.r2
+  q: What did the helpers do?
+  a: They shared.
+paper:
+  title: Two cushions
+  text: Draw two cushions.
+adult_note: Make a place for a guest with cushions.

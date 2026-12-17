@@ -1,0 +1,175 @@
+id: ih-g02.u8.l30
+unit: ih-g02.u8
+number: 30
+slug: makkah-event
+title: What happened in Makkah?
+question: What happened in Makkah?
+outcome:
+  id: ih-g02.u8.o2
+  can: match place to event
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-3905
+- w:museum-records
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which belongs to Makkah?
+    options:
+    - id: a
+      text: The first believers.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The welcome in Madinah.
+      feedback: That was later.
+    unsure: That is fine. Look at the pictures again.
+    hint: Which happened before the move?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-map-makkah
+  - type: story
+    text: 'Our story began in Makkah.
+
+
+      Prophet Muhammad lived there.
+
+
+      Khadijah comforted him with kind words.
+
+
+      The first believers learned from him there.
+
+
+      Some people in Makkah were unkind to them.
+
+
+      So some believers moved to safer places.
+
+
+      All these things belong with Makkah.
+
+
+      The welcome in Madinah came later.
+
+
+      Today, Lina makes a card for Makkah.
+
+
+      She draws a warm lamp for comfort.
+
+
+      She draws a map dot too.
+
+
+      Then she says the place aloud.
+
+
+      Her dad listens to her.'
+  - type: example
+    title: Watch how
+    setup: Watch how Lina matches today.
+    moves:
+    - label: Card
+      text: A warm lamp.
+    - label: Place
+      text: Makkah.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3905
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Match the events.
+    categories:
+    - id: mak
+      label: Makkah
+    - id: mad
+      label: Madinah
+    items:
+    - id: i1
+      text: Khadijah gives comfort
+      category: mak
+      feedback: Yes.
+    - id: i2
+      text: The helpers welcome
+      category: mad
+      feedback: Yes.
+    - id: i3
+      text: First believers learn
+      category: mak
+      feedback: Yes.
+    hint: Did it happen before or after moving?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Where did Khadijah comfort him?
+    options:
+    - id: a
+      text: In Makkah.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: In Madinah.
+      feedback: Earlier, in Makkah.
+    - id: c
+      text: In Abyssinia.
+      feedback: Khadijah's comfort was in Makkah.
+    unsure: That is fine. Look at the pictures again.
+    hint: Where did she live with him?
+    retry:
+      prompt: A card shows unkind people and patient believers. Which town?
+      options:
+      - id: a
+        text: Makkah.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Madinah.
+        feedback: Madinah welcomed.
+      - id: c
+        text: Quba.
+        feedback: That was on the way.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say one thing from Makkah.
+  - type: figure
+    asset: ih-g02-map-makkah
+recall:
+- id: ih-g02.u8.l30.r1
+  q: Where was Khadijah's comfort?
+  a: In Makkah.
+- id: ih-g02.u8.l30.r2
+  q: Where did the story start?
+  a: Makkah.
+paper:
+  title: Makkah card
+  text: Draw a lamp on a card.
+adult_note: Ask your child to tell one thing about Makkah.

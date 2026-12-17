@@ -1,0 +1,166 @@
+id: ih-g02.u6.l24
+unit: ih-g02.u6
+number: 24
+slug: first-stop
+title: The first stop
+question: Where did they stop first?
+outcome:
+  id: ih-g02.u6.o4
+  can: point to Quba, near Madinah
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:museum-records
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A long walk ends near a town. What helps?
+    options:
+    - id: a
+      text: A short rest nearby.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Run even faster.
+      feedback: Tired legs need rest.
+    unsure: That is fine. Look at the pictures again.
+    hint: What helps tired legs?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-cave
+  - type: story
+    text: 'After the cave, the two friends travelled on.
+
+
+      A guide showed them the way.
+
+
+      They came to a place called Quba.
+
+
+      Quba is near Madinah.
+
+
+      People there were glad to see them.
+
+
+      They stayed at Quba for some days.
+
+
+      Then they went into the town.
+
+
+      A rest helps tired travellers.
+
+
+      Today, Omar goes for a long walk with Grandpa.
+
+
+      His legs feel tired.
+
+
+      They sit on a bench together.
+
+
+      Omar drinks some water.
+
+
+      Then they walk on.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar rests today.
+    moves:
+    - label: Stop
+      text: He is tired.
+    - label: Rest
+      text: He sits and drinks.
+    - label: Go
+      text: He walks on.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Wait in the cave
+    - id: i2
+      text: Rest at Quba
+    - id: i3
+      text: Go into Madinah
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: The cave came first, then Quba, then Madinah.
+    hint: Which place is farthest from Madinah?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Where did they stop near Madinah?
+    options:
+    - id: a
+      text: At Quba.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: At Abyssinia.
+      feedback: That is across the sea.
+    - id: c
+      text: At Aqaba.
+      feedback: A promise was made there earlier.
+    unsure: That is fine. Look at the pictures again.
+    hint: Where did they stop before town?
+    retry:
+      prompt: A walker is very tired. What helps?
+      options:
+      - id: a
+        text: Rest and drink water.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Keep walking until home.
+        feedback: Rest first.
+      - id: c
+        text: Wait to drink until tonight.
+        feedback: Drink water now.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to Quba on the map.
+  - type: figure
+    asset: ih-g02-cave
+recall:
+- id: ih-g02.u6.l24.r1
+  q: Where did they rest first?
+  a: At Quba.
+- id: ih-g02.u6.l24.r2
+  q: Is Quba far from Madinah?
+  a: No, it is near.
+paper:
+  title: Rest spot
+  text: Draw a bench and a water jug.
+adult_note: Take a short rest together and drink water.

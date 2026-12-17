@@ -1,0 +1,175 @@
+id: ih-g02.u8.l31
+unit: ih-g02.u8
+number: 31
+slug: madinah-event
+title: What happened in Madinah?
+question: What happened in Madinah?
+outcome:
+  id: ih-g02.u8.o3
+  can: match place to welcome
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:59:9
+- w:museum-records
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which belongs to Madinah?
+    options:
+    - id: a
+      text: A warm welcome.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Days in the cave.
+      feedback: The cave was on the way.
+    unsure: That is fine. Look at the pictures again.
+    hint: What happened after they arrived?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-palm-trees
+  - type: story
+    text: 'The believers who moved arrived in Madinah.
+
+
+      People there welcomed them.
+
+
+      The helpers put others before themselves.
+
+
+      Prophet Muhammad arrived with Abu Bakr after Quba.
+
+
+      A mosque was built on land the owners offered.
+
+
+      Muslims could pray together there.
+
+
+      All these things belong with Madinah.
+
+
+      The cave came earlier, on the way.
+
+
+      Today, Omar matches a card to Madinah.
+
+
+      He picks a card with an open door.
+
+
+      He says, "Madinah."
+
+
+      Grandpa smiles at him.
+
+
+      Omar tells Grandpa why he chose it.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar matches today.
+    moves:
+    - label: Card
+      text: An open door.
+    - label: Place
+      text: Madinah.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:59:9
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Match the events.
+    categories:
+    - id: mad
+      label: Madinah
+    - id: other
+      label: Before Madinah
+    items:
+    - id: i1
+      text: A warm welcome
+      category: mad
+      feedback: Yes.
+    - id: i2
+      text: Waiting in the cave
+      category: other
+      feedback: Yes.
+    - id: i3
+      text: A mosque on offered land
+      category: mad
+      feedback: Yes.
+    hint: Was it after they arrived?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Who shared homes and food?
+    options:
+    - id: a
+      text: The helpers of Madinah.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Traders from Syria.
+      feedback: The verse praises people of the town.
+    - id: c
+      text: The king of Abyssinia.
+      feedback: His land was across the sea.
+    unsure: That is fine. Look at the pictures again.
+    hint: Who lived in Madinah already?
+    retry:
+      prompt: A card shows a welcome and a mosque. Which town?
+      options:
+      - id: a
+        text: Madinah.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Makkah.
+        feedback: That was earlier.
+      - id: c
+        text: Abyssinia.
+        feedback: A welcome happened there too, but no mosque here.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say one thing from Madinah.
+  - type: figure
+    asset: ih-g02-palm-trees
+recall:
+- id: ih-g02.u8.l31.r1
+  q: Who welcomed them?
+  a: The helpers.
+- id: ih-g02.u8.l31.r2
+  q: Name one thing built.
+  a: A mosque.
+paper:
+  title: Madinah card
+  text: Draw a palm and a door.
+adult_note: Ask your child to tell one thing about Madinah.

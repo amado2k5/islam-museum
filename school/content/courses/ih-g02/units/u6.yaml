@@ -1,0 +1,254 @@
+id: ih-g02.u6
+number: 6
+slug: unit-6
+title: The journey
+question: How did the journey go?
+intro: Two friends left Makkah. They waited in a cave and stopped at Quba.
+lessons:
+- ih-g02.u6.l21
+- ih-g02.u6.l22
+- ih-g02.u6.l23
+- ih-g02.u6.l24
+likely_error: Thinking the journey was short and simple.
+repair: They stopped and waited on the way.
+summary_points:
+- Prophet Muhammad travelled with Abu Bakr.
+- They waited three days in a cave.
+- Do not be sad, Allah is with us.
+- They rested at Quba.
+key_visual: ih-g02-cave
+handout:
+  title: Route
+  task: Walk a route with place cards.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: ih-g02.u6.inv
+  title: Walk the route
+  minutes: 10
+  brief: Walk the route with place cards.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina lays four cards.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put these in order.
+      items:
+      - id: i1
+        text: Makkah
+      - id: i2
+        text: Cave
+      - id: i3
+        text: Quba
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Makkah, cave, Quba.
+      hint: Where did they set out from?
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: Omar makes a blanket cave.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: What do we do in it?
+      options:
+      - id: a
+        text: Wait quietly
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Shout
+        feedback: Shouting makes waiting less calm.
+      unsure: That is fine. Look at the pictures again.
+      hint: How do you wait safely?
+  product: A walked route.
+  self_check:
+  - I walked it.
+  - I waited in the cave.
+  - I said the words.
+  paper: Draw the route.
+checks:
+  a:
+    id: ih-g02.u6.ca
+    title: Check A
+    items:
+    - id: ih-g02.u6.ca.1
+      goal: ih-g02.u6.o1
+      kind: recall
+      rationale: Checks choose Prophet Muhammad and Abu Bakr.
+      type: choice
+      prompt: Who travelled with Prophet Muhammad?
+      options:
+      - id: a
+        text: Abu Bakr
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Ismail
+        feedback: Ismail lived long before. Abu Bakr travelled with him.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of his close friend.
+    - id: ih-g02.u6.ca.2
+      goal: ih-g02.u6.o2
+      kind: meaning
+      rationale: Checks place the cave card on the path.
+      type: choice
+      prompt: How long did they wait?
+      options:
+      - id: a
+        text: Three days
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A whole year
+        feedback: The stay in the cave was three days.
+      unsure: That is fine. Look at the pictures again.
+      hint: Was it days or a year?
+    - id: ih-g02.u6.ca.3
+      goal: ih-g02.u6.o3
+      kind: source
+      rationale: 'Checks retell: do not be sad, Allah is with us.'
+      show: q:9:40
+      type: choice
+      prompt: This verse gives what words?
+      options:
+      - id: a
+        text: Do not grieve, Allah is with us
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Go back to Makkah
+        feedback: The words told him not to be sad.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of calm words.
+    - id: ih-g02.u6.ca.4
+      goal: ih-g02.u6.o4
+      kind: apply
+      rationale: Checks point to Quba, near Madinah.
+      type: choice
+      prompt: A friend is scared. What helps?
+      options:
+      - id: a
+        text: Stay near and speak kindly
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Say it is silly
+        feedback: A scared friend needs kind words.
+      unsure: That is fine. Look at the pictures again.
+      hint: What would calm you?
+    - id: ih-g02.u6.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Rain starts on a walk. What helps?
+      options:
+      - id: a
+        text: Wait safely with a grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Run ahead alone
+        feedback: Stay together with your grown-up.
+      unsure: That is fine. Look at the pictures again.
+      hint: Who keeps you safe?
+  b:
+    id: ih-g02.u6.cb
+    title: Check B
+    items:
+    - id: ih-g02.u6.cb.1
+      goal: ih-g02.u6.o1
+      kind: recall
+      rationale: Checks choose Prophet Muhammad and Abu Bakr.
+      type: choice
+      prompt: Where did they stop near Madinah?
+      options:
+      - id: a
+        text: At Quba
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: At Aqaba
+        feedback: Aqaba was where a promise was made earlier.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think where they rested.
+    - id: ih-g02.u6.cb.2
+      goal: ih-g02.u6.o2
+      kind: meaning
+      rationale: Checks place the cave card on the path.
+      type: choice
+      prompt: Where did they wait?
+      options:
+      - id: a
+        text: In a cave
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: At Quba
+        feedback: They waited in the cave of Thawr first.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the hill Thawr.
+    - id: ih-g02.u6.cb.3
+      goal: ih-g02.u6.o3
+      kind: source
+      rationale: 'Checks retell: do not be sad, Allah is with us.'
+      show: h:bukhari-3905
+      type: choice
+      prompt: This report tells of which travellers?
+      options:
+      - id: a
+        text: Two friends
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A king and a helper
+        feedback: The two friends were on this journey.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think who left for Madinah.
+    - id: ih-g02.u6.cb.4
+      goal: ih-g02.u6.o4
+      kind: apply
+      rationale: Checks point to Quba, near Madinah.
+      type: choice
+      prompt: A long walk is tiring. What helps?
+      options:
+      - id: a
+        text: Rest and drink
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Keep walking
+        feedback: Tired legs need rest and water.
+      unsure: That is fine. Look at the pictures again.
+      hint: What do tired legs need?
+    - id: ih-g02.u6.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A friend invites you far away. What first?
+      options:
+      - id: a
+        text: Ask your grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Tell them later
+        feedback: A grown-up must know before you go.
+      unsure: That is fine. Look at the pictures again.
+      hint: Who needs to know first?
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

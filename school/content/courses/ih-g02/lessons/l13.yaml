@@ -1,0 +1,161 @@
+id: ih-g02.u4.l13
+unit: ih-g02.u4
+number: 13
+slug: some-unkind
+title: Some were unkind
+question: Were some people unkind?
+outcome:
+  id: ih-g02.u4.o1
+  can: choose kindness in return
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-3905
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Someone says an unkind word. What is a good reply?
+    options:
+    - id: a
+      text: Stay calm and tell a grown-up.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Say an unkind word back.
+      feedback: That makes more hurt.
+    unsure: That is fine. Look at the pictures again.
+    hint: What keeps everyone safe?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-home
+  - type: story
+    text: 'Some people in Makkah were unkind to the believers.
+
+
+      Those were hard days for them.
+
+
+      Some believers moved to a safer land.
+
+
+      Later, many moved to Madinah.
+
+
+      In Madinah, people welcomed them.
+
+
+      When someone is unkind today, you can get help.
+
+
+      You do not need to answer with hurt.
+
+
+      Today, Sami hears a mean word at play.
+
+
+      He stays calm.
+
+
+      Then he walks to his teacher.
+
+
+      His teacher listens and helps him.'
+  - type: example
+    title: Watch how
+    setup: Watch how Sami stays calm today.
+    moves:
+    - label: Hear
+      text: A mean word.
+    - label: Walk
+      text: He goes to his teacher.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3905
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What did some believers do when life was hard?
+    options:
+    - id: a
+      text: Moved to a safer land.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Stopped believing.
+      feedback: The story tells of moving to safety.
+    - id: c
+      text: Pushed people back.
+      feedback: They looked for safety.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think about feeling safe.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A child is unkind to your friend. What helps?
+    options:
+    - id: a
+      text: Stand by your friend and tell a grown-up.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Shout back at the child.
+      feedback: A grown-up can help better.
+    - id: c
+      text: Wait and hope it stops.
+      feedback: Get help now.
+    unsure: That is fine. Look at the pictures again.
+    hint: Who can help you and your friend?
+    retry:
+      prompt: Someone calls you a bad name. What helps?
+      options:
+      - id: a
+        text: Tell a trusted grown-up.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Call them a name back.
+        feedback: That makes more hurt.
+      - id: c
+        text: Keep it to yourself.
+        feedback: A grown-up can help you.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Name a grown-up to tell.
+  - type: safety
+    title: Stay safe
+    text: If someone hurts you, tell a trusted grown-up straight away.
+  - type: figure
+    asset: is-g02-home
+recall:
+- id: ih-g02.u4.l13.r1
+  q: Were all people kind?
+  a: No. Some were unkind.
+- id: ih-g02.u4.l13.r2
+  q: What can you do?
+  a: Tell a grown-up and stay calm.
+paper:
+  title: Calm face
+  text: Draw a calm lamp.
+adult_note: Say clearly that no child should accept unkind treatment.

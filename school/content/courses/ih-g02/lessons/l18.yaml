@@ -1,0 +1,164 @@
+id: ih-g02.u5.l18
+unit: ih-g02.u5
+number: 18
+slug: welcomers
+title: Welcoming helpers
+question: Who welcomed people in Madinah?
+outcome:
+  id: ih-g02.u5.o2
+  can: retell the verse about welcoming
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:59:9
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A new friend arrives tired. What is kind?
+    options:
+    - id: a
+      text: Welcome them in.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Wait until they ask.
+      feedback: You can offer first.
+    unsure: That is fine. Look at the pictures again.
+    hint: What would help a tired person?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-cup-water
+  - type: story
+    text: 'People in Madinah welcomed the believers who came.
+
+
+      They are known as the helpers.
+
+
+      A verse of the Qur''an praises them.
+
+
+      They loved those who moved to them.
+
+
+      They did not envy what the newcomers were given.
+
+
+      They put others before themselves.
+
+
+      They did this even when they needed things too.
+
+
+      That is a very big kindness.
+
+
+      Today, Sami sees a new boy at school.
+
+
+      He shares his snack after asking the teacher.
+
+
+      The boy smiles.'
+  - type: source
+    ref: q:59:9
+    teach_heading: What it says
+    teach: This verse praises people who welcomed others and put them first.
+  - type: example
+    title: Watch how
+    setup: Watch how Sami welcomes today.
+    moves:
+    - label: See
+      text: A new boy.
+    - label: Share
+      text: He gives a snack.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the actions.
+    categories:
+    - id: good
+      label: Welcoming
+    - id: 'no'
+      label: Not welcoming
+    items:
+    - id: i1
+      text: Sharing food
+      category: good
+      feedback: Yes.
+    - id: i2
+      text: Offering a seat
+      category: good
+      feedback: Yes.
+    - id: i3
+      text: Keeping all the seats
+      category: 'no'
+      feedback: A guest needs a place too.
+    hint: How would a newcomer feel?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What did the helpers do?
+    options:
+    - id: a
+      text: Put others first.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Kept the best for themselves.
+      feedback: The verse says they put others first.
+    - id: c
+      text: Asked to be paid first.
+      feedback: They put others first.
+    unsure: That is fine. Look at the pictures again.
+    hint: What does the verse praise?
+    retry:
+      prompt: A new neighbour moves in. What is kind?
+      options:
+      - id: a
+        text: Welcome them with your family.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Wait a long time to say hello.
+        feedback: An early hello feels kind.
+      - id: c
+        text: Only watch from the window.
+        feedback: Go and greet them with your family.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Welcome, please come in."
+  - type: figure
+    asset: is-g02-cup-water
+recall:
+- id: ih-g02.u5.l18.r1
+  q: Who welcomed the travellers?
+  a: The helpers of Madinah.
+- id: ih-g02.u5.l18.r2
+  q: What did they do?
+  a: Put others first.
+paper:
+  title: Welcome mat
+  text: Draw an open door with a mat.
+adult_note: Plan a small welcome for a neighbour.

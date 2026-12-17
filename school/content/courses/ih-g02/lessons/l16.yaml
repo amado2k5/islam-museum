@@ -1,0 +1,161 @@
+id: ih-g02.u4.l16
+unit: ih-g02.u4
+number: 16
+slug: some-came-back
+title: Some came back
+question: Did they stay forever?
+outcome:
+  id: ih-g02.u4.o4
+  can: say many came back later
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:museum-records
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A trip can end. What can a traveller do?
+    options:
+    - id: a
+      text: Come home again.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Never go home again.
+      feedback: Travellers can often return.
+    unsure: That is fine. Look at the pictures again.
+    hint: Where does a traveller start from?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-path
+  - type: story
+    text: 'The believers were safe in Abyssinia.
+
+
+      Then some news reached them from far away.
+
+
+      It said the people of Makkah had become Muslims.
+
+
+      That news was not true.
+
+
+      Many of the travellers set off for home.
+
+
+      Near Makkah, they learned the truth.
+
+
+      Some of them went back to Abyssinia.
+
+
+      News is not always right.
+
+
+      It is wise to check it.
+
+
+      Today, Lina hears a surprising story at play.
+
+
+      She asks her dad if it is true.
+
+
+      Dad helps her find out.'
+  - type: example
+    title: Watch how
+    setup: Watch how Lina checks today.
+    moves:
+    - label: Hear
+      text: A story.
+    - label: Ask
+      text: She asks Dad.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Some go to Abyssinia
+    - id: i2
+      text: They hear news
+    - id: i3
+      text: Many set off for home
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: They went, then heard news, then set off.
+    hint: Where were they when the news came?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What did many travellers do later?
+    options:
+    - id: a
+      text: Came back.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Went on to Quba.
+      feedback: Quba comes later in the story.
+    - id: c
+      text: All stayed away.
+      feedback: Many set off for home.
+    unsure: That is fine. Look at the pictures again.
+    hint: What did the news make them think?
+    retry:
+      prompt: You hear surprising news. What helps?
+      options:
+      - id: a
+        text: Check it with a grown-up.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Tell your friends right away.
+        feedback: Check it first.
+      - id: c
+        text: Believe it because it sounds good.
+        feedback: Good news can be wrong too.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "I will check the news."
+  - type: figure
+    asset: hd-g02-path
+recall:
+- id: ih-g02.u4.l16.r1
+  q: Did all stay away forever?
+  a: No, many came back.
+- id: ih-g02.u4.l16.r2
+  q: What should you do with news?
+  a: Check it.
+paper:
+  title: Home door
+  text: Draw an open door.
+adult_note: Talk about checking news before telling others.

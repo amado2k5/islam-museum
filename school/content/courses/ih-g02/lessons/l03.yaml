@@ -1,0 +1,167 @@
+id: ih-g02.u1.l3
+unit: ih-g02.u1
+number: 3
+slug: raised-the-house
+title: They raised the House
+question: What did Ibrahim and Ismail raise?
+outcome:
+  id: ih-g02.u1.o3
+  can: say they raised the walls of the House
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:2:127
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Two builders make a wall. What goes up?
+    options:
+    - id: a
+      text: Stones, one on another.
+      correct: true
+      feedback: Yes. They raise the walls.
+    - id: b
+      text: A wide hole.
+      feedback: Digging makes a hole. Walls rise with stones.
+    unsure: That is fine. Look at the pictures again.
+    hint: What do builders stack?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-stone-wall
+  - type: story
+    text: 'The Qur''an tells of two builders.
+
+
+      They were Prophet Ibrahim and Ismail.
+
+
+      Ismail was Ibrahim''s son.
+
+
+      Together they raised the walls of a House.
+
+
+      It is a House for worshipping Allah.
+
+
+      While they built, they prayed.
+
+
+      They asked Allah to accept their work.
+
+
+      They said Allah hears and knows all.
+
+
+      Muslims still honour this House today.
+
+
+      It is in Makkah.
+
+
+      Today, Sami builds a block wall with Dad.
+
+
+      Sami puts one block on another.
+
+
+      Dad holds the wall steady.
+
+
+      Then Sami says thank you.'
+  - type: source
+    ref: q:2:127
+    teach_heading: What it says
+    teach: This verse shows Ibrahim and Ismail raising the walls and praying.
+  - type: example
+    title: Watch how
+    setup: Watch how Sami builds today.
+    moves:
+    - label: Put
+      text: One block at a time.
+    - label: Thank
+      text: He says thank you to Dad.
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Lay the first stone
+    - id: i2
+      text: Add more stones
+    - id: i3
+      text: The walls stand tall
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: A wall grows from the bottom up.
+    hint: What must happen before a wall is tall?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Who raised the walls with Prophet Ibrahim?
+    options:
+    - id: a
+      text: His son, Ismail.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Abu Bakr.
+      feedback: Abu Bakr comes later. The verse names Ismail.
+    - id: c
+      text: Khadijah.
+      feedback: Khadijah comes later. The verse names Ismail.
+    unsure: That is fine. Look at the pictures again.
+    hint: Who in the family helped him?
+    retry:
+      prompt: Two children build a block wall. What is good?
+      options:
+      - id: a
+        text: Work together kindly.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Each build alone and not help.
+        feedback: Helping each other is kinder.
+      - id: c
+        text: One takes most of the blocks.
+        feedback: Sharing lets both build.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "They built it together."
+  - type: figure
+    asset: ih-g02-stone-wall
+recall:
+- id: ih-g02.u1.l3.r1
+  q: Who raised the House?
+  a: Ibrahim and Ismail.
+- id: ih-g02.u1.l3.r2
+  q: What did they ask?
+  a: That Allah accept their work.
+paper:
+  title: Block wall
+  text: Build a small wall and draw it.
+adult_note: Build a little wall together.

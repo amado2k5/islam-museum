@@ -1,0 +1,253 @@
+id: ih-g02.u4
+number: 4
+slug: unit-4
+title: Hard days
+question: What did the believers do on hard days?
+intro: Some people were unkind. Some believers moved to a safe land.
+lessons:
+- ih-g02.u4.l13
+- ih-g02.u4.l14
+- ih-g02.u4.l15
+- ih-g02.u4.l16
+likely_error: Thinking they went for adventure.
+repair: They went to be safe.
+summary_points:
+- Some people were unkind.
+- Some believers went to Abyssinia.
+- A fair king kept them safe.
+- Many came back later.
+key_visual: is-g02-boat
+handout:
+  title: Safe boat
+  task: Draw a safe boat and a harbour.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: ih-g02.u4.inv
+  title: Boat over the sea
+  minutes: 10
+  brief: Make a paper boat cross a blue cloth.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Omar folds a boat.
+    - type: choice
+      id: act1
+      evidence: guided
+      prompt: How do they cross the sea?
+      options:
+      - id: a
+        text: By boat
+        picture: is-g02-boat
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: On a camel
+        picture: ih-g02-camel
+        feedback: A camel cannot cross the sea.
+      unsure: That is fine. Look at the pictures again.
+      hint: What floats?
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: He lands it by a box.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: What makes a place safe?
+      options:
+      - id: a
+        text: A fair king
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: An unfair one
+        feedback: An unfair king would not keep people safe.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of protecting people.
+  product: A boat crossing to a safe land.
+  self_check:
+  - I made a boat.
+  - I crossed the sea.
+  - I said why they went.
+  paper: Draw the boat.
+checks:
+  a:
+    id: ih-g02.u4.ca
+    title: Check A
+    items:
+    - id: ih-g02.u4.ca.1
+      goal: ih-g02.u4.o1
+      kind: recall
+      rationale: Checks choose kindness in return.
+      type: choice
+      prompt: Where did some believers go?
+      options:
+      - id: a
+        text: To Abyssinia
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: To Quba
+        feedback: They crossed the sea to Abyssinia first.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the fair king.
+    - id: ih-g02.u4.ca.2
+      goal: ih-g02.u4.o2
+      kind: meaning
+      rationale: Checks point to Abyssinia on the map.
+      type: choice
+      prompt: What does fair mean?
+      options:
+      - id: a
+        text: Treating people equally
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Giving most to your friend
+        feedback: Fair means each person gets a proper turn.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of turns.
+    - id: ih-g02.u4.ca.3
+      goal: ih-g02.u4.o3
+      kind: source
+      rationale: Checks say a fair king kept them safe.
+      show: h:bukhari-3905
+      type: choice
+      prompt: This report speaks of hard days and what?
+      options:
+      - id: a
+        text: A journey to safety
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A trip to buy toys
+        feedback: They left to be safe, not for toys.
+      unsure: That is fine. Look at the pictures again.
+      hint: Why would people leave home?
+    - id: ih-g02.u4.ca.4
+      goal: ih-g02.u4.o4
+      kind: apply
+      rationale: Checks say many came back later.
+      type: choice
+      prompt: Someone is unkind. What helps?
+      options:
+      - id: a
+        text: Tell a grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Say a mean word back
+        feedback: Mean words add more hurt. A grown-up helps.
+      unsure: That is fine. Look at the pictures again.
+      hint: Who can help?
+    - id: ih-g02.u4.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Two children want one ball. What is fair?
+      options:
+      - id: a
+        text: Take turns
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Bigger child keeps it
+        feedback: Being bigger does not make it fair.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of both children.
+  b:
+    id: ih-g02.u4.cb
+    title: Check B
+    items:
+    - id: ih-g02.u4.cb.1
+      goal: ih-g02.u4.o1
+      kind: recall
+      rationale: Checks choose kindness in return.
+      type: choice
+      prompt: Who kept them safe there?
+      options:
+      - id: a
+        text: A fair king
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A cruel king
+        feedback: The Negus was known as a fair king.
+      unsure: That is fine. Look at the pictures again.
+      hint: What was the Negus like?
+    - id: ih-g02.u4.cb.2
+      goal: ih-g02.u4.o2
+      kind: meaning
+      rationale: Checks point to Abyssinia on the map.
+      type: choice
+      prompt: Why did they go?
+      options:
+      - id: a
+        text: To be safe
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: To go shopping
+        feedback: They went to find safety.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of hard days.
+    - id: ih-g02.u4.cb.3
+      goal: ih-g02.u4.o3
+      kind: source
+      rationale: Checks say a fair king kept them safe.
+      show: h:bukhari-3905
+      type: choice
+      prompt: This report tells of which journey?
+      options:
+      - id: a
+        text: Leaving Makkah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Building a House
+        feedback: The journey here is the move from Makkah.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of moving.
+    - id: ih-g02.u4.cb.4
+      goal: ih-g02.u4.o4
+      kind: apply
+      rationale: Checks say many came back later.
+      type: choice
+      prompt: You hear strange news. What helps?
+      options:
+      - id: a
+        text: Check with a grown-up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Tell your friends
+        feedback: Check surprising news before you share it.
+      unsure: That is fine. Look at the pictures again.
+      hint: Is it surely true?
+    - id: ih-g02.u4.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Someone needs a safe place. What is good?
+      options:
+      - id: a
+        text: Welcome them
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Make them wait outside
+        feedback: The fair king welcomed the believers.
+      unsure: That is fine. Look at the pictures again.
+      hint: What did the king do?
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

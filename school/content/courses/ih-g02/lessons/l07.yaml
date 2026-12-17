@@ -1,0 +1,166 @@
+id: ih-g02.u2.l7
+unit: ih-g02.u2
+number: 7
+slug: roads-out
+title: Roads out of Makkah
+question: Where did people go?
+outcome:
+  id: ih-g02.u2.o3
+  can: point to the roads that leave Makkah
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:museum-records
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Look at the picture map. Where can a road go?
+    options:
+    - id: a
+      text: From one town to another.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Only round in a circle.
+      feedback: This road leads to another town.
+    unsure: That is fine. Look at the pictures again.
+    hint: What does a road join?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-map-makkah
+  - type: story
+    text: 'Some believers left Makkah for other places.
+
+
+      One way went over the sea to Abyssinia.
+
+
+      Abyssinia was across the sea, in Africa.
+
+
+      Another way led to Madinah.
+
+
+      Madinah is north of Makkah.
+
+
+      Travellers used these routes to reach safety.
+
+
+      Our picture map is a simple sketch.
+
+
+      It is not to scale.
+
+
+      It shows roughly where places are.
+
+
+      Today, Omar traces a road with his finger.
+
+
+      He starts at Makkah.
+
+
+      He stops at Madinah.
+
+
+      Then he says both town names.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar traces today.
+    moves:
+    - label: Start
+      text: Makkah.
+    - label: Trace
+      text: Along a line.
+    - label: Stop
+      text: At another town.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which town is to the north of Makkah?
+    options:
+    - id: a
+      text: Madinah.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Abyssinia.
+      feedback: That is across the sea.
+    - id: c
+      text: Makkah.
+      feedback: We are starting from Makkah.
+    unsure: That is fine. Look at the pictures again.
+    hint: North is up on our map.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which way goes over the sea?
+    options:
+    - id: a
+      text: The way to Abyssinia.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The way to Madinah.
+      feedback: That way goes by land.
+    - id: c
+      text: The way to Quba.
+      feedback: Quba is on land, near Madinah.
+    unsure: That is fine. Look at the pictures again.
+    hint: Which place is across the water?
+    retry:
+      prompt: A traveller needs a boat. Where might they go?
+      options:
+      - id: a
+        text: To Abyssinia.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: To Madinah.
+        feedback: That way goes by land.
+      - id: c
+        text: To Quba.
+        feedback: Quba is on land.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Trace a road from Makkah with your finger.
+  - type: figure
+    asset: ih-g02-map-makkah
+recall:
+- id: ih-g02.u2.l7.r1
+  q: Where is Madinah on our map?
+  a: North of Makkah.
+- id: ih-g02.u2.l7.r2
+  q: Which way crosses the sea?
+  a: To Abyssinia.
+paper:
+  title: Trace it
+  text: Draw a line between two dots.
+adult_note: Trace roads on a paper map together.

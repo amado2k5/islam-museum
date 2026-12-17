@@ -1,0 +1,258 @@
+id: ih-g02.u2
+number: 2
+slug: unit-2
+title: Life in Makkah
+question: How did people live in Makkah?
+intro: Many people in Makkah traded. Prophet Muhammad lived there with Khadijah.
+lessons:
+- ih-g02.u2.l5
+- ih-g02.u2.l6
+- ih-g02.u2.l7
+- ih-g02.u2.l8
+likely_error: Thinking everyone stayed at home.
+repair: People travelled.
+summary_points:
+- Prophet Muhammad lived in Makkah.
+- Many people traded and travelled.
+- Roads led out to other lands.
+- Khadijah comforted him.
+key_visual: ih-g02-camel
+handout:
+  title: Travel bag
+  task: Pack a travel bag with a grown-up.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: ih-g02.u2.inv
+  title: Pack to travel
+  minutes: 10
+  brief: Choose things for a long trip.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Sami packs a bag.
+    - type: choice
+      id: act1
+      evidence: guided
+      prompt: What goes in?
+      options:
+      - id: a
+        text: A water jug
+        picture: is-g02-water-jug
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A bed
+        picture: is-g02-bed
+        feedback: A bed is too big to carry on a trip.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think what you can carry.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: He traces a road.
+    - type: order
+      id: act2
+      evidence: guided
+      prompt: Put these in order.
+      items:
+      - id: i1
+        text: Makkah
+      - id: i2
+        text: Road
+      - id: i3
+        text: Far land
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Start, road, arrive.
+      hint: Where does the trip begin?
+  product: A packed bag and a traced road.
+  self_check:
+  - I chose useful things.
+  - I traced a road.
+  - I said a place.
+  paper: Draw your bag.
+checks:
+  a:
+    id: ih-g02.u2.ca
+    title: Check A
+    items:
+    - id: ih-g02.u2.ca.1
+      goal: ih-g02.u2.o1
+      kind: recall
+      rationale: Checks say Muslims follow Prophet Muhammad.
+      type: choice
+      prompt: Who do Muslims follow?
+      options:
+      - id: a
+        text: Prophet Muhammad
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Ismail
+        feedback: Ismail lived long before. Muslims follow Prophet Muhammad.
+      unsure: That is fine. Look at the pictures again.
+      hint: Who lived in Makkah in our story?
+    - id: ih-g02.u2.ca.2
+      goal: ih-g02.u2.o2
+      kind: meaning
+      rationale: Checks choose trading and travelling.
+      type: choice
+      prompt: What is a trader?
+      options:
+      - id: a
+        text: Someone who buys and sells
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Someone who only farms
+        feedback: A trader buys and sells things.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of a shop.
+    - id: ih-g02.u2.ca.3
+      goal: ih-g02.u2.o3
+      kind: source
+      rationale: Checks point to the roads that leave Makkah.
+      show: h:bukhari-3
+      type: choice
+      prompt: This report tells of whose comfort?
+      options:
+      - id: a
+        text: Khadijah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Abu Bakr
+        feedback: This report tells how Khadijah comforted him.
+      unsure: That is fine. Look at the pictures again.
+      hint: Who was at home with him?
+    - id: ih-g02.u2.ca.4
+      goal: ih-g02.u2.o4
+      kind: apply
+      rationale: Checks say she was the wife of Prophet Muhammad.
+      type: choice
+      prompt: You go far. What do you take?
+      options:
+      - id: a
+        text: Water and food
+        picture: is-g02-water-jug
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only your toys
+        picture: is-g02-toy-box
+        feedback: Toys are fun, but food and water come first.
+      unsure: That is fine. Look at the pictures again.
+      hint: What do bodies need?
+    - id: ih-g02.u2.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A friend is shaken. What helps?
+      options:
+      - id: a
+        text: Kind words
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Lots of questions
+        feedback: Kind words help before many questions.
+      unsure: That is fine. Look at the pictures again.
+      hint: What calms you?
+  b:
+    id: ih-g02.u2.cb
+    title: Check B
+    items:
+    - id: ih-g02.u2.cb.1
+      goal: ih-g02.u2.o1
+      kind: recall
+      rationale: Checks say Muslims follow Prophet Muhammad.
+      type: choice
+      prompt: Which way leads north on our map?
+      options:
+      - id: a
+        text: To Madinah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: To Abyssinia
+        feedback: Abyssinia is across the sea, not north.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think which dot is higher.
+    - id: ih-g02.u2.cb.2
+      goal: ih-g02.u2.o2
+      kind: meaning
+      rationale: Checks choose trading and travelling.
+      type: choice
+      prompt: What did many people in Makkah do?
+      options:
+      - id: a
+        text: Traded and travelled
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Grew big orchards
+        feedback: The valley had no crops, so no orchards.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of buying and selling.
+    - id: ih-g02.u2.cb.3
+      goal: ih-g02.u2.o3
+      kind: source
+      rationale: Checks point to the roads that leave Makkah.
+      show: q:9:40
+      type: choice
+      prompt: This verse is about Allah helping whom?
+      options:
+      - id: a
+        text: His Messenger
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A trader
+        feedback: The verse speaks of Allah helping His Messenger.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the man in Makkah.
+    - id: ih-g02.u2.cb.4
+      goal: ih-g02.u2.o4
+      kind: apply
+      rationale: Checks say she was the wife of Prophet Muhammad.
+      type: choice
+      prompt: A road leaves town. Where can it go?
+      options:
+      - id: a
+        text: To another town
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only round in a circle
+        feedback: A road joins one place to another.
+      unsure: That is fine. Look at the pictures again.
+      hint: What does a road join?
+    - id: ih-g02.u2.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A shopkeeper buys and sells. What is that?
+      options:
+      - id: a
+        text: Trading
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Farming
+        feedback: Buying and selling is called trading.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of money and goods.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

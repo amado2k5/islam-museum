@@ -1,0 +1,168 @@
+id: ih-g02.u8.l32
+unit: ih-g02.u8
+number: 32
+slug: tell-the-journey
+title: My journey
+question: Can you tell the whole journey?
+outcome:
+  id: ih-g02.u8.o4
+  can: tell the journey with place cards
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:museum-records
+- q:9:40
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: What helps you tell a journey?
+    options:
+    - id: a
+      text: Place cards in order.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Cards all mixed up.
+      feedback: Order helps the listener.
+    unsure: That is fine. Look at the pictures again.
+    hint: What keeps a story clear?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-map-makkah
+  - type: story
+    text: 'Now it is your turn to tell the journey.
+
+
+      Start at Makkah.
+
+
+      Say that some people were unkind there.
+
+
+      Say that two friends left together.
+
+
+      Say that they waited in a cave.
+
+
+      Say that they stayed at Quba.
+
+
+      End in Madinah with a warm welcome.
+
+
+      Move a small stone along your map.
+
+
+      Today, Lina tells the journey to her mum.
+
+
+      She takes her time at each place.
+
+
+      Her mum listens and smiles.'
+  - type: source
+    ref: q:9:40
+    teach_heading: What it says
+    teach: This verse tells of the two in the cave.
+  - type: example
+    title: Watch how
+    setup: Watch how Lina tells it today.
+    moves:
+    - label: Start
+      text: '"We start in Makkah."'
+    - label: Middle
+      text: '"They waited in a cave."'
+    - label: End
+      text: '"They reached Madinah."'
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put your telling in order.
+    items:
+    - id: i1
+      text: Start in Makkah
+    - id: i2
+      text: Wait in the cave
+    - id: i3
+      text: Rest at Quba
+    - id: i4
+      text: Arrive in Madinah
+    orders:
+    - - i1
+      - i2
+      - i3
+      - i4
+    why: Makkah, cave, Quba, Madinah.
+    hint: Where did they set out from?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What ends the journey?
+    options:
+    - id: a
+      text: A welcome in Madinah.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A wait in the cave.
+      feedback: The cave is on the way.
+    - id: c
+      text: A rest at Quba.
+      feedback: Quba comes just before the end.
+    unsure: That is fine. Look at the pictures again.
+    hint: Where did the travellers arrive?
+    retry:
+      prompt: A friend asks for your journey. What do you use?
+      options:
+      - id: a
+        text: A map and a stone.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Cards in any order.
+        feedback: Order helps your friend follow.
+      - id: c
+        text: Only the last place.
+        feedback: A journey has a start and stops.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Tell the journey with a stone on the map.
+  - type: figure
+    asset: ih-g02-map-makkah
+recall:
+- id: ih-g02.u8.l32.r1
+  q: Where does the journey end?
+  a: In Madinah.
+- id: ih-g02.u8.l32.r2
+  q: Name one stop.
+  a: The cave or Quba.
+paper:
+  title: Journey map
+  text: Draw your map with four dots.
+adult_note: Listen to your child tell the story in their way.

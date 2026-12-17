@@ -1,0 +1,171 @@
+id: ih-g02.u7.l26
+unit: ih-g02.u7
+number: 26
+slug: greeted-in-madinah
+title: Warm greetings
+question: Who came to greet them?
+outcome:
+  id: ih-g02.u7.o2
+  can: choose the people who welcomed them
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:59:9
+- w:museum-records
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A visitor is coming. Who can welcome them?
+    options:
+    - id: a
+      text: Family and friends.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Only people they know well.
+      feedback: New people need a welcome too.
+    unsure: That is fine. Look at the pictures again.
+    hint: Who opens the door to guests?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-door
+  - type: story
+    text: 'People in Madinah were glad they had come.
+
+
+      They welcomed Prophet Muhammad with joy.
+
+
+      They welcomed the other believers too.
+
+
+      One man had Prophet Muhammad stay in his house.
+
+
+      His name was Abu Ayyub.
+
+
+      The Qur''an praises people who welcomed those who came.
+
+
+      Today, Grandpa comes to visit Omar.
+
+
+      Omar goes to the door with Mum.
+
+
+      He brings Grandpa a cup of water.
+
+
+      He shows him a soft seat.
+
+
+      Grandpa smiles.'
+  - type: source
+    ref: q:59:9
+    teach_heading: What it says
+    teach: This verse praises the welcoming people of the town.
+  - type: example
+    title: Watch how
+    setup: Watch how Omar welcomes today.
+    moves:
+    - label: Door
+      text: He goes with Mum.
+    - label: Water
+      text: He brings water.
+    - label: Seat
+      text: He points to a chair.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the welcomes.
+    categories:
+    - id: 'yes'
+      label: A welcome
+    - id: 'no'
+      label: Not a welcome
+    items:
+    - id: i1
+      text: Opening the door with a grown-up
+      category: 'yes'
+      feedback: Yes.
+    - id: i2
+      text: Offering water
+      category: 'yes'
+      feedback: Yes.
+    - id: i3
+      text: Staying hidden
+      category: 'no'
+      feedback: A guest wants to be greeted.
+    hint: How would a guest feel?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Who welcomed them in Madinah?
+    options:
+    - id: a
+      text: The people there.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The people of Makkah.
+      feedback: They had left Makkah.
+    - id: c
+      text: The king of Abyssinia.
+      feedback: He welcomed others, across the sea.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think who lived where they arrived.
+    retry:
+      prompt: A grandparent visits. What is kind?
+      options:
+      - id: a
+        text: Greet and bring water with help.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Wave and keep playing.
+        feedback: Stop and greet them properly.
+      - id: c
+        text: Wait in your room.
+        feedback: Come and welcome them.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Greet someone at home warmly.
+  - type: figure
+    asset: is-g02-door
+recall:
+- id: ih-g02.u7.l26.r1
+  q: Were people glad?
+  a: Yes.
+- id: ih-g02.u7.l26.r2
+  q: What can you bring a guest?
+  a: Water.
+paper:
+  title: Welcome
+  text: Draw a door with a flower.
+adult_note: Practise greeting a family visitor.

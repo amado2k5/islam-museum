@@ -1,0 +1,158 @@
+id: ih-g02.u6.l23
+unit: ih-g02.u6
+number: 23
+slug: do-not-grieve
+title: Do not be sad
+question: What did Prophet Muhammad say there?
+outcome:
+  id: ih-g02.u6.o3
+  can: 'retell: do not be sad, Allah is with us'
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:9:40
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A friend is worried. What can you say?
+    options:
+    - id: a
+      text: Do not worry. I am here.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: There is nothing to talk about.
+      feedback: Kind words help a worried friend.
+    unsure: That is fine. Look at the pictures again.
+    hint: What would calm you?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-cave
+  - type: story
+    text: 'Prophet Muhammad and Abu Bakr were in the cave.
+
+
+      The Qur''an tells us what was said there.
+
+
+      Prophet Muhammad spoke to his companion.
+
+
+      He said, "Do not be sad. Allah is with us."
+
+
+      The verse says Allah sent down calm.
+
+
+      It says Allah helped His Messenger.
+
+
+      Calm words can help a friend.
+
+
+      Today, Sami''s friend is worried about a swim.
+
+
+      Sami stays close to him.
+
+
+      He says, "I am with you."
+
+
+      His friend takes a slow breath.'
+  - type: source
+    ref: q:9:40
+    teach_heading: What it says
+    teach: This verse gives the words said in the cave.
+  - type: example
+    title: Watch how
+    setup: Watch how Sami comforts today.
+    moves:
+    - label: See
+      text: His friend is worried.
+    - label: Say
+      text: '"I am with you."'
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What were the calm words?
+    options:
+    - id: a
+      text: Do not be sad, Allah is with us.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: We must go back to Makkah.
+      feedback: The words told him not to be sad.
+    - id: c
+      text: Run fast, they are near.
+      feedback: The words were calm.
+    unsure: That is fine. Look at the pictures again.
+    hint: What words would give hope?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A friend is scared before a swim. What helps?
+    options:
+    - id: a
+      text: Stay near and speak kindly.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Tell them to jump in fast.
+      feedback: A scared friend needs time.
+    - id: c
+      text: Say swimming is easy.
+      feedback: Stay near and be gentle.
+    unsure: That is fine. Look at the pictures again.
+    hint: What helps a scared friend?
+    retry:
+      prompt: Your cousin is sad. What can you say?
+      options:
+      - id: a
+        text: I am with you.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Please stop being sad.
+        feedback: Staying near helps more.
+      - id: c
+        text: See you later.
+        feedback: Stay close for a while.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Allah is with us."
+  - type: figure
+    asset: ih-g02-cave
+recall:
+- id: ih-g02.u6.l23.r1
+  q: What was said in the cave?
+  a: Do not be sad, Allah is with us.
+- id: ih-g02.u6.l23.r2
+  q: How can words help?
+  a: They can calm.
+paper:
+  title: Calm words
+  text: Draw a lamp in a cave.
+adult_note: Talk about feeling worried and how to share it.

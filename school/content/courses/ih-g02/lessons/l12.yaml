@@ -1,0 +1,169 @@
+id: ih-g02.u3.l12
+unit: ih-g02.u3
+number: 12
+slug: small-to-more
+title: From few to more
+question: How did their number grow?
+outcome:
+  id: ih-g02.u3.o4
+  can: 'put cards in order: one, then more'
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-3
+- w:museum-records
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: One seed, then many seeds. What happened?
+    options:
+    - id: a
+      text: The pile grew.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: It stayed just one.
+      feedback: Look again. There are many now.
+    unsure: That is fine. Look at the pictures again.
+    hint: Compare before and after.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-seeds
+  - type: story
+    text: 'At first only a few people believed.
+
+
+      Khadijah is remembered as the first to believe.
+
+
+      Abu Bakr was one of the early believers too.
+
+
+      Then more people believed.
+
+
+      Later, some crossed the sea to Abyssinia.
+
+
+      People in Madinah came to believe as well.
+
+
+      The group grew bigger over time.
+
+
+      Not everyone in Makkah believed.
+
+
+      Today, Lina makes a pile of beans.
+
+
+      She starts with just one bean.
+
+
+      She adds a few more.
+
+
+      Then she adds many more.
+
+
+      She sees that the pile has grown.'
+  - type: example
+    title: Watch how
+    setup: Watch how Lina builds the pile.
+    moves:
+    - label: One
+      text: She puts down one bean.
+    - label: More
+      text: She adds more beans.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the piles in order.
+    items:
+    - id: i1
+      text: One bean
+    - id: i2
+      text: Some beans
+    - id: i3
+      text: Many beans
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: One, then more, then many.
+    hint: Which pile has the fewest?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: How did the group start?
+    options:
+    - id: a
+      text: Very small.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: With a huge crowd.
+      feedback: It started with only a few.
+    - id: c
+      text: With nobody at all.
+      feedback: A few people believed first.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think who believed at first.
+    retry:
+      prompt: A club starts with two children. What can happen?
+      options:
+      - id: a
+        text: It grows slowly.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: It has fifty children at once.
+        feedback: Clubs often grow bit by bit.
+      - id: c
+        text: It must always stay two.
+        feedback: More children can join.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "It began small."
+  - type: figure
+    asset: is-g02-seeds
+recall:
+- id: ih-g02.u3.l12.r1
+  q: Did it start big or small?
+  a: Small.
+- id: ih-g02.u3.l12.r2
+  q: Name one early believer.
+  a: Khadijah or Abu Bakr.
+paper:
+  title: Growing pile
+  text: Draw dots in growing piles.
+adult_note: Count seeds into bigger piles.

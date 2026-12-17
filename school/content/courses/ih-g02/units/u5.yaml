@@ -1,0 +1,256 @@
+id: ih-g02.u5
+number: 5
+slug: unit-5
+title: Getting ready
+question: Who waited in Madinah?
+intro: Madinah was green. Its people welcomed the believers.
+lessons:
+- ih-g02.u5.l17
+- ih-g02.u5.l18
+- ih-g02.u5.l19
+- ih-g02.u5.l20
+likely_error: Thinking everyone left at once.
+repair: They went in small groups.
+summary_points:
+- Madinah is north of Makkah.
+- The helpers welcomed travellers.
+- Sharing can be food or a place.
+- Believers left in small groups.
+key_visual: ih-g02-palm-trees
+handout:
+  title: Guest room
+  task: Make room for a guest with cushions.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: ih-g02.u5.inv
+  title: Welcome corner
+  minutes: 10
+  brief: Get a welcome corner ready.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Sami finds a cushion.
+    - type: choice
+      id: act1
+      evidence: guided
+      prompt: Who is welcome?
+      options:
+      - id: a
+        text: A new friend
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only old friends
+        feedback: New friends need a welcome too.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of a new child.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: He packs a small bag.
+    - type: order
+      id: act2
+      evidence: guided
+      prompt: Put these in order.
+      items:
+      - id: i1
+        text: Pack
+      - id: i2
+        text: Walk
+      - id: i3
+        text: Arrive
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: Pack, walk, arrive.
+      hint: What do you do before leaving?
+  product: A welcome corner.
+  self_check:
+  - I made a seat.
+  - I offered water.
+  - I shared.
+  paper: Draw your corner.
+checks:
+  a:
+    id: ih-g02.u5.ca
+    title: Check A
+    items:
+    - id: ih-g02.u5.ca.1
+      goal: ih-g02.u5.o1
+      kind: recall
+      rationale: Checks point to Madinah on the picture map.
+      type: choice
+      prompt: Which town is north of Makkah?
+      options:
+      - id: a
+        text: Madinah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Abyssinia
+        feedback: Abyssinia is across the sea. Madinah is north.
+      unsure: That is fine. Look at the pictures again.
+      hint: Look higher on the map.
+    - id: ih-g02.u5.ca.2
+      goal: ih-g02.u5.o2
+      kind: meaning
+      rationale: Checks retell the verse about welcoming.
+      type: choice
+      prompt: Who were the helpers?
+      options:
+      - id: a
+        text: People who welcomed
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: People who travelled far
+        feedback: The helpers are remembered for welcoming others.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of an open door.
+    - id: ih-g02.u5.ca.3
+      goal: ih-g02.u5.o3
+      kind: source
+      rationale: Checks choose sharing a home and food.
+      show: q:59:9
+      type: choice
+      prompt: This verse praises people who what?
+      options:
+      - id: a
+        text: Put others first
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Kept the best
+        feedback: The verse says they put others first.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of kindness.
+    - id: ih-g02.u5.ca.4
+      goal: ih-g02.u5.o4
+      kind: apply
+      rationale: Checks say believers left in small groups.
+      type: choice
+      prompt: A friend has no lunch. What helps?
+      options:
+      - id: a
+        text: Share with a grown-up
+        picture: is-g02-share-plate
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Eat yours quickly
+        picture: is-g02-bread
+        feedback: Your friend is hungry now. Ask to share.
+      unsure: That is fine. Look at the pictures again.
+      hint: How would your friend feel?
+    - id: ih-g02.u5.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A new family moves in. What is kind?
+      options:
+      - id: a
+        text: Welcome them
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only watch them
+        feedback: A kind hello helps a new family.
+      unsure: That is fine. Look at the pictures again.
+      hint: What would help them feel at home?
+  b:
+    id: ih-g02.u5.cb
+    title: Check B
+    items:
+    - id: ih-g02.u5.cb.1
+      goal: ih-g02.u5.o1
+      kind: recall
+      rationale: Checks point to Madinah on the picture map.
+      type: choice
+      prompt: What grew in Madinah?
+      options:
+      - id: a
+        text: Date palms
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only sand
+        feedback: Madinah had water and many palm trees.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of an oasis with water.
+    - id: ih-g02.u5.cb.2
+      goal: ih-g02.u5.o2
+      kind: meaning
+      rationale: Checks retell the verse about welcoming.
+      type: choice
+      prompt: How did believers leave?
+      options:
+      - id: a
+        text: In small groups
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: All on one day
+        feedback: They went in small groups, not all together.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of packing and moving.
+    - id: ih-g02.u5.cb.3
+      goal: ih-g02.u5.o3
+      kind: source
+      rationale: Checks choose sharing a home and food.
+      show: q:59:9
+      type: choice
+      prompt: This verse speaks about welcoming whom?
+      options:
+      - id: a
+        text: Those who came to them
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only their old friends
+        feedback: The verse speaks of those who moved to them.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of newcomers.
+    - id: ih-g02.u5.cb.4
+      goal: ih-g02.u5.o4
+      kind: apply
+      rationale: Checks say believers left in small groups.
+      type: choice
+      prompt: A cousin is tired. What helps?
+      options:
+      - id: a
+        text: Offer a cushion
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Play tag
+        feedback: A tired person needs rest, not a game.
+      unsure: That is fine. Look at the pictures again.
+      hint: What does a tired body need?
+    - id: ih-g02.u5.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A class walks to the hall. What is safe?
+      options:
+      - id: a
+        text: Small groups with an adult
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Racing each other
+        feedback: Walking together with a grown-up is safer.
+      unsure: That is fine. Look at the pictures again.
+      hint: Who looks after you?
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

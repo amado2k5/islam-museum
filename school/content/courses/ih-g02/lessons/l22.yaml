@@ -1,0 +1,169 @@
+id: ih-g02.u6.l22
+unit: ih-g02.u6
+number: 22
+slug: the-cave
+title: Waiting in the cave
+question: Where did they wait?
+outcome:
+  id: ih-g02.u6.o2
+  can: place the cave card on the path
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:9:40
+- w:museum-records
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: It is not safe to go yet. What helps?
+    options:
+    - id: a
+      text: Wait somewhere safe.
+      correct: true
+      feedback: Yes. Wait.
+    - id: b
+      text: Go now, safe or not.
+      feedback: Waiting can be wise.
+    unsure: That is fine. Look at the pictures again.
+    hint: What is wise when it is not safe?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-cave
+  - type: story
+    text: 'On the way the two friends stopped in a cave.
+
+
+      It was called the cave of Thawr.
+
+
+      They stayed there for three days.
+
+
+      A verse speaks of the two in the cave.
+
+
+      After that they went on towards Madinah.
+
+
+      Waiting can be part of a journey.
+
+
+      Today, Lina and Gran are walking home.
+
+
+      It starts to rain.
+
+
+      They wait in a safe shop doorway.
+
+
+      The rain stops.
+
+
+      Then they walk on together.'
+  - type: example
+    title: Watch how
+    setup: Watch how Lina waits today.
+    moves:
+    - label: Stop
+      text: Rain begins.
+    - label: Wait
+      text: They wait with Gran.
+    - label: Go
+      text: The rain stops.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:9:40
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the journey in order.
+    items:
+    - id: i1
+      text: Leave Makkah
+      picture: ih-g02-map-makkah
+    - id: i2
+      text: Wait in the cave
+      picture: ih-g02-cave
+    - id: i3
+      text: Go on to Madinah
+      picture: ih-g02-map-madinah
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: They left, waited, then went on.
+    hint: Where did the journey begin?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: How long did they wait?
+    options:
+    - id: a
+      text: Three days.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: One day.
+      feedback: It was longer than one day.
+    - id: c
+      text: A whole year.
+      feedback: It was much shorter than a year.
+    unsure: That is fine. Look at the pictures again.
+    hint: Was it days or a year?
+    retry:
+      prompt: It starts to rain hard on your walk. What helps?
+      options:
+      - id: a
+        text: Wait safely with your grown-up.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Run home ahead by yourself.
+        feedback: Stay together.
+      - id: c
+        text: Keep walking in the hard rain.
+        feedback: Wait somewhere safe first.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Make a den and wait quietly.
+  - type: safety
+    title: Stay safe
+    text: Never go into a real cave without a grown-up.
+recall:
+- id: ih-g02.u6.l22.r1
+  q: Where did they stop?
+  a: In a cave.
+- id: ih-g02.u6.l22.r2
+  q: How long?
+  a: Three days.
+paper:
+  title: Cave shape
+  text: Draw a round cave door.
+adult_note: Make a den with a blanket and wait quietly.

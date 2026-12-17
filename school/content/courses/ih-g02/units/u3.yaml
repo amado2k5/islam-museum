@@ -1,0 +1,254 @@
+id: ih-g02.u3
+number: 3
+slug: unit-3
+title: The first believers
+question: Who were the first believers?
+intro: A small group believed. They learned and helped each other.
+lessons:
+- ih-g02.u3.l9
+- ih-g02.u3.l10
+- ih-g02.u3.l11
+- ih-g02.u3.l12
+likely_error: Thinking the community started big.
+repair: It started small.
+summary_points:
+- Khadijah comforted him.
+- Abu Bakr was a close friend.
+- The believers learned and helped.
+- The group grew slowly.
+key_visual: is-g02-seeds
+handout:
+  title: Growing pile
+  task: Count seeds into a growing pile.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: ih-g02.u3.inv
+  title: Growing pile
+  minutes: 10
+  brief: Count beans into bigger piles.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina puts one bean down.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put the piles in order.
+      items:
+      - id: i1
+        text: One
+      - id: i2
+        text: Some
+      - id: i3
+        text: Many
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: One, some, many.
+      hint: Which pile is smallest?
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: She shares a bean with her brother.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: What helps friends?
+      options:
+      - id: a
+        text: Sharing
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Grabbing
+        feedback: Grabbing leaves others with nothing.
+      unsure: That is fine. Look at the pictures again.
+      hint: What feels kind?
+  product: Piles from small to big.
+  self_check:
+  - I started with one.
+  - I added more.
+  - I shared.
+  paper: Draw three piles.
+checks:
+  a:
+    id: ih-g02.u3.ca
+    title: Check A
+    items:
+    - id: ih-g02.u3.ca.1
+      goal: ih-g02.u3.o1
+      kind: recall
+      rationale: Checks retell Khadijah's kind words.
+      type: choice
+      prompt: Who comforted Prophet Muhammad?
+      options:
+      - id: a
+        text: Khadijah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The Negus
+        feedback: The Negus was a king in another land.
+      unsure: That is fine. Look at the pictures again.
+      hint: Who was at home with him?
+    - id: ih-g02.u3.ca.2
+      goal: ih-g02.u3.o2
+      kind: meaning
+      rationale: Checks say Abu Bakr was a close friend.
+      type: choice
+      prompt: Who was a close friend?
+      options:
+      - id: a
+        text: Abu Bakr
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The Negus
+        feedback: Abu Bakr was his friend on the journey.
+      unsure: That is fine. Look at the pictures again.
+      hint: Who travelled with him?
+    - id: ih-g02.u3.ca.3
+      goal: ih-g02.u3.o3
+      kind: source
+      rationale: Checks choose learning and helping.
+      show: h:bukhari-3
+      type: choice
+      prompt: This report tells of whose kind words?
+      options:
+      - id: a
+        text: Khadijah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Abu Bakr
+        feedback: This report tells of Khadijah speaking to him.
+      unsure: That is fine. Look at the pictures again.
+      hint: Who was at home with him?
+    - id: ih-g02.u3.ca.4
+      goal: ih-g02.u3.o4
+      kind: apply
+      rationale: 'Checks put cards in order: one, then more.'
+      type: choice
+      prompt: A new child joins. What helps?
+      options:
+      - id: a
+        text: Include them
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Wait and watch
+        feedback: You can invite a new child first.
+      unsure: That is fine. Look at the pictures again.
+      hint: What would you like, if new?
+    - id: ih-g02.u3.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A plant grows. How does it start?
+      options:
+      - id: a
+        text: Small
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Already huge
+        feedback: A seed starts small and grows.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of a seed.
+  b:
+    id: ih-g02.u3.cb
+    title: Check B
+    items:
+    - id: ih-g02.u3.cb.1
+      goal: ih-g02.u3.o1
+      kind: recall
+      rationale: Checks retell Khadijah's kind words.
+      type: choice
+      prompt: How did the group grow?
+      options:
+      - id: a
+        text: Little by little
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: All in one day
+        feedback: The group grew bit by bit.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of the bean pile.
+    - id: ih-g02.u3.cb.2
+      goal: ih-g02.u3.o2
+      kind: meaning
+      rationale: Checks say Abu Bakr was a close friend.
+      type: choice
+      prompt: What did believers do together?
+      options:
+      - id: a
+        text: Learn and help
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Work alone
+        feedback: Friends learn better when they help.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of friends.
+    - id: ih-g02.u3.cb.3
+      goal: ih-g02.u3.o3
+      kind: source
+      rationale: Checks choose learning and helping.
+      show: h:bukhari-3905
+      type: choice
+      prompt: This report says who travelled with him?
+      options:
+      - id: a
+        text: Abu Bakr
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Ismail
+        feedback: The close friend we learned about is Abu Bakr.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of his close friend.
+    - id: ih-g02.u3.cb.4
+      goal: ih-g02.u3.o4
+      kind: apply
+      rationale: 'Checks put cards in order: one, then more.'
+      type: choice
+      prompt: A friend drops books. What helps?
+      options:
+      - id: a
+        text: Help pick them up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Wait and watch
+        feedback: Waiting is patient, but helping is kinder.
+      unsure: That is fine. Look at the pictures again.
+      hint: What would a friend do?
+    - id: ih-g02.u3.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A new club starts. How?
+      options:
+      - id: a
+        text: With a few
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: With everyone
+        feedback: Our story began with only a few believers.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think how ours began.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

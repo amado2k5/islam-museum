@@ -1,0 +1,166 @@
+id: ih-g02.u7.l25
+unit: ih-g02.u7
+number: 25
+slug: quba-before-madinah
+title: Quba, then Madinah
+question: Where did they stop near Madinah?
+outcome:
+  id: ih-g02.u7.o1
+  can: put Quba before Madinah
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:museum-records
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which comes first on the way in?
+    options:
+    - id: a
+      text: Quba, then Madinah.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Madinah, then Quba.
+      feedback: Quba is first.
+    unsure: That is fine. Look at the pictures again.
+    hint: Which one did they reach first?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-cave
+  - type: story
+    text: 'The two friends left the cave.
+
+
+      First they reached Quba.
+
+
+      They stayed there for some days.
+
+
+      After that they went into Madinah.
+
+
+      So Quba comes before Madinah.
+
+
+      Knowing the order helps us tell the story.
+
+
+      First, next and last are helpful words.
+
+
+      Today, Lina tells Dad about her morning.
+
+
+      First she wakes up.
+
+
+      Next she eats breakfast.
+
+
+      Last she brushes her teeth.
+
+
+      Then Dad tells his morning in order too.
+
+
+      Lina listens for the order words.'
+  - type: example
+    title: Watch how
+    setup: Watch how Lina tells order today.
+    moves:
+    - label: First
+      text: She wakes.
+    - label: Next
+      text: She eats.
+    - label: Last
+      text: She brushes her teeth.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: Cave
+    - id: i2
+      text: Quba
+    - id: i3
+      text: Madinah
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: Cave, then Quba, then Madinah.
+    hint: Where did they wait at the start?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which word tells the first thing?
+    options:
+    - id: a
+      text: First.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Last.
+      feedback: Last is the end.
+    - id: c
+      text: Next.
+      feedback: Next comes after first.
+    unsure: That is fine. Look at the pictures again.
+    hint: Which word means the beginning?
+    retry:
+      prompt: 'A morning story: wake, eat, brush. What is last?'
+      options:
+      - id: a
+        text: Brush.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Wake.
+        feedback: Waking is first.
+      - id: c
+        text: Eat.
+        feedback: Eating is in the middle.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "first, next, last" about your day.
+  - type: figure
+    asset: ih-g02-cave
+recall:
+- id: ih-g02.u7.l25.r1
+  q: What came before Madinah?
+  a: Quba.
+- id: ih-g02.u7.l25.r2
+  q: Name the three order words.
+  a: First, next, last.
+paper:
+  title: Order strip
+  text: 'Draw three boxes: first, next, last.'
+adult_note: Tell your day with first, next, last.

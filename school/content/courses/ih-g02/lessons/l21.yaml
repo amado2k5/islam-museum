@@ -1,0 +1,168 @@
+id: ih-g02.u6.l21
+unit: ih-g02.u6
+number: 21
+slug: two-friends
+title: Two friends travel
+question: Who went with Abu Bakr?
+outcome:
+  id: ih-g02.u6.o1
+  can: choose Prophet Muhammad and Abu Bakr
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-3905
+- q:9:40
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Two friends travel together. How is that?
+    options:
+    - id: a
+      text: Safer with a friend.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Just the same as alone.
+      feedback: A friend can help you.
+    unsure: That is fine. Look at the pictures again.
+    hint: How can a friend help?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-path
+  - type: story
+    text: 'Prophet Muhammad left Makkah with Abu Bakr.
+
+
+      They left quietly to stay safe.
+
+
+      They wanted to reach Madinah.
+
+
+      Abu Bakr asked to go with him.
+
+
+      His daughter Asma brought them food.
+
+
+      His son Abdullah brought them news.
+
+
+      Later, a guide showed them the way.
+
+
+      Today, Sami goes for a walk with Dad.
+
+
+      They take water and dates.
+
+
+      They walk side by side.
+
+
+      They tell Mum before they go.'
+  - type: example
+    title: Watch how
+    setup: Watch how Sami gets ready today.
+    moves:
+    - label: Water
+      text: He packs water.
+    - label: Dates
+      text: He packs dates.
+    - label: Walk
+      text: He walks with Dad.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3905
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: q:9:40
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Who travelled with Abu Bakr?
+    options:
+    - id: a
+      text: Prophet Muhammad.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Ismail.
+      feedback: Ismail lived long before.
+    - id: c
+      text: The king of Abyssinia.
+      feedback: The king stayed in his own land.
+    unsure: That is fine. Look at the pictures again.
+    hint: Who was in the cave with him?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: You go on a long walk. Who goes too?
+    options:
+    - id: a
+      text: A trusted grown-up.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Only a small friend.
+      feedback: Children need a grown-up.
+    - id: c
+      text: Just your teddy.
+      feedback: A grown-up keeps you safe.
+    unsure: That is fine. Look at the pictures again.
+    hint: Who keeps you safe?
+    retry:
+      prompt: A friend invites you to walk far. What helps?
+      options:
+      - id: a
+        text: Ask your grown-up first.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Go and tell later.
+        feedback: Ask before you go.
+      - id: c
+        text: Go with the friend alone.
+        feedback: A grown-up needs to know.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "I walk with a grown-up."
+  - type: safety
+    title: Stay safe
+    text: Never leave home without telling a trusted grown-up.
+  - type: figure
+    asset: hd-g02-path
+recall:
+- id: ih-g02.u6.l21.r1
+  q: Who were the two travellers?
+  a: Prophet Muhammad and Abu Bakr.
+- id: ih-g02.u6.l21.r2
+  q: Where were they going?
+  a: To Madinah.
+paper:
+  title: Two dots
+  text: Draw two dots walking a line.
+adult_note: 'Say clearly: walk only with a grown-up.'

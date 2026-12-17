@@ -1,0 +1,256 @@
+id: ih-g02.u1
+number: 1
+slug: unit-1
+title: Makkah long ago
+question: What was Makkah like long ago?
+intro: Our story starts in Makkah, a dry valley with a sacred House.
+lessons:
+- ih-g02.u1.l1
+- ih-g02.u1.l2
+- ih-g02.u1.l3
+- ih-g02.u1.l4
+likely_error: Thinking Makkah had many farms.
+repair: The verse says no crops grew there.
+summary_points:
+- The story begins in Makkah.
+- Makkah had no farms.
+- Ibrahim and Ismail raised the walls.
+- A picture map shows places.
+key_visual: ih-g02-map-makkah
+handout:
+  title: Dry valley
+  task: Make a dry valley with sand or paper.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: ih-g02.u1.inv
+  title: Build a valley
+  minutes: 10
+  brief: Make a dry valley and a wall.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina puts sand in a tray.
+    - type: choice
+      id: act1
+      evidence: guided
+      prompt: What grows there easily?
+      options:
+      - id: a
+        text: Very little
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Big orchards
+        feedback: A dry valley has too little water for orchards.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think what plants need.
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: Omar builds a wall.
+    - type: order
+      id: act2
+      evidence: guided
+      prompt: Put these in order.
+      items:
+      - id: i1
+        text: One stone
+      - id: i2
+        text: A low wall
+      - id: i3
+        text: A tall wall
+      orders:
+      - - i1
+        - i2
+        - i3
+      why: A wall grows from the bottom up.
+      hint: What comes before a wall?
+  product: A small valley with a wall.
+  self_check:
+  - I made sand.
+  - I built a wall.
+  - I said a place name.
+  paper: Draw the valley.
+checks:
+  a:
+    id: ih-g02.u1.ca
+    title: Check A
+    items:
+    - id: ih-g02.u1.ca.1
+      goal: ih-g02.u1.o1
+      kind: recall
+      rationale: Checks point to Makkah on a picture map.
+      type: choice
+      prompt: Where does our story begin?
+      options:
+      - id: a
+        text: Makkah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Abyssinia
+        feedback: Abyssinia comes later. We start in Makkah.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think where it began.
+    - id: ih-g02.u1.ca.2
+      goal: ih-g02.u1.o2
+      kind: meaning
+      rationale: Checks retell Ibrahim asking for fruit for his family.
+      type: choice
+      prompt: What kind of valley was it?
+      options:
+      - id: a
+        text: A dry one
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A green farm
+        feedback: The verse says this valley had no crops.
+      unsure: That is fine. Look at the pictures again.
+      hint: What did the verse say?
+    - id: ih-g02.u1.ca.3
+      goal: ih-g02.u1.o3
+      kind: source
+      rationale: Checks say they raised the walls of the House.
+      show: q:14:37
+      type: choice
+      prompt: This verse says the valley had what?
+      options:
+      - id: a
+        text: No crops
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Many crops
+        feedback: The verse says no crops grew there.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think about farms.
+    - id: ih-g02.u1.ca.4
+      goal: ih-g02.u1.o4
+      kind: apply
+      rationale: Checks choose a few plants and no fields.
+      type: choice
+      prompt: A friend says Makkah had big farms. What do you say?
+      options:
+      - id: a
+        text: No crops grew there
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Yes, huge farms
+        feedback: The verse says no crops, so no big farms.
+      unsure: That is fine. Look at the pictures again.
+      hint: The verse.
+    - id: ih-g02.u1.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: A dry garden needs what?
+      options:
+      - id: a
+        text: Water and care
+        picture: is-g02-water-jug
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Only toys
+        picture: is-g02-toy-box
+        feedback: Plants need water and care to grow.
+      unsure: That is fine. Look at the pictures again.
+      hint: What do plants drink?
+  b:
+    id: ih-g02.u1.cb
+    title: Check B
+    items:
+    - id: ih-g02.u1.cb.1
+      goal: ih-g02.u1.o1
+      kind: recall
+      rationale: Checks point to Makkah on a picture map.
+      type: choice
+      prompt: Who raised the walls of the House?
+      options:
+      - id: a
+        text: Ibrahim and Ismail
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Khadijah and Abu Bakr
+        feedback: The verse names Ibrahim and Ismail.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of a family.
+    - id: ih-g02.u1.cb.2
+      goal: ih-g02.u1.o2
+      kind: meaning
+      rationale: Checks retell Ibrahim asking for fruit for his family.
+      type: choice
+      prompt: What is a picture map?
+      options:
+      - id: a
+        text: A simple drawing of places
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A photo of your family
+        feedback: A map is a drawing that shows places.
+      unsure: That is fine. Look at the pictures again.
+      hint: What does a map show?
+    - id: ih-g02.u1.cb.3
+      goal: ih-g02.u1.o3
+      kind: source
+      rationale: Checks say they raised the walls of the House.
+      show: q:2:127
+      type: choice
+      prompt: This verse shows Ibrahim and Ismail doing what?
+      options:
+      - id: a
+        text: Raising the walls
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Buying and selling
+        feedback: The verse tells of building, not of selling.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of walls.
+    - id: ih-g02.u1.cb.4
+      goal: ih-g02.u1.o4
+      kind: apply
+      rationale: Checks choose a few plants and no fields.
+      type: choice
+      prompt: Where do you point for the start?
+      options:
+      - id: a
+        text: The Makkah dot
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The sea
+        feedback: The sea is elsewhere. We start at Makkah.
+      unsure: That is fine. Look at the pictures again.
+      hint: Where did it begin?
+    - id: ih-g02.u1.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: Two children build together. What is good?
+      options:
+      - id: a
+        text: Work kindly
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Build alone
+        feedback: Helping each other makes building easier.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of helping.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

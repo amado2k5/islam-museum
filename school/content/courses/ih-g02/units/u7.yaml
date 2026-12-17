@@ -1,0 +1,255 @@
+id: ih-g02.u7
+number: 7
+slug: unit-7
+title: Arriving
+question: What happened in Madinah?
+intro: They reached Madinah. People welcomed them and built a mosque.
+lessons:
+- ih-g02.u7.l25
+- ih-g02.u7.l26
+- ih-g02.u7.l27
+- ih-g02.u7.l28
+likely_error: Thinking Madinah was the start of the story.
+repair: The story began in Makkah.
+summary_points:
+- Quba came before Madinah.
+- People greeted them.
+- A mosque was built on offered land.
+- Muslims count years from the journey.
+key_visual: is-g02-mosque
+handout:
+  title: Welcome door
+  task: Draw a welcome door.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: ih-g02.u7.inv
+  title: Welcome door
+  minutes: 10
+  brief: Make a welcome door.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Omar draws a door.
+    - type: choice
+      id: act1
+      evidence: guided
+      prompt: What goes by a welcome door?
+      options:
+      - id: a
+        text: Water for guests
+        picture: is-g02-cup-water
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A closed door
+        picture: is-g02-door
+        feedback: A closed door does not welcome a guest.
+      unsure: That is fine. Look at the pictures again.
+      hint: What helps a thirsty guest?
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: He marks a happy day.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: What is a start?
+      options:
+      - id: a
+        text: A happy day on a calendar
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: An empty page
+        feedback: An empty page does not mark a special day.
+      unsure: That is fine. Look at the pictures again.
+      hint: Which day would you remember?
+  product: A welcome door.
+  self_check:
+  - I drew a door.
+  - I added a cup.
+  - I marked a day.
+  paper: Draw the door.
+checks:
+  a:
+    id: ih-g02.u7.ca
+    title: Check A
+    items:
+    - id: ih-g02.u7.ca.1
+      goal: ih-g02.u7.o1
+      kind: recall
+      rationale: Checks put Quba before Madinah.
+      type: choice
+      prompt: What did the travellers reach after Quba?
+      options:
+      - id: a
+        text: Madinah
+        picture: ih-g02-map-madinah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The cave
+        picture: ih-g02-cave
+        feedback: The cave came earlier on the way.
+      unsure: That is fine. Look at the pictures again.
+      hint: Which came later?
+    - id: ih-g02.u7.ca.2
+      goal: ih-g02.u7.o2
+      kind: meaning
+      rationale: Checks choose the people who welcomed them.
+      type: choice
+      prompt: How was the land for the mosque got?
+      options:
+      - id: a
+        text: It was offered
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: It was taken
+        feedback: The owners offered the land freely.
+      unsure: That is fine. Look at the pictures again.
+      hint: Did the owners agree?
+    - id: ih-g02.u7.ca.3
+      goal: ih-g02.u7.o3
+      kind: source
+      rationale: Checks say it was built on land the owners offered.
+      show: h:bukhari-3932
+      type: choice
+      prompt: This report says who offered the land?
+      options:
+      - id: a
+        text: The owners
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The king of Abyssinia
+        feedback: The report says the owners offered the land.
+      unsure: That is fine. Look at the pictures again.
+      hint: Who had the land?
+    - id: ih-g02.u7.ca.4
+      goal: ih-g02.u7.o4
+      kind: apply
+      rationale: Checks say Muslims count years from it.
+      type: choice
+      prompt: A guest arrives. What is kind?
+      options:
+      - id: a
+        text: Greet and offer water
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Keep playing
+        feedback: A guest feels welcome when you greet them.
+      unsure: That is fine. Look at the pictures again.
+      hint: What would a guest like?
+    - id: ih-g02.u7.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: You want to use a toy. What first?
+      options:
+      - id: a
+        text: Ask
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Take it quietly
+        feedback: Ask first, then wait for yes.
+      unsure: That is fine. Look at the pictures again.
+      hint: Whose toy is it?
+  b:
+    id: ih-g02.u7.cb
+    title: Check B
+    items:
+    - id: ih-g02.u7.cb.1
+      goal: ih-g02.u7.o1
+      kind: recall
+      rationale: Checks put Quba before Madinah.
+      type: choice
+      prompt: What is the journey called?
+      options:
+      - id: a
+        text: The Hijrah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The Hajj
+        feedback: The Hajj is a yearly visit to Makkah.
+      unsure: That is fine. Look at the pictures again.
+      hint: It names the move to Madinah.
+    - id: ih-g02.u7.cb.2
+      goal: ih-g02.u7.o2
+      kind: meaning
+      rationale: Checks choose the people who welcomed them.
+      type: choice
+      prompt: What do Muslims count from it?
+      options:
+      - id: a
+        text: Years
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Camels
+        feedback: A calendar counts days and years.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of a calendar.
+    - id: ih-g02.u7.cb.3
+      goal: ih-g02.u7.o3
+      kind: source
+      rationale: Checks say it was built on land the owners offered.
+      show: q:59:9
+      type: choice
+      prompt: This verse praises whom?
+      options:
+      - id: a
+        text: People who welcomed others
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: People who stayed away
+        feedback: The verse praises those who welcomed others.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think of kindness to newcomers.
+    - id: ih-g02.u7.cb.4
+      goal: ih-g02.u7.o4
+      kind: apply
+      rationale: Checks say Muslims count years from it.
+      type: choice
+      prompt: Which comes first, Quba or Madinah?
+      options:
+      - id: a
+        text: Quba
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Madinah
+        feedback: Quba is the place they reached first.
+      unsure: That is fine. Look at the pictures again.
+      hint: Where did they rest first?
+    - id: ih-g02.u7.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: 'Your day: what comes first?'
+      options:
+      - id: a
+        text: Wake up
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Sleep at night
+        feedback: Sleep comes at the end of the day.
+      unsure: That is fine. Look at the pictures again.
+      hint: What starts your morning?
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

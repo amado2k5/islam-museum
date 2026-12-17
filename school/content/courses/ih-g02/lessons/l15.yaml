@@ -1,0 +1,172 @@
+id: ih-g02.u4.l15
+unit: ih-g02.u4
+number: 15
+slug: a-fair-king
+title: A fair king
+question: Who welcomed them there?
+outcome:
+  id: ih-g02.u4.o3
+  can: say a fair king kept them safe
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms:
+- id: fair
+  term: fair
+  plain: treating people in an equal way
+sources:
+- w:museum-records
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Which king is fair?
+    options:
+    - id: a
+      text: One who protects people.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: One who helps only his friends.
+      feedback: A fair king protects everyone.
+    unsure: That is fine. Look at the pictures again.
+    hint: What does fair mean for everyone?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-window-light
+  - type: story
+    text: 'The king of Abyssinia was called the Negus.
+
+
+      He was known as a fair king.
+
+
+      No one was wronged in his land.
+
+
+      The believers went to him for safety.
+
+
+      He welcomed them kindly.
+
+
+      They found safety in his land.
+
+
+      Fair people help others feel safe.
+
+
+      Today, Sami plays a game with friends.
+
+
+      One friend wants to go first.
+
+
+      Sami gives each friend a turn.
+
+
+      He waits for his own turn too.
+
+
+      His friends are glad to play with him.'
+  - type: gloss
+    term: fair
+  - type: example
+    title: Watch how
+    setup: Watch how Sami is fair.
+    moves:
+    - label: First
+      text: He gives one child a turn.
+    - label: Next
+      text: Then the other child has one.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the actions.
+    categories:
+    - id: fair
+      label: Fair
+    - id: 'no'
+      label: Not fair
+    items:
+    - id: i1
+      text: Taking turns
+      category: fair
+      feedback: Yes.
+    - id: i2
+      text: Listening to both
+      category: fair
+      feedback: Yes.
+    - id: i3
+      text: Grabbing it all
+      category: 'no'
+      feedback: No.
+    hint: Who gets a chance in each one?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What did the fair king do?
+    options:
+    - id: a
+      text: Kept them safe.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Sent them straight home.
+      feedback: He let them stay safely.
+    - id: c
+      text: Did not care what happened.
+      feedback: He was fair and protected them.
+    unsure: That is fine. Look at the pictures again.
+    hint: How did the believers feel there?
+    retry:
+      prompt: Two children want one toy. What is fair?
+      options:
+      - id: a
+        text: Take turns.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The bigger child keeps it.
+        feedback: Size does not make it fair.
+      - id: c
+        text: Nobody ever plays with it.
+        feedback: Taking turns lets both play.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Give someone a turn first.
+  - type: figure
+    asset: is-g02-window-light
+recall:
+- id: ih-g02.u4.l15.r1
+  q: What was the king called?
+  a: The Negus.
+- id: ih-g02.u4.l15.r2
+  q: Why did they feel safe?
+  a: He was fair.
+paper:
+  title: Turns
+  text: Draw two cups, one for each.
+adult_note: Play taking turns together.

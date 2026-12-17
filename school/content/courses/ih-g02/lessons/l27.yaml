@@ -1,0 +1,172 @@
+id: ih-g02.u7.l27
+unit: ih-g02.u7
+number: 27
+slug: a-mosque
+title: A mosque on offered land
+question: Where was a mosque built?
+outcome:
+  id: ih-g02.u7.o3
+  can: say it was built on land the owners offered
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms:
+- id: mosque
+  term: mosque
+  plain: a place where Muslims pray together
+sources:
+- h:bukhari-3932
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A family gives a room for a club. How is that?
+    options:
+    - id: a
+      text: A kind gift.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: A thing taken without asking.
+      feedback: The family gave it freely.
+    unsure: That is fine. Look at the pictures again.
+    hint: Did the family choose to give?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-mosque
+  - type: story
+    text: 'In Madinah, a mosque was built.
+
+
+      A mosque is a place of prayer.
+
+
+      The mosque needed land.
+
+
+      The owners of the land offered it.
+
+
+      So the mosque was built on that land.
+
+
+      It was not taken from anyone.
+
+
+      Muslims pray together in a mosque.
+
+
+      Today, Sami wants to use his sister''s paints.
+
+
+      He asks her first.
+
+
+      She says yes and offers them to him.
+
+
+      Sami says thank you.
+
+
+      Later he helps tidy them away.'
+  - type: gloss
+    term: mosque
+  - type: example
+    title: Watch how
+    setup: Watch how Sami asks today.
+    moves:
+    - label: Ask
+      text: He asks to use the paints.
+    - label: Thank
+      text: He says thank you.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3932
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the actions.
+    categories:
+    - id: good
+      label: Kind
+    - id: 'no'
+      label: Not kind
+    items:
+    - id: i1
+      text: Offering a gift of land
+      category: good
+      feedback: Yes.
+    - id: i2
+      text: Asking before borrowing
+      category: good
+      feedback: Yes. Asking is kind.
+    - id: i3
+      text: Taking without asking
+      category: 'no'
+      feedback: Ask first.
+    hint: Did the owner agree?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: How did they get the land?
+    options:
+    - id: a
+      text: The owners offered it.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: They took it without asking.
+      feedback: The owners offered it.
+    - id: c
+      text: A king across the sea gave it.
+      feedback: The owners of the land offered it.
+    unsure: That is fine. Look at the pictures again.
+    hint: Who had the land first?
+    retry:
+      prompt: You want to use a friend's toy. What is good?
+      options:
+      - id: a
+        text: Ask and wait for yes.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Borrow it and tell them later.
+        feedback: Ask before you take it.
+      - id: c
+        text: Take it if they are busy.
+        feedback: Wait and ask.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Ask before you take something.
+  - type: figure
+    asset: is-g02-mosque
+recall:
+- id: ih-g02.u7.l27.r1
+  q: What was built?
+  a: A mosque.
+- id: ih-g02.u7.l27.r2
+  q: How was the land got?
+  a: It was offered.
+paper:
+  title: Mosque outline
+  text: Draw a simple roof and door.
+adult_note: Explain asking before borrowing.

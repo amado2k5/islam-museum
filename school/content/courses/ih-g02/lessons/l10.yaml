@@ -1,0 +1,161 @@
+id: ih-g02.u3.l10
+unit: ih-g02.u3
+number: 10
+slug: close-friend
+title: A close friend
+question: Who was a close friend?
+outcome:
+  id: ih-g02.u3.o2
+  can: say Abu Bakr was a close friend
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-3905
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A friend stays with you on a long walk. What is that?
+    options:
+    - id: a
+      text: Loyalty.
+      correct: true
+      feedback: Yes. A loyal friend.
+    - id: b
+      text: Racing.
+      feedback: A race is about winning, not staying together.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think what a good friend does.
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-path
+  - type: story
+    text: 'Abu Bakr was a close friend of Prophet Muhammad.
+
+
+      He was his companion on the way to Madinah.
+
+
+      Abu Bakr asked to go with him.
+
+
+      The two friends travelled together.
+
+
+      Abu Bakr''s family helped them too.
+
+
+      His daughter Asma brought them food.
+
+
+      His son Abdullah brought them news.
+
+
+      A good friend helps and stays near.
+
+
+      Today, Omar walks to school with Dad and a friend.
+
+
+      His friend drops a book.
+
+
+      Omar stops, picks it up and waits.'
+  - type: example
+    title: Watch how
+    setup: Watch how Omar is a friend today.
+    moves:
+    - label: Help
+      text: He picks up the book.
+    - label: Wait
+      text: He waits for his friend.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3905
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Who was the close friend?
+    options:
+    - id: a
+      text: Abu Bakr.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Ismail.
+      feedback: Ismail lived long before. It was Abu Bakr.
+    - id: c
+      text: Khadijah.
+      feedback: Khadijah was his wife. The friend was Abu Bakr.
+    unsure: That is fine. Look at the pictures again.
+    hint: Who travelled with him to Madinah?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Your friend drops things. What helps?
+    options:
+    - id: a
+      text: Help pick them up.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Wait but do not help.
+      feedback: Waiting is good. Helping is better.
+    - id: c
+      text: Tell them to hurry.
+      feedback: A friend helps first.
+    unsure: That is fine. Look at the pictures again.
+    hint: What would you like a friend to do?
+    retry:
+      prompt: Your friend feels too tired on a walk. What helps?
+      options:
+      - id: a
+        text: Wait and tell your grown-up.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Walk on ahead.
+        feedback: A friend stays near.
+      - id: c
+        text: Tell them to try harder.
+        feedback: Rest and a grown-up can help.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Name one thing a friend can do.
+  - type: safety
+    title: Stay safe
+    text: If a friend needs help, tell a trusted grown-up.
+  - type: figure
+    asset: hd-g02-path
+recall:
+- id: ih-g02.u3.l10.r1
+  q: Who was the close friend?
+  a: Abu Bakr.
+- id: ih-g02.u3.l10.r2
+  q: What does a good friend do?
+  a: Helps and waits.
+paper:
+  title: Two shoes
+  text: Draw two pairs of shoes side by side.
+adult_note: Talk about how a friend can ask a grown-up for help.

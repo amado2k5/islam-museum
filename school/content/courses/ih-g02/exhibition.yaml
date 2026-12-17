@@ -1,0 +1,93 @@
+id: ih-g02.exhibition
+title: My journey
+minutes: 20
+intro: Move a marker from Makkah to Madinah on a picture map. Say one thing at each place.
+steps:
+- title: Draw the map
+  text: 'Draw four dots: Makkah, cave, Quba, Madinah.'
+- title: Start at Makkah
+  text: Say one thing about Makkah.
+- title: Travel
+  text: Move the marker and say what happens.
+- title: Arrive
+  text: Say one thing about Madinah.
+cards:
+  sources:
+  - id: s-valley
+    label: A valley
+    ref: q:14:37
+    prompt: What did the valley lack?
+  - id: s-house
+    label: The House
+    ref: q:2:127
+    prompt: Who built the walls?
+  - id: s-cave
+    label: The cave
+    ref: q:9:40
+    prompt: What calm words were said?
+  - id: s-welcome
+    label: The welcome
+    ref: q:59:9
+    prompt: What did the helpers do?
+  places:
+  - id: p-makkah
+    label: Makkah
+    prompt: What happened here?
+    caution: Our map is not to scale.
+  - id: p-cave
+    label: The cave
+    prompt: Who waited here?
+    caution: Never go in a cave alone.
+  - id: p-madinah
+    label: Madinah
+    prompt: Who welcomed them?
+    caution: Our map is a sketch.
+  cases:
+  - id: c-unkind
+    label: An unkind word
+    prompt: What helps?
+  - id: c-guest
+    label: A guest
+    prompt: How do you welcome?
+  - id: c-worry
+    label: A worried friend
+    prompt: What can you say?
+  - id: c-news
+    label: A surprising story
+    prompt: Who can check it?
+example:
+  theme: From Makkah to Madinah
+  source: The cave verse
+  place: The cave
+  case: A worried friend
+  link: Words of hope help a friend who is waiting.
+models:
+- level: clear
+  label: We start in Makkah. We end in Madinah.
+  comment: This gives the start and end.
+- level: strong
+  label: From Makkah, to the cave, Quba, then Madinah.
+  comment: This names every stop in order.
+rubric:
+- criterion: Places
+  look: Stops named.
+  clear: Two places.
+  strong: Four places in order.
+- criterion: Events
+  look: What happened.
+  clear: One event.
+  strong: An event at each place.
+- criterion: Kindness
+  look: A welcome.
+  clear: Says welcome.
+  strong: Says how.
+- criterion: Care
+  look: Safety.
+  clear: Walks with a grown-up.
+  strong: Says why.
+paper: Draw the four places. Join them with a line. Say one thing at each.
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

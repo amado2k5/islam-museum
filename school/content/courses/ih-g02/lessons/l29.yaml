@@ -1,0 +1,177 @@
+id: ih-g02.u8.l29
+unit: ih-g02.u8
+number: 29
+slug: first-place
+title: The first place
+question: Which place comes first?
+outcome:
+  id: ih-g02.u8.o1
+  can: order Makkah, cave, Quba, Madinah
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- w:museum-records
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Where does the journey start?
+    options:
+    - id: a
+      text: Makkah.
+      picture: ih-g02-map-makkah
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Madinah.
+      picture: ih-g02-map-madinah
+      feedback: That is where it ends.
+    unsure: That is fine. Look at the pictures again.
+    hint: Where did they set out from?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-map-makkah
+  - type: story
+    text: 'Now we tell the journey in order.
+
+
+      First comes Makkah.
+
+
+      Next comes the cave of Thawr.
+
+
+      Then comes Quba.
+
+
+      Last comes Madinah.
+
+
+      Prophet Muhammad and Abu Bakr went this way.
+
+
+      Say each name slowly.
+
+
+      Move your finger along the picture map.
+
+
+      Remember that the map is only a sketch.
+
+
+      Today, Sami has four place cards.
+
+
+      He mixes them up on the floor.
+
+
+      Then he puts them in order.
+
+
+      His grandmother claps for him.
+
+
+      Sami says each name again.'
+  - type: example
+    title: Watch how
+    setup: Watch how Sami orders today.
+    moves:
+    - label: One
+      text: Makkah.
+    - label: Two
+      text: Cave.
+    - label: Three
+      text: Quba.
+    - label: Four
+      text: Madinah.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put the places in order.
+    items:
+    - id: i1
+      text: Makkah
+    - id: i2
+      text: The cave
+    - id: i3
+      text: Quba
+    - id: i4
+      text: Madinah
+    orders:
+    - - i1
+      - i2
+      - i3
+      - i4
+    why: Makkah, cave, Quba, Madinah.
+    hint: Where did they set out from?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: Which place is last?
+    options:
+    - id: a
+      text: Madinah.
+      picture: ih-g02-map-madinah
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Makkah.
+      picture: ih-g02-map-makkah
+      feedback: Makkah is first.
+    - id: c
+      text: The cave.
+      picture: ih-g02-cave
+      feedback: The cave is in the middle.
+    unsure: That is fine. Look at the pictures again.
+    hint: Where did the travellers arrive?
+    retry:
+      prompt: A card shows a cave. Where does it go?
+      options:
+      - id: a
+        text: After Makkah.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Before Makkah.
+        feedback: Makkah starts.
+      - id: c
+        text: After Madinah.
+        feedback: Madinah ends.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Name the four places in order.
+recall:
+- id: ih-g02.u8.l29.r1
+  q: Where does it start?
+  a: Makkah.
+- id: ih-g02.u8.l29.r2
+  q: Where does it end?
+  a: Madinah.
+paper:
+  title: Four cards
+  text: Draw four boxes and label them.
+adult_note: Make four place cards with your child.

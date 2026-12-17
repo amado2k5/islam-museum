@@ -1,0 +1,163 @@
+id: ih-g02.u7.l28
+unit: ih-g02.u7
+number: 28
+slug: counting-years
+title: Counting from the journey
+question: Why is this journey remembered?
+outcome:
+  id: ih-g02.u7.o4
+  can: say Muslims count years from it
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms:
+- id: hijrah
+  term: Hijrah
+  plain: the journey from Makkah to Madinah
+sources:
+- w:museum-records
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A family starts a new book of days. What marks page one?
+    options:
+    - id: a
+      text: An important day.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Any day you forget.
+      feedback: A start is a day to remember.
+    unsure: That is fine. Look at the pictures again.
+    hint: Which day would you remember?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-calendar
+  - type: story
+    text: 'The move from Makkah to Madinah is called the Hijrah.
+
+
+      Muslims count their years from it.
+
+
+      This was chosen some years later.
+
+
+      A leader called Umar made that choice.
+
+
+      So the journey marks a starting point.
+
+
+      It was a new start for the believers.
+
+
+      Families can have special days to remember.
+
+
+      Today, Lina remembers her first day of school.
+
+
+      She finds a calendar at home.
+
+
+      She draws a star on a special day.
+
+
+      She shows the star to Dad.'
+  - type: gloss
+    term: hijrah
+  - type: example
+    title: Watch how
+    setup: Watch how Lina marks a day.
+    moves:
+    - label: Pick
+      text: She picks her first school day.
+    - label: Mark
+      text: She draws a star.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: What is the journey called?
+    options:
+    - id: a
+      text: The Hijrah.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The Hajj.
+      feedback: Hajj is a yearly visit to Makkah.
+    - id: c
+      text: Aqaba.
+      feedback: Aqaba is where a promise was made.
+    unsure: That is fine. Look at the pictures again.
+    hint: It is the name for this move.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What do Muslims count from it?
+    options:
+    - id: a
+      text: Years.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Rainy days.
+      feedback: They count years from it.
+    - id: c
+      text: Camels.
+      feedback: It is about time, not animals.
+    unsure: That is fine. Look at the pictures again.
+    hint: What does a calendar keep track of?
+    retry:
+      prompt: Which fits a starting day?
+      options:
+      - id: a
+        text: A new beginning.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: The end of a holiday.
+        feedback: A start is a beginning.
+      - id: c
+        text: Any ordinary snack.
+        feedback: Think of something that begins.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say "Muslims count years from the Hijrah."
+  - type: figure
+    asset: is-g02-calendar
+recall:
+- id: ih-g02.u7.l28.r1
+  q: What is the Hijrah?
+  a: The move to Madinah.
+- id: ih-g02.u7.l28.r2
+  q: What is counted from it?
+  a: Years.
+paper:
+  title: Calendar
+  text: Draw a small calendar.
+adult_note: Mark a happy day on your own calendar.

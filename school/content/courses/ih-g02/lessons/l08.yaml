@@ -1,0 +1,164 @@
+id: ih-g02.u2.l8
+unit: ih-g02.u2
+number: 8
+slug: khadijah
+title: Khadijah
+question: Who was Khadijah?
+outcome:
+  id: ih-g02.u2.o4
+  can: say she was the wife of Prophet Muhammad
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- h:bukhari-3
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A friend feels afraid. What helps?
+    options:
+    - id: a
+      text: Kind words and company.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Telling them to stop worrying.
+      feedback: Kind, gentle words help more.
+    unsure: That is fine. Look at the pictures again.
+    hint: What would help you feel safe?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: is-g02-lamp
+  - type: story
+    text: 'Khadijah was the wife of Prophet Muhammad.
+
+
+      A report tells that he came home shaken.
+
+
+      He asked to be covered up.
+
+
+      He told Khadijah what had happened.
+
+
+      Khadijah spoke kind words to him.
+
+
+      She said Allah would never let him down.
+
+
+      She reminded him of the good he did.
+
+
+      He kept family ties and helped people.
+
+
+      He welcomed guests.
+
+
+      Kind words can comfort a worried person.
+
+
+      Today, Lina sits beside her sad cousin.
+
+
+      She says, "I am here."'
+  - type: example
+    title: Watch how
+    setup: Watch how Lina comforts today.
+    moves:
+    - label: Sit
+      text: She sits close.
+    - label: Say
+      text: '"I am here with you."'
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: h:bukhari-3
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: order
+    id: guided
+    evidence: guided
+    prompt: Put these in order.
+    items:
+    - id: i1
+      text: He comes home shaken
+    - id: i2
+      text: He tells Khadijah what happened
+    - id: i3
+      text: Khadijah comforts him
+    orders:
+    - - i1
+      - i2
+      - i3
+    why: He came home, he told her, and she comforted him.
+    hint: Where was he before they talked?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What did Khadijah do?
+    options:
+    - id: a
+      text: Gave him kind words.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Told him to forget it.
+      feedback: She reminded him of his good deeds.
+    - id: c
+      text: Left him by himself.
+      feedback: She stayed and helped him.
+    unsure: That is fine. Look at the pictures again.
+    hint: How did she treat him?
+    retry:
+      prompt: A sister is worried. What can you do?
+      options:
+      - id: a
+        text: Speak kindly and tell a grown-up.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Say it is silly to worry.
+        feedback: That may make her feel worse.
+      - id: c
+        text: Keep it to yourself.
+        feedback: A grown-up can help her.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Say one kind thing to someone.
+  - type: safety
+    title: Stay safe
+    text: If someone is very upset, tell a trusted grown-up.
+  - type: figure
+    asset: is-g02-lamp
+recall:
+- id: ih-g02.u2.l8.r1
+  q: Who was Khadijah?
+  a: The wife of Prophet Muhammad.
+- id: ih-g02.u2.l8.r2
+  q: What did she give him?
+  a: Comfort.
+paper:
+  title: Comfort picture
+  text: Draw a warm lamp.
+adult_note: Talk about how we comfort someone.

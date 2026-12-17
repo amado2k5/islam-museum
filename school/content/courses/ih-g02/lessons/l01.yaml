@@ -1,0 +1,175 @@
+id: ih-g02.u1.l1
+unit: ih-g02.u1
+number: 1
+slug: where-story
+title: Where is our story?
+question: Where is our story?
+outcome:
+  id: ih-g02.u1.o1
+  can: point to Makkah on a picture map
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms:
+- id: map
+  term: picture map
+  plain: a simple drawing of places
+sources:
+- w:museum-records
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Look at the picture map. Which place is our story in?
+    options:
+    - id: a
+      text: Makkah, at the start.
+      picture: ih-g02-map-makkah
+      correct: true
+      feedback: Yes. Makkah.
+    - id: b
+      text: Madinah, at the end.
+      picture: ih-g02-map-madinah
+      feedback: Madinah comes later. We start in Makkah.
+    unsure: That is fine. Look at the pictures again.
+    hint: Where did the story say it begins?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-map-makkah
+  - type: story
+    text: 'Long ago there was a town called Makkah.
+
+
+      It is a real place in Arabia.
+
+
+      Our story begins there.
+
+
+      Later in the story, believers travel to Madinah.
+
+
+      Madinah is another town.
+
+
+      We will learn about both places.
+
+
+      A picture map helps us see them.
+
+
+      Our picture map is only a simple sketch.
+
+
+      It is not to scale.
+
+
+      It shows roughly where places are.
+
+
+      Today, Omar looks at this map.
+
+
+      He puts his finger on Makkah.
+
+
+      He says the name out loud.
+
+
+      Then he finds Madinah too.
+
+
+      He will remember which place comes first.'
+  - type: gloss
+    term: map
+  - type: example
+    title: Watch how
+    setup: Watch how Omar reads the map.
+    moves:
+    - label: Find
+      text: He finds the Makkah dot.
+    - label: Say
+      text: He says, "Makkah."
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: choice
+    id: guided
+    evidence: guided
+    prompt: Which town is at the start of the story?
+    options:
+    - id: a
+      text: Makkah.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Madinah.
+      feedback: We go there later.
+    - id: c
+      text: Abyssinia.
+      feedback: Some believers go there later. We start in Makkah.
+    unsure: That is fine. Look at the pictures again.
+    hint: Where do we begin?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: A friend asks where the story starts. What do you say?
+    options:
+    - id: a
+      text: In Makkah.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: In Madinah.
+      feedback: Madinah comes later. It starts in Makkah.
+    - id: c
+      text: In Abyssinia.
+      feedback: Some go there later. We start in Makkah.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think where the story began.
+    retry:
+      prompt: A new picture map has two towns. Which is first in our story?
+      options:
+      - id: a
+        text: Makkah.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Madinah.
+        feedback: That comes later.
+      - id: c
+        text: Abyssinia.
+        feedback: Some believers go there later. Makkah is first.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Point to Makkah and say its name.
+recall:
+- id: ih-g02.u1.l1.r1
+  q: Where does our story begin?
+  a: In Makkah.
+- id: ih-g02.u1.l1.r2
+  q: Where do people go later?
+  a: To Madinah.
+paper:
+  title: Two dots
+  text: Draw two dots and name them.
+adult_note: Use a toy and two cups to show two places.

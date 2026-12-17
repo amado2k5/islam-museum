@@ -1,0 +1,172 @@
+id: ih-g02.u3.l11
+unit: ih-g02.u3
+number: 11
+slug: learned-and-helped
+title: Together
+question: What did the believers do together?
+outcome:
+  id: ih-g02.u3.o3
+  can: choose learning and helping
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms: []
+sources:
+- q:9:40
+- w:museum-records
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: Friends want to learn something good. What helps?
+    options:
+    - id: a
+      text: Meeting and helping each other.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Each keeping it to yourself.
+      feedback: Sharing helps everyone learn.
+    unsure: That is fine. Look at the pictures again.
+    hint: What helps everyone learn?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: hd-g02-closed-book
+  - type: story
+    text: 'The first believers believed in Allah and His Messenger.
+
+
+      They learned from Prophet Muhammad.
+
+
+      Believers help one another.
+
+
+      Khadijah gave comfort with kind words.
+
+
+      Abu Bakr went with his friend on a hard journey.
+
+
+      The Qur''an says Allah helped His Messenger.
+
+
+      We can learn and help too.
+
+
+      Today, Sami learns a new word.
+
+
+      He shows it to his little brother.
+
+
+      His brother tries to say it.
+
+
+      Sami helps him say it again.
+
+
+      They both feel pleased.'
+  - type: source
+    ref: q:9:40
+    teach_heading: What it says
+    teach: This verse says Allah helped His Messenger.
+  - type: example
+    title: Watch how
+    setup: Watch how Sami shares today.
+    moves:
+    - label: Learn
+      text: He learns a word.
+    - label: Share
+      text: He shows his brother.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the actions.
+    categories:
+    - id: good
+      label: Good together
+    - id: 'no'
+      label: Not good
+    items:
+    - id: i1
+      text: Sharing what we learn
+      category: good
+      feedback: Yes.
+    - id: i2
+      text: Helping each other
+      category: good
+      feedback: Yes.
+    - id: i3
+      text: Grabbing all the toys
+      category: 'no'
+      feedback: No.
+    hint: Who is helped by each one?
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What did the first believers do?
+    options:
+    - id: a
+      text: Learn and help each other.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Work alone and never talk.
+      feedback: They learned and helped together.
+    - id: c
+      text: Keep what they learned secret.
+      feedback: Believers helped one another.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think how friends in a group act.
+    retry:
+      prompt: A new child joins your group. What helps?
+      options:
+      - id: a
+        text: Show them and include them.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Wait for them to ask.
+        feedback: You can invite them first.
+      - id: c
+        text: Play only with old friends.
+        feedback: Include the new child too.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Share one thing you learned.
+  - type: figure
+    asset: hd-g02-closed-book
+recall:
+- id: ih-g02.u3.l11.r1
+  q: What did they do?
+  a: Learned and helped.
+- id: ih-g02.u3.l11.r2
+  q: Were they many at first?
+  a: No.
+paper:
+  title: Helping hands
+  text: Draw two bags side by side.
+adult_note: Teach your child one short word together.

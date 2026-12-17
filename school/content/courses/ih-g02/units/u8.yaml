@@ -1,0 +1,261 @@
+id: ih-g02.u8
+number: 8
+slug: unit-8
+title: Retell the journey
+question: Can you retell the journey?
+intro: Tell the journey from Makkah to Madinah using places.
+lessons:
+- ih-g02.u8.l29
+- ih-g02.u8.l30
+- ih-g02.u8.l31
+- ih-g02.u8.l32
+likely_error: Mixing up the order of places.
+repair: Start at Makkah and end at Madinah.
+summary_points:
+- Makkah comes first.
+- Then the cave and Quba.
+- Madinah comes last.
+- Each place has an event.
+key_visual: ih-g02-map-madinah
+handout:
+  title: My journey
+  task: Tell the journey with a map and a stone.
+  needs: Paper and a pencil. A grown-up.
+investigation:
+  id: ih-g02.u8.inv
+  title: Tell it again
+  minutes: 10
+  brief: Tell the journey with a stone.
+  steps:
+  - id: step1
+    title: Get ready
+    minutes: 5
+    blocks:
+    - type: story
+      text: Lina places a stone on Makkah.
+    - type: order
+      id: act1
+      evidence: guided
+      prompt: Put the places in order.
+      items:
+      - id: i1
+        text: Makkah
+      - id: i2
+        text: Cave
+      - id: i3
+        text: Quba
+      - id: i4
+        text: Madinah
+      orders:
+      - - i1
+        - i2
+        - i3
+        - i4
+      why: Makkah, cave, Quba, Madinah.
+      hint: Where did they set out from?
+  - id: step2
+    title: Try it
+    minutes: 5
+    blocks:
+    - type: story
+      text: She tells it to Mum.
+    - type: choice
+      id: act2
+      evidence: guided
+      prompt: What helps the telling?
+      options:
+      - id: a
+        text: Place cards in order
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Mixed cards
+        feedback: Mixed cards can muddle the order.
+      unsure: That is fine. Look at the pictures again.
+      hint: What keeps it clear?
+  product: A told journey.
+  self_check:
+  - I started at Makkah.
+  - I named the cave.
+  - I ended at Madinah.
+  paper: Draw your map.
+checks:
+  a:
+    id: ih-g02.u8.ca
+    title: Check A
+    items:
+    - id: ih-g02.u8.ca.1
+      goal: ih-g02.u8.o1
+      kind: recall
+      rationale: Checks order Makkah, cave, Quba, Madinah.
+      type: choice
+      prompt: Which comes first?
+      options:
+      - id: a
+        text: Makkah
+        picture: ih-g02-map-makkah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Madinah
+        picture: ih-g02-map-madinah
+        feedback: The journey starts in Makkah and ends later.
+      unsure: That is fine. Look at the pictures again.
+      hint: Where did it begin?
+    - id: ih-g02.u8.ca.2
+      goal: ih-g02.u8.o2
+      kind: meaning
+      rationale: Checks match place to event.
+      type: choice
+      prompt: Where did Khadijah comfort him?
+      options:
+      - id: a
+        text: Makkah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Quba
+        feedback: Khadijah comforted him in Makkah, not Quba.
+      unsure: That is fine. Look at the pictures again.
+      hint: Where did they live together?
+    - id: ih-g02.u8.ca.3
+      goal: ih-g02.u8.o3
+      kind: source
+      rationale: Checks match place to welcome.
+      show: q:9:40
+      type: choice
+      prompt: This verse tells of the two in which place?
+      options:
+      - id: a
+        text: The cave
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Quba
+        feedback: The verse tells of the two in a cave.
+      unsure: That is fine. Look at the pictures again.
+      hint: Think where they waited.
+    - id: ih-g02.u8.ca.4
+      goal: ih-g02.u8.o4
+      kind: apply
+      rationale: Checks tell the journey with place cards.
+      type: choice
+      prompt: You tell the journey. What helps?
+      options:
+      - id: a
+        text: A map
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Mixed cards
+        feedback: Mixed cards can muddle the story.
+      unsure: That is fine. Look at the pictures again.
+      hint: What shows the places?
+    - id: ih-g02.u8.ca.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: 'A day: wake, eat, sleep. Which is last?'
+      options:
+      - id: a
+        text: Sleep
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Wake
+        feedback: Waking comes first in that day.
+      unsure: That is fine. Look at the pictures again.
+      hint: What ends the day?
+  b:
+    id: ih-g02.u8.cb
+    title: Check B
+    items:
+    - id: ih-g02.u8.cb.1
+      goal: ih-g02.u8.o1
+      kind: recall
+      rationale: Checks order Makkah, cave, Quba, Madinah.
+      type: choice
+      prompt: Which comes last?
+      options:
+      - id: a
+        text: Madinah
+        picture: ih-g02-map-madinah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Makkah
+        picture: ih-g02-map-makkah
+        feedback: Makkah is where the journey starts.
+      unsure: That is fine. Look at the pictures again.
+      hint: Where did they arrive?
+    - id: ih-g02.u8.cb.2
+      goal: ih-g02.u8.o2
+      kind: meaning
+      rationale: Checks match place to event.
+      type: choice
+      prompt: What happened in Madinah?
+      options:
+      - id: a
+        text: A warm welcome
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Long wait in a cave
+        feedback: The cave wait was on the way there.
+      unsure: That is fine. Look at the pictures again.
+      hint: What happened after arriving?
+    - id: ih-g02.u8.cb.3
+      goal: ih-g02.u8.o3
+      kind: source
+      rationale: Checks match place to welcome.
+      show: h:bukhari-3905
+      type: choice
+      prompt: This report tells of which journey?
+      options:
+      - id: a
+        text: To Madinah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: To buy toys
+        feedback: This journey was to Madinah.
+      unsure: That is fine. Look at the pictures again.
+      hint: Where did the friends go?
+    - id: ih-g02.u8.cb.4
+      goal: ih-g02.u8.o4
+      kind: apply
+      rationale: Checks tell the journey with place cards.
+      type: choice
+      prompt: A card shows a cave. Where does it go?
+      options:
+      - id: a
+        text: After Makkah
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Before Makkah
+        feedback: The cave comes after leaving Makkah.
+      unsure: That is fine. Look at the pictures again.
+      hint: Where did the trip begin?
+    - id: ih-g02.u8.cb.5
+      goal: transfer
+      kind: apply
+      rationale: Checks transfer to a new setting.
+      type: choice
+      prompt: To retell any trip, what helps?
+      options:
+      - id: a
+        text: First, next, last
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: Mixed-up words
+        feedback: Mixed-up words make a story hard to follow.
+      unsure: That is fine. Look at the pictures again.
+      hint: What makes a story clear?
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none

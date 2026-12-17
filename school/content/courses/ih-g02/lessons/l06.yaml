@@ -1,0 +1,170 @@
+id: ih-g02.u2.l6
+unit: ih-g02.u2
+number: 6
+slug: traders-and-travel
+title: People who travelled
+question: What did people in Makkah do?
+outcome:
+  id: ih-g02.u2.o2
+  can: choose trading and travelling
+minutes: 6
+updated: '2026-12-16'
+review:
+  status: draft
+  authored_by: AI draft (Claude Sonnet 5.5), 16 December 2026
+  human_review: none
+band: 1-2
+terms:
+- id: trader
+  term: trader
+  plain: someone who buys and sells
+sources:
+- w:museum-records
+steps:
+- id: home
+  title: Home
+  minutes: 1
+  blocks:
+  - type: choice
+    id: home
+    evidence: predict
+    prompt: A town has little food growing. How does food come?
+    options:
+    - id: a
+      text: Traders bring it from far.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Big fields grow it all there.
+      feedback: The valley had no crops.
+    unsure: That is fine. Look at the pictures again.
+    hint: How can goods move between places?
+- id: story
+  title: Story
+  minutes: 2
+  blocks:
+  - type: figure
+    asset: ih-g02-camel
+  - type: story
+    text: 'Makkah was a town known for trade.
+
+
+      A trader buys and sells things.
+
+
+      Some traders travelled far to buy and sell.
+
+
+      Some Muslim traders went as far as Syria.
+
+
+      A long trip needs care and planning.
+
+
+      Travellers need food and water.
+
+
+      Today, Sami plays at being a trader.
+
+
+      He sets out some toy fruit to sell.
+
+
+      Dad pretends to buy an apple.
+
+
+      Then Sami packs a bag for a pretend trip.
+
+
+      He adds dates and water.'
+  - type: gloss
+    term: trader
+  - type: example
+    title: Watch how
+    setup: Watch how Sami packs today.
+    moves:
+    - label: Food
+      text: He adds dates.
+    - label: Water
+      text: He adds a water jug.
+  - type: more
+    title: Where this comes from
+    text: A grown-up can open the source below.
+    source: w:museum-records
+- id: try
+  title: Try
+  minutes: 2
+  blocks:
+  - type: sort
+    id: guided
+    evidence: guided
+    prompt: Sort the things.
+    categories:
+    - id: trip
+      label: For a trip
+    - id: home
+      label: Stays at home
+    items:
+    - id: i1
+      text: A water jug
+      category: trip
+      feedback: Yes.
+      picture: is-g02-water-jug
+    - id: i2
+      text: A bed
+      category: home
+      feedback: Yes. It stays.
+      picture: is-g02-bed
+    - id: i3
+      text: Dates
+      category: trip
+      feedback: Yes.
+      picture: is-g02-dates
+    hint: Think what a traveller can carry.
+  - type: choice
+    id: own
+    evidence: independent
+    prompt: What did many people in Makkah do?
+    options:
+    - id: a
+      text: Trade and travel.
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Farm big fields.
+      feedback: The valley had no crops.
+    - id: c
+      text: Catch fish from boats.
+      feedback: Makkah was known for trade.
+    unsure: That is fine. Look at the pictures again.
+    hint: Think of buying and selling.
+    retry:
+      prompt: A trader is going far. What helps?
+      options:
+      - id: a
+        text: Water and food.
+        correct: true
+        feedback: Yes.
+      - id: b
+        text: A heavy bed.
+        feedback: A bed is too big to carry far.
+      - id: c
+        text: Only toys.
+        feedback: A traveller needs food and water first.
+- id: my-work
+  title: My work
+  minutes: 1
+  blocks:
+  - type: text
+    text: Name two things for a long trip.
+recall:
+- id: ih-g02.u2.l6.r1
+  q: What did many Makkans do?
+  a: They traded.
+- id: ih-g02.u2.l6.r2
+  q: What does a trader do?
+  a: Buys and sells.
+paper:
+  title: Travel bag
+  text: Draw a bag with two things in it.
+adult_note: Pack a small bag together for a walk.

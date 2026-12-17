@@ -1,0 +1,78 @@
+intro: Four tiny cards to help before a lesson.
+cards:
+- id: ih-g02.bridge.makkah
+  title: Makkah
+  minutes: 2
+  idea: Makkah is a town in Arabia where the story begins.
+  question:
+    id: makkah
+    prompt: Where does the story begin?
+    options:
+    - id: a
+      text: In Makkah
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: In Madinah
+      feedback: Madinah comes later.
+    unsure: That is fine. Read the idea again.
+    hint: Where did Prophet Muhammad live first?
+  example: Sami points to Makkah.
+  used_in: Units 1 to 4
+- id: ih-g02.bridge.madinah
+  title: Madinah
+  minutes: 2
+  idea: Madinah is a town north of Makkah.
+  question:
+    id: madinah
+    prompt: Which town has date palms?
+    options:
+    - id: a
+      text: Madinah
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Makkah
+      feedback: Think of the valley with no crops.
+    unsure: That is fine. Read the idea again.
+    hint: Which town had water and trees?
+  example: Omar draws a palm.
+  used_in: Units 5 to 8
+- id: ih-g02.bridge.muhammad
+  title: Prophet Muhammad
+  minutes: 2
+  idea: Muslims follow Prophet Muhammad.
+  question:
+    id: muhammad
+    prompt: Whom do Muslims follow?
+    options:
+    - id: a
+      text: Prophet Muhammad
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: The king of Abyssinia
+      feedback: He was a fair king in another land.
+    unsure: That is fine. Read the idea again.
+    hint: Who lived in Makkah and moved to Madinah?
+  example: Lina says his name with respect.
+  used_in: Units 2 to 8
+- id: ih-g02.bridge.order
+  title: First, next, last
+  minutes: 2
+  idea: These words help us tell a story in order.
+  question:
+    id: order
+    prompt: Which word starts a story?
+    options:
+    - id: a
+      text: First
+      correct: true
+      feedback: Yes.
+    - id: b
+      text: Last
+      feedback: Last is the end.
+    unsure: That is fine. Read the idea again.
+    hint: Think of the start.
+  example: First we wake. Next we eat.
+  used_in: Units 7 and 8
