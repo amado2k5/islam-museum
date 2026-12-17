@@ -1,0 +1,139 @@
+id: is-g01.u3.l4
+unit: is-g01.u3
+number: 12
+slug: two-pictures
+title: Two pictures
+question: Can I name the first two?
+outcome:
+  id: is-g01.u3.o4
+  can: name the first two pillars
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: match
+    term: match
+    plain: put things that belong together
+sources:
+  - h:bukhari-8
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: A card shows a speech bubble.
+      - type: figure
+        asset: is-g01-speech-bubble
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: Which pillar can this card remind us of?
+        options:
+          - id: the-shahada
+            text: The shahada
+            correct: true
+            feedback: Yes. It reminds us of testimony.
+          - id: salah
+            text: Salah
+            feedback: The mat reminds us of salah.
+          - id: zakat
+            text: Zakat
+            feedback: Zakat is a special giving.
+        unsure: Which pillar is words and belief?
+        hint: Think of the words of belief.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: We have two cards. The bubble reminds us of the shahada. The mat reminds us of salah. The shahada is belief and testimony. Salah is prayer to Allah. In our list, shahada comes first.
+      - type: gloss
+        term: match
+      - type: source
+        ref: h:bukhari-8
+        teach: The report names testimony first, then prayer.
+      - type: example
+        title: Try it together
+        setup: Two cards lie side by side.
+        moves:
+          - label: First
+            text: Point to the bubble and say shahada.
+          - label: Next
+            text: Point to the mat and say salah.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which card reminds us of salah?
+        options:
+          - id: the-mat
+            text: The mat
+            correct: true
+            feedback: Yes. The mat reminds us of prayer.
+            picture: is-g01-prayer-mat
+          - id: the-speech-bubble
+            text: The speech bubble
+            feedback: The bubble reminds us of shahada.
+            picture: is-g01-speech-bubble
+          - id: a-blanket
+            text: A blanket
+            feedback: A blanket is for warmth.
+            picture: is-g01-blanket
+        unsure: Think of the mat story.
+        hint: Where might someone pray?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: What does the shahada say?
+        options:
+          - id: only-allah-is-worshipped
+            text: Only Allah is worshipped
+            correct: true
+            feedback: Yes. And Prophet Muhammad is His messenger.
+          - id: always-pray-on-a-mat
+            text: Always pray on a mat
+            feedback: That is not the shahada.
+          - id: fast-in-ramadan
+            text: Fast in Ramadan
+            feedback: Fasting is another pillar.
+        unsure: Listen to lesson words again.
+        hint: Think of the heart and words.
+        retry:
+          prompt: In our list, which pillar comes second?
+          options:
+            - id: salah-the-prayer
+              text: Salah, the prayer
+              correct: true
+              feedback: Yes. Salah comes second.
+            - id: shahada-the-testimony
+              text: Shahada, the testimony
+              feedback: Shahada comes first.
+            - id: zakat-the-giving
+              text: Zakat, the giving
+              feedback: Zakat comes later.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point and say the two names.
+        criteria:
+          - I matched two cards.
+          - I said one name.
+recall:
+  - id: is-g01.u3.l4.r1
+    q: What is the first pillar?
+    a: The shahada.
+  - id: is-g01.u3.l4.r2
+    q: What is the second?
+    a: Salah, the prayer.
+paper:
+  title: On paper
+  text: Draw two small cards.
+band: 1-2
+adult_note: Say the two names slowly. Pointing is fine.

@@ -1,0 +1,139 @@
+id: is-g01.u7.l3
+unit: is-g01.u7
+number: 27
+slug: taking-turns
+title: Taking turns
+question: How can we share a ball?
+outcome:
+  id: is-g01.u7.o3
+  can: ask and take turns
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: turn
+    term: turn
+    plain: your time to have a go
+sources:
+  - h:bukhari-2989
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Two children want to play with a ball.
+      - type: figure
+        asset: is-g01-ball
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The ball is shared. What is fair?
+        options:
+          - id: agree-to-take-turns
+            text: Agree to take turns
+            correct: true
+            feedback: Yes. Both get a go.
+          - id: grab-it-first
+            text: Grab it first
+            feedback: Grabbing is not fair.
+          - id: nobody-may-play
+            text: Nobody may play
+            feedback: Both can enjoy it.
+        unsure: One, then the other.
+        hint: How can both play?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Lina and Sami agree to share. Lina has a turn. Then Sami has a turn. They ask nicely. Some things are private. Ask before using someone's toy. It is fine to say no.
+      - type: gloss
+        term: turn
+      - type: source
+        ref: h:bukhari-2989
+        teach: A report says being fair is charity.
+      - type: example
+        title: Try it like Lina
+        setup: There is one shared ball.
+        moves:
+          - label: Ask
+            text: Shall we take turns?
+          - label: Play
+            text: Lina rolls, then Sami rolls.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one can roll between two friends?
+        options:
+          - id: a-ball
+            text: A ball
+            correct: true
+            feedback: Yes. Take turns rolling it.
+            picture: is-g01-ball
+          - id: blocks-and-a-truck
+            text: Blocks and a truck
+            feedback: Blocks do not roll well.
+            picture: is-g01-toys
+          - id: a-wooden-spoon
+            text: A wooden spoon
+            feedback: A spoon does not roll well.
+            picture: is-g01-spoon
+        unsure: Think of the game.
+        hint: Which one rolls?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Hana wants Maya's crayon. What can she do?
+        options:
+          - id: ask-maya-and-wait
+            text: Ask Maya and wait
+            correct: true
+            feedback: Yes. Ask first.
+          - id: take-it-from-her-hand
+            text: Take it from her hand
+            feedback: Ask first.
+          - id: keep-it-in-your-pocket
+            text: Keep it in your pocket
+            feedback: It is Maya's.
+        unsure: What do we do first?
+        hint: Whose crayon is it?
+        retry:
+          prompt: Your turn is over. What next?
+          options:
+            - id: let-your-friend-have-a-go
+              text: Let your friend have a go
+              correct: true
+              feedback: Yes. Turns go round.
+            - id: hold-it-all-day
+              text: Hold it all day
+              feedback: Sharing means turns.
+            - id: put-it-where-they-cannot-reach
+              text: Put it where they cannot reach
+              feedback: Then they cannot play.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Play one turn game together.
+        criteria:
+          - I waited my turn.
+          - I asked nicely.
+recall:
+  - id: is-g01.u7.l3.r1
+    q: What is a turn?
+    a: Your time to have a go.
+  - id: is-g01.u7.l3.r2
+    q: What do we do before using a toy?
+    a: Ask.
+paper:
+  title: On paper
+  text: Draw two balls, one each way.
+band: 1-2
+adult_note: No one must lend a personal thing.

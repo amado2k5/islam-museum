@@ -1,0 +1,142 @@
+id: is-g01.u1.l2
+unit: is-g01.u1
+number: 2
+slug: water-is-a-gift
+title: Water is a gift
+question: Can we thank Allah for water?
+outcome:
+  id: is-g01.u1.o2
+  can: name two things water does
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: gift
+    term: gift
+    plain: something good that is given
+sources:
+  - q:16:114
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: The day is hot. Sami is thirsty.
+      - type: figure
+        asset: is-g01-sun
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What does Sami need?
+        options:
+          - id: water
+            text: Water
+            correct: true
+            feedback: Yes. Water helps a thirsty child.
+            picture: is-g01-water-glass
+          - id: a-bowl-of-rice
+            text: A bowl of rice
+            feedback: Rice is food. He is thirsty.
+            picture: is-g01-rice
+          - id: bread
+            text: Bread
+            feedback: Bread helps hunger. He is thirsty.
+            picture: is-g01-bread
+        unsure: What do you drink on a hot day?
+        hint: He is hot and thirsty.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Sami drinks cool water. Muslims believe water is a gift from Allah. Water helps us drink. Water helps plants grow. Water and soap help wash muddy hands. Muslims thank Allah for water.
+      - type: gloss
+        term: gift
+      - type: source
+        ref: q:16:114
+        teach: Allah says to eat good, allowed food and give thanks.
+      - type: example
+        title: Try it like Sami
+        setup: A plant has dry soil.
+        moves:
+          - label: Check
+            text: Sami asks a grown-up first.
+          - label: Water
+            text: Then he pours a little water.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which living thing needs water to grow?
+        options:
+          - id: a-plant
+            text: A plant
+            correct: true
+            feedback: Yes. Plant roots take in water.
+            picture: is-g01-plant
+          - id: a-stone
+            text: A stone
+            feedback: A stone does not grow.
+            picture: is-g01-stone
+          - id: a-wooden-spoon
+            text: A wooden spoon
+            feedback: A spoon does not grow.
+            picture: is-g01-spoon
+        unsure: Think of a garden.
+        hint: Which one is alive?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: Hana's hands are muddy. What helps wash them?
+        options:
+          - id: water-and-soap
+            text: Water and soap
+            correct: true
+            feedback: Yes. Both help clean her hands.
+          - id: a-dry-cloth-only
+            text: A dry cloth only
+            feedback: A cloth alone leaves some mud.
+          - id: waving-them-in-air
+            text: Waving them in air
+            feedback: The mud would stay on.
+        unsure: What washes mud away?
+        hint: Think of the sink.
+        retry:
+          prompt: Water does more than one thing. Pick two.
+          options:
+            - id: drinking-and-growing-plants
+              text: Drinking and growing plants
+              correct: true
+              feedback: Yes. Water does both.
+            - id: drying-clothes-and-drinking
+              text: Drying clothes and drinking
+              feedback: Water makes clothes wet, not dry.
+            - id: growing-plants-and-making-fire
+              text: Growing plants and making fire
+              feedback: Water helps plants. It stops fire.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Point to two things water does.
+        criteria:
+          - I showed one use of water.
+          - I showed another use.
+recall:
+  - id: is-g01.u1.l2.r1
+    q: Name two things water does.
+    a: It helps us drink and helps plants grow.
+  - id: is-g01.u1.l2.r2
+    q: What is a gift?
+    a: Something good that is given.
+paper:
+  title: On paper
+  text: Draw a water drop and what it helps.
+band: 1-2
+adult_note: Have a clean cup of water ready if you can.

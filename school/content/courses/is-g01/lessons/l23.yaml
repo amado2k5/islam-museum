@@ -1,0 +1,139 @@
+id: is-g01.u6.l3
+unit: is-g01.u6
+number: 23
+slug: tidy-toys
+title: Tidy toys
+question: Why tidy toys?
+outcome:
+  id: is-g01.u6.o3
+  can: say why a clear path helps
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: path
+    term: path
+    plain: the way where people walk
+sources:
+  - h:bukhari-2989
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Blocks and a truck lie on a rug.
+      - type: figure
+        asset: is-g01-toys
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: If toys lie where people walk, what happens?
+        options:
+          - id: someone-could-trip
+            text: Someone could trip
+            correct: true
+            feedback: Yes. A clear path is safer.
+          - id: nothing-can-happen
+            text: Nothing can happen
+            feedback: Feet may catch on them.
+          - id: the-toys-tidy-themselves
+            text: The toys tidy themselves
+            feedback: Someone needs to move them.
+        unsure: What could happen?
+        hint: Think about feet.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Toys lie on the walking path. A friend might trip. Rami moves them to their box. Now the path is clear. That helps everyone. On stairs, call a grown-up first.
+      - type: gloss
+        term: path
+      - type: source
+        ref: h:bukhari-2989
+        teach: Removing a harmful thing from the way is charity.
+      - type: example
+        title: Try it like Rami
+        setup: A block is on the floor path.
+        moves:
+          - label: See
+            text: Rami sees the block.
+          - label: Move
+            text: He puts it in the box.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one could someone trip over?
+        options:
+          - id: toy-blocks
+            text: Toy blocks
+            correct: true
+            feedback: Yes. They lie on the floor.
+            picture: is-g01-toys
+          - id: a-shelf
+            text: A shelf
+            feedback: A shelf is up, out of the way.
+            picture: is-g01-shelf
+          - id: a-made-bed
+            text: A made bed
+            feedback: People do not walk on beds.
+            picture: is-g01-bed
+        unsure: Think of feet.
+        hint: Which one is on the floor?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: A ball is in the walking path. What helps?
+        options:
+          - id: put-it-in-its-box
+            text: Put it in its box
+            correct: true
+            feedback: Yes. The path is clear.
+          - id: roll-it-to-the-doorway
+            text: Roll it to the doorway
+            feedback: A doorway is a path too.
+          - id: leave-it-in-the-middle
+            text: Leave it in the middle
+            feedback: Someone may trip.
+        unsure: Where is it kept?
+        hint: Which place keeps feet safe?
+        retry:
+          prompt: A shoe is on the stairs. What should Maya do?
+          options:
+            - id: tell-a-grown-up-first
+              text: Tell a grown-up first
+              correct: true
+              feedback: Yes. Stairs need care.
+            - id: run-down-to-grab-it
+              text: Run down to grab it
+              feedback: Running on stairs can hurt.
+            - id: kick-it-down-the-steps
+              text: Kick it down the steps
+              feedback: It could hit someone.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Put one toy where no one trips.
+        criteria:
+          - I moved a toy.
+          - I said why.
+recall:
+  - id: is-g01.u6.l3.r1
+    q: Why tidy toys?
+    a: So no one trips.
+  - id: is-g01.u6.l3.r2
+    q: What if it is on stairs?
+    a: Tell a grown-up.
+paper:
+  title: On paper
+  text: Draw a clear path.
+band: 1-2
+adult_note: Keep it playful. Never a punishment.

@@ -1,0 +1,139 @@
+id: is-g01.u6.l2
+unit: is-g01.u6
+number: 22
+slug: at-the-table
+title: At the table
+question: How do we help at the table?
+outcome:
+  id: is-g01.u6.o2
+  can: follow the steps Sami takes
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: set
+    term: set
+    plain: put things ready for a meal
+sources:
+  - h:bukhari-6021
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: Sami has bowls, spoons and cups.
+      - type: figure
+        asset: is-g01-table
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: What is Sami getting ready to do?
+        options:
+          - id: share-a-meal
+            text: Share a meal
+            correct: true
+            feedback: Yes. He sets things out.
+          - id: wash-the-floor
+            text: Wash the floor
+            feedback: Bowls and spoons are for eating.
+          - id: water-a-plant
+            text: Water a plant
+            feedback: Bowls and spoons are for eating.
+        unsure: Think of dinner.
+        hint: What are bowls for?
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Today Sami has his own way. First he puts out bowls. Next he puts spoons. Then he brings cups. Last everyone sits to eat. Your home may do it another way. Some eat at a mat.
+      - type: gloss
+        term: set
+      - type: source
+        ref: h:bukhari-6021
+        teach: Prophet Muhammad said every good act is charity.
+      - type: example
+        title: Try Sami's way
+        setup: Sami starts with empty places.
+        moves:
+          - label: Bowls
+            text: He puts out two bowls.
+          - label: Spoons
+            text: He adds a spoon by each.
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which goes beside a soup bowl?
+        options:
+          - id: a-spoon
+            text: A spoon
+            correct: true
+            feedback: Yes. We eat soup with it.
+            picture: is-g01-spoon
+          - id: a-towel
+            text: A towel
+            feedback: A towel is for drying.
+            picture: is-g01-towel
+          - id: a-closed-book
+            text: A closed book
+            feedback: A book is not for soup.
+            picture: is-g01-book
+        unsure: Think of dinner.
+        hint: What do you eat soup with?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: In Sami's way, what did he do first?
+        options:
+          - id: put-out-bowls
+            text: Put out bowls
+            correct: true
+            feedback: Yes. Bowls first today.
+          - id: bring-the-cups
+            text: Bring the cups
+            feedback: Cups came later.
+          - id: sit-and-eat
+            text: Sit and eat
+            feedback: Eating came last.
+        unsure: Say the steps again.
+        hint: Think of his first step.
+        retry:
+          prompt: In Sami's way, what comes after spoons?
+          options:
+            - id: cups
+              text: Cups
+              correct: true
+              feedback: Yes. Cups come next.
+            - id: bowls-again
+              text: Bowls again
+              feedback: Bowls came first.
+            - id: sit-and-eat
+              text: Sit and eat
+              feedback: Cups come before sitting.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Set a pretend place for one person.
+        criteria:
+          - I set a place.
+          - I showed my steps.
+recall:
+  - id: is-g01.u6.l2.r1
+    q: What did Sami do first?
+    a: Put out bowls.
+  - id: is-g01.u6.l2.r2
+    q: What did he bring last?
+    a: Cups, then everyone sat.
+paper:
+  title: On paper
+  text: Draw a place for a meal.
+band: 1-2
+adult_note: Homes eat in different ways. Any safe way is fine.

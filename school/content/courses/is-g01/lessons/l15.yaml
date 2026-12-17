@@ -1,0 +1,154 @@
+id: is-g01.u4.l3
+unit: is-g01.u4
+number: 15
+slug: what-is-fasting
+title: What is fasting
+question: What is fasting in Ramadan?
+outcome:
+  id: is-g01.u4.o3
+  can: say when a Ramadan fast ends
+minutes: 6
+updated: 2026-12-16
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/is-g01/review-log.json" }
+terms:
+  - id: fast
+    term: fast
+    plain: no food or drink from dawn to sunset
+  - id: ramadan
+    term: Ramadan
+    plain: a special month for Muslims
+sources:
+  - h:bukhari-8
+  - h:bukhari-1919
+  - h:bukhari-1954
+steps:
+  - id: home
+    title: Home
+    minutes: 1
+    blocks:
+      - type: story
+        text: The sun goes down. Dates and water wait.
+      - type: figure
+        asset: is-g01-sunset-dates
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: The sun is going down. What is waiting?
+        options:
+          - id: dates-and-water
+            text: Dates and water
+            correct: true
+            feedback: Yes. Some break a fast with them.
+          - id: soup-and-a-spoon
+            text: Soup and a spoon
+            feedback: Look again at the plate.
+          - id: bread-and-milk
+            text: Bread and milk
+            feedback: Look again at the plate.
+        unsure: What can you eat there?
+        hint: Look for food and drink.
+  - id: story
+    title: Story
+    minutes: 2
+    blocks:
+      - type: story
+        text: Ramadan is a special month. Many Muslims fast then. They stop eating and drinking at dawn. Dawn is first light. At sunset they break the fast. Many start with dates and water. Children your age do not have to fast.
+      - type: gloss
+        term: fast
+      - type: gloss
+        term: ramadan
+      - type: source
+        ref: h:bukhari-8
+        teach: A report names fasting in Ramadan as a pillar.
+      - type: example
+        title: See the day
+        setup: A family fasts in Ramadan.
+        moves:
+          - label: Dawn
+            text: Grown-ups stop eating and drinking.
+          - label: Sunset
+            text: They break the fast together.
+      - type: more
+        title: For the grown-up
+        text: Eating stops at dawn, at the call to prayer.
+        source: h:bukhari-1919
+      - type: more
+        title: For the grown-up
+        text: It ends when the sun sets.
+        source: h:bukhari-1954
+  - id: try
+    title: Try
+    minutes: 2
+    blocks:
+      - type: choice
+        id: guided
+        evidence: guided
+        prompt: Which one can you eat to break a fast?
+        options:
+          - id: dates
+            text: Dates
+            correct: true
+            feedback: Yes. Many start with dates.
+            picture: is-g01-dates
+          - id: a-potted-plant
+            text: A potted plant
+            feedback: This pot plant is not for eating.
+            picture: is-g01-plant
+          - id: paint-pots
+            text: Paint pots
+            feedback: Paint is not for eating.
+            picture: is-g01-paint
+        unsure: Think of the sunset.
+        hint: Which one is a fruit?
+      - type: choice
+        id: own
+        evidence: independent
+        prompt: When does the Ramadan fast end each day?
+        options:
+          - id: at-sunset
+            text: At sunset
+            correct: true
+            feedback: Yes. When the sun goes down.
+          - id: at-lunch-time
+            text: At lunch time
+            feedback: Lunch is in the day.
+          - id: at-first-light
+            text: At first light
+            feedback: First light is when it starts.
+        unsure: Is it dawn or sunset?
+        hint: Watch the sky in the story.
+        retry:
+          prompt: Sami is six and feels hungry in Ramadan.
+          options:
+            - id: he-can-eat-and-drink
+              text: He can eat and drink
+              correct: true
+              feedback: Yes. Children do not have to fast.
+            - id: he-must-wait-until-sunset
+              text: He must wait until sunset
+              feedback: Children do not have to fast.
+            - id: he-must-hide-his-hunger
+              text: He must hide his hunger
+              feedback: Tell a grown-up and eat.
+  - id: my-work
+    title: My work
+    minutes: 1
+    blocks:
+      - type: selfcheck
+        id: did
+        prompt: Show the dawn and the sunset in order.
+        criteria:
+          - I showed when fasting starts.
+          - I showed when it ends.
+recall:
+  - id: is-g01.u4.l3.r1
+    q: When does the fast end?
+    a: At sunset.
+  - id: is-g01.u4.l3.r2
+    q: Do children your age have to fast?
+    a: No.
+paper:
+  title: On paper
+  text: Draw a sunset.
+band: 1-2
+adult_note: Children your age do not have to fast. Snacks are fine.
