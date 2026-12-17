@@ -9,7 +9,7 @@ outcome:
   can: say what a verse's surroundings add before using it under a theme
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
 terms:
   - { id: surah, term: surah, plain: "one of the 114 chapters of the Qur'an" }
   - { id: context, term: context, plain: "what surrounds a passage: the words near it, its surah and what is known about its setting" }

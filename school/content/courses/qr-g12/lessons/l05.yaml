@@ -9,7 +9,7 @@ outcome:
   can: name al-Tabari, al-Qurtubi and Ibn Kathir and describe kinds of material they use
 minutes: 20
 updated: "2026-12-16"
-review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/qr-g12/review-log.json" }
 terms:
   - { id: classical, term: classical commentary, plain: "here, the older works of al-Tabari, al-Qurtubi and Ibn Kathir" }
   - { id: report, term: report, plain: "something handed on about what was said or done, with those who passed it on" }
