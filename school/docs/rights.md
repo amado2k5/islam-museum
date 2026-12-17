@@ -207,3 +207,10 @@ Same rules as above. Facts are restated from the public pages listed in `sources
 ## Qur'an 12 (`qr-g12`), 16 December 2026
 
 Same rules as above. Verses are shown from the frozen snapshot with Pickthall's 1930 meaning. Commentary statements are restated in the school's words from the pages listed in `sources/register.yaml`; nothing is quoted. Drawings were written as SVG code by an AI system. No recitation or recording exists. This is not legal advice.
+
+## Islamic History 10 (`ih-g10`), 16 December 2026
+
+- **Text and drawings:** written and drawn (SVG as code) by an AI, Claude Sonnet 5.5; CC BY-SA 4.0. No photograph,
+  portrait or court painting.
+- **Sources:** the museum's records (CC0), which name works the school did not open; and, for a few points, TDV Islam
+  Ansiklopedisi articles, one Encyclopaedia Iranica article and one Archnet page, all in copyright, restated only.
