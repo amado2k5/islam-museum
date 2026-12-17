@@ -1,0 +1,39 @@
+# Arabic 8, unit 7 pictures. Same fields as assets/register.yaml. Both were drawn for this course.
+assets:
+  - id: ar-g08-u7-three-piles
+    kind: diagram
+    file: ar-g08-u7-three-piles.svg
+    status: original
+    title: Three piles for a sentence
+    concept: "A sentence may be stated on a record card, worked out from it, or not on it."
+    alt_before: "A diagram headed: Where does a sentence belong? Three stacked boxes: The card says it; Worked out from it; Not on the card."
+    text_equivalent:
+      - "The heading says: Where does a sentence belong?"
+      - "The first box says: The card says it. Example: born at Tangier."
+      - "The second box says: Worked out from it. Example: about 30 years of travel."
+      - "The third box, with a dashed border, says: Not on the card. Example: he had a big house."
+    caption: "A teaching diagram. Not on the card does not mean false."
+    misconception: "That everything missing from the card is false."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a teacher to check it at phone width."
+    used_in: [ar-g08.u7]
+  - id: ar-g08-u7-life-line
+    kind: diagram
+    file: ar-g08-u7-life-line.svg
+    status: original
+    title: Dates on the record card
+    concept: "The order of the dated facts: birth, travel, writing finished."
+    alt_before: "A diagram headed: Dates on the card. Three rows from top to bottom: 1304 CE (703 AH) born at Tangier; 1325 to 1354 CE (725 to 754 AH) travel in stages; 1355 CE (756 AH) writing finished."
+    text_equivalent:
+      - "The heading says: Dates on the card."
+      - "First row: 1304 CE (703 AH), born at Tangier."
+      - "Second row: 1325 to 1354 CE (725 to 754 AH), travel in stages."
+      - "Third row: 1355 CE (756 AH), writing of the account finished."
+      - "A note says: year of death, sources disagree."
+    caption: "A teaching diagram. The gaps between rows are not to scale."
+    misconception: "That the travel was one unbroken journey."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material. No person is depicted."
+    reviewer: "Pending: a historian to check the dates; a teacher to check it at phone width."
+    used_in: [ar-g08.u7.l25]

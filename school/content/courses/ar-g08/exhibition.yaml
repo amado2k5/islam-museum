@@ -1,0 +1,67 @@
+id: ar-g08.exhibition
+title: Edit a museum label
+minutes: 45
+intro: |
+  This is the last piece of the course. A made-up museum has a label with mistakes. You correct it, give the rule for each change and add one sentence about a traveller that the museum's record supports.
+
+  The label has four lines. Line 1: {w:x-sura-masc}. Line 2: {w:x-city-masc}. Line 3: {w:x-books-plural}. Line 4: {w:x-fi-hu}. Every line has one mistake. Nobody collects your work. At the end you compare it with two models.
+steps:
+  - title: Read each line.
+    text: "Read from right to left and find the noun and the other word. About 8 minutes."
+  - title: Name the mistake.
+    text: "Say which rule each line breaks, choosing the most exact one: gender, being definite (al-), plural things, case or the ending. A describing word also matches the case of its noun: {w:p-in-old-city} has -i on both. About 10 minutes."
+  - title: Write the corrections.
+    text: "Write each line again and give its rule beside it. Copy each corrected line in Arabic script. About 12 minutes."
+  - title: Add one sentence.
+    text: "Add one sentence about Ibn Battuta that the record supports, or a reasonable inference that you say is one. About 8 minutes."
+  - title: Check and revise.
+    text: "Read the models and the checklist. Change one explanation that does not name its rule. About 7 minutes."
+cards:
+  sources:
+    - { id: src-one, label: "Line 1", ref: "w:thatcher-arabic-grammar", prompt: "Line 1 is {w:x-sura-masc}. Which word does not match the noun?" }
+    - { id: src-two, label: "Line 2", ref: "w:thatcher-arabic-grammar", prompt: "Line 2 is {w:x-city-masc}. What must the second word share with the noun?" }
+    - { id: src-three, label: "Line 3", ref: "w:thatcher-arabic-grammar", prompt: "Line 3 is {w:x-books-plural}. What happens with plural things?" }
+    - { id: src-four, label: "Line 4", ref: "w:thatcher-arabic-grammar", prompt: "Line 4 is {w:x-fi-hu}. What happens to the ending after i?" }
+  places:
+    - { id: place-life, label: "Born", prompt: "Where was the traveller born?", caution: "Use only what the record gives." }
+    - { id: place-travel, label: "Travelled", prompt: "Name one land that he reached.", caution: "Do not add a land that the record does not name. China is only what his account says, and historians dispute it." }
+    - { id: place-book, label: "His account", prompt: "How was the account of his travels written down?", caution: "He dictated it." }
+    - { id: place-end, label: "His death", prompt: "Why should your label not give the year?", caution: "The sources do not agree." }
+  cases:
+    - { id: case-rule, label: "No rule given", prompt: "A classmate changes a word but cannot say why." }
+    - { id: case-guess, label: "A new fact", prompt: "A sentence says he was the first person to visit India." }
+    - { id: case-other, label: "Another answer", prompt: "A friend's sentence is different from yours but keeps the rules." }
+    - { id: case-say, label: "Saying it", prompt: "Someone asks if your pronunciation is right." }
+example:
+  theme: "How can a short label be both correct and honest?"
+  source: "The grammar book gives the agreement rules, and the museum record gives the facts about the traveller."
+  place: "A made-up museum case holding a picture and some books."
+  case: "A friend adds a year of death; the record says the sources do not agree, so it is left out."
+  link: "I can give the rule for every change and say what I cannot check."
+models:
+  - level: clear
+    label: "1: {w:p-old-picture}, the picture is feminine. 2: {w:p-the-old-city}, the city is feminine and has al-, so the second word takes both. 3: {w:p-old-books}, plural things take a feminine singular word. 4: {w:fi-kitabihi}, after an i sound the ending is -hi. My sentence: {w:b-born}."
+    comment: "Clear. Every line is written out and repaired with a reason, and the sentence is supported. To make it strong, name each rule more exactly and say what you cannot check."
+  - level: strong
+    label: "1: {w:p-old-picture} (feminine noun, feminine word). 2: {w:p-the-old-city} (feminine, and al- on both). 3: {w:p-old-books} (things in the plural take a feminine singular word). 4: {w:fi-kitabihi} (-hu becomes -hi after i). New: {w:b-travelled} The record says he set out from Tangier. A teacher should check how I say it."
+    comment: "Strong. All four repairs have rules, the added sentence uses an ending correctly and is supported, and the limit is stated."
+rubric:
+  - criterion: Agreement
+    look: "Some words still do not match."
+    clear: "Each word matches its noun."
+    strong: "I name the most exact rule for each, and check case too."
+  - criterion: Endings
+    look: "An ending does not fit the person or the noun."
+    clear: "My endings fit."
+    strong: "I explain the change after i."
+  - criterion: Facts
+    look: "I added something unsupported."
+    clear: "My sentence is supported by the record, or is a reasonable inference said as one."
+    strong: "My sentence is supported or a stated inference, and I say what the record leaves open."
+  - criterion: Honesty
+    look: "I claim my Arabic is certainly right."
+    clear: "I say a teacher could check it."
+    strong: "I write one question for that teacher."
+paper: "Write the four lines down one side of a sheet. Beside each write the repair in Arabic script and its rule. Below, write your own sentence."
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }

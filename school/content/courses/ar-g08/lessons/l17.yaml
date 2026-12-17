@@ -1,0 +1,158 @@
+id: ar-g08.u5.l17
+unit: ar-g08.u5
+number: 17
+slug: two-pens-on-the-shelf
+title: "Two pens on the shelf"
+question: "How do I say his and her?"
+outcome:
+  id: ar-g08.u5.o1
+  can: add -hu or -hā to a noun to say his or her
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: ending, term: attached ending, plain: "a short piece joined to the end of a word" }
+  - { id: owner, term: owner, plain: "the person something belongs to" }
+sources: ["w:thatcher-arabic-grammar", "q:67:15"]
+
+steps:
+  - id: open
+    title: Two cards
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          A lost-things shelf holds two pens. One belongs to Sami and one to Nada, two made-up pupils. A helper wrote one card for each pen, in Arabic. The names have dropped off, but the two words are still there.
+      - type: words
+        title: The two cards
+        entries: [qalam-hu, qalam-ha]
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess before you read on: which part of the word tells you whose pen it is?"
+        options:
+          - { id: end, text: "The sounds at the end.", correct: true, feedback: "Yes. Both words start with the same sounds and finish differently." }
+          - { id: front, text: "The sounds at the front.", feedback: "Say both Latin spellings slowly. They start in the same way." }
+          - { id: both, text: "Every sound in the word.", feedback: "Most of the sounds are shared, so only some of them can carry the difference." }
+        unsure: "Put one Latin spelling under the other. Where do they differ?"
+        hint: "Compare the two spellings one letter at a time."
+
+  - id: read
+    title: His and her
+    minutes: 4
+    blocks:
+      - type: text
+        text: |
+          In English, his and her are separate words in front of a noun. Arabic often does this job in a different place.
+
+          Arabic can show **whose** with an **attached ending**: a short piece joined to the noun. A noun is a naming word, such as pen or house.
+
+          For *his*, add **-hu**. For *her*, add **-hā**. Before the ending goes on, the ending -un loses its n. So qalamun becomes qalamu-, and then the ending joins it.
+
+          The ending follows the **owner**. It does not follow the thing owned. A pen is a he-word in Arabic, yet Nada's pen still takes **-hā**, because Nada is a girl.
+      - type: text
+        text: |
+          Keep what you see apart from what you work out. You can see the ending on a card. That the pen is Nada's is something you work out from the ending and the story.
+      - type: gloss
+        term: ending
+      - type: gloss
+        term: owner
+      - type: figure
+        asset: ar-g08-u5-endings
+      - type: example
+        title: A worked example
+        setup: "You have the word {w:bayt}. You want to say his house, and then her house."
+        moves:
+          - { label: Take the n off -un, text: "baytun becomes baytu-." }
+          - { label: Add -hu for him, text: "{w:bayt-hu}: his house." }
+          - { label: Add -hā for her, text: "{w:bayt-ha}: her house. Only the ending changed." }
+      - type: source
+        ref: "q:67:15"
+        teach_heading: One word from the Qur'an
+        teach: "The word {w:q-manakibiha} is in this verse, where the English says the paths thereof, meaning its paths. It ends in -hā, the ending for her, which also serves as its."
+        applies: "We use the verse only to see this ending at work. We are not explaining the verse."
+
+      - type: more
+        title: Where this comes from
+        text: "These endings follow Thatcher's grammar, a book from 1911. The course restates it and builds the forms by its rules. No Arabic teacher has checked them."
+        source: "w:thatcher-arabic-grammar"
+
+  - id: try
+    title: Sort the labels
+    minutes: 4
+    blocks:
+      - type: sort
+        id: sort-his-her
+        evidence: guided
+        prompt: "Which labels say his, and which say her?"
+        categories:
+          - { id: his, label: His }
+          - { id: her, label: Her }
+        items:
+          - { id: a, text: "{w:kitab-hu}", category: his, feedback: "It ends in -hu: his book." }
+          - { id: b, text: "{w:bayt-ha}", category: her, feedback: "It ends in -hā: her house." }
+          - { id: c, text: "{w:ism-hu}", category: his, feedback: "It ends in -hu: his name." }
+          - { id: d, text: "{w:kitab-ha}", category: her, feedback: "It ends in -hā: her book." }
+          - { id: e, text: "{w:ism-ha}", category: her, feedback: "It ends in -hā: her name." }
+          - { id: f, text: "{w:bayt-hu}", category: his, feedback: "It ends in -hu: his house." }
+        after: "The noun changes from label to label. The two endings keep their jobs."
+        hint: "Read only the last two or three letters of each Latin spelling."
+
+  - id: repair
+    title: Follow the owner
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Sami thinks: a book is a he-word, so Nada's book takes -hu. That mixes up the thing and the owner. Ask one question first: whose is it?
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "The label is for Nada's book. Which word is right?"
+        options:
+          - { id: ha, text: "{w:kitab-ha}", correct: true, feedback: "Yes. The owner is a girl, so the ending is -hā." }
+          - { id: hu, text: "{w:kitab-hu}", feedback: "This says his book. The book may be a he-word, but the owner is Nada." }
+          - { id: pen, text: "{w:qalam-ha}", feedback: "The ending fits Nada, but this is a pen, not a book." }
+        unsure: "Find the owner first, and then the thing."
+        hint: "Who does the book belong to?"
+
+  - id: transfer
+    title: A museum shelf
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A made-up museum has a shelf about a woman who wrote with a reed pen. The card should say her name. Which word fits?"
+        options:
+          - { id: ha, text: "{w:ism-ha}", correct: true, feedback: "Yes. The owner of the name is a woman, so -hā." }
+          - { id: hu, text: "{w:ism-hu}", feedback: "This says his name. Look at who owns the name." }
+          - { id: book, text: "{w:kitab-ha}", feedback: "The ending fits, but this says her book. The card needs name." }
+        reason:
+          prompt: Why does that word fit?
+          options:
+            - { id: owner, text: "The owner is a woman, so -hā.", correct: true, feedback: "Yes. The ending follows the owner." }
+            - { id: thing, text: "The word for name calls for -hā.", feedback: "The thing owned does not choose the ending." }
+            - { id: card, text: "Every museum card uses -hā.", feedback: "A card about a man would need a different ending." }
+        unsure: "Ask who owns it, and what is owned."
+        hint: "Pick the thing first, then check the owner."
+        retry:
+          prompt: "Another card, about a man's house. Which word fits?"
+          options:
+            - { id: hu, text: "{w:bayt-hu}", correct: true, feedback: "Yes. A man owns it, so -hu." }
+            - { id: ha, text: "{w:bayt-ha}", feedback: "This says her house. The owner here is a man." }
+            - { id: pen, text: "{w:qalam-hu}", feedback: "The ending fits, but this says his pen." }
+
+recall:
+  - { id: ar-g08.u5.l17.r1, q: "Which endings say his and her?", a: "-hu says his and -hā says her. The ending -un first loses its n." }
+  - { id: ar-g08.u5.l17.r2, q: "Does the ending follow the thing owned or the owner?", a: "The owner. A girl's pen takes -hā, whatever kind of word pen is." }
+
+paper:
+  title: Without a screen
+  text: |
+    Make two columns headed "his" and "her". Under each, write the Latin spellings for book and house, for example {w:kitab-hu} and {w:kitab-ha}. Circle each ending.
+
+explore:
+  - title: Build one yourself
+    text: "Take {w:qalam}. Write the steps from a pen to his pen. Then change one thing to make her pen."
+    answer: "In qalamun the ending -un loses its n, and -hu joins: qalamuhu. For her pen, use -hā instead: qalamuhā."

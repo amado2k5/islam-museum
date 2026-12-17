@@ -1,0 +1,21 @@
+# Arabic 8, unit 8 pictures. Same fields as assets/register.yaml.
+assets:
+  - id: ar-g08-u8-check-steps
+    kind: diagram
+    file: ar-g08-u8-check-steps.svg
+    status: original
+    title: Five steps for checking a label
+    concept: "A label is checked from the noun outwards, and every change is written down with its rule."
+    alt_before: "A diagram headed: Checking a label. Five boxes are joined by arrows from top to bottom: find the noun, find the describing word, compare the pair, look at the endings, write a note."
+    text_equivalent:
+      - "Step 1, find the noun: which word names the thing?"
+      - "Step 2, find the describing word: is it after its noun?"
+      - "Step 3, compare the pair: gender, number, case and being definite (al-)."
+      - "Step 4, look at the endings: whose is it, and does it follow a small word like fī?"
+      - "Step 5, write a note: old form, new form, rule."
+    caption: "The course's own working order. It is a teaching aid, not a rule of Arabic."
+    misconception: "That Arabic requires checks in this order, or that five steps find every possible mistake."
+    rights: "Drawn for this course by an AI system, to the school's brief. No third-party material. To the extent that Islam Museum holds rights in it: CC BY-SA 4.0."
+    provenance: "Drawn as SVG by the authoring agent (Claude Sonnet 5.5), 16 December 2026. No third-party material."
+    reviewer: "Pending: an Arabic teacher to confirm the steps; a teacher to check it at phone width."
+    used_in: [ar-g08.u8, ar-g08.u8.l29]

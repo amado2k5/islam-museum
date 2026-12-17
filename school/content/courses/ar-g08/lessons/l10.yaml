@@ -1,0 +1,148 @@
+id: ar-g08.u3.l10
+unit: ar-g08.u3
+number: 10
+slug: the-missing-is
+title: "The missing is"
+question: "How do I say \"is\" without a word for it?"
+outcome:
+  id: ar-g08.u3.o2
+  can: say that something is old, big or open by leaving al- off the describing word
+minutes: 15
+updated: "2026-12-16"
+review: { status: released, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", ai_review: { by: [ChatGPT, Gemini], date: "2026-12-16" }, revised_by: "Claude Sonnet 5.5 (AI)", released: "2026-12-16", human_review: none, log: "reviews/ar-g08/review-log.json" }
+terms:
+  - { id: sentence, term: sentence, plain: "words that say something, such as the house is old" }
+  - { id: adjective, term: adjective, plain: "a describing word, such as old or wide" }
+sources: ["w:thatcher-arabic-grammar", "w:thornton-elementary-arabic"]
+
+steps:
+  - id: open
+    title: A card with no is
+    minutes: 2
+    blocks:
+      - type: story
+        text: |
+          Omar is a made-up helper at a school museum. He wants a card that says *the house is old*. He looks for a word for **is** and does not find one in his list. His list has the words for house and old, with and without al-.
+      - type: choice
+        id: predict
+        evidence: predict
+        prompt: "Guess which pair of words says the house is old."
+        options:
+          - { id: s, text: "{w:s-house-old}", correct: true, feedback: "Yes. The house has al- and old does not. No word for is is written." }
+          - { id: p, text: "{w:p-old-house}", feedback: "Both words have al-. This names the old house and does not yet say anything about it." }
+          - { id: a, text: "{w:p-a-old-house}", feedback: "Neither word has al-. In these lessons this means an old house." }
+        unsure: "Think about which word the card is about, and which word tells you something new."
+        hint: "Compare where al- appears in each pair."
+
+  - id: read
+    title: Saying is
+    minutes: 5
+    blocks:
+      - type: text
+        text: |
+          In a present **sentence** in the two-word patterns practised here, Arabic writes no word for *is*. You put the noun with **al-** first. Then you put the **adjective** without al-.
+
+          The listener understands *is* from the pattern. The noun is the thing you are talking about. The adjective tells something about it.
+      - type: gloss
+        term: sentence
+      - type: gloss
+        term: adjective
+      - type: words
+        title: Four sentences
+        entries: [s-house-old, s-river-wide, s-book-new, s-city-old]
+      - type: text
+        text: |
+          Look at the last one. The word for city ends in -atun, so it is feminine. The adjective takes the feminine ending too, but it still has no al-.
+
+          Do not carry this over to every English sentence with *is*. This lesson covers one pattern: a noun with al- and a describing word, about now.
+      - type: example
+        title: A worked example
+        setup: "You want to say the lamp is beautiful."
+        moves:
+          - { label: Name the thing, text: "Start with the lamp, with al-: {w:al-misbah}." }
+          - { label: Choose the describing word, text: "Beautiful is {w:hasan}. The lamp is masculine, so keep this form." }
+          - { label: Leave al- off, text: "Put them in that order: {w:l-lamp-beautiful}." }
+
+      - type: text
+        text: |
+          So the same two words can do two jobs. A small change at the front of the second word changes what you say. Before you write, decide: do you want to name a thing, or to say something about it?
+
+          When you read a two-word card of the kind practised here, look at the noun first. Then look at the adjective. If only the noun has al-, add *is* in your English.
+      - type: more
+        title: Where this comes from
+        text: "The pattern follows Thatcher's grammar of 1911, which prints the sentence the river is wide in this way. No Arabic teacher has checked this course."
+        source: "w:thatcher-arabic-grammar"
+  - id: try
+    title: Pick the sentence
+    minutes: 3
+    blocks:
+      - type: choice
+        id: city
+        evidence: guided
+        prompt: "A card must say the city is old. Which one should be used?"
+        options:
+          - { id: s, text: "{w:s-city-old}", correct: true, feedback: "Yes. al- on the city only, and old in the feminine form." }
+          - { id: p, text: "{w:p-the-old-city}", feedback: "This is correct Arabic, but it says the old city. The al- on old makes it a name for the city." }
+          - { id: x, text: "{w:x-city-masc}", feedback: "This is a mistake: the city is feminine and this old is masculine. It also has al- on old." }
+        unsure: "Check two things: the al- on each word and the ending on old."
+        hint: "First ask which words should have al- for a sentence."
+
+  - id: repair
+    title: The al- that hides is
+    minutes: 2
+    blocks:
+      - type: text
+        text: |
+          Maha, a made-up helper, wants to say *the house is old*. She writes {w:p-old-house}. The Arabic is correct, but it says something else: *the old house*.
+      - type: choice
+        id: fix
+        evidence: guided
+        prompt: "How can Maha make her card say the house is old?"
+        options:
+          - { id: off, text: "Take al- off the word for old.", correct: true, feedback: "Yes. That gives {w:s-house-old}." }
+          - { id: both, text: "Take al- off the two words, house and old.", feedback: "Then neither word has al-, and it reads as an old house." }
+          - { id: add, text: "Write a new word for is between the two words.", feedback: "No such word is needed in this pattern. Change the al- instead." }
+        unsure: "Which word in a sentence keeps al-?"
+        hint: "Compare her card with the pattern: noun, then describing word."
+
+  - id: transfer
+    title: A new sentence
+    minutes: 3
+    blocks:
+      - type: choice
+        id: transfer
+        evidence: independent
+        prompt: "A card must say the door is open. It begins {w:al-bab}. Which word comes next?"
+        options:
+          - { id: bare, text: "{w:maftuh}", correct: true, feedback: "Yes. No al- on open, so the pattern says is." }
+          - { id: al, text: "{w:al-maftuh}", feedback: "With al- it would name the open door." }
+          - { id: fem, text: "{w:maftuha}", feedback: "This is the feminine form. The word for door here is masculine." }
+        reason:
+          prompt: Why does that word make a sentence?
+          options:
+            - { id: one, text: "Only the noun has al-, so is is understood.", correct: true, feedback: "Yes. That difference carries is." }
+            - { id: none, text: "Arabic drops al- from each word in a sentence.", feedback: "The noun keeps its al-. Only the adjective goes without." }
+            - { id: open, text: "The word for open is one that cannot take al-.", feedback: "It can. {w:al-maftuh} is used to name an open thing that has al-." }
+        unsure: "What should the noun have, and what should the adjective leave off?"
+        hint: "Think of the card about the house that is old."
+        retry:
+          prompt: "Another card must say the museum is big. It begins {w:al-mathaf}. Which word comes next?"
+          options:
+            - { id: bare, text: "{w:kabir}", correct: true, feedback: "Yes. The museum has al-, big does not, so it says is." }
+            - { id: al, text: "{w:al-kabir}", feedback: "This would name the big museum." }
+            - { id: fem, text: "{w:kabira}", feedback: "This is feminine. The word for museum here is masculine." }
+
+recall:
+  - { id: ar-g08.u3.l10.r1, q: "How do you write the house is old?", a: "{w:s-house-old}. The noun has al-, the adjective does not, and no word for is is written." }
+  - { id: ar-g08.u3.l10.r2, q: "What happens to the adjective in a sentence about a feminine noun ending in -atun?", a: "It takes the feminine ending, and it still has no al-: {w:s-city-old}." }
+
+paper:
+  title: Without a screen
+  text: |
+    Copy {w:s-house-old}, {w:s-river-wide} and {w:s-city-old} in Latin letters. Underline the noun once and the adjective twice. Write the English under each, and put a box around the English word is.
+
+explore:
+  - title: One change
+    text: "Start with {w:s-book-new}. What one change would turn it into a title meaning the new book?"
+    answer: "Put al- on the word for new. Then both words have al-, so the words name the new book."
+    source: "w:thornton-elementary-arabic"
