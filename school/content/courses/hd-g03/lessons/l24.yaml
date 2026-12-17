@@ -16,7 +16,7 @@ review:
 terms:
 - id: charity
   term: charity
-  plain: a good gift or good deed for others
+  plain: giving to help, or doing good
 - id: report
   term: report
   plain: words passed on about what was said or done
@@ -53,15 +53,15 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: '*Charity* is a good gift or deed for others. A *report* tells us of ways to give. Abu Musa al-Ashari told it. It comes from what Prophet Muhammad said.
+    text: '*Charity* is giving to help, or doing good. A *report* tells us of ways to give. Abu Musa al-Ashari told it. It comes from what Prophet Muhammad said.
 
 
       Think of what your hands can do. Think of what kind words can do. Think of how you can keep from hurting.'
   - type: source
     ref: h:bukhari-1445-g03
     teach_heading: Ways to give
-    teach: Prophet Muhammad said every Muslim has charity to give. With no money, a person can work. They can help someone in need. They can do good and keep from harm.
-    applies: So an empty pocket does not end giving. There are other ways.
+    teach: Prophet Muhammad said every Muslim has charity to give. With nothing to give, a person works with their hands. They earn, help themselves and give. If they cannot, they help someone in need. If they cannot do that, they do good and keep from harm.
+    applies: So there are many ways to do good. Keeping from harm counts too. A child does not need to earn money to be kind.
   - type: gloss
     term: charity
   - type: gloss
@@ -71,15 +71,15 @@ steps:
     setup: Layla has no coins today.
     moves:
     - label: Help
-      text: She helps an old neighbour carry a small bag, with a grown-up.
+      text: With her grown-up, she asks a neighbour, "May I help?"
     - label: Do good, no harm
       text: She speaks kindly and does not push.
 - id: picture
-  title: Three free ways
+  title: Ways in order
   minutes: 2
   blocks:
   - type: text
-    text: Look at the three ways. None of them needs a coin.
+    text: Look at the three ways, in order. None needs a coin to start.
   - type: figure
     asset: hd-g03-u6-give-cards
   - type: sort
@@ -97,7 +97,7 @@ steps:
       category: money
       feedback: Buying a book costs money.
     - id: carry
-      text: Help carry a bag
+      text: Ask to carry something light
       category: free
       feedback: Your hands can do this.
     - id: kind
@@ -137,7 +137,7 @@ steps:
         feedback: Yes. Giving is not only money.
       - id: none
         text: Only people with coins can give.
-        feedback: The report says every Muslim has charity to give.
+        feedback: The report names ways for people with no money.
     unsure: Which choice needs no money and does no harm?
     hint: Hands and kind acts can give.
     retry:
@@ -159,4 +159,4 @@ recall:
   a: Abu Musa al-Ashari.
 paper:
   title: Free giving
-  text: Write two ways to give without money. Draw one of them.
+  text: Write two ways to give without money. Draw a thing for one of them.

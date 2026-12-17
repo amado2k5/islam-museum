@@ -14,8 +14,8 @@ repair: Care reaches neighbours and others.
 summary_points:
 - Believers care like one body.
 - Al-Numan ibn Bashir told the report about one body.
-- A believer is kind to a neighbour and a guest.
-- The Ashari families shared food equally.
+- A believer should honour neighbours and guests.
+- When food ran short, the Ashari people shared equally.
 key_visual: hd-g03-u7-share-strip
 handout:
   title: One cloth, equal bowls
@@ -25,14 +25,14 @@ investigation:
   id: hd-g03.u7.inv
   title: A sharing picture
   minutes: 15
-  brief: Some families put their food together. Make a picture of fair sharing.
+  brief: The Ashari people put their food together. Make a picture of one way to share. Sometimes people need different amounts.
   steps:
   - id: read
     title: The sharing
     minutes: 5
     blocks:
     - type: story
-      text: The Ashari families had little food. They put it all on one cloth. Then they measured it equally.
+      text: Sometimes the Ashari people ran short of food. They put what they had on one cloth. Then they measured it equally.
     - type: order
       id: steps
       evidence: guided
@@ -80,18 +80,18 @@ checks:
       kind: recall
       rationale: Recall of the one body picture.
       type: choice
-      prompt: What happens when one part of a body hurts?
+      prompt: In the report, what is believers' care compared to?
       options:
       - id: all
-        text: The whole body feels it.
+        text: One body, where the whole responds to one part
         correct: true
-        feedback: Yes. That is the report.
+        feedback: Yes. That is the picture in the report.
       - id: none
-        text: Nobody feels it.
-        feedback: The report says the body feels it.
+        text: Many stones that never move
+        feedback: The report speaks of something that responds.
       - id: one
-        text: Only the sore part ever knows.
-        feedback: The whole body feels it.
+        text: One hand that works alone
+        feedback: The report speaks of a whole body.
       unsure: Think of the toe.
       hint: Other parts join in.
     - id: hd-g03.u7.ca.2
@@ -138,14 +138,14 @@ checks:
       kind: apply
       rationale: Applying equal sharing.
       type: choice
-      prompt: Four children have eight plums. What is equal?
+      prompt: Four children have eight counters. What is equal?
       options:
       - id: two
-        text: Two plums for each child
+        text: Two counters for each child
         correct: true
         feedback: Yes. Each gets the same.
       - id: one
-        text: Eight plums for one child
+        text: Eight counters for one child
         feedback: Three children get none.
       - id: mix
         text: Five for one and one for each other
@@ -178,9 +178,9 @@ checks:
     - id: hd-g03.u7.cb.1
       goal: hd-g03.u7.o3
       kind: recall
-      rationale: Recall of the two people the report names.
+      rationale: Recall of the neighbour and guest the report names.
       type: choice
-      prompt: A believer is kind to a guest and to whom?
+      prompt: A believer should honour a guest and whom else?
       options:
       - id: neigh
         text: A neighbour
@@ -219,7 +219,7 @@ checks:
       rationale: Using the sharing report.
       show: h:bukhari-2486-g03
       type: choice
-      prompt: What did these families do with their food?
+      prompt: What did these people do with their food?
       options:
       - id: cloth
         text: Put it on one cloth and measured it equally
@@ -238,7 +238,7 @@ checks:
       kind: apply
       rationale: Finding a narrator on a new card.
       type: choice
-      prompt: 'A card says: "Al-Numan ibn Bashir told it: care like one body." Which is the narrator?'
+      prompt: 'A card says: "Al-Numan ibn Bashir told it: care like one body." It is Sahih al-Bukhari 6011. Which is the narrator?'
       options:
       - id: nu
         text: Al-Numan ibn Bashir

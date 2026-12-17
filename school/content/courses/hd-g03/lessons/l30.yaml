@@ -6,7 +6,7 @@ title: Mark the teaching
 question: Which part is the teaching?
 outcome:
   id: hd-g03.u8.o2
-  can: say the message of a report in their own words
+  can: say the message of a report in your own words
 minutes: 9
 updated: '2026-12-16'
 review:
@@ -19,7 +19,7 @@ terms:
   plain: the message the report teaches
 - id: narrator
   term: narrator
-  plain: the Companion who told a report
+  plain: a person who passes on a report
 sources:
 - h:bukhari-2989-g03
 steps:
@@ -53,14 +53,14 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'The *teaching* is the message of the report. A *narrator* is the Companion who told it. You do not need exact words. Say the message in your own plain words.
+    text: 'The *teaching* is the message of the report. A *narrator* is a person who passes on a report. In these lessons it is a Companion. You do not need exact words. Say the message in your own plain words.
 
 
-      Read the whole report first. Then close your eyes and remember the main idea. Now say it simply. Check that the meaning did not change. A grown-up can listen to you. Short words are fine for this.'
+      Read the report card first. Then close your eyes and remember the main idea. Now say it simply. Check that the meaning did not change. A grown-up can listen to you. If you are unsure, copy the card''s sentence.'
   - type: source
     ref: h:bukhari-2989-g03
     teach_heading: The message
-    teach: Abu Hurayrah told it. Prophet Muhammad taught that small good acts are charity. Helping with a load and a good word both count.
+    teach: Abu Hurayrah told it. Prophet Muhammad taught that small good acts are charity. Helping with a load and a good word both count. These are two examples from a longer report.
     applies: 'Your own words could be: small kind acts count as charity.'
   - type: gloss
     term: teaching
@@ -73,7 +73,7 @@ steps:
     - label: Read the report
       text: He reads about loads and good words.
     - label: Say it his way
-      text: '"Small kind acts are a gift to others."'
+      text: '"Small kind acts count as charity."'
 - id: picture
   title: Read, find, say
   minutes: 2
@@ -126,7 +126,7 @@ steps:
       text: Abu Hurayrah told it.
       feedback: That tells the teller, not the teaching.
     - id: big
-      text: Only big gifts are charity.
+      text: Charity only means giving money.
       feedback: That changes the message.
     reason:
       prompt: Why is it a good way to say it?
@@ -141,10 +141,10 @@ steps:
     unsure: Which one says what we learn?
     hint: Look for the message, not the name.
     retry:
-      prompt: A report says every good deed is charity. Say it your way.
+      prompt: Jabir's report says every good deed is charity (Sahih al-Bukhari 6021). Which says it?
       options:
       - id: 'yes'
-        text: Any good thing you do for others counts.
+        text: Every good act counts as charity, even a small one.
         correct: true
         feedback: Yes. It keeps the meaning.
       - id: 'no'
@@ -159,4 +159,4 @@ recall:
   a: No. Keep the message in your own words.
 paper:
   title: Your own words
-  text: Write the teller name. Under it, write the teaching in one sentence of your own.
+  text: Write the teller name. Under it, write the teaching in one sentence. You may copy the sentence on the card.

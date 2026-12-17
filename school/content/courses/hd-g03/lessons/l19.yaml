@@ -16,7 +16,7 @@ review:
 terms:
 - id: need
   term: need
-  plain: something a person really has to have
+  plain: something someone needs, or needs help with
 - id: report
   term: report
   plain: words passed on about what was said or done
@@ -47,21 +47,21 @@ steps:
       text: A warm coat.
       feedback: The day is warm. Listen to what Noor says.
     unsure: Listen to the words Noor says.
-    hint: She says she is thirsty.
+    hint: Think about what Noor said.
 - id: read
   title: Read about helping
   minutes: 3
   blocks:
   - type: text
-    text: 'A *need* is something a person really has to have. Good help fits the need. A *report* about helping a brother comes from Prophet Muhammad. Abdullah ibn Umar is the one who told it.
+    text: 'A *need* is something someone needs, or needs help with. Good help fits the need. A *report* about helping a brother comes from Prophet Muhammad. Abdullah ibn Umar is the one who told it.
 
 
-      A helper can ask a question first. "What would help you?" is a kind question. Then the helper can listen. Then the help can fit well.'
+      A helper can ask a question first. "What would help you?" is a kind question. Then the helper can listen. It is fine if the person says no.'
   - type: source
     ref: h:bukhari-2442-g03
     teach_heading: Helping a brother
-    teach: Prophet Muhammad said a Muslim is a brother to a Muslim. Whoever helps his brother, Allah helps him.
-    applies: A helper first looks. What does this person need? Then the helper acts.
+    teach: Prophet Muhammad said a Muslim is a brother to a Muslim. Whoever helps his brother in need, Allah helps him. This is part of a longer report.
+    applies: A helper first looks. What does this person need? Then the helper asks before acting.
   - type: gloss
     term: need
   - type: gloss
@@ -153,10 +153,10 @@ steps:
 recall:
 - id: hd-g03.u5.l19.r1
   q: What is a need?
-  a: Something a person really has to have.
+  a: Something someone needs, or needs help with.
 - id: hd-g03.u5.l19.r2
   q: What comes before helping?
   a: Looking for what the person needs.
 paper:
   title: Need and help
-  text: Draw a child with a need. Next to it, draw help that fits. Write one sentence about why it fits.
+  text: Draw a thing that shows a need, such as an empty cup. Next to it, draw help that fits. Write one sentence about why it fits.

@@ -15,11 +15,11 @@ summary_points:
 - The report calls a Muslim a brother to a Muslim.
 - Abdullah ibn Umar told this report.
 - Good help fits what a person needs.
-- Ask a grown-up when a job is too big.
+- Ask a grown-up when a job is too big or unsafe.
 key_visual: hd-g03-u5-need-strip
 handout:
   title: My helping chain
-  task: Draw three links of a chain. In each link write one way to help. Put a star by one you can do with a grown-up.
+  task: Draw three links of a chain. In each link write one safe way to help. Put a star by any that need a grown-up.
   needs: Paper and a pencil.
 investigation:
   id: hd-g03.u5.inv
@@ -59,16 +59,16 @@ investigation:
     - type: teachback
       id: tell
       prompt: Tell or write about one link in your chain.
-      model: My link says I help gather books. It fits the need. A grown-up helps with heavy ones.
+      model: 'My links say: I gather books. I lend a pencil. I see broken glass and tell a grown-up.'
       criteria:
       - It names one kind act.
       - It says what need it meets.
-      - It stays safe.
+      - It is safe, with a grown-up where needed.
   product: A drawing of a helping chain with three links.
   self_check:
   - My chain has three links.
   - Each link shows one kind act.
-  - One act is safe to do with a grown-up.
+  - Every act is safe. A grown-up helps where needed.
   paper: Draw the three links on paper and write one act in each.
 checks:
   a:
@@ -202,7 +202,7 @@ checks:
       prompt: A narrator is which of these?
       options:
       - id: told
-        text: The Companion who told it
+        text: A person who passes on a report
         correct: true
         feedback: Yes. The narrator passes it on.
       - id: book

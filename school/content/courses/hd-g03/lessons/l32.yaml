@@ -19,7 +19,7 @@ terms:
   plain: the message the report teaches
 - id: narrator
   term: narrator
-  plain: the Companion who told a report
+  plain: a person who passes on a report
 sources:
 - h:bukhari-6021-g03
 steps:
@@ -56,7 +56,7 @@ steps:
     text: 'To share carefully, give two things. First say the *narrator*, who told it. Then say the *teaching*, its message. If you are not sure, check the card or ask a grown-up.
 
 
-      You can write on paper or say it aloud. Keep it short and true. A short note can still be careful. If a friend asks where it is from, you can say al-Bukhari''s book. You do not need to hurry. Read your note once. Check the teller name.'
+      You can write on paper or say it aloud. Keep it short and true. A short note can still be careful. If a friend asks where it is from, say Sahih al-Bukhari 6021. You do not need to hurry. Read your note once. Check the teller name.'
   - type: source
     ref: h:bukhari-6021-g03
     teach_heading: The report to share
@@ -134,7 +134,7 @@ steps:
     unsure: Does it name a teller and keep the message?
     hint: Look for two parts.
     retry:
-      prompt: Which note is careful?
+      prompt: Which note is careful? Al-Numan's report is Sahih al-Bukhari 6011.
       options:
       - id: nu
         text: '"Al-Numan ibn Bashir told it. Believers care like one body."'

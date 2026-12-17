@@ -28,7 +28,7 @@ steps:
   minutes: 2
   blocks:
   - type: story
-    text: Two wooden doors stand side by side, with flowers between them. Adam and Bilal each help carry a box. Adam wants to be kind. Bilal wants people to clap for him. They set the boxes by the doors. The actions look alike. "Your reasons are not the same," their teacher says.
+    text: Two wooden doors stand side by side, with flowers between them. Adam and Bilal each help carry a box. Adam wants to be kind. Bilal wants to finish so he can play. They set the boxes by the doors. The actions look alike. "Your reasons are not the same," their teacher says.
   - type: figure
     asset: hd-g03-two-doors
   - type: choice
@@ -53,7 +53,7 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'To *compare* means to look at what is alike and what differs. Adam and Bilal do the same action. Each has a different *intention*.
+    text: 'To *compare* means to look at what is alike and what differs. One person can have two reasons too. Adam and Bilal do the same action. Each has a different *intention*.
 
 
       The report helps us think about that. The action is not the whole story. The reason inside matters too.
@@ -63,19 +63,19 @@ steps:
   - type: source
     ref: h:bukhari-1-g03
     teach_heading: Same action, different reason
-    teach: Umar ibn al-Khattab told this report. It teaches that actions go by their intentions. Each person gets what they meant.
+    teach: Umar ibn al-Khattab told this report. It says actions go by their intentions. So two people can do one thing for different reasons.
   - type: gloss
     term: compare
   - type: gloss
     term: intention
   - type: example
     title: Watch how
-    setup: Two children each share a snack.
+    setup: Two children each share crayons.
     moves:
     - label: One
       text: Shares to be kind.
     - label: Two
-      text: Shares to look good.
+      text: Shares and hopes for a thank you.
 - id: picture
   title: Look at the picture
   minutes: 2
@@ -108,18 +108,18 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Zoe and Mai both pick up litter. Zoe wants a clean path. Mai wants a prize. What differs?
+    prompt: Zoe and Mai both put books on a shelf. Zoe wants a tidy room. Mai wants to win a game. What differs?
     options:
     - id: r
       text: Their reasons
       correct: true
       feedback: Yes. The action is the same.
     - id: a
-      text: What they pick up
-      feedback: Both pick up litter.
+      text: What they put away
+      feedback: Both put away books.
     - id: p
-      text: The path they walk on
-      feedback: The story does not say paths differ.
+      text: The shelf they use
+      feedback: The story does not say the shelves differ.
     unsure: What does each girl want?
     hint: Look for the word wants.
     reason:
@@ -133,25 +133,25 @@ steps:
         text: Bigger actions are always better.
         feedback: The report does not speak of size.
     retry:
-      prompt: Jo and Ray both lend a pencil. Jo wants to help. Ray wants a sweet back. What is the same?
+      prompt: Jo and Ray both lend a pencil. Jo wants to help. Ray wants a turn to draw. Which action do both do?
       options:
       - id: lend
-        text: They both lend a pencil.
+        text: Lend a pencil
         correct: true
         feedback: Yes. The action matches.
       - id: why
-        text: They both have one reason.
-        feedback: Their reasons differ.
+        text: Ask for a turn to draw
+        feedback: Only Ray wants that.
       - id: none
-        text: Nothing is the same.
-        feedback: The action is the same.
+        text: Draw a picture
+        feedback: The story says they lend a pencil.
 recall:
 - id: hd-g03.u3.l12.r1
   q: What does compare mean?
   a: To look at what is alike and different.
 - id: hd-g03.u3.l12.r2
-  q: Can one action have two reasons?
-  a: Yes, two people can mean different things.
+  q: Can two people do one thing for different reasons?
+  a: Yes, they can.
 paper:
   title: Two reasons
-  text: Draw one action. Under it, write two different reasons someone could have.
+  text: Draw a thing used in one action. Do not draw people. Under it, write two different reasons someone could have.

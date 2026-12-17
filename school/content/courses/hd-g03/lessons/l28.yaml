@@ -19,7 +19,7 @@ terms:
   plain: words passed on about what was said or done
 - id: narrator
   term: narrator
-  plain: the Companion who told a report
+  plain: a person who passes on a report
 sources:
 - h:bukhari-2486-g03
 steps:
@@ -53,14 +53,14 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'A *report* tells what happened. Abu Musa al-Ashari is its *narrator*, the Companion who told it. He told about some families called the Ashari families.
+    text: 'A *report* tells what happened. Abu Musa al-Ashari is its *narrator*, the Companion who told it. He told about the Ashari people and their families.
 
 
-      Sharing can feel hard when there is little. The report shows one fair way. Each share is measured. Then nobody is left with an empty bowl. Think about who needs a share. Look at the picture of equal bowls.'
+      Sharing can feel hard when there is little. This report tells what these people did. They measured the food with a bowl. Before sharing real food, ask a grown-up you trust. Some food can make a person ill. Nobody has to give away their food. Sometimes people need different amounts. A grown-up helps decide.'
   - type: source
     ref: h:bukhari-2486-g03
     teach_heading: Sharing when food ran short
-    teach: The Ashari families shared food when it ran short. They put it on one cloth. They measured it out equally. Prophet Muhammad praised them.
+    teach: Sometimes the Ashari people ran short of food on journeys. Sometimes their families in Madinah ran short. Then they put their food on one cloth. They measured it out equally. Prophet Muhammad spoke warmly of them.
     applies: They did not keep food to one home. They shared it with each other.
   - type: gloss
     term: report
@@ -68,12 +68,12 @@ steps:
     term: narrator
   - type: example
     title: Watch how
-    setup: Think of a class with a few crackers.
+    setup: A class practises sharing with counters.
     moves:
     - label: Put together
-      text: All the crackers go on one tray.
+      text: All the counters go on one tray.
     - label: Share equally
-      text: Each child gets the same number.
+      text: Each child gets the same number of counters.
 - id: picture
   title: The story in order
   minutes: 2
@@ -85,22 +85,22 @@ steps:
   - type: order
     id: guided
     evidence: guided
-    prompt: Put these actions in order for a class picnic.
+    prompt: Put these actions in order for a class counter game.
     items:
     - id: few
-      text: There is not much fruit.
+      text: There are only a few counters.
     - id: tray
-      text: Everyone puts fruit on one tray.
+      text: The group agrees to put them on one tray.
     - id: count
-      text: Someone shares it out equally.
+      text: Someone shares them out equally.
     - id: eat
-      text: Each child eats a fair share.
+      text: Each child takes an equal share.
     orders:
     - - few
       - tray
       - count
       - eat
-    why: First there is a need. Then the fruit is put together, shared, and eaten.
+    why: First there are only a few. Then they are put together, shared and taken.
     hint: Start with why they share.
 - id: try
   title: Try a new one
@@ -109,30 +109,30 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Six friends have a few grapes. What is like the Ashari families?
+    prompt: Six friends play a game with counters. What is like the Ashari people?
     options:
     - id: share
       text: Put them together and share them equally.
       correct: true
-      feedback: Yes. That is sharing like the families did.
+      feedback: Yes. That is sharing like they did.
     - id: keep
       text: Each keeps their own, even if some have none.
-      feedback: Then some go without. The families shared.
+      feedback: Then some go without. The Ashari people shared.
     - id: big
       text: The biggest child takes most.
       feedback: That is not equal.
     reason:
-      prompt: Why is that fair?
+      prompt: Why was this one fair way here?
       options:
       - id: same
         text: Everyone gets the same share.
         correct: true
-        feedback: Yes. They measured it out equally.
+        feedback: Yes. They measured their food equally.
       - id: loud
         text: The loudest gets more.
         feedback: Loudness does not make a fair share.
-    unsure: How did the families divide their food?
-    hint: They measured it equally.
+    unsure: How did the Ashari people divide their food?
+    hint: Think about what the bowl was for.
     retry:
       prompt: Three children have six crayons to share. What fits?
       options:
@@ -145,11 +145,11 @@ steps:
         feedback: Then others have none.
 recall:
 - id: hd-g03.u7.l28.r1
-  q: Where did the families put the food?
+  q: Where did the Ashari people put the food?
   a: On one cloth.
 - id: hd-g03.u7.l28.r2
   q: What did Prophet Muhammad do?
-  a: He praised them.
+  a: He spoke warmly of them.
 paper:
   title: Sharing picture
-  text: Draw one cloth with equal bowls on it. Write one sentence about what the families did.
+  text: Draw one cloth with equal bowls on it. Write one sentence about what the Ashari people did.

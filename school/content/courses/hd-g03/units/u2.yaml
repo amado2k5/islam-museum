@@ -10,12 +10,12 @@ lessons:
 - hd-g03.u2.l7
 - hd-g03.u2.l8
 likely_error: Thinking any nice saying is a hadith.
-repair: A hadith has a teller and a place to find it.
+repair: A teller and a place help us look. Ask a grown-up you trust.
 summary_points:
 - A careful teller checks before telling.
-- Companions met Prophet Muhammad and believed him.
+- Companions met Prophet Muhammad, believed in him and stayed Muslim.
 - Sahih al-Bukhari is a book of reports.
-- A hadith has a teller and a place to find it.
+- A book and number help us look. They do not show it is right.
 key_visual: hd-g03-u2-careful-strip
 handout:
   title: Three boxes
@@ -56,16 +56,16 @@ investigation:
     blocks:
     - type: teachback
       id: tell
-      prompt: Draw three boxes. Write a short message in each.
-      model: 'Listen box: the picnic is Friday. Check box: Friday, yes. Tell box: the picnic is Friday.'
+      prompt: The first note says the picnic is Friday. Someone retells it as Thursday. Draw three boxes. Listen, check, then tell it right.
+      model: 'Listen box: the picnic is Friday. Check box: Thursday is wrong, the note says Friday. Tell box: the picnic is Friday.'
       criteria:
       - There are three boxes.
-      - The message stays the same.
-      - I checked the words.
+      - I found the changed word.
+      - My message matches the first note.
   product: A three box message page.
   self_check:
   - I drew three boxes.
-  - My message did not change.
+  - I found the changed word.
   - I checked before telling.
   paper: Draw three boxes in a row. Write listen, check and tell.
 checks:
@@ -81,9 +81,9 @@ checks:
       prompt: Who were the Companions?
       options:
       - id: m
-        text: People who met Prophet Muhammad and believed him
+        text: People who met Prophet Muhammad, believed in him and stayed Muslim
         correct: true
-        feedback: Yes. Both parts matter.
+        feedback: Yes. That is a Companion.
       - id: r
         text: All people who read books
         feedback: Reading alone does not make a Companion.

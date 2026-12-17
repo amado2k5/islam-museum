@@ -63,14 +63,14 @@ steps:
   - type: source
     ref: h:bukhari-13-g03
     teach_heading: Two parts, one report
-    teach: Anas ibn Malik told this report. Its teaching is about wanting for others what you want for yourself. The name is not the teaching.
+    teach: Anas ibn Malik told this report. It teaches wanting for your brother what you want yourself. The name is not the teaching.
   - type: gloss
     term: teaching
   - type: gloss
     term: narrator
   - type: example
     title: Watch how
-    setup: A card names Abu Hurayrah. It says a believer speaks good words.
+    setup: 'A card says: Abu Hurayrah. Al-Bukhari, report 6018. Say good words.'
     moves:
     - label: Who told it
       text: Abu Hurayrah.
@@ -99,7 +99,7 @@ steps:
       category: who
       feedback: Anas is a person who told it.
     - id: want
-      text: Want good for others too
+      text: Want for others what you want
       category: what
       feedback: This is the lesson to learn.
     - id: abu
@@ -118,7 +118,7 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Sami reads a card from Jabir about good deeds. Which part is the teaching?
+    prompt: Sami reads a card from Jabir, al-Bukhari report 6021. Which part is the teaching?
     options:
     - id: good
       text: Every good deed is charity
@@ -143,7 +143,7 @@ steps:
         text: It is a person.
         feedback: Look again. It is not a name.
     retry:
-      prompt: A card says Umar told a report about intentions. Who is the narrator?
+      prompt: A card says Umar told al-Bukhari report 1. Who is the narrator?
       options:
       - id: umar
         text: Umar
@@ -164,4 +164,4 @@ recall:
   a: Who told it, and what does it teach?
 paper:
   title: Draw two cards
-  text: Draw two boxes. Write a teller in one box. Write a teaching in the other box.
+  text: Draw two boxes. Write a teller in one and a teaching in the other. Add the book and number.

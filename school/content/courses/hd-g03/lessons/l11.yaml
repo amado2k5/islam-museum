@@ -6,7 +6,7 @@ title: The water jug
 question: What does the report teach in plain words?
 outcome:
   id: hd-g03.u3.o3
-  can: say in their own words that actions go by intentions
+  can: say in your own words that actions go by intentions
 minutes: 9
 updated: '2026-12-16'
 review:
@@ -41,8 +41,8 @@ steps:
       correct: true
       feedback: Yes. That was her reason.
     - id: j
-      text: To break the jug
-      feedback: The story says nothing like that.
+      text: To finish all the water
+      feedback: The story is about helping her cousin.
     - id: s
       text: To keep the water for herself
       feedback: She filled it for her cousin.
@@ -59,11 +59,11 @@ steps:
       In plain words, the report says this. What we do goes with why we meant to do it. Filling a cup is the action. Helping is the intention.
 
 
-      You can say the same idea with your own words. Your words should stay close to the teaching. Say what people do. Then say why. This is called saying it in plain words.'
+      You can say the same idea with your own words. Your words should stay close to the teaching. Say what people do. Then say why. This is called saying it in plain words. A story can tell us a reason. In real life, we may not know it.'
   - type: source
     ref: h:bukhari-1-g03
     teach_heading: The report, simply
-    teach: Umar ibn al-Khattab told this report. It says actions go by their intentions. Each person gets what they meant.
+    teach: Umar ibn al-Khattab told this report. Part of it says actions go by their intentions. The reward fits what a person intended. It does not promise every wish comes true.
   - type: gloss
     term: action
   - type: gloss
@@ -140,8 +140,8 @@ steps:
         correct: true
         feedback: Yes. The two go together.
       - id: short
-        text: It is the shortest one.
-        feedback: Short does not make it right.
+        text: It has the word do.
+        feedback: One word is not enough. Look for why too.
     retry:
       prompt: Which sentence fits the report best?
       options:
@@ -150,11 +150,11 @@ steps:
         correct: true
         feedback: Yes. Intentions matter.
       - id: w
-        text: Only the jug matters.
-        feedback: The jug is just a thing.
+        text: Only what we do matters.
+        feedback: The report speaks of why, too.
       - id: z
-        text: Never think before acting.
-        feedback: Thinking about why is good.
+        text: Wishing makes anything happen.
+        feedback: The report does not promise that.
 recall:
 - id: hd-g03.u3.l11.r1
   q: What is an action?

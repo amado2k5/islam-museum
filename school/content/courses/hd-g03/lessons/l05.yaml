@@ -63,7 +63,8 @@ steps:
   - type: source
     ref: h:bukhari-6018-g03
     teach_heading: Words that are good
-    teach: Abu Hurayrah told this report. Prophet Muhammad taught that a believer says good things or stays quiet. A believer does not harm a neighbour.
+    teach: Abu Hurayrah told this report. Prophet Muhammad taught people who believe in Allah and the Last Day. They should say good things or stay quiet. They should not harm a neighbour. This is part of the report.
+    applies: The report teaches good speech. Our tip is to listen and check words. If someone hurts, frightens or worries you, tell a grown-up you trust. Do this even if you are not sure.
   - type: gloss
     term: retell
   - type: gloss
@@ -100,7 +101,7 @@ steps:
       text: Adds new words
       feedback: Adding words changes the message.
     unsure: Find the step before Tell.
-    hint: Look at the middle card.
+    hint: Think about what comes before telling.
 - id: try
   title: Try a new one
   minutes: 2
@@ -128,7 +129,7 @@ steps:
       - id: right
         text: It helps keep the words right.
         correct: true
-        feedback: Yes. Checking keeps the message true.
+        feedback: Yes. Checking helps keep the words the same.
       - id: fun
         text: It makes the game longer.
         feedback: The goal is to keep the message right.
@@ -154,4 +155,4 @@ recall:
   a: Check before you tell.
 paper:
   title: Careful steps
-  text: 'Write three words on paper: listen, check, tell. Draw one small picture for each.'
+  text: 'Write three words on paper: listen, check, tell. Draw one small thing for each.'

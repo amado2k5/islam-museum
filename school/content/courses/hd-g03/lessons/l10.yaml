@@ -47,23 +47,23 @@ steps:
       text: Her teacher
       feedback: The teacher asked the question.
     unsure: Think about what the card said.
-    hint: Look at the words told it.
+    hint: Go back to the story. Read what is on the card.
 - id: read
   title: Read and find
   minutes: 3
   blocks:
   - type: text
-    text: 'A *narrator* is the person who told a report. The report about intentions has a narrator too. His name is Umar ibn al-Khattab. He was a Companion.
+    text: 'A *narrator* is the person who told a report. The report about intentions has a narrator too. His name is Umar ibn al-Khattab. He was a Companion. A Companion was a Muslim who met Prophet Muhammad.
 
 
       An *intention* is the reason you mean to do something. This report is about intentions.
 
 
-      The report tells us who passed it on. We can say his name before the teaching. Then people know who told it. We do not guess a name. This helps us tell the report carefully.'
+      A report tells what someone said or did. This one tells us who passed it on. We can say his name before the teaching. Then people know who told it. We do not guess a name. This helps us tell the report carefully.'
   - type: source
     ref: h:bukhari-1-g03
     teach_heading: Meet the report
-    teach: Umar ibn al-Khattab told this report. It says actions go by their intentions. It is the first report in Sahih al-Bukhari.
+    teach: Umar ibn al-Khattab told this report. It says actions go by their intentions. It is report 1 in Sahih al-Bukhari.
   - type: gloss
     term: narrator
   - type: gloss
@@ -99,8 +99,8 @@ steps:
     - id: n
       text: Neither card
       feedback: One card names a person.
-    unsure: Look for a name.
-    hint: A teller is a person.
+    unsure: Read both cards slowly.
+    hint: Find the word Teller. What comes after it?
 - id: try
   title: Try a new one
   minutes: 2
@@ -121,30 +121,30 @@ steps:
       text: A book told it.
       feedback: A book holds reports. A person told it.
     unsure: Think of the first report.
-    hint: Layla wrote the name at the top.
+    hint: Look at the report box again. Who passed it on?
     reason:
-      prompt: How do we know?
+      prompt: What did the narrator do?
       options:
       - id: card
-        text: The report names him as the teller.
+        text: He passed the report on.
         correct: true
-        feedback: Yes. We can point to the name.
+        feedback: Yes. A narrator passes a report on.
       - id: guess
-        text: It sounds like a good name.
-        feedback: A good guess is not a check.
+        text: He is the one the report teaches about.
+        feedback: The report teaches about intentions.
     retry:
-      prompt: A card says, "Report 1. Told by ___." Which name fits?
+      prompt: A card says, "Umar ibn al-Khattab. Actions go by intentions." Which part is the teaching?
       options:
       - id: u
-        text: Umar ibn al-Khattab
+        text: Actions go by intentions.
         correct: true
-        feedback: Yes. He told report one.
+        feedback: Yes. That is what was taught.
       - id: a
-        text: Anas ibn Malik
-        feedback: He told report thirteen.
+        text: Umar ibn al-Khattab
+        feedback: That is the narrator's name.
       - id: j
-        text: Jabir ibn Abdullah
-        feedback: He told a different report.
+        text: Both are names.
+        feedback: Only one part is a name.
 recall:
 - id: hd-g03.u3.l10.r1
   q: Who told the report about intentions?

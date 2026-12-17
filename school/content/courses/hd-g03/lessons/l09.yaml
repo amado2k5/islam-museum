@@ -41,11 +41,11 @@ steps:
       correct: true
       feedback: Yes. She knew why she was going.
     - id: tired
-      text: A sore foot
-      feedback: Nothing in the story says that.
+      text: A wish for a new flower
+      feedback: She wants to water them, not get a new one.
     - id: gift
-      text: A new present
-      feedback: No present is in the story.
+      text: A job her aunt did for her
+      feedback: Noor gave her own reason.
     unsure: Think about what Noor told her aunt.
     hint: She said what she wanted.
 - id: read
@@ -53,17 +53,17 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'An *intention* is the reason you mean to do something. A *reason* tells why. It lives inside you.
+    text: 'An *intention* is the reason you mean to do something. A *reason* tells why. It is not a thing inside your body.
 
 
-      People cannot see it by looking. You can know your own reason. You can think about it before you act.
+      People cannot see it by looking. Sometimes you know why. Sometimes you are not sure.
 
 
       You can have a good intention when you help. You can think of it before you start. A short pause can help you notice it. A reason comes before many things we do.'
   - type: source
     ref: h:bukhari-1-g03
     teach_heading: A report about reasons
-    teach: Umar ibn al-Khattab told this report. It teaches that actions go by their intentions. Each person gets what they meant.
+    teach: Umar ibn al-Khattab told this report. This part says the reward for a deed goes with its intention. A reward is something good given back. Only wishing for a thing does not make it happen.
   - type: gloss
     term: intention
   - type: gloss
@@ -97,10 +97,10 @@ steps:
       text: The action outside
       feedback: The action comes after the reason.
     - id: n
-      text: A loud noise
-      feedback: No card shows a noise.
-    unsure: Look at card number one.
-    hint: Read the first card.
+      text: A thank you after
+      feedback: No card shows thanks.
+    unsure: The cards have numbers.
+    hint: Find where the action card sits. What comes before it?
 - id: try
   title: Try a new one
   minutes: 2

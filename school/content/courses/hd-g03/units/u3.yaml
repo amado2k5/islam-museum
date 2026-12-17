@@ -14,18 +14,18 @@ repair: The reason inside matters too.
 summary_points:
 - An intention is why you mean to do something.
 - Umar ibn al-Khattab told the report about intentions.
-- Actions go by their intentions.
+- Actions go by their intentions, and reward fits the intention.
 - Two people can act alike for different reasons.
 key_visual: hd-g03-u3-two-reasons-cards
 handout:
   title: One action, two reasons
-  task: Draw one action. Write two different reasons under it. Say which reason is kind.
+  task: Draw a thing used in one action. Write two different reasons under it. Say how the reasons are different.
   needs: Paper and a pencil.
 investigation:
   id: hd-g03.u3.inv
   title: One action, two reasons
   minutes: 15
-  brief: Draw one action and two different reasons under it.
+  brief: Draw a thing used in one action. Add two different reasons under it.
   steps:
   - id: sort
     title: Action or reason
@@ -66,18 +66,18 @@ investigation:
     blocks:
     - type: teachback
       id: tell
-      prompt: Draw one action with two reasons. Say what differs.
-      model: My action is carrying a bag. One reason is to help. One reason is to be praised.
+      prompt: Draw a thing for one action. Add two reasons. Say what differs.
+      model: My action is carrying a bag. One reason is to help. Another reason is to finish before playing.
       criteria:
-      - My drawing shows one action.
+      - My drawing shows a thing from one action.
       - There are two reasons.
-      - I can say which reason is kind.
-  product: A drawing of one action with two reasons.
+      - I can say how the reasons differ.
+  product: A drawing of a thing from one action, with two reasons.
   self_check:
   - I drew one action.
   - I wrote two different reasons.
   - I can say what differs.
-  paper: Draw an action at the top. Write two reasons below it.
+  paper: Draw a thing used in an action at the top. Write two reasons below it.
 checks:
   a:
     id: hd-g03.u3.ca
@@ -137,8 +137,8 @@ checks:
         text: Only big actions matter.
         feedback: The report does not speak of size.
       - id: c
-        text: Never carry water.
-        feedback: That is not in the report.
+        text: Wishing for a thing makes it happen.
+        feedback: The report does not promise that.
       unsure: Read it again.
       hint: Look for actions and reasons.
     - id: hd-g03.u3.ca.4
@@ -146,7 +146,7 @@ checks:
       kind: apply
       rationale: Comparing reasons.
       type: choice
-      prompt: Ali and Sam both help a neighbour. Ali wants to be kind. Sam wants praise. What differs?
+      prompt: Ali and Sam both help a neighbour. Ali wants to be kind. Sam wants to finish fast. What differs?
       options:
       - id: r
         text: Their reasons
@@ -195,13 +195,13 @@ checks:
         correct: true
         feedback: Yes. That is the teaching.
       - id: s
-        text: shoes
-        feedback: Shoes are not in the report.
+        text: wishes
+        feedback: A wish is not the same as meaning to do.
       - id: t
-        text: times
-        feedback: The report is about reasons.
+        text: size
+        feedback: The report does not speak of size.
       unsure: Think of the first report.
-      hint: It means why.
+      hint: Think of the word for why you mean to act.
     - id: hd-g03.u3.cb.2
       goal: hd-g03.u3.o2
       kind: meaning
@@ -214,13 +214,13 @@ checks:
         correct: true
         feedback: Yes. A narrator tells it.
       - id: w
-        text: He wrote every book.
-        feedback: The report names him as its teller only.
+        text: He put it in a book long after.
+        feedback: That is not what a narrator means here.
       - id: i
-        text: He is an intention.
-        feedback: He is a person.
+        text: The report teaches about him.
+        feedback: The report teaches about intentions.
       unsure: Think about tellers.
-      hint: A teller has a special name.
+      hint: Think about what Umar did with the report.
     - id: hd-g03.u3.cb.3
       goal: hd-g03.u3.o1
       kind: source
@@ -254,7 +254,7 @@ checks:
         label: Different
       items:
       - id: h
-        text: Both give a snack
+        text: Both lend a crayon
         category: a
         feedback: Each does this.
       - id: k
@@ -262,11 +262,11 @@ checks:
         category: d
         feedback: This is one reason.
       - id: s
-        text: One wants a clap
+        text: One wants to finish fast
         category: d
         feedback: This is another reason.
       - id: b
-        text: Both hold a snack
+        text: Both hold a crayon
         category: a
         feedback: Each holds one.
       hint: Reasons can differ.

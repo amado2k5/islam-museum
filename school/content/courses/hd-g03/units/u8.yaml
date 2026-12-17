@@ -12,7 +12,7 @@ lessons:
 likely_error: Thinking sharing needs exact words.
 repair: Say who told it, then the teaching in your own words.
 summary_points:
-- The narrator is the Companion who told it.
+- A narrator passes on a report. Our cards name a Companion.
 - The teaching is the message.
 - Your own words can keep the meaning.
 - Say who told it, then what it teaches.
@@ -32,7 +32,7 @@ investigation:
     minutes: 5
     blocks:
     - type: story
-      text: A card says this. Anas ibn Malik told it. Want for your brother what you want for yourself.
+      text: A card says this. Anas ibn Malik told it. Full faith includes wanting for your brother what you want for yourself. It is from Sahih al-Bukhari 13.
     - type: sort
       id: parts
       evidence: guided
@@ -48,7 +48,7 @@ investigation:
         category: t
         feedback: This is who told it.
       - id: b
-        text: Want good for your brother
+        text: Want for your brother what you want for yourself
         category: m
         feedback: This is the message.
       - id: c
@@ -69,7 +69,7 @@ investigation:
     - type: teachback
       id: tell
       prompt: Tell or write your two sentences.
-      model: Jabir ibn Abdullah told this report. Every good deed is charity.
+      model: Jabir ibn Abdullah told this report. Every good deed is charity. It is Sahih al-Bukhari 6021.
       criteria:
       - It says who told it.
       - It says the teaching clearly.
@@ -93,7 +93,7 @@ checks:
       prompt: What is a narrator?
       options:
       - id: told
-        text: The Companion who told a report
+        text: A person who passes on a report
         correct: true
         feedback: Yes. He or she passes it on.
       - id: book
@@ -140,7 +140,7 @@ checks:
         feedback: He told other reports.
       - id: an
         text: Anas ibn Malik
-        feedback: He told about wanting good for others.
+        feedback: He told about wanting for your brother what you want.
       unsure: Look at the name on the report.
       hint: Think of the report about reasons inside.
     - id: hd-g03.u8.ca.4
@@ -148,10 +148,10 @@ checks:
       kind: apply
       rationale: Choosing a careful note.
       type: choice
-      prompt: Which note is careful?
+      prompt: These notes are about Sahih al-Bukhari 13. Which is careful?
       options:
       - id: both
-        text: '"Anas ibn Malik told it. Want good for your brother."'
+        text: '"Anas ibn Malik told it. Want for your brother what you want for yourself."'
         correct: true
         feedback: Yes. It has both parts.
       - id: none
@@ -222,7 +222,7 @@ checks:
         text: A picture on the page
         feedback: A picture is not the teller.
       unsure: Who told it?
-      hint: Find a person.
+      hint: Think about who told it.
     - id: hd-g03.u8.cb.3
       goal: hd-g03.u8.o3
       kind: source
@@ -248,7 +248,7 @@ checks:
       kind: apply
       rationale: Marking the narrator on a new card.
       type: choice
-      prompt: 'A card says: "Al-Numan ibn Bashir told it. Believers care like one body." Who reported it?'
+      prompt: 'A card says: "Al-Numan ibn Bashir told it. Believers care like one body." It is Sahih al-Bukhari 6011. Who reported it?'
       options:
       - id: nu
         text: Al-Numan ibn Bashir

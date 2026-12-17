@@ -3,19 +3,19 @@ number: 4
 slug: unit-4
 title: A good reason in everyday life
 question: How can a child choose a good reason?
-intro: Small jobs can have kind reasons. In this unit you choose your own.
+intro: Small jobs can have kind reasons. In this unit you practise choosing one.
 lessons:
 - hd-g03.u4.l13
 - hd-g03.u4.l14
 - hd-g03.u4.l15
 - hd-g03.u4.l16
 likely_error: Thinking we can tell what others mean inside.
-repair: We can only choose our own reason.
+repair: We cannot know another's reason for sure.
 summary_points:
-- A kind reason thinks of others.
+- A kind reason can help others.
 - Pause and think before a small job.
 - A quiet act can have a good reason.
-- We do not judge another person's reason.
+- We do not judge reasons, but we can tell about harm.
 key_visual: hd-g03-u4-job-strip
 handout:
   title: Reason card
@@ -61,12 +61,12 @@ investigation:
       criteria:
       - My card names one chore.
       - My reason is kind.
-      - I chose my own reason.
+      - I picked the reason myself.
   product: A small card with a chore and a reason.
   self_check:
   - My card names a chore.
   - My reason thinks of others.
-  - I chose my own reason.
+  - I picked a reason for my card.
   paper: Cut or draw a card. Write the chore and the reason on it.
 checks:
   a:
@@ -88,8 +88,8 @@ checks:
         text: Rush to finish.
         feedback: Rushing skips the thinking.
       - id: h
-        text: Hide the job.
-        feedback: That is not doing it.
+        text: Think about it after the job.
+        feedback: Here we think before we start.
       unsure: Think of Yara.
       hint: She stopped first.
     - id: hd-g03.u4.ca.2
@@ -104,11 +104,11 @@ checks:
         correct: true
         feedback: Yes. It asks for no notice.
       - id: s
-        text: A game played in silence
+        text: A good thing done with no talking at all
         feedback: That is not the meaning.
       - id: n
-        text: A thing nobody can ever do
-        feedback: Quiet acts happen often.
+        text: A good thing you must keep secret
+        feedback: You may always tell a grown-up.
       unsure: Think of Yusuf.
       hint: No clapping is needed.
     - id: hd-g03.u4.ca.3
@@ -117,7 +117,7 @@ checks:
       rationale: Using report 1.
       show: h:bukhari-1-g03
       type: choice
-      prompt: A child gives bread. What can we say, using this report?
+      prompt: In real life, a child gives bread. What can we say?
       options:
       - id: m
         text: Actions go by intentions, and we do not see theirs.
@@ -146,8 +146,8 @@ checks:
         text: So people praise him
         feedback: That is about praise.
       - id: s
-        text: So he can spray a friend
-        feedback: That is not kind.
+        text: So he can use the big can
+        feedback: That is about the can.
       unsure: Who or what is helped?
       hint: Think of the plants.
     - id: hd-g03.u4.ca.5
@@ -165,8 +165,8 @@ checks:
         text: Yes, that is certain.
         feedback: We cannot see inside her.
       - id: l
-        text: Then nobody should help.
-        feedback: Helping is still good.
+        text: She had no reason at all.
+        feedback: We cannot know that either.
       unsure: Think of the basket story.
       hint: Can Mo see inside her?
   b:
@@ -178,18 +178,18 @@ checks:
       kind: recall
       rationale: Recall of kind reasons.
       type: choice
-      prompt: A kind reason thinks about whom?
+      prompt: Which reason would help another person or living thing?
       options:
       - id: o
-        text: Other people or living things
+        text: So a friend gets help
         correct: true
-        feedback: Yes. It cares for them.
+        feedback: Yes. It helps someone else.
       - id: p
-        text: Only getting a prize
+        text: So I get a prize
         feedback: That thinks of a prize.
       - id: n
-        text: No one at all
-        feedback: A kind reason thinks of others.
+        text: So I can finish fast
+        feedback: That helps nobody else. Caring for yourself is also good.
       unsure: Think of Hadi.
       hint: He thought of others.
     - id: hd-g03.u4.cb.2
@@ -200,7 +200,7 @@ checks:
       prompt: What does it mean to judge someone?
       options:
       - id: d
-        text: To decide something about that person
+        text: To decide what that person is like or meant
         correct: true
         feedback: Yes. That is what it means.
       - id: h
@@ -224,11 +224,11 @@ checks:
         correct: true
         feedback: Yes. Both are in it.
       - id: f
-        text: Food and baskets
-        feedback: These are not in the report.
+        text: Wishes that always come true
+        feedback: The report does not promise that.
       - id: c
-        text: Colours and crayons
-        feedback: These are not in the report.
+        text: Who saw the action
+        feedback: The report does not speak of watchers.
       unsure: Read it again.
       hint: Look for two words.
     - id: hd-g03.u4.cb.4
@@ -241,10 +241,10 @@ checks:
       - id: q
         label: Quiet act
       - id: a
-        label: Asks to be noticed
+        label: Asks others to look
       items:
       - id: a
-        text: Closing a gate without a word
+        text: Shutting a drawer without a word
         category: q
         feedback: No one needs to see.
       - id: b

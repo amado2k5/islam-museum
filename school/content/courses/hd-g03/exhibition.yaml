@@ -9,23 +9,23 @@ intro: |
   Nothing is typed or sent. Nobody has to mark it.
 steps:
   - title: Pick your first three things.
-    text: "Pick one report, one object and one case below. A grown-up you trust can read with you. About 5 minutes."
+    text: "Pick a matching pair: a report and a case. An object is optional. The finished cards show three pairs. A grown-up you trust can read with you. About 5 minutes."
   - title: Make your first card.
-    text: "Write the narrator and draw a circle round the name. Write the teaching in one sentence. About 8 minutes."
+    text: "Write the narrator and draw a circle round the name. Write the teaching in one sentence. Write the report number. You may say it aloud first. About 8 minutes."
   - title: Say one way to live it.
-    text: "Use your object and your case. Write one small thing you could do. About 7 minutes."
+    text: "Write one small, safe idea for your case. Name a grown-up job to ask, such as your teacher. It is only an idea. You do not have to do it. About 7 minutes."
   - title: Make two more cards.
     text: "Choose two other reports. Do the same three parts on each card. About 10 minutes."
   - title: Check and keep.
     text: "Check each narrator name against its report. Change one sentence to make it clearer. Keep your cards somewhere safe. About 5 minutes."
 cards:
   sources:
-    - { id: src-faith, label: "Wanting good for others", ref: "h:bukhari-13-g03", prompt: "Who told it? What does true faith want for others?" }
+    - { id: src-faith, label: "What you want for yourself", ref: "h:bukhari-13-g03", prompt: "Who told it? What does full faith include wanting for your brother?" }
     - { id: src-load, label: "Small good acts", ref: "h:bukhari-2989-g03", prompt: "Who told it? Which small acts count as charity?" }
     - { id: src-deed, label: "Every good deed", ref: "h:bukhari-6021-g03", prompt: "Who told it? What is every good deed?" }
     - { id: src-brother, label: "Like a brother", ref: "h:bukhari-2442-g03", prompt: "Who told it? What is a Muslim to a Muslim?" }
     - { id: src-body, label: "Like one body", ref: "h:bukhari-6011-g03", prompt: "Who told it? How do believers care?" }
-    - { id: src-guest, label: "Neighbour and guest", ref: "h:bukhari-6019-g03", prompt: "Who told it? Who should a believer be kind to?" }
+    - { id: src-guest, label: "Neighbour and guest", ref: "h:bukhari-6019-g03", prompt: "Who told it? Whom should a believer honour?" }
     - { id: src-give, label: "Giving without money", ref: "h:bukhari-1445-g03", prompt: "Who told it? How can someone with no money give?" }
     - { id: src-words, label: "Good words or quiet", ref: "h:bukhari-6018-g03", prompt: "Who told it? What does a believer say?" }
   places:
@@ -34,23 +34,23 @@ cards:
     - { id: place-doors, label: "Two front doors", prompt: "Two doors that stand near each other.", caution: "A door is only a thing. Kindness is what people do." }
     - { id: place-letter, label: "A folded letter", prompt: "A letter that carries a message.", caution: "The letter carries words. It does not make them true." }
   cases:
-    - { id: case-bag, label: "The heavy bag", prompt: "A classmate has a heavy bag of books to carry." }
-    - { id: case-new, label: "A new classmate", prompt: "A new child stands alone when the games start." }
-    - { id: case-saying, label: "A saying with no teller", prompt: "Someone repeats a nice saying. Nobody knows who told it." }
-    - { id: case-snack, label: "Not enough for all", prompt: "At a class table, some children have no snack." }
-    - { id: case-chore, label: "A job nobody sees", prompt: "Chairs are left out after everyone has gone to play." }
+    - { id: case-bag, label: "The heavy bag", prompt: "A classmate has a heavy bag of books. Tell a teacher. Goes with Small good acts." }
+    - { id: case-new, label: "A new classmate", prompt: "A new child stands alone at games. Ask your teacher how to help. Goes with What you want for yourself." }
+    - { id: case-saying, label: "A saying with no teller", prompt: "Nobody knows who told a nice saying. Ask a grown-up. Goes with Good words or quiet." }
+    - { id: case-snack, label: "Not enough for all", prompt: "Some children have no snack. Tell a teacher quietly. Never give out food yourself. Goes with Neighbour and guest." }
+    - { id: case-chore, label: "A job nobody sees", prompt: "Crayons are left out after play. Ask your teacher first. Goes with Every good deed." }
 example:
-  theme: "How can I help with what I have?"
+  theme: "How can I help safely?"
   source: "Sahih al-Bukhari 2989. Abu Hurayrah told it. Small good acts are charity, such as helping with a load."
   place: "A folded letter. It carries a message. A card can carry who told a teaching and what it says."
-  case: "The heavy bag. I could ask my classmate first. If they say yes, I help carry it."
-  link: "The report names helping with a load. The bag gives me a chance. Asking first is my own idea."
+  case: "The heavy bag. I tell my teacher about it. My teacher decides how to help."
+  link: "The report names helping with a load. Telling my teacher is my own safe idea."
 models:
   - level: clear
-    label: "Narrator: Jabir ibn Abdullah. Teaching: every good deed is charity. One way to live it: I can tidy the chairs."
-    comment: "Clear. The narrator is marked. The teaching is one sentence. There is one thing to do."
+    label: "Sahih al-Bukhari 6021. Narrator: Jabir ibn Abdullah. Teaching: every good deed is charity. My idea: I ask my teacher if I may put crayons away."
+    comment: "Clear. The narrator is marked. The teaching is one sentence. The idea is safe."
   - level: strong
-    label: "Narrator: Anas ibn Malik. Teaching: true faith means wanting good for others, as for yourself. My idea: I let a new child join."
+    label: "Sahih al-Bukhari 13. Narrator: Anas ibn Malik. Teaching: full faith includes wanting for your brother what you want for yourself. My idea: I ask my teacher to help a new child join."
     comment: "Strong. The teaching keeps the report's meaning. It also shows which part is the writer's own idea."
 rubric:
   - criterion: The narrator
@@ -63,12 +63,12 @@ rubric:
     strong: "I checked it against the report and made it clearer."
   - criterion: Living it
     look: "I only say be good."
-    clear: "I name one thing to do."
-    strong: "My thing is safe, and I know whom to ask."
+    clear: "My idea is safe, and I know which grown-up to ask."
+    strong: "My idea is safe, I know whom to ask, and I say it is mine."
   - criterion: What is not checked
     look: "My card says everything is checked."
     clear: "My card says no scholar has checked these words."
     strong: "I can say these are the school's words, not the exact report."
-paper: "Fold one sheet into three cards. On each card write Narrator, Teaching and One way. Circle each narrator. At the bottom write: these are the school's words, and no scholar has checked them."
+paper: "Fold one sheet into three cards. On each card write Narrator, Teaching, Report number and One safe way. Circle each narrator. At the bottom write: these are the school's words, and no scholar has checked them."
 updated: "2026-12-16"
 review: { status: draft, authored_by: "AI draft (Claude Sonnet 5.5), 16 December 2026", human_review: none }

@@ -16,7 +16,7 @@ review:
 terms:
 - id: narrator
   term: narrator
-  plain: the Companion who told a report
+  plain: a person who passes on a report
 - id: teaching
   term: teaching
   plain: the message the report teaches
@@ -53,14 +53,14 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'A *narrator* is the Companion who told a report. The *teaching* is the message. To find the narrator, look for the name of a person. It is often said first.
+    text: 'A *narrator* is a person who passes on a report. In these lessons it is a Companion. The *teaching* is the message. To find the narrator, look for the words told it. Other names may be in a report.
 
 
       A card can have two parts. One part shows a name. The other shows a message. Read both parts before you mark. The name may be long, so read it slowly. Take your time and look again.'
   - type: source
     ref: h:bukhari-13-g03
     teach_heading: A report card
-    teach: Anas ibn Malik told it. Prophet Muhammad taught what true faith includes. You want for your brother what you want yourself.
+    teach: Anas ibn Malik told it. Prophet Muhammad taught about full faith. It includes wanting for your brother what you want for yourself.
     applies: On this card, the name is the narrator. The rest is the teaching.
   - type: gloss
     term: narrator
@@ -97,11 +97,11 @@ steps:
       category: teller
       feedback: This is the person who told it.
     - id: want
-      text: Want for your brother what you want
+      text: Want for your brother what you want for yourself
       category: teach
       feedback: This is the message.
     - id: faith
-      text: True faith includes this wish
+      text: Full faith includes this wish
       category: teach
       feedback: This is part of the message.
     - id: comp
@@ -116,7 +116,7 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: 'A card says: "Abu Hurayrah told it. A good word is charity." Which part is the narrator?'
+    prompt: 'A card says: "Abu Hurayrah told it. A good word is charity." It is from Sahih al-Bukhari 2989. Which part is the narrator?'
     options:
     - id: abu
       text: Abu Hurayrah
@@ -141,7 +141,7 @@ steps:
     unsure: Which part is a person?
     hint: Look for a name.
     retry:
-      prompt: 'A card says: "Jabir ibn Abdullah told it. Every good deed is charity." Who is the narrator?'
+      prompt: 'A card says: "Jabir ibn Abdullah told it. Every good deed is charity." It is from Sahih al-Bukhari 6021. Who is the narrator?'
       options:
       - id: jab
         text: Jabir ibn Abdullah
@@ -155,7 +155,7 @@ recall:
   q: What do you look for to find the narrator?
   a: The name of the person who told it.
 - id: hd-g03.u8.l29.r2
-  q: Who told the report about wanting good for others?
+  q: Who told about wanting for your brother what you want?
   a: Anas ibn Malik.
 paper:
   title: Mark a card

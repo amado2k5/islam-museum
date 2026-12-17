@@ -63,7 +63,9 @@ steps:
   - type: source
     ref: h:bukhari-1-g03
     teach_heading: The reason stays
-    teach: Umar ibn al-Khattab told this report. It teaches that actions go by their intentions. Each person gets what they meant.
+    teach: Umar ibn al-Khattab told this report about actions and intentions. A quiet act has its reason too.
+  - type: text
+    text: It is fine to feel glad when thanked. You may tell a grown-up what you did. Never keep a secret about hurt or danger.
   - type: gloss
     term: quiet
   - type: gloss
@@ -92,7 +94,7 @@ steps:
     - id: q
       label: A quiet act
     - id: a
-      label: Asking to be noticed
+      label: Asking others to look
     items:
     - id: s
       text: Moving a shoe without a word
@@ -101,7 +103,7 @@ steps:
     - id: c
       text: Saying, look how helpful I am
       category: a
-      feedback: This asks people to look.
+      feedback: This asks people to look. That is not bad.
     - id: w
       text: Filling a jug and walking on
       category: q
@@ -109,7 +111,7 @@ steps:
     - id: p
       text: Asking everyone to clap
       category: a
-      feedback: This asks for praise.
+      feedback: This asks for praise. Wanting praise is normal.
     hint: A quiet act does not ask for notice.
 - id: try
   title: Try a new one
@@ -118,7 +120,7 @@ steps:
   - type: choice
     id: own
     evidence: independent
-    prompt: Nobody sees Dalia close a gate so the hens stay safe. What is true?
+    prompt: Nobody sees Dalia put her paper in the recycling box. What is true?
     options:
     - id: g
       text: She can still have a good reason.
@@ -140,21 +142,21 @@ steps:
         correct: true
         feedback: Yes. It is there, seen or unseen.
       - id: out
-        text: Hens can clap for her.
-        feedback: Hens do not clap. The reason is inside.
+        text: The box can see her.
+        feedback: A box cannot see. The reason is hers.
     retry:
-      prompt: Amir picks up paper when nobody is near. What is a good reason?
+      prompt: Amir shuts his own drawer when nobody is near. What is a good reason?
       options:
       - id: t
-        text: To keep the path clean
+        text: So no one bumps into it
         correct: true
         feedback: Yes. It helps others.
       - id: s
         text: So someone claps
         feedback: Nobody is near to clap.
       - id: h
-        text: So he can hide the paper
-        feedback: Hiding it does not help.
+        text: So he can make a loud bang
+        feedback: A bang does not help anyone.
 recall:
 - id: hd-g03.u4.l15.r1
   q: What is a quiet act?
@@ -164,4 +166,4 @@ recall:
   a: No, it can be there when nobody sees.
 paper:
   title: One quiet act
-  text: Draw one quiet act. Write its reason in one short sentence.
+  text: Draw a thing used in one quiet act. Write its reason in one short sentence.

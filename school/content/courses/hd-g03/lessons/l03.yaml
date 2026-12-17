@@ -53,17 +53,20 @@ steps:
   minutes: 3
   blocks:
   - type: text
-    text: 'A *narrator* is the person who told a report. A narrator hears something and passes it on. He does not make it up.
+    text: 'A *narrator* is the person who told a report. A narrator hears or sees something and passes it on. The job is not to invent it.
 
 
-      In this report, the narrator is Anas ibn Malik. He is the Companion who told it. The teaching in it belongs to Prophet Muhammad.
+      In this report, the narrator is Anas ibn Malik. He is a Companion, who met Prophet Muhammad. Not every narrator is a Companion. Some heard a report from other people.
+
+
+      The teaching in it belongs to Prophet Muhammad.
 
 
       You can look for words like told by. The name after them is often the narrator.'
   - type: source
     ref: h:bukhari-13-g03
     teach_heading: The narrator here
-    teach: Anas ibn Malik told this report. It says that faith means wanting good for others, as you want it for yourself.
+    teach: Anas ibn Malik told this report. It teaches that full faith includes this. Want for your brother what you want yourself.
   - type: gloss
     term: narrator
   - type: gloss
@@ -81,13 +84,13 @@ steps:
   minutes: 2
   blocks:
   - type: text
-    text: This picture shows how the teaching reached us. Read the cards from left to right.
+    text: This picture shows how the teaching reached us. Follow the numbers.
   - type: figure
     asset: hd-g03-u1-narrator-strip
   - type: choice
     id: guided
     evidence: guided
-    prompt: Who is the narrator in this picture?
+    prompt: Which narrator is named in this picture?
     options:
     - id: anas
       text: Anas
@@ -96,9 +99,9 @@ steps:
     - id: pm
       text: Prophet Muhammad
       feedback: He taught it. The narrator is the one who told it.
-    - id: people
-      text: The people who wrote
-      feedback: They wrote it later. Look for who told it.
+    - id: bk
+      text: The book
+      feedback: A book keeps the report. A book is not a person.
     unsure: Find the card with the word told.
     hint: The narrator tells what was taught.
 - id: try
