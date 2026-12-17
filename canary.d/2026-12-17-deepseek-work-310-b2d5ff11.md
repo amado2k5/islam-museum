@@ -1,0 +1,2 @@
+### Added
+- Four pages outside events (two buildings, two persons) from the records' own label, kind, regions, periods and occupations: مسجد لستب في بلاد الشام والعراق، في عصر الحروب الصليبية والأيوبيون والمماليك; مسجد لاسا الكبير في الصين وشرق آسيا، في عصر إمبراطوريات البارود; محمد بن فلاح المشعشعي المتكلّم، من بلاد فارس وآسيا الوسطى، في عصر الحروب الصليبية والأيوبيون والمماليك; أبو البقاء الهمذاني المحدّث، من بلاد فارس وآسيا الوسطى، في عصر الحروب الصليبية والأيوبيون والمماليك. Buildings fall back to the region; persons use the primary occupation job label.
